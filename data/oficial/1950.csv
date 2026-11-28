@@ -348,3 +348,15 @@ vice-presidente;1;se;Vitorino Freire;PST;967;;"Planilha ""Eleições Presidencia
 vice-presidente;1;se;Alípio Neto;PSB;112;;"Planilha ""Eleições Presidenciais por Estado (1881-1930)"" do acervo Sigoli.TSE (votos por estado)"
 vice-presidente;1;se;#brancos;;18076;;"Planilha ""Eleições Presidenciais por Estado (1881-1930)"" do acervo Sigoli.TSE (votos por estado)"
 vice-presidente;1;se;#nulos;;2941;;"Planilha ""Eleições Presidenciais por Estado (1881-1930)"" do acervo Sigoli.TSE (votos por estado)"
+governador;1;pb;José Américo de Almeida;PSD;147093;S;TRE-PB, Sistema de Histórico de Eleições (apps.tre-pb.jus.br/she), votação por município
+governador;1;pb;Argemiro de Figueiredo;UDN;111152;;TRE-PB, Sistema de Histórico de Eleições (apps.tre-pb.jus.br/she), votação por município
+governador;1;pb;#brancos;;4787;;TRE-PB, Sistema de Histórico de Eleições (apps.tre-pb.jus.br/she), votação por município
+governador;1;pb;#nulos;;2077;;TRE-PB, Sistema de Histórico de Eleições (apps.tre-pb.jus.br/she), votação por município
+vice-governador;1;pb;João Fernandes de Lima;PSD;145633;S;TRE-PB, Sistema de Histórico de Eleições (apps.tre-pb.jus.br/she), votação por município
+vice-governador;1;pb;Renato Ribeiro Coutinho;UDN;111259;;TRE-PB, Sistema de Histórico de Eleições (apps.tre-pb.jus.br/she), votação por município
+vice-governador;1;pb;#brancos;;6159;;TRE-PB, Sistema de Histórico de Eleições (apps.tre-pb.jus.br/she), votação por município
+vice-governador;1;pb;#nulos;;2058;;TRE-PB, Sistema de Histórico de Eleições (apps.tre-pb.jus.br/she), votação por município
+senador;1;pb;Ruy Carneiro;PSD;144451;S;TRE-PB, Sistema de Histórico de Eleições (apps.tre-pb.jus.br/she), votação por município
+senador;1;pb;José Pereira Lira;UDN;109272;;TRE-PB, Sistema de Histórico de Eleições (apps.tre-pb.jus.br/she), votação por município
+senador;1;pb;#brancos;;9398;;TRE-PB, Sistema de Histórico de Eleições (apps.tre-pb.jus.br/she), votação por município
+senador;1;pb;#nulos;;1988;;TRE-PB, Sistema de Histórico de Eleições (apps.tre-pb.jus.br/she), votação por município

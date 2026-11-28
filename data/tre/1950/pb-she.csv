@@ -1,0 +1,862 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+governador;1;2500304;_JOSEAMERICODEALMEIDA;José Américo de Almeida;PSD;2204;S
+governador;1;2500304;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;1170;
+governador;1;2500304;#nulos;;;0;
+governador;1;2500304;#brancos;;;0;
+governador;1;2500304;#comparecimento;;;3374;
+governador;1;2500304;#eleitorado;;;4545;
+governador;1;2500304;#abstencao;;;1171;
+governador;1;2500403;_JOSEAMERICODEALMEIDA;José Américo de Almeida;PSD;1849;S
+governador;1;2500403;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;1526;
+governador;1;2500403;#nulos;;;0;
+governador;1;2500403;#brancos;;;0;
+governador;1;2500403;#comparecimento;;;3375;
+governador;1;2500403;#eleitorado;;;4011;
+governador;1;2500403;#abstencao;;;636;
+governador;1;2513307;_JOSEAMERICODEALMEIDA;José Américo de Almeida;PSD;2797;S
+governador;1;2513307;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;2602;
+governador;1;2513307;#nulos;;;0;
+governador;1;2513307;#brancos;;;0;
+governador;1;2513307;#comparecimento;;;5399;
+governador;1;2513307;#eleitorado;;;7438;
+governador;1;2513307;#abstencao;;;2039;
+governador;1;2501005;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;1954;
+governador;1;2501005;_JOSEAMERICODEALMEIDA;José Américo de Almeida;PSD;1676;S
+governador;1;2501005;#nulos;;;0;
+governador;1;2501005;#brancos;;;0;
+governador;1;2501005;#comparecimento;;;3630;
+governador;1;2501005;#eleitorado;;;4536;
+governador;1;2501005;#abstencao;;;906;
+governador;1;2501104;_JOSEAMERICODEALMEIDA;José Américo de Almeida;PSD;2812;S
+governador;1;2501104;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;2390;
+governador;1;2501104;#nulos;;;0;
+governador;1;2501104;#brancos;;;0;
+governador;1;2501104;#comparecimento;;;5202;
+governador;1;2501104;#eleitorado;;;6286;
+governador;1;2501104;#abstencao;;;1084;
+governador;1;2501500;_JOSEAMERICODEALMEIDA;José Américo de Almeida;PSD;3802;S
+governador;1;2501500;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;2804;
+governador;1;2501500;#nulos;;;0;
+governador;1;2501500;#brancos;;;0;
+governador;1;2501500;#comparecimento;;;6606;
+governador;1;2501500;#eleitorado;;;8973;
+governador;1;2501500;#abstencao;;;2367;
+governador;1;2516508;_JOSEAMERICODEALMEIDA;José Américo de Almeida;PSD;2266;S
+governador;1;2516508;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;1376;
+governador;1;2516508;#nulos;;;0;
+governador;1;2516508;#brancos;;;0;
+governador;1;2516508;#comparecimento;;;3642;
+governador;1;2516508;#eleitorado;;;4297;
+governador;1;2516508;#abstencao;;;655;
+governador;1;2502409;_JOSEAMERICODEALMEIDA;José Américo de Almeida;PSD;719;S
+governador;1;2502409;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;505;
+governador;1;2502409;#nulos;;;0;
+governador;1;2502409;#brancos;;;0;
+governador;1;2502409;#comparecimento;;;1224;
+governador;1;2502409;#eleitorado;;;1780;
+governador;1;2502409;#abstencao;;;556;
+governador;1;2502805;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;2447;
+governador;1;2502805;_JOSEAMERICODEALMEIDA;José Américo de Almeida;PSD;1119;S
+governador;1;2502805;#nulos;;;0;
+governador;1;2502805;#brancos;;;0;
+governador;1;2502805;#comparecimento;;;3566;
+governador;1;2502805;#eleitorado;;;4738;
+governador;1;2502805;#abstencao;;;1172;
+governador;1;2503100;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;2988;
+governador;1;2503100;_JOSEAMERICODEALMEIDA;José Américo de Almeida;PSD;1795;S
+governador;1;2503100;#nulos;;;0;
+governador;1;2503100;#brancos;;;0;
+governador;1;2503100;#comparecimento;;;4783;
+governador;1;2503100;#eleitorado;;;5971;
+governador;1;2503100;#abstencao;;;1188;
+governador;1;2503605;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;2198;
+governador;1;2503605;_JOSEAMERICODEALMEIDA;José Américo de Almeida;PSD;1557;S
+governador;1;2503605;#nulos;;;0;
+governador;1;2503605;#brancos;;;0;
+governador;1;2503605;#comparecimento;;;3755;
+governador;1;2503605;#eleitorado;;;5257;
+governador;1;2503605;#abstencao;;;1502;
+governador;1;2503704;_JOSEAMERICODEALMEIDA;José Américo de Almeida;PSD;4039;S
+governador;1;2503704;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;2599;
+governador;1;2503704;#nulos;;;0;
+governador;1;2503704;#brancos;;;0;
+governador;1;2503704;#comparecimento;;;6638;
+governador;1;2503704;#eleitorado;;;8910;
+governador;1;2503704;#abstencao;;;2272;
+governador;1;2504009;_JOSEAMERICODEALMEIDA;José Américo de Almeida;PSD;17248;S
+governador;1;2504009;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;12770;
+governador;1;2504009;#nulos;;;0;
+governador;1;2504009;#brancos;;;0;
+governador;1;2504009;#comparecimento;;;30018;
+governador;1;2504009;#eleitorado;;;40393;
+governador;1;2504009;#abstencao;;;10375;
+governador;1;2504306;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;3809;
+governador;1;2504306;_JOSEAMERICODEALMEIDA;José Américo de Almeida;PSD;2386;S
+governador;1;2504306;#nulos;;;0;
+governador;1;2504306;#brancos;;;0;
+governador;1;2504306;#comparecimento;;;6195;
+governador;1;2504306;#eleitorado;;;8127;
+governador;1;2504306;#abstencao;;;1932;
+governador;1;2504405;_JOSEAMERICODEALMEIDA;José Américo de Almeida;PSD;1823;S
+governador;1;2504405;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;1601;
+governador;1;2504405;#nulos;;;0;
+governador;1;2504405;#brancos;;;0;
+governador;1;2504405;#comparecimento;;;3424;
+governador;1;2504405;#eleitorado;;;4788;
+governador;1;2504405;#abstencao;;;1364;
+governador;1;2505105;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;1742;
+governador;1;2505105;_JOSEAMERICODEALMEIDA;José Américo de Almeida;PSD;1614;S
+governador;1;2505105;#nulos;;;0;
+governador;1;2505105;#brancos;;;0;
+governador;1;2505105;#comparecimento;;;3356;
+governador;1;2505105;#eleitorado;;;4094;
+governador;1;2505105;#abstencao;;;738;
+governador;1;2506004;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;2162;
+governador;1;2506004;_JOSEAMERICODEALMEIDA;José Américo de Almeida;PSD;1857;S
+governador;1;2506004;#nulos;;;0;
+governador;1;2506004;#brancos;;;0;
+governador;1;2506004;#comparecimento;;;4019;
+governador;1;2506004;#eleitorado;;;5005;
+governador;1;2506004;#abstencao;;;986;
+governador;1;2506301;_JOSEAMERICODEALMEIDA;José Américo de Almeida;PSD;4151;S
+governador;1;2506301;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;2437;
+governador;1;2506301;#nulos;;;0;
+governador;1;2506301;#brancos;;;0;
+governador;1;2506301;#comparecimento;;;6588;
+governador;1;2506301;#eleitorado;;;9557;
+governador;1;2506301;#abstencao;;;2969;
+governador;1;2516102;_JOSEAMERICODEALMEIDA;José Américo de Almeida;PSD;2406;S
+governador;1;2516102;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;1982;
+governador;1;2516102;#nulos;;;0;
+governador;1;2516102;#brancos;;;0;
+governador;1;2516102;#comparecimento;;;4388;
+governador;1;2516102;#eleitorado;;;5544;
+governador;1;2516102;#abstencao;;;1156;
+governador;1;2506806;_JOSEAMERICODEALMEIDA;José Américo de Almeida;PSD;1867;S
+governador;1;2506806;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;1155;
+governador;1;2506806;#nulos;;;0;
+governador;1;2506806;#brancos;;;0;
+governador;1;2506806;#comparecimento;;;3022;
+governador;1;2506806;#eleitorado;;;4050;
+governador;1;2506806;#abstencao;;;1028;
+governador;1;2514503;_JOSEAMERICODEALMEIDA;José Américo de Almeida;PSD;1285;S
+governador;1;2514503;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;559;
+governador;1;2514503;#nulos;;;0;
+governador;1;2514503;#brancos;;;0;
+governador;1;2514503;#comparecimento;;;1844;
+governador;1;2514503;#eleitorado;;;2279;
+governador;1;2514503;#abstencao;;;435;
+governador;1;2507507;_JOSEAMERICODEALMEIDA;José Américo de Almeida;PSD;16887;S
+governador;1;2507507;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;7055;
+governador;1;2507507;#nulos;;;0;
+governador;1;2507507;#brancos;;;0;
+governador;1;2507507;#comparecimento;;;23942;
+governador;1;2507507;#eleitorado;;;32165;
+governador;1;2507507;#abstencao;;;8223;
+governador;1;2504900;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;2257;
+governador;1;2504900;_JOSEAMERICODEALMEIDA;José Américo de Almeida;PSD;1976;S
+governador;1;2504900;#nulos;;;0;
+governador;1;2504900;#brancos;;;0;
+governador;1;2504900;#comparecimento;;;4233;
+governador;1;2504900;#eleitorado;;;5940;
+governador;1;2504900;#abstencao;;;1707;
+governador;1;2508901;_JOSEAMERICODEALMEIDA;José Américo de Almeida;PSD;4873;S
+governador;1;2508901;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;3251;
+governador;1;2508901;#nulos;;;0;
+governador;1;2508901;#brancos;;;0;
+governador;1;2508901;#comparecimento;;;8124;
+governador;1;2508901;#eleitorado;;;11210;
+governador;1;2508901;#abstencao;;;3086;
+governador;1;2507002;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;3963;
+governador;1;2507002;_JOSEAMERICODEALMEIDA;José Américo de Almeida;PSD;3320;S
+governador;1;2507002;#nulos;;;0;
+governador;1;2507002;#brancos;;;0;
+governador;1;2507002;#comparecimento;;;7283;
+governador;1;2507002;#eleitorado;;;11750;
+governador;1;2507002;#abstencao;;;4467;
+governador;1;2509701;_JOSEAMERICODEALMEIDA;José Américo de Almeida;PSD;6018;S
+governador;1;2509701;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;3631;
+governador;1;2509701;#nulos;;;0;
+governador;1;2509701;#brancos;;;0;
+governador;1;2509701;#comparecimento;;;9649;
+governador;1;2509701;#eleitorado;;;12706;
+governador;1;2509701;#abstencao;;;3057;
+governador;1;2510808;_JOSEAMERICODEALMEIDA;José Américo de Almeida;PSD;6114;S
+governador;1;2510808;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;5233;
+governador;1;2510808;#nulos;;;0;
+governador;1;2510808;#brancos;;;0;
+governador;1;2510808;#comparecimento;;;11347;
+governador;1;2510808;#eleitorado;;;15199;
+governador;1;2510808;#abstencao;;;3852;
+governador;1;2511301;_JOSEAMERICODEALMEIDA;José Américo de Almeida;PSD;5894;S
+governador;1;2511301;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;4500;
+governador;1;2511301;#nulos;;;0;
+governador;1;2511301;#brancos;;;0;
+governador;1;2511301;#comparecimento;;;10394;
+governador;1;2511301;#eleitorado;;;14004;
+governador;1;2511301;#abstencao;;;3610;
+governador;1;2511400;_JOSEAMERICODEALMEIDA;José Américo de Almeida;PSD;2286;S
+governador;1;2511400;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;1713;
+governador;1;2511400;#nulos;;;0;
+governador;1;2511400;#brancos;;;0;
+governador;1;2511400;#comparecimento;;;3999;
+governador;1;2511400;#eleitorado;;;4622;
+governador;1;2511400;#abstencao;;;623;
+governador;1;2511509;_JOSEAMERICODEALMEIDA;José Américo de Almeida;PSD;2504;S
+governador;1;2511509;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;437;
+governador;1;2511509;#nulos;;;0;
+governador;1;2511509;#brancos;;;0;
+governador;1;2511509;#comparecimento;;;2941;
+governador;1;2511509;#eleitorado;;;4128;
+governador;1;2511509;#abstencao;;;1187;
+governador;1;2512101;_JOSEAMERICODEALMEIDA;José Américo de Almeida;PSD;5644;S
+governador;1;2512101;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;4343;
+governador;1;2512101;#nulos;;;0;
+governador;1;2512101;#brancos;;;0;
+governador;1;2512101;#comparecimento;;;9987;
+governador;1;2512101;#eleitorado;;;12486;
+governador;1;2512101;#abstencao;;;2499;
+governador;1;2512309;_JOSEAMERICODEALMEIDA;José Américo de Almeida;PSD;3516;S
+governador;1;2512309;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;715;
+governador;1;2512309;#nulos;;;0;
+governador;1;2512309;#brancos;;;0;
+governador;1;2512309;#comparecimento;;;4231;
+governador;1;2512309;#eleitorado;;;7871;
+governador;1;2512309;#abstencao;;;3640;
+governador;1;2513406;_JOSEAMERICODEALMEIDA;José Américo de Almeida;PSD;2576;S
+governador;1;2513406;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;2263;
+governador;1;2513406;#nulos;;;0;
+governador;1;2513406;#brancos;;;0;
+governador;1;2513406;#comparecimento;;;4839;
+governador;1;2513406;#eleitorado;;;5766;
+governador;1;2513406;#abstencao;;;927;
+governador;1;2513703;_JOSEAMERICODEALMEIDA;José Américo de Almeida;PSD;3588;S
+governador;1;2513703;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;2172;
+governador;1;2513703;#nulos;;;0;
+governador;1;2513703;#brancos;;;0;
+governador;1;2513703;#comparecimento;;;5760;
+governador;1;2513703;#eleitorado;;;8351;
+governador;1;2513703;#abstencao;;;2591;
+governador;1;2514008;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;3195;
+governador;1;2514008;_JOSEAMERICODEALMEIDA;José Américo de Almeida;PSD;2752;S
+governador;1;2514008;#nulos;;;0;
+governador;1;2514008;#brancos;;;0;
+governador;1;2514008;#comparecimento;;;5947;
+governador;1;2514008;#eleitorado;;;7876;
+governador;1;2514008;#abstencao;;;1929;
+governador;1;2515302;_JOSEAMERICODEALMEIDA;José Américo de Almeida;PSD;2721;S
+governador;1;2515302;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;1974;
+governador;1;2515302;#nulos;;;0;
+governador;1;2515302;#brancos;;;0;
+governador;1;2515302;#comparecimento;;;4695;
+governador;1;2515302;#eleitorado;;;6772;
+governador;1;2515302;#abstencao;;;2077;
+governador;1;2515906;_JOSEAMERICODEALMEIDA;José Américo de Almeida;PSD;2088;S
+governador;1;2515906;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;1724;
+governador;1;2515906;#nulos;;;0;
+governador;1;2515906;#brancos;;;0;
+governador;1;2515906;#comparecimento;;;3812;
+governador;1;2515906;#eleitorado;;;5316;
+governador;1;2515906;#abstencao;;;1504;
+governador;1;2516201;_JOSEAMERICODEALMEIDA;José Américo de Almeida;PSD;4827;S
+governador;1;2516201;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;4451;
+governador;1;2516201;#nulos;;;0;
+governador;1;2516201;#brancos;;;0;
+governador;1;2516201;#comparecimento;;;9278;
+governador;1;2516201;#eleitorado;;;11750;
+governador;1;2516201;#abstencao;;;2472;
+governador;1;2506905;_JOSEAMERICODEALMEIDA;José Américo de Almeida;PSD;3123;S
+governador;1;2506905;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;1641;
+governador;1;2506905;#nulos;;;0;
+governador;1;2506905;#brancos;;;0;
+governador;1;2506905;#comparecimento;;;4764;
+governador;1;2506905;#eleitorado;;;6659;
+governador;1;2506905;#abstencao;;;1895;
+governador;1;2516706;_JOSEAMERICODEALMEIDA;José Américo de Almeida;PSD;2309;S
+governador;1;2516706;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;1953;
+governador;1;2516706;#nulos;;;0;
+governador;1;2516706;#brancos;;;0;
+governador;1;2516706;#comparecimento;;;4262;
+governador;1;2516706;#eleitorado;;;5751;
+governador;1;2516706;#abstencao;;;1489;
+governador;1;2517001;_JOSEAMERICODEALMEIDA;José Américo de Almeida;PSD;2805;S
+governador;1;2517001;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;1905;
+governador;1;2517001;#nulos;;;0;
+governador;1;2517001;#brancos;;;0;
+governador;1;2517001;#comparecimento;;;4710;
+governador;1;2517001;#eleitorado;;;5785;
+governador;1;2517001;#abstencao;;;1075;
+vice-governador;1;2500304;_JOAOFERNANDESDELIMA;João Fernandes de Lima;PSD;2199;S
+vice-governador;1;2500304;_RENATORIBEIROCOUTINHO;Renato Ribeiro Coutinho;UDN;1167;
+vice-governador;1;2500304;#nulos;;;0;
+vice-governador;1;2500304;#brancos;;;0;
+vice-governador;1;2500304;#comparecimento;;;3366;
+vice-governador;1;2500304;#eleitorado;;;4545;
+vice-governador;1;2500304;#abstencao;;;1179;
+vice-governador;1;2500403;_JOAOFERNANDESDELIMA;João Fernandes de Lima;PSD;1849;S
+vice-governador;1;2500403;_RENATORIBEIROCOUTINHO;Renato Ribeiro Coutinho;UDN;1528;
+vice-governador;1;2500403;#nulos;;;0;
+vice-governador;1;2500403;#brancos;;;0;
+vice-governador;1;2500403;#comparecimento;;;3377;
+vice-governador;1;2500403;#eleitorado;;;4011;
+vice-governador;1;2500403;#abstencao;;;634;
+vice-governador;1;2513307;_JOAOFERNANDESDELIMA;João Fernandes de Lima;PSD;2797;S
+vice-governador;1;2513307;_RENATORIBEIROCOUTINHO;Renato Ribeiro Coutinho;UDN;2602;
+vice-governador;1;2513307;#nulos;;;0;
+vice-governador;1;2513307;#brancos;;;0;
+vice-governador;1;2513307;#comparecimento;;;5399;
+vice-governador;1;2513307;#eleitorado;;;7438;
+vice-governador;1;2513307;#abstencao;;;2039;
+vice-governador;1;2501005;_RENATORIBEIROCOUTINHO;Renato Ribeiro Coutinho;UDN;1954;
+vice-governador;1;2501005;_JOAOFERNANDESDELIMA;João Fernandes de Lima;PSD;1676;S
+vice-governador;1;2501005;#nulos;;;0;
+vice-governador;1;2501005;#brancos;;;0;
+vice-governador;1;2501005;#comparecimento;;;3630;
+vice-governador;1;2501005;#eleitorado;;;4536;
+vice-governador;1;2501005;#abstencao;;;906;
+vice-governador;1;2501104;_JOAOFERNANDESDELIMA;João Fernandes de Lima;PSD;2761;S
+vice-governador;1;2501104;_RENATORIBEIROCOUTINHO;Renato Ribeiro Coutinho;UDN;2423;
+vice-governador;1;2501104;#nulos;;;0;
+vice-governador;1;2501104;#brancos;;;0;
+vice-governador;1;2501104;#comparecimento;;;5184;
+vice-governador;1;2501104;#eleitorado;;;6286;
+vice-governador;1;2501104;#abstencao;;;1102;
+vice-governador;1;2501500;_JOAOFERNANDESDELIMA;João Fernandes de Lima;PSD;3803;S
+vice-governador;1;2501500;_RENATORIBEIROCOUTINHO;Renato Ribeiro Coutinho;UDN;2809;
+vice-governador;1;2501500;#nulos;;;0;
+vice-governador;1;2501500;#brancos;;;0;
+vice-governador;1;2501500;#comparecimento;;;6612;
+vice-governador;1;2501500;#eleitorado;;;8973;
+vice-governador;1;2501500;#abstencao;;;2361;
+vice-governador;1;2516508;_JOAOFERNANDESDELIMA;João Fernandes de Lima;PSD;2266;S
+vice-governador;1;2516508;_RENATORIBEIROCOUTINHO;Renato Ribeiro Coutinho;UDN;1376;
+vice-governador;1;2516508;#nulos;;;0;
+vice-governador;1;2516508;#brancos;;;0;
+vice-governador;1;2516508;#comparecimento;;;3642;
+vice-governador;1;2516508;#eleitorado;;;4297;
+vice-governador;1;2516508;#abstencao;;;655;
+vice-governador;1;2502409;_JOAOFERNANDESDELIMA;João Fernandes de Lima;PSD;719;S
+vice-governador;1;2502409;_RENATORIBEIROCOUTINHO;Renato Ribeiro Coutinho;UDN;505;
+vice-governador;1;2502409;#nulos;;;0;
+vice-governador;1;2502409;#brancos;;;0;
+vice-governador;1;2502409;#comparecimento;;;1224;
+vice-governador;1;2502409;#eleitorado;;;1780;
+vice-governador;1;2502409;#abstencao;;;556;
+vice-governador;1;2502805;_RENATORIBEIROCOUTINHO;Renato Ribeiro Coutinho;UDN;2445;
+vice-governador;1;2502805;_JOAOFERNANDESDELIMA;João Fernandes de Lima;PSD;1119;S
+vice-governador;1;2502805;#nulos;;;0;
+vice-governador;1;2502805;#brancos;;;0;
+vice-governador;1;2502805;#comparecimento;;;3564;
+vice-governador;1;2502805;#eleitorado;;;4738;
+vice-governador;1;2502805;#abstencao;;;1174;
+vice-governador;1;2503100;_RENATORIBEIROCOUTINHO;Renato Ribeiro Coutinho;UDN;2948;
+vice-governador;1;2503100;_JOAOFERNANDESDELIMA;João Fernandes de Lima;PSD;1795;S
+vice-governador;1;2503100;#nulos;;;0;
+vice-governador;1;2503100;#brancos;;;0;
+vice-governador;1;2503100;#comparecimento;;;4743;
+vice-governador;1;2503100;#eleitorado;;;5971;
+vice-governador;1;2503100;#abstencao;;;1228;
+vice-governador;1;2503605;_RENATORIBEIROCOUTINHO;Renato Ribeiro Coutinho;UDN;2215;
+vice-governador;1;2503605;_JOAOFERNANDESDELIMA;João Fernandes de Lima;PSD;1475;S
+vice-governador;1;2503605;#nulos;;;0;
+vice-governador;1;2503605;#brancos;;;0;
+vice-governador;1;2503605;#comparecimento;;;3690;
+vice-governador;1;2503605;#eleitorado;;;5257;
+vice-governador;1;2503605;#abstencao;;;1567;
+vice-governador;1;2503704;_JOAOFERNANDESDELIMA;João Fernandes de Lima;PSD;4040;S
+vice-governador;1;2503704;_RENATORIBEIROCOUTINHO;Renato Ribeiro Coutinho;UDN;2599;
+vice-governador;1;2503704;#nulos;;;0;
+vice-governador;1;2503704;#brancos;;;0;
+vice-governador;1;2503704;#comparecimento;;;6639;
+vice-governador;1;2503704;#eleitorado;;;8910;
+vice-governador;1;2503704;#abstencao;;;2271;
+vice-governador;1;2504009;_JOAOFERNANDESDELIMA;João Fernandes de Lima;PSD;17228;S
+vice-governador;1;2504009;_RENATORIBEIROCOUTINHO;Renato Ribeiro Coutinho;UDN;12772;
+vice-governador;1;2504009;#nulos;;;0;
+vice-governador;1;2504009;#brancos;;;0;
+vice-governador;1;2504009;#comparecimento;;;30000;
+vice-governador;1;2504009;#eleitorado;;;40393;
+vice-governador;1;2504009;#abstencao;;;10393;
+vice-governador;1;2504306;_RENATORIBEIROCOUTINHO;Renato Ribeiro Coutinho;UDN;3809;
+vice-governador;1;2504306;_JOAOFERNANDESDELIMA;João Fernandes de Lima;PSD;2382;S
+vice-governador;1;2504306;#nulos;;;0;
+vice-governador;1;2504306;#brancos;;;0;
+vice-governador;1;2504306;#comparecimento;;;6191;
+vice-governador;1;2504306;#eleitorado;;;8127;
+vice-governador;1;2504306;#abstencao;;;1936;
+vice-governador;1;2504405;_JOAOFERNANDESDELIMA;João Fernandes de Lima;PSD;1823;S
+vice-governador;1;2504405;_RENATORIBEIROCOUTINHO;Renato Ribeiro Coutinho;UDN;1601;
+vice-governador;1;2504405;#nulos;;;0;
+vice-governador;1;2504405;#brancos;;;0;
+vice-governador;1;2504405;#comparecimento;;;3424;
+vice-governador;1;2504405;#eleitorado;;;4788;
+vice-governador;1;2504405;#abstencao;;;1364;
+vice-governador;1;2505105;_RENATORIBEIROCOUTINHO;Renato Ribeiro Coutinho;UDN;1742;
+vice-governador;1;2505105;_JOAOFERNANDESDELIMA;João Fernandes de Lima;PSD;1614;S
+vice-governador;1;2505105;#nulos;;;0;
+vice-governador;1;2505105;#brancos;;;0;
+vice-governador;1;2505105;#comparecimento;;;3356;
+vice-governador;1;2505105;#eleitorado;;;4094;
+vice-governador;1;2505105;#abstencao;;;738;
+vice-governador;1;2506004;_RENATORIBEIROCOUTINHO;Renato Ribeiro Coutinho;UDN;2162;
+vice-governador;1;2506004;_JOAOFERNANDESDELIMA;João Fernandes de Lima;PSD;1854;S
+vice-governador;1;2506004;#nulos;;;0;
+vice-governador;1;2506004;#brancos;;;0;
+vice-governador;1;2506004;#comparecimento;;;4016;
+vice-governador;1;2506004;#eleitorado;;;5005;
+vice-governador;1;2506004;#abstencao;;;989;
+vice-governador;1;2506301;_JOAOFERNANDESDELIMA;João Fernandes de Lima;PSD;4138;S
+vice-governador;1;2506301;_RENATORIBEIROCOUTINHO;Renato Ribeiro Coutinho;UDN;2437;
+vice-governador;1;2506301;#nulos;;;0;
+vice-governador;1;2506301;#brancos;;;0;
+vice-governador;1;2506301;#comparecimento;;;6575;
+vice-governador;1;2506301;#eleitorado;;;9557;
+vice-governador;1;2506301;#abstencao;;;2982;
+vice-governador;1;2516102;_JOAOFERNANDESDELIMA;João Fernandes de Lima;PSD;2405;S
+vice-governador;1;2516102;_RENATORIBEIROCOUTINHO;Renato Ribeiro Coutinho;UDN;1982;
+vice-governador;1;2516102;#nulos;;;0;
+vice-governador;1;2516102;#brancos;;;0;
+vice-governador;1;2516102;#comparecimento;;;4387;
+vice-governador;1;2516102;#eleitorado;;;5544;
+vice-governador;1;2516102;#abstencao;;;1157;
+vice-governador;1;2506806;_JOAOFERNANDESDELIMA;João Fernandes de Lima;PSD;1829;S
+vice-governador;1;2506806;_RENATORIBEIROCOUTINHO;Renato Ribeiro Coutinho;UDN;1189;
+vice-governador;1;2506806;#nulos;;;0;
+vice-governador;1;2506806;#brancos;;;0;
+vice-governador;1;2506806;#comparecimento;;;3018;
+vice-governador;1;2506806;#eleitorado;;;4050;
+vice-governador;1;2506806;#abstencao;;;1032;
+vice-governador;1;2514503;_JOAOFERNANDESDELIMA;João Fernandes de Lima;PSD;1284;S
+vice-governador;1;2514503;_RENATORIBEIROCOUTINHO;Renato Ribeiro Coutinho;UDN;559;
+vice-governador;1;2514503;#nulos;;;0;
+vice-governador;1;2514503;#brancos;;;0;
+vice-governador;1;2514503;#comparecimento;;;1843;
+vice-governador;1;2514503;#eleitorado;;;2279;
+vice-governador;1;2514503;#abstencao;;;436;
+vice-governador;1;2507507;_JOAOFERNANDESDELIMA;João Fernandes de Lima;PSD;16730;S
+vice-governador;1;2507507;_RENATORIBEIROCOUTINHO;Renato Ribeiro Coutinho;UDN;6949;
+vice-governador;1;2507507;#nulos;;;0;
+vice-governador;1;2507507;#brancos;;;0;
+vice-governador;1;2507507;#comparecimento;;;23679;
+vice-governador;1;2507507;#eleitorado;;;32165;
+vice-governador;1;2507507;#abstencao;;;8486;
+vice-governador;1;2504900;_RENATORIBEIROCOUTINHO;Renato Ribeiro Coutinho;UDN;2420;
+vice-governador;1;2504900;_JOAOFERNANDESDELIMA;João Fernandes de Lima;PSD;1746;S
+vice-governador;1;2504900;#nulos;;;0;
+vice-governador;1;2504900;#brancos;;;0;
+vice-governador;1;2504900;#comparecimento;;;4166;
+vice-governador;1;2504900;#eleitorado;;;5940;
+vice-governador;1;2504900;#abstencao;;;1774;
+vice-governador;1;2508901;_JOAOFERNANDESDELIMA;João Fernandes de Lima;PSD;4866;S
+vice-governador;1;2508901;_RENATORIBEIROCOUTINHO;Renato Ribeiro Coutinho;UDN;3250;
+vice-governador;1;2508901;#nulos;;;0;
+vice-governador;1;2508901;#brancos;;;0;
+vice-governador;1;2508901;#comparecimento;;;8116;
+vice-governador;1;2508901;#eleitorado;;;11210;
+vice-governador;1;2508901;#abstencao;;;3094;
+vice-governador;1;2507002;_RENATORIBEIROCOUTINHO;Renato Ribeiro Coutinho;UDN;3963;
+vice-governador;1;2507002;_JOAOFERNANDESDELIMA;João Fernandes de Lima;PSD;3320;S
+vice-governador;1;2507002;#nulos;;;0;
+vice-governador;1;2507002;#brancos;;;0;
+vice-governador;1;2507002;#comparecimento;;;7283;
+vice-governador;1;2507002;#eleitorado;;;11750;
+vice-governador;1;2507002;#abstencao;;;4467;
+vice-governador;1;2509701;_JOAOFERNANDESDELIMA;João Fernandes de Lima;PSD;6018;S
+vice-governador;1;2509701;_RENATORIBEIROCOUTINHO;Renato Ribeiro Coutinho;UDN;3631;
+vice-governador;1;2509701;#nulos;;;0;
+vice-governador;1;2509701;#brancos;;;0;
+vice-governador;1;2509701;#comparecimento;;;9649;
+vice-governador;1;2509701;#eleitorado;;;12706;
+vice-governador;1;2509701;#abstencao;;;3057;
+vice-governador;1;2510808;_JOAOFERNANDESDELIMA;João Fernandes de Lima;PSD;6114;S
+vice-governador;1;2510808;_RENATORIBEIROCOUTINHO;Renato Ribeiro Coutinho;UDN;5229;
+vice-governador;1;2510808;#nulos;;;0;
+vice-governador;1;2510808;#brancos;;;0;
+vice-governador;1;2510808;#comparecimento;;;11343;
+vice-governador;1;2510808;#eleitorado;;;15199;
+vice-governador;1;2510808;#abstencao;;;3856;
+vice-governador;1;2511301;_JOAOFERNANDESDELIMA;João Fernandes de Lima;PSD;5894;S
+vice-governador;1;2511301;_RENATORIBEIROCOUTINHO;Renato Ribeiro Coutinho;UDN;4500;
+vice-governador;1;2511301;#nulos;;;0;
+vice-governador;1;2511301;#brancos;;;0;
+vice-governador;1;2511301;#comparecimento;;;10394;
+vice-governador;1;2511301;#eleitorado;;;14004;
+vice-governador;1;2511301;#abstencao;;;3610;
+vice-governador;1;2511400;_JOAOFERNANDESDELIMA;João Fernandes de Lima;PSD;2278;S
+vice-governador;1;2511400;_RENATORIBEIROCOUTINHO;Renato Ribeiro Coutinho;UDN;1711;
+vice-governador;1;2511400;#nulos;;;0;
+vice-governador;1;2511400;#brancos;;;0;
+vice-governador;1;2511400;#comparecimento;;;3989;
+vice-governador;1;2511400;#eleitorado;;;4622;
+vice-governador;1;2511400;#abstencao;;;633;
+vice-governador;1;2511509;_JOAOFERNANDESDELIMA;João Fernandes de Lima;PSD;2497;S
+vice-governador;1;2511509;_RENATORIBEIROCOUTINHO;Renato Ribeiro Coutinho;UDN;428;
+vice-governador;1;2511509;#nulos;;;0;
+vice-governador;1;2511509;#brancos;;;0;
+vice-governador;1;2511509;#comparecimento;;;2925;
+vice-governador;1;2511509;#eleitorado;;;4128;
+vice-governador;1;2511509;#abstencao;;;1203;
+vice-governador;1;2512101;_JOAOFERNANDESDELIMA;João Fernandes de Lima;PSD;5643;S
+vice-governador;1;2512101;_RENATORIBEIROCOUTINHO;Renato Ribeiro Coutinho;UDN;4344;
+vice-governador;1;2512101;#nulos;;;0;
+vice-governador;1;2512101;#brancos;;;0;
+vice-governador;1;2512101;#comparecimento;;;9987;
+vice-governador;1;2512101;#eleitorado;;;12486;
+vice-governador;1;2512101;#abstencao;;;2499;
+vice-governador;1;2512309;_JOAOFERNANDESDELIMA;João Fernandes de Lima;PSD;3516;S
+vice-governador;1;2512309;_RENATORIBEIROCOUTINHO;Renato Ribeiro Coutinho;UDN;715;
+vice-governador;1;2512309;#nulos;;;0;
+vice-governador;1;2512309;#brancos;;;0;
+vice-governador;1;2512309;#comparecimento;;;4231;
+vice-governador;1;2512309;#eleitorado;;;7871;
+vice-governador;1;2512309;#abstencao;;;3640;
+vice-governador;1;2513406;_JOAOFERNANDESDELIMA;João Fernandes de Lima;PSD;2575;S
+vice-governador;1;2513406;_RENATORIBEIROCOUTINHO;Renato Ribeiro Coutinho;UDN;2265;
+vice-governador;1;2513406;#nulos;;;0;
+vice-governador;1;2513406;#brancos;;;0;
+vice-governador;1;2513406;#comparecimento;;;4840;
+vice-governador;1;2513406;#eleitorado;;;5766;
+vice-governador;1;2513406;#abstencao;;;926;
+vice-governador;1;2513703;_JOAOFERNANDESDELIMA;João Fernandes de Lima;PSD;2756;S
+vice-governador;1;2513703;_RENATORIBEIROCOUTINHO;Renato Ribeiro Coutinho;UDN;2204;
+vice-governador;1;2513703;#nulos;;;0;
+vice-governador;1;2513703;#brancos;;;0;
+vice-governador;1;2513703;#comparecimento;;;4960;
+vice-governador;1;2513703;#eleitorado;;;8351;
+vice-governador;1;2513703;#abstencao;;;3391;
+vice-governador;1;2514008;_RENATORIBEIROCOUTINHO;Renato Ribeiro Coutinho;UDN;3195;
+vice-governador;1;2514008;_JOAOFERNANDESDELIMA;João Fernandes de Lima;PSD;2753;S
+vice-governador;1;2514008;#nulos;;;0;
+vice-governador;1;2514008;#brancos;;;0;
+vice-governador;1;2514008;#comparecimento;;;5948;
+vice-governador;1;2514008;#eleitorado;;;7876;
+vice-governador;1;2514008;#abstencao;;;1928;
+vice-governador;1;2515302;_JOAOFERNANDESDELIMA;João Fernandes de Lima;PSD;2712;S
+vice-governador;1;2515302;_RENATORIBEIROCOUTINHO;Renato Ribeiro Coutinho;UDN;1979;
+vice-governador;1;2515302;#nulos;;;0;
+vice-governador;1;2515302;#brancos;;;0;
+vice-governador;1;2515302;#comparecimento;;;4691;
+vice-governador;1;2515302;#eleitorado;;;6772;
+vice-governador;1;2515302;#abstencao;;;2081;
+vice-governador;1;2515906;_JOAOFERNANDESDELIMA;João Fernandes de Lima;PSD;2102;S
+vice-governador;1;2515906;_RENATORIBEIROCOUTINHO;Renato Ribeiro Coutinho;UDN;1709;
+vice-governador;1;2515906;#nulos;;;0;
+vice-governador;1;2515906;#brancos;;;0;
+vice-governador;1;2515906;#comparecimento;;;3811;
+vice-governador;1;2515906;#eleitorado;;;5316;
+vice-governador;1;2515906;#abstencao;;;1505;
+vice-governador;1;2516201;_JOAOFERNANDESDELIMA;João Fernandes de Lima;PSD;4827;S
+vice-governador;1;2516201;_RENATORIBEIROCOUTINHO;Renato Ribeiro Coutinho;UDN;4451;
+vice-governador;1;2516201;#nulos;;;0;
+vice-governador;1;2516201;#brancos;;;0;
+vice-governador;1;2516201;#comparecimento;;;9278;
+vice-governador;1;2516201;#eleitorado;;;11750;
+vice-governador;1;2516201;#abstencao;;;2472;
+vice-governador;1;2506905;_JOAOFERNANDESDELIMA;João Fernandes de Lima;PSD;3116;S
+vice-governador;1;2506905;_RENATORIBEIROCOUTINHO;Renato Ribeiro Coutinho;UDN;1634;
+vice-governador;1;2506905;#nulos;;;0;
+vice-governador;1;2506905;#brancos;;;0;
+vice-governador;1;2506905;#comparecimento;;;4750;
+vice-governador;1;2506905;#eleitorado;;;6659;
+vice-governador;1;2506905;#abstencao;;;1909;
+vice-governador;1;2516706;_JOAOFERNANDESDELIMA;João Fernandes de Lima;PSD;2309;S
+vice-governador;1;2516706;_RENATORIBEIROCOUTINHO;Renato Ribeiro Coutinho;UDN;1953;
+vice-governador;1;2516706;#nulos;;;0;
+vice-governador;1;2516706;#brancos;;;0;
+vice-governador;1;2516706;#comparecimento;;;4262;
+vice-governador;1;2516706;#eleitorado;;;5751;
+vice-governador;1;2516706;#abstencao;;;1489;
+vice-governador;1;2517001;_JOAOFERNANDESDELIMA;João Fernandes de Lima;PSD;2805;S
+vice-governador;1;2517001;_RENATORIBEIROCOUTINHO;Renato Ribeiro Coutinho;UDN;1905;
+vice-governador;1;2517001;#nulos;;;0;
+vice-governador;1;2517001;#brancos;;;0;
+vice-governador;1;2517001;#comparecimento;;;4710;
+vice-governador;1;2517001;#eleitorado;;;5785;
+vice-governador;1;2517001;#abstencao;;;1075;
+senador;1;2500304;_RUYCARNEIRO;Ruy Carneiro;PSD;2131;S
+senador;1;2500304;_JOSEPEREIRALIRA;José Pereira Lira;UDN;1166;
+senador;1;2500304;#nulos;;;0;
+senador;1;2500304;#brancos;;;0;
+senador;1;2500304;#comparecimento;;;3297;
+senador;1;2500304;#eleitorado;;;4545;
+senador;1;2500304;#abstencao;;;1248;
+senador;1;2500403;_RUYCARNEIRO;Ruy Carneiro;PSD;1839;S
+senador;1;2500403;_JOSEPEREIRALIRA;José Pereira Lira;UDN;1482;
+senador;1;2500403;#nulos;;;0;
+senador;1;2500403;#brancos;;;0;
+senador;1;2500403;#comparecimento;;;3321;
+senador;1;2500403;#eleitorado;;;4011;
+senador;1;2500403;#abstencao;;;690;
+senador;1;2513307;_RUYCARNEIRO;Ruy Carneiro;PSD;2685;S
+senador;1;2513307;_JOSEPEREIRALIRA;José Pereira Lira;UDN;2600;
+senador;1;2513307;#nulos;;;0;
+senador;1;2513307;#brancos;;;0;
+senador;1;2513307;#comparecimento;;;5285;
+senador;1;2513307;#eleitorado;;;7438;
+senador;1;2513307;#abstencao;;;2153;
+senador;1;2501005;_JOSEPEREIRALIRA;José Pereira Lira;UDN;1916;
+senador;1;2501005;_RUYCARNEIRO;Ruy Carneiro;PSD;1653;S
+senador;1;2501005;#nulos;;;0;
+senador;1;2501005;#brancos;;;0;
+senador;1;2501005;#comparecimento;;;3569;
+senador;1;2501005;#eleitorado;;;4536;
+senador;1;2501005;#abstencao;;;967;
+senador;1;2501104;_RUYCARNEIRO;Ruy Carneiro;PSD;2773;S
+senador;1;2501104;_JOSEPEREIRALIRA;José Pereira Lira;UDN;2390;
+senador;1;2501104;#nulos;;;0;
+senador;1;2501104;#brancos;;;0;
+senador;1;2501104;#comparecimento;;;5163;
+senador;1;2501104;#eleitorado;;;6286;
+senador;1;2501104;#abstencao;;;1123;
+senador;1;2501500;_RUYCARNEIRO;Ruy Carneiro;PSD;3751;S
+senador;1;2501500;_JOSEPEREIRALIRA;José Pereira Lira;UDN;2777;
+senador;1;2501500;#nulos;;;0;
+senador;1;2501500;#brancos;;;0;
+senador;1;2501500;#comparecimento;;;6528;
+senador;1;2501500;#eleitorado;;;8973;
+senador;1;2501500;#abstencao;;;2445;
+senador;1;2516508;_RUYCARNEIRO;Ruy Carneiro;PSD;2265;S
+senador;1;2516508;_JOSEPEREIRALIRA;José Pereira Lira;UDN;1354;
+senador;1;2516508;#nulos;;;0;
+senador;1;2516508;#brancos;;;0;
+senador;1;2516508;#comparecimento;;;3619;
+senador;1;2516508;#eleitorado;;;4297;
+senador;1;2516508;#abstencao;;;678;
+senador;1;2502409;_RUYCARNEIRO;Ruy Carneiro;PSD;697;S
+senador;1;2502409;_JOSEPEREIRALIRA;José Pereira Lira;UDN;504;
+senador;1;2502409;#nulos;;;0;
+senador;1;2502409;#brancos;;;0;
+senador;1;2502409;#comparecimento;;;1201;
+senador;1;2502409;#eleitorado;;;1780;
+senador;1;2502409;#abstencao;;;579;
+senador;1;2502805;_JOSEPEREIRALIRA;José Pereira Lira;UDN;2450;
+senador;1;2502805;_RUYCARNEIRO;Ruy Carneiro;PSD;1077;S
+senador;1;2502805;#nulos;;;0;
+senador;1;2502805;#brancos;;;0;
+senador;1;2502805;#comparecimento;;;3527;
+senador;1;2502805;#eleitorado;;;4738;
+senador;1;2502805;#abstencao;;;1211;
+senador;1;2503100;_JOSEPEREIRALIRA;José Pereira Lira;UDN;2962;
+senador;1;2503100;_RUYCARNEIRO;Ruy Carneiro;PSD;1762;S
+senador;1;2503100;#nulos;;;0;
+senador;1;2503100;#brancos;;;0;
+senador;1;2503100;#comparecimento;;;4724;
+senador;1;2503100;#eleitorado;;;5971;
+senador;1;2503100;#abstencao;;;1247;
+senador;1;2503605;_JOSEPEREIRALIRA;José Pereira Lira;UDN;2223;
+senador;1;2503605;_RUYCARNEIRO;Ruy Carneiro;PSD;1503;S
+senador;1;2503605;#nulos;;;0;
+senador;1;2503605;#brancos;;;0;
+senador;1;2503605;#comparecimento;;;3726;
+senador;1;2503605;#eleitorado;;;5257;
+senador;1;2503605;#abstencao;;;1531;
+senador;1;2503704;_RUYCARNEIRO;Ruy Carneiro;PSD;3898;S
+senador;1;2503704;_JOSEPEREIRALIRA;José Pereira Lira;UDN;2585;
+senador;1;2503704;#nulos;;;0;
+senador;1;2503704;#brancos;;;0;
+senador;1;2503704;#comparecimento;;;6483;
+senador;1;2503704;#eleitorado;;;8910;
+senador;1;2503704;#abstencao;;;2427;
+senador;1;2504009;_RUYCARNEIRO;Ruy Carneiro;PSD;17217;S
+senador;1;2504009;_JOSEPEREIRALIRA;José Pereira Lira;UDN;12386;
+senador;1;2504009;#nulos;;;0;
+senador;1;2504009;#brancos;;;0;
+senador;1;2504009;#comparecimento;;;29603;
+senador;1;2504009;#eleitorado;;;40393;
+senador;1;2504009;#abstencao;;;10790;
+senador;1;2504306;_JOSEPEREIRALIRA;José Pereira Lira;UDN;3776;
+senador;1;2504306;_RUYCARNEIRO;Ruy Carneiro;PSD;2311;S
+senador;1;2504306;#nulos;;;0;
+senador;1;2504306;#brancos;;;0;
+senador;1;2504306;#comparecimento;;;6087;
+senador;1;2504306;#eleitorado;;;8127;
+senador;1;2504306;#abstencao;;;2040;
+senador;1;2504405;_RUYCARNEIRO;Ruy Carneiro;PSD;1790;S
+senador;1;2504405;_JOSEPEREIRALIRA;José Pereira Lira;UDN;1615;
+senador;1;2504405;#nulos;;;0;
+senador;1;2504405;#brancos;;;0;
+senador;1;2504405;#comparecimento;;;3405;
+senador;1;2504405;#eleitorado;;;4788;
+senador;1;2504405;#abstencao;;;1383;
+senador;1;2505105;_JOSEPEREIRALIRA;José Pereira Lira;UDN;1707;
+senador;1;2505105;_RUYCARNEIRO;Ruy Carneiro;PSD;1611;S
+senador;1;2505105;#nulos;;;0;
+senador;1;2505105;#brancos;;;0;
+senador;1;2505105;#comparecimento;;;3318;
+senador;1;2505105;#eleitorado;;;4094;
+senador;1;2505105;#abstencao;;;776;
+senador;1;2506004;_JOSEPEREIRALIRA;José Pereira Lira;UDN;2127;
+senador;1;2506004;_RUYCARNEIRO;Ruy Carneiro;PSD;1837;S
+senador;1;2506004;#nulos;;;0;
+senador;1;2506004;#brancos;;;0;
+senador;1;2506004;#comparecimento;;;3964;
+senador;1;2506004;#eleitorado;;;5005;
+senador;1;2506004;#abstencao;;;1041;
+senador;1;2506301;_RUYCARNEIRO;Ruy Carneiro;PSD;3996;S
+senador;1;2506301;_JOSEPEREIRALIRA;José Pereira Lira;UDN;2502;
+senador;1;2506301;#nulos;;;0;
+senador;1;2506301;#brancos;;;0;
+senador;1;2506301;#comparecimento;;;6498;
+senador;1;2506301;#eleitorado;;;9557;
+senador;1;2506301;#abstencao;;;3059;
+senador;1;2516102;_RUYCARNEIRO;Ruy Carneiro;PSD;2375;S
+senador;1;2516102;_JOSEPEREIRALIRA;José Pereira Lira;UDN;1965;
+senador;1;2516102;#nulos;;;0;
+senador;1;2516102;#brancos;;;0;
+senador;1;2516102;#comparecimento;;;4340;
+senador;1;2516102;#eleitorado;;;5544;
+senador;1;2516102;#abstencao;;;1204;
+senador;1;2506806;_RUYCARNEIRO;Ruy Carneiro;PSD;1857;S
+senador;1;2506806;_JOSEPEREIRALIRA;José Pereira Lira;UDN;1115;
+senador;1;2506806;#nulos;;;0;
+senador;1;2506806;#brancos;;;0;
+senador;1;2506806;#comparecimento;;;2972;
+senador;1;2506806;#eleitorado;;;4050;
+senador;1;2506806;#abstencao;;;1078;
+senador;1;2514503;_RUYCARNEIRO;Ruy Carneiro;PSD;1250;S
+senador;1;2514503;_JOSEPEREIRALIRA;José Pereira Lira;UDN;539;
+senador;1;2514503;#nulos;;;0;
+senador;1;2514503;#brancos;;;0;
+senador;1;2514503;#comparecimento;;;1789;
+senador;1;2514503;#eleitorado;;;2279;
+senador;1;2514503;#abstencao;;;490;
+senador;1;2507507;_RUYCARNEIRO;Ruy Carneiro;PSD;16848;S
+senador;1;2507507;_JOSEPEREIRALIRA;José Pereira Lira;UDN;6734;
+senador;1;2507507;#nulos;;;0;
+senador;1;2507507;#brancos;;;0;
+senador;1;2507507;#comparecimento;;;23582;
+senador;1;2507507;#eleitorado;;;32165;
+senador;1;2507507;#abstencao;;;8583;
+senador;1;2504900;_JOSEPEREIRALIRA;José Pereira Lira;UDN;2246;
+senador;1;2504900;_RUYCARNEIRO;Ruy Carneiro;PSD;1893;S
+senador;1;2504900;#nulos;;;0;
+senador;1;2504900;#brancos;;;0;
+senador;1;2504900;#comparecimento;;;4139;
+senador;1;2504900;#eleitorado;;;5940;
+senador;1;2504900;#abstencao;;;1801;
+senador;1;2508901;_RUYCARNEIRO;Ruy Carneiro;PSD;4923;S
+senador;1;2508901;_JOSEPEREIRALIRA;José Pereira Lira;UDN;3144;
+senador;1;2508901;#nulos;;;0;
+senador;1;2508901;#brancos;;;0;
+senador;1;2508901;#comparecimento;;;8067;
+senador;1;2508901;#eleitorado;;;11210;
+senador;1;2508901;#abstencao;;;3143;
+senador;1;2507002;_JOSEPEREIRALIRA;José Pereira Lira;UDN;4007;
+senador;1;2507002;_RUYCARNEIRO;Ruy Carneiro;PSD;3173;S
+senador;1;2507002;#nulos;;;0;
+senador;1;2507002;#brancos;;;0;
+senador;1;2507002;#comparecimento;;;7180;
+senador;1;2507002;#eleitorado;;;11750;
+senador;1;2507002;#abstencao;;;4570;
+senador;1;2509701;_RUYCARNEIRO;Ruy Carneiro;PSD;6040;S
+senador;1;2509701;_JOSEPEREIRALIRA;José Pereira Lira;UDN;3495;
+senador;1;2509701;#nulos;;;0;
+senador;1;2509701;#brancos;;;0;
+senador;1;2509701;#comparecimento;;;9535;
+senador;1;2509701;#eleitorado;;;12706;
+senador;1;2509701;#abstencao;;;3171;
+senador;1;2510808;_RUYCARNEIRO;Ruy Carneiro;PSD;5914;S
+senador;1;2510808;_JOSEPEREIRALIRA;José Pereira Lira;UDN;5285;
+senador;1;2510808;#nulos;;;0;
+senador;1;2510808;#brancos;;;0;
+senador;1;2510808;#comparecimento;;;11199;
+senador;1;2510808;#eleitorado;;;15199;
+senador;1;2510808;#abstencao;;;4000;
+senador;1;2511301;_RUYCARNEIRO;Ruy Carneiro;PSD;5816;S
+senador;1;2511301;_JOSEPEREIRALIRA;José Pereira Lira;UDN;4463;
+senador;1;2511301;#nulos;;;0;
+senador;1;2511301;#brancos;;;0;
+senador;1;2511301;#comparecimento;;;10279;
+senador;1;2511301;#eleitorado;;;14004;
+senador;1;2511301;#abstencao;;;3725;
+senador;1;2511400;_RUYCARNEIRO;Ruy Carneiro;PSD;2268;S
+senador;1;2511400;_JOSEPEREIRALIRA;José Pereira Lira;UDN;1691;
+senador;1;2511400;#nulos;;;0;
+senador;1;2511400;#brancos;;;0;
+senador;1;2511400;#comparecimento;;;3959;
+senador;1;2511400;#eleitorado;;;4622;
+senador;1;2511400;#abstencao;;;663;
+senador;1;2511509;_RUYCARNEIRO;Ruy Carneiro;PSD;2455;S
+senador;1;2511509;_JOSEPEREIRALIRA;José Pereira Lira;UDN;439;
+senador;1;2511509;#nulos;;;0;
+senador;1;2511509;#brancos;;;0;
+senador;1;2511509;#comparecimento;;;2894;
+senador;1;2511509;#eleitorado;;;4128;
+senador;1;2511509;#abstencao;;;1234;
+senador;1;2512101;_RUYCARNEIRO;Ruy Carneiro;PSD;5553;S
+senador;1;2512101;_JOSEPEREIRALIRA;José Pereira Lira;UDN;4111;
+senador;1;2512101;#nulos;;;0;
+senador;1;2512101;#brancos;;;0;
+senador;1;2512101;#comparecimento;;;9664;
+senador;1;2512101;#eleitorado;;;12486;
+senador;1;2512101;#abstencao;;;2822;
+senador;1;2512309;_RUYCARNEIRO;Ruy Carneiro;PSD;3509;S
+senador;1;2512309;_JOSEPEREIRALIRA;José Pereira Lira;UDN;627;
+senador;1;2512309;#nulos;;;0;
+senador;1;2512309;#brancos;;;0;
+senador;1;2512309;#comparecimento;;;4136;
+senador;1;2512309;#eleitorado;;;7871;
+senador;1;2512309;#abstencao;;;3735;
+senador;1;2513406;_RUYCARNEIRO;Ruy Carneiro;PSD;2542;S
+senador;1;2513406;_JOSEPEREIRALIRA;José Pereira Lira;UDN;2255;
+senador;1;2513406;#nulos;;;0;
+senador;1;2513406;#brancos;;;0;
+senador;1;2513406;#comparecimento;;;4797;
+senador;1;2513406;#eleitorado;;;5766;
+senador;1;2513406;#abstencao;;;969;
+senador;1;2513703;_RUYCARNEIRO;Ruy Carneiro;PSD;2849;S
+senador;1;2513703;_JOSEPEREIRALIRA;José Pereira Lira;UDN;2045;
+senador;1;2513703;#nulos;;;0;
+senador;1;2513703;#brancos;;;0;
+senador;1;2513703;#comparecimento;;;4894;
+senador;1;2513703;#eleitorado;;;8351;
+senador;1;2513703;#abstencao;;;3457;
+senador;1;2514008;_JOSEPEREIRALIRA;José Pereira Lira;UDN;3134;
+senador;1;2514008;_RUYCARNEIRO;Ruy Carneiro;PSD;2762;S
+senador;1;2514008;#nulos;;;0;
+senador;1;2514008;#brancos;;;0;
+senador;1;2514008;#comparecimento;;;5896;
+senador;1;2514008;#eleitorado;;;7876;
+senador;1;2514008;#abstencao;;;1980;
+senador;1;2515302;_RUYCARNEIRO;Ruy Carneiro;PSD;2665;S
+senador;1;2515302;_JOSEPEREIRALIRA;José Pereira Lira;UDN;1934;
+senador;1;2515302;#nulos;;;0;
+senador;1;2515302;#brancos;;;0;
+senador;1;2515302;#comparecimento;;;4599;
+senador;1;2515302;#eleitorado;;;6772;
+senador;1;2515302;#abstencao;;;2173;
+senador;1;2515906;_RUYCARNEIRO;Ruy Carneiro;PSD;2091;S
+senador;1;2515906;_JOSEPEREIRALIRA;José Pereira Lira;UDN;1692;
+senador;1;2515906;#nulos;;;0;
+senador;1;2515906;#brancos;;;0;
+senador;1;2515906;#comparecimento;;;3783;
+senador;1;2515906;#eleitorado;;;5316;
+senador;1;2515906;#abstencao;;;1533;
+senador;1;2516201;_RUYCARNEIRO;Ruy Carneiro;PSD;4724;S
+senador;1;2516201;_JOSEPEREIRALIRA;José Pereira Lira;UDN;4402;
+senador;1;2516201;#nulos;;;0;
+senador;1;2516201;#brancos;;;0;
+senador;1;2516201;#comparecimento;;;9126;
+senador;1;2516201;#eleitorado;;;11750;
+senador;1;2516201;#abstencao;;;2624;
+senador;1;2506905;_RUYCARNEIRO;Ruy Carneiro;PSD;3075;S
+senador;1;2506905;_JOSEPEREIRALIRA;José Pereira Lira;UDN;1612;
+senador;1;2506905;#nulos;;;0;
+senador;1;2506905;#brancos;;;0;
+senador;1;2506905;#comparecimento;;;4687;
+senador;1;2506905;#eleitorado;;;6659;
+senador;1;2506905;#abstencao;;;1972;
+senador;1;2516706;_RUYCARNEIRO;Ruy Carneiro;PSD;2305;S
+senador;1;2516706;_JOSEPEREIRALIRA;José Pereira Lira;UDN;1932;
+senador;1;2516706;#nulos;;;0;
+senador;1;2516706;#brancos;;;0;
+senador;1;2516706;#comparecimento;;;4237;
+senador;1;2516706;#eleitorado;;;5751;
+senador;1;2516706;#abstencao;;;1514;
+senador;1;2517001;_RUYCARNEIRO;Ruy Carneiro;PSD;2768;S
+senador;1;2517001;_JOSEPEREIRALIRA;José Pereira Lira;UDN;1883;
+senador;1;2517001;#nulos;;;0;
+senador;1;2517001;#brancos;;;0;
+senador;1;2517001;#comparecimento;;;4651;
+senador;1;2517001;#eleitorado;;;5785;
+senador;1;2517001;#abstencao;;;1134;
