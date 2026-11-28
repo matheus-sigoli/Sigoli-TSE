@@ -1,0 +1,5 @@
+cargo;turno;uf;candidato;partido;votos;eleito;fonte
+senador;1;pb;Ruy Carneiro;MDB;192497;S;TRE-PB, Sistema de Histórico de Eleições (apps.tre-pb.jus.br/she), votação por município
+senador;1;pb;Aluisio Afonso Campos;ARENA;183320;S;TRE-PB, Sistema de Histórico de Eleições (apps.tre-pb.jus.br/she), votação por município
+senador;1;pb;#brancos;;21909;;TRE-PB, Sistema de Histórico de Eleições (apps.tre-pb.jus.br/she), votação por município
+senador;1;pb;#nulos;;15521;;TRE-PB, Sistema de Histórico de Eleições (apps.tre-pb.jus.br/she), votação por município

@@ -1,7 +1,9 @@
 {
-  "br-1955-gov": "/1955/br/governador",
-  "br-1955-gov-uf": "/1955/br/governador?det=uf",
-  "br-2014-gov-2t": "/2014/br/governador?t=2",
-  "br-1947-gov": "/1947/br/governador",
-  "ba-1958-vice": "/1958/ba/vice-governador"
+  "pb-1950-gov": "/1950/pb/governador",
+  "pb-1947-vice-gov": "/1947/pb/vice-governador",
+  "pb-1962-sen": "/1962/pb/senador",
+  "pb-1974-sen": "/1974/pb/senador",
+  "pb-1965-gov": "/1965/pb/governador",
+  "se-1962-gov": "/1962/se/governador",
+  "br-1962-gov": "/1962/br/governador"
 }

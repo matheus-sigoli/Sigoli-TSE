@@ -1,0 +1,428 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+senador;1;2500304;_RUYCARNEIRO;Ruy Carneiro;MDB;2859;S
+senador;1;2500304;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;1688;S
+senador;1;2500304;#nulos;;;219;
+senador;1;2500304;#brancos;;;298;
+senador;1;2500304;#comparecimento;;;5064;
+senador;1;2500304;#eleitorado;;;5742;
+senador;1;2500304;#abstencao;;;678;
+senador;1;2500403;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;1758;S
+senador;1;2500403;_RUYCARNEIRO;Ruy Carneiro;MDB;1228;S
+senador;1;2500403;#nulos;;;163;
+senador;1;2500403;#brancos;;;173;
+senador;1;2500403;#comparecimento;;;3322;
+senador;1;2500403;#eleitorado;;;3452;
+senador;1;2500403;#abstencao;;;130;
+senador;1;2500502;_RUYCARNEIRO;Ruy Carneiro;MDB;1292;S
+senador;1;2500502;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;751;S
+senador;1;2500502;#nulos;;;126;
+senador;1;2500502;#brancos;;;183;
+senador;1;2500502;#comparecimento;;;2352;
+senador;1;2500502;#eleitorado;;;3160;
+senador;1;2500502;#abstencao;;;808;
+senador;1;2500700;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;3330;S
+senador;1;2500700;_RUYCARNEIRO;Ruy Carneiro;MDB;2158;S
+senador;1;2500700;#nulos;;;135;
+senador;1;2500700;#brancos;;;174;
+senador;1;2500700;#comparecimento;;;5797;
+senador;1;2500700;#eleitorado;;;3919;
+senador;1;2500700;#abstencao;;;0;
+senador;1;2501005;_RUYCARNEIRO;Ruy Carneiro;MDB;3167;S
+senador;1;2501005;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;2214;S
+senador;1;2501005;#nulos;;;176;
+senador;1;2501005;#brancos;;;304;
+senador;1;2501005;#comparecimento;;;5861;
+senador;1;2501005;#eleitorado;;;3353;
+senador;1;2501005;#abstencao;;;0;
+senador;1;2501104;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;2716;S
+senador;1;2501104;_RUYCARNEIRO;Ruy Carneiro;MDB;2706;S
+senador;1;2501104;#nulos;;;325;
+senador;1;2501104;#brancos;;;489;
+senador;1;2501104;#comparecimento;;;6236;
+senador;1;2501104;#eleitorado;;;6323;
+senador;1;2501104;#abstencao;;;87;
+senador;1;2501302;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;1398;S
+senador;1;2501302;_RUYCARNEIRO;Ruy Carneiro;MDB;1164;S
+senador;1;2501302;#nulos;;;99;
+senador;1;2501302;#brancos;;;87;
+senador;1;2501302;#comparecimento;;;2748;
+senador;1;2501302;#eleitorado;;;3676;
+senador;1;2501302;#abstencao;;;928;
+senador;1;2501500;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;3109;S
+senador;1;2501500;_RUYCARNEIRO;Ruy Carneiro;MDB;2010;S
+senador;1;2501500;#nulos;;;171;
+senador;1;2501500;#brancos;;;257;
+senador;1;2501500;#comparecimento;;;5547;
+senador;1;2501500;#eleitorado;;;4343;
+senador;1;2501500;#abstencao;;;0;
+senador;1;2501807;_RUYCARNEIRO;Ruy Carneiro;MDB;2836;S
+senador;1;2501807;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;1243;S
+senador;1;2501807;#nulos;;;153;
+senador;1;2501807;#brancos;;;231;
+senador;1;2501807;#comparecimento;;;4463;
+senador;1;2501807;#eleitorado;;;5603;
+senador;1;2501807;#abstencao;;;1140;
+senador;1;2501906;_RUYCARNEIRO;Ruy Carneiro;MDB;1267;S
+senador;1;2501906;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;1023;S
+senador;1;2501906;#nulos;;;99;
+senador;1;2501906;#brancos;;;128;
+senador;1;2501906;#comparecimento;;;2517;
+senador;1;2501906;#eleitorado;;;3514;
+senador;1;2501906;#abstencao;;;997;
+senador;1;2502409;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;1619;S
+senador;1;2502409;_RUYCARNEIRO;Ruy Carneiro;MDB;597;S
+senador;1;2502409;#nulos;;;55;
+senador;1;2502409;#brancos;;;131;
+senador;1;2502409;#comparecimento;;;2402;
+senador;1;2502409;#eleitorado;;;2092;
+senador;1;2502409;#abstencao;;;0;
+senador;1;2502508;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;2406;S
+senador;1;2502508;_RUYCARNEIRO;Ruy Carneiro;MDB;1084;S
+senador;1;2502508;#nulos;;;127;
+senador;1;2502508;#brancos;;;156;
+senador;1;2502508;#comparecimento;;;3773;
+senador;1;2502508;#eleitorado;;;4462;
+senador;1;2502508;#abstencao;;;689;
+senador;1;2502805;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;2612;S
+senador;1;2502805;_RUYCARNEIRO;Ruy Carneiro;MDB;1050;S
+senador;1;2502805;#nulos;;;160;
+senador;1;2502805;#brancos;;;143;
+senador;1;2502805;#comparecimento;;;3965;
+senador;1;2502805;#eleitorado;;;2559;
+senador;1;2502805;#abstencao;;;0;
+senador;1;2503100;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;1326;S
+senador;1;2503100;_RUYCARNEIRO;Ruy Carneiro;MDB;1141;S
+senador;1;2503100;#nulos;;;84;
+senador;1;2503100;#brancos;;;139;
+senador;1;2503100;#comparecimento;;;2690;
+senador;1;2503100;#eleitorado;;;1896;
+senador;1;2503100;#abstencao;;;0;
+senador;1;2503209;_RUYCARNEIRO;Ruy Carneiro;MDB;2213;S
+senador;1;2503209;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;920;S
+senador;1;2503209;#nulos;;;134;
+senador;1;2503209;#brancos;;;149;
+senador;1;2503209;#comparecimento;;;3416;
+senador;1;2503209;#eleitorado;;;4977;
+senador;1;2503209;#abstencao;;;1561;
+senador;1;2503605;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;2790;S
+senador;1;2503605;_RUYCARNEIRO;Ruy Carneiro;MDB;2356;S
+senador;1;2503605;#nulos;;;128;
+senador;1;2503605;#brancos;;;357;
+senador;1;2503605;#comparecimento;;;5631;
+senador;1;2503605;#eleitorado;;;2722;
+senador;1;2503605;#abstencao;;;0;
+senador;1;2503704;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;6085;S
+senador;1;2503704;_RUYCARNEIRO;Ruy Carneiro;MDB;3306;S
+senador;1;2503704;#nulos;;;320;
+senador;1;2503704;#brancos;;;392;
+senador;1;2503704;#comparecimento;;;10103;
+senador;1;2503704;#eleitorado;;;10541;
+senador;1;2503704;#abstencao;;;438;
+senador;1;2504009;_RUYCARNEIRO;Ruy Carneiro;MDB;15802;S
+senador;1;2504009;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;14728;S
+senador;1;2504009;#nulos;;;1330;
+senador;1;2504009;#brancos;;;2871;
+senador;1;2504009;#comparecimento;;;34731;
+senador;1;2504009;#eleitorado;;;45670;
+senador;1;2504009;#abstencao;;;10939;
+senador;1;2504306;_RUYCARNEIRO;Ruy Carneiro;MDB;4787;S
+senador;1;2504306;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;4327;S
+senador;1;2504306;#nulos;;;459;
+senador;1;2504306;#brancos;;;295;
+senador;1;2504306;#comparecimento;;;9868;
+senador;1;2504306;#eleitorado;;;5023;
+senador;1;2504306;#abstencao;;;0;
+senador;1;2504405;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;3936;S
+senador;1;2504405;_RUYCARNEIRO;Ruy Carneiro;MDB;2478;S
+senador;1;2504405;#nulos;;;167;
+senador;1;2504405;#brancos;;;173;
+senador;1;2504405;#comparecimento;;;6754;
+senador;1;2504405;#eleitorado;;;5851;
+senador;1;2504405;#abstencao;;;0;
+senador;1;2504900;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;1518;S
+senador;1;2504900;_RUYCARNEIRO;Ruy Carneiro;MDB;988;S
+senador;1;2504900;#nulos;;;198;
+senador;1;2504900;#brancos;;;304;
+senador;1;2504900;#comparecimento;;;3008;
+senador;1;2504900;#eleitorado;;;3921;
+senador;1;2504900;#abstencao;;;913;
+senador;1;2505105;_RUYCARNEIRO;Ruy Carneiro;MDB;2874;S
+senador;1;2505105;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;2787;S
+senador;1;2505105;#nulos;;;190;
+senador;1;2505105;#brancos;;;300;
+senador;1;2505105;#comparecimento;;;6151;
+senador;1;2505105;#eleitorado;;;4270;
+senador;1;2505105;#abstencao;;;0;
+senador;1;2504801;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;1506;S
+senador;1;2504801;_RUYCARNEIRO;Ruy Carneiro;MDB;1131;S
+senador;1;2504801;#nulos;;;48;
+senador;1;2504801;#brancos;;;84;
+senador;1;2504801;#comparecimento;;;2769;
+senador;1;2504801;#eleitorado;;;4528;
+senador;1;2504801;#abstencao;;;1759;
+senador;1;2506004;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;2638;S
+senador;1;2506004;_RUYCARNEIRO;Ruy Carneiro;MDB;2249;S
+senador;1;2506004;#nulos;;;330;
+senador;1;2506004;#brancos;;;155;
+senador;1;2506004;#comparecimento;;;5372;
+senador;1;2506004;#eleitorado;;;5353;
+senador;1;2506004;#abstencao;;;0;
+senador;1;2506301;_RUYCARNEIRO;Ruy Carneiro;MDB;5133;S
+senador;1;2506301;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;3684;S
+senador;1;2506301;#nulos;;;346;
+senador;1;2506301;#brancos;;;439;
+senador;1;2506301;#comparecimento;;;9602;
+senador;1;2506301;#eleitorado;;;6902;
+senador;1;2506301;#abstencao;;;0;
+senador;1;2506806;_RUYCARNEIRO;Ruy Carneiro;MDB;2433;S
+senador;1;2506806;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;2163;S
+senador;1;2506806;#nulos;;;116;
+senador;1;2506806;#brancos;;;193;
+senador;1;2506806;#comparecimento;;;4905;
+senador;1;2506806;#eleitorado;;;3021;
+senador;1;2506806;#abstencao;;;0;
+senador;1;2506905;_RUYCARNEIRO;Ruy Carneiro;MDB;4615;S
+senador;1;2506905;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;2574;S
+senador;1;2506905;#nulos;;;246;
+senador;1;2506905;#brancos;;;364;
+senador;1;2506905;#comparecimento;;;7799;
+senador;1;2506905;#eleitorado;;;5716;
+senador;1;2506905;#abstencao;;;0;
+senador;1;2507002;_RUYCARNEIRO;Ruy Carneiro;MDB;4065;S
+senador;1;2507002;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;3741;S
+senador;1;2507002;#nulos;;;241;
+senador;1;2507002;#brancos;;;239;
+senador;1;2507002;#comparecimento;;;8286;
+senador;1;2507002;#eleitorado;;;4577;
+senador;1;2507002;#abstencao;;;0;
+senador;1;2507309;_RUYCARNEIRO;Ruy Carneiro;MDB;1099;S
+senador;1;2507309;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;671;S
+senador;1;2507309;#nulos;;;204;
+senador;1;2507309;#brancos;;;120;
+senador;1;2507309;#comparecimento;;;2094;
+senador;1;2507309;#eleitorado;;;3164;
+senador;1;2507309;#abstencao;;;1070;
+senador;1;2507507;_RUYCARNEIRO;Ruy Carneiro;MDB;22444;S
+senador;1;2507507;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;17939;S
+senador;1;2507507;#nulos;;;2041;
+senador;1;2507507;#brancos;;;2878;
+senador;1;2507507;#comparecimento;;;45302;
+senador;1;2507507;#eleitorado;;;56219;
+senador;1;2507507;#abstencao;;;10917;
+senador;1;2507705;_RUYCARNEIRO;Ruy Carneiro;MDB;1302;S
+senador;1;2507705;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;753;S
+senador;1;2507705;#nulos;;;61;
+senador;1;2507705;#brancos;;;126;
+senador;1;2507705;#comparecimento;;;2242;
+senador;1;2507705;#eleitorado;;;2820;
+senador;1;2507705;#abstencao;;;578;
+senador;1;2508802;_RUYCARNEIRO;Ruy Carneiro;MDB;2707;S
+senador;1;2508802;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;1726;S
+senador;1;2508802;#nulos;;;91;
+senador;1;2508802;#brancos;;;118;
+senador;1;2508802;#comparecimento;;;4642;
+senador;1;2508802;#eleitorado;;;1598;
+senador;1;2508802;#abstencao;;;0;
+senador;1;2508901;_RUYCARNEIRO;Ruy Carneiro;MDB;4050;S
+senador;1;2508901;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;2486;S
+senador;1;2508901;#nulos;;;184;
+senador;1;2508901;#brancos;;;346;
+senador;1;2508901;#comparecimento;;;7066;
+senador;1;2508901;#eleitorado;;;5035;
+senador;1;2508901;#abstencao;;;0;
+senador;1;2509701;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;5796;S
+senador;1;2509701;_RUYCARNEIRO;Ruy Carneiro;MDB;3445;S
+senador;1;2509701;#nulos;;;462;
+senador;1;2509701;#brancos;;;744;
+senador;1;2509701;#comparecimento;;;10447;
+senador;1;2509701;#eleitorado;;;7813;
+senador;1;2509701;#abstencao;;;0;
+senador;1;2510808;_RUYCARNEIRO;Ruy Carneiro;MDB;9096;S
+senador;1;2510808;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;7775;S
+senador;1;2510808;#nulos;;;382;
+senador;1;2510808;#brancos;;;540;
+senador;1;2510808;#comparecimento;;;17793;
+senador;1;2510808;#eleitorado;;;13791;
+senador;1;2510808;#abstencao;;;0;
+senador;1;2511202;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;1805;S
+senador;1;2511202;_RUYCARNEIRO;Ruy Carneiro;MDB;750;S
+senador;1;2511202;#nulos;;;133;
+senador;1;2511202;#brancos;;;229;
+senador;1;2511202;#comparecimento;;;2917;
+senador;1;2511202;#eleitorado;;;2579;
+senador;1;2511202;#abstencao;;;0;
+senador;1;2511301;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;7080;S
+senador;1;2511301;_RUYCARNEIRO;Ruy Carneiro;MDB;4658;S
+senador;1;2511301;#nulos;;;102;
+senador;1;2511301;#brancos;;;627;
+senador;1;2511301;#comparecimento;;;12467;
+senador;1;2511301;#eleitorado;;;4203;
+senador;1;2511301;#abstencao;;;0;
+senador;1;2511400;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;3260;S
+senador;1;2511400;_RUYCARNEIRO;Ruy Carneiro;MDB;1800;S
+senador;1;2511400;#nulos;;;367;
+senador;1;2511400;#brancos;;;255;
+senador;1;2511400;#comparecimento;;;5682;
+senador;1;2511400;#eleitorado;;;3458;
+senador;1;2511400;#abstencao;;;0;
+senador;1;2511509;_RUYCARNEIRO;Ruy Carneiro;MDB;2306;S
+senador;1;2511509;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;2003;S
+senador;1;2511509;#nulos;;;270;
+senador;1;2511509;#brancos;;;808;
+senador;1;2511509;#comparecimento;;;5387;
+senador;1;2511509;#eleitorado;;;2104;
+senador;1;2511509;#abstencao;;;0;
+senador;1;2511608;_RUYCARNEIRO;Ruy Carneiro;MDB;606;S
+senador;1;2511608;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;528;S
+senador;1;2511608;#nulos;;;30;
+senador;1;2511608;#brancos;;;66;
+senador;1;2511608;#comparecimento;;;1230;
+senador;1;2511608;#eleitorado;;;1939;
+senador;1;2511608;#abstencao;;;709;
+senador;1;2511806;_RUYCARNEIRO;Ruy Carneiro;MDB;922;S
+senador;1;2511806;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;525;S
+senador;1;2511806;#nulos;;;61;
+senador;1;2511806;#brancos;;;165;
+senador;1;2511806;#comparecimento;;;1673;
+senador;1;2511806;#eleitorado;;;2412;
+senador;1;2511806;#abstencao;;;739;
+senador;1;2512002;_RUYCARNEIRO;Ruy Carneiro;MDB;1622;S
+senador;1;2512002;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;1238;S
+senador;1;2512002;#nulos;;;133;
+senador;1;2512002;#brancos;;;167;
+senador;1;2512002;#comparecimento;;;3160;
+senador;1;2512002;#eleitorado;;;2156;
+senador;1;2512002;#abstencao;;;0;
+senador;1;2512101;_RUYCARNEIRO;Ruy Carneiro;MDB;7000;S
+senador;1;2512101;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;5148;S
+senador;1;2512101;#nulos;;;297;
+senador;1;2512101;#brancos;;;362;
+senador;1;2512101;#comparecimento;;;12807;
+senador;1;2512101;#eleitorado;;;11170;
+senador;1;2512101;#abstencao;;;0;
+senador;1;2512309;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;4485;S
+senador;1;2512309;_RUYCARNEIRO;Ruy Carneiro;MDB;3965;S
+senador;1;2512309;#nulos;;;259;
+senador;1;2512309;#brancos;;;354;
+senador;1;2512309;#comparecimento;;;9063;
+senador;1;2512309;#eleitorado;;;5030;
+senador;1;2512309;#abstencao;;;0;
+senador;1;2512507;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;2460;S
+senador;1;2512507;_RUYCARNEIRO;Ruy Carneiro;MDB;1967;S
+senador;1;2512507;#nulos;;;202;
+senador;1;2512507;#brancos;;;360;
+senador;1;2512507;#comparecimento;;;4989;
+senador;1;2512507;#eleitorado;;;4124;
+senador;1;2512507;#abstencao;;;0;
+senador;1;2512903;_RUYCARNEIRO;Ruy Carneiro;MDB;1917;S
+senador;1;2512903;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;1103;S
+senador;1;2512903;#nulos;;;624;
+senador;1;2512903;#brancos;;;234;
+senador;1;2512903;#comparecimento;;;3878;
+senador;1;2512903;#eleitorado;;;5764;
+senador;1;2512903;#abstencao;;;1886;
+senador;1;2513406;_RUYCARNEIRO;Ruy Carneiro;MDB;4032;S
+senador;1;2513406;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;3538;S
+senador;1;2513406;#nulos;;;209;
+senador;1;2513406;#brancos;;;280;
+senador;1;2513406;#comparecimento;;;8059;
+senador;1;2513406;#eleitorado;;;2672;
+senador;1;2513406;#abstencao;;;0;
+senador;1;2513703;_RUYCARNEIRO;Ruy Carneiro;MDB;4400;S
+senador;1;2513703;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;3186;S
+senador;1;2513703;#nulos;;;365;
+senador;1;2513703;#brancos;;;544;
+senador;1;2513703;#comparecimento;;;8495;
+senador;1;2513703;#eleitorado;;;9484;
+senador;1;2513703;#abstencao;;;989;
+senador;1;2514008;_RUYCARNEIRO;Ruy Carneiro;MDB;3855;S
+senador;1;2514008;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;3177;S
+senador;1;2514008;#nulos;;;245;
+senador;1;2514008;#brancos;;;435;
+senador;1;2514008;#comparecimento;;;7712;
+senador;1;2514008;#eleitorado;;;3550;
+senador;1;2514008;#abstencao;;;0;
+senador;1;2514503;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;2337;S
+senador;1;2514503;_RUYCARNEIRO;Ruy Carneiro;MDB;1230;S
+senador;1;2514503;#nulos;;;147;
+senador;1;2514503;#brancos;;;169;
+senador;1;2514503;#comparecimento;;;3883;
+senador;1;2514503;#eleitorado;;;4147;
+senador;1;2514503;#abstencao;;;264;
+senador;1;2515302;_RUYCARNEIRO;Ruy Carneiro;MDB;3812;S
+senador;1;2515302;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;3188;S
+senador;1;2515302;#nulos;;;339;
+senador;1;2515302;#brancos;;;543;
+senador;1;2515302;#comparecimento;;;7882;
+senador;1;2515302;#eleitorado;;;8470;
+senador;1;2515302;#abstencao;;;588;
+senador;1;2515500;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;1832;S
+senador;1;2515500;_RUYCARNEIRO;Ruy Carneiro;MDB;1049;S
+senador;1;2515500;#nulos;;;109;
+senador;1;2515500;#brancos;;;140;
+senador;1;2515500;#comparecimento;;;3130;
+senador;1;2515500;#eleitorado;;;4054;
+senador;1;2515500;#abstencao;;;924;
+senador;1;2515906;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;1422;S
+senador;1;2515906;_RUYCARNEIRO;Ruy Carneiro;MDB;1247;S
+senador;1;2515906;#nulos;;;92;
+senador;1;2515906;#brancos;;;152;
+senador;1;2515906;#comparecimento;;;2913;
+senador;1;2515906;#eleitorado;;;2669;
+senador;1;2515906;#abstencao;;;0;
+senador;1;2516003;_RUYCARNEIRO;Ruy Carneiro;MDB;1833;S
+senador;1;2516003;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;1062;S
+senador;1;2516003;#nulos;;;75;
+senador;1;2516003;#brancos;;;105;
+senador;1;2516003;#comparecimento;;;3075;
+senador;1;2516003;#eleitorado;;;4167;
+senador;1;2516003;#abstencao;;;1092;
+senador;1;2516102;_RUYCARNEIRO;Ruy Carneiro;MDB;1698;S
+senador;1;2516102;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;1594;S
+senador;1;2516102;#nulos;;;107;
+senador;1;2516102;#brancos;;;177;
+senador;1;2516102;#comparecimento;;;3576;
+senador;1;2516102;#eleitorado;;;1684;
+senador;1;2516102;#abstencao;;;0;
+senador;1;2516201;_RUYCARNEIRO;Ruy Carneiro;MDB;9369;S
+senador;1;2516201;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;6651;S
+senador;1;2516201;#nulos;;;691;
+senador;1;2516201;#brancos;;;755;
+senador;1;2516201;#comparecimento;;;17466;
+senador;1;2516201;#eleitorado;;;15240;
+senador;1;2516201;#abstencao;;;0;
+senador;1;2516300;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;825;S
+senador;1;2516300;_RUYCARNEIRO;Ruy Carneiro;MDB;677;S
+senador;1;2516300;#nulos;;;163;
+senador;1;2516300;#brancos;;;137;
+senador;1;2516300;#comparecimento;;;1802;
+senador;1;2516300;#eleitorado;;;2822;
+senador;1;2516300;#abstencao;;;1020;
+senador;1;2516508;_RUYCARNEIRO;Ruy Carneiro;MDB;2489;S
+senador;1;2516508;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;1863;S
+senador;1;2516508;#nulos;;;117;
+senador;1;2516508;#brancos;;;269;
+senador;1;2516508;#comparecimento;;;4738;
+senador;1;2516508;#eleitorado;;;4430;
+senador;1;2516508;#abstencao;;;0;
+senador;1;2516706;_RUYCARNEIRO;Ruy Carneiro;MDB;3203;S
+senador;1;2516706;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;2426;S
+senador;1;2516706;#nulos;;;377;
+senador;1;2516706;#brancos;;;198;
+senador;1;2516706;#comparecimento;;;6204;
+senador;1;2516706;#eleitorado;;;3549;
+senador;1;2516706;#abstencao;;;0;
+senador;1;2516904;_RUYCARNEIRO;Ruy Carneiro;MDB;1969;S
+senador;1;2516904;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;1153;S
+senador;1;2516904;#nulos;;;148;
+senador;1;2516904;#brancos;;;148;
+senador;1;2516904;#comparecimento;;;3418;
+senador;1;2516904;#eleitorado;;;4709;
+senador;1;2516904;#abstencao;;;1291;
+senador;1;2517001;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;ARENA;1695;S
+senador;1;2517001;_RUYCARNEIRO;Ruy Carneiro;MDB;989;S
+senador;1;2517001;#nulos;;;89;
+senador;1;2517001;#brancos;;;150;
+senador;1;2517001;#comparecimento;;;2923;
+senador;1;2517001;#eleitorado;;;2906;
+senador;1;2517001;#abstencao;;;0;
