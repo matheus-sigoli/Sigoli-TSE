@@ -5,6 +5,7 @@
  * Visão da cidade: `cid` é a cidade (IBGE), `nivel` = zonas|bairros|locais e `mun` a unidade selecionada.
  */
 import dynamic from 'next/dynamic';
+import { SEM_ELEICAO_GOVERNADOR } from '@/lib/semEleicao';
 import { usePathname, useRouter, useSearchParams } from 'next/navigation';
 import { useCallback, useEffect, useMemo, useState, useTransition } from 'react';
 import {
@@ -17,7 +18,7 @@ import {
   type Local, type Nivel, type NivelArquivo,
 } from '@/lib/dados';
 import { agruparLocais, calcularVisao, CODIGO_UF, ufDoIbge, type Foco } from '@/lib/resultados';
-import { definirAnoCores, definirCoresEscolhidas } from '@/lib/cores';
+import { definirAnoCores, definirCoresEscolhidas, SEM_ELEICAO } from '@/lib/cores';
 import { ELEICOES, fonteDoAno, soEstados, temCargo, temLocais, temZonas } from '@/lib/anos';
 import Filtros from './Filtros';
 import Painel from './Painel';
@@ -395,13 +396,30 @@ export default function Explorador({ ano, abr, cargo: cargoSlug }: { ano: number
     return m;
   }, [juntoDe]);
   const comJuntos = (ids: string[]) => (juntosCom.size ? ids.flatMap((i) => [i, ...(juntosCom.get(i) ?? [])]) : ids);
+  // mapa do Brasil, Governador: estado sem eleição no ano/turno (planilha "Mapas de Governador" do acervo) fica em preto
+  const semEleicao = useMemo(() => {
+    if (abr !== 'br' || cargoSlug !== 'governador') return null;
+    const l = SEM_ELEICAO_GOVERNADOR[`${ano}-${turno}`];
+    return l?.length ? new Set(l) : null;
+  }, [abr, cargoSlug, ano, turno]);
   const coresMapa = useMemo(() => {
     const c = visao?.cores ?? null;
-    if (!c || !juntoDe.size) return c;
+    if (!c || (!juntoDe.size && !semEleicao)) return c;
     const n = new Map(c);
     for (const [i, z] of juntoDe) { const cor = c.get(z); if (cor) n.set(i, cor); }
+    if (semEleicao) {
+      // UF da época: o MS era do MT (até 1979), o TO de Goiás (até 1988) e a cidade do Rio, o Distrito Federal (até 1960)
+      const daEpoca = (id: string, uf: string) =>
+        id === '3304557' && ano < 1960 ? 'df' : uf === 'ms' && ano < 1979 ? 'mt' : uf === 'to' && ano < 1989 ? 'go' : uf;
+      for (const f of malha.dados?.municipios.features ?? []) {
+        const id = String(f.id);
+        if (n.has(id) || juntoDe.has(id)) continue;
+        const uf = porEstado ? id : daEpoca(id, String(f.properties?.uf ?? ''));
+        if (semEleicao.has(uf)) n.set(id, SEM_ELEICAO);
+      }
+    }
     return n;
-  }, [visao?.cores, juntoDe]);
+  }, [visao?.cores, juntoDe, semEleicao, malha.dados, porEstado, ano]);
   const nomeMunicipio = (id: string) => {
     const m = indiceMunicipios.porIbge.get(id);
     const f = m ? null : malha.dados?.municipios.features.find((x) => String(x.id) === id);
