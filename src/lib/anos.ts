@@ -172,8 +172,8 @@ export const ELEICOES: Eleicao[] = [
   },
   {
     ano: 1945, titulo: 'Eleição Presidencial de 1945', datas: '2 de dezembro',
-    cargos: 'Presidente (só por estado; inclui os territórios de 1943–1946)', disponivel: true, rota: '/1945/br/presidente',
-    soCargos: ['presidente'], soEstados: true, semLocais: true, semZonas: true,
+    cargos: 'Presidente (por estado, com os territórios de 1943–1946; por município só a Paraíba, TRE-PB) e Senador (Paraíba, por município)', disponivel: true, rota: '/1945/br/presidente?det=uf',
+    soCargos: ['presidente', 'senador'], semLocais: true, semZonas: true,
     fonte: 'Planilha "Eleições Presidenciais por Estado (1881-1930)" do acervo Sigoli.TSE (votos por estado)',
   },
   {

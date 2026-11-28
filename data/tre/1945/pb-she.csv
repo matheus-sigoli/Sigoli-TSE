@@ -1,0 +1,496 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+presidente;1;2500304;_EURICOGASPARDUTRA;Eurico Gaspar Dutra;PSD;994;S
+presidente;1;2500304;_EDUARDOGOMES;Eduardo Gomes;UDN;980;
+presidente;1;2500304;_YEDOFIUZA;Yêdo Fiuza;PCB;15;
+presidente;1;2500304;#nulos;;;4;
+presidente;1;2500304;#brancos;;;9;
+presidente;1;2500304;#comparecimento;;;2002;
+presidente;1;2500403;_EDUARDOGOMES;Eduardo Gomes;UDN;1451;
+presidente;1;2500403;_EURICOGASPARDUTRA;Eurico Gaspar Dutra;PSD;608;S
+presidente;1;2500403;_YEDOFIUZA;Yêdo Fiuza;PCB;14;
+presidente;1;2500403;#nulos;;;1;
+presidente;1;2500403;#brancos;;;7;
+presidente;1;2500403;#comparecimento;;;2081;
+presidente;1;2513307;_EDUARDOGOMES;Eduardo Gomes;UDN;2191;
+presidente;1;2513307;_EURICOGASPARDUTRA;Eurico Gaspar Dutra;PSD;944;S
+presidente;1;2513307;_YEDOFIUZA;Yêdo Fiuza;PCB;19;
+presidente;1;2513307;#nulos;;;2;
+presidente;1;2513307;#brancos;;;2;
+presidente;1;2513307;#comparecimento;;;3158;
+presidente;1;2501005;_EDUARDOGOMES;Eduardo Gomes;UDN;1317;
+presidente;1;2501005;_EURICOGASPARDUTRA;Eurico Gaspar Dutra;PSD;687;S
+presidente;1;2501005;_YEDOFIUZA;Yêdo Fiuza;PCB;7;
+presidente;1;2501005;#nulos;;;8;
+presidente;1;2501005;#brancos;;;8;
+presidente;1;2501005;#comparecimento;;;2027;
+presidente;1;2501104;_EDUARDOGOMES;Eduardo Gomes;UDN;1530;
+presidente;1;2501104;_EURICOGASPARDUTRA;Eurico Gaspar Dutra;PSD;523;S
+presidente;1;2501104;_YEDOFIUZA;Yêdo Fiuza;PCB;48;
+presidente;1;2501104;#nulos;;;95;
+presidente;1;2501104;#brancos;;;17;
+presidente;1;2501104;#comparecimento;;;2213;
+presidente;1;2501500;_EDUARDOGOMES;Eduardo Gomes;UDN;1738;
+presidente;1;2501500;_EURICOGASPARDUTRA;Eurico Gaspar Dutra;PSD;1400;S
+presidente;1;2501500;_YEDOFIUZA;Yêdo Fiuza;PCB;138;
+presidente;1;2501500;#comparecimento;;;3276;
+presidente;1;2516508;_EURICOGASPARDUTRA;Eurico Gaspar Dutra;PSD;1049;S
+presidente;1;2516508;_EDUARDOGOMES;Eduardo Gomes;UDN;637;
+presidente;1;2516508;_YEDOFIUZA;Yêdo Fiuza;PCB;2;
+presidente;1;2516508;#brancos;;;1;
+presidente;1;2516508;#comparecimento;;;1689;
+presidente;1;2502409;_EDUARDOGOMES;Eduardo Gomes;UDN;714;
+presidente;1;2502409;_EURICOGASPARDUTRA;Eurico Gaspar Dutra;PSD;267;S
+presidente;1;2502409;_YEDOFIUZA;Yêdo Fiuza;PCB;1;
+presidente;1;2502409;#comparecimento;;;982;
+presidente;1;2502805;_EDUARDOGOMES;Eduardo Gomes;UDN;2144;
+presidente;1;2502805;_EURICOGASPARDUTRA;Eurico Gaspar Dutra;PSD;641;S
+presidente;1;2502805;#nulos;;;3;
+presidente;1;2502805;#brancos;;;30;
+presidente;1;2502805;#comparecimento;;;2818;
+presidente;1;2503100;_EDUARDOGOMES;Eduardo Gomes;UDN;2129;
+presidente;1;2503100;_EURICOGASPARDUTRA;Eurico Gaspar Dutra;PSD;795;S
+presidente;1;2503100;_YEDOFIUZA;Yêdo Fiuza;PCB;12;
+presidente;1;2503100;#brancos;;;21;
+presidente;1;2503100;#comparecimento;;;2957;
+presidente;1;2503605;_EURICOGASPARDUTRA;Eurico Gaspar Dutra;PSD;1520;S
+presidente;1;2503605;_EDUARDOGOMES;Eduardo Gomes;UDN;422;
+presidente;1;2503605;_YEDOFIUZA;Yêdo Fiuza;PCB;3;
+presidente;1;2503605;#comparecimento;;;1945;
+presidente;1;2503704;_EDUARDOGOMES;Eduardo Gomes;UDN;2658;
+presidente;1;2503704;_EURICOGASPARDUTRA;Eurico Gaspar Dutra;PSD;728;S
+presidente;1;2503704;_YEDOFIUZA;Yêdo Fiuza;PCB;11;
+presidente;1;2503704;#comparecimento;;;3397;
+presidente;1;2504009;_EDUARDOGOMES;Eduardo Gomes;UDN;8151;
+presidente;1;2504009;_EURICOGASPARDUTRA;Eurico Gaspar Dutra;PSD;5596;S
+presidente;1;2504009;_YEDOFIUZA;Yêdo Fiuza;PCB;1454;
+presidente;1;2504009;_MARIOROLIMTELES;Mário Rolim Teles;PPS;6;
+presidente;1;2504009;#nulos;;;170;
+presidente;1;2504009;#brancos;;;508;
+presidente;1;2504009;#comparecimento;;;15885;
+presidente;1;2504306;_EDUARDOGOMES;Eduardo Gomes;UDN;3419;
+presidente;1;2504306;_EURICOGASPARDUTRA;Eurico Gaspar Dutra;PSD;959;S
+presidente;1;2504306;#nulos;;;20;
+presidente;1;2504306;#brancos;;;22;
+presidente;1;2504306;#comparecimento;;;4420;
+presidente;1;2504405;_EDUARDOGOMES;Eduardo Gomes;UDN;831;
+presidente;1;2504405;_EURICOGASPARDUTRA;Eurico Gaspar Dutra;PSD;188;S
+presidente;1;2504405;#comparecimento;;;1019;
+presidente;1;2505105;_EURICOGASPARDUTRA;Eurico Gaspar Dutra;PSD;522;S
+presidente;1;2505105;_EDUARDOGOMES;Eduardo Gomes;UDN;496;
+presidente;1;2505105;_YEDOFIUZA;Yêdo Fiuza;PCB;9;
+presidente;1;2505105;#brancos;;;22;
+presidente;1;2505105;#comparecimento;;;1049;
+presidente;1;2506004;_EDUARDOGOMES;Eduardo Gomes;UDN;1645;
+presidente;1;2506004;_EURICOGASPARDUTRA;Eurico Gaspar Dutra;PSD;735;S
+presidente;1;2506004;_YEDOFIUZA;Yêdo Fiuza;PCB;13;
+presidente;1;2506004;#brancos;;;3;
+presidente;1;2506004;#comparecimento;;;2396;
+presidente;1;2506301;_EDUARDOGOMES;Eduardo Gomes;UDN;2606;
+presidente;1;2506301;_EURICOGASPARDUTRA;Eurico Gaspar Dutra;PSD;1895;S
+presidente;1;2506301;_YEDOFIUZA;Yêdo Fiuza;PCB;63;
+presidente;1;2506301;#nulos;;;95;
+presidente;1;2506301;#brancos;;;10;
+presidente;1;2506301;#comparecimento;;;4669;
+presidente;1;2516102;_EDUARDOGOMES;Eduardo Gomes;UDN;1354;
+presidente;1;2516102;_EURICOGASPARDUTRA;Eurico Gaspar Dutra;PSD;900;S
+presidente;1;2516102;#comparecimento;;;2254;
+presidente;1;2506806;_EURICOGASPARDUTRA;Eurico Gaspar Dutra;PSD;962;S
+presidente;1;2506806;_EDUARDOGOMES;Eduardo Gomes;UDN;871;
+presidente;1;2506806;_YEDOFIUZA;Yêdo Fiuza;PCB;10;
+presidente;1;2506806;#nulos;;;14;
+presidente;1;2506806;#brancos;;;28;
+presidente;1;2506806;#comparecimento;;;1885;
+presidente;1;2514503;_EDUARDOGOMES;Eduardo Gomes;UDN;606;
+presidente;1;2514503;_EURICOGASPARDUTRA;Eurico Gaspar Dutra;PSD;488;S
+presidente;1;2514503;_YEDOFIUZA;Yêdo Fiuza;PCB;5;
+presidente;1;2514503;#nulos;;;9;
+presidente;1;2514503;#brancos;;;4;
+presidente;1;2514503;#comparecimento;;;1112;
+presidente;1;2507507;_EURICOGASPARDUTRA;Eurico Gaspar Dutra;PSD;7589;S
+presidente;1;2507507;_EDUARDOGOMES;Eduardo Gomes;UDN;4886;
+presidente;1;2507507;_YEDOFIUZA;Yêdo Fiuza;PCB;2575;
+presidente;1;2507507;_MARIOROLIMTELES;Mário Rolim Teles;PPS;3;
+presidente;1;2507507;#nulos;;;257;
+presidente;1;2507507;#brancos;;;135;
+presidente;1;2507507;#comparecimento;;;15445;
+presidente;1;2504900;_EDUARDOGOMES;Eduardo Gomes;UDN;1822;
+presidente;1;2504900;_EURICOGASPARDUTRA;Eurico Gaspar Dutra;PSD;1094;S
+presidente;1;2504900;_YEDOFIUZA;Yêdo Fiuza;PCB;96;
+presidente;1;2504900;#brancos;;;8;
+presidente;1;2504900;#comparecimento;;;3020;
+presidente;1;2508901;_EURICOGASPARDUTRA;Eurico Gaspar Dutra;PSD;2493;S
+presidente;1;2508901;_YEDOFIUZA;Yêdo Fiuza;PCB;671;
+presidente;1;2508901;_EDUARDOGOMES;Eduardo Gomes;UDN;591;
+presidente;1;2508901;#nulos;;;13;
+presidente;1;2508901;#brancos;;;58;
+presidente;1;2508901;#comparecimento;;;3826;
+presidente;1;2507002;_EDUARDOGOMES;Eduardo Gomes;UDN;2929;
+presidente;1;2507002;_EURICOGASPARDUTRA;Eurico Gaspar Dutra;PSD;1915;S
+presidente;1;2507002;#nulos;;;68;
+presidente;1;2507002;#brancos;;;54;
+presidente;1;2507002;#comparecimento;;;4966;
+presidente;1;2509701;_EDUARDOGOMES;Eduardo Gomes;UDN;2351;
+presidente;1;2509701;_EURICOGASPARDUTRA;Eurico Gaspar Dutra;PSD;2009;S
+presidente;1;2509701;_YEDOFIUZA;Yêdo Fiuza;PCB;7;
+presidente;1;2509701;#nulos;;;21;
+presidente;1;2509701;#comparecimento;;;4388;
+presidente;1;2510808;_EDUARDOGOMES;Eduardo Gomes;UDN;2830;
+presidente;1;2510808;_EURICOGASPARDUTRA;Eurico Gaspar Dutra;PSD;2627;S
+presidente;1;2510808;_YEDOFIUZA;Yêdo Fiuza;PCB;27;
+presidente;1;2510808;#nulos;;;82;
+presidente;1;2510808;#comparecimento;;;5566;
+presidente;1;2511301;_EDUARDOGOMES;Eduardo Gomes;UDN;3446;
+presidente;1;2511301;_EURICOGASPARDUTRA;Eurico Gaspar Dutra;PSD;2932;S
+presidente;1;2511301;_YEDOFIUZA;Yêdo Fiuza;PCB;12;
+presidente;1;2511301;#nulos;;;155;
+presidente;1;2511301;#brancos;;;20;
+presidente;1;2511301;#comparecimento;;;6565;
+presidente;1;2511400;_EURICOGASPARDUTRA;Eurico Gaspar Dutra;PSD;1199;S
+presidente;1;2511400;_EDUARDOGOMES;Eduardo Gomes;UDN;1151;
+presidente;1;2511400;#comparecimento;;;2350;
+presidente;1;2511509;_EURICOGASPARDUTRA;Eurico Gaspar Dutra;PSD;961;S
+presidente;1;2511509;_EDUARDOGOMES;Eduardo Gomes;UDN;825;
+presidente;1;2511509;_YEDOFIUZA;Yêdo Fiuza;PCB;20;
+presidente;1;2511509;#comparecimento;;;1806;
+presidente;1;2512101;_EDUARDOGOMES;Eduardo Gomes;UDN;3211;
+presidente;1;2512101;_EURICOGASPARDUTRA;Eurico Gaspar Dutra;PSD;2495;S
+presidente;1;2512101;_YEDOFIUZA;Yêdo Fiuza;PCB;18;
+presidente;1;2512101;#brancos;;;34;
+presidente;1;2512101;#comparecimento;;;5758;
+presidente;1;2512309;_EDUARDOGOMES;Eduardo Gomes;UDN;2352;
+presidente;1;2512309;_EURICOGASPARDUTRA;Eurico Gaspar Dutra;PSD;1628;S
+presidente;1;2512309;_YEDOFIUZA;Yêdo Fiuza;PCB;4;
+presidente;1;2512309;#nulos;;;77;
+presidente;1;2512309;#brancos;;;7;
+presidente;1;2512309;#comparecimento;;;4068;
+presidente;1;2513406;_EDUARDOGOMES;Eduardo Gomes;UDN;1660;
+presidente;1;2513406;_EURICOGASPARDUTRA;Eurico Gaspar Dutra;PSD;1266;S
+presidente;1;2513406;_YEDOFIUZA;Yêdo Fiuza;PCB;25;
+presidente;1;2513406;#nulos;;;27;
+presidente;1;2513406;#brancos;;;28;
+presidente;1;2513406;#comparecimento;;;3006;
+presidente;1;2513703;_EURICOGASPARDUTRA;Eurico Gaspar Dutra;PSD;1832;S
+presidente;1;2513703;_EDUARDOGOMES;Eduardo Gomes;UDN;1578;
+presidente;1;2513703;_YEDOFIUZA;Yêdo Fiuza;PCB;156;
+presidente;1;2513703;#comparecimento;;;3566;
+presidente;1;2514008;_EURICOGASPARDUTRA;Eurico Gaspar Dutra;PSD;1781;S
+presidente;1;2514008;_EDUARDOGOMES;Eduardo Gomes;UDN;1587;
+presidente;1;2514008;#comparecimento;;;3368;
+presidente;1;2515302;_EDUARDOGOMES;Eduardo Gomes;UDN;1546;
+presidente;1;2515302;_EURICOGASPARDUTRA;Eurico Gaspar Dutra;PSD;897;S
+presidente;1;2515302;_YEDOFIUZA;Yêdo Fiuza;PCB;85;
+presidente;1;2515302;#nulos;;;29;
+presidente;1;2515302;#comparecimento;;;2557;
+presidente;1;2515906;_EURICOGASPARDUTRA;Eurico Gaspar Dutra;PSD;839;S
+presidente;1;2515906;_EDUARDOGOMES;Eduardo Gomes;UDN;694;
+presidente;1;2515906;_YEDOFIUZA;Yêdo Fiuza;PCB;2;
+presidente;1;2515906;#nulos;;;36;
+presidente;1;2515906;#brancos;;;6;
+presidente;1;2515906;#comparecimento;;;1577;
+presidente;1;2516201;_EDUARDOGOMES;Eduardo Gomes;UDN;2454;
+presidente;1;2516201;_EURICOGASPARDUTRA;Eurico Gaspar Dutra;PSD;1481;S
+presidente;1;2516201;_YEDOFIUZA;Yêdo Fiuza;PCB;52;
+presidente;1;2516201;_MARIOROLIMTELES;Mário Rolim Teles;PPS;1;
+presidente;1;2516201;#nulos;;;46;
+presidente;1;2516201;#brancos;;;23;
+presidente;1;2516201;#comparecimento;;;4057;
+presidente;1;2506905;_EURICOGASPARDUTRA;Eurico Gaspar Dutra;PSD;1876;S
+presidente;1;2506905;_EDUARDOGOMES;Eduardo Gomes;UDN;1153;
+presidente;1;2506905;_YEDOFIUZA;Yêdo Fiuza;PCB;138;
+presidente;1;2506905;#nulos;;;4;
+presidente;1;2506905;#comparecimento;;;3171;
+presidente;1;2516706;_EURICOGASPARDUTRA;Eurico Gaspar Dutra;PSD;815;S
+presidente;1;2516706;_EDUARDOGOMES;Eduardo Gomes;UDN;541;
+presidente;1;2516706;#nulos;;;3;
+presidente;1;2516706;#brancos;;;20;
+presidente;1;2516706;#comparecimento;;;1379;
+presidente;1;2517001;_EURICOGASPARDUTRA;Eurico Gaspar Dutra;PSD;960;S
+presidente;1;2517001;_EDUARDOGOMES;Eduardo Gomes;UDN;613;
+presidente;1;2517001;_YEDOFIUZA;Yêdo Fiuza;PCB;7;
+presidente;1;2517001;#comparecimento;;;1580;
+senador;1;2500304;_ANTONIOGALDINOGUEDES;Antônio Galdino Guedes;N/I;1022;
+senador;1;2500304;_JOSEPEREIRALIRA;José Pereira Lira;N/I;975;
+senador;1;2500304;_ADALBERTOJORGERODRIGUESRIBEIROFILHO;Adalberto Jorge Rodrigues Ribeiro Filho;N/I;967;S
+senador;1;2500304;_WERGNIAUDWANDERLEY;Wergniaud Wanderley;N/I;909;S
+senador;1;2500304;_LUISCARLOSPRESTES;Luís Carlos Prestes;N/I;24;
+senador;1;2500304;_JOAOSANTACRUZDEOLIVEIRA;João Santa Cruz de Oliveira;N/I;24;
+senador;1;2500304;#nulos;;;5;
+senador;1;2500304;#brancos;;;8;
+senador;1;2500403;_ADALBERTOJORGERODRIGUESRIBEIROFILHO;Adalberto Jorge Rodrigues Ribeiro Filho;N/I;1433;S
+senador;1;2500403;_WERGNIAUDWANDERLEY;Wergniaud Wanderley;N/I;1430;S
+senador;1;2500403;_ANTONIOGALDINOGUEDES;Antônio Galdino Guedes;N/I;598;
+senador;1;2500403;_JOSEPEREIRALIRA;José Pereira Lira;N/I;593;
+senador;1;2500403;_LUISCARLOSPRESTES;Luís Carlos Prestes;N/I;14;
+senador;1;2500403;_JOAOSANTACRUZDEOLIVEIRA;João Santa Cruz de Oliveira;N/I;7;
+senador;1;2500403;#nulos;;;1;
+senador;1;2500403;#brancos;;;7;
+senador;1;2513307;_ADALBERTOJORGERODRIGUESRIBEIROFILHO;Adalberto Jorge Rodrigues Ribeiro Filho;N/I;2172;S
+senador;1;2513307;_WERGNIAUDWANDERLEY;Wergniaud Wanderley;N/I;2172;S
+senador;1;2513307;_ANTONIOGALDINOGUEDES;Antônio Galdino Guedes;N/I;926;
+senador;1;2513307;_JOSEPEREIRALIRA;José Pereira Lira;N/I;926;
+senador;1;2513307;_JOAOSANTACRUZDEOLIVEIRA;João Santa Cruz de Oliveira;N/I;8;
+senador;1;2513307;_LUISCARLOSPRESTES;Luís Carlos Prestes;N/I;8;
+senador;1;2513307;#nulos;;;2;
+senador;1;2513307;#brancos;;;3;
+senador;1;2501005;_ADALBERTOJORGERODRIGUESRIBEIROFILHO;Adalberto Jorge Rodrigues Ribeiro Filho;N/I;1278;S
+senador;1;2501005;_WERGNIAUDWANDERLEY;Wergniaud Wanderley;N/I;1278;S
+senador;1;2501005;_JOSEPEREIRALIRA;José Pereira Lira;N/I;676;
+senador;1;2501005;_ANTONIOGALDINOGUEDES;Antônio Galdino Guedes;N/I;676;
+senador;1;2501005;_JOAOSANTACRUZDEOLIVEIRA;João Santa Cruz de Oliveira;N/I;9;
+senador;1;2501005;_LUISCARLOSPRESTES;Luís Carlos Prestes;N/I;9;
+senador;1;2501005;#nulos;;;8;
+senador;1;2501005;#brancos;;;8;
+senador;1;2501104;_ADALBERTOJORGERODRIGUESRIBEIROFILHO;Adalberto Jorge Rodrigues Ribeiro Filho;N/I;1504;S
+senador;1;2501104;_WERGNIAUDWANDERLEY;Wergniaud Wanderley;N/I;1453;S
+senador;1;2501104;_ANTONIOGALDINOGUEDES;Antônio Galdino Guedes;N/I;548;
+senador;1;2501104;_JOSEPEREIRALIRA;José Pereira Lira;N/I;496;
+senador;1;2501104;_LUISCARLOSPRESTES;Luís Carlos Prestes;N/I;57;
+senador;1;2501104;_JOAOSANTACRUZDEOLIVEIRA;João Santa Cruz de Oliveira;N/I;57;
+senador;1;2501104;#nulos;;;95;
+senador;1;2501104;#brancos;;;17;
+senador;1;2501500;_ADALBERTOJORGERODRIGUESRIBEIROFILHO;Adalberto Jorge Rodrigues Ribeiro Filho;N/I;1706;S
+senador;1;2501500;_WERGNIAUDWANDERLEY;Wergniaud Wanderley;N/I;1688;S
+senador;1;2501500;_ANTONIOGALDINOGUEDES;Antônio Galdino Guedes;N/I;1400;
+senador;1;2501500;_JOSEPEREIRALIRA;José Pereira Lira;N/I;1384;
+senador;1;2501500;_JOAOSANTACRUZDEOLIVEIRA;João Santa Cruz de Oliveira;N/I;143;
+senador;1;2501500;_LUISCARLOSPRESTES;Luís Carlos Prestes;N/I;143;
+senador;1;2516508;_ANTONIOGALDINOGUEDES;Antônio Galdino Guedes;N/I;1040;
+senador;1;2516508;_JOSEPEREIRALIRA;José Pereira Lira;N/I;1040;
+senador;1;2516508;_ADALBERTOJORGERODRIGUESRIBEIROFILHO;Adalberto Jorge Rodrigues Ribeiro Filho;N/I;630;S
+senador;1;2516508;_WERGNIAUDWANDERLEY;Wergniaud Wanderley;N/I;630;S
+senador;1;2516508;_JOAOSANTACRUZDEOLIVEIRA;João Santa Cruz de Oliveira;N/I;2;
+senador;1;2516508;_LUISCARLOSPRESTES;Luís Carlos Prestes;N/I;2;
+senador;1;2516508;#brancos;;;1;
+senador;1;2502409;_WERGNIAUDWANDERLEY;Wergniaud Wanderley;N/I;711;S
+senador;1;2502409;_ADALBERTOJORGERODRIGUESRIBEIROFILHO;Adalberto Jorge Rodrigues Ribeiro Filho;N/I;711;S
+senador;1;2502409;_ANTONIOGALDINOGUEDES;Antônio Galdino Guedes;N/I;263;
+senador;1;2502409;_JOSEPEREIRALIRA;José Pereira Lira;N/I;263;
+senador;1;2502409;_JOAOSANTACRUZDEOLIVEIRA;João Santa Cruz de Oliveira;N/I;1;
+senador;1;2502409;_LUISCARLOSPRESTES;Luís Carlos Prestes;N/I;1;
+senador;1;2502805;_WERGNIAUDWANDERLEY;Wergniaud Wanderley;N/I;2281;S
+senador;1;2502805;_ADALBERTOJORGERODRIGUESRIBEIROFILHO;Adalberto Jorge Rodrigues Ribeiro Filho;N/I;2227;S
+senador;1;2502805;_ANTONIOGALDINOGUEDES;Antônio Galdino Guedes;N/I;483;
+senador;1;2502805;_JOSEPEREIRALIRA;José Pereira Lira;N/I;482;
+senador;1;2502805;#nulos;;;3;
+senador;1;2502805;#brancos;;;30;
+senador;1;2503100;_ADALBERTOJORGERODRIGUESRIBEIROFILHO;Adalberto Jorge Rodrigues Ribeiro Filho;N/I;2175;S
+senador;1;2503100;_WERGNIAUDWANDERLEY;Wergniaud Wanderley;N/I;2083;S
+senador;1;2503100;_ANTONIOGALDINOGUEDES;Antônio Galdino Guedes;N/I;690;
+senador;1;2503100;_JOSEPEREIRALIRA;José Pereira Lira;N/I;689;
+senador;1;2503100;_JOAOSANTACRUZDEOLIVEIRA;João Santa Cruz de Oliveira;N/I;15;
+senador;1;2503100;_LUISCARLOSPRESTES;Luís Carlos Prestes;N/I;15;
+senador;1;2503100;#brancos;;;21;
+senador;1;2503605;_ANTONIOGALDINOGUEDES;Antônio Galdino Guedes;N/I;1524;
+senador;1;2503605;_JOSEPEREIRALIRA;José Pereira Lira;N/I;1499;
+senador;1;2503605;_ADALBERTOJORGERODRIGUESRIBEIROFILHO;Adalberto Jorge Rodrigues Ribeiro Filho;N/I;423;S
+senador;1;2503605;_WERGNIAUDWANDERLEY;Wergniaud Wanderley;N/I;397;S
+senador;1;2503605;_JOAOSANTACRUZDEOLIVEIRA;João Santa Cruz de Oliveira;N/I;5;
+senador;1;2503605;_LUISCARLOSPRESTES;Luís Carlos Prestes;N/I;4;
+senador;1;2503704;_ADALBERTOJORGERODRIGUESRIBEIROFILHO;Adalberto Jorge Rodrigues Ribeiro Filho;N/I;2574;S
+senador;1;2503704;_WERGNIAUDWANDERLEY;Wergniaud Wanderley;N/I;2544;S
+senador;1;2503704;_JOSEPEREIRALIRA;José Pereira Lira;N/I;733;
+senador;1;2503704;_ANTONIOGALDINOGUEDES;Antônio Galdino Guedes;N/I;702;
+senador;1;2503704;_JOAOSANTACRUZDEOLIVEIRA;João Santa Cruz de Oliveira;N/I;26;
+senador;1;2503704;_LUISCARLOSPRESTES;Luís Carlos Prestes;N/I;26;
+senador;1;2503704;#nulos;;;2;
+senador;1;2504009;_WERGNIAUDWANDERLEY;Wergniaud Wanderley;N/I;7796;S
+senador;1;2504009;_ADALBERTOJORGERODRIGUESRIBEIROFILHO;Adalberto Jorge Rodrigues Ribeiro Filho;N/I;7647;S
+senador;1;2504009;_ANTONIOGALDINOGUEDES;Antônio Galdino Guedes;N/I;5205;
+senador;1;2504009;_JOSEPEREIRALIRA;José Pereira Lira;N/I;5131;
+senador;1;2504009;_LUISCARLOSPRESTES;Luís Carlos Prestes;N/I;1501;
+senador;1;2504009;_JOAOSANTACRUZDEOLIVEIRA;João Santa Cruz de Oliveira;N/I;1494;
+senador;1;2504009;#nulos;;;170;
+senador;1;2504009;#brancos;;;508;
+senador;1;2504306;_ADALBERTOJORGERODRIGUESRIBEIROFILHO;Adalberto Jorge Rodrigues Ribeiro Filho;N/I;3368;S
+senador;1;2504306;_WERGNIAUDWANDERLEY;Wergniaud Wanderley;N/I;3368;S
+senador;1;2504306;_ANTONIOGALDINOGUEDES;Antônio Galdino Guedes;N/I;956;
+senador;1;2504306;_JOSEPEREIRALIRA;José Pereira Lira;N/I;956;
+senador;1;2504306;#nulos;;;20;
+senador;1;2504306;#brancos;;;22;
+senador;1;2504405;_WERGNIAUDWANDERLEY;Wergniaud Wanderley;N/I;831;S
+senador;1;2504405;_ADALBERTOJORGERODRIGUESRIBEIROFILHO;Adalberto Jorge Rodrigues Ribeiro Filho;N/I;831;S
+senador;1;2504405;_ANTONIOGALDINOGUEDES;Antônio Galdino Guedes;N/I;172;
+senador;1;2504405;_JOSEPEREIRALIRA;José Pereira Lira;N/I;172;
+senador;1;2505105;_ANTONIOGALDINOGUEDES;Antônio Galdino Guedes;N/I;508;
+senador;1;2505105;_JOSEPEREIRALIRA;José Pereira Lira;N/I;508;
+senador;1;2505105;_WERGNIAUDWANDERLEY;Wergniaud Wanderley;N/I;488;S
+senador;1;2505105;_ADALBERTOJORGERODRIGUESRIBEIROFILHO;Adalberto Jorge Rodrigues Ribeiro Filho;N/I;488;S
+senador;1;2505105;_JOAOSANTACRUZDEOLIVEIRA;João Santa Cruz de Oliveira;N/I;9;
+senador;1;2505105;_LUISCARLOSPRESTES;Luís Carlos Prestes;N/I;9;
+senador;1;2505105;#brancos;;;47;
+senador;1;2506004;_ADALBERTOJORGERODRIGUESRIBEIROFILHO;Adalberto Jorge Rodrigues Ribeiro Filho;N/I;1541;S
+senador;1;2506004;_WERGNIAUDWANDERLEY;Wergniaud Wanderley;N/I;1532;S
+senador;1;2506004;_ANTONIOGALDINOGUEDES;Antônio Galdino Guedes;N/I;744;
+senador;1;2506004;_JOSEPEREIRALIRA;José Pereira Lira;N/I;740;
+senador;1;2506004;_LUISCARLOSPRESTES;Luís Carlos Prestes;N/I;46;
+senador;1;2506004;_JOAOSANTACRUZDEOLIVEIRA;João Santa Cruz de Oliveira;N/I;42;
+senador;1;2506004;#brancos;;;3;
+senador;1;2506301;_ADALBERTOJORGERODRIGUESRIBEIROFILHO;Adalberto Jorge Rodrigues Ribeiro Filho;N/I;2551;S
+senador;1;2506301;_WERGNIAUDWANDERLEY;Wergniaud Wanderley;N/I;2404;S
+senador;1;2506301;_ANTONIOGALDINOGUEDES;Antônio Galdino Guedes;N/I;1985;
+senador;1;2506301;_JOSEPEREIRALIRA;José Pereira Lira;N/I;1835;
+senador;1;2506301;_LUISCARLOSPRESTES;Luís Carlos Prestes;N/I;77;
+senador;1;2506301;_JOAOSANTACRUZDEOLIVEIRA;João Santa Cruz de Oliveira;N/I;76;
+senador;1;2506301;#nulos;;;160;
+senador;1;2506301;#brancos;;;124;
+senador;1;2516102;_WERGNIAUDWANDERLEY;Wergniaud Wanderley;N/I;1386;S
+senador;1;2516102;_ADALBERTOJORGERODRIGUESRIBEIROFILHO;Adalberto Jorge Rodrigues Ribeiro Filho;N/I;1351;S
+senador;1;2516102;_JOSEPEREIRALIRA;José Pereira Lira;N/I;882;
+senador;1;2516102;_ANTONIOGALDINOGUEDES;Antônio Galdino Guedes;N/I;847;
+senador;1;2516102;_JOAOSANTACRUZDEOLIVEIRA;João Santa Cruz de Oliveira;N/I;1;
+senador;1;2516102;_LUISCARLOSPRESTES;Luís Carlos Prestes;N/I;1;
+senador;1;2506806;_JOSEPEREIRALIRA;José Pereira Lira;N/I;939;
+senador;1;2506806;_ANTONIOGALDINOGUEDES;Antônio Galdino Guedes;N/I;939;
+senador;1;2506806;_ADALBERTOJORGERODRIGUESRIBEIROFILHO;Adalberto Jorge Rodrigues Ribeiro Filho;N/I;867;S
+senador;1;2506806;_WERGNIAUDWANDERLEY;Wergniaud Wanderley;N/I;867;S
+senador;1;2506806;_LUISCARLOSPRESTES;Luís Carlos Prestes;N/I;23;
+senador;1;2506806;_JOAOSANTACRUZDEOLIVEIRA;João Santa Cruz de Oliveira;N/I;21;
+senador;1;2506806;#nulos;;;14;
+senador;1;2506806;#brancos;;;28;
+senador;1;2514503;_ADALBERTOJORGERODRIGUESRIBEIROFILHO;Adalberto Jorge Rodrigues Ribeiro Filho;N/I;597;S
+senador;1;2514503;_WERGNIAUDWANDERLEY;Wergniaud Wanderley;N/I;597;S
+senador;1;2514503;_ANTONIOGALDINOGUEDES;Antônio Galdino Guedes;N/I;487;
+senador;1;2514503;_JOSEPEREIRALIRA;José Pereira Lira;N/I;487;
+senador;1;2514503;_LUISCARLOSPRESTES;Luís Carlos Prestes;N/I;8;
+senador;1;2514503;_JOAOSANTACRUZDEOLIVEIRA;João Santa Cruz de Oliveira;N/I;8;
+senador;1;2514503;#nulos;;;9;
+senador;1;2514503;#brancos;;;4;
+senador;1;2507507;_ANTONIOGALDINOGUEDES;Antônio Galdino Guedes;N/I;6660;
+senador;1;2507507;_JOSEPEREIRALIRA;José Pereira Lira;N/I;6216;
+senador;1;2507507;_ADALBERTOJORGERODRIGUESRIBEIROFILHO;Adalberto Jorge Rodrigues Ribeiro Filho;N/I;4428;S
+senador;1;2507507;_WERGNIAUDWANDERLEY;Wergniaud Wanderley;N/I;3966;S
+senador;1;2507507;_LUISCARLOSPRESTES;Luís Carlos Prestes;N/I;3767;
+senador;1;2507507;_JOAOSANTACRUZDEOLIVEIRA;João Santa Cruz de Oliveira;N/I;3758;
+senador;1;2507507;#nulos;;;257;
+senador;1;2507507;#brancos;;;135;
+senador;1;2504900;_ADALBERTOJORGERODRIGUESRIBEIROFILHO;Adalberto Jorge Rodrigues Ribeiro Filho;N/I;1788;S
+senador;1;2504900;_WERGNIAUDWANDERLEY;Wergniaud Wanderley;N/I;1788;S
+senador;1;2504900;_JOSEPEREIRALIRA;José Pereira Lira;N/I;814;
+senador;1;2504900;_ANTONIOGALDINOGUEDES;Antônio Galdino Guedes;N/I;814;
+senador;1;2504900;_LUISCARLOSPRESTES;Luís Carlos Prestes;N/I;158;
+senador;1;2504900;_JOAOSANTACRUZDEOLIVEIRA;João Santa Cruz de Oliveira;N/I;130;
+senador;1;2504900;#brancos;;;8;
+senador;1;2508901;_ANTONIOGALDINOGUEDES;Antônio Galdino Guedes;N/I;2290;
+senador;1;2508901;_JOSEPEREIRALIRA;José Pereira Lira;N/I;2290;
+senador;1;2508901;_JOAOSANTACRUZDEOLIVEIRA;João Santa Cruz de Oliveira;N/I;736;
+senador;1;2508901;_LUISCARLOSPRESTES;Luís Carlos Prestes;N/I;735;
+senador;1;2508901;_ADALBERTOJORGERODRIGUESRIBEIROFILHO;Adalberto Jorge Rodrigues Ribeiro Filho;N/I;645;S
+senador;1;2508901;_WERGNIAUDWANDERLEY;Wergniaud Wanderley;N/I;644;S
+senador;1;2508901;#nulos;;;13;
+senador;1;2508901;#brancos;;;99;
+senador;1;2507002;_WERGNIAUDWANDERLEY;Wergniaud Wanderley;N/I;2871;S
+senador;1;2507002;_ADALBERTOJORGERODRIGUESRIBEIROFILHO;Adalberto Jorge Rodrigues Ribeiro Filho;N/I;2271;S
+senador;1;2507002;_JOSEPEREIRALIRA;José Pereira Lira;N/I;1921;
+senador;1;2507002;_ANTONIOGALDINOGUEDES;Antônio Galdino Guedes;N/I;1921;
+senador;1;2507002;#nulos;;;68;
+senador;1;2507002;#brancos;;;54;
+senador;1;2509701;_ADALBERTOJORGERODRIGUESRIBEIROFILHO;Adalberto Jorge Rodrigues Ribeiro Filho;N/I;2380;S
+senador;1;2509701;_WERGNIAUDWANDERLEY;Wergniaud Wanderley;N/I;2280;S
+senador;1;2509701;_ANTONIOGALDINOGUEDES;Antônio Galdino Guedes;N/I;1979;
+senador;1;2509701;_JOSEPEREIRALIRA;José Pereira Lira;N/I;1979;
+senador;1;2509701;_JOAOSANTACRUZDEOLIVEIRA;João Santa Cruz de Oliveira;N/I;10;
+senador;1;2509701;_LUISCARLOSPRESTES;Luís Carlos Prestes;N/I;10;
+senador;1;2509701;#nulos;;;21;
+senador;1;2510808;_WERGNIAUDWANDERLEY;Wergniaud Wanderley;N/I;2963;S
+senador;1;2510808;_ADALBERTOJORGERODRIGUESRIBEIROFILHO;Adalberto Jorge Rodrigues Ribeiro Filho;N/I;2930;S
+senador;1;2510808;_ANTONIOGALDINOGUEDES;Antônio Galdino Guedes;N/I;2389;
+senador;1;2510808;_JOSEPEREIRALIRA;José Pereira Lira;N/I;2360;
+senador;1;2510808;_JOAOSANTACRUZDEOLIVEIRA;João Santa Cruz de Oliveira;N/I;77;
+senador;1;2510808;_LUISCARLOSPRESTES;Luís Carlos Prestes;N/I;77;
+senador;1;2510808;#nulos;;;82;
+senador;1;2511301;_WERGNIAUDWANDERLEY;Wergniaud Wanderley;N/I;3429;S
+senador;1;2511301;_ADALBERTOJORGERODRIGUESRIBEIROFILHO;Adalberto Jorge Rodrigues Ribeiro Filho;N/I;3398;S
+senador;1;2511301;_JOSEPEREIRALIRA;José Pereira Lira;N/I;2853;
+senador;1;2511301;_ANTONIOGALDINOGUEDES;Antônio Galdino Guedes;N/I;2834;
+senador;1;2511301;_JOAOSANTACRUZDEOLIVEIRA;João Santa Cruz de Oliveira;N/I;18;
+senador;1;2511301;_LUISCARLOSPRESTES;Luís Carlos Prestes;N/I;18;
+senador;1;2511301;#nulos;;;155;
+senador;1;2511301;#brancos;;;20;
+senador;1;2511400;_ADALBERTOJORGERODRIGUESRIBEIROFILHO;Adalberto Jorge Rodrigues Ribeiro Filho;N/I;1231;S
+senador;1;2511400;_JOSEPEREIRALIRA;José Pereira Lira;N/I;1174;
+senador;1;2511400;_ANTONIOGALDINOGUEDES;Antônio Galdino Guedes;N/I;1173;
+senador;1;2511400;_WERGNIAUDWANDERLEY;Wergniaud Wanderley;N/I;1132;S
+senador;1;2511400;_JOAOSANTACRUZDEOLIVEIRA;João Santa Cruz de Oliveira;N/I;1;
+senador;1;2511400;_LUISCARLOSPRESTES;Luís Carlos Prestes;N/I;1;
+senador;1;2511509;_ANTONIOGALDINOGUEDES;Antônio Galdino Guedes;N/I;918;
+senador;1;2511509;_JOSEPEREIRALIRA;José Pereira Lira;N/I;918;
+senador;1;2511509;_WERGNIAUDWANDERLEY;Wergniaud Wanderley;N/I;809;S
+senador;1;2511509;_ADALBERTOJORGERODRIGUESRIBEIROFILHO;Adalberto Jorge Rodrigues Ribeiro Filho;N/I;809;S
+senador;1;2511509;_LUISCARLOSPRESTES;Luís Carlos Prestes;N/I;40;
+senador;1;2511509;_JOAOSANTACRUZDEOLIVEIRA;João Santa Cruz de Oliveira;N/I;37;
+senador;1;2512101;_ADALBERTOJORGERODRIGUESRIBEIROFILHO;Adalberto Jorge Rodrigues Ribeiro Filho;N/I;3287;S
+senador;1;2512101;_WERGNIAUDWANDERLEY;Wergniaud Wanderley;N/I;3187;S
+senador;1;2512101;_JOSEPEREIRALIRA;José Pereira Lira;N/I;2478;
+senador;1;2512101;_ANTONIOGALDINOGUEDES;Antônio Galdino Guedes;N/I;2478;
+senador;1;2512101;_LUISCARLOSPRESTES;Luís Carlos Prestes;N/I;28;
+senador;1;2512101;_JOAOSANTACRUZDEOLIVEIRA;João Santa Cruz de Oliveira;N/I;28;
+senador;1;2512101;#brancos;;;34;
+senador;1;2512309;_WERGNIAUDWANDERLEY;Wergniaud Wanderley;N/I;2326;S
+senador;1;2512309;_ADALBERTOJORGERODRIGUESRIBEIROFILHO;Adalberto Jorge Rodrigues Ribeiro Filho;N/I;2325;S
+senador;1;2512309;_JOSEPEREIRALIRA;José Pereira Lira;N/I;1629;
+senador;1;2512309;_ANTONIOGALDINOGUEDES;Antônio Galdino Guedes;N/I;1628;
+senador;1;2512309;_LUISCARLOSPRESTES;Luís Carlos Prestes;N/I;11;
+senador;1;2512309;_JOAOSANTACRUZDEOLIVEIRA;João Santa Cruz de Oliveira;N/I;11;
+senador;1;2512309;#nulos;;;77;
+senador;1;2512309;#brancos;;;7;
+senador;1;2513406;_ADALBERTOJORGERODRIGUESRIBEIROFILHO;Adalberto Jorge Rodrigues Ribeiro Filho;N/I;1655;S
+senador;1;2513406;_WERGNIAUDWANDERLEY;Wergniaud Wanderley;N/I;1645;S
+senador;1;2513406;_ANTONIOGALDINOGUEDES;Antônio Galdino Guedes;N/I;1261;
+senador;1;2513406;_JOSEPEREIRALIRA;José Pereira Lira;N/I;1246;
+senador;1;2513406;_JOAOSANTACRUZDEOLIVEIRA;João Santa Cruz de Oliveira;N/I;28;
+senador;1;2513406;_LUISCARLOSPRESTES;Luís Carlos Prestes;N/I;28;
+senador;1;2513406;#nulos;;;27;
+senador;1;2513406;#brancos;;;28;
+senador;1;2513703;_ANTONIOGALDINOGUEDES;Antônio Galdino Guedes;N/I;1691;
+senador;1;2513703;_JOSEPEREIRALIRA;José Pereira Lira;N/I;1672;
+senador;1;2513703;_ADALBERTOJORGERODRIGUESRIBEIROFILHO;Adalberto Jorge Rodrigues Ribeiro Filho;N/I;1592;S
+senador;1;2513703;_WERGNIAUDWANDERLEY;Wergniaud Wanderley;N/I;1564;S
+senador;1;2513703;_JOAOSANTACRUZDEOLIVEIRA;João Santa Cruz de Oliveira;N/I;207;
+senador;1;2513703;_LUISCARLOSPRESTES;Luís Carlos Prestes;N/I;204;
+senador;1;2513703;#nulos;;;7;
+senador;1;2514008;_ANTONIOGALDINOGUEDES;Antônio Galdino Guedes;N/I;1746;
+senador;1;2514008;_JOSEPEREIRALIRA;José Pereira Lira;N/I;1745;
+senador;1;2514008;_WERGNIAUDWANDERLEY;Wergniaud Wanderley;N/I;1572;S
+senador;1;2514008;_ADALBERTOJORGERODRIGUESRIBEIROFILHO;Adalberto Jorge Rodrigues Ribeiro Filho;N/I;1566;S
+senador;1;2515302;_ADALBERTOJORGERODRIGUESRIBEIROFILHO;Adalberto Jorge Rodrigues Ribeiro Filho;N/I;1535;S
+senador;1;2515302;_WERGNIAUDWANDERLEY;Wergniaud Wanderley;N/I;1535;S
+senador;1;2515302;_JOSEPEREIRALIRA;José Pereira Lira;N/I;842;
+senador;1;2515302;_ANTONIOGALDINOGUEDES;Antônio Galdino Guedes;N/I;840;
+senador;1;2515302;_LUISCARLOSPRESTES;Luís Carlos Prestes;N/I;106;
+senador;1;2515302;_JOAOSANTACRUZDEOLIVEIRA;João Santa Cruz de Oliveira;N/I;104;
+senador;1;2515302;#nulos;;;29;
+senador;1;2515906;_ANTONIOGALDINOGUEDES;Antônio Galdino Guedes;N/I;825;
+senador;1;2515906;_JOSEPEREIRALIRA;José Pereira Lira;N/I;824;
+senador;1;2515906;_ADALBERTOJORGERODRIGUESRIBEIROFILHO;Adalberto Jorge Rodrigues Ribeiro Filho;N/I;688;S
+senador;1;2515906;_WERGNIAUDWANDERLEY;Wergniaud Wanderley;N/I;687;S
+senador;1;2515906;_JOAOSANTACRUZDEOLIVEIRA;João Santa Cruz de Oliveira;N/I;5;
+senador;1;2515906;_LUISCARLOSPRESTES;Luís Carlos Prestes;N/I;5;
+senador;1;2515906;#nulos;;;36;
+senador;1;2515906;#brancos;;;6;
+senador;1;2516201;_ADALBERTOJORGERODRIGUESRIBEIROFILHO;Adalberto Jorge Rodrigues Ribeiro Filho;N/I;2425;S
+senador;1;2516201;_WERGNIAUDWANDERLEY;Wergniaud Wanderley;N/I;2422;S
+senador;1;2516201;_JOSEPEREIRALIRA;José Pereira Lira;N/I;1459;
+senador;1;2516201;_ANTONIOGALDINOGUEDES;Antônio Galdino Guedes;N/I;1452;
+senador;1;2516201;_LUISCARLOSPRESTES;Luís Carlos Prestes;N/I;68;
+senador;1;2516201;_JOAOSANTACRUZDEOLIVEIRA;João Santa Cruz de Oliveira;N/I;64;
+senador;1;2516201;#nulos;;;46;
+senador;1;2516201;#brancos;;;23;
+senador;1;2506905;_ANTONIOGALDINOGUEDES;Antônio Galdino Guedes;N/I;1634;
+senador;1;2506905;_JOSEPEREIRALIRA;José Pereira Lira;N/I;1526;
+senador;1;2506905;_ADALBERTOJORGERODRIGUESRIBEIROFILHO;Adalberto Jorge Rodrigues Ribeiro Filho;N/I;1323;S
+senador;1;2506905;_WERGNIAUDWANDERLEY;Wergniaud Wanderley;N/I;1115;S
+senador;1;2506905;_LUISCARLOSPRESTES;Luís Carlos Prestes;N/I;342;
+senador;1;2506905;_JOAOSANTACRUZDEOLIVEIRA;João Santa Cruz de Oliveira;N/I;323;
+senador;1;2506905;#nulos;;;4;
+senador;1;2516706;_ANTONIOGALDINOGUEDES;Antônio Galdino Guedes;N/I;810;
+senador;1;2516706;_JOSEPEREIRALIRA;José Pereira Lira;N/I;810;
+senador;1;2516706;_WERGNIAUDWANDERLEY;Wergniaud Wanderley;N/I;542;S
+senador;1;2516706;_ADALBERTOJORGERODRIGUESRIBEIROFILHO;Adalberto Jorge Rodrigues Ribeiro Filho;N/I;540;S
+senador;1;2516706;_LUISCARLOSPRESTES;Luís Carlos Prestes;N/I;2;
+senador;1;2516706;#nulos;;;3;
+senador;1;2516706;#brancos;;;22;
+senador;1;2517001;_ANTONIOGALDINOGUEDES;Antônio Galdino Guedes;N/I;882;
+senador;1;2517001;_JOSEPEREIRALIRA;José Pereira Lira;N/I;882;
+senador;1;2517001;_WERGNIAUDWANDERLEY;Wergniaud Wanderley;N/I;620;S
+senador;1;2517001;_ADALBERTOJORGERODRIGUESRIBEIROFILHO;Adalberto Jorge Rodrigues Ribeiro Filho;N/I;620;S
+senador;1;2517001;_LUISCARLOSPRESTES;Luís Carlos Prestes;N/I;3;

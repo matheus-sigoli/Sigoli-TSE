@@ -30,6 +30,8 @@ PARTIDO = {(1947, 'OSVALDOTRIGUEIRODEAMELO'): 'UDN', (1947, 'ALCIDESVIEIRACARNEI
            (1950, 'RENATORIBEIROCOUTINHO'): 'UDN', (1950, 'JOSEPEREIRALIRA'): 'UDN', (1958, 'JOSEAMERICODEALMEIDA'): 'UDN',
            (1962, 'JOAOAGRIPINOFILHO'): 'UDN', (1962, 'ARGEMIRODEFIGUEIREDO'): 'PTB', (1962, 'DRAULTERNANYDEMELOESILVA'): 'PSD',
            (1965, 'JOAOAGRIPINOFILHO'): 'UDN', (1965, 'RUYCARNEIRO'): 'PSD'}
+# o total do estado já está em data/oficial (planilha de Presidentes por estado): daqui, só os municípios
+SO_MUNICIPIOS = {(1945, 'presidente')}
 OUTRA_FONTE = {(1950, 'presidente'), (1950, 'vice-presidente'), (1955, 'presidente'), (1955, 'vice-presidente'), (1982, 'governador')}
 FONTE = 'TRE-PB, Sistema de Histórico de Eleições (apps.tre-pb.jus.br/she), votação por município'
 achar0 = ibge_por_nome('pb')
@@ -50,9 +52,9 @@ for arq in sorted(glob.glob('data/tre/fontes/pb-she/*.json')):
             if r[0] in TOTAIS or r[0].startswith('Votos'): continue
             n = nome_de(r[0]); p = partido(n, r[1])
             if r[3].startswith('Eleito'): eleitos[(cargo, '_' + chave(n), turno)] = 'S'
-            oficial.append((cargo, turno, 'pb', n, p, num(r[2]), 'S' if r[3].startswith('Eleito') else '', FONTE))
+            if (ano, cargo) not in SO_MUNICIPIOS: oficial.append((cargo, turno, 'pb', n, p, num(r[2]), 'S' if r[3].startswith('Eleito') else '', FONTE))
         for r in x['estado']:
-            if r[0] in ('Votos brancos', 'Votos nulos'): oficial.append((cargo, turno, 'pb', TOTAIS[r[0]], '', num(r[2]), '', FONTE))
+            if r[0] in ('Votos brancos', 'Votos nulos') and (ano, cargo) not in SO_MUNICIPIOS: oficial.append((cargo, turno, 'pb', TOTAIS[r[0]], '', num(r[2]), '', FONTE))
         for mun, rows in (x.get('mun') or {}).items():
             ib = achar(mun)
             if ib == '2500700' and ano < 1960: ib = '2513307'  # Antenor Navarro: na malha antiga, o código é o de Santa Helena
