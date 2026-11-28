@@ -38,7 +38,7 @@ for arq in sorted(glob.glob('data/tre/fontes/pb-she/*.json')):
     for cargo_she, x in d.items():
         cargo = CARGO[cargo_she]
         if (ano, cargo) in OUTRA_FONTE or not any(num(r[2]) for r in x.get('estado') or []): continue  # (eleição indireta: sem votos)
-                for r in x['estado']:
+        for r in x['estado']:
             if r[0] in TOTAIS or r[0].startswith('Votos'): continue
             n, p = nome_de(r[0]), r[1] or 'N/I'
             if r[3].startswith('Eleito'): eleitos[(cargo, '_' + chave(n), turno)] = 'S'
@@ -47,6 +47,7 @@ for arq in sorted(glob.glob('data/tre/fontes/pb-she/*.json')):
             if r[0] in ('Votos brancos', 'Votos nulos'): oficial.append((cargo, turno, 'pb', TOTAIS[r[0]], '', num(r[2]), '', FONTE))
         for mun, rows in (x.get('mun') or {}).items():
             ib = achar(mun)
+            if ib == '2500700' and ano < 1960: ib = '2513307'  # Antenor Navarro: na malha antiga, o código é o de Santa Helena
             if not ib: continue
             for r in rows:
                 if r[0] in TOTAIS: linhas.append((cargo, turno, ib, TOTAIS[r[0]], '', '', num(r[2]))); continue
