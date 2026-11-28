@@ -1,12 +1,7 @@
 {
-  "mg-1950-vice-gov": "/1950/mg/vice-governador",
-  "mg-1955-vice-gov": "/1955/mg/vice-governador",
-  "mg-1960-vice-gov": "/1960/mg/vice-governador",
-  "mt-1955-vice-gov": "/1955/mt/vice-governador",
-  "ba-1958-vice-gov": "/1958/ba/vice-governador",
-  "pe-1958-vice-gov": "/1958/pe/vice-governador",
-  "rj-1954-vice-gov": "/1954/rj/vice-governador",
-  "ce-1962-vice-gov": "/1962/ce/vice-governador",
-  "br-1958-vice-gov": "/1958/br/vice-governador?det=uf"
+  "br-1955-gov": "/1955/br/governador",
+  "br-1955-gov-uf": "/1955/br/governador?det=uf",
+  "br-2014-gov-2t": "/2014/br/governador?t=2",
+  "br-1947-gov": "/1947/br/governador",
+  "ba-1958-vice": "/1958/ba/vice-governador"
 }
- 

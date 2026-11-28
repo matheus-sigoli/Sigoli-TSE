@@ -16,8 +16,8 @@ SEDE.update(dict(enumerate(lista, start=10)))
 SEDE[59] = 'Correntes'
 SEN = [('APOLÔNIO SALES', 'PSD'), ('BARROS CARVALHO', 'PTB')]
 # Vice-Governador (p. 1793): Pelópidas Silveira (PSB, na chapa das Oposições com Cid Sampaio, eleito); José do Rêgo Maciel
-# sem partido confirmado (N/I)
-VICE = [('JOSÉ DO RÊGO MACIEL', 'N/I'), ('PELÓPIDAS SILVEIRA', 'PSB')]
+# (PSD)
+VICE = [('JOSÉ DO RÊGO MACIEL', 'PSD'), ('PELÓPIDAS SILVEIRA', 'PSB')]
 out = []; fora = []
 for arq, cargo, cands in (('senador', 'senador', SEN), ('vice-governador', 'vice-governador', VICE)):
     mun = collections.defaultdict(lambda: [0] * 4)

@@ -14,8 +14,8 @@ GOV = [('BRÍGIDO FERNANDES TINOCO', 'PSB'), ('DARUIZ ROSÉS PARANHOS DE OLIVEIR
 SEN = [('ABELARDO DOS SANTOS MATTA', 'UDN'), ('MURILO CESAR DOS SANTOS', 'PSP'), ('PAULO BRUNO BRITO DE ARAÚJO', 'UDN'),
        ('PAULO DA SILVA FERNANDES', 'PSD'), ('TARCÍSIO D\'ALMEIDA MIRANDA', 'PSD')]
 # Vice-Governador (p. 76; cada linha confere com os votantes e os totais batem com a coluna TOTAL): Roberto Silveira (PTB,
-# na chapa de Miguel Couto); Horácio Gomes Leite de Carvalho Júnior e Walter Peixoto sem partido confirmado (N/I)
-VICE = [('HORÁCIO GOMES LEITE DE CARVALHO JÚNIOR', 'N/I'), ('ROBERTO TEIXEIRA DA SILVEIRA', 'PTB'), ('WALTER PEIXOTO', 'N/I')]
+# na chapa de Miguel Couto); Horácio de Carvalho Júnior (UDN) e Walter Peixoto (PSP)
+VICE = [('HORÁCIO GOMES LEITE DE CARVALHO JÚNIOR', 'UDN'), ('ROBERTO TEIXEIRA DA SILVEIRA', 'PTB'), ('WALTER PEIXOTO', 'PSP')]
 s = []; fora = []
 for arq, cargo, cands in (('governador', 'governador', GOV), ('senador', 'senador', SEN), ('vice-governador', 'vice-governador', VICE)):
     for l in open(f'data/tre/fontes/rj-1954/{arq}.txt', encoding='utf8'):
