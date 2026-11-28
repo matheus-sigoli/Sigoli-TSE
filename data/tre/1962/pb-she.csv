@@ -1,479 +1,407 @@
 cargo;turno;ibge;numero;nome;partido;votos;eleito
-senador;1;2500304;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;1482;S
-senador;1;2500304;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;1166;S
+senador;1;2500304;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;1482;S
+senador;1;2500304;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;1166;S
 senador;1;2500304;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;1016;
-senador;1;2500304;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;978;
+senador;1;2500304;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;978;
 senador;1;2500304;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;701;
 senador;1;2500304;#nulos;;;431;
 senador;1;2500304;#brancos;;;1078;
-senador;1;2500304;#comparecimento;;;6852;
-senador;1;2500304;#eleitorado;;;4018;
-senador;1;2500304;#abstencao;;;0;
-senador;1;2500403;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;1588;S
+senador;1;2500403;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;1588;S
 senador;1;2500403;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;1186;
-senador;1;2500403;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;1109;S
-senador;1;2500403;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;808;
+senador;1;2500403;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;1109;S
+senador;1;2500403;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;808;
 senador;1;2500403;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;251;
 senador;1;2500403;#nulos;;;72;
 senador;1;2500403;#brancos;;;906;
-senador;1;2500403;#comparecimento;;;5920;
-senador;1;2500403;#eleitorado;;;2838;
-senador;1;2500403;#abstencao;;;0;
-senador;1;2500502;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;719;S
-senador;1;2500502;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;678;
-senador;1;2500502;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;559;S
+senador;1;2500502;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;719;S
+senador;1;2500502;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;678;
+senador;1;2500502;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;559;S
 senador;1;2500502;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;508;
 senador;1;2500502;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;122;
 senador;1;2500502;#nulos;;;125;
 senador;1;2500502;#brancos;;;327;
-senador;1;2500502;#comparecimento;;;3038;
-senador;1;2500700;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;2516;S
-senador;1;2500700;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;2285;S
+senador;1;2500700;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;2516;S
+senador;1;2500700;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;2285;S
 senador;1;2500700;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;1763;
-senador;1;2500700;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;1593;
+senador;1;2500700;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;1593;
 senador;1;2500700;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;613;
 senador;1;2500700;#nulos;;;259;
 senador;1;2500700;#brancos;;;673;
-senador;1;2500700;#comparecimento;;;9702;
-senador;1;2501005;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;2745;S
-senador;1;2501005;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;2387;
-senador;1;2501005;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;1595;S
+senador;1;2501005;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;2745;S
+senador;1;2501005;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;2387;
+senador;1;2501005;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;1595;S
 senador;1;2501005;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;1340;
 senador;1;2501005;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;369;
 senador;1;2501005;#nulos;;;230;
 senador;1;2501005;#brancos;;;828;
-senador;1;2501005;#comparecimento;;;9494;
-senador;1;2501104;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;2114;S
+senador;1;2501104;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;2114;S
 senador;1;2501104;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;1681;
-senador;1;2501104;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;1489;S
-senador;1;2501104;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;1282;
+senador;1;2501104;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;1489;S
+senador;1;2501104;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;1282;
 senador;1;2501104;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;456;
 senador;1;2501104;#nulos;;;266;
 senador;1;2501104;#brancos;;;1330;
-senador;1;2501104;#comparecimento;;;8618;
 senador;1;2501302;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;829;
-senador;1;2501302;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;815;S
-senador;1;2501302;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;504;S
-senador;1;2501302;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;365;
+senador;1;2501302;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;815;S
+senador;1;2501302;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;504;S
+senador;1;2501302;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;365;
 senador;1;2501302;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;152;
 senador;1;2501302;#nulos;;;176;
 senador;1;2501302;#brancos;;;237;
-senador;1;2501302;#comparecimento;;;3078;
-senador;1;2501500;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;2364;S
+senador;1;2501500;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;2364;S
 senador;1;2501500;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;1973;
-senador;1;2501500;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;1485;S
-senador;1;2501500;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;1245;
+senador;1;2501500;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;1485;S
+senador;1;2501500;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;1245;
 senador;1;2501500;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;307;
 senador;1;2501500;#nulos;;;105;
 senador;1;2501500;#brancos;;;675;
-senador;1;2501500;#comparecimento;;;8154;
-senador;1;2501906;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;881;S
-senador;1;2501906;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;818;S
-senador;1;2501906;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;762;
+senador;1;2501906;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;881;S
+senador;1;2501906;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;818;S
+senador;1;2501906;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;762;
 senador;1;2501906;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;728;
 senador;1;2501906;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;127;
 senador;1;2501906;#nulos;;;31;
 senador;1;2501906;#brancos;;;471;
-senador;1;2501906;#comparecimento;;;3818;
-senador;1;2502409;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;677;S
-senador;1;2502409;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;600;
+senador;1;2502409;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;677;S
+senador;1;2502409;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;600;
 senador;1;2502409;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;501;
-senador;1;2502409;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;447;S
+senador;1;2502409;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;447;S
 senador;1;2502409;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;230;
 senador;1;2502409;#nulos;;;43;
 senador;1;2502409;#brancos;;;746;
-senador;1;2502409;#comparecimento;;;3244;
-senador;1;2502805;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;2742;S
+senador;1;2502805;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;2742;S
 senador;1;2502805;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;2333;
-senador;1;2502805;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;777;S
-senador;1;2502805;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;630;
+senador;1;2502805;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;777;S
+senador;1;2502805;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;630;
 senador;1;2502805;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;410;
 senador;1;2502805;#nulos;;;85;
 senador;1;2502805;#brancos;;;665;
-senador;1;2502805;#comparecimento;;;7642;
 senador;1;2503100;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;2421;
-senador;1;2503100;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;2358;S
-senador;1;2503100;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;1616;S
-senador;1;2503100;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;1426;
+senador;1;2503100;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;2358;S
+senador;1;2503100;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;1616;S
+senador;1;2503100;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;1426;
 senador;1;2503100;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;592;
 senador;1;2503100;#nulos;;;183;
 senador;1;2503100;#brancos;;;1750;
-senador;1;2503100;#comparecimento;;;10346;
-senador;1;2503209;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;872;S
+senador;1;2503209;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;872;S
 senador;1;2503209;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;748;
 senador;1;2503209;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;725;
-senador;1;2503209;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;660;S
-senador;1;2503209;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;342;
+senador;1;2503209;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;660;S
+senador;1;2503209;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;342;
 senador;1;2503209;#nulos;;;192;
 senador;1;2503209;#brancos;;;1261;
-senador;1;2503209;#comparecimento;;;4800;
-senador;1;2503605;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;2025;S
-senador;1;2503605;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;2000;
-senador;1;2503605;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;1902;S
+senador;1;2503605;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;2025;S
+senador;1;2503605;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;2000;
+senador;1;2503605;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;1902;S
 senador;1;2503605;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;1501;
 senador;1;2503605;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;753;
 senador;1;2503605;#nulos;;;48;
 senador;1;2503605;#brancos;;;1335;
-senador;1;2503605;#comparecimento;;;9564;
-senador;1;2503704;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;3866;S
+senador;1;2503704;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;3866;S
 senador;1;2503704;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;2149;
-senador;1;2503704;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;1754;S
-senador;1;2503704;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;1739;
+senador;1;2503704;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;1754;S
+senador;1;2503704;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;1739;
 senador;1;2503704;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;957;
 senador;1;2503704;#nulos;;;241;
 senador;1;2503704;#brancos;;;1310;
-senador;1;2503704;#comparecimento;;;12016;
-senador;1;2504009;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;11750;S
-senador;1;2504009;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;10173;S
-senador;1;2504009;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;9387;
+senador;1;2504009;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;11750;S
+senador;1;2504009;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;10173;S
+senador;1;2504009;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;9387;
 senador;1;2504009;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;5126;
 senador;1;2504009;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;4009;
 senador;1;2504009;#nulos;;;2845;
 senador;1;2504009;#brancos;;;11464;
-senador;1;2504009;#comparecimento;;;54754;
-senador;1;2504306;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;5239;S
+senador;1;2504306;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;5239;S
 senador;1;2504306;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;4419;
-senador;1;2504306;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;2159;S
-senador;1;2504306;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;1745;
+senador;1;2504306;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;2159;S
+senador;1;2504306;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;1745;
 senador;1;2504306;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;684;
 senador;1;2504306;#nulos;;;138;
 senador;1;2504306;#brancos;;;1582;
-senador;1;2504306;#comparecimento;;;15966;
 senador;1;2504405;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;3563;
-senador;1;2504405;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;2661;S
-senador;1;2504405;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;1552;
-senador;1;2504405;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;1411;S
+senador;1;2504405;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;2661;S
+senador;1;2504405;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;1552;
+senador;1;2504405;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;1411;S
 senador;1;2504405;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;454;
 senador;1;2504405;#nulos;;;106;
 senador;1;2504405;#brancos;;;987;
-senador;1;2504405;#comparecimento;;;10734;
-senador;1;2504900;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;1663;S
+senador;1;2504900;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;1663;S
 senador;1;2504900;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;1456;
 senador;1;2504900;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;575;
-senador;1;2504900;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;441;
-senador;1;2504900;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;297;S
+senador;1;2504900;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;441;
+senador;1;2504900;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;297;S
 senador;1;2504900;#nulos;;;92;
 senador;1;2504900;#brancos;;;444;
-senador;1;2504900;#comparecimento;;;4968;
-senador;1;2505105;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;1776;S
-senador;1;2505105;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;1556;
-senador;1;2505105;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;1400;S
+senador;1;2505105;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;1776;S
+senador;1;2505105;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;1556;
+senador;1;2505105;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;1400;S
 senador;1;2505105;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;1275;
 senador;1;2505105;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;327;
 senador;1;2505105;#nulos;;;129;
 senador;1;2505105;#brancos;;;945;
-senador;1;2505105;#comparecimento;;;7408;
-senador;1;2504801;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;1062;S
-senador;1;2504801;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;788;S
+senador;1;2504801;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;1062;S
+senador;1;2504801;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;788;S
 senador;1;2504801;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;780;
-senador;1;2504801;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;722;
+senador;1;2504801;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;722;
 senador;1;2504801;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;208;
 senador;1;2504801;#nulos;;;0;
 senador;1;2504801;#brancos;;;516;
-senador;1;2504801;#comparecimento;;;4076;
 senador;1;2506004;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;1823;
-senador;1;2506004;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;1798;
-senador;1;2506004;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;1546;S
-senador;1;2506004;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;1478;S
+senador;1;2506004;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;1798;
+senador;1;2506004;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;1546;S
+senador;1;2506004;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;1478;S
 senador;1;2506004;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;390;
 senador;1;2506004;#nulos;;;810;
 senador;1;2506004;#brancos;;;1291;
-senador;1;2506004;#comparecimento;;;9136;
-senador;1;2506301;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;3622;S
+senador;1;2506301;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;3622;S
 senador;1;2506301;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;1974;
-senador;1;2506301;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;1721;S
-senador;1;2506301;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;1714;
+senador;1;2506301;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;1721;S
+senador;1;2506301;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;1714;
 senador;1;2506301;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;1150;
 senador;1;2506301;#nulos;;;591;
 senador;1;2506301;#brancos;;;2320;
-senador;1;2506301;#comparecimento;;;13092;
-senador;1;2506806;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;1928;S
-senador;1;2506806;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;1676;
-senador;1;2506806;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;1375;S
+senador;1;2506806;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;1928;S
+senador;1;2506806;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;1676;
+senador;1;2506806;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;1375;S
 senador;1;2506806;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;1117;
 senador;1;2506806;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;308;
 senador;1;2506806;#nulos;;;91;
 senador;1;2506806;#brancos;;;791;
-senador;1;2506806;#comparecimento;;;7286;
-senador;1;2506905;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;2790;S
-senador;1;2506905;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;2392;
-senador;1;2506905;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;2277;S
+senador;1;2506905;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;2790;S
+senador;1;2506905;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;2392;
+senador;1;2506905;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;2277;S
 senador;1;2506905;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;1935;
 senador;1;2506905;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;1384;
 senador;1;2506905;#nulos;;;230;
 senador;1;2506905;#brancos;;;1570;
-senador;1;2506905;#comparecimento;;;12578;
-senador;1;2507002;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;3011;S
+senador;1;2507002;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;3011;S
 senador;1;2507002;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;2511;
-senador;1;2507002;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;2145;S
-senador;1;2507002;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;2028;
+senador;1;2507002;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;2145;S
+senador;1;2507002;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;2028;
 senador;1;2507002;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;540;
 senador;1;2507002;#nulos;;;201;
 senador;1;2507002;#brancos;;;1790;
-senador;1;2507002;#comparecimento;;;12226;
-senador;1;2507002;#eleitorado;;;4732;
-senador;1;2507002;#abstencao;;;0;
-senador;1;2507507;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;16759;S
+senador;1;2507507;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;16759;S
 senador;1;2507507;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;10245;
-senador;1;2507507;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;8547;S
-senador;1;2507507;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;7923;
+senador;1;2507507;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;8547;S
+senador;1;2507507;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;7923;
 senador;1;2507507;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;6065;
 senador;1;2507507;#nulos;;;4666;
 senador;1;2507507;#brancos;;;12999;
-senador;1;2507507;#comparecimento;;;67204;
-senador;1;2507507;#eleitorado;;;44833;
-senador;1;2507507;#abstencao;;;0;
-senador;1;2507705;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;827;
-senador;1;2507705;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;825;S
-senador;1;2507705;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;814;S
+senador;1;2507705;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;827;
+senador;1;2507705;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;825;S
+senador;1;2507705;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;814;S
 senador;1;2507705;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;731;
 senador;1;2507705;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;113;
 senador;1;2507705;#nulos;;;89;
 senador;1;2507705;#brancos;;;357;
-senador;1;2507705;#comparecimento;;;3756;
 senador;1;2508802;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;1661;
-senador;1;2508802;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;1612;
-senador;1;2508802;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;1482;S
-senador;1;2508802;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;1068;S
+senador;1;2508802;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;1612;
+senador;1;2508802;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;1482;S
+senador;1;2508802;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;1068;S
 senador;1;2508802;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;395;
 senador;1;2508802;#nulos;;;196;
 senador;1;2508802;#brancos;;;686;
-senador;1;2508802;#comparecimento;;;7100;
-senador;1;2508901;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;2752;S
-senador;1;2508901;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;2751;
-senador;1;2508901;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;2013;S
+senador;1;2508901;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;2752;S
+senador;1;2508901;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;2751;
+senador;1;2508901;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;2013;S
 senador;1;2508901;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;1635;
 senador;1;2508901;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;1499;
 senador;1;2508901;#nulos;;;278;
 senador;1;2508901;#brancos;;;1878;
-senador;1;2508901;#comparecimento;;;12806;
-senador;1;2509701;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;3598;S
+senador;1;2509701;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;3598;S
 senador;1;2509701;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;3403;
-senador;1;2509701;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;2164;S
-senador;1;2509701;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;2056;
+senador;1;2509701;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;2164;S
+senador;1;2509701;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;2056;
 senador;1;2509701;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;1531;
 senador;1;2509701;#nulos;;;1329;
 senador;1;2509701;#brancos;;;2263;
-senador;1;2509701;#comparecimento;;;16344;
-senador;1;2510808;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;5581;
-senador;1;2510808;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;4678;S
-senador;1;2510808;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;4457;S
+senador;1;2510808;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;5581;
+senador;1;2510808;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;4678;S
+senador;1;2510808;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;4457;S
 senador;1;2510808;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;3909;
 senador;1;2510808;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;1152;
 senador;1;2510808;#nulos;;;254;
 senador;1;2510808;#brancos;;;3201;
-senador;1;2510808;#comparecimento;;;23232;
-senador;1;2511202;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;1308;S
+senador;1;2511202;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;1308;S
 senador;1;2511202;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;1228;
 senador;1;2511202;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;594;
-senador;1;2511202;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;314;
-senador;1;2511202;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;201;S
+senador;1;2511202;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;314;
+senador;1;2511202;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;201;S
 senador;1;2511202;#nulos;;;41;
 senador;1;2511202;#brancos;;;612;
-senador;1;2511202;#comparecimento;;;4298;
-senador;1;2511301;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;4087;S
-senador;1;2511301;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;3979;
-senador;1;2511301;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;3703;S
+senador;1;2511301;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;4087;S
+senador;1;2511301;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;3979;
+senador;1;2511301;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;3703;S
 senador;1;2511301;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;3468;
 senador;1;2511301;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;1486;
 senador;1;2511301;#nulos;;;903;
 senador;1;2511301;#brancos;;;1734;
-senador;1;2511301;#comparecimento;;;19360;
-senador;1;2511400;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;2285;S
-senador;1;2511400;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;1854;
+senador;1;2511400;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;2285;S
+senador;1;2511400;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;1854;
 senador;1;2511400;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;1448;
-senador;1;2511400;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;1382;S
+senador;1;2511400;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;1382;S
 senador;1;2511400;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;359;
 senador;1;2511400;#nulos;;;162;
 senador;1;2511400;#brancos;;;1196;
-senador;1;2511400;#comparecimento;;;8686;
-senador;1;2511509;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;1830;S
-senador;1;2511509;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;1551;S
-senador;1;2511509;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;1442;
+senador;1;2511509;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;1830;S
+senador;1;2511509;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;1551;S
+senador;1;2511509;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;1442;
 senador;1;2511509;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;1203;
 senador;1;2511509;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;1030;
 senador;1;2511509;#nulos;;;573;
 senador;1;2511509;#brancos;;;1063;
-senador;1;2511509;#comparecimento;;;8692;
-senador;1;2511608;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;367;S
-senador;1;2511608;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;271;
-senador;1;2511608;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;216;S
+senador;1;2511608;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;367;S
+senador;1;2511608;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;271;
+senador;1;2511608;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;216;S
 senador;1;2511608;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;137;
 senador;1;2511608;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;93;
 senador;1;2511608;#nulos;;;33;
 senador;1;2511608;#brancos;;;255;
-senador;1;2511608;#comparecimento;;;1372;
-senador;1;2511806;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;809;
-senador;1;2511806;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;776;S
-senador;1;2511806;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;460;S
+senador;1;2511806;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;809;
+senador;1;2511806;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;776;S
+senador;1;2511806;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;460;S
 senador;1;2511806;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;298;
 senador;1;2511806;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;93;
 senador;1;2511806;#nulos;;;100;
 senador;1;2511806;#brancos;;;172;
-senador;1;2511806;#comparecimento;;;2708;
-senador;1;2512002;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;1213;S
-senador;1;2512002;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;1053;
-senador;1;2512002;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;981;S
+senador;1;2512002;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;1213;S
+senador;1;2512002;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;1053;
+senador;1;2512002;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;981;S
 senador;1;2512002;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;767;
 senador;1;2512002;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;302;
 senador;1;2512002;#nulos;;;37;
 senador;1;2512002;#brancos;;;747;
-senador;1;2512002;#comparecimento;;;5100;
-senador;1;2512101;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;4480;S
-senador;1;2512101;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;4263;S
+senador;1;2512101;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;4480;S
+senador;1;2512101;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;4263;S
 senador;1;2512101;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;4011;
-senador;1;2512101;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;3852;
+senador;1;2512101;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;3852;
 senador;1;2512101;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;934;
 senador;1;2512101;#nulos;;;184;
 senador;1;2512101;#brancos;;;2222;
-senador;1;2512101;#comparecimento;;;19946;
 senador;1;2512309;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;3094;
-senador;1;2512309;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;2812;S
-senador;1;2512309;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;2727;
-senador;1;2512309;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;2675;S
+senador;1;2512309;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;2812;S
+senador;1;2512309;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;2727;
+senador;1;2512309;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;2675;S
 senador;1;2512309;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;626;
 senador;1;2512309;#nulos;;;567;
 senador;1;2512309;#brancos;;;1415;
-senador;1;2512309;#comparecimento;;;13916;
-senador;1;2512507;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;1410;S
+senador;1;2512507;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;1410;S
 senador;1;2512507;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;1329;
-senador;1;2512507;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;1165;S
-senador;1;2512507;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;1132;
+senador;1;2512507;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;1165;S
+senador;1;2512507;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;1132;
 senador;1;2512507;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;546;
 senador;1;2512507;#nulos;;;246;
 senador;1;2512507;#brancos;;;1572;
-senador;1;2512507;#comparecimento;;;7400;
-senador;1;2512507;#eleitorado;;;3036;
-senador;1;2512507;#abstencao;;;0;
 senador;1;2512903;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;1613;
 senador;1;2512903;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;760;
-senador;1;2512903;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;623;S
-senador;1;2512903;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;312;S
-senador;1;2512903;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;226;
+senador;1;2512903;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;623;S
+senador;1;2512903;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;312;S
+senador;1;2512903;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;226;
 senador;1;2512903;#nulos;;;364;
 senador;1;2512903;#brancos;;;2114;
-senador;1;2512903;#comparecimento;;;6012;
-senador;1;2513406;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;2851;S
-senador;1;2513406;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;2845;
+senador;1;2513406;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;2851;S
+senador;1;2513406;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;2845;
 senador;1;2513406;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;2557;
-senador;1;2513406;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;2536;S
+senador;1;2513406;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;2536;S
 senador;1;2513406;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;435;
 senador;1;2513406;#nulos;;;174;
 senador;1;2513406;#brancos;;;1010;
-senador;1;2513406;#comparecimento;;;12408;
-senador;1;2513703;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;3052;S
+senador;1;2513703;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;3052;S
 senador;1;2513703;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;2615;
 senador;1;2513703;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;2414;
-senador;1;2513703;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;1891;S
-senador;1;2513703;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;1706;
+senador;1;2513703;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;1891;S
+senador;1;2513703;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;1706;
 senador;1;2513703;#nulos;;;359;
 senador;1;2513703;#brancos;;;3283;
-senador;1;2513703;#comparecimento;;;15320;
-senador;1;2514008;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;3149;
-senador;1;2514008;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;2251;S
-senador;1;2514008;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;2251;S
+senador;1;2514008;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;3149;
+senador;1;2514008;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;2251;S
+senador;1;2514008;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;2251;S
 senador;1;2514008;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;1515;
 senador;1;2514008;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;580;
 senador;1;2514008;#nulos;;;161;
 senador;1;2514008;#brancos;;;1783;
-senador;1;2514008;#comparecimento;;;11690;
-senador;1;2514008;#eleitorado;;;1982;
-senador;1;2514008;#abstencao;;;0;
-senador;1;2514503;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;1164;S
-senador;1;2514503;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;1050;
-senador;1;2514503;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;1046;S
+senador;1;2514503;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;1164;S
+senador;1;2514503;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;1050;
+senador;1;2514503;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;1046;S
 senador;1;2514503;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;776;
 senador;1;2514503;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;451;
 senador;1;2514503;#nulos;;;153;
 senador;1;2514503;#brancos;;;910;
-senador;1;2514503;#comparecimento;;;5550;
-senador;1;2515302;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;2813;S
+senador;1;2515302;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;2813;S
 senador;1;2515302;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;2540;
 senador;1;2515302;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;1949;
-senador;1;2515302;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;931;
-senador;1;2515302;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;782;S
+senador;1;2515302;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;931;
+senador;1;2515302;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;782;S
 senador;1;2515302;#nulos;;;266;
 senador;1;2515302;#brancos;;;1953;
-senador;1;2515302;#comparecimento;;;11234;
-senador;1;2515500;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;1202;
-senador;1;2515500;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;1169;S
+senador;1;2515500;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;1202;
+senador;1;2515500;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;1169;S
 senador;1;2515500;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;998;
-senador;1;2515500;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;580;S
+senador;1;2515500;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;580;S
 senador;1;2515500;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;189;
 senador;1;2515500;#nulos;;;296;
 senador;1;2515500;#brancos;;;378;
-senador;1;2515500;#comparecimento;;;4812;
-senador;1;2515906;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;1025;S
-senador;1;2515906;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;895;S
+senador;1;2515906;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;1025;S
+senador;1;2515906;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;895;S
 senador;1;2515906;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;837;
-senador;1;2515906;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;728;
+senador;1;2515906;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;728;
 senador;1;2515906;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;192;
 senador;1;2515906;#nulos;;;61;
 senador;1;2515906;#brancos;;;724;
-senador;1;2515906;#comparecimento;;;4462;
-senador;1;2515906;#eleitorado;;;1505;
-senador;1;2515906;#abstencao;;;0;
-senador;1;2516003;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;1239;S
-senador;1;2516003;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;1138;
-senador;1;2516003;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;819;S
+senador;1;2516003;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;1239;S
+senador;1;2516003;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;1138;
+senador;1;2516003;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;819;S
 senador;1;2516003;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;770;
 senador;1;2516003;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;123;
 senador;1;2516003;#nulos;;;43;
 senador;1;2516003;#brancos;;;312;
-senador;1;2516003;#comparecimento;;;4444;
-senador;1;2516102;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;1203;S
-senador;1;2516102;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;967;S
-senador;1;2516102;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;950;
+senador;1;2516102;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;1203;S
+senador;1;2516102;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;967;S
+senador;1;2516102;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;950;
 senador;1;2516102;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;621;
 senador;1;2516102;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;154;
 senador;1;2516102;#nulos;;;81;
 senador;1;2516102;#brancos;;;1072;
-senador;1;2516102;#comparecimento;;;5048;
-senador;1;2516201;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;6314;S
-senador;1;2516201;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;6173;S
+senador;1;2516201;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;6314;S
+senador;1;2516201;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;6173;S
 senador;1;2516201;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;4927;
-senador;1;2516201;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;4733;
+senador;1;2516201;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;4733;
 senador;1;2516201;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;1837;
 senador;1;2516201;#nulos;;;327;
 senador;1;2516201;#brancos;;;4039;
-senador;1;2516201;#comparecimento;;;28350;
-senador;1;2516300;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;889;S
+senador;1;2516300;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;889;S
 senador;1;2516300;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;880;
-senador;1;2516300;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;459;
-senador;1;2516300;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;454;S
+senador;1;2516300;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;459;
+senador;1;2516300;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;454;S
 senador;1;2516300;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;246;
 senador;1;2516300;#nulos;;;203;
 senador;1;2516300;#brancos;;;171;
-senador;1;2516300;#comparecimento;;;3302;
-senador;1;2516508;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;1955;S
-senador;1;2516508;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;1946;
-senador;1;2516508;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;1299;S
+senador;1;2516508;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;1955;S
+senador;1;2516508;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;1946;
+senador;1;2516508;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;1299;S
 senador;1;2516508;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;1175;
 senador;1;2516508;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;335;
 senador;1;2516508;#nulos;;;235;
 senador;1;2516508;#brancos;;;959;
-senador;1;2516508;#comparecimento;;;7904;
-senador;1;2516706;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;2354;
-senador;1;2516706;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;1716;S
-senador;1;2516706;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;1712;S
+senador;1;2516706;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;2354;
+senador;1;2516706;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;1716;S
+senador;1;2516706;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;1712;S
 senador;1;2516706;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;1058;
 senador;1;2516706;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;475;
 senador;1;2516706;#nulos;;;217;
 senador;1;2516706;#brancos;;;1604;
-senador;1;2516706;#comparecimento;;;9136;
-senador;1;2516904;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;1159;S
-senador;1;2516904;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;1050;S
-senador;1;2516904;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;1017;
+senador;1;2516904;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;1159;S
+senador;1;2516904;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;1050;S
+senador;1;2516904;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;1017;
 senador;1;2516904;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;911;
 senador;1;2516904;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;213;
 senador;1;2516904;#nulos;;;152;
 senador;1;2516904;#brancos;;;318;
-senador;1;2516904;#comparecimento;;;4820;
 senador;1;2517001;_ALUISIOAFONSOCAMPOS;Aluisio Afonso Campos;N/I;1282;
-senador;1;2517001;_JOAOAGRIPINOFILHO;João Agripino Filho;N/I;974;S
-senador;1;2517001;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;N/I;699;
-senador;1;2517001;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;N/I;520;S
+senador;1;2517001;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;974;S
+senador;1;2517001;_DRAULTERNANYDEMELOESILVA;Drault Ernany de Melo e Silva;PSD;699;
+senador;1;2517001;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;PTB;520;S
 senador;1;2517001;_JOSEJOFFILYBEZERRADEMELO;José Joffily Bezerra de Melo;N/I;371;
 senador;1;2517001;#nulos;;;101;
 senador;1;2517001;#brancos;;;515;
-senador;1;2517001;#comparecimento;;;4462;
