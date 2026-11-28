@@ -1,0 +1,371 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+senador;1;2500304;_VIRGINIOVELOSOBORGES;Virginio Veloso Borges;PL;1293;
+senador;1;2500304;_FRANCISCODEASSISCHATEAUBRIANDBANDEIRADEMELO;Francisco de Assis Chateaubriand Bandeira de Melo;PSD;1246;
+senador;1;2500304;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;970;S
+senador;1;2500304;_JOAOCAVALCANTIARRUDASOBRINHO;João Cavalcanti Arruda Sobrinho;UDN;817;S
+senador;1;2500304;_HERMANOALFREDONETODESA;Hermano Alfredo Neto de Sá;PTB;100;
+senador;1;2500304;_JOSEDEMETRIODEALBUQUERQUESILVA;José Demetrio de Albuquerque Silva;PST;2;
+senador;1;2500304;#nulos;;;30;
+senador;1;2500304;#brancos;;;720;
+senador;1;2500403;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;1449;S
+senador;1;2500403;_VIRGINIOVELOSOBORGES;Virginio Veloso Borges;PL;1448;
+senador;1;2500403;_JOAOCAVALCANTIARRUDASOBRINHO;João Cavalcanti Arruda Sobrinho;UDN;1427;S
+senador;1;2500403;_FRANCISCODEASSISCHATEAUBRIANDBANDEIRADEMELO;Francisco de Assis Chateaubriand Bandeira de Melo;PSD;1424;
+senador;1;2500403;_JOSEDEMETRIODEALBUQUERQUESILVA;José Demetrio de Albuquerque Silva;PST;7;
+senador;1;2500403;_HERMANOALFREDONETODESA;Hermano Alfredo Neto de Sá;PTB;4;
+senador;1;2500403;#nulos;;;66;
+senador;1;2500403;#brancos;;;657;
+senador;1;2500502;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;511;S
+senador;1;2500502;_JOAOCAVALCANTIARRUDASOBRINHO;João Cavalcanti Arruda Sobrinho;UDN;505;S
+senador;1;2500502;_FRANCISCODEASSISCHATEAUBRIANDBANDEIRADEMELO;Francisco de Assis Chateaubriand Bandeira de Melo;PSD;490;
+senador;1;2500502;_VIRGINIOVELOSOBORGES;Virginio Veloso Borges;PL;447;
+senador;1;2500502;#nulos;;;26;
+senador;1;2500502;#brancos;;;333;
+senador;1;2513307;_JOAOCAVALCANTIARRUDASOBRINHO;João Cavalcanti Arruda Sobrinho;UDN;2154;S
+senador;1;2513307;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;2096;S
+senador;1;2513307;_VIRGINIOVELOSOBORGES;Virginio Veloso Borges;PL;1361;
+senador;1;2513307;_FRANCISCODEASSISCHATEAUBRIANDBANDEIRADEMELO;Francisco de Assis Chateaubriand Bandeira de Melo;PSD;1333;
+senador;1;2513307;_HERMANOALFREDONETODESA;Hermano Alfredo Neto de Sá;PTB;4;
+senador;1;2513307;#nulos;;;7;
+senador;1;2513307;#brancos;;;307;
+senador;1;2501005;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;3355;S
+senador;1;2501005;_VIRGINIOVELOSOBORGES;Virginio Veloso Borges;PL;2209;
+senador;1;2501005;_JOAOCAVALCANTIARRUDASOBRINHO;João Cavalcanti Arruda Sobrinho;UDN;1625;S
+senador;1;2501005;_FRANCISCODEASSISCHATEAUBRIANDBANDEIRADEMELO;Francisco de Assis Chateaubriand Bandeira de Melo;PSD;844;
+senador;1;2501005;_HERMANOALFREDONETODESA;Hermano Alfredo Neto de Sá;PTB;315;
+senador;1;2501005;_JOSEDEMETRIODEALBUQUERQUESILVA;José Demetrio de Albuquerque Silva;PST;7;
+senador;1;2501005;#nulos;;;57;
+senador;1;2501005;#brancos;;;1402;
+senador;1;2501104;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;2676;S
+senador;1;2501104;_JOAOCAVALCANTIARRUDASOBRINHO;João Cavalcanti Arruda Sobrinho;UDN;2671;S
+senador;1;2501104;_FRANCISCODEASSISCHATEAUBRIANDBANDEIRADEMELO;Francisco de Assis Chateaubriand Bandeira de Melo;PSD;1673;
+senador;1;2501104;_VIRGINIOVELOSOBORGES;Virginio Veloso Borges;PL;1582;
+senador;1;2501104;_HERMANOALFREDONETODESA;Hermano Alfredo Neto de Sá;PTB;76;
+senador;1;2501104;_JOSEDEMETRIODEALBUQUERQUESILVA;José Demetrio de Albuquerque Silva;PST;1;
+senador;1;2501104;#nulos;;;206;
+senador;1;2501104;#brancos;;;673;
+senador;1;2501302;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;1126;S
+senador;1;2501302;_JOAOCAVALCANTIARRUDASOBRINHO;João Cavalcanti Arruda Sobrinho;UDN;1081;S
+senador;1;2501302;_VIRGINIOVELOSOBORGES;Virginio Veloso Borges;PL;903;
+senador;1;2501302;_FRANCISCODEASSISCHATEAUBRIANDBANDEIRADEMELO;Francisco de Assis Chateaubriand Bandeira de Melo;PSD;868;
+senador;1;2501302;_HERMANOALFREDONETODESA;Hermano Alfredo Neto de Sá;PTB;7;
+senador;1;2501302;#nulos;;;15;
+senador;1;2501302;#brancos;;;220;
+senador;1;2501500;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;2358;S
+senador;1;2501500;_JOAOCAVALCANTIARRUDASOBRINHO;João Cavalcanti Arruda Sobrinho;UDN;2352;S
+senador;1;2501500;_FRANCISCODEASSISCHATEAUBRIANDBANDEIRADEMELO;Francisco de Assis Chateaubriand Bandeira de Melo;PSD;1895;
+senador;1;2501500;_VIRGINIOVELOSOBORGES;Virginio Veloso Borges;PL;1856;
+senador;1;2501500;_HERMANOALFREDONETODESA;Hermano Alfredo Neto de Sá;PTB;49;
+senador;1;2501500;#nulos;;;65;
+senador;1;2501500;#brancos;;;657;
+senador;1;2502409;_JOAOCAVALCANTIARRUDASOBRINHO;João Cavalcanti Arruda Sobrinho;UDN;780;S
+senador;1;2502409;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;569;S
+senador;1;2502409;_VIRGINIOVELOSOBORGES;Virginio Veloso Borges;PL;378;
+senador;1;2502409;_FRANCISCODEASSISCHATEAUBRIANDBANDEIRADEMELO;Francisco de Assis Chateaubriand Bandeira de Melo;PSD;346;
+senador;1;2502409;#nulos;;;25;
+senador;1;2502409;#brancos;;;426;
+senador;1;2502805;_JOAOCAVALCANTIARRUDASOBRINHO;João Cavalcanti Arruda Sobrinho;UDN;2501;S
+senador;1;2502805;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;2472;S
+senador;1;2502805;_FRANCISCODEASSISCHATEAUBRIANDBANDEIRADEMELO;Francisco de Assis Chateaubriand Bandeira de Melo;PSD;818;
+senador;1;2502805;_VIRGINIOVELOSOBORGES;Virginio Veloso Borges;PL;805;
+senador;1;2502805;#nulos;;;195;
+senador;1;2502805;#brancos;;;543;
+senador;1;2503100;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;3057;S
+senador;1;2503100;_JOAOCAVALCANTIARRUDASOBRINHO;João Cavalcanti Arruda Sobrinho;UDN;3054;S
+senador;1;2503100;_FRANCISCODEASSISCHATEAUBRIANDBANDEIRADEMELO;Francisco de Assis Chateaubriand Bandeira de Melo;PSD;1789;
+senador;1;2503100;_VIRGINIOVELOSOBORGES;Virginio Veloso Borges;PL;1770;
+senador;1;2503100;_JOSEDEMETRIODEALBUQUERQUESILVA;José Demetrio de Albuquerque Silva;PST;1;
+senador;1;2503100;#nulos;;;76;
+senador;1;2503100;#brancos;;;439;
+senador;1;2503605;_FRANCISCODEASSISCHATEAUBRIANDBANDEIRADEMELO;Francisco de Assis Chateaubriand Bandeira de Melo;PSD;1904;
+senador;1;2503605;_VIRGINIOVELOSOBORGES;Virginio Veloso Borges;PL;1859;
+senador;1;2503605;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;1672;S
+senador;1;2503605;_JOAOCAVALCANTIARRUDASOBRINHO;João Cavalcanti Arruda Sobrinho;UDN;1643;S
+senador;1;2503605;_HERMANOALFREDONETODESA;Hermano Alfredo Neto de Sá;PTB;41;
+senador;1;2503605;#nulos;;;0;
+senador;1;2503605;#brancos;;;653;
+senador;1;2503704;_JOAOCAVALCANTIARRUDASOBRINHO;João Cavalcanti Arruda Sobrinho;UDN;5051;S
+senador;1;2503704;_VIRGINIOVELOSOBORGES;Virginio Veloso Borges;PL;2822;
+senador;1;2503704;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;2313;S
+senador;1;2503704;_FRANCISCODEASSISCHATEAUBRIANDBANDEIRADEMELO;Francisco de Assis Chateaubriand Bandeira de Melo;PSD;1252;
+senador;1;2503704;_HERMANOALFREDONETODESA;Hermano Alfredo Neto de Sá;PTB;49;
+senador;1;2503704;#nulos;;;130;
+senador;1;2503704;#brancos;;;913;
+senador;1;2504009;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;12928;S
+senador;1;2504009;_JOAOCAVALCANTIARRUDASOBRINHO;João Cavalcanti Arruda Sobrinho;UDN;12754;S
+senador;1;2504009;_FRANCISCODEASSISCHATEAUBRIANDBANDEIRADEMELO;Francisco de Assis Chateaubriand Bandeira de Melo;PSD;9141;
+senador;1;2504009;_VIRGINIOVELOSOBORGES;Virginio Veloso Borges;PL;8964;
+senador;1;2504009;_HERMANOALFREDONETODESA;Hermano Alfredo Neto de Sá;PTB;134;
+senador;1;2504009;_JOSEDEMETRIODEALBUQUERQUESILVA;José Demetrio de Albuquerque Silva;PST;32;
+senador;1;2504009;#nulos;;;1371;
+senador;1;2504009;#brancos;;;2066;
+senador;1;2504306;_JOAOCAVALCANTIARRUDASOBRINHO;João Cavalcanti Arruda Sobrinho;UDN;3606;S
+senador;1;2504306;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;3443;S
+senador;1;2504306;_FRANCISCODEASSISCHATEAUBRIANDBANDEIRADEMELO;Francisco de Assis Chateaubriand Bandeira de Melo;PSD;1126;
+senador;1;2504306;_VIRGINIOVELOSOBORGES;Virginio Veloso Borges;PL;1059;
+senador;1;2504306;_HERMANOALFREDONETODESA;Hermano Alfredo Neto de Sá;PTB;27;
+senador;1;2504306;#nulos;;;62;
+senador;1;2504306;#brancos;;;689;
+senador;1;2504405;_FRANCISCODEASSISCHATEAUBRIANDBANDEIRADEMELO;Francisco de Assis Chateaubriand Bandeira de Melo;PSD;2088;
+senador;1;2504405;_VIRGINIOVELOSOBORGES;Virginio Veloso Borges;PL;1861;
+senador;1;2504405;_JOAOCAVALCANTIARRUDASOBRINHO;João Cavalcanti Arruda Sobrinho;UDN;1445;S
+senador;1;2504405;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;1396;S
+senador;1;2504405;_JOSEDEMETRIODEALBUQUERQUESILVA;José Demetrio de Albuquerque Silva;PST;8;
+senador;1;2504405;#nulos;;;234;
+senador;1;2504405;#brancos;;;1160;
+senador;1;2504900;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;1439;S
+senador;1;2504900;_JOAOCAVALCANTIARRUDASOBRINHO;João Cavalcanti Arruda Sobrinho;UDN;1128;S
+senador;1;2504900;_VIRGINIOVELOSOBORGES;Virginio Veloso Borges;PL;1069;
+senador;1;2504900;_FRANCISCODEASSISCHATEAUBRIANDBANDEIRADEMELO;Francisco de Assis Chateaubriand Bandeira de Melo;PSD;779;
+senador;1;2504900;_HERMANOALFREDONETODESA;Hermano Alfredo Neto de Sá;PTB;85;
+senador;1;2504900;#nulos;;;24;
+senador;1;2504900;#brancos;;;734;
+senador;1;2505105;_JOAOCAVALCANTIARRUDASOBRINHO;João Cavalcanti Arruda Sobrinho;UDN;1187;S
+senador;1;2505105;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;1186;S
+senador;1;2505105;_FRANCISCODEASSISCHATEAUBRIANDBANDEIRADEMELO;Francisco de Assis Chateaubriand Bandeira de Melo;PSD;1164;
+senador;1;2505105;_VIRGINIOVELOSOBORGES;Virginio Veloso Borges;PL;1144;
+senador;1;2505105;_HERMANOALFREDONETODESA;Hermano Alfredo Neto de Sá;PTB;2;
+senador;1;2505105;#nulos;;;52;
+senador;1;2505105;#brancos;;;287;
+senador;1;2504801;_VIRGINIOVELOSOBORGES;Virginio Veloso Borges;PL;1332;
+senador;1;2504801;_FRANCISCODEASSISCHATEAUBRIANDBANDEIRADEMELO;Francisco de Assis Chateaubriand Bandeira de Melo;PSD;1324;
+senador;1;2504801;_JOAOCAVALCANTIARRUDASOBRINHO;João Cavalcanti Arruda Sobrinho;UDN;879;S
+senador;1;2504801;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;737;S
+senador;1;2504801;_HERMANOALFREDONETODESA;Hermano Alfredo Neto de Sá;PTB;48;
+senador;1;2504801;#nulos;;;57;
+senador;1;2504801;#brancos;;;407;
+senador;1;2506004;_JOAOCAVALCANTIARRUDASOBRINHO;João Cavalcanti Arruda Sobrinho;UDN;1748;S
+senador;1;2506004;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;1567;S
+senador;1;2506004;_VIRGINIOVELOSOBORGES;Virginio Veloso Borges;PL;1499;
+senador;1;2506004;_FRANCISCODEASSISCHATEAUBRIANDBANDEIRADEMELO;Francisco de Assis Chateaubriand Bandeira de Melo;PSD;1334;
+senador;1;2506004;_JOSEDEMETRIODEALBUQUERQUESILVA;José Demetrio de Albuquerque Silva;PST;10;
+senador;1;2506004;_HERMANOALFREDONETODESA;Hermano Alfredo Neto de Sá;PTB;2;
+senador;1;2506004;#nulos;;;32;
+senador;1;2506004;#brancos;;;520;
+senador;1;2506301;_FRANCISCODEASSISCHATEAUBRIANDBANDEIRADEMELO;Francisco de Assis Chateaubriand Bandeira de Melo;PSD;2962;
+senador;1;2506301;_VIRGINIOVELOSOBORGES;Virginio Veloso Borges;PL;2732;
+senador;1;2506301;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;1028;S
+senador;1;2506301;_JOAOCAVALCANTIARRUDASOBRINHO;João Cavalcanti Arruda Sobrinho;UDN;858;S
+senador;1;2506301;_HERMANOALFREDONETODESA;Hermano Alfredo Neto de Sá;PTB;11;
+senador;1;2506301;#nulos;;;84;
+senador;1;2506301;#brancos;;;1247;
+senador;1;2506806;_FRANCISCODEASSISCHATEAUBRIANDBANDEIRADEMELO;Francisco de Assis Chateaubriand Bandeira de Melo;PSD;1624;
+senador;1;2506806;_VIRGINIOVELOSOBORGES;Virginio Veloso Borges;PL;1607;
+senador;1;2506806;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;1058;S
+senador;1;2506806;_JOAOCAVALCANTIARRUDASOBRINHO;João Cavalcanti Arruda Sobrinho;UDN;824;S
+senador;1;2506806;_HERMANOALFREDONETODESA;Hermano Alfredo Neto de Sá;PTB;64;
+senador;1;2506806;_JOSEDEMETRIODEALBUQUERQUESILVA;José Demetrio de Albuquerque Silva;PST;3;
+senador;1;2506806;#nulos;;;105;
+senador;1;2506806;#brancos;;;625;
+senador;1;2506905;_VIRGINIOVELOSOBORGES;Virginio Veloso Borges;PL;2505;
+senador;1;2506905;_FRANCISCODEASSISCHATEAUBRIANDBANDEIRADEMELO;Francisco de Assis Chateaubriand Bandeira de Melo;PSD;2180;
+senador;1;2506905;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;1542;S
+senador;1;2506905;_JOAOCAVALCANTIARRUDASOBRINHO;João Cavalcanti Arruda Sobrinho;UDN;1118;S
+senador;1;2506905;_HERMANOALFREDONETODESA;Hermano Alfredo Neto de Sá;PTB;57;
+senador;1;2506905;_JOSEDEMETRIODEALBUQUERQUESILVA;José Demetrio de Albuquerque Silva;PST;2;
+senador;1;2506905;#nulos;;;58;
+senador;1;2506905;#brancos;;;854;
+senador;1;2507002;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;3879;S
+senador;1;2507002;_JOAOCAVALCANTIARRUDASOBRINHO;João Cavalcanti Arruda Sobrinho;UDN;3530;S
+senador;1;2507002;_VIRGINIOVELOSOBORGES;Virginio Veloso Borges;PL;2970;
+senador;1;2507002;_FRANCISCODEASSISCHATEAUBRIANDBANDEIRADEMELO;Francisco de Assis Chateaubriand Bandeira de Melo;PSD;2948;
+senador;1;2507002;#nulos;;;63;
+senador;1;2507002;#brancos;;;1546;
+senador;1;2507507;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;9289;S
+senador;1;2507507;_JOAOCAVALCANTIARRUDASOBRINHO;João Cavalcanti Arruda Sobrinho;UDN;8336;S
+senador;1;2507507;_VIRGINIOVELOSOBORGES;Virginio Veloso Borges;PL;6832;
+senador;1;2507507;_FRANCISCODEASSISCHATEAUBRIANDBANDEIRADEMELO;Francisco de Assis Chateaubriand Bandeira de Melo;PSD;6592;
+senador;1;2507507;_HERMANOALFREDONETODESA;Hermano Alfredo Neto de Sá;PTB;3189;
+senador;1;2507507;_JOSEDEMETRIODEALBUQUERQUESILVA;José Demetrio de Albuquerque Silva;PST;72;
+senador;1;2507507;#nulos;;;767;
+senador;1;2507507;#brancos;;;10985;
+senador;1;2508802;_FRANCISCODEASSISCHATEAUBRIANDBANDEIRADEMELO;Francisco de Assis Chateaubriand Bandeira de Melo;PSD;1018;
+senador;1;2508802;_VIRGINIOVELOSOBORGES;Virginio Veloso Borges;PL;910;
+senador;1;2508802;_JOAOCAVALCANTIARRUDASOBRINHO;João Cavalcanti Arruda Sobrinho;UDN;865;S
+senador;1;2508802;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;857;S
+senador;1;2508802;_HERMANOALFREDONETODESA;Hermano Alfredo Neto de Sá;PTB;10;
+senador;1;2508802;#nulos;;;2;
+senador;1;2508802;#brancos;;;418;
+senador;1;2508901;_VIRGINIOVELOSOBORGES;Virginio Veloso Borges;PL;2796;
+senador;1;2508901;_FRANCISCODEASSISCHATEAUBRIANDBANDEIRADEMELO;Francisco de Assis Chateaubriand Bandeira de Melo;PSD;2394;
+senador;1;2508901;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;1867;S
+senador;1;2508901;_HERMANOALFREDONETODESA;Hermano Alfredo Neto de Sá;PTB;1478;
+senador;1;2508901;_JOAOCAVALCANTIARRUDASOBRINHO;João Cavalcanti Arruda Sobrinho;UDN;1221;S
+senador;1;2508901;#nulos;;;162;
+senador;1;2508901;#brancos;;;3970;
+senador;1;2509701;_JOAOCAVALCANTIARRUDASOBRINHO;João Cavalcanti Arruda Sobrinho;UDN;4482;S
+senador;1;2509701;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;3507;S
+senador;1;2509701;_FRANCISCODEASSISCHATEAUBRIANDBANDEIRADEMELO;Francisco de Assis Chateaubriand Bandeira de Melo;PSD;3253;
+senador;1;2509701;_VIRGINIOVELOSOBORGES;Virginio Veloso Borges;PL;2251;
+senador;1;2509701;_HERMANOALFREDONETODESA;Hermano Alfredo Neto de Sá;PTB;494;
+senador;1;2509701;#nulos;;;68;
+senador;1;2509701;#brancos;;;1469;
+senador;1;2510808;_FRANCISCODEASSISCHATEAUBRIANDBANDEIRADEMELO;Francisco de Assis Chateaubriand Bandeira de Melo;PSD;4605;
+senador;1;2510808;_JOAOCAVALCANTIARRUDASOBRINHO;João Cavalcanti Arruda Sobrinho;UDN;4311;S
+senador;1;2510808;_VIRGINIOVELOSOBORGES;Virginio Veloso Borges;PL;4016;
+senador;1;2510808;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;3984;S
+senador;1;2510808;_HERMANOALFREDONETODESA;Hermano Alfredo Neto de Sá;PTB;141;
+senador;1;2510808;_JOSEDEMETRIODEALBUQUERQUESILVA;José Demetrio de Albuquerque Silva;PST;2;
+senador;1;2510808;#nulos;;;1;
+senador;1;2510808;#brancos;;;2410;
+senador;1;2511202;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;1019;S
+senador;1;2511202;_JOAOCAVALCANTIARRUDASOBRINHO;João Cavalcanti Arruda Sobrinho;UDN;989;S
+senador;1;2511202;_VIRGINIOVELOSOBORGES;Virginio Veloso Borges;PL;792;
+senador;1;2511202;_FRANCISCODEASSISCHATEAUBRIANDBANDEIRADEMELO;Francisco de Assis Chateaubriand Bandeira de Melo;PSD;750;
+senador;1;2511202;_HERMANOALFREDONETODESA;Hermano Alfredo Neto de Sá;PTB;4;
+senador;1;2511202;#nulos;;;242;
+senador;1;2511202;#brancos;;;202;
+senador;1;2511301;_FRANCISCODEASSISCHATEAUBRIANDBANDEIRADEMELO;Francisco de Assis Chateaubriand Bandeira de Melo;PSD;4074;
+senador;1;2511301;_JOAOCAVALCANTIARRUDASOBRINHO;João Cavalcanti Arruda Sobrinho;UDN;4060;S
+senador;1;2511301;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;3716;S
+senador;1;2511301;_VIRGINIOVELOSOBORGES;Virginio Veloso Borges;PL;2971;
+senador;1;2511301;_HERMANOALFREDONETODESA;Hermano Alfredo Neto de Sá;PTB;921;
+senador;1;2511301;#nulos;;;299;
+senador;1;2511301;#brancos;;;2395;
+senador;1;2511400;_FRANCISCODEASSISCHATEAUBRIANDBANDEIRADEMELO;Francisco de Assis Chateaubriand Bandeira de Melo;PSD;1893;
+senador;1;2511400;_VIRGINIOVELOSOBORGES;Virginio Veloso Borges;PL;1830;
+senador;1;2511400;_JOAOCAVALCANTIARRUDASOBRINHO;João Cavalcanti Arruda Sobrinho;UDN;1542;S
+senador;1;2511400;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;1521;S
+senador;1;2511400;_HERMANOALFREDONETODESA;Hermano Alfredo Neto de Sá;PTB;10;
+senador;1;2511400;_JOSEDEMETRIODEALBUQUERQUESILVA;José Demetrio de Albuquerque Silva;PST;1;
+senador;1;2511400;#nulos;;;20;
+senador;1;2511400;#brancos;;;507;
+senador;1;2511509;_VIRGINIOVELOSOBORGES;Virginio Veloso Borges;PL;2191;
+senador;1;2511509;_FRANCISCODEASSISCHATEAUBRIANDBANDEIRADEMELO;Francisco de Assis Chateaubriand Bandeira de Melo;PSD;1991;
+senador;1;2511509;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;322;S
+senador;1;2511509;_JOAOCAVALCANTIARRUDASOBRINHO;João Cavalcanti Arruda Sobrinho;UDN;293;S
+senador;1;2511509;_HERMANOALFREDONETODESA;Hermano Alfredo Neto de Sá;PTB;23;
+senador;1;2511509;#nulos;;;80;
+senador;1;2511509;#brancos;;;692;
+senador;1;2511608;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;1012;S
+senador;1;2511608;_JOAOCAVALCANTIARRUDASOBRINHO;João Cavalcanti Arruda Sobrinho;UDN;991;S
+senador;1;2511608;_FRANCISCODEASSISCHATEAUBRIANDBANDEIRADEMELO;Francisco de Assis Chateaubriand Bandeira de Melo;PSD;134;
+senador;1;2511608;_VIRGINIOVELOSOBORGES;Virginio Veloso Borges;PL;47;
+senador;1;2511608;#nulos;;;16;
+senador;1;2511608;#brancos;;;186;
+senador;1;2511806;_FRANCISCODEASSISCHATEAUBRIANDBANDEIRADEMELO;Francisco de Assis Chateaubriand Bandeira de Melo;PSD;740;
+senador;1;2511806;_VIRGINIOVELOSOBORGES;Virginio Veloso Borges;PL;738;
+senador;1;2511806;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;422;S
+senador;1;2511806;_JOAOCAVALCANTIARRUDASOBRINHO;João Cavalcanti Arruda Sobrinho;UDN;399;S
+senador;1;2511806;_HERMANOALFREDONETODESA;Hermano Alfredo Neto de Sá;PTB;10;
+senador;1;2511806;#nulos;;;24;
+senador;1;2511806;#brancos;;;223;
+senador;1;2512002;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;938;S
+senador;1;2512002;_FRANCISCODEASSISCHATEAUBRIANDBANDEIRADEMELO;Francisco de Assis Chateaubriand Bandeira de Melo;PSD;703;
+senador;1;2512002;_JOAOCAVALCANTIARRUDASOBRINHO;João Cavalcanti Arruda Sobrinho;UDN;670;S
+senador;1;2512002;_VIRGINIOVELOSOBORGES;Virginio Veloso Borges;PL;652;
+senador;1;2512002;#nulos;;;427;
+senador;1;2512002;#brancos;;;192;
+senador;1;2512101;_FRANCISCODEASSISCHATEAUBRIANDBANDEIRADEMELO;Francisco de Assis Chateaubriand Bandeira de Melo;PSD;3975;
+senador;1;2512101;_JOAOCAVALCANTIARRUDASOBRINHO;João Cavalcanti Arruda Sobrinho;UDN;3556;S
+senador;1;2512101;_VIRGINIOVELOSOBORGES;Virginio Veloso Borges;PL;3323;
+senador;1;2512101;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;3026;S
+senador;1;2512101;_HERMANOALFREDONETODESA;Hermano Alfredo Neto de Sá;PTB;25;
+senador;1;2512101;#nulos;;;46;
+senador;1;2512101;#brancos;;;1685;
+senador;1;2512309;_FRANCISCODEASSISCHATEAUBRIANDBANDEIRADEMELO;Francisco de Assis Chateaubriand Bandeira de Melo;PSD;3530;
+senador;1;2512309;_VIRGINIOVELOSOBORGES;Virginio Veloso Borges;PL;3027;
+senador;1;2512309;_JOAOCAVALCANTIARRUDASOBRINHO;João Cavalcanti Arruda Sobrinho;UDN;1447;S
+senador;1;2512309;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;1091;S
+senador;1;2512309;_HERMANOALFREDONETODESA;Hermano Alfredo Neto de Sá;PTB;7;
+senador;1;2512309;#nulos;;;1322;
+senador;1;2512309;#brancos;;;1856;
+senador;1;2513406;_JOAOCAVALCANTIARRUDASOBRINHO;João Cavalcanti Arruda Sobrinho;UDN;3077;S
+senador;1;2513406;_FRANCISCODEASSISCHATEAUBRIANDBANDEIRADEMELO;Francisco de Assis Chateaubriand Bandeira de Melo;PSD;2649;
+senador;1;2513406;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;2193;S
+senador;1;2513406;_VIRGINIOVELOSOBORGES;Virginio Veloso Borges;PL;1684;
+senador;1;2513406;_HERMANOALFREDONETODESA;Hermano Alfredo Neto de Sá;PTB;275;
+senador;1;2513406;#nulos;;;47;
+senador;1;2513406;#brancos;;;1165;
+senador;1;2513703;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;2093;S
+senador;1;2513703;_JOAOCAVALCANTIARRUDASOBRINHO;João Cavalcanti Arruda Sobrinho;UDN;1796;S
+senador;1;2513703;_VIRGINIOVELOSOBORGES;Virginio Veloso Borges;PL;1530;
+senador;1;2513703;_FRANCISCODEASSISCHATEAUBRIANDBANDEIRADEMELO;Francisco de Assis Chateaubriand Bandeira de Melo;PSD;1117;
+senador;1;2513703;_HERMANOALFREDONETODESA;Hermano Alfredo Neto de Sá;PTB;821;
+senador;1;2513703;_JOSEDEMETRIODEALBUQUERQUESILVA;José Demetrio de Albuquerque Silva;PST;6;
+senador;1;2513703;#nulos;;;43;
+senador;1;2513703;#brancos;;;2878;
+senador;1;2514008;_VIRGINIOVELOSOBORGES;Virginio Veloso Borges;PL;3181;
+senador;1;2514008;_FRANCISCODEASSISCHATEAUBRIANDBANDEIRADEMELO;Francisco de Assis Chateaubriand Bandeira de Melo;PSD;3033;
+senador;1;2514008;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;2349;S
+senador;1;2514008;_JOAOCAVALCANTIARRUDASOBRINHO;João Cavalcanti Arruda Sobrinho;UDN;2232;S
+senador;1;2514008;_JOSEDEMETRIODEALBUQUERQUESILVA;José Demetrio de Albuquerque Silva;PST;298;
+senador;1;2514008;_HERMANOALFREDONETODESA;Hermano Alfredo Neto de Sá;PTB;110;
+senador;1;2514008;#nulos;;;21;
+senador;1;2514008;#brancos;;;1298;
+senador;1;2514503;_FRANCISCODEASSISCHATEAUBRIANDBANDEIRADEMELO;Francisco de Assis Chateaubriand Bandeira de Melo;PSD;908;
+senador;1;2514503;_VIRGINIOVELOSOBORGES;Virginio Veloso Borges;PL;860;
+senador;1;2514503;_JOAOCAVALCANTIARRUDASOBRINHO;João Cavalcanti Arruda Sobrinho;UDN;743;S
+senador;1;2514503;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;738;S
+senador;1;2514503;#nulos;;;106;
+senador;1;2514503;#brancos;;;411;
+senador;1;2515302;_JOAOCAVALCANTIARRUDASOBRINHO;João Cavalcanti Arruda Sobrinho;UDN;2211;S
+senador;1;2515302;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;2201;S
+senador;1;2515302;_VIRGINIOVELOSOBORGES;Virginio Veloso Borges;PL;2033;
+senador;1;2515302;_FRANCISCODEASSISCHATEAUBRIANDBANDEIRADEMELO;Francisco de Assis Chateaubriand Bandeira de Melo;PSD;1904;
+senador;1;2515302;_HERMANOALFREDONETODESA;Hermano Alfredo Neto de Sá;PTB;50;
+senador;1;2515302;#nulos;;;181;
+senador;1;2515302;#brancos;;;696;
+senador;1;2515906;_FRANCISCODEASSISCHATEAUBRIANDBANDEIRADEMELO;Francisco de Assis Chateaubriand Bandeira de Melo;PSD;1045;
+senador;1;2515906;_VIRGINIOVELOSOBORGES;Virginio Veloso Borges;PL;1029;
+senador;1;2515906;_JOAOCAVALCANTIARRUDASOBRINHO;João Cavalcanti Arruda Sobrinho;UDN;486;S
+senador;1;2515906;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;484;S
+senador;1;2515906;_JOSEDEMETRIODEALBUQUERQUESILVA;José Demetrio de Albuquerque Silva;PST;6;
+senador;1;2515906;_HERMANOALFREDONETODESA;Hermano Alfredo Neto de Sá;PTB;1;
+senador;1;2515906;#nulos;;;22;
+senador;1;2515906;#brancos;;;203;
+senador;1;2516003;_FRANCISCODEASSISCHATEAUBRIANDBANDEIRADEMELO;Francisco de Assis Chateaubriand Bandeira de Melo;PSD;1156;
+senador;1;2516003;_VIRGINIOVELOSOBORGES;Virginio Veloso Borges;PL;925;
+senador;1;2516003;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;707;S
+senador;1;2516003;_JOAOCAVALCANTIARRUDASOBRINHO;João Cavalcanti Arruda Sobrinho;UDN;707;S
+senador;1;2516003;_HERMANOALFREDONETODESA;Hermano Alfredo Neto de Sá;PTB;234;
+senador;1;2516003;#nulos;;;34;
+senador;1;2516003;#brancos;;;319;
+senador;1;2516102;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;1668;S
+senador;1;2516102;_FRANCISCODEASSISCHATEAUBRIANDBANDEIRADEMELO;Francisco de Assis Chateaubriand Bandeira de Melo;PSD;1552;
+senador;1;2516102;_JOAOCAVALCANTIARRUDASOBRINHO;João Cavalcanti Arruda Sobrinho;UDN;1441;S
+senador;1;2516102;_VIRGINIOVELOSOBORGES;Virginio Veloso Borges;PL;1309;
+senador;1;2516102;_HERMANOALFREDONETODESA;Hermano Alfredo Neto de Sá;PTB;11;
+senador;1;2516102;_JOSEDEMETRIODEALBUQUERQUESILVA;José Demetrio de Albuquerque Silva;PST;10;
+senador;1;2516102;#nulos;;;149;
+senador;1;2516102;#brancos;;;1176;
+senador;1;2516201;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;4145;S
+senador;1;2516201;_JOAOCAVALCANTIARRUDASOBRINHO;João Cavalcanti Arruda Sobrinho;UDN;3958;S
+senador;1;2516201;_FRANCISCODEASSISCHATEAUBRIANDBANDEIRADEMELO;Francisco de Assis Chateaubriand Bandeira de Melo;PSD;3879;
+senador;1;2516201;_VIRGINIOVELOSOBORGES;Virginio Veloso Borges;PL;3748;
+senador;1;2516201;_HERMANOALFREDONETODESA;Hermano Alfredo Neto de Sá;PTB;244;
+senador;1;2516201;#nulos;;;70;
+senador;1;2516201;#brancos;;;1864;
+senador;1;2516300;_FRANCISCODEASSISCHATEAUBRIANDBANDEIRADEMELO;Francisco de Assis Chateaubriand Bandeira de Melo;PSD;885;
+senador;1;2516300;_VIRGINIOVELOSOBORGES;Virginio Veloso Borges;PL;801;
+senador;1;2516300;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;454;S
+senador;1;2516300;_JOAOCAVALCANTIARRUDASOBRINHO;João Cavalcanti Arruda Sobrinho;UDN;443;S
+senador;1;2516300;#nulos;;;77;
+senador;1;2516300;#brancos;;;368;
+senador;1;2516508;_FRANCISCODEASSISCHATEAUBRIANDBANDEIRADEMELO;Francisco de Assis Chateaubriand Bandeira de Melo;PSD;2445;
+senador;1;2516508;_VIRGINIOVELOSOBORGES;Virginio Veloso Borges;PL;2412;
+senador;1;2516508;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;1631;S
+senador;1;2516508;_JOAOCAVALCANTIARRUDASOBRINHO;João Cavalcanti Arruda Sobrinho;UDN;1619;S
+senador;1;2516508;_JOSEDEMETRIODEALBUQUERQUESILVA;José Demetrio de Albuquerque Silva;PST;7;
+senador;1;2516508;#nulos;;;0;
+senador;1;2516508;#brancos;;;450;
+senador;1;2516706;_FRANCISCODEASSISCHATEAUBRIANDBANDEIRADEMELO;Francisco de Assis Chateaubriand Bandeira de Melo;PSD;1907;
+senador;1;2516706;_VIRGINIOVELOSOBORGES;Virginio Veloso Borges;PL;1488;
+senador;1;2516706;_JOAOCAVALCANTIARRUDASOBRINHO;João Cavalcanti Arruda Sobrinho;UDN;1179;S
+senador;1;2516706;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;1137;S
+senador;1;2516706;_HERMANOALFREDONETODESA;Hermano Alfredo Neto de Sá;PTB;16;
+senador;1;2516706;#nulos;;;58;
+senador;1;2516706;#brancos;;;1137;
+senador;1;2516904;_VIRGINIOVELOSOBORGES;Virginio Veloso Borges;PL;1519;
+senador;1;2516904;_FRANCISCODEASSISCHATEAUBRIANDBANDEIRADEMELO;Francisco de Assis Chateaubriand Bandeira de Melo;PSD;1516;
+senador;1;2516904;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;519;S
+senador;1;2516904;_JOAOCAVALCANTIARRUDASOBRINHO;João Cavalcanti Arruda Sobrinho;UDN;510;S
+senador;1;2516904;#nulos;;;6;
+senador;1;2516904;#brancos;;;104;
+senador;1;2517001;_ARGEMIRODEFIGUEIREDO;Argemiro de Figueiredo;UDN;1699;S
+senador;1;2517001;_JOAOCAVALCANTIARRUDASOBRINHO;João Cavalcanti Arruda Sobrinho;UDN;1698;S
+senador;1;2517001;_FRANCISCODEASSISCHATEAUBRIANDBANDEIRADEMELO;Francisco de Assis Chateaubriand Bandeira de Melo;PSD;1513;
+senador;1;2517001;_VIRGINIOVELOSOBORGES;Virginio Veloso Borges;PL;1501;
+senador;1;2517001;_HERMANOALFREDONETODESA;Hermano Alfredo Neto de Sá;PTB;44;
+senador;1;2517001;#nulos;;;20;
+senador;1;2517001;#brancos;;;279;

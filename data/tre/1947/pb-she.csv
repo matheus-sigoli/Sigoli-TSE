@@ -1,0 +1,334 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+governador;1;2500304;_ALCIDESVIEIRACARNEIRO;Alcides Vieira Carneiro;PSD;1404;
+governador;1;2500304;_OSVALDOTRIGUEIRODEAMELO;Osvaldo Trigueiro de A. Melo;UDN;991;S
+governador;1;2500304;#comparecimento;;;2395;
+governador;1;2500403;_OSVALDOTRIGUEIRODEAMELO;Osvaldo Trigueiro de A. Melo;UDN;1192;S
+governador;1;2500403;_ALCIDESVIEIRACARNEIRO;Alcides Vieira Carneiro;PSD;745;
+governador;1;2500403;#comparecimento;;;1937;
+governador;1;2513307;_OSVALDOTRIGUEIRODEAMELO;Osvaldo Trigueiro de A. Melo;UDN;2105;S
+governador;1;2513307;_ALCIDESVIEIRACARNEIRO;Alcides Vieira Carneiro;PSD;1397;
+governador;1;2513307;#comparecimento;;;3502;
+governador;1;2501005;_OSVALDOTRIGUEIRODEAMELO;Osvaldo Trigueiro de A. Melo;UDN;1121;S
+governador;1;2501005;_ALCIDESVIEIRACARNEIRO;Alcides Vieira Carneiro;PSD;649;
+governador;1;2501005;#comparecimento;;;1770;
+governador;1;2501104;_OSVALDOTRIGUEIRODEAMELO;Osvaldo Trigueiro de A. Melo;UDN;1747;S
+governador;1;2501104;_ALCIDESVIEIRACARNEIRO;Alcides Vieira Carneiro;PSD;739;
+governador;1;2501104;#comparecimento;;;2486;
+governador;1;2501500;_ALCIDESVIEIRACARNEIRO;Alcides Vieira Carneiro;PSD;1787;
+governador;1;2501500;_OSVALDOTRIGUEIRODEAMELO;Osvaldo Trigueiro de A. Melo;UDN;1624;S
+governador;1;2501500;#comparecimento;;;3411;
+governador;1;2516508;_ALCIDESVIEIRACARNEIRO;Alcides Vieira Carneiro;PSD;1278;
+governador;1;2516508;_OSVALDOTRIGUEIRODEAMELO;Osvaldo Trigueiro de A. Melo;UDN;489;S
+governador;1;2516508;#comparecimento;;;1767;
+governador;1;2502409;_OSVALDOTRIGUEIRODEAMELO;Osvaldo Trigueiro de A. Melo;UDN;652;S
+governador;1;2502409;_ALCIDESVIEIRACARNEIRO;Alcides Vieira Carneiro;PSD;398;
+governador;1;2502409;_JOSEVANDREGISELODEADIAS;José Vandregiselo de A Dias;N/I;6;
+governador;1;2502409;#comparecimento;;;1056;
+governador;1;2502805;_OSVALDOTRIGUEIRODEAMELO;Osvaldo Trigueiro de A. Melo;UDN;1958;S
+governador;1;2502805;_ALCIDESVIEIRACARNEIRO;Alcides Vieira Carneiro;PSD;711;
+governador;1;2502805;#comparecimento;;;2669;
+governador;1;2503100;_OSVALDOTRIGUEIRODEAMELO;Osvaldo Trigueiro de A. Melo;UDN;2154;S
+governador;1;2503100;_ALCIDESVIEIRACARNEIRO;Alcides Vieira Carneiro;PSD;1002;
+governador;1;2503100;#comparecimento;;;3156;
+governador;1;2503605;_ALCIDESVIEIRACARNEIRO;Alcides Vieira Carneiro;PSD;1890;
+governador;1;2503605;_OSVALDOTRIGUEIRODEAMELO;Osvaldo Trigueiro de A. Melo;UDN;318;S
+governador;1;2503605;#comparecimento;;;2208;
+governador;1;2503704;_OSVALDOTRIGUEIRODEAMELO;Osvaldo Trigueiro de A. Melo;UDN;2899;S
+governador;1;2503704;_ALCIDESVIEIRACARNEIRO;Alcides Vieira Carneiro;PSD;1098;
+governador;1;2503704;#comparecimento;;;3997;
+governador;1;2504009;_OSVALDOTRIGUEIRODEAMELO;Osvaldo Trigueiro de A. Melo;UDN;7736;S
+governador;1;2504009;_ALCIDESVIEIRACARNEIRO;Alcides Vieira Carneiro;PSD;5506;
+governador;1;2504009;#comparecimento;;;13242;
+governador;1;2504306;_OSVALDOTRIGUEIRODEAMELO;Osvaldo Trigueiro de A. Melo;UDN;3380;S
+governador;1;2504306;_ALCIDESVIEIRACARNEIRO;Alcides Vieira Carneiro;PSD;1172;
+governador;1;2504306;#comparecimento;;;4552;
+governador;1;2504405;_OSVALDOTRIGUEIRODEAMELO;Osvaldo Trigueiro de A. Melo;UDN;849;S
+governador;1;2504405;_ALCIDESVIEIRACARNEIRO;Alcides Vieira Carneiro;PSD;710;
+governador;1;2504405;#comparecimento;;;1559;
+governador;1;2505105;_OSVALDOTRIGUEIRODEAMELO;Osvaldo Trigueiro de A. Melo;UDN;877;S
+governador;1;2505105;_ALCIDESVIEIRACARNEIRO;Alcides Vieira Carneiro;PSD;781;
+governador;1;2505105;_JOSEVANDREGISELODEADIAS;José Vandregiselo de A Dias;N/I;6;
+governador;1;2505105;#comparecimento;;;1664;
+governador;1;2506004;_OSVALDOTRIGUEIRODEAMELO;Osvaldo Trigueiro de A. Melo;UDN;1129;S
+governador;1;2506004;_ALCIDESVIEIRACARNEIRO;Alcides Vieira Carneiro;PSD;954;
+governador;1;2506004;#comparecimento;;;2083;
+governador;1;2506301;_OSVALDOTRIGUEIRODEAMELO;Osvaldo Trigueiro de A. Melo;UDN;2482;S
+governador;1;2506301;_ALCIDESVIEIRACARNEIRO;Alcides Vieira Carneiro;PSD;1867;
+governador;1;2506301;#comparecimento;;;4349;
+governador;1;2516102;_OSVALDOTRIGUEIRODEAMELO;Osvaldo Trigueiro de A. Melo;UDN;1356;S
+governador;1;2516102;_ALCIDESVIEIRACARNEIRO;Alcides Vieira Carneiro;PSD;1060;
+governador;1;2516102;#comparecimento;;;2416;
+governador;1;2506806;_ALCIDESVIEIRACARNEIRO;Alcides Vieira Carneiro;PSD;979;
+governador;1;2506806;_OSVALDOTRIGUEIRODEAMELO;Osvaldo Trigueiro de A. Melo;UDN;807;S
+governador;1;2506806;_JOSEVANDREGISELODEADIAS;José Vandregiselo de A Dias;N/I;1;
+governador;1;2506806;#comparecimento;;;1787;
+governador;1;2514503;_OSVALDOTRIGUEIRODEAMELO;Osvaldo Trigueiro de A. Melo;UDN;613;S
+governador;1;2514503;_ALCIDESVIEIRACARNEIRO;Alcides Vieira Carneiro;PSD;527;
+governador;1;2514503;#comparecimento;;;1140;
+governador;1;2507507;_ALCIDESVIEIRACARNEIRO;Alcides Vieira Carneiro;PSD;9184;
+governador;1;2507507;_OSVALDOTRIGUEIRODEAMELO;Osvaldo Trigueiro de A. Melo;UDN;6468;S
+governador;1;2507507;#comparecimento;;;15652;
+governador;1;2504900;_OSVALDOTRIGUEIRODEAMELO;Osvaldo Trigueiro de A. Melo;UDN;1953;S
+governador;1;2504900;_ALCIDESVIEIRACARNEIRO;Alcides Vieira Carneiro;PSD;947;
+governador;1;2504900;_JOSEVANDREGISELODEADIAS;José Vandregiselo de A Dias;N/I;1;
+governador;1;2504900;#comparecimento;;;2901;
+governador;1;2508901;_ALCIDESVIEIRACARNEIRO;Alcides Vieira Carneiro;PSD;2652;
+governador;1;2508901;_OSVALDOTRIGUEIRODEAMELO;Osvaldo Trigueiro de A. Melo;UDN;1063;S
+governador;1;2508901;_JOSEVANDREGISELODEADIAS;José Vandregiselo de A Dias;N/I;32;
+governador;1;2508901;#comparecimento;;;3747;
+governador;1;2507002;_OSVALDOTRIGUEIRODEAMELO;Osvaldo Trigueiro de A. Melo;UDN;3150;S
+governador;1;2507002;_ALCIDESVIEIRACARNEIRO;Alcides Vieira Carneiro;PSD;2666;
+governador;1;2507002;#comparecimento;;;5816;
+governador;1;2509701;_OSVALDOTRIGUEIRODEAMELO;Osvaldo Trigueiro de A. Melo;UDN;2664;S
+governador;1;2509701;_ALCIDESVIEIRACARNEIRO;Alcides Vieira Carneiro;PSD;2248;
+governador;1;2509701;#comparecimento;;;4912;
+governador;1;2510808;_OSVALDOTRIGUEIRODEAMELO;Osvaldo Trigueiro de A. Melo;UDN;3328;S
+governador;1;2510808;_ALCIDESVIEIRACARNEIRO;Alcides Vieira Carneiro;PSD;2626;
+governador;1;2510808;#comparecimento;;;5954;
+governador;1;2511301;_ALCIDESVIEIRACARNEIRO;Alcides Vieira Carneiro;PSD;3440;
+governador;1;2511301;_OSVALDOTRIGUEIRODEAMELO;Osvaldo Trigueiro de A. Melo;UDN;3277;S
+governador;1;2511301;#comparecimento;;;6717;
+governador;1;2511400;_OSVALDOTRIGUEIRODEAMELO;Osvaldo Trigueiro de A. Melo;UDN;1128;S
+governador;1;2511400;_ALCIDESVIEIRACARNEIRO;Alcides Vieira Carneiro;PSD;1017;
+governador;1;2511400;_JOSEVANDREGISELODEADIAS;José Vandregiselo de A Dias;N/I;1;
+governador;1;2511400;#comparecimento;;;2146;
+governador;1;2511509;_OSVALDOTRIGUEIRODEAMELO;Osvaldo Trigueiro de A. Melo;UDN;850;S
+governador;1;2511509;_ALCIDESVIEIRACARNEIRO;Alcides Vieira Carneiro;PSD;812;
+governador;1;2511509;#comparecimento;;;1662;
+governador;1;2512101;_ALCIDESVIEIRACARNEIRO;Alcides Vieira Carneiro;PSD;3280;
+governador;1;2512101;_OSVALDOTRIGUEIRODEAMELO;Osvaldo Trigueiro de A. Melo;UDN;3237;S
+governador;1;2512101;#comparecimento;;;6517;
+governador;1;2512309;_OSVALDOTRIGUEIRODEAMELO;Osvaldo Trigueiro de A. Melo;UDN;2431;S
+governador;1;2512309;_ALCIDESVIEIRACARNEIRO;Alcides Vieira Carneiro;PSD;2256;
+governador;1;2512309;#comparecimento;;;4687;
+governador;1;2513406;_OSVALDOTRIGUEIRODEAMELO;Osvaldo Trigueiro de A. Melo;UDN;1760;S
+governador;1;2513406;_ALCIDESVIEIRACARNEIRO;Alcides Vieira Carneiro;PSD;1499;
+governador;1;2513406;#comparecimento;;;3259;
+governador;1;2513703;_OSVALDOTRIGUEIRODEAMELO;Osvaldo Trigueiro de A. Melo;UDN;1760;S
+governador;1;2513703;_ALCIDESVIEIRACARNEIRO;Alcides Vieira Carneiro;PSD;1477;
+governador;1;2513703;#comparecimento;;;3237;
+governador;1;2514008;_ALCIDESVIEIRACARNEIRO;Alcides Vieira Carneiro;PSD;1735;
+governador;1;2514008;_OSVALDOTRIGUEIRODEAMELO;Osvaldo Trigueiro de A. Melo;UDN;1683;S
+governador;1;2514008;#comparecimento;;;3418;
+governador;1;2515302;_OSVALDOTRIGUEIRODEAMELO;Osvaldo Trigueiro de A. Melo;UDN;2161;S
+governador;1;2515302;_ALCIDESVIEIRACARNEIRO;Alcides Vieira Carneiro;PSD;1224;
+governador;1;2515302;#comparecimento;;;3385;
+governador;1;2515906;_ALCIDESVIEIRACARNEIRO;Alcides Vieira Carneiro;PSD;842;
+governador;1;2515906;_OSVALDOTRIGUEIRODEAMELO;Osvaldo Trigueiro de A. Melo;UDN;759;S
+governador;1;2515906;#comparecimento;;;1601;
+governador;1;2516201;_OSVALDOTRIGUEIRODEAMELO;Osvaldo Trigueiro de A. Melo;UDN;2725;S
+governador;1;2516201;_ALCIDESVIEIRACARNEIRO;Alcides Vieira Carneiro;PSD;1887;
+governador;1;2516201;#comparecimento;;;4612;
+governador;1;2506905;_ALCIDESVIEIRACARNEIRO;Alcides Vieira Carneiro;PSD;1439;
+governador;1;2506905;_OSVALDOTRIGUEIRODEAMELO;Osvaldo Trigueiro de A. Melo;UDN;1432;S
+governador;1;2506905;#comparecimento;;;2871;
+governador;1;2516706;_ALCIDESVIEIRACARNEIRO;Alcides Vieira Carneiro;PSD;1215;
+governador;1;2516706;_OSVALDOTRIGUEIRODEAMELO;Osvaldo Trigueiro de A. Melo;UDN;840;S
+governador;1;2516706;#comparecimento;;;2055;
+governador;1;2517001;_OSVALDOTRIGUEIRODEAMELO;Osvaldo Trigueiro de A. Melo;UDN;1220;S
+governador;1;2517001;_ALCIDESVIEIRACARNEIRO;Alcides Vieira Carneiro;PSD;583;
+governador;1;2517001;#comparecimento;;;1803;
+vice-governador;1;2500304;_ODIVIOBORBADUARTE;Odivio Borba Duarte;PSD;639;
+vice-governador;1;2500304;_JOSETARGINO;José Targino;UDN;442;S
+vice-governador;1;2500304;#comparecimento;;;1081;
+vice-governador;1;2500403;_JOSETARGINO;José Targino;UDN;1324;S
+vice-governador;1;2500403;_ODIVIOBORBADUARTE;Odivio Borba Duarte;PSD;444;
+vice-governador;1;2500403;#comparecimento;;;1768;
+vice-governador;1;2513307;_JOSETARGINO;José Targino;UDN;1943;S
+vice-governador;1;2513307;_ODIVIOBORBADUARTE;Odivio Borba Duarte;PSD;934;
+vice-governador;1;2513307;#comparecimento;;;2877;
+vice-governador;1;2501005;_JOSETARGINO;José Targino;UDN;1245;S
+vice-governador;1;2501005;_ODIVIOBORBADUARTE;Odivio Borba Duarte;PSD;145;
+vice-governador;1;2501005;#comparecimento;;;1390;
+vice-governador;1;2501104;_JOSETARGINO;José Targino;UDN;1620;S
+vice-governador;1;2501104;_ODIVIOBORBADUARTE;Odivio Borba Duarte;PSD;433;
+vice-governador;1;2501104;#comparecimento;;;2053;
+vice-governador;1;2501500;_JOSETARGINO;José Targino;UDN;2359;S
+vice-governador;1;2501500;_ODIVIOBORBADUARTE;Odivio Borba Duarte;PSD;1621;
+vice-governador;1;2501500;#comparecimento;;;3980;
+vice-governador;1;2516508;_ODIVIOBORBADUARTE;Odivio Borba Duarte;PSD;1502;
+vice-governador;1;2516508;_JOSETARGINO;José Targino;UDN;806;S
+vice-governador;1;2516508;#comparecimento;;;2308;
+vice-governador;1;2502409;_JOSETARGINO;José Targino;UDN;694;S
+vice-governador;1;2502409;_ODIVIOBORBADUARTE;Odivio Borba Duarte;PSD;216;
+vice-governador;1;2502409;#comparecimento;;;910;
+vice-governador;1;2502805;_JOSETARGINO;José Targino;UDN;1750;S
+vice-governador;1;2502805;_ODIVIOBORBADUARTE;Odivio Borba Duarte;PSD;730;
+vice-governador;1;2502805;#comparecimento;;;2480;
+vice-governador;1;2503100;_JOSETARGINO;José Targino;UDN;1999;S
+vice-governador;1;2503100;_ODIVIOBORBADUARTE;Odivio Borba Duarte;PSD;765;
+vice-governador;1;2503100;#comparecimento;;;2764;
+vice-governador;1;2503605;_ODIVIOBORBADUARTE;Odivio Borba Duarte;PSD;1668;
+vice-governador;1;2503605;_JOSETARGINO;José Targino;UDN;570;S
+vice-governador;1;2503605;#comparecimento;;;2238;
+vice-governador;1;2503704;_JOSETARGINO;José Targino;UDN;1865;S
+vice-governador;1;2503704;_ODIVIOBORBADUARTE;Odivio Borba Duarte;PSD;1130;
+vice-governador;1;2503704;#comparecimento;;;2995;
+vice-governador;1;2504009;_JOSETARGINO;José Targino;UDN;9372;S
+vice-governador;1;2504009;_ODIVIOBORBADUARTE;Odivio Borba Duarte;PSD;4450;
+vice-governador;1;2504009;#comparecimento;;;13822;
+vice-governador;1;2504306;_JOSETARGINO;José Targino;UDN;2563;S
+vice-governador;1;2504306;_ODIVIOBORBADUARTE;Odivio Borba Duarte;PSD;305;
+vice-governador;1;2504306;#comparecimento;;;2868;
+vice-governador;1;2504405;_ODIVIOBORBADUARTE;Odivio Borba Duarte;PSD;884;
+vice-governador;1;2504405;_JOSETARGINO;José Targino;UDN;882;S
+vice-governador;1;2504405;#comparecimento;;;1766;
+vice-governador;1;2505105;_JOSETARGINO;José Targino;UDN;1395;S
+vice-governador;1;2505105;_ODIVIOBORBADUARTE;Odivio Borba Duarte;PSD;603;
+vice-governador;1;2505105;#comparecimento;;;1998;
+vice-governador;1;2506004;_JOSETARGINO;José Targino;UDN;1168;S
+vice-governador;1;2506004;_ODIVIOBORBADUARTE;Odivio Borba Duarte;PSD;1155;
+vice-governador;1;2506004;#comparecimento;;;2323;
+vice-governador;1;2506301;_JOSETARGINO;José Targino;UDN;2162;S
+vice-governador;1;2506301;_ODIVIOBORBADUARTE;Odivio Borba Duarte;PSD;2005;
+vice-governador;1;2506301;#comparecimento;;;4167;
+vice-governador;1;2516102;_ODIVIOBORBADUARTE;Odivio Borba Duarte;PSD;1306;
+vice-governador;1;2516102;_JOSETARGINO;José Targino;UDN;1289;S
+vice-governador;1;2516102;#comparecimento;;;2595;
+vice-governador;1;2506806;_ODIVIOBORBADUARTE;Odivio Borba Duarte;PSD;1081;
+vice-governador;1;2506806;_JOSETARGINO;José Targino;UDN;867;S
+vice-governador;1;2506806;#comparecimento;;;1948;
+vice-governador;1;2514503;_JOSETARGINO;José Targino;UDN;716;S
+vice-governador;1;2514503;_ODIVIOBORBADUARTE;Odivio Borba Duarte;PSD;511;
+vice-governador;1;2514503;#comparecimento;;;1227;
+vice-governador;1;2507507;_ODIVIOBORBADUARTE;Odivio Borba Duarte;PSD;7124;
+vice-governador;1;2507507;_JOSETARGINO;José Targino;UDN;6487;S
+vice-governador;1;2507507;#comparecimento;;;13611;
+vice-governador;1;2504900;_JOSETARGINO;José Targino;UDN;1645;S
+vice-governador;1;2504900;_ODIVIOBORBADUARTE;Odivio Borba Duarte;PSD;104;
+vice-governador;1;2504900;#comparecimento;;;1749;
+vice-governador;1;2508901;_ODIVIOBORBADUARTE;Odivio Borba Duarte;PSD;2700;
+vice-governador;1;2508901;_JOSETARGINO;José Targino;UDN;2172;S
+vice-governador;1;2508901;#comparecimento;;;4872;
+vice-governador;1;2507002;_JOSETARGINO;José Targino;UDN;2747;S
+vice-governador;1;2507002;_ODIVIOBORBADUARTE;Odivio Borba Duarte;PSD;1852;
+vice-governador;1;2507002;#comparecimento;;;4599;
+vice-governador;1;2509701;_JOSETARGINO;José Targino;UDN;2935;S
+vice-governador;1;2509701;_ODIVIOBORBADUARTE;Odivio Borba Duarte;PSD;716;
+vice-governador;1;2509701;#comparecimento;;;3651;
+vice-governador;1;2510808;_JOSETARGINO;José Targino;UDN;3335;S
+vice-governador;1;2510808;_ODIVIOBORBADUARTE;Odivio Borba Duarte;PSD;2781;
+vice-governador;1;2510808;#comparecimento;;;6116;
+vice-governador;1;2511301;_ODIVIOBORBADUARTE;Odivio Borba Duarte;PSD;3143;
+vice-governador;1;2511301;_JOSETARGINO;José Targino;UDN;3045;S
+vice-governador;1;2511301;#comparecimento;;;6188;
+vice-governador;1;2511400;_JOSETARGINO;José Targino;UDN;672;S
+vice-governador;1;2511400;_ODIVIOBORBADUARTE;Odivio Borba Duarte;PSD;398;
+vice-governador;1;2511400;#comparecimento;;;1070;
+vice-governador;1;2511509;_JOSETARGINO;José Targino;UDN;995;S
+vice-governador;1;2511509;_ODIVIOBORBADUARTE;Odivio Borba Duarte;PSD;586;
+vice-governador;1;2511509;#comparecimento;;;1581;
+vice-governador;1;2512101;_JOSETARGINO;José Targino;UDN;2967;S
+vice-governador;1;2512101;_ODIVIOBORBADUARTE;Odivio Borba Duarte;PSD;2633;
+vice-governador;1;2512101;#comparecimento;;;5600;
+vice-governador;1;2512309;_JOSETARGINO;José Targino;UDN;2188;S
+vice-governador;1;2512309;_ODIVIOBORBADUARTE;Odivio Borba Duarte;PSD;1910;
+vice-governador;1;2512309;#comparecimento;;;4098;
+vice-governador;1;2513406;_JOSETARGINO;José Targino;UDN;1297;S
+vice-governador;1;2513406;_ODIVIOBORBADUARTE;Odivio Borba Duarte;PSD;698;
+vice-governador;1;2513406;#comparecimento;;;1995;
+vice-governador;1;2513703;_JOSETARGINO;José Targino;UDN;1960;S
+vice-governador;1;2513703;_ODIVIOBORBADUARTE;Odivio Borba Duarte;PSD;1468;
+vice-governador;1;2513703;#comparecimento;;;3428;
+vice-governador;1;2514008;_JOSETARGINO;José Targino;UDN;2422;S
+vice-governador;1;2514008;_ODIVIOBORBADUARTE;Odivio Borba Duarte;PSD;1548;
+vice-governador;1;2514008;#comparecimento;;;3970;
+vice-governador;1;2515302;_JOSETARGINO;José Targino;UDN;1938;S
+vice-governador;1;2515302;_ODIVIOBORBADUARTE;Odivio Borba Duarte;PSD;909;
+vice-governador;1;2515302;#comparecimento;;;2847;
+vice-governador;1;2515906;_JOSETARGINO;José Targino;UDN;1603;S
+vice-governador;1;2515906;_ODIVIOBORBADUARTE;Odivio Borba Duarte;PSD;1302;
+vice-governador;1;2515906;#comparecimento;;;2905;
+vice-governador;1;2516201;_JOSETARGINO;José Targino;UDN;3600;S
+vice-governador;1;2516201;_ODIVIOBORBADUARTE;Odivio Borba Duarte;PSD;2119;
+vice-governador;1;2516201;#comparecimento;;;5719;
+vice-governador;1;2506905;_JOSETARGINO;José Targino;UDN;2014;S
+vice-governador;1;2506905;_ODIVIOBORBADUARTE;Odivio Borba Duarte;PSD;1117;
+vice-governador;1;2506905;#comparecimento;;;3131;
+vice-governador;1;2516706;_JOSETARGINO;José Targino;UDN;1531;S
+vice-governador;1;2516706;#comparecimento;;;1531;
+vice-governador;1;2517001;_JOSETARGINO;José Targino;UDN;1039;S
+vice-governador;1;2517001;_ODIVIOBORBADUARTE;Odivio Borba Duarte;PSD;292;
+vice-governador;1;2517001;#comparecimento;;;1331;
+senador;1;2500304;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;1030;S
+senador;1;2500304;#comparecimento;;;1030;
+senador;1;2500403;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;1205;S
+senador;1;2500403;#comparecimento;;;1205;
+senador;1;2513307;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;3250;S
+senador;1;2513307;#comparecimento;;;3250;
+senador;1;2501005;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;1444;S
+senador;1;2501005;#comparecimento;;;1444;
+senador;1;2501104;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;1851;S
+senador;1;2501104;#comparecimento;;;1851;
+senador;1;2501500;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;1484;S
+senador;1;2501500;#comparecimento;;;1484;
+senador;1;2516508;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;497;S
+senador;1;2516508;#comparecimento;;;497;
+senador;1;2502409;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;982;S
+senador;1;2502409;#comparecimento;;;982;
+senador;1;2502805;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;2198;S
+senador;1;2502805;#comparecimento;;;2198;
+senador;1;2503100;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;1503;S
+senador;1;2503100;#comparecimento;;;1503;
+senador;1;2503605;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;1732;S
+senador;1;2503605;#comparecimento;;;1732;
+senador;1;2503704;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;3963;S
+senador;1;2503704;#comparecimento;;;3963;
+senador;1;2504009;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;9746;S
+senador;1;2504009;#comparecimento;;;9746;
+senador;1;2504306;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;4022;S
+senador;1;2504306;#comparecimento;;;4022;
+senador;1;2504405;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;1401;S
+senador;1;2504405;#comparecimento;;;1401;
+senador;1;2505105;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;1081;S
+senador;1;2505105;#comparecimento;;;1081;
+senador;1;2506004;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;1080;S
+senador;1;2506004;#comparecimento;;;1080;
+senador;1;2506301;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;2223;S
+senador;1;2506301;#comparecimento;;;2223;
+senador;1;2516102;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;2068;S
+senador;1;2516102;#comparecimento;;;2068;
+senador;1;2506806;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;1321;S
+senador;1;2506806;#comparecimento;;;1321;
+senador;1;2514503;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;976;S
+senador;1;2514503;#comparecimento;;;976;
+senador;1;2507507;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;9217;S
+senador;1;2507507;#comparecimento;;;9217;
+senador;1;2504900;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;1670;S
+senador;1;2504900;#comparecimento;;;1670;
+senador;1;2508901;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;1816;S
+senador;1;2508901;#comparecimento;;;1816;
+senador;1;2507002;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;5345;S
+senador;1;2507002;#comparecimento;;;5345;
+senador;1;2509701;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;2151;S
+senador;1;2509701;#comparecimento;;;2151;
+senador;1;2510808;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;5019;S
+senador;1;2510808;#comparecimento;;;5019;
+senador;1;2511301;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;5107;S
+senador;1;2511301;#comparecimento;;;5107;
+senador;1;2511400;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;1680;S
+senador;1;2511400;#comparecimento;;;1680;
+senador;1;2511509;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;882;S
+senador;1;2511509;#comparecimento;;;882;
+senador;1;2512101;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;5624;S
+senador;1;2512101;#comparecimento;;;5624;
+senador;1;2512309;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;2389;S
+senador;1;2512309;#comparecimento;;;2389;
+senador;1;2513406;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;2696;S
+senador;1;2513406;#comparecimento;;;2696;
+senador;1;2513703;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;1704;S
+senador;1;2513703;#comparecimento;;;1704;
+senador;1;2514008;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;2493;S
+senador;1;2514008;#comparecimento;;;2493;
+senador;1;2515302;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;2154;S
+senador;1;2515302;#comparecimento;;;2154;
+senador;1;2515906;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;1112;S
+senador;1;2515906;#comparecimento;;;1112;
+senador;1;2516201;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;4561;S
+senador;1;2516201;#comparecimento;;;4561;
+senador;1;2506905;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;1572;S
+senador;1;2506905;#comparecimento;;;1572;
+senador;1;2516706;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;1208;S
+senador;1;2516706;#comparecimento;;;1208;
+senador;1;2517001;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;1020;S
+senador;1;2517001;#comparecimento;;;1020;

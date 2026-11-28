@@ -1,0 +1,365 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+senador;1;2500304;_RUYCARNEIRO;Ruy Carneiro;PSD;1394;S
+senador;1;2500304;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;1113;
+senador;1;2500304;#nulos;;;68;
+senador;1;2500304;#brancos;;;168;
+senador;1;2500304;#comparecimento;;;2743;
+senador;1;2500304;#eleitorado;;;2925;
+senador;1;2500304;#abstencao;;;182;
+senador;1;2500403;_RUYCARNEIRO;Ruy Carneiro;PSD;1550;S
+senador;1;2500403;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;1120;
+senador;1;2500403;#nulos;;;65;
+senador;1;2500403;#brancos;;;126;
+senador;1;2500403;#comparecimento;;;2861;
+senador;1;2500403;#eleitorado;;;3148;
+senador;1;2500403;#abstencao;;;287;
+senador;1;2500502;_RUYCARNEIRO;Ruy Carneiro;PSD;719;S
+senador;1;2500502;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;489;
+senador;1;2500502;#nulos;;;27;
+senador;1;2500502;#brancos;;;69;
+senador;1;2500502;#comparecimento;;;1304;
+senador;1;2500502;#eleitorado;;;1398;
+senador;1;2500502;#abstencao;;;94;
+senador;1;2513307;_RUYCARNEIRO;Ruy Carneiro;PSD;2376;S
+senador;1;2513307;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;1228;
+senador;1;2513307;#nulos;;;73;
+senador;1;2513307;#brancos;;;133;
+senador;1;2513307;#comparecimento;;;3810;
+senador;1;2513307;#eleitorado;;;4078;
+senador;1;2513307;#abstencao;;;268;
+senador;1;2501005;_RUYCARNEIRO;Ruy Carneiro;PSD;2760;S
+senador;1;2501005;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;1303;
+senador;1;2501005;#nulos;;;114;
+senador;1;2501005;#brancos;;;181;
+senador;1;2501005;#comparecimento;;;4358;
+senador;1;2501005;#eleitorado;;;4888;
+senador;1;2501005;#abstencao;;;530;
+senador;1;2501104;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;2346;
+senador;1;2501104;_RUYCARNEIRO;Ruy Carneiro;PSD;1585;S
+senador;1;2501104;#nulos;;;89;
+senador;1;2501104;#brancos;;;201;
+senador;1;2501104;#comparecimento;;;4221;
+senador;1;2501104;#eleitorado;;;4722;
+senador;1;2501104;#abstencao;;;501;
+senador;1;2501302;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;609;
+senador;1;2501302;_RUYCARNEIRO;Ruy Carneiro;PSD;529;S
+senador;1;2501302;#nulos;;;105;
+senador;1;2501302;#brancos;;;33;
+senador;1;2501302;#comparecimento;;;1276;
+senador;1;2501302;#eleitorado;;;1413;
+senador;1;2501302;#abstencao;;;137;
+senador;1;2501500;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;1972;
+senador;1;2501500;_RUYCARNEIRO;Ruy Carneiro;PSD;1329;S
+senador;1;2501500;#nulos;;;216;
+senador;1;2501500;#brancos;;;154;
+senador;1;2501500;#comparecimento;;;3671;
+senador;1;2501500;#eleitorado;;;4054;
+senador;1;2501500;#abstencao;;;383;
+senador;1;2502409;_RUYCARNEIRO;Ruy Carneiro;PSD;690;S
+senador;1;2502409;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;456;
+senador;1;2502409;#nulos;;;70;
+senador;1;2502409;#brancos;;;27;
+senador;1;2502409;#comparecimento;;;1243;
+senador;1;2502409;#eleitorado;;;1444;
+senador;1;2502409;#abstencao;;;201;
+senador;1;2502805;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;2342;
+senador;1;2502805;_RUYCARNEIRO;Ruy Carneiro;PSD;1232;S
+senador;1;2502805;#nulos;;;61;
+senador;1;2502805;#brancos;;;76;
+senador;1;2502805;#comparecimento;;;3711;
+senador;1;2502805;#eleitorado;;;4055;
+senador;1;2502805;#abstencao;;;344;
+senador;1;2503100;_RUYCARNEIRO;Ruy Carneiro;PSD;3336;S
+senador;1;2503100;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;711;
+senador;1;2503100;#nulos;;;117;
+senador;1;2503100;#brancos;;;208;
+senador;1;2503100;#comparecimento;;;4372;
+senador;1;2503100;#eleitorado;;;4782;
+senador;1;2503100;#abstencao;;;410;
+senador;1;2503605;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;2052;
+senador;1;2503605;_RUYCARNEIRO;Ruy Carneiro;PSD;1722;S
+senador;1;2503605;#nulos;;;135;
+senador;1;2503605;#brancos;;;122;
+senador;1;2503605;#comparecimento;;;4031;
+senador;1;2503605;#eleitorado;;;4273;
+senador;1;2503605;#abstencao;;;242;
+senador;1;2503704;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;2998;
+senador;1;2503704;_RUYCARNEIRO;Ruy Carneiro;PSD;2533;S
+senador;1;2503704;#nulos;;;97;
+senador;1;2503704;#brancos;;;162;
+senador;1;2503704;#comparecimento;;;5790;
+senador;1;2503704;#eleitorado;;;6375;
+senador;1;2503704;#abstencao;;;585;
+senador;1;2504009;_RUYCARNEIRO;Ruy Carneiro;PSD;16611;S
+senador;1;2504009;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;10480;
+senador;1;2504009;#nulos;;;505;
+senador;1;2504009;#brancos;;;1160;
+senador;1;2504009;#comparecimento;;;28756;
+senador;1;2504009;#eleitorado;;;33251;
+senador;1;2504009;#abstencao;;;4495;
+senador;1;2504306;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;3422;
+senador;1;2504306;_RUYCARNEIRO;Ruy Carneiro;PSD;2188;S
+senador;1;2504306;#nulos;;;65;
+senador;1;2504306;#brancos;;;172;
+senador;1;2504306;#comparecimento;;;5847;
+senador;1;2504306;#eleitorado;;;6514;
+senador;1;2504306;#abstencao;;;667;
+senador;1;2504405;_RUYCARNEIRO;Ruy Carneiro;PSD;1979;S
+senador;1;2504405;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;1621;
+senador;1;2504405;#nulos;;;48;
+senador;1;2504405;#brancos;;;118;
+senador;1;2504405;#comparecimento;;;3766;
+senador;1;2504405;#eleitorado;;;4289;
+senador;1;2504405;#abstencao;;;523;
+senador;1;2504900;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;1541;
+senador;1;2504900;_RUYCARNEIRO;Ruy Carneiro;PSD;863;S
+senador;1;2504900;#nulos;;;101;
+senador;1;2504900;#brancos;;;272;
+senador;1;2504900;#comparecimento;;;2777;
+senador;1;2504900;#eleitorado;;;2889;
+senador;1;2504900;#abstencao;;;112;
+senador;1;2505105;_RUYCARNEIRO;Ruy Carneiro;PSD;2025;S
+senador;1;2505105;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;837;
+senador;1;2505105;#nulos;;;101;
+senador;1;2505105;#brancos;;;311;
+senador;1;2505105;#comparecimento;;;3274;
+senador;1;2505105;#eleitorado;;;3650;
+senador;1;2505105;#abstencao;;;376;
+senador;1;2504801;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;983;
+senador;1;2504801;_RUYCARNEIRO;Ruy Carneiro;PSD;936;S
+senador;1;2504801;#nulos;;;26;
+senador;1;2504801;#brancos;;;56;
+senador;1;2504801;#comparecimento;;;2001;
+senador;1;2504801;#eleitorado;;;2104;
+senador;1;2504801;#abstencao;;;103;
+senador;1;2506004;_RUYCARNEIRO;Ruy Carneiro;PSD;3070;S
+senador;1;2506004;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;916;
+senador;1;2506004;#nulos;;;11;
+senador;1;2506004;#brancos;;;180;
+senador;1;2506004;#comparecimento;;;4177;
+senador;1;2506004;#eleitorado;;;4687;
+senador;1;2506004;#abstencao;;;510;
+senador;1;2506301;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;2243;
+senador;1;2506301;_RUYCARNEIRO;Ruy Carneiro;PSD;2217;S
+senador;1;2506301;#nulos;;;91;
+senador;1;2506301;#brancos;;;210;
+senador;1;2506301;#comparecimento;;;4761;
+senador;1;2506301;#eleitorado;;;5360;
+senador;1;2506301;#abstencao;;;599;
+senador;1;2506806;_RUYCARNEIRO;Ruy Carneiro;PSD;1643;S
+senador;1;2506806;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;673;
+senador;1;2506806;#nulos;;;129;
+senador;1;2506806;#brancos;;;111;
+senador;1;2506806;#comparecimento;;;2556;
+senador;1;2506806;#eleitorado;;;2845;
+senador;1;2506806;#abstencao;;;289;
+senador;1;2506905;_RUYCARNEIRO;Ruy Carneiro;PSD;2663;S
+senador;1;2506905;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;1596;
+senador;1;2506905;#nulos;;;116;
+senador;1;2506905;#brancos;;;237;
+senador;1;2506905;#comparecimento;;;4612;
+senador;1;2506905;#eleitorado;;;4954;
+senador;1;2506905;#abstencao;;;342;
+senador;1;2507002;_RUYCARNEIRO;Ruy Carneiro;PSD;3467;S
+senador;1;2507002;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;1729;
+senador;1;2507002;#nulos;;;114;
+senador;1;2507002;#brancos;;;210;
+senador;1;2507002;#comparecimento;;;5520;
+senador;1;2507002;#eleitorado;;;6226;
+senador;1;2507002;#abstencao;;;706;
+senador;1;2507507;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;15006;
+senador;1;2507507;_RUYCARNEIRO;Ruy Carneiro;PSD;13929;S
+senador;1;2507507;#nulos;;;1052;
+senador;1;2507507;#brancos;;;1095;
+senador;1;2507507;#comparecimento;;;31082;
+senador;1;2507507;#eleitorado;;;34482;
+senador;1;2507507;#abstencao;;;3400;
+senador;1;2508802;_RUYCARNEIRO;Ruy Carneiro;PSD;1517;S
+senador;1;2508802;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;834;
+senador;1;2508802;#nulos;;;43;
+senador;1;2508802;#brancos;;;80;
+senador;1;2508802;#comparecimento;;;2474;
+senador;1;2508802;#eleitorado;;;2601;
+senador;1;2508802;#abstencao;;;127;
+senador;1;2508901;_RUYCARNEIRO;Ruy Carneiro;PSD;3299;S
+senador;1;2508901;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;2037;
+senador;1;2508901;#nulos;;;960;
+senador;1;2508901;#brancos;;;806;
+senador;1;2508901;#comparecimento;;;7102;
+senador;1;2508901;#eleitorado;;;8705;
+senador;1;2508901;#abstencao;;;1603;
+senador;1;2509701;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;4076;
+senador;1;2509701;_RUYCARNEIRO;Ruy Carneiro;PSD;3969;S
+senador;1;2509701;#nulos;;;140;
+senador;1;2509701;#brancos;;;407;
+senador;1;2509701;#comparecimento;;;8592;
+senador;1;2509701;#eleitorado;;;9558;
+senador;1;2509701;#abstencao;;;966;
+senador;1;2510808;_RUYCARNEIRO;Ruy Carneiro;PSD;4891;S
+senador;1;2510808;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;3995;
+senador;1;2510808;#nulos;;;105;
+senador;1;2510808;#brancos;;;249;
+senador;1;2510808;#comparecimento;;;9240;
+senador;1;2510808;#eleitorado;;;9942;
+senador;1;2510808;#abstencao;;;702;
+senador;1;2511202;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;1022;
+senador;1;2511202;_RUYCARNEIRO;Ruy Carneiro;PSD;419;S
+senador;1;2511202;#nulos;;;75;
+senador;1;2511202;#brancos;;;75;
+senador;1;2511202;#comparecimento;;;1591;
+senador;1;2511202;#eleitorado;;;1686;
+senador;1;2511202;#abstencao;;;95;
+senador;1;2511301;_RUYCARNEIRO;Ruy Carneiro;PSD;3928;S
+senador;1;2511301;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;2859;
+senador;1;2511301;#nulos;;;246;
+senador;1;2511301;#brancos;;;245;
+senador;1;2511301;#comparecimento;;;7278;
+senador;1;2511301;#eleitorado;;;7804;
+senador;1;2511301;#abstencao;;;526;
+senador;1;2511400;_RUYCARNEIRO;Ruy Carneiro;PSD;1944;S
+senador;1;2511400;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;1547;
+senador;1;2511400;#nulos;;;200;
+senador;1;2511400;#brancos;;;155;
+senador;1;2511400;#comparecimento;;;3846;
+senador;1;2511400;#eleitorado;;;4171;
+senador;1;2511400;#abstencao;;;325;
+senador;1;2511509;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;1389;
+senador;1;2511509;_RUYCARNEIRO;Ruy Carneiro;PSD;860;S
+senador;1;2511509;#nulos;;;43;
+senador;1;2511509;#brancos;;;142;
+senador;1;2511509;#comparecimento;;;2434;
+senador;1;2511509;#eleitorado;;;2586;
+senador;1;2511509;#abstencao;;;152;
+senador;1;2511608;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;405;
+senador;1;2511608;_RUYCARNEIRO;Ruy Carneiro;PSD;382;S
+senador;1;2511608;#nulos;;;12;
+senador;1;2511608;#brancos;;;43;
+senador;1;2511608;#comparecimento;;;842;
+senador;1;2511608;#eleitorado;;;998;
+senador;1;2511608;#abstencao;;;156;
+senador;1;2511806;_RUYCARNEIRO;Ruy Carneiro;PSD;763;S
+senador;1;2511806;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;356;
+senador;1;2511806;#nulos;;;9;
+senador;1;2511806;#brancos;;;38;
+senador;1;2511806;#comparecimento;;;1166;
+senador;1;2511806;#eleitorado;;;1287;
+senador;1;2511806;#abstencao;;;121;
+senador;1;2512002;_RUYCARNEIRO;Ruy Carneiro;PSD;1737;S
+senador;1;2512002;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;230;
+senador;1;2512002;#nulos;;;73;
+senador;1;2512002;#brancos;;;104;
+senador;1;2512002;#comparecimento;;;2144;
+senador;1;2512002;#eleitorado;;;2318;
+senador;1;2512002;#abstencao;;;174;
+senador;1;2512101;_RUYCARNEIRO;Ruy Carneiro;PSD;5668;S
+senador;1;2512101;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;3888;
+senador;1;2512101;#nulos;;;119;
+senador;1;2512101;#brancos;;;356;
+senador;1;2512101;#comparecimento;;;10031;
+senador;1;2512101;#eleitorado;;;10793;
+senador;1;2512101;#abstencao;;;762;
+senador;1;2512309;_RUYCARNEIRO;Ruy Carneiro;PSD;3003;S
+senador;1;2512309;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;2651;
+senador;1;2512309;#nulos;;;125;
+senador;1;2512309;#brancos;;;198;
+senador;1;2512309;#comparecimento;;;5977;
+senador;1;2512309;#eleitorado;;;7381;
+senador;1;2512309;#abstencao;;;1404;
+senador;1;2513406;_RUYCARNEIRO;Ruy Carneiro;PSD;2524;S
+senador;1;2513406;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;2420;
+senador;1;2513406;#nulos;;;89;
+senador;1;2513406;#brancos;;;235;
+senador;1;2513406;#comparecimento;;;5268;
+senador;1;2513406;#eleitorado;;;5492;
+senador;1;2513406;#abstencao;;;224;
+senador;1;2513703;_RUYCARNEIRO;Ruy Carneiro;PSD;3320;S
+senador;1;2513703;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;2573;
+senador;1;2513703;#nulos;;;127;
+senador;1;2513703;#brancos;;;407;
+senador;1;2513703;#comparecimento;;;6427;
+senador;1;2513703;#eleitorado;;;7013;
+senador;1;2513703;#abstencao;;;586;
+senador;1;2514008;_RUYCARNEIRO;Ruy Carneiro;PSD;3670;S
+senador;1;2514008;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;2865;
+senador;1;2514008;#nulos;;;121;
+senador;1;2514008;#brancos;;;364;
+senador;1;2514008;#comparecimento;;;7020;
+senador;1;2514008;#eleitorado;;;7739;
+senador;1;2514008;#abstencao;;;719;
+senador;1;2514503;_RUYCARNEIRO;Ruy Carneiro;PSD;997;S
+senador;1;2514503;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;875;
+senador;1;2514503;#nulos;;;53;
+senador;1;2514503;#brancos;;;111;
+senador;1;2514503;#comparecimento;;;2036;
+senador;1;2514503;#eleitorado;;;2255;
+senador;1;2514503;#abstencao;;;219;
+senador;1;2515302;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;2260;
+senador;1;2515302;_RUYCARNEIRO;Ruy Carneiro;PSD;1726;S
+senador;1;2515302;#nulos;;;169;
+senador;1;2515302;#brancos;;;400;
+senador;1;2515302;#comparecimento;;;4555;
+senador;1;2515302;#eleitorado;;;4979;
+senador;1;2515302;#abstencao;;;424;
+senador;1;2515906;_RUYCARNEIRO;Ruy Carneiro;PSD;1221;S
+senador;1;2515906;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;388;
+senador;1;2515906;#nulos;;;27;
+senador;1;2515906;#brancos;;;109;
+senador;1;2515906;#comparecimento;;;1745;
+senador;1;2515906;#eleitorado;;;1919;
+senador;1;2515906;#abstencao;;;174;
+senador;1;2516003;_RUYCARNEIRO;Ruy Carneiro;PSD;987;S
+senador;1;2516003;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;635;
+senador;1;2516003;#nulos;;;70;
+senador;1;2516003;#brancos;;;105;
+senador;1;2516003;#comparecimento;;;1797;
+senador;1;2516003;#eleitorado;;;2030;
+senador;1;2516003;#abstencao;;;233;
+senador;1;2516102;_RUYCARNEIRO;Ruy Carneiro;PSD;2163;S
+senador;1;2516102;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;1297;
+senador;1;2516102;#nulos;;;67;
+senador;1;2516102;#brancos;;;222;
+senador;1;2516102;#comparecimento;;;3749;
+senador;1;2516102;#eleitorado;;;4042;
+senador;1;2516102;#abstencao;;;293;
+senador;1;2516201;_RUYCARNEIRO;Ruy Carneiro;PSD;4971;S
+senador;1;2516201;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;4928;
+senador;1;2516201;#nulos;;;192;
+senador;1;2516201;#brancos;;;512;
+senador;1;2516201;#comparecimento;;;10603;
+senador;1;2516201;#eleitorado;;;11591;
+senador;1;2516201;#abstencao;;;988;
+senador;1;2516300;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;890;
+senador;1;2516300;_RUYCARNEIRO;Ruy Carneiro;PSD;460;S
+senador;1;2516300;#nulos;;;26;
+senador;1;2516300;#brancos;;;63;
+senador;1;2516300;#comparecimento;;;1439;
+senador;1;2516300;#eleitorado;;;1519;
+senador;1;2516300;#abstencao;;;80;
+senador;1;2516508;_RUYCARNEIRO;Ruy Carneiro;PSD;2302;S
+senador;1;2516508;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;1206;
+senador;1;2516508;#nulos;;;67;
+senador;1;2516508;#brancos;;;223;
+senador;1;2516508;#comparecimento;;;3798;
+senador;1;2516508;#eleitorado;;;4153;
+senador;1;2516508;#abstencao;;;355;
+senador;1;2516706;_RUYCARNEIRO;Ruy Carneiro;PSD;2187;S
+senador;1;2516706;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;1453;
+senador;1;2516706;#nulos;;;0;
+senador;1;2516706;#brancos;;;191;
+senador;1;2516706;#comparecimento;;;3831;
+senador;1;2516706;#eleitorado;;;4470;
+senador;1;2516706;#abstencao;;;639;
+senador;1;2516904;_RUYCARNEIRO;Ruy Carneiro;PSD;1248;S
+senador;1;2516904;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;841;
+senador;1;2516904;#nulos;;;48;
+senador;1;2516904;#brancos;;;135;
+senador;1;2516904;#comparecimento;;;2272;
+senador;1;2516904;#eleitorado;;;2602;
+senador;1;2516904;#abstencao;;;330;
+senador;1;2517001;_JOSEAMERICODEALMEIDA;José Américo de Almeida;UDN;1454;
+senador;1;2517001;_RUYCARNEIRO;Ruy Carneiro;PSD;677;S
+senador;1;2517001;#nulos;;;198;
+senador;1;2517001;#brancos;;;121;
+senador;1;2517001;#comparecimento;;;2450;
+senador;1;2517001;#eleitorado;;;2680;
+senador;1;2517001;#abstencao;;;230;

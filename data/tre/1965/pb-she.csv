@@ -1,0 +1,414 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+governador;1;2500304;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;2225;S
+governador;1;2500304;_RUYCARNEIRO;Ruy Carneiro;PSD;2081;
+governador;1;2500304;#nulos;;;80;
+governador;1;2500304;#brancos;;;26;
+governador;1;2500304;#comparecimento;;;4412;
+governador;1;2500304;#eleitorado;;;6203;
+governador;1;2500304;#abstencao;;;1791;
+governador;1;2500403;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;1611;S
+governador;1;2500403;_RUYCARNEIRO;Ruy Carneiro;PSD;1173;
+governador;1;2500403;#nulos;;;62;
+governador;1;2500403;#brancos;;;45;
+governador;1;2500403;#comparecimento;;;2891;
+governador;1;2500403;#eleitorado;;;4176;
+governador;1;2500403;#abstencao;;;1285;
+governador;1;2500502;_RUYCARNEIRO;Ruy Carneiro;PSD;1195;
+governador;1;2500502;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;770;S
+governador;1;2500502;#nulos;;;60;
+governador;1;2500502;#brancos;;;36;
+governador;1;2500502;#comparecimento;;;2061;
+governador;1;2500502;#eleitorado;;;2808;
+governador;1;2500502;#abstencao;;;747;
+governador;1;2500700;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;2771;S
+governador;1;2500700;_RUYCARNEIRO;Ruy Carneiro;PSD;1845;
+governador;1;2500700;#nulos;;;75;
+governador;1;2500700;#brancos;;;50;
+governador;1;2500700;#comparecimento;;;4741;
+governador;1;2500700;#eleitorado;;;5679;
+governador;1;2500700;#abstencao;;;938;
+governador;1;2501005;_RUYCARNEIRO;Ruy Carneiro;PSD;2847;
+governador;1;2501005;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;2405;S
+governador;1;2501005;#nulos;;;112;
+governador;1;2501005;#brancos;;;38;
+governador;1;2501005;#comparecimento;;;5402;
+governador;1;2501005;#eleitorado;;;6645;
+governador;1;2501005;#abstencao;;;1243;
+governador;1;2501104;_RUYCARNEIRO;Ruy Carneiro;PSD;2696;
+governador;1;2501104;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;2256;S
+governador;1;2501104;#nulos;;;200;
+governador;1;2501104;#brancos;;;64;
+governador;1;2501104;#comparecimento;;;5216;
+governador;1;2501104;#eleitorado;;;7276;
+governador;1;2501104;#abstencao;;;2060;
+governador;1;2501302;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;1170;S
+governador;1;2501302;_RUYCARNEIRO;Ruy Carneiro;PSD;1015;
+governador;1;2501302;#nulos;;;30;
+governador;1;2501302;#brancos;;;15;
+governador;1;2501302;#comparecimento;;;2230;
+governador;1;2501302;#eleitorado;;;2929;
+governador;1;2501302;#abstencao;;;699;
+governador;1;2501500;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;2228;S
+governador;1;2501500;_RUYCARNEIRO;Ruy Carneiro;PSD;1593;
+governador;1;2501500;#nulos;;;60;
+governador;1;2501500;#brancos;;;39;
+governador;1;2501500;#comparecimento;;;3920;
+governador;1;2501500;#eleitorado;;;5197;
+governador;1;2501500;#abstencao;;;1277;
+governador;1;2501906;_RUYCARNEIRO;Ruy Carneiro;PSD;1183;
+governador;1;2501906;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;947;S
+governador;1;2501906;#nulos;;;29;
+governador;1;2501906;#brancos;;;38;
+governador;1;2501906;#comparecimento;;;2197;
+governador;1;2501906;#eleitorado;;;3214;
+governador;1;2501906;#abstencao;;;1017;
+governador;1;2502409;_RUYCARNEIRO;Ruy Carneiro;PSD;930;
+governador;1;2502409;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;699;S
+governador;1;2502409;#nulos;;;33;
+governador;1;2502409;#brancos;;;29;
+governador;1;2502409;#comparecimento;;;1691;
+governador;1;2502409;#eleitorado;;;2289;
+governador;1;2502409;#abstencao;;;598;
+governador;1;2502805;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;2895;S
+governador;1;2502805;_RUYCARNEIRO;Ruy Carneiro;PSD;772;
+governador;1;2502805;#nulos;;;74;
+governador;1;2502805;#brancos;;;44;
+governador;1;2502805;#comparecimento;;;3785;
+governador;1;2502805;#eleitorado;;;4785;
+governador;1;2502805;#abstencao;;;1000;
+governador;1;2503100;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;3202;S
+governador;1;2503100;_RUYCARNEIRO;Ruy Carneiro;PSD;1769;
+governador;1;2503100;#nulos;;;154;
+governador;1;2503100;#brancos;;;52;
+governador;1;2503100;#comparecimento;;;5177;
+governador;1;2503100;#eleitorado;;;6663;
+governador;1;2503100;#abstencao;;;1486;
+governador;1;2503209;_RUYCARNEIRO;Ruy Carneiro;PSD;2422;
+governador;1;2503209;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;848;S
+governador;1;2503209;#nulos;;;85;
+governador;1;2503209;#brancos;;;31;
+governador;1;2503209;#comparecimento;;;3386;
+governador;1;2503209;#eleitorado;;;4425;
+governador;1;2503209;#abstencao;;;1039;
+governador;1;2503605;_RUYCARNEIRO;Ruy Carneiro;PSD;2659;
+governador;1;2503605;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;1690;S
+governador;1;2503605;#nulos;;;62;
+governador;1;2503605;#brancos;;;62;
+governador;1;2503605;#comparecimento;;;4473;
+governador;1;2503605;#eleitorado;;;6141;
+governador;1;2503605;#abstencao;;;1668;
+governador;1;2503704;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;5470;S
+governador;1;2503704;_RUYCARNEIRO;Ruy Carneiro;PSD;2387;
+governador;1;2503704;#nulos;;;66;
+governador;1;2503704;#brancos;;;107;
+governador;1;2503704;#comparecimento;;;8030;
+governador;1;2503704;#eleitorado;;;10401;
+governador;1;2503704;#abstencao;;;2371;
+governador;1;2504009;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;16223;S
+governador;1;2504009;_RUYCARNEIRO;Ruy Carneiro;PSD;13529;
+governador;1;2504009;#nulos;;;727;
+governador;1;2504009;#brancos;;;289;
+governador;1;2504009;#comparecimento;;;30768;
+governador;1;2504009;#eleitorado;;;42925;
+governador;1;2504009;#abstencao;;;12157;
+governador;1;2504306;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;4748;S
+governador;1;2504306;_RUYCARNEIRO;Ruy Carneiro;PSD;4479;
+governador;1;2504306;#nulos;;;124;
+governador;1;2504306;#brancos;;;46;
+governador;1;2504306;#comparecimento;;;9397;
+governador;1;2504306;#eleitorado;;;11415;
+governador;1;2504306;#abstencao;;;2018;
+governador;1;2504405;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;3357;S
+governador;1;2504405;_RUYCARNEIRO;Ruy Carneiro;PSD;1909;
+governador;1;2504405;#nulos;;;187;
+governador;1;2504405;#brancos;;;85;
+governador;1;2504405;#comparecimento;;;5538;
+governador;1;2504405;#eleitorado;;;7590;
+governador;1;2504405;#abstencao;;;2052;
+governador;1;2504900;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;1625;S
+governador;1;2504900;_RUYCARNEIRO;Ruy Carneiro;PSD;877;
+governador;1;2504900;#nulos;;;88;
+governador;1;2504900;#brancos;;;149;
+governador;1;2504900;#comparecimento;;;2739;
+governador;1;2504900;#eleitorado;;;3533;
+governador;1;2504900;#abstencao;;;794;
+governador;1;2505105;_RUYCARNEIRO;Ruy Carneiro;PSD;2693;
+governador;1;2505105;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;2113;S
+governador;1;2505105;#nulos;;;123;
+governador;1;2505105;#brancos;;;29;
+governador;1;2505105;#comparecimento;;;4958;
+governador;1;2505105;#eleitorado;;;5801;
+governador;1;2505105;#abstencao;;;843;
+governador;1;2504801;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;1450;S
+governador;1;2504801;_RUYCARNEIRO;Ruy Carneiro;PSD;1208;
+governador;1;2504801;#nulos;;;32;
+governador;1;2504801;#brancos;;;29;
+governador;1;2504801;#comparecimento;;;2719;
+governador;1;2504801;#eleitorado;;;3523;
+governador;1;2504801;#abstencao;;;804;
+governador;1;2506004;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;3204;S
+governador;1;2506004;_RUYCARNEIRO;Ruy Carneiro;PSD;1526;
+governador;1;2506004;#nulos;;;117;
+governador;1;2506004;#brancos;;;27;
+governador;1;2506004;#comparecimento;;;4874;
+governador;1;2506004;#eleitorado;;;6645;
+governador;1;2506004;#abstencao;;;1771;
+governador;1;2506301;_RUYCARNEIRO;Ruy Carneiro;PSD;4481;
+governador;1;2506301;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;3751;S
+governador;1;2506301;#nulos;;;136;
+governador;1;2506301;#brancos;;;125;
+governador;1;2506301;#comparecimento;;;8493;
+governador;1;2506301;#eleitorado;;;11609;
+governador;1;2506301;#abstencao;;;3116;
+governador;1;2506806;_RUYCARNEIRO;Ruy Carneiro;PSD;2239;
+governador;1;2506806;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;1764;S
+governador;1;2506806;#nulos;;;65;
+governador;1;2506806;#brancos;;;31;
+governador;1;2506806;#comparecimento;;;4099;
+governador;1;2506806;#eleitorado;;;5862;
+governador;1;2506806;#abstencao;;;1763;
+governador;1;2506905;_RUYCARNEIRO;Ruy Carneiro;PSD;3869;
+governador;1;2506905;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;2002;S
+governador;1;2506905;#nulos;;;76;
+governador;1;2506905;#brancos;;;93;
+governador;1;2506905;#comparecimento;;;6040;
+governador;1;2506905;#eleitorado;;;8263;
+governador;1;2506905;#abstencao;;;2223;
+governador;1;2507002;_RUYCARNEIRO;Ruy Carneiro;PSD;3378;
+governador;1;2507002;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;2840;S
+governador;1;2507002;#nulos;;;50;
+governador;1;2507002;#brancos;;;47;
+governador;1;2507002;#comparecimento;;;6315;
+governador;1;2507002;#eleitorado;;;8453;
+governador;1;2507002;#abstencao;;;2138;
+governador;1;2507309;_RUYCARNEIRO;Ruy Carneiro;PSD;828;
+governador;1;2507309;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;720;S
+governador;1;2507309;#nulos;;;56;
+governador;1;2507309;#brancos;;;23;
+governador;1;2507309;#comparecimento;;;1627;
+governador;1;2507309;#eleitorado;;;2571;
+governador;1;2507309;#abstencao;;;944;
+governador;1;2507507;_RUYCARNEIRO;Ruy Carneiro;PSD;19826;
+governador;1;2507507;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;19279;S
+governador;1;2507507;#nulos;;;741;
+governador;1;2507507;#brancos;;;347;
+governador;1;2507507;#comparecimento;;;40193;
+governador;1;2507507;#eleitorado;;;53184;
+governador;1;2507507;#abstencao;;;12991;
+governador;1;2507705;_RUYCARNEIRO;Ruy Carneiro;PSD;1146;
+governador;1;2507705;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;803;S
+governador;1;2507705;#nulos;;;33;
+governador;1;2507705;#brancos;;;26;
+governador;1;2507705;#comparecimento;;;2008;
+governador;1;2507705;#eleitorado;;;2456;
+governador;1;2507705;#abstencao;;;448;
+governador;1;2508802;_RUYCARNEIRO;Ruy Carneiro;PSD;2275;
+governador;1;2508802;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;1643;S
+governador;1;2508802;#nulos;;;51;
+governador;1;2508802;#brancos;;;59;
+governador;1;2508802;#comparecimento;;;4028;
+governador;1;2508802;#eleitorado;;;4613;
+governador;1;2508802;#abstencao;;;585;
+governador;1;2508901;_RUYCARNEIRO;Ruy Carneiro;PSD;2531;
+governador;1;2508901;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;1440;S
+governador;1;2508901;#nulos;;;59;
+governador;1;2508901;#brancos;;;70;
+governador;1;2508901;#comparecimento;;;4100;
+governador;1;2508901;#eleitorado;;;5542;
+governador;1;2508901;#abstencao;;;1442;
+governador;1;2509701;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;4617;S
+governador;1;2509701;_RUYCARNEIRO;Ruy Carneiro;PSD;3819;
+governador;1;2509701;#nulos;;;100;
+governador;1;2509701;#brancos;;;94;
+governador;1;2509701;#comparecimento;;;8630;
+governador;1;2509701;#eleitorado;;;11756;
+governador;1;2509701;#abstencao;;;3126;
+governador;1;2510808;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;6803;S
+governador;1;2510808;_RUYCARNEIRO;Ruy Carneiro;PSD;6704;
+governador;1;2510808;#nulos;;;98;
+governador;1;2510808;#brancos;;;213;
+governador;1;2510808;#comparecimento;;;13818;
+governador;1;2510808;#eleitorado;;;17690;
+governador;1;2510808;#abstencao;;;3872;
+governador;1;2511202;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;1367;S
+governador;1;2511202;_RUYCARNEIRO;Ruy Carneiro;PSD;841;
+governador;1;2511202;#nulos;;;89;
+governador;1;2511202;#brancos;;;39;
+governador;1;2511202;#comparecimento;;;2336;
+governador;1;2511202;#eleitorado;;;3153;
+governador;1;2511202;#abstencao;;;817;
+governador;1;2511301;_RUYCARNEIRO;Ruy Carneiro;PSD;5261;
+governador;1;2511301;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;3815;S
+governador;1;2511301;#nulos;;;115;
+governador;1;2511301;#brancos;;;132;
+governador;1;2511301;#comparecimento;;;9323;
+governador;1;2511301;#eleitorado;;;12193;
+governador;1;2511301;#abstencao;;;2870;
+governador;1;2511400;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;3168;S
+governador;1;2511400;_RUYCARNEIRO;Ruy Carneiro;PSD;1752;
+governador;1;2511400;#nulos;;;111;
+governador;1;2511400;#brancos;;;47;
+governador;1;2511400;#comparecimento;;;5078;
+governador;1;2511400;#eleitorado;;;5874;
+governador;1;2511400;#abstencao;;;796;
+governador;1;2511509;_RUYCARNEIRO;Ruy Carneiro;PSD;2102;
+governador;1;2511509;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;1700;S
+governador;1;2511509;#nulos;;;129;
+governador;1;2511509;#brancos;;;83;
+governador;1;2511509;#comparecimento;;;4014;
+governador;1;2511509;#eleitorado;;;5453;
+governador;1;2511509;#abstencao;;;1439;
+governador;1;2511608;_RUYCARNEIRO;Ruy Carneiro;PSD;436;
+governador;1;2511608;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;291;S
+governador;1;2511608;#nulos;;;20;
+governador;1;2511608;#brancos;;;16;
+governador;1;2511608;#comparecimento;;;763;
+governador;1;2511608;#eleitorado;;;1352;
+governador;1;2511608;#abstencao;;;589;
+governador;1;2511806;_RUYCARNEIRO;Ruy Carneiro;PSD;853;
+governador;1;2511806;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;465;S
+governador;1;2511806;#nulos;;;9;
+governador;1;2511806;#brancos;;;22;
+governador;1;2511806;#comparecimento;;;1349;
+governador;1;2511806;#eleitorado;;;1946;
+governador;1;2511806;#abstencao;;;597;
+governador;1;2512002;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;1279;S
+governador;1;2512002;_RUYCARNEIRO;Ruy Carneiro;PSD;1194;
+governador;1;2512002;#nulos;;;51;
+governador;1;2512002;#brancos;;;32;
+governador;1;2512002;#comparecimento;;;2556;
+governador;1;2512002;#eleitorado;;;3329;
+governador;1;2512002;#abstencao;;;773;
+governador;1;2512101;_RUYCARNEIRO;Ruy Carneiro;PSD;5686;
+governador;1;2512101;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;5191;S
+governador;1;2512101;#nulos;;;122;
+governador;1;2512101;#brancos;;;110;
+governador;1;2512101;#comparecimento;;;11109;
+governador;1;2512101;#eleitorado;;;13832;
+governador;1;2512101;#abstencao;;;2723;
+governador;1;2512309;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;3858;S
+governador;1;2512309;_RUYCARNEIRO;Ruy Carneiro;PSD;3488;
+governador;1;2512309;#nulos;;;92;
+governador;1;2512309;#brancos;;;151;
+governador;1;2512309;#comparecimento;;;7589;
+governador;1;2512309;#eleitorado;;;10099;
+governador;1;2512309;#abstencao;;;2510;
+governador;1;2512507;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;1965;S
+governador;1;2512507;_RUYCARNEIRO;Ruy Carneiro;PSD;1105;
+governador;1;2512507;#nulos;;;92;
+governador;1;2512507;#brancos;;;71;
+governador;1;2512507;#comparecimento;;;3233;
+governador;1;2512507;#eleitorado;;;5345;
+governador;1;2512507;#abstencao;;;2112;
+governador;1;2512903;_RUYCARNEIRO;Ruy Carneiro;PSD;2300;
+governador;1;2512903;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;1004;S
+governador;1;2512903;#nulos;;;112;
+governador;1;2512903;#brancos;;;31;
+governador;1;2512903;#comparecimento;;;3447;
+governador;1;2512903;#eleitorado;;;4907;
+governador;1;2512903;#abstencao;;;1460;
+governador;1;2513406;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;3319;S
+governador;1;2513406;_RUYCARNEIRO;Ruy Carneiro;PSD;3231;
+governador;1;2513406;#nulos;;;52;
+governador;1;2513406;#brancos;;;40;
+governador;1;2513406;#comparecimento;;;6642;
+governador;1;2513406;#eleitorado;;;7607;
+governador;1;2513406;#abstencao;;;965;
+governador;1;2513703;_RUYCARNEIRO;Ruy Carneiro;PSD;5735;
+governador;1;2513703;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;3763;S
+governador;1;2513703;#nulos;;;223;
+governador;1;2513703;#brancos;;;99;
+governador;1;2513703;#comparecimento;;;9820;
+governador;1;2513703;#eleitorado;;;12490;
+governador;1;2513703;#abstencao;;;2670;
+governador;1;2514008;_RUYCARNEIRO;Ruy Carneiro;PSD;2859;
+governador;1;2514008;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;2205;S
+governador;1;2514008;#nulos;;;116;
+governador;1;2514008;#brancos;;;92;
+governador;1;2514008;#comparecimento;;;5272;
+governador;1;2514008;#eleitorado;;;7276;
+governador;1;2514008;#abstencao;;;2004;
+governador;1;2514503;_RUYCARNEIRO;Ruy Carneiro;PSD;1629;
+governador;1;2514503;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;1441;S
+governador;1;2514503;#nulos;;;55;
+governador;1;2514503;#brancos;;;42;
+governador;1;2514503;#comparecimento;;;3167;
+governador;1;2514503;#eleitorado;;;3987;
+governador;1;2514503;#abstencao;;;820;
+governador;1;2515302;_RUYCARNEIRO;Ruy Carneiro;PSD;3298;
+governador;1;2515302;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;3285;S
+governador;1;2515302;#nulos;;;116;
+governador;1;2515302;#brancos;;;70;
+governador;1;2515302;#comparecimento;;;6769;
+governador;1;2515302;#eleitorado;;;9400;
+governador;1;2515302;#abstencao;;;2631;
+governador;1;2515500;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;1605;S
+governador;1;2515500;_RUYCARNEIRO;Ruy Carneiro;PSD;834;
+governador;1;2515500;#nulos;;;40;
+governador;1;2515500;#brancos;;;89;
+governador;1;2515500;#comparecimento;;;2568;
+governador;1;2515500;#eleitorado;;;3681;
+governador;1;2515500;#abstencao;;;1113;
+governador;1;2515906;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;1344;S
+governador;1;2515906;_RUYCARNEIRO;Ruy Carneiro;PSD;960;
+governador;1;2515906;#nulos;;;48;
+governador;1;2515906;#brancos;;;44;
+governador;1;2515906;#comparecimento;;;2396;
+governador;1;2515906;#eleitorado;;;3356;
+governador;1;2515906;#abstencao;;;960;
+governador;1;2516003;_RUYCARNEIRO;Ruy Carneiro;PSD;1215;
+governador;1;2516003;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;771;S
+governador;1;2516003;#nulos;;;27;
+governador;1;2516003;#brancos;;;21;
+governador;1;2516003;#comparecimento;;;2034;
+governador;1;2516003;#eleitorado;;;2811;
+governador;1;2516003;#abstencao;;;777;
+governador;1;2516102;_RUYCARNEIRO;Ruy Carneiro;PSD;1343;
+governador;1;2516102;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;1166;S
+governador;1;2516102;#nulos;;;69;
+governador;1;2516102;#brancos;;;45;
+governador;1;2516102;#comparecimento;;;2623;
+governador;1;2516102;#eleitorado;;;3099;
+governador;1;2516102;#abstencao;;;476;
+governador;1;2516201;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;7959;S
+governador;1;2516201;_RUYCARNEIRO;Ruy Carneiro;PSD;7957;
+governador;1;2516201;#nulos;;;351;
+governador;1;2516201;#brancos;;;138;
+governador;1;2516201;#comparecimento;;;16405;
+governador;1;2516201;#eleitorado;;;20208;
+governador;1;2516201;#abstencao;;;3803;
+governador;1;2516300;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;1044;S
+governador;1;2516300;_RUYCARNEIRO;Ruy Carneiro;PSD;504;
+governador;1;2516300;#nulos;;;35;
+governador;1;2516300;#brancos;;;20;
+governador;1;2516300;#comparecimento;;;1603;
+governador;1;2516300;#eleitorado;;;2413;
+governador;1;2516300;#abstencao;;;810;
+governador;1;2516508;_RUYCARNEIRO;Ruy Carneiro;PSD;2495;
+governador;1;2516508;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;1867;S
+governador;1;2516508;#nulos;;;74;
+governador;1;2516508;#brancos;;;49;
+governador;1;2516508;#comparecimento;;;4485;
+governador;1;2516508;#eleitorado;;;5487;
+governador;1;2516508;#abstencao;;;1002;
+governador;1;2516706;_RUYCARNEIRO;Ruy Carneiro;PSD;2553;
+governador;1;2516706;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;2471;S
+governador;1;2516706;#nulos;;;118;
+governador;1;2516706;#brancos;;;74;
+governador;1;2516706;#comparecimento;;;5216;
+governador;1;2516706;#eleitorado;;;6705;
+governador;1;2516706;#abstencao;;;1489;
+governador;1;2516904;_RUYCARNEIRO;Ruy Carneiro;PSD;1639;
+governador;1;2516904;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;1493;S
+governador;1;2516904;#nulos;;;52;
+governador;1;2516904;#brancos;;;42;
+governador;1;2516904;#comparecimento;;;3226;
+governador;1;2516904;#eleitorado;;;4262;
+governador;1;2516904;#abstencao;;;1036;
+governador;1;2517001;_JOAOAGRIPINOFILHO;João Agripino Filho;UDN;1307;S
+governador;1;2517001;_RUYCARNEIRO;Ruy Carneiro;PSD;631;
+governador;1;2517001;#nulos;;;27;
+governador;1;2517001;#brancos;;;53;
+governador;1;2517001;#comparecimento;;;2018;
+governador;1;2517001;#eleitorado;;;3512;
+governador;1;2517001;#abstencao;;;1494;
