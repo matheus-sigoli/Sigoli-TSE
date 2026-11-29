@@ -1,0 +1,7 @@
+cargo;turno;uf;candidato;partido;votos;eleito;fonte
+senador;1;pb;Ivan Bichara Sobreira;ARENA;302655;;TRE-PB, Sistema de Histórico de Eleições (apps.tre-pb.jus.br/she), votação por município
+senador;1;pb;Humberto Coutinho de Lucena;MDB;267876;S;TRE-PB, Sistema de Histórico de Eleições (apps.tre-pb.jus.br/she), votação por município
+senador;1;pb;João Bosco Braga Barreto;MDB;49594;;TRE-PB, Sistema de Histórico de Eleições (apps.tre-pb.jus.br/she), votação por município
+senador;1;pb;Ary José da Silva Ribeiro;MDB;48542;;TRE-PB, Sistema de Histórico de Eleições (apps.tre-pb.jus.br/she), votação por município
+senador;1;pb;#nulos;;48059;;TRE-PB, Sistema de Histórico de Eleições (apps.tre-pb.jus.br/she), votação por município
+senador;1;pb;#brancos;;47972;;TRE-PB, Sistema de Histórico de Eleições (apps.tre-pb.jus.br/she), votação por município

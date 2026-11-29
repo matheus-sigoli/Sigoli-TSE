@@ -19,7 +19,8 @@ from comum import gravar, chave, ibge_por_nome
 APELIDOS = {'ANTENORNAVARRO': 'São João do Rio do Peixe', 'BATALHAO': 'Taperoá', 'BONITO': 'Bonito de Santa Fé',
             'BOQUEIRAODOSCOCHOS': 'Igaracy', 'CRUZDOESPSANTO': 'Cruz do Espírito Santo', 'CUREMAS': 'Coremas',
             'DESTERRODEMALTA': 'Vista Serrana', 'IBIAPINOPOLIS': 'Soledade', 'JATOBA': 'São José de Piranhas',
-            'MAGUARI': 'Cruz do Espírito Santo', 'MISERICORDIA': 'Itaporanga', 'SOUZA': 'Sousa', 'TABAIANA': 'Itabaiana'}
+            'MAGUARI': 'Cruz do Espírito Santo', 'MISERICORDIA': 'Itaporanga', 'SOUZA': 'Sousa', 'TABAIANA': 'Itabaiana',
+            'CAJA': 'Caldas Brandão', 'SAOSEBDELAGOADEROCA': 'São Sebastião de Lagoa de Roça'}
 CARGO = {'Presidente': 'presidente', 'Vice Presidente': 'vice-presidente', 'Governador': 'governador',
          'Vice-Governador': 'vice-governador', 'Senador': 'senador'}
 TOTAIS = {'Votos brancos': '#brancos', 'Votos nulos': '#nulos', 'Eleitorado': '#eleitorado', 'Abstenção': '#abstencao',
@@ -28,7 +29,8 @@ TOTAIS = {'Votos brancos': '#brancos', 'Votos nulos': '#nulos', 'Eleitorado': '#
 PARTIDO = {(1947, 'OSVALDOTRIGUEIRODEAMELO'): 'UDN', (1947, 'ALCIDESVIEIRACARNEIRO'): 'PSD', (1947, 'JOSETARGINO'): 'UDN',
            (1947, 'ODIVIOBORBADUARTE'): 'PSD', (1947, 'JOSEAMERICODEALMEIDA'): 'UDN', (1950, 'JOAOFERNANDESDELIMA'): 'PSD',
            (1950, 'RENATORIBEIROCOUTINHO'): 'UDN', (1950, 'JOSEPEREIRALIRA'): 'UDN', (1958, 'JOSEAMERICODEALMEIDA'): 'UDN',
-           (1962, 'JOAOAGRIPINOFILHO'): 'UDN', (1962, 'ARGEMIRODEFIGUEIREDO'): 'PTB', (1962, 'DRAULTERNANYDEMELOESILVA'): 'PSD',
+           (1962, 'JOAOAGRIPINOFILHO'): 'UDN', (1962, 'ALUISIOAFONSOCAMPOS'): 'UDN', (1962, 'JOSEJOFFILYBEZERRADEMELO'): 'PSB',
+           (1947, 'JOSEVANDREGISELODEADIAS'): 'PCB', (1945, 'LUISCARLOSPRESTES'): 'PCB', (1962, 'ARGEMIRODEFIGUEIREDO'): 'PTB', (1962, 'DRAULTERNANYDEMELOESILVA'): 'PSD',
            (1965, 'JOAOAGRIPINOFILHO'): 'UDN', (1965, 'RUYCARNEIRO'): 'PSD'}
 OUTRA_FONTE = {(1950, 'presidente'), (1950, 'vice-presidente'), (1955, 'presidente'), (1955, 'vice-presidente'), (1982, 'governador')}
 FONTE = 'TRE-PB, Sistema de Histórico de Eleições (apps.tre-pb.jus.br/she), votação por município'
@@ -41,18 +43,23 @@ for arq in sorted(glob.glob('data/tre/fontes/pb-she/*.json')):
     ano = int(os.path.basename(arq)[:4]); turno = 2 if '-2' in os.path.basename(arq) else 1
     d = json.load(open(arq, encoding='utf8'))
     linhas, eleitos, oficial = [], {}, []
-    partido = lambda n, p: PARTIDO.get((ano, chave(n))) or p or 'N/I'
+    # o sistema mostra o PDS de 1986 com o nome de 1993 (PPR)
+    partido = lambda n, p: PARTIDO.get((ano, chave(n))) or ('PDS' if (ano, p) == (1986, 'PPR') else p) or 'N/I'
     for cargo_she, x in d.items():
         cargo = CARGO[cargo_she]
         vagas = sum(r[3].startswith('Eleito') for r in x['estado'])
         if (ano, cargo) in OUTRA_FONTE or not any(num(r[2]) for r in x.get('estado') or []): continue  # (eleição indireta: sem votos)
+        # 1945, Presidente: o total da PB já está em data/oficial/1945.csv (planilha por estado)
+        so_mun = (ano, cargo) == (1945, 'presidente')
         for r in x['estado']:
+            if so_mun: break
             if r[0] in TOTAIS or r[0].startswith('Votos'): continue
+            if num(r[2]) == 0: continue  # sem voto (ex.: 1978, o senador eleito pela Assembleia)
             n = nome_de(r[0]); p = partido(n, r[1])
             if r[3].startswith('Eleito'): eleitos[(cargo, '_' + chave(n), turno)] = 'S'
             oficial.append((cargo, turno, 'pb', n, p, num(r[2]), 'S' if r[3].startswith('Eleito') else '', FONTE))
         for r in x['estado']:
-            if r[0] in ('Votos brancos', 'Votos nulos'): oficial.append((cargo, turno, 'pb', TOTAIS[r[0]], '', num(r[2]), '', FONTE))
+            if r[0] in ('Votos brancos', 'Votos nulos') and not so_mun: oficial.append((cargo, turno, 'pb', TOTAIS[r[0]], '', num(r[2]), '', FONTE))
         for mun, rows in (x.get('mun') or {}).items():
             ib = achar(mun)
             if ib == '2500700' and ano < 1960: ib = '2513307'  # Antenor Navarro: na malha antiga, o código é o de Santa Helena
@@ -72,10 +79,12 @@ for arq in sorted(glob.glob('data/tre/fontes/pb-she/*.json')):
         gravar(f'data/tre/{ano}/pb-she{"-2" if turno == 2 else ""}.csv', linhas, eleitos, fonte=FONTE)
     # total oficial do estado (também os cargos sem nada por município, ex.: Senador de 1970)
     p = f'data/oficial/{ano}.csv'
-    velhas = [r for r in csv.reader(open(p, encoding='utf8'), delimiter=';')][1:] if os.path.exists(p) else []
-    velhas = [r for r in velhas if not (r[-1] == FONTE and r[1] == str(turno))]
+    # as linhas dos outros estados ficam como estão no arquivo (texto igual)
+    velhas = open(p, encoding='utf8').read().rstrip('\n').split('\n')[1:] if os.path.exists(p) else []
+    velhas = [l for l in velhas if not (next(csv.reader([l], delimiter=';'))[-1] == FONTE and l.split(';')[1] == str(turno))]
     with open(p, 'w', encoding='utf8', newline='') as f:
+        f.write('cargo;turno;uf;candidato;partido;votos;eleito;fonte\n')
+        for l in velhas: f.write(l + '\n')
         w = csv.writer(f, delimiter=';', lineterminator='\n')
-        w.writerow(['cargo', 'turno', 'uf', 'candidato', 'partido', 'votos', 'eleito', 'fonte'])
-        for r in velhas + oficial: w.writerow(r)
+        for r in oficial: w.writerow(r)
     print(ano, len(oficial), 'linhas do estado')
