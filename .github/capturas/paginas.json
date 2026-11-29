@@ -1,13 +1,6 @@
 {
-  "pb-1945-pres": "/1945/pb/presidente",
   "br-1945-pres-uf": "/1945/br/presidente?det=uf",
-  "br-1945-pres": "/1945/br/presidente",
-  "pb-1945-sen": "/1945/pb/senador",
-  "pb-1947-gov": "/1947/pb/governador",
-  "pb-1958-sen": "/1958/pb/senador",
   "pb-1978-sen": "/1978/pb/senador",
-  "pb-1982-sen": "/1982/pb/senador",
-  "pb-1986-sen": "/1986/pb/senador",
   "pb-1990-gov-2t": "/1990/pb/governador?t=2",
-  "br-1990-gov": "/1990/br/governador"
+  "pi-1990-gov-2t": "/1990/pi/governador?t=2"
 }
