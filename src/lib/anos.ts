@@ -79,7 +79,7 @@ export const ELEICOES: Eleicao[] = [
   },
   {
     ano: 1990, titulo: 'Eleições 1990', datas: '3 de outubro e 25 de novembro',
-    cargos: 'Governador (por enquanto AC, AL, AP, BA, CE, ES, GO, MA, MG, MS, MT, PA, PI, RJ, RN, RO, RS e SP; PI só no 2º turno e metade dos municípios), Senador (BA, CE, ES, MS, PA, RN, RO e RS; MA só com parte dos municípios e ES sem 3) e Deputados (CE, MS, RN, RO e RS)', disponivel: true, rota: '/1990/sp/governador', semLocais: true, semZonas: true,
+    cargos: 'Governador (por enquanto AC, AL, AP, BA, CE, ES, GO, MA, MG, MS, MT, PA, PB, PI, RJ, RN, RO, RS e SP; PI só no 2º turno e metade dos municípios), Senador (BA, CE, ES, MS, PA, PB, RN, RO e RS; MA só com parte dos municípios e ES sem 3) e Deputados (CE, MS, RN, RO e RS)', disponivel: true, rota: '/1990/sp/governador', semLocais: true, semZonas: true,
     soCargos: ['governador', 'senador', 'deputado-federal', 'deputado-estadual'],
     fonte: 'Acervo Sigoli.TSE e TREs (por município)',
   },
@@ -90,19 +90,19 @@ export const ELEICOES: Eleicao[] = [
   },
   {
     ano: 1986, titulo: 'Eleições 1986', datas: '15 de novembro',
-    cargos: 'Governador (por enquanto BA, CE, ES, MA, MG, MS, MT, PE, RJ, RS, SE e SP), Senador (CE, MS, PE e RS) e Deputados (CE e RS)', disponivel: true, rota: '/1986/sp/governador', semLocais: true, semZonas: true, soCargos: ['governador', 'senador', 'deputado-federal', 'deputado-estadual'],
+    cargos: 'Governador (por enquanto BA, CE, ES, MA, MG, MS, MT, PB, PE, RJ, RS, SE e SP), Senador (CE, MS, PB, PE e RS) e Deputados (CE e RS)', disponivel: true, rota: '/1986/sp/governador', semLocais: true, semZonas: true, soCargos: ['governador', 'senador', 'deputado-federal', 'deputado-estadual'],
     fonte: 'Acervo Sigoli.TSE e TREs (por município)',
   },
   {
     ano: 1982, titulo: 'Eleições 1982', datas: '15 de novembro',
-    cargos: 'Governador', disponivel: true, rota: '/1982/br/governador', semLocais: true, semZonas: true, soCargos: ['governador'],
-    fonte: 'Acervo Sigoli.TSE (por município) e TSE, Dados Estatísticos de 1982 (total de cada estado)',
+    cargos: 'Governador e Senador (PB)', disponivel: true, rota: '/1982/br/governador', semLocais: true, semZonas: true, soCargos: ['governador', 'senador'],
+    fonte: 'Acervo Sigoli.TSE e TRE-PB (por município) e TSE, Dados Estatísticos de 1982 (total de cada estado)',
   },
   {
     ano: 1978, titulo: 'Eleições 1978', datas: '15 de novembro',
-    cargos: 'Senador (CE, MT, PE, RS e SP; PE por partido) e Deputados (CE e RS)', disponivel: true, rota: '/1978/sp/senador', semLocais: true, semZonas: true,
+    cargos: 'Senador (CE, MT, PB, PE, RS e SP; PE por partido) e Deputados (CE e RS)', disponivel: true, rota: '/1978/sp/senador', semLocais: true, semZonas: true,
     soCargos: ['senador', 'deputado-federal', 'deputado-estadual'],
-    fonte: 'Acervo Sigoli.TSE, TRE-CE, TRE-PE e TRE-RS (por município)',
+    fonte: 'Acervo Sigoli.TSE, TRE-CE, TRE-PB, TRE-PE e TRE-RS (por município)',
   },
   {
     ano: 1974, titulo: 'Eleições 1974', datas: '15 de novembro',
@@ -172,9 +172,9 @@ export const ELEICOES: Eleicao[] = [
   },
   {
     ano: 1945, titulo: 'Eleição Presidencial de 1945', datas: '2 de dezembro',
-    cargos: 'Presidente (só por estado; inclui os territórios de 1943–1946)', disponivel: true, rota: '/1945/br/presidente',
-    soCargos: ['presidente'], soEstados: true, semLocais: true, semZonas: true,
-    fonte: 'Planilha "Eleições Presidenciais por Estado (1881-1930)" do acervo Sigoli.TSE (votos por estado)',
+    cargos: 'Presidente (por estado, inclui os territórios de 1943–1946; por município só a Paraíba, TRE-PB) e Senador (Paraíba, por município)', disponivel: true, rota: '/1945/br/presidente?det=uf',
+    soCargos: ['presidente', 'senador'], semLocais: true, semZonas: true,
+    fonte: 'Planilha "Eleições Presidenciais por Estado (1881-1930)" do acervo Sigoli.TSE (votos por estado) e TRE-PB, Sistema de Histórico de Eleições (Paraíba por município)',
   },
   {
     ano: 1930, titulo: 'Eleição Presidencial de 1930', datas: '1º de março',

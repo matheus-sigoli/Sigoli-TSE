@@ -83,6 +83,11 @@ for arq in sorted(glob.glob('data/oficial/*.csv')):
         for m in d['mun'].values(): m['c'] = [m['c'][i] for i in ordem]
         tc = [tc[i] for i in ordem]
         velho = d['total']['t']
+        # Brasil com só alguns estados por município (1945: só a PB): os totais dos municípios não são os do país
+        if uf == 'br' and not so_conserto and velho[3] and abs(velho[3] - sum(tc)) > 0.1 * sum(tc):
+            velho = [0, sum(tc), 0, sum(tc), 0, 0]
+            if rs[0].get('fonte') and rs[0]['fonte'] not in d.get('fonte', ''):
+                d['fonte'] = f"{rs[0]['fonte']}; por município: {d.get('fonte', '')}" if d.get('fonte') else rs[0]['fonte']
         tt = [x if x is not None else (velho[i] if i < len(velho) else 0) for i, x in enumerate(t)]; tt[3] = sum(tc)
         if not tt[1] and (tt[4] or tt[5]): tt[1] = tt[3] + tt[4] + tt[5]
         if tt[0] and tt[1] and not tt[2]: tt[2] = tt[0] - tt[1]
