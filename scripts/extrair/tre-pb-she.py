@@ -54,6 +54,7 @@ for arq in sorted(glob.glob('data/tre/fontes/pb-she/*.json')):
         for r in x['estado']:
             if so_mun: break
             if r[0] in TOTAIS or r[0].startswith('Votos'): continue
+            if num(r[2]) == 0: continue  # sem voto (ex.: 1978, o senador eleito pela Assembleia)
             n = nome_de(r[0]); p = partido(n, r[1])
             if r[3].startswith('Eleito'): eleitos[(cargo, '_' + chave(n), turno)] = 'S'
             oficial.append((cargo, turno, 'pb', n, p, num(r[2]), 'S' if r[3].startswith('Eleito') else '', FONTE))
