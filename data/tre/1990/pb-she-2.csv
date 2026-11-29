@@ -1,0 +1,1198 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+governador;2;2500106;_WILSONBRAGA;Wilson Braga;PDT;1747;
+governador;2;2500106;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;1725;S
+governador;2;2500106;#nulos;;;171;
+governador;2;2500106;#brancos;;;66;
+governador;2;2500106;#comparecimento;;;3709;
+governador;2;2500106;#eleitorado;;;5019;
+governador;2;2500106;#abstencao;;;1310;
+governador;2;2500205;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;1749;S
+governador;2;2500205;_WILSONBRAGA;Wilson Braga;PDT;1452;
+governador;2;2500205;#nulos;;;46;
+governador;2;2500205;#brancos;;;65;
+governador;2;2500205;#comparecimento;;;3312;
+governador;2;2500205;#eleitorado;;;4547;
+governador;2;2500205;#abstencao;;;1235;
+governador;2;2500304;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;7476;S
+governador;2;2500304;_WILSONBRAGA;Wilson Braga;PDT;4870;
+governador;2;2500304;#nulos;;;1197;
+governador;2;2500304;#brancos;;;440;
+governador;2;2500304;#comparecimento;;;13983;
+governador;2;2500304;#eleitorado;;;18616;
+governador;2;2500304;#abstencao;;;4633;
+governador;2;2500403;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;5501;S
+governador;2;2500403;_WILSONBRAGA;Wilson Braga;PDT;2421;
+governador;2;2500403;#nulos;;;739;
+governador;2;2500403;#brancos;;;272;
+governador;2;2500403;#comparecimento;;;8933;
+governador;2;2500403;#eleitorado;;;12129;
+governador;2;2500403;#abstencao;;;3196;
+governador;2;2500502;_WILSONBRAGA;Wilson Braga;PDT;2651;
+governador;2;2500502;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;2563;S
+governador;2;2500502;#nulos;;;353;
+governador;2;2500502;#brancos;;;98;
+governador;2;2500502;#comparecimento;;;5665;
+governador;2;2500502;#eleitorado;;;7379;
+governador;2;2500502;#abstencao;;;1714;
+governador;2;2500601;_WILSONBRAGA;Wilson Braga;PDT;2595;
+governador;2;2500601;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;1933;S
+governador;2;2500601;#nulos;;;553;
+governador;2;2500601;#brancos;;;252;
+governador;2;2500601;#comparecimento;;;5333;
+governador;2;2500601;#eleitorado;;;7519;
+governador;2;2500601;#abstencao;;;2186;
+governador;2;2500809;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;2691;S
+governador;2;2500809;_WILSONBRAGA;Wilson Braga;PDT;2624;
+governador;2;2500809;#nulos;;;287;
+governador;2;2500809;#brancos;;;225;
+governador;2;2500809;#comparecimento;;;5827;
+governador;2;2500809;#eleitorado;;;8305;
+governador;2;2500809;#abstencao;;;2478;
+governador;2;2500908;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;2457;S
+governador;2;2500908;_WILSONBRAGA;Wilson Braga;PDT;2226;
+governador;2;2500908;#nulos;;;121;
+governador;2;2500908;#brancos;;;133;
+governador;2;2500908;#comparecimento;;;4937;
+governador;2;2500908;#eleitorado;;;6454;
+governador;2;2500908;#abstencao;;;1517;
+governador;2;2501005;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;4659;S
+governador;2;2501005;_WILSONBRAGA;Wilson Braga;PDT;3345;
+governador;2;2501005;#nulos;;;464;
+governador;2;2501005;#brancos;;;149;
+governador;2;2501005;#comparecimento;;;8617;
+governador;2;2501005;#eleitorado;;;11722;
+governador;2;2501005;#abstencao;;;3105;
+governador;2;2501104;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;5032;S
+governador;2;2501104;_WILSONBRAGA;Wilson Braga;PDT;4729;
+governador;2;2501104;#nulos;;;1290;
+governador;2;2501104;#brancos;;;219;
+governador;2;2501104;#comparecimento;;;11270;
+governador;2;2501104;#eleitorado;;;14600;
+governador;2;2501104;#abstencao;;;3330;
+governador;2;2501203;_WILSONBRAGA;Wilson Braga;PDT;1401;
+governador;2;2501203;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;1301;S
+governador;2;2501203;#nulos;;;294;
+governador;2;2501203;#brancos;;;89;
+governador;2;2501203;#comparecimento;;;3085;
+governador;2;2501203;#eleitorado;;;4155;
+governador;2;2501203;#abstencao;;;1070;
+governador;2;2501302;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;6467;S
+governador;2;2501302;_WILSONBRAGA;Wilson Braga;PDT;3926;
+governador;2;2501302;#nulos;;;639;
+governador;2;2501302;#brancos;;;290;
+governador;2;2501302;#comparecimento;;;11322;
+governador;2;2501302;#eleitorado;;;16154;
+governador;2;2501302;#abstencao;;;4832;
+governador;2;2501401;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;896;S
+governador;2;2501401;_WILSONBRAGA;Wilson Braga;PDT;731;
+governador;2;2501401;#nulos;;;180;
+governador;2;2501401;#brancos;;;47;
+governador;2;2501401;#comparecimento;;;1854;
+governador;2;2501401;#eleitorado;;;2579;
+governador;2;2501401;#abstencao;;;725;
+governador;2;2501500;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;4479;S
+governador;2;2501500;_WILSONBRAGA;Wilson Braga;PDT;3479;
+governador;2;2501500;#nulos;;;927;
+governador;2;2501500;#brancos;;;383;
+governador;2;2501500;#comparecimento;;;9268;
+governador;2;2501500;#eleitorado;;;12666;
+governador;2;2501500;#abstencao;;;3398;
+governador;2;2501609;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;4100;S
+governador;2;2501609;_WILSONBRAGA;Wilson Braga;PDT;2313;
+governador;2;2501609;#nulos;;;210;
+governador;2;2501609;#brancos;;;119;
+governador;2;2501609;#comparecimento;;;6742;
+governador;2;2501609;#eleitorado;;;8746;
+governador;2;2501609;#abstencao;;;2004;
+governador;2;2501708;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;1678;S
+governador;2;2501708;_WILSONBRAGA;Wilson Braga;PDT;467;
+governador;2;2501708;#nulos;;;96;
+governador;2;2501708;#brancos;;;42;
+governador;2;2501708;#comparecimento;;;2283;
+governador;2;2501708;#eleitorado;;;2901;
+governador;2;2501708;#abstencao;;;618;
+governador;2;2501807;_WILSONBRAGA;Wilson Braga;PDT;18065;
+governador;2;2501807;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;10527;S
+governador;2;2501807;#nulos;;;3356;
+governador;2;2501807;#brancos;;;796;
+governador;2;2501807;#comparecimento;;;32744;
+governador;2;2501807;#eleitorado;;;38935;
+governador;2;2501807;#abstencao;;;6191;
+governador;2;2501906;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;3794;S
+governador;2;2501906;_WILSONBRAGA;Wilson Braga;PDT;3274;
+governador;2;2501906;#nulos;;;351;
+governador;2;2501906;#brancos;;;176;
+governador;2;2501906;#comparecimento;;;7595;
+governador;2;2501906;#eleitorado;;;10452;
+governador;2;2501906;#abstencao;;;2857;
+governador;2;2502003;_WILSONBRAGA;Wilson Braga;PDT;2427;
+governador;2;2502003;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;1182;S
+governador;2;2502003;#nulos;;;81;
+governador;2;2502003;#brancos;;;80;
+governador;2;2502003;#comparecimento;;;3770;
+governador;2;2502003;#eleitorado;;;5131;
+governador;2;2502003;#abstencao;;;1361;
+governador;2;2502102;_WILSONBRAGA;Wilson Braga;PDT;1988;
+governador;2;2502102;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;999;S
+governador;2;2502102;#nulos;;;59;
+governador;2;2502102;#brancos;;;84;
+governador;2;2502102;#comparecimento;;;3130;
+governador;2;2502102;#eleitorado;;;4277;
+governador;2;2502102;#abstencao;;;1147;
+governador;2;2502201;_WILSONBRAGA;Wilson Braga;PDT;1080;
+governador;2;2502201;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;306;S
+governador;2;2502201;#nulos;;;52;
+governador;2;2502201;#brancos;;;26;
+governador;2;2502201;#comparecimento;;;1464;
+governador;2;2502201;#eleitorado;;;1934;
+governador;2;2502201;#abstencao;;;470;
+governador;2;2502300;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;1580;S
+governador;2;2502300;_WILSONBRAGA;Wilson Braga;PDT;1285;
+governador;2;2502300;#nulos;;;88;
+governador;2;2502300;#brancos;;;50;
+governador;2;2502300;#comparecimento;;;3003;
+governador;2;2502300;#eleitorado;;;3993;
+governador;2;2502300;#abstencao;;;990;
+governador;2;2502409;_WILSONBRAGA;Wilson Braga;PDT;2447;
+governador;2;2502409;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;1269;S
+governador;2;2502409;#nulos;;;127;
+governador;2;2502409;#brancos;;;90;
+governador;2;2502409;#comparecimento;;;3933;
+governador;2;2502409;#eleitorado;;;5471;
+governador;2;2502409;#abstencao;;;1538;
+governador;2;2502508;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;8988;S
+governador;2;2502508;_WILSONBRAGA;Wilson Braga;PDT;6305;
+governador;2;2502508;#nulos;;;603;
+governador;2;2502508;#brancos;;;261;
+governador;2;2502508;#comparecimento;;;16157;
+governador;2;2502508;#eleitorado;;;20060;
+governador;2;2502508;#abstencao;;;3903;
+governador;2;2502607;_WILSONBRAGA;Wilson Braga;PDT;2062;
+governador;2;2502607;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;1020;S
+governador;2;2502607;#nulos;;;73;
+governador;2;2502607;#brancos;;;110;
+governador;2;2502607;#comparecimento;;;3265;
+governador;2;2502607;#eleitorado;;;4662;
+governador;2;2502607;#abstencao;;;1397;
+governador;2;2502706;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;1157;S
+governador;2;2502706;_WILSONBRAGA;Wilson Braga;PDT;1077;
+governador;2;2502706;#nulos;;;204;
+governador;2;2502706;#brancos;;;119;
+governador;2;2502706;#comparecimento;;;2557;
+governador;2;2502706;#eleitorado;;;3475;
+governador;2;2502706;#abstencao;;;918;
+governador;2;2502805;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;2910;S
+governador;2;2502805;_WILSONBRAGA;Wilson Braga;PDT;2848;
+governador;2;2502805;#nulos;;;243;
+governador;2;2502805;#brancos;;;142;
+governador;2;2502805;#comparecimento;;;6143;
+governador;2;2502805;#eleitorado;;;7841;
+governador;2;2502805;#abstencao;;;1698;
+governador;2;2502904;_WILSONBRAGA;Wilson Braga;PDT;2062;
+governador;2;2502904;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;1408;S
+governador;2;2502904;#nulos;;;94;
+governador;2;2502904;#brancos;;;62;
+governador;2;2502904;#comparecimento;;;3626;
+governador;2;2502904;#eleitorado;;;5097;
+governador;2;2502904;#abstencao;;;1471;
+governador;2;2503001;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;2971;S
+governador;2;2503001;_WILSONBRAGA;Wilson Braga;PDT;1223;
+governador;2;2503001;#nulos;;;579;
+governador;2;2503001;#brancos;;;291;
+governador;2;2503001;#comparecimento;;;5064;
+governador;2;2503001;#eleitorado;;;7419;
+governador;2;2503001;#abstencao;;;2355;
+governador;2;2503100;_WILSONBRAGA;Wilson Braga;PDT;2047;
+governador;2;2503100;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;1725;S
+governador;2;2503100;#nulos;;;75;
+governador;2;2503100;#brancos;;;31;
+governador;2;2503100;#comparecimento;;;3878;
+governador;2;2503100;#eleitorado;;;4870;
+governador;2;2503100;#abstencao;;;992;
+governador;2;2503209;_WILSONBRAGA;Wilson Braga;PDT;7808;
+governador;2;2503209;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;3349;S
+governador;2;2503209;#nulos;;;1233;
+governador;2;2503209;#brancos;;;261;
+governador;2;2503209;#comparecimento;;;12651;
+governador;2;2503209;#eleitorado;;;15329;
+governador;2;2503209;#abstencao;;;2678;
+governador;2;2503308;_WILSONBRAGA;Wilson Braga;PDT;2382;
+governador;2;2503308;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;1392;S
+governador;2;2503308;#nulos;;;107;
+governador;2;2503308;#brancos;;;46;
+governador;2;2503308;#comparecimento;;;3927;
+governador;2;2503308;#eleitorado;;;5493;
+governador;2;2503308;#abstencao;;;1566;
+governador;2;2503407;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;1548;S
+governador;2;2503407;_WILSONBRAGA;Wilson Braga;PDT;544;
+governador;2;2503407;#nulos;;;145;
+governador;2;2503407;#brancos;;;72;
+governador;2;2503407;#comparecimento;;;2309;
+governador;2;2503407;#eleitorado;;;3386;
+governador;2;2503407;#abstencao;;;1077;
+governador;2;2503506;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;3371;S
+governador;2;2503506;_WILSONBRAGA;Wilson Braga;PDT;3061;
+governador;2;2503506;#nulos;;;264;
+governador;2;2503506;#brancos;;;149;
+governador;2;2503506;#comparecimento;;;6845;
+governador;2;2503506;#eleitorado;;;9536;
+governador;2;2503506;#abstencao;;;2691;
+governador;2;2503605;_WILSONBRAGA;Wilson Braga;PDT;3190;
+governador;2;2503605;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;2359;S
+governador;2;2503605;#nulos;;;222;
+governador;2;2503605;#brancos;;;136;
+governador;2;2503605;#comparecimento;;;5907;
+governador;2;2503605;#eleitorado;;;8216;
+governador;2;2503605;#abstencao;;;2309;
+governador;2;2503704;_WILSONBRAGA;Wilson Braga;PDT;10878;
+governador;2;2503704;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;9387;S
+governador;2;2503704;#nulos;;;1394;
+governador;2;2503704;#brancos;;;390;
+governador;2;2503704;#comparecimento;;;22049;
+governador;2;2503704;#eleitorado;;;29631;
+governador;2;2503704;#abstencao;;;7582;
+governador;2;2503803;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;1697;S
+governador;2;2503803;_WILSONBRAGA;Wilson Braga;PDT;1362;
+governador;2;2503803;#nulos;;;157;
+governador;2;2503803;#brancos;;;67;
+governador;2;2503803;#comparecimento;;;3283;
+governador;2;2503803;#eleitorado;;;4731;
+governador;2;2503803;#abstencao;;;1448;
+governador;2;2503902;_WILSONBRAGA;Wilson Braga;PDT;1662;
+governador;2;2503902;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;1205;S
+governador;2;2503902;#nulos;;;99;
+governador;2;2503902;#brancos;;;39;
+governador;2;2503902;#comparecimento;;;3005;
+governador;2;2503902;#eleitorado;;;3934;
+governador;2;2503902;#abstencao;;;929;
+governador;2;2504009;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;106735;S
+governador;2;2504009;_WILSONBRAGA;Wilson Braga;PDT;22116;
+governador;2;2504009;#nulos;;;7998;
+governador;2;2504009;#brancos;;;2373;
+governador;2;2504009;#comparecimento;;;139222;
+governador;2;2504009;#eleitorado;;;160502;
+governador;2;2504009;#abstencao;;;21280;
+governador;2;2504108;_WILSONBRAGA;Wilson Braga;PDT;736;
+governador;2;2504108;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;379;S
+governador;2;2504108;#nulos;;;21;
+governador;2;2504108;#brancos;;;18;
+governador;2;2504108;#comparecimento;;;1154;
+governador;2;2504108;#eleitorado;;;1564;
+governador;2;2504108;#abstencao;;;410;
+governador;2;2504207;_WILSONBRAGA;Wilson Braga;PDT;1510;
+governador;2;2504207;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;1371;S
+governador;2;2504207;#nulos;;;65;
+governador;2;2504207;#brancos;;;53;
+governador;2;2504207;#comparecimento;;;2999;
+governador;2;2504207;#eleitorado;;;4111;
+governador;2;2504207;#abstencao;;;1112;
+governador;2;2504306;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;6331;S
+governador;2;2504306;_WILSONBRAGA;Wilson Braga;PDT;4737;
+governador;2;2504306;#nulos;;;328;
+governador;2;2504306;#brancos;;;177;
+governador;2;2504306;#comparecimento;;;11573;
+governador;2;2504306;#eleitorado;;;14377;
+governador;2;2504306;#abstencao;;;2804;
+governador;2;2504405;_WILSONBRAGA;Wilson Braga;PDT;7692;
+governador;2;2504405;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;2613;S
+governador;2;2504405;#nulos;;;189;
+governador;2;2504405;#brancos;;;187;
+governador;2;2504405;#comparecimento;;;10681;
+governador;2;2504405;#eleitorado;;;13663;
+governador;2;2504405;#abstencao;;;2982;
+governador;2;2504504;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;2764;S
+governador;2;2504504;_WILSONBRAGA;Wilson Braga;PDT;1323;
+governador;2;2504504;#nulos;;;151;
+governador;2;2504504;#brancos;;;77;
+governador;2;2504504;#comparecimento;;;4315;
+governador;2;2504504;#eleitorado;;;5790;
+governador;2;2504504;#abstencao;;;1475;
+governador;2;2504603;_WILSONBRAGA;Wilson Braga;PDT;2782;
+governador;2;2504603;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;1565;S
+governador;2;2504603;#nulos;;;465;
+governador;2;2504603;#brancos;;;189;
+governador;2;2504603;#comparecimento;;;5001;
+governador;2;2504603;#eleitorado;;;7318;
+governador;2;2504603;#abstencao;;;2317;
+governador;2;2504702;_WILSONBRAGA;Wilson Braga;PDT;1417;
+governador;2;2504702;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;908;S
+governador;2;2504702;#nulos;;;71;
+governador;2;2504702;#brancos;;;42;
+governador;2;2504702;#comparecimento;;;2438;
+governador;2;2504702;#eleitorado;;;3425;
+governador;2;2504702;#abstencao;;;987;
+governador;2;2504801;_WILSONBRAGA;Wilson Braga;PDT;4134;
+governador;2;2504801;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;1990;S
+governador;2;2504801;#nulos;;;240;
+governador;2;2504801;#brancos;;;120;
+governador;2;2504801;#comparecimento;;;6484;
+governador;2;2504801;#eleitorado;;;9459;
+governador;2;2504801;#abstencao;;;2975;
+governador;2;2504900;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;3198;S
+governador;2;2504900;_WILSONBRAGA;Wilson Braga;PDT;2637;
+governador;2;2504900;#nulos;;;645;
+governador;2;2504900;#brancos;;;280;
+governador;2;2504900;#comparecimento;;;6760;
+governador;2;2504900;#eleitorado;;;8974;
+governador;2;2504900;#abstencao;;;2214;
+governador;2;2505006;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;2101;S
+governador;2;2505006;_WILSONBRAGA;Wilson Braga;PDT;795;
+governador;2;2505006;#nulos;;;140;
+governador;2;2505006;#brancos;;;68;
+governador;2;2505006;#comparecimento;;;3104;
+governador;2;2505006;#eleitorado;;;4246;
+governador;2;2505006;#abstencao;;;1142;
+governador;2;2505105;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;5502;S
+governador;2;2505105;_WILSONBRAGA;Wilson Braga;PDT;4338;
+governador;2;2505105;#nulos;;;377;
+governador;2;2505105;#brancos;;;102;
+governador;2;2505105;#comparecimento;;;10319;
+governador;2;2505105;#eleitorado;;;12735;
+governador;2;2505105;#abstencao;;;2416;
+governador;2;2505204;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;1411;S
+governador;2;2505204;_WILSONBRAGA;Wilson Braga;PDT;1090;
+governador;2;2505204;#nulos;;;191;
+governador;2;2505204;#brancos;;;103;
+governador;2;2505204;#comparecimento;;;2795;
+governador;2;2505204;#eleitorado;;;3974;
+governador;2;2505204;#abstencao;;;1179;
+governador;2;2505303;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;858;S
+governador;2;2505303;_WILSONBRAGA;Wilson Braga;PDT;406;
+governador;2;2505303;#nulos;;;45;
+governador;2;2505303;#brancos;;;46;
+governador;2;2505303;#comparecimento;;;1355;
+governador;2;2505303;#eleitorado;;;1813;
+governador;2;2505303;#abstencao;;;458;
+governador;2;2505402;_WILSONBRAGA;Wilson Braga;PDT;3421;
+governador;2;2505402;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;1667;S
+governador;2;2505402;#nulos;;;201;
+governador;2;2505402;#brancos;;;151;
+governador;2;2505402;#comparecimento;;;5440;
+governador;2;2505402;#eleitorado;;;7818;
+governador;2;2505402;#abstencao;;;2378;
+governador;2;2505501;_WILSONBRAGA;Wilson Braga;PDT;964;
+governador;2;2505501;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;357;S
+governador;2;2505501;#nulos;;;49;
+governador;2;2505501;#brancos;;;16;
+governador;2;2505501;#comparecimento;;;1386;
+governador;2;2505501;#eleitorado;;;1977;
+governador;2;2505501;#abstencao;;;591;
+governador;2;2505600;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;1702;S
+governador;2;2505600;_WILSONBRAGA;Wilson Braga;PDT;1227;
+governador;2;2505600;#nulos;;;52;
+governador;2;2505600;#brancos;;;65;
+governador;2;2505600;#comparecimento;;;3046;
+governador;2;2505600;#eleitorado;;;4264;
+governador;2;2505600;#abstencao;;;1218;
+governador;2;2505709;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;2127;S
+governador;2;2505709;_WILSONBRAGA;Wilson Braga;PDT;1958;
+governador;2;2505709;#nulos;;;191;
+governador;2;2505709;#brancos;;;89;
+governador;2;2505709;#comparecimento;;;4365;
+governador;2;2505709;#eleitorado;;;5818;
+governador;2;2505709;#abstencao;;;1453;
+governador;2;2505808;_WILSONBRAGA;Wilson Braga;PDT;1603;
+governador;2;2505808;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;1566;S
+governador;2;2505808;#nulos;;;167;
+governador;2;2505808;#brancos;;;113;
+governador;2;2505808;#comparecimento;;;3449;
+governador;2;2505808;#eleitorado;;;4998;
+governador;2;2505808;#abstencao;;;1549;
+governador;2;2505907;_WILSONBRAGA;Wilson Braga;PDT;784;
+governador;2;2505907;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;493;S
+governador;2;2505907;#nulos;;;63;
+governador;2;2505907;#brancos;;;33;
+governador;2;2505907;#comparecimento;;;1373;
+governador;2;2505907;#eleitorado;;;1962;
+governador;2;2505907;#abstencao;;;589;
+governador;2;2506004;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;6599;S
+governador;2;2506004;_WILSONBRAGA;Wilson Braga;PDT;4673;
+governador;2;2506004;#nulos;;;764;
+governador;2;2506004;#brancos;;;241;
+governador;2;2506004;#comparecimento;;;12277;
+governador;2;2506004;#eleitorado;;;15394;
+governador;2;2506004;#abstencao;;;3117;
+governador;2;2506103;_WILSONBRAGA;Wilson Braga;PDT;2837;
+governador;2;2506103;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;2803;S
+governador;2;2506103;#nulos;;;264;
+governador;2;2506103;#brancos;;;153;
+governador;2;2506103;#comparecimento;;;6057;
+governador;2;2506103;#eleitorado;;;8088;
+governador;2;2506103;#abstencao;;;2031;
+governador;2;2506202;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;1259;S
+governador;2;2506202;_WILSONBRAGA;Wilson Braga;PDT;622;
+governador;2;2506202;#nulos;;;63;
+governador;2;2506202;#brancos;;;26;
+governador;2;2506202;#comparecimento;;;1970;
+governador;2;2506202;#eleitorado;;;2408;
+governador;2;2506202;#abstencao;;;438;
+governador;2;2506301;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;10833;S
+governador;2;2506301;_WILSONBRAGA;Wilson Braga;PDT;8446;
+governador;2;2506301;#nulos;;;1577;
+governador;2;2506301;#brancos;;;562;
+governador;2;2506301;#comparecimento;;;21418;
+governador;2;2506301;#eleitorado;;;28346;
+governador;2;2506301;#abstencao;;;6928;
+governador;2;2506400;_WILSONBRAGA;Wilson Braga;PDT;2512;
+governador;2;2506400;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;2451;S
+governador;2;2506400;#nulos;;;337;
+governador;2;2506400;#brancos;;;123;
+governador;2;2506400;#comparecimento;;;5423;
+governador;2;2506400;#eleitorado;;;6844;
+governador;2;2506400;#abstencao;;;1421;
+governador;2;2506509;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;1581;S
+governador;2;2506509;_WILSONBRAGA;Wilson Braga;PDT;1106;
+governador;2;2506509;#nulos;;;163;
+governador;2;2506509;#brancos;;;43;
+governador;2;2506509;#comparecimento;;;2893;
+governador;2;2506509;#eleitorado;;;3972;
+governador;2;2506509;#abstencao;;;1079;
+governador;2;2506608;_WILSONBRAGA;Wilson Braga;PDT;2336;
+governador;2;2506608;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;1103;S
+governador;2;2506608;#nulos;;;70;
+governador;2;2506608;#brancos;;;61;
+governador;2;2506608;#comparecimento;;;3570;
+governador;2;2506608;#eleitorado;;;4940;
+governador;2;2506608;#abstencao;;;1370;
+governador;2;2506707;_WILSONBRAGA;Wilson Braga;PDT;1880;
+governador;2;2506707;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;1795;S
+governador;2;2506707;#nulos;;;251;
+governador;2;2506707;#brancos;;;155;
+governador;2;2506707;#comparecimento;;;4081;
+governador;2;2506707;#eleitorado;;;6098;
+governador;2;2506707;#abstencao;;;2017;
+governador;2;2506806;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;5071;S
+governador;2;2506806;_WILSONBRAGA;Wilson Braga;PDT;2514;
+governador;2;2506806;#nulos;;;504;
+governador;2;2506806;#brancos;;;175;
+governador;2;2506806;#comparecimento;;;8264;
+governador;2;2506806;#eleitorado;;;10889;
+governador;2;2506806;#abstencao;;;2625;
+governador;2;2506905;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;6825;S
+governador;2;2506905;_WILSONBRAGA;Wilson Braga;PDT;4537;
+governador;2;2506905;#nulos;;;897;
+governador;2;2506905;#brancos;;;350;
+governador;2;2506905;#comparecimento;;;12609;
+governador;2;2506905;#eleitorado;;;16912;
+governador;2;2506905;#abstencao;;;4303;
+governador;2;2507002;_WILSONBRAGA;Wilson Braga;PDT;4098;
+governador;2;2507002;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;3327;S
+governador;2;2507002;#nulos;;;222;
+governador;2;2507002;#brancos;;;165;
+governador;2;2507002;#comparecimento;;;7812;
+governador;2;2507002;#eleitorado;;;10507;
+governador;2;2507002;#abstencao;;;2695;
+governador;2;2507101;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;3127;S
+governador;2;2507101;_WILSONBRAGA;Wilson Braga;PDT;2404;
+governador;2;2507101;#nulos;;;255;
+governador;2;2507101;#brancos;;;181;
+governador;2;2507101;#comparecimento;;;5967;
+governador;2;2507101;#eleitorado;;;8189;
+governador;2;2507101;#abstencao;;;2222;
+governador;2;2507200;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;2483;S
+governador;2;2507200;_WILSONBRAGA;Wilson Braga;PDT;1595;
+governador;2;2507200;#nulos;;;141;
+governador;2;2507200;#brancos;;;69;
+governador;2;2507200;#comparecimento;;;4288;
+governador;2;2507200;#eleitorado;;;5443;
+governador;2;2507200;#abstencao;;;1155;
+governador;2;2507309;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;4475;S
+governador;2;2507309;_WILSONBRAGA;Wilson Braga;PDT;2259;
+governador;2;2507309;#nulos;;;396;
+governador;2;2507309;#brancos;;;147;
+governador;2;2507309;#comparecimento;;;7277;
+governador;2;2507309;#eleitorado;;;10154;
+governador;2;2507309;#abstencao;;;2877;
+governador;2;2507408;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;2494;S
+governador;2;2507408;_WILSONBRAGA;Wilson Braga;PDT;2474;
+governador;2;2507408;#nulos;;;74;
+governador;2;2507408;#brancos;;;64;
+governador;2;2507408;#comparecimento;;;5106;
+governador;2;2507408;#eleitorado;;;6699;
+governador;2;2507408;#abstencao;;;1593;
+governador;2;2507507;_WILSONBRAGA;Wilson Braga;PDT;101320;
+governador;2;2507507;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;77707;S
+governador;2;2507507;#nulos;;;23048;
+governador;2;2507507;#brancos;;;2682;
+governador;2;2507507;#comparecimento;;;204757;
+governador;2;2507507;#eleitorado;;;235847;
+governador;2;2507507;#abstencao;;;31090;
+governador;2;2507606;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;1884;S
+governador;2;2507606;_WILSONBRAGA;Wilson Braga;PDT;1374;
+governador;2;2507606;#nulos;;;293;
+governador;2;2507606;#brancos;;;112;
+governador;2;2507606;#comparecimento;;;3663;
+governador;2;2507606;#eleitorado;;;4701;
+governador;2;2507606;#abstencao;;;1038;
+governador;2;2507705;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;4390;S
+governador;2;2507705;_WILSONBRAGA;Wilson Braga;PDT;2396;
+governador;2;2507705;#nulos;;;327;
+governador;2;2507705;#brancos;;;112;
+governador;2;2507705;#comparecimento;;;7225;
+governador;2;2507705;#eleitorado;;;9315;
+governador;2;2507705;#abstencao;;;2090;
+governador;2;2507804;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;1801;S
+governador;2;2507804;_WILSONBRAGA;Wilson Braga;PDT;937;
+governador;2;2507804;#nulos;;;179;
+governador;2;2507804;#brancos;;;70;
+governador;2;2507804;#comparecimento;;;2987;
+governador;2;2507804;#eleitorado;;;3811;
+governador;2;2507804;#abstencao;;;824;
+governador;2;2507903;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;2031;S
+governador;2;2507903;_WILSONBRAGA;Wilson Braga;PDT;1600;
+governador;2;2507903;#nulos;;;265;
+governador;2;2507903;#brancos;;;109;
+governador;2;2507903;#comparecimento;;;4005;
+governador;2;2507903;#eleitorado;;;6092;
+governador;2;2507903;#abstencao;;;2087;
+governador;2;2508000;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;2462;S
+governador;2;2508000;_WILSONBRAGA;Wilson Braga;PDT;1444;
+governador;2;2508000;#nulos;;;123;
+governador;2;2508000;#brancos;;;78;
+governador;2;2508000;#comparecimento;;;4107;
+governador;2;2508000;#eleitorado;;;5386;
+governador;2;2508000;#abstencao;;;1279;
+governador;2;2508109;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;1540;S
+governador;2;2508109;_WILSONBRAGA;Wilson Braga;PDT;877;
+governador;2;2508109;#nulos;;;104;
+governador;2;2508109;#brancos;;;67;
+governador;2;2508109;#comparecimento;;;2588;
+governador;2;2508109;#eleitorado;;;3914;
+governador;2;2508109;#abstencao;;;1326;
+governador;2;2508208;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;2223;S
+governador;2;2508208;_WILSONBRAGA;Wilson Braga;PDT;1230;
+governador;2;2508208;#nulos;;;114;
+governador;2;2508208;#brancos;;;74;
+governador;2;2508208;#comparecimento;;;3641;
+governador;2;2508208;#eleitorado;;;4958;
+governador;2;2508208;#abstencao;;;1317;
+governador;2;2508307;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;7359;S
+governador;2;2508307;_WILSONBRAGA;Wilson Braga;PDT;2157;
+governador;2;2508307;#nulos;;;645;
+governador;2;2508307;#brancos;;;227;
+governador;2;2508307;#comparecimento;;;10388;
+governador;2;2508307;#eleitorado;;;12695;
+governador;2;2508307;#abstencao;;;2307;
+governador;2;2508406;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;1007;S
+governador;2;2508406;_WILSONBRAGA;Wilson Braga;PDT;928;
+governador;2;2508406;#nulos;;;55;
+governador;2;2508406;#brancos;;;42;
+governador;2;2508406;#comparecimento;;;2032;
+governador;2;2508406;#eleitorado;;;2921;
+governador;2;2508406;#abstencao;;;889;
+governador;2;2508505;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;1470;S
+governador;2;2508505;_WILSONBRAGA;Wilson Braga;PDT;1393;
+governador;2;2508505;#nulos;;;200;
+governador;2;2508505;#brancos;;;55;
+governador;2;2508505;#comparecimento;;;3118;
+governador;2;2508505;#eleitorado;;;4076;
+governador;2;2508505;#abstencao;;;958;
+governador;2;2508604;_WILSONBRAGA;Wilson Braga;PDT;1570;
+governador;2;2508604;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;1341;S
+governador;2;2508604;#nulos;;;296;
+governador;2;2508604;#brancos;;;114;
+governador;2;2508604;#comparecimento;;;3321;
+governador;2;2508604;#eleitorado;;;4735;
+governador;2;2508604;#abstencao;;;1414;
+governador;2;2508703;_WILSONBRAGA;Wilson Braga;PDT;1667;
+governador;2;2508703;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;616;S
+governador;2;2508703;#nulos;;;51;
+governador;2;2508703;#brancos;;;32;
+governador;2;2508703;#comparecimento;;;2366;
+governador;2;2508703;#eleitorado;;;3207;
+governador;2;2508703;#abstencao;;;841;
+governador;2;2508802;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;2288;S
+governador;2;2508802;_WILSONBRAGA;Wilson Braga;PDT;863;
+governador;2;2508802;#nulos;;;273;
+governador;2;2508802;#brancos;;;116;
+governador;2;2508802;#comparecimento;;;3540;
+governador;2;2508802;#eleitorado;;;4895;
+governador;2;2508802;#abstencao;;;1355;
+governador;2;2508901;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;9560;S
+governador;2;2508901;_WILSONBRAGA;Wilson Braga;PDT;7291;
+governador;2;2508901;#nulos;;;2014;
+governador;2;2508901;#brancos;;;683;
+governador;2;2508901;#comparecimento;;;19548;
+governador;2;2508901;#eleitorado;;;26840;
+governador;2;2508901;#abstencao;;;7292;
+governador;2;2509008;_WILSONBRAGA;Wilson Braga;PDT;3101;
+governador;2;2509008;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;1536;S
+governador;2;2509008;#nulos;;;115;
+governador;2;2509008;#brancos;;;38;
+governador;2;2509008;#comparecimento;;;4790;
+governador;2;2509008;#eleitorado;;;6097;
+governador;2;2509008;#abstencao;;;1307;
+governador;2;2509107;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;3858;S
+governador;2;2509107;_WILSONBRAGA;Wilson Braga;PDT;3674;
+governador;2;2509107;#nulos;;;396;
+governador;2;2509107;#brancos;;;162;
+governador;2;2509107;#comparecimento;;;8090;
+governador;2;2509107;#eleitorado;;;11515;
+governador;2;2509107;#abstencao;;;3425;
+governador;2;2509206;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;3323;S
+governador;2;2509206;_WILSONBRAGA;Wilson Braga;PDT;2180;
+governador;2;2509206;#nulos;;;373;
+governador;2;2509206;#brancos;;;373;
+governador;2;2509206;#comparecimento;;;6249;
+governador;2;2509206;#eleitorado;;;8055;
+governador;2;2509206;#abstencao;;;1806;
+governador;2;2509305;_WILSONBRAGA;Wilson Braga;PDT;1595;
+governador;2;2509305;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;795;S
+governador;2;2509305;#nulos;;;232;
+governador;2;2509305;#brancos;;;83;
+governador;2;2509305;#comparecimento;;;2705;
+governador;2;2509305;#eleitorado;;;4147;
+governador;2;2509305;#abstencao;;;1442;
+governador;2;2509404;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;3261;S
+governador;2;2509404;_WILSONBRAGA;Wilson Braga;PDT;1452;
+governador;2;2509404;#nulos;;;251;
+governador;2;2509404;#brancos;;;113;
+governador;2;2509404;#comparecimento;;;5077;
+governador;2;2509404;#eleitorado;;;6324;
+governador;2;2509404;#abstencao;;;1247;
+governador;2;2509503;_WILSONBRAGA;Wilson Braga;PDT;1178;
+governador;2;2509503;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;771;S
+governador;2;2509503;#nulos;;;103;
+governador;2;2509503;#brancos;;;62;
+governador;2;2509503;#comparecimento;;;2114;
+governador;2;2509503;#eleitorado;;;2799;
+governador;2;2509503;#abstencao;;;685;
+governador;2;2509602;_WILSONBRAGA;Wilson Braga;PDT;1118;
+governador;2;2509602;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;1074;S
+governador;2;2509602;#nulos;;;129;
+governador;2;2509602;#brancos;;;53;
+governador;2;2509602;#comparecimento;;;2374;
+governador;2;2509602;#eleitorado;;;3286;
+governador;2;2509602;#abstencao;;;912;
+governador;2;2509701;_WILSONBRAGA;Wilson Braga;PDT;6522;
+governador;2;2509701;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;5386;S
+governador;2;2509701;#nulos;;;768;
+governador;2;2509701;#brancos;;;204;
+governador;2;2509701;#comparecimento;;;12880;
+governador;2;2509701;#eleitorado;;;17246;
+governador;2;2509701;#abstencao;;;4366;
+governador;2;2509800;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;2475;S
+governador;2;2509800;_WILSONBRAGA;Wilson Braga;PDT;2154;
+governador;2;2509800;#nulos;;;192;
+governador;2;2509800;#brancos;;;77;
+governador;2;2509800;#comparecimento;;;4898;
+governador;2;2509800;#eleitorado;;;6582;
+governador;2;2509800;#abstencao;;;1684;
+governador;2;2509909;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;1917;S
+governador;2;2509909;_WILSONBRAGA;Wilson Braga;PDT;1546;
+governador;2;2509909;#nulos;;;200;
+governador;2;2509909;#brancos;;;156;
+governador;2;2509909;#comparecimento;;;3819;
+governador;2;2509909;#eleitorado;;;5872;
+governador;2;2509909;#abstencao;;;2053;
+governador;2;2510006;_WILSONBRAGA;Wilson Braga;PDT;1946;
+governador;2;2510006;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;1378;S
+governador;2;2510006;#nulos;;;124;
+governador;2;2510006;#brancos;;;86;
+governador;2;2510006;#comparecimento;;;3534;
+governador;2;2510006;#eleitorado;;;4921;
+governador;2;2510006;#abstencao;;;1387;
+governador;2;2510105;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;2643;S
+governador;2;2510105;_WILSONBRAGA;Wilson Braga;PDT;1045;
+governador;2;2510105;#nulos;;;218;
+governador;2;2510105;#brancos;;;69;
+governador;2;2510105;#comparecimento;;;3975;
+governador;2;2510105;#eleitorado;;;5042;
+governador;2;2510105;#abstencao;;;1067;
+governador;2;2510204;_WILSONBRAGA;Wilson Braga;PDT;1835;
+governador;2;2510204;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;660;S
+governador;2;2510204;#nulos;;;72;
+governador;2;2510204;#brancos;;;55;
+governador;2;2510204;#comparecimento;;;2622;
+governador;2;2510204;#eleitorado;;;3663;
+governador;2;2510204;#abstencao;;;1041;
+governador;2;2510303;_WILSONBRAGA;Wilson Braga;PDT;1041;
+governador;2;2510303;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;770;S
+governador;2;2510303;#nulos;;;84;
+governador;2;2510303;#brancos;;;30;
+governador;2;2510303;#comparecimento;;;1925;
+governador;2;2510303;#eleitorado;;;2450;
+governador;2;2510303;#abstencao;;;525;
+governador;2;2510402;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;2654;S
+governador;2;2510402;_WILSONBRAGA;Wilson Braga;PDT;1780;
+governador;2;2510402;#nulos;;;98;
+governador;2;2510402;#brancos;;;100;
+governador;2;2510402;#comparecimento;;;4632;
+governador;2;2510402;#eleitorado;;;6174;
+governador;2;2510402;#abstencao;;;1542;
+governador;2;2510501;_WILSONBRAGA;Wilson Braga;PDT;1036;
+governador;2;2510501;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;978;S
+governador;2;2510501;#nulos;;;47;
+governador;2;2510501;#brancos;;;16;
+governador;2;2510501;#comparecimento;;;2077;
+governador;2;2510501;#eleitorado;;;2669;
+governador;2;2510501;#abstencao;;;592;
+governador;2;2510600;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;1058;S
+governador;2;2510600;_WILSONBRAGA;Wilson Braga;PDT;871;
+governador;2;2510600;#nulos;;;32;
+governador;2;2510600;#brancos;;;20;
+governador;2;2510600;#comparecimento;;;1981;
+governador;2;2510600;#eleitorado;;;2614;
+governador;2;2510600;#abstencao;;;633;
+governador;2;2510709;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;1168;S
+governador;2;2510709;_WILSONBRAGA;Wilson Braga;PDT;796;
+governador;2;2510709;#nulos;;;110;
+governador;2;2510709;#brancos;;;53;
+governador;2;2510709;#comparecimento;;;2127;
+governador;2;2510709;#eleitorado;;;2926;
+governador;2;2510709;#abstencao;;;799;
+governador;2;2510808;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;17326;S
+governador;2;2510808;_WILSONBRAGA;Wilson Braga;PDT;8347;
+governador;2;2510808;#nulos;;;2105;
+governador;2;2510808;#brancos;;;449;
+governador;2;2510808;#comparecimento;;;28227;
+governador;2;2510808;#eleitorado;;;35704;
+governador;2;2510808;#abstencao;;;7477;
+governador;2;2510907;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;3065;S
+governador;2;2510907;_WILSONBRAGA;Wilson Braga;PDT;2009;
+governador;2;2510907;#nulos;;;187;
+governador;2;2510907;#brancos;;;141;
+governador;2;2510907;#comparecimento;;;5402;
+governador;2;2510907;#eleitorado;;;7032;
+governador;2;2510907;#abstencao;;;1630;
+governador;2;2511004;_WILSONBRAGA;Wilson Braga;PDT;1151;
+governador;2;2511004;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;895;S
+governador;2;2511004;#nulos;;;40;
+governador;2;2511004;#brancos;;;35;
+governador;2;2511004;#comparecimento;;;2121;
+governador;2;2511004;#eleitorado;;;2724;
+governador;2;2511004;#abstencao;;;603;
+governador;2;2511103;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;2176;S
+governador;2;2511103;_WILSONBRAGA;Wilson Braga;PDT;1090;
+governador;2;2511103;#nulos;;;127;
+governador;2;2511103;#brancos;;;48;
+governador;2;2511103;#comparecimento;;;3441;
+governador;2;2511103;#eleitorado;;;4537;
+governador;2;2511103;#abstencao;;;1096;
+governador;2;2511202;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;4588;S
+governador;2;2511202;_WILSONBRAGA;Wilson Braga;PDT;3180;
+governador;2;2511202;#nulos;;;820;
+governador;2;2511202;#brancos;;;397;
+governador;2;2511202;#comparecimento;;;8985;
+governador;2;2511202;#eleitorado;;;12736;
+governador;2;2511202;#abstencao;;;3751;
+governador;2;2511301;_WILSONBRAGA;Wilson Braga;PDT;4739;
+governador;2;2511301;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;2518;S
+governador;2;2511301;#nulos;;;146;
+governador;2;2511301;#brancos;;;122;
+governador;2;2511301;#comparecimento;;;7525;
+governador;2;2511301;#eleitorado;;;10132;
+governador;2;2511301;#abstencao;;;2607;
+governador;2;2511400;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;5501;S
+governador;2;2511400;_WILSONBRAGA;Wilson Braga;PDT;2551;
+governador;2;2511400;#nulos;;;491;
+governador;2;2511400;#brancos;;;115;
+governador;2;2511400;#comparecimento;;;8658;
+governador;2;2511400;#eleitorado;;;11215;
+governador;2;2511400;#abstencao;;;2557;
+governador;2;2511509;_WILSONBRAGA;Wilson Braga;PDT;3531;
+governador;2;2511509;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;2448;S
+governador;2;2511509;#nulos;;;470;
+governador;2;2511509;#brancos;;;165;
+governador;2;2511509;#comparecimento;;;6614;
+governador;2;2511509;#eleitorado;;;8160;
+governador;2;2511509;#abstencao;;;1546;
+governador;2;2511608;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;1688;S
+governador;2;2511608;_WILSONBRAGA;Wilson Braga;PDT;1061;
+governador;2;2511608;#nulos;;;276;
+governador;2;2511608;#brancos;;;111;
+governador;2;2511608;#comparecimento;;;3136;
+governador;2;2511608;#eleitorado;;;4431;
+governador;2;2511608;#abstencao;;;1295;
+governador;2;2511707;_WILSONBRAGA;Wilson Braga;PDT;1418;
+governador;2;2511707;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;1010;S
+governador;2;2511707;#nulos;;;246;
+governador;2;2511707;#brancos;;;86;
+governador;2;2511707;#comparecimento;;;2760;
+governador;2;2511707;#eleitorado;;;4101;
+governador;2;2511707;#abstencao;;;1341;
+governador;2;2511806;_WILSONBRAGA;Wilson Braga;PDT;2163;
+governador;2;2511806;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;2145;S
+governador;2;2511806;#nulos;;;359;
+governador;2;2511806;#brancos;;;201;
+governador;2;2511806;#comparecimento;;;4868;
+governador;2;2511806;#eleitorado;;;6394;
+governador;2;2511806;#abstencao;;;1526;
+governador;2;2511905;_WILSONBRAGA;Wilson Braga;PDT;976;
+governador;2;2511905;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;899;S
+governador;2;2511905;#nulos;;;337;
+governador;2;2511905;#brancos;;;154;
+governador;2;2511905;#comparecimento;;;2366;
+governador;2;2511905;#eleitorado;;;3637;
+governador;2;2511905;#abstencao;;;1271;
+governador;2;2512002;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;3982;S
+governador;2;2512002;_WILSONBRAGA;Wilson Braga;PDT;2431;
+governador;2;2512002;#nulos;;;235;
+governador;2;2512002;#brancos;;;80;
+governador;2;2512002;#comparecimento;;;6728;
+governador;2;2512002;#eleitorado;;;8328;
+governador;2;2512002;#abstencao;;;1600;
+governador;2;2512101;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;9455;S
+governador;2;2512101;_WILSONBRAGA;Wilson Braga;PDT;5875;
+governador;2;2512101;#nulos;;;1291;
+governador;2;2512101;#brancos;;;423;
+governador;2;2512101;#comparecimento;;;17044;
+governador;2;2512101;#eleitorado;;;25205;
+governador;2;2512101;#abstencao;;;8161;
+governador;2;2512200;_WILSONBRAGA;Wilson Braga;PDT;1175;
+governador;2;2512200;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;832;S
+governador;2;2512200;#nulos;;;54;
+governador;2;2512200;#brancos;;;24;
+governador;2;2512200;#comparecimento;;;2085;
+governador;2;2512200;#eleitorado;;;2773;
+governador;2;2512200;#abstencao;;;688;
+governador;2;2512309;_WILSONBRAGA;Wilson Braga;PDT;5267;
+governador;2;2512309;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;3350;S
+governador;2;2512309;#nulos;;;406;
+governador;2;2512309;#brancos;;;161;
+governador;2;2512309;#comparecimento;;;9184;
+governador;2;2512309;#eleitorado;;;13024;
+governador;2;2512309;#abstencao;;;3840;
+governador;2;2512408;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;4757;S
+governador;2;2512408;_WILSONBRAGA;Wilson Braga;PDT;1271;
+governador;2;2512408;#nulos;;;314;
+governador;2;2512408;#brancos;;;123;
+governador;2;2512408;#comparecimento;;;6465;
+governador;2;2512408;#eleitorado;;;8030;
+governador;2;2512408;#abstencao;;;1565;
+governador;2;2512507;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;10420;S
+governador;2;2512507;_WILSONBRAGA;Wilson Braga;PDT;3532;
+governador;2;2512507;#nulos;;;1032;
+governador;2;2512507;#brancos;;;537;
+governador;2;2512507;#comparecimento;;;15521;
+governador;2;2512507;#eleitorado;;;19278;
+governador;2;2512507;#abstencao;;;3757;
+governador;2;2512606;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;1011;S
+governador;2;2512606;_WILSONBRAGA;Wilson Braga;PDT;777;
+governador;2;2512606;#nulos;;;101;
+governador;2;2512606;#brancos;;;47;
+governador;2;2512606;#comparecimento;;;1936;
+governador;2;2512606;#eleitorado;;;2882;
+governador;2;2512606;#abstencao;;;946;
+governador;2;2512705;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;4160;S
+governador;2;2512705;_WILSONBRAGA;Wilson Braga;PDT;2162;
+governador;2;2512705;#nulos;;;594;
+governador;2;2512705;#brancos;;;248;
+governador;2;2512705;#comparecimento;;;7164;
+governador;2;2512705;#eleitorado;;;9513;
+governador;2;2512705;#abstencao;;;2349;
+governador;2;2512804;_WILSONBRAGA;Wilson Braga;PDT;2203;
+governador;2;2512804;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;2182;S
+governador;2;2512804;#nulos;;;99;
+governador;2;2512804;#brancos;;;59;
+governador;2;2512804;#comparecimento;;;4543;
+governador;2;2512804;#eleitorado;;;5868;
+governador;2;2512804;#abstencao;;;1325;
+governador;2;2512903;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;4611;S
+governador;2;2512903;_WILSONBRAGA;Wilson Braga;PDT;4506;
+governador;2;2512903;#nulos;;;1582;
+governador;2;2512903;#brancos;;;381;
+governador;2;2512903;#comparecimento;;;11080;
+governador;2;2512903;#eleitorado;;;15292;
+governador;2;2512903;#abstencao;;;4212;
+governador;2;2513000;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;677;S
+governador;2;2513000;_WILSONBRAGA;Wilson Braga;PDT;567;
+governador;2;2513000;#nulos;;;56;
+governador;2;2513000;#brancos;;;25;
+governador;2;2513000;#comparecimento;;;1325;
+governador;2;2513000;#eleitorado;;;1795;
+governador;2;2513000;#abstencao;;;470;
+governador;2;2513109;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;2536;S
+governador;2;2513109;_WILSONBRAGA;Wilson Braga;PDT;1490;
+governador;2;2513109;#nulos;;;312;
+governador;2;2513109;#brancos;;;224;
+governador;2;2513109;#comparecimento;;;4562;
+governador;2;2513109;#eleitorado;;;6248;
+governador;2;2513109;#abstencao;;;1686;
+governador;2;2513208;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;1995;S
+governador;2;2513208;_WILSONBRAGA;Wilson Braga;PDT;995;
+governador;2;2513208;#nulos;;;93;
+governador;2;2513208;#brancos;;;68;
+governador;2;2513208;#comparecimento;;;3151;
+governador;2;2513208;#eleitorado;;;4704;
+governador;2;2513208;#abstencao;;;1553;
+governador;2;2513307;_WILSONBRAGA;Wilson Braga;PDT;1893;
+governador;2;2513307;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;1030;S
+governador;2;2513307;#nulos;;;110;
+governador;2;2513307;#brancos;;;48;
+governador;2;2513307;#comparecimento;;;3081;
+governador;2;2513307;#eleitorado;;;4055;
+governador;2;2513307;#abstencao;;;974;
+governador;2;2513406;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;3345;S
+governador;2;2513406;_WILSONBRAGA;Wilson Braga;PDT;3262;
+governador;2;2513406;#nulos;;;315;
+governador;2;2513406;#brancos;;;117;
+governador;2;2513406;#comparecimento;;;7039;
+governador;2;2513406;#eleitorado;;;8831;
+governador;2;2513406;#abstencao;;;1792;
+governador;2;2513703;_WILSONBRAGA;Wilson Braga;PDT;16317;
+governador;2;2513703;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;14660;S
+governador;2;2513703;#nulos;;;4984;
+governador;2;2513703;#brancos;;;1590;
+governador;2;2513703;#comparecimento;;;37551;
+governador;2;2513703;#eleitorado;;;45866;
+governador;2;2513703;#abstencao;;;8315;
+governador;2;2513802;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;2257;S
+governador;2;2513802;_WILSONBRAGA;Wilson Braga;PDT;1463;
+governador;2;2513802;#nulos;;;194;
+governador;2;2513802;#brancos;;;72;
+governador;2;2513802;#comparecimento;;;3986;
+governador;2;2513802;#eleitorado;;;5272;
+governador;2;2513802;#abstencao;;;1286;
+governador;2;2513505;_WILSONBRAGA;Wilson Braga;PDT;2018;
+governador;2;2513505;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;704;S
+governador;2;2513505;#nulos;;;75;
+governador;2;2513505;#brancos;;;69;
+governador;2;2513505;#comparecimento;;;2866;
+governador;2;2513505;#eleitorado;;;4092;
+governador;2;2513505;#abstencao;;;1226;
+governador;2;2513604;_WILSONBRAGA;Wilson Braga;PDT;2170;
+governador;2;2513604;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;1435;S
+governador;2;2513604;#nulos;;;74;
+governador;2;2513604;#brancos;;;72;
+governador;2;2513604;#comparecimento;;;3751;
+governador;2;2513604;#eleitorado;;;4925;
+governador;2;2513604;#abstencao;;;1174;
+governador;2;2513901;_WILSONBRAGA;Wilson Braga;PDT;4733;
+governador;2;2513901;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;3894;S
+governador;2;2513901;#nulos;;;259;
+governador;2;2513901;#brancos;;;188;
+governador;2;2513901;#comparecimento;;;9074;
+governador;2;2513901;#eleitorado;;;11468;
+governador;2;2513901;#abstencao;;;2394;
+governador;2;2514008;_WILSONBRAGA;Wilson Braga;PDT;2804;
+governador;2;2514008;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;1226;S
+governador;2;2514008;#nulos;;;173;
+governador;2;2514008;#brancos;;;101;
+governador;2;2514008;#comparecimento;;;4304;
+governador;2;2514008;#eleitorado;;;5922;
+governador;2;2514008;#abstencao;;;1618;
+governador;2;2500700;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;5273;S
+governador;2;2500700;_WILSONBRAGA;Wilson Braga;PDT;5121;
+governador;2;2500700;#nulos;;;264;
+governador;2;2500700;#brancos;;;135;
+governador;2;2500700;#comparecimento;;;10793;
+governador;2;2500700;#eleitorado;;;13868;
+governador;2;2500700;#abstencao;;;3075;
+governador;2;2514107;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;1252;S
+governador;2;2514107;_WILSONBRAGA;Wilson Braga;PDT;773;
+governador;2;2514107;#nulos;;;109;
+governador;2;2514107;#brancos;;;29;
+governador;2;2514107;#comparecimento;;;2163;
+governador;2;2514107;#eleitorado;;;2956;
+governador;2;2514107;#abstencao;;;793;
+governador;2;2514206;_WILSONBRAGA;Wilson Braga;PDT;2289;
+governador;2;2514206;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;1638;S
+governador;2;2514206;#nulos;;;101;
+governador;2;2514206;#brancos;;;107;
+governador;2;2514206;#comparecimento;;;4135;
+governador;2;2514206;#eleitorado;;;6252;
+governador;2;2514206;#abstencao;;;2117;
+governador;2;2514305;_WILSONBRAGA;Wilson Braga;PDT;1600;
+governador;2;2514305;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;921;S
+governador;2;2514305;#nulos;;;97;
+governador;2;2514305;#brancos;;;72;
+governador;2;2514305;#comparecimento;;;2690;
+governador;2;2514305;#eleitorado;;;3676;
+governador;2;2514305;#abstencao;;;986;
+governador;2;2514404;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;2076;S
+governador;2;2514404;_WILSONBRAGA;Wilson Braga;PDT;1213;
+governador;2;2514404;#nulos;;;180;
+governador;2;2514404;#brancos;;;77;
+governador;2;2514404;#comparecimento;;;3546;
+governador;2;2514404;#eleitorado;;;5057;
+governador;2;2514404;#abstencao;;;1511;
+governador;2;2514503;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;4057;S
+governador;2;2514503;_WILSONBRAGA;Wilson Braga;PDT;2997;
+governador;2;2514503;#nulos;;;355;
+governador;2;2514503;#brancos;;;149;
+governador;2;2514503;#comparecimento;;;7558;
+governador;2;2514503;#eleitorado;;;10483;
+governador;2;2514503;#abstencao;;;2925;
+governador;2;2514602;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;1211;S
+governador;2;2514602;_WILSONBRAGA;Wilson Braga;PDT;908;
+governador;2;2514602;#nulos;;;127;
+governador;2;2514602;#brancos;;;46;
+governador;2;2514602;#comparecimento;;;2292;
+governador;2;2514602;#eleitorado;;;3374;
+governador;2;2514602;#abstencao;;;1082;
+governador;2;2514701;_WILSONBRAGA;Wilson Braga;PDT;1424;
+governador;2;2514701;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;1083;S
+governador;2;2514701;#nulos;;;133;
+governador;2;2514701;#brancos;;;61;
+governador;2;2514701;#comparecimento;;;2701;
+governador;2;2514701;#eleitorado;;;3326;
+governador;2;2514701;#abstencao;;;625;
+governador;2;2514800;_WILSONBRAGA;Wilson Braga;PDT;1620;
+governador;2;2514800;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;1333;S
+governador;2;2514800;#nulos;;;166;
+governador;2;2514800;#brancos;;;79;
+governador;2;2514800;#comparecimento;;;3198;
+governador;2;2514800;#eleitorado;;;4322;
+governador;2;2514800;#abstencao;;;1124;
+governador;2;2514909;_WILSONBRAGA;Wilson Braga;PDT;2490;
+governador;2;2514909;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;2003;S
+governador;2;2514909;#nulos;;;90;
+governador;2;2514909;#brancos;;;44;
+governador;2;2514909;#comparecimento;;;4627;
+governador;2;2514909;#eleitorado;;;5927;
+governador;2;2514909;#abstencao;;;1300;
+governador;2;2515005;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;1139;S
+governador;2;2515005;_WILSONBRAGA;Wilson Braga;PDT;845;
+governador;2;2515005;#nulos;;;259;
+governador;2;2515005;#brancos;;;127;
+governador;2;2515005;#comparecimento;;;2370;
+governador;2;2515005;#eleitorado;;;3353;
+governador;2;2515005;#abstencao;;;983;
+governador;2;2515104;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;2708;S
+governador;2;2515104;_WILSONBRAGA;Wilson Braga;PDT;995;
+governador;2;2515104;#nulos;;;251;
+governador;2;2515104;#brancos;;;77;
+governador;2;2515104;#comparecimento;;;4031;
+governador;2;2515104;#eleitorado;;;5225;
+governador;2;2515104;#abstencao;;;1194;
+governador;2;2515203;_WILSONBRAGA;Wilson Braga;PDT;1522;
+governador;2;2515203;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;1068;S
+governador;2;2515203;#nulos;;;94;
+governador;2;2515203;#brancos;;;25;
+governador;2;2515203;#comparecimento;;;2709;
+governador;2;2515203;#eleitorado;;;3447;
+governador;2;2515203;#abstencao;;;738;
+governador;2;2515401;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;2369;S
+governador;2;2515401;_WILSONBRAGA;Wilson Braga;PDT;1084;
+governador;2;2515401;#nulos;;;103;
+governador;2;2515401;#brancos;;;66;
+governador;2;2515401;#comparecimento;;;3622;
+governador;2;2515401;#eleitorado;;;4670;
+governador;2;2515401;#abstencao;;;1048;
+governador;2;2515302;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;13361;S
+governador;2;2515302;_WILSONBRAGA;Wilson Braga;PDT;6973;
+governador;2;2515302;#nulos;;;1606;
+governador;2;2515302;#brancos;;;720;
+governador;2;2515302;#comparecimento;;;22660;
+governador;2;2515302;#eleitorado;;;30805;
+governador;2;2515302;#abstencao;;;8145;
+governador;2;2515500;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;3352;S
+governador;2;2515500;_WILSONBRAGA;Wilson Braga;PDT;2386;
+governador;2;2515500;#nulos;;;446;
+governador;2;2515500;#brancos;;;145;
+governador;2;2515500;#comparecimento;;;6329;
+governador;2;2515500;#eleitorado;;;8586;
+governador;2;2515500;#abstencao;;;2257;
+governador;2;2515609;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;1009;S
+governador;2;2515609;_WILSONBRAGA;Wilson Braga;PDT;556;
+governador;2;2515609;#nulos;;;165;
+governador;2;2515609;#brancos;;;47;
+governador;2;2515609;#comparecimento;;;1777;
+governador;2;2515609;#eleitorado;;;2465;
+governador;2;2515609;#abstencao;;;688;
+governador;2;2515708;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;849;S
+governador;2;2515708;_WILSONBRAGA;Wilson Braga;PDT;412;
+governador;2;2515708;#nulos;;;45;
+governador;2;2515708;#brancos;;;38;
+governador;2;2515708;#comparecimento;;;1344;
+governador;2;2515708;#eleitorado;;;1955;
+governador;2;2515708;#abstencao;;;611;
+governador;2;2515807;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;2740;S
+governador;2;2515807;_WILSONBRAGA;Wilson Braga;PDT;757;
+governador;2;2515807;#nulos;;;184;
+governador;2;2515807;#brancos;;;98;
+governador;2;2515807;#comparecimento;;;3779;
+governador;2;2515807;#eleitorado;;;5304;
+governador;2;2515807;#abstencao;;;1525;
+governador;2;2515906;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;2366;S
+governador;2;2515906;_WILSONBRAGA;Wilson Braga;PDT;1530;
+governador;2;2515906;#nulos;;;259;
+governador;2;2515906;#brancos;;;149;
+governador;2;2515906;#comparecimento;;;4304;
+governador;2;2515906;#eleitorado;;;5786;
+governador;2;2515906;#abstencao;;;1482;
+governador;2;2516003;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;6026;S
+governador;2;2516003;_WILSONBRAGA;Wilson Braga;PDT;4448;
+governador;2;2516003;#nulos;;;1413;
+governador;2;2516003;#brancos;;;647;
+governador;2;2516003;#comparecimento;;;12534;
+governador;2;2516003;#eleitorado;;;17221;
+governador;2;2516003;#abstencao;;;4687;
+governador;2;2516102;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;3143;S
+governador;2;2516102;_WILSONBRAGA;Wilson Braga;PDT;1837;
+governador;2;2516102;#nulos;;;295;
+governador;2;2516102;#brancos;;;116;
+governador;2;2516102;#comparecimento;;;5391;
+governador;2;2516102;#eleitorado;;;6938;
+governador;2;2516102;#abstencao;;;1547;
+governador;2;2516201;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;18629;S
+governador;2;2516201;_WILSONBRAGA;Wilson Braga;PDT;12186;
+governador;2;2516201;#nulos;;;2137;
+governador;2;2516201;#brancos;;;855;
+governador;2;2516201;#comparecimento;;;33807;
+governador;2;2516201;#eleitorado;;;46616;
+governador;2;2516201;#abstencao;;;12809;
+governador;2;2516300;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;4476;S
+governador;2;2516300;_WILSONBRAGA;Wilson Braga;PDT;2093;
+governador;2;2516300;#nulos;;;487;
+governador;2;2516300;#brancos;;;134;
+governador;2;2516300;#comparecimento;;;7190;
+governador;2;2516300;#eleitorado;;;10119;
+governador;2;2516300;#abstencao;;;2929;
+governador;2;2516409;_WILSONBRAGA;Wilson Braga;PDT;2380;
+governador;2;2516409;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;1629;S
+governador;2;2516409;#nulos;;;210;
+governador;2;2516409;#brancos;;;76;
+governador;2;2516409;#comparecimento;;;4295;
+governador;2;2516409;#eleitorado;;;5910;
+governador;2;2516409;#abstencao;;;1615;
+governador;2;2516508;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;4779;S
+governador;2;2516508;_WILSONBRAGA;Wilson Braga;PDT;2585;
+governador;2;2516508;#nulos;;;246;
+governador;2;2516508;#brancos;;;134;
+governador;2;2516508;#comparecimento;;;7744;
+governador;2;2516508;#eleitorado;;;10180;
+governador;2;2516508;#abstencao;;;2436;
+governador;2;2516607;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;3041;S
+governador;2;2516607;_WILSONBRAGA;Wilson Braga;PDT;2839;
+governador;2;2516607;#nulos;;;245;
+governador;2;2516607;#brancos;;;152;
+governador;2;2516607;#comparecimento;;;6277;
+governador;2;2516607;#eleitorado;;;8533;
+governador;2;2516607;#abstencao;;;2256;
+governador;2;2516706;_WILSONBRAGA;Wilson Braga;PDT;4563;
+governador;2;2516706;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;2462;S
+governador;2;2516706;#nulos;;;553;
+governador;2;2516706;#brancos;;;238;
+governador;2;2516706;#comparecimento;;;7816;
+governador;2;2516706;#eleitorado;;;11345;
+governador;2;2516706;#abstencao;;;3529;
+governador;2;2516805;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;2668;S
+governador;2;2516805;_WILSONBRAGA;Wilson Braga;PDT;1967;
+governador;2;2516805;#nulos;;;137;
+governador;2;2516805;#brancos;;;60;
+governador;2;2516805;#comparecimento;;;4832;
+governador;2;2516805;#eleitorado;;;6408;
+governador;2;2516805;#abstencao;;;1576;
+governador;2;2516904;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;4776;S
+governador;2;2516904;_WILSONBRAGA;Wilson Braga;PDT;4752;
+governador;2;2516904;#nulos;;;147;
+governador;2;2516904;#brancos;;;103;
+governador;2;2516904;#comparecimento;;;9778;
+governador;2;2516904;#eleitorado;;;12931;
+governador;2;2516904;#abstencao;;;3153;
+governador;2;2517001;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;3120;S
+governador;2;2517001;_WILSONBRAGA;Wilson Braga;PDT;2818;
+governador;2;2517001;#nulos;;;707;
+governador;2;2517001;#brancos;;;401;
+governador;2;2517001;#comparecimento;;;7046;
+governador;2;2517001;#eleitorado;;;10600;
+governador;2;2517001;#abstencao;;;3554;
+governador;2;2517100;_RONALDOCUNHALIMA;Ronaldo Cunha Lima;PMDB;941;S
+governador;2;2517100;_WILSONBRAGA;Wilson Braga;PDT;778;
+governador;2;2517100;#nulos;;;47;
+governador;2;2517100;#brancos;;;22;
+governador;2;2517100;#comparecimento;;;1788;
+governador;2;2517100;#eleitorado;;;2374;
+governador;2;2517100;#abstencao;;;586;

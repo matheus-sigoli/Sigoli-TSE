@@ -1,0 +1,1539 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+senador;1;2500106;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1543;
+senador;1;2500106;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;835;S
+senador;1;2500106;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;164;
+senador;1;2500106;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;59;
+senador;1;2500106;#nulos;;;159;
+senador;1;2500106;#brancos;;;230;
+senador;1;2500106;#comparecimento;;;2990;
+senador;1;2500106;#eleitorado;;;4040;
+senador;1;2500106;#abstencao;;;1050;
+senador;1;2500205;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1694;
+senador;1;2500205;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;1533;
+senador;1;2500205;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;271;S
+senador;1;2500205;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;51;
+senador;1;2500205;#nulos;;;118;
+senador;1;2500205;#brancos;;;125;
+senador;1;2500205;#comparecimento;;;3792;
+senador;1;2500205;#eleitorado;;;4488;
+senador;1;2500205;#abstencao;;;696;
+senador;1;2500304;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;4021;S
+senador;1;2500304;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1249;
+senador;1;2500304;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;225;
+senador;1;2500304;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;100;
+senador;1;2500304;#nulos;;;355;
+senador;1;2500304;#brancos;;;295;
+senador;1;2500304;#comparecimento;;;6245;
+senador;1;2500304;#eleitorado;;;9481;
+senador;1;2500304;#abstencao;;;3236;
+senador;1;2500403;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;2239;
+senador;1;2500403;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;966;
+senador;1;2500403;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;646;S
+senador;1;2500403;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;197;
+senador;1;2500403;#nulos;;;402;
+senador;1;2500403;#brancos;;;344;
+senador;1;2500403;#comparecimento;;;4794;
+senador;1;2500403;#eleitorado;;;7386;
+senador;1;2500403;#abstencao;;;2592;
+senador;1;2500502;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;1660;S
+senador;1;2500502;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;988;
+senador;1;2500502;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;86;
+senador;1;2500502;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;74;
+senador;1;2500502;#nulos;;;240;
+senador;1;2500502;#brancos;;;178;
+senador;1;2500502;#comparecimento;;;3226;
+senador;1;2500502;#eleitorado;;;4497;
+senador;1;2500502;#abstencao;;;1271;
+senador;1;2500601;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;835;
+senador;1;2500601;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;778;S
+senador;1;2500601;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;245;
+senador;1;2500601;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;58;
+senador;1;2500601;#nulos;;;343;
+senador;1;2500601;#brancos;;;224;
+senador;1;2500601;#comparecimento;;;2483;
+senador;1;2500601;#eleitorado;;;3179;
+senador;1;2500601;#abstencao;;;696;
+senador;1;2500700;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;4189;
+senador;1;2500700;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;1905;
+senador;1;2500700;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;723;S
+senador;1;2500700;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;110;
+senador;1;2500700;#nulos;;;339;
+senador;1;2500700;#brancos;;;380;
+senador;1;2500700;#comparecimento;;;7646;
+senador;1;2500700;#eleitorado;;;9440;
+senador;1;2500700;#abstencao;;;1794;
+senador;1;2500809;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;1425;S
+senador;1;2500809;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;998;
+senador;1;2500809;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;41;
+senador;1;2500809;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;36;
+senador;1;2500809;#nulos;;;135;
+senador;1;2500809;#brancos;;;104;
+senador;1;2500809;#comparecimento;;;2739;
+senador;1;2500809;#eleitorado;;;3869;
+senador;1;2500809;#abstencao;;;1130;
+senador;1;2500908;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1432;
+senador;1;2500908;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;762;S
+senador;1;2500908;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;51;
+senador;1;2500908;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;19;
+senador;1;2500908;#nulos;;;104;
+senador;1;2500908;#brancos;;;92;
+senador;1;2500908;#comparecimento;;;2460;
+senador;1;2500908;#eleitorado;;;3316;
+senador;1;2500908;#abstencao;;;856;
+senador;1;2501005;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;3040;S
+senador;1;2501005;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;2906;
+senador;1;2501005;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;128;
+senador;1;2501005;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;93;
+senador;1;2501005;#nulos;;;207;
+senador;1;2501005;#brancos;;;277;
+senador;1;2501005;#comparecimento;;;6651;
+senador;1;2501005;#eleitorado;;;9228;
+senador;1;2501005;#abstencao;;;2577;
+senador;1;2501104;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;2877;S
+senador;1;2501104;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;2036;
+senador;1;2501104;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;310;
+senador;1;2501104;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;210;
+senador;1;2501104;#nulos;;;519;
+senador;1;2501104;#brancos;;;496;
+senador;1;2501104;#comparecimento;;;6448;
+senador;1;2501104;#eleitorado;;;9272;
+senador;1;2501104;#abstencao;;;2824;
+senador;1;2501203;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;763;S
+senador;1;2501203;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;410;
+senador;1;2501203;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;35;
+senador;1;2501203;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;33;
+senador;1;2501203;#nulos;;;86;
+senador;1;2501203;#brancos;;;84;
+senador;1;2501203;#comparecimento;;;1411;
+senador;1;2501203;#eleitorado;;;2290;
+senador;1;2501203;#abstencao;;;879;
+senador;1;2501302;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;5569;
+senador;1;2501302;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;726;S
+senador;1;2501302;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;263;
+senador;1;2501302;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;210;
+senador;1;2501302;#nulos;;;259;
+senador;1;2501302;#brancos;;;664;
+senador;1;2501302;#comparecimento;;;7691;
+senador;1;2501302;#eleitorado;;;10512;
+senador;1;2501302;#abstencao;;;2821;
+senador;1;2501401;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;427;
+senador;1;2501401;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;402;S
+senador;1;2501401;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;28;
+senador;1;2501401;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;13;
+senador;1;2501401;#nulos;;;75;
+senador;1;2501401;#brancos;;;97;
+senador;1;2501401;#comparecimento;;;1042;
+senador;1;2501401;#eleitorado;;;1422;
+senador;1;2501401;#abstencao;;;380;
+senador;1;2501500;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;2742;
+senador;1;2501500;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;2491;S
+senador;1;2501500;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;114;
+senador;1;2501500;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;77;
+senador;1;2501500;#nulos;;;180;
+senador;1;2501500;#brancos;;;313;
+senador;1;2501500;#comparecimento;;;5917;
+senador;1;2501500;#eleitorado;;;7990;
+senador;1;2501500;#abstencao;;;2073;
+senador;1;2501609;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;1721;S
+senador;1;2501609;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1226;
+senador;1;2501609;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;108;
+senador;1;2501609;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;57;
+senador;1;2501609;#nulos;;;150;
+senador;1;2501609;#brancos;;;206;
+senador;1;2501609;#comparecimento;;;3468;
+senador;1;2501609;#eleitorado;;;4188;
+senador;1;2501609;#abstencao;;;720;
+senador;1;2501708;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;788;
+senador;1;2501708;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;307;S
+senador;1;2501708;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;54;
+senador;1;2501708;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;24;
+senador;1;2501708;#nulos;;;83;
+senador;1;2501708;#brancos;;;77;
+senador;1;2501708;#comparecimento;;;1333;
+senador;1;2501708;#eleitorado;;;1686;
+senador;1;2501708;#abstencao;;;353;
+senador;1;2501807;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;7446;S
+senador;1;2501807;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;2421;
+senador;1;2501807;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;313;
+senador;1;2501807;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;215;
+senador;1;2501807;#nulos;;;1516;
+senador;1;2501807;#brancos;;;1017;
+senador;1;2501807;#comparecimento;;;12928;
+senador;1;2501807;#eleitorado;;;16706;
+senador;1;2501807;#abstencao;;;3778;
+senador;1;2501906;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1861;
+senador;1;2501906;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;1858;S
+senador;1;2501906;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;67;
+senador;1;2501906;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;55;
+senador;1;2501906;#nulos;;;165;
+senador;1;2501906;#brancos;;;185;
+senador;1;2501906;#comparecimento;;;4191;
+senador;1;2501906;#eleitorado;;;6416;
+senador;1;2501906;#abstencao;;;2225;
+senador;1;2502003;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1090;
+senador;1;2502003;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;743;S
+senador;1;2502003;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;54;
+senador;1;2502003;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;32;
+senador;1;2502003;#nulos;;;79;
+senador;1;2502003;#brancos;;;115;
+senador;1;2502003;#comparecimento;;;2113;
+senador;1;2502003;#eleitorado;;;2542;
+senador;1;2502003;#abstencao;;;429;
+senador;1;2502102;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;801;
+senador;1;2502102;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;564;S
+senador;1;2502102;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;98;
+senador;1;2502102;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;42;
+senador;1;2502102;#nulos;;;87;
+senador;1;2502102;#brancos;;;118;
+senador;1;2502102;#comparecimento;;;1710;
+senador;1;2502102;#eleitorado;;;2268;
+senador;1;2502102;#abstencao;;;558;
+senador;1;2502201;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;384;
+senador;1;2502201;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;120;
+senador;1;2502201;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;39;S
+senador;1;2502201;#nulos;;;24;
+senador;1;2502201;#brancos;;;35;
+senador;1;2502201;#comparecimento;;;602;
+senador;1;2502201;#eleitorado;;;791;
+senador;1;2502201;#abstencao;;;189;
+senador;1;2502300;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;758;
+senador;1;2502300;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;715;S
+senador;1;2502300;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;249;
+senador;1;2502300;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;60;
+senador;1;2502300;#nulos;;;110;
+senador;1;2502300;#brancos;;;114;
+senador;1;2502300;#comparecimento;;;2006;
+senador;1;2502300;#eleitorado;;;2747;
+senador;1;2502300;#abstencao;;;741;
+senador;1;2502409;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1458;
+senador;1;2502409;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;576;S
+senador;1;2502409;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;263;
+senador;1;2502409;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;42;
+senador;1;2502409;#nulos;;;157;
+senador;1;2502409;#brancos;;;230;
+senador;1;2502409;#comparecimento;;;2726;
+senador;1;2502409;#eleitorado;;;3417;
+senador;1;2502409;#abstencao;;;691;
+senador;1;2502508;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;4946;
+senador;1;2502508;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;2084;
+senador;1;2502508;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;1154;S
+senador;1;2502508;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;200;
+senador;1;2502508;#nulos;;;162;
+senador;1;2502508;#brancos;;;199;
+senador;1;2502508;#comparecimento;;;8745;
+senador;1;2502508;#eleitorado;;;12143;
+senador;1;2502508;#abstencao;;;3398;
+senador;1;2502607;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1676;
+senador;1;2502607;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;316;
+senador;1;2502607;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;300;S
+senador;1;2502607;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;44;
+senador;1;2502607;#nulos;;;94;
+senador;1;2502607;#brancos;;;139;
+senador;1;2502607;#comparecimento;;;2569;
+senador;1;2502607;#eleitorado;;;3094;
+senador;1;2502607;#abstencao;;;525;
+senador;1;2502706;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;569;
+senador;1;2502706;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;348;S
+senador;1;2502706;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;16;
+senador;1;2502706;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;11;
+senador;1;2502706;#nulos;;;34;
+senador;1;2502706;#brancos;;;77;
+senador;1;2502706;#comparecimento;;;1055;
+senador;1;2502706;#eleitorado;;;1484;
+senador;1;2502706;#abstencao;;;429;
+senador;1;2502805;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;1837;S
+senador;1;2502805;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;989;
+senador;1;2502805;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;168;
+senador;1;2502805;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;134;
+senador;1;2502805;#nulos;;;294;
+senador;1;2502805;#brancos;;;405;
+senador;1;2502805;#comparecimento;;;3827;
+senador;1;2502805;#eleitorado;;;4632;
+senador;1;2502805;#abstencao;;;805;
+senador;1;2502904;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;1431;S
+senador;1;2502904;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;767;
+senador;1;2502904;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;137;
+senador;1;2502904;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;57;
+senador;1;2502904;#nulos;;;98;
+senador;1;2502904;#brancos;;;124;
+senador;1;2502904;#comparecimento;;;2614;
+senador;1;2502904;#eleitorado;;;3102;
+senador;1;2502904;#abstencao;;;488;
+senador;1;2503001;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;684;
+senador;1;2503001;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;669;S
+senador;1;2503001;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;84;
+senador;1;2503001;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;51;
+senador;1;2503001;#nulos;;;147;
+senador;1;2503001;#brancos;;;180;
+senador;1;2503001;#comparecimento;;;1815;
+senador;1;2503001;#eleitorado;;;2455;
+senador;1;2503001;#abstencao;;;640;
+senador;1;2503100;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1225;
+senador;1;2503100;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;792;S
+senador;1;2503100;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;197;
+senador;1;2503100;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;25;
+senador;1;2503100;#nulos;;;74;
+senador;1;2503100;#brancos;;;114;
+senador;1;2503100;#comparecimento;;;2427;
+senador;1;2503100;#eleitorado;;;3081;
+senador;1;2503100;#abstencao;;;654;
+senador;1;2503209;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;2780;S
+senador;1;2503209;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1588;
+senador;1;2503209;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;99;
+senador;1;2503209;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;83;
+senador;1;2503209;#nulos;;;627;
+senador;1;2503209;#brancos;;;333;
+senador;1;2503209;#comparecimento;;;5510;
+senador;1;2503209;#eleitorado;;;7097;
+senador;1;2503209;#abstencao;;;1587;
+senador;1;2503308;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1611;
+senador;1;2503308;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;757;
+senador;1;2503308;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;160;S
+senador;1;2503308;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;34;
+senador;1;2503308;#nulos;;;213;
+senador;1;2503308;#brancos;;;149;
+senador;1;2503308;#comparecimento;;;2924;
+senador;1;2503308;#eleitorado;;;3646;
+senador;1;2503308;#abstencao;;;722;
+senador;1;2503407;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;478;S
+senador;1;2503407;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;274;
+senador;1;2503407;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;35;
+senador;1;2503407;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;33;
+senador;1;2503407;#nulos;;;76;
+senador;1;2503407;#brancos;;;150;
+senador;1;2503407;#comparecimento;;;1046;
+senador;1;2503407;#eleitorado;;;1427;
+senador;1;2503407;#abstencao;;;381;
+senador;1;2503506;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1839;
+senador;1;2503506;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;1339;S
+senador;1;2503506;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;42;
+senador;1;2503506;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;21;
+senador;1;2503506;#nulos;;;80;
+senador;1;2503506;#brancos;;;151;
+senador;1;2503506;#comparecimento;;;3472;
+senador;1;2503506;#eleitorado;;;5225;
+senador;1;2503506;#abstencao;;;1753;
+senador;1;2503605;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;1700;S
+senador;1;2503605;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1471;
+senador;1;2503605;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;44;
+senador;1;2503605;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;39;
+senador;1;2503605;#nulos;;;71;
+senador;1;2503605;#brancos;;;127;
+senador;1;2503605;#comparecimento;;;3452;
+senador;1;2503605;#eleitorado;;;4705;
+senador;1;2503605;#abstencao;;;1253;
+senador;1;2503704;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;7547;
+senador;1;2503704;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;5732;
+senador;1;2503704;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;894;S
+senador;1;2503704;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;124;
+senador;1;2503704;#nulos;;;1009;
+senador;1;2503704;#brancos;;;517;
+senador;1;2503704;#comparecimento;;;15823;
+senador;1;2503704;#eleitorado;;;23079;
+senador;1;2503704;#abstencao;;;7256;
+senador;1;2503803;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;514;S
+senador;1;2503803;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;448;
+senador;1;2503803;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;18;
+senador;1;2503803;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;17;
+senador;1;2503803;#nulos;;;80;
+senador;1;2503803;#brancos;;;44;
+senador;1;2503803;#comparecimento;;;1121;
+senador;1;2503803;#eleitorado;;;1441;
+senador;1;2503803;#abstencao;;;320;
+senador;1;2503902;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1186;
+senador;1;2503902;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;175;S
+senador;1;2503902;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;35;
+senador;1;2503902;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;16;
+senador;1;2503902;#nulos;;;25;
+senador;1;2503902;#brancos;;;120;
+senador;1;2503902;#comparecimento;;;1557;
+senador;1;2503902;#eleitorado;;;1916;
+senador;1;2503902;#abstencao;;;359;
+senador;1;2504009;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;24080;
+senador;1;2504009;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;19838;
+senador;1;2504009;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;8367;S
+senador;1;2504009;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;1118;
+senador;1;2504009;#nulos;;;6605;
+senador;1;2504009;#brancos;;;4236;
+senador;1;2504009;#comparecimento;;;64244;
+senador;1;2504009;#eleitorado;;;82944;
+senador;1;2504009;#abstencao;;;18700;
+senador;1;2504108;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;351;
+senador;1;2504108;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;69;
+senador;1;2504108;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;43;S
+senador;1;2504108;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;11;
+senador;1;2504108;#nulos;;;25;
+senador;1;2504108;#brancos;;;52;
+senador;1;2504108;#comparecimento;;;551;
+senador;1;2504108;#eleitorado;;;768;
+senador;1;2504108;#abstencao;;;217;
+senador;1;2504207;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;1126;S
+senador;1;2504207;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;444;
+senador;1;2504207;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;78;
+senador;1;2504207;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;52;
+senador;1;2504207;#nulos;;;92;
+senador;1;2504207;#brancos;;;132;
+senador;1;2504207;#comparecimento;;;1924;
+senador;1;2504207;#eleitorado;;;2620;
+senador;1;2504207;#abstencao;;;696;
+senador;1;2504306;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;3855;S
+senador;1;2504306;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;2896;
+senador;1;2504306;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;597;
+senador;1;2504306;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;209;
+senador;1;2504306;#nulos;;;381;
+senador;1;2504306;#brancos;;;540;
+senador;1;2504306;#comparecimento;;;8478;
+senador;1;2504306;#eleitorado;;;10258;
+senador;1;2504306;#abstencao;;;1780;
+senador;1;2504405;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;3899;
+senador;1;2504405;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;1307;S
+senador;1;2504405;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;469;
+senador;1;2504405;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;88;
+senador;1;2504405;#nulos;;;407;
+senador;1;2504405;#brancos;;;400;
+senador;1;2504405;#comparecimento;;;6570;
+senador;1;2504405;#eleitorado;;;8153;
+senador;1;2504405;#abstencao;;;1583;
+senador;1;2504504;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;1631;S
+senador;1;2504504;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1246;
+senador;1;2504504;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;137;
+senador;1;2504504;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;90;
+senador;1;2504504;#nulos;;;187;
+senador;1;2504504;#brancos;;;232;
+senador;1;2504504;#comparecimento;;;3523;
+senador;1;2504504;#eleitorado;;;4608;
+senador;1;2504504;#abstencao;;;1085;
+senador;1;2504603;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;1027;S
+senador;1;2504603;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;406;
+senador;1;2504603;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;34;
+senador;1;2504603;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;33;
+senador;1;2504603;#nulos;;;213;
+senador;1;2504603;#brancos;;;210;
+senador;1;2504603;#comparecimento;;;1923;
+senador;1;2504603;#eleitorado;;;2357;
+senador;1;2504603;#abstencao;;;434;
+senador;1;2504702;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1040;
+senador;1;2504702;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;440;S
+senador;1;2504702;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;49;
+senador;1;2504702;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;46;
+senador;1;2504702;#nulos;;;52;
+senador;1;2504702;#brancos;;;121;
+senador;1;2504702;#comparecimento;;;1748;
+senador;1;2504702;#eleitorado;;;2490;
+senador;1;2504702;#abstencao;;;742;
+senador;1;2504801;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;1873;S
+senador;1;2504801;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1747;
+senador;1;2504801;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;490;
+senador;1;2504801;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;165;
+senador;1;2504801;#nulos;;;227;
+senador;1;2504801;#brancos;;;242;
+senador;1;2504801;#comparecimento;;;4744;
+senador;1;2504801;#eleitorado;;;6778;
+senador;1;2504801;#abstencao;;;2034;
+senador;1;2504900;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;1615;S
+senador;1;2504900;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1341;
+senador;1;2504900;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;137;
+senador;1;2504900;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;115;
+senador;1;2504900;#nulos;;;347;
+senador;1;2504900;#brancos;;;325;
+senador;1;2504900;#comparecimento;;;3880;
+senador;1;2504900;#eleitorado;;;5573;
+senador;1;2504900;#abstencao;;;1693;
+senador;1;2505006;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;919;
+senador;1;2505006;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;577;S
+senador;1;2505006;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;286;
+senador;1;2505006;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;30;
+senador;1;2505006;#nulos;;;78;
+senador;1;2505006;#brancos;;;97;
+senador;1;2505006;#comparecimento;;;1987;
+senador;1;2505006;#eleitorado;;;2305;
+senador;1;2505006;#abstencao;;;318;
+senador;1;2505105;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;3313;
+senador;1;2505105;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;1706;S
+senador;1;2505105;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;1104;
+senador;1;2505105;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;151;
+senador;1;2505105;#nulos;;;223;
+senador;1;2505105;#brancos;;;394;
+senador;1;2505105;#comparecimento;;;6891;
+senador;1;2505105;#eleitorado;;;8174;
+senador;1;2505105;#abstencao;;;1283;
+senador;1;2505204;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;520;
+senador;1;2505204;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;401;S
+senador;1;2505204;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;17;
+senador;1;2505204;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;12;
+senador;1;2505204;#nulos;;;28;
+senador;1;2505204;#brancos;;;51;
+senador;1;2505204;#comparecimento;;;1029;
+senador;1;2505204;#eleitorado;;;1538;
+senador;1;2505204;#abstencao;;;509;
+senador;1;2505303;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;180;
+senador;1;2505303;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;177;S
+senador;1;2505303;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;36;
+senador;1;2505303;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;12;
+senador;1;2505303;#nulos;;;35;
+senador;1;2505303;#brancos;;;66;
+senador;1;2505303;#comparecimento;;;506;
+senador;1;2505303;#eleitorado;;;662;
+senador;1;2505303;#abstencao;;;156;
+senador;1;2505402;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1844;
+senador;1;2505402;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;861;S
+senador;1;2505402;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;126;
+senador;1;2505402;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;82;
+senador;1;2505402;#nulos;;;178;
+senador;1;2505402;#brancos;;;265;
+senador;1;2505402;#comparecimento;;;3356;
+senador;1;2505402;#eleitorado;;;4266;
+senador;1;2505402;#abstencao;;;910;
+senador;1;2505501;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;409;
+senador;1;2505501;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;294;S
+senador;1;2505501;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;50;
+senador;1;2505501;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;22;
+senador;1;2505501;#nulos;;;33;
+senador;1;2505501;#brancos;;;51;
+senador;1;2505501;#comparecimento;;;859;
+senador;1;2505501;#eleitorado;;;1097;
+senador;1;2505501;#abstencao;;;238;
+senador;1;2505600;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;796;
+senador;1;2505600;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;504;S
+senador;1;2505600;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;84;
+senador;1;2505600;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;37;
+senador;1;2505600;#nulos;;;94;
+senador;1;2505600;#brancos;;;119;
+senador;1;2505600;#comparecimento;;;1634;
+senador;1;2505600;#eleitorado;;;2221;
+senador;1;2505600;#abstencao;;;587;
+senador;1;2505709;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1330;
+senador;1;2505709;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;970;S
+senador;1;2505709;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;34;
+senador;1;2505709;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;34;
+senador;1;2505709;#nulos;;;51;
+senador;1;2505709;#brancos;;;112;
+senador;1;2505709;#comparecimento;;;2531;
+senador;1;2505709;#eleitorado;;;3578;
+senador;1;2505709;#abstencao;;;1047;
+senador;1;2505808;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1191;
+senador;1;2505808;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;808;S
+senador;1;2505808;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;34;
+senador;1;2505808;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;17;
+senador;1;2505808;#nulos;;;61;
+senador;1;2505808;#brancos;;;81;
+senador;1;2505808;#comparecimento;;;2192;
+senador;1;2505808;#eleitorado;;;3231;
+senador;1;2505808;#abstencao;;;1039;
+senador;1;2505907;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;418;S
+senador;1;2505907;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;418;
+senador;1;2505907;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;38;
+senador;1;2505907;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;25;
+senador;1;2505907;#nulos;;;62;
+senador;1;2505907;#brancos;;;56;
+senador;1;2505907;#comparecimento;;;1017;
+senador;1;2505907;#eleitorado;;;1439;
+senador;1;2505907;#abstencao;;;422;
+senador;1;2506004;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;4260;
+senador;1;2506004;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;1206;S
+senador;1;2506004;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;220;
+senador;1;2506004;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;141;
+senador;1;2506004;#nulos;;;291;
+senador;1;2506004;#brancos;;;433;
+senador;1;2506004;#comparecimento;;;6551;
+senador;1;2506004;#eleitorado;;;9545;
+senador;1;2506004;#abstencao;;;2994;
+senador;1;2506103;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1707;
+senador;1;2506103;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;1122;S
+senador;1;2506103;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;284;
+senador;1;2506103;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;90;
+senador;1;2506103;#nulos;;;159;
+senador;1;2506103;#brancos;;;254;
+senador;1;2506103;#comparecimento;;;3616;
+senador;1;2506103;#eleitorado;;;5213;
+senador;1;2506103;#abstencao;;;1597;
+senador;1;2506202;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;795;
+senador;1;2506202;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;147;S
+senador;1;2506202;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;20;
+senador;1;2506202;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;5;
+senador;1;2506202;#nulos;;;20;
+senador;1;2506202;#brancos;;;118;
+senador;1;2506202;#comparecimento;;;1105;
+senador;1;2506202;#eleitorado;;;1246;
+senador;1;2506202;#abstencao;;;141;
+senador;1;2506301;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;5249;S
+senador;1;2506301;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;4749;
+senador;1;2506301;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;160;
+senador;1;2506301;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;137;
+senador;1;2506301;#nulos;;;423;
+senador;1;2506301;#brancos;;;395;
+senador;1;2506301;#comparecimento;;;11113;
+senador;1;2506301;#eleitorado;;;14133;
+senador;1;2506301;#abstencao;;;3020;
+senador;1;2506400;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;952;S
+senador;1;2506400;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;732;
+senador;1;2506400;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;57;
+senador;1;2506400;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;49;
+senador;1;2506400;#nulos;;;136;
+senador;1;2506400;#brancos;;;106;
+senador;1;2506400;#comparecimento;;;2032;
+senador;1;2506400;#eleitorado;;;2633;
+senador;1;2506400;#abstencao;;;601;
+senador;1;2506509;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;991;
+senador;1;2506509;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;665;S
+senador;1;2506509;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;58;
+senador;1;2506509;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;42;
+senador;1;2506509;#nulos;;;70;
+senador;1;2506509;#brancos;;;111;
+senador;1;2506509;#comparecimento;;;1937;
+senador;1;2506509;#eleitorado;;;2516;
+senador;1;2506509;#abstencao;;;579;
+senador;1;2506608;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1564;
+senador;1;2506608;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;537;S
+senador;1;2506608;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;198;
+senador;1;2506608;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;40;
+senador;1;2506608;#nulos;;;193;
+senador;1;2506608;#brancos;;;209;
+senador;1;2506608;#comparecimento;;;2741;
+senador;1;2506608;#eleitorado;;;3524;
+senador;1;2506608;#abstencao;;;783;
+senador;1;2506707;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1105;
+senador;1;2506707;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;806;S
+senador;1;2506707;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;118;
+senador;1;2506707;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;111;
+senador;1;2506707;#nulos;;;138;
+senador;1;2506707;#brancos;;;176;
+senador;1;2506707;#comparecimento;;;2454;
+senador;1;2506707;#eleitorado;;;3120;
+senador;1;2506707;#abstencao;;;666;
+senador;1;2506806;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;1850;S
+senador;1;2506806;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1816;
+senador;1;2506806;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;139;
+senador;1;2506806;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;110;
+senador;1;2506806;#nulos;;;276;
+senador;1;2506806;#brancos;;;167;
+senador;1;2506806;#comparecimento;;;4358;
+senador;1;2506806;#eleitorado;;;6381;
+senador;1;2506806;#abstencao;;;2023;
+senador;1;2506905;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;3947;S
+senador;1;2506905;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;2835;
+senador;1;2506905;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;98;
+senador;1;2506905;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;97;
+senador;1;2506905;#nulos;;;375;
+senador;1;2506905;#brancos;;;345;
+senador;1;2506905;#comparecimento;;;7697;
+senador;1;2506905;#eleitorado;;;10860;
+senador;1;2506905;#abstencao;;;3163;
+senador;1;2507002;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;2582;S
+senador;1;2507002;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;2237;
+senador;1;2507002;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;186;
+senador;1;2507002;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;112;
+senador;1;2507002;#nulos;;;238;
+senador;1;2507002;#brancos;;;316;
+senador;1;2507002;#comparecimento;;;5671;
+senador;1;2507002;#eleitorado;;;7624;
+senador;1;2507002;#abstencao;;;1953;
+senador;1;2507101;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;1362;S
+senador;1;2507101;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1192;
+senador;1;2507101;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;61;
+senador;1;2507101;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;46;
+senador;1;2507101;#nulos;;;74;
+senador;1;2507101;#brancos;;;126;
+senador;1;2507101;#comparecimento;;;2861;
+senador;1;2507101;#eleitorado;;;4054;
+senador;1;2507101;#abstencao;;;1193;
+senador;1;2507200;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1142;
+senador;1;2507200;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;858;S
+senador;1;2507200;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;86;
+senador;1;2507200;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;81;
+senador;1;2507200;#nulos;;;165;
+senador;1;2507200;#brancos;;;168;
+senador;1;2507200;#comparecimento;;;2500;
+senador;1;2507200;#eleitorado;;;3273;
+senador;1;2507200;#abstencao;;;773;
+senador;1;2507309;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;1624;S
+senador;1;2507309;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1346;
+senador;1;2507309;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;57;
+senador;1;2507309;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;49;
+senador;1;2507309;#nulos;;;88;
+senador;1;2507309;#brancos;;;140;
+senador;1;2507309;#comparecimento;;;3304;
+senador;1;2507309;#eleitorado;;;4522;
+senador;1;2507309;#abstencao;;;1218;
+senador;1;2507408;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;1136;S
+senador;1;2507408;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;851;
+senador;1;2507408;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;145;
+senador;1;2507408;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;63;
+senador;1;2507408;#nulos;;;96;
+senador;1;2507408;#brancos;;;149;
+senador;1;2507408;#comparecimento;;;2440;
+senador;1;2507408;#eleitorado;;;3009;
+senador;1;2507408;#abstencao;;;569;
+senador;1;2507507;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;48273;S
+senador;1;2507507;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;22140;
+senador;1;2507507;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;2087;
+senador;1;2507507;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;717;
+senador;1;2507507;#nulos;;;7027;
+senador;1;2507507;#brancos;;;5102;
+senador;1;2507507;#comparecimento;;;85346;
+senador;1;2507507;#eleitorado;;;108355;
+senador;1;2507507;#abstencao;;;23009;
+senador;1;2507606;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;781;S
+senador;1;2507606;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;318;
+senador;1;2507606;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;76;
+senador;1;2507606;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;29;
+senador;1;2507606;#nulos;;;132;
+senador;1;2507606;#brancos;;;128;
+senador;1;2507606;#comparecimento;;;1464;
+senador;1;2507606;#eleitorado;;;2180;
+senador;1;2507606;#abstencao;;;716;
+senador;1;2507705;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;2372;S
+senador;1;2507705;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1076;
+senador;1;2507705;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;252;
+senador;1;2507705;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;125;
+senador;1;2507705;#nulos;;;360;
+senador;1;2507705;#brancos;;;264;
+senador;1;2507705;#comparecimento;;;4449;
+senador;1;2507705;#eleitorado;;;5595;
+senador;1;2507705;#abstencao;;;1146;
+senador;1;2507804;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1055;
+senador;1;2507804;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;757;S
+senador;1;2507804;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;75;
+senador;1;2507804;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;64;
+senador;1;2507804;#nulos;;;165;
+senador;1;2507804;#brancos;;;140;
+senador;1;2507804;#comparecimento;;;2256;
+senador;1;2507804;#eleitorado;;;2645;
+senador;1;2507804;#abstencao;;;389;
+senador;1;2507903;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;1149;S
+senador;1;2507903;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;610;
+senador;1;2507903;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;43;
+senador;1;2507903;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;35;
+senador;1;2507903;#nulos;;;61;
+senador;1;2507903;#brancos;;;54;
+senador;1;2507903;#comparecimento;;;1952;
+senador;1;2507903;#eleitorado;;;2677;
+senador;1;2507903;#abstencao;;;725;
+senador;1;2508000;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1023;
+senador;1;2508000;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;553;S
+senador;1;2508000;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;63;
+senador;1;2508000;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;43;
+senador;1;2508000;#nulos;;;111;
+senador;1;2508000;#brancos;;;249;
+senador;1;2508000;#comparecimento;;;2042;
+senador;1;2508000;#eleitorado;;;2579;
+senador;1;2508000;#abstencao;;;537;
+senador;1;2508109;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1019;
+senador;1;2508109;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;726;S
+senador;1;2508109;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;164;
+senador;1;2508109;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;49;
+senador;1;2508109;#nulos;;;119;
+senador;1;2508109;#brancos;;;104;
+senador;1;2508109;#comparecimento;;;2181;
+senador;1;2508109;#eleitorado;;;2717;
+senador;1;2508109;#abstencao;;;536;
+senador;1;2508208;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1460;
+senador;1;2508208;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;313;S
+senador;1;2508208;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;40;
+senador;1;2508208;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;10;
+senador;1;2508208;#nulos;;;45;
+senador;1;2508208;#brancos;;;110;
+senador;1;2508208;#comparecimento;;;1978;
+senador;1;2508208;#eleitorado;;;2830;
+senador;1;2508208;#abstencao;;;852;
+senador;1;2508307;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;2710;
+senador;1;2508307;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;745;
+senador;1;2508307;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;553;S
+senador;1;2508307;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;190;
+senador;1;2508307;#nulos;;;397;
+senador;1;2508307;#brancos;;;397;
+senador;1;2508307;#comparecimento;;;4992;
+senador;1;2508307;#eleitorado;;;6517;
+senador;1;2508307;#abstencao;;;1525;
+senador;1;2508406;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;514;
+senador;1;2508406;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;352;
+senador;1;2508406;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;177;S
+senador;1;2508406;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;25;
+senador;1;2508406;#nulos;;;49;
+senador;1;2508406;#brancos;;;55;
+senador;1;2508406;#comparecimento;;;1172;
+senador;1;2508406;#eleitorado;;;1436;
+senador;1;2508406;#abstencao;;;264;
+senador;1;2508505;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;959;S
+senador;1;2508505;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;923;
+senador;1;2508505;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;54;
+senador;1;2508505;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;35;
+senador;1;2508505;#nulos;;;85;
+senador;1;2508505;#brancos;;;151;
+senador;1;2508505;#comparecimento;;;2207;
+senador;1;2508505;#eleitorado;;;2759;
+senador;1;2508505;#abstencao;;;552;
+senador;1;2508604;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;631;
+senador;1;2508604;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;553;S
+senador;1;2508604;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;50;
+senador;1;2508604;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;40;
+senador;1;2508604;#nulos;;;212;
+senador;1;2508604;#brancos;;;130;
+senador;1;2508604;#comparecimento;;;1616;
+senador;1;2508604;#eleitorado;;;2409;
+senador;1;2508604;#abstencao;;;793;
+senador;1;2508703;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;672;
+senador;1;2508703;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;634;S
+senador;1;2508703;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;41;
+senador;1;2508703;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;27;
+senador;1;2508703;#nulos;;;88;
+senador;1;2508703;#brancos;;;141;
+senador;1;2508703;#comparecimento;;;1603;
+senador;1;2508703;#eleitorado;;;2368;
+senador;1;2508703;#abstencao;;;765;
+senador;1;2508802;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1297;
+senador;1;2508802;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;750;S
+senador;1;2508802;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;88;
+senador;1;2508802;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;37;
+senador;1;2508802;#nulos;;;125;
+senador;1;2508802;#brancos;;;175;
+senador;1;2508802;#comparecimento;;;2472;
+senador;1;2508802;#eleitorado;;;3395;
+senador;1;2508802;#abstencao;;;923;
+senador;1;2508901;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;4369;S
+senador;1;2508901;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;3263;
+senador;1;2508901;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;239;
+senador;1;2508901;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;165;
+senador;1;2508901;#nulos;;;572;
+senador;1;2508901;#brancos;;;451;
+senador;1;2508901;#comparecimento;;;9059;
+senador;1;2508901;#eleitorado;;;12191;
+senador;1;2508901;#abstencao;;;3132;
+senador;1;2509008;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1284;
+senador;1;2509008;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;772;S
+senador;1;2509008;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;85;
+senador;1;2509008;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;42;
+senador;1;2509008;#nulos;;;175;
+senador;1;2509008;#brancos;;;196;
+senador;1;2509008;#comparecimento;;;2554;
+senador;1;2509008;#eleitorado;;;3049;
+senador;1;2509008;#abstencao;;;495;
+senador;1;2509107;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;1712;S
+senador;1;2509107;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1197;
+senador;1;2509107;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;95;
+senador;1;2509107;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;87;
+senador;1;2509107;#nulos;;;315;
+senador;1;2509107;#brancos;;;197;
+senador;1;2509107;#comparecimento;;;3603;
+senador;1;2509107;#eleitorado;;;5514;
+senador;1;2509107;#abstencao;;;1911;
+senador;1;2509206;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1763;
+senador;1;2509206;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;305;
+senador;1;2509206;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;156;S
+senador;1;2509206;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;78;
+senador;1;2509206;#nulos;;;223;
+senador;1;2509206;#brancos;;;183;
+senador;1;2509206;#comparecimento;;;2708;
+senador;1;2509206;#eleitorado;;;3732;
+senador;1;2509206;#abstencao;;;1024;
+senador;1;2509305;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;447;
+senador;1;2509305;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;183;S
+senador;1;2509305;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;19;
+senador;1;2509305;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;9;
+senador;1;2509305;#nulos;;;42;
+senador;1;2509305;#brancos;;;56;
+senador;1;2509305;#comparecimento;;;756;
+senador;1;2509305;#eleitorado;;;1040;
+senador;1;2509305;#abstencao;;;284;
+senador;1;2509404;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;1360;S
+senador;1;2509404;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;492;
+senador;1;2509404;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;33;
+senador;1;2509404;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;25;
+senador;1;2509404;#nulos;;;50;
+senador;1;2509404;#brancos;;;86;
+senador;1;2509404;#comparecimento;;;2046;
+senador;1;2509404;#eleitorado;;;2753;
+senador;1;2509404;#abstencao;;;707;
+senador;1;2509503;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;514;
+senador;1;2509503;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;434;S
+senador;1;2509503;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;19;
+senador;1;2509503;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;10;
+senador;1;2509503;#nulos;;;44;
+senador;1;2509503;#brancos;;;31;
+senador;1;2509503;#comparecimento;;;1052;
+senador;1;2509503;#eleitorado;;;1408;
+senador;1;2509503;#abstencao;;;356;
+senador;1;2509602;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;715;
+senador;1;2509602;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;271;
+senador;1;2509602;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;117;S
+senador;1;2509602;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;21;
+senador;1;2509602;#nulos;;;89;
+senador;1;2509602;#brancos;;;121;
+senador;1;2509602;#comparecimento;;;1334;
+senador;1;2509602;#eleitorado;;;1616;
+senador;1;2509602;#abstencao;;;282;
+senador;1;2509701;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;3604;
+senador;1;2509701;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;3603;S
+senador;1;2509701;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;150;
+senador;1;2509701;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;140;
+senador;1;2509701;#nulos;;;265;
+senador;1;2509701;#brancos;;;679;
+senador;1;2509701;#comparecimento;;;8441;
+senador;1;2509701;#eleitorado;;;11367;
+senador;1;2509701;#abstencao;;;2926;
+senador;1;2509800;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;1599;S
+senador;1;2509800;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;952;
+senador;1;2509800;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;51;
+senador;1;2509800;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;38;
+senador;1;2509800;#nulos;;;78;
+senador;1;2509800;#brancos;;;152;
+senador;1;2509800;#comparecimento;;;2870;
+senador;1;2509800;#eleitorado;;;3801;
+senador;1;2509800;#abstencao;;;931;
+senador;1;2509909;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1767;
+senador;1;2509909;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;359;S
+senador;1;2509909;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;125;
+senador;1;2509909;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;69;
+senador;1;2509909;#nulos;;;131;
+senador;1;2509909;#brancos;;;247;
+senador;1;2509909;#comparecimento;;;2698;
+senador;1;2509909;#eleitorado;;;3632;
+senador;1;2509909;#abstencao;;;934;
+senador;1;2510006;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1178;
+senador;1;2510006;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;566;
+senador;1;2510006;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;262;S
+senador;1;2510006;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;48;
+senador;1;2510006;#nulos;;;191;
+senador;1;2510006;#brancos;;;204;
+senador;1;2510006;#comparecimento;;;2449;
+senador;1;2510006;#eleitorado;;;3427;
+senador;1;2510006;#abstencao;;;978;
+senador;1;2510105;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1137;
+senador;1;2510105;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;680;S
+senador;1;2510105;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;119;
+senador;1;2510105;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;58;
+senador;1;2510105;#nulos;;;118;
+senador;1;2510105;#brancos;;;147;
+senador;1;2510105;#comparecimento;;;2259;
+senador;1;2510105;#eleitorado;;;2877;
+senador;1;2510105;#abstencao;;;618;
+senador;1;2510204;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;828;
+senador;1;2510204;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;459;S
+senador;1;2510204;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;66;
+senador;1;2510204;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;37;
+senador;1;2510204;#nulos;;;66;
+senador;1;2510204;#brancos;;;108;
+senador;1;2510204;#comparecimento;;;1564;
+senador;1;2510204;#eleitorado;;;2161;
+senador;1;2510204;#abstencao;;;597;
+senador;1;2510303;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;699;
+senador;1;2510303;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;119;S
+senador;1;2510303;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;58;
+senador;1;2510303;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;19;
+senador;1;2510303;#nulos;;;34;
+senador;1;2510303;#brancos;;;124;
+senador;1;2510303;#comparecimento;;;1053;
+senador;1;2510303;#eleitorado;;;1158;
+senador;1;2510303;#abstencao;;;105;
+senador;1;2510402;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1495;
+senador;1;2510402;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;1171;S
+senador;1;2510402;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;231;
+senador;1;2510402;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;139;
+senador;1;2510402;#nulos;;;125;
+senador;1;2510402;#brancos;;;147;
+senador;1;2510402;#comparecimento;;;3308;
+senador;1;2510402;#eleitorado;;;3441;
+senador;1;2510402;#abstencao;;;133;
+senador;1;2510501;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;618;
+senador;1;2510501;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;279;S
+senador;1;2510501;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;110;
+senador;1;2510501;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;20;
+senador;1;2510501;#nulos;;;64;
+senador;1;2510501;#brancos;;;122;
+senador;1;2510501;#comparecimento;;;1213;
+senador;1;2510501;#eleitorado;;;1393;
+senador;1;2510501;#abstencao;;;180;
+senador;1;2510600;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;832;S
+senador;1;2510600;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;168;
+senador;1;2510600;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;19;
+senador;1;2510600;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;9;
+senador;1;2510600;#nulos;;;44;
+senador;1;2510600;#brancos;;;67;
+senador;1;2510600;#comparecimento;;;1139;
+senador;1;2510600;#eleitorado;;;1547;
+senador;1;2510600;#abstencao;;;408;
+senador;1;2510709;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;435;
+senador;1;2510709;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;424;S
+senador;1;2510709;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;39;
+senador;1;2510709;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;28;
+senador;1;2510709;#nulos;;;51;
+senador;1;2510709;#brancos;;;98;
+senador;1;2510709;#comparecimento;;;1075;
+senador;1;2510709;#eleitorado;;;1450;
+senador;1;2510709;#abstencao;;;375;
+senador;1;2510808;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;10260;S
+senador;1;2510808;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;6005;
+senador;1;2510808;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;385;
+senador;1;2510808;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;318;
+senador;1;2510808;#nulos;;;1173;
+senador;1;2510808;#brancos;;;1132;
+senador;1;2510808;#comparecimento;;;19273;
+senador;1;2510808;#eleitorado;;;26248;
+senador;1;2510808;#abstencao;;;6975;
+senador;1;2510907;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1417;
+senador;1;2510907;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;1416;S
+senador;1;2510907;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;339;
+senador;1;2510907;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;91;
+senador;1;2510907;#nulos;;;140;
+senador;1;2510907;#brancos;;;217;
+senador;1;2510907;#comparecimento;;;3620;
+senador;1;2510907;#eleitorado;;;4069;
+senador;1;2510907;#abstencao;;;449;
+senador;1;2511004;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;484;S
+senador;1;2511004;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;312;
+senador;1;2511004;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;26;
+senador;1;2511004;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;15;
+senador;1;2511004;#nulos;;;24;
+senador;1;2511004;#brancos;;;43;
+senador;1;2511004;#comparecimento;;;904;
+senador;1;2511004;#eleitorado;;;1169;
+senador;1;2511004;#abstencao;;;265;
+senador;1;2511103;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1064;
+senador;1;2511103;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;570;S
+senador;1;2511103;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;205;
+senador;1;2511103;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;55;
+senador;1;2511103;#nulos;;;122;
+senador;1;2511103;#brancos;;;216;
+senador;1;2511103;#comparecimento;;;2232;
+senador;1;2511103;#eleitorado;;;2887;
+senador;1;2511103;#abstencao;;;655;
+senador;1;2511202;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;1688;S
+senador;1;2511202;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;971;
+senador;1;2511202;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;101;
+senador;1;2511202;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;98;
+senador;1;2511202;#nulos;;;175;
+senador;1;2511202;#brancos;;;154;
+senador;1;2511202;#comparecimento;;;3187;
+senador;1;2511202;#eleitorado;;;4292;
+senador;1;2511202;#abstencao;;;1105;
+senador;1;2511301;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;2649;
+senador;1;2511301;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;1089;S
+senador;1;2511301;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;501;
+senador;1;2511301;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;151;
+senador;1;2511301;#nulos;;;196;
+senador;1;2511301;#brancos;;;317;
+senador;1;2511301;#comparecimento;;;4903;
+senador;1;2511301;#eleitorado;;;6327;
+senador;1;2511301;#abstencao;;;1424;
+senador;1;2511400;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;4545;
+senador;1;2511400;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;978;S
+senador;1;2511400;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;177;
+senador;1;2511400;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;138;
+senador;1;2511400;#nulos;;;298;
+senador;1;2511400;#brancos;;;573;
+senador;1;2511400;#comparecimento;;;6709;
+senador;1;2511400;#eleitorado;;;7893;
+senador;1;2511400;#abstencao;;;1184;
+senador;1;2511509;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1267;
+senador;1;2511509;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;978;S
+senador;1;2511509;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;66;
+senador;1;2511509;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;46;
+senador;1;2511509;#nulos;;;156;
+senador;1;2511509;#brancos;;;142;
+senador;1;2511509;#comparecimento;;;2655;
+senador;1;2511509;#eleitorado;;;3781;
+senador;1;2511509;#abstencao;;;1126;
+senador;1;2511608;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;709;
+senador;1;2511608;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;423;S
+senador;1;2511608;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;67;
+senador;1;2511608;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;27;
+senador;1;2511608;#nulos;;;107;
+senador;1;2511608;#brancos;;;144;
+senador;1;2511608;#comparecimento;;;1477;
+senador;1;2511608;#eleitorado;;;2020;
+senador;1;2511608;#abstencao;;;543;
+senador;1;2511707;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;658;S
+senador;1;2511707;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;512;
+senador;1;2511707;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;22;
+senador;1;2511707;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;19;
+senador;1;2511707;#nulos;;;53;
+senador;1;2511707;#brancos;;;67;
+senador;1;2511707;#comparecimento;;;1331;
+senador;1;2511707;#eleitorado;;;2034;
+senador;1;2511707;#abstencao;;;703;
+senador;1;2511806;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1145;
+senador;1;2511806;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;1090;S
+senador;1;2511806;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;32;
+senador;1;2511806;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;30;
+senador;1;2511806;#nulos;;;111;
+senador;1;2511806;#brancos;;;115;
+senador;1;2511806;#comparecimento;;;2523;
+senador;1;2511806;#eleitorado;;;3416;
+senador;1;2511806;#abstencao;;;893;
+senador;1;2511905;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;697;
+senador;1;2511905;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;403;S
+senador;1;2511905;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;53;
+senador;1;2511905;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;26;
+senador;1;2511905;#nulos;;;114;
+senador;1;2511905;#brancos;;;152;
+senador;1;2511905;#comparecimento;;;1445;
+senador;1;2511905;#eleitorado;;;1804;
+senador;1;2511905;#abstencao;;;359;
+senador;1;2512002;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;2286;
+senador;1;2512002;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;1637;S
+senador;1;2512002;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;235;
+senador;1;2512002;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;71;
+senador;1;2512002;#nulos;;;260;
+senador;1;2512002;#brancos;;;279;
+senador;1;2512002;#comparecimento;;;4768;
+senador;1;2512002;#eleitorado;;;6258;
+senador;1;2512002;#abstencao;;;1490;
+senador;1;2512101;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;5937;
+senador;1;2512101;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;4173;S
+senador;1;2512101;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;2367;
+senador;1;2512101;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;381;
+senador;1;2512101;#nulos;;;455;
+senador;1;2512101;#brancos;;;632;
+senador;1;2512101;#comparecimento;;;13945;
+senador;1;2512101;#eleitorado;;;17572;
+senador;1;2512101;#abstencao;;;3627;
+senador;1;2512200;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;772;
+senador;1;2512200;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;275;S
+senador;1;2512200;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;95;
+senador;1;2512200;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;28;
+senador;1;2512200;#nulos;;;55;
+senador;1;2512200;#brancos;;;66;
+senador;1;2512200;#comparecimento;;;1291;
+senador;1;2512200;#eleitorado;;;1867;
+senador;1;2512200;#abstencao;;;576;
+senador;1;2512309;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;3595;
+senador;1;2512309;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;1022;S
+senador;1;2512309;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;212;
+senador;1;2512309;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;61;
+senador;1;2512309;#nulos;;;266;
+senador;1;2512309;#brancos;;;432;
+senador;1;2512309;#comparecimento;;;5588;
+senador;1;2512309;#eleitorado;;;6947;
+senador;1;2512309;#abstencao;;;1359;
+senador;1;2512408;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1892;
+senador;1;2512408;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;667;S
+senador;1;2512408;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;184;
+senador;1;2512408;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;36;
+senador;1;2512408;#nulos;;;120;
+senador;1;2512408;#brancos;;;341;
+senador;1;2512408;#comparecimento;;;3240;
+senador;1;2512408;#eleitorado;;;4430;
+senador;1;2512408;#abstencao;;;1190;
+senador;1;2512507;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;3212;
+senador;1;2512507;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;1219;
+senador;1;2512507;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;913;S
+senador;1;2512507;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;133;
+senador;1;2512507;#nulos;;;435;
+senador;1;2512507;#brancos;;;499;
+senador;1;2512507;#comparecimento;;;6411;
+senador;1;2512507;#eleitorado;;;8546;
+senador;1;2512507;#abstencao;;;2135;
+senador;1;2512606;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;404;S
+senador;1;2512606;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;379;
+senador;1;2512606;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;28;
+senador;1;2512606;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;20;
+senador;1;2512606;#nulos;;;46;
+senador;1;2512606;#brancos;;;68;
+senador;1;2512606;#comparecimento;;;945;
+senador;1;2512606;#eleitorado;;;1132;
+senador;1;2512606;#abstencao;;;187;
+senador;1;2512705;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;2075;
+senador;1;2512705;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;516;S
+senador;1;2512705;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;101;
+senador;1;2512705;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;86;
+senador;1;2512705;#nulos;;;137;
+senador;1;2512705;#brancos;;;336;
+senador;1;2512705;#comparecimento;;;3251;
+senador;1;2512705;#eleitorado;;;4186;
+senador;1;2512705;#abstencao;;;935;
+senador;1;2512804;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;1212;S
+senador;1;2512804;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;998;
+senador;1;2512804;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;987;
+senador;1;2512804;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;174;
+senador;1;2512804;#nulos;;;221;
+senador;1;2512804;#brancos;;;234;
+senador;1;2512804;#comparecimento;;;3826;
+senador;1;2512804;#eleitorado;;;4698;
+senador;1;2512804;#abstencao;;;872;
+senador;1;2512903;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;2780;
+senador;1;2512903;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;2374;S
+senador;1;2512903;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;127;
+senador;1;2512903;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;68;
+senador;1;2512903;#nulos;;;406;
+senador;1;2512903;#brancos;;;389;
+senador;1;2512903;#comparecimento;;;6144;
+senador;1;2512903;#eleitorado;;;8680;
+senador;1;2512903;#abstencao;;;2536;
+senador;1;2513000;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;403;S
+senador;1;2513000;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;383;
+senador;1;2513000;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;31;
+senador;1;2513000;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;28;
+senador;1;2513000;#nulos;;;53;
+senador;1;2513000;#brancos;;;84;
+senador;1;2513000;#comparecimento;;;982;
+senador;1;2513000;#eleitorado;;;1412;
+senador;1;2513000;#abstencao;;;430;
+senador;1;2513109;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;1698;S
+senador;1;2513109;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;544;
+senador;1;2513109;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;92;
+senador;1;2513109;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;55;
+senador;1;2513109;#nulos;;;102;
+senador;1;2513109;#brancos;;;106;
+senador;1;2513109;#comparecimento;;;2597;
+senador;1;2513109;#eleitorado;;;3838;
+senador;1;2513109;#abstencao;;;1241;
+senador;1;2513208;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;1248;
+senador;1;2513208;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;474;
+senador;1;2513208;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;427;S
+senador;1;2513208;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;317;
+senador;1;2513208;#nulos;;;174;
+senador;1;2513208;#brancos;;;122;
+senador;1;2513208;#comparecimento;;;2762;
+senador;1;2513208;#eleitorado;;;3743;
+senador;1;2513208;#abstencao;;;981;
+senador;1;2513307;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1123;
+senador;1;2513307;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;348;
+senador;1;2513307;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;228;S
+senador;1;2513307;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;21;
+senador;1;2513307;#nulos;;;58;
+senador;1;2513307;#brancos;;;90;
+senador;1;2513307;#comparecimento;;;1868;
+senador;1;2513307;#eleitorado;;;2260;
+senador;1;2513307;#abstencao;;;392;
+senador;1;2513406;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;2390;S
+senador;1;2513406;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1634;
+senador;1;2513406;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;62;
+senador;1;2513406;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;55;
+senador;1;2513406;#nulos;;;132;
+senador;1;2513406;#brancos;;;183;
+senador;1;2513406;#comparecimento;;;4456;
+senador;1;2513406;#eleitorado;;;5305;
+senador;1;2513406;#abstencao;;;849;
+senador;1;2513703;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;9040;S
+senador;1;2513703;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;3395;
+senador;1;2513703;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;318;
+senador;1;2513703;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;314;
+senador;1;2513703;#nulos;;;1708;
+senador;1;2513703;#brancos;;;1126;
+senador;1;2513703;#comparecimento;;;15901;
+senador;1;2513703;#eleitorado;;;19433;
+senador;1;2513703;#abstencao;;;3532;
+senador;1;2513802;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;1103;S
+senador;1;2513802;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;878;
+senador;1;2513802;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;86;
+senador;1;2513802;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;56;
+senador;1;2513802;#nulos;;;165;
+senador;1;2513802;#brancos;;;269;
+senador;1;2513802;#comparecimento;;;2557;
+senador;1;2513802;#eleitorado;;;3279;
+senador;1;2513802;#abstencao;;;722;
+senador;1;2513505;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1341;
+senador;1;2513505;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;147;S
+senador;1;2513505;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;129;
+senador;1;2513505;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;13;
+senador;1;2513505;#nulos;;;141;
+senador;1;2513505;#brancos;;;151;
+senador;1;2513505;#comparecimento;;;1922;
+senador;1;2513505;#eleitorado;;;2275;
+senador;1;2513505;#abstencao;;;353;
+senador;1;2513604;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1299;
+senador;1;2513604;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;951;S
+senador;1;2513604;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;103;
+senador;1;2513604;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;74;
+senador;1;2513604;#nulos;;;100;
+senador;1;2513604;#brancos;;;121;
+senador;1;2513604;#comparecimento;;;2648;
+senador;1;2513604;#eleitorado;;;3263;
+senador;1;2513604;#abstencao;;;615;
+senador;1;2513901;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;2352;S
+senador;1;2513901;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1090;
+senador;1;2513901;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;139;
+senador;1;2513901;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;126;
+senador;1;2513901;#nulos;;;398;
+senador;1;2513901;#brancos;;;508;
+senador;1;2513901;#comparecimento;;;4613;
+senador;1;2513901;#eleitorado;;;5238;
+senador;1;2513901;#abstencao;;;625;
+senador;1;2514008;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1454;
+senador;1;2514008;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;816;S
+senador;1;2514008;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;179;
+senador;1;2514008;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;102;
+senador;1;2514008;#nulos;;;165;
+senador;1;2514008;#brancos;;;255;
+senador;1;2514008;#comparecimento;;;2971;
+senador;1;2514008;#eleitorado;;;4377;
+senador;1;2514008;#abstencao;;;1406;
+senador;1;2514107;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;662;
+senador;1;2514107;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;287;S
+senador;1;2514107;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;42;
+senador;1;2514107;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;29;
+senador;1;2514107;#nulos;;;72;
+senador;1;2514107;#brancos;;;194;
+senador;1;2514107;#comparecimento;;;1286;
+senador;1;2514107;#eleitorado;;;1626;
+senador;1;2514107;#abstencao;;;340;
+senador;1;2514206;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1317;
+senador;1;2514206;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;969;
+senador;1;2514206;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;449;S
+senador;1;2514206;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;61;
+senador;1;2514206;#nulos;;;162;
+senador;1;2514206;#brancos;;;173;
+senador;1;2514206;#comparecimento;;;3131;
+senador;1;2514206;#eleitorado;;;4351;
+senador;1;2514206;#abstencao;;;1220;
+senador;1;2514305;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;659;
+senador;1;2514305;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;409;S
+senador;1;2514305;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;118;
+senador;1;2514305;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;17;
+senador;1;2514305;#nulos;;;43;
+senador;1;2514305;#brancos;;;76;
+senador;1;2514305;#comparecimento;;;1322;
+senador;1;2514305;#eleitorado;;;1684;
+senador;1;2514305;#abstencao;;;362;
+senador;1;2514404;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;1467;S
+senador;1;2514404;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;833;
+senador;1;2514404;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;106;
+senador;1;2514404;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;72;
+senador;1;2514404;#nulos;;;173;
+senador;1;2514404;#brancos;;;226;
+senador;1;2514404;#comparecimento;;;2877;
+senador;1;2514404;#eleitorado;;;3496;
+senador;1;2514404;#abstencao;;;619;
+senador;1;2514503;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;2474;
+senador;1;2514503;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;1327;
+senador;1;2514503;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;880;S
+senador;1;2514503;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;225;
+senador;1;2514503;#nulos;;;492;
+senador;1;2514503;#brancos;;;323;
+senador;1;2514503;#comparecimento;;;5721;
+senador;1;2514503;#eleitorado;;;7274;
+senador;1;2514503;#abstencao;;;1553;
+senador;1;2514602;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;323;S
+senador;1;2514602;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;272;
+senador;1;2514602;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;19;
+senador;1;2514602;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;15;
+senador;1;2514602;#nulos;;;61;
+senador;1;2514602;#brancos;;;66;
+senador;1;2514602;#comparecimento;;;756;
+senador;1;2514602;#eleitorado;;;1125;
+senador;1;2514602;#abstencao;;;369;
+senador;1;2514701;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;779;
+senador;1;2514701;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;630;S
+senador;1;2514701;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;35;
+senador;1;2514701;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;17;
+senador;1;2514701;#nulos;;;111;
+senador;1;2514701;#brancos;;;150;
+senador;1;2514701;#comparecimento;;;1722;
+senador;1;2514701;#eleitorado;;;1914;
+senador;1;2514701;#abstencao;;;192;
+senador;1;2514800;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;802;
+senador;1;2514800;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;693;S
+senador;1;2514800;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;126;
+senador;1;2514800;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;108;
+senador;1;2514800;#nulos;;;153;
+senador;1;2514800;#brancos;;;246;
+senador;1;2514800;#comparecimento;;;2128;
+senador;1;2514800;#eleitorado;;;3298;
+senador;1;2514800;#abstencao;;;1170;
+senador;1;2514909;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1674;
+senador;1;2514909;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;1329;S
+senador;1;2514909;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;60;
+senador;1;2514909;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;56;
+senador;1;2514909;#nulos;;;119;
+senador;1;2514909;#brancos;;;196;
+senador;1;2514909;#comparecimento;;;3434;
+senador;1;2514909;#eleitorado;;;4097;
+senador;1;2514909;#abstencao;;;663;
+senador;1;2515005;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;662;S
+senador;1;2515005;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;95;
+senador;1;2515005;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;36;
+senador;1;2515005;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;31;
+senador;1;2515005;#nulos;;;89;
+senador;1;2515005;#brancos;;;66;
+senador;1;2515005;#comparecimento;;;979;
+senador;1;2515005;#eleitorado;;;1510;
+senador;1;2515005;#abstencao;;;531;
+senador;1;2515104;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1069;
+senador;1;2515104;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;269;S
+senador;1;2515104;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;197;
+senador;1;2515104;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;50;
+senador;1;2515104;#nulos;;;117;
+senador;1;2515104;#brancos;;;92;
+senador;1;2515104;#comparecimento;;;1794;
+senador;1;2515104;#eleitorado;;;2313;
+senador;1;2515104;#abstencao;;;519;
+senador;1;2515203;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;883;
+senador;1;2515203;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;464;S
+senador;1;2515203;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;31;
+senador;1;2515203;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;26;
+senador;1;2515203;#nulos;;;41;
+senador;1;2515203;#brancos;;;106;
+senador;1;2515203;#comparecimento;;;1551;
+senador;1;2515203;#eleitorado;;;1931;
+senador;1;2515203;#abstencao;;;380;
+senador;1;2515401;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1181;
+senador;1;2515401;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;423;S
+senador;1;2515401;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;158;
+senador;1;2515401;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;72;
+senador;1;2515401;#nulos;;;111;
+senador;1;2515401;#brancos;;;163;
+senador;1;2515401;#comparecimento;;;2108;
+senador;1;2515401;#eleitorado;;;2781;
+senador;1;2515401;#abstencao;;;673;
+senador;1;2515302;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;5619;S
+senador;1;2515302;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;3721;
+senador;1;2515302;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;261;
+senador;1;2515302;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;255;
+senador;1;2515302;#nulos;;;891;
+senador;1;2515302;#brancos;;;725;
+senador;1;2515302;#comparecimento;;;11472;
+senador;1;2515302;#eleitorado;;;16742;
+senador;1;2515302;#abstencao;;;5270;
+senador;1;2515500;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;2007;S
+senador;1;2515500;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1152;
+senador;1;2515500;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;370;
+senador;1;2515500;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;82;
+senador;1;2515500;#nulos;;;337;
+senador;1;2515500;#brancos;;;418;
+senador;1;2515500;#comparecimento;;;4366;
+senador;1;2515500;#eleitorado;;;6753;
+senador;1;2515500;#abstencao;;;2387;
+senador;1;2515609;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;503;
+senador;1;2515609;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;358;S
+senador;1;2515609;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;12;
+senador;1;2515609;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;10;
+senador;1;2515609;#nulos;;;36;
+senador;1;2515609;#brancos;;;22;
+senador;1;2515609;#comparecimento;;;941;
+senador;1;2515609;#eleitorado;;;1433;
+senador;1;2515609;#abstencao;;;492;
+senador;1;2515708;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;328;
+senador;1;2515708;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;199;S
+senador;1;2515708;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;147;
+senador;1;2515708;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;11;
+senador;1;2515708;#nulos;;;37;
+senador;1;2515708;#brancos;;;60;
+senador;1;2515708;#comparecimento;;;782;
+senador;1;2515708;#eleitorado;;;1137;
+senador;1;2515708;#abstencao;;;355;
+senador;1;2515807;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;1198;S
+senador;1;2515807;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;758;
+senador;1;2515807;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;94;
+senador;1;2515807;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;30;
+senador;1;2515807;#nulos;;;109;
+senador;1;2515807;#brancos;;;62;
+senador;1;2515807;#comparecimento;;;2251;
+senador;1;2515807;#eleitorado;;;3621;
+senador;1;2515807;#abstencao;;;1370;
+senador;1;2515906;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1026;
+senador;1;2515906;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;877;S
+senador;1;2515906;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;77;
+senador;1;2515906;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;56;
+senador;1;2515906;#nulos;;;114;
+senador;1;2515906;#brancos;;;164;
+senador;1;2515906;#comparecimento;;;2314;
+senador;1;2515906;#eleitorado;;;3286;
+senador;1;2515906;#abstencao;;;972;
+senador;1;2516003;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;2882;S
+senador;1;2516003;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;2027;
+senador;1;2516003;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;150;
+senador;1;2516003;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;118;
+senador;1;2516003;#nulos;;;312;
+senador;1;2516003;#brancos;;;336;
+senador;1;2516003;#comparecimento;;;5825;
+senador;1;2516003;#eleitorado;;;8025;
+senador;1;2516003;#abstencao;;;2200;
+senador;1;2516102;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1424;
+senador;1;2516102;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;617;S
+senador;1;2516102;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;363;
+senador;1;2516102;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;69;
+senador;1;2516102;#nulos;;;177;
+senador;1;2516102;#brancos;;;237;
+senador;1;2516102;#comparecimento;;;2887;
+senador;1;2516102;#eleitorado;;;4031;
+senador;1;2516102;#abstencao;;;1144;
+senador;1;2516201;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;9327;
+senador;1;2516201;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;4530;S
+senador;1;2516201;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;4321;
+senador;1;2516201;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;2703;
+senador;1;2516201;#nulos;;;1304;
+senador;1;2516201;#brancos;;;1093;
+senador;1;2516201;#comparecimento;;;23278;
+senador;1;2516201;#eleitorado;;;33265;
+senador;1;2516201;#abstencao;;;9987;
+senador;1;2516300;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;2745;
+senador;1;2516300;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;541;S
+senador;1;2516300;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;162;
+senador;1;2516300;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;103;
+senador;1;2516300;#nulos;;;203;
+senador;1;2516300;#brancos;;;433;
+senador;1;2516300;#comparecimento;;;4187;
+senador;1;2516300;#eleitorado;;;5806;
+senador;1;2516300;#abstencao;;;1619;
+senador;1;2516409;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;1007;S
+senador;1;2516409;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;947;
+senador;1;2516409;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;34;
+senador;1;2516409;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;26;
+senador;1;2516409;#nulos;;;102;
+senador;1;2516409;#brancos;;;116;
+senador;1;2516409;#comparecimento;;;2232;
+senador;1;2516409;#eleitorado;;;3907;
+senador;1;2516409;#abstencao;;;1675;
+senador;1;2516508;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;2408;S
+senador;1;2516508;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1751;
+senador;1;2516508;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;234;
+senador;1;2516508;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;122;
+senador;1;2516508;#nulos;;;305;
+senador;1;2516508;#brancos;;;363;
+senador;1;2516508;#comparecimento;;;5183;
+senador;1;2516508;#eleitorado;;;6864;
+senador;1;2516508;#abstencao;;;1681;
+senador;1;2516607;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;2682;
+senador;1;2516607;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;709;S
+senador;1;2516607;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;156;
+senador;1;2516607;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;68;
+senador;1;2516607;#nulos;;;336;
+senador;1;2516607;#brancos;;;493;
+senador;1;2516607;#comparecimento;;;4444;
+senador;1;2516607;#eleitorado;;;5390;
+senador;1;2516607;#abstencao;;;946;
+senador;1;2516706;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;2501;S
+senador;1;2516706;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;2188;
+senador;1;2516706;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;244;
+senador;1;2516706;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;149;
+senador;1;2516706;#nulos;;;402;
+senador;1;2516706;#brancos;;;462;
+senador;1;2516706;#comparecimento;;;5946;
+senador;1;2516706;#eleitorado;;;7862;
+senador;1;2516706;#abstencao;;;1916;
+senador;1;2516805;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;1471;
+senador;1;2516805;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;762;
+senador;1;2516805;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;257;S
+senador;1;2516805;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;53;
+senador;1;2516805;#nulos;;;143;
+senador;1;2516805;#brancos;;;182;
+senador;1;2516805;#comparecimento;;;2868;
+senador;1;2516805;#eleitorado;;;3478;
+senador;1;2516805;#abstencao;;;610;
+senador;1;2516904;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;3496;
+senador;1;2516904;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;1399;
+senador;1;2516904;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;721;S
+senador;1;2516904;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;163;
+senador;1;2516904;#nulos;;;329;
+senador;1;2516904;#brancos;;;304;
+senador;1;2516904;#comparecimento;;;6412;
+senador;1;2516904;#eleitorado;;;8929;
+senador;1;2516904;#abstencao;;;2517;
+senador;1;2517001;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;3744;
+senador;1;2517001;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;348;S
+senador;1;2517001;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;240;
+senador;1;2517001;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;52;
+senador;1;2517001;#nulos;;;131;
+senador;1;2517001;#brancos;;;366;
+senador;1;2517001;#comparecimento;;;4881;
+senador;1;2517001;#eleitorado;;;6472;
+senador;1;2517001;#abstencao;;;1591;
+senador;1;2517100;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;MDB;581;S
+senador;1;2517100;_IVANBICHARASOBREIRA;Ivan Bichara Sobreira;ARENA;519;
+senador;1;2517100;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;MDB;20;
+senador;1;2517100;_ARYJOSEDASILVARIBEIRO;Ary José da Silva Ribeiro;MDB;18;
+senador;1;2517100;#nulos;;;31;
+senador;1;2517100;#brancos;;;56;
+senador;1;2517100;#comparecimento;;;1225;
+senador;1;2517100;#eleitorado;;;1457;
+senador;1;2517100;#abstencao;;;232;

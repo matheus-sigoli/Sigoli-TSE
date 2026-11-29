@@ -1,0 +1,3592 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+senador;1;2500106;_WILSONBRAGA;Wilson Braga;PDS;1611;
+senador;1;2500106;_MAURICIOLEITE;Maurício Leite;PDS;1351;
+senador;1;2500106;_LIRA;Lira;PMDB;1311;S
+senador;1;2500106;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1254;S
+senador;1;2500106;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;134;
+senador;1;2500106;_JOSEGUEDES;José Guedes;PL;67;
+senador;1;2500106;_TOTA;Tota;PT;55;
+senador;1;2500106;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;51;
+senador;1;2500106;_ALBERTODOAMARAL;Alberto do Amaral;PT;47;
+senador;1;2500106;_JOAOJOSENOURI;João José Nouri;PTRB;37;
+senador;1;2500106;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;33;
+senador;1;2500106;#nulos;;;204;
+senador;1;2500106;#brancos;;;1651;
+senador;1;2500205;_WILSONBRAGA;Wilson Braga;PDS;1480;
+senador;1;2500205;_LIRA;Lira;PMDB;1255;S
+senador;1;2500205;_MAURICIOLEITE;Maurício Leite;PDS;1221;
+senador;1;2500205;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1157;S
+senador;1;2500205;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;112;
+senador;1;2500205;_JOSEGUEDES;José Guedes;PL;54;
+senador;1;2500205;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;50;
+senador;1;2500205;_TOTA;Tota;PT;42;
+senador;1;2500205;_ALBERTODOAMARAL;Alberto do Amaral;PT;39;
+senador;1;2500205;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;31;
+senador;1;2500205;_JOAOJOSENOURI;João José Nouri;PTRB;27;
+senador;1;2500205;#nulos;;;607;
+senador;1;2500205;#brancos;;;1271;
+senador;1;2500304;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;7188;S
+senador;1;2500304;_LIRA;Lira;PMDB;6844;S
+senador;1;2500304;_WILSONBRAGA;Wilson Braga;PDS;2804;
+senador;1;2500304;_MAURICIOLEITE;Maurício Leite;PDS;1843;
+senador;1;2500304;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;392;
+senador;1;2500304;_TOTA;Tota;PT;263;
+senador;1;2500304;_ALBERTODOAMARAL;Alberto do Amaral;PT;240;
+senador;1;2500304;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;224;
+senador;1;2500304;_JOSEGUEDES;José Guedes;PL;203;
+senador;1;2500304;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;136;
+senador;1;2500304;_JOAOJOSENOURI;João José Nouri;PTRB;109;
+senador;1;2500304;#nulos;;;1103;
+senador;1;2500304;#brancos;;;6367;
+senador;1;2500403;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;4527;S
+senador;1;2500403;_LIRA;Lira;PMDB;4376;S
+senador;1;2500403;_WILSONBRAGA;Wilson Braga;PDS;1899;
+senador;1;2500403;_MAURICIOLEITE;Maurício Leite;PDS;1310;
+senador;1;2500403;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;221;
+senador;1;2500403;_TOTA;Tota;PT;205;
+senador;1;2500403;_ALBERTODOAMARAL;Alberto do Amaral;PT;204;
+senador;1;2500403;_JOSEGUEDES;José Guedes;PL;130;
+senador;1;2500403;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;124;
+senador;1;2500403;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;111;
+senador;1;2500403;_JOAOJOSENOURI;João José Nouri;PTRB;91;
+senador;1;2500403;#nulos;;;870;
+senador;1;2500403;#brancos;;;5224;
+senador;1;2500502;_WILSONBRAGA;Wilson Braga;PDS;1867;
+senador;1;2500502;_LIRA;Lira;PMDB;1642;S
+senador;1;2500502;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1605;S
+senador;1;2500502;_MAURICIOLEITE;Maurício Leite;PDS;1480;
+senador;1;2500502;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;198;
+senador;1;2500502;_TOTA;Tota;PT;147;
+senador;1;2500502;_ALBERTODOAMARAL;Alberto do Amaral;PT;146;
+senador;1;2500502;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;121;
+senador;1;2500502;_JOSEGUEDES;José Guedes;PL;82;
+senador;1;2500502;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;78;
+senador;1;2500502;_JOAOJOSENOURI;João José Nouri;PTRB;62;
+senador;1;2500502;#nulos;;;492;
+senador;1;2500502;#brancos;;;2788;
+senador;1;2500601;_LIRA;Lira;PMDB;2263;S
+senador;1;2500601;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;2246;S
+senador;1;2500601;_WILSONBRAGA;Wilson Braga;PDS;1110;
+senador;1;2500601;_MAURICIOLEITE;Maurício Leite;PDS;756;
+senador;1;2500601;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;197;
+senador;1;2500601;_ALBERTODOAMARAL;Alberto do Amaral;PT;165;
+senador;1;2500601;_TOTA;Tota;PT;107;
+senador;1;2500601;_JOSEGUEDES;José Guedes;PL;93;
+senador;1;2500601;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;75;
+senador;1;2500601;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;59;
+senador;1;2500601;_JOAOJOSENOURI;João José Nouri;PTRB;57;
+senador;1;2500601;#nulos;;;982;
+senador;1;2500601;#brancos;;;2522;
+senador;1;2500700;_LIRA;Lira;PMDB;4576;S
+senador;1;2500700;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;4461;S
+senador;1;2500700;_WILSONBRAGA;Wilson Braga;PDS;4173;
+senador;1;2500700;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;3054;
+senador;1;2500700;_MAURICIOLEITE;Maurício Leite;PDS;830;
+senador;1;2500700;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;229;
+senador;1;2500700;_JOSEGUEDES;José Guedes;PL;157;
+senador;1;2500700;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;146;
+senador;1;2500700;_TOTA;Tota;PT;145;
+senador;1;2500700;_ALBERTODOAMARAL;Alberto do Amaral;PT;119;
+senador;1;2500700;_JOAOJOSENOURI;João José Nouri;PTRB;81;
+senador;1;2500700;#nulos;;;729;
+senador;1;2500700;#brancos;;;3970;
+senador;1;2500809;_LIRA;Lira;PMDB;1988;S
+senador;1;2500809;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1975;S
+senador;1;2500809;_WILSONBRAGA;Wilson Braga;PDS;1823;
+senador;1;2500809;_MAURICIOLEITE;Maurício Leite;PDS;1573;
+senador;1;2500809;_TOTA;Tota;PT;124;
+senador;1;2500809;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;119;
+senador;1;2500809;_ALBERTODOAMARAL;Alberto do Amaral;PT;106;
+senador;1;2500809;_JOSEGUEDES;José Guedes;PL;89;
+senador;1;2500809;_JOAOJOSENOURI;João José Nouri;PTRB;79;
+senador;1;2500809;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;72;
+senador;1;2500809;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;56;
+senador;1;2500809;#nulos;;;344;
+senador;1;2500809;#brancos;;;3916;
+senador;1;2500908;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;2034;S
+senador;1;2500908;_LIRA;Lira;PMDB;1946;S
+senador;1;2500908;_WILSONBRAGA;Wilson Braga;PDS;1144;
+senador;1;2500908;_MAURICIOLEITE;Maurício Leite;PDS;942;
+senador;1;2500908;_ALBERTODOAMARAL;Alberto do Amaral;PT;160;
+senador;1;2500908;_TOTA;Tota;PT;152;
+senador;1;2500908;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;130;
+senador;1;2500908;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;51;
+senador;1;2500908;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;50;
+senador;1;2500908;_JOSEGUEDES;José Guedes;PL;49;
+senador;1;2500908;_JOAOJOSENOURI;João José Nouri;PTRB;39;
+senador;1;2500908;#nulos;;;381;
+senador;1;2500908;#brancos;;;2742;
+senador;1;2501005;_LIRA;Lira;PMDB;3237;S
+senador;1;2501005;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;3195;S
+senador;1;2501005;_WILSONBRAGA;Wilson Braga;PDS;2910;
+senador;1;2501005;_MAURICIOLEITE;Maurício Leite;PDS;2408;
+senador;1;2501005;_TOTA;Tota;PT;265;
+senador;1;2501005;_ALBERTODOAMARAL;Alberto do Amaral;PT;262;
+senador;1;2501005;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;201;
+senador;1;2501005;_JOSEGUEDES;José Guedes;PL;141;
+senador;1;2501005;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;122;
+senador;1;2501005;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;104;
+senador;1;2501005;_JOAOJOSENOURI;João José Nouri;PTRB;102;
+senador;1;2501005;#nulos;;;639;
+senador;1;2501005;#brancos;;;2994;
+senador;1;2501104;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;4556;S
+senador;1;2501104;_LIRA;Lira;PMDB;3411;S
+senador;1;2501104;_WILSONBRAGA;Wilson Braga;PDS;3253;
+senador;1;2501104;_MAURICIOLEITE;Maurício Leite;PDS;1219;
+senador;1;2501104;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;231;
+senador;1;2501104;_TOTA;Tota;PT;211;
+senador;1;2501104;_ALBERTODOAMARAL;Alberto do Amaral;PT;196;
+senador;1;2501104;_JOAOJOSENOURI;João José Nouri;PTRB;181;
+senador;1;2501104;_JOSEGUEDES;José Guedes;PL;161;
+senador;1;2501104;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;146;
+senador;1;2501104;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;127;
+senador;1;2501104;#nulos;;;1953;
+senador;1;2501104;#brancos;;;8475;
+senador;1;2501203;_WILSONBRAGA;Wilson Braga;PDS;1047;
+senador;1;2501203;_LIRA;Lira;PMDB;946;S
+senador;1;2501203;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;907;S
+senador;1;2501203;_MAURICIOLEITE;Maurício Leite;PDS;845;
+senador;1;2501203;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;105;
+senador;1;2501203;_TOTA;Tota;PT;92;
+senador;1;2501203;_ALBERTODOAMARAL;Alberto do Amaral;PT;88;
+senador;1;2501203;_JOSEGUEDES;José Guedes;PL;84;
+senador;1;2501203;_JOAOJOSENOURI;João José Nouri;PTRB;39;
+senador;1;2501203;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;32;
+senador;1;2501203;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;21;
+senador;1;2501203;#nulos;;;210;
+senador;1;2501203;#brancos;;;1450;
+senador;1;2501302;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;4680;S
+senador;1;2501302;_LIRA;Lira;PMDB;4666;S
+senador;1;2501302;_WILSONBRAGA;Wilson Braga;PDS;3442;
+senador;1;2501302;_MAURICIOLEITE;Maurício Leite;PDS;2802;
+senador;1;2501302;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;412;
+senador;1;2501302;_JOSEGUEDES;José Guedes;PL;228;
+senador;1;2501302;_ALBERTODOAMARAL;Alberto do Amaral;PT;212;
+senador;1;2501302;_TOTA;Tota;PT;180;
+senador;1;2501302;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;165;
+senador;1;2501302;_JOAOJOSENOURI;João José Nouri;PTRB;153;
+senador;1;2501302;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;145;
+senador;1;2501302;#nulos;;;740;
+senador;1;2501302;#brancos;;;6971;
+senador;1;2501401;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;730;S
+senador;1;2501401;_LIRA;Lira;PMDB;725;S
+senador;1;2501401;_WILSONBRAGA;Wilson Braga;PDS;639;
+senador;1;2501401;_MAURICIOLEITE;Maurício Leite;PDS;537;
+senador;1;2501401;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;55;
+senador;1;2501401;_JOSEGUEDES;José Guedes;PL;26;
+senador;1;2501401;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;25;
+senador;1;2501401;_TOTA;Tota;PT;22;
+senador;1;2501401;_JOAOJOSENOURI;João José Nouri;PTRB;18;
+senador;1;2501401;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;16;
+senador;1;2501401;_ALBERTODOAMARAL;Alberto do Amaral;PT;13;
+senador;1;2501401;#nulos;;;132;
+senador;1;2501401;#brancos;;;814;
+senador;1;2501500;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;4526;S
+senador;1;2501500;_LIRA;Lira;PMDB;4087;S
+senador;1;2501500;_WILSONBRAGA;Wilson Braga;PDS;2911;
+senador;1;2501500;_MAURICIOLEITE;Maurício Leite;PDS;2445;
+senador;1;2501500;_TOTA;Tota;PT;427;
+senador;1;2501500;_ALBERTODOAMARAL;Alberto do Amaral;PT;390;
+senador;1;2501500;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;186;
+senador;1;2501500;_JOSEGUEDES;José Guedes;PL;150;
+senador;1;2501500;_JOAOJOSENOURI;João José Nouri;PTRB;112;
+senador;1;2501500;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;111;
+senador;1;2501500;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;100;
+senador;1;2501500;#nulos;;;707;
+senador;1;2501500;#brancos;;;3980;
+senador;1;2501609;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;3087;S
+senador;1;2501609;_LIRA;Lira;PMDB;3033;S
+senador;1;2501609;_WILSONBRAGA;Wilson Braga;PDS;1439;
+senador;1;2501609;_MAURICIOLEITE;Maurício Leite;PDS;1066;
+senador;1;2501609;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;142;
+senador;1;2501609;_TOTA;Tota;PT;111;
+senador;1;2501609;_JOSEGUEDES;José Guedes;PL;110;
+senador;1;2501609;_ALBERTODOAMARAL;Alberto do Amaral;PT;106;
+senador;1;2501609;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;94;
+senador;1;2501609;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;82;
+senador;1;2501609;_JOAOJOSENOURI;João José Nouri;PTRB;48;
+senador;1;2501609;#nulos;;;197;
+senador;1;2501609;#brancos;;;3765;
+senador;1;2501708;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1611;S
+senador;1;2501708;_WILSONBRAGA;Wilson Braga;PDS;1380;
+senador;1;2501708;_LIRA;Lira;PMDB;467;S
+senador;1;2501708;_MAURICIOLEITE;Maurício Leite;PDS;164;
+senador;1;2501708;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;51;
+senador;1;2501708;_JOSEGUEDES;José Guedes;PL;47;
+senador;1;2501708;_JOAOJOSENOURI;João José Nouri;PTRB;42;
+senador;1;2501708;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;37;
+senador;1;2501708;_TOTA;Tota;PT;29;
+senador;1;2501708;_ALBERTODOAMARAL;Alberto do Amaral;PT;28;
+senador;1;2501708;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;23;
+senador;1;2501708;#nulos;;;112;
+senador;1;2501708;#brancos;;;909;
+senador;1;2501807;_LIRA;Lira;PMDB;14798;S
+senador;1;2501807;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;14199;S
+senador;1;2501807;_WILSONBRAGA;Wilson Braga;PDS;7767;
+senador;1;2501807;_MAURICIOLEITE;Maurício Leite;PDS;5037;
+senador;1;2501807;_ALBERTODOAMARAL;Alberto do Amaral;PT;662;
+senador;1;2501807;_TOTA;Tota;PT;599;
+senador;1;2501807;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;517;
+senador;1;2501807;_JOSEGUEDES;José Guedes;PL;341;
+senador;1;2501807;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;265;
+senador;1;2501807;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;223;
+senador;1;2501807;_JOAOJOSENOURI;João José Nouri;PTRB;123;
+senador;1;2501807;#nulos;;;3548;
+senador;1;2501807;#brancos;;;8053;
+senador;1;2501906;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;3545;S
+senador;1;2501906;_LIRA;Lira;PMDB;3289;S
+senador;1;2501906;_WILSONBRAGA;Wilson Braga;PDS;1903;
+senador;1;2501906;_MAURICIOLEITE;Maurício Leite;PDS;1582;
+senador;1;2501906;_TOTA;Tota;PT;150;
+senador;1;2501906;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;141;
+senador;1;2501906;_ALBERTODOAMARAL;Alberto do Amaral;PT;111;
+senador;1;2501906;_JOSEGUEDES;José Guedes;PL;102;
+senador;1;2501906;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;77;
+senador;1;2501906;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;77;
+senador;1;2501906;_JOAOJOSENOURI;João José Nouri;PTRB;74;
+senador;1;2501906;#nulos;;;331;
+senador;1;2501906;#brancos;;;3060;
+senador;1;2502003;_WILSONBRAGA;Wilson Braga;PDS;1828;
+senador;1;2502003;_MAURICIOLEITE;Maurício Leite;PDS;1545;
+senador;1;2502003;_LIRA;Lira;PMDB;1056;S
+senador;1;2502003;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;981;S
+senador;1;2502003;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;82;
+senador;1;2502003;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;39;
+senador;1;2502003;_JOAOJOSENOURI;João José Nouri;PTRB;32;
+senador;1;2502003;_JOSEGUEDES;José Guedes;PL;32;
+senador;1;2502003;_ALBERTODOAMARAL;Alberto do Amaral;PT;31;
+senador;1;2502003;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;29;
+senador;1;2502003;_TOTA;Tota;PT;23;
+senador;1;2502003;#nulos;;;218;
+senador;1;2502003;#brancos;;;2530;
+senador;1;2502102;_LIRA;Lira;PMDB;1362;S
+senador;1;2502102;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1297;S
+senador;1;2502102;_WILSONBRAGA;Wilson Braga;PDS;991;
+senador;1;2502102;_MAURICIOLEITE;Maurício Leite;PDS;708;
+senador;1;2502102;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;88;
+senador;1;2502102;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;76;
+senador;1;2502102;_JOSEGUEDES;José Guedes;PL;54;
+senador;1;2502102;_TOTA;Tota;PT;53;
+senador;1;2502102;_ALBERTODOAMARAL;Alberto do Amaral;PT;34;
+senador;1;2502102;_JOAOJOSENOURI;João José Nouri;PTRB;29;
+senador;1;2502102;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;26;
+senador;1;2502102;#nulos;;;221;
+senador;1;2502102;#brancos;;;1545;
+senador;1;2502201;_WILSONBRAGA;Wilson Braga;PDS;504;
+senador;1;2502201;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;385;
+senador;1;2502201;_LIRA;Lira;PMDB;223;S
+senador;1;2502201;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;197;S
+senador;1;2502201;_MAURICIOLEITE;Maurício Leite;PDS;86;
+senador;1;2502201;_JOSEGUEDES;José Guedes;PL;23;
+senador;1;2502201;_TOTA;Tota;PT;21;
+senador;1;2502201;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;18;
+senador;1;2502201;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;17;
+senador;1;2502201;_ALBERTODOAMARAL;Alberto do Amaral;PT;15;
+senador;1;2502201;_JOAOJOSENOURI;João José Nouri;PTRB;11;
+senador;1;2502201;#nulos;;;53;
+senador;1;2502201;#brancos;;;775;
+senador;1;2502300;_LIRA;Lira;PMDB;1553;S
+senador;1;2502300;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1512;S
+senador;1;2502300;_WILSONBRAGA;Wilson Braga;PDS;834;
+senador;1;2502300;_MAURICIOLEITE;Maurício Leite;PDS;725;
+senador;1;2502300;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;73;
+senador;1;2502300;_JOSEGUEDES;José Guedes;PL;50;
+senador;1;2502300;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;46;
+senador;1;2502300;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;25;
+senador;1;2502300;_TOTA;Tota;PT;23;
+senador;1;2502300;_ALBERTODOAMARAL;Alberto do Amaral;PT;21;
+senador;1;2502300;_JOAOJOSENOURI;João José Nouri;PTRB;16;
+senador;1;2502300;#nulos;;;157;
+senador;1;2502300;#brancos;;;1203;
+senador;1;2502409;_LIRA;Lira;PMDB;1341;S
+senador;1;2502409;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1251;S
+senador;1;2502409;_WILSONBRAGA;Wilson Braga;PDS;1151;
+senador;1;2502409;_MAURICIOLEITE;Maurício Leite;PDS;624;
+senador;1;2502409;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;239;
+senador;1;2502409;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;148;
+senador;1;2502409;_ALBERTODOAMARAL;Alberto do Amaral;PT;66;
+senador;1;2502409;_TOTA;Tota;PT;66;
+senador;1;2502409;_JOSEGUEDES;José Guedes;PL;65;
+senador;1;2502409;_JOAOJOSENOURI;João José Nouri;PTRB;35;
+senador;1;2502409;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;32;
+senador;1;2502409;#nulos;;;248;
+senador;1;2502409;#brancos;;;2704;
+senador;1;2502508;_LIRA;Lira;PMDB;6082;S
+senador;1;2502508;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;5872;S
+senador;1;2502508;_WILSONBRAGA;Wilson Braga;PDS;4496;
+senador;1;2502508;_MAURICIOLEITE;Maurício Leite;PDS;3790;
+senador;1;2502508;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;391;
+senador;1;2502508;_JOSEGUEDES;José Guedes;PL;239;
+senador;1;2502508;_TOTA;Tota;PT;227;
+senador;1;2502508;_ALBERTODOAMARAL;Alberto do Amaral;PT;187;
+senador;1;2502508;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;171;
+senador;1;2502508;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;154;
+senador;1;2502508;_JOAOJOSENOURI;João José Nouri;PTRB;151;
+senador;1;2502508;#nulos;;;964;
+senador;1;2502508;#brancos;;;8124;
+senador;1;2502607;_LIRA;Lira;PMDB;1872;S
+senador;1;2502607;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1520;S
+senador;1;2502607;_WILSONBRAGA;Wilson Braga;PDS;1253;
+senador;1;2502607;_MAURICIOLEITE;Maurício Leite;PDS;910;
+senador;1;2502607;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;104;
+senador;1;2502607;_JOSEGUEDES;José Guedes;PL;66;
+senador;1;2502607;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;60;
+senador;1;2502607;_TOTA;Tota;PT;38;
+senador;1;2502607;_ALBERTODOAMARAL;Alberto do Amaral;PT;36;
+senador;1;2502607;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;35;
+senador;1;2502607;_JOAOJOSENOURI;João José Nouri;PTRB;33;
+senador;1;2502607;#nulos;;;372;
+senador;1;2502607;#brancos;;;1101;
+senador;1;2502706;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1124;S
+senador;1;2502706;_LIRA;Lira;PMDB;1061;S
+senador;1;2502706;_WILSONBRAGA;Wilson Braga;PDS;565;
+senador;1;2502706;_MAURICIOLEITE;Maurício Leite;PDS;438;
+senador;1;2502706;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;70;
+senador;1;2502706;_ALBERTODOAMARAL;Alberto do Amaral;PT;43;
+senador;1;2502706;_TOTA;Tota;PT;43;
+senador;1;2502706;_JOSEGUEDES;José Guedes;PL;37;
+senador;1;2502706;_JOAOJOSENOURI;João José Nouri;PTRB;37;
+senador;1;2502706;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;34;
+senador;1;2502706;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;22;
+senador;1;2502706;#nulos;;;147;
+senador;1;2502706;#brancos;;;1091;
+senador;1;2502805;_WILSONBRAGA;Wilson Braga;PDS;2121;
+senador;1;2502805;_LIRA;Lira;PMDB;1766;S
+senador;1;2502805;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1628;S
+senador;1;2502805;_MAURICIOLEITE;Maurício Leite;PDS;1590;
+senador;1;2502805;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;95;
+senador;1;2502805;_JOSEGUEDES;José Guedes;PL;76;
+senador;1;2502805;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;59;
+senador;1;2502805;_TOTA;Tota;PT;51;
+senador;1;2502805;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;50;
+senador;1;2502805;_JOAOJOSENOURI;João José Nouri;PTRB;44;
+senador;1;2502805;_ALBERTODOAMARAL;Alberto do Amaral;PT;43;
+senador;1;2502805;#nulos;;;229;
+senador;1;2502805;#brancos;;;5032;
+senador;1;2502904;_WILSONBRAGA;Wilson Braga;PDS;1593;
+senador;1;2502904;_LIRA;Lira;PMDB;1491;S
+senador;1;2502904;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1385;S
+senador;1;2502904;_MAURICIOLEITE;Maurício Leite;PDS;1384;
+senador;1;2502904;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;118;
+senador;1;2502904;_JOSEGUEDES;José Guedes;PL;56;
+senador;1;2502904;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;54;
+senador;1;2502904;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;44;
+senador;1;2502904;_JOAOJOSENOURI;João José Nouri;PTRB;39;
+senador;1;2502904;_ALBERTODOAMARAL;Alberto do Amaral;PT;37;
+senador;1;2502904;_TOTA;Tota;PT;36;
+senador;1;2502904;#nulos;;;246;
+senador;1;2502904;#brancos;;;1679;
+senador;1;2503001;_LIRA;Lira;PMDB;2804;S
+senador;1;2503001;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;2789;S
+senador;1;2503001;_WILSONBRAGA;Wilson Braga;PDS;731;
+senador;1;2503001;_MAURICIOLEITE;Maurício Leite;PDS;521;
+senador;1;2503001;_ALBERTODOAMARAL;Alberto do Amaral;PT;136;
+senador;1;2503001;_TOTA;Tota;PT;114;
+senador;1;2503001;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;112;
+senador;1;2503001;_JOSEGUEDES;José Guedes;PL;90;
+senador;1;2503001;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;68;
+senador;1;2503001;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;59;
+senador;1;2503001;_JOAOJOSENOURI;João José Nouri;PTRB;53;
+senador;1;2503001;#nulos;;;695;
+senador;1;2503001;#brancos;;;2296;
+senador;1;2503100;_WILSONBRAGA;Wilson Braga;PDS;1633;
+senador;1;2503100;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1422;S
+senador;1;2503100;_MAURICIOLEITE;Maurício Leite;PDS;1403;
+senador;1;2503100;_LIRA;Lira;PMDB;1399;S
+senador;1;2503100;_TOTA;Tota;PT;79;
+senador;1;2503100;_ALBERTODOAMARAL;Alberto do Amaral;PT;75;
+senador;1;2503100;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;57;
+senador;1;2503100;_JOAOJOSENOURI;João José Nouri;PTRB;32;
+senador;1;2503100;_JOSEGUEDES;José Guedes;PL;31;
+senador;1;2503100;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;26;
+senador;1;2503100;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;23;
+senador;1;2503100;#nulos;;;182;
+senador;1;2503100;#brancos;;;1764;
+senador;1;2503209;_LIRA;Lira;PMDB;4489;S
+senador;1;2503209;_WILSONBRAGA;Wilson Braga;PDS;4389;
+senador;1;2503209;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;4055;S
+senador;1;2503209;_MAURICIOLEITE;Maurício Leite;PDS;2515;
+senador;1;2503209;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;416;
+senador;1;2503209;_ALBERTODOAMARAL;Alberto do Amaral;PT;211;
+senador;1;2503209;_TOTA;Tota;PT;207;
+senador;1;2503209;_JOSEGUEDES;José Guedes;PL;175;
+senador;1;2503209;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;93;
+senador;1;2503209;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;70;
+senador;1;2503209;_JOAOJOSENOURI;João José Nouri;PTRB;57;
+senador;1;2503209;#nulos;;;988;
+senador;1;2503209;#brancos;;;3777;
+senador;1;2503308;_LIRA;Lira;PMDB;1358;S
+senador;1;2503308;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1240;S
+senador;1;2503308;_WILSONBRAGA;Wilson Braga;PDS;984;
+senador;1;2503308;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;803;
+senador;1;2503308;_MAURICIOLEITE;Maurício Leite;PDS;213;
+senador;1;2503308;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;122;
+senador;1;2503308;_ALBERTODOAMARAL;Alberto do Amaral;PT;93;
+senador;1;2503308;_JOSEGUEDES;José Guedes;PL;92;
+senador;1;2503308;_TOTA;Tota;PT;91;
+senador;1;2503308;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;58;
+senador;1;2503308;_JOAOJOSENOURI;João José Nouri;PTRB;57;
+senador;1;2503308;#nulos;;;412;
+senador;1;2503308;#brancos;;;3039;
+senador;1;2503407;_LIRA;Lira;PMDB;851;S
+senador;1;2503407;_WILSONBRAGA;Wilson Braga;PDS;845;
+senador;1;2503407;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;805;S
+senador;1;2503407;_MAURICIOLEITE;Maurício Leite;PDS;802;
+senador;1;2503407;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;45;
+senador;1;2503407;_JOSEGUEDES;José Guedes;PL;31;
+senador;1;2503407;_TOTA;Tota;PT;25;
+senador;1;2503407;_ALBERTODOAMARAL;Alberto do Amaral;PT;25;
+senador;1;2503407;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;17;
+senador;1;2503407;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;17;
+senador;1;2503407;_JOAOJOSENOURI;João José Nouri;PTRB;16;
+senador;1;2503407;#nulos;;;242;
+senador;1;2503407;#brancos;;;983;
+senador;1;2503506;_WILSONBRAGA;Wilson Braga;PDS;2389;
+senador;1;2503506;_LIRA;Lira;PMDB;2304;S
+senador;1;2503506;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;2293;S
+senador;1;2503506;_MAURICIOLEITE;Maurício Leite;PDS;2059;
+senador;1;2503506;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;199;
+senador;1;2503506;_TOTA;Tota;PT;134;
+senador;1;2503506;_JOSEGUEDES;José Guedes;PL;122;
+senador;1;2503506;_JOAOJOSENOURI;João José Nouri;PTRB;88;
+senador;1;2503506;_ALBERTODOAMARAL;Alberto do Amaral;PT;87;
+senador;1;2503506;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;73;
+senador;1;2503506;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;59;
+senador;1;2503506;#nulos;;;393;
+senador;1;2503506;#brancos;;;3146;
+senador;1;2503605;_WILSONBRAGA;Wilson Braga;PDS;2406;
+senador;1;2503605;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;2315;S
+senador;1;2503605;_LIRA;Lira;PMDB;2312;S
+senador;1;2503605;_MAURICIOLEITE;Maurício Leite;PDS;2143;
+senador;1;2503605;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;158;
+senador;1;2503605;_ALBERTODOAMARAL;Alberto do Amaral;PT;100;
+senador;1;2503605;_TOTA;Tota;PT;98;
+senador;1;2503605;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;81;
+senador;1;2503605;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;79;
+senador;1;2503605;_JOSEGUEDES;José Guedes;PL;67;
+senador;1;2503605;_JOAOJOSENOURI;João José Nouri;PTRB;64;
+senador;1;2503605;#nulos;;;369;
+senador;1;2503605;#brancos;;;1930;
+senador;1;2503803;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1570;S
+senador;1;2503803;_LIRA;Lira;PMDB;1463;S
+senador;1;2503803;_WILSONBRAGA;Wilson Braga;PDS;858;
+senador;1;2503803;_MAURICIOLEITE;Maurício Leite;PDS;697;
+senador;1;2503803;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;101;
+senador;1;2503803;_JOSEGUEDES;José Guedes;PL;49;
+senador;1;2503803;_ALBERTODOAMARAL;Alberto do Amaral;PT;47;
+senador;1;2503803;_TOTA;Tota;PT;47;
+senador;1;2503803;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;46;
+senador;1;2503803;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;28;
+senador;1;2503803;_JOAOJOSENOURI;João José Nouri;PTRB;28;
+senador;1;2503803;#nulos;;;331;
+senador;1;2503803;#brancos;;;1369;
+senador;1;2503704;_LIRA;Lira;PMDB;12640;S
+senador;1;2503704;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;11484;S
+senador;1;2503704;_WILSONBRAGA;Wilson Braga;PDS;5020;
+senador;1;2503704;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;3925;
+senador;1;2503704;_MAURICIOLEITE;Maurício Leite;PDS;659;
+senador;1;2503704;_ALBERTODOAMARAL;Alberto do Amaral;PT;525;
+senador;1;2503704;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;466;
+senador;1;2503704;_TOTA;Tota;PT;420;
+senador;1;2503704;_JOSEGUEDES;José Guedes;PL;375;
+senador;1;2503704;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;250;
+senador;1;2503704;_JOAOJOSENOURI;João José Nouri;PTRB;164;
+senador;1;2503704;#nulos;;;2045;
+senador;1;2503704;#brancos;;;10261;
+senador;1;2503902;_WILSONBRAGA;Wilson Braga;PDS;1119;
+senador;1;2503902;_MAURICIOLEITE;Maurício Leite;PDS;994;
+senador;1;2503902;_LIRA;Lira;PMDB;940;S
+senador;1;2503902;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;921;S
+senador;1;2503902;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;51;
+senador;1;2503902;_JOSEGUEDES;José Guedes;PL;35;
+senador;1;2503902;_TOTA;Tota;PT;32;
+senador;1;2503902;_JOAOJOSENOURI;João José Nouri;PTRB;24;
+senador;1;2503902;_ALBERTODOAMARAL;Alberto do Amaral;PT;22;
+senador;1;2503902;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;15;
+senador;1;2503902;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;11;
+senador;1;2503902;#nulos;;;92;
+senador;1;2503902;#brancos;;;1940;
+senador;1;2504009;_LIRA;Lira;PMDB;58744;S
+senador;1;2504009;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;57553;S
+senador;1;2504009;_WILSONBRAGA;Wilson Braga;PDS;27221;
+senador;1;2504009;_MAURICIOLEITE;Maurício Leite;PDS;17510;
+senador;1;2504009;_ALBERTODOAMARAL;Alberto do Amaral;PT;5415;
+senador;1;2504009;_TOTA;Tota;PT;4387;
+senador;1;2504009;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;3238;
+senador;1;2504009;_JOSEGUEDES;José Guedes;PL;1808;
+senador;1;2504009;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;1387;
+senador;1;2504009;_JOAOJOSENOURI;João José Nouri;PTRB;1059;
+senador;1;2504009;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;945;
+senador;1;2504009;#nulos;;;15875;
+senador;1;2504009;#brancos;;;53236;
+senador;1;2504108;_LIRA;Lira;PMDB;640;S
+senador;1;2504108;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;372;S
+senador;1;2504108;_WILSONBRAGA;Wilson Braga;PDS;367;
+senador;1;2504108;_MAURICIOLEITE;Maurício Leite;PDS;135;
+senador;1;2504108;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;40;
+senador;1;2504108;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;35;
+senador;1;2504108;_JOSEGUEDES;José Guedes;PL;20;
+senador;1;2504108;_JOAOJOSENOURI;João José Nouri;PTRB;12;
+senador;1;2504108;_ALBERTODOAMARAL;Alberto do Amaral;PT;8;
+senador;1;2504108;_TOTA;Tota;PT;7;
+senador;1;2504108;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;4;
+senador;1;2504108;#nulos;;;51;
+senador;1;2504108;#brancos;;;383;
+senador;1;2504207;_LIRA;Lira;PMDB;1473;S
+senador;1;2504207;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1456;S
+senador;1;2504207;_WILSONBRAGA;Wilson Braga;PDS;969;
+senador;1;2504207;_MAURICIOLEITE;Maurício Leite;PDS;835;
+senador;1;2504207;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;104;
+senador;1;2504207;_JOSEGUEDES;José Guedes;PL;56;
+senador;1;2504207;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;47;
+senador;1;2504207;_TOTA;Tota;PT;45;
+senador;1;2504207;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;40;
+senador;1;2504207;_ALBERTODOAMARAL;Alberto do Amaral;PT;36;
+senador;1;2504207;_JOAOJOSENOURI;João José Nouri;PTRB;32;
+senador;1;2504207;#nulos;;;159;
+senador;1;2504207;#brancos;;;1394;
+senador;1;2504306;_LIRA;Lira;PMDB;5936;S
+senador;1;2504306;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;5815;S
+senador;1;2504306;_WILSONBRAGA;Wilson Braga;PDS;2930;
+senador;1;2504306;_MAURICIOLEITE;Maurício Leite;PDS;2409;
+senador;1;2504306;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;195;
+senador;1;2504306;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;158;
+senador;1;2504306;_TOTA;Tota;PT;147;
+senador;1;2504306;_ALBERTODOAMARAL;Alberto do Amaral;PT;146;
+senador;1;2504306;_JOSEGUEDES;José Guedes;PL;101;
+senador;1;2504306;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;86;
+senador;1;2504306;_JOAOJOSENOURI;João José Nouri;PTRB;69;
+senador;1;2504306;#nulos;;;578;
+senador;1;2504306;#brancos;;;3474;
+senador;1;2504405;_WILSONBRAGA;Wilson Braga;PDS;4873;
+senador;1;2504405;_LIRA;Lira;PMDB;3062;S
+senador;1;2504405;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;2929;S
+senador;1;2504405;_MAURICIOLEITE;Maurício Leite;PDS;2476;
+senador;1;2504405;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;1136;
+senador;1;2504405;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;201;
+senador;1;2504405;_ALBERTODOAMARAL;Alberto do Amaral;PT;143;
+senador;1;2504405;_JOSEGUEDES;José Guedes;PL;134;
+senador;1;2504405;_TOTA;Tota;PT;104;
+senador;1;2504405;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;98;
+senador;1;2504405;_JOAOJOSENOURI;João José Nouri;PTRB;88;
+senador;1;2504405;#nulos;;;432;
+senador;1;2504405;#brancos;;;4834;
+senador;1;2504504;_LIRA;Lira;PMDB;1484;S
+senador;1;2504504;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1345;S
+senador;1;2504504;_WILSONBRAGA;Wilson Braga;PDS;1221;
+senador;1;2504504;_MAURICIOLEITE;Maurício Leite;PDS;752;
+senador;1;2504504;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;379;
+senador;1;2504504;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;112;
+senador;1;2504504;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;54;
+senador;1;2504504;_TOTA;Tota;PT;52;
+senador;1;2504504;_JOSEGUEDES;José Guedes;PL;45;
+senador;1;2504504;_ALBERTODOAMARAL;Alberto do Amaral;PT;43;
+senador;1;2504504;_JOAOJOSENOURI;João José Nouri;PTRB;29;
+senador;1;2504504;#nulos;;;303;
+senador;1;2504504;#brancos;;;2313;
+senador;1;2504603;_LIRA;Lira;PMDB;1925;S
+senador;1;2504603;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1887;S
+senador;1;2504603;_WILSONBRAGA;Wilson Braga;PDS;1115;
+senador;1;2504603;_MAURICIOLEITE;Maurício Leite;PDS;763;
+senador;1;2504603;_ALBERTODOAMARAL;Alberto do Amaral;PT;153;
+senador;1;2504603;_TOTA;Tota;PT;139;
+senador;1;2504603;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;132;
+senador;1;2504603;_JOSEGUEDES;José Guedes;PL;90;
+senador;1;2504603;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;59;
+senador;1;2504603;_JOAOJOSENOURI;João José Nouri;PTRB;47;
+senador;1;2504603;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;47;
+senador;1;2504603;#nulos;;;702;
+senador;1;2504603;#brancos;;;2309;
+senador;1;2504702;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1467;S
+senador;1;2504702;_LIRA;Lira;PMDB;1053;S
+senador;1;2504702;_WILSONBRAGA;Wilson Braga;PDS;755;
+senador;1;2504702;_MAURICIOLEITE;Maurício Leite;PDS;163;
+senador;1;2504702;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;33;
+senador;1;2504702;_TOTA;Tota;PT;28;
+senador;1;2504702;_JOSEGUEDES;José Guedes;PL;27;
+senador;1;2504702;_JOAOJOSENOURI;João José Nouri;PTRB;25;
+senador;1;2504702;_ALBERTODOAMARAL;Alberto do Amaral;PT;25;
+senador;1;2504702;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;21;
+senador;1;2504702;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;17;
+senador;1;2504702;#nulos;;;102;
+senador;1;2504702;#brancos;;;1650;
+senador;1;2504801;_WILSONBRAGA;Wilson Braga;PDS;3199;
+senador;1;2504801;_MAURICIOLEITE;Maurício Leite;PDS;2579;
+senador;1;2504801;_LIRA;Lira;PMDB;2312;S
+senador;1;2504801;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;2104;S
+senador;1;2504801;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;208;
+senador;1;2504801;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;144;
+senador;1;2504801;_JOSEGUEDES;José Guedes;PL;127;
+senador;1;2504801;_ALBERTODOAMARAL;Alberto do Amaral;PT;98;
+senador;1;2504801;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;89;
+senador;1;2504801;_TOTA;Tota;PT;79;
+senador;1;2504801;_JOAOJOSENOURI;João José Nouri;PTRB;70;
+senador;1;2504801;#nulos;;;641;
+senador;1;2504801;#brancos;;;3584;
+senador;1;2504900;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;3216;S
+senador;1;2504900;_LIRA;Lira;PMDB;3142;S
+senador;1;2504900;_WILSONBRAGA;Wilson Braga;PDS;1215;
+senador;1;2504900;_MAURICIOLEITE;Maurício Leite;PDS;852;
+senador;1;2504900;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;159;
+senador;1;2504900;_ALBERTODOAMARAL;Alberto do Amaral;PT;136;
+senador;1;2504900;_TOTA;Tota;PT;132;
+senador;1;2504900;_JOSEGUEDES;José Guedes;PL;115;
+senador;1;2504900;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;80;
+senador;1;2504900;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;68;
+senador;1;2504900;_JOAOJOSENOURI;João José Nouri;PTRB;63;
+senador;1;2504900;#nulos;;;482;
+senador;1;2504900;#brancos;;;2616;
+senador;1;2505006;_LIRA;Lira;PMDB;1264;S
+senador;1;2505006;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1237;S
+senador;1;2505006;_WILSONBRAGA;Wilson Braga;PDS;1006;
+senador;1;2505006;_MAURICIOLEITE;Maurício Leite;PDS;896;
+senador;1;2505006;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;57;
+senador;1;2505006;_JOSEGUEDES;José Guedes;PL;53;
+senador;1;2505006;_ALBERTODOAMARAL;Alberto do Amaral;PT;50;
+senador;1;2505006;_TOTA;Tota;PT;44;
+senador;1;2505006;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;32;
+senador;1;2505006;_JOAOJOSENOURI;João José Nouri;PTRB;26;
+senador;1;2505006;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;23;
+senador;1;2505006;#nulos;;;221;
+senador;1;2505006;#brancos;;;1885;
+senador;1;2505105;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;4895;S
+senador;1;2505105;_LIRA;Lira;PMDB;4663;S
+senador;1;2505105;_WILSONBRAGA;Wilson Braga;PDS;1894;
+senador;1;2505105;_MAURICIOLEITE;Maurício Leite;PDS;1302;
+senador;1;2505105;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;213;
+senador;1;2505105;_TOTA;Tota;PT;127;
+senador;1;2505105;_ALBERTODOAMARAL;Alberto do Amaral;PT;95;
+senador;1;2505105;_JOSEGUEDES;José Guedes;PL;92;
+senador;1;2505105;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;83;
+senador;1;2505105;_JOAOJOSENOURI;João José Nouri;PTRB;79;
+senador;1;2505105;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;79;
+senador;1;2505105;#nulos;;;510;
+senador;1;2505105;#brancos;;;5384;
+senador;1;2505204;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1352;S
+senador;1;2505204;_LIRA;Lira;PMDB;1300;S
+senador;1;2505204;_WILSONBRAGA;Wilson Braga;PDS;715;
+senador;1;2505204;_MAURICIOLEITE;Maurício Leite;PDS;515;
+senador;1;2505204;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;79;
+senador;1;2505204;_TOTA;Tota;PT;71;
+senador;1;2505204;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;63;
+senador;1;2505204;_ALBERTODOAMARAL;Alberto do Amaral;PT;62;
+senador;1;2505204;_JOSEGUEDES;José Guedes;PL;51;
+senador;1;2505204;_JOAOJOSENOURI;João José Nouri;PTRB;39;
+senador;1;2505204;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;31;
+senador;1;2505204;#nulos;;;195;
+senador;1;2505204;#brancos;;;1459;
+senador;1;2505303;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;986;S
+senador;1;2505303;_LIRA;Lira;PMDB;962;S
+senador;1;2505303;_WILSONBRAGA;Wilson Braga;PDS;127;
+senador;1;2505303;_MAURICIOLEITE;Maurício Leite;PDS;79;
+senador;1;2505303;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;29;
+senador;1;2505303;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;23;
+senador;1;2505303;_JOSEGUEDES;José Guedes;PL;22;
+senador;1;2505303;_JOAOJOSENOURI;João José Nouri;PTRB;21;
+senador;1;2505303;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;16;
+senador;1;2505303;_TOTA;Tota;PT;15;
+senador;1;2505303;_ALBERTODOAMARAL;Alberto do Amaral;PT;12;
+senador;1;2505303;#nulos;;;168;
+senador;1;2505303;#brancos;;;542;
+senador;1;2505402;_WILSONBRAGA;Wilson Braga;PDS;2369;
+senador;1;2505402;_LIRA;Lira;PMDB;1998;S
+senador;1;2505402;_MAURICIOLEITE;Maurício Leite;PDS;1951;
+senador;1;2505402;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1821;S
+senador;1;2505402;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;207;
+senador;1;2505402;_JOSEGUEDES;José Guedes;PL;131;
+senador;1;2505402;_TOTA;Tota;PT;102;
+senador;1;2505402;_ALBERTODOAMARAL;Alberto do Amaral;PT;77;
+senador;1;2505402;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;75;
+senador;1;2505402;_JOAOJOSENOURI;João José Nouri;PTRB;60;
+senador;1;2505402;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;57;
+senador;1;2505402;#nulos;;;384;
+senador;1;2505402;#brancos;;;3660;
+senador;1;2505501;_LIRA;Lira;PMDB;950;S
+senador;1;2505501;_WILSONBRAGA;Wilson Braga;PDS;622;
+senador;1;2505501;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;362;S
+senador;1;2505501;_MAURICIOLEITE;Maurício Leite;PDS;63;
+senador;1;2505501;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;50;
+senador;1;2505501;_JOSEGUEDES;José Guedes;PL;29;
+senador;1;2505501;_TOTA;Tota;PT;22;
+senador;1;2505501;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;20;
+senador;1;2505501;_ALBERTODOAMARAL;Alberto do Amaral;PT;16;
+senador;1;2505501;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;13;
+senador;1;2505501;_JOAOJOSENOURI;João José Nouri;PTRB;4;
+senador;1;2505501;#nulos;;;95;
+senador;1;2505501;#brancos;;;682;
+senador;1;2505600;_LIRA;Lira;PMDB;1179;S
+senador;1;2505600;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1120;S
+senador;1;2505600;_WILSONBRAGA;Wilson Braga;PDS;608;
+senador;1;2505600;_MAURICIOLEITE;Maurício Leite;PDS;458;
+senador;1;2505600;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;72;
+senador;1;2505600;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;69;
+senador;1;2505600;_JOSEGUEDES;José Guedes;PL;41;
+senador;1;2505600;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;37;
+senador;1;2505600;_JOAOJOSENOURI;João José Nouri;PTRB;33;
+senador;1;2505600;_ALBERTODOAMARAL;Alberto do Amaral;PT;25;
+senador;1;2505600;_TOTA;Tota;PT;23;
+senador;1;2505600;#nulos;;;344;
+senador;1;2505600;#brancos;;;1505;
+senador;1;2505709;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1617;S
+senador;1;2505709;_LIRA;Lira;PMDB;1525;S
+senador;1;2505709;_WILSONBRAGA;Wilson Braga;PDS;1348;
+senador;1;2505709;_MAURICIOLEITE;Maurício Leite;PDS;1096;
+senador;1;2505709;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;119;
+senador;1;2505709;_JOSEGUEDES;José Guedes;PL;72;
+senador;1;2505709;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;61;
+senador;1;2505709;_ALBERTODOAMARAL;Alberto do Amaral;PT;58;
+senador;1;2505709;_JOAOJOSENOURI;João José Nouri;PTRB;57;
+senador;1;2505709;_TOTA;Tota;PT;57;
+senador;1;2505709;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;49;
+senador;1;2505709;#nulos;;;579;
+senador;1;2505709;#brancos;;;1944;
+senador;1;2505808;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1634;S
+senador;1;2505808;_LIRA;Lira;PMDB;1567;S
+senador;1;2505808;_WILSONBRAGA;Wilson Braga;PDS;1186;
+senador;1;2505808;_MAURICIOLEITE;Maurício Leite;PDS;947;
+senador;1;2505808;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;122;
+senador;1;2505808;_TOTA;Tota;PT;83;
+senador;1;2505808;_JOSEGUEDES;José Guedes;PL;72;
+senador;1;2505808;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;65;
+senador;1;2505808;_JOAOJOSENOURI;João José Nouri;PTRB;61;
+senador;1;2505808;_ALBERTODOAMARAL;Alberto do Amaral;PT;59;
+senador;1;2505808;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;50;
+senador;1;2505808;#nulos;;;221;
+senador;1;2505808;#brancos;;;1681;
+senador;1;2505907;_WILSONBRAGA;Wilson Braga;PDS;724;
+senador;1;2505907;_MAURICIOLEITE;Maurício Leite;PDS;643;
+senador;1;2505907;_LIRA;Lira;PMDB;440;S
+senador;1;2505907;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;393;S
+senador;1;2505907;_JOSEGUEDES;José Guedes;PL;57;
+senador;1;2505907;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;55;
+senador;1;2505907;_ALBERTODOAMARAL;Alberto do Amaral;PT;29;
+senador;1;2505907;_TOTA;Tota;PT;24;
+senador;1;2505907;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;22;
+senador;1;2505907;_JOAOJOSENOURI;João José Nouri;PTRB;18;
+senador;1;2505907;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;18;
+senador;1;2505907;#nulos;;;72;
+senador;1;2505907;#brancos;;;615;
+senador;1;2506004;_LIRA;Lira;PMDB;4525;S
+senador;1;2506004;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;4343;S
+senador;1;2506004;_WILSONBRAGA;Wilson Braga;PDS;3550;
+senador;1;2506004;_MAURICIOLEITE;Maurício Leite;PDS;2764;
+senador;1;2506004;_ALBERTODOAMARAL;Alberto do Amaral;PT;289;
+senador;1;2506004;_TOTA;Tota;PT;281;
+senador;1;2506004;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;278;
+senador;1;2506004;_JOSEGUEDES;José Guedes;PL;171;
+senador;1;2506004;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;115;
+senador;1;2506004;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;108;
+senador;1;2506004;_JOAOJOSENOURI;João José Nouri;PTRB;65;
+senador;1;2506004;#nulos;;;679;
+senador;1;2506004;#brancos;;;5882;
+senador;1;2506103;_LIRA;Lira;PMDB;2334;S
+senador;1;2506103;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;2310;S
+senador;1;2506103;_WILSONBRAGA;Wilson Braga;PDS;1489;
+senador;1;2506103;_MAURICIOLEITE;Maurício Leite;PDS;1088;
+senador;1;2506103;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;182;
+senador;1;2506103;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;91;
+senador;1;2506103;_TOTA;Tota;PT;83;
+senador;1;2506103;_JOSEGUEDES;José Guedes;PL;80;
+senador;1;2506103;_ALBERTODOAMARAL;Alberto do Amaral;PT;74;
+senador;1;2506103;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;60;
+senador;1;2506103;_JOAOJOSENOURI;João José Nouri;PTRB;49;
+senador;1;2506103;#nulos;;;443;
+senador;1;2506103;#brancos;;;3299;
+senador;1;2506202;_WILSONBRAGA;Wilson Braga;PDS;841;
+senador;1;2506202;_MAURICIOLEITE;Maurício Leite;PDS;776;
+senador;1;2506202;_LIRA;Lira;PMDB;313;S
+senador;1;2506202;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;291;S
+senador;1;2506202;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;51;
+senador;1;2506202;_JOSEGUEDES;José Guedes;PL;27;
+senador;1;2506202;_ALBERTODOAMARAL;Alberto do Amaral;PT;17;
+senador;1;2506202;_JOAOJOSENOURI;João José Nouri;PTRB;16;
+senador;1;2506202;_TOTA;Tota;PT;14;
+senador;1;2506202;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;10;
+senador;1;2506202;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;7;
+senador;1;2506202;#nulos;;;60;
+senador;1;2506202;#brancos;;;657;
+senador;1;2506301;_LIRA;Lira;PMDB;9492;S
+senador;1;2506301;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;9378;S
+senador;1;2506301;_WILSONBRAGA;Wilson Braga;PDS;5963;
+senador;1;2506301;_MAURICIOLEITE;Maurício Leite;PDS;4471;
+senador;1;2506301;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;581;
+senador;1;2506301;_JOSEGUEDES;José Guedes;PL;430;
+senador;1;2506301;_TOTA;Tota;PT;393;
+senador;1;2506301;_ALBERTODOAMARAL;Alberto do Amaral;PT;390;
+senador;1;2506301;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;256;
+senador;1;2506301;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;155;
+senador;1;2506301;_JOAOJOSENOURI;João José Nouri;PTRB;122;
+senador;1;2506301;#nulos;;;1057;
+senador;1;2506301;#brancos;;;6686;
+senador;1;2506400;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;2348;S
+senador;1;2506400;_LIRA;Lira;PMDB;2259;S
+senador;1;2506400;_WILSONBRAGA;Wilson Braga;PDS;1103;
+senador;1;2506400;_MAURICIOLEITE;Maurício Leite;PDS;794;
+senador;1;2506400;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;153;
+senador;1;2506400;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;121;
+senador;1;2506400;_JOSEGUEDES;José Guedes;PL;85;
+senador;1;2506400;_TOTA;Tota;PT;83;
+senador;1;2506400;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;82;
+senador;1;2506400;_JOAOJOSENOURI;João José Nouri;PTRB;64;
+senador;1;2506400;_ALBERTODOAMARAL;Alberto do Amaral;PT;54;
+senador;1;2506400;#nulos;;;518;
+senador;1;2506400;#brancos;;;2126;
+senador;1;2506509;_LIRA;Lira;PMDB;1588;S
+senador;1;2506509;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1541;S
+senador;1;2506509;_WILSONBRAGA;Wilson Braga;PDS;821;
+senador;1;2506509;_MAURICIOLEITE;Maurício Leite;PDS;485;
+senador;1;2506509;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;73;
+senador;1;2506509;_ALBERTODOAMARAL;Alberto do Amaral;PT;50;
+senador;1;2506509;_JOSEGUEDES;José Guedes;PL;49;
+senador;1;2506509;_TOTA;Tota;PT;48;
+senador;1;2506509;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;39;
+senador;1;2506509;_JOAOJOSENOURI;João José Nouri;PTRB;30;
+senador;1;2506509;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;18;
+senador;1;2506509;#nulos;;;208;
+senador;1;2506509;#brancos;;;1724;
+senador;1;2506608;_WILSONBRAGA;Wilson Braga;PDS;1418;
+senador;1;2506608;_LIRA;Lira;PMDB;1330;S
+senador;1;2506608;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1163;S
+senador;1;2506608;_MAURICIOLEITE;Maurício Leite;PDS;903;
+senador;1;2506608;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;128;
+senador;1;2506608;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;78;
+senador;1;2506608;_JOSEGUEDES;José Guedes;PL;66;
+senador;1;2506608;_TOTA;Tota;PT;51;
+senador;1;2506608;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;39;
+senador;1;2506608;_JOAOJOSENOURI;João José Nouri;PTRB;33;
+senador;1;2506608;_ALBERTODOAMARAL;Alberto do Amaral;PT;33;
+senador;1;2506608;#nulos;;;112;
+senador;1;2506608;#brancos;;;2352;
+senador;1;2506707;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1619;S
+senador;1;2506707;_LIRA;Lira;PMDB;1542;S
+senador;1;2506707;_WILSONBRAGA;Wilson Braga;PDS;1360;
+senador;1;2506707;_MAURICIOLEITE;Maurício Leite;PDS;997;
+senador;1;2506707;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;119;
+senador;1;2506707;_JOSEGUEDES;José Guedes;PL;77;
+senador;1;2506707;_ALBERTODOAMARAL;Alberto do Amaral;PT;74;
+senador;1;2506707;_TOTA;Tota;PT;67;
+senador;1;2506707;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;65;
+senador;1;2506707;_JOAOJOSENOURI;João José Nouri;PTRB;60;
+senador;1;2506707;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;54;
+senador;1;2506707;#nulos;;;333;
+senador;1;2506707;#brancos;;;2729;
+senador;1;2506806;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;3859;S
+senador;1;2506806;_LIRA;Lira;PMDB;3851;S
+senador;1;2506806;_WILSONBRAGA;Wilson Braga;PDS;1726;
+senador;1;2506806;_MAURICIOLEITE;Maurício Leite;PDS;1304;
+senador;1;2506806;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;186;
+senador;1;2506806;_JOSEGUEDES;José Guedes;PL;138;
+senador;1;2506806;_TOTA;Tota;PT;126;
+senador;1;2506806;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;117;
+senador;1;2506806;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;101;
+senador;1;2506806;_ALBERTODOAMARAL;Alberto do Amaral;PT;83;
+senador;1;2506806;_JOAOJOSENOURI;João José Nouri;PTRB;57;
+senador;1;2506806;#nulos;;;430;
+senador;1;2506806;#brancos;;;4126;
+senador;1;2506905;_LIRA;Lira;PMDB;6045;S
+senador;1;2506905;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;6020;S
+senador;1;2506905;_WILSONBRAGA;Wilson Braga;PDS;3783;
+senador;1;2506905;_MAURICIOLEITE;Maurício Leite;PDS;3226;
+senador;1;2506905;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;291;
+senador;1;2506905;_ALBERTODOAMARAL;Alberto do Amaral;PT;215;
+senador;1;2506905;_TOTA;Tota;PT;211;
+senador;1;2506905;_JOSEGUEDES;José Guedes;PL;174;
+senador;1;2506905;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;136;
+senador;1;2506905;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;132;
+senador;1;2506905;_JOAOJOSENOURI;João José Nouri;PTRB;75;
+senador;1;2506905;#nulos;;;906;
+senador;1;2506905;#brancos;;;4960;
+senador;1;2507002;_LIRA;Lira;PMDB;4492;S
+senador;1;2507002;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;4388;S
+senador;1;2507002;_WILSONBRAGA;Wilson Braga;PDS;1943;
+senador;1;2507002;_MAURICIOLEITE;Maurício Leite;PDS;1475;
+senador;1;2507002;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;164;
+senador;1;2507002;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;144;
+senador;1;2507002;_ALBERTODOAMARAL;Alberto do Amaral;PT;94;
+senador;1;2507002;_JOSEGUEDES;José Guedes;PL;87;
+senador;1;2507002;_TOTA;Tota;PT;84;
+senador;1;2507002;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;75;
+senador;1;2507002;_JOAOJOSENOURI;João José Nouri;PTRB;55;
+senador;1;2507002;#nulos;;;517;
+senador;1;2507002;#brancos;;;2572;
+senador;1;2507101;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;2341;S
+senador;1;2507101;_LIRA;Lira;PMDB;2330;S
+senador;1;2507101;_WILSONBRAGA;Wilson Braga;PDS;1957;
+senador;1;2507101;_MAURICIOLEITE;Maurício Leite;PDS;1566;
+senador;1;2507101;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;203;
+senador;1;2507101;_JOSEGUEDES;José Guedes;PL;102;
+senador;1;2507101;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;71;
+senador;1;2507101;_TOTA;Tota;PT;66;
+senador;1;2507101;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;66;
+senador;1;2507101;_JOAOJOSENOURI;João José Nouri;PTRB;50;
+senador;1;2507101;_ALBERTODOAMARAL;Alberto do Amaral;PT;49;
+senador;1;2507101;#nulos;;;326;
+senador;1;2507101;#brancos;;;3451;
+senador;1;2507200;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;2000;S
+senador;1;2507200;_LIRA;Lira;PMDB;1988;S
+senador;1;2507200;_WILSONBRAGA;Wilson Braga;PDS;890;
+senador;1;2507200;_MAURICIOLEITE;Maurício Leite;PDS;695;
+senador;1;2507200;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;91;
+senador;1;2507200;_ALBERTODOAMARAL;Alberto do Amaral;PT;68;
+senador;1;2507200;_JOSEGUEDES;José Guedes;PL;65;
+senador;1;2507200;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;64;
+senador;1;2507200;_TOTA;Tota;PT;53;
+senador;1;2507200;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;45;
+senador;1;2507200;_JOAOJOSENOURI;João José Nouri;PTRB;26;
+senador;1;2507200;#nulos;;;251;
+senador;1;2507200;#brancos;;;2032;
+senador;1;2507309;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;2762;S
+senador;1;2507309;_LIRA;Lira;PMDB;2709;S
+senador;1;2507309;_WILSONBRAGA;Wilson Braga;PDS;2236;
+senador;1;2507309;_MAURICIOLEITE;Maurício Leite;PDS;1801;
+senador;1;2507309;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;199;
+senador;1;2507309;_TOTA;Tota;PT;122;
+senador;1;2507309;_ALBERTODOAMARAL;Alberto do Amaral;PT;116;
+senador;1;2507309;_JOSEGUEDES;José Guedes;PL;111;
+senador;1;2507309;_JOAOJOSENOURI;João José Nouri;PTRB;82;
+senador;1;2507309;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;82;
+senador;1;2507309;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;78;
+senador;1;2507309;#nulos;;;615;
+senador;1;2507309;#brancos;;;4219;
+senador;1;2507408;_WILSONBRAGA;Wilson Braga;PDS;1894;
+senador;1;2507408;_MAURICIOLEITE;Maurício Leite;PDS;1692;
+senador;1;2507408;_LIRA;Lira;PMDB;1572;S
+senador;1;2507408;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1416;S
+senador;1;2507408;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;111;
+senador;1;2507408;_JOSEGUEDES;José Guedes;PL;70;
+senador;1;2507408;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;55;
+senador;1;2507408;_TOTA;Tota;PT;53;
+senador;1;2507408;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;51;
+senador;1;2507408;_JOAOJOSENOURI;João José Nouri;PTRB;51;
+senador;1;2507408;_ALBERTODOAMARAL;Alberto do Amaral;PT;40;
+senador;1;2507408;#nulos;;;201;
+senador;1;2507408;#brancos;;;2302;
+senador;1;2507507;_LIRA;Lira;PMDB;106165;S
+senador;1;2507507;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;101976;S
+senador;1;2507507;_WILSONBRAGA;Wilson Braga;PDS;55729;
+senador;1;2507507;_MAURICIOLEITE;Maurício Leite;PDS;34984;
+senador;1;2507507;_ALBERTODOAMARAL;Alberto do Amaral;PT;4635;
+senador;1;2507507;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;3892;
+senador;1;2507507;_TOTA;Tota;PT;3888;
+senador;1;2507507;_JOSEGUEDES;José Guedes;PL;2006;
+senador;1;2507507;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;1996;
+senador;1;2507507;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;1051;
+senador;1;2507507;_JOAOJOSENOURI;João José Nouri;PTRB;830;
+senador;1;2507507;#nulos;;;17545;
+senador;1;2507507;#brancos;;;45497;
+senador;1;2507606;_LIRA;Lira;PMDB;1980;S
+senador;1;2507606;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1461;S
+senador;1;2507606;_WILSONBRAGA;Wilson Braga;PDS;1137;
+senador;1;2507606;_MAURICIOLEITE;Maurício Leite;PDS;490;
+senador;1;2507606;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;141;
+senador;1;2507606;_JOSEGUEDES;José Guedes;PL;62;
+senador;1;2507606;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;57;
+senador;1;2507606;_ALBERTODOAMARAL;Alberto do Amaral;PT;57;
+senador;1;2507606;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;53;
+senador;1;2507606;_JOAOJOSENOURI;João José Nouri;PTRB;40;
+senador;1;2507606;_TOTA;Tota;PT;39;
+senador;1;2507606;#nulos;;;320;
+senador;1;2507606;#brancos;;;1447;
+senador;1;2507705;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;3057;S
+senador;1;2507705;_LIRA;Lira;PMDB;2971;S
+senador;1;2507705;_WILSONBRAGA;Wilson Braga;PDS;1689;
+senador;1;2507705;_MAURICIOLEITE;Maurício Leite;PDS;1330;
+senador;1;2507705;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;231;
+senador;1;2507705;_TOTA;Tota;PT;126;
+senador;1;2507705;_ALBERTODOAMARAL;Alberto do Amaral;PT;118;
+senador;1;2507705;_JOSEGUEDES;José Guedes;PL;103;
+senador;1;2507705;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;85;
+senador;1;2507705;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;66;
+senador;1;2507705;_JOAOJOSENOURI;João José Nouri;PTRB;41;
+senador;1;2507705;#nulos;;;499;
+senador;1;2507705;#brancos;;;3094;
+senador;1;2507804;_WILSONBRAGA;Wilson Braga;PDS;1306;
+senador;1;2507804;_MAURICIOLEITE;Maurício Leite;PDS;1022;
+senador;1;2507804;_LIRA;Lira;PMDB;893;S
+senador;1;2507804;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;893;S
+senador;1;2507804;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;177;
+senador;1;2507804;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;71;
+senador;1;2507804;_ALBERTODOAMARAL;Alberto do Amaral;PT;41;
+senador;1;2507804;_TOTA;Tota;PT;37;
+senador;1;2507804;_JOSEGUEDES;José Guedes;PL;35;
+senador;1;2507804;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;30;
+senador;1;2507804;_JOAOJOSENOURI;João José Nouri;PTRB;15;
+senador;1;2507804;#nulos;;;222;
+senador;1;2507804;#brancos;;;1614;
+senador;1;2507903;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1630;S
+senador;1;2507903;_LIRA;Lira;PMDB;1626;S
+senador;1;2507903;_WILSONBRAGA;Wilson Braga;PDS;1462;
+senador;1;2507903;_MAURICIOLEITE;Maurício Leite;PDS;1244;
+senador;1;2507903;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;180;
+senador;1;2507903;_JOSEGUEDES;José Guedes;PL;126;
+senador;1;2507903;_TOTA;Tota;PT;113;
+senador;1;2507903;_ALBERTODOAMARAL;Alberto do Amaral;PT;109;
+senador;1;2507903;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;68;
+senador;1;2507903;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;55;
+senador;1;2507903;_JOAOJOSENOURI;João José Nouri;PTRB;54;
+senador;1;2507903;#nulos;;;501;
+senador;1;2507903;#brancos;;;2420;
+senador;1;2508000;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;2127;S
+senador;1;2508000;_LIRA;Lira;PMDB;2093;S
+senador;1;2508000;_WILSONBRAGA;Wilson Braga;PDS;1083;
+senador;1;2508000;_MAURICIOLEITE;Maurício Leite;PDS;798;
+senador;1;2508000;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;151;
+senador;1;2508000;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;88;
+senador;1;2508000;_JOSEGUEDES;José Guedes;PL;70;
+senador;1;2508000;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;67;
+senador;1;2508000;_TOTA;Tota;PT;57;
+senador;1;2508000;_JOAOJOSENOURI;João José Nouri;PTRB;42;
+senador;1;2508000;_ALBERTODOAMARAL;Alberto do Amaral;PT;35;
+senador;1;2508000;#nulos;;;236;
+senador;1;2508000;#brancos;;;1431;
+senador;1;2508109;_LIRA;Lira;PMDB;971;S
+senador;1;2508109;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;885;S
+senador;1;2508109;_WILSONBRAGA;Wilson Braga;PDS;815;
+senador;1;2508109;_MAURICIOLEITE;Maurício Leite;PDS;765;
+senador;1;2508109;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;89;
+senador;1;2508109;_JOSEGUEDES;José Guedes;PL;42;
+senador;1;2508109;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;37;
+senador;1;2508109;_ALBERTODOAMARAL;Alberto do Amaral;PT;29;
+senador;1;2508109;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;24;
+senador;1;2508109;_TOTA;Tota;PT;22;
+senador;1;2508109;_JOAOJOSENOURI;João José Nouri;PTRB;21;
+senador;1;2508109;#nulos;;;306;
+senador;1;2508109;#brancos;;;1544;
+senador;1;2508208;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1726;S
+senador;1;2508208;_LIRA;Lira;PMDB;1674;S
+senador;1;2508208;_WILSONBRAGA;Wilson Braga;PDS;1207;
+senador;1;2508208;_MAURICIOLEITE;Maurício Leite;PDS;966;
+senador;1;2508208;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;126;
+senador;1;2508208;_JOSEGUEDES;José Guedes;PL;81;
+senador;1;2508208;_TOTA;Tota;PT;71;
+senador;1;2508208;_ALBERTODOAMARAL;Alberto do Amaral;PT;65;
+senador;1;2508208;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;58;
+senador;1;2508208;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;53;
+senador;1;2508208;_JOAOJOSENOURI;João José Nouri;PTRB;31;
+senador;1;2508208;#nulos;;;282;
+senador;1;2508208;#brancos;;;1462;
+senador;1;2508307;_LIRA;Lira;PMDB;3608;S
+senador;1;2508307;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;3397;S
+senador;1;2508307;_WILSONBRAGA;Wilson Braga;PDS;2331;
+senador;1;2508307;_MAURICIOLEITE;Maurício Leite;PDS;1760;
+senador;1;2508307;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;197;
+senador;1;2508307;_ALBERTODOAMARAL;Alberto do Amaral;PT;172;
+senador;1;2508307;_TOTA;Tota;PT;165;
+senador;1;2508307;_JOSEGUEDES;José Guedes;PL;143;
+senador;1;2508307;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;104;
+senador;1;2508307;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;88;
+senador;1;2508307;_JOAOJOSENOURI;João José Nouri;PTRB;84;
+senador;1;2508307;#nulos;;;989;
+senador;1;2508307;#brancos;;;4740;
+senador;1;2508406;_LIRA;Lira;PMDB;1437;S
+senador;1;2508406;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1140;S
+senador;1;2508406;_WILSONBRAGA;Wilson Braga;PDS;509;
+senador;1;2508406;_MAURICIOLEITE;Maurício Leite;PDS;192;
+senador;1;2508406;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;164;
+senador;1;2508406;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;79;
+senador;1;2508406;_ALBERTODOAMARAL;Alberto do Amaral;PT;54;
+senador;1;2508406;_JOSEGUEDES;José Guedes;PL;54;
+senador;1;2508406;_TOTA;Tota;PT;53;
+senador;1;2508406;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;32;
+senador;1;2508406;_JOAOJOSENOURI;João José Nouri;PTRB;24;
+senador;1;2508406;#nulos;;;217;
+senador;1;2508406;#brancos;;;1113;
+senador;1;2508505;_LIRA;Lira;PMDB;1331;S
+senador;1;2508505;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1304;S
+senador;1;2508505;_WILSONBRAGA;Wilson Braga;PDS;920;
+senador;1;2508505;_MAURICIOLEITE;Maurício Leite;PDS;767;
+senador;1;2508505;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;62;
+senador;1;2508505;_JOSEGUEDES;José Guedes;PL;55;
+senador;1;2508505;_TOTA;Tota;PT;37;
+senador;1;2508505;_JOAOJOSENOURI;João José Nouri;PTRB;31;
+senador;1;2508505;_ALBERTODOAMARAL;Alberto do Amaral;PT;30;
+senador;1;2508505;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;28;
+senador;1;2508505;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;26;
+senador;1;2508505;#nulos;;;154;
+senador;1;2508505;#brancos;;;1743;
+senador;1;2508604;_WILSONBRAGA;Wilson Braga;PDS;1309;
+senador;1;2508604;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1160;S
+senador;1;2508604;_LIRA;Lira;PMDB;1156;S
+senador;1;2508604;_MAURICIOLEITE;Maurício Leite;PDS;1014;
+senador;1;2508604;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;116;
+senador;1;2508604;_JOSEGUEDES;José Guedes;PL;64;
+senador;1;2508604;_TOTA;Tota;PT;64;
+senador;1;2508604;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;59;
+senador;1;2508604;_ALBERTODOAMARAL;Alberto do Amaral;PT;50;
+senador;1;2508604;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;45;
+senador;1;2508604;_JOAOJOSENOURI;João José Nouri;PTRB;31;
+senador;1;2508604;#nulos;;;164;
+senador;1;2508604;#brancos;;;1890;
+senador;1;2508703;_WILSONBRAGA;Wilson Braga;PDS;1086;
+senador;1;2508703;_MAURICIOLEITE;Maurício Leite;PDS;934;
+senador;1;2508703;_LIRA;Lira;PMDB;703;S
+senador;1;2508703;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;683;S
+senador;1;2508703;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;67;
+senador;1;2508703;_TOTA;Tota;PT;37;
+senador;1;2508703;_JOSEGUEDES;José Guedes;PL;35;
+senador;1;2508703;_ALBERTODOAMARAL;Alberto do Amaral;PT;25;
+senador;1;2508703;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;20;
+senador;1;2508703;_JOAOJOSENOURI;João José Nouri;PTRB;17;
+senador;1;2508703;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;16;
+senador;1;2508703;#nulos;;;188;
+senador;1;2508703;#brancos;;;1665;
+senador;1;2508802;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1583;S
+senador;1;2508802;_LIRA;Lira;PMDB;1402;S
+senador;1;2508802;_MAURICIOLEITE;Maurício Leite;PDS;925;
+senador;1;2508802;_WILSONBRAGA;Wilson Braga;PDS;771;
+senador;1;2508802;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;62;
+senador;1;2508802;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;53;
+senador;1;2508802;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;39;
+senador;1;2508802;_TOTA;Tota;PT;35;
+senador;1;2508802;_ALBERTODOAMARAL;Alberto do Amaral;PT;34;
+senador;1;2508802;_JOSEGUEDES;José Guedes;PL;29;
+senador;1;2508802;_JOAOJOSENOURI;João José Nouri;PTRB;22;
+senador;1;2508802;#nulos;;;184;
+senador;1;2508802;#brancos;;;2363;
+senador;1;2508901;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;7900;S
+senador;1;2508901;_LIRA;Lira;PMDB;7658;S
+senador;1;2508901;_WILSONBRAGA;Wilson Braga;PDS;4249;
+senador;1;2508901;_MAURICIOLEITE;Maurício Leite;PDS;3134;
+senador;1;2508901;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;491;
+senador;1;2508901;_JOSEGUEDES;José Guedes;PL;342;
+senador;1;2508901;_TOTA;Tota;PT;308;
+senador;1;2508901;_ALBERTODOAMARAL;Alberto do Amaral;PT;287;
+senador;1;2508901;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;257;
+senador;1;2508901;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;234;
+senador;1;2508901;_JOAOJOSENOURI;João José Nouri;PTRB;179;
+senador;1;2508901;#nulos;;;1746;
+senador;1;2508901;#brancos;;;11261;
+senador;1;2509008;_LIRA;Lira;PMDB;1411;S
+senador;1;2509008;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1388;S
+senador;1;2509008;_WILSONBRAGA;Wilson Braga;PDS;1352;
+senador;1;2509008;_MAURICIOLEITE;Maurício Leite;PDS;1140;
+senador;1;2509008;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;94;
+senador;1;2509008;_JOSEGUEDES;José Guedes;PL;75;
+senador;1;2509008;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;51;
+senador;1;2509008;_TOTA;Tota;PT;50;
+senador;1;2509008;_ALBERTODOAMARAL;Alberto do Amaral;PT;49;
+senador;1;2509008;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;45;
+senador;1;2509008;_JOAOJOSENOURI;João José Nouri;PTRB;42;
+senador;1;2509008;#nulos;;;209;
+senador;1;2509008;#brancos;;;2840;
+senador;1;2509107;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;4385;S
+senador;1;2509107;_LIRA;Lira;PMDB;4103;S
+senador;1;2509107;_WILSONBRAGA;Wilson Braga;PDS;1837;
+senador;1;2509107;_MAURICIOLEITE;Maurício Leite;PDS;1344;
+senador;1;2509107;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;270;
+senador;1;2509107;_TOTA;Tota;PT;201;
+senador;1;2509107;_ALBERTODOAMARAL;Alberto do Amaral;PT;173;
+senador;1;2509107;_JOSEGUEDES;José Guedes;PL;162;
+senador;1;2509107;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;150;
+senador;1;2509107;_JOAOJOSENOURI;João José Nouri;PTRB;102;
+senador;1;2509107;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;86;
+senador;1;2509107;#nulos;;;647;
+senador;1;2509107;#brancos;;;4432;
+senador;1;2509206;_LIRA;Lira;PMDB;2050;S
+senador;1;2509206;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1871;S
+senador;1;2509206;_WILSONBRAGA;Wilson Braga;PDS;1336;
+senador;1;2509206;_MAURICIOLEITE;Maurício Leite;PDS;909;
+senador;1;2509206;_TOTA;Tota;PT;153;
+senador;1;2509206;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;146;
+senador;1;2509206;_ALBERTODOAMARAL;Alberto do Amaral;PT;144;
+senador;1;2509206;_JOSEGUEDES;José Guedes;PL;115;
+senador;1;2509206;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;71;
+senador;1;2509206;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;59;
+senador;1;2509206;_JOAOJOSENOURI;João José Nouri;PTRB;51;
+senador;1;2509206;#nulos;;;580;
+senador;1;2509206;#brancos;;;3825;
+senador;1;2509305;_WILSONBRAGA;Wilson Braga;PDS;1278;
+senador;1;2509305;_MAURICIOLEITE;Maurício Leite;PDS;1116;
+senador;1;2509305;_LIRA;Lira;PMDB;850;S
+senador;1;2509305;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;848;S
+senador;1;2509305;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;92;
+senador;1;2509305;_JOSEGUEDES;José Guedes;PL;60;
+senador;1;2509305;_TOTA;Tota;PT;58;
+senador;1;2509305;_JOAOJOSENOURI;João José Nouri;PTRB;38;
+senador;1;2509305;_ALBERTODOAMARAL;Alberto do Amaral;PT;37;
+senador;1;2509305;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;34;
+senador;1;2509305;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;26;
+senador;1;2509305;#nulos;;;203;
+senador;1;2509305;#brancos;;;1622;
+senador;1;2509404;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;2433;S
+senador;1;2509404;_LIRA;Lira;PMDB;2329;S
+senador;1;2509404;_WILSONBRAGA;Wilson Braga;PDS;809;
+senador;1;2509404;_MAURICIOLEITE;Maurício Leite;PDS;612;
+senador;1;2509404;_TOTA;Tota;PT;131;
+senador;1;2509404;_ALBERTODOAMARAL;Alberto do Amaral;PT;126;
+senador;1;2509404;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;96;
+senador;1;2509404;_JOSEGUEDES;José Guedes;PL;60;
+senador;1;2509404;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;57;
+senador;1;2509404;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;47;
+senador;1;2509404;_JOAOJOSENOURI;João José Nouri;PTRB;34;
+senador;1;2509404;#nulos;;;279;
+senador;1;2509404;#brancos;;;2077;
+senador;1;2509503;_WILSONBRAGA;Wilson Braga;PDS;798;
+senador;1;2509503;_LIRA;Lira;PMDB;658;S
+senador;1;2509503;_MAURICIOLEITE;Maurício Leite;PDS;653;
+senador;1;2509503;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;637;S
+senador;1;2509503;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;68;
+senador;1;2509503;_ALBERTODOAMARAL;Alberto do Amaral;PT;50;
+senador;1;2509503;_JOSEGUEDES;José Guedes;PL;46;
+senador;1;2509503;_TOTA;Tota;PT;42;
+senador;1;2509503;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;26;
+senador;1;2509503;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;21;
+senador;1;2509503;_JOAOJOSENOURI;João José Nouri;PTRB;14;
+senador;1;2509503;#nulos;;;191;
+senador;1;2509503;#brancos;;;1026;
+senador;1;2509602;_LIRA;Lira;PMDB;875;S
+senador;1;2509602;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;811;S
+senador;1;2509602;_WILSONBRAGA;Wilson Braga;PDS;627;
+senador;1;2509602;_MAURICIOLEITE;Maurício Leite;PDS;310;
+senador;1;2509602;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;224;
+senador;1;2509602;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;58;
+senador;1;2509602;_JOSEGUEDES;José Guedes;PL;44;
+senador;1;2509602;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;38;
+senador;1;2509602;_JOAOJOSENOURI;João José Nouri;PTRB;28;
+senador;1;2509602;_ALBERTODOAMARAL;Alberto do Amaral;PT;25;
+senador;1;2509602;_TOTA;Tota;PT;16;
+senador;1;2509602;#nulos;;;112;
+senador;1;2509602;#brancos;;;1552;
+senador;1;2509701;_LIRA;Lira;PMDB;4712;S
+senador;1;2509701;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;4565;S
+senador;1;2509701;_WILSONBRAGA;Wilson Braga;PDS;4300;
+senador;1;2509701;_MAURICIOLEITE;Maurício Leite;PDS;3433;
+senador;1;2509701;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;344;
+senador;1;2509701;_TOTA;Tota;PT;221;
+senador;1;2509701;_JOSEGUEDES;José Guedes;PL;220;
+senador;1;2509701;_ALBERTODOAMARAL;Alberto do Amaral;PT;195;
+senador;1;2509701;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;166;
+senador;1;2509701;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;141;
+senador;1;2509701;_JOAOJOSENOURI;João José Nouri;PTRB;126;
+senador;1;2509701;#nulos;;;986;
+senador;1;2509701;#brancos;;;6687;
+senador;1;2509800;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;2037;S
+senador;1;2509800;_LIRA;Lira;PMDB;2011;S
+senador;1;2509800;_WILSONBRAGA;Wilson Braga;PDS;1524;
+senador;1;2509800;_MAURICIOLEITE;Maurício Leite;PDS;1142;
+senador;1;2509800;_JOSEGUEDES;José Guedes;PL;290;
+senador;1;2509800;_TOTA;Tota;PT;144;
+senador;1;2509800;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;135;
+senador;1;2509800;_ALBERTODOAMARAL;Alberto do Amaral;PT;107;
+senador;1;2509800;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;80;
+senador;1;2509800;_JOAOJOSENOURI;João José Nouri;PTRB;55;
+senador;1;2509800;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;49;
+senador;1;2509800;#nulos;;;383;
+senador;1;2509800;#brancos;;;1815;
+senador;1;2509909;_WILSONBRAGA;Wilson Braga;PDS;1575;
+senador;1;2509909;_MAURICIOLEITE;Maurício Leite;PDS;1359;
+senador;1;2509909;_LIRA;Lira;PMDB;1096;S
+senador;1;2509909;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;919;S
+senador;1;2509909;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;260;
+senador;1;2509909;_ALBERTODOAMARAL;Alberto do Amaral;PT;160;
+senador;1;2509909;_JOSEGUEDES;José Guedes;PL;153;
+senador;1;2509909;_TOTA;Tota;PT;142;
+senador;1;2509909;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;83;
+senador;1;2509909;_JOAOJOSENOURI;João José Nouri;PTRB;65;
+senador;1;2509909;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;64;
+senador;1;2509909;#nulos;;;288;
+senador;1;2509909;#brancos;;;3000;
+senador;1;2510006;_LIRA;Lira;PMDB;1309;S
+senador;1;2510006;_WILSONBRAGA;Wilson Braga;PDS;1281;
+senador;1;2510006;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1246;S
+senador;1;2510006;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;1137;
+senador;1;2510006;_MAURICIOLEITE;Maurício Leite;PDS;157;
+senador;1;2510006;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;94;
+senador;1;2510006;_TOTA;Tota;PT;62;
+senador;1;2510006;_JOSEGUEDES;José Guedes;PL;62;
+senador;1;2510006;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;59;
+senador;1;2510006;_ALBERTODOAMARAL;Alberto do Amaral;PT;56;
+senador;1;2510006;_JOAOJOSENOURI;João José Nouri;PTRB;42;
+senador;1;2510006;#nulos;;;305;
+senador;1;2510006;#brancos;;;2278;
+senador;1;2510105;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1600;S
+senador;1;2510105;_LIRA;Lira;PMDB;1577;S
+senador;1;2510105;_WILSONBRAGA;Wilson Braga;PDS;880;
+senador;1;2510105;_MAURICIOLEITE;Maurício Leite;PDS;692;
+senador;1;2510105;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;130;
+senador;1;2510105;_TOTA;Tota;PT;102;
+senador;1;2510105;_ALBERTODOAMARAL;Alberto do Amaral;PT;87;
+senador;1;2510105;_JOSEGUEDES;José Guedes;PL;77;
+senador;1;2510105;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;53;
+senador;1;2510105;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;46;
+senador;1;2510105;_JOAOJOSENOURI;João José Nouri;PTRB;35;
+senador;1;2510105;#nulos;;;193;
+senador;1;2510105;#brancos;;;1878;
+senador;1;2510204;_WILSONBRAGA;Wilson Braga;PDS;1149;
+senador;1;2510204;_LIRA;Lira;PMDB;971;S
+senador;1;2510204;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;922;S
+senador;1;2510204;_MAURICIOLEITE;Maurício Leite;PDS;890;
+senador;1;2510204;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;77;
+senador;1;2510204;_JOSEGUEDES;José Guedes;PL;55;
+senador;1;2510204;_TOTA;Tota;PT;36;
+senador;1;2510204;_ALBERTODOAMARAL;Alberto do Amaral;PT;36;
+senador;1;2510204;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;33;
+senador;1;2510204;_JOAOJOSENOURI;João José Nouri;PTRB;28;
+senador;1;2510204;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;23;
+senador;1;2510204;#nulos;;;448;
+senador;1;2510204;#brancos;;;952;
+senador;1;2510303;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;737;S
+senador;1;2510303;_LIRA;Lira;PMDB;730;S
+senador;1;2510303;_WILSONBRAGA;Wilson Braga;PDS;486;
+senador;1;2510303;_MAURICIOLEITE;Maurício Leite;PDS;463;
+senador;1;2510303;_ALBERTODOAMARAL;Alberto do Amaral;PT;61;
+senador;1;2510303;_TOTA;Tota;PT;53;
+senador;1;2510303;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;31;
+senador;1;2510303;_JOSEGUEDES;José Guedes;PL;21;
+senador;1;2510303;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;15;
+senador;1;2510303;_JOAOJOSENOURI;João José Nouri;PTRB;14;
+senador;1;2510303;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;7;
+senador;1;2510303;#nulos;;;70;
+senador;1;2510303;#brancos;;;1068;
+senador;1;2510402;_LIRA;Lira;PMDB;1962;S
+senador;1;2510402;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1921;S
+senador;1;2510402;_WILSONBRAGA;Wilson Braga;PDS;1808;
+senador;1;2510402;_MAURICIOLEITE;Maurício Leite;PDS;1533;
+senador;1;2510402;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;131;
+senador;1;2510402;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;66;
+senador;1;2510402;_JOSEGUEDES;José Guedes;PL;65;
+senador;1;2510402;_TOTA;Tota;PT;60;
+senador;1;2510402;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;51;
+senador;1;2510402;_ALBERTODOAMARAL;Alberto do Amaral;PT;50;
+senador;1;2510402;_JOAOJOSENOURI;João José Nouri;PTRB;45;
+senador;1;2510402;#nulos;;;250;
+senador;1;2510402;#brancos;;;1848;
+senador;1;2510501;_LIRA;Lira;PMDB;792;S
+senador;1;2510501;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;772;S
+senador;1;2510501;_WILSONBRAGA;Wilson Braga;PDS;643;
+senador;1;2510501;_MAURICIOLEITE;Maurício Leite;PDS;536;
+senador;1;2510501;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;36;
+senador;1;2510501;_JOSEGUEDES;José Guedes;PL;24;
+senador;1;2510501;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;21;
+senador;1;2510501;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;19;
+senador;1;2510501;_TOTA;Tota;PT;18;
+senador;1;2510501;_ALBERTODOAMARAL;Alberto do Amaral;PT;15;
+senador;1;2510501;_JOAOJOSENOURI;João José Nouri;PTRB;12;
+senador;1;2510501;#nulos;;;90;
+senador;1;2510501;#brancos;;;852;
+senador;1;2510600;_LIRA;Lira;PMDB;1148;S
+senador;1;2510600;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1137;S
+senador;1;2510600;_WILSONBRAGA;Wilson Braga;PDS;787;
+senador;1;2510600;_MAURICIOLEITE;Maurício Leite;PDS;651;
+senador;1;2510600;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;57;
+senador;1;2510600;_JOSEGUEDES;José Guedes;PL;39;
+senador;1;2510600;_TOTA;Tota;PT;18;
+senador;1;2510600;_JOAOJOSENOURI;João José Nouri;PTRB;15;
+senador;1;2510600;_ALBERTODOAMARAL;Alberto do Amaral;PT;12;
+senador;1;2510600;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;12;
+senador;1;2510600;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;9;
+senador;1;2510600;#nulos;;;106;
+senador;1;2510600;#brancos;;;671;
+senador;1;2510709;_MAURICIOLEITE;Maurício Leite;PDS;789;
+senador;1;2510709;_WILSONBRAGA;Wilson Braga;PDS;776;
+senador;1;2510709;_LIRA;Lira;PMDB;743;S
+senador;1;2510709;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;705;S
+senador;1;2510709;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;61;
+senador;1;2510709;_JOSEGUEDES;José Guedes;PL;34;
+senador;1;2510709;_TOTA;Tota;PT;21;
+senador;1;2510709;_JOAOJOSENOURI;João José Nouri;PTRB;13;
+senador;1;2510709;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;13;
+senador;1;2510709;_ALBERTODOAMARAL;Alberto do Amaral;PT;8;
+senador;1;2510709;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;5;
+senador;1;2510709;#nulos;;;129;
+senador;1;2510709;#brancos;;;1003;
+senador;1;2510808;_LIRA;Lira;PMDB;15311;S
+senador;1;2510808;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;15174;S
+senador;1;2510808;_WILSONBRAGA;Wilson Braga;PDS;5319;
+senador;1;2510808;_MAURICIOLEITE;Maurício Leite;PDS;5316;
+senador;1;2510808;_ALBERTODOAMARAL;Alberto do Amaral;PT;413;
+senador;1;2510808;_TOTA;Tota;PT;394;
+senador;1;2510808;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;355;
+senador;1;2510808;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;263;
+senador;1;2510808;_JOSEGUEDES;José Guedes;PL;257;
+senador;1;2510808;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;199;
+senador;1;2510808;_JOAOJOSENOURI;João José Nouri;PTRB;96;
+senador;1;2510808;#nulos;;;1529;
+senador;1;2510808;#brancos;;;8484;
+senador;1;2510907;_LIRA;Lira;PMDB;2879;S
+senador;1;2510907;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;2797;S
+senador;1;2510907;_WILSONBRAGA;Wilson Braga;PDS;1121;
+senador;1;2510907;_MAURICIOLEITE;Maurício Leite;PDS;823;
+senador;1;2510907;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;102;
+senador;1;2510907;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;71;
+senador;1;2510907;_TOTA;Tota;PT;60;
+senador;1;2510907;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;51;
+senador;1;2510907;_ALBERTODOAMARAL;Alberto do Amaral;PT;44;
+senador;1;2510907;_JOSEGUEDES;José Guedes;PL;42;
+senador;1;2510907;_JOAOJOSENOURI;João José Nouri;PTRB;25;
+senador;1;2510907;#nulos;;;270;
+senador;1;2510907;#brancos;;;1971;
+senador;1;2511004;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;846;S
+senador;1;2511004;_LIRA;Lira;PMDB;841;S
+senador;1;2511004;_WILSONBRAGA;Wilson Braga;PDS;585;
+senador;1;2511004;_MAURICIOLEITE;Maurício Leite;PDS;482;
+senador;1;2511004;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;30;
+senador;1;2511004;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;24;
+senador;1;2511004;_JOSEGUEDES;José Guedes;PL;16;
+senador;1;2511004;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;15;
+senador;1;2511004;_JOAOJOSENOURI;João José Nouri;PTRB;11;
+senador;1;2511004;_TOTA;Tota;PT;9;
+senador;1;2511004;_ALBERTODOAMARAL;Alberto do Amaral;PT;5;
+senador;1;2511004;#nulos;;;100;
+senador;1;2511004;#brancos;;;898;
+senador;1;2511103;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1706;S
+senador;1;2511103;_LIRA;Lira;PMDB;1665;S
+senador;1;2511103;_WILSONBRAGA;Wilson Braga;PDS;848;
+senador;1;2511103;_MAURICIOLEITE;Maurício Leite;PDS;666;
+senador;1;2511103;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;104;
+senador;1;2511103;_ALBERTODOAMARAL;Alberto do Amaral;PT;53;
+senador;1;2511103;_JOSEGUEDES;José Guedes;PL;52;
+senador;1;2511103;_TOTA;Tota;PT;48;
+senador;1;2511103;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;36;
+senador;1;2511103;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;34;
+senador;1;2511103;_JOAOJOSENOURI;João José Nouri;PTRB;34;
+senador;1;2511103;#nulos;;;142;
+senador;1;2511103;#brancos;;;1974;
+senador;1;2511202;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;4323;S
+senador;1;2511202;_LIRA;Lira;PMDB;4249;S
+senador;1;2511202;_WILSONBRAGA;Wilson Braga;PDS;1740;
+senador;1;2511202;_MAURICIOLEITE;Maurício Leite;PDS;1296;
+senador;1;2511202;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;303;
+senador;1;2511202;_JOSEGUEDES;José Guedes;PL;171;
+senador;1;2511202;_ALBERTODOAMARAL;Alberto do Amaral;PT;171;
+senador;1;2511202;_TOTA;Tota;PT;168;
+senador;1;2511202;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;136;
+senador;1;2511202;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;129;
+senador;1;2511202;_JOAOJOSENOURI;João José Nouri;PTRB;80;
+senador;1;2511202;#nulos;;;838;
+senador;1;2511202;#brancos;;;4404;
+senador;1;2511301;_WILSONBRAGA;Wilson Braga;PDS;3180;
+senador;1;2511301;_LIRA;Lira;PMDB;2988;S
+senador;1;2511301;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;2846;S
+senador;1;2511301;_MAURICIOLEITE;Maurício Leite;PDS;2827;
+senador;1;2511301;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;169;
+senador;1;2511301;_JOSEGUEDES;José Guedes;PL;139;
+senador;1;2511301;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;118;
+senador;1;2511301;_TOTA;Tota;PT;111;
+senador;1;2511301;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;96;
+senador;1;2511301;_ALBERTODOAMARAL;Alberto do Amaral;PT;84;
+senador;1;2511301;_JOAOJOSENOURI;João José Nouri;PTRB;76;
+senador;1;2511301;#nulos;;;613;
+senador;1;2511301;#brancos;;;2621;
+senador;1;2511400;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;4638;S
+senador;1;2511400;_LIRA;Lira;PMDB;3564;S
+senador;1;2511400;_WILSONBRAGA;Wilson Braga;PDS;2295;
+senador;1;2511400;_MAURICIOLEITE;Maurício Leite;PDS;1086;
+senador;1;2511400;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;284;
+senador;1;2511400;_ALBERTODOAMARAL;Alberto do Amaral;PT;147;
+senador;1;2511400;_JOAOJOSENOURI;João José Nouri;PTRB;144;
+senador;1;2511400;_TOTA;Tota;PT;139;
+senador;1;2511400;_JOSEGUEDES;José Guedes;PL;133;
+senador;1;2511400;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;110;
+senador;1;2511400;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;86;
+senador;1;2511400;#nulos;;;633;
+senador;1;2511400;#brancos;;;5829;
+senador;1;2511509;_LIRA;Lira;PMDB;2329;S
+senador;1;2511509;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;2292;S
+senador;1;2511509;_WILSONBRAGA;Wilson Braga;PDS;1982;
+senador;1;2511509;_MAURICIOLEITE;Maurício Leite;PDS;1705;
+senador;1;2511509;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;195;
+senador;1;2511509;_JOSEGUEDES;José Guedes;PL;120;
+senador;1;2511509;_TOTA;Tota;PT;96;
+senador;1;2511509;_JOAOJOSENOURI;João José Nouri;PTRB;91;
+senador;1;2511509;_ALBERTODOAMARAL;Alberto do Amaral;PT;75;
+senador;1;2511509;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;71;
+senador;1;2511509;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;69;
+senador;1;2511509;#nulos;;;693;
+senador;1;2511509;#brancos;;;2266;
+senador;1;2511608;_LIRA;Lira;PMDB;1162;S
+senador;1;2511608;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1120;S
+senador;1;2511608;_WILSONBRAGA;Wilson Braga;PDS;603;
+senador;1;2511608;_MAURICIOLEITE;Maurício Leite;PDS;455;
+senador;1;2511608;_TOTA;Tota;PT;202;
+senador;1;2511608;_ALBERTODOAMARAL;Alberto do Amaral;PT;191;
+senador;1;2511608;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;82;
+senador;1;2511608;_JOSEGUEDES;José Guedes;PL;63;
+senador;1;2511608;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;46;
+senador;1;2511608;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;41;
+senador;1;2511608;_JOAOJOSENOURI;João José Nouri;PTRB;39;
+senador;1;2511608;#nulos;;;217;
+senador;1;2511608;#brancos;;;2703;
+senador;1;2511707;_WILSONBRAGA;Wilson Braga;PDS;949;
+senador;1;2511707;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;912;S
+senador;1;2511707;_LIRA;Lira;PMDB;905;S
+senador;1;2511707;_MAURICIOLEITE;Maurício Leite;PDS;762;
+senador;1;2511707;_TOTA;Tota;PT;123;
+senador;1;2511707;_ALBERTODOAMARAL;Alberto do Amaral;PT;100;
+senador;1;2511707;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;63;
+senador;1;2511707;_JOSEGUEDES;José Guedes;PL;40;
+senador;1;2511707;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;30;
+senador;1;2511707;_JOAOJOSENOURI;João José Nouri;PTRB;23;
+senador;1;2511707;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;21;
+senador;1;2511707;#nulos;;;166;
+senador;1;2511707;#brancos;;;1454;
+senador;1;2511806;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;2167;S
+senador;1;2511806;_LIRA;Lira;PMDB;1997;S
+senador;1;2511806;_WILSONBRAGA;Wilson Braga;PDS;1437;
+senador;1;2511806;_MAURICIOLEITE;Maurício Leite;PDS;1139;
+senador;1;2511806;_TOTA;Tota;PT;150;
+senador;1;2511806;_ALBERTODOAMARAL;Alberto do Amaral;PT;144;
+senador;1;2511806;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;114;
+senador;1;2511806;_JOSEGUEDES;José Guedes;PL;67;
+senador;1;2511806;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;63;
+senador;1;2511806;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;54;
+senador;1;2511806;_JOAOJOSENOURI;João José Nouri;PTRB;51;
+senador;1;2511806;#nulos;;;388;
+senador;1;2511806;#brancos;;;2509;
+senador;1;2511905;_LIRA;Lira;PMDB;920;S
+senador;1;2511905;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;868;S
+senador;1;2511905;_WILSONBRAGA;Wilson Braga;PDS;778;
+senador;1;2511905;_MAURICIOLEITE;Maurício Leite;PDS;584;
+senador;1;2511905;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;118;
+senador;1;2511905;_ALBERTODOAMARAL;Alberto do Amaral;PT;70;
+senador;1;2511905;_JOSEGUEDES;José Guedes;PL;50;
+senador;1;2511905;_TOTA;Tota;PT;48;
+senador;1;2511905;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;32;
+senador;1;2511905;_JOAOJOSENOURI;João José Nouri;PTRB;32;
+senador;1;2511905;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;27;
+senador;1;2511905;#nulos;;;402;
+senador;1;2511905;#brancos;;;1591;
+senador;1;2512002;_LIRA;Lira;PMDB;2480;S
+senador;1;2512002;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;2423;S
+senador;1;2512002;_WILSONBRAGA;Wilson Braga;PDS;1937;
+senador;1;2512002;_MAURICIOLEITE;Maurício Leite;PDS;1638;
+senador;1;2512002;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;207;
+senador;1;2512002;_JOSEGUEDES;José Guedes;PL;111;
+senador;1;2512002;_TOTA;Tota;PT;105;
+senador;1;2512002;_ALBERTODOAMARAL;Alberto do Amaral;PT;101;
+senador;1;2512002;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;73;
+senador;1;2512002;_JOAOJOSENOURI;João José Nouri;PTRB;56;
+senador;1;2512002;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;45;
+senador;1;2512002;#nulos;;;429;
+senador;1;2512002;#brancos;;;3833;
+senador;1;2512101;_LIRA;Lira;PMDB;10343;S
+senador;1;2512101;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;9923;S
+senador;1;2512101;_WILSONBRAGA;Wilson Braga;PDS;5814;
+senador;1;2512101;_MAURICIOLEITE;Maurício Leite;PDS;4873;
+senador;1;2512101;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;406;
+senador;1;2512101;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;307;
+senador;1;2512101;_ALBERTODOAMARAL;Alberto do Amaral;PT;264;
+senador;1;2512101;_TOTA;Tota;PT;241;
+senador;1;2512101;_JOSEGUEDES;José Guedes;PL;223;
+senador;1;2512101;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;150;
+senador;1;2512101;_JOAOJOSENOURI;João José Nouri;PTRB;134;
+senador;1;2512101;#nulos;;;1122;
+senador;1;2512101;#brancos;;;6562;
+senador;1;2512200;_WILSONBRAGA;Wilson Braga;PDS;894;
+senador;1;2512200;_MAURICIOLEITE;Maurício Leite;PDS;762;
+senador;1;2512200;_LIRA;Lira;PMDB;615;S
+senador;1;2512200;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;596;S
+senador;1;2512200;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;43;
+senador;1;2512200;_TOTA;Tota;PT;27;
+senador;1;2512200;_JOSEGUEDES;José Guedes;PL;26;
+senador;1;2512200;_ALBERTODOAMARAL;Alberto do Amaral;PT;18;
+senador;1;2512200;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;17;
+senador;1;2512200;_JOAOJOSENOURI;João José Nouri;PTRB;16;
+senador;1;2512200;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;14;
+senador;1;2512200;#nulos;;;98;
+senador;1;2512200;#brancos;;;1112;
+senador;1;2512309;_WILSONBRAGA;Wilson Braga;PDS;3989;
+senador;1;2512309;_MAURICIOLEITE;Maurício Leite;PDS;3317;
+senador;1;2512309;_LIRA;Lira;PMDB;2930;S
+senador;1;2512309;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;2733;S
+senador;1;2512309;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;327;
+senador;1;2512309;_JOSEGUEDES;José Guedes;PL;256;
+senador;1;2512309;_TOTA;Tota;PT;249;
+senador;1;2512309;_ALBERTODOAMARAL;Alberto do Amaral;PT;211;
+senador;1;2512309;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;133;
+senador;1;2512309;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;113;
+senador;1;2512309;_JOAOJOSENOURI;João José Nouri;PTRB;104;
+senador;1;2512309;#nulos;;;716;
+senador;1;2512309;#brancos;;;4594;
+senador;1;2512408;_LIRA;Lira;PMDB;2008;S
+senador;1;2512408;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1918;S
+senador;1;2512408;_WILSONBRAGA;Wilson Braga;PDS;1426;
+senador;1;2512408;_MAURICIOLEITE;Maurício Leite;PDS;999;
+senador;1;2512408;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;123;
+senador;1;2512408;_ALBERTODOAMARAL;Alberto do Amaral;PT;107;
+senador;1;2512408;_TOTA;Tota;PT;101;
+senador;1;2512408;_JOSEGUEDES;José Guedes;PL;99;
+senador;1;2512408;_JOAOJOSENOURI;João José Nouri;PTRB;64;
+senador;1;2512408;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;63;
+senador;1;2512408;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;57;
+senador;1;2512408;#nulos;;;539;
+senador;1;2512408;#brancos;;;3392;
+senador;1;2512507;_LIRA;Lira;PMDB;5324;S
+senador;1;2512507;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;5024;S
+senador;1;2512507;_WILSONBRAGA;Wilson Braga;PDS;3497;
+senador;1;2512507;_MAURICIOLEITE;Maurício Leite;PDS;2842;
+senador;1;2512507;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;329;
+senador;1;2512507;_ALBERTODOAMARAL;Alberto do Amaral;PT;271;
+senador;1;2512507;_TOTA;Tota;PT;267;
+senador;1;2512507;_JOSEGUEDES;José Guedes;PL;214;
+senador;1;2512507;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;150;
+senador;1;2512507;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;143;
+senador;1;2512507;_JOAOJOSENOURI;João José Nouri;PTRB;105;
+senador;1;2512507;#nulos;;;1530;
+senador;1;2512507;#brancos;;;7546;
+senador;1;2512606;_LIRA;Lira;PMDB;1135;S
+senador;1;2512606;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1122;S
+senador;1;2512606;_WILSONBRAGA;Wilson Braga;PDS;597;
+senador;1;2512606;_MAURICIOLEITE;Maurício Leite;PDS;488;
+senador;1;2512606;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;50;
+senador;1;2512606;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;28;
+senador;1;2512606;_JOSEGUEDES;José Guedes;PL;26;
+senador;1;2512606;_ALBERTODOAMARAL;Alberto do Amaral;PT;23;
+senador;1;2512606;_TOTA;Tota;PT;22;
+senador;1;2512606;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;19;
+senador;1;2512606;_JOAOJOSENOURI;João José Nouri;PTRB;16;
+senador;1;2512606;#nulos;;;254;
+senador;1;2512606;#brancos;;;1390;
+senador;1;2512705;_LIRA;Lira;PMDB;2774;S
+senador;1;2512705;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;2620;S
+senador;1;2512705;_WILSONBRAGA;Wilson Braga;PDS;1980;
+senador;1;2512705;_MAURICIOLEITE;Maurício Leite;PDS;1119;
+senador;1;2512705;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;193;
+senador;1;2512705;_JOSEGUEDES;José Guedes;PL;133;
+senador;1;2512705;_TOTA;Tota;PT;111;
+senador;1;2512705;_ALBERTODOAMARAL;Alberto do Amaral;PT;106;
+senador;1;2512705;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;92;
+senador;1;2512705;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;70;
+senador;1;2512705;_JOAOJOSENOURI;João José Nouri;PTRB;56;
+senador;1;2512705;#nulos;;;679;
+senador;1;2512705;#brancos;;;3643;
+senador;1;2512804;_LIRA;Lira;PMDB;2021;S
+senador;1;2512804;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1880;S
+senador;1;2512804;_WILSONBRAGA;Wilson Braga;PDS;1671;
+senador;1;2512804;_MAURICIOLEITE;Maurício Leite;PDS;1427;
+senador;1;2512804;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;125;
+senador;1;2512804;_JOSEGUEDES;José Guedes;PL;82;
+senador;1;2512804;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;66;
+senador;1;2512804;_TOTA;Tota;PT;61;
+senador;1;2512804;_ALBERTODOAMARAL;Alberto do Amaral;PT;60;
+senador;1;2512804;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;54;
+senador;1;2512804;_JOAOJOSENOURI;João José Nouri;PTRB;39;
+senador;1;2512804;#nulos;;;295;
+senador;1;2512804;#brancos;;;2493;
+senador;1;2512903;_LIRA;Lira;PMDB;4826;S
+senador;1;2512903;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;4797;S
+senador;1;2512903;_WILSONBRAGA;Wilson Braga;PDS;2899;
+senador;1;2512903;_MAURICIOLEITE;Maurício Leite;PDS;2313;
+senador;1;2512903;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;267;
+senador;1;2512903;_ALBERTODOAMARAL;Alberto do Amaral;PT;187;
+senador;1;2512903;_JOSEGUEDES;José Guedes;PL;178;
+senador;1;2512903;_TOTA;Tota;PT;157;
+senador;1;2512903;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;145;
+senador;1;2512903;_JOAOJOSENOURI;João José Nouri;PTRB;125;
+senador;1;2512903;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;124;
+senador;1;2512903;#nulos;;;1058;
+senador;1;2512903;#brancos;;;6136;
+senador;1;2513000;_LIRA;Lira;PMDB;490;S
+senador;1;2513000;_WILSONBRAGA;Wilson Braga;PDS;472;
+senador;1;2513000;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;460;S
+senador;1;2513000;_MAURICIOLEITE;Maurício Leite;PDS;420;
+senador;1;2513000;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;56;
+senador;1;2513000;_JOSEGUEDES;José Guedes;PL;36;
+senador;1;2513000;_TOTA;Tota;PT;20;
+senador;1;2513000;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;19;
+senador;1;2513000;_JOAOJOSENOURI;João José Nouri;PTRB;14;
+senador;1;2513000;_ALBERTODOAMARAL;Alberto do Amaral;PT;13;
+senador;1;2513000;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;12;
+senador;1;2513000;#nulos;;;64;
+senador;1;2513000;#brancos;;;660;
+senador;1;2513109;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;2584;S
+senador;1;2513109;_LIRA;Lira;PMDB;2516;S
+senador;1;2513109;_WILSONBRAGA;Wilson Braga;PDS;942;
+senador;1;2513109;_MAURICIOLEITE;Maurício Leite;PDS;693;
+senador;1;2513109;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;105;
+senador;1;2513109;_ALBERTODOAMARAL;Alberto do Amaral;PT;90;
+senador;1;2513109;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;88;
+senador;1;2513109;_TOTA;Tota;PT;86;
+senador;1;2513109;_JOSEGUEDES;José Guedes;PL;72;
+senador;1;2513109;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;71;
+senador;1;2513109;_JOAOJOSENOURI;João José Nouri;PTRB;47;
+senador;1;2513109;#nulos;;;288;
+senador;1;2513109;#brancos;;;2572;
+senador;1;2513208;_LIRA;Lira;PMDB;2337;S
+senador;1;2513208;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;2293;S
+senador;1;2513208;_WILSONBRAGA;Wilson Braga;PDS;726;
+senador;1;2513208;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;502;
+senador;1;2513208;_MAURICIOLEITE;Maurício Leite;PDS;144;
+senador;1;2513208;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;67;
+senador;1;2513208;_ALBERTODOAMARAL;Alberto do Amaral;PT;54;
+senador;1;2513208;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;42;
+senador;1;2513208;_JOSEGUEDES;José Guedes;PL;40;
+senador;1;2513208;_TOTA;Tota;PT;32;
+senador;1;2513208;_JOAOJOSENOURI;João José Nouri;PTRB;29;
+senador;1;2513208;#nulos;;;182;
+senador;1;2513208;#brancos;;;1468;
+senador;1;2513307;_WILSONBRAGA;Wilson Braga;PDS;1387;
+senador;1;2513307;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;1144;
+senador;1;2513307;_LIRA;Lira;PMDB;724;S
+senador;1;2513307;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;706;S
+senador;1;2513307;_MAURICIOLEITE;Maurício Leite;PDS;150;
+senador;1;2513307;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;104;
+senador;1;2513307;_JOSEGUEDES;José Guedes;PL;74;
+senador;1;2513307;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;65;
+senador;1;2513307;_TOTA;Tota;PT;47;
+senador;1;2513307;_ALBERTODOAMARAL;Alberto do Amaral;PT;46;
+senador;1;2513307;_JOAOJOSENOURI;João José Nouri;PTRB;32;
+senador;1;2513307;#nulos;;;244;
+senador;1;2513307;#brancos;;;1415;
+senador;1;2513406;_WILSONBRAGA;Wilson Braga;PDS;3112;
+senador;1;2513406;_MAURICIOLEITE;Maurício Leite;PDS;2901;
+senador;1;2513406;_LIRA;Lira;PMDB;2883;S
+senador;1;2513406;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;2828;S
+senador;1;2513406;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;117;
+senador;1;2513406;_JOSEGUEDES;José Guedes;PL;56;
+senador;1;2513406;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;52;
+senador;1;2513406;_TOTA;Tota;PT;52;
+senador;1;2513406;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;45;
+senador;1;2513406;_ALBERTODOAMARAL;Alberto do Amaral;PT;45;
+senador;1;2513406;_JOAOJOSENOURI;João José Nouri;PTRB;39;
+senador;1;2513406;#nulos;;;298;
+senador;1;2513406;#brancos;;;1732;
+senador;1;2513703;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;15806;S
+senador;1;2513703;_LIRA;Lira;PMDB;15784;S
+senador;1;2513703;_WILSONBRAGA;Wilson Braga;PDS;9910;
+senador;1;2513703;_MAURICIOLEITE;Maurício Leite;PDS;5426;
+senador;1;2513703;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;1029;
+senador;1;2513703;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;879;
+senador;1;2513703;_TOTA;Tota;PT;760;
+senador;1;2513703;_ALBERTODOAMARAL;Alberto do Amaral;PT;726;
+senador;1;2513703;_JOSEGUEDES;José Guedes;PL;623;
+senador;1;2513703;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;403;
+senador;1;2513703;_JOAOJOSENOURI;João José Nouri;PTRB;263;
+senador;1;2513703;#nulos;;;3446;
+senador;1;2513703;#brancos;;;15989;
+senador;1;2513802;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1904;S
+senador;1;2513802;_LIRA;Lira;PMDB;1892;S
+senador;1;2513802;_WILSONBRAGA;Wilson Braga;PDS;960;
+senador;1;2513802;_MAURICIOLEITE;Maurício Leite;PDS;846;
+senador;1;2513802;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;75;
+senador;1;2513802;_JOSEGUEDES;José Guedes;PL;57;
+senador;1;2513802;_ALBERTODOAMARAL;Alberto do Amaral;PT;46;
+senador;1;2513802;_TOTA;Tota;PT;39;
+senador;1;2513802;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;32;
+senador;1;2513802;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;26;
+senador;1;2513802;_JOAOJOSENOURI;João José Nouri;PTRB;17;
+senador;1;2513802;#nulos;;;339;
+senador;1;2513802;#brancos;;;1771;
+senador;1;2513505;_WILSONBRAGA;Wilson Braga;PDS;1334;
+senador;1;2513505;_LIRA;Lira;PMDB;1033;S
+senador;1;2513505;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;936;S
+senador;1;2513505;_MAURICIOLEITE;Maurício Leite;PDS;799;
+senador;1;2513505;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;229;
+senador;1;2513505;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;66;
+senador;1;2513505;_ALBERTODOAMARAL;Alberto do Amaral;PT;46;
+senador;1;2513505;_JOSEGUEDES;José Guedes;PL;42;
+senador;1;2513505;_TOTA;Tota;PT;37;
+senador;1;2513505;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;35;
+senador;1;2513505;_JOAOJOSENOURI;João José Nouri;PTRB;25;
+senador;1;2513505;#nulos;;;108;
+senador;1;2513505;#brancos;;;2020;
+senador;1;2513604;_WILSONBRAGA;Wilson Braga;PDS;1687;
+senador;1;2513604;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1236;S
+senador;1;2513604;_LIRA;Lira;PMDB;1222;S
+senador;1;2513604;_MAURICIOLEITE;Maurício Leite;PDS;871;
+senador;1;2513604;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;525;
+senador;1;2513604;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;75;
+senador;1;2513604;_JOAOJOSENOURI;João José Nouri;PTRB;45;
+senador;1;2513604;_JOSEGUEDES;José Guedes;PL;41;
+senador;1;2513604;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;38;
+senador;1;2513604;_TOTA;Tota;PT;35;
+senador;1;2513604;_ALBERTODOAMARAL;Alberto do Amaral;PT;22;
+senador;1;2513604;#nulos;;;412;
+senador;1;2513604;#brancos;;;1503;
+senador;1;2513901;_WILSONBRAGA;Wilson Braga;PDS;3123;
+senador;1;2513901;_LIRA;Lira;PMDB;2962;S
+senador;1;2513901;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;2836;S
+senador;1;2513901;_MAURICIOLEITE;Maurício Leite;PDS;2570;
+senador;1;2513901;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;161;
+senador;1;2513901;_JOSEGUEDES;José Guedes;PL;70;
+senador;1;2513901;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;58;
+senador;1;2513901;_ALBERTODOAMARAL;Alberto do Amaral;PT;46;
+senador;1;2513901;_TOTA;Tota;PT;43;
+senador;1;2513901;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;41;
+senador;1;2513901;_JOAOJOSENOURI;João José Nouri;PTRB;38;
+senador;1;2513901;#nulos;;;226;
+senador;1;2513901;#brancos;;;3968;
+senador;1;2514008;_WILSONBRAGA;Wilson Braga;PDS;1991;
+senador;1;2514008;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1441;S
+senador;1;2514008;_MAURICIOLEITE;Maurício Leite;PDS;1174;
+senador;1;2514008;_LIRA;Lira;PMDB;1045;S
+senador;1;2514008;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;79;
+senador;1;2514008;_ALBERTODOAMARAL;Alberto do Amaral;PT;70;
+senador;1;2514008;_TOTA;Tota;PT;61;
+senador;1;2514008;_JOSEGUEDES;José Guedes;PL;58;
+senador;1;2514008;_JOAOJOSENOURI;João José Nouri;PTRB;36;
+senador;1;2514008;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;29;
+senador;1;2514008;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;20;
+senador;1;2514008;#nulos;;;271;
+senador;1;2514008;#brancos;;;3627;
+senador;1;2514107;_WILSONBRAGA;Wilson Braga;PDS;743;
+senador;1;2514107;_MAURICIOLEITE;Maurício Leite;PDS;647;
+senador;1;2514107;_LIRA;Lira;PMDB;626;S
+senador;1;2514107;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;607;S
+senador;1;2514107;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;73;
+senador;1;2514107;_JOSEGUEDES;José Guedes;PL;37;
+senador;1;2514107;_JOAOJOSENOURI;João José Nouri;PTRB;32;
+senador;1;2514107;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;27;
+senador;1;2514107;_TOTA;Tota;PT;27;
+senador;1;2514107;_ALBERTODOAMARAL;Alberto do Amaral;PT;20;
+senador;1;2514107;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;20;
+senador;1;2514107;#nulos;;;119;
+senador;1;2514107;#brancos;;;1740;
+senador;1;2514206;_LIRA;Lira;PMDB;2270;S
+senador;1;2514206;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;2246;S
+senador;1;2514206;_WILSONBRAGA;Wilson Braga;PDS;1104;
+senador;1;2514206;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;780;
+senador;1;2514206;_MAURICIOLEITE;Maurício Leite;PDS;180;
+senador;1;2514206;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;104;
+senador;1;2514206;_JOSEGUEDES;José Guedes;PL;56;
+senador;1;2514206;_TOTA;Tota;PT;54;
+senador;1;2514206;_ALBERTODOAMARAL;Alberto do Amaral;PT;51;
+senador;1;2514206;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;47;
+senador;1;2514206;_JOAOJOSENOURI;João José Nouri;PTRB;38;
+senador;1;2514206;#nulos;;;327;
+senador;1;2514206;#brancos;;;2391;
+senador;1;2514305;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1158;S
+senador;1;2514305;_LIRA;Lira;PMDB;1141;S
+senador;1;2514305;_WILSONBRAGA;Wilson Braga;PDS;673;
+senador;1;2514305;_MAURICIOLEITE;Maurício Leite;PDS;527;
+senador;1;2514305;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;66;
+senador;1;2514305;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;63;
+senador;1;2514305;_JOSEGUEDES;José Guedes;PL;37;
+senador;1;2514305;_JOAOJOSENOURI;João José Nouri;PTRB;36;
+senador;1;2514305;_TOTA;Tota;PT;36;
+senador;1;2514305;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;31;
+senador;1;2514305;_ALBERTODOAMARAL;Alberto do Amaral;PT;30;
+senador;1;2514305;#nulos;;;161;
+senador;1;2514305;#brancos;;;1045;
+senador;1;2514404;_LIRA;Lira;PMDB;1427;S
+senador;1;2514404;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1423;S
+senador;1;2514404;_WILSONBRAGA;Wilson Braga;PDS;1248;
+senador;1;2514404;_MAURICIOLEITE;Maurício Leite;PDS;1196;
+senador;1;2514404;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;95;
+senador;1;2514404;_TOTA;Tota;PT;60;
+senador;1;2514404;_JOSEGUEDES;José Guedes;PL;55;
+senador;1;2514404;_ALBERTODOAMARAL;Alberto do Amaral;PT;46;
+senador;1;2514404;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;39;
+senador;1;2514404;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;34;
+senador;1;2514404;_JOAOJOSENOURI;João José Nouri;PTRB;24;
+senador;1;2514404;#nulos;;;227;
+senador;1;2514404;#brancos;;;1966;
+senador;1;2514503;_LIRA;Lira;PMDB;4284;S
+senador;1;2514503;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;3925;S
+senador;1;2514503;_WILSONBRAGA;Wilson Braga;PDS;1728;
+senador;1;2514503;_MAURICIOLEITE;Maurício Leite;PDS;805;
+senador;1;2514503;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;699;
+senador;1;2514503;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;177;
+senador;1;2514503;_JOSEGUEDES;José Guedes;PL;109;
+senador;1;2514503;_ALBERTODOAMARAL;Alberto do Amaral;PT;103;
+senador;1;2514503;_TOTA;Tota;PT;92;
+senador;1;2514503;_JOAOJOSENOURI;João José Nouri;PTRB;74;
+senador;1;2514503;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;41;
+senador;1;2514503;#nulos;;;607;
+senador;1;2514503;#brancos;;;3980;
+senador;1;2514602;_LIRA;Lira;PMDB;1431;S
+senador;1;2514602;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1430;S
+senador;1;2514602;_WILSONBRAGA;Wilson Braga;PDS;333;
+senador;1;2514602;_MAURICIOLEITE;Maurício Leite;PDS;326;
+senador;1;2514602;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;35;
+senador;1;2514602;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;26;
+senador;1;2514602;_JOSEGUEDES;José Guedes;PL;24;
+senador;1;2514602;_TOTA;Tota;PT;21;
+senador;1;2514602;_ALBERTODOAMARAL;Alberto do Amaral;PT;20;
+senador;1;2514602;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;18;
+senador;1;2514602;_JOAOJOSENOURI;João José Nouri;PTRB;11;
+senador;1;2514602;#nulos;;;112;
+senador;1;2514602;#brancos;;;895;
+senador;1;2514701;_WILSONBRAGA;Wilson Braga;PDS;1211;
+senador;1;2514701;_MAURICIOLEITE;Maurício Leite;PDS;1151;
+senador;1;2514701;_LIRA;Lira;PMDB;712;S
+senador;1;2514701;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;664;S
+senador;1;2514701;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;52;
+senador;1;2514701;_JOSEGUEDES;José Guedes;PL;32;
+senador;1;2514701;_TOTA;Tota;PT;29;
+senador;1;2514701;_ALBERTODOAMARAL;Alberto do Amaral;PT;25;
+senador;1;2514701;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;16;
+senador;1;2514701;_JOAOJOSENOURI;João José Nouri;PTRB;15;
+senador;1;2514701;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;15;
+senador;1;2514701;#nulos;;;154;
+senador;1;2514701;#brancos;;;1022;
+senador;1;2514800;_LIRA;Lira;PMDB;1269;S
+senador;1;2514800;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1268;S
+senador;1;2514800;_WILSONBRAGA;Wilson Braga;PDS;803;
+senador;1;2514800;_MAURICIOLEITE;Maurício Leite;PDS;592;
+senador;1;2514800;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;62;
+senador;1;2514800;_JOSEGUEDES;José Guedes;PL;49;
+senador;1;2514800;_ALBERTODOAMARAL;Alberto do Amaral;PT;40;
+senador;1;2514800;_TOTA;Tota;PT;32;
+senador;1;2514800;_JOAOJOSENOURI;João José Nouri;PTRB;28;
+senador;1;2514800;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;28;
+senador;1;2514800;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;20;
+senador;1;2514800;#nulos;;;144;
+senador;1;2514800;#brancos;;;2963;
+senador;1;2514909;_LIRA;Lira;PMDB;2391;S
+senador;1;2514909;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;2377;S
+senador;1;2514909;_WILSONBRAGA;Wilson Braga;PDS;1578;
+senador;1;2514909;_MAURICIOLEITE;Maurício Leite;PDS;1419;
+senador;1;2514909;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;89;
+senador;1;2514909;_TOTA;Tota;PT;53;
+senador;1;2514909;_ALBERTODOAMARAL;Alberto do Amaral;PT;46;
+senador;1;2514909;_JOSEGUEDES;José Guedes;PL;41;
+senador;1;2514909;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;40;
+senador;1;2514909;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;39;
+senador;1;2514909;_JOAOJOSENOURI;João José Nouri;PTRB;23;
+senador;1;2514909;#nulos;;;173;
+senador;1;2514909;#brancos;;;1301;
+senador;1;2515005;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1535;S
+senador;1;2515005;_LIRA;Lira;PMDB;1469;S
+senador;1;2515005;_WILSONBRAGA;Wilson Braga;PDS;451;
+senador;1;2515005;_MAURICIOLEITE;Maurício Leite;PDS;327;
+senador;1;2515005;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;78;
+senador;1;2515005;_JOSEGUEDES;José Guedes;PL;45;
+senador;1;2515005;_TOTA;Tota;PT;41;
+senador;1;2515005;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;40;
+senador;1;2515005;_ALBERTODOAMARAL;Alberto do Amaral;PT;37;
+senador;1;2515005;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;31;
+senador;1;2515005;_JOAOJOSENOURI;João José Nouri;PTRB;26;
+senador;1;2515005;#nulos;;;260;
+senador;1;2515005;#brancos;;;1178;
+senador;1;2515104;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1591;S
+senador;1;2515104;_LIRA;Lira;PMDB;1548;S
+senador;1;2515104;_WILSONBRAGA;Wilson Braga;PDS;845;
+senador;1;2515104;_MAURICIOLEITE;Maurício Leite;PDS;516;
+senador;1;2515104;_ALBERTODOAMARAL;Alberto do Amaral;PT;64;
+senador;1;2515104;_TOTA;Tota;PT;58;
+senador;1;2515104;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;54;
+senador;1;2515104;_JOSEGUEDES;José Guedes;PL;46;
+senador;1;2515104;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;38;
+senador;1;2515104;_JOAOJOSENOURI;João José Nouri;PTRB;32;
+senador;1;2515104;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;31;
+senador;1;2515104;#nulos;;;332;
+senador;1;2515104;#brancos;;;2463;
+senador;1;2515203;_WILSONBRAGA;Wilson Braga;PDS;1003;
+senador;1;2515203;_MAURICIOLEITE;Maurício Leite;PDS;848;
+senador;1;2515203;_LIRA;Lira;PMDB;770;S
+senador;1;2515203;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;725;S
+senador;1;2515203;_TOTA;Tota;PT;81;
+senador;1;2515203;_ALBERTODOAMARAL;Alberto do Amaral;PT;79;
+senador;1;2515203;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;66;
+senador;1;2515203;_JOSEGUEDES;José Guedes;PL;46;
+senador;1;2515203;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;33;
+senador;1;2515203;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;27;
+senador;1;2515203;_JOAOJOSENOURI;João José Nouri;PTRB;24;
+senador;1;2515203;#nulos;;;163;
+senador;1;2515203;#brancos;;;1139;
+senador;1;2515401;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1572;S
+senador;1;2515401;_LIRA;Lira;PMDB;1537;S
+senador;1;2515401;_WILSONBRAGA;Wilson Braga;PDS;808;
+senador;1;2515401;_MAURICIOLEITE;Maurício Leite;PDS;676;
+senador;1;2515401;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;80;
+senador;1;2515401;_JOSEGUEDES;José Guedes;PL;47;
+senador;1;2515401;_TOTA;Tota;PT;45;
+senador;1;2515401;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;44;
+senador;1;2515401;_ALBERTODOAMARAL;Alberto do Amaral;PT;43;
+senador;1;2515401;_JOAOJOSENOURI;João José Nouri;PTRB;38;
+senador;1;2515401;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;34;
+senador;1;2515401;#nulos;;;242;
+senador;1;2515401;#brancos;;;2204;
+senador;1;2515302;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;12185;S
+senador;1;2515302;_LIRA;Lira;PMDB;12066;S
+senador;1;2515302;_WILSONBRAGA;Wilson Braga;PDS;4979;
+senador;1;2515302;_MAURICIOLEITE;Maurício Leite;PDS;3722;
+senador;1;2515302;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;586;
+senador;1;2515302;_JOSEGUEDES;José Guedes;PL;336;
+senador;1;2515302;_TOTA;Tota;PT;335;
+senador;1;2515302;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;314;
+senador;1;2515302;_ALBERTODOAMARAL;Alberto do Amaral;PT;309;
+senador;1;2515302;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;244;
+senador;1;2515302;_JOAOJOSENOURI;João José Nouri;PTRB;214;
+senador;1;2515302;#nulos;;;1587;
+senador;1;2515302;#brancos;;;10237;
+senador;1;2515500;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;3051;S
+senador;1;2515500;_LIRA;Lira;PMDB;2372;S
+senador;1;2515500;_WILSONBRAGA;Wilson Braga;PDS;1943;
+senador;1;2515500;_MAURICIOLEITE;Maurício Leite;PDS;907;
+senador;1;2515500;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;106;
+senador;1;2515500;_TOTA;Tota;PT;87;
+senador;1;2515500;_JOSEGUEDES;José Guedes;PL;81;
+senador;1;2515500;_ALBERTODOAMARAL;Alberto do Amaral;PT;78;
+senador;1;2515500;_JOAOJOSENOURI;João José Nouri;PTRB;42;
+senador;1;2515500;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;41;
+senador;1;2515500;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;35;
+senador;1;2515500;#nulos;;;310;
+senador;1;2515500;#brancos;;;3483;
+senador;1;2515609;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;760;S
+senador;1;2515609;_LIRA;Lira;PMDB;750;S
+senador;1;2515609;_WILSONBRAGA;Wilson Braga;PDS;596;
+senador;1;2515609;_MAURICIOLEITE;Maurício Leite;PDS;490;
+senador;1;2515609;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;54;
+senador;1;2515609;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;27;
+senador;1;2515609;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;25;
+senador;1;2515609;_TOTA;Tota;PT;22;
+senador;1;2515609;_JOSEGUEDES;José Guedes;PL;21;
+senador;1;2515609;_ALBERTODOAMARAL;Alberto do Amaral;PT;16;
+senador;1;2515609;_JOAOJOSENOURI;João José Nouri;PTRB;15;
+senador;1;2515609;#nulos;;;119;
+senador;1;2515609;#brancos;;;605;
+senador;1;2515708;_LIRA;Lira;PMDB;515;S
+senador;1;2515708;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;506;S
+senador;1;2515708;_WILSONBRAGA;Wilson Braga;PDS;447;
+senador;1;2515708;_MAURICIOLEITE;Maurício Leite;PDS;382;
+senador;1;2515708;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;40;
+senador;1;2515708;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;39;
+senador;1;2515708;_TOTA;Tota;PT;20;
+senador;1;2515708;_JOSEGUEDES;José Guedes;PL;19;
+senador;1;2515708;_JOAOJOSENOURI;João José Nouri;PTRB;16;
+senador;1;2515708;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;9;
+senador;1;2515708;_ALBERTODOAMARAL;Alberto do Amaral;PT;7;
+senador;1;2515708;#nulos;;;137;
+senador;1;2515708;#brancos;;;765;
+senador;1;2515807;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1444;S
+senador;1;2515807;_LIRA;Lira;PMDB;1382;S
+senador;1;2515807;_WILSONBRAGA;Wilson Braga;PDS;1057;
+senador;1;2515807;_MAURICIOLEITE;Maurício Leite;PDS;786;
+senador;1;2515807;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;122;
+senador;1;2515807;_TOTA;Tota;PT;104;
+senador;1;2515807;_ALBERTODOAMARAL;Alberto do Amaral;PT;100;
+senador;1;2515807;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;72;
+senador;1;2515807;_JOSEGUEDES;José Guedes;PL;70;
+senador;1;2515807;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;54;
+senador;1;2515807;_JOAOJOSENOURI;João José Nouri;PTRB;34;
+senador;1;2515807;#nulos;;;269;
+senador;1;2515807;#brancos;;;2114;
+senador;1;2515906;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;1915;S
+senador;1;2515906;_LIRA;Lira;PMDB;1866;S
+senador;1;2515906;_WILSONBRAGA;Wilson Braga;PDS;588;
+senador;1;2515906;_MAURICIOLEITE;Maurício Leite;PDS;406;
+senador;1;2515906;_TOTA;Tota;PT;106;
+senador;1;2515906;_ALBERTODOAMARAL;Alberto do Amaral;PT;86;
+senador;1;2515906;_JOSEGUEDES;José Guedes;PL;58;
+senador;1;2515906;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;55;
+senador;1;2515906;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;48;
+senador;1;2515906;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;22;
+senador;1;2515906;_JOAOJOSENOURI;João José Nouri;PTRB;21;
+senador;1;2515906;#nulos;;;368;
+senador;1;2515906;#brancos;;;2407;
+senador;1;2516003;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;6601;S
+senador;1;2516003;_LIRA;Lira;PMDB;5952;S
+senador;1;2516003;_WILSONBRAGA;Wilson Braga;PDS;1735;
+senador;1;2516003;_MAURICIOLEITE;Maurício Leite;PDS;1173;
+senador;1;2516003;_ALBERTODOAMARAL;Alberto do Amaral;PT;706;
+senador;1;2516003;_TOTA;Tota;PT;702;
+senador;1;2516003;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;282;
+senador;1;2516003;_JOSEGUEDES;José Guedes;PL;187;
+senador;1;2516003;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;183;
+senador;1;2516003;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;158;
+senador;1;2516003;_JOAOJOSENOURI;João José Nouri;PTRB;133;
+senador;1;2516003;#nulos;;;1219;
+senador;1;2516003;#brancos;;;6315;
+senador;1;2516102;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;2652;S
+senador;1;2516102;_LIRA;Lira;PMDB;2647;S
+senador;1;2516102;_WILSONBRAGA;Wilson Braga;PDS;1146;
+senador;1;2516102;_MAURICIOLEITE;Maurício Leite;PDS;954;
+senador;1;2516102;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;92;
+senador;1;2516102;_TOTA;Tota;PT;67;
+senador;1;2516102;_ALBERTODOAMARAL;Alberto do Amaral;PT;66;
+senador;1;2516102;_JOSEGUEDES;José Guedes;PL;60;
+senador;1;2516102;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;56;
+senador;1;2516102;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;40;
+senador;1;2516102;_JOAOJOSENOURI;João José Nouri;PTRB;27;
+senador;1;2516102;#nulos;;;325;
+senador;1;2516102;#brancos;;;2158;
+senador;1;2516201;_LIRA;Lira;PMDB;17687;S
+senador;1;2516201;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;16865;S
+senador;1;2516201;_WILSONBRAGA;Wilson Braga;PDS;8707;
+senador;1;2516201;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;6589;
+senador;1;2516201;_MAURICIOLEITE;Maurício Leite;PDS;1414;
+senador;1;2516201;_ALBERTODOAMARAL;Alberto do Amaral;PT;763;
+senador;1;2516201;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;694;
+senador;1;2516201;_TOTA;Tota;PT;640;
+senador;1;2516201;_JOSEGUEDES;José Guedes;PL;392;
+senador;1;2516201;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;321;
+senador;1;2516201;_JOAOJOSENOURI;João José Nouri;PTRB;238;
+senador;1;2516201;#nulos;;;2188;
+senador;1;2516201;#brancos;;;13932;
+senador;1;2516300;_LIRA;Lira;PMDB;3089;S
+senador;1;2516300;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;3059;S
+senador;1;2516300;_WILSONBRAGA;Wilson Braga;PDS;2529;
+senador;1;2516300;_MAURICIOLEITE;Maurício Leite;PDS;2033;
+senador;1;2516300;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;175;
+senador;1;2516300;_ALBERTODOAMARAL;Alberto do Amaral;PT;143;
+senador;1;2516300;_JOSEGUEDES;José Guedes;PL;120;
+senador;1;2516300;_TOTA;Tota;PT;99;
+senador;1;2516300;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;66;
+senador;1;2516300;_JOAOJOSENOURI;João José Nouri;PTRB;66;
+senador;1;2516300;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;63;
+senador;1;2516300;#nulos;;;526;
+senador;1;2516300;#brancos;;;4656;
+senador;1;2516409;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;2105;S
+senador;1;2516409;_LIRA;Lira;PMDB;2037;S
+senador;1;2516409;_WILSONBRAGA;Wilson Braga;PDS;1056;
+senador;1;2516409;_MAURICIOLEITE;Maurício Leite;PDS;795;
+senador;1;2516409;_ALBERTODOAMARAL;Alberto do Amaral;PT;239;
+senador;1;2516409;_TOTA;Tota;PT;234;
+senador;1;2516409;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;122;
+senador;1;2516409;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;75;
+senador;1;2516409;_JOSEGUEDES;José Guedes;PL;63;
+senador;1;2516409;_JOAOJOSENOURI;João José Nouri;PTRB;56;
+senador;1;2516409;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;51;
+senador;1;2516409;#nulos;;;325;
+senador;1;2516409;#brancos;;;2014;
+senador;1;2516508;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;3607;S
+senador;1;2516508;_LIRA;Lira;PMDB;3550;S
+senador;1;2516508;_WILSONBRAGA;Wilson Braga;PDS;2009;
+senador;1;2516508;_MAURICIOLEITE;Maurício Leite;PDS;1693;
+senador;1;2516508;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;183;
+senador;1;2516508;_JOSEGUEDES;José Guedes;PL;140;
+senador;1;2516508;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;134;
+senador;1;2516508;_TOTA;Tota;PT;124;
+senador;1;2516508;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;108;
+senador;1;2516508;_ALBERTODOAMARAL;Alberto do Amaral;PT;107;
+senador;1;2516508;_JOAOJOSENOURI;João José Nouri;PTRB;70;
+senador;1;2516508;#nulos;;;536;
+senador;1;2516508;#brancos;;;3853;
+senador;1;2516607;_LIRA;Lira;PMDB;2468;S
+senador;1;2516607;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;2421;S
+senador;1;2516607;_WILSONBRAGA;Wilson Braga;PDS;1761;
+senador;1;2516607;_MAURICIOLEITE;Maurício Leite;PDS;1293;
+senador;1;2516607;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;206;
+senador;1;2516607;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;121;
+senador;1;2516607;_JOSEGUEDES;José Guedes;PL;119;
+senador;1;2516607;_ALBERTODOAMARAL;Alberto do Amaral;PT;105;
+senador;1;2516607;_TOTA;Tota;PT;104;
+senador;1;2516607;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;101;
+senador;1;2516607;_JOAOJOSENOURI;João José Nouri;PTRB;58;
+senador;1;2516607;#nulos;;;357;
+senador;1;2516607;#brancos;;;3186;
+senador;1;2516706;_WILSONBRAGA;Wilson Braga;PDS;3887;
+senador;1;2516706;_MAURICIOLEITE;Maurício Leite;PDS;3043;
+senador;1;2516706;_LIRA;Lira;PMDB;2460;S
+senador;1;2516706;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;2292;S
+senador;1;2516706;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;274;
+senador;1;2516706;_ALBERTODOAMARAL;Alberto do Amaral;PT;229;
+senador;1;2516706;_TOTA;Tota;PT;219;
+senador;1;2516706;_JOSEGUEDES;José Guedes;PL;194;
+senador;1;2516706;_JOAOJOSENOURI;João José Nouri;PTRB;79;
+senador;1;2516706;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;75;
+senador;1;2516706;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;74;
+senador;1;2516706;#nulos;;;809;
+senador;1;2516706;#brancos;;;4293;
+senador;1;2516805;_LIRA;Lira;PMDB;2220;S
+senador;1;2516805;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;2136;S
+senador;1;2516805;_WILSONBRAGA;Wilson Braga;PDS;1374;
+senador;1;2516805;_MAURICIOLEITE;Maurício Leite;PDS;874;
+senador;1;2516805;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;362;
+senador;1;2516805;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;136;
+senador;1;2516805;_JOSEGUEDES;José Guedes;PL;100;
+senador;1;2516805;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;78;
+senador;1;2516805;_ALBERTODOAMARAL;Alberto do Amaral;PT;63;
+senador;1;2516805;_TOTA;Tota;PT;62;
+senador;1;2516805;_JOAOJOSENOURI;João José Nouri;PTRB;39;
+senador;1;2516805;#nulos;;;433;
+senador;1;2516805;#brancos;;;1973;
+senador;1;2516904;_LIRA;Lira;PMDB;4006;S
+senador;1;2516904;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;3974;S
+senador;1;2516904;_WILSONBRAGA;Wilson Braga;PDS;3397;
+senador;1;2516904;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;3093;
+senador;1;2516904;_MAURICIOLEITE;Maurício Leite;PDS;332;
+senador;1;2516904;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;275;
+senador;1;2516904;_TOTA;Tota;PT;174;
+senador;1;2516904;_JOSEGUEDES;José Guedes;PL;169;
+senador;1;2516904;_ALBERTODOAMARAL;Alberto do Amaral;PT;156;
+senador;1;2516904;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;146;
+senador;1;2516904;_JOAOJOSENOURI;João José Nouri;PTRB;106;
+senador;1;2516904;#nulos;;;799;
+senador;1;2516904;#brancos;;;3535;
+senador;1;2517001;_WILSONBRAGA;Wilson Braga;PDS;2980;
+senador;1;2517001;_MAURICIOLEITE;Maurício Leite;PDS;2610;
+senador;1;2517001;_LIRA;Lira;PMDB;2302;S
+senador;1;2517001;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;2157;S
+senador;1;2517001;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;352;
+senador;1;2517001;_JOSEGUEDES;José Guedes;PL;163;
+senador;1;2517001;_TOTA;Tota;PT;121;
+senador;1;2517001;_ALBERTODOAMARAL;Alberto do Amaral;PT;108;
+senador;1;2517001;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;86;
+senador;1;2517001;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;82;
+senador;1;2517001;_JOAOJOSENOURI;João José Nouri;PTRB;74;
+senador;1;2517001;#nulos;;;488;
+senador;1;2517001;#brancos;;;3511;
+senador;1;2517100;_LIRA;Lira;PMDB;924;S
+senador;1;2517100;_HUMBERTOCOUTINHODELUCENA;Humberto Coutinho de Lucena;PMDB;920;S
+senador;1;2517100;_WILSONBRAGA;Wilson Braga;PDS;375;
+senador;1;2517100;_MAURICIOLEITE;Maurício Leite;PDS;349;
+senador;1;2517100;_JOAOBOSCOBRAGABARRETO;João Bosco Braga Barreto;PDS;23;
+senador;1;2517100;_DURVALFERREIRADASILVAFILHO;Durval Ferreira da Silva Filho;PL;18;
+senador;1;2517100;_ALBERTODOAMARAL;Alberto do Amaral;PT;13;
+senador;1;2517100;_OTAVIOPIRESDELACERDA;Otavio Pires de Lacerda;PDS;12;
+senador;1;2517100;_JOSEGUEDES;José Guedes;PL;12;
+senador;1;2517100;_TOTA;Tota;PT;11;
+senador;1;2517100;_JOAOJOSENOURI;João José Nouri;PTRB;3;
+senador;1;2517100;#nulos;;;45;
+senador;1;2517100;#brancos;;;425;
+governador;1;2500106;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1929;
+governador;1;2500106;_BURITY;Burity;PMDB;1673;S
+governador;1;2500106;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;14;
+governador;1;2500106;#nulos;;;55;
+governador;1;2500106;#brancos;;;232;
+governador;1;2500106;#comparecimento;;;3903;
+governador;1;2500106;#eleitorado;;;4108;
+governador;1;2500106;#abstencao;;;205;
+governador;1;2500205;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1745;
+governador;1;2500205;_BURITY;Burity;PMDB;1609;S
+governador;1;2500205;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;11;
+governador;1;2500205;#nulos;;;113;
+governador;1;2500205;#brancos;;;195;
+governador;1;2500205;#comparecimento;;;3673;
+governador;1;2500205;#eleitorado;;;3807;
+governador;1;2500205;#abstencao;;;134;
+governador;1;2500304;_BURITY;Burity;PMDB;8716;S
+governador;1;2500304;_MARCONDESGADELHA;Marcondes Gadelha;PFL;2979;
+governador;1;2500304;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;169;
+governador;1;2500304;#nulos;;;409;
+governador;1;2500304;#brancos;;;1585;
+governador;1;2500304;#comparecimento;;;13858;
+governador;1;2500304;#eleitorado;;;14580;
+governador;1;2500304;#abstencao;;;722;
+governador;1;2500403;_BURITY;Burity;PMDB;5876;S
+governador;1;2500403;_MARCONDESGADELHA;Marcondes Gadelha;PFL;2095;
+governador;1;2500403;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;129;
+governador;1;2500403;#nulos;;;332;
+governador;1;2500403;#brancos;;;1214;
+governador;1;2500403;#comparecimento;;;9646;
+governador;1;2500403;#eleitorado;;;10293;
+governador;1;2500403;#abstencao;;;647;
+governador;1;2500502;_MARCONDESGADELHA;Marcondes Gadelha;PFL;2170;
+governador;1;2500502;_BURITY;Burity;PMDB;2148;S
+governador;1;2500502;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;108;
+governador;1;2500502;#nulos;;;198;
+governador;1;2500502;#brancos;;;730;
+governador;1;2500502;#comparecimento;;;5354;
+governador;1;2500502;#eleitorado;;;5598;
+governador;1;2500502;#abstencao;;;244;
+governador;1;2500601;_BURITY;Burity;PMDB;3093;S
+governador;1;2500601;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1154;
+governador;1;2500601;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;58;
+governador;1;2500601;#nulos;;;264;
+governador;1;2500601;#brancos;;;747;
+governador;1;2500601;#comparecimento;;;5316;
+governador;1;2500601;#eleitorado;;;5673;
+governador;1;2500601;#abstencao;;;357;
+governador;1;2500700;_BURITY;Burity;PMDB;5637;S
+governador;1;2500700;_MARCONDESGADELHA;Marcondes Gadelha;PFL;4966;
+governador;1;2500700;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;56;
+governador;1;2500700;#nulos;;;158;
+governador;1;2500700;#brancos;;;518;
+governador;1;2500700;#comparecimento;;;11335;
+governador;1;2500700;#eleitorado;;;11934;
+governador;1;2500700;#abstencao;;;599;
+governador;1;2500809;_BURITY;Burity;PMDB;2825;S
+governador;1;2500809;_MARCONDESGADELHA;Marcondes Gadelha;PFL;2400;
+governador;1;2500809;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;67;
+governador;1;2500809;#nulos;;;133;
+governador;1;2500809;#brancos;;;707;
+governador;1;2500809;#comparecimento;;;6132;
+governador;1;2500809;#eleitorado;;;6474;
+governador;1;2500809;#abstencao;;;342;
+governador;1;2500908;_BURITY;Burity;PMDB;2705;S
+governador;1;2500908;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1462;
+governador;1;2500908;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;130;
+governador;1;2500908;#nulos;;;117;
+governador;1;2500908;#brancos;;;496;
+governador;1;2500908;#comparecimento;;;4910;
+governador;1;2500908;#eleitorado;;;5264;
+governador;1;2500908;#abstencao;;;354;
+governador;1;2501005;_BURITY;Burity;PMDB;3935;S
+governador;1;2501005;_MARCONDESGADELHA;Marcondes Gadelha;PFL;3138;
+governador;1;2501005;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;211;
+governador;1;2501005;#nulos;;;181;
+governador;1;2501005;#brancos;;;825;
+governador;1;2501005;#comparecimento;;;8290;
+governador;1;2501005;#eleitorado;;;8825;
+governador;1;2501005;#abstencao;;;535;
+governador;1;2501104;_MARCONDESGADELHA;Marcondes Gadelha;PFL;5150;
+governador;1;2501104;_BURITY;Burity;PMDB;4604;S
+governador;1;2501104;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;133;
+governador;1;2501104;#nulos;;;926;
+governador;1;2501104;#brancos;;;1247;
+governador;1;2501104;#comparecimento;;;12060;
+governador;1;2501104;#eleitorado;;;12787;
+governador;1;2501104;#abstencao;;;727;
+governador;1;2501203;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1340;
+governador;1;2501203;_BURITY;Burity;PMDB;1190;S
+governador;1;2501203;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;45;
+governador;1;2501203;#nulos;;;82;
+governador;1;2501203;#brancos;;;276;
+governador;1;2501203;#comparecimento;;;2933;
+governador;1;2501203;#eleitorado;;;3115;
+governador;1;2501203;#abstencao;;;182;
+governador;1;2501302;_BURITY;Burity;PMDB;6464;S
+governador;1;2501302;_MARCONDESGADELHA;Marcondes Gadelha;PFL;4524;
+governador;1;2501302;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;76;
+governador;1;2501302;#nulos;;;291;
+governador;1;2501302;#brancos;;;1043;
+governador;1;2501302;#comparecimento;;;12398;
+governador;1;2501302;#eleitorado;;;13081;
+governador;1;2501302;#abstencao;;;683;
+governador;1;2501401;_BURITY;Burity;PMDB;875;S
+governador;1;2501401;_MARCONDESGADELHA;Marcondes Gadelha;PFL;785;
+governador;1;2501401;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;7;
+governador;1;2501401;#nulos;;;40;
+governador;1;2501401;#brancos;;;169;
+governador;1;2501401;#comparecimento;;;1876;
+governador;1;2501401;#eleitorado;;;1977;
+governador;1;2501401;#abstencao;;;101;
+governador;1;2501500;_BURITY;Burity;PMDB;5355;S
+governador;1;2501500;_MARCONDESGADELHA;Marcondes Gadelha;PFL;3274;
+governador;1;2501500;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;279;
+governador;1;2501500;#nulos;;;237;
+governador;1;2501500;#brancos;;;921;
+governador;1;2501500;#comparecimento;;;10066;
+governador;1;2501500;#eleitorado;;;10560;
+governador;1;2501500;#abstencao;;;494;
+governador;1;2501609;_BURITY;Burity;PMDB;4080;S
+governador;1;2501609;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1875;
+governador;1;2501609;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;31;
+governador;1;2501609;#nulos;;;96;
+governador;1;2501609;#brancos;;;558;
+governador;1;2501609;#comparecimento;;;6640;
+governador;1;2501609;#eleitorado;;;6990;
+governador;1;2501609;#abstencao;;;350;
+governador;1;2501708;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1616;
+governador;1;2501708;_BURITY;Burity;PMDB;661;S
+governador;1;2501708;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;11;
+governador;1;2501708;#nulos;;;55;
+governador;1;2501708;#brancos;;;107;
+governador;1;2501708;#comparecimento;;;2450;
+governador;1;2501708;#eleitorado;;;2555;
+governador;1;2501708;#abstencao;;;105;
+governador;1;2501807;_BURITY;Burity;PMDB;17499;S
+governador;1;2501807;_MARCONDESGADELHA;Marcondes Gadelha;PFL;7198;
+governador;1;2501807;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;382;
+governador;1;2501807;#nulos;;;1119;
+governador;1;2501807;#brancos;;;1868;
+governador;1;2501807;#comparecimento;;;28066;
+governador;1;2501807;#eleitorado;;;29583;
+governador;1;2501807;#abstencao;;;1517;
+governador;1;2501906;_BURITY;Burity;PMDB;4093;S
+governador;1;2501906;_MARCONDESGADELHA;Marcondes Gadelha;PFL;2391;
+governador;1;2501906;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;76;
+governador;1;2501906;#nulos;;;117;
+governador;1;2501906;#brancos;;;544;
+governador;1;2501906;#comparecimento;;;7221;
+governador;1;2501906;#eleitorado;;;7595;
+governador;1;2501906;#abstencao;;;374;
+governador;1;2502003;_MARCONDESGADELHA;Marcondes Gadelha;PFL;2256;
+governador;1;2502003;_BURITY;Burity;PMDB;1397;S
+governador;1;2502003;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;15;
+governador;1;2502003;#nulos;;;96;
+governador;1;2502003;#brancos;;;449;
+governador;1;2502003;#comparecimento;;;4213;
+governador;1;2502003;#eleitorado;;;4425;
+governador;1;2502003;#abstencao;;;212;
+governador;1;2502102;_BURITY;Burity;PMDB;1711;S
+governador;1;2502102;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1166;
+governador;1;2502102;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;13;
+governador;1;2502102;#nulos;;;92;
+governador;1;2502102;#brancos;;;260;
+governador;1;2502102;#comparecimento;;;3242;
+governador;1;2502102;#eleitorado;;;3472;
+governador;1;2502102;#abstencao;;;230;
+governador;1;2502201;_MARCONDESGADELHA;Marcondes Gadelha;PFL;727;
+governador;1;2502201;_BURITY;Burity;PMDB;348;S
+governador;1;2502201;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;5;
+governador;1;2502201;#nulos;;;18;
+governador;1;2502201;#brancos;;;66;
+governador;1;2502201;#comparecimento;;;1164;
+governador;1;2502201;#eleitorado;;;1233;
+governador;1;2502201;#abstencao;;;69;
+governador;1;2502300;_BURITY;Burity;PMDB;1776;S
+governador;1;2502300;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1121;
+governador;1;2502300;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;8;
+governador;1;2502300;#nulos;;;36;
+governador;1;2502300;#brancos;;;178;
+governador;1;2502300;#comparecimento;;;3119;
+governador;1;2502300;#eleitorado;;;3295;
+governador;1;2502300;#abstencao;;;176;
+governador;1;2502409;_BURITY;Burity;PMDB;1866;S
+governador;1;2502409;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1498;
+governador;1;2502409;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;25;
+governador;1;2502409;#nulos;;;138;
+governador;1;2502409;#brancos;;;458;
+governador;1;2502409;#comparecimento;;;3985;
+governador;1;2502409;#eleitorado;;;4195;
+governador;1;2502409;#abstencao;;;210;
+governador;1;2502508;_BURITY;Burity;PMDB;8225;S
+governador;1;2502508;_MARCONDESGADELHA;Marcondes Gadelha;PFL;5321;
+governador;1;2502508;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;92;
+governador;1;2502508;#nulos;;;338;
+governador;1;2502508;#brancos;;;1448;
+governador;1;2502508;#comparecimento;;;15424;
+governador;1;2502508;#eleitorado;;;16310;
+governador;1;2502508;#abstencao;;;886;
+governador;1;2502607;_BURITY;Burity;PMDB;1843;S
+governador;1;2502607;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1529;
+governador;1;2502607;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;22;
+governador;1;2502607;#nulos;;;66;
+governador;1;2502607;#brancos;;;240;
+governador;1;2502607;#comparecimento;;;3700;
+governador;1;2502607;#eleitorado;;;3996;
+governador;1;2502607;#abstencao;;;296;
+governador;1;2502706;_BURITY;Burity;PMDB;1342;S
+governador;1;2502706;_MARCONDESGADELHA;Marcondes Gadelha;PFL;665;
+governador;1;2502706;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;28;
+governador;1;2502706;#nulos;;;30;
+governador;1;2502706;#brancos;;;291;
+governador;1;2502706;#comparecimento;;;2356;
+governador;1;2502706;#eleitorado;;;2485;
+governador;1;2502706;#abstencao;;;129;
+governador;1;2502805;_MARCONDESGADELHA;Marcondes Gadelha;PFL;2895;
+governador;1;2502805;_BURITY;Burity;PMDB;2583;S
+governador;1;2502805;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;55;
+governador;1;2502805;#nulos;;;173;
+governador;1;2502805;#brancos;;;686;
+governador;1;2502805;#comparecimento;;;6392;
+governador;1;2502805;#eleitorado;;;6710;
+governador;1;2502805;#abstencao;;;318;
+governador;1;2502904;_MARCONDESGADELHA;Marcondes Gadelha;PFL;2045;
+governador;1;2502904;_BURITY;Burity;PMDB;1718;S
+governador;1;2502904;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;15;
+governador;1;2502904;#nulos;;;60;
+governador;1;2502904;#brancos;;;243;
+governador;1;2502904;#comparecimento;;;4081;
+governador;1;2502904;#eleitorado;;;4357;
+governador;1;2502904;#abstencao;;;276;
+governador;1;2503001;_BURITY;Burity;PMDB;3460;S
+governador;1;2503001;_MARCONDESGADELHA;Marcondes Gadelha;PFL;709;
+governador;1;2503001;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;80;
+governador;1;2503001;#nulos;;;243;
+governador;1;2503001;#brancos;;;742;
+governador;1;2503001;#comparecimento;;;5234;
+governador;1;2503001;#eleitorado;;;5609;
+governador;1;2503001;#abstencao;;;375;
+governador;1;2503100;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1978;
+governador;1;2503100;_BURITY;Burity;PMDB;1732;S
+governador;1;2503100;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;56;
+governador;1;2503100;#nulos;;;84;
+governador;1;2503100;#brancos;;;213;
+governador;1;2503100;#comparecimento;;;4063;
+governador;1;2503100;#eleitorado;;;4211;
+governador;1;2503100;#abstencao;;;148;
+governador;1;2503209;_BURITY;Burity;PMDB;5434;S
+governador;1;2503209;_MARCONDESGADELHA;Marcondes Gadelha;PFL;3986;
+governador;1;2503209;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;125;
+governador;1;2503209;#nulos;;;394;
+governador;1;2503209;#brancos;;;782;
+governador;1;2503209;#comparecimento;;;10721;
+governador;1;2503209;#eleitorado;;;11450;
+governador;1;2503209;#abstencao;;;729;
+governador;1;2503308;_BURITY;Burity;PMDB;2141;S
+governador;1;2503308;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1593;
+governador;1;2503308;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;21;
+governador;1;2503308;#nulos;;;160;
+governador;1;2503308;#brancos;;;366;
+governador;1;2503308;#comparecimento;;;4281;
+governador;1;2503308;#eleitorado;;;4502;
+governador;1;2503308;#abstencao;;;221;
+governador;1;2503407;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1073;
+governador;1;2503407;_BURITY;Burity;PMDB;1063;S
+governador;1;2503407;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;4;
+governador;1;2503407;#nulos;;;44;
+governador;1;2503407;#brancos;;;168;
+governador;1;2503407;#comparecimento;;;2352;
+governador;1;2503407;#eleitorado;;;2512;
+governador;1;2503407;#abstencao;;;160;
+governador;1;2503506;_BURITY;Burity;PMDB;3015;S
+governador;1;2503506;_MARCONDESGADELHA;Marcondes Gadelha;PFL;2806;
+governador;1;2503506;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;42;
+governador;1;2503506;#nulos;;;108;
+governador;1;2503506;#brancos;;;702;
+governador;1;2503506;#comparecimento;;;6673;
+governador;1;2503506;#eleitorado;;;7230;
+governador;1;2503506;#abstencao;;;557;
+governador;1;2503605;_MARCONDESGADELHA;Marcondes Gadelha;PFL;2759;
+governador;1;2503605;_BURITY;Burity;PMDB;2739;S
+governador;1;2503605;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;51;
+governador;1;2503605;#nulos;;;86;
+governador;1;2503605;#brancos;;;426;
+governador;1;2503605;#comparecimento;;;6061;
+governador;1;2503605;#eleitorado;;;6327;
+governador;1;2503605;#abstencao;;;266;
+governador;1;2503803;_BURITY;Burity;PMDB;1929;S
+governador;1;2503803;_MARCONDESGADELHA;Marcondes Gadelha;PFL;959;
+governador;1;2503803;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;23;
+governador;1;2503803;#nulos;;;88;
+governador;1;2503803;#brancos;;;318;
+governador;1;2503803;#comparecimento;;;3317;
+governador;1;2503803;#eleitorado;;;3539;
+governador;1;2503803;#abstencao;;;222;
+governador;1;2503704;_BURITY;Burity;PMDB;15998;S
+governador;1;2503704;_MARCONDESGADELHA;Marcondes Gadelha;PFL;6002;
+governador;1;2503704;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;284;
+governador;1;2503704;#nulos;;;562;
+governador;1;2503704;#brancos;;;1271;
+governador;1;2503704;#comparecimento;;;24117;
+governador;1;2503704;#eleitorado;;;25816;
+governador;1;2503704;#abstencao;;;1699;
+governador;1;2503902;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1562;
+governador;1;2503902;_BURITY;Burity;PMDB;1211;S
+governador;1;2503902;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;8;
+governador;1;2503902;#nulos;;;47;
+governador;1;2503902;#brancos;;;270;
+governador;1;2503902;#comparecimento;;;3098;
+governador;1;2503902;#eleitorado;;;3209;
+governador;1;2503902;#abstencao;;;111;
+governador;1;2504009;_BURITY;Burity;PMDB;67478;S
+governador;1;2504009;_MARCONDESGADELHA;Marcondes Gadelha;PFL;37796;
+governador;1;2504009;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;4179;
+governador;1;2504009;#nulos;;;4870;
+governador;1;2504009;#brancos;;;9866;
+governador;1;2504009;#comparecimento;;;124189;
+governador;1;2504009;#eleitorado;;;131142;
+governador;1;2504009;#abstencao;;;6953;
+governador;1;2504108;_MARCONDESGADELHA;Marcondes Gadelha;PFL;505;
+governador;1;2504108;_BURITY;Burity;PMDB;441;S
+governador;1;2504108;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;5;
+governador;1;2504108;#nulos;;;16;
+governador;1;2504108;#brancos;;;70;
+governador;1;2504108;#comparecimento;;;1037;
+governador;1;2504108;#eleitorado;;;1101;
+governador;1;2504108;#abstencao;;;64;
+governador;1;2504207;_BURITY;Burity;PMDB;1915;S
+governador;1;2504207;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1167;
+governador;1;2504207;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;16;
+governador;1;2504207;#nulos;;;48;
+governador;1;2504207;#brancos;;;177;
+governador;1;2504207;#comparecimento;;;3323;
+governador;1;2504207;#eleitorado;;;3520;
+governador;1;2504207;#abstencao;;;197;
+governador;1;2504306;_BURITY;Burity;PMDB;7020;S
+governador;1;2504306;_MARCONDESGADELHA;Marcondes Gadelha;PFL;3350;
+governador;1;2504306;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;81;
+governador;1;2504306;#nulos;;;152;
+governador;1;2504306;#brancos;;;419;
+governador;1;2504306;#comparecimento;;;11022;
+governador;1;2504306;#eleitorado;;;11540;
+governador;1;2504306;#abstencao;;;518;
+governador;1;2504405;_MARCONDESGADELHA;Marcondes Gadelha;PFL;4846;
+governador;1;2504405;_BURITY;Burity;PMDB;4336;S
+governador;1;2504405;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;59;
+governador;1;2504405;#nulos;;;322;
+governador;1;2504405;#brancos;;;692;
+governador;1;2504405;#comparecimento;;;10255;
+governador;1;2504405;#eleitorado;;;10972;
+governador;1;2504405;#abstencao;;;717;
+governador;1;2504504;_BURITY;Burity;PMDB;1843;S
+governador;1;2504504;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1806;
+governador;1;2504504;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;14;
+governador;1;2504504;#nulos;;;90;
+governador;1;2504504;#brancos;;;313;
+governador;1;2504504;#comparecimento;;;4066;
+governador;1;2504504;#eleitorado;;;4259;
+governador;1;2504504;#abstencao;;;193;
+governador;1;2504603;_BURITY;Burity;PMDB;2625;S
+governador;1;2504603;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1135;
+governador;1;2504603;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;73;
+governador;1;2504603;#nulos;;;280;
+governador;1;2504603;#brancos;;;571;
+governador;1;2504603;#comparecimento;;;4684;
+governador;1;2504603;#eleitorado;;;5217;
+governador;1;2504603;#abstencao;;;533;
+governador;1;2504702;_BURITY;Burity;PMDB;1362;S
+governador;1;2504702;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1080;
+governador;1;2504702;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;10;
+governador;1;2504702;#nulos;;;50;
+governador;1;2504702;#brancos;;;181;
+governador;1;2504702;#comparecimento;;;2683;
+governador;1;2504702;#eleitorado;;;2912;
+governador;1;2504702;#abstencao;;;229;
+governador;1;2504801;_MARCONDESGADELHA;Marcondes Gadelha;PFL;3898;
+governador;1;2504801;_BURITY;Burity;PMDB;3032;S
+governador;1;2504801;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;30;
+governador;1;2504801;#nulos;;;194;
+governador;1;2504801;#brancos;;;463;
+governador;1;2504801;#comparecimento;;;7617;
+governador;1;2504801;#eleitorado;;;8175;
+governador;1;2504801;#abstencao;;;558;
+governador;1;2504900;_BURITY;Burity;PMDB;3943;S
+governador;1;2504900;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1140;
+governador;1;2504900;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;72;
+governador;1;2504900;#nulos;;;174;
+governador;1;2504900;#brancos;;;809;
+governador;1;2504900;#comparecimento;;;6138;
+governador;1;2504900;#eleitorado;;;6402;
+governador;1;2504900;#abstencao;;;264;
+governador;1;2505006;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1669;
+governador;1;2505006;_BURITY;Burity;PMDB;1451;S
+governador;1;2505006;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;14;
+governador;1;2505006;#nulos;;;73;
+governador;1;2505006;#brancos;;;190;
+governador;1;2505006;#comparecimento;;;3397;
+governador;1;2505006;#eleitorado;;;3546;
+governador;1;2505006;#abstencao;;;149;
+governador;1;2505105;_BURITY;Burity;PMDB;6098;S
+governador;1;2505105;_MARCONDESGADELHA;Marcondes Gadelha;PFL;2510;
+governador;1;2505105;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;68;
+governador;1;2505105;#nulos;;;166;
+governador;1;2505105;#brancos;;;866;
+governador;1;2505105;#comparecimento;;;9708;
+governador;1;2505105;#eleitorado;;;10076;
+governador;1;2505105;#abstencao;;;368;
+governador;1;2505204;_BURITY;Burity;PMDB;1829;S
+governador;1;2505204;_MARCONDESGADELHA;Marcondes Gadelha;PFL;725;
+governador;1;2505204;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;52;
+governador;1;2505204;#nulos;;;78;
+governador;1;2505204;#brancos;;;282;
+governador;1;2505204;#comparecimento;;;2966;
+governador;1;2505204;#eleitorado;;;3135;
+governador;1;2505204;#abstencao;;;169;
+governador;1;2505303;_BURITY;Burity;PMDB;1158;S
+governador;1;2505303;_MARCONDESGADELHA;Marcondes Gadelha;PFL;110;
+governador;1;2505303;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;11;
+governador;1;2505303;#nulos;;;32;
+governador;1;2505303;#brancos;;;190;
+governador;1;2505303;#comparecimento;;;1501;
+governador;1;2505303;#eleitorado;;;1612;
+governador;1;2505303;#abstencao;;;111;
+governador;1;2505402;_MARCONDESGADELHA;Marcondes Gadelha;PFL;2931;
+governador;1;2505402;_BURITY;Burity;PMDB;2636;S
+governador;1;2505402;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;22;
+governador;1;2505402;#nulos;;;163;
+governador;1;2505402;#brancos;;;694;
+governador;1;2505402;#comparecimento;;;6446;
+governador;1;2505402;#eleitorado;;;6712;
+governador;1;2505402;#abstencao;;;266;
+governador;1;2505501;_MARCONDESGADELHA;Marcondes Gadelha;PFL;881;
+governador;1;2505501;_BURITY;Burity;PMDB;470;S
+governador;1;2505501;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;6;
+governador;1;2505501;#nulos;;;34;
+governador;1;2505501;#brancos;;;73;
+governador;1;2505501;#comparecimento;;;1464;
+governador;1;2505501;#eleitorado;;;1580;
+governador;1;2505501;#abstencao;;;116;
+governador;1;2505600;_BURITY;Burity;PMDB;1588;S
+governador;1;2505600;_MARCONDESGADELHA;Marcondes Gadelha;PFL;786;
+governador;1;2505600;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;19;
+governador;1;2505600;#nulos;;;64;
+governador;1;2505600;#brancos;;;300;
+governador;1;2505600;#comparecimento;;;2757;
+governador;1;2505600;#eleitorado;;;3226;
+governador;1;2505600;#abstencao;;;469;
+governador;1;2505709;_BURITY;Burity;PMDB;1940;S
+governador;1;2505709;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1531;
+governador;1;2505709;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;40;
+governador;1;2505709;#nulos;;;256;
+governador;1;2505709;#brancos;;;524;
+governador;1;2505709;#comparecimento;;;4291;
+governador;1;2505709;#eleitorado;;;4497;
+governador;1;2505709;#abstencao;;;206;
+governador;1;2505808;_BURITY;Burity;PMDB;2084;S
+governador;1;2505808;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1272;
+governador;1;2505808;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;27;
+governador;1;2505808;#nulos;;;70;
+governador;1;2505808;#brancos;;;421;
+governador;1;2505808;#comparecimento;;;3874;
+governador;1;2505808;#eleitorado;;;4080;
+governador;1;2505808;#abstencao;;;206;
+governador;1;2505907;_MARCONDESGADELHA;Marcondes Gadelha;PFL;909;
+governador;1;2505907;_BURITY;Burity;PMDB;526;S
+governador;1;2505907;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;11;
+governador;1;2505907;#nulos;;;25;
+governador;1;2505907;#brancos;;;84;
+governador;1;2505907;#comparecimento;;;1555;
+governador;1;2505907;#eleitorado;;;1641;
+governador;1;2505907;#abstencao;;;86;
+governador;1;2506004;_BURITY;Burity;PMDB;5835;S
+governador;1;2506004;_MARCONDESGADELHA;Marcondes Gadelha;PFL;4439;
+governador;1;2506004;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;97;
+governador;1;2506004;#nulos;;;247;
+governador;1;2506004;#brancos;;;907;
+governador;1;2506004;#comparecimento;;;11525;
+governador;1;2506004;#eleitorado;;;12164;
+governador;1;2506004;#abstencao;;;639;
+governador;1;2506103;_BURITY;Burity;PMDB;3285;S
+governador;1;2506103;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1699;
+governador;1;2506103;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;47;
+governador;1;2506103;#nulos;;;133;
+governador;1;2506103;#brancos;;;627;
+governador;1;2506103;#comparecimento;;;5791;
+governador;1;2506103;#eleitorado;;;6196;
+governador;1;2506103;#abstencao;;;405;
+governador;1;2506202;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1054;
+governador;1;2506202;_BURITY;Burity;PMDB;380;S
+governador;1;2506202;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;0;
+governador;1;2506202;#nulos;;;31;
+governador;1;2506202;#brancos;;;75;
+governador;1;2506202;#comparecimento;;;1540;
+governador;1;2506202;#eleitorado;;;1602;
+governador;1;2506202;#abstencao;;;62;
+governador;1;2506301;_BURITY;Burity;PMDB;11100;S
+governador;1;2506301;_MARCONDESGADELHA;Marcondes Gadelha;PFL;6484;
+governador;1;2506301;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;309;
+governador;1;2506301;#nulos;;;349;
+governador;1;2506301;#brancos;;;1445;
+governador;1;2506301;#comparecimento;;;19687;
+governador;1;2506301;#eleitorado;;;20870;
+governador;1;2506301;#abstencao;;;1183;
+governador;1;2506400;_BURITY;Burity;PMDB;2454;S
+governador;1;2506400;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1825;
+governador;1;2506400;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;38;
+governador;1;2506400;#nulos;;;137;
+governador;1;2506400;#brancos;;;441;
+governador;1;2506400;#comparecimento;;;4895;
+governador;1;2506400;#eleitorado;;;5094;
+governador;1;2506400;#abstencao;;;199;
+governador;1;2506509;_BURITY;Burity;PMDB;2019;S
+governador;1;2506509;_MARCONDESGADELHA;Marcondes Gadelha;PFL;918;
+governador;1;2506509;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;22;
+governador;1;2506509;#nulos;;;72;
+governador;1;2506509;#brancos;;;306;
+governador;1;2506509;#comparecimento;;;3337;
+governador;1;2506509;#eleitorado;;;3499;
+governador;1;2506509;#abstencao;;;162;
+governador;1;2506608;_BURITY;Burity;PMDB;1767;S
+governador;1;2506608;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1634;
+governador;1;2506608;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;18;
+governador;1;2506608;#nulos;;;102;
+governador;1;2506608;#brancos;;;332;
+governador;1;2506608;#comparecimento;;;3853;
+governador;1;2506608;#eleitorado;;;4237;
+governador;1;2506608;#abstencao;;;384;
+governador;1;2506707;_BURITY;Burity;PMDB;2266;S
+governador;1;2506707;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1640;
+governador;1;2506707;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;32;
+governador;1;2506707;#nulos;;;144;
+governador;1;2506707;#brancos;;;466;
+governador;1;2506707;#comparecimento;;;4548;
+governador;1;2506707;#eleitorado;;;4797;
+governador;1;2506707;#abstencao;;;249;
+governador;1;2506806;_BURITY;Burity;PMDB;4930;S
+governador;1;2506806;_MARCONDESGADELHA;Marcondes Gadelha;PFL;2050;
+governador;1;2506806;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;41;
+governador;1;2506806;#nulos;;;142;
+governador;1;2506806;#brancos;;;889;
+governador;1;2506806;#comparecimento;;;8052;
+governador;1;2506806;#eleitorado;;;8495;
+governador;1;2506806;#abstencao;;;443;
+governador;1;2506905;_BURITY;Burity;PMDB;7282;S
+governador;1;2506905;_MARCONDESGADELHA;Marcondes Gadelha;PFL;4251;
+governador;1;2506905;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;114;
+governador;1;2506905;#nulos;;;318;
+governador;1;2506905;#brancos;;;1122;
+governador;1;2506905;#comparecimento;;;13087;
+governador;1;2506905;#eleitorado;;;13966;
+governador;1;2506905;#abstencao;;;879;
+governador;1;2507002;_BURITY;Burity;PMDB;5265;S
+governador;1;2507002;_MARCONDESGADELHA;Marcondes Gadelha;PFL;2072;
+governador;1;2507002;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;43;
+governador;1;2507002;#nulos;;;145;
+governador;1;2507002;#brancos;;;520;
+governador;1;2507002;#comparecimento;;;8045;
+governador;1;2507002;#eleitorado;;;8751;
+governador;1;2507002;#abstencao;;;706;
+governador;1;2507101;_BURITY;Burity;PMDB;3120;S
+governador;1;2507101;_MARCONDESGADELHA;Marcondes Gadelha;PFL;2356;
+governador;1;2507101;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;46;
+governador;1;2507101;#nulos;;;141;
+governador;1;2507101;#brancos;;;626;
+governador;1;2507101;#comparecimento;;;6289;
+governador;1;2507101;#eleitorado;;;6690;
+governador;1;2507101;#abstencao;;;401;
+governador;1;2507200;_BURITY;Burity;PMDB;2612;S
+governador;1;2507200;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1025;
+governador;1;2507200;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;17;
+governador;1;2507200;#nulos;;;76;
+governador;1;2507200;#brancos;;;404;
+governador;1;2507200;#comparecimento;;;4134;
+governador;1;2507200;#eleitorado;;;4326;
+governador;1;2507200;#abstencao;;;192;
+governador;1;2507309;_BURITY;Burity;PMDB;3664;S
+governador;1;2507309;_MARCONDESGADELHA;Marcondes Gadelha;PFL;2794;
+governador;1;2507309;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;56;
+governador;1;2507309;#nulos;;;198;
+governador;1;2507309;#brancos;;;854;
+governador;1;2507309;#comparecimento;;;7566;
+governador;1;2507309;#eleitorado;;;7973;
+governador;1;2507309;#abstencao;;;407;
+governador;1;2507408;_MARCONDESGADELHA;Marcondes Gadelha;PFL;2467;
+governador;1;2507408;_BURITY;Burity;PMDB;1933;S
+governador;1;2507408;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;16;
+governador;1;2507408;#nulos;;;63;
+governador;1;2507408;#brancos;;;275;
+governador;1;2507408;#comparecimento;;;4754;
+governador;1;2507408;#eleitorado;;;5112;
+governador;1;2507408;#abstencao;;;358;
+governador;1;2507507;_BURITY;Burity;PMDB;116063;S
+governador;1;2507507;_MARCONDESGADELHA;Marcondes Gadelha;PFL;55587;
+governador;1;2507507;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;3779;
+governador;1;2507507;#nulos;;;5540;
+governador;1;2507507;#brancos;;;9128;
+governador;1;2507507;#comparecimento;;;190097;
+governador;1;2507507;#eleitorado;;;199536;
+governador;1;2507507;#abstencao;;;9439;
+governador;1;2507606;_BURITY;Burity;PMDB;1829;S
+governador;1;2507606;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1363;
+governador;1;2507606;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;23;
+governador;1;2507606;#nulos;;;92;
+governador;1;2507606;#brancos;;;335;
+governador;1;2507606;#comparecimento;;;3642;
+governador;1;2507606;#eleitorado;;;3800;
+governador;1;2507606;#abstencao;;;158;
+governador;1;2507705;_BURITY;Burity;PMDB;3932;S
+governador;1;2507705;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1968;
+governador;1;2507705;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;53;
+governador;1;2507705;#nulos;;;180;
+governador;1;2507705;#brancos;;;572;
+governador;1;2507705;#comparecimento;;;6705;
+governador;1;2507705;#eleitorado;;;6961;
+governador;1;2507705;#abstencao;;;256;
+governador;1;2507804;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1440;
+governador;1;2507804;_BURITY;Burity;PMDB;1301;S
+governador;1;2507804;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;23;
+governador;1;2507804;#nulos;;;85;
+governador;1;2507804;#brancos;;;329;
+governador;1;2507804;#comparecimento;;;3178;
+governador;1;2507804;#eleitorado;;;3274;
+governador;1;2507804;#abstencao;;;96;
+governador;1;2507903;_BURITY;Burity;PMDB;2373;S
+governador;1;2507903;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1644;
+governador;1;2507903;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;29;
+governador;1;2507903;#nulos;;;196;
+governador;1;2507903;#brancos;;;552;
+governador;1;2507903;#comparecimento;;;4794;
+governador;1;2507903;#eleitorado;;;5267;
+governador;1;2507903;#abstencao;;;473;
+governador;1;2508000;_BURITY;Burity;PMDB;2563;S
+governador;1;2508000;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1226;
+governador;1;2508000;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;29;
+governador;1;2508000;#nulos;;;72;
+governador;1;2508000;#brancos;;;249;
+governador;1;2508000;#comparecimento;;;4139;
+governador;1;2508000;#eleitorado;;;4331;
+governador;1;2508000;#abstencao;;;192;
+governador;1;2508109;_BURITY;Burity;PMDB;1455;S
+governador;1;2508109;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1055;
+governador;1;2508109;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;13;
+governador;1;2508109;#nulos;;;54;
+governador;1;2508109;#brancos;;;198;
+governador;1;2508109;#comparecimento;;;2775;
+governador;1;2508109;#eleitorado;;;3011;
+governador;1;2508109;#abstencao;;;236;
+governador;1;2508208;_BURITY;Burity;PMDB;2069;S
+governador;1;2508208;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1310;
+governador;1;2508208;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;27;
+governador;1;2508208;#nulos;;;71;
+governador;1;2508208;#brancos;;;424;
+governador;1;2508208;#comparecimento;;;3901;
+governador;1;2508208;#eleitorado;;;4120;
+governador;1;2508208;#abstencao;;;219;
+governador;1;2508307;_BURITY;Burity;PMDB;4713;S
+governador;1;2508307;_MARCONDESGADELHA;Marcondes Gadelha;PFL;2730;
+governador;1;2508307;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;85;
+governador;1;2508307;#nulos;;;285;
+governador;1;2508307;#brancos;;;1076;
+governador;1;2508307;#comparecimento;;;8889;
+governador;1;2508307;#eleitorado;;;9437;
+governador;1;2508307;#abstencao;;;548;
+governador;1;2508406;_BURITY;Burity;PMDB;1464;S
+governador;1;2508406;_MARCONDESGADELHA;Marcondes Gadelha;PFL;879;
+governador;1;2508406;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;20;
+governador;1;2508406;#nulos;;;38;
+governador;1;2508406;#brancos;;;133;
+governador;1;2508406;#comparecimento;;;2534;
+governador;1;2508406;#eleitorado;;;2696;
+governador;1;2508406;#abstencao;;;162;
+governador;1;2508505;_BURITY;Burity;PMDB;1715;S
+governador;1;2508505;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1228;
+governador;1;2508505;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;10;
+governador;1;2508505;#nulos;;;65;
+governador;1;2508505;#brancos;;;226;
+governador;1;2508505;#comparecimento;;;3244;
+governador;1;2508505;#eleitorado;;;3348;
+governador;1;2508505;#abstencao;;;104;
+governador;1;2508604;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1510;
+governador;1;2508604;_BURITY;Burity;PMDB;1493;S
+governador;1;2508604;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;25;
+governador;1;2508604;#nulos;;;137;
+governador;1;2508604;#brancos;;;396;
+governador;1;2508604;#comparecimento;;;3561;
+governador;1;2508604;#eleitorado;;;3781;
+governador;1;2508604;#abstencao;;;220;
+governador;1;2508703;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1471;
+governador;1;2508703;_BURITY;Burity;PMDB;959;S
+governador;1;2508703;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;6;
+governador;1;2508703;#nulos;;;68;
+governador;1;2508703;#brancos;;;234;
+governador;1;2508703;#comparecimento;;;2738;
+governador;1;2508703;#eleitorado;;;2864;
+governador;1;2508703;#abstencao;;;126;
+governador;1;2508802;_BURITY;Burity;PMDB;2293;S
+governador;1;2508802;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1144;
+governador;1;2508802;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;14;
+governador;1;2508802;#nulos;;;60;
+governador;1;2508802;#brancos;;;240;
+governador;1;2508802;#comparecimento;;;3751;
+governador;1;2508802;#eleitorado;;;3930;
+governador;1;2508802;#abstencao;;;179;
+governador;1;2508901;_BURITY;Burity;PMDB;10462;S
+governador;1;2508901;_MARCONDESGADELHA;Marcondes Gadelha;PFL;5118;
+governador;1;2508901;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;149;
+governador;1;2508901;#nulos;;;680;
+governador;1;2508901;#brancos;;;2614;
+governador;1;2508901;#comparecimento;;;19023;
+governador;1;2508901;#eleitorado;;;20158;
+governador;1;2508901;#abstencao;;;1135;
+governador;1;2509008;_BURITY;Burity;PMDB;2154;S
+governador;1;2509008;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1774;
+governador;1;2509008;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;26;
+governador;1;2509008;#nulos;;;108;
+governador;1;2509008;#brancos;;;311;
+governador;1;2509008;#comparecimento;;;4373;
+governador;1;2509008;#eleitorado;;;4615;
+governador;1;2509008;#abstencao;;;242;
+governador;1;2509107;_BURITY;Burity;PMDB;5428;S
+governador;1;2509107;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1990;
+governador;1;2509107;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;118;
+governador;1;2509107;#nulos;;;271;
+governador;1;2509107;#brancos;;;1139;
+governador;1;2509107;#comparecimento;;;8946;
+governador;1;2509107;#eleitorado;;;9501;
+governador;1;2509107;#abstencao;;;555;
+governador;1;2509206;_BURITY;Burity;PMDB;3082;S
+governador;1;2509206;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1421;
+governador;1;2509206;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;74;
+governador;1;2509206;#nulos;;;214;
+governador;1;2509206;#brancos;;;864;
+governador;1;2509206;#comparecimento;;;5655;
+governador;1;2509206;#eleitorado;;;6106;
+governador;1;2509206;#abstencao;;;451;
+governador;1;2509305;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1653;
+governador;1;2509305;_BURITY;Burity;PMDB;1086;S
+governador;1;2509305;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;11;
+governador;1;2509305;#nulos;;;80;
+governador;1;2509305;#brancos;;;301;
+governador;1;2509305;#comparecimento;;;3131;
+governador;1;2509305;#eleitorado;;;3403;
+governador;1;2509305;#abstencao;;;272;
+governador;1;2509404;_BURITY;Burity;PMDB;3071;S
+governador;1;2509404;_MARCONDESGADELHA;Marcondes Gadelha;PFL;840;
+governador;1;2509404;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;45;
+governador;1;2509404;#nulos;;;100;
+governador;1;2509404;#brancos;;;489;
+governador;1;2509404;#comparecimento;;;4545;
+governador;1;2509404;#eleitorado;;;4785;
+governador;1;2509404;#abstencao;;;240;
+governador;1;2509503;_MARCONDESGADELHA;Marcondes Gadelha;PFL;996;
+governador;1;2509503;_BURITY;Burity;PMDB;884;S
+governador;1;2509503;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;14;
+governador;1;2509503;#nulos;;;46;
+governador;1;2509503;#brancos;;;175;
+governador;1;2509503;#comparecimento;;;2115;
+governador;1;2509503;#eleitorado;;;2228;
+governador;1;2509503;#abstencao;;;113;
+governador;1;2509602;_BURITY;Burity;PMDB;1087;S
+governador;1;2509602;_MARCONDESGADELHA;Marcondes Gadelha;PFL;968;
+governador;1;2509602;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;10;
+governador;1;2509602;#nulos;;;60;
+governador;1;2509602;#brancos;;;235;
+governador;1;2509602;#comparecimento;;;2360;
+governador;1;2509602;#eleitorado;;;2493;
+governador;1;2509602;#abstencao;;;133;
+governador;1;2509701;_BURITY;Burity;PMDB;6231;S
+governador;1;2509701;_MARCONDESGADELHA;Marcondes Gadelha;PFL;5053;
+governador;1;2509701;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;90;
+governador;1;2509701;#nulos;;;430;
+governador;1;2509701;#brancos;;;1244;
+governador;1;2509701;#comparecimento;;;13048;
+governador;1;2509701;#eleitorado;;;13846;
+governador;1;2509701;#abstencao;;;798;
+governador;1;2509800;_BURITY;Burity;PMDB;2477;S
+governador;1;2509800;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1780;
+governador;1;2509800;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;72;
+governador;1;2509800;#nulos;;;169;
+governador;1;2509800;#brancos;;;388;
+governador;1;2509800;#comparecimento;;;4886;
+governador;1;2509800;#eleitorado;;;5093;
+governador;1;2509800;#abstencao;;;207;
+governador;1;2509909;_BURITY;Burity;PMDB;1967;S
+governador;1;2509909;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1565;
+governador;1;2509909;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;57;
+governador;1;2509909;#nulos;;;221;
+governador;1;2509909;#brancos;;;772;
+governador;1;2509909;#comparecimento;;;4582;
+governador;1;2509909;#eleitorado;;;5057;
+governador;1;2509909;#abstencao;;;475;
+governador;1;2510006;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1896;
+governador;1;2510006;_BURITY;Burity;PMDB;1748;S
+governador;1;2510006;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;24;
+governador;1;2510006;#nulos;;;59;
+governador;1;2510006;#brancos;;;317;
+governador;1;2510006;#comparecimento;;;4044;
+governador;1;2510006;#eleitorado;;;4370;
+governador;1;2510006;#abstencao;;;326;
+governador;1;2510105;_BURITY;Burity;PMDB;1979;S
+governador;1;2510105;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1194;
+governador;1;2510105;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;47;
+governador;1;2510105;#nulos;;;126;
+governador;1;2510105;#brancos;;;329;
+governador;1;2510105;#comparecimento;;;3675;
+governador;1;2510105;#eleitorado;;;3877;
+governador;1;2510105;#abstencao;;;202;
+governador;1;2510204;_BURITY;Burity;PMDB;1306;S
+governador;1;2510204;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1255;
+governador;1;2510204;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;15;
+governador;1;2510204;#nulos;;;72;
+governador;1;2510204;#brancos;;;162;
+governador;1;2510204;#comparecimento;;;2810;
+governador;1;2510204;#eleitorado;;;3056;
+governador;1;2510204;#abstencao;;;246;
+governador;1;2510303;_BURITY;Burity;PMDB;881;S
+governador;1;2510303;_MARCONDESGADELHA;Marcondes Gadelha;PFL;827;
+governador;1;2510303;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;18;
+governador;1;2510303;#nulos;;;28;
+governador;1;2510303;#brancos;;;124;
+governador;1;2510303;#comparecimento;;;1878;
+governador;1;2510303;#eleitorado;;;1960;
+governador;1;2510303;#abstencao;;;82;
+governador;1;2510402;_BURITY;Burity;PMDB;2384;S
+governador;1;2510402;_MARCONDESGADELHA;Marcondes Gadelha;PFL;2118;
+governador;1;2510402;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;26;
+governador;1;2510402;#nulos;;;92;
+governador;1;2510402;#brancos;;;275;
+governador;1;2510402;#comparecimento;;;4895;
+governador;1;2510402;#eleitorado;;;5184;
+governador;1;2510402;#abstencao;;;289;
+governador;1;2510501;_BURITY;Burity;PMDB;931;S
+governador;1;2510501;_MARCONDESGADELHA;Marcondes Gadelha;PFL;814;
+governador;1;2510501;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;8;
+governador;1;2510501;#nulos;;;45;
+governador;1;2510501;#brancos;;;117;
+governador;1;2510501;#comparecimento;;;1915;
+governador;1;2510501;#eleitorado;;;2036;
+governador;1;2510501;#abstencao;;;121;
+governador;1;2510600;_BURITY;Burity;PMDB;1301;S
+governador;1;2510600;_MARCONDESGADELHA;Marcondes Gadelha;PFL;871;
+governador;1;2510600;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;16;
+governador;1;2510600;#nulos;;;35;
+governador;1;2510600;#brancos;;;108;
+governador;1;2510600;#comparecimento;;;2331;
+governador;1;2510600;#eleitorado;;;2472;
+governador;1;2510600;#abstencao;;;141;
+governador;1;2510709;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1066;
+governador;1;2510709;_BURITY;Burity;PMDB;877;S
+governador;1;2510709;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;5;
+governador;1;2510709;#nulos;;;33;
+governador;1;2510709;#brancos;;;169;
+governador;1;2510709;#comparecimento;;;2150;
+governador;1;2510709;#eleitorado;;;2304;
+governador;1;2510709;#abstencao;;;154;
+governador;1;2510808;_BURITY;Burity;PMDB;17938;S
+governador;1;2510808;_MARCONDESGADELHA;Marcondes Gadelha;PFL;6486;
+governador;1;2510808;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;271;
+governador;1;2510808;#nulos;;;466;
+governador;1;2510808;#brancos;;;1394;
+governador;1;2510808;#comparecimento;;;26555;
+governador;1;2510808;#eleitorado;;;28035;
+governador;1;2510808;#abstencao;;;1480;
+governador;1;2510907;_BURITY;Burity;PMDB;3481;S
+governador;1;2510907;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1271;
+governador;1;2510907;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;20;
+governador;1;2510907;#nulos;;;67;
+governador;1;2510907;#brancos;;;289;
+governador;1;2510907;#comparecimento;;;5128;
+governador;1;2510907;#eleitorado;;;5324;
+governador;1;2510907;#abstencao;;;196;
+governador;1;2511004;_BURITY;Burity;PMDB;981;S
+governador;1;2511004;_MARCONDESGADELHA;Marcondes Gadelha;PFL;775;
+governador;1;2511004;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;6;
+governador;1;2511004;#nulos;;;21;
+governador;1;2511004;#brancos;;;148;
+governador;1;2511004;#comparecimento;;;1931;
+governador;1;2511004;#eleitorado;;;2050;
+governador;1;2511004;#abstencao;;;119;
+governador;1;2511103;_BURITY;Burity;PMDB;2062;S
+governador;1;2511103;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1300;
+governador;1;2511103;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;26;
+governador;1;2511103;#nulos;;;48;
+governador;1;2511103;#brancos;;;245;
+governador;1;2511103;#comparecimento;;;3681;
+governador;1;2511103;#eleitorado;;;3877;
+governador;1;2511103;#abstencao;;;196;
+governador;1;2511202;_BURITY;Burity;PMDB;5593;S
+governador;1;2511202;_MARCONDESGADELHA;Marcondes Gadelha;PFL;2006;
+governador;1;2511202;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;88;
+governador;1;2511202;#nulos;;;295;
+governador;1;2511202;#brancos;;;1022;
+governador;1;2511202;#comparecimento;;;9004;
+governador;1;2511202;#eleitorado;;;9424;
+governador;1;2511202;#abstencao;;;420;
+governador;1;2511301;_BURITY;Burity;PMDB;3694;S
+governador;1;2511301;_MARCONDESGADELHA;Marcondes Gadelha;PFL;3659;
+governador;1;2511301;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;34;
+governador;1;2511301;#nulos;;;147;
+governador;1;2511301;#brancos;;;400;
+governador;1;2511301;#comparecimento;;;7934;
+governador;1;2511301;#eleitorado;;;8401;
+governador;1;2511301;#abstencao;;;467;
+governador;1;2511400;_BURITY;Burity;PMDB;4936;S
+governador;1;2511400;_MARCONDESGADELHA;Marcondes Gadelha;PFL;3202;
+governador;1;2511400;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;42;
+governador;1;2511400;#nulos;;;268;
+governador;1;2511400;#brancos;;;1096;
+governador;1;2511400;#comparecimento;;;9544;
+governador;1;2511400;#eleitorado;;;10145;
+governador;1;2511400;#abstencao;;;601;
+governador;1;2511509;_BURITY;Burity;PMDB;2786;S
+governador;1;2511509;_MARCONDESGADELHA;Marcondes Gadelha;PFL;2412;
+governador;1;2511509;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;44;
+governador;1;2511509;#nulos;;;155;
+governador;1;2511509;#brancos;;;595;
+governador;1;2511509;#comparecimento;;;5992;
+governador;1;2511509;#eleitorado;;;6257;
+governador;1;2511509;#abstencao;;;265;
+governador;1;2511608;_BURITY;Burity;PMDB;1738;S
+governador;1;2511608;_MARCONDESGADELHA;Marcondes Gadelha;PFL;891;
+governador;1;2511608;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;209;
+governador;1;2511608;#nulos;;;157;
+governador;1;2511608;#brancos;;;467;
+governador;1;2511608;#comparecimento;;;3462;
+governador;1;2511608;#eleitorado;;;3614;
+governador;1;2511608;#abstencao;;;152;
+governador;1;2511707;_BURITY;Burity;PMDB;1208;S
+governador;1;2511707;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1133;
+governador;1;2511707;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;85;
+governador;1;2511707;#nulos;;;70;
+governador;1;2511707;#brancos;;;278;
+governador;1;2511707;#comparecimento;;;2774;
+governador;1;2511707;#eleitorado;;;2928;
+governador;1;2511707;#abstencao;;;154;
+governador;1;2511806;_BURITY;Burity;PMDB;2704;S
+governador;1;2511806;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1652;
+governador;1;2511806;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;65;
+governador;1;2511806;#nulos;;;128;
+governador;1;2511806;#brancos;;;591;
+governador;1;2511806;#comparecimento;;;5140;
+governador;1;2511806;#eleitorado;;;5399;
+governador;1;2511806;#abstencao;;;259;
+governador;1;2511905;_BURITY;Burity;PMDB;1312;S
+governador;1;2511905;_MARCONDESGADELHA;Marcondes Gadelha;PFL;834;
+governador;1;2511905;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;46;
+governador;1;2511905;#nulos;;;141;
+governador;1;2511905;#brancos;;;427;
+governador;1;2511905;#comparecimento;;;2760;
+governador;1;2511905;#eleitorado;;;3043;
+governador;1;2511905;#abstencao;;;283;
+governador;1;2512002;_BURITY;Burity;PMDB;3378;S
+governador;1;2512002;_MARCONDESGADELHA;Marcondes Gadelha;PFL;2583;
+governador;1;2512002;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;33;
+governador;1;2512002;#nulos;;;149;
+governador;1;2512002;#brancos;;;576;
+governador;1;2512002;#comparecimento;;;6719;
+governador;1;2512002;#eleitorado;;;7013;
+governador;1;2512002;#abstencao;;;294;
+governador;1;2512101;_BURITY;Burity;PMDB;11857;S
+governador;1;2512101;_MARCONDESGADELHA;Marcondes Gadelha;PFL;6890;
+governador;1;2512101;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;165;
+governador;1;2512101;#nulos;;;288;
+governador;1;2512101;#brancos;;;981;
+governador;1;2512101;#comparecimento;;;20181;
+governador;1;2512101;#eleitorado;;;21209;
+governador;1;2512101;#abstencao;;;1028;
+governador;1;2512200;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1123;
+governador;1;2512200;_BURITY;Burity;PMDB;825;S
+governador;1;2512200;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;9;
+governador;1;2512200;#nulos;;;35;
+governador;1;2512200;#brancos;;;127;
+governador;1;2512200;#comparecimento;;;2119;
+governador;1;2512200;#eleitorado;;;2223;
+governador;1;2512200;#abstencao;;;104;
+governador;1;2512309;_MARCONDESGADELHA;Marcondes Gadelha;PFL;4657;
+governador;1;2512309;_BURITY;Burity;PMDB;4021;S
+governador;1;2512309;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;76;
+governador;1;2512309;#nulos;;;259;
+governador;1;2512309;#brancos;;;823;
+governador;1;2512309;#comparecimento;;;9836;
+governador;1;2512309;#eleitorado;;;10463;
+governador;1;2512309;#abstencao;;;627;
+governador;1;2512408;_BURITY;Burity;PMDB;2940;S
+governador;1;2512408;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1692;
+governador;1;2512408;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;44;
+governador;1;2512408;#nulos;;;192;
+governador;1;2512408;#brancos;;;580;
+governador;1;2512408;#comparecimento;;;5448;
+governador;1;2512408;#eleitorado;;;5762;
+governador;1;2512408;#abstencao;;;314;
+governador;1;2512507;_BURITY;Burity;PMDB;7190;S
+governador;1;2512507;_MARCONDESGADELHA;Marcondes Gadelha;PFL;4124;
+governador;1;2512507;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;128;
+governador;1;2512507;#nulos;;;641;
+governador;1;2512507;#brancos;;;1538;
+governador;1;2512507;#comparecimento;;;13621;
+governador;1;2512507;#eleitorado;;;14600;
+governador;1;2512507;#abstencao;;;979;
+governador;1;2512606;_BURITY;Burity;PMDB;1447;S
+governador;1;2512606;_MARCONDESGADELHA;Marcondes Gadelha;PFL;850;
+governador;1;2512606;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;10;
+governador;1;2512606;#nulos;;;53;
+governador;1;2512606;#brancos;;;225;
+governador;1;2512606;#comparecimento;;;2585;
+governador;1;2512606;#eleitorado;;;2752;
+governador;1;2512606;#abstencao;;;167;
+governador;1;2512705;_BURITY;Burity;PMDB;3663;S
+governador;1;2512705;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1949;
+governador;1;2512705;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;48;
+governador;1;2512705;#nulos;;;196;
+governador;1;2512705;#brancos;;;932;
+governador;1;2512705;#comparecimento;;;6788;
+governador;1;2512705;#eleitorado;;;7210;
+governador;1;2512705;#abstencao;;;422;
+governador;1;2512804;_BURITY;Burity;PMDB;2725;S
+governador;1;2512804;_MARCONDESGADELHA;Marcondes Gadelha;PFL;2032;
+governador;1;2512804;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;20;
+governador;1;2512804;#nulos;;;111;
+governador;1;2512804;#brancos;;;249;
+governador;1;2512804;#comparecimento;;;5137;
+governador;1;2512804;#eleitorado;;;5441;
+governador;1;2512804;#abstencao;;;304;
+governador;1;2512903;_BURITY;Burity;PMDB;6431;S
+governador;1;2512903;_MARCONDESGADELHA;Marcondes Gadelha;PFL;3398;
+governador;1;2512903;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;55;
+governador;1;2512903;#nulos;;;428;
+governador;1;2512903;#brancos;;;1294;
+governador;1;2512903;#comparecimento;;;11606;
+governador;1;2512903;#eleitorado;;;12291;
+governador;1;2512903;#abstencao;;;685;
+governador;1;2513000;_MARCONDESGADELHA;Marcondes Gadelha;PFL;624;
+governador;1;2513000;_BURITY;Burity;PMDB;576;S
+governador;1;2513000;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;7;
+governador;1;2513000;#nulos;;;24;
+governador;1;2513000;#brancos;;;137;
+governador;1;2513000;#comparecimento;;;1368;
+governador;1;2513000;#eleitorado;;;1479;
+governador;1;2513000;#abstencao;;;111;
+governador;1;2513109;_BURITY;Burity;PMDB;3229;S
+governador;1;2513109;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1021;
+governador;1;2513109;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;40;
+governador;1;2513109;#nulos;;;90;
+governador;1;2513109;#brancos;;;697;
+governador;1;2513109;#comparecimento;;;5077;
+governador;1;2513109;#eleitorado;;;5486;
+governador;1;2513109;#abstencao;;;409;
+governador;1;2513208;_BURITY;Burity;PMDB;2829;S
+governador;1;2513208;_MARCONDESGADELHA;Marcondes Gadelha;PFL;861;
+governador;1;2513208;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;14;
+governador;1;2513208;#nulos;;;46;
+governador;1;2513208;#brancos;;;208;
+governador;1;2513208;#comparecimento;;;3958;
+governador;1;2513208;#eleitorado;;;4267;
+governador;1;2513208;#abstencao;;;309;
+governador;1;2513307;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1655;
+governador;1;2513307;_BURITY;Burity;PMDB;1106;S
+governador;1;2513307;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;18;
+governador;1;2513307;#nulos;;;53;
+governador;1;2513307;#brancos;;;237;
+governador;1;2513307;#comparecimento;;;3069;
+governador;1;2513307;#eleitorado;;;3191;
+governador;1;2513307;#abstencao;;;122;
+governador;1;2513406;_MARCONDESGADELHA;Marcondes Gadelha;PFL;3522;
+governador;1;2513406;_BURITY;Burity;PMDB;3167;S
+governador;1;2513406;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;31;
+governador;1;2513406;#nulos;;;56;
+governador;1;2513406;#brancos;;;304;
+governador;1;2513406;#comparecimento;;;7080;
+governador;1;2513406;#eleitorado;;;7330;
+governador;1;2513406;#abstencao;;;250;
+governador;1;2513703;_BURITY;Burity;PMDB;18604;S
+governador;1;2513703;_MARCONDESGADELHA;Marcondes Gadelha;PFL;11395;
+governador;1;2513703;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;462;
+governador;1;2513703;#nulos;;;1589;
+governador;1;2513703;#brancos;;;3472;
+governador;1;2513703;#comparecimento;;;35522;
+governador;1;2513703;#eleitorado;;;37598;
+governador;1;2513703;#abstencao;;;2076;
+governador;1;2513802;_BURITY;Burity;PMDB;2459;S
+governador;1;2513802;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1195;
+governador;1;2513802;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;21;
+governador;1;2513802;#nulos;;;76;
+governador;1;2513802;#brancos;;;251;
+governador;1;2513802;#comparecimento;;;4002;
+governador;1;2513802;#eleitorado;;;4220;
+governador;1;2513802;#abstencao;;;218;
+governador;1;2513505;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1445;
+governador;1;2513505;_BURITY;Burity;PMDB;1422;S
+governador;1;2513505;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;11;
+governador;1;2513505;#nulos;;;126;
+governador;1;2513505;#brancos;;;351;
+governador;1;2513505;#comparecimento;;;3355;
+governador;1;2513505;#eleitorado;;;3808;
+governador;1;2513505;#abstencao;;;453;
+governador;1;2513604;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1978;
+governador;1;2513604;_BURITY;Burity;PMDB;1530;S
+governador;1;2513604;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;19;
+governador;1;2513604;#nulos;;;95;
+governador;1;2513604;#brancos;;;234;
+governador;1;2513604;#comparecimento;;;3856;
+governador;1;2513604;#eleitorado;;;4131;
+governador;1;2513604;#abstencao;;;275;
+governador;1;2513901;_BURITY;Burity;PMDB;3780;S
+governador;1;2513901;_MARCONDESGADELHA;Marcondes Gadelha;PFL;3741;
+governador;1;2513901;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;25;
+governador;1;2513901;#nulos;;;102;
+governador;1;2513901;#brancos;;;423;
+governador;1;2513901;#comparecimento;;;8071;
+governador;1;2513901;#eleitorado;;;8453;
+governador;1;2513901;#abstencao;;;382;
+governador;1;2514008;_MARCONDESGADELHA;Marcondes Gadelha;PFL;2080;
+governador;1;2514008;_BURITY;Burity;PMDB;2037;S
+governador;1;2514008;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;24;
+governador;1;2514008;#nulos;;;159;
+governador;1;2514008;#brancos;;;651;
+governador;1;2514008;#comparecimento;;;4951;
+governador;1;2514008;#eleitorado;;;5340;
+governador;1;2514008;#abstencao;;;389;
+governador;1;2514107;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1008;
+governador;1;2514107;_BURITY;Burity;PMDB;933;S
+governador;1;2514107;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;6;
+governador;1;2514107;#nulos;;;72;
+governador;1;2514107;#brancos;;;340;
+governador;1;2514107;#comparecimento;;;2359;
+governador;1;2514107;#eleitorado;;;2502;
+governador;1;2514107;#abstencao;;;143;
+governador;1;2514206;_BURITY;Burity;PMDB;2793;S
+governador;1;2514206;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1559;
+governador;1;2514206;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;22;
+governador;1;2514206;#nulos;;;78;
+governador;1;2514206;#brancos;;;372;
+governador;1;2514206;#comparecimento;;;4824;
+governador;1;2514206;#eleitorado;;;5219;
+governador;1;2514206;#abstencao;;;395;
+governador;1;2514305;_BURITY;Burity;PMDB;1386;S
+governador;1;2514305;_MARCONDESGADELHA;Marcondes Gadelha;PFL;840;
+governador;1;2514305;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;17;
+governador;1;2514305;#nulos;;;44;
+governador;1;2514305;#brancos;;;215;
+governador;1;2514305;#comparecimento;;;2502;
+governador;1;2514305;#eleitorado;;;2710;
+governador;1;2514305;#abstencao;;;208;
+governador;1;2514404;_BURITY;Burity;PMDB;1895;S
+governador;1;2514404;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1586;
+governador;1;2514404;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;21;
+governador;1;2514404;#nulos;;;77;
+governador;1;2514404;#brancos;;;341;
+governador;1;2514404;#comparecimento;;;3920;
+governador;1;2514404;#eleitorado;;;4152;
+governador;1;2514404;#abstencao;;;232;
+governador;1;2514503;_BURITY;Burity;PMDB;5106;S
+governador;1;2514503;_MARCONDESGADELHA;Marcondes Gadelha;PFL;2423;
+governador;1;2514503;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;42;
+governador;1;2514503;#nulos;;;178;
+governador;1;2514503;#brancos;;;563;
+governador;1;2514503;#comparecimento;;;8312;
+governador;1;2514503;#eleitorado;;;8839;
+governador;1;2514503;#abstencao;;;527;
+governador;1;2514602;_BURITY;Burity;PMDB;1755;S
+governador;1;2514602;_MARCONDESGADELHA;Marcondes Gadelha;PFL;370;
+governador;1;2514602;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;17;
+governador;1;2514602;#nulos;;;49;
+governador;1;2514602;#brancos;;;150;
+governador;1;2514602;#comparecimento;;;2341;
+governador;1;2514602;#eleitorado;;;2462;
+governador;1;2514602;#abstencao;;;121;
+governador;1;2514701;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1518;
+governador;1;2514701;_BURITY;Burity;PMDB;860;S
+governador;1;2514701;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;11;
+governador;1;2514701;#nulos;;;38;
+governador;1;2514701;#brancos;;;122;
+governador;1;2514701;#comparecimento;;;2549;
+governador;1;2514701;#eleitorado;;;2635;
+governador;1;2514701;#abstencao;;;86;
+governador;1;2514800;_BURITY;Burity;PMDB;2154;S
+governador;1;2514800;_MARCONDESGADELHA;Marcondes Gadelha;PFL;907;
+governador;1;2514800;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;13;
+governador;1;2514800;#nulos;;;129;
+governador;1;2514800;#brancos;;;446;
+governador;1;2514800;#comparecimento;;;3649;
+governador;1;2514800;#eleitorado;;;3820;
+governador;1;2514800;#abstencao;;;171;
+governador;1;2514909;_BURITY;Burity;PMDB;2754;S
+governador;1;2514909;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1769;
+governador;1;2514909;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;26;
+governador;1;2514909;#nulos;;;43;
+governador;1;2514909;#brancos;;;193;
+governador;1;2514909;#comparecimento;;;4785;
+governador;1;2514909;#eleitorado;;;4969;
+governador;1;2514909;#abstencao;;;184;
+governador;1;2515005;_BURITY;Burity;PMDB;1831;S
+governador;1;2515005;_MARCONDESGADELHA;Marcondes Gadelha;PFL;521;
+governador;1;2515005;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;21;
+governador;1;2515005;#nulos;;;105;
+governador;1;2515005;#brancos;;;281;
+governador;1;2515005;#comparecimento;;;2759;
+governador;1;2515005;#eleitorado;;;2922;
+governador;1;2515005;#abstencao;;;163;
+governador;1;2515104;_BURITY;Burity;PMDB;2165;S
+governador;1;2515104;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1069;
+governador;1;2515104;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;31;
+governador;1;2515104;#nulos;;;135;
+governador;1;2515104;#brancos;;;409;
+governador;1;2515104;#comparecimento;;;3809;
+governador;1;2515104;#eleitorado;;;4004;
+governador;1;2515104;#abstencao;;;195;
+governador;1;2515203;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1170;
+governador;1;2515203;_BURITY;Burity;PMDB;965;S
+governador;1;2515203;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;57;
+governador;1;2515203;#nulos;;;64;
+governador;1;2515203;#brancos;;;246;
+governador;1;2515203;#comparecimento;;;2502;
+governador;1;2515203;#eleitorado;;;2631;
+governador;1;2515203;#abstencao;;;129;
+governador;1;2515401;_BURITY;Burity;PMDB;2069;S
+governador;1;2515401;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1181;
+governador;1;2515401;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;16;
+governador;1;2515401;#nulos;;;83;
+governador;1;2515401;#brancos;;;336;
+governador;1;2515401;#comparecimento;;;3685;
+governador;1;2515401;#eleitorado;;;3851;
+governador;1;2515401;#abstencao;;;166;
+governador;1;2515302;_BURITY;Burity;PMDB;14401;S
+governador;1;2515302;_MARCONDESGADELHA;Marcondes Gadelha;PFL;5359;
+governador;1;2515302;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;254;
+governador;1;2515302;#nulos;;;526;
+governador;1;2515302;#brancos;;;3017;
+governador;1;2515302;#comparecimento;;;23557;
+governador;1;2515302;#eleitorado;;;24993;
+governador;1;2515302;#abstencao;;;1436;
+governador;1;2515500;_BURITY;Burity;PMDB;3244;S
+governador;1;2515500;_MARCONDESGADELHA;Marcondes Gadelha;PFL;2248;
+governador;1;2515500;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;25;
+governador;1;2515500;#nulos;;;159;
+governador;1;2515500;#brancos;;;592;
+governador;1;2515500;#comparecimento;;;6268;
+governador;1;2515500;#eleitorado;;;6579;
+governador;1;2515500;#abstencao;;;311;
+governador;1;2515609;_BURITY;Burity;PMDB;919;S
+governador;1;2515609;_MARCONDESGADELHA;Marcondes Gadelha;PFL;712;
+governador;1;2515609;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;8;
+governador;1;2515609;#nulos;;;29;
+governador;1;2515609;#brancos;;;82;
+governador;1;2515609;#comparecimento;;;1750;
+governador;1;2515609;#eleitorado;;;1835;
+governador;1;2515609;#abstencao;;;85;
+governador;1;2515708;_MARCONDESGADELHA;Marcondes Gadelha;PFL;687;
+governador;1;2515708;_BURITY;Burity;PMDB;613;S
+governador;1;2515708;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;5;
+governador;1;2515708;#nulos;;;23;
+governador;1;2515708;#brancos;;;123;
+governador;1;2515708;#comparecimento;;;1451;
+governador;1;2515708;#eleitorado;;;1551;
+governador;1;2515708;#abstencao;;;100;
+governador;1;2515807;_BURITY;Burity;PMDB;1972;S
+governador;1;2515807;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1245;
+governador;1;2515807;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;60;
+governador;1;2515807;#nulos;;;105;
+governador;1;2515807;#brancos;;;422;
+governador;1;2515807;#comparecimento;;;3804;
+governador;1;2515807;#eleitorado;;;4148;
+governador;1;2515807;#abstencao;;;344;
+governador;1;2515906;_BURITY;Burity;PMDB;2553;S
+governador;1;2515906;_MARCONDESGADELHA;Marcondes Gadelha;PFL;754;
+governador;1;2515906;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;92;
+governador;1;2515906;#nulos;;;95;
+governador;1;2515906;#brancos;;;479;
+governador;1;2515906;#comparecimento;;;3973;
+governador;1;2515906;#eleitorado;;;4207;
+governador;1;2515906;#abstencao;;;234;
+governador;1;2516003;_BURITY;Burity;PMDB;8332;S
+governador;1;2516003;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1720;
+governador;1;2516003;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;628;
+governador;1;2516003;#nulos;;;458;
+governador;1;2516003;#brancos;;;1535;
+governador;1;2516003;#comparecimento;;;12673;
+governador;1;2516003;#eleitorado;;;13519;
+governador;1;2516003;#abstencao;;;846;
+governador;1;2516102;_BURITY;Burity;PMDB;3168;S
+governador;1;2516102;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1579;
+governador;1;2516102;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;34;
+governador;1;2516102;#nulos;;;109;
+governador;1;2516102;#brancos;;;255;
+governador;1;2516102;#comparecimento;;;5145;
+governador;1;2516102;#eleitorado;;;5406;
+governador;1;2516102;#abstencao;;;261;
+governador;1;2516201;_BURITY;Burity;PMDB;20590;S
+governador;1;2516201;_MARCONDESGADELHA;Marcondes Gadelha;PFL;11951;
+governador;1;2516201;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;323;
+governador;1;2516201;#nulos;;;543;
+governador;1;2516201;#brancos;;;1808;
+governador;1;2516201;#comparecimento;;;35215;
+governador;1;2516201;#eleitorado;;;37076;
+governador;1;2516201;#abstencao;;;1861;
+governador;1;2516300;_BURITY;Burity;PMDB;4108;S
+governador;1;2516300;_MARCONDESGADELHA;Marcondes Gadelha;PFL;3399;
+governador;1;2516300;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;39;
+governador;1;2516300;#nulos;;;196;
+governador;1;2516300;#brancos;;;570;
+governador;1;2516300;#comparecimento;;;8312;
+governador;1;2516300;#eleitorado;;;8816;
+governador;1;2516300;#abstencao;;;504;
+governador;1;2516409;_BURITY;Burity;PMDB;2585;S
+governador;1;2516409;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1230;
+governador;1;2516409;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;163;
+governador;1;2516409;#nulos;;;109;
+governador;1;2516409;#brancos;;;499;
+governador;1;2516409;#comparecimento;;;4586;
+governador;1;2516409;#eleitorado;;;4976;
+governador;1;2516409;#abstencao;;;390;
+governador;1;2516508;_BURITY;Burity;PMDB;4752;S
+governador;1;2516508;_MARCONDESGADELHA;Marcondes Gadelha;PFL;2491;
+governador;1;2516508;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;67;
+governador;1;2516508;#nulos;;;162;
+governador;1;2516508;#brancos;;;585;
+governador;1;2516508;#comparecimento;;;8057;
+governador;1;2516508;#eleitorado;;;8356;
+governador;1;2516508;#abstencao;;;299;
+governador;1;2516607;_BURITY;Burity;PMDB;3492;S
+governador;1;2516607;_MARCONDESGADELHA;Marcondes Gadelha;PFL;2046;
+governador;1;2516607;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;36;
+governador;1;2516607;#nulos;;;137;
+governador;1;2516607;#brancos;;;439;
+governador;1;2516607;#comparecimento;;;6150;
+governador;1;2516607;#eleitorado;;;6565;
+governador;1;2516607;#abstencao;;;415;
+governador;1;2516706;_MARCONDESGADELHA;Marcondes Gadelha;PFL;4684;
+governador;1;2516706;_BURITY;Burity;PMDB;3117;S
+governador;1;2516706;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;91;
+governador;1;2516706;#nulos;;;296;
+governador;1;2516706;#brancos;;;776;
+governador;1;2516706;#comparecimento;;;8964;
+governador;1;2516706;#eleitorado;;;9403;
+governador;1;2516706;#abstencao;;;439;
+governador;1;2516805;_BURITY;Burity;PMDB;2691;S
+governador;1;2516805;_MARCONDESGADELHA;Marcondes Gadelha;PFL;1739;
+governador;1;2516805;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;21;
+governador;1;2516805;#nulos;;;92;
+governador;1;2516805;#brancos;;;382;
+governador;1;2516805;#comparecimento;;;4925;
+governador;1;2516805;#eleitorado;;;5247;
+governador;1;2516805;#abstencao;;;322;
+governador;1;2516904;_BURITY;Burity;PMDB;5041;S
+governador;1;2516904;_MARCONDESGADELHA;Marcondes Gadelha;PFL;4234;
+governador;1;2516904;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;67;
+governador;1;2516904;#nulos;;;153;
+governador;1;2516904;#brancos;;;586;
+governador;1;2516904;#comparecimento;;;10081;
+governador;1;2516904;#eleitorado;;;10828;
+governador;1;2516904;#abstencao;;;747;
+governador;1;2517001;_MARCONDESGADELHA;Marcondes Gadelha;PFL;3376;
+governador;1;2517001;_BURITY;Burity;PMDB;2877;S
+governador;1;2517001;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;46;
+governador;1;2517001;#nulos;;;256;
+governador;1;2517001;#brancos;;;962;
+governador;1;2517001;#comparecimento;;;7517;
+governador;1;2517001;#eleitorado;;;8117;
+governador;1;2517001;#abstencao;;;600;
+governador;1;2517100;_BURITY;Burity;PMDB;1041;S
+governador;1;2517100;_MARCONDESGADELHA;Marcondes Gadelha;PFL;428;
+governador;1;2517100;_CARLOSALBERTODANTASBEZERRA;Carlos Alberto Dantas Bezerra;PT;11;
+governador;1;2517100;#nulos;;;10;
+governador;1;2517100;#brancos;;;75;
+governador;1;2517100;#comparecimento;;;1565;
+governador;1;2517100;#eleitorado;;;1625;
+governador;1;2517100;#abstencao;;;60;

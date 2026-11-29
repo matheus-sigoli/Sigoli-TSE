@@ -1,0 +1,19 @@
+cargo;turno;uf;candidato;partido;votos;eleito;fonte
+senador;1;pb;Lira;PMDB;615533;S;TRE-PB, Sistema de Histórico de Eleições (apps.tre-pb.jus.br/she), votação por município
+senador;1;pb;Humberto Coutinho de Lucena;PMDB;607266;S;TRE-PB, Sistema de Histórico de Eleições (apps.tre-pb.jus.br/she), votação por município
+senador;1;pb;Wilson Braga;PDS;388878;;TRE-PB, Sistema de Histórico de Eleições (apps.tre-pb.jus.br/she), votação por município
+senador;1;pb;Maurício Leite;PDS;267111;;TRE-PB, Sistema de Histórico de Eleições (apps.tre-pb.jus.br/she), votação por município
+senador;1;pb;João Bosco Braga Barreto;PDS;40723;;TRE-PB, Sistema de Histórico de Eleições (apps.tre-pb.jus.br/she), votação por município
+senador;1;pb;Durval Ferreira da Silva Filho;PL;33547;;TRE-PB, Sistema de Histórico de Eleições (apps.tre-pb.jus.br/she), votação por município
+senador;1;pb;Alberto do Amaral;PT;28539;;TRE-PB, Sistema de Histórico de Eleições (apps.tre-pb.jus.br/she), votação por município
+senador;1;pb;Tota;PT;27118;;TRE-PB, Sistema de Histórico de Eleições (apps.tre-pb.jus.br/she), votação por município
+senador;1;pb;José Guedes;PL;20398;;TRE-PB, Sistema de Histórico de Eleições (apps.tre-pb.jus.br/she), votação por município
+senador;1;pb;Otavio Pires de Lacerda;PDS;13265;;TRE-PB, Sistema de Histórico de Eleições (apps.tre-pb.jus.br/she), votação por município
+senador;1;pb;João José Nouri;PTRB;11126;;TRE-PB, Sistema de Histórico de Eleições (apps.tre-pb.jus.br/she), votação por município
+senador;1;pb;#brancos;;602047;;TRE-PB, Sistema de Histórico de Eleições (apps.tre-pb.jus.br/she), votação por município
+senador;1;pb;#nulos;;113127;;TRE-PB, Sistema de Histórico de Eleições (apps.tre-pb.jus.br/she), votação por município
+governador;1;pb;Burity;PMDB;755625;S;TRE-PB, Sistema de Histórico de Eleições (apps.tre-pb.jus.br/she), votação por município
+governador;1;pb;Marcondes Gadelha;PFL;459589;;TRE-PB, Sistema de Histórico de Eleições (apps.tre-pb.jus.br/she), votação por município
+governador;1;pb;Carlos Alberto Dantas Bezerra;PT;18097;;TRE-PB, Sistema de Histórico de Eleições (apps.tre-pb.jus.br/she), votação por município
+governador;1;pb;#brancos;;112701;;TRE-PB, Sistema de Histórico de Eleições (apps.tre-pb.jus.br/she), votação por município
+governador;1;pb;#nulos;;38337;;TRE-PB, Sistema de Histórico de Eleições (apps.tre-pb.jus.br/she), votação por município
