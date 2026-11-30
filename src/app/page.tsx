@@ -8,6 +8,7 @@ import { ELEICOES } from '@/lib/anos';
 import type { ArquivoResultado, ArquivoResumo } from '@/lib/dominio';
 import { pct, titulo, votos } from '@/lib/formato';
 import './inicio.css';
+import { BotaoApoie } from '@/components/Doacao';
 
 export const metadata: Metadata = {
   title: { absolute: 'Sigoli.TSE — Eleições 2026, município por município' },
@@ -269,6 +270,8 @@ export default function Inicio() {
           <a href="https://github.com/matheus-sigoli/Sigoli-TSE" target="_blank" rel="noreferrer" className="link-secundario">
             Ver o projeto no GitHub
           </a>
+          <p>O site não tem anúncios: se ele te ajudou, apoie com uma doação por PIX, de qualquer valor.</p>
+          <BotaoApoie className="apoie apoie-inicio" />
         </div>
       </section>
 

@@ -8,6 +8,8 @@ import { UFS, abrangenciaValida, type Cargo, type Municipio } from '@/lib/domini
 import type { Linha } from '@/lib/resultados';
 import { semAcento, titulo } from '@/lib/formato';
 import { ELEICOES, temLocais, temZonas } from '@/lib/anos';
+import SeletorAno from './SeletorAno';
+import { BotaoApoie } from './Doacao';
 
 interface Props {
   ano: number;
@@ -70,13 +72,6 @@ const UNIDADE: Record<Nivel, string> = { municipios: 'no município', zonas: 'na
 const ANOS_NO_AR = ELEICOES.filter((e) => e.disponivel).map((e) => e.ano).sort((a, b) => b - a);
 const UFS_ORDENADAS = Object.entries(UFS).sort((a, b) => a[1].localeCompare(b[1], 'pt-BR'));
 
-// na faixa de anos rolável (celular), deixa o ano escolhido à vista
-const rolarAnoAtivo = (el: HTMLDivElement | null) => {
-  const a = el?.querySelector<HTMLElement>('[aria-current="page"]');
-  if (!el || !a || el.scrollWidth <= el.clientWidth) return;
-  const ra = a.getBoundingClientRect(), re = el.getBoundingClientRect();
-  el.scrollLeft += ra.left - re.left - el.clientWidth / 2 + ra.width / 2;
-};
 
 function Filtros(p: Props) {
   const idAbr = useId();
@@ -107,7 +102,8 @@ function Filtros(p: Props) {
     [p.locaisDaCidade],
   );
 
-  // regiões intermediárias, imediatas e metropolitanas (IBGE) presentes na malha da UF
+  // meso e microrregiões (IBGE 1989), regiões intermediárias, imediatas e metropolitanas (IBGE) presentes na malha da UF
+  // (nos anos antigos, cada município da época entra pela sede, que é o código dele na malha)
   const opcoesRegiao = useMemo(() => {
     if (!p.malha || !p.regioes || p.abr === 'br' || p.abr === 'exterior') return null;
     const { regioes, municipios } = p.regioes;
@@ -120,10 +116,10 @@ function Filtros(p: Props) {
         if (r.pai && regioes[r.pai]) por[regioes[r.pai].tipo].add(r.pai);
       }
     }
-    if (!por.imediata.size) return null;
+    if (!por.imediata.size && !por.micro.size) return null;
     const nome = (c: string) => regioes[c]?.nome ?? c;
     const ord = (s: Set<string>) => [...s].sort((a, b) => nome(a).localeCompare(nome(b), 'pt-BR')).map((c) => ({ c, nome: nome(c) }));
-    return { intermediarias: ord(por.intermediaria), imediatas: ord(por.imediata), metropolitanas: ord(por.metropolitana) };
+    return { mesos: ord(por.meso), micros: ord(por.micro), intermediarias: ord(por.intermediaria), imediatas: ord(por.imediata), metropolitanas: ord(por.metropolitana) };
   }, [p.malha, p.regioes, p.abr]);
   // no Brasil: grandes regiões, uma ou várias (ex.: Sul e Sudeste)
   // no exterior: continentes e regiões do mundo, do mesmo jeito
@@ -152,11 +148,7 @@ function Filtros(p: Props) {
       {ANOS_NO_AR.length > 1 ? (
         <div className="campo campo-ano">
           <span className="campo-rotulo" id="rot-ano">Eleição</span>
-          <div className="segmentado anos" role="group" aria-labelledby="rot-ano" ref={rolarAnoAtivo}>
-            {ANOS_NO_AR.map((a) => (
-              <Link key={a} href={p.hrefAno(a)} aria-current={a === p.ano ? 'page' : undefined} scroll={false} prefetch={false}>{a}</Link>
-            ))}
-          </div>
+          <SeletorAno ano={p.ano} anos={ANOS_NO_AR} hrefAno={p.hrefAno} />
         </div>
       ) : null}
 
@@ -223,6 +215,12 @@ function Filtros(p: Props) {
           <label htmlFor={idReg}>Região</label>
           <select id={idReg} className="select" value={p.regiaoSelecionada ?? ''} onChange={(e) => p.aoMudarRegiao(e.target.value || null)}>
             <option value="">Estado inteiro</option>
+            <optgroup label="Mesorregiões (IBGE 1989)">
+              {opcoesRegiao.mesos.map((r) => <option key={r.c} value={r.c}>{r.nome}</option>)}
+            </optgroup>
+            <optgroup label="Microrregiões (IBGE 1989)">
+              {opcoesRegiao.micros.map((r) => <option key={r.c} value={r.c}>{r.nome}</option>)}
+            </optgroup>
             <optgroup label="Regiões intermediárias">
               {opcoesRegiao.intermediarias.map((r) => <option key={r.c} value={r.c}>{r.nome}</option>)}
             </optgroup>
@@ -325,6 +323,7 @@ function Filtros(p: Props) {
         <img src="/autor-96.webp" alt="" width={32} height={32} />
         <span>por <strong>Matheus Sigoli</strong></span>
       </a>
+      <BotaoApoie />
 
       <div className="preferencias">
         <div className="alternador">

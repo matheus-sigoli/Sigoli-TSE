@@ -144,3 +144,4 @@ a.ano-cartao:focus-visible { outline: 2px solid var(--text); outline-offset: 2px
   .placar { grid-template-columns: 1fr; }
   .placar-lado:nth-child(2) { flex-direction: row; justify-content: flex-start; text-align: left; }
 }
+.inicio .apoie-inicio { margin-top: 4px; }

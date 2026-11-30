@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from 'next';
 import { Archivo } from 'next/font/google';
 import './globals.css';
+import Doacao from '@/components/Doacao';
 
 const archivo = Archivo({
   subsets: ['latin'],
@@ -36,7 +37,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <head>
         <script dangerouslySetInnerHTML={{ __html: preferencias }} />
       </head>
-      <body>{children}</body>
+      <body>{children}<Doacao /></body>
     </html>
   );
 }
