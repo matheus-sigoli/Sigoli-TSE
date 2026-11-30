@@ -13,7 +13,9 @@ O projeto é independente e sem anúncios; o autor quer uma forma de receber apo
 - Botão **"Apoie o projeto (PIX)"** fixo na coluna de filtros (no celular, no topo) e na página inicial, que reabre a
   janela.
 - A janela tem o **QR Code** e o **PIX copia e cola** (BR Code estático do Banco Central, padrão EMV com CRC16), **sem
-  valor**: quem doa escolhe no app do banco. Também mostra a chave (celular) e o recebedor, e copia só a chave.
+  valor**: quem doa escolhe no app do banco. Mostra só o recebedor (nome e cidade, que o BR Code exige).
+- A chave é **aleatória** (atualização de 29/11/2026: antes era o celular) e **não aparece escrita** no site: vai só
+  dentro do QR Code e do copia e cola.
 - Chave e recebedor ficam em `scripts/pix.py`, que gera `src/lib/pix.ts` e `public/pix-qr.svg` (QR com a biblioteca
   `segno`). Trocar a chave = editar o script e rodá-lo; o site não depende de serviço externo nem de pacote novo.
 - As capturas automáticas (`.github/capturas`) marcam a janela como vista, salvo `doacao: true` na página.

@@ -2,7 +2,8 @@
 
 /**
  * Doação por PIX (ADR 0022): a janela abre uma vez a cada visita (sessão do navegador) e de novo pelo botão
- * "Apoie o projeto" (evento `sigoli:pix`). QR Code e "copia e cola" gerados por scripts/pix.py, sem valor fixo.
+ * "Apoie o projeto" (evento `sigoli:pix`). QR Code e "copia e cola" gerados por scripts/pix.py, sem valor fixo;
+ * a chave (aleatória) só vai dentro deles, não aparece escrita.
  */
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { PIX } from '@/lib/pix';
@@ -17,12 +18,12 @@ export function BotaoApoie({ className = 'apoie' }: { className?: string }) {
 
 export default function Doacao() {
   const [aberto, setAberto] = useState(false);
-  const [copiado, setCopiado] = useState<'' | 'codigo' | 'chave'>('');
+  const [copiado, setCopiado] = useState(false);
   const caixa = useRef<HTMLDivElement>(null);
   const antes = useRef<HTMLElement | null>(null);
 
   const abrir = useCallback(() => { antes.current = document.activeElement as HTMLElement | null; setAberto(true); }, []);
-  const fechar = useCallback(() => { setAberto(false); setCopiado(''); antes.current?.focus?.(); }, []);
+  const fechar = useCallback(() => { setAberto(false); setCopiado(false); antes.current?.focus?.(); }, []);
 
   useEffect(() => {
     let visto = false;
@@ -44,13 +45,13 @@ export default function Doacao() {
     return () => document.removeEventListener('keydown', tecla);
   }, [aberto, fechar]);
 
-  const copiar = async (o: 'codigo' | 'chave') => {
-    const texto = o === 'codigo' ? PIX.codigo : PIX.chave;
+  const copiar = async () => {
+    const texto = PIX.codigo;
     try { await navigator.clipboard.writeText(texto); } catch {
       const t = document.createElement('textarea'); t.value = texto; document.body.appendChild(t); t.select();
       try { document.execCommand('copy'); } catch { /* nada */ } t.remove();
     }
-    setCopiado(o);
+    setCopiado(true);
   };
 
   if (!aberto) return null;
@@ -71,15 +72,10 @@ export default function Doacao() {
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={PIX.qr} alt="QR Code do PIX para doação" width={168} height={168} />
           <div className="doacao-dados">
-            <span className="doacao-rotulo">Chave PIX (celular)</span>
-            <strong>{PIX.chaveExibida}</strong>
             <span className="doacao-rotulo">Recebedor</span>
             <span>{PIX.nome} · {PIX.cidade}</span>
-            <button type="button" className="doacao-botao" onClick={() => copiar('codigo')}>
-              {copiado === 'codigo' ? 'Copiado!' : 'Copiar PIX copia e cola'}
-            </button>
-            <button type="button" className="link-botao" onClick={() => copiar('chave')}>
-              {copiado === 'chave' ? 'Chave copiada' : 'Copiar só a chave'}
+            <button type="button" className="doacao-botao" onClick={copiar}>
+              {copiado ? 'Copiado!' : 'Copiar PIX copia e cola'}
             </button>
           </div>
         </div>

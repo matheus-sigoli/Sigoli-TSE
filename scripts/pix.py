@@ -8,7 +8,7 @@ Uso: python3 scripts/pix.py
 """
 import json, segno
 
-CHAVE = '9a83b61a-429e-48b2-bf26-35fc7cce0113'  # chave PIX (telefone), pública no site
+CHAVE = '9a83b61a-429e-48b2-bf26-35fc7cce0113'  # chave PIX aleatória (vai dentro do QR e do copia e cola; o site não a mostra)
 NOME = 'MATHEUS SIGOLI'    # até 25 caracteres, sem acento
 CIDADE = 'OSASCO'          # até 15 caracteres, sem acento
 
@@ -41,5 +41,5 @@ svg = open("public/pix-qr.svg", encoding="utf8").read().replace("width=\"", "vie
 open("public/pix-qr.svg", "w", encoding="utf8").write(svg)
 open('src/lib/pix.ts', 'w', encoding='utf8').write(
     '// Gerado por scripts/pix.py (ADR 0022). Não editar à mão.\n'
-    f'export const PIX = {json.dumps({"chave": CHAVE, "chaveExibida": "(chave aleatória)", "nome": "Matheus Sigoli", "cidade": "Osasco", "codigo": codigo, "qr": "/pix-qr.svg"}, ensure_ascii=False, indent=2)} as const;\n')
+    f'export const PIX = {json.dumps({"nome": "Matheus Sigoli", "cidade": "Osasco", "codigo": codigo, "qr": "/pix-qr.svg"}, ensure_ascii=False, indent=2)} as const;\n')
 print(codigo)
