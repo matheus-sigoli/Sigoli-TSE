@@ -1,9 +1,4 @@
 {
-  "inicio-doacao": { "url": "/", "doacao": true },
-  "pb-1978-ano": { "url": "/1978/pb/senador", "cliques": [".seletor-ano-botao"] },
-  "pb-1978-ano@cel": { "url": "/1978/pb/senador", "cliques": [".seletor-ano-botao"] },
-  "pb-1978-meso": "/1978/pb/senador?reg=2502",
-  "pb-2022-micro": "/2022/pb/governador?reg=25008",
-  "sp-2026": "/2026/sp/governador",
-  "doacao@cel": { "url": "/2026/br/presidente", "doacao": true }
+  "doacao": { "url": "/2026/br/presidente", "doacao": true },
+  "doacao@cel": { "url": "/", "doacao": true }
 }
