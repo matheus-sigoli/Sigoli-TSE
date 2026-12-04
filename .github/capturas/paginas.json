@@ -1,4 +1,6 @@
 {
-  "doacao": { "url": "/2026/br/presidente", "doacao": true },
-  "doacao@cel": { "url": "/", "doacao": true }
+  "sp-1947": "/1947/sp/governador",
+  "sp-1947-capital": "/1947/sp/governador?mun=3550308",
+  "sp-1947-parcial": "/1947/sp/governador?mun=3524105",
+  "sp-1947-campinas@cel": "/1947/sp/governador?mun=3509502"
 }

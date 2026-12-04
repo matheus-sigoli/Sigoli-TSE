@@ -16,6 +16,8 @@ interface Props {
   nomeRecorte: string;
   /** bairro, município, zona: linha abaixo do título no nível zonas/locais */
   contexto?: string | null;
+  /** aviso do município selecionado (ex.: resultado parcial) */
+  nota?: string | null;
   nivel: Nivel;
   /** locais de votação da zona ou do bairro selecionado */
   locais?: Local[] | null;
@@ -151,6 +153,7 @@ function Painel(p: Props) {
             tem {arquivo.oficial.municipios} {/zona eleitoral/.test(arquivo.fonte ?? '') ? 'municípios com resultado (por zona eleitoral)' : 'municípios com resultado por município'}.
           </p>
         ) : null}
+        {p.nota ? <p className="subtitulo nota-municipio">{p.nota}</p> : null}
         {cargo.turnos.length > 1 && p.ano >= 1989 ? (
           <div className="segmentado" role="group" aria-label="Turno">
             {([1, 2] as Turno[]).map((n) => (
