@@ -61,7 +61,7 @@ for r in linhas_x[ic + 1:]:
     elif distrito: notas.append((ib, distrito.strip()))
 eleitos = {('governador', '_' + chave('ADEMAR DE BARROS')): 'S'}
 saida = 'data/tre/1947/sp-planilha.csv'
-gravar(saida, linhas, eleitos, 'Planilha "São Paulo 1947" do acervo Sigoli.TSE (jornais O Estado de S. Paulo e Jornal de Notícias, janeiro de 1947)')
+gravar(saida, linhas, eleitos, 'Planilha "São Paulo 1947" do acervo Sigoli.TSE (jornais O Estado de S. Paulo e Jornal de Notícias de janeiro de 1947)')
 with open(saida.replace('.csv', '.notas.csv'), 'w', encoding='utf8', newline='') as f:
     w = csv.writer(f, delimiter=';', lineterminator='\n'); w.writerow(['ibge', 'nota']); w.writerows(notas)
 tot = {k: sum(v for c, t, ib, n, nm, p, v in linhas if nm == CANDS[k][0]) for k in CANDS}
