@@ -6,13 +6,18 @@ Sigoli.TSE — resultado por município de hoje → município da época, para o
 polígono da malha que contém o seu ponto interior (pela malha do IBGE de 1985). Rodar depois de tre.py/oficial.py e
 antes de resumo-br.mjs/pintam.mjs. Uso: python3 scripts/dobrar-malha.py [--ano 1947]
 """
-import argparse, glob, gzip, json, os
+import argparse, collections, glob, gzip, json, os, re
+DISTRITO = re.compile(r'§distrito(?::([^§]*)§)?')  # marca de scripts/extrair/sp-1947.py: §distrito:Nome da época§
 MALHA = {1835: 'BR1872', 1947: 'BR1940', 1960: 'BR1960'}
 a = argparse.ArgumentParser(); a.add_argument('--ano', type=int); a = a.parse_args()
 H = 'data/malhas-historicas'
 CODIGO_UF = {'11': 'ro', '12': 'ac', '13': 'am', '14': 'rr', '15': 'pa', '16': 'ap', '17': 'to', '21': 'ma', '22': 'pi', '23': 'ce',
              '24': 'rn', '25': 'pb', '26': 'pe', '27': 'al', '28': 'se', '29': 'ba', '31': 'mg', '32': 'es', '33': 'rj', '35': 'sp',
              '41': 'pr', '42': 'sc', '43': 'rs', '50': 'ms', '51': 'mt', '52': 'go', '53': 'df'}
+
+_HOJE = {m['ibge']: m['nome'] for m in json.load(open('public/data/2026/municipios.json', encoding='utf8'))}
+def nome_hoje(k):  # SÃO JOSÉ DOS CAMPOS → São José dos Campos
+    return ' '.join(w.lower() if w.lower() in ('de', 'da', 'do', 'dos', 'das', 'e', "d'oeste") else w.capitalize() for w in _HOJE.get(k, k).split())
 
 def aneis(geom):
     c = geom['coordinates']
@@ -51,7 +56,7 @@ for ano, m in MALHA.items():
         if not fora or not alvo: continue
         # (pela UF do código: o arquivo pode ser o da UF da época, ex.: Macapá no Pará em 1835)
         hoje = {str(f['id']): aneis(f['geometry']) for u in {uf} | {CODIGO_UF.get(k[:2], uf) for k in fora} for f in feats('BR1985', u)}
-        movidos = []
+        movidos = []; so_distrito = collections.defaultdict(list)  # polígono da época sem voto próprio: só o de distritos
         for k in fora:
             if k not in hoje: print(f'  ⚠ {arq}: {k} sem polígono de 1985'); continue
             pt = ponto(hoje[k])
@@ -60,10 +65,26 @@ for ano, m in MALHA.items():
                 perto = lambda f: min((p[0] - pt[0]) ** 2 + (p[1] - pt[1]) ** 2 for r in aneis(f['geometry']) for p in r[::5])
                 dest = str(min(alvo, key=perto)['id'])
                 print(f'  ⚠ {arq}: {k} fora da malha {m}, vai para o polígono mais perto ({dest})')
+            distrito = DISTRITO.match(d.get('notas', {}).get(k, ''))  # a fonte deu o voto do distrito (sp-1947.py)
+            if distrito and (dest not in d['mun'] or dest in so_distrito): so_distrito[dest].append((k, distrito.group(1)))
             a1, b1 = d['mun'].pop(k), d['mun'].setdefault(dest, {'t': [0] * 6, 'c': [0] * len(d['cands'])})
             b1['t'] = [(x or 0) + (y or 0) for x, y in zip(b1['t'], a1['t'])]
             b1['c'] = [x + y for x, y in zip(b1['c'] + [0] * (len(a1['c']) - len(b1['c'])), a1['c'] + [0] * (len(b1['c']) - len(a1['c'])))]
+            if k in d.get('notas', {}):  # o aviso do distrito vai junto, no município da época
+                n = DISTRITO.sub('', d['notas'].pop(k)).strip()
+                if n: d['notas'][dest] = f"{d['notas'][dest]} {n}" if dest in d['notas'] and n not in d['notas'][dest] else n
             movidos.append(f'{k}→{dest}')
+        # aviso no painel: o município da época não está na fonte, só os seus distritos (ex.: São Paulo em 1947, só Osasco)
+        for dest, ks in so_distrito.items():
+            nomes = ', '.join(nome_hoje(k) if not ant or ant == nome_hoje(k) else f'{ant} (hoje {nome_hoje(k)})' for k, ant in ks)
+            aviso = f"Só {'o distrito' if len(ks) == 1 else 'os distritos'} de {nomes}: o resto do município não está na fonte."
+            notas = d.setdefault('notas', {})
+            notas[dest] = f"{aviso} {notas[dest]}" if dest in notas and aviso not in notas[dest] else aviso
+        for k in list(d.get('notas', {})):  # marca de distrito que ficou no próprio polígono: sai
+            n = DISTRITO.sub('', d['notas'][k]).strip()
+            if n: d['notas'][k] = n
+            else: d['notas'].pop(k)
+        if 'notas' in d and not d['notas']: d.pop('notas')
         if d.get('oficial'): d['oficial']['municipios'] = len(d['mun'])
         json.dump(d, open(arq, 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
         print(f'{arq}: {len(movidos)} município(s) de hoje somados no da época · ' + ' '.join(movidos))

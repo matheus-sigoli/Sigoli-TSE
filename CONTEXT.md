@@ -54,6 +54,7 @@ com dados oficiais do TSE. Referência de produto: electomaps.com.br.
 | 0020 | Escolha da eleição: um botão e um painel com os anos por período |
 | 0021 | Meso e microrregiões (IBGE 1989) no filtro de região, também nos anos antigos pela sede |
 | 0022 | Doação por PIX: janela uma vez por visita, botão "Apoie o projeto", QR Code sem valor |
+| 0023 | Avisos por município: resultado parcial, "só o distrito de…" (`notas` no arquivo do resultado) |
 
 ## Glossário
 
@@ -114,6 +115,9 @@ da malha), usados como filtro de região.
 **Mesorregião / microrregião** — Divisão regional do IBGE de 1989/1990 (substituída em 2017 pelas regiões
 intermediárias e imediatas). A meso agrupa micros; a micro agrupa municípios. Também no filtro de região (ADR 0021).
 Nos anos antigos, o município da época entra na região da sua sede.
+
+**Aviso do município (nota)** — Texto do arquivo de resultado (`notas`) mostrado no painel ao abrir um município:
+resultado parcial da fonte, ou só o voto de um distrito (ADR 0023).
 
 **Período (era)** — Agrupamento dos anos no seletor de eleição (ADR 0020): Nova República (1985–), Ditadura Militar
 (1964–1984), República Populista (1945–1963), República Velha (1889–1930) e Império (até 1888).
