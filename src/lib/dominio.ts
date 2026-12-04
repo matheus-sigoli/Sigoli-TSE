@@ -164,6 +164,8 @@ export interface ArquivoResultado {
   /** eleições antigas: município sem resultado neste cargo que votou junto com outro (mesma zona) → de quem é o resultado
    *  (scripts/juntos.py; o "z" da malha vale para todos os cargos do ano, este só para o cargo do arquivo) */
   juntos?: Record<string, string>;
+  /** aviso de um município (ex.: "Resultado parcial (Jornal de Notícias, 23/01/1947).", data/tre/{ano}/{uf}.notas.csv) */
+  notas?: Record<string, string>;
   resumo?: undefined;
 }
 

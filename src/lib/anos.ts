@@ -168,7 +168,7 @@ export const ELEICOES: Eleicao[] = [
     ano: 1947, titulo: 'Eleições 1947', datas: '19 de janeiro',
     cargos: 'Governador (por enquanto AL, BA, MG, PE, PR, RS, SC e SP; MG, PE e SC por zona eleitoral, RS por junta apuradora, AL por grupo de municípios) e Senador (PE, por zona eleitoral); Paraíba: Governador, Vice-Governador, Senador (TRE-PB, por município)', disponivel: true, rota: '/1947/mg/governador', semLocais: true, semZonas: true,
     soCargos: ['governador', 'vice-governador', 'senador'],
-    fonte: 'TRE-MG, TRE-PE e TRE-SC (por zona eleitoral), TRE-BA, Diário Oficial de Alagoas e acervo Sigoli.TSE (por município), NUPERGS/UFRGS (RS, por junta apuradora)',
+    fonte: 'TRE-MG, TRE-PE e TRE-SC (por zona eleitoral), TRE-BA, Diário Oficial de Alagoas e acervo Sigoli.TSE (por município; SP: jornais O Estado de S. Paulo e Jornal de Notícias), NUPERGS/UFRGS (RS, por junta apuradora)',
   },
   {
     ano: 1945, titulo: 'Eleição Presidencial de 1945', datas: '2 de dezembro',

@@ -698,6 +698,7 @@ export default function Explorador({ ano, abr, cargo: cargoSlug }: { ano: number
         turno={turno}
         nomeRecorte={nomeRecorte}
         contexto={contexto}
+        nota={mun && !multi && resultado.dados && !resultado.dados.resumo ? (resultado.dados as { notas?: Record<string, string> }).notas?.[mun] ?? null : null}
         nivel={nivelArquivo === 'municipios' ? 'municipios' : nivel}
         locais={locaisDaUnidade}
         aoAbrirCidade={cidadeSelecionada && comZonas ? () => abrirCidade(cidadeSelecionada) : undefined}

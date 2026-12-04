@@ -6,6 +6,7 @@ Formato de data/tre/{ano}/{uf}.csv (;), um voto por linha, gerado pelos extrator
   cargo;turno;ibge;numero;nome;partido;votos;eleito
   numero '#brancos', '#nulos', '#comparecimento', '#abstencao', '#eleitorado' = totais do município;
   eleito 'S' = eleito (ou '2' = foi ao 2º turno). data/tre/{ano}/{uf}.fonte.txt = de onde veio (aparece no site).
+  data/tre/{ano}/{uf}.notas.csv (opcional; ibge;nota) = aviso de um município no painel (ex.: resultado parcial).
 Cargos majoritários (governador, senador, presidente) e proporcionais (deputado-federal, deputado-estadual: o total
 do partido é a soma dos seus candidatos, porque esses arquivos não trazem o voto de legenda).
 Tem prioridade sobre o acervo de planilhas (scripts/historico.py): rodar depois dele.
@@ -13,7 +14,7 @@ Tem prioridade sobre o acervo de planilhas (scripts/historico.py): rodar depois 
 Saída: public/data/{ano}/{cargo}/{turno}/{uf}.json. Depois: node scripts/resumo-br.mjs e node scripts/pintam.mjs.
 Uso: python3 scripts/tre.py [--ano 1990] [--uf ms]
 """
-import argparse, collections, csv, glob, json, os
+import argparse, collections, csv, glob, json, os, re
 
 VAGAS_GOV = {'governador': 1, 'vice-governador': 1, 'presidente': 1, 'vice-presidente': 1, 'regente': 1}
 PROP = {'deputado-federal', 'deputado-estadual'}
@@ -21,7 +22,7 @@ TOT = {'#eleitorado': 0, '#comparecimento': 1, '#abstencao': 2, '#brancos': 4, '
 
 a = argparse.ArgumentParser(); a.add_argument('--ano', type=int); a.add_argument('--uf'); a = a.parse_args()
 lista = [m for m in json.load(open('public/data/2026/municipios.json', encoding='utf8')) if m['uf'] != 'zz']
-for arq in sorted(f for f in glob.glob('data/tre/[0-9]*/*.csv') if not f.endswith('.nomes.csv')):
+for arq in sorted(f for f in glob.glob('data/tre/[0-9]*/*.csv') if not f.endswith(('.nomes.csv', '.notas.csv'))):
     ano, uf = int(arq.split('/')[2]), os.path.basename(arq)[:2]  # {uf}.csv ou {uf}-{origem}.csv
     if (a.ano and ano != a.ano) or (a.uf and uf != a.uf): continue
     fonte = open(arq[:-4] + '.fonte.txt', encoding='utf8').read().strip() if os.path.exists(arq[:-4] + '.fonte.txt') else ''
@@ -79,6 +80,12 @@ for arq in sorted(f for f in glob.glob('data/tre/[0-9]*/*.csv') if not f.endswit
         vagas = len(eleitos) if prop else (2 if cargo == 'senador' and len(eleitos) == 2 else 1)
         saida = {'v': 1, 'cargo': cargo, 'turno': turno, 'abr': uf, 'tipo': 'prop' if prop else 'maj', 'vagas': vagas or 1,
                  'atualizado': '', 'fonte': fonte, **({'votosPorEleitor': 2} if dois else {}), **({'semLegenda': True} if prop and not any(r['numero'] == '#legenda' for r in rs) else {}), 'cands': cands, 'partidos': partidos, 'total': {'t': tt, 'c': tc, 'p': tp}, 'mun': mun}
+        # data/tre/{ano}/{uf}.notas.csv (;): ibge;nota — aviso do município no painel (ex.: resultado parcial; ADR 0023)
+        if os.path.exists(arq[:-4] + '.notas.csv'):
+            notas = {r['ibge']: r['nota'] for r in csv.DictReader(open(arq[:-4] + '.notas.csv', encoding='utf8'), delimiter=';') if r['ibge'] in mun}
+            # "§distrito" só serve ao scripts/dobrar-malha.py: nos anos sem malha da época, sai
+            if ano not in (1835, 1947, 1960): notas = {k: re.sub(r'§distrito(:[^§]*§)?', '', v).strip() for k, v in notas.items() if re.sub(r'§distrito(:[^§]*§)?', '', v).strip()}
+            if notas: saida['notas'] = notas
         base = f'public/data/{ano}'
         os.makedirs(f'{base}/{cargo}/{turno}', exist_ok=True)
         json.dump(saida, open(f'{base}/{cargo}/{turno}/{uf}.json', 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
