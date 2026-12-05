@@ -442,6 +442,9 @@ export default function Explorador({ ano, abr, cargo: cargoSlug }: { ano: number
     for (const id of ids) {
       if (recorteMunicipios && !recorteMunicipios.has(id)) continue;
       if (coresMapa?.get(id) === SEM_ELEICAO) continue; // sem eleição no estado: não falta nada
+      // não são municípios (as lagoas dos Patos e Mirim, o território de Fernando de Noronha, sem voto próprio) ou ainda não
+      // existiam (Boa Esperança do Norte, MT, primeira eleição em 2024)
+      if (id === '4300001' || id === '4300002' || id === 'fn' || (id === '5101837' && ano < 2024)) continue;
       total++;
       const w = venc.get(juntoDe.get(id) ?? id);
       if (!w) { semDado++; continue; }
