@@ -520,7 +520,7 @@ button, a, select, input { touch-action: manipulation; -webkit-tap-highlight-col
 }
 .nota-municipio { margin-top: 6px; padding: 6px 10px; border-left: 3px solid #e5a50a; background: var(--surface-2); color: var(--text); border-radius: 0 var(--r-1) var(--r-1) 0; }
 /* contador de vitórias e aviso de mapa parcial (ADR 0024) */
-.linha-meta.linha-vitorias { color: var(--text); font-weight: 600; }
+.linha-meta.linha-vitorias { color: var(--text); font-weight: 600; white-space: normal; overflow: visible; text-overflow: clip; }
 .aviso-parcial { margin: 10px 20px 0; padding: 8px 12px; border-left: 3px solid #e5a50a; background: var(--surface-2); border-radius: 0 var(--r-1) var(--r-1) 0; font-size: var(--fs-2); line-height: 1.45; color: var(--text); }
 /* menu de baixar o mapa (SVG ou PNG) */
 .mapa-baixar {
