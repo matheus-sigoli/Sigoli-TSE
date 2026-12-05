@@ -11,6 +11,13 @@ import { BORDA_MUNICIPIO, SEM_DADOS } from '@/lib/cores';
 import type { Malha } from '@/lib/dados';
 import { caixa, caminho, criarProjecao, type Caixa } from '@/lib/projecao';
 
+/** bordas (px na tela e no arquivo): entre municípios (e zonas, bairros, locais) e nas divisas (entre estados) */
+const TRACO_MUNICIPIO = 0.5;
+const TRACO_DIVISA = 1;
+/** largura do SVG baixado; o PNG sai com o dobro */
+const LARGURA_ARQUIVO = 1600;
+const ESCALA_PNG = 2;
+
 interface Props {
   /** muda quando a malha muda (abrangência/nível) */
   chave: string;
@@ -287,19 +294,30 @@ function Mapa({ chave, malha, fundo = null, pontos = null, cores, selecionado, s
   // só a região: as divisas (ex.: entre estados) ficam recortadas no contorno dela
   const dRegiao = useMemo(() => (recortar ? areas.filter((a) => destaque!.has(a.id)).map((a) => a.d).join('') : ''), [areas, destaque, recortar]);
 
-  // ---- SVG para baixar: o que está no mapa (região sozinha, se for o caso), enquadrado, sem o contorno de seleção
-  const baixarSvg = useCallback(() => {
+  // ---- SVG para baixar: o que está no mapa (região sozinha, se for o caso), enquadrado, sem o contorno de seleção.
+  // Em SVG ou PNG (o PNG é o mesmo SVG desenhado num canvas, com o dobro da largura)
+  const [menuBaixar, setMenuBaixar] = useState(false);
+  useEffect(() => {
+    if (!menuBaixar) return;
+    const fechar = (e: Event) => {
+      if (e instanceof KeyboardEvent ? e.key === 'Escape' : !(e.target as Element).closest?.('.mapa-baixar, .mapa-zoom')) setMenuBaixar(false);
+    };
+    document.addEventListener('pointerdown', fechar); document.addEventListener('keydown', fechar);
+    return () => { document.removeEventListener('pointerdown', fechar); document.removeEventListener('keydown', fechar); };
+  }, [menuBaixar]);
+  const montarSvg = useCallback((): { svg: string; w: number; h: number } | null => {
     const visiveis = recortar ? areas.filter((a) => destaque!.has(a.id)) : areas;
     const c = caixaDe(recortar ? destaque : null);
     if (!c || !visiveis.length) return;
     const w = c[2] - c[0], h = c[3] - c[1];
     const folga = Math.max(w, h) * 0.02;
     const larg = Math.max(w, h);
-    // bordas proporcionais ao tamanho do desenho (no site elas crescem com o zoom)
-    const tracoArea = larg * (areas.length > 2000 ? 0.00025 : 0.0007);
+    // bordas como no site: 0,5 px entre municípios e 1 px nas divisas (estados), na largura do arquivo (1600 px)
+    const px = larg / LARGURA_ARQUIVO;
+    const tracoArea = TRACO_MUNICIPIO * px;
     const esc = (t: string) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
     const partes: string[] = [];
-    partes.push(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="${(c[0] - folga).toFixed(2)} ${(c[1] - folga).toFixed(2)} ${(w + 2 * folga).toFixed(2)} ${(h + 2 * folga).toFixed(2)}" width="${Math.round(1600 * (w + 2 * folga) / larg)}" height="${Math.round(1600 * (h + 2 * folga) / larg)}">`);
+    partes.push(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="${(c[0] - folga).toFixed(2)} ${(c[1] - folga).toFixed(2)} ${(w + 2 * folga).toFixed(2)} ${(h + 2 * folga).toFixed(2)}" width="${Math.round(LARGURA_ARQUIVO * (w + 2 * folga) / larg)}" height="${Math.round(LARGURA_ARQUIVO * (h + 2 * folga) / larg)}">`);
     partes.push(`<title>${esc(nomeArquivo)}</title>`);
     if (recortar) partes.push(`<defs><clipPath id="regiao"><path d="${dRegiao}"/></clipPath></defs>`);
     if (fundoD && !recortar) partes.push(`<path d="${fundoD}" fill="${SEM_DADOS}" stroke="${semContornoFundo ? 'none' : BORDA_MUNICIPIO}" stroke-width="${tracoArea}"/>`);
@@ -309,10 +327,10 @@ function Mapa({ chave, malha, fundo = null, pontos = null, cores, selecionado, s
       partes.push(`<path id="a${esc(a.id)}" d="${a.d}" fill="${cores?.get(a.id) ?? SEM_DADOS}"${op}/>`);
     }
     partes.push('</g>');
-    if (linhas) partes.push(`<path d="${linhas}" fill="none" stroke="${BORDA_MUNICIPIO}" stroke-width="${(tracoArea * 3).toFixed(4)}" stroke-linejoin="round"${recortar ? ' clip-path="url(#regiao)"' : ''}/>`);
+    if (linhas) partes.push(`<path d="${linhas}" fill="none" stroke="${BORDA_MUNICIPIO}" stroke-width="${(TRACO_DIVISA * px).toFixed(4)}" stroke-linejoin="round"${recortar ? ' clip-path="url(#regiao)"' : ''}/>`);
     if (circulos.length) {
       const k = kBase.current || 1;
-      partes.push(`<g stroke="${BORDA_MUNICIPIO}" stroke-width="${(tracoArea * 0.6).toFixed(4)}" fill-opacity="0.88">`);
+      partes.push(`<g stroke="${BORDA_MUNICIPIO}" stroke-width="${tracoArea.toFixed(4)}" fill-opacity="0.88">`);
       for (const p of circulos) {
         if (recortar && !destaque!.has(p.id)) continue;
         partes.push(`<circle cx="${p.cx.toFixed(2)}" cy="${p.cy.toFixed(2)}" r="${(Math.max(2.5, Math.min(24, 0.045 * Math.sqrt(p.e))) / k).toFixed(3)}" fill="${cores?.get(p.id) ?? SEM_DADOS}"/>`);
@@ -320,19 +338,43 @@ function Mapa({ chave, malha, fundo = null, pontos = null, cores, selecionado, s
       partes.push('</g>');
     }
     partes.push('</svg>');
-    const url = URL.createObjectURL(new Blob([partes.join('\n')], { type: 'image/svg+xml' }));
+    return { svg: partes.join('\n'), w: Math.round(LARGURA_ARQUIVO * (w + 2 * folga) / larg), h: Math.round(LARGURA_ARQUIVO * (h + 2 * folga) / larg) };
+  }, [areas, linhas, circulos, cores, destaque, recortar, dRegiao, caixaDe, fundoD, semContornoFundo, nomeArquivo]);
+
+  const salvar = (blob: Blob, ext: string) => {
+    const url = URL.createObjectURL(blob);
     const link = document.createElement('a');
     link.href = url;
-    link.download = `${nomeArquivo}.svg`;
+    link.download = `${nomeArquivo}.${ext}`;
     document.body.appendChild(link);
     link.click();
     link.remove();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
-  }, [areas, linhas, circulos, cores, destaque, recortar, dRegiao, caixaDe, fundoD, semContornoFundo, nomeArquivo]);
+  };
+  const baixar = useCallback((formato: 'svg' | 'png') => {
+    setMenuBaixar(false);
+    const m = montarSvg();
+    if (!m) return;
+    const blobSvg = new Blob([m.svg], { type: 'image/svg+xml' });
+    if (formato === 'svg') { salvar(blobSvg, 'svg'); return; }
+    const url = URL.createObjectURL(blobSvg);
+    const img = new Image();
+    img.onload = () => {
+      const canvas = document.createElement('canvas');
+      canvas.width = m.w * ESCALA_PNG; canvas.height = m.h * ESCALA_PNG;
+      const ctx = canvas.getContext('2d');
+      if (!ctx) { URL.revokeObjectURL(url); return; }
+      ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+      URL.revokeObjectURL(url);
+      canvas.toBlob((b) => { if (b) salvar(b, 'png'); }, 'image/png');
+    };
+    img.onerror = () => URL.revokeObjectURL(url);
+    img.src = url;
+  }, [montarSvg]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  // largura das bordas cresce devagar com o zoom
+  // bordas fixas na tela (vector-effect: non-scaling-stroke): 0,5 px entre municípios, 1 px nas divisas
   const z = vista.k / (kBase.current || 1);
-  const traco = Math.min(1.4, (areas.length > 2000 ? 0.12 : 0.35) * Math.sqrt(z));
+  const traco = TRACO_MUNICIPIO;
   // área do círculo ∝ eleitorado; pequeno na cidade inteira, cresce com o zoom para separar os vizinhos
   const raioPx = (e: number) => Math.max(2.5, Math.min(24, 0.045 * Math.sqrt(e) * Math.min(4, Math.sqrt(z))));
 
@@ -367,9 +409,9 @@ function Mapa({ chave, malha, fundo = null, pontos = null, cores, selecionado, s
           <g className="mapa-areas" fillRule="evenodd" stroke={BORDA_MUNICIPIO} strokeWidth={traco} strokeOpacity={areas.length > 2000 ? 0.75 : 0.95}>
             {camadaAreas}
           </g>
-          {linhas ? <path className="mapa-linhas" d={linhas} stroke={BORDA_MUNICIPIO} strokeWidth={Math.min(3, 1.1 * Math.sqrt(z))} clipPath={recortar ? 'url(#mapa-regiao)' : undefined} /> : null}
+          {linhas ? <path className="mapa-linhas" d={linhas} stroke={BORDA_MUNICIPIO} strokeWidth={TRACO_DIVISA} clipPath={recortar ? 'url(#mapa-regiao)' : undefined} /> : null}
           {circulos.length ? (
-            <g className="mapa-pontos" stroke={BORDA_MUNICIPIO} strokeWidth={1}>
+            <g className="mapa-pontos" stroke={BORDA_MUNICIPIO} strokeWidth={TRACO_MUNICIPIO}>
               {circulos.filter((c) => !recortar || destaque!.has(c.id)).map((c) => (
                 <circle
                   key={c.id}
@@ -402,10 +444,16 @@ function Mapa({ chave, malha, fundo = null, pontos = null, cores, selecionado, s
             <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden><path d="M4 1v11h11M1 4h11v11" fill="none" stroke="currentColor" strokeWidth="1.6" /></svg>
           </button>
         ) : null}
-        <button type="button" aria-label="Baixar o mapa em SVG" title="Baixar o mapa em SVG" onClick={baixarSvg}>
+        <button type="button" aria-label="Baixar o mapa" title="Baixar o mapa (SVG ou PNG)" aria-haspopup="menu" aria-expanded={menuBaixar} onClick={() => setMenuBaixar((v) => !v)}>
           <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M2.5 13.5h11" fill="none" stroke="currentColor" strokeWidth="1.6" /></svg>
         </button>
       </div>
+      {menuBaixar ? (
+        <div className="mapa-baixar" role="menu" aria-label="Baixar o mapa">
+          <button type="button" role="menuitem" onClick={() => baixar('svg')}><strong>SVG</strong><span>vetor, para editar</span></button>
+          <button type="button" role="menuitem" onClick={() => baixar('png')}><strong>PNG</strong><span>imagem, {LARGURA_ARQUIVO * ESCALA_PNG} px</span></button>
+        </div>
+      ) : null}
 
       {dica ? (
         <div className="dica-mapa" style={{ left: dica.x, top: dica.y }} role="status">

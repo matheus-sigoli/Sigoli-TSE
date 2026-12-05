@@ -522,3 +522,15 @@ button, a, select, input { touch-action: manipulation; -webkit-tap-highlight-col
 /* contador de vitórias e aviso de mapa parcial (ADR 0024) */
 .linha-meta.linha-vitorias { color: var(--text); font-weight: 600; }
 .aviso-parcial { margin: 10px 20px 0; padding: 8px 12px; border-left: 3px solid #e5a50a; background: var(--surface-2); border-radius: 0 var(--r-1) var(--r-1) 0; font-size: var(--fs-2); line-height: 1.45; color: var(--text); }
+/* menu de baixar o mapa (SVG ou PNG) */
+.mapa-baixar {
+  position: absolute; right: 54px; bottom: 28px; z-index: 5; display: grid; min-width: 168px;
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-1); box-shadow: var(--shadow); overflow: hidden;
+}
+.mapa-baixar button {
+  display: grid; gap: 1px; text-align: left; padding: 8px 12px; border: 0; background: transparent; color: var(--text); font: inherit; cursor: pointer;
+}
+.mapa-baixar button + button { border-top: 1px solid var(--line); }
+.mapa-baixar button:hover { background: var(--surface-2); }
+.mapa-baixar strong { font-size: var(--fs-3); }
+.mapa-baixar span { font-size: var(--fs-1); color: var(--muted); }
