@@ -1,5 +1,5 @@
 {
   "br-2022": "/2022/br/presidente",
   "sp-2022": "/2022/sp/governador",
-  "menu-baixar": { "url": "/2022/sp/governador", "cliques": [".mapa-zoom button[aria-haspopup='menu']"] }
+  "menu-baixar-svg-png": { "url": "/2022/sp/governador", "cliques": [".mapa-zoom button[aria-haspopup='menu']"] }
 }

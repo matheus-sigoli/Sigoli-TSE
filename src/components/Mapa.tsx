@@ -308,7 +308,7 @@ function Mapa({ chave, malha, fundo = null, pontos = null, cores, selecionado, s
   const montarSvg = useCallback((): { svg: string; w: number; h: number } | null => {
     const visiveis = recortar ? areas.filter((a) => destaque!.has(a.id)) : areas;
     const c = caixaDe(recortar ? destaque : null);
-    if (!c || !visiveis.length) return;
+    if (!c || !visiveis.length) return null;
     const w = c[2] - c[0], h = c[3] - c[1];
     const folga = Math.max(w, h) * 0.02;
     const larg = Math.max(w, h);
