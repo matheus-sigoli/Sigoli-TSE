@@ -1,0 +1,49 @@
+[
+  {
+    "nome": "br-2022-pres",
+    "url": "/2022/br/presidente",
+    "ms": 2487,
+    "erros": [],
+    "painel": "Presidente\nGovernador\nSenador\nDep. Federal\nDep. Estadual\nBrasil\n\nPresidente, 1º turno. Totalização final do TSE\n\n1º turno\n2º turno\nComparecimento\n79,1%\nAbstenção\n20,9%\nBrancos\n1,6%\nNulos\n2,8%\n\nClique num nome para ver onde ele teve mais votos.\n\n13\nLula (PT)2º turno\nPT / 13\nVice: Geraldo Alckmin (PSB)\nVencedor em 3.376 municípios\nColigação Coligação Brasil da Esperança: Federação Brasil da Esperança - FE BRASIL (PT / PC do B / PV) / SOLIDARIEDADE / Federação PSOL REDE (PSOL / REDE) / PSB / AGIR / AVANTE / PROS\n48,43%\n57.259.504 votos\n22\nJair Bolsonaro (PL)2º turno\nPL / 22\nVice: Braga Netto (PL)\nVencedor em 2.190 municípios + Brasília\nColigação Pelo Bem do Brasil: PP / REPUBLICANOS / PL\n43,20%\n51.072.345 votos\n15\nSimone Tebet (MDB)\nMDB / 15\nVice: Mara Gabrilli (PSDB)\nColigação Coligação Brasil Para Todos: MDB / Federação PSDB Cidadania (PSDB / CIDADANIA) / PODE\n4,16%\n4.915.423 votos\n12\nCiro Gomes (PDT)\nPDT / 12\nVice: Ana Paula Matos (PDT)\n3,04%\n3.599.287 votos\n44\nSoraya Thronicke (UNIÃO)\nUNIÃO / 44\nVice: Marcos Cintra (UNIÃO)\n0,51%\n600.955 votos\n30\nFelipe D Avila (NOVO)\nNOVO / 30\nVice: Tiago Mitraud (NOVO)\n0,47%\n559.708 votos\n14\nPadre Kelmon (PTB)\nPTB / 14\nVice: Pastor Gamonal (PTB) ",
+    "filtros": "Sigoli\n.TSE\n\nEleições 2022, município por município\n\nEleição\n2022\nNova República\n▾\nOnde\nBrasil\nAcre\nAlagoas\nAmapá\nAmazonas\nBahia\nCeará\nDistrito Federal\nEspírito Santo\nGoiás\nMaranhão\nMato Grosso\nMato Grosso do Sul\nMinas Gerais\nPará\nParaíba\nParaná\nPernambuco\nPiauí\nRio de Janeiro\nRio Grande do Norte\nRio Grande do Sul\nRondônia\nRoraima\nSanta Catarina\nSão Paulo\nSergipe\nTocantins\nExterior\nVer por\nMunicípios\nEstados\n\nEm Estados, o mapa mostra o resultado de cada estado inteiro.\n\nRegiões do país\nNorte\nNordeste\nCentro-Oeste\nSudeste\nSul\n\nEscolha uma ou mais (ex.: Sul e Sudeste) para somar só elas.\n\nBuscar município\nVencedor no município\nLula (PT)\nJair Bolsonaro (PL)\nSimone Tebet (MDB)\nCiro Gomes (PDT)\n10%\n50%\n100%\n\nTom mais escuro: vitória mais folgada.\n\npor Matheus Sigoli\n♥\nApoie o projeto (PIX)\nTem",
+    "creditos": "Malha: IBGE 2025 · Resultados: TSE",
+    "areas": 5575,
+    "circulos": 0
+  },
+  {
+    "nome": "br-1955-uf",
+    "url": "/1955/br/presidente?det=uf",
+    "ms": 2335,
+    "erros": [],
+    "painel": "Presidente\nVice-Presidente\nGovernador\nVice-Governador\nBrasil\n\nPresidente. Por município: Acervo Sigoli.TSE\n\nVotantes\n9.192.186\nBrancos\n1,8%\nNulos\n3,4%\n\nClique num nome para ver onde ele teve mais votos.\n\nJK\nJuscelino Kubitschek (PSD)Eleito\nPSD\nVencedor em 16 estados\n35,76%\n3.117.710 votos\nJT\nJuarez Távora (UDN)\nUDN\nVencedor em 4 estados\n30,24%\n2.636.257 votos\nAB\nAdemar de Barros (PSP)\nPSP\nVencedor em 5 estados\n25,68%\n2.239.006 votos\nPS\nPlínio Salgado (PRP)\nPRP\n8,31%\n724.352 votos\nFonte: Acervo Sigoli.TSE, banco de dados da eleição de 1955 para Presidente e Vice-Presidente (por município). Malha municipal: IBGE, malha municipal histórica de 1955 (municípios da época). Percentuais de candidatos sobre votos válidos.",
+    "filtros": "Sigoli\n.TSE\n\nEleições 1955, município por município\n\nEleição\n1955\nRepública Populista\n▾\nOnde\nBrasil\nAcre\nAlagoas\nAmapá\nAmazonas\nBahia\nCeará\nDistrito Federal\nEspírito Santo\nGoiás\nMaranhão\nMato Grosso\nMato Grosso do Sul\nMinas Gerais\nPará\nParaíba\nParaná\nPernambuco\nPiauí\nRio de Janeiro\nRio Grande do Norte\nRio Grande do Sul\nRondônia\nRoraima\nSanta Catarina\nSão Paulo\nSergipe\nTocantins\nExterior\nVer por\nMunicípios\nEstados\n\nCada estado tem a cor de quem venceu nele; clique num estado para ver o resultado dele. Bom para os anos em que nem todo município tem resultado.\n\nRegiões do país\nNorte\nNordeste\nCentro-Oeste\nSudeste\nSul\n\nEscolha uma ou mais (ex.: Sul e Sudeste) para somar só elas.\n\nBuscar município\nVencedor no município\nJuscelino Kubitschek (PSD)\nJuarez Távora (UDN)\nAdemar de Barros (PSP)\nPlínio ",
+    "creditos": "Malha: limites estaduais da época (acervo Sigoli.TSE) · Resultados: Acervo Sigoli.TSE, banco de dados da eleição de 1955 para Presidente e Vice-Presidente (por município) · Mapa por estado (resultado de cada estado inteiro)",
+    "areas": 28,
+    "circulos": 0
+  },
+  {
+    "nome": "rj-1958-gov",
+    "url": "/1958/rj/governador",
+    "ms": 2276,
+    "erros": [
+      "404 http://localhost:3000/data/1958/governador/1/rj.json",
+      "error: Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "painel": "Governador\nVice-Governador\nSenador\nDep. Federal\nDep. Estadual\nBrasil\nRio de Janeiro\n\nGovernador. Votos válidos, por município: acervo Sigoli.TSE\n\nAinda não há resultados publicados para este recorte.\n\nOs dados são gerados a partir dos arquivos oficiais do TSE. Escolha outro estado ou cargo.\n\nFonte: acervo de planilhas de Matheus Sigoli (votos válidos por município). Malha municipal: IBGE, malha municipal histórica de 1960 (municípios da época). Percentuais de candidatos sobre votos válidos.",
+    "filtros": "Sigoli\n.TSE\n\nEleições 1958, município por município\n\nEleição\n1958\nRepública Populista\n▾\nOnde\nBrasil\nAcre\nAlagoas\nAmapá\nAmazonas\nBahia\nCeará\nDistrito Federal\nEspírito Santo\nGoiás\nMaranhão\nMato Grosso\nMato Grosso do Sul\nMinas Gerais\nPará\nParaíba\nParaná\nPernambuco\nPiauí\nRio de Janeiro\nRio Grande do Norte\nRio Grande do Sul\nRondônia\nRoraima\nSanta Catarina\nSão Paulo\nSergipe\nTocantins\nRegião\nEstado inteiro\nBaixadas\nCentro Fluminense\nMetropolitana do Rio de Janeiro\nNoroeste Fluminense\nNorte Fluminense\nSul Fluminense\nBacia de São João\nBaía da Ilha Grande\nBarra do Piraí\nCampos dos Goytacazes\nCantagalo-Cordeiro\nItaguaí\nItaperuna\nLagos\nMacacu-Caceribu\nMacaé\nNova Friburgo\nRio de Janeiro\nSanta Maria Madalena\nSanto Antônio de Pádua\nSerrana\nTrês Rios\nVale do Paraíba Fluminense\nVassouras\nCampos dos Goytaca",
+    "creditos": "Malha: IBGE (histórica, municípios da época) · Resultados: TRE-RS, TRE-BA, TRE-CE, TRE-PE e acervo Sigoli.TSE (por município)",
+    "areas": 64,
+    "circulos": 0
+  },
+  {
+    "nome": "sp-2022-gov@cel",
+    "url": "/2022/sp/governador",
+    "ms": 2450,
+    "erros": [],
+    "painel": "Presidente\nGovernador\nSenador\nDep. Federal\nDep. Estadual\nBrasil\nSão Paulo\n\nGovernador, 1º turno. Totalização final do TSE\n\n1º turno\n2º turno\nComparecimento\n78,4%\nAbstenção\n21,6%\nBrancos\n6,1%\nNulos\n7,9%\n10\nTarcísio (REPUBLICANOS)2º turno\nREPUBLICANOS / 10\nVice: Felicio Ramuth (PSD)\nVencedor em 500 municípios\nColigação São Paulo Pode Mais: REPUBLICANOS / PL / PSD / PTB / PSC / PMN\n42,32%\n9.881.995 votos\n13\nFernando Haddad (PT)2º turno\nPT / 13\nVice: Lucia França (PSB)\nVencedor em 90 municípios + Capital\nColigação Juntos Por São Paulo: Federação Brasil da Esperança - FE BRASIL (PT / PC do B / PV) / PSB / Federação PSOL REDE (PSOL / REDE) / AGIR\n35,70%\n8.337.139 votos\n45\nRodrigo Garcia (PSDB)\nPSDB / 45\nVice: Geninho Zuliani (UNIÃO)\nVencedor em 52 municípios\nColigação São Paulo Pra Frente: Federação PSDB Cidadania (PSDB / CIDADANIA) / AVANTE / MDB / PATRIOTA / UNIÃO / PODE / PP / SOLIDARIEDADE\n18,40%\n4.296.293 votos\n30\nVinicius Poit (NOVO)\nNOVO / 30\nVice: Doris Alves (NOVO)\n1,67%\n388.974 votos\n12\nElvis Cezar (PDT)\nPDT / 12\nVice: Gleides Sodré (PDT)\nVencedor em 2 municípios\n1,21%\n281.712 votos\n80\nCarol Vigliar (UP)\nUP / 80\nVice: Rafaela Carvalho (UP) · Vice: Elô Alves (UP)\n0,38%\n88.767 vo",
+    "filtros": "Sigoli\n.TSE\nEleição\n2022\nNova República\n▾\nOnde\nBrasil\nAcre\nAlagoas\nAmapá\nAmazonas\nBahia\nCeará\nDistrito Federal\nEspírito Santo\nGoiás\nMaranhão\nMato Grosso\nMato Grosso do Sul\nMinas Gerais\nPará\nParaíba\nParaná\nPernambuco\nPiauí\nRio de Janeiro\nRio Grande do Norte\nRio Grande do Sul\nRondônia\nRoraima\nSanta Catarina\nSão Paulo\nSergipe\nTocantins\nVer por\nMunicípios\nZonas\nRegião\nEstado inteiro\nAraçatuba\nAraraquara\nAssis\nBauru\nCampinas\nItapetininga\nLitoral Sul Paulista\nMacro Metropolitana Paulista\nMarília\nMetropolitana de São Paulo\nPiracicaba\nPresidente Prudente\nRibeirão Preto\nSão José do Rio Preto\nVale do Paraíba Paulista\nAdamantina\nAmparo\nAndradina\nAraçatuba\nAraraquara\nAssis\nAuriflama\nAvaré\nBananal\nBarretos\nBatatais\nBauru\nBirigui\nBotucatu\nBragança Paulista\nCampinas\nCampos do Jordão\nCapão Bonito\nCaraguat",
+    "creditos": "Malha: IBGE 2025 · Resultados: TSE",
+    "areas": 647,
+    "circulos": 0
+  }
+]
