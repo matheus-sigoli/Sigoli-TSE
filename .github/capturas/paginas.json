@@ -1,6 +1,5 @@
 {
-  "br-2022-pres": "/2022/br/presidente",
-  "br-1955-uf": "/1955/br/presidente?det=uf",
-  "rj-1958-gov": "/1958/rj/governador",
-  "sp-2022-gov@cel": "/2022/sp/governador"
+  "br-2022": "/2022/br/presidente",
+  "sp-2022": "/2022/sp/governador",
+  "menu-baixar-svg-png": { "url": "/2022/sp/governador", "cliques": [".mapa-zoom button[aria-haspopup='menu']"] }
 }
