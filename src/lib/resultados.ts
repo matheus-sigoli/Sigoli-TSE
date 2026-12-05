@@ -65,6 +65,8 @@ export interface Visao {
   partidosResumo?: string[];
   /** eleição municipal (Brasil): prefeitos ou vereadores eleitos por partido */
   bancadas?: [string, number][];
+  /** quem venceu cada unidade da tela com voto (chave da linha: c:i ou p:i; 'empate'), para o contador de vitórias (ADR 0024) */
+  vencedores?: Map<string, string>;
 }
 
 const zero = (): Totais => [0, 0, 0, 0, 0, 0];
@@ -191,6 +193,24 @@ function visaoCompleta(
     return corDaFaixa(prop ? coresP[idx] : coresC[idx], max / v);
   };
 
+  // vencedor de cada unidade, sem olhar o foco (majoritário: candidato; proporcional: partido). Na eleição municipal do
+  // estado inteiro cada cidade tem a sua disputa: sem contador
+  const vencedores = new Map<string, string>();
+  if (!porCidade && recorte.abr !== 'exterior') {
+    for (const k of chavesTela) {
+      const r = arq.mun[k];
+      if (!r?.t[3]) continue;
+      const lista = prop ? r.p : r.c;
+      if (!lista) continue;
+      let idx = -1, max = 0, empate = false;
+      for (let i = 0; i < lista.length; i++) {
+        if (!prop && arq.cands[i]?.anulado) continue;
+        if (lista[i] > max) { max = lista[i]; idx = i; empate = false; } else if (lista[i] === max && max > 0) empate = true;
+      }
+      if (idx >= 0) vencedores.set(k, empate ? 'empate' : `${prop ? 'p' : 'c'}:${idx}`);
+    }
+  }
+
   if (recorte.abr === 'exterior' && municipios) {
     // agrega cidades por país (código ISO numérico da malha mundial)
     const porPais = new Map<string, (typeof arq.mun)[string]>();
@@ -217,6 +237,7 @@ function visaoCompleta(
     partidos,
     cores,
     legenda: lideres.map((l) => ({ rotulo: prop || l.nome === l.partido ? l.partido : `${l.nome} (${l.partido})`, faixas: l.faixas })),
+    vencedores,
   };
 }
 

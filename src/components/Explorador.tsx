@@ -19,6 +19,7 @@ import {
 } from '@/lib/dados';
 import { agruparLocais, calcularVisao, CODIGO_UF, ufDoIbge, type Foco } from '@/lib/resultados';
 import { definirAnoCores, definirCoresEscolhidas, SEM_ELEICAO } from '@/lib/cores';
+import { capitalDoEstado, capitalDoPais } from '@/lib/capitais';
 import { ELEICOES, fonteDoAno, soEstados, temCargo, temLocais, temZonas } from '@/lib/anos';
 import Filtros from './Filtros';
 import Painel from './Painel';
@@ -420,6 +421,43 @@ export default function Explorador({ ano, abr, cargo: cargoSlug }: { ano: number
     }
     return n;
   }, [visao?.cores, juntoDe, semEleicao, malha.dados, porEstado, ano]);
+  // ---- contador de vitórias (ADR 0024): em quantas unidades do mapa cada concorrente venceu, contando como o mapa pinta
+  // (quem votou junto conta com o resultado da sede). A capital (do estado; no Brasil, a do país) vem à parte. Unidade sem
+  // resultado deixa o mapa parcial: o painel avisa que a contagem pode mudar.
+  const vitorias = useMemo(() => {
+    const venc = visao?.vencedores;
+    if (!venc || !malha.dados || (mun && !multi) || abr === 'exterior' || resultado.dados?.resumo) return null;
+    const ids = new Set<string>();
+    for (const f of malha.dados.municipios.features) {
+      if (f.geometry?.type !== 'Polygon' && f.geometry?.type !== 'MultiPolygon') continue;
+      ids.add(String((f.properties as { id?: string } | null)?.id ?? f.id));
+    }
+    // locais de votação sem área (círculos) também são unidades
+    if (nivel === 'locais' || nivel === 'bairros') for (const k of venc.keys()) ids.add(k);
+    if (!ids.size) return null;
+    const capital = nivel !== 'municipios' || cid || porEstado ? null
+      : abr === 'br' ? capitalDoPais(ano) : (() => { const c = capitalDoEstado(abr, ano); return c ? { ibge: c, nome: 'Capital' } : null; })();
+    const porLinha = new Map<string, { n: number; capital: boolean }>();
+    let semDado = 0, total = 0;
+    for (const id of ids) {
+      if (recorteMunicipios && !recorteMunicipios.has(id)) continue;
+      if (coresMapa?.get(id) === SEM_ELEICAO) continue; // sem eleição no estado: não falta nada
+      // não são municípios (as lagoas dos Patos e Mirim, o território de Fernando de Noronha, sem voto próprio) ou ainda não
+      // existiam (Boa Esperança do Norte, MT, primeira eleição em 2024)
+      if (id === '4300001' || id === '4300002' || id === 'fn' || (id === '5101837' && ano < 2024)) continue;
+      total++;
+      const w = venc.get(juntoDe.get(id) ?? id);
+      if (!w) { semDado++; continue; }
+      if (w === 'empate') continue;
+      const acc = porLinha.get(w) ?? { n: 0, capital: false };
+      if (capital && id === capital.ibge) acc.capital = true; else acc.n++;
+      porLinha.set(w, acc);
+    }
+    if (!porLinha.size) return null;
+    const unidade = porEstado ? ['estado', 'estados'] : nivel === 'zonas' ? ['zona', 'zonas'] : nivel === 'bairros' ? ['bairro', 'bairros']
+      : nivel === 'locais' ? ['local de votação', 'locais de votação'] : ['município', 'municípios'];
+    return { porLinha, unidade: unidade as [string, string], capital: capital?.nome ?? null, semDado, total };
+  }, [visao?.vencedores, malha.dados, mun, multi, abr, resultado.dados, nivel, cid, porEstado, ano, recorteMunicipios, coresMapa, juntoDe]);
   const nomeMunicipio = (id: string) => {
     const m = indiceMunicipios.porIbge.get(id);
     const f = m ? null : malha.dados?.municipios.features.find((x) => String(x.id) === id);
@@ -705,6 +743,7 @@ export default function Explorador({ ano, abr, cargo: cargoSlug }: { ano: number
         aoEscolherLocal={cid && nivel !== 'locais' ? (id) => atualizarBusca({ nivel: 'locais', mun: id }) : undefined}
         trilha={trilha}
         visao={visao}
+        vitorias={vitorias}
         arquivo={resultado.dados}
         foco={foco}
         ausente={ausente}
