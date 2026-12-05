@@ -1,0 +1,29 @@
+# Gera (ou atualiza) o package-lock.json: trava as versões de todas as dependências, inclusive as indiretas, para os
+# builds (Cloudflare e os outros workflows) instalarem sempre as mesmas, e não a mais nova de cada pacote.
+# Roda quando este arquivo muda ou à mão (Actions → Travar dependências). Depois de mudar o package.json, rode à mão.
+name: Travar dependências
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/lockfile.yml
+permissions:
+  contents: write
+jobs:
+  lock:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --package-lock-only --no-audit --no-fund --ignore-scripts
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Gravar
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add package-lock.json
+          git diff --cached --quiet && exit 0
+          git commit -m "package-lock.json: versões travadas (gerado pelo GitHub Actions)"
+          git push
