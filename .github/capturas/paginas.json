@@ -1,6 +1,9 @@
 {
-  "sp-1947": "/1947/sp/governador",
-  "sp-1947-capital": "/1947/sp/governador?mun=3550308",
-  "sp-1947-parcial": "/1947/sp/governador?mun=3524105",
-  "sp-1947-campinas@cel": "/1947/sp/governador?mun=3509502"
+  "br-2022-pres": "/2022/br/presidente",
+  "sp-2022-gov": "/2022/sp/governador",
+  "mg-1950-gov": "/1950/mg/governador",
+  "sp-1947-parcial": "/1947/sp/governador",
+  "pb-2022-dep-partidos": "/2022/pb/deputado-federal",
+  "sp-cidade-locais": "/2022/sp/presidente?cid=3550308&nivel=locais",
+  "br-1955-uf": "/1955/br/presidente?det=uf"
 }

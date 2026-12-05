@@ -55,6 +55,7 @@ com dados oficiais do TSE. Referência de produto: electomaps.com.br.
 | 0021 | Meso e microrregiões (IBGE 1989) no filtro de região, também nos anos antigos pela sede |
 | 0022 | Doação por PIX: janela uma vez por visita, botão "Apoie o projeto", QR Code sem valor |
 | 0023 | Avisos por município: resultado parcial, "só o distrito de…" (`notas` no arquivo do resultado) |
+| 0024 | Contador de vitórias: "Vencedor em N municípios + Capital", aviso de mapa parcial |
 
 ## Glossário
 
@@ -115,6 +116,10 @@ da malha), usados como filtro de região.
 **Mesorregião / microrregião** — Divisão regional do IBGE de 1989/1990 (substituída em 2017 pelas regiões
 intermediárias e imediatas). A meso agrupa micros; a micro agrupa municípios. Também no filtro de região (ADR 0021).
 Nos anos antigos, o município da época entra na região da sua sede.
+
+**Contador de vitórias** — "Vencedor em N municípios + Capital" em cada linha da lista: unidades do mapa que o
+concorrente venceu, com a capital da época à parte (no Brasil, a capital do país). Mapa com unidade sem resultado =
+parcial, com aviso (ADR 0024).
 
 **Aviso do município (nota)** — Texto do arquivo de resultado (`notas`) mostrado no painel ao abrir um município:
 resultado parcial da fonte, ou só o voto de um distrito (ADR 0023).

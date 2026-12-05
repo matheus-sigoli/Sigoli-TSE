@@ -27,6 +27,8 @@ interface Props {
   aoEscolherLocal?: (id: string) => void;
   trilha: { rotulo: string; acao: () => void; href?: string }[];
   visao: Visao | null;
+  /** contador de vitórias por linha (ADR 0024); semDado > 0: mapa parcial */
+  vitorias?: Vitorias | null;
   arquivo: Arquivo | null;
   foco: Foco;
   ausente: boolean;
@@ -43,6 +45,25 @@ interface Props {
 }
 
 const POR_PAGINA = 40;
+export interface Vitorias {
+  porLinha: Map<string, { n: number; capital: boolean }>;
+  /** singular e plural: município(s), zona(s), bairro(s), local(is) de votação, estado(s) */
+  unidade: [string, string];
+  /** "Capital" no estado, o nome da capital do país no Brasil, null fora dos municípios */
+  capital: string | null;
+  semDado: number;
+  total: number;
+}
+
+/** "Vencedor em 38 municípios + Capital" */
+export function textoVitorias(v: Vitorias, chave: string): string | null {
+  const x = v.porLinha.get(chave);
+  if (!x || (!x.n && !x.capital)) return null;
+  const cap = x.capital ? (v.capital === 'Capital' ? 'Capital' : v.capital) : null;
+  if (!x.n) return v.capital === 'Capital' ? 'Vencedor na Capital' : `Vencedor em ${cap}`;
+  return `Vencedor em ${votos(x.n)} ${x.n === 1 ? v.unidade[0] : v.unidade[1]}${cap ? ` + ${cap}` : ''}`;
+}
+
 const UNIDADE: Record<Nivel, string> = { municipios: 'município', zonas: 'zona', bairros: 'bairro', locais: 'local de votação' };
 
 function Painel(p: Props) {
@@ -218,7 +239,14 @@ function Painel(p: Props) {
           <p className="dica">
             {focoChave ? `Mapa mostrando o % deste concorrente em cada ${UNIDADE[p.nivel]}. Clique de novo para voltar.` : 'Clique num nome para ver onde ele teve mais votos.'}
           </p>
+          {p.vitorias?.semDado ? (
+            <p className="aviso-parcial" role="note">
+              <strong>Votação localizada parcial:</strong> {votos(p.vitorias.semDado)} de {votos(p.vitorias.total)} {p.vitorias.unidade[1]} do mapa
+              ainda sem resultado. A contagem de vitórias pode mudar com mais informações.
+            </p>
+          ) : null}
           <Lista
+            vitorias={p.vitorias}
             semLegenda={!!(arquivo && !arquivo.resumo && arquivo.semLegenda)}
             linhas={(prop && abaAtiva === 'partidos' ? visao.partidos : visao.candidatos).slice(0, limite)}
             focoChave={focoChave}
@@ -292,8 +320,9 @@ const iniciais = (l: Linha) => {
   return ((p[0]?.[0] ?? '') + (p.length > 1 ? p[p.length - 1][0] : '')).toUpperCase();
 };
 
-const Lista = memo(function Lista({ linhas, focoChave, aoFocar, mostrarSelos, semLegenda, aoTrocarCor, rotuloEleito = 'Eleito' }: {
+const Lista = memo(function Lista({ linhas, focoChave, aoFocar, mostrarSelos, semLegenda, aoTrocarCor, rotuloEleito = 'Eleito', vitorias }: {
   linhas: Linha[];
+  vitorias?: Vitorias | null;
   rotuloEleito?: string;
   /** abre o seletor de cor do partido da linha */
   aoTrocarCor?: (l: Linha) => void;
@@ -334,6 +363,7 @@ const Lista = memo(function Lista({ linhas, focoChave, aoFocar, mostrarSelos, se
                     {l.vices.map((v) => `${ROTULO_VICE[v.tipo] ?? 'Vice'}: ${titulo(v.nome)}${v.partido ? ` (${v.partido})` : ''}`).join(' · ')}
                   </span>
                 ) : null}
+                {vitorias && textoVitorias(vitorias, l.chave) ? <span className="linha-meta linha-vitorias">{textoVitorias(vitorias, l.chave)}</span> : null}
                 {l.coligacao ? (
                   <span className="linha-meta linha-col" title={l.composicao}>
                     Coligação {titulo(l.coligacao)}{l.composicao ? `: ${l.composicao}` : ''}
