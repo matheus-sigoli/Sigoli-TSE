@@ -57,6 +57,7 @@ com dados oficiais do TSE. Referência de produto: electomaps.com.br.
 | 0023 | Avisos por município: resultado parcial, "só o distrito de…" (`notas` no arquivo do resultado) |
 | 0024 | Contador de vitórias: "Vencedor em N municípios + Capital", aviso de mapa parcial |
 | 0025 | Locais de votação do estado inteiro; zonas do estado presas a uma cidade (zonas-cidade) |
+| 0026 | Exportar os resultados da tela (CSV) e planilha base de consulta por município |
 
 ## Glossário
 

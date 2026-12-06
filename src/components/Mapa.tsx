@@ -41,6 +41,8 @@ interface Props {
   descrever: (id: string) => { titulo: string; linha: string } | null;
   /** nome do arquivo SVG baixado (sem a extensão) */
   nomeArquivo?: string;
+  /** baixar os resultados da tela numa planilha (CSV, ADR 0026) */
+  aoExportar?: () => void;
 }
 
 interface Vista { k: number; x: number; y: number }
@@ -59,7 +61,7 @@ const margens = () =>
 const reduzirMovimento = () =>
   typeof window !== 'undefined' && window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
 
-function Mapa({ chave, malha, fundo = null, pontos = null, cores, selecionado, selecionados, destaque, mundo, semContornoFundo = false, aoSelecionar, aoAbrir, descrever, nomeArquivo = 'sigoli-mapa' }: Props) {
+function Mapa({ chave, malha, fundo = null, pontos = null, cores, selecionado, selecionados, destaque, mundo, semContornoFundo = false, aoSelecionar, aoAbrir, descrever, nomeArquivo = 'sigoli-mapa', aoExportar }: Props) {
   const raiz = useRef<HTMLDivElement>(null);
   const svg = useRef<SVGSVGElement>(null);
   const [tam, setTam] = useState({ w: 0, h: 0 });
@@ -444,7 +446,7 @@ function Mapa({ chave, malha, fundo = null, pontos = null, cores, selecionado, s
             <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden><path d="M4 1v11h11M1 4h11v11" fill="none" stroke="currentColor" strokeWidth="1.6" /></svg>
           </button>
         ) : null}
-        <button type="button" aria-label="Baixar o mapa" title="Baixar o mapa (SVG ou PNG)" aria-haspopup="menu" aria-expanded={menuBaixar} onClick={() => setMenuBaixar((v) => !v)}>
+        <button type="button" aria-label="Baixar o mapa" title="Baixar o mapa (SVG ou PNG) ou os resultados (planilha)" aria-haspopup="menu" aria-expanded={menuBaixar} onClick={() => setMenuBaixar((v) => !v)}>
           <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M2.5 13.5h11" fill="none" stroke="currentColor" strokeWidth="1.6" /></svg>
         </button>
       </div>
@@ -452,6 +454,9 @@ function Mapa({ chave, malha, fundo = null, pontos = null, cores, selecionado, s
         <div className="mapa-baixar" role="menu" aria-label="Baixar o mapa">
           <button type="button" role="menuitem" onClick={() => baixar('svg')}><strong>SVG</strong><span>vetor, para editar</span></button>
           <button type="button" role="menuitem" onClick={() => baixar('png')}><strong>PNG</strong><span>imagem, {LARGURA_ARQUIVO * ESCALA_PNG} px</span></button>
+          {aoExportar ? (
+            <button type="button" role="menuitem" onClick={() => { setMenuBaixar(false); aoExportar(); }}><strong>Planilha (CSV)</strong><span>resultados por unidade e candidato</span></button>
+          ) : null}
         </div>
       ) : null}
 
