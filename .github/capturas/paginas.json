@@ -1,6 +1,3 @@
 {
-  "sp-1958-gov": "/1958/sp/governador",
-  "rs-1958-gov": "/1958/rs/governador",
-  "pb-1958-sen": "/1958/pb/senador",
-  "menu-planilha": { "url": "/2022/ce/presidente", "cliques": [".mapa-zoom button[aria-haspopup='menu']"] }
+  "ce-locais-traco": "/2022/ce/presidente?nivel=locais&reg=rm01401"
 }
