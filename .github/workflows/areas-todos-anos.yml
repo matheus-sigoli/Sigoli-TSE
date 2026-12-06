@@ -1,0 +1,32 @@
+# Refaz a correspondência das áreas dos locais (Atlas, malha atualizada do app; ADR 0027) com os locais de cada ano
+# (scripts/areas-ano.mjs). Roda quando este arquivo muda ou à mão.
+name: Áreas dos locais, todos os anos
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/areas-todos-anos.yml
+permissions:
+  contents: write
+concurrency:
+  group: areas-todos-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  areas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --no-audit --no-fund --ignore-scripts
+      - run: for a in 2002 2006 2010 2014 2018 2022 2024; do node scripts/areas-ano.mjs --ano $a | tail -2; done
+      - name: Gravar
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A public/geo/*/locais-areas
+          if git diff --cached --quiet; then echo "Nada mudou."; exit 0; fi
+          git commit -m "Áreas dos locais de cada ano com a malha atualizada (gerado pelo GitHub Actions)"
+          git push
