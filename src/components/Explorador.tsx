@@ -20,6 +20,7 @@ import {
 import { agruparLocais, calcularVisao, CODIGO_UF, ufDoIbge, type Foco } from '@/lib/resultados';
 import { definirAnoCores, definirCoresEscolhidas, SEM_ELEICAO } from '@/lib/cores';
 import { capitalDoEstado, capitalDoPais } from '@/lib/capitais';
+import { montarCsv } from '@/lib/exportar';
 import { ELEICOES, fonteDoAno, soEstados, temCargo, temLocais, temZonas } from '@/lib/anos';
 import Filtros from './Filtros';
 import Painel from './Painel';
@@ -466,6 +467,31 @@ export default function Explorador({ ano, abr, cargo: cargoSlug }: { ano: number
       : nivel === 'locais' ? ['local de votação', 'locais de votação'] : ['município', 'municípios'];
     return { porLinha, unidade: unidade as [string, string], capital: capital?.nome ?? null, semDado, total };
   }, [visao?.vencedores, malha.dados, mun, multi, abr, resultado.dados, nivel, cid, porEstado, ano, recorteMunicipios, coresMapa, juntoDe]);
+  // ---- exportar os resultados da tela numa planilha (CSV, ADR 0026): as unidades do recorte (cidade aberta, região,
+  // seleção somada) ou todas as do arquivo; uma linha por unidade e concorrente
+  const exportar = useCallback(() => {
+    const arq = resultado.dados;
+    if (!arq || arq.resumo) return;
+    const base = multi ? new Set(selecao) : cid ? unidadesDaCidade : regiaoLocais ? new Set((locaisRegiao ?? []).map((l) => l.id)) : reg ? recorteMunicipios : null;
+    const ids = Object.keys(arq.mun).filter((k) => !base || base.has(k)).sort();
+    const unidades = ids.map((id) => {
+      if (porEstado) return { id, nome: nomeEstado(id), uf: id };
+      if (nivel === 'municipios') {
+        const m = indiceMunicipios.porIbge.get(id);
+        return { id, nome: m ? titulo(m.nome) : nomeMunicipio(id), uf: m?.uf ?? abr };
+      }
+      return { id, nome: nomeUnidade(id), uf: abr };
+    });
+    const tipoUnidade = porEstado ? 'Estado' : { municipios: 'Município', zonas: 'Zona', bairros: 'Bairro', locais: 'Local de votação' }[nivel];
+    const csv = montarCsv(arq, { ano, cargo: cargo.nome, turno, tipoUnidade, unidades });
+    const url = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8' }));
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `sigoli-${ano}-${cargoSlug}${turno === 2 ? '-2turno' : ''}-${cid ?? abr}${porEstado ? '-estados' : ''}${nivel !== 'municipios' ? `-${nivel}` : ''}${reg ? `-${reg.replace(/,/g, '-')}` : ''}-resultados.csv`;
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [resultado.dados, multi, selecao, cid, unidadesDaCidade, regiaoLocais, locaisRegiao, reg, recorteMunicipios, porEstado, nivel, indiceMunicipios, abr, ano, cargo, turno, cargoSlug, zonasPorCidade]);
   const nomeMunicipio = (id: string) => {
     const m = indiceMunicipios.porIbge.get(id);
     const f = m ? null : malha.dados?.municipios.features.find((x) => String(x.id) === id);
@@ -723,6 +749,7 @@ export default function Explorador({ ano, abr, cargo: cargoSlug }: { ano: number
             aoAbrir={aoAbrir}
             nomeArquivo={`sigoli-${ano}-${cargoSlug}${turno === 2 ? '-2turno' : ''}-${cid ?? abr}${porEstado ? '-estados' : ''}${nivel !== 'municipios' ? `-${nivel}` : ''}${reg ? `-${reg.replace(/,/g, '-')}` : ''}`}
             descrever={descreverFeicao}
+            aoExportar={resultado.dados && !resultado.dados.resumo ? exportar : undefined}
           />
         ) : null}
         {carregando ? <Carregando texto={`Carregando ${cargo.nome.toLowerCase()}, ${cid ? nomeCidade(cid) : nomeAbrangencia(abr)}…`} /> : null}

@@ -62,7 +62,7 @@ for arq in sorted(glob.glob('data/tre/fontes/pb-she/*.json')):
             if r[0] in ('Votos brancos', 'Votos nulos') and not so_mun: oficial.append((cargo, turno, 'pb', TOTAIS[r[0]], '', num(r[2]), '', FONTE))
         for mun, rows in (x.get('mun') or {}).items():
             ib = achar(mun)
-            if ib == '2500700' and ano < 1960: ib = '2513307'  # Antenor Navarro: na malha antiga, o código é o de Santa Helena
+            if ib == '2500700' and ano < 1958: ib = '2513307'  # Antenor Navarro: na malha antiga, o código é o de Santa Helena
             if not ib: continue
             tt = {r[0]: num(r[2]) for r in rows}
             ruim = tt.get('Eleitorado', 0) and tt.get('Total apurado', 0) > tt['Eleitorado']

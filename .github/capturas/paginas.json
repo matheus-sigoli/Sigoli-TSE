@@ -1,7 +1,6 @@
 {
-  "ce-locais-estado": "/2022/ce/presidente?nivel=locais",
-  "ce-zonas": "/2022/ce/presidente?nivel=zonas",
-  "ce-zonas-rm": "/2022/ce/presidente?nivel=zonas&reg=rm01401",
-  "ce-zona-fortaleza": "/2022/ce/presidente?nivel=zonas&mun=2304400-1",
-  "ce-locais-rm@cel": "/2022/ce/presidente?nivel=locais&reg=rm01401"
+  "sp-1958-gov": "/1958/sp/governador",
+  "rs-1958-gov": "/1958/rs/governador",
+  "pb-1958-sen": "/1958/pb/senador",
+  "menu-planilha": { "url": "/2022/ce/presidente", "cliques": [".mapa-zoom button[aria-haspopup='menu']"] }
 }
