@@ -67,7 +67,7 @@ export default function Explorador({ ano, abr, cargo: cargoSlug }: { ano: number
   // ano sem zonas: só municípios, sem visão da cidade (1994: zonas só no Presidente, nas 17 UFs da votação por seção)
   const comZonas = temZonas(ano, cargoSlug, abr);
   const cid = abr !== 'br' && abr !== 'exterior' && comZonas ? params.get('cid') ?? cidadeUnica : null;
-  const nivelUrl = lerNivel(params.get('nivel'), abr, !!cid, !!reg && !cid && comZonas);
+  const nivelUrl = lerNivel(params.get('nivel'), abr, !!cid, !cid && comZonas);
   // ano sem locais (1998): a cidade abre por zonas (sem locais, sem bairros)
   // eleição municipal: no estado só há municípios (zonas, bairros e locais ficam na visão da cidade, arquivo da cidade)
   const nivel: Nivel = !comZonas || (cargo.municipal && !cid) ? 'municipios' : (nivelUrl === 'locais' || nivelUrl === 'bairros') && !temLocais(ano) ? (cid ? 'zonas' : 'municipios') : nivelUrl;
