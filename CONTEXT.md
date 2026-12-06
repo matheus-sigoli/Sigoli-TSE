@@ -56,6 +56,7 @@ com dados oficiais do TSE. Referência de produto: electomaps.com.br.
 | 0022 | Doação por PIX: janela uma vez por visita, botão "Apoie o projeto", QR Code sem valor |
 | 0023 | Avisos por município: resultado parcial, "só o distrito de…" (`notas` no arquivo do resultado) |
 | 0024 | Contador de vitórias: "Vencedor em N municípios + Capital", aviso de mapa parcial |
+| 0025 | Locais de votação do estado inteiro; zonas do estado presas a uma cidade (zonas-cidade) |
 
 ## Glossário
 
