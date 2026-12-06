@@ -43,6 +43,8 @@ interface Props {
   nomeArquivo?: string;
   /** baixar os resultados da tela numa planilha (CSV, ADR 0026) */
   aoExportar?: () => void;
+  /** borda entre as áreas, em px (padrão 0,5; locais do estado ou da região: 0,2, com as cidades a 1 px) */
+  tracoArea?: number;
 }
 
 interface Vista { k: number; x: number; y: number }
@@ -61,7 +63,7 @@ const margens = () =>
 const reduzirMovimento = () =>
   typeof window !== 'undefined' && window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
 
-function Mapa({ chave, malha, fundo = null, pontos = null, cores, selecionado, selecionados, destaque, mundo, semContornoFundo = false, aoSelecionar, aoAbrir, descrever, nomeArquivo = 'sigoli-mapa', aoExportar }: Props) {
+function Mapa({ chave, malha, fundo = null, pontos = null, cores, selecionado, selecionados, destaque, mundo, semContornoFundo = false, aoSelecionar, aoAbrir, descrever, nomeArquivo = 'sigoli-mapa', aoExportar, tracoArea: tracoAreaPx = TRACO_MUNICIPIO }: Props) {
   const raiz = useRef<HTMLDivElement>(null);
   const svg = useRef<SVGSVGElement>(null);
   const [tam, setTam] = useState({ w: 0, h: 0 });
@@ -316,7 +318,7 @@ function Mapa({ chave, malha, fundo = null, pontos = null, cores, selecionado, s
     const larg = Math.max(w, h);
     // bordas como no site: 0,5 px entre municípios e 1 px nas divisas (estados), na largura do arquivo (1600 px)
     const px = larg / LARGURA_ARQUIVO;
-    const tracoArea = TRACO_MUNICIPIO * px;
+    const tracoArea = tracoAreaPx * px;
     const esc = (t: string) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
     const partes: string[] = [];
     partes.push(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="${(c[0] - folga).toFixed(2)} ${(c[1] - folga).toFixed(2)} ${(w + 2 * folga).toFixed(2)} ${(h + 2 * folga).toFixed(2)}" width="${Math.round(LARGURA_ARQUIVO * (w + 2 * folga) / larg)}" height="${Math.round(LARGURA_ARQUIVO * (h + 2 * folga) / larg)}">`);
@@ -341,7 +343,7 @@ function Mapa({ chave, malha, fundo = null, pontos = null, cores, selecionado, s
     }
     partes.push('</svg>');
     return { svg: partes.join('\n'), w: Math.round(LARGURA_ARQUIVO * (w + 2 * folga) / larg), h: Math.round(LARGURA_ARQUIVO * (h + 2 * folga) / larg) };
-  }, [areas, linhas, circulos, cores, destaque, recortar, dRegiao, caixaDe, fundoD, semContornoFundo, nomeArquivo]);
+  }, [areas, linhas, circulos, cores, destaque, recortar, dRegiao, caixaDe, fundoD, semContornoFundo, nomeArquivo, tracoAreaPx]);
 
   const salvar = (blob: Blob, ext: string) => {
     const url = URL.createObjectURL(blob);
@@ -376,7 +378,7 @@ function Mapa({ chave, malha, fundo = null, pontos = null, cores, selecionado, s
 
   // bordas fixas na tela (vector-effect: non-scaling-stroke): 0,5 px entre municípios, 1 px nas divisas
   const z = vista.k / (kBase.current || 1);
-  const traco = TRACO_MUNICIPIO;
+  const traco = tracoAreaPx;
   // área do círculo ∝ eleitorado; pequeno na cidade inteira, cresce com o zoom para separar os vizinhos
   const raioPx = (e: number) => Math.max(2.5, Math.min(24, 0.045 * Math.sqrt(e) * Math.min(4, Math.sqrt(z))));
 
@@ -413,7 +415,7 @@ function Mapa({ chave, malha, fundo = null, pontos = null, cores, selecionado, s
           </g>
           {linhas ? <path className="mapa-linhas" d={linhas} stroke={BORDA_MUNICIPIO} strokeWidth={TRACO_DIVISA} clipPath={recortar ? 'url(#mapa-regiao)' : undefined} /> : null}
           {circulos.length ? (
-            <g className="mapa-pontos" stroke={BORDA_MUNICIPIO} strokeWidth={TRACO_MUNICIPIO}>
+            <g className="mapa-pontos" stroke={BORDA_MUNICIPIO} strokeWidth={tracoAreaPx}>
               {circulos.filter((c) => !recortar || destaque!.has(c.id)).map((c) => (
                 <circle
                   key={c.id}
