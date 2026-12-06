@@ -134,7 +134,8 @@ function Filtros(p: Props) {
   };
   const comRegiao = !!p.regiaoSelecionada && !p.cidade && temLocais(p.ano) && !p.cargo.municipal;
   // eleição municipal: no estado só municípios; zonas, bairros e locais na visão da cidade
-  const niveis = p.cidade ? NIVEIS_CIDADE.filter((x) => x.n === 'zonas' || temLocais(p.ano)) : p.cargo.municipal ? [] : comRegiao ? NIVEIS_REGIAO : NIVEIS_ESTADO;
+  // estado (com ou sem região): Municípios | Zonas | Locais nos anos com locais de votação (ADR 0025)
+  const niveis = p.cidade ? NIVEIS_CIDADE.filter((x) => x.n === 'zonas' || temLocais(p.ano)) : p.cargo.municipal ? [] : temLocais(p.ano) ? NIVEIS_REGIAO : NIVEIS_ESTADO;
 
   return (
     <aside className="filtros" aria-label="Filtros">
@@ -202,6 +203,8 @@ function Filtros(p: Props) {
           <p className="marca-sub dica-nivel" style={{ marginTop: 6 }}>
             {p.cidade ? DICA_CIDADE[p.nivel]
               : comRegiao && p.nivel === 'locais' ? 'Todos os locais de votação da região num mapa só. Clique num local para ver o resultado dele.'
+              : p.nivel === 'locais' ? 'Todos os locais de votação do estado num mapa só (pode demorar um pouco para carregar). Escolha uma região para ver só a dela.'
+              : p.nivel === 'zonas' ? 'Cada zona conta numa cidade só: a cidade com uma zona aparece inteira; a com várias, dividida por zona. Escolha uma região (ex.: a metropolitana) para ver só a dela.'
               : comRegiao ? 'Em Locais, a região inteira aparece por local de votação. Dois cliques num município abrem só ele.'
               : p.cargo.municipal ? `Cada município tem a cor do partido ${p.cargo.slug === 'prefeito' ? 'do candidato a prefeito mais votado' : 'mais votado para vereador'}. Dois cliques abrem a cidade, com zonas, bairros e locais de votação.`
               : 'Dois cliques num município abrem as zonas, os bairros e os locais de votação dele.'}
@@ -210,7 +213,7 @@ function Filtros(p: Props) {
         </div>
       ) : null}
 
-      {opcoesRegiao && (p.nivel === 'municipios' || p.nivel === 'locais') && !p.cidade ? (
+      {opcoesRegiao && (p.nivel === 'municipios' || p.nivel === 'locais' || p.nivel === 'zonas') && !p.cidade ? (
         <div className="campo campo-regiao">
           <label htmlFor={idReg}>Região</label>
           <select id={idReg} className="select" value={p.regiaoSelecionada ?? ''} onChange={(e) => p.aoMudarRegiao(e.target.value || null)}>

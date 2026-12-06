@@ -1,5 +1,7 @@
 {
-  "br-2022": "/2022/br/presidente",
-  "sp-2022": "/2022/sp/governador",
-  "menu-baixar-svg-png": { "url": "/2022/sp/governador", "cliques": [".mapa-zoom button[aria-haspopup='menu']"] }
+  "ce-locais-estado": "/2022/ce/presidente?nivel=locais",
+  "ce-zonas": "/2022/ce/presidente?nivel=zonas",
+  "ce-zonas-rm": "/2022/ce/presidente?nivel=zonas&reg=rm01401",
+  "ce-zona-fortaleza": "/2022/ce/presidente?nivel=zonas&mun=2304400-1",
+  "ce-locais-rm@cel": "/2022/ce/presidente?nivel=locais&reg=rm01401"
 }

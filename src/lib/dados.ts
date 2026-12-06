@@ -150,7 +150,9 @@ function buscarMalhaZonas(ano: number, uf: string): Promise<Malha> {
   const k = `zonas:${ano}:${uf}`;
   let p = malhas.get(k);
   if (!p) {
-    p = Promise.all([buscar<Topology>(`${geoDoAno(ano, 'zonas')}/${uf}.json`), buscarMalha(uf, ano)]).then(([topo, base]) => ({
+    // zonas do estado presas a uma cidade (ADR 0025): as áreas de zonas-cidade ("{ibge}-{zona}"); a cidade com uma zona só
+    // é o município inteiro, a com várias, dividida
+    p = Promise.all([buscar<Topology>(`${geoDoAno(ano, 'zonas-cidade')}/${uf}.json`), buscarMalha(uf, ano)]).then(([topo, base]) => ({
       municipios: toGeoJSON(topo, 'zonas'),
       linhas: base.municipios, // contorno dos municípios
       bbox: base.bbox,
@@ -182,7 +184,7 @@ export const useMalhaEstados = (ano: number, ativo: boolean) =>
   useArquivo<Malha>(ativo ? () => buscarMalhaEstados(ano) : null, `malha-estados:${ano}:${ativo ? 1 : 0}`);
 
 export const useMalha = (ano: number, abr: string, nivel: 'municipios' | 'zonas' = 'municipios') =>
-  useArquivo<Malha>(() => (nivel === 'zonas' ? buscarMalhaZonas(ano, abr) : buscarMalha(abr, ano)), `malha:${ano}:${abr}:${nivel === 'zonas' ? 'z' : 'm'}`);
+  useArquivo<Malha>(abr ? () => (nivel === 'zonas' ? buscarMalhaZonas(ano, abr) : buscarMalha(abr, ano)) : null, `malha:${ano}:${abr}:${nivel === 'zonas' ? 'z' : 'm'}`);
 
 // ------------------------------------------------------------------ bairros (ADR 0009)
 /** Bairro: área do IBGE (origem 'i') ou nome do cadastro do TSE, sem área (origem 't'). */
