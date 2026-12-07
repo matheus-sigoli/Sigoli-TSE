@@ -463,7 +463,7 @@ export default function Explorador({ ano, abr, cargo: cargoSlug }: { ano: number
       porLinha.set(w, acc);
     }
     if (!porLinha.size) return null;
-    const unidade = porEstado ? ['estado', 'estados'] : nivel === 'zonas' ? ['zona', 'zonas'] : nivel === 'bairros' ? ['bairro', 'bairros']
+    const unidade = porEstado ? ['estado', 'estados'] : nivel === 'zonas' ? ['zona', 'zonas'] : nivel === 'bairros' ? (malha.dados.municipios.features.some((f) => (f.properties as { t?: string } | null)?.t) ? ['distrito', 'distritos'] : ['bairro', 'bairros'])
       : nivel === 'locais' ? ['local de votação', 'locais de votação'] : ['município', 'municípios'];
     return { porLinha, unidade: unidade as [string, string], capital: capital?.nome ?? null, semDado, total };
   }, [visao?.vencedores, malha.dados, mun, multi, abr, resultado.dados, nivel, cid, porEstado, ano, recorteMunicipios, coresMapa, juntoDe]);
@@ -688,6 +688,8 @@ export default function Explorador({ ano, abr, cargo: cargoSlug }: { ano: number
   );
 
   const carregando = resultado.carregando || malha.carregando || bairros.carregando || locais.carregando;
+  // cidade sem bairros do IBGE: os "bairros" são os distritos/subdistritos do IBGE (ADR 0028)
+  const comDistritos = !!cid && nivel === 'bairros' && !!malhaCidade.dados?.malha.municipios.features.some((f) => (f.properties as { t?: string } | null)?.t);
   const ausente = resultado.erro instanceof ArquivoAusente;
   const chaveMapa = porEstado ? 'br:estados' : cid ? `${abr}:${cid}:${nivel}` : regiaoLocais ? `${abr}:regiao:${reg ?? 'estado'}` : nivel === 'zonas' ? `${abr}:zonas` : abr;
   // município selecionado no estado: oferece abrir a cidade (no toque não há duplo clique óbvio)
@@ -755,10 +757,10 @@ export default function Explorador({ ano, abr, cargo: cargoSlug }: { ano: number
         ) : null}
         {carregando ? <Carregando texto={`Carregando ${cargo.nome.toLowerCase()}, ${cid ? nomeCidade(cid) : nomeAbrangencia(abr)}…`} /> : null}
         <p className="creditos-mapa">
-          Malha: {porEstado && ano < 2002 ? 'limites estaduais da época (acervo Sigoli.TSE)' : ano < 1950 && ano !== 1945 ? `municipal de ${ano < 1872 ? 1872 : 1940} (acervo Sigoli.TSE, municípios da época)` : 'IBGE'}{porEstado && ano < 2002 ? '' : ano < 1950 && ano !== 1945 ? '' : cid && nivel === 'bairros' ? ' (bairros: Censo 2022)' : ano <= 1986 && ano >= 1945 ? ' (histórica, municípios da época)' : ' 2025'} · Resultados: {(resultado.dados && !resultado.dados.resumo && resultado.dados.fonte) || fonteDoAno(ano) || 'TSE'}
+          Malha: {porEstado && ano < 2002 ? 'limites estaduais da época (acervo Sigoli.TSE)' : ano < 1950 && ano !== 1945 ? `municipal de ${ano < 1872 ? 1872 : 1940} (acervo Sigoli.TSE, municípios da época)` : 'IBGE'}{porEstado && ano < 2002 ? '' : ano < 1950 && ano !== 1945 ? '' : cid && nivel === 'bairros' ? (comDistritos ? ' (distritos e subdistritos: Censo 2022)' : ' (bairros: Censo 2022)') : ano <= 1986 && ano >= 1945 ? ' (histórica, municípios da época)' : ' 2025'} · Resultados: {(resultado.dados && !resultado.dados.resumo && resultado.dados.fonte) || fonteDoAno(ano) || 'TSE'}
           {porEstado ? ' · Mapa por estado (resultado de cada estado inteiro)' : ''}
           {nivel === 'zonas' ? ' · Áreas das zonas aproximadas pelos locais de votação' : ''}
-          {cid && nivel === 'bairros' ? ' · Círculos: bairros do cadastro do TSE, sem área no IBGE' : ''}
+          {cid && nivel === 'bairros' && !comDistritos ? ' · Círculos: bairros do cadastro do TSE, sem área no IBGE' : ''}
           {(cid || regiaoLocais) && nivel === 'locais'
             ? [
               malhaLocais?.dados?.malha.municipios.features.length ? `Áreas dos locais: Atlas Eleitoral 2026 (@mroctoz)${ano !== 2026 ? `, casadas com os locais de ${ano}` : ''}` : '',
