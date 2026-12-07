@@ -59,6 +59,7 @@ com dados oficiais do TSE. Referência de produto: electomaps.com.br.
 | 0025 | Locais de votação do estado inteiro; zonas do estado presas a uma cidade (zonas-cidade) |
 | 0026 | Exportar os resultados da tela (CSV) e planilha base de consulta por município |
 | 0027 | Áreas dos locais: malha atualizada do app do Atlas (APK), casada com o cadastro de 2026 |
+| 0028 | Distritos e subdistritos do IBGE como "bairros" nas cidades sem bairros do IBGE |
 
 ## Glossário
 
