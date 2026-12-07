@@ -223,6 +223,63 @@ const VAZIA: GeoJSON.FeatureCollection = { type: 'FeatureCollection', features: 
 /** Áreas de 2026 com os ids do local de outro ano; áreas que foram para o mesmo local viram uma só feição. */
 /** a: área de 2026 → local do ano; i: locais incluídos; f: cidades criadas depois cujas áreas entram nesta */
 type TrocaAreas = { a: Record<string, string>; i?: Record<string, string[]>; f?: string[]; d?: string[] };
+/**
+ * Frestas da malha de locais: as áreas da base não encostam com exatidão umas nas outras, então a união de várias
+ * (ou o recorte das repartidas) deixa buracos minúsculos que viram pontinhos com contorno no mapa.
+ * Um buraco pequeno (< 3 ha) só fica se outras áreas da cidade o preenchem (enclave de verdade); senão é fresta e some.
+ * Pedaços soltos com menos de ~500 m² (lascas) também saem, desde que a área tenha outro pedaço.
+ */
+function tirarFrestas(fc: GeoJSON.FeatureCollection): GeoJSON.FeatureCollection {
+  type Anel = GeoJSON.Position[];
+  const area = (r: Anel) => {
+    let s = 0;
+    for (let i = 0, j = r.length - 1; i < r.length; j = i++) s += r[j][0] * r[i][1] - r[i][0] * r[j][1];
+    return Math.abs(s / 2);
+  };
+  const caixa = (r: Anel) => {
+    let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+    for (const [x, y] of r) { if (x < x0) x0 = x; if (y < y0) y0 = y; if (x > x1) x1 = x; if (y > y1) y1 = y; }
+    return [x0, y0, x1, y1] as const;
+  };
+  const polysDe = (g: GeoJSON.Geometry | null): GeoJSON.Position[][][] =>
+    !g ? [] : g.type === 'Polygon' ? [g.coordinates] : g.type === 'MultiPolygon' ? g.coordinates : [];
+  // anéis externos de todas as áreas (quem pode preencher um buraco)
+  const externos = fc.features.flatMap((f, fi) => polysDe(f.geometry).map((p) => ({ fi, cx: caixa(p[0]), a: area(p[0]) })));
+  if (!externos.length) return fc;
+  const lat = (externos[0].cx[1] + externos[0].cx[3]) / 2;
+  const m2 = 1 / (111320 * 111320 * Math.max(0.2, Math.cos((lat * Math.PI) / 180))); // 1 m² em graus²
+  const LASCA = 500 * m2;
+  const FRESTA = 30000 * m2; // 3 ha: buraco maior que isso sem área dentro é de verdade (lago, terra sem local)
+  const EPS = 1e-4; // ~11 m, a tolerância da simplificação
+  let mudou = false;
+  const features = fc.features.map((f, fi) => {
+    const polys = polysDe(f.geometry);
+    if (!polys.length) return f;
+    let novos = polys.map((p) => {
+      const buracos = p.slice(1).filter((h) => {
+        const ah = area(h);
+        if (ah >= FRESTA) return true;
+        const [x0, y0, x1, y1] = caixa(h);
+        let coberto = 0;
+        for (const e of externos) {
+          if (e.fi === fi && e.a > ah) continue; // o próprio contorno de fora
+          if (e.cx[0] >= x0 - EPS && e.cx[1] >= y0 - EPS && e.cx[2] <= x1 + EPS && e.cx[3] <= y1 + EPS) coberto += e.a;
+        }
+        return ah > 0 && coberto >= ah * 0.5;
+      });
+      return buracos.length === p.length - 1 ? p : [p[0], ...buracos];
+    });
+    if (novos.length > 1) {
+      const grandes = novos.filter((p) => area(p[0]) >= LASCA);
+      if (grandes.length && grandes.length < novos.length) novos = grandes;
+    }
+    if (novos.length === polys.length && novos.every((p, i) => p === polys[i])) return f;
+    mudou = true;
+    return { ...f, geometry: { type: 'MultiPolygon', coordinates: novos } as GeoJSON.MultiPolygon };
+  });
+  return mudou ? { ...fc, features } : fc;
+}
+
 function trocarIds(fc: GeoJSON.FeatureCollection, troca: TrocaAreas): GeoJSON.FeatureCollection {
   const porId = new Map<string, GeoJSON.Position[][][][]>(); // local do ano → multipolígonos das áreas de 2026
   for (const f of fc.features) {
@@ -302,6 +359,7 @@ function buscarMalhaCidade(ano: number, uf: string, ibge: string, nivel: 'zonas'
             }));
             areas = { type: 'FeatureCollection', features: [...areas.features.filter((f) => !ds.has(String(f.id))), ...pedacos] };
           }
+          areas = tirarFrestas(areas);
           const bbox = caixaGeo({ type: 'FeatureCollection', features: [...cidade, ...areas.features] });
           return { malha: { municipios: areas, linhas, bbox }, fundo, pontos };
         }
