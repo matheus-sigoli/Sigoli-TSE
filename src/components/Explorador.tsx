@@ -689,7 +689,7 @@ export default function Explorador({ ano, abr, cargo: cargoSlug }: { ano: number
 
   const carregando = resultado.carregando || malha.carregando || bairros.carregando || locais.carregando;
   // cidade sem bairros do IBGE: os "bairros" são os distritos/subdistritos do IBGE (ADR 0028)
-  const comDistritos = !!cid && nivel === 'bairros' && !!malhaCidade.dados?.municipios.features.some((f) => (f.properties as { t?: string } | null)?.t);
+  const comDistritos = !!cid && nivel === 'bairros' && !!malhaCidade.dados?.malha.municipios.features.some((f) => (f.properties as { t?: string } | null)?.t);
   const ausente = resultado.erro instanceof ArquivoAusente;
   const chaveMapa = porEstado ? 'br:estados' : cid ? `${abr}:${cid}:${nivel}` : regiaoLocais ? `${abr}:regiao:${reg ?? 'estado'}` : nivel === 'zonas' ? `${abr}:zonas` : abr;
   // município selecionado no estado: oferece abrir a cidade (no toque não há duplo clique óbvio)

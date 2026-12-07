@@ -1,6 +1,6 @@
 {
   "sp-capital-2022-bairros": "/2022/sp/presidente?cid=3550308&nivel=bairros",
-  "df-2022-bairros": "/2022/df/governador?cid=5300108&nivel=bairros",
+  "df-2022-bairros-distritos": "/2022/df/governador?cid=5300108&nivel=bairros",
   "sp-capital-2024-prefeito-bairros": "/2024/sp/prefeito?cid=3550308&nivel=bairros",
   "fortaleza-2022-bairros": "/2022/ce/presidente?cid=2304400&nivel=bairros"
 }
