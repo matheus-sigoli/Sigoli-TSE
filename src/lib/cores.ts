@@ -284,9 +284,11 @@ const DITADURA: Record<string, Faixas[]> = {
 // ------------------------------------------------------------------ cores escolhidas pelo usuário
 /**
  * O usuário pode trocar a cor de um partido por outra faixa da tabela do degradê (seletor no painel).
- * A escolha vale por partido (sigla canônica do ano, ver chavePartido), fica no navegador e o partido
- * passa a ser fixo: no conflito, quem troca de cor é o outro.
+ * A escolha vale por partido (sigla canônica do ano, ver chavePartido) e pela posição do candidato dentro do
+ * partido no mapa: a do mais votado fica em `PL`, a do 2º do mesmo partido (Senado com duas vagas) em `PL#2`.
+ * Fica no navegador e quem tem cor escolhida passa a ser fixo: no conflito, quem troca de cor é o outro.
  */
+export const chaveCor = (sigla: string, ordem = 1) => (ordem > 1 ? `${chavePartido(sigla)}#${ordem}` : chavePartido(sigla));
 let escolhidas: Record<string, string[]> = {};
 export const definirCoresEscolhidas = (m: Record<string, string[]>) => { escolhidas = m; };
 const escolhida = (k: string): Faixas | undefined => {
@@ -297,7 +299,7 @@ export const faixasEmLista = (f: Faixas) => CHAVES.map((k) => f[k]);
 
 export interface OpcaoCor { rotulo: string; faixas: Faixas }
 /** Opções de cor de um partido: as dele na tabela (principal, extra, reservas) e as demais faixas da tabela. */
-export function opcoesDeCor(sigla: string): { chave: string; proprias: OpcaoCor[]; outras: OpcaoCor[] } {
+export function opcoesDeCor(sigla: string, ordem = 1): { chave: string; proprias: OpcaoCor[]; outras: OpcaoCor[] } {
   const k = chavePartido(sigla);
   const proprias: OpcaoCor[] = [];
   const dit = DITADURA[k];
@@ -333,7 +335,7 @@ export function opcoesDeCor(sigla: string): { chave: string; proprias: OpcaoCor[
   por('Roxo', EXTERNAS[0]);
   por('Amarelo', EXTERNAS[1]);
   NEUTRAS.forEach((f, i) => por(`Neutra ${i + 1}`, f));
-  return { chave: k, proprias, outras };
+  return { chave: chaveCor(sigla, ordem), proprias, outras };
 }
 
 export function atribuirCores(partidosEmOrdem: string[], daltonico = false, pinta?: boolean[]): Faixas[] {
@@ -342,11 +344,13 @@ export function atribuirCores(partidosEmOrdem: string[], daltonico = false, pint
   const pals = partidosEmOrdem.map(paletaDoPartido);
   const escolha: Faixas[] = pals.map((p) => p.principal);
   const ativos: number[] = []; // já decididos e que pintam o mapa
-  // cor escolhida pelo usuário: vale para o mais votado do partido, que fica fixo
+  // cor escolhida pelo usuário: vale para o candidato naquela posição dentro do partido (o mais votado em `PL`,
+  // o 2º em `PL#2`), que fica fixo; escolher a do 2º não mexe na do 1º, e vice-versa
   const doUsuario = new Set<number>();
   chaves.forEach((k, i) => {
-    const f = escolhida(k);
-    if (f && !chaves.slice(0, i).includes(k)) { pals[i] = { principal: f, reservas: [] }; escolha[i] = f; doUsuario.add(i); }
+    const ordem = chaves.slice(0, i).filter((c) => c === k).length + 1;
+    const f = escolhida(ordem > 1 ? `${k}#${ordem}` : k);
+    if (f) { pals[i] = { principal: f, reservas: [] }; escolha[i] = f; doUsuario.add(i); }
   });
   const fixo = (i: number) => FIXOS.has(chaves[i]) || doUsuario.has(i);
 

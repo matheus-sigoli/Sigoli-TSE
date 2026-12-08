@@ -70,8 +70,8 @@ function Painel(p: Props) {
   const { cargo, abr, turno, visao, arquivo, foco } = p;
   const [aba, setAba] = useState<'partidos' | 'candidatos'>(cargo.slug === 'prefeito' ? 'candidatos' : 'partidos');
   const [limite, setLimite] = useState(POR_PAGINA);
-  const [seletor, setSeletor] = useState<{ partido: string; atual: Faixas } | null>(null);
-  const abrirSeletor = useCallback((l: Linha) => setSeletor({ partido: l.partido, atual: l.faixas }), []);
+  const [seletor, setSeletor] = useState<{ partido: string; nome: string; ordem: number; atual: Faixas } | null>(null);
+  const abrirSeletor = useCallback((l: Linha) => setSeletor({ partido: l.partido, nome: l.nome, ordem: l.ordemPartido ?? 1, atual: l.faixas }), []);
   const fecharSeletor = useCallback(() => setSeletor(null), []);
   useEffect(() => setLimite(POR_PAGINA), [cargo.slug, abr, p.nomeRecorte]);
   // Prefeito: o arquivo do estado é por partido (cada cidade com a sua disputa), mas a lista abre nos candidatos
@@ -258,6 +258,8 @@ function Painel(p: Props) {
           {seletor && p.coresEscolhidas ? (
             <SeletorCor
               partido={seletor.partido}
+              nome={seletor.nome}
+              ordem={seletor.ordem}
               atual={seletor.atual}
               escolhidas={p.coresEscolhidas}
               aoEscolher={(chave, f) => { p.aoEscolherCor(chave, f); setSeletor(null); }}
@@ -379,7 +381,7 @@ const Lista = memo(function Lista({ linhas, focoChave, aoFocar, mostrarSelos, se
               </span>
             </button>
             {aoTrocarCor && l.partido ? (
-              <button type="button" className="trocar-cor" title={`Trocar a cor do ${l.partido}`} aria-label={`Trocar a cor do ${l.partido}`} onClick={() => aoTrocarCor(l)}>
+              <button type="button" className="trocar-cor" title={l.ordemPartido ? `Trocar a cor de ${l.nome}` : `Trocar a cor do ${l.partido}`} aria-label={l.ordemPartido ? `Trocar a cor de ${l.nome}` : `Trocar a cor do ${l.partido}`} onClick={() => aoTrocarCor(l)}>
                 <svg viewBox="0 0 16 16" width="11" height="11" aria-hidden><path d="M8 1.5a6.5 6.5 0 1 0 0 13c.9 0 1.4-.6 1.4-1.3 0-.4-.2-.7-.4-1-.2-.3-.4-.6-.4-1 0-.7.6-1.2 1.3-1.2h1.6A3 3 0 0 0 14.5 7C14.5 4 11.6 1.5 8 1.5Z" fill="currentColor" /><circle cx="4.6" cy="7.4" r="1.1" fill="var(--surface)" /><circle cx="6.8" cy="4.6" r="1.1" fill="var(--surface)" /><circle cx="10.2" cy="4.8" r="1.1" fill="var(--surface)" /></svg>
               </button>
             ) : null}
@@ -475,15 +477,19 @@ const MALHA_HISTORICA: Record<number, string> = {
 export default memo(Painel);
 
 /** Seletor de cor do partido: as faixas dele na tabela do degradê e as demais faixas da tabela. */
-function SeletorCor({ partido, atual, escolhidas, aoEscolher, aoRestaurarTodas, aoFechar }: {
+function SeletorCor({ partido, nome, ordem, atual, escolhidas, aoEscolher, aoRestaurarTodas, aoFechar }: {
   partido: string;
+  nome: string;
+  /** posição do candidato dentro do partido no mapa (1 = o mais votado do partido) */
+  ordem: number;
   atual: Faixas;
   escolhidas: Record<string, string[]>;
   aoEscolher: (chave: string, faixas: string[] | null) => void;
   aoRestaurarTodas: () => void;
   aoFechar: () => void;
 }) {
-  const { chave, proprias, outras } = opcoesDeCor(partido);
+  const { chave, proprias, outras } = opcoesDeCor(partido, ordem);
+  const titulo = ordem > 1 ? `Cor de ${nome} (${partido})` : `Cor do ${partido}`;
   const caixa = useRef<HTMLDivElement>(null);
   useEffect(() => {
     caixa.current?.focus();
@@ -511,12 +517,16 @@ function SeletorCor({ partido, atual, escolhidas, aoEscolher, aoRestaurarTodas, 
   );
   return (
     <div className="seletor-fundo" onClick={aoFechar}>
-      <div className="seletor-cor" role="dialog" aria-modal="true" aria-label={`Cor do ${partido}`} tabIndex={-1} ref={caixa} onClick={(e) => e.stopPropagation()}>
+      <div className="seletor-cor" role="dialog" aria-modal="true" aria-label={titulo} tabIndex={-1} ref={caixa} onClick={(e) => e.stopPropagation()}>
         <div className="seletor-topo">
-          <strong>Cor do {partido}</strong>
+          <strong>{titulo}</strong>
           <button type="button" className="fechar" aria-label="Fechar" onClick={aoFechar}>×</button>
         </div>
-        <p className="dica">Escolha uma faixa da tabela do degradê. Vale para este partido em todos os mapas (fica salvo neste navegador).</p>
+        <p className="dica">
+          {ordem > 1
+            ? `Escolha uma faixa da tabela do degradê. Vale só para este candidato, o ${ordem}º mais votado do ${partido} neste mapa: o mais votado do partido segue com a cor dele. Fica salvo neste navegador (e vale para o ${ordem}º do ${partido} em outros mapas com mais de um candidato do partido).`
+            : 'Escolha uma faixa da tabela do degradê. Vale para este partido em todos os mapas; quando ele tem mais de um candidato no mesmo mapa (Senado com duas vagas), só para o mais votado. Fica salvo neste navegador.'}
+        </p>
         <h3>Cores do partido na tabela</h3>
         <ul className="opcoes-cor">{proprias.map(opcao)}</ul>
         <h3>Outras cores da tabela</h3>
