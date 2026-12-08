@@ -1,6 +1,6 @@
 {
-  "sp-1978@peq": "/1978/sp/senador",
-  "sp-1978@cel": "/1978/sp/senador",
-  "fortaleza-locais@peq": "/2022/ce/presidente?cid=2304400&nivel=locais",
-  "sp-capital@cel": "/2022/sp/presidente?cid=3550308&nivel=locais"
+  "sc-senado-antes": "/2026/sc/senador",
+  "sc-senado-seletor-2o": { "url": "/2026/sc/senador", "cliques": [".trocar-cor[aria-label*='Carlos' i]"] },
+  "sc-senado-trocou-2o": { "url": "/2026/sc/senador", "cliques": [".trocar-cor[aria-label*='Carlos' i]", ".opcoes-cor >> nth=1 >> .opcao-cor >> nth=3"] },
+  "sc-senado-trocou-2o@cel": { "url": "/2026/sc/senador", "cliques": [".trocar-cor[aria-label*='Carlos' i]", ".opcoes-cor >> nth=1 >> .opcao-cor >> nth=3"] }
 }

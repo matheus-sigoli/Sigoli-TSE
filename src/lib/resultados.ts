@@ -3,7 +3,7 @@
  * cor de cada município (modo vencedor ou modo calor) e legenda.
  * Funções puras — fáceis de testar e de memorizar.
  */
-import { atribuirCores, corDaFaixa, NEUTRO, SEM_DADOS, type Faixas } from './cores';
+import { atribuirCores, chavePartido, corDaFaixa, NEUTRO, SEM_DADOS, type Faixas } from './cores';
 import type { Arquivo, ArquivoResultado, ArquivoResumo, Municipio, Totais } from './dominio';
 
 export const CODIGO_UF: Record<string, string> = {
@@ -39,6 +39,9 @@ export interface Linha {
   /** eleição municipal, no estado: cidade do candidato (o % é sobre os válidos dela) */
   cidade?: string;
   faixas: Faixas;
+  /** majoritário: posição do candidato entre os do mesmo partido na ordem das cores (1 = o mais votado do partido),
+   *  para a cor escolhida valer só para ele (ex.: o 2º do PL no Senado) */
+  ordemPartido?: number;
 }
 
 export type Foco = { tipo: 'c' | 'p'; idx: number } | null;
@@ -152,6 +155,16 @@ function visaoCompleta(
   } else {
     atribuirCores(corOrdemC.map((i) => arq.cands[i].partido), daltonico, pintaC ? corOrdemC.map((i) => pintaC.has(i)) : undefined).forEach((f, k) => (coresC[corOrdemC[k]] = f));
   }
+  // posição de cada candidato dentro do partido, na mesma ordem usada pelas cores
+  const ordemNoPartido = new Array<number>(arq.cands.length);
+  if (!prop) {
+    const vistos = new Map<string, number>();
+    for (const i of corOrdemC) {
+      const k = chavePartido(arq.cands[i].partido);
+      const n = (vistos.get(k) ?? 0) + 1;
+      vistos.set(k, n); ordemNoPartido[i] = n;
+    }
+  }
 
   const candidatos: Linha[] = ordemC
     .filter((i) => votosC[i] > 0 || !prop)
@@ -162,6 +175,7 @@ function visaoCompleta(
         pct: porCidade && c.mun ? votosC[i] / (arq.mun[c.mun]?.t[3] || validos) : votosC[i] / validos,
         ...(porCidade && c.mun && !(recorte.municipios?.size === 1) ? { cidade: nomeCidade?.get(c.mun) ?? c.mun } : {}),
         eleito: c.eleito, segundoTurno: /2º turno/i.test(c.situacao), vices: c.vices, anulado: c.anulado, coligacao: c.col, composicao: c.comp, faixas: coresC[i],
+        ...(ordemNoPartido[i] > 1 ? { ordemPartido: ordemNoPartido[i] } : {}),
       };
     });
   const partidos: Linha[] = prop

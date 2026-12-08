@@ -53,3 +53,21 @@ test('sem fixo no confronto, o menos votado usa a reserva do partido (REPUBLICAN
   assert.equal(rep, base('REPUBLICANOS'));
   assert.notEqual(av, base('AVANTE'));
 });
+
+test('cor escolhida pelo usuário vale só para o candidato daquela posição no partido (Senado PL × PL)', async () => {
+  const { definirCoresEscolhidas, opcoesDeCor, faixasEmLista } = await import(join(dir, 'cores.ts'));
+  const verde = opcoesDeCor('PL', 2).outras.find((o) => o.rotulo === 'PSD' || o.rotulo === 'PV') ?? opcoesDeCor('PL', 2).outras[0];
+  assert.equal(opcoesDeCor('PL', 2).chave, 'PL#2');
+  assert.equal(opcoesDeCor('PL').chave, 'PL');
+  // escolha para o 2º do PL: o 1º segue com o azul do PL
+  definirCoresEscolhidas({ 'PL#2': faixasEmLista(verde.faixas) });
+  let [a, b] = cores(['PL', 'PL', 'PT']);
+  assert.equal(a, base('PL'));
+  assert.equal(b, verde.faixas['50']);
+  // escolha para o 1º do PL: o 2º não herda a mesma cor
+  definirCoresEscolhidas({ PL: faixasEmLista(verde.faixas) });
+  [a, b] = cores(['PL', 'PL', 'PT']);
+  assert.equal(a, verde.faixas['50']);
+  assert.notEqual(b, verde.faixas['50']);
+  definirCoresEscolhidas({});
+});
