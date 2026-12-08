@@ -406,7 +406,7 @@ button, a, select, input { touch-action: manipulation; -webkit-tap-highlight-col
   .filtros .bloco-marca { order: 1; } .filtros .campo-ano { order: 2; } .filtros .campo-onde { order: 3; }
   .filtros .busca-municipio { order: 4; } .filtros .campo-nivel { order: 5; } .filtros .campo-regiao, .filtros .campo-regiao-pais { order: 6; } .filtros .busca-local { order: 7; }
   .filtros .seletor-ano-painel { position: fixed; left: 8px; right: 8px; top: 56px; width: auto; max-height: calc(100dvh - 72px); }
-  .filtros .apoie { order: 9; grid-column: span 3; justify-content: center; margin: 0; padding-top: 6px; padding-bottom: 6px; }
+  .filtros .apoie { order: 9; grid-column: span 3; justify-content: center; margin: 0; padding: 7px 8px; white-space: nowrap; font-size: var(--fs-1); }
   .filtros .campo-rotulo { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
   .filtros .campo { gap: 0; }
   /* regiões do país e continentes: faixa rolável, sem a dica */
@@ -423,9 +423,9 @@ button, a, select, input { touch-action: manipulation; -webkit-tap-highlight-col
   .filtros .campo-nivel { flex-direction: row; align-items: center; gap: 10px; }
   .filtros .cidade-aberta {
     flex: 1 1 auto; min-width: 0; margin: 0; padding: 0; border: 0;
-    display: flex; align-items: baseline; gap: 8px;
+    display: flex; flex-direction: column; align-items: flex-start; gap: 0;
   }
-  .filtros .cidade-aberta strong { font-size: var(--fs-3); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+  .filtros .cidade-aberta strong { font-size: var(--fs-3); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; max-width: 100%; }
   .filtros .cidade-aberta .link-botao { flex-shrink: 0; font-size: var(--fs-1); }
   .filtros .cidade-aberta .link-botao::before { content: '← '; }
   .filtros .segmentado.nivel { flex-shrink: 0; margin-left: auto; }

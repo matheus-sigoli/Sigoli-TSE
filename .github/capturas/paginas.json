@@ -1,9 +1,6 @@
 {
-  "sp-1978@cel": "/1978/sp/senador",
   "sp-1978@peq": "/1978/sp/senador",
-  "sp-1978-baixar@peq": { "url": "/1978/sp/senador", "cliques": ["button[aria-label='Baixar o mapa']"] },
-  "sp-1978-zoom@peq": { "url": "/1978/sp/senador", "cliques": ["button[aria-label='Aproximar']", "button[aria-label='Aproximar']"] },
+  "sp-1978@cel": "/1978/sp/senador",
   "fortaleza-locais@peq": "/2022/ce/presidente?cid=2304400&nivel=locais",
-  "sp-1978@tab": "/1978/sp/senador",
-  "sp-1978": "/1978/sp/senador"
+  "sp-capital@cel": "/2022/sp/presidente?cid=3550308&nivel=locais"
 }
