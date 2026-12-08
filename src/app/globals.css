@@ -383,8 +383,11 @@ button, a, select, input { touch-action: manipulation; -webkit-tap-highlight-col
   .puxador::before { content: ''; width: 44px; height: 5px; border-radius: 3px; background: var(--surface-3); }
   .titulo { font-size: var(--fs-5); }
   .indicadores dd { font-size: var(--fs-3); }
-  .creditos-mapa { bottom: calc(var(--espiada, 300px) + 6px); }
-  .mapa-zoom { bottom: calc(var(--espiada, 300px) + 28px); }
+  .creditos-mapa { bottom: calc(var(--espiada, 300px) + 6px); right: 8px; }
+  /* botões do mapa numa fileira no alto, sempre à vista (o topo pode crescer e a gaveta cobre a parte de baixo) */
+  .mapa-zoom { top: 8px; bottom: auto; right: 8px; grid-auto-flow: column; }
+  .mapa-zoom button + button { border-top: 0; border-left: 1px solid var(--line); }
+  .mapa-baixar { top: 54px; bottom: auto; right: 8px; }
 }
 
 /* ------------------------------------------------------------ celular (até 700px): topo compacto, mapa em destaque
@@ -403,7 +406,7 @@ button, a, select, input { touch-action: manipulation; -webkit-tap-highlight-col
   .filtros .bloco-marca { order: 1; } .filtros .campo-ano { order: 2; } .filtros .campo-onde { order: 3; }
   .filtros .busca-municipio { order: 4; } .filtros .campo-nivel { order: 5; } .filtros .campo-regiao, .filtros .campo-regiao-pais { order: 6; } .filtros .busca-local { order: 7; }
   .filtros .seletor-ano-painel { position: fixed; left: 8px; right: 8px; top: 56px; width: auto; max-height: calc(100dvh - 72px); }
-  .filtros .apoie { order: 9; grid-column: span 6; justify-content: center; margin: 0; }
+  .filtros .apoie { order: 9; grid-column: span 3; justify-content: center; margin: 0; padding: 7px 8px; white-space: nowrap; font-size: var(--fs-1); }
   .filtros .campo-rotulo { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
   .filtros .campo { gap: 0; }
   /* regiões do país e continentes: faixa rolável, sem a dica */
@@ -411,7 +414,7 @@ button, a, select, input { touch-action: manipulation; -webkit-tap-highlight-col
   .filtros .campo-regiao-pais .segmentado.anos button { flex: 0 0 auto; padding: 7px 12px; white-space: nowrap; }
   .filtros .campo-regiao-pais .dica { display: none; }
   /* somar vários: só a caixinha e o nome, no fim do topo */
-  .filtros .soma-varios { order: 8; align-items: center; }
+  .filtros .soma-varios { order: 8; align-items: center; grid-column: span 3; }
   .filtros .soma-varios small { display: none; }
   .filtros .soma-varios input { margin-top: 0; }
   .select, .entrada { height: 38px; padding-left: 10px; }
@@ -420,9 +423,9 @@ button, a, select, input { touch-action: manipulation; -webkit-tap-highlight-col
   .filtros .campo-nivel { flex-direction: row; align-items: center; gap: 10px; }
   .filtros .cidade-aberta {
     flex: 1 1 auto; min-width: 0; margin: 0; padding: 0; border: 0;
-    display: flex; align-items: baseline; gap: 8px;
+    display: flex; flex-direction: column; align-items: flex-start; gap: 0;
   }
-  .filtros .cidade-aberta strong { font-size: var(--fs-3); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+  .filtros .cidade-aberta strong { font-size: var(--fs-3); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; max-width: 100%; }
   .filtros .cidade-aberta .link-botao { flex-shrink: 0; font-size: var(--fs-1); }
   .filtros .cidade-aberta .link-botao::before { content: '← '; }
   .filtros .segmentado.nivel { flex-shrink: 0; margin-left: auto; }
@@ -434,7 +437,7 @@ button, a, select, input { touch-action: manipulation; -webkit-tap-highlight-col
   .puxador { height: 22px; }
   .abas a { padding: 8px 10px 10px; }
   .titulo { font-size: var(--fs-5); }
-  .creditos-mapa { left: 8px; right: 56px; font-size: 10px; text-align: right; line-height: 1.3; }
+  .creditos-mapa { left: 8px; right: 8px; font-size: 10px; text-align: right; line-height: 1.3; }
   .mapa-zoom { right: 10px; }
   .mapa-zoom button { width: 38px; height: 38px; }
 }
