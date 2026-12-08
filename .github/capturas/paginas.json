@@ -1,6 +1,3 @@
 {
-  "sc-senado-antes": "/2026/sc/senador",
-  "sc-senado-seletor-2o": { "url": "/2026/sc/senador", "cliques": [".trocar-cor[aria-label*='Carlos' i]"] },
-  "sc-senado-trocou-2o": { "url": "/2026/sc/senador", "cliques": [".trocar-cor[aria-label*='Carlos' i]", ".opcoes-cor >> nth=1 >> .opcao-cor >> nth=3"] },
-  "sc-senado-trocou-2o@cel": { "url": "/2026/sc/senador", "cliques": [".trocar-cor[aria-label*='Carlos' i]", ".opcoes-cor >> nth=1 >> .opcao-cor >> nth=3"] }
+  "sc-senado": "/2026/sc/senador"
 }

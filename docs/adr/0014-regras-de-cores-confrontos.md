@@ -45,3 +45,9 @@ Com a regra da ADR 0004 (distância CIE76 < 22 entre todos os concorrentes do ar
 - Arquivos sem `pintam` (antigos) continuam funcionando: todos disputam cor.
 - Testes em `scripts/test/cores.test.mjs` com os confrontos reais (SP, PA, PL × PL, PSB × PT com PT fixo, PRTB fora do mapa).
 - Para mudar uma reserva ou um par compatível, basta editar `config/paleta-partidos.json`.
+
+## Adendo (08/12/2026) — cor escolhida por candidato
+A cor escolhida pelo usuário no painel vale pela posição do candidato dentro do partido no mapa: a do mais votado
+fica em `PL` (vale para o partido em todos os mapas, como antes) e a do 2º do mesmo partido em `PL#2` (Senado com
+duas vagas, ex.: SC 2026, Carol de Toni × Carlos Bolsonaro). Antes, trocar a cor do 2º mudava a do 1º. O seletor
+oferece as mesmas opções (cores do partido na tabela e as demais faixas) e quem tem cor escolhida segue fixo no conflito.
