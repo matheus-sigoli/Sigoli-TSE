@@ -203,7 +203,8 @@ function visaoCompleta(
         ? (r.p?.[foco.idx] ?? 0)
         : prop ? votosEsparso(r.c, foco.idx) : r.c[foco.idx];
       const faixas = foco.tipo === 'p' ? coresP[foco.idx] : coresC[foco.idx];
-      if (focoSoVitorias && !(votos > 0 && venceu(r, foco, votos))) return NEUTRO['10'];
+      // onde outro venceu: cinza médio, que não se confunde com os tons claros do degradê
+      if (focoSoVitorias && !(votos > 0 && venceu(r, foco, votos))) return NEUTRO['30'];
       return votos > 0 ? corDaFaixa(faixas, votos / v) : NEUTRO['10'];
     }
     const lista = prop ? r.p! : r.c;
