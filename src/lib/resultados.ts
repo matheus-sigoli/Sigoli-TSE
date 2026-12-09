@@ -88,6 +88,8 @@ export function calcularVisao(
   recorte: Recorte,
   opcoes: {
     daltonico: boolean; foco: Foco; municipios?: Municipio[];
+    /** com foco: pinta só onde o concorrente venceu (no degradê dele); o resto fica cinza */
+    focoSoVitorias?: boolean;
     /** totais do arquivo que o mapa do estado usa (mesma lista de candidatos): define a ordem das cores */
     totalCores?: { c: number[]; p: number[]; pintam?: { c: number[]; p: number[] } };
   },
@@ -99,7 +101,7 @@ export function calcularVisao(
 function visaoCompleta(
   arq: ArquivoResultado,
   recorte: Recorte,
-  { daltonico, foco, municipios, totalCores }: { daltonico: boolean; foco: Foco; municipios?: Municipio[]; totalCores?: { c: number[]; p: number[]; pintam?: { c: number[]; p: number[] } } },
+  { daltonico, foco, municipios, totalCores, focoSoVitorias }: { daltonico: boolean; foco: Foco; municipios?: Municipio[]; focoSoVitorias?: boolean; totalCores?: { c: number[]; p: number[]; pintam?: { c: number[]; p: number[] } } },
 ): Visao {
   const prop = arq.tipo === 'prop';
   const chavesTela = chavesDaAbrangencia(arq, recorte.abr, recorte.ano);
@@ -187,6 +189,12 @@ function visaoCompleta(
 
   // ---- cor de cada município da tela
   const cores = new Map<string, string>();
+  /** o concorrente em foco é o mais votado da unidade? (empate conta como vitória; votos anulados não vencem) */
+  const venceu = (r: (typeof arq.mun)[string], f: NonNullable<Foco>, votos: number) => {
+    if (f.tipo === 'p') return (r.p ?? []).every((x) => x <= votos);
+    if (prop) { for (let i = 1; i < r.c.length; i += 2) if (r.c[i] > votos) return false; return true; }
+    return r.c.every((x, i) => x <= votos || !!arq.cands[i]?.anulado);
+  };
   const corDe = (r: (typeof arq.mun)[string]) => {
     const v = r.t[3];
     if (!v) return SEM_DADOS;
@@ -195,6 +203,7 @@ function visaoCompleta(
         ? (r.p?.[foco.idx] ?? 0)
         : prop ? votosEsparso(r.c, foco.idx) : r.c[foco.idx];
       const faixas = foco.tipo === 'p' ? coresP[foco.idx] : coresC[foco.idx];
+      if (focoSoVitorias && !(votos > 0 && venceu(r, foco, votos))) return NEUTRO['10'];
       return votos > 0 ? corDaFaixa(faixas, votos / v) : NEUTRO['10'];
     }
     const lista = prop ? r.p! : r.c;

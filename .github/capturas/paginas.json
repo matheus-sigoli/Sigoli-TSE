@@ -1,3 +1,7 @@
 {
-  "sc-senado": "/2026/sc/senador"
+  "sc-carol-degrade": "/2026/sc/senador?foco=c:0",
+  "sc-carol-venceu": "/2026/sc/senador?foco=c:0&fv=1",
+  "sc-locais-estado-venceu": "/2026/sc/senador?nivel=locais&foco=c:0&fv=1",
+  "fpolis-locais-venceu@cel": "/2026/sc/senador?cid=4205407&nivel=locais&foco=c:0&fv=1",
+  "sc-locais-estado": "/2026/sc/senador?nivel=locais"
 }
