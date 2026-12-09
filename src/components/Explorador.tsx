@@ -61,6 +61,7 @@ export default function Explorador({ ano, abr, cargo: cargoSlug }: { ano: number
   const [modoSoma, setModoSoma] = useState(false);
   const reg = params.get('reg');
   const foco = lerFoco(params.get('foco'));
+  const focoSoVitorias = params.get('fv') === '1';
   // visão da cidade (duplo clique num município): ?cid={ibge}&nivel=zonas|bairros|locais
   // o DF é um município só (Brasília): abre direto na visão da cidade, com as zonas do DF.svg (ADR 0013)
   const CIDADE_UNICA: Record<string, string> = { df: '5300108' };
@@ -368,11 +369,11 @@ export default function Explorador({ ano, abr, cargo: cargoSlug }: { ano: number
     const totalCores = base && !base.resumo ? { c: base.total.c, p: base.total.p, pintam: base.pintam } : undefined;
     definirAnoCores(ano);
     definirCoresEscolhidas(coresEscolhidas);
-    const v = calcularVisao(arq, { abr, municipios: recorteMunicipios, ano }, { daltonico, foco: focoValido, municipios: municipios.dados ?? undefined, totalCores });
+    const v = calcularVisao(arq, { abr, municipios: recorteMunicipios, ano }, { daltonico, foco: focoValido, focoSoVitorias, municipios: municipios.dados ?? undefined, totalCores });
     // por estado, com grandes regiões escolhidas: a lista de eleitos só das UFs delas
     if (porEstado && v.eleitosPorUf && recorteMunicipios) v.eleitosPorUf = Object.fromEntries(Object.entries(v.eleitosPorUf).filter(([uf]) => recorteMunicipios.has(uf)));
     return v;
-  }, [resultado.dados, resultadoEstado.dados, gruposAreas, abr, recorteMunicipios, daltonico, foco, municipios.dados, ano, coresEscolhidas, porEstado]);
+  }, [resultado.dados, resultadoEstado.dados, gruposAreas, abr, recorteMunicipios, daltonico, foco, focoSoVitorias, municipios.dados, ano, coresEscolhidas, porEstado]);
 
   // ---- nomes
   const nomeUnidade = (id: string): string => {
@@ -752,7 +753,7 @@ export default function Explorador({ ano, abr, cargo: cargoSlug }: { ano: number
             nomeArquivo={`sigoli-${ano}-${cargoSlug}${turno === 2 ? '-2turno' : ''}-${cid ?? abr}${porEstado ? '-estados' : ''}${nivel !== 'municipios' ? `-${nivel}` : ''}${reg ? `-${reg.replace(/,/g, '-')}` : ''}`}
             descrever={descreverFeicao}
             aoExportar={resultado.dados && !resultado.dados.resumo ? exportar : undefined}
-            tracoArea={regiaoLocais ? 0.2 : undefined}
+            tracoArea={regiaoLocais ? 0.1 : undefined}
           />
         ) : null}
         {carregando ? <Carregando texto={`Carregando ${cargo.nome.toLowerCase()}, ${cid ? nomeCidade(cid) : nomeAbrangencia(abr)}…`} /> : null}
@@ -793,6 +794,8 @@ export default function Explorador({ ano, abr, cargo: cargoSlug }: { ano: number
         turnoPossivel={(t) => turnoDisponivel(cargo, abr, t, ano, cargo.municipal ? cid : null)}
         aoMudarTurno={(t) => atualizarBusca({ t: t === 2 ? '2' : null, foco: null })}
         aoFocar={(chave) => atualizarBusca({ foco: chave && params.get('foco') !== chave ? chave : null })}
+        focoSoVitorias={focoSoVitorias}
+        aoMudarFocoSoVitorias={(v) => atualizarBusca({ fv: v ? '1' : null })}
         coresEscolhidas={daltonico ? null : coresEscolhidas}
         aoEscolherCor={escolherCor}
         aoRestaurarCores={restaurarCores}

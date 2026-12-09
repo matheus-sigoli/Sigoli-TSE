@@ -38,6 +38,9 @@ interface Props {
   turnoPossivel: (t: Turno) => boolean;
   aoMudarTurno: (t: Turno) => void;
   aoFocar: (chave: string | null) => void;
+  /** com foco: mapa só onde ele venceu (true) ou o degradê do % em todo lugar (false) */
+  focoSoVitorias: boolean;
+  aoMudarFocoSoVitorias: (v: boolean) => void;
   /** cores escolhidas pelo usuário (null no modo daltônico: o seletor some) */
   coresEscolhidas: Record<string, string[]> | null;
   aoEscolherCor: (chave: string, faixas: string[] | null) => void;
@@ -237,8 +240,18 @@ function Painel(p: Props) {
             </div>
           ) : null}
           <p className="dica">
-            {focoChave ? `Mapa mostrando o % deste concorrente em cada ${UNIDADE[p.nivel]}. Clique de novo para voltar.` : 'Clique num nome para ver onde ele teve mais votos.'}
+            {focoChave
+              ? p.focoSoVitorias
+                ? `Mapa mostrando só onde este concorrente venceu, no degradê do % dele; onde outro venceu fica cinza. Clique de novo no nome para voltar.`
+                : `Mapa mostrando o % deste concorrente em cada ${UNIDADE[p.nivel]}. Clique de novo para voltar.`
+              : 'Clique num nome para ver onde ele teve mais votos.'}
           </p>
+          {focoChave ? (
+            <div className="segmentado modo-foco" role="group" aria-label="Como mostrar o concorrente no mapa">
+              <button type="button" aria-pressed={!p.focoSoVitorias} onClick={() => p.aoMudarFocoSoVitorias(false)}>Degradê do %</button>
+              <button type="button" aria-pressed={p.focoSoVitorias} onClick={() => p.aoMudarFocoSoVitorias(true)}>Só onde venceu</button>
+            </div>
+          ) : null}
           {p.vitorias?.semDado ? (
             <p className="aviso-parcial" role="note">
               <strong>Votação localizada parcial:</strong> {votos(p.vitorias.semDado)} de {votos(p.vitorias.total)} {p.vitorias.unidade[1]} do mapa

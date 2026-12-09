@@ -148,6 +148,7 @@ button, a, select, input { touch-action: manipulation; -webkit-tap-highlight-col
 .busca-lista small { color: var(--muted); }
 
 /* segmentado (turno, partidos/candidatos) */
+.modo-foco { display: grid; margin: 0 0 10px; }
 .segmentado { display: inline-grid; grid-auto-flow: column; grid-auto-columns: 1fr; background: var(--surface-2); border: 1px solid var(--line); border-radius: var(--r-1); padding: 3px; gap: 3px; }
 /* anos: três por linha, os seguintes descem (não estica para o lado) */
 .segmentado.anos { display: grid; grid-auto-flow: row; grid-template-columns: repeat(3, 1fr); }
