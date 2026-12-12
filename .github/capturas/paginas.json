@@ -1,4 +1,8 @@
 {
-  "es-2026-madrid-mun2": "/espanha/2026-11/madrid?mun=28079",
-  "inicio-espanha2": { "url": "/#espanha", "cliques": ["#aba-espanha"] }
+  "ar2-1983-cordoba": "/argentina/1983/cordoba",
+  "ar2-1958-tucuman": "/argentina/1958/tucuman",
+  "ar2-2023-gba": "/argentina/2023/buenos-aires?dep=06001",
+  "ar2-2019-paso-ag": "/argentina/2019-paso?ag=1",
+  "ar2-1928": "/argentina/1928",
+  "ar2-2023@cel": "/argentina/2023"
 }

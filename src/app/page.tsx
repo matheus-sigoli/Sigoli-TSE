@@ -12,6 +12,7 @@ import { BotaoApoie } from '@/components/Doacao';
 import Melhorias from '@/components/Melhorias';
 import AbasPaises from '@/components/AbasPaises';
 import { ELEICOES_ES, ES_CORES, type ArquivoES } from '@/lib/espanha';
+import { ELEICOES_AR, type ArquivoAR } from '@/lib/argentina';
 import { FORMULARIO_MELHORIAS } from '@/lib/melhorias';
 
 export const metadata: Metadata = {
@@ -61,6 +62,20 @@ function resumoES(slug: string) {
   try {
     const a = JSON.parse(readFileSync(join(process.cwd(), 'public/data/es/congreso', `${slug}.json`), 'utf8')) as ArquivoES;
     return a.partidos.map((p, i) => ({ s: p.s, cor: (p.k && [ES_CORES[p.k]].flat()[0]) || '#888', e: a.es.e?.[i] ?? 0 })).sort((x, y) => y.e - x.e).slice(0, 2);
+  } catch { return null; }
+}
+
+/** Argentina: os dois mais votados de cada eleição (na PASO, por agrupação), lidos no build */
+function resumoAR(slug: string) {
+  try {
+    const a = JSON.parse(readFileSync(join(process.cwd(), 'public/data/ar/presidente', `${slug}.json`), 'utf8')) as ArquivoAR;
+    const pos = a.nac.v.reduce((x, y) => x + y, 0) || 1;
+    if (a.agrup) {
+      const soma = new Map<string, number>();
+      a.cands.forEach((c, i) => soma.set(c.ag!, (soma.get(c.ag!) ?? 0) + a.nac.v[i]));
+      return a.agrup.map((g) => ({ n: g.n, cor: g.cor, p: (soma.get(g.k) ?? 0) / pos })).sort((x, y) => y.p - x.p).slice(0, 2);
+    }
+    return a.cands.slice(0, 2).map((c, i) => ({ n: c.n.split(' ').slice(-1)[0], cor: c.cor ?? '#888', p: a.nac.v[i] / pos }));
   } catch { return null; }
 }
 
@@ -294,6 +309,35 @@ export default function Inicio() {
                     return (
                       <li key={e.slug} className="ano" data-disponivel={e.disponivel && !!r}>
                         {e.disponivel && r ? <Link href={`/espanha/${e.slug}`} className="ano-cartao">{corpo}</Link> : <div className="ano-cartao" aria-disabled="true">{corpo}</div>}
+                      </li>
+                    );
+                  })}
+                </ul>
+              </>
+            ) },
+            { id: 'argentina', rotulo: 'Argentina', bandeira: '🇦🇷', conteudo: (
+              <>
+                <p className="anos-pais-intro">
+                  Eleições presidenciais de 1922 a 2023, departamento por departamento: 1º turno, 2º turno (ballotage) e as
+                  PASO (primárias abertas), com os dados reunidos pelo projeto 257arg.
+                </p>
+                <ul className="anos-lista">
+                  {ELEICOES_AR.map((e) => {
+                    const r = resumoAR(e.slug);
+                    const corpo = (
+                      <>
+                        <span className="ano-num num">{e.ano}</span>
+                        <span className="ano-titulo">{e.tipo === 'paso' ? 'PASO presidenciais' : e.tipo === 'segundo' ? 'Presidente · 2º turno' : e.ano === 1973 ? `Presidente · ${e.aba.toLowerCase()}` : 'Presidente'}</span>
+                        <span className="ano-meta">
+                          {e.data}
+                          {r ? <> · {r.map((x, i) => <span key={x.n}>{i ? ', ' : ''}<i className="ano-cor" style={{ background: x.cor }} />{x.n} {(x.p * 100).toFixed(1).replace('.', ',')}%</span>)}</> : null}
+                        </span>
+                        <span className="ano-selo">{r ? 'Ver o mapa' : 'Em breve'}</span>
+                      </>
+                    );
+                    return (
+                      <li key={e.slug} className="ano" data-disponivel={!!r}>
+                        {r ? <Link href={`/argentina/${e.slug}`} className="ano-cartao">{corpo}</Link> : <div className="ano-cartao" aria-disabled="true">{corpo}</div>}
                       </li>
                     );
                   })}
