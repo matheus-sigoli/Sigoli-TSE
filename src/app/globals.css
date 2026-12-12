@@ -71,6 +71,7 @@ button, a, select, input { touch-action: manipulation; -webkit-tap-highlight-col
 
 /* ------------------------------------------------------------ estrutura */
 .app {
+  position: relative;
   display: grid;
   grid-template-columns: var(--col-esq) minmax(0, 1fr) var(--col-dir);
   grid-template-rows: 100dvh;
@@ -161,9 +162,9 @@ button, a, select, input { touch-action: manipulation; -webkit-tap-highlight-col
 .segmentado button:disabled { opacity: 0.4; cursor: not-allowed; }
 
 /* ------------------------------------------------------------ painel */
-.abas { display: flex; gap: 2px; padding: 10px 12px 0; border-bottom: 1px solid var(--line); overflow-x: auto; scrollbar-width: none; flex-shrink: 0; }
+.abas { display: flex; flex-wrap: wrap; gap: 0 2px; padding: 6px 12px 0; border-bottom: 1px solid var(--line); flex-shrink: 0; }
 .abas a {
-  padding: 10px 10px 12px; color: var(--muted); text-decoration: none; font-weight: 500; font-size: var(--fs-2);
+  padding: 8px 10px 10px; color: var(--muted); text-decoration: none; font-weight: 500; font-size: var(--fs-2);
   white-space: nowrap; border-bottom: 2px solid transparent; margin-bottom: -1px;
 }
 .abas a:hover { color: var(--text); }
@@ -346,9 +347,25 @@ button, a, select, input { touch-action: manipulation; -webkit-tap-highlight-col
 .carregando-anim { width: 120px; height: 90px; }
 .creditos-mapa { position: absolute; right: 56px; left: 8px; text-align: right; bottom: 6px; z-index: 4; font-size: 11px; color: rgb(255 255 255 / 0.85); text-shadow: 0 1px 2px rgb(0 0 0 / 0.5); }
 
+/* alças para arrastar a largura das barras laterais (só no computador, Colunas.tsx) */
+.alca-coluna {
+  position: absolute; top: 0; bottom: 0; z-index: 25; width: 9px; cursor: col-resize; touch-action: none;
+  background: transparent; transition: background 120ms;
+}
+.alca-coluna::after { content: ''; position: absolute; top: 0; bottom: 0; left: 1px; width: 1px; background: transparent; transition: background 120ms; }
+/* quase toda sobre o mapa, para não cobrir a barra de rolagem dos filtros */
+.alca-esq { left: calc(var(--col-esq) - 2px); }
+.alca-dir { right: calc(var(--col-dir) - 7px); }
+.alca-coluna:hover::after, .alca-coluna[data-ativa]::after, .alca-coluna:focus-visible::after { background: var(--confirma); width: 3px; left: 1px; }
+.alca-dir::after { left: 6px; }
+.alca-dir:hover::after, .alca-dir[data-ativa]::after, .alca-dir:focus-visible::after { left: 4px; }
+.alca-coluna:focus-visible { outline: none; }
+html.arrastando-coluna, html.arrastando-coluna * { cursor: col-resize !important; user-select: none !important; }
+
 /* ------------------------------------------------------------ celular: mapa + gaveta */
 .puxador { display: none; }
 @media (max-width: 1099px) {
+  .alca-coluna { display: none; }
   .app { grid-template-columns: 1fr; grid-template-rows: auto 1fr; --espiada: 300px; }
   /* o desenho cabe na parte visível do mapa, acima da gaveta recolhida */
   .mapa .mapa-canvas { bottom: var(--espiada); }

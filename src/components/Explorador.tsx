@@ -24,6 +24,7 @@ import { montarCsv } from '@/lib/exportar';
 import { caixaGeo } from '@/lib/projecao';
 import { ELEICOES, fonteDoAno, soEstados, temCargo, temLocais, temZonas } from '@/lib/anos';
 import Filtros from './Filtros';
+import { Alcas, useLarguras } from './Colunas';
 import Painel from './Painel';
 import Carregando from './Carregando';
 
@@ -755,6 +756,8 @@ export default function Explorador({ ano, abr, cargo: cargoSlug }: { ano: number
   const comDistritos = !!cid && nivel === 'bairros' && !!malhaCidade.dados?.malha.municipios.features.some((f) => (f.properties as { t?: string } | null)?.t);
   const ausente = resultado.erro instanceof ArquivoAusente;
   const chaveMapa = porEstado ? 'br:estados' : cid ? `${abr}:${cid}:${nivel}:${baiParam ?? ''}` : regiaoNivel ? `${abr}:regiao:${nivel}:${chaveRegiao}:${baiParam ?? ''}` : nivel === 'zonas' ? `${abr}:zonas` : abr;
+  // larguras das barras laterais (arrastáveis no computador)
+  const { larguras, mudar: mudarLargura } = useLarguras();
   // atalhos da seleção (painel): várias cidades somadas → vê-las juntas por bairros ou por locais; bairros escolhidos →
   // só os locais de votação deles; filtro por bairro ligado → voltar a todos os locais
   const acoesSelecao = useMemo(() => {
@@ -781,7 +784,8 @@ export default function Explorador({ ano, abr, cargo: cargoSlug }: { ano: number
   const cidadeSelecionada = !cid && nivel === 'municipios' && mun && abr !== 'br' && abr !== 'exterior' ? mun : null;
 
   return (
-    <div className="app">
+    <div className="app" style={{ '--col-esq': `${larguras.esq}px`, '--col-dir': `${larguras.dir}px` } as React.CSSProperties}>
+      <Alcas larguras={larguras} mudar={mudarLargura} />
       <Filtros
         ano={ano}
         hrefAno={hrefAno}
