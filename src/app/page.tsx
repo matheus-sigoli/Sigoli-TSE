@@ -9,6 +9,8 @@ import type { ArquivoResultado, ArquivoResumo } from '@/lib/dominio';
 import { pct, titulo, votos } from '@/lib/formato';
 import './inicio.css';
 import { BotaoApoie } from '@/components/Doacao';
+import Melhorias from '@/components/Melhorias';
+import { FORMULARIO_MELHORIAS } from '@/lib/melhorias';
 
 export const metadata: Metadata = {
   title: { absolute: 'Sigoli.TSE — Eleições 2026, município por município' },
@@ -107,6 +109,7 @@ export default function Inicio() {
           <a href="#como-funciona">Como funciona</a>
           <a href="#como-ler">Como ler o mapa</a>
           <a href="#outros-anos">Outros anos</a>
+          {FORMULARIO_MELHORIAS ? <a href="#melhorias">Melhorias</a> : null}
           <Link href="/2026/br/presidente?t=2" className="botao">Abrir o mapa</Link>
         </nav>
       </header>
@@ -256,6 +259,8 @@ export default function Inicio() {
             ))}
           </ul>
         </section>
+
+        <Melhorias />
       </main>
 
       <section className="autor" aria-labelledby="t-autor">

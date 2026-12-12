@@ -21,6 +21,7 @@ import { agruparLocais, calcularVisao, CODIGO_UF, ufDoIbge, type Foco } from '@/
 import { definirAnoCores, definirCoresEscolhidas, SEM_ELEICAO } from '@/lib/cores';
 import { capitalDoEstado, capitalDoPais } from '@/lib/capitais';
 import { montarCsv } from '@/lib/exportar';
+import { caixaGeo } from '@/lib/projecao';
 import { ELEICOES, fonteDoAno, soEstados, temCargo, temLocais, temZonas } from '@/lib/anos';
 import Filtros from './Filtros';
 import Painel from './Painel';
@@ -60,6 +61,12 @@ export default function Explorador({ ano, abr, cargo: cargoSlug }: { ano: number
   // "Somar vários": no celular não há shift; com o modo ligado, cada toque põe ou tira a unidade da soma
   const [modoSoma, setModoSoma] = useState(false);
   const reg = params.get('reg');
+  // cidades escolhidas no estado (?cids=ibge1,ibge2), sem ser uma região do IBGE: vistas juntas por bairros ou locais
+  const cidsParam = abr !== 'br' && abr !== 'exterior' ? params.get('cids') : null;
+  const cidadesEscolhidas = useMemo(() => (cidsParam ? cidsParam.split(',').filter(Boolean) : null), [cidsParam]);
+  // só os locais de votação dos bairros escolhidos (?bai=id1,id2), na cidade ou nas cidades vistas juntas
+  const baiParam = params.get('bai');
+  const bairrosFiltro = useMemo(() => (baiParam ? new Set(baiParam.split(',').filter(Boolean)) : null), [baiParam]);
   const foco = lerFoco(params.get('foco'));
   const focoSoVitorias = params.get('fv') === '1';
   // visão da cidade (duplo clique num município): ?cid={ibge}&nivel=zonas|bairros|locais
@@ -69,13 +76,16 @@ export default function Explorador({ ano, abr, cargo: cargoSlug }: { ano: number
   // ano sem zonas: só municípios, sem visão da cidade (1994: zonas só no Presidente, nas 17 UFs da votação por seção)
   const comZonas = temZonas(ano, cargoSlug, abr);
   const cid = abr !== 'br' && abr !== 'exterior' && comZonas ? params.get('cid') ?? cidadeUnica : null;
-  const nivelUrl = lerNivel(params.get('nivel'), abr, !!cid, !cid && comZonas);
+  const nivelUrl = lerNivel(params.get('nivel'), abr, !!cid, !cid && comZonas, !cid && comZonas && !!(reg || cidsParam));
   // ano sem locais (1998): a cidade abre por zonas (sem locais, sem bairros)
   // eleição municipal: no estado só há municípios (zonas, bairros e locais ficam na visão da cidade, arquivo da cidade)
   const nivel: Nivel = !comZonas || (cargo.municipal && !cid) ? 'municipios' : (nivelUrl === 'locais' || nivelUrl === 'bairros') && !temLocais(ano) ? (cid ? 'zonas' : 'municipios') : nivelUrl;
   // micro ou mesorregião vista por locais de votação: os locais de todas as cidades dela num mapa só
   // locais de votação sem a cidade aberta: o estado inteiro ou a região escolhida (ADR 0025)
   const regiaoLocais = !cid && nivel === 'locais' && abr !== 'br' && abr !== 'exterior';
+  // região ou cidades escolhidas vistas por bairros: os bairros de cada cidade num mapa só
+  const regiaoBairros = !cid && nivel === 'bairros' && abr !== 'br' && abr !== 'exterior' && !cargo.municipal;
+  const regiaoNivel = regiaoLocais || regiaoBairros;
   // Brasil por estado (?det=uf): uma área por UF, com o resultado do estado inteiro (anos antigos, sem todos os
   // municípios; ou anos só com o resultado por estado, `soEstados`)
   const soUf = soEstados(ano);
@@ -198,7 +208,7 @@ export default function Explorador({ ano, abr, cargo: cargoSlug }: { ano: number
 
   // ---- dados
   // Na visão da cidade, cada nível tem seu arquivo por UF: zonas-cidade, bairros ou locais (ADRs 0009 e 0011)
-  const nivelArquivo: NivelArquivo = porEstado ? 'estados' : cid ? (nivel === 'zonas' ? 'zonas-cidade' : nivel === 'locais' ? 'locais' : 'bairros') : regiaoLocais ? 'locais' : nivel === 'zonas' ? 'zonas-cidade' : 'municipios';
+  const nivelArquivo: NivelArquivo = porEstado ? 'estados' : cid ? (nivel === 'zonas' ? 'zonas-cidade' : nivel === 'locais' ? 'locais' : 'bairros') : regiaoLocais ? 'locais' : regiaoBairros ? 'bairros' : nivel === 'zonas' ? 'zonas-cidade' : 'municipios';
   const resultado = useResultado(ano, cargoSlug, turno, abr, nivelArquivo, cargo.municipal ? cid : null);
   // arquivo do mapa do estado: a ordem das cores sai dele, para cada candidato ter a mesma cor em todos os níveis
   // (eleição municipal: na cidade, os candidatos são só os dela; a ordem das cores sai do arquivo da cidade)
@@ -232,6 +242,12 @@ export default function Explorador({ ano, abr, cargo: cargoSlug }: { ano: number
       const ids = malhaEstados.dados.municipios.features.map((f) => String(f.id)).filter((u) => pais.some((r) => r.d === CODIGO_DA_UF[u]?.[0]));
       return ids.length ? ids.sort() : null;
     }
+    // cidades escolhidas (as que existem na malha do ano)
+    if (cidadesEscolhidas && !cid && malhaUf.dados) {
+      const existe = new Set(malhaUf.dados.municipios.features.map((f) => String((f.properties as { id?: string } | null)?.id ?? f.id)));
+      const ids = cidadesEscolhidas.filter((i) => existe.has(i));
+      return ids.length ? ids.sort() : null;
+    }
     // locais do estado inteiro: todas as cidades
     if (!reg && regiaoLocais && malhaUf.dados) return malhaUf.dados.municipios.features.map((f) => String((f.properties as { id?: string } | null)?.id ?? f.id)).sort();
     if (!reg || cid || !malhaUf.dados || abr === 'exterior') return null;
@@ -239,17 +255,40 @@ export default function Explorador({ ano, abr, cargo: cargoSlug }: { ano: number
     if (abr === 'br' ? !regioesDoPais(reg) : !regioes.dados) return null;
     const ids = malhaUf.dados.municipios.features.map((f) => String((f.properties as { id?: string } | null)?.id ?? f.id)).filter((i) => naRegiao(regioes.dados, i, reg));
     return ids.length ? ids.sort() : null;
-  }, [reg, cid, regioes.dados, malhaUf.dados, abr, nivel, porEstado, malhaEstados.dados, regiaoLocais]);
-  const malhaRegiao = useMalhaRegiao(ano, regiaoLocais ? abr : null, reg || 'estado', regiaoLocais ? cidadesRegiao : null);
-  // a visão por locais (cidade ou região) usa a mesma malha montada: áreas, círculos e fundo
-  const malhaLocais = cid ? malhaCidade : regiaoLocais ? malhaRegiao : null;
+  }, [reg, cid, regioes.dados, malhaUf.dados, abr, nivel, porEstado, malhaEstados.dados, regiaoLocais, cidadesEscolhidas]);
+  const chaveRegiao = cidsParam ? `c:${cidsParam}` : reg || 'estado';
+  const malhaRegiao = useMalhaRegiao(ano, regiaoNivel ? abr : null, chaveRegiao, regiaoNivel ? cidadesRegiao : null, regiaoBairros ? 'bairros' : 'locais');
+  // a visão por locais ou bairros (cidade ou região) usa a mesma malha montada: áreas, círculos e fundo
+  const malhaLocaisBruta = cid ? malhaCidade : regiaoNivel ? malhaRegiao : null;
+  const bairros = useBairros(ano, cid || regiaoNivel ? abr : null);
+  const locais = useLocais(ano, nivel === 'zonas' || cid || regiaoNivel ? abr : null);
+  // locais de votação dos bairros escolhidos (?bai=): ids dos locais, na cidade aberta ou nas cidades da região
+  const locaisDosBairros = useMemo(() => {
+    if (!bairrosFiltro || nivel !== 'locais' || !locais.dados) return null;
+    const cidades = cid ? [cid] : cidadesRegiao ?? [];
+    return new Set(cidades.flatMap((c) => locais.dados!.porCidade.get(c) ?? []).filter((l) => bairrosFiltro.has(l.idBairro)).map((l) => l.id));
+  }, [bairrosFiltro, nivel, locais.dados, cid, cidadesRegiao]);
+  // com bairros escolhidos, o mapa mostra só as áreas (ou círculos) dos locais deles
+  const malhaLocais = useMemo(() => {
+    if (!malhaLocaisBruta || !locaisDosBairros) return malhaLocaisBruta;
+    const d = malhaLocaisBruta.dados;
+    if (!d) return malhaLocaisBruta;
+    const fica = (f: GeoJSON.Feature) => {
+      const id = String(f.id);
+      return locaisDosBairros.has(id) || ((f.properties as { inclui?: string[] } | null)?.inclui ?? []).some((i) => locaisDosBairros.has(i));
+    };
+    const municipiosF = { type: 'FeatureCollection' as const, features: d.malha.municipios.features.filter(fica) };
+    const pontosF = { type: 'FeatureCollection' as const, features: d.pontos.features.filter(fica) };
+    const juntas = [...municipiosF.features, ...pontosF.features];
+    const bbox = juntas.length ? caixaGeo({ type: 'FeatureCollection', features: juntas }) : d.malha.bbox;
+    return { ...malhaLocaisBruta, dados: { ...d, malha: { ...d.malha, municipios: municipiosF, bbox }, pontos: pontosF } };
+  }, [malhaLocaisBruta, locaisDosBairros]);
   const malha = porEstado ? { dados: malhaEstados.dados, carregando: malhaEstados.carregando }
     : malhaLocais
-      ? { dados: malhaLocais.dados?.malha ?? null, carregando: malhaLocais.carregando || (regiaoLocais && !cidadesRegiao) }
+      ? { dados: malhaLocais.dados?.malha ?? null, carregando: malhaLocais.carregando || (regiaoNivel && !cidadesRegiao) }
       : !cid && nivel === 'zonas' && abr !== 'br' && abr !== 'exterior' ? { dados: malhaZonas.dados, carregando: malhaZonas.carregando }
       : { dados: malhaEstado, carregando: malhaUf.carregando };
-  const bairros = useBairros(ano, cid || regiaoLocais ? abr : null);
-  const locais = useLocais(ano, nivel === 'zonas' || cid || regiaoLocais ? abr : null);
+
   const municipios = useMunicipios(ano);
 
   const indiceMunicipios = useMemo(() => {
@@ -290,7 +329,7 @@ export default function Explorador({ ano, abr, cargo: cargoSlug }: { ano: number
   }, [reg, abr, municipios.dados]);
   // região escolhida no mapa dos municípios: destaca e soma só ela
   const municipiosRegiao = useMemo(() => {
-    if (!cidadesRegiao || !reg) return null;
+    if (!cidadesRegiao || !(reg || cidadesEscolhidas)) return null;
     if (nivel === 'municipios') return new Set(cidadesRegiao);
     // zonas do estado com região: as zonas das cidades dela
     if (nivel === 'zonas' && !cid && malhaZonas.dados) {
@@ -298,7 +337,7 @@ export default function Explorador({ ano, abr, cargo: cargoSlug }: { ano: number
       return new Set(malhaZonas.dados.municipios.features.filter((f) => cs.has(String(f.properties?.ibge))).map((f) => String(f.id)));
     }
     return null;
-  }, [nivel, cidadesRegiao, reg, cid, malhaZonas.dados]);
+  }, [nivel, cidadesRegiao, reg, cid, malhaZonas.dados, cidadesEscolhidas]);
   // zonas por cidade: quantas a cidade tem (uma só = o município inteiro, com o nome dele)
   const zonasPorCidade = useMemo(() => {
     const m = new Map<string, number>();
@@ -307,12 +346,26 @@ export default function Explorador({ ano, abr, cargo: cargoSlug }: { ano: number
   }, [malhaZonas.dados]);
   // locais de votação da região (visão da região por locais)
   const locaisRegiao = useMemo(
-    () => (regiaoLocais && cidadesRegiao && locais.dados ? cidadesRegiao.flatMap((c) => locais.dados!.porCidade.get(c) ?? []) : null),
-    [regiaoLocais, cidadesRegiao, locais.dados],
+    () => (regiaoLocais && cidadesRegiao && locais.dados
+      ? cidadesRegiao.flatMap((c) => locais.dados!.porCidade.get(c) ?? []).filter((l) => !locaisDosBairros || locaisDosBairros.has(l.id))
+      : null),
+    [regiaoLocais, cidadesRegiao, locais.dados, locaisDosBairros],
   );
+  // bairros da região ou das cidades escolhidas (visão por bairros)
+  const bairrosRegiao = useMemo(
+    () => (regiaoBairros && cidadesRegiao && bairros.dados ? cidadesRegiao.flatMap((c) => bairros.dados!.porCidade.get(c) ?? []) : null),
+    [regiaoBairros, cidadesRegiao, bairros.dados],
+  );
+  // nomes das cidades escolhidas: "Osasco, Barueri e Carapicuíba" (com muitas, "… e mais 4")
+  const nomeCidadesEscolhidas = useMemo(() => {
+    if (!cidadesRegiao || !cidadesEscolhidas) return null;
+    const n = cidadesRegiao.map((i) => titulo(municipios.dados?.find((m) => m.ibge === i)?.nome ?? i));
+    return n.length > 4 ? `${n.slice(0, 3).join(', ')} e mais ${n.length - 3}` : nomeLista(n.map((nome) => ({ nome })));
+  }, [cidadesRegiao, cidadesEscolhidas, municipios.dados]);
   const regPais = abr === 'br' ? regioesDoPais(reg) : null;
-  const nomeRegiao = regPais ? nomeRegioesPais(regPais) : contsExt ? nomeLista(contsExt) : reg ? regioes.dados?.regioes[reg]?.nome ?? null : null;
-  const tipoRegiao = regPais ? (regPais.length > 1 ? 'Regiões do país' : 'Região do país')
+  const nomeRegiao = nomeCidadesEscolhidas ?? (regPais ? nomeRegioesPais(regPais) : contsExt ? nomeLista(contsExt) : reg ? regioes.dados?.regioes[reg]?.nome ?? null : null);
+  const tipoRegiao = nomeCidadesEscolhidas ? 'Cidades escolhidas'
+    : regPais ? (regPais.length > 1 ? 'Regiões do país' : 'Região do país')
     : contsExt ? (contsExt.length > 1 ? 'Continentes e regiões do mundo' : 'Continente ou região do mundo')
     : reg && regioes.dados?.regioes[reg] ? NOME_TIPO_REGIAO[regioes.dados.regioes[reg].tipo] : '';
 
@@ -320,7 +373,7 @@ export default function Explorador({ ano, abr, cargo: cargoSlug }: { ano: number
   const unidadesDaCidade = useMemo(() => {
     if (!cid) return null;
     if (nivel === 'bairros') return new Set((bairros.dados?.porCidade.get(cid) ?? []).map((b) => b.id));
-    if (nivel === 'locais') return new Set((locais.dados?.porCidade.get(cid) ?? []).map((l) => l.id));
+    if (nivel === 'locais') return new Set((locais.dados?.porCidade.get(cid) ?? []).map((l) => l.id).filter((id) => !locaisDosBairros || locaisDosBairros.has(id)));
     // zonas: todas as zonas da cidade no arquivo de resultados, mesmo as sem desenho (zona extinta depois, sem
     // local com ponto conhecido) — o total da cidade fica igual nas visões Zonas e Locais
     const ids = new Set((malhaCidade.dados?.malha.municipios.features ?? []).map((f) => String(f.id)));
@@ -329,7 +382,7 @@ export default function Explorador({ ano, abr, cargo: cargoSlug }: { ano: number
     const ehZona = new RegExp(`^${cid}-\\d+$`);
     if (arq && !arq.resumo) for (const k of Object.keys(arq.mun)) if (ehZona.test(k)) ids.add(k);
     return ids;
-  }, [cid, nivel, bairros.dados, locais.dados, malhaCidade.dados, resultado.dados]);
+  }, [cid, nivel, bairros.dados, locais.dados, malhaCidade.dados, resultado.dados, locaisDosBairros]);
 
   const recorteMunicipios = useMemo(() => {
     // soma das unidades selecionadas (no exterior, um país vale as cidades dele; uma cidade, ela mesma)
@@ -341,8 +394,9 @@ export default function Explorador({ ano, abr, cargo: cargoSlug }: { ano: number
     if (cid) return unidadesDaCidade ?? new Set<string>();
     if (exteriorRegiao) return exteriorRegiao.cidades;
     if (regiaoLocais) return new Set((locaisRegiao ?? []).map((l) => l.id));
+    if (regiaoBairros) return new Set((bairrosRegiao ?? []).map((b) => b.id));
     return municipiosRegiao;
-  }, [mun, multi, selecao, abr, cid, unidadesDaCidade, municipiosRegiao, indiceMunicipios, regiaoLocais, locaisRegiao, exteriorRegiao]);
+  }, [mun, multi, selecao, abr, cid, unidadesDaCidade, municipiosRegiao, indiceMunicipios, regiaoLocais, locaisRegiao, exteriorRegiao, regiaoBairros, bairrosRegiao]);
 
   // áreas do Atlas que reúnem vários locais (properties.inclui): área → locais incluídos
   const gruposAreas = useMemo(() => {
@@ -473,7 +527,7 @@ export default function Explorador({ ano, abr, cargo: cargoSlug }: { ano: number
   const exportar = useCallback(() => {
     const arq = resultado.dados;
     if (!arq || arq.resumo) return;
-    const base = multi ? new Set(selecao) : cid ? unidadesDaCidade : regiaoLocais ? new Set((locaisRegiao ?? []).map((l) => l.id)) : reg ? recorteMunicipios : null;
+    const base = multi ? new Set(selecao) : cid ? unidadesDaCidade : regiaoLocais ? new Set((locaisRegiao ?? []).map((l) => l.id)) : regiaoBairros ? new Set((bairrosRegiao ?? []).map((b) => b.id)) : reg || cidadesEscolhidas ? recorteMunicipios : null;
     const ids = Object.keys(arq.mun).filter((k) => !base || base.has(k)).sort();
     const unidades = ids.map((id) => {
       if (porEstado) return { id, nome: nomeEstado(id), uf: id };
@@ -492,7 +546,7 @@ export default function Explorador({ ano, abr, cargo: cargoSlug }: { ano: number
     document.body.appendChild(a); a.click(); a.remove();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [resultado.dados, multi, selecao, cid, unidadesDaCidade, regiaoLocais, locaisRegiao, reg, recorteMunicipios, porEstado, nivel, indiceMunicipios, abr, ano, cargo, turno, cargoSlug, zonasPorCidade]);
+  }, [resultado.dados, multi, selecao, cid, unidadesDaCidade, regiaoLocais, locaisRegiao, regiaoBairros, bairrosRegiao, cidadesEscolhidas, reg, recorteMunicipios, porEstado, nivel, indiceMunicipios, abr, ano, cargo, turno, cargoSlug, zonasPorCidade]);
   const nomeMunicipio = (id: string) => {
     const m = indiceMunicipios.porIbge.get(id);
     const f = m ? null : malha.dados?.municipios.features.find((x) => String(x.id) === id);
@@ -501,11 +555,11 @@ export default function Explorador({ ano, abr, cargo: cargoSlug }: { ano: number
 
   const nomeRecorte = useMemo(() => {
     if (multi) {
-      const rotulo = abr === 'exterior' ? 'lugares do exterior' : cid || regiaoLocais ? { zonas: 'zonas', bairros: 'bairros', locais: 'locais de votação' }[nivel as 'zonas' | 'bairros' | 'locais'] : nivel === 'zonas' ? 'zonas' : 'municípios';
+      const rotulo = abr === 'exterior' ? 'lugares do exterior' : cid || regiaoNivel ? { zonas: 'zonas', bairros: 'bairros', locais: 'locais de votação' }[nivel as 'zonas' | 'bairros' | 'locais'] : nivel === 'zonas' ? 'zonas' : 'municípios';
       return `${selecao.length} ${rotulo} somados`;
     }
     if (cid) return mun ? nomeUnidade(mun) : nomeCidade(cid);
-    if (regiaoLocais) return mun ? nomeUnidade(mun) : nomeRegiao ?? nomeAbrangencia(abr);
+    if (regiaoNivel) return mun ? nomeUnidade(mun) : nomeRegiao ?? nomeAbrangencia(abr);
     if (mun && nivel === 'zonas') return nomeUnidade(mun);
     if (mun) {
       if (porEstado) return nomeEstado(mun);
@@ -518,12 +572,12 @@ export default function Explorador({ ano, abr, cargo: cargoSlug }: { ano: number
     if (nomeRegiao) return nomeRegiao;
     return nomeAbrangencia(abr);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [mun, multi, selecao, abr, cid, nivel, regiaoLocais, nomeRegiao, indiceMunicipios, bairros.dados, locais.dados, juntosCom, porEstado, nomeEstado, zonasPorCidade]);
+  }, [mun, multi, selecao, abr, cid, nivel, regiaoNivel, nomeRegiao, indiceMunicipios, bairros.dados, locais.dados, juntosCom, porEstado, nomeEstado, zonasPorCidade]);
 
   // linha de contexto abaixo do título
   const contexto = useMemo(() => {
     if (multi) {
-      const nomes = selecao.map((id) => (abr === 'exterior' ? indiceMunicipios.porPais.get(id)?.nome ?? nomeExterior(id) : cid || regiaoLocais || nivel === 'zonas' ? nomeUnidade(id) : titulo(indiceMunicipios.porIbge.get(id)?.nome ?? id)));
+      const nomes = selecao.map((id) => (abr === 'exterior' ? indiceMunicipios.porPais.get(id)?.nome ?? nomeExterior(id) : cid || regiaoNivel || nivel === 'zonas' ? nomeUnidade(id) : titulo(indiceMunicipios.porIbge.get(id)?.nome ?? id)));
       return `${nomes.slice(0, 6).join(' + ')}${nomes.length > 6 ? ` e mais ${nomes.length - 6}` : ''} · ${modoSoma ? 'toque para tirar ou pôr' : 'shift + clique para tirar ou pôr'}`;
     }
     if (exteriorRegiao && !mun) {
@@ -531,18 +585,25 @@ export default function Explorador({ ano, abr, cargo: cargoSlug }: { ano: number
       return `${tipoRegiao} · ${n} ${n === 1 ? 'país' : 'países'}`;
     }
     // região sem nada escolhido: tipo, municípios e locais
-    if (reg && !cid && !mun && nomeRegiao && cidadesRegiao) {
+    if ((reg || cidadesEscolhidas) && !cid && !mun && nomeRegiao && cidadesRegiao) {
       const unidade = porEstado ? ['estado', 'estados'] : ['município', 'municípios'];
       const partes = [abr === 'br' ? tipoRegiao : `${tipoRegiao} · ${abr.toUpperCase()}`, `${cidadesRegiao.length} ${cidadesRegiao.length === 1 ? unidade[0] : unidade[1]}`];
-      if (regiaoLocais && locaisRegiao) partes.push(`${locaisRegiao.length} locais de votação`);
+      if (regiaoLocais && locaisRegiao) partes.push(`${locaisRegiao.length} locais de votação${bairrosFiltro ? ` de ${bairrosFiltro.size} ${bairrosFiltro.size === 1 ? 'bairro' : 'bairros'}` : ''}`);
+      if (regiaoBairros && bairrosRegiao) partes.push(`${bairrosRegiao.length} bairros`);
       return partes.join(' · ');
     }
-    if (!cid && !regiaoLocais) {
+    if (!cid && !regiaoNivel) {
       if (nivel !== 'zonas' || !mun) return null;
       // zona do estado: a cidade, a zona, locais e eleitores
       const [ib, z] = mun.split('-');
       const ls = (locais.dados?.porCidade.get(ib) ?? []).filter((l) => l.zona === z);
       return [(zonasPorCidade.get(ib) ?? 1) > 1 ? `Zona ${z}` : `Zona ${z} (a cidade inteira)`, `${ls.length} locais de votação`, `${votos(ls.reduce((s, l) => s + l.eleitorado, 0))} eleitores`].join(' · ');
+    }
+    if (!cid && regiaoBairros) {
+      // um bairro da região
+      const b = mun ? bairros.dados?.porId.get(mun) : null;
+      if (!b) return null;
+      return [nomeCidade(b.ibge), `${b.locais} ${b.locais === 1 ? 'local' : 'locais'} de votação`, `${votos(b.eleitorado)} eleitores`].join(' · ');
     }
     if (!cid) {
       // um local da região
@@ -554,7 +615,7 @@ export default function Explorador({ ano, abr, cargo: cargoSlug }: { ano: number
     }
     const qtd = unidadesDaCidade?.size ?? 0;
     const rotulo = { zonas: ['zona eleitoral', 'zonas eleitorais'], bairros: ['bairro', 'bairros'], locais: ['local de votação', 'locais de votação'] }[nivel as 'zonas' | 'bairros' | 'locais'];
-    if (!mun) return `${nomeAbrangencia(abr)} · ${qtd} ${qtd === 1 ? rotulo[0] : rotulo[1]}`;
+    if (!mun) return `${nomeAbrangencia(abr)} · ${qtd} ${qtd === 1 ? rotulo[0] : rotulo[1]}${nivel === 'locais' && bairrosFiltro ? ` de ${bairrosFiltro.size} ${bairrosFiltro.size === 1 ? 'bairro' : 'bairros'}` : ''}`;
     if (nivel === 'zonas') {
       const ls = (locais.dados?.porCidade.get(cid) ?? []).filter((l) => l.zona === mun.split('-')[1]);
       const eleitores = ls.reduce((s, l) => s + l.eleitorado, 0);
@@ -572,35 +633,35 @@ export default function Explorador({ ano, abr, cargo: cargoSlug }: { ano: number
     return [b ? (b.origem === 't' ? titulo(b.nome) : b.nome) : l.bairro && titulo(l.bairro), nomeCidade(l.ibge), `Zona ${l.zona}`, `${votos(l.eleitorado)} eleitores`]
       .filter(Boolean).join(' · ');
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [mun, multi, selecao, nivel, cid, abr, reg, regiaoLocais, nomeRegiao, tipoRegiao, cidadesRegiao, locaisRegiao, unidadesDaCidade, bairros.dados, locais.dados, indiceMunicipios, modoSoma, porEstado, zonasPorCidade]);
+  }, [mun, multi, selecao, nivel, cid, abr, reg, regiaoLocais, regiaoBairros, regiaoNivel, nomeRegiao, tipoRegiao, cidadesRegiao, locaisRegiao, bairrosRegiao, bairrosFiltro, cidadesEscolhidas, unidadesDaCidade, bairros.dados, locais.dados, indiceMunicipios, modoSoma, porEstado, zonasPorCidade]);
 
   // locais de votação da zona, do bairro ou da área do Atlas selecionada (lista no painel)
   const locaisDaUnidade = useMemo(() => {
-    if ((!cid && !regiaoLocais) || !selecao.length) return null;
+    if ((!cid && !regiaoNivel) || !selecao.length) return null;
     if (nivel === 'locais') {
       const ids = selecao.flatMap((id) => [id, ...(gruposAreas.get(id) ?? [])]);
       if (ids.length < 2) return null;
       return ids.map((id) => locais.dados?.porId.get(id)).filter((l): l is Local => !!l).sort((a, b) => b.eleitorado - a.eleitorado);
     }
-    const ls = locais.dados?.porCidade.get(cid!) ?? [];
+    const ls = cid ? locais.dados?.porCidade.get(cid) ?? [] : (cidadesRegiao ?? []).flatMap((c) => locais.dados?.porCidade.get(c) ?? []);
     const sel = new Set(nivel === 'zonas' ? selecao.map((id) => id.split('-')[1]) : selecao);
     const filtro = nivel === 'zonas' ? (l: Local) => sel.has(l.zona) : (l: Local) => sel.has(l.idBairro);
     return ls.filter(filtro).sort((a, b) => b.eleitorado - a.eleitorado);
-  }, [cid, regiaoLocais, selecao, nivel, locais.dados, gruposAreas]);
+  }, [cid, regiaoNivel, cidadesRegiao, selecao, nivel, locais.dados, gruposAreas]);
 
   const trilha = useMemo(() => {
     const itens: { rotulo: string; acao: () => void; href?: string }[] = [];
     if (abr !== 'br') itens.push({ rotulo: 'Brasil', acao: () => irPara('br'), href: `${rotaDe('br', cargoSlug, ano)}${turno === 2 ? '?t=2' : ''}` });
-    if ((selecao.length || reg || cid) && abr !== 'br') itens.push({ rotulo: nomeAbrangencia(abr), acao: () => atualizarBusca({ mun: null, reg: null, cid: null, nivel: null, foco: null }) });
+    if ((selecao.length || reg || cid || cidadesEscolhidas) && abr !== 'br') itens.push({ rotulo: nomeAbrangencia(abr), acao: () => atualizarBusca({ mun: null, reg: null, cids: null, bai: null, cid: null, nivel: null, foco: null }) });
     if (cid && selecao.length && cid !== cidadeUnica) itens.push({ rotulo: nomeCidade(cid), acao: () => atualizarBusca({ mun: null, foco: null }) });
     if (!cid && nomeRegiao && selecao.length) itens.push({ rotulo: nomeRegiao, acao: () => atualizarBusca({ mun: null, foco: null }) });
     return itens;
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [abr, selecao, reg, cid, nomeRegiao, irPara, atualizarBusca, cargoSlug, turno, indiceMunicipios]);
+  }, [abr, selecao, reg, cid, cidadesEscolhidas, nomeRegiao, irPara, atualizarBusca, cargoSlug, turno, indiceMunicipios]);
 
   // ---- interações do mapa
   const abrirCidade = useCallback(
-    (ibge: string) => atualizarBusca({ cid: ibge, nivel: null, mun: null, reg: null, foco: null }),
+    (ibge: string) => atualizarBusca({ cid: ibge, nivel: null, mun: null, reg: null, bai: null, foco: null }),
     [atualizarBusca],
   );
 
@@ -657,6 +718,7 @@ export default function Explorador({ ano, abr, cargo: cargoSlug }: { ano: number
         let tituloDica = nomeUnidade(id);
         // na região por locais, o nome da cidade ajuda
         if (regiaoLocais) { const l = locais.dados?.porId.get(id); if (l) tituloDica += ` · ${nomeCidade(l.ibge)}`; }
+        if (regiaoBairros) { const b = bairros.dados?.porId.get(id); if (b) tituloDica += ` · ${nomeCidade(b.ibge)}`; }
         const r = arq.mun[id];
         return { titulo: tituloDica, linha: r ? linhaVencedor(arq, [r]) : 'Sem votos neste cargo' };
       }
@@ -679,12 +741,12 @@ export default function Explorador({ ano, abr, cargo: cargoSlug }: { ano: number
       return { titulo: nome, linha: linhaVencedor(arq, regs) + dica };
     },
     // eslint-disable-next-line react-hooks/exhaustive-deps
-    [resultado.dados, abr, indiceMunicipios, nivelArquivo, bairros.dados, locais.dados, regiaoLocais, juntoDe, porEstado, nomeEstado, zonasPorCidade],
+    [resultado.dados, abr, indiceMunicipios, nivelArquivo, bairros.dados, locais.dados, regiaoLocais, regiaoBairros, juntoDe, porEstado, nomeEstado, zonasPorCidade],
   );
 
   const mudarNivel = useCallback(
     // a região escolhida continua ao trocar entre Municípios e Locais
-    (n: Nivel) => atualizarBusca({ nivel: n === 'municipios' ? null : n, mun: null, reg: !cid ? reg : null, foco: null }),
+    (n: Nivel) => atualizarBusca({ nivel: n === 'municipios' ? null : n, mun: null, reg: !cid ? reg : null, bai: null, foco: null }),
     [atualizarBusca, cid, reg],
   );
 
@@ -692,7 +754,29 @@ export default function Explorador({ ano, abr, cargo: cargoSlug }: { ano: number
   // cidade sem bairros do IBGE: os "bairros" são os distritos/subdistritos do IBGE (ADR 0028)
   const comDistritos = !!cid && nivel === 'bairros' && !!malhaCidade.dados?.malha.municipios.features.some((f) => (f.properties as { t?: string } | null)?.t);
   const ausente = resultado.erro instanceof ArquivoAusente;
-  const chaveMapa = porEstado ? 'br:estados' : cid ? `${abr}:${cid}:${nivel}` : regiaoLocais ? `${abr}:regiao:${reg ?? 'estado'}` : nivel === 'zonas' ? `${abr}:zonas` : abr;
+  const chaveMapa = porEstado ? 'br:estados' : cid ? `${abr}:${cid}:${nivel}:${baiParam ?? ''}` : regiaoNivel ? `${abr}:regiao:${nivel}:${chaveRegiao}:${baiParam ?? ''}` : nivel === 'zonas' ? `${abr}:zonas` : abr;
+  // atalhos da seleção (painel): várias cidades somadas → vê-las juntas por bairros ou por locais; bairros escolhidos →
+  // só os locais de votação deles; filtro por bairro ligado → voltar a todos os locais
+  const acoesSelecao = useMemo(() => {
+    const a: { rotulo: string; detalhe?: string; acao: () => void }[] = [];
+    if (cargo.municipal || abr === 'br' || abr === 'exterior' || !comZonas || !temLocais(ano)) return a;
+    if (!cid && nivel === 'municipios' && multi) {
+      const cids = selecao.join(',');
+      a.push({ rotulo: `Ver estas ${selecao.length} cidades por bairros`, detalhe: 'os bairros de todas elas num mapa só', acao: () => atualizarBusca({ cids, reg: null, mun: null, bai: null, foco: null, nivel: 'bairros' }) });
+      a.push({ rotulo: `Ver estas ${selecao.length} cidades por locais de votação`, detalhe: 'os locais de todas elas num mapa só', acao: () => atualizarBusca({ cids, reg: null, mun: null, bai: null, foco: null, nivel: 'locais' }) });
+    }
+    if (nivel === 'bairros' && (cid || regiaoBairros) && selecao.length) {
+      a.push({
+        rotulo: selecao.length === 1 ? 'Ver os locais de votação deste bairro' : `Ver os locais de votação destes ${selecao.length} bairros`,
+        detalhe: 'mapa só com os locais deles, somados no painel',
+        acao: () => atualizarBusca({ nivel: 'locais', bai: selecao.join(','), mun: null, foco: null }),
+      });
+    }
+    if (nivel === 'locais' && bairrosFiltro) {
+      a.push({ rotulo: 'Mostrar todos os locais de votação', detalhe: `agora: só os de ${bairrosFiltro.size} ${bairrosFiltro.size === 1 ? 'bairro' : 'bairros'}`, acao: () => atualizarBusca({ bai: null, mun: null }) });
+    }
+    return a;
+  }, [cargo.municipal, abr, comZonas, ano, cid, nivel, multi, selecao, regiaoBairros, bairrosFiltro, atualizarBusca]);
   // município selecionado no estado: oferece abrir a cidade (no toque não há duplo clique óbvio)
   const cidadeSelecionada = !cid && nivel === 'municipios' && mun && abr !== 'br' && abr !== 'exterior' ? mun : null;
 
@@ -715,7 +799,8 @@ export default function Explorador({ ano, abr, cargo: cargoSlug }: { ano: number
         tema={tema}
         daltonico={daltonico}
         aoMudarAbrangencia={(a) => irPara(a)}
-        aoMudarRegiao={(r) => atualizarBusca({ reg: r, mun: null, foco: null })}
+        aoMudarRegiao={(r) => atualizarBusca({ reg: r, cids: null, bai: null, mun: null, foco: null, nivel: nivel === 'bairros' && !r ? null : nivel === 'municipios' ? null : nivel })}
+        cidadesEscolhidas={cidadesEscolhidas && !cid ? { nome: nomeCidadesEscolhidas ?? `${cidadesEscolhidas.length} cidades`, qtd: cidadesRegiao?.length ?? cidadesEscolhidas.length } : null}
         aoEscolherMunicipio={(m) => {
           if (modoSoma && m.uf === abr && !cid) return aoSelecionar(m.ibge);
           if (m.uf !== abr) return irPara(m.uf, cargoSlug, cid ? { cid: m.ibge, nivel } : { mun: m.ibge });
@@ -725,12 +810,12 @@ export default function Explorador({ ano, abr, cargo: cargoSlug }: { ano: number
         nivel={nivel}
         cidade={cid ? nomeCidade(cid) : null}
         aoMudarNivel={mudarNivel}
-        locaisDaCidade={cid ? locais.dados?.porCidade.get(cid) ?? null : locaisRegiao}
+        locaisDaCidade={cid ? (locais.dados?.porCidade.get(cid) ?? []).filter((l) => !locaisDosBairros || locaisDosBairros.has(l.id)) : locaisRegiao}
         aoEscolherLocal={(id) => (modoSoma && nivel === 'locais' ? aoSelecionar(id) : atualizarBusca({ nivel: 'locais', mun: id, foco: null }))}
         aoEscolherExterior={(id) => aoSelecionar(id)}
         modoSoma={modoSoma}
         aoAlternarSoma={abr !== 'br' ? () => setModoSoma((x) => !x) : undefined}
-        aoFecharCidade={cidadeUnica ? undefined : () => atualizarBusca({ cid: null, nivel: null, mun: cid, foco: null })}
+        aoFecharCidade={cidadeUnica ? undefined : () => atualizarBusca({ cid: null, nivel: null, mun: cid, bai: null, foco: null })}
         aoAlternarTema={alternarTema}
         aoAlternarDaltonico={alternarDaltonico}
       />
@@ -740,12 +825,12 @@ export default function Explorador({ ano, abr, cargo: cargoSlug }: { ano: number
             chave={chaveMapa}
             malha={malha.dados}
             // no nível Locais as áreas do Atlas cobrem a cidade inteira: sem o contorno do município por baixo
-            fundo={regiaoLocais ? malhaRegiao.dados?.fundo ?? null : cid && !(nivel === 'locais' && !malhaCidade.dados?.pontos.features.length) ? malhaCidade.dados?.fundo ?? null : null}
+            fundo={regiaoNivel ? malhaRegiao.dados?.fundo ?? null : cid && (!(nivel === 'locais' && !malhaCidade.dados?.pontos.features.length) || bairrosFiltro) ? malhaCidade.dados?.fundo ?? null : null}
             pontos={malhaLocais ? malhaLocais.dados?.pontos ?? null : null}
             cores={coresMapa}
             selecionado={abr === 'exterior' && mun ? paisDe(mun) : mun}
             selecionados={multi ? (abr === 'exterior' ? [...new Set(selecao.map(paisDe))] : comJuntos(selecao)) : mun && juntosCom.has(mun) ? comJuntos([mun]) : undefined}
-            semContornoFundo={nivel === 'bairros'}
+            semContornoFundo={nivel === 'bairros' && !!cid}
             destaque={exteriorRegiao?.paises ?? municipiosRegiao}
             mundo={abr === 'exterior'}
             aoSelecionar={aoSelecionar}
@@ -753,7 +838,7 @@ export default function Explorador({ ano, abr, cargo: cargoSlug }: { ano: number
             nomeArquivo={`sigoli-${ano}-${cargoSlug}${turno === 2 ? '-2turno' : ''}-${cid ?? abr}${porEstado ? '-estados' : ''}${nivel !== 'municipios' ? `-${nivel}` : ''}${reg ? `-${reg.replace(/,/g, '-')}` : ''}`}
             descrever={descreverFeicao}
             aoExportar={resultado.dados && !resultado.dados.resumo ? exportar : undefined}
-            tracoArea={regiaoLocais ? 0.1 : undefined}
+            tracoArea={regiaoLocais ? 0.1 : regiaoBairros ? 0.2 : undefined}
           />
         ) : null}
         {carregando ? <Carregando texto={`Carregando ${cargo.nome.toLowerCase()}, ${cid ? nomeCidade(cid) : nomeAbrangencia(abr)}…`} /> : null}
@@ -781,7 +866,8 @@ export default function Explorador({ ano, abr, cargo: cargoSlug }: { ano: number
         nivel={nivelArquivo === 'municipios' ? 'municipios' : nivel}
         locais={locaisDaUnidade}
         aoAbrirCidade={cidadeSelecionada && comZonas ? () => abrirCidade(cidadeSelecionada) : undefined}
-        aoEscolherLocal={cid && nivel !== 'locais' ? (id) => atualizarBusca({ nivel: 'locais', mun: id }) : undefined}
+        acoesSelecao={acoesSelecao}
+        aoEscolherLocal={(cid || regiaoBairros) && nivel !== 'locais' ? (id) => atualizarBusca({ nivel: 'locais', mun: id }) : undefined}
         trilha={trilha}
         visao={visao}
         vitorias={vitorias}

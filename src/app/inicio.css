@@ -145,3 +145,36 @@ a.ano-cartao:focus-visible { outline: 2px solid var(--text); outline-offset: 2px
   .placar-lado:nth-child(2) { flex-direction: row; justify-content: flex-start; text-align: left; }
 }
 .inicio .apoie-inicio { margin-top: 4px; }
+
+/* melhorias (formulário de feedback, ADR 0029) */
+.melhorias { border-top: 1px solid var(--line); }
+.melhorias .intro { font-size: var(--fs-4); line-height: 1.55; color: var(--muted); margin: 0 0 28px; }
+.melhorias-form { display: grid; gap: 14px; max-width: 640px; }
+.melhorias-form fieldset { border: 0; padding: 0; margin: 0; display: grid; gap: 8px; }
+.melhorias-form legend, .melhorias-rotulo { font-weight: 600; font-size: var(--fs-3); padding: 0; margin-bottom: 8px; }
+.melhorias .opcional { color: var(--muted); font-weight: 400; }
+.melhorias-opcoes { display: flex; flex-wrap: wrap; gap: 8px; }
+.melhorias .chip { display: inline-flex; align-items: center; cursor: pointer; }
+.melhorias .chip input { position: absolute; opacity: 0; pointer-events: none; }
+.melhorias .chip span { padding: 8px 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--muted); }
+.melhorias .chip input:checked + span { border-color: var(--text); color: var(--text); background: var(--surface-2); }
+.melhorias .chip input:focus-visible + span { outline: 2px solid var(--text); outline-offset: 2px; }
+.melhorias-nota { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.melhorias-nota button {
+  width: 44px; height: 44px; border-radius: var(--r-1); border: 1px solid var(--line); background: var(--surface);
+  color: var(--text); font: inherit; font-weight: 650; cursor: pointer;
+}
+.melhorias-nota button[aria-checked='true'] { background: var(--confirma); border-color: var(--confirma); color: #fff; }
+.melhorias-nota-legenda { color: var(--muted); font-size: var(--fs-2); margin-left: 4px; }
+.melhorias textarea, .melhorias input[type='email'] {
+  width: 100%; padding: 10px 12px; border: 1px solid var(--line); border-radius: var(--r-1);
+  background: var(--surface); color: var(--text); font: inherit; resize: vertical;
+}
+.melhorias textarea:focus-visible, .melhorias input[type='email']:focus-visible { outline: 2px solid var(--text); outline-offset: 1px; }
+.melhorias-acoes { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
+.melhorias-acoes .botao { border: 0; cursor: pointer; font: inherit; font-weight: 600; }
+.melhorias-acoes .botao:disabled { opacity: 0.5; cursor: not-allowed; }
+.melhorias-erro { color: #e5484d; }
+.melhorias-aviso { color: var(--muted); font-size: var(--fs-2); margin: 0; }
+.melhorias-ok { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; padding: 16px 18px; border: 1px solid var(--line); border-radius: var(--r-2); background: var(--surface); max-width: 640px; }
+.melhorias-ok button { background: none; border: 0; padding: 0; color: inherit; font: inherit; text-decoration: underline; cursor: pointer; }

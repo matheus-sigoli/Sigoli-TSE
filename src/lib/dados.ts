@@ -125,11 +125,13 @@ export type Nivel = 'municipios' | 'zonas' | 'bairros' | 'locais';
 /** 'estados': Brasil por estado (um resultado por UF, scripts/estados.py) */
 export type NivelArquivo = 'municipios' | 'zonas' | 'zonas-cidade' | 'bairros' | 'locais' | 'estados';
 
-/** `regiao`: há micro ou mesorregião escolhida no estado, que também pode ser vista por locais de votação */
-export const lerNivel = (s: string | null, abr: string, cidade: boolean, regiao = false): Nivel => {
+/** `regiao`: o estado pode ser visto por locais de votação (inteiro ou a região escolhida);
+ *  `bairrosRegiao`: há região ou cidades escolhidas, que também podem ser vistas por bairros */
+export const lerNivel = (s: string | null, abr: string, cidade: boolean, regiao = false, bairrosRegiao = false): Nivel => {
   if (abr === 'br' || abr === 'exterior') return 'municipios';
   if (cidade) return s === 'bairros' || s === 'locais' ? s : 'zonas';
   if (regiao && s === 'locais') return 'locais';
+  if (bairrosRegiao && s === 'bairros') return 'bairros';
   return s === 'zonas' ? 'zonas' : 'municipios';
 };
 
@@ -386,12 +388,13 @@ export const useMalhaCidade = (ano: number, uf: string | null, ibge: string | nu
   useArquivo<MalhaCidade>(uf && ibge ? () => buscarMalhaCidade(ano, uf, ibge, nivel) : null, `cidade:${ano}:${uf}:${ibge}:${nivel}`);
 
 /**
- * Região (micro ou mesorregião) por locais de votação: junta os locais de cada cidade dela num mapa só.
- * Cidades com áreas do Atlas entram com as áreas; as demais, com círculos sobre o município (cinza) e os bairros.
+ * Região (micro ou mesorregião, ou cidades escolhidas) por locais de votação ou por bairros: junta as malhas de cada
+ * cidade dela num mapa só. Locais: cidades com áreas do Atlas entram com as áreas; as demais, com círculos sobre o
+ * município (cinza) e os bairros. Bairros: os do IBGE com área e os do TSE em círculos.
  * O contorno dos municípios vai por cima, para a região continuar legível.
  */
-async function buscarMalhaRegiao(ano: number, uf: string, ibges: string[]): Promise<MalhaCidade> {
-  const cidades = await Promise.all(ibges.map((i) => buscarMalhaCidade(ano, uf, i, 'locais')));
+async function buscarMalhaRegiao(ano: number, uf: string, ibges: string[], nivel: 'bairros' | 'locais'): Promise<MalhaCidade> {
+  const cidades = await Promise.all(ibges.map((i) => buscarMalhaCidade(ano, uf, i, nivel)));
   const juntar = (fcs: GeoJSON.FeatureCollection[]): GeoJSON.FeatureCollection => ({ type: 'FeatureCollection', features: fcs.flatMap((f) => f.features) });
   const municipios = juntar(cidades.map((c) => c.malha.municipios));
   const pontos = juntar(cidades.map((c) => c.pontos));
@@ -400,8 +403,8 @@ async function buscarMalhaRegiao(ano: number, uf: string, ibges: string[]): Prom
   const bbox = caixaGeo(juntar([...cidades.map((c) => c.fundo), municipios, pontos]));
   return { malha: { municipios, linhas, bbox }, fundo, pontos };
 }
-export const useMalhaRegiao = (ano: number, uf: string | null, reg: string | null, ibges: string[] | null) =>
-  useArquivo<MalhaCidade>(uf && reg && ibges?.length ? () => buscarMalhaRegiao(ano, uf, ibges) : null, `regiao:${ano}:${uf}:${reg}:${ibges?.length ?? 0}`);
+export const useMalhaRegiao = (ano: number, uf: string | null, reg: string | null, ibges: string[] | null, nivel: 'bairros' | 'locais' = 'locais') =>
+  useArquivo<MalhaCidade>(uf && reg && ibges?.length ? () => buscarMalhaRegiao(ano, uf, ibges, nivel) : null, `regiao:${ano}:${uf}:${reg}:${nivel}:${ibges?.length ?? 0}`);
 
 /** Local de votação (cadastro do TSE). */
 export interface Local {
