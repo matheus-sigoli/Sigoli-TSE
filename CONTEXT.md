@@ -62,6 +62,7 @@ com dados oficiais do TSE. Referência de produto: electomaps.com.br.
 | 0028 | Distritos e subdistritos do IBGE como "bairros" nas cidades sem bairros do IBGE |
 | 0029 | Formulário de melhorias (Google Forms) só na página inicial |
 | 0030 | Cidades escolhidas juntas (`cids`) por bairros ou locais, e só os locais dos bairros escolhidos (`bai`) |
+| 0031 | Outros países: Espanha (Congreso 1977–2026), abas por país na inicial e rotas `/espanha/...` |
 
 ## Glossário
 

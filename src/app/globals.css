@@ -508,6 +508,21 @@ html.arrastando-coluna, html.arrastando-coluna * { cursor: col-resize !important
 }
 .seletor-ano-grade a:hover { background: var(--surface-3); }
 .seletor-ano-grade a[aria-current='page'] { background: var(--text); color: var(--bg); font-weight: 700; }
+/* Espanha: rótulos maiores (2019 teve duas) e eleições ainda sem arquivo */
+.seletor-ano-grade-largo { grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); }
+.seletor-ano-indisponivel {
+  padding: 6px 0; text-align: center; border-radius: var(--r-1); font-size: var(--fs-2); color: var(--muted);
+  border: 1px dashed var(--line); cursor: help;
+}
+/* Espanha: barra das cadeiras do Congreso, com a marca da maioria absoluta */
+.cadeiras-es { padding: 14px 20px 4px; }
+.cadeiras-es-rotulo { margin: 0 0 8px; font-size: var(--fs-2); color: var(--muted); }
+.cadeiras-es-rotulo strong { color: var(--text); font-size: var(--fs-4); }
+.cadeiras-es-barra { position: relative; display: flex; gap: 1px; height: 16px; border-radius: 4px; overflow: visible; }
+.cadeiras-es-barra i { display: block; min-width: 2px; }
+.cadeiras-es-barra i:first-child { border-radius: 4px 0 0 4px; }
+.cadeiras-es-barra i:last-of-type { border-radius: 0 4px 4px 0; }
+.cadeiras-es-barra b { position: absolute; top: -4px; bottom: -4px; width: 2px; margin-left: -1px; background: var(--text); }
 
 /* ------------------------------------------------------------------ doação por PIX (ADR 0022) */
 .apoie {

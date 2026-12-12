@@ -1,0 +1,497 @@
+'use client';
+/**
+ * Espanha, Congreso de los Diputados (ADR 0031): o mesmo mapa do Brasil (Mapa.tsx, cores e gaveta), com o painel das
+ * cadeiras. Rotas: /espanha/{eleição}[/{província ou comunidade}]; na URL: ?nivel=provincias, ?mun=ids (seleção,
+ * vírgula soma), ?foco=índice do partido e ?fv=1 (só onde venceu).
+ */
+import Link from 'next/link';
+import { usePathname, useRouter, useSearchParams } from 'next/navigation';
+import { useCallback, useEffect, useId, useMemo, useRef, useState } from 'react';
+import Mapa from './Mapa';
+import Carregando from './Carregando';
+import { Alcas, useLarguras } from './Colunas';
+import { textoSobre } from '@/lib/cores';
+import { useArquivo } from '@/lib/dados';
+import { caixaGeo } from '@/lib/projecao';
+import { pct, votos } from '@/lib/formato';
+import {
+  COMUNIDADES_SLUG, ELEICOES_ES, PROVINCIAS, slugComunidade, type OndeES, buscarArquivoES, buscarMalhaES, buscarNomesES, corDaArea, coresES, eleicaoES,
+  linhasES, nomeComunidade, nomeProvincia, provinciasDaComunidade, somar, totalMun, type LinhaES, type TotalES,
+} from '@/lib/espanha';
+
+
+const iniciaisES = (s: string) => {
+  const t = s.replace(/[^\p{L}\p{N}+ ]/gu, ' ').trim();
+  if (t.length <= 4) return t.toUpperCase();
+  const p = t.split(/\s+/);
+  return (p.length > 1 ? p.map((x) => x[0]).join('') : t).slice(0, 4).toUpperCase();
+};
+
+export default function ExploradorEspanha({ eleicao, onde }: { eleicao: string; onde: OndeES }) {
+  const router = useRouter();
+  const pathname = usePathname();
+  const params = useSearchParams();
+  const el = eleicaoES(eleicao)!;
+  const nivel: 'municipios' | 'provincias' = params.get('nivel') === 'provincias' ? 'provincias' : 'municipios';
+  const selecao = useMemo(() => (params.get('mun') ?? '').split(',').filter(Boolean), [params]);
+  const focoParam = params.get('foco');
+  const focoSoVitorias = params.get('fv') === '1';
+
+  const atualizar = useCallback((mud: Record<string, string | null>) => {
+    const q = new URLSearchParams(params.toString());
+    for (const [k, v] of Object.entries(mud)) { if (v === null || v === '') q.delete(k); else q.set(k, v); }
+    const s = q.toString();
+    router.replace(`${pathname}${s ? `?${s}` : ''}`, { scroll: false });
+  }, [params, pathname, router]);
+  const hrefOnde = useCallback((o: OndeES, extra = '') => {
+    const base = `/espanha/${eleicao}`;
+    const caminho = o.tipo === 'prov' ? `${base}/${PROVINCIAS[o.cod][1]}` : o.tipo === 'cc' ? `${base}/${slugComunidade(o.cod)}` : base;
+    const q = new URLSearchParams();
+    if (nivel === 'provincias' && o.tipo !== 'prov') q.set('nivel', 'provincias');
+    const s = q.toString() + extra;
+    return `${caminho}${s ? `?${s.replace(/^&/, '')}` : ''}`;
+  }, [eleicao, nivel]);
+
+  // tema e daltônico (como no Brasil: escolhidos na página do Brasil e guardados no navegador)
+  const [daltonico, setDaltonico] = useState(false);
+  useEffect(() => { setDaltonico(document.documentElement.dataset.daltonico === '1'); }, []);
+
+  const arq = useArquivo(() => buscarArquivoES(eleicao), `es:${eleicao}`);
+  const nomes = useArquivo(() => buscarNomesES(eleicao), `es-nomes:${eleicao}`);
+  const malhaES = useArquivo(buscarMalhaES, 'es-malha');
+  const { larguras, mudar: mudarLargura } = useLarguras();
+
+  const provsNoRecorte = useMemo(
+    () => (onde.tipo === 'prov' ? [onde.cod] : onde.tipo === 'cc' ? provinciasDaComunidade(onde.cod) : Object.keys(PROVINCIAS)),
+    [onde],
+  );
+  const naProv = useMemo(() => new Set(provsNoRecorte), [provsNoRecorte]);
+  const n = arq.dados?.partidos.length ?? 0;
+  const cores = useMemo(() => (arq.dados ? coresES(arq.dados, daltonico) : []), [arq.dados, daltonico]);
+  const foco = focoParam !== null && Number(focoParam) < n ? Number(focoParam) : null;
+
+  // malha da tela
+  const malha = useMemo(() => {
+    const m = malhaES.dados;
+    if (!m) return null;
+    if (nivel === 'provincias') {
+      const feats = m.provincias.features.filter((f) => naProv.has(String(f.id)));
+      const fc = { type: 'FeatureCollection' as const, features: feats };
+      const ccs = new Set(provsNoRecorte.map((p) => PROVINCIAS[p][2]));
+      return { municipios: fc, linhas: { type: 'FeatureCollection' as const, features: m.comunidades.features.filter((f) => ccs.has(String(f.id))) }, bbox: onde.tipo === 'es' ? m.bbox : caixaGeo(fc) };
+    }
+    const feats = onde.tipo === 'es' ? m.municipios.features : m.municipios.features.filter((f) => naProv.has(String(f.id).slice(0, 2)));
+    const fc = { type: 'FeatureCollection' as const, features: feats };
+    return {
+      municipios: fc,
+      linhas: { type: 'FeatureCollection' as const, features: m.provincias.features.filter((f) => naProv.has(String(f.id))) },
+      bbox: onde.tipo === 'es' ? m.bbox : caixaGeo(fc),
+    };
+  }, [malhaES.dados, nivel, naProv, onde, provsNoRecorte]);
+
+  // total de cada área da tela (município ou província)
+  const totalDe = useCallback((id: string): TotalES | null => {
+    const a = arq.dados;
+    if (!a) return null;
+    if (nivel === 'provincias') return a.prov[id] ?? null;
+    const lin = a.mun[id];
+    return lin ? totalMun(lin, a.partidos.length) : null;
+  }, [arq.dados, nivel]);
+
+  const coresMapa = useMemo(() => {
+    if (!malha || !arq.dados) return null;
+    const m = new Map<string, string>();
+    for (const f of malha.municipios.features) {
+      const c = corDaArea(totalDe(String(f.id)), cores, foco, focoSoVitorias);
+      if (c) m.set(String(f.id), c);
+    }
+    return m;
+  }, [malha, arq.dados, totalDe, cores, foco, focoSoVitorias]);
+
+  // vitórias de cada partido nas áreas da tela
+  const vitorias = useMemo(() => {
+    const r = new Map<number, number>();
+    if (!malha || !arq.dados) return r;
+    for (const f of malha.municipios.features) {
+      const t = totalDe(String(f.id));
+      if (!t) continue;
+      let max = 0, iv = -1;
+      t.v.forEach((x, i) => { if (x > max) { max = x; iv = i; } });
+      if (iv >= 0) r.set(iv, (r.get(iv) ?? 0) + 1);
+    }
+    return r;
+  }, [malha, arq.dados, totalDe]);
+
+  // totais do painel: seleção (soma) ou o recorte inteiro
+  const total = useMemo<TotalES | null>(() => {
+    const a = arq.dados;
+    if (!a) return null;
+    if (selecao.length) return somar(selecao.map(totalDe).filter((t): t is TotalES => !!t), a.partidos.length, nivel === 'provincias');
+    if (onde.tipo === 'es') return a.es;
+    return somar(provsNoRecorte.map((p) => a.prov[p]).filter(Boolean), a.partidos.length, true);
+  }, [arq.dados, selecao, totalDe, onde, provsNoRecorte, nivel]);
+  const linhas = useMemo(() => (arq.dados && total ? linhasES(arq.dados, cores, total) : []), [arq.dados, cores, total]);
+
+  const nomeArea = useCallback((id: string) => (nivel === 'provincias' ? nomeProvincia(id) : nomes.dados?.[id] ?? id), [nivel, nomes.dados]);
+  const titulo = selecao.length === 1 ? nomeArea(selecao[0])
+    : selecao.length > 1 ? `${selecao.length} ${nivel === 'provincias' ? 'províncias' : 'municípios'} somados`
+      : onde.tipo === 'es' ? 'Espanha' : onde.tipo === 'cc' ? nomeComunidade(onde.cod) : nomeProvincia(onde.cod);
+  const trilha: { rotulo: string; href?: string; acao?: () => void }[] = [];
+  if (onde.tipo !== 'es') trilha.push({ rotulo: 'Espanha', href: hrefOnde({ tipo: 'es' }) });
+  if (onde.tipo === 'prov' && slugComunidade(PROVINCIAS[onde.cod][2])) trilha.push({ rotulo: nomeComunidade(PROVINCIAS[onde.cod][2]), href: hrefOnde({ tipo: 'cc', cod: PROVINCIAS[onde.cod][2] }) });
+  if (selecao.length) trilha.push({ rotulo: onde.tipo === 'es' ? 'Espanha' : onde.tipo === 'cc' ? nomeComunidade(onde.cod) : nomeProvincia(onde.cod), acao: () => atualizar({ mun: null }) });
+  if (onde.tipo === 'es' && selecao.length) trilha.splice(0, trilha.length - 1);
+  const contexto = selecao.length === 1 && nivel === 'municipios' ? `${nomeProvincia(selecao[0].slice(0, 2))} · ${nomeComunidade(PROVINCIAS[selecao[0].slice(0, 2)]?.[2] ?? '')}` : null;
+  const temCadeiras = !!total?.e;
+  const cadeirasTotal = total?.e?.reduce((a, b) => a + b, 0) ?? 0;
+
+  const aoSelecionar = useCallback((id: string | null, somarSel?: boolean) => {
+    if (!id) return atualizar({ mun: null });
+    if (somarSel) {
+      const s = new Set(selecao);
+      if (s.has(id)) s.delete(id); else s.add(id);
+      return atualizar({ mun: [...s].join(',') || null });
+    }
+    atualizar({ mun: selecao.length === 1 && selecao[0] === id ? null : id });
+  }, [selecao, atualizar]);
+  const aoAbrir = useCallback((id: string) => {
+    const prov = nivel === 'provincias' ? id : id.slice(0, 2);
+    if (onde.tipo === 'prov' && onde.cod === prov) return;
+    router.push(`/espanha/${eleicao}/${PROVINCIAS[prov][1]}${nivel === 'municipios' ? `?mun=${id}` : ''}`, { scroll: false });
+  }, [nivel, onde, router, eleicao]);
+  const descrever = useCallback((id: string) => {
+    const t = totalDe(id);
+    const nome = nomeArea(id);
+    if (!t || !arq.dados) return { titulo: nome, linha: nivel === 'municipios' ? 'Sem resultado (município criado depois desta eleição ou território compartilhado)' : 'Sem resultado' };
+    const validos = t.v.reduce((a, b) => a + b, 0) + t.blancos;
+    let iv = 0;
+    t.v.forEach((x, i) => { if (x > t.v[iv]) iv = i; });
+    const parte = foco !== null ? `${arq.dados.partidos[foco].s}: ${pct((t.v[foco] ?? 0) / (validos || 1), 1)}` : `${arq.dados.partidos[iv].s} ${pct(t.v[iv] / (validos || 1), 1)}`;
+    const cad = t.e && foco === null ? ` · ${t.e.reduce((a, b) => a + b, 0)} cadeiras` : '';
+    return { titulo: nivel === 'municipios' && onde.tipo === 'es' ? `${nome} (${nomeProvincia(id.slice(0, 2))})` : nome, linha: `${parte}${cad}` };
+  }, [totalDe, nomeArea, arq.dados, foco, nivel, onde]);
+
+  const carregando = arq.carregando || malhaES.carregando || !malha;
+  const erro = arq.erro || malhaES.erro;
+  const idOnde = useId();
+
+  return (
+    <div className="app" style={{ '--col-esq': `${larguras.esq}px`, '--col-dir': `${larguras.dir}px` } as React.CSSProperties}>
+      <Alcas larguras={larguras} mudar={mudarLargura} />
+      <aside className="filtros" aria-label="Filtros">
+        <div className="bloco-marca">
+          <Link href="/#espanha" className="marca" aria-label="Sigoli.TSE, página inicial">
+            <b>Sigoli</b><span>.TSE</span>
+          </Link>
+          <p className="marca-sub">Espanha · Congreso de los Diputados, município por município</p>
+        </div>
+        <div className="campo campo-ano">
+          <span className="campo-rotulo">Eleição</span>
+          <SeletorEleicaoES atual={eleicao} hrefDe={(s) => `/espanha/${s}${onde.tipo === 'prov' ? `/${PROVINCIAS[onde.cod][1]}` : onde.tipo === 'cc' ? `/${slugComunidade(onde.cod)}` : ''}${nivel === 'provincias' ? '?nivel=provincias' : ''}`} />
+        </div>
+        <div className="campo campo-onde">
+          <label htmlFor={idOnde}>Onde</label>
+          <select
+            id={idOnde} className="select"
+            value={onde.tipo === 'es' ? 'es' : `${onde.tipo}:${onde.cod}`}
+            onChange={(e) => {
+              const v = e.target.value;
+              const o: OndeES = v === 'es' ? { tipo: 'es' } : v.startsWith('cc:') ? { tipo: 'cc', cod: v.slice(3) } : { tipo: 'prov', cod: v.slice(5) };
+              router.push(hrefOnde(o), { scroll: false });
+            }}
+          >
+            <option value="es">Espanha</option>
+            <optgroup label="Comunidades autônomas">
+              {Object.entries(COMUNIDADES_SLUG).sort((a, b) => nomeComunidade(a[1]).localeCompare(nomeComunidade(b[1]), 'es')).map(([, cc]) => (
+                <option key={cc} value={`cc:${cc}`}>{nomeComunidade(cc)}</option>
+              ))}
+            </optgroup>
+            <optgroup label="Províncias">
+              {Object.entries(PROVINCIAS).sort((a, b) => a[1][0].localeCompare(b[1][0], 'es')).map(([cod, p]) => (
+                <option key={cod} value={`prov:${cod}`}>{p[0]}</option>
+              ))}
+            </optgroup>
+          </select>
+        </div>
+        <div className="campo campo-nivel">
+          <span className="campo-rotulo">Ver por</span>
+          <div className="segmentado nivel" role="group" aria-label="Ver por">
+            <button aria-pressed={nivel === 'municipios'} onClick={() => atualizar({ nivel: null, mun: null })}>Municípios</button>
+            <button aria-pressed={nivel === 'provincias'} disabled={onde.tipo === 'prov'} onClick={() => atualizar({ nivel: 'provincias', mun: null })}>Províncias</button>
+          </div>
+          <p className="marca-sub dica-nivel" style={{ marginTop: 6 }}>
+            {nivel === 'provincias'
+              ? 'Cada província é uma circunscrição: as cadeiras do Congreso são divididas dentro dela (método D’Hondt). Dois cliques abrem os municípios dela.'
+              : 'Clique num município para ver o resultado dele; shift + clique soma vários. Dois cliques abrem a província.'}
+          </p>
+        </div>
+        {arq.dados && foco === null ? (
+          <div className="campo legenda-bloco">
+            <span className="campo-rotulo">Vencedor {nivel === 'provincias' ? 'na província' : 'no município'}</span>
+            <div className="legenda">
+              {linhas.filter((l) => vitorias.get(l.i)).sort((a, b) => (vitorias.get(b.i) ?? 0) - (vitorias.get(a.i) ?? 0)).slice(0, 10).map((l) => (
+                <div key={l.i} className="legenda-item"><i style={{ background: l.faixas['50'] }} /><span>{l.partido.s}</span></div>
+              ))}
+            </div>
+            <p className="marca-sub" style={{ marginTop: 8 }}>Tom mais escuro: vitória com mais votos (de 10% em 10%).</p>
+          </div>
+        ) : null}
+        <p className="marca-sub" style={{ marginTop: 'auto' }}>
+          <Link href="/2026/br/presidente?t=2">Ir para o Brasil</Link>
+        </p>
+      </aside>
+
+      <main className="mapa" aria-label={`Mapa do Congreso — ${titulo}`}>
+        {malha ? (
+          <Mapa
+            chave={`es:${nivel}:${onde.tipo === 'es' ? 'es' : onde.cod}`}
+            malha={malha}
+            cores={coresMapa}
+            selecionado={selecao.length === 1 ? selecao[0] : null}
+            selecionados={selecao.length > 1 ? selecao : undefined}
+            destaque={null}
+            mundo={false}
+            aoSelecionar={aoSelecionar}
+            aoAbrir={aoAbrir}
+            descrever={descrever}
+            nomeArquivo={`sigoli-espanha-${eleicao}-congreso${onde.tipo === 'es' ? '' : `-${onde.tipo === 'prov' ? PROVINCIAS[onde.cod][1] : slugComunidade(onde.cod)}`}${nivel === 'provincias' ? '-provincias' : ''}`}
+            tracoArea={nivel === 'municipios' && onde.tipo === 'es' ? 0.2 : undefined}
+          />
+        ) : null}
+        {carregando && !erro ? <Carregando texto={`Carregando a eleição de ${el.data}…`} /> : null}
+        <p className="creditos-mapa">
+          Malha: IGN (Centro de Descargas del CNIG, via es-atlas) · Resultados: {arq.dados?.fonte ?? 'Ministerio del Interior'}
+          {nivel === 'municipios' ? ' · Canárias deslocadas para perto da península' : ''}
+        </p>
+      </main>
+
+      <PainelES
+        titulo={titulo}
+        trilha={trilha}
+        contexto={contexto}
+        data={el.data}
+        provisorio={!!arq.dados?.provisorio}
+        total={total}
+        linhas={linhas}
+        temCadeiras={temCadeiras}
+        cadeirasTotal={cadeirasTotal}
+        maioria={onde.tipo === 'es' && !selecao.length ? 176 : null}
+        vitorias={selecao.length ? null : vitorias}
+        unidade={nivel === 'provincias' ? ['província', 'províncias'] : ['município', 'municípios']}
+        foco={foco}
+        focoSoVitorias={focoSoVitorias}
+        aoFocar={(i) => atualizar({ foco: i === null || i === foco ? null : String(i) })}
+        aoMudarFocoSoVitorias={(v) => atualizar({ fv: v ? '1' : null })}
+        erro={!!erro}
+        mostrarInclui={onde.tipo === 'es' && !selecao.length}
+        aoAbrirProvincia={selecao.length === 1 && nivel === 'provincias' && onde.tipo !== 'prov' ? () => aoAbrir(selecao[0]) : undefined}
+      />
+    </div>
+  );
+}
+
+function SeletorEleicaoES({ atual, hrefDe }: { atual: string; hrefDe: (s: string) => string }) {
+  const [aberto, setAberto] = useState(false);
+  const caixa = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (!aberto) return;
+    const fora = (e: PointerEvent) => { if (!caixa.current?.contains(e.target as Node)) setAberto(false); };
+    const tecla = (e: KeyboardEvent) => { if (e.key === 'Escape') setAberto(false); };
+    document.addEventListener('pointerdown', fora);
+    document.addEventListener('keydown', tecla);
+    caixa.current?.querySelector<HTMLElement>('[aria-current="page"]')?.focus();
+    return () => { document.removeEventListener('pointerdown', fora); document.removeEventListener('keydown', tecla); };
+  }, [aberto]);
+  const el = eleicaoES(atual)!;
+  const periodos = [...new Set(ELEICOES_ES.map((e) => e.periodo))];
+  return (
+    <div className="seletor-ano" ref={caixa}>
+      <button type="button" className="seletor-ano-botao" aria-haspopup="true" aria-expanded={aberto} onClick={() => setAberto((v) => !v)}>
+        <strong>{el.rotulo.replace(/ \(.*\)$/, '')}</strong>
+        <span>{el.rotulo.includes('(') ? `${el.rotulo.match(/\((.*)\)/)![1]} · ` : ''}{el.periodo}</span>
+        <i aria-hidden="true">▾</i>
+      </button>
+      {aberto ? (
+        <div className="seletor-ano-painel" role="dialog" aria-label="Escolher a eleição">
+          {periodos.map((p) => (
+            <section key={p}>
+              <h3>{p}</h3>
+              <div className="seletor-ano-grade seletor-ano-grade-largo">
+                {ELEICOES_ES.filter((e) => e.periodo === p).map((e) => (e.disponivel ? (
+                  <Link key={e.slug} href={hrefDe(e.slug)} aria-current={e.slug === atual ? 'page' : undefined} scroll={false} prefetch={false} onClick={() => setAberto(false)} title={e.data}>
+                    {e.rotulo}
+                  </Link>
+                ) : (
+                  <span key={e.slug} className="seletor-ano-indisponivel" title="Em breve: os microdados oficiais desta eleição ainda não puderam ser baixados">{e.rotulo}</span>
+                )))}
+              </div>
+            </section>
+          ))}
+        </div>
+      ) : null}
+    </div>
+  );
+}
+
+function PainelES(p: {
+  titulo: string;
+  trilha: { rotulo: string; href?: string; acao?: () => void }[];
+  contexto: string | null;
+  data: string;
+  provisorio: boolean;
+  total: TotalES | null;
+  linhas: LinhaES[];
+  temCadeiras: boolean;
+  cadeirasTotal: number;
+  maioria: number | null;
+  vitorias: Map<number, number> | null;
+  unidade: [string, string];
+  foco: number | null;
+  focoSoVitorias: boolean;
+  aoFocar: (i: number | null) => void;
+  aoMudarFocoSoVitorias: (v: boolean) => void;
+  erro: boolean;
+  /** "Inclui: PSC, PSdeG-PSOE…" só na Espanha inteira (num recorte, só uma delas concorre) */
+  mostrarInclui: boolean;
+  aoAbrirProvincia?: () => void;
+}) {
+  // gaveta (celular), como no painel do Brasil
+  const [aberta, setAberta] = useState(false);
+  const [arrastando, setArrastando] = useState(false);
+  const ref = useRef<HTMLElement>(null);
+  const inicio = useRef<{ y: number; aberta: boolean } | null>(null);
+  const aoApertar = (e: React.PointerEvent) => { inicio.current = { y: e.clientY, aberta }; setArrastando(true); (e.target as HTMLElement).setPointerCapture(e.pointerId); };
+  const aoMover = (e: React.PointerEvent) => {
+    if (!inicio.current || !ref.current) return;
+    const dy = e.clientY - inicio.current.y;
+    const espiada = parseFloat(getComputedStyle(ref.current).getPropertyValue('--espiada')) || 300;
+    const base = inicio.current.aberta ? 0 : ref.current.offsetHeight - espiada;
+    ref.current.style.transform = `translateY(${Math.max(0, base + dy)}px)`;
+  };
+  const aoSoltar = (e: React.PointerEvent) => {
+    if (!inicio.current || !ref.current) return;
+    const dy = e.clientY - inicio.current.y;
+    ref.current.style.transform = '';
+    setArrastando(false);
+    setAberta(Math.abs(dy) < 6 ? !inicio.current.aberta : dy < 0);
+    inicio.current = null;
+  };
+  const t = p.total;
+  const validos = t ? t.v.reduce((a, b) => a + b, 0) + t.blancos : 0;
+  return (
+    <aside ref={ref} className="painel" aria-label="Resultados" data-aberta={aberta} data-arrastando={arrastando}>
+      <button
+        className="puxador" aria-label={aberta ? 'Recolher resultados' : 'Expandir resultados'} aria-expanded={aberta}
+        onPointerDown={aoApertar} onPointerMove={aoMover} onPointerUp={aoSoltar}
+        onKeyDown={(e) => (e.key === 'Enter' || e.key === ' ') && setAberta((a) => !a)}
+      />
+      <nav className="abas" aria-label="Cargo">
+        <a aria-current="page">Congreso</a>
+      </nav>
+      <header className="painel-topo">
+        {p.trilha.length ? (
+          <nav className="trilha" aria-label="Voltar para">
+            {p.trilha.map((x, i) => (
+              <span key={x.rotulo + i}>
+                {i > 0 ? ' / ' : null}
+                {x.href ? <Link href={x.href} scroll={false}>{x.rotulo}</Link> : <button onClick={x.acao}>{x.rotulo}</button>}
+              </span>
+            ))}
+          </nav>
+        ) : null}
+        <h1 className="titulo">{p.titulo}</h1>
+        {p.contexto ? <p className="contexto">{p.contexto}</p> : null}
+        {p.aoAbrirProvincia ? (
+          <button type="button" className="abrir-cidade" onClick={p.aoAbrirProvincia}>
+            Abrir os municípios da província<span>mapa por município, com as cadeiras dela</span>
+          </button>
+        ) : null}
+        <p className="subtitulo">
+          Congreso de los Diputados, {p.data}.{' '}
+          {p.provisorio ? 'Escrutínio provisório do Ministerio del Interior (o definitivo sai depois, pelas Juntas Electorales).' : 'Resultado definitivo do Ministerio del Interior.'}
+          {' '}Percentuais sobre os votos válidos (candidaturas + brancos), como na Espanha.
+        </p>
+      </header>
+
+      {p.erro ? (
+        <div className="aviso" role="alert"><p>Não foi possível carregar os resultados.</p><p>Verifique sua conexão e recarregue a página.</p></div>
+      ) : null}
+
+      {t && t.votantes ? (
+        <dl className="indicadores">
+          {t.censo ? <div><dt>Participação</dt><dd className="num">{pct(t.votantes / t.censo)}</dd></div> : null}
+          {t.censo ? <div><dt>Abstenção</dt><dd className="num">{pct(1 - t.votantes / t.censo)}</dd></div> : null}
+          <div><dt>Brancos</dt><dd className="num">{pct(t.blancos / (validos || 1))}</dd></div>
+          <div><dt>Nulos</dt><dd className="num">{pct(t.nulos / t.votantes)}</dd></div>
+        </dl>
+      ) : null}
+
+      {p.temCadeiras && p.cadeirasTotal ? (
+        <div className="cadeiras-es">
+          <p className="cadeiras-es-rotulo">
+            <strong className="num">{p.cadeirasTotal}</strong> {p.cadeirasTotal === 1 ? 'cadeira' : 'cadeiras'}
+            {p.maioria ? <span> · maioria absoluta: {p.maioria}</span> : null}
+          </p>
+          <div className="cadeiras-es-barra" role="img" aria-label={p.linhas.filter((l) => l.cadeiras).map((l) => `${l.partido.s}: ${l.cadeiras}`).join(', ')}>
+            {p.linhas.filter((l) => l.cadeiras).map((l) => (
+              <i key={l.i} title={`${l.partido.s}: ${l.cadeiras}`} style={{ flexGrow: l.cadeiras ?? 0, background: l.faixas['50'] }} />
+            ))}
+            {p.maioria ? <b style={{ left: `${(p.maioria / p.cadeirasTotal) * 100}%` }} aria-hidden /> : null}
+          </div>
+        </div>
+      ) : null}
+
+      <p className="dica">
+        {p.foco !== null
+          ? p.focoSoVitorias
+            ? 'Mapa mostrando só onde este partido venceu, no degradê do % dele; onde outro venceu fica cinza. Clique de novo no nome para voltar.'
+            : `Mapa mostrando o % deste partido em cada ${p.unidade[0]}. Clique de novo para voltar.`
+          : 'Clique num partido para ver onde ele teve mais votos.'}
+      </p>
+      {p.foco !== null ? (
+        <div className="segmentado modo-foco" role="group" aria-label="Como mostrar o partido no mapa" style={{ margin: '0 20px 10px' }}>
+          <button type="button" aria-pressed={!p.focoSoVitorias} onClick={() => p.aoMudarFocoSoVitorias(false)}>Degradê do %</button>
+          <button type="button" aria-pressed={p.focoSoVitorias} onClick={() => p.aoMudarFocoSoVitorias(true)}>Só onde venceu</button>
+        </div>
+      ) : null}
+
+      <ul className="lista">
+        {p.linhas.map((l) => {
+          const cor = l.faixas['50'];
+          const v = p.vitorias?.get(l.i);
+          return (
+            <li key={l.i}>
+              <button className="linha" aria-pressed={p.foco === l.i} onClick={() => p.aoFocar(l.i)}>
+                <span className="avatar num" data-digitos={Math.min(5, iniciaisES(l.partido.s).length)} style={{ '--cor': cor, color: textoSobre(cor) } as React.CSSProperties}>
+                  {iniciaisES(l.partido.s)}
+                </span>
+                <span className="linha-info">
+                  <span className="linha-nome">
+                    {l.partido.s}
+                    {l.cadeiras ? <span className="selo eleito">{l.cadeiras} {l.cadeiras === 1 ? 'cadeira' : 'cadeiras'}</span> : null}
+                  </span>
+                  <span className="linha-meta">{l.partido.n}</span>
+                  {p.mostrarInclui && l.partido.inclui?.length ? <span className="linha-meta linha-col" title={l.partido.inclui.join(', ')}>Inclui: {l.partido.inclui.join(', ')}</span> : null}
+                  {v ? <span className="linha-meta linha-vitorias">Vencedor em {votos(v)} {v === 1 ? p.unidade[0] : p.unidade[1]}</span> : null}
+                </span>
+                <span className="linha-num">
+                  <span className="num linha-pct">{pct(l.pct, 2)}</span>
+                  <span className="num linha-votos">{votos(l.votos)} votos</span>
+                </span>
+                <span className="barra" aria-hidden><i style={{ background: cor, transform: `scaleX(${Math.min(1, l.pct)})` }} /></span>
+              </button>
+            </li>
+          );
+        })}
+      </ul>
+
+      <footer className="rodape">
+        <p>
+          Fonte: Ministerio del Interior (España), <a href="https://infoelectoral.interior.gob.es" target="_blank" rel="noreferrer">infoelectoral</a>
+          {p.provisorio ? <> e <a href="https://resultados.29neleccionesgenerales.com" target="_blank" rel="noreferrer">resultados do 29-N</a></> : null}.
+          Malha municipal: IGN. Os partidos regionais aliados aparecem somados à família (ex.: PSC no PSOE).
+        </p>
+      </footer>
+    </aside>
+  );
+}

@@ -1,5 +1,4 @@
 {
-  "al-2022-arrastado": { "url": "/2022/al/presidente?t=2", "arrastar": [{ "sel": ".alca-esq", "dx": -60 }, { "sel": ".alca-dir", "dx": -200 }] },
-  "al-2022-estreito": { "url": "/2022/al/presidente?t=2", "local": { "sigoli:colunas": "{\"esq\":250,\"dir\":330}" } },
-  "al-2022-padrao@cel": "/2022/al/presidente?t=2"
+  "es-2026-madrid-mun2": "/espanha/2026-11/madrid?mun=28079",
+  "inicio-espanha2": { "url": "/#espanha", "cliques": ["#aba-espanha"] }
 }
