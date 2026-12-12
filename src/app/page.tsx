@@ -13,6 +13,7 @@ import Melhorias from '@/components/Melhorias';
 import AbasPaises from '@/components/AbasPaises';
 import { ELEICOES_ES, ES_CORES, type ArquivoES } from '@/lib/espanha';
 import { ELEICOES_AR, type ArquivoAR } from '@/lib/argentina';
+import { ANOS_US, COR_D, COR_R, DATAS_US, type ArquivoUS } from '@/lib/eua';
 import { FORMULARIO_MELHORIAS } from '@/lib/melhorias';
 
 export const metadata: Metadata = {
@@ -76,6 +77,18 @@ function resumoAR(slug: string) {
       return a.agrup.map((g) => ({ n: g.n, cor: g.cor, p: (soma.get(g.k) ?? 0) / pos })).sort((x, y) => y.p - x.p).slice(0, 2);
     }
     return a.cands.slice(0, 2).map((c, i) => ({ n: c.n.split(' ').slice(-1)[0], cor: c.cor ?? '#888', p: a.nac.v[i] / pos }));
+  } catch { return null; }
+}
+
+/** Estados Unidos: democrata e republicano de cada ano, com os delegados, lidos no build */
+function resumoUS(ano: number) {
+  try {
+    const a = JSON.parse(readFileSync(join(process.cwd(), 'public/data/us/presidente', `${ano}.json`), 'utf8')) as ArquivoUS;
+    const t = a.nac[0] || 1;
+    return [
+      { n: a.cands[0].n.split(' ').slice(-1)[0], cor: COR_D, p: a.nac[1] / t, d: a.deleg.D },
+      { n: a.cands[1].n.split(' ').slice(-1)[0], cor: COR_R, p: a.nac[2] / t, d: a.deleg.R },
+    ].sort((x, y) => y.d - x.d);
   } catch { return null; }
 }
 
@@ -338,6 +351,35 @@ export default function Inicio() {
                     return (
                       <li key={e.slug} className="ano" data-disponivel={!!r}>
                         {r ? <Link href={`/argentina/${e.slug}`} className="ano-cartao">{corpo}</Link> : <div className="ano-cartao" aria-disabled="true">{corpo}</div>}
+                      </li>
+                    );
+                  })}
+                </ul>
+              </>
+            ) },
+            { id: 'eua', rotulo: 'Estados Unidos', bandeira: '🇺🇸', conteudo: (
+              <>
+                <p className="anos-pais-intro">
+                  Eleições presidenciais de 2008 a 2024 por estado, condado e distrito de votação, com os delegados do
+                  colégio eleitoral. Dados do Voting and Election Science Team (Universidade da Flórida) e do Dave&apos;s Redistricting.
+                </p>
+                <ul className="anos-lista">
+                  {ANOS_US.map((ano) => {
+                    const r = resumoUS(ano);
+                    const corpo = (
+                      <>
+                        <span className="ano-num num">{ano}</span>
+                        <span className="ano-titulo">Presidente</span>
+                        <span className="ano-meta">
+                          {DATAS_US[ano]}
+                          {r ? <> · {r.map((x, i) => <span key={x.n}>{i ? ', ' : ''}<i className="ano-cor" style={{ background: x.cor }} />{x.n} {x.d} delegados ({(x.p * 100).toFixed(1).replace('.', ',')}%)</span>)}</> : null}
+                        </span>
+                        <span className="ano-selo">{r ? 'Ver o mapa' : 'Em breve'}</span>
+                      </>
+                    );
+                    return (
+                      <li key={ano} className="ano" data-disponivel={!!r}>
+                        {r ? <Link href={`/eua/${ano}`} className="ano-cartao">{corpo}</Link> : <div className="ano-cartao" aria-disabled="true">{corpo}</div>}
                       </li>
                     );
                   })}

@@ -64,6 +64,7 @@ com dados oficiais do TSE. Referência de produto: electomaps.com.br.
 | 0030 | Cidades escolhidas juntas (`cids`) por bairros ou locais, e só os locais dos bairros escolhidos (`bai`) |
 | 0031 | Outros países: Espanha (Congreso 1977–2026), abas por país na inicial e rotas `/espanha/...` |
 | 0032 | Argentina: presidente, 2º turno e PASO (1922–2023) por departamento, rotas `/argentina/...` |
+| 0033 | Estados Unidos: presidente 2008–2024 por estado, condado e distrito de votação, rota `/eua/{ano}` |
 
 ## Glossário
 

@@ -1,6 +1,10 @@
 {
-  "rota-ar-cordoba": "/argentina/1983?prov=cordoba",
-  "rota-ar-antiga": "/argentina/2023/buenos-aires",
-  "rota-es-andalucia": "/espanha/2023-07?onde=andalucia",
-  "rota-es-antiga": "/espanha/2023-07/madrid?mun=28079"
+  "eua-2024": "/eua/2024",
+  "eua-2024-condados": "/eua/2024?nivel=condados",
+  "eua-2016-pa": "/eua/2016?estado=pa",
+  "eua-2020-ga-distritos": "/eua/2020?estado=ga&nivel=distritos",
+  "eua-2008-foco": "/eua/2008?nivel=condados&foco=0&fv=1",
+  "eua-2012-ak": "/eua/2012?estado=ak",
+  "eua-2024@cel": "/eua/2024",
+  "inicio-eua": { "url": "/#eua", "cliques": ["#aba-eua"] }
 }
