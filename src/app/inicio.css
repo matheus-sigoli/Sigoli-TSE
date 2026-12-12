@@ -178,3 +178,13 @@ a.ano-cartao:focus-visible { outline: 2px solid var(--text); outline-offset: 2px
 .melhorias-aviso { color: var(--muted); font-size: var(--fs-2); margin: 0; }
 .melhorias-ok { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; padding: 16px 18px; border: 1px solid var(--line); border-radius: var(--r-2); background: var(--surface); max-width: 640px; }
 .melhorias-ok button { background: none; border: 0; padding: 0; color: inherit; font: inherit; text-decoration: underline; cursor: pointer; }
+
+/* países (abas da seção "Outras eleições", ADR 0031) */
+.paises-abas { display: inline-flex; gap: 4px; padding: 4px; margin: 0 0 22px; border-radius: 999px; background: var(--surface); border: 1px solid var(--line); }
+.paises-abas button {
+  border: 0; background: none; color: var(--muted); font: inherit; font-weight: 600; padding: 8px 18px; border-radius: 999px; cursor: pointer;
+}
+.paises-abas button[aria-selected='true'] { background: var(--text); color: var(--bg); }
+.paises-abas button:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
+.anos-pais-intro { color: var(--muted); margin: 0 0 18px; max-width: 70ch; line-height: 1.5; }
+.ano-cor { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin: 0 4px 0 2px; vertical-align: 0; }

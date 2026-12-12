@@ -1,5 +1,11 @@
 {
-  "al-2022-arrastado": { "url": "/2022/al/presidente?t=2", "arrastar": [{ "sel": ".alca-esq", "dx": -60 }, { "sel": ".alca-dir", "dx": -200 }] },
-  "al-2022-estreito": { "url": "/2022/al/presidente?t=2", "local": { "sigoli:colunas": "{\"esq\":250,\"dir\":330}" } },
-  "al-2022-padrao@cel": "/2022/al/presidente?t=2"
+  "inicio-espanha": { "url": "/#espanha", "cliques": ["#aba-espanha"] },
+  "es-2026": "/espanha/2026-11",
+  "es-2026-provincias": "/espanha/2026-11?nivel=provincias",
+  "es-2023-madrid": "/espanha/2023-07/madrid",
+  "es-1977": "/espanha/1977-06",
+  "es-1982-cataluna": "/espanha/1982-10/cataluna",
+  "es-2026-vox-venceu": "/espanha/2026-11?foco=2&fv=1",
+  "es-2026@cel": "/espanha/2026-11",
+  "br-2026": "/2026/br/presidente?t=2"
 }

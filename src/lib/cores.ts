@@ -182,10 +182,21 @@ export const chavePartido = (sigla: string) => {
   return APELIDOS[k] ?? k;
 };
 
+/** Outros países (ADR 0031): cor-base por família, registrada pelo módulo do país (ex.: ES + PSOE em espanha.ts) */
+const OUTROS_PAISES_BASE: Record<string, string> = {};
+const OUTROS_CACHE = new Map<string, EntradaPaleta>();
+export const registrarCoresPais = (prefixo: string, bases: Record<string, string>) => {
+  for (const [k, v] of Object.entries(bases)) OUTROS_PAISES_BASE[prefixo + normaliza(k)] = v;
+};
 export function paletaDoPartido(sigla: string): EntradaPaleta {
   const k = chavePartido(sigla);
   const pop = populista(k) ?? antigo(k);
   if (pop) return pop;
+  if (OUTROS_PAISES_BASE[k]) {
+    let e = OUTROS_CACHE.get(k);
+    if (!e) OUTROS_CACHE.set(k, (e = { principal: gerarFaixas(OUTROS_PAISES_BASE[k]), reservas: [] }));
+    return e;
+  }
   const direto = TABELA.get(k);
   if (direto) {
     const bases = RESERVAS_BASE.get(k);

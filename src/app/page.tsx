@@ -10,6 +10,8 @@ import { pct, titulo, votos } from '@/lib/formato';
 import './inicio.css';
 import { BotaoApoie } from '@/components/Doacao';
 import Melhorias from '@/components/Melhorias';
+import AbasPaises from '@/components/AbasPaises';
+import { ELEICOES_ES, ES_CORES, type ArquivoES } from '@/lib/espanha';
 import { FORMULARIO_MELHORIAS } from '@/lib/melhorias';
 
 export const metadata: Metadata = {
@@ -52,6 +54,14 @@ function numeros() {
     senadores: contar(sen).reduce((s, [, n]) => s + n, 0),
     municipios: Object.keys(p2.mun).length,
   };
+}
+
+/** Espanha: as duas maiores bancadas de cada eleição, lidas no build */
+function resumoES(slug: string) {
+  try {
+    const a = JSON.parse(readFileSync(join(process.cwd(), 'public/data/es/congreso', `${slug}.json`), 'utf8')) as ArquivoES;
+    return a.partidos.map((p, i) => ({ s: p.s, cor: (p.k && ES_CORES[p.k]) || '#888', e: a.es.e?.[i] ?? 0 })).sort((x, y) => y.e - x.e).slice(0, 2);
+  } catch { return null; }
 }
 
 const corDe = (sigla: string) =>
@@ -234,9 +244,11 @@ export default function Inicio() {
         <section id="outros-anos" className="anos" aria-labelledby="t-anos">
           <h2 id="t-anos">Outras eleições</h2>
           <p className="intro">
-            O mesmo mapa, município por município, para as eleições gerais anteriores. Os anos chegam aos poucos, com os
-            dados oficiais do TSE de cada um.
+            O mesmo mapa, município por município, para as eleições anteriores do Brasil e, agora, de outros países. Os anos
+            chegam aos poucos, com os dados oficiais de cada um.
           </p>
+          <AbasPaises abas={[
+            { id: 'brasil', rotulo: 'Brasil', bandeira: '🇧🇷', conteudo: (
           <ul className="anos-lista">
             {ELEICOES.map((e) => (
               <li key={e.ano} className="ano" data-disponivel={e.disponivel}>
@@ -258,6 +270,37 @@ export default function Inicio() {
               </li>
             ))}
           </ul>
+            ) },
+            { id: 'espanha', rotulo: 'Espanha', bandeira: '🇪🇸', conteudo: (
+              <>
+                <p className="anos-pais-intro">
+                  Eleições gerais para o Congreso de los Diputados (350 cadeiras), município por município e província por
+                  província, com os dados do Ministerio del Interior.
+                </p>
+                <ul className="anos-lista">
+                  {ELEICOES_ES.map((e) => {
+                    const r = e.disponivel ? resumoES(e.slug) : null;
+                    const corpo = (
+                      <>
+                        <span className="ano-num num">{e.rotulo.replace(/ \(.*\)$/, '')}</span>
+                        <span className="ano-titulo">Congreso{e.rotulo.includes('(') ? ` · ${e.rotulo.match(/\((.*)\)/)![1]}` : ''}{e.provisorio ? ' · provisório' : ''}</span>
+                        <span className="ano-meta">
+                          {e.data}
+                          {r ? <> · {r.map((x, i) => <span key={x.s}>{i ? ', ' : ''}<i className="ano-cor" style={{ background: x.cor }} />{x.s} {x.e}</span>)}</> : null}
+                        </span>
+                        <span className="ano-selo">{e.disponivel && r ? 'Ver o mapa' : 'Em breve'}</span>
+                      </>
+                    );
+                    return (
+                      <li key={e.slug} className="ano" data-disponivel={e.disponivel && !!r}>
+                        {e.disponivel && r ? <Link href={`/espanha/${e.slug}`} className="ano-cartao">{corpo}</Link> : <div className="ano-cartao" aria-disabled="true">{corpo}</div>}
+                      </li>
+                    );
+                  })}
+                </ul>
+              </>
+            ) },
+          ]} />
         </section>
 
         <Melhorias />
