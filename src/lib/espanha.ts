@@ -77,6 +77,15 @@ export const COMUNIDADES_SLUG: Record<string, string> = {
 };
 export const slugComunidade = (cc: string) => Object.entries(COMUNIDADES_SLUG).find(([, c]) => c === cc)?.[0] ?? null;
 export type OndeES = { tipo: 'es' } | { tipo: 'prov'; cod: string } | { tipo: 'cc'; cod: string };
+/** recorte da URL (?onde=slug da comunidade ou da província; sem ele, a Espanha inteira) */
+export function lerOndeES(slug: string | null): OndeES {
+  if (!slug) return { tipo: 'es' };
+  const cc = COMUNIDADES_SLUG[slug];
+  if (cc) return { tipo: 'cc', cod: cc };
+  const p = Object.entries(PROVINCIAS).find(([, x]) => x[1] === slug)?.[0];
+  return p ? { tipo: 'prov', cod: p } : { tipo: 'es' };
+}
+export const slugOndeES = (o: OndeES) => (o.tipo === 'prov' ? PROVINCIAS[o.cod][1] : o.tipo === 'cc' ? slugComunidade(o.cod) : null);
 export const provinciaPorSlug = (slug: string) => Object.entries(PROVINCIAS).find(([, p]) => p[1] === slug)?.[0] ?? null;
 
 /** Cor-base de cada família de partido (as faixas de 10% a 100% saem dela, como no Brasil). */

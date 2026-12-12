@@ -6,7 +6,7 @@ projeto 257arg (azha2005.github.io/257arg) e a malha de departamentos que ele en
 dele: todos os anos, presidente (1º turno), 2º turno (ballotage) e PASO; locais de votação depois.
 
 ## Decisão
-- **Rotas**: `/argentina/{eleição}[/{província}]`; eleição = ano (`2023`), `2023-2t`, `2023-paso`, `1973-03`/`1973-09`.
+- **Rotas**: `/argentina/{eleição}?prov={província}` (a província no parâmetro, não no caminho: o site precisa caber em 20 mil arquivos no Worker; endereços antigos são redirecionados pela página 404); eleição = ano (`2023`), `2023-2t`, `2023-paso`, `1973-03`/`1973-09`.
   24 eleições: 1922, 1928, 1937, 1946, 1958, 1963, 1973 (março e setembro), 1983–2023, 2º turno de 2015 e 2023 e PASO
   de 2011 a 2023. Sem 1951 (o 257arg só tem a Capital) e sem as anteriores a 1922 (colégio eleitoral, sem dado por
   departamento).

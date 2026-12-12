@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 export default function Espanha() {
   return (
     <Suspense>
-      <ExploradorEspanha eleicao={ELEICAO_ES_PADRAO} onde={{ tipo: 'es' }} />
+      <ExploradorEspanha eleicao={ELEICAO_ES_PADRAO} />
     </Suspense>
   );
 }

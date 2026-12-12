@@ -1,7 +1,7 @@
 'use client';
 /**
  * Espanha, Congreso de los Diputados (ADR 0031): o mesmo mapa do Brasil (Mapa.tsx, cores e gaveta), com o painel das
- * cadeiras. Rotas: /espanha/{eleição}[/{província ou comunidade}]; na URL: ?nivel=provincias, ?mun=ids (seleção,
+ * cadeiras. Rotas: /espanha/{eleição}; na URL: ?onde={comunidade ou província}, ?nivel=provincias, ?mun=ids (seleção,
  * vírgula soma), ?foco=índice do partido e ?fv=1 (só onde venceu).
  */
 import Link from 'next/link';
@@ -16,7 +16,7 @@ import { caixaGeo } from '@/lib/projecao';
 import { pct, votos } from '@/lib/formato';
 import {
   COMUNIDADES_SLUG, ELEICOES_ES, PROVINCIAS, slugComunidade, type OndeES, buscarArquivoES, buscarMalhaES, buscarNomesES, corDaArea, coresES, eleicaoES,
-  linhasES, nomeComunidade, nomeProvincia, provinciasDaComunidade, somar, totalMun, type LinhaES, type TotalES,
+  linhasES, lerOndeES, slugOndeES, nomeComunidade, nomeProvincia, provinciasDaComunidade, somar, totalMun, type LinhaES, type TotalES,
 } from '@/lib/espanha';
 
 
@@ -27,10 +27,12 @@ const iniciaisES = (s: string) => {
   return (p.length > 1 ? p.map((x) => x[0]).join('') : t).slice(0, 4).toUpperCase();
 };
 
-export default function ExploradorEspanha({ eleicao, onde }: { eleicao: string; onde: OndeES }) {
+export default function ExploradorEspanha({ eleicao }: { eleicao: string }) {
   const router = useRouter();
   const pathname = usePathname();
   const params = useSearchParams();
+  const slugOnde = params.get('onde');
+  const onde = useMemo<OndeES>(() => lerOndeES(slugOnde), [slugOnde]);
   const el = eleicaoES(eleicao)!;
   const nivel: 'municipios' | 'provincias' = params.get('nivel') === 'provincias' ? 'provincias' : 'municipios';
   const selecao = useMemo(() => (params.get('mun') ?? '').split(',').filter(Boolean), [params]);
@@ -44,12 +46,12 @@ export default function ExploradorEspanha({ eleicao, onde }: { eleicao: string; 
     router.replace(`${pathname}${s ? `?${s}` : ''}`, { scroll: false });
   }, [params, pathname, router]);
   const hrefOnde = useCallback((o: OndeES, extra = '') => {
-    const base = `/espanha/${eleicao}`;
-    const caminho = o.tipo === 'prov' ? `${base}/${PROVINCIAS[o.cod][1]}` : o.tipo === 'cc' ? `${base}/${slugComunidade(o.cod)}` : base;
     const q = new URLSearchParams();
+    const so = slugOndeES(o);
+    if (so) q.set('onde', so);
     if (nivel === 'provincias' && o.tipo !== 'prov') q.set('nivel', 'provincias');
     const s = q.toString() + extra;
-    return `${caminho}${s ? `?${s.replace(/^&/, '')}` : ''}`;
+    return `/espanha/${eleicao}${s ? `?${s.replace(/^&/, '')}` : ''}`;
   }, [eleicao, nivel]);
 
   // tema e daltônico (como no Brasil: escolhidos na página do Brasil e guardados no navegador)
@@ -159,7 +161,7 @@ export default function ExploradorEspanha({ eleicao, onde }: { eleicao: string; 
   const aoAbrir = useCallback((id: string) => {
     const prov = nivel === 'provincias' ? id : id.slice(0, 2);
     if (onde.tipo === 'prov' && onde.cod === prov) return;
-    router.push(`/espanha/${eleicao}/${PROVINCIAS[prov][1]}${nivel === 'municipios' ? `?mun=${id}` : ''}`, { scroll: false });
+    router.push(`/espanha/${eleicao}?onde=${PROVINCIAS[prov][1]}${nivel === 'municipios' ? `&mun=${id}` : ''}`, { scroll: false });
   }, [nivel, onde, router, eleicao]);
   const descrever = useCallback((id: string) => {
     const t = totalDe(id);
@@ -189,7 +191,7 @@ export default function ExploradorEspanha({ eleicao, onde }: { eleicao: string; 
         </div>
         <div className="campo campo-ano">
           <span className="campo-rotulo">Eleição</span>
-          <SeletorEleicaoES atual={eleicao} hrefDe={(s) => `/espanha/${s}${onde.tipo === 'prov' ? `/${PROVINCIAS[onde.cod][1]}` : onde.tipo === 'cc' ? `/${slugComunidade(onde.cod)}` : ''}${nivel === 'provincias' ? '?nivel=provincias' : ''}`} />
+          <SeletorEleicaoES atual={eleicao} hrefDe={(s) => { const q = new URLSearchParams(); const so = slugOndeES(onde); if (so) q.set('onde', so); if (nivel === 'provincias') q.set('nivel', 'provincias'); const t = q.toString(); return `/espanha/${s}${t ? `?${t}` : ''}`; }} />
         </div>
         <div className="campo campo-onde">
           <label htmlFor={idOnde}>Onde</label>
