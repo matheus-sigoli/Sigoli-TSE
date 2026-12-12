@@ -825,7 +825,7 @@ export default function Explorador({ ano, abr, cargo: cargoSlug }: { ano: number
             chave={chaveMapa}
             malha={malha.dados}
             // no nível Locais as áreas do Atlas cobrem a cidade inteira: sem o contorno do município por baixo
-            fundo={regiaoNivel ? malhaRegiao.dados?.fundo ?? null : cid && !(nivel === 'locais' && !malhaCidade.dados?.pontos.features.length) ? malhaCidade.dados?.fundo ?? null : null}
+            fundo={regiaoNivel ? malhaRegiao.dados?.fundo ?? null : cid && (!(nivel === 'locais' && !malhaCidade.dados?.pontos.features.length) || bairrosFiltro) ? malhaCidade.dados?.fundo ?? null : null}
             pontos={malhaLocais ? malhaLocais.dados?.pontos ?? null : null}
             cores={coresMapa}
             selecionado={abr === 'exterior' && mun ? paisDe(mun) : mun}

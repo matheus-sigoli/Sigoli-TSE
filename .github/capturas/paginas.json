@@ -1,9 +1,4 @@
 {
-  "sp-3cidades-somadas": "/2026/sp/presidente?t=2&mun=3534401,3505708,3510609",
-  "sp-3cidades-bairros": "/2026/sp/presidente?t=2&cids=3534401,3505708,3510609&nivel=bairros",
-  "sp-3cidades-locais": "/2026/sp/presidente?t=2&cids=3534401,3505708,3510609&nivel=locais",
-  "osasco-2bairros": "/2026/sp/presidente?t=2&cid=3534401&nivel=bairros&mun=3534401038,3534401017",
   "osasco-locais-2bairros": "/2026/sp/presidente?t=2&cid=3534401&nivel=locais&bai=3534401038,3534401017",
-  "sp-3cidades-locais-bairros@cel": "/2026/sp/presidente?t=2&cids=3534401,3505708,3510609&nivel=locais&bai=3534401038,3534401017",
-  "sp-estado-locais": "/2026/sp/presidente?t=2&nivel=locais"
+  "inicio": "/"
 }
