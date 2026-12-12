@@ -8,7 +8,7 @@ import { useCallback, useEffect, useRef, useState } from 'react';
  */
 const CHAVE = 'sigoli:colunas';
 export const PADRAO = { esq: 288, dir: 400 };
-const LIM = { esq: [220, 460], dir: [320, 720] } as const;
+const LIM = { esq: [250, 460], dir: [320, 720] } as const;
 const MAPA_MIN = 360;
 type Lado = 'esq' | 'dir';
 export type Larguras = { esq: number; dir: number };

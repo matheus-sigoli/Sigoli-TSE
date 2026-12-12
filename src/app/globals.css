@@ -347,6 +347,9 @@ button, a, select, input { touch-action: manipulation; -webkit-tap-highlight-col
 .carregando-anim { width: 120px; height: 90px; }
 .creditos-mapa { position: absolute; right: 56px; left: 8px; text-align: right; bottom: 6px; z-index: 4; font-size: 11px; color: rgb(255 255 255 / 0.85); text-shadow: 0 1px 2px rgb(0 0 0 / 0.5); }
 
+/* filtros estreitos: os botões de nível cabem */
+.filtros .segmentado.nivel button { padding-inline: 4px; }
+
 /* alças para arrastar a largura das barras laterais (só no computador, Colunas.tsx) */
 .alca-coluna {
   position: absolute; top: 0; bottom: 0; z-index: 25; width: 9px; cursor: col-resize; touch-action: none;
