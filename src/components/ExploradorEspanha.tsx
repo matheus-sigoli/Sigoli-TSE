@@ -58,7 +58,9 @@ export default function ExploradorEspanha({ eleicao, onde }: { eleicao: string; 
 
   const arq = useArquivo(() => buscarArquivoES(eleicao), `es:${eleicao}`);
   const nomes = useArquivo(() => buscarNomesES(eleicao), `es-nomes:${eleicao}`);
-  const malhaES = useArquivo(buscarMalhaES, 'es-malha');
+  // Espanha inteira: malha de detalhe médio; comunidade ou província: a da comunidade, com detalhe fino
+  const arqMalha = onde.tipo === 'es' ? 'espanha' : `cc/${onde.tipo === 'cc' ? onde.cod : PROVINCIAS[onde.cod][2]}`;
+  const malhaES = useArquivo(() => buscarMalhaES(arqMalha), `es-malha:${arqMalha}`);
   const { larguras, mudar: mudarLargura } = useLarguras();
 
   const provsNoRecorte = useMemo(
@@ -260,7 +262,7 @@ export default function ExploradorEspanha({ eleicao, onde }: { eleicao: string; 
         ) : null}
         {carregando && !erro ? <Carregando texto={`Carregando a eleição de ${el.data}…`} /> : null}
         <p className="creditos-mapa">
-          Malha: IGN (Centro de Descargas del CNIG, via es-atlas) · Resultados: {arq.dados?.fonte ?? 'Ministerio del Interior'}
+          Malha: IGN (via geoBoundaries) · Resultados: {arq.dados?.fonte ?? 'Ministerio del Interior'}
           {nivel === 'municipios' ? ' · Canárias deslocadas para perto da península' : ''}
         </p>
       </main>

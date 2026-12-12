@@ -2,7 +2,7 @@
  * Espanha: eleições gerais ao Congreso de los Diputados (ADR 0031).
  * Dados: Ministerio del Interior (microdados do infoelectoral, 1977–2019; página oficial do 29-N para 2023 e 2026,
  * este provisório), montados por scripts/espanha/montar.py em /data/es/congreso/{eleicao}.json.
- * Malha: IGN (es-atlas), com as Canárias deslocadas para perto da península, em /geo/es/espanha.json.
+ * Malha: geoBoundaries (IGN), com as Canárias deslocadas para perto da península, em /geo/es/espanha.json e /geo/es/cc/{cc}.json.
  */
 import { atribuirCores, corDaFaixa, NEUTRO, registrarCoresPais, type Faixas } from './cores';
 import { buscar } from './dados';
@@ -118,15 +118,18 @@ export interface MalhaES {
   comunidades: GeoJSON.FeatureCollection;
   bbox: [number, number, number, number];
 }
-let malhaES: Promise<MalhaES> | null = null;
-export function buscarMalhaES(): Promise<MalhaES> {
-  if (!malhaES) {
-    malhaES = buscar<Topology>('/geo/es/espanha.json').then((t) => ({
+const malhasES = new Map<string, Promise<MalhaES>>();
+/** Malha do geoBoundaries (IGN): 'espanha' (detalhe médio) ou a comunidade com detalhe fino ('cc/01'…) */
+export function buscarMalhaES(arquivo = 'espanha'): Promise<MalhaES> {
+  let p = malhasES.get(arquivo);
+  if (!p) {
+    p = buscar<Topology>(`/geo/es/${arquivo}.json`).then((t) => ({
       municipios: toGeoJSON(t, 'municipios'), provincias: toGeoJSON(t, 'provincias'), comunidades: toGeoJSON(t, 'comunidades'), bbox: t.bbox,
     }));
-    malhaES.catch(() => { malhaES = null; });
+    p.catch(() => malhasES.delete(arquivo));
+    malhasES.set(arquivo, p);
   }
-  return malhaES;
+  return p;
 }
 
 /** votos de cada partido num município (array denso) */

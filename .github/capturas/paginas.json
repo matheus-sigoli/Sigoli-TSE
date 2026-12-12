@@ -1,4 +1,16 @@
 {
-  "es-2026-madrid-mun2": "/espanha/2026-11/madrid?mun=28079",
-  "inicio-espanha2": { "url": "/#espanha", "cliques": ["#aba-espanha"] }
+  "ar-2023": "/argentina/2023",
+  "ar-2023-2t": "/argentina/2023-2t",
+  "ar-2023-paso": "/argentina/2023-paso",
+  "ar-2023-paso-ag": "/argentina/2023-paso?ag=1",
+  "ar-1946": "/argentina/1946",
+  "ar-1922": "/argentina/1922",
+  "ar-1963": "/argentina/1963",
+  "ar-1983-cordoba": "/argentina/1983/cordoba",
+  "ar-2015-ba-foco": "/argentina/2015/buenos-aires?foco=1",
+  "ar-2019-prov": "/argentina/2019?nivel=provincias",
+  "ar-2023@cel": "/argentina/2023",
+  "es-2023-malha": "/espanha/2023-07",
+  "es-2023-andaluzia": "/espanha/2023-07/andalucia",
+  "inicio-argentina": { "url": "/#argentina", "cliques": ["#aba-argentina"] }
 }
