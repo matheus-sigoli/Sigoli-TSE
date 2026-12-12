@@ -138,9 +138,13 @@ function Mapa({ chave, malha, fundo = null, pontos = null, cores, selecionado, s
     anim.current = requestAnimationFrame(passo);
   }, []);
 
+  // o usuário mexeu no zoom ou arrastou desde o último enquadramento? (ao mudar o tamanho do quadro: se não mexeu,
+  // reenquadra; se mexeu, mantém o mesmo ponto no centro)
+  const mexeu = useRef(false);
   const enquadrar = useCallback(
     (c: Caixa | null, animar: boolean, folga = 0) => {
       if (!c || !tam.w || !tam.h) return;
+      mexeu.current = false;
       const m = margens();
       const w = Math.max(40, tam.w - m.l - m.r - folga * 2), h = Math.max(40, tam.h - m.t - m.b - folga * 2);
       const k = Math.min(w / Math.max(1e-6, c[2] - c[0]), h / Math.max(1e-6, c[3] - c[1]));
@@ -166,6 +170,27 @@ function Mapa({ chave, malha, fundo = null, pontos = null, cores, selecionado, s
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [chave, tam.w > 0, mundo]);
 
+  // quadro mudou de tamanho (barra lateral arrastada, janela, tela cheia)
+  const tamAnterior = useRef(tam);
+  useEffect(() => {
+    const a = tamAnterior.current;
+    tamAnterior.current = tam;
+    if (!a.w || !tam.w || (a.w === tam.w && a.h === tam.h)) return;
+    const c = caixaDe(null);
+    if (c) {
+      const m = margens();
+      kBase.current = Math.min((tam.w - m.l - m.r) / (c[2] - c[0]), (tam.h - m.t - m.b) / (c[3] - c[1]));
+    }
+    if (!mexeu.current) {
+      const cr = destaque ? caixaDe(destaque) : null;
+      if (cr) enquadrar(cr, false, 16); else enquadrar(c, false);
+    } else {
+      const v = vistaRef.current;
+      setVista({ ...v, x: v.x + (tam.w - a.w) / 2, y: v.y + (tam.h - a.h) / 2 });
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [tam.w, tam.h]);
+
   // região destacada: enquadra nela (ou volta ao todo)
   const primeiraRegiao = useRef(true);
   useEffect(() => {
@@ -180,6 +205,7 @@ function Mapa({ chave, malha, fundo = null, pontos = null, cores, selecionado, s
     const k = Math.min(kBase.current * ZOOM_MAX, Math.max(kBase.current * 0.6, v.k * fator));
     const f = k / v.k;
     const alvo = { k, x: px - (px - v.x) * f, y: py - (py - v.y) * f };
+    mexeu.current = true;
     if (animar) irPara(alvo, true); else { cancelAnimationFrame(anim.current); setVista(alvo); }
   }, [irPara]);
 
@@ -230,12 +256,13 @@ function Mapa({ chave, malha, fundo = null, pontos = null, cores, selecionado, s
         const meio = { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 };
         const k = Math.min(kBase.current * ZOOM_MAX, Math.max(kBase.current * 0.6, g.v.k * (dist / g.dist)));
         const f = k / g.v.k;
+        mexeu.current = true;
         setVista({ k, x: meio.x - (g.meio.x - g.v.x) * f, y: meio.y - (g.meio.y - g.v.y) * f });
         return;
       }
       const dx = p.x - g.x, dy = p.y - g.y;
       if (!g.moveu && Math.hypot(dx, dy) > 4) { g.moveu = true; setDica(null); }
-      if (g.moveu) { setVista({ k: g.v.k, x: g.v.x + dx, y: g.v.y + dy }); return; }
+      if (g.moveu) { mexeu.current = true; setVista({ k: g.v.k, x: g.v.x + dx, y: g.v.y + dy }); return; }
     }
     if (e.pointerType !== 'mouse') return; // no toque não há hover
     const id = idSob(e.target);
@@ -272,10 +299,10 @@ function Mapa({ chave, malha, fundo = null, pontos = null, cores, selecionado, s
       '=': () => zoomEm(c.x, c.y, 1.5, true),
       '-': () => zoomEm(c.x, c.y, 1 / 1.5, true),
       '0': () => enquadrar(caixaDe(destaque), true),
-      ArrowLeft: () => setVista({ ...v, x: v.x + passo }),
-      ArrowRight: () => setVista({ ...v, x: v.x - passo }),
-      ArrowUp: () => setVista({ ...v, y: v.y + passo }),
-      ArrowDown: () => setVista({ ...v, y: v.y - passo }),
+      ArrowLeft: () => { mexeu.current = true; setVista({ ...v, x: v.x + passo }); },
+      ArrowRight: () => { mexeu.current = true; setVista({ ...v, x: v.x - passo }); },
+      ArrowUp: () => { mexeu.current = true; setVista({ ...v, y: v.y + passo }); },
+      ArrowDown: () => { mexeu.current = true; setVista({ ...v, y: v.y - passo }); },
       Escape: () => cb.current.aoSelecionar(null),
     };
     const fn = acoes[e.key];

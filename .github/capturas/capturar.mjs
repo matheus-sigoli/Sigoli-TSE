@@ -14,9 +14,10 @@ const ctxDe = async (nome) => {
 };
 const log = [];
 // a página pode ser só a URL ou { url, local: {chave: valor do localStorage}, cliques: [seletores clicados em ordem],
-// doacao: true (deixa abrir a janela do PIX, que nas outras capturas fica como já vista nesta visita) }
+// doacao: true (deixa abrir a janela do PIX, que nas outras capturas fica como já vista nesta visita),
+// arrastar: [{ sel, dx }] (aperta no meio do elemento, arrasta dx px na horizontal e solta) }
 for (const [nome, item] of Object.entries(PAGINAS)) {
-  const { url, local, cliques, doacao } = typeof item === 'string' ? { url: item } : item;
+  const { url, local, cliques, doacao, arrastar } = typeof item === 'string' ? { url: item } : item;
   const pg = await (await ctxDe(nome)).newPage();
   if (!doacao) await pg.addInitScript(() => { try { sessionStorage.setItem('sigoli:pix-visto', '1'); } catch {} });
   if (local) await pg.addInitScript((l) => { for (const [k, v] of Object.entries(l)) localStorage.setItem(k, v); }, local);
@@ -30,6 +31,13 @@ for (const [nome, item] of Object.entries(PAGINAS)) {
   await pg.waitForTimeout(doacao ? 2500 : 1500);
   for (const sel of cliques ?? []) {
     await pg.locator(sel).first().click({ force: true, timeout: 15000 }).catch((e) => erros.push(`clique ${sel}: ${e.message}`));
+    await pg.waitForTimeout(800);
+  }
+  for (const { sel, dx } of arrastar ?? []) {
+    const caixa = await pg.locator(sel).first().boundingBox().catch(() => null);
+    if (!caixa) { erros.push(`arrastar ${sel}: não achou`); continue; }
+    const x = caixa.x + caixa.width / 2, y = caixa.y + caixa.height / 2;
+    await pg.mouse.move(x, y); await pg.mouse.down(); await pg.mouse.move(x + dx, y, { steps: 12 }); await pg.mouse.up();
     await pg.waitForTimeout(800);
   }
   await pg.screenshot({ path: `capturas/${nome.replace('@', '-')}.png` });
