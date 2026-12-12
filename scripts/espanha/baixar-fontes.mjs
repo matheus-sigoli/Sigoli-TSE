@@ -22,6 +22,7 @@ const pegar = async (url, tentativas = 4) => {
   return null;
 };
 const v = (o) => (o && typeof o === 'object' ? o.pro ?? o.def ?? null : o ?? null);
+const d = (o) => (o && typeof o === 'object' ? o.def ?? o.pro ?? null : o ?? null);
 
 // ---- 2026
 const nom = await (await pegar(`${API}/nomenclator/getNomenclator`))?.json();
@@ -36,6 +37,11 @@ if (nom) {
       co: m.codigo, n: m.nombre, l: m.nivel, cera: m.isCera ?? 0, censo: m.censoINE, censoNoche: m.censoNoche, mesas: m.numMesas,
       escrut: v(e.porcMesasEscrutadas), votantes: v(e.votosTotales), validos: v(e.votosValidos), blancos: v(e.votosBlancos), nulos: v(e.votosNulos),
       p: (e.partidos ?? []).map((p) => [p.codigo, v(p.votos), v(p.cargos)]),
+      // 2023 (23-J), definitivo: a página oficial traz o resultado anterior completo de cada território para comparar
+      ant: (m.escrutinioAnt ?? []).filter((x) => x.convocatoria === '07-23').map((x) => ({
+        votantes: d(x.votosTotales), validos: d(x.votosValidos), blancos: d(x.votosBlancos), nulos: d(x.votosNulos), abst: d(x.abstencion),
+        resto: d(x.partidoResto?.votos), p: (x.partidos ?? []).map((p) => [p.codigo, d(p.votos), d(p.cargos)]),
+      }))[0] ?? null,
     };
   };
   // Espanha e províncias (com cadeiras)
