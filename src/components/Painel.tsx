@@ -23,6 +23,8 @@ interface Props {
   locais?: Local[] | null;
   /** município selecionado no estado: botão para abrir a visão da cidade */
   aoAbrirCidade?: () => void;
+  /** atalhos da seleção: cidades somadas → por bairros ou locais; bairros escolhidos → só os locais deles */
+  acoesSelecao?: { rotulo: string; detalhe?: string; acao: () => void }[];
   /** clicar num local da lista abre ele no nível Locais */
   aoEscolherLocal?: (id: string) => void;
   trilha: { rotulo: string; acao: () => void; href?: string }[];
@@ -166,6 +168,12 @@ function Painel(p: Props) {
             <span>zonas, bairros e locais de votação</span>
           </button>
         ) : null}
+        {p.acoesSelecao?.map((a) => (
+          <button key={a.rotulo} type="button" className="abrir-cidade" onClick={a.acao}>
+            {a.rotulo}
+            {a.detalhe ? <span>{a.detalhe}</span> : null}
+          </button>
+        ))}
         <p className="subtitulo">
           {cargo.nome}{p.ano >= 1989 ? `, ${turno}º turno` : ''}
           {arquivo && !arquivo.resumo && arquivo.fonte ? `. ${(arquivo as { soEstados?: boolean }).soEstados ? 'Por estado' : /zona eleitoral/.test(arquivo.fonte) ? 'Por zona eleitoral (os municípios de cada zona aparecem juntos)' : 'Por município'}: ${(arquivo as { soEstados?: boolean }).soEstados ? arquivo.fonte.replace(/ \(votos por estado\)$/, '') : arquivo.fonte.split(',')[0]}`
