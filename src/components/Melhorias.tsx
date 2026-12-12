@@ -3,33 +3,33 @@ import { useId, useState } from 'react';
 import { FORMULARIO_MELHORIAS, TIPOS_MELHORIA } from '@/lib/melhorias';
 
 /**
- * Seção "Ajude a melhorar" da página inicial (não aparece nos mapas): tipo, nota de 1 a 5, mensagem e e-mail opcional,
+ * Seção "Ajude a melhorar" da página inicial (não aparece nos mapas): tipo, nota de 1 a 5, mensagem e nome,
  * enviados ao Google Forms (ADR 0029). O envio é sem resposta legível (no-cors): se a rede falhar, avisa; senão, agradece.
  */
 export default function Melhorias() {
   const f = FORMULARIO_MELHORIAS;
   const idMsg = useId();
-  const idEmail = useId();
+  const idNome = useId();
   const [tipo, setTipo] = useState<string>(TIPOS_MELHORIA[0]);
   const [nota, setNota] = useState<number | null>(null);
   const [mensagem, setMensagem] = useState('');
-  const [email, setEmail] = useState('');
+  const [nome, setNome] = useState('');
   const [estado, setEstado] = useState<'pronto' | 'enviando' | 'enviado' | 'erro'>('pronto');
   if (!f) return null;
 
   const enviar = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!mensagem.trim() || estado === 'enviando') return;
+    if (!mensagem.trim() || !nome.trim() || !nota || estado === 'enviando') return;
     setEstado('enviando');
     const corpo = new URLSearchParams();
     corpo.set(f.campos.tipo, tipo);
-    if (nota) corpo.set(f.campos.nota, String(nota));
+    corpo.set(f.campos.nota, String(nota));
     corpo.set(f.campos.mensagem, mensagem.trim().slice(0, 4000));
-    if (email.trim()) corpo.set(f.campos.email, email.trim().slice(0, 200));
+    corpo.set(f.campos.nome, nome.trim().slice(0, 120));
     try {
       await fetch(`https://docs.google.com/forms/d/e/${f.id}/formResponse`, { method: 'POST', mode: 'no-cors', body: corpo });
       setEstado('enviado');
-      setMensagem(''); setEmail(''); setNota(null);
+      setMensagem(''); setNota(null);
     } catch {
       setEstado('erro');
     }
@@ -61,7 +61,7 @@ export default function Melhorias() {
             </div>
           </fieldset>
           <fieldset>
-            <legend>Que nota você dá para o site? <span className="opcional">(opcional)</span></legend>
+            <legend>Que nota você dá para o site?</legend>
             <div className="melhorias-nota" role="radiogroup" aria-label="Nota de 1 a 5">
               {[1, 2, 3, 4, 5].map((n) => (
                 <button key={n} type="button" role="radio" aria-checked={nota === n} aria-label={`Nota ${n}`} onClick={() => setNota(nota === n ? null : n)}>
@@ -74,15 +74,15 @@ export default function Melhorias() {
           <label htmlFor={idMsg} className="melhorias-rotulo">Sua mensagem</label>
           <textarea id={idMsg} required rows={5} maxLength={4000} value={mensagem} onChange={(e) => setMensagem(e.target.value)}
             placeholder="Ex.: no mapa de 1998 em Minas, o município X está sem resultado." />
-          <label htmlFor={idEmail} className="melhorias-rotulo">E-mail para resposta <span className="opcional">(opcional)</span></label>
-          <input id={idEmail} type="email" maxLength={200} value={email} onChange={(e) => setEmail(e.target.value)} placeholder="voce@exemplo.com" autoComplete="email" />
+          <label htmlFor={idNome} className="melhorias-rotulo">Seu nome</label>
+          <input id={idNome} type="text" required maxLength={120} value={nome} onChange={(e) => setNome(e.target.value)} placeholder="Como podemos te chamar" autoComplete="name" />
           <div className="melhorias-acoes">
-            <button type="submit" className="botao" disabled={!mensagem.trim() || estado === 'enviando'}>
+            <button type="submit" className="botao" disabled={!mensagem.trim() || !nome.trim() || !nota || estado === 'enviando'}>
               {estado === 'enviando' ? 'Enviando…' : 'Enviar'}
             </button>
             {estado === 'erro' ? <span role="alert" className="melhorias-erro">Não deu para enviar agora. Confira sua conexão e tente de novo.</span> : null}
           </div>
-          <p className="melhorias-aviso">As respostas ficam num formulário do Google, vistas só pelo autor do site. O e-mail só é usado para responder você.</p>
+          <p className="melhorias-aviso">As respostas ficam num formulário do Google, vistas só pelo autor do site.</p>
         </form>
       )}
     </section>
