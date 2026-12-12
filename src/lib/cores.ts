@@ -183,10 +183,11 @@ export const chavePartido = (sigla: string) => {
 };
 
 /** Outros países (ADR 0031): cor-base por família, registrada pelo módulo do país (ex.: ES + PSOE em espanha.ts) */
-const OUTROS_PAISES_BASE: Record<string, string> = {};
+/** cor-base por família: uma cor, ou [principal, extra, ...reservas] (a extra e as reservas só entram no conflito) */
+const OUTROS_PAISES_BASE: Record<string, string[]> = {};
 const OUTROS_CACHE = new Map<string, EntradaPaleta>();
-export const registrarCoresPais = (prefixo: string, bases: Record<string, string>) => {
-  for (const [k, v] of Object.entries(bases)) OUTROS_PAISES_BASE[prefixo + normaliza(k)] = v;
+export const registrarCoresPais = (prefixo: string, bases: Record<string, string | string[]>) => {
+  for (const [k, v] of Object.entries(bases)) OUTROS_PAISES_BASE[prefixo + normaliza(k)] = Array.isArray(v) ? v : [v];
 };
 export function paletaDoPartido(sigla: string): EntradaPaleta {
   const k = chavePartido(sigla);
@@ -194,7 +195,10 @@ export function paletaDoPartido(sigla: string): EntradaPaleta {
   if (pop) return pop;
   if (OUTROS_PAISES_BASE[k]) {
     let e = OUTROS_CACHE.get(k);
-    if (!e) OUTROS_CACHE.set(k, (e = { principal: gerarFaixas(OUTROS_PAISES_BASE[k]), reservas: [] }));
+    if (!e) {
+      const [principal, extra, ...reservas] = OUTROS_PAISES_BASE[k];
+      OUTROS_CACHE.set(k, (e = { principal: gerarFaixas(principal), extra: extra ? gerarFaixas(extra) : undefined, reservas: reservas.map(gerarFaixas) }));
+    }
     return e;
   }
   const direto = TABELA.get(k);

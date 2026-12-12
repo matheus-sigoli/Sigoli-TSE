@@ -80,12 +80,17 @@ export type OndeES = { tipo: 'es' } | { tipo: 'prov'; cod: string } | { tipo: 'c
 export const provinciaPorSlug = (slug: string) => Object.entries(PROVINCIAS).find(([, p]) => p[1] === slug)?.[0] ?? null;
 
 /** Cor-base de cada família de partido (as faixas de 10% a 100% saem dela, como no Brasil). */
-export const ES_CORES: Record<string, string> = {
-  PSOE: '#E30613', PP: '#1D84CE', UCD: '#2E9E46', CDS: '#3FA34D', IU: '#A3171C', PODEMOS: '#6B2C91', SUMAR: '#E5156D',
-  CS: '#EB6109', UPYD: '#E4007C', VOX: '#5AC035', JUNTS: '#00B7A8', ERC: '#F4B400', PNV: '#2F8A3A', BILDU: '#9BC31C',
-  EE: '#C62828', EA: '#7CB342', BNG: '#7FB3D5', CC: '#F2D600', PA: '#3E9C35', COMPROMIS: '#F08A1C', MASPAIS: '#14B8A6',
-  PRC: '#BFD200', EXISTE: '#0B6B4E', UPN: '#2B4C9B', GEROABAI: '#C9283E', CUP: '#FFE500', PACMA: '#7DB72F',
-  SALF: '#5E4B8B', ADELANTE: '#1BA24C', UV: '#0072BC', PAR: '#F7A800', CHA: '#155E3B', PSP: '#D84315', PSOEH: '#B71C1C',
+/** Cor de cada família de partido: [principal, extra, ...reservas]; as faixas de 10% a 100% saem dela, como no Brasil.
+ * A extra só entra quando dois que pintam o mesmo mapa ficam parecidos (ADR 0014). */
+export const ES_CORES: Record<string, string | string[]> = {
+  PSOE: '#E30613', PP: '#1D84CE', UCD: ['#2E9E46', '#00897B'], CDS: ['#3FA34D', '#827717'], IU: ['#A3171C', '#8E244D', '#5D4037'],
+  PODEMOS: ['#6B2C91', '#9C27B0'], SUMAR: ['#E5156D', '#AD1457'], CS: ['#EB6109', '#FF8A65'], UPYD: ['#E4007C', '#880E4F'],
+  VOX: '#5AC035', JUNTS: ['#00B7A8', '#18307B'], ERC: ['#F4B400', '#FF8F00'], PNV: ['#2F8A3A', '#006064', '#1B5E20'],
+  BILDU: ['#9BC31C', '#00897B', '#AD1457'], EE: ['#C62828', '#6A1B9A'], EA: ['#7CB342', '#33691E'], BNG: ['#7FB3D5', '#0277BD'],
+  CC: ['#F2D600', '#C0CA33'], PA: ['#3E9C35', '#8BC34A'], COMPROMIS: ['#F08A1C', '#E65100'], MASPAIS: ['#14B8A6', '#00695C'],
+  PRC: ['#BFD200', '#827717'], EXISTE: ['#0B6B4E', '#004D40'], UPN: ['#2B4C9B', '#5C6BC0'], GEROABAI: ['#C9283E', '#880E4F'],
+  CUP: ['#FFE500', '#FBC02D'], PACMA: ['#7DB72F', '#558B2F'], SALF: ['#5E4B8B', '#4527A0'], ADELANTE: ['#1BA24C', '#00796B'],
+  UV: ['#0072BC', '#01579B'], PAR: ['#F7A800', '#EF6C00'], CHA: ['#155E3B', '#2E7D32'], PSP: ['#D84315', '#BF360C'], PSOEH: ['#B71C1C', '#6D4C41'],
 };
 registrarCoresPais('ES', ES_CORES);
 /** a chave de cor no sistema de cores (cores.ts) é "ES" + família, para não cruzar com siglas brasileiras */

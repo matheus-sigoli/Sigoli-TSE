@@ -1,11 +1,6 @@
 {
-  "inicio-espanha": { "url": "/#espanha", "cliques": ["#aba-espanha"] },
-  "es-2026": "/espanha/2026-11",
-  "es-2026-provincias": "/espanha/2026-11?nivel=provincias",
-  "es-2023-madrid": "/espanha/2023-07/madrid",
-  "es-1977": "/espanha/1977-06",
-  "es-1982-cataluna": "/espanha/1982-10/cataluna",
-  "es-2026-vox-venceu": "/espanha/2026-11?foco=2&fv=1",
-  "es-2026@cel": "/espanha/2026-11",
-  "br-2026": "/2026/br/presidente?t=2"
+  "es-2026b": "/espanha/2026-11",
+  "es-2015-seletor": { "url": "/espanha/2015-12", "cliques": [".seletor-ano-botao"] },
+  "es-2019n-pais-vasco": "/espanha/2019-11/pais-vasco",
+  "es-2026-madrid-mun": "/espanha/2026-11/madrid?mun=28079"
 }

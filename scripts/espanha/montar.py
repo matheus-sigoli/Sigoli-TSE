@@ -43,8 +43,9 @@ def gravar(slug, ano, provisorio, fonte, cand_info, prov_tot, mun_tot, es_tot):
         sigs = sorted(por_sigla, key=lambda x: -por_sigla[x][0])
         s, n = (sigs[0], por_sigla[sigs[0]][1]) if sigs else (f[2:], f[2:])
         s = rotulo(f, ano, s) if not f.startswith('X:') else s
-        inclui = [x for x in sigs if x != s]
-        partidos.append({'k': f if not f.startswith('X:') else None, 's': s, 'n': n, **({'inclui': inclui} if len(sigs) > 1 or (sigs and sigs[0] != s) else {})})
+        from partidos import norm
+        inclui = [x for x in sigs if norm(x) != norm(s)]
+        partidos.append({'k': f if not f.startswith('X:') else None, 's': s, 'n': n, **({'inclui': inclui} if inclui else {})})
     def bloco(t, com_cadeiras=True):
         v = [0] * len(ordem); e = [0] * len(ordem)
         for cod, ve in t['c'].items():

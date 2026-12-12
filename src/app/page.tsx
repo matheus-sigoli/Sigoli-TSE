@@ -60,7 +60,7 @@ function numeros() {
 function resumoES(slug: string) {
   try {
     const a = JSON.parse(readFileSync(join(process.cwd(), 'public/data/es/congreso', `${slug}.json`), 'utf8')) as ArquivoES;
-    return a.partidos.map((p, i) => ({ s: p.s, cor: (p.k && ES_CORES[p.k]) || '#888', e: a.es.e?.[i] ?? 0 })).sort((x, y) => y.e - x.e).slice(0, 2);
+    return a.partidos.map((p, i) => ({ s: p.s, cor: (p.k && [ES_CORES[p.k]].flat()[0]) || '#888', e: a.es.e?.[i] ?? 0 })).sort((x, y) => y.e - x.e).slice(0, 2);
   } catch { return null; }
 }
 
