@@ -1,0 +1,31 @@
+# Baixa as fontes da Espanha (2026 provisório, microdados do Ministerio que faltam e a malha do IGN pelo es-atlas)
+# e grava no ramo espanha-fontes. Roda ao mudar este arquivo ou o script, ou à mão.
+name: Espanha — fontes
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/espanha-fontes.yml
+      - scripts/espanha/baixar-fontes.mjs
+permissions:
+  contents: write
+jobs:
+  fontes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/espanha/baixar-fontes.mjs
+      - name: Malha do IGN (es-atlas)
+        run: |
+          mkdir -p fontes-es/es-atlas && cd fontes-es/es-atlas
+          npm pack es-atlas@0.6.0 --silent && tar -xzf es-atlas-0.6.0.tgz && mv package/es/*.json . && rm -rf package es-atlas-0.6.0.tgz
+          ls -la
+      - name: Gravar no ramo espanha-fontes
+        run: |
+          cd fontes-es && git init -q -b espanha-fontes && git add .
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "fontes da Espanha ${{ github.sha }} [skip ci]"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" espanha-fontes
