@@ -255,7 +255,7 @@ const conus = albers(29.5, 45.5, -96, 37.5), alasca = albers(55, 65, -154, 50), 
 const inv = ([x, y]) => [x / rad, Math.atan(Math.sinh(y)) / rad];
 const projetar = (cf, lon, lat) => {
   if (cf.startsWith('02')) { const [x, y] = alasca(lon, lat); return inv([x * 0.35 - 0.33, y * 0.35 - 0.36]); }
-  if (cf.startsWith('15')) { const [x, y] = havai(lon, lat); return inv([x - 0.12, y - 0.38]); }
+  if (cf.startsWith('15')) { const [x, y] = havai(lon, lat); return inv([x - 0.12, y - 0.55]); }
   return inv(conus(lon, lat));
 };
 for (const f of nacionais) {
