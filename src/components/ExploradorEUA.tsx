@@ -79,7 +79,8 @@ export default function ExploradorEUA({ ano }: { ano: number }) {
     }
     const m = estado.dados;
     if (!m) return null;
-    if (nivel === 'distritos') return { municipios: m.vtds, linhas: m.condados, bbox: caixaGeo(m.condados) };
+    // distritos "ZZZZZZ"/"999999" do censo são água (lagos, baías), sem eleitor
+    if (nivel === 'distritos') return { municipios: { ...m.vtds, features: m.vtds.features.filter((f) => !/(Z{6}|9{6})$/.test(String(f.id))) }, linhas: m.condados, bbox: caixaGeo(m.condados) };
     return { municipios: m.condados, linhas: { type: 'FeatureCollection' as const, features: [] }, bbox: caixaGeo(m.condados) };
   }, [uf, nivel, pais.dados, estado.dados]);
 
