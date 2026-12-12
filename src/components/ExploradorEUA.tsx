@@ -1,0 +1,392 @@
+'use client';
+/**
+ * Estados Unidos, eleição presidencial (ADR 0033): o mesmo mapa do Brasil (Mapa.tsx, cores e gaveta) por estado,
+ * condado ou distrito de votação. Rota /eua/{ano}; na URL: ?estado=pa (abre o estado), ?nivel=condados|distritos,
+ * ?sel=ids (seleção, vírgula soma), ?foco=0|1 (Democrata/Republicano) e ?fv=1 (só onde venceu).
+ */
+import Link from 'next/link';
+import { usePathname, useRouter, useSearchParams } from 'next/navigation';
+import { useCallback, useEffect, useId, useMemo, useRef, useState } from 'react';
+import Mapa from './Mapa';
+import Carregando from './Carregando';
+import { Alcas, useLarguras } from './Colunas';
+import { NEUTRO, textoSobre, type Faixas } from '@/lib/cores';
+import { useArquivo } from '@/lib/dados';
+import { caixaGeo } from '@/lib/projecao';
+import { pct, votos } from '@/lib/formato';
+import {
+  ANOS_US, DATAS_US, ESTADOS_US, NOTA_COLEGIO, buscarArquivoUS, buscarDistritosUS, buscarMalhaEstadoUS, buscarMalhaPaisUS,
+  corDaAreaUS, coresUS, somarUS, ufDoFips, type VotosUS,
+} from '@/lib/eua';
+
+type Nivel = 'estados' | 'condados' | 'distritos';
+
+export default function ExploradorEUA({ ano }: { ano: number }) {
+  const router = useRouter();
+  const pathname = usePathname();
+  const params = useSearchParams();
+  const ufParam = (params.get('estado') ?? '').toUpperCase();
+  const uf = ESTADOS_US[ufParam] ? ufParam : null;
+  const nivelParam = params.get('nivel');
+  const nivel: Nivel = uf
+    ? (nivelParam === 'distritos' ? 'distritos' : 'condados')
+    : (nivelParam === 'condados' ? 'condados' : 'estados');
+  const selecao = useMemo(() => (params.get('sel') ?? '').split(',').filter(Boolean), [params]);
+  const focoParam = params.get('foco');
+  const foco = focoParam === '0' || focoParam === '1' ? Number(focoParam) : null;
+  const focoSoVitorias = params.get('fv') === '1';
+
+  const atualizar = useCallback((mud: Record<string, string | null>) => {
+    const q = new URLSearchParams(params.toString());
+    for (const [k, v] of Object.entries(mud)) { if (v === null || v === '') q.delete(k); else q.set(k, v); }
+    const s = q.toString();
+    router.replace(`${pathname}${s ? `?${s}` : ''}`, { scroll: false });
+  }, [params, pathname, router]);
+  const hrefDe = useCallback((a: number, estado: string | null = uf, nv: Nivel | null = null) => {
+    const q = new URLSearchParams();
+    if (estado) q.set('estado', estado.toLowerCase());
+    const n = nv ?? (estado === uf ? nivel : null);
+    if (n && n !== (estado ? 'condados' : 'estados')) q.set('nivel', n);
+    if (foco !== null) q.set('foco', String(foco));
+    const s = q.toString();
+    return `/eua/${a}${s ? `?${s}` : ''}`;
+  }, [uf, nivel, foco]);
+
+  const [daltonico, setDaltonico] = useState(false);
+  useEffect(() => { setDaltonico(document.documentElement.dataset.daltonico === '1'); }, []);
+  const cores = useMemo(() => coresUS(daltonico), [daltonico]);
+
+  const arq = useArquivo(() => buscarArquivoUS(ano), `us:${ano}`);
+  const pais = useArquivo(uf ? null : buscarMalhaPaisUS, 'us-malha');
+  const estado = useArquivo(uf ? () => buscarMalhaEstadoUS(uf) : null, `us-malha:${uf}`);
+  const distritos = useArquivo(uf && nivel === 'distritos' ? () => buscarDistritosUS(uf) : null, `us-vtd:${uf}`);
+  const { larguras, mudar: mudarLargura } = useLarguras();
+
+  const vtdIdx = useMemo(() => {
+    const d = distritos.dados;
+    if (!d) return null;
+    const lista = d.v[String(ano)];
+    if (!lista) return new Map<string, [VotosUS, string]>();
+    return new Map(d.ids.map((id, i) => [id, [lista[i], d.nomes[i]] as [VotosUS, string]]));
+  }, [distritos.dados, ano]);
+
+  const malha = useMemo(() => {
+    if (!uf) {
+      const m = pais.dados;
+      if (!m) return null;
+      if (nivel === 'estados') return { municipios: m.estados, linhas: { type: 'FeatureCollection' as const, features: [] }, bbox: m.bbox };
+      return { municipios: m.condados, linhas: m.estados, bbox: m.bbox };
+    }
+    const m = estado.dados;
+    if (!m) return null;
+    // distritos "ZZZZZZ"/"999999" do censo são água (lagos, baías), sem eleitor
+    if (nivel === 'distritos') return { municipios: { ...m.vtds, features: m.vtds.features.filter((f) => !/(Z{6}|9{6})$/.test(String(f.id))) }, linhas: m.condados, bbox: caixaGeo(m.condados) };
+    return { municipios: m.condados, linhas: { type: 'FeatureCollection' as const, features: [] }, bbox: caixaGeo(m.condados) };
+  }, [uf, nivel, pais.dados, estado.dados]);
+
+  const a = arq.dados;
+  const totalDe = useCallback((id: string): VotosUS | null => {
+    if (!a) return null;
+    if (nivel === 'estados') { const e = a.estados[id]; return e ? [e[0], e[1], e[2]] : null; }
+    if (nivel === 'condados') return a.condados[id] ?? null;
+    return vtdIdx?.get(id)?.[0] ?? null;
+  }, [a, nivel, vtdIdx]);
+  const nomeArea = useCallback((id: string) => {
+    if (nivel === 'estados') return ESTADOS_US[id] ?? id;
+    if (nivel === 'condados') return a?.nomes[id] ?? id;
+    return vtdIdx?.get(id)?.[1] || id;
+  }, [nivel, a, vtdIdx]);
+
+  const coresMapa = useMemo(() => {
+    if (!malha || !a) return null;
+    const m = new Map<string, string>();
+    for (const f of malha.municipios.features) {
+      const c = corDaAreaUS(totalDe(String(f.id)), cores, foco, focoSoVitorias);
+      if (c) m.set(String(f.id), c);
+    }
+    return m;
+  }, [malha, a, totalDe, cores, foco, focoSoVitorias]);
+  const vitorias = useMemo(() => {
+    const r = [0, 0];
+    if (!malha) return r;
+    for (const f of malha.municipios.features) {
+      const t = totalDe(String(f.id));
+      if (t && t[0] && (t[1] || t[2])) r[t[1] >= t[2] ? 0 : 1]++;
+    }
+    return r;
+  }, [malha, totalDe]);
+
+  const total = useMemo<VotosUS | null>(() => {
+    if (!a) return null;
+    if (selecao.length) return somarUS(selecao.map(totalDe).filter((t): t is VotosUS => !!t));
+    if (!uf) return a.nac;
+    const e = a.estados[uf];
+    return e ? [e[0], e[1], e[2]] : null;
+  }, [a, selecao, totalDe, uf]);
+
+  const titulo = selecao.length === 1 ? nomeArea(selecao[0])
+    : selecao.length > 1 ? `${selecao.length} ${nivel === 'estados' ? 'estados' : nivel === 'condados' ? 'condados' : 'distritos'} somados`
+      : uf ? ESTADOS_US[uf] : 'Estados Unidos';
+  const contexto = selecao.length === 1 && nivel !== 'estados' ? `${a?.nomes[selecao[0].slice(0, 5)] && nivel === 'distritos' ? `${a.nomes[selecao[0].slice(0, 5)]} · ` : ''}${ESTADOS_US[ufDoFips(selecao[0])] ?? ''}` : null;
+  const trilha: { rotulo: string; href?: string; acao?: () => void }[] = [];
+  if (uf) trilha.push({ rotulo: 'Estados Unidos', href: hrefDe(ano, null, 'estados') });
+  if (selecao.length) trilha.push({ rotulo: uf ? ESTADOS_US[uf] : 'Estados Unidos', acao: () => atualizar({ sel: null }) });
+
+  const ufDe = useCallback((id: string) => (nivel === 'estados' ? id : ufDoFips(id)), [nivel]);
+  const aoSelecionar = useCallback((id: string | null, somar?: boolean) => {
+    if (!id) return atualizar({ sel: null });
+    if (somar) {
+      const s = new Set(selecao);
+      if (s.has(id)) s.delete(id); else s.add(id);
+      return atualizar({ sel: [...s].join(',') || null });
+    }
+    atualizar({ sel: selecao.length === 1 && selecao[0] === id ? null : id });
+  }, [selecao, atualizar]);
+  const aoAbrir = useCallback((id: string) => {
+    const u = ufDe(id);
+    if (!u || u === uf) {
+      if (uf && nivel === 'condados') router.push(`${hrefDe(ano, uf, 'distritos')}`, { scroll: false });
+      return;
+    }
+    const q = new URLSearchParams({ estado: u.toLowerCase() });
+    if (nivel === 'condados') q.set('sel', id);
+    if (foco !== null) q.set('foco', String(foco));
+    router.push(`/eua/${ano}?${q.toString()}`, { scroll: false });
+  }, [ufDe, uf, nivel, router, hrefDe, ano, foco]);
+  const descrever = useCallback((id: string) => {
+    const t = totalDe(id);
+    const nome = nomeArea(id);
+    const tit = nivel === 'condados' && !uf ? `${nome} (${ufDoFips(id)})` : nome;
+    if (!t || !t[0] || !a) return { titulo: tit, linha: 'Sem dado desta eleição' };
+    const i = foco ?? (t[1] >= t[2] ? 0 : 1);
+    return { titulo: tit, linha: `${a.cands[i].n.split(' ').slice(-1)[0]}: ${pct(t[i + 1] / t[0], 1)}` };
+  }, [totalDe, nomeArea, nivel, uf, a, foco]);
+
+  const carregando = arq.carregando || (uf ? estado.carregando : pais.carregando) || distritos.carregando || !malha;
+  const erro = arq.erro || pais.erro || estado.erro || distritos.erro;
+  const idEstado = useId();
+  const unidade: [string, string] = nivel === 'estados' ? ['estado', 'estados'] : nivel === 'condados' ? ['condado', 'condados'] : ['distrito', 'distritos'];
+  const semDistritos = nivel === 'distritos' && distritos.dados && !distritos.dados.v[String(ano)];
+  const fonteUF = uf && a ? a.fontes[uf] : null;
+  const deleg = a ? (uf ? (a.estados[uf] ? { D: a.estados[uf][3], R: a.estados[uf][4] } : null) : a.deleg) : null;
+
+  return (
+    <div className="app" style={{ '--col-esq': `${larguras.esq}px`, '--col-dir': `${larguras.dir}px` } as React.CSSProperties}>
+      <Alcas larguras={larguras} mudar={mudarLargura} />
+      <aside className="filtros" aria-label="Filtros">
+        <div className="bloco-marca">
+          <Link href="/#eua" className="marca" aria-label="Sigoli.TSE, página inicial"><b>Sigoli</b><span>.TSE</span></Link>
+          <p className="marca-sub">Estados Unidos · Presidente, até o distrito de votação</p>
+        </div>
+        <div className="campo campo-ano">
+          <span className="campo-rotulo">Eleição</span>
+          <div className="segmentado nivel" role="group" aria-label="Ano">
+            {[...ANOS_US].reverse().map((x) => (
+              <Link key={x} href={hrefDe(x)} aria-current={x === ano ? 'page' : undefined} scroll={false} prefetch={false}
+                className={x === ano ? 'ativo' : undefined} style={{ flex: 1, textAlign: 'center', padding: '6px 0', fontWeight: x === ano ? 700 : 400, textDecoration: 'none', color: 'inherit', borderBottom: x === ano ? '2px solid currentColor' : '2px solid transparent' }}>
+                {x}
+              </Link>
+            ))}
+          </div>
+        </div>
+        <div className="campo campo-onde">
+          <label htmlFor={idEstado}>Onde</label>
+          <select id={idEstado} className="select" value={uf ?? 'us'}
+            onChange={(e) => router.push(hrefDe(ano, e.target.value === 'us' ? null : e.target.value, e.target.value === 'us' ? 'estados' : 'condados'), { scroll: false })}>
+            <option value="us">Estados Unidos</option>
+            {Object.entries(ESTADOS_US).sort((x, y) => x[1].localeCompare(y[1], 'pt')).map(([k, n]) => <option key={k} value={k}>{n}</option>)}
+          </select>
+        </div>
+        <div className="campo campo-nivel">
+          <span className="campo-rotulo">Ver por</span>
+          <div className="segmentado nivel" role="group" aria-label="Ver por">
+            {uf ? (
+              <>
+                <button aria-pressed={nivel === 'condados'} onClick={() => atualizar({ nivel: null, sel: null })}>Condados</button>
+                <button aria-pressed={nivel === 'distritos'} onClick={() => atualizar({ nivel: 'distritos', sel: null })}>Distritos de votação</button>
+              </>
+            ) : (
+              <>
+                <button aria-pressed={nivel === 'estados'} onClick={() => atualizar({ nivel: null, sel: null })}>Estados</button>
+                <button aria-pressed={nivel === 'condados'} onClick={() => atualizar({ nivel: 'condados', sel: null })}>Condados</button>
+              </>
+            )}
+          </div>
+          <p className="marca-sub dica-nivel" style={{ marginTop: 6 }}>
+            {uf
+              ? 'Clique numa área para ver o resultado; shift + clique soma várias. Dois cliques num condado abrem os distritos de votação.'
+              : 'Clique numa área para ver o resultado; shift + clique soma várias. Dois cliques abrem o estado.'}
+          </p>
+        </div>
+        {a && foco === null ? (
+          <div className="campo legenda-bloco">
+            <span className="campo-rotulo">Vencedor {nivel === 'estados' ? 'no estado' : nivel === 'condados' ? 'no condado' : 'no distrito'}</span>
+            <div className="legenda">
+              {a.cands.map((c, i) => <div key={c.k} className="legenda-item"><i style={{ background: cores[i]['50'] }} /><span>{c.n}</span></div>)}
+            </div>
+            <p className="marca-sub" style={{ marginTop: 8 }}>Tom mais escuro: vitória com mais votos (de 10% em 10%).</p>
+          </div>
+        ) : null}
+        <p className="marca-sub" style={{ marginTop: 'auto' }}><Link href="/2026/br/presidente?t=2">Ir para o Brasil</Link></p>
+      </aside>
+
+      <main className="mapa" aria-label={`Mapa da eleição presidencial de ${ano} — ${titulo}`}>
+        {malha ? (
+          <Mapa
+            chave={`us:${uf ?? 'us'}:${nivel}`}
+            malha={malha}
+            cores={coresMapa}
+            selecionado={selecao.length === 1 ? selecao[0] : null}
+            selecionados={selecao.length > 1 ? selecao : undefined}
+            destaque={null}
+            mundo={false}
+            aoSelecionar={aoSelecionar}
+            aoAbrir={aoAbrir}
+            descrever={descrever}
+            nomeArquivo={`sigoli-eua-${ano}${uf ? `-${uf.toLowerCase()}` : ''}-${nivel}`}
+            tracoArea={nivel === 'distritos' ? 0.1 : nivel === 'condados' && !uf ? 0.2 : undefined}
+          />
+        ) : null}
+        {carregando && !erro ? <Carregando texto={`Carregando a eleição de ${ano}…`} /> : null}
+        {semDistritos ? <div className="aviso" role="status" style={{ position: 'absolute', top: 70, left: 20, right: 20 }}><p>Não há resultado por distrito de votação deste estado em {ano}; veja por condado.</p></div> : null}
+        <p className="creditos-mapa">Malha: Censo dos EUA (distritos de 2020, via Dave&apos;s Redistricting) · Resultados: VEST/UF e Dave&apos;s Redistricting</p>
+      </main>
+
+      <PainelUS
+        titulo={titulo} trilha={trilha} contexto={contexto} ano={ano} total={total} cands={a?.cands ?? []} cores={cores}
+        vitorias={selecao.length ? null : vitorias} unidade={unidade} foco={foco} focoSoVitorias={focoSoVitorias}
+        aoFocar={(i) => atualizar({ foco: i === null || i === foco ? null : String(i) })}
+        aoMudarFocoSoVitorias={(v) => atualizar({ fv: v ? '1' : null })}
+        deleg={selecao.length ? null : deleg} nacional={!uf && !selecao.length}
+        fonteUF={fonteUF} erro={!!erro}
+        aoAbrirEstado={selecao.length === 1 && nivel === 'estados' ? () => aoAbrir(selecao[0]) : undefined}
+      />
+    </div>
+  );
+}
+
+function PainelUS(p: {
+  titulo: string; trilha: { rotulo: string; href?: string; acao?: () => void }[]; contexto: string | null; ano: number;
+  total: VotosUS | null; cands: { k: string; n: string; s: string }[]; cores: Faixas[];
+  vitorias: number[] | null; unidade: [string, string]; foco: number | null; focoSoVitorias: boolean;
+  aoFocar: (i: number | null) => void; aoMudarFocoSoVitorias: (v: boolean) => void;
+  deleg: { D: number; R: number } | null; nacional: boolean; fonteUF: string | null; erro: boolean; aoAbrirEstado?: () => void;
+}) {
+  const [aberta, setAberta] = useState(false);
+  const [arrastando, setArrastando] = useState(false);
+  const ref = useRef<HTMLElement>(null);
+  const inicio = useRef<{ y: number; aberta: boolean } | null>(null);
+  const aoApertar = (e: React.PointerEvent) => { inicio.current = { y: e.clientY, aberta }; setArrastando(true); (e.target as HTMLElement).setPointerCapture(e.pointerId); };
+  const aoMover = (e: React.PointerEvent) => {
+    if (!inicio.current || !ref.current) return;
+    const dy = e.clientY - inicio.current.y;
+    const espiada = parseFloat(getComputedStyle(ref.current).getPropertyValue('--espiada')) || 300;
+    const base = inicio.current.aberta ? 0 : ref.current.offsetHeight - espiada;
+    ref.current.style.transform = `translateY(${Math.max(0, base + dy)}px)`;
+  };
+  const aoSoltar = (e: React.PointerEvent) => {
+    if (!inicio.current || !ref.current) return;
+    const dy = e.clientY - inicio.current.y;
+    ref.current.style.transform = '';
+    setArrastando(false);
+    setAberta(Math.abs(dy) < 6 ? !inicio.current.aberta : dy < 0);
+    inicio.current = null;
+  };
+  const t = p.total;
+  const linhas = t ? [
+    ...p.cands.map((c, i) => ({ i, nome: c.n, meta: c.s, v: t[i + 1], cor: p.cores[i]['50'] })).sort((x, y) => y.v - x.v),
+    ...(t[0] - t[1] - t[2] > 0 ? [{ i: -1, nome: 'Outros candidatos', meta: 'Libertário, Verde, independentes e votos nominais', v: t[0] - t[1] - t[2], cor: NEUTRO['50'] }] : []),
+  ] : [];
+  const totalDeleg = p.deleg ? p.deleg.D + p.deleg.R : 0;
+  return (
+    <aside ref={ref} className="painel" aria-label="Resultados" data-aberta={aberta} data-arrastando={arrastando}>
+      <button className="puxador" aria-label={aberta ? 'Recolher resultados' : 'Expandir resultados'} aria-expanded={aberta}
+        onPointerDown={aoApertar} onPointerMove={aoMover} onPointerUp={aoSoltar}
+        onKeyDown={(e) => (e.key === 'Enter' || e.key === ' ') && setAberta((a) => !a)} />
+      <header className="painel-topo">
+        {p.trilha.length ? (
+          <nav className="trilha" aria-label="Voltar para">
+            {p.trilha.map((x, i) => (
+              <span key={x.rotulo + i}>{i > 0 ? ' / ' : null}{x.href ? <Link href={x.href} scroll={false}>{x.rotulo}</Link> : <button onClick={x.acao}>{x.rotulo}</button>}</span>
+            ))}
+          </nav>
+        ) : null}
+        <h1 className="titulo">{p.titulo}</h1>
+        {p.contexto ? <p className="contexto">{p.contexto}</p> : null}
+        {p.aoAbrirEstado ? (
+          <button type="button" className="abrir-cidade" onClick={p.aoAbrirEstado}>Abrir o estado<span>condados e distritos de votação</span></button>
+        ) : null}
+        <p className="subtitulo">Presidente, {DATAS_US[p.ano]}. Percentuais sobre o total de votos, como nos Estados Unidos.</p>
+      </header>
+
+      {p.erro ? <div className="aviso" role="alert"><p>Não foi possível carregar os resultados.</p><p>Verifique sua conexão e recarregue a página.</p></div> : null}
+
+      {p.deleg && totalDeleg ? (
+        <div className="cadeiras-es" style={{ margin: '0 20px 14px' }}>
+          <p className="campo-rotulo" style={{ margin: '0 0 6px' }}>
+            Delegados no colégio eleitoral{p.nacional ? ' (270 para vencer)' : ''}
+          </p>
+          <div style={{ display: 'flex', height: 14, borderRadius: 4, overflow: 'hidden', position: 'relative', background: 'var(--borda, #ddd)' }}>
+            <i style={{ width: `${(100 * p.deleg.D) / totalDeleg}%`, background: p.cores[0]['50'] }} />
+            <i style={{ width: `${(100 * p.deleg.R) / totalDeleg}%`, background: p.cores[1]['50'] }} />
+            {p.nacional ? <b aria-hidden style={{ position: 'absolute', left: `${(100 * 270) / 538}%`, top: -2, bottom: -2, width: 2, background: 'var(--text)' }} /> : null}
+          </div>
+          <p className="num" style={{ display: 'flex', justifyContent: 'space-between', margin: '6px 0 0', fontWeight: 600 }}>
+            <span>{p.cands[0]?.n.split(' ').slice(-1)[0]} {p.deleg.D}</span><span>{p.cands[1]?.n.split(' ').slice(-1)[0]} {p.deleg.R}</span>
+          </p>
+          {p.nacional && NOTA_COLEGIO[p.ano] ? <p className="marca-sub" style={{ marginTop: 4 }}>{NOTA_COLEGIO[p.ano]}</p> : null}
+        </div>
+      ) : null}
+
+      {t ? <dl className="indicadores"><div><dt>Votos</dt><dd className="num">{votos(t[0])}</dd></div><div><dt>Margem</dt><dd className="num">{t[0] ? `${t[1] >= t[2] ? 'D' : 'R'} +${(100 * Math.abs(t[1] - t[2]) / t[0]).toFixed(1).replace('.', ',')}` : '–'}</dd></div></dl> : null}
+
+      <p className="dica">
+        {p.foco !== null
+          ? p.focoSoVitorias ? 'Mapa mostrando só onde este candidato venceu, no degradê do % dele; o resto fica cinza. Clique de novo no nome para voltar.'
+            : `Mapa mostrando o % deste candidato em cada ${p.unidade[0]}. Clique de novo para voltar.`
+          : 'Clique num candidato para ver onde ele teve mais votos.'}
+      </p>
+      {p.foco !== null ? (
+        <div className="segmentado modo-foco" role="group" aria-label="Como mostrar o candidato no mapa" style={{ margin: '0 20px 10px' }}>
+          <button type="button" aria-pressed={!p.focoSoVitorias} onClick={() => p.aoMudarFocoSoVitorias(false)}>Degradê do %</button>
+          <button type="button" aria-pressed={p.focoSoVitorias} onClick={() => p.aoMudarFocoSoVitorias(true)}>Só onde venceu</button>
+        </div>
+      ) : null}
+
+      <ul className="lista">
+        {linhas.map((l) => {
+          const pc = t && t[0] ? l.v / t[0] : 0;
+          const venc = l.i >= 0 && p.vitorias ? p.vitorias[l.i] : 0;
+          const ini = l.i >= 0 ? l.nome.split(' ').map((x) => x[0]).join('').slice(0, 2).toUpperCase() : '…';
+          return (
+            <li key={l.i}>
+              <button className="linha" aria-pressed={p.foco === l.i} disabled={l.i < 0} onClick={() => l.i >= 0 && p.aoFocar(l.i)}>
+                <span className="avatar num" data-digitos={ini.length} style={{ '--cor': l.cor, color: textoSobre(l.cor) } as React.CSSProperties}>{ini}</span>
+                <span className="linha-info">
+                  <span className="linha-nome">{l.nome}</span>
+                  <span className="linha-meta">{l.meta}</span>
+                  {venc ? <span className="linha-meta linha-vitorias">Vencedor em {votos(venc)} {venc === 1 ? p.unidade[0] : p.unidade[1]}</span> : null}
+                </span>
+                <span className="linha-num"><span className="num linha-pct">{pct(pc, 2)}</span><span className="num linha-votos">{votos(l.v)} votos</span></span>
+                <span className="barra" aria-hidden><i style={{ background: l.cor, transform: `scaleX(${Math.min(1, pc)})` }} /></span>
+              </button>
+            </li>
+          );
+        })}
+      </ul>
+
+      <footer className="rodape">
+        <p>
+          Fonte: <a href="https://election.lab.ufl.edu/precinct-data/" target="_blank" rel="noreferrer">Voting and Election Science Team</a> (Universidade
+          da Flórida, CC BY 4.0), agregado aos distritos de votação do censo de 2020 por{' '}
+          <a href="https://github.com/dra2020/vtd_data" target="_blank" rel="noreferrer">Dave&apos;s Redistricting</a>. Nos anos anteriores a 2020 os
+          votos foram redistribuídos dos distritos da época para os de 2020, então o resultado por distrito é uma estimativa; o do estado e o do
+          condado são a soma.
+          {p.fonteUF === 'tonmcg' ? ' Neste estado e ano, os condados vêm de tonmcg/US_County_Level_Election_Results (sem distritos).' : ''}
+          {p.fonteUF === 'oficial' ? ' Neste ano, só o total do estado (Alaska Division of Elections).' : ''}
+          {p.nacional ? ' Maine e Nebraska dividem delegados por distrito congressional.' : ''}
+        </p>
+      </footer>
+    </aside>
+  );
+}
