@@ -29,3 +29,10 @@ O site era só do Brasil. Pediu-se juntar os anos por país na página inicial e
 ## Consequências
 - O voto do exterior (CERA) entra nos totais da província e da Espanha, não nos municípios.
 - 2026 é provisório até o escrutínio definitivo; quando sair, troca-se a fonte e o selo some.
+
+## Adendo (12/2026): malha municipal do geoBoundaries
+A malha passou a ser a do geoBoundaries ESP ADM3 (IGN 2018, CC BY 4.0, enviada pelo Matheus), com o detalhe completo
+dos municípios: `scripts/paises/malha-espanha.mjs`. Como o geoBoundaries só traz o nome, o código INE de cada polígono
+vem do es-atlas (mesmo nome entre os municípios vizinhos; senão, o que contém o ponto interno). A Espanha inteira usa
+`/geo/es/espanha.json` (detalhe médio, ~250 m); a comunidade ou província abre `/geo/es/cc/{cc}.json` (~30 m).
+Ficam de fora só 17 municípios criados depois de 2018, cujos votos (0,03–0,05%) continuam nos totais.

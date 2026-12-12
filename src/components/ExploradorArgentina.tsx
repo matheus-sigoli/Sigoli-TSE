@@ -403,7 +403,7 @@ function PainelAR(p: {
         <dl className="indicadores">
           {t.censo ? <div><dt>Participação</dt><dd className="num">{pct(Math.min(1, t.votantes / t.censo))}</dd></div> : null}
           {t.censo ? <div><dt>Eleitores</dt><dd className="num">{votos(t.censo)}</dd></div> : null}
-          {emitidos ? <div><dt>Brancos</dt><dd className="num">{pct(t.blancos / emitidos)}</dd></div> : null}
+          {emitidos && t.blancos ? <div><dt>Brancos</dt><dd className="num">{pct(t.blancos / emitidos)}</dd></div> : null}
           {emitidos && t.nulos ? <div><dt>Nulos</dt><dd className="num">{pct(t.nulos / emitidos)}</dd></div> : null}
         </dl>
       ) : null}
@@ -453,7 +453,7 @@ function PainelAR(p: {
       <footer className="rodape">
         <p>
           Fonte: <a href="https://azha2005.github.io/257arg/" target="_blank" rel="noreferrer">257arg</a>, de Juan Cruz Rodríguez Paolini
-          (dados CC BY 4.0) · {p.fonte.replace(/^257arg \(|\)$/g, '')}.
+          (dados CC BY 4.0){p.fonte ? ` · ${p.fonte}` : ''}.
           {p.nacional ? ' Total nacional: tabela oficial dos candidatos; o resto, soma das províncias.' : ''}
           {' '}Os departamentos seguem a divisão da época; onde a divisão atual não bate, o mapa junta os departamentos de hoje.
         </p>

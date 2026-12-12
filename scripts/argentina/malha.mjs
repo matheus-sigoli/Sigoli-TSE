@@ -10,7 +10,7 @@
  */
 import { createHash } from 'node:crypto';
 import { mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
-import { buildTopology, encodeTopo, groupPolygons, pointInRing, readShp, signedArea } from '../lib/shp.mjs';
+import { buildTopology, encodeTopo, groupPolygons, pointInRing, readDbf, readShp, signedArea } from '../lib/shp.mjs';
 import { fundirGeometrias } from '../lib/fundir-topo.mjs';
 
 const [shpPath, basesDir, tmp, saida] = process.argv.slice(2);
@@ -73,6 +73,21 @@ const base = (nome) => {
 };
 const naCaixa = (bb, [x, y]) => bb[0] <= x && x <= bb[2] && bb[1] <= y && y <= bb[3];
 
+// província de cada departamento atual pela base de 2010 (INDEC): o geoBoundaries erra algumas (Tafí del Valle e
+// Juan B. Alberdi em Catamarca, Rivadavia de Santiago del Estero em Córdoba, partidos do Gran Buenos Aires na Capital).
+// A correção vai para adm2_corrigido.json, que a fase1 de montar.py lê (rodar fase1 e esta de novo depois da 1ª vez).
+{
+  const b10 = base('2010');
+  const dbf10 = readDbf(readFileSync(`${basesDir}/Departamentos_2010.dbf`));
+  const corr = {};
+  for (const a of adm2) {
+    const k = b10.votos[a.i][0]?.[0];
+    const p = k !== undefined ? dbf10[k].PROV_COD : null;
+    if (p && p !== a.p) { corr[a.i] = p; process.stdout.write(`  província corrigida: ${a.n} ${a.p} -> ${p}\n`); a.p = p; }
+  }
+  writeFileSync(`${tmp}/adm2_corrigido.json`, JSON.stringify(corr));
+}
+
 // topologia única dos departamentos atuais (vizinhos dividem a borda)
 const feats = adm2.map((a) => ({ id: String(a.i), props: {}, rings: a.rings }));
 const { arcs } = buildTopology(feats, null);
@@ -123,8 +138,9 @@ for (const arq of readdirSync(tmp).filter((f) => /^[\d-]+[a-z0-9-]*\.json$/.test
   const comArea = new Set();
   for (const a of adm2) {
     if (direto.has(a.i)) continue;
-    const r = votos[a.i].find(([k]) => porRec.has(k))?.[0];
-    if (r !== undefined) for (const j of porRec.get(r)) { unir(j, U.length + a.i); comArea.add(j); }
+    // só unidades da mesma província (as bordas provinciais quase não mudaram; o resto é desencontro das malhas)
+    const r = votos[a.i].find(([k]) => porRec.get(k)?.some((j) => U[j].p === a.p))?.[0];
+    if (r !== undefined) for (const j of porRec.get(r)) if (U[j].p === a.p) { unir(j, U.length + a.i); comArea.add(j); }
   }
   for (const a of direto) for (let j = 0; j < U.length; j++) if (raiz(j) === raiz(U.length + a)) comArea.add(j);
   // unidade antiga menor que um departamento atual: vai para o departamento que contém o ponto dela

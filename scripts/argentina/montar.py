@@ -194,8 +194,12 @@ def total_de(u, idx, n):
 def fase1(raiz, dbf_adm2, saida):
     os.makedirs(saida, exist_ok=True)
     adm2 = dbf(dbf_adm2)
+    # províncias erradas no geoBoundaries, corrigidas pela base de 2010 (malha.mjs grava adm2_corrigido.json)
+    arq_corr = os.path.join(saida, 'adm2_corrigido.json')
+    corr = {int(k): v for k, v in json.load(open(arq_corr)).items()} if os.path.exists(arq_corr) else {}
+    prov_de = [corr.get(i) or prov_adm2(r) for i, r in enumerate(adm2)]
     adm2_por_prov = collections.defaultdict(list)
-    for i, r in enumerate(adm2): adm2_por_prov[prov_adm2(r)].append((chave(r['shapeName']), i))
+    for i, r in enumerate(adm2): adm2_por_prov[prov_de[i]].append((chave(r['shapeName']), i))
     json.dump([{'n': r['shapeName'], 'p': prov_adm2(r)} for r in adm2], open(os.path.join(saida, 'adm2.json'), 'w'), ensure_ascii=False)
     bases = {}
     secc = {}
@@ -328,7 +332,7 @@ def fase2(raiz, tmp, saida):
         nota = re.sub(r'\s+', ' ', m.get('note') or '').strip()
         saida_el = {
             'eleicao': slug, 'tipo': tipo, 'data': data, 'malha': g['malha'],
-            'fonte': f"257arg ({set1.get('subtitle') or set1.get('label')})", 'nota': nota,
+            'fonte': set1.get('subtitle') if 'deptos' in (set1.get('subtitle') or '') else '', 'nota': nota,
             'cands': cands, **({'agrup': agrup} if agrup else {}),
             'nac': nac, 'prov': prov, 'uni': uni, 'nomes': nomes,
         }
