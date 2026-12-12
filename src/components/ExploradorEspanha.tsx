@@ -283,6 +283,7 @@ export default function ExploradorEspanha({ eleicao, onde }: { eleicao: string; 
         aoFocar={(i) => atualizar({ foco: i === null || i === foco ? null : String(i) })}
         aoMudarFocoSoVitorias={(v) => atualizar({ fv: v ? '1' : null })}
         erro={!!erro}
+        mostrarInclui={onde.tipo === 'es' && !selecao.length}
         aoAbrirProvincia={selecao.length === 1 && nivel === 'provincias' && onde.tipo !== 'prov' ? () => aoAbrir(selecao[0]) : undefined}
       />
     </div>
@@ -350,6 +351,8 @@ function PainelES(p: {
   aoFocar: (i: number | null) => void;
   aoMudarFocoSoVitorias: (v: boolean) => void;
   erro: boolean;
+  /** "Inclui: PSC, PSdeG-PSOE…" só na Espanha inteira (num recorte, só uma delas concorre) */
+  mostrarInclui: boolean;
   aoAbrirProvincia?: () => void;
 }) {
   // gaveta (celular), como no painel do Brasil
@@ -468,7 +471,7 @@ function PainelES(p: {
                     {l.cadeiras ? <span className="selo eleito">{l.cadeiras} {l.cadeiras === 1 ? 'cadeira' : 'cadeiras'}</span> : null}
                   </span>
                   <span className="linha-meta">{l.partido.n}</span>
-                  {l.partido.inclui?.length ? <span className="linha-meta linha-col" title={l.partido.inclui.join(', ')}>Inclui: {l.partido.inclui.join(', ')}</span> : null}
+                  {p.mostrarInclui && l.partido.inclui?.length ? <span className="linha-meta linha-col" title={l.partido.inclui.join(', ')}>Inclui: {l.partido.inclui.join(', ')}</span> : null}
                   {v ? <span className="linha-meta linha-vitorias">Vencedor em {votos(v)} {v === 1 ? p.unidade[0] : p.unidade[1]}</span> : null}
                 </span>
                 <span className="linha-num">

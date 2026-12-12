@@ -3,7 +3,8 @@
 Monta public/data/es/congreso/{eleicao}.json para o site (Congreso de los Diputados por município e província).
 
   montar.py infoelectoral ENTRADA.json        (saída de infoelectoral.py: escrutínio definitivo, 1977–2019)
-  montar.py api FONTES_ES 2026|2023           (página oficial do 29-N: 2026 provisório e o 2023 definitivo que ela traz)
+  montar.py api FONTES_ES 2026|2023 [REF.json] (página oficial do 29-N: 2026 provisório e o 2023 definitivo que ela traz;
+                                               REF = saída de infoelectoral.py de 2019-11, para a grafia dos nomes)
 
 Formato (índices de partido = posição em "partidos", ordenada pelos votos na Espanha):
   partidos: [{k: família (cor), s: sigla, n: nome, inclui: [siglas regionais somadas]}]
@@ -91,7 +92,16 @@ def de_infoelectoral(entrada):
     es = {k: sum(p[k] for p in prov.values()) for k in ('censo', 'votantes', 'blancos', 'nulos')}
     gravar(slug, ano, False, 'Ministerio del Interior, infoelectoral (escrutinio definitivo)', cand, prov, mun, es)
 
-def de_api(fontes, ano):
+def titulo_es(n):
+    minusc = {'de', 'del', 'la', 'las', 'los', 'el', 'y', 'i', 'e', 'a', 'o', 'en', 'da', 'do', 'das', 'dos'}
+    ps = n.lower().split(' ')
+    return ' '.join(p if (i and p in minusc) else p[:1].upper() + p[1:] for i, p in enumerate(ps))
+
+def de_api(fontes, ano, nomes_ref=None):
+    # grafia oficial dos nomes (a página do 29-N usa maiúsculas): a dos microdados mais recentes, senão título
+    ref = {}
+    if nomes_ref:
+        ref = {k: m['n'] for k, m in json.loads(pathlib.Path(nomes_ref).read_text())['municipios'].items()}
     f = pathlib.Path(fontes) / '2026'
     cat = {e['eleccion']: e['convocatoria'] for e in json.loads((f / 'candidaturas.json').read_text())['elecciones']}[2]
     conv = {2026: '11-26', 2023: '07-23'}[ano]
@@ -109,7 +119,7 @@ def de_api(fontes, ano):
         q = pega(m)
         if not q: continue
         censo = m.get('censoNoche') if ano == 2026 else ((q['votantes'] or 0) + (q.get('abst') or 0))
-        mun[m['co']] = {'n': m['n'], 'censo': censo, 'votantes': q['votantes'], 'blancos': q['blancos'], 'nulos': q['nulos'],
+        mun[m['co']] = {'n': ref.get(m['co']) or titulo_es(m['n']), 'censo': censo, 'votantes': q['votantes'], 'blancos': q['blancos'], 'nulos': q['nulos'],
                         'c': {c: v or 0 for c, v, _ in q['p']}}
     if ano == 2023:
         # censo da província em 2023: soma dos municípios (o resultado anterior não traz o censo do exterior)
@@ -126,4 +136,4 @@ if __name__ == '__main__':
         for e in sys.argv[2:]:
             de_infoelectoral(e)
     else:
-        de_api(sys.argv[2], int(sys.argv[3]))
+        de_api(sys.argv[2], int(sys.argv[3]), sys.argv[4] if len(sys.argv) > 4 else None)

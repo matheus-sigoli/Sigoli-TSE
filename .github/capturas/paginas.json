@@ -1,6 +1,4 @@
 {
-  "es-2026b": "/espanha/2026-11",
-  "es-2015-seletor": { "url": "/espanha/2015-12", "cliques": [".seletor-ano-botao"] },
-  "es-2019n-pais-vasco": "/espanha/2019-11/pais-vasco",
-  "es-2026-madrid-mun": "/espanha/2026-11/madrid?mun=28079"
+  "es-2026-madrid-mun2": "/espanha/2026-11/madrid?mun=28079",
+  "inicio-espanha2": { "url": "/#espanha", "cliques": ["#aba-espanha"] }
 }
