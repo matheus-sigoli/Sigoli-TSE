@@ -9,7 +9,7 @@ O site era só do Brasil. Pediu-se juntar os anos por país na página inicial e
 
 ## Decisão
 - **Página inicial**: "Outras eleições" ganha abas por país (Brasil | Espanha, `AbasPaises.tsx`); `#espanha` abre a aba.
-- **Rotas próprias**: `/espanha/{eleição}[/{província ou comunidade}]` (a sigla "es" já é o Espírito Santo). A eleição é
+- **Rotas próprias**: `/espanha/{eleição}?onde={província ou comunidade}` (a sigla "es" já é o Espírito Santo; o recorte vai no parâmetro desde 12/2026, pelo limite de arquivos do Worker). A eleição é
   `AAAA-MM` (2019 teve duas). Comunidades só as de várias províncias (as outras são a própria província).
 - **Explorador próprio** (`ExploradorEspanha.tsx`), com o mesmo `Mapa`, as mesmas cores (ADR 0004/0014), a gaveta do
   celular e as barras arrastáveis. Ver por **Municípios** ou **Províncias** (circunscrições); painel com votos, % sobre

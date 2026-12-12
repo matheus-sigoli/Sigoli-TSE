@@ -1,7 +1,7 @@
 'use client';
 /**
  * Argentina, eleições presidenciais (ADR 0032): o mesmo mapa do Brasil (Mapa.tsx, cores e gaveta), por departamento
- * ou província. Rotas: /argentina/{eleição}[/{província}]; na URL: ?nivel=provincias, ?dep=ids (seleção, vírgula soma),
+ * ou província. Rotas: /argentina/{eleição}; na URL: ?prov={província}, ?nivel=provincias, ?dep=ids (seleção, vírgula soma),
  * ?foco=índice do candidato, ?fv=1 (só onde venceu) e, na PASO, ?ag=1 (por agrupação, com as listas internas somadas).
  */
 import Link from 'next/link';
@@ -16,7 +16,7 @@ import { caixaGeo } from '@/lib/projecao';
 import { pct, votos } from '@/lib/formato';
 import {
   ELEICOES_AR, PROVINCIAS_AR, buscarArquivoAR, buscarMalhaAR, corDaAreaAR, coresAR, eleicaoAR, irmasAR, linhasAR, nomeProvinciaAR,
-  porAgrupacao, somarAR, totalUni, type LinhaAR, type OndeAR, type TotalAR,
+  porAgrupacao, provinciaARPorSlug, somarAR, totalUni, type LinhaAR, type OndeAR, type TotalAR,
 } from '@/lib/argentina';
 
 const iniciais = (s: string) => {
@@ -29,10 +29,12 @@ const sobrenome = (n: string) => {
   return p.length > 1 && !/^(Partido|Unión|Frente|Movimiento|UCR|Alianza|Mov\.)/.test(n) ? p.slice(-1)[0].replace(/^\(h\)$/, p.slice(-2)[0]) : n;
 };
 
-export default function ExploradorArgentina({ eleicao, onde }: { eleicao: string; onde: OndeAR }) {
+export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
   const router = useRouter();
   const pathname = usePathname();
   const params = useSearchParams();
+  const codProv = provinciaARPorSlug(params.get('prov') ?? '');
+  const onde = useMemo<OndeAR>(() => (codProv ? { tipo: 'prov', cod: codProv } : { tipo: 'ar' }), [codProv]);
   const el = eleicaoAR(eleicao)!;
   const nivel: 'departamentos' | 'provincias' = params.get('nivel') === 'provincias' ? 'provincias' : 'departamentos';
   const selecao = useMemo(() => (params.get('dep') ?? '').split(',').filter(Boolean), [params]);
@@ -48,9 +50,10 @@ export default function ExploradorArgentina({ eleicao, onde }: { eleicao: string
   }, [params, pathname, router]);
   const hrefDe = useCallback((slug: string, o: OndeAR = onde) => {
     const q = new URLSearchParams();
+    if (o.tipo === 'prov') q.set('prov', PROVINCIAS_AR[o.cod][1]);
     if (nivel === 'provincias' && o.tipo === 'ar') q.set('nivel', 'provincias');
     const s = q.toString();
-    return `/argentina/${slug}${o.tipo === 'prov' ? `/${PROVINCIAS_AR[o.cod][1]}` : ''}${s ? `?${s}` : ''}`;
+    return `/argentina/${slug}${s ? `?${s}` : ''}`;
   }, [onde, nivel]);
 
   const [daltonico, setDaltonico] = useState(false);
@@ -144,7 +147,7 @@ export default function ExploradorArgentina({ eleicao, onde }: { eleicao: string
   const aoAbrir = useCallback((id: string) => {
     const prov = provDe(id);
     if (onde.tipo === 'prov' && onde.cod === prov) return;
-    router.push(`/argentina/${eleicao}/${PROVINCIAS_AR[prov][1]}?${nivel === 'departamentos' ? `dep=${id}` : ''}${extraQ}`.replace(/\?&/, '?').replace(/\?$/, ''), { scroll: false });
+    router.push(`/argentina/${eleicao}?prov=${PROVINCIAS_AR[prov][1]}${nivel === 'departamentos' ? `&dep=${id}` : ''}${extraQ}`, { scroll: false });
   }, [provDe, onde, router, eleicao, nivel, extraQ]);
   const descrever = useCallback((id: string) => {
     const t = totalDe(id);

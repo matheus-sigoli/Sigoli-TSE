@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 export default function Argentina() {
   return (
     <Suspense>
-      <ExploradorArgentina eleicao={ELEICAO_AR_PADRAO} onde={{ tipo: 'ar' }} />
+      <ExploradorArgentina eleicao={ELEICAO_AR_PADRAO} />
     </Suspense>
   );
 }
