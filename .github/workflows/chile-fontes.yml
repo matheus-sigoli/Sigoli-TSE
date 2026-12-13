@@ -1,0 +1,30 @@
+# Baixa as fontes do Chile (SERVEL: sitio histórico 1989–2009 e arquivos por mesa 2013–2025) e grava no ramo
+# chile-fontes. Roda ao mudar este arquivo ou o script, ou à mão.
+name: Chile — fontes
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/chile-fontes.yml
+      - scripts/chile/baixar.py
+permissions:
+  contents: write
+jobs:
+  fontes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Baixar
+        run: |
+          python3 scripts/chile/baixar.py fontes-cl
+          # os arquivos por mesa vêm em .rar/.zip: abre aqui (7z) e guarda só o conteúdo
+          for f in fontes-cl/mesa/*.rar fontes-cl/mesa/*.zip; do d="${f%.*}"; mkdir -p "$d"; 7z x -y -bd -o"$d" "$f" >/dev/null && rm "$f"; done
+          find fontes-cl/mesa -type f | head -40
+          find fontes-cl -type f -size +95M -exec split -b 90M -d {} {}.parte- \; -exec rm {} \;
+          du -sh fontes-cl; tail -12 fontes-cl/relatorio.txt; grep -c '^200' fontes-cl/relatorio.txt; grep -vc '^200' fontes-cl/relatorio.txt || true
+      - name: Gravar no ramo chile-fontes
+        run: |
+          cd fontes-cl && git init -q -b chile-fontes && git add .
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "fontes do Chile ${{ github.sha }} [skip ci]"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" chile-fontes

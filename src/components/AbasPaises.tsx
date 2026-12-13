@@ -1,6 +1,6 @@
 'use client';
 /**
- * Abas por país na página inicial (ADR 0031): Brasil | Espanha | Argentina | Estados Unidos | Portugal | México. Cada aba mostra as eleições daquele país.
+ * Abas por país na página inicial (ADR 0031): Brasil | Espanha | Argentina | Estados Unidos | Portugal | México | Chile | Peru. Cada aba mostra as eleições daquele país.
  * O endereço #espanha (ou #brasil) abre a aba direto; trocar de aba atualiza o endereço sem rolar a página.
  * No celular a faixa de abas rola para o lado, e arrastar o conteúdo para o lado passa para o país vizinho.
  */
