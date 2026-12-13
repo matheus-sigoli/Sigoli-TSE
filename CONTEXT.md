@@ -65,6 +65,8 @@ com dados oficiais do TSE. Referência de produto: electomaps.com.br.
 | 0031 | Outros países: Espanha (Congreso 1977–2026), abas por país na inicial e rotas `/espanha/...` |
 | 0032 | Argentina: presidente, 2º turno e PASO (1922–2023) por departamento, rotas `/argentina/...` |
 | 0033 | Estados Unidos: presidente 2008–2024 por estado, condado e distrito de votação, rota `/eua/{ano}` |
+| 0034 | Portugal: presidenciais 1976–2026 e legislativas 1975–2025 por círculo, concelho e freguesia, rota `/portugal/{eleicao}` |
+| 0035 | México: presidente 1994–2024 por estado, município e seção eleitoral, rota `/mexico/{ano}` |
 
 ## Glossário
 

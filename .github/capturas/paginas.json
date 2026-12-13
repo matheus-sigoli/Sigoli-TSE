@@ -1,5 +1,11 @@
 {
-  "eua2-2020": "/eua/2020",
-  "eua2-2016-pa": "/eua/2016?estado=pa&nivel=distritos",
-  "eua2-2024@cel": "/eua/2024"
+  "pt-ar2025": "/portugal/legislativas-2025",
+  "pt-pr2026-2v-freg": "/portugal/presidenciais-2026-2v?nivel=freguesias",
+  "pt-ar1975-lisboa": "/portugal/legislativas-1975?circulo=11&nivel=freguesias",
+  "pt-pr1986@cel": "/portugal/presidenciais-1986",
+  "mx-2024": "/mexico/2024",
+  "mx-2006-mun": "/mexico/2006?nivel=municipios",
+  "mx-2018-cdmx-sec": "/mexico/2018?estado=cdmx&nivel=secoes",
+  "mx-1994@cel": "/mexico/1994",
+  "inicio-pt": "/#portugal"
 }

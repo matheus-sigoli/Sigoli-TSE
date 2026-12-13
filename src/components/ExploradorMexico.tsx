@@ -1,0 +1,374 @@
+'use client';
+/**
+ * México, eleição presidencial (ADR 0035): o mesmo mapa do Brasil (Mapa.tsx, cores e gaveta) por estado, município ou
+ * seção eleitoral. Rota /mexico/{ano}; na URL: ?estado=jalisco (abre o estado), ?nivel=municipios|secoes,
+ * ?sel=ids (seleção, vírgula soma), ?foco=i e ?fv=1 (só onde venceu).
+ */
+import Link from 'next/link';
+import { usePathname, useRouter, useSearchParams } from 'next/navigation';
+import { useCallback, useEffect, useId, useMemo, useRef, useState } from 'react';
+import Mapa from './Mapa';
+import Carregando from './Carregando';
+import { Alcas, useLarguras } from './Colunas';
+import { NEUTRO, textoSobre, type Faixas } from '@/lib/cores';
+import { useArquivo } from '@/lib/dados';
+import { pct, votos } from '@/lib/formato';
+import {
+  ANOS_MX, DATAS_MX, ESTADOS_MX, buscarArquivoMX, buscarMalhaEstadoMX, buscarMalhaPaisMX, buscarSecoesMX, corDaAreaMX, coresMX,
+  estadoMXPorSlug, nomeEstadoMX, somarMX, vencedorMX, type CandidatoMX, type LinhaMX,
+} from '@/lib/mexico';
+
+type Nivel = 'estados' | 'municipios' | 'secoes';
+const VAZIO = { type: 'FeatureCollection' as const, features: [] };
+
+export default function ExploradorMexico({ ano }: { ano: number }) {
+  const router = useRouter();
+  const pathname = usePathname();
+  const params = useSearchParams();
+  const ee = estadoMXPorSlug(params.get('estado') ?? '');
+  const nivelParam = params.get('nivel');
+  const nivel: Nivel = ee
+    ? (nivelParam === 'secoes' ? 'secoes' : 'municipios')
+    : (nivelParam === 'municipios' ? 'municipios' : 'estados');
+  const selecao = useMemo(() => (params.get('sel') ?? '').split(',').filter(Boolean), [params]);
+  const focoParam = params.get('foco');
+  const foco = focoParam !== null && /^\d$/.test(focoParam) ? Number(focoParam) : null;
+  const focoSoVitorias = params.get('fv') === '1';
+
+  const atualizar = useCallback((mud: Record<string, string | null>) => {
+    const q = new URLSearchParams(params.toString());
+    for (const [k, v] of Object.entries(mud)) { if (v === null || v === '') q.delete(k); else q.set(k, v); }
+    const s = q.toString();
+    router.replace(`${pathname}${s ? `?${s}` : ''}`, { scroll: false });
+  }, [params, pathname, router]);
+  const hrefDe = useCallback((x: number, e: string | null = ee, nv: Nivel | null = null) => {
+    const q = new URLSearchParams();
+    if (e) q.set('estado', ESTADOS_MX[e][1]);
+    const n = nv ?? (e === ee ? nivel : null);
+    if (n && n !== (e ? 'municipios' : 'estados')) q.set('nivel', n);
+    const s = q.toString();
+    return `/mexico/${x}${s ? `?${s}` : ''}`;
+  }, [ee, nivel]);
+
+  const [daltonico, setDaltonico] = useState(false);
+  useEffect(() => { setDaltonico(document.documentElement.dataset.daltonico === '1'); }, []);
+
+  const arq = useArquivo(() => buscarArquivoMX(ano), `mx:${ano}`);
+  const pais = useArquivo(ee ? null : buscarMalhaPaisMX, 'mx-malha');
+  const estado = useArquivo(ee ? () => buscarMalhaEstadoMX(ee) : null, `mx-malha:${ee}`);
+  const secoes = useArquivo(ee && nivel === 'secoes' ? () => buscarSecoesMX(ee) : null, `mx-secoes:${ee}`);
+  const { larguras, mudar: mudarLargura } = useLarguras();
+  const a = arq.dados;
+  const n = a?.cands.length ?? 0;
+  const cores = useMemo(() => (a ? coresMX(a, daltonico) : []), [a, daltonico]);
+
+  const secIdx = useMemo(() => {
+    const d = secoes.dados;
+    if (!d) return null;
+    const lista = d.v[String(ano)];
+    if (!lista) return new Map<string, LinhaMX>();
+    return new Map(d.ids.map((id, i) => [String(id), lista[i]]));
+  }, [secoes.dados, ano]);
+
+  const malha = useMemo(() => {
+    if (!ee) {
+      const m = pais.dados;
+      if (!m) return null;
+      if (nivel === 'estados') return { municipios: m.estados, linhas: VAZIO, bbox: m.bbox };
+      return { municipios: m.municipios, linhas: m.estados, bbox: m.bbox };
+    }
+    const m = estado.dados;
+    if (!m) return null;
+    if (nivel === 'secoes') return { municipios: m.secoes, linhas: m.municipios, bbox: m.bbox };
+    return { municipios: m.municipios, linhas: VAZIO, bbox: m.bbox };
+  }, [ee, nivel, pais.dados, estado.dados]);
+
+  const totalDe = useCallback((id: string): LinhaMX | null => {
+    if (!a) return null;
+    if (nivel === 'estados') return a.estados[id] ?? null;
+    if (nivel === 'municipios') return a.mun[id] ?? null;
+    return secIdx?.get(id) ?? null;
+  }, [a, nivel, secIdx]);
+  const nomeArea = useCallback((id: string) => {
+    if (nivel === 'estados') return nomeEstadoMX(id);
+    if (nivel === 'municipios') return a?.nomes[id] ?? id;
+    return `Seção ${id}`;
+  }, [nivel, a]);
+
+  const coresMapa = useMemo(() => {
+    if (!malha || !a || !cores.length) return null;
+    const m = new Map<string, string>();
+    for (const f of malha.municipios.features) {
+      const c = corDaAreaMX(totalDe(String(f.id)), cores, foco, focoSoVitorias);
+      if (c) m.set(String(f.id), c);
+    }
+    return m;
+  }, [malha, a, totalDe, cores, foco, focoSoVitorias]);
+  const vitorias = useMemo(() => {
+    const r = new Array<number>(n).fill(0);
+    if (!malha) return r;
+    for (const f of malha.municipios.features) {
+      const t = totalDe(String(f.id));
+      if (!t) continue;
+      const iv = vencedorMX(t);
+      if (iv >= 0) r[iv]++;
+    }
+    return r;
+  }, [malha, totalDe, n]);
+
+  const total = useMemo<LinhaMX | null>(() => {
+    if (!a) return null;
+    if (selecao.length) return somarMX(selecao.map(totalDe).filter((t): t is LinhaMX => !!t), n);
+    if (!ee) return a.nac;
+    return a.estados[ee] ?? null;
+  }, [a, selecao, totalDe, ee, n]);
+
+  const unidade: [string, string] = nivel === 'estados' ? ['estado', 'estados'] : nivel === 'municipios' ? ['município', 'municípios'] : ['seção', 'seções'];
+  const titulo = selecao.length === 1 ? nomeArea(selecao[0])
+    : selecao.length > 1 ? `${selecao.length} ${unidade[1]} ${nivel === 'secoes' ? 'somadas' : 'somados'}`
+      : ee ? nomeEstadoMX(ee) : 'México';
+  const contexto = selecao.length === 1 && nivel === 'municipios' && !ee ? nomeEstadoMX(selecao[0].slice(0, 2))
+    : selecao.length === 1 && nivel === 'secoes' && ee ? nomeEstadoMX(ee) : null;
+  const trilha: { rotulo: string; href?: string; acao?: () => void }[] = [];
+  if (ee) trilha.push({ rotulo: 'México', href: hrefDe(ano, null, 'estados') });
+  if (selecao.length) trilha.push({ rotulo: ee ? nomeEstadoMX(ee) : 'México', acao: () => atualizar({ sel: null }) });
+
+  const aoSelecionar = useCallback((id: string | null, somar?: boolean) => {
+    if (!id) return atualizar({ sel: null });
+    if (somar) {
+      const s = new Set(selecao);
+      if (s.has(id)) s.delete(id); else s.add(id);
+      return atualizar({ sel: [...s].join(',') || null });
+    }
+    atualizar({ sel: selecao.length === 1 && selecao[0] === id ? null : id });
+  }, [selecao, atualizar]);
+  const aoAbrir = useCallback((id: string) => {
+    if (nivel === 'secoes') return;
+    const e = id.slice(0, 2);
+    if (e === ee) {
+      if (nivel === 'municipios') router.push(hrefDe(ano, ee, 'secoes'), { scroll: false });
+      return;
+    }
+    if (!ESTADOS_MX[e]) return;
+    const q = new URLSearchParams({ estado: ESTADOS_MX[e][1] });
+    if (nivel === 'municipios') q.set('sel', id);
+    if (foco !== null) q.set('foco', String(foco));
+    router.push(`/mexico/${ano}?${q.toString()}`, { scroll: false });
+  }, [nivel, ee, router, hrefDe, ano, foco]);
+  const descrever = useCallback((id: string) => {
+    const t = totalDe(id);
+    const nome = nomeArea(id);
+    const tit = nivel === 'municipios' && !ee ? `${nome} (${nomeEstadoMX(id.slice(0, 2))})` : nome;
+    if (!t || !t[1] || !a) return { titulo: tit, linha: 'Sem dado desta eleição' };
+    const i = foco ?? vencedorMX(t);
+    return { titulo: tit, linha: `${a.cands[i]?.n ?? '–'}: ${pct((t[4 + i] ?? 0) / t[1], 1)}` };
+  }, [totalDe, nomeArea, nivel, ee, a, foco]);
+
+  const carregando = arq.carregando || (ee ? estado.carregando : pais.carregando) || secoes.carregando || !malha;
+  const erro = arq.erro || pais.erro || estado.erro || secoes.erro;
+  const idEstado = useId();
+
+  return (
+    <div className="app" style={{ '--col-esq': `${larguras.esq}px`, '--col-dir': `${larguras.dir}px` } as React.CSSProperties}>
+      <Alcas larguras={larguras} mudar={mudarLargura} />
+      <aside className="filtros" aria-label="Filtros">
+        <div className="bloco-marca">
+          <Link href="/#mexico" className="marca" aria-label="Sigoli.TSE, página inicial"><b>Sigoli</b><span>.TSE</span></Link>
+          <p className="marca-sub">México · Presidente, até a seção eleitoral</p>
+        </div>
+        <div className="campo campo-ano">
+          <span className="campo-rotulo">Eleição</span>
+          <div className="segmentado nivel" role="group" aria-label="Ano">
+            {[...ANOS_MX].reverse().map((x) => (
+              <Link key={x} href={hrefDe(x)} aria-current={x === ano ? 'page' : undefined} scroll={false} prefetch={false}
+                style={{ flex: 1, textAlign: 'center', padding: '6px 0', fontWeight: x === ano ? 700 : 400, textDecoration: 'none', color: 'inherit', borderBottom: x === ano ? '2px solid currentColor' : '2px solid transparent' }}>
+                {x}
+              </Link>
+            ))}
+          </div>
+        </div>
+        <div className="campo campo-onde">
+          <label htmlFor={idEstado}>Onde</label>
+          <select id={idEstado} className="select" value={ee ?? 'mx'}
+            onChange={(e) => router.push(hrefDe(ano, e.target.value === 'mx' ? null : e.target.value, e.target.value === 'mx' ? 'estados' : 'municipios'), { scroll: false })}>
+            <option value="mx">México</option>
+            {Object.entries(ESTADOS_MX).sort((x, y) => x[1][0].localeCompare(y[1][0], 'pt')).map(([k, e]) => <option key={k} value={k}>{e[0]}</option>)}
+          </select>
+        </div>
+        <div className="campo campo-nivel">
+          <span className="campo-rotulo">Ver por</span>
+          <div className="segmentado nivel" role="group" aria-label="Ver por">
+            {ee ? (
+              <>
+                <button aria-pressed={nivel === 'municipios'} onClick={() => atualizar({ nivel: null, sel: null })}>Municípios</button>
+                <button aria-pressed={nivel === 'secoes'} onClick={() => atualizar({ nivel: 'secoes', sel: null })}>Seções</button>
+              </>
+            ) : (
+              <>
+                <button aria-pressed={nivel === 'estados'} onClick={() => atualizar({ nivel: null, sel: null })}>Estados</button>
+                <button aria-pressed={nivel === 'municipios'} onClick={() => atualizar({ nivel: 'municipios', sel: null })}>Municípios</button>
+              </>
+            )}
+          </div>
+          <p className="marca-sub dica-nivel" style={{ marginTop: 6 }}>
+            {ee
+              ? 'Clique numa área para ver o resultado; shift + clique soma várias. Dois cliques num município abrem as seções eleitorais.'
+              : 'Clique numa área para ver o resultado; shift + clique soma várias. Dois cliques abrem o estado.'}
+          </p>
+        </div>
+        {a && foco === null ? (
+          <div className="campo legenda-bloco">
+            <span className="campo-rotulo">Vencedor {nivel === 'estados' ? 'no estado' : nivel === 'municipios' ? 'no município' : 'na seção'}</span>
+            <div className="legenda">
+              {a.cands.map((c, i) => (vitorias[i] ? <div key={c.k} className="legenda-item"><i style={{ background: cores[i]['50'] }} /><span>{c.n}</span></div> : null))}
+            </div>
+            <p className="marca-sub" style={{ marginTop: 8 }}>Tom mais escuro: vitória com mais votos (de 10% em 10%).</p>
+          </div>
+        ) : null}
+        <p className="marca-sub" style={{ marginTop: 'auto' }}><Link href="/2026/br/presidente?t=2">Ir para o Brasil</Link></p>
+      </aside>
+
+      <main className="mapa" aria-label={`Mapa da eleição presidencial de ${ano} — ${titulo}`}>
+        {malha ? (
+          <Mapa
+            chave={`mx:${ee ?? 'mx'}:${nivel}`}
+            malha={malha}
+            cores={coresMapa}
+            selecionado={selecao.length === 1 ? selecao[0] : null}
+            selecionados={selecao.length > 1 ? selecao : undefined}
+            destaque={null}
+            mundo={false}
+            aoSelecionar={aoSelecionar}
+            aoAbrir={aoAbrir}
+            descrever={descrever}
+            nomeArquivo={`sigoli-mexico-${ano}${ee ? `-${ESTADOS_MX[ee][1]}` : ''}-${nivel}`}
+            tracoArea={nivel === 'secoes' ? 0.1 : nivel === 'municipios' && !ee ? 0.15 : undefined}
+          />
+        ) : null}
+        {carregando && !erro ? <Carregando texto={`Carregando a eleição de ${ano}…`} /> : null}
+        <p className="creditos-mapa">Malha: cartografia eleitoral do IFE (2006), via emagar/mxDistritos · Resultados: INE (cómputos distritais)</p>
+      </main>
+
+      <PainelMX
+        titulo={titulo} trilha={trilha} contexto={contexto} ano={ano} total={total} cands={a?.cands ?? []} cores={cores}
+        vitorias={selecao.length ? null : vitorias} unidade={unidade} foco={foco} focoSoVitorias={focoSoVitorias}
+        aoFocar={(i) => atualizar({ foco: i === null || i === foco ? null : String(i) })}
+        aoMudarFocoSoVitorias={(v) => atualizar({ fv: v ? '1' : null })}
+        secoes={nivel === 'secoes'} erro={!!erro}
+        aoAbrirEstado={selecao.length === 1 && nivel === 'estados' ? () => aoAbrir(selecao[0]) : undefined}
+      />
+    </div>
+  );
+}
+
+function PainelMX(p: {
+  titulo: string; trilha: { rotulo: string; href?: string; acao?: () => void }[]; contexto: string | null; ano: number;
+  total: LinhaMX | null; cands: CandidatoMX[]; cores: Faixas[];
+  vitorias: number[] | null; unidade: [string, string]; foco: number | null; focoSoVitorias: boolean;
+  aoFocar: (i: number | null) => void; aoMudarFocoSoVitorias: (v: boolean) => void;
+  secoes: boolean; erro: boolean; aoAbrirEstado?: () => void;
+}) {
+  const [aberta, setAberta] = useState(false);
+  const [arrastando, setArrastando] = useState(false);
+  const ref = useRef<HTMLElement>(null);
+  const inicio = useRef<{ y: number; aberta: boolean } | null>(null);
+  const aoApertar = (e: React.PointerEvent) => { inicio.current = { y: e.clientY, aberta }; setArrastando(true); (e.target as HTMLElement).setPointerCapture(e.pointerId); };
+  const aoMover = (e: React.PointerEvent) => {
+    if (!inicio.current || !ref.current) return;
+    const dy = e.clientY - inicio.current.y;
+    const espiada = parseFloat(getComputedStyle(ref.current).getPropertyValue('--espiada')) || 300;
+    const base = inicio.current.aberta ? 0 : ref.current.offsetHeight - espiada;
+    ref.current.style.transform = `translateY(${Math.max(0, base + dy)}px)`;
+  };
+  const aoSoltar = (e: React.PointerEvent) => {
+    if (!inicio.current || !ref.current) return;
+    const dy = e.clientY - inicio.current.y;
+    ref.current.style.transform = '';
+    setArrastando(false);
+    setAberta(Math.abs(dy) < 6 ? !inicio.current.aberta : dy < 0);
+    inicio.current = null;
+  };
+  const t = p.total;
+  const linhas = t ? [
+    ...p.cands.map((c, i) => ({ i, nome: c.n, meta: c.s, v: t[4 + i] ?? 0, cor: p.cores[i]?.['50'] ?? NEUTRO['50'] })).sort((x, y) => y.v - x.v),
+    ...(t[3] > 0 ? [{ i: -1, nome: 'Candidatos não registrados', meta: 'Votos escritos na cédula', v: t[3], cor: NEUTRO['50'] }] : []),
+  ] : [];
+  return (
+    <aside ref={ref} className="painel" aria-label="Resultados" data-aberta={aberta} data-arrastando={arrastando}>
+      <button className="puxador" aria-label={aberta ? 'Recolher resultados' : 'Expandir resultados'} aria-expanded={aberta}
+        onPointerDown={aoApertar} onPointerMove={aoMover} onPointerUp={aoSoltar}
+        onKeyDown={(e) => (e.key === 'Enter' || e.key === ' ') && setAberta((a) => !a)} />
+      <header className="painel-topo">
+        {p.trilha.length ? (
+          <nav className="trilha" aria-label="Voltar para">
+            {p.trilha.map((x, i) => (
+              <span key={x.rotulo + i}>{i > 0 ? ' / ' : null}{x.href ? <Link href={x.href} scroll={false}>{x.rotulo}</Link> : <button onClick={x.acao}>{x.rotulo}</button>}</span>
+            ))}
+          </nav>
+        ) : null}
+        <h1 className="titulo">{p.titulo}</h1>
+        {p.contexto ? <p className="contexto">{p.contexto}</p> : null}
+        {p.aoAbrirEstado ? (
+          <button type="button" className="abrir-cidade" onClick={p.aoAbrirEstado}>Abrir o estado<span>municípios e seções eleitorais</span></button>
+        ) : null}
+        <p className="subtitulo">Presidente, {DATAS_MX[p.ano]}. Percentuais sobre a votação total (com nulos), como nos cómputos do INE.</p>
+      </header>
+
+      {p.erro ? <div className="aviso" role="alert"><p>Não foi possível carregar os resultados.</p><p>Verifique sua conexão e recarregue a página.</p></div> : null}
+
+      {t ? (
+        <dl className="indicadores">
+          <div><dt>Votos</dt><dd className="num">{votos(t[1])}</dd></div>
+          <div><dt>Participação</dt><dd className="num">{t[0] ? pct(t[1] / t[0], 1) : '–'}</dd></div>
+          <div><dt>Nulos</dt><dd className="num">{t[1] ? pct(t[2] / t[1], 1) : '–'}</dd></div>
+        </dl>
+      ) : null}
+
+      <p className="dica">
+        {p.foco !== null
+          ? p.focoSoVitorias ? 'Mapa mostrando só onde este candidato venceu, no degradê do % dele; o resto fica cinza. Clique de novo no nome para voltar.'
+            : `Mapa mostrando o % deste candidato em cada ${p.unidade[0]}. Clique de novo para voltar.`
+          : 'Clique num candidato para ver onde ele teve mais votos.'}
+      </p>
+      {p.foco !== null ? (
+        <div className="segmentado modo-foco" role="group" aria-label="Como mostrar o candidato no mapa" style={{ margin: '0 20px 10px' }}>
+          <button type="button" aria-pressed={!p.focoSoVitorias} onClick={() => p.aoMudarFocoSoVitorias(false)}>Degradê do %</button>
+          <button type="button" aria-pressed={p.focoSoVitorias} onClick={() => p.aoMudarFocoSoVitorias(true)}>Só onde venceu</button>
+        </div>
+      ) : null}
+
+      <ul className="lista">
+        {linhas.map((l) => {
+          const pc = t && t[1] ? l.v / t[1] : 0;
+          const venc = l.i >= 0 && p.vitorias ? p.vitorias[l.i] : 0;
+          const ini = l.i >= 0 ? l.nome.split(' ').filter((x) => x.length > 2).map((x) => x[0]).join('').slice(0, 2).toUpperCase() : '…';
+          return (
+            <li key={l.i}>
+              <button className="linha" aria-pressed={p.foco === l.i} disabled={l.i < 0} onClick={() => l.i >= 0 && p.aoFocar(l.i)}>
+                <span className="avatar num" data-digitos={ini.length} style={{ '--cor': l.cor, color: textoSobre(l.cor) } as React.CSSProperties}>{ini}</span>
+                <span className="linha-info">
+                  <span className="linha-nome">{l.nome}</span>
+                  <span className="linha-meta">{l.meta}</span>
+                  {venc ? <span className="linha-meta linha-vitorias">Vencedor em {votos(venc)} {venc === 1 ? p.unidade[0] : p.unidade[1]}</span> : null}
+                </span>
+                <span className="linha-num"><span className="num linha-pct">{pct(pc, 2)}</span><span className="num linha-votos">{votos(l.v)} votos</span></span>
+                <span className="barra" aria-hidden><i style={{ background: l.cor, transform: `scaleX(${Math.min(1, pc)})` }} /></span>
+              </button>
+            </li>
+          );
+        })}
+      </ul>
+
+      <footer className="rodape">
+        <p>
+          Fonte: cómputos distritais do <a href="https://portal.ine.mx/" target="_blank" rel="noreferrer">INE</a> (IFE até 2012) por casilla,
+          reunidos por Eric Magar em <a href="https://github.com/emagar/elecRetrns" target="_blank" rel="noreferrer">emagar/elecRetrns</a>; malha
+          da cartografia eleitoral de 2006 em <a href="https://github.com/emagar/mxDistritos" target="_blank" rel="noreferrer">emagar/mxDistritos</a>.
+          Nos votos das coligações, o candidato soma todos os partidos e combinações que o apoiaram.
+          {p.ano <= 2000 ? ' Em 1994 e 2000 os arquivos não trazem a lista nominal, por isso não há participação.' : ''}
+          {p.secoes && p.ano >= 2018 ? ' Seções criadas depois de 2006 não aparecem no mapa de seções (contam no município e no estado).' : ''}
+        </p>
+      </footer>
+    </aside>
+  );
+}

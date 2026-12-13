@@ -14,6 +14,8 @@ import AbasPaises from '@/components/AbasPaises';
 import { ELEICOES_ES, ES_CORES, type ArquivoES } from '@/lib/espanha';
 import { ELEICOES_AR, type ArquivoAR } from '@/lib/argentina';
 import { ANOS_US, COR_D, COR_R, DATAS_US, type ArquivoUS } from '@/lib/eua';
+import { ELEICOES_PT, type ArquivoPT } from '@/lib/portugal';
+import { ANOS_MX, DATAS_MX, type ArquivoMX } from '@/lib/mexico';
 import { FORMULARIO_MELHORIAS } from '@/lib/melhorias';
 
 export const metadata: Metadata = {
@@ -89,6 +91,25 @@ function resumoUS(ano: number) {
       { n: a.cands[0].n.split(' ').slice(-1)[0], cor: COR_D, p: a.nac[1] / t, d: a.deleg.D },
       { n: a.cands[1].n.split(' ').slice(-1)[0], cor: COR_R, p: a.nac[2] / t, d: a.deleg.R },
     ].sort((x, y) => y.d - x.d);
+  } catch { return null; }
+}
+
+/** Portugal: os dois primeiros (votos e, nas legislativas, deputados), lidos no build */
+function resumoPT(tipo: string, arq: string) {
+  try {
+    const a = JSON.parse(readFileSync(join(process.cwd(), 'public/data/pt', tipo, `${arq}.json`), 'utf8')) as ArquivoPT;
+    const t = a.nac.vot || 1;
+    return a.partidos.map((p, i) => ({ n: tipo === 'ar' ? p.s : p.n, cor: p.cor ?? '#888', p: a.nac.v[i] / t, m: a.nac.m?.[i] }))
+      .sort((x, y) => y.p - x.p).slice(0, 2);
+  } catch { return null; }
+}
+
+/** México: os dois primeiros colocados, lidos no build */
+function resumoMX(ano: number) {
+  try {
+    const a = JSON.parse(readFileSync(join(process.cwd(), 'public/data/mx/presidente', `${ano}.json`), 'utf8')) as ArquivoMX;
+    const t = a.nac[1] || 1;
+    return a.cands.map((c, i) => ({ n: c.n, cor: c.cor ?? '#888', p: a.nac[4 + i] / t })).sort((x, y) => y.p - x.p).slice(0, 2);
   } catch { return null; }
 }
 
@@ -380,6 +401,64 @@ export default function Inicio() {
                     return (
                       <li key={ano} className="ano" data-disponivel={!!r}>
                         {r ? <Link href={`/eua/${ano}`} className="ano-cartao">{corpo}</Link> : <div className="ano-cartao" aria-disabled="true">{corpo}</div>}
+                      </li>
+                    );
+                  })}
+                </ul>
+              </>
+            ) },
+            { id: 'portugal', rotulo: 'Portugal', bandeira: '🇵🇹', conteudo: (
+              <>
+                <p className="anos-pais-intro">
+                  Presidenciais de 1976 a 2026 e legislativas de 1975 a 2025 por círculo, concelho e freguesia, todas na
+                  divisão atual. Dados da Administração Eleitoral (SGMAI) e da CAOP (Direção-Geral do Território).
+                </p>
+                <ul className="anos-lista">
+                  {ELEICOES_PT.map((e) => {
+                    const r = resumoPT(e.tipo, e.arq);
+                    const corpo = (
+                      <>
+                        <span className="ano-num num">{e.ano}</span>
+                        <span className="ano-titulo">{e.tipo === 'pr' ? `Presidenciais${e.aba ? ` (${e.aba})` : ''}` : e.ano === 1975 ? 'Constituinte' : 'Legislativas'}</span>
+                        <span className="ano-meta">
+                          {e.data}
+                          {r ? <> · {r.map((x, i) => <span key={x.n}>{i ? ', ' : ''}<i className="ano-cor" style={{ background: x.cor }} />{x.n} {(x.p * 100).toFixed(1).replace('.', ',')}%{x.m ? ` (${x.m})` : ''}</span>)}</> : null}
+                        </span>
+                        <span className="ano-selo">{r ? 'Ver o mapa' : 'Em breve'}</span>
+                      </>
+                    );
+                    return (
+                      <li key={e.slug} className="ano" data-disponivel={!!r}>
+                        {r ? <Link href={`/portugal/${e.slug}`} className="ano-cartao">{corpo}</Link> : <div className="ano-cartao" aria-disabled="true">{corpo}</div>}
+                      </li>
+                    );
+                  })}
+                </ul>
+              </>
+            ) },
+            { id: 'mexico', rotulo: 'México', bandeira: '🇲🇽', conteudo: (
+              <>
+                <p className="anos-pais-intro">
+                  Eleições presidenciais de 1994 a 2024 por estado, município e seção eleitoral. Cómputos do INE (antes IFE)
+                  reunidos por Eric Magar (ITAM).
+                </p>
+                <ul className="anos-lista">
+                  {ANOS_MX.map((ano) => {
+                    const r = resumoMX(ano);
+                    const corpo = (
+                      <>
+                        <span className="ano-num num">{ano}</span>
+                        <span className="ano-titulo">Presidente</span>
+                        <span className="ano-meta">
+                          {DATAS_MX[ano]}
+                          {r ? <> · {r.map((x, i) => <span key={x.n}>{i ? ', ' : ''}<i className="ano-cor" style={{ background: x.cor }} />{x.n} {(x.p * 100).toFixed(1).replace('.', ',')}%</span>)}</> : null}
+                        </span>
+                        <span className="ano-selo">{r ? 'Ver o mapa' : 'Em breve'}</span>
+                      </>
+                    );
+                    return (
+                      <li key={ano} className="ano" data-disponivel={!!r}>
+                        {r ? <Link href={`/mexico/${ano}`} className="ano-cartao">{corpo}</Link> : <div className="ano-cartao" aria-disabled="true">{corpo}</div>}
                       </li>
                     );
                   })}
