@@ -187,12 +187,12 @@ a.ano-cartao:focus-visible { outline: 2px solid var(--text); outline-offset: 2px
 .paises-abas::-webkit-scrollbar { display: none; }
 .paises-abas button { flex: 0 0 auto; white-space: nowrap; scroll-snap-align: center; }
 .paises-painel { touch-action: pan-y; }
+.paises-dica { display: none; }
 @media (max-width: 700px) {
   .paises-abas { display: flex; border-radius: 14px; }
   .paises .paises-abas button { padding: 8px 14px; }
   .paises-dica { display: block; color: var(--muted); font-size: var(--fs-1); margin: -14px 0 16px; }
 }
-.paises-dica { display: none; }
 .paises-abas button {
   border: 0; background: none; color: var(--muted); font: inherit; font-weight: 600; padding: 8px 18px; border-radius: 999px; cursor: pointer;
 }
