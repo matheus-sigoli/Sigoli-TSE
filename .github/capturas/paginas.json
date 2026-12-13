@@ -1,9 +1,5 @@
 {
-  "pe-2026-2v": "/peru/2026-2v?nivel=distritos",
-  "pe-2021-lima": "/peru/2021?onde=lima&nivel=distritos",
-  "pe-1985": "/peru/1985",
-  "pe-1931@cel": "/peru/1931",
-  "pe-2026-prov@cel": "/peru/2026?nivel=provincias",
-  "cl-2025@cel": "/chile/2025?nivel=comunas",
-  "inicio-pe@cel": { "url": "/", "cliques": ["#aba-peru", "#aba-peru"] }
+  "to-1988": "/1988/to/governador",
+  "to-1988-br@cel": "/1988/br/governador",
+  "go-1986": "/1986/br/governador"
 }

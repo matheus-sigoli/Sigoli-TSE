@@ -350,7 +350,7 @@ function Filtros(p: Props) {
   );
 }
 
-interface ItemBusca { id: string; nome: string; detalhe: string; chave: string; /** texto extra que também casa (ex.: bairro) */ extra?: string; uf?: string }
+export interface ItemBusca { id: string; nome: string; detalhe: string; chave: string; /** texto extra que também casa (ex.: bairro) */ extra?: string; uf?: string }
 
 const ordenarPorNome = (a: ItemBusca, b: ItemBusca) => a.nome.localeCompare(b.nome, 'pt-BR') || a.detalhe.localeCompare(b.detalhe, 'pt-BR');
 
@@ -358,7 +358,7 @@ const ordenarPorNome = (a: ItemBusca, b: ItemBusca) => a.nome.localeCompare(b.no
  * Campo de busca com lista rolável: exatos primeiro, depois os que começam com o termo, os que contêm
  * e, por fim, os que casam só pelo texto extra. Com `filtroUf`, a UF no fim filtra o estado ("sao goncalo rj").
  */
-function Busca({ rotulo, placeholder, itens, vazio, filtroUf, aoEscolher, classe }: {
+export function Busca({ rotulo, placeholder, itens, vazio, filtroUf, aoEscolher, classe }: {
   rotulo: string; placeholder: string; itens: ItemBusca[] | null; vazio: string; filtroUf?: boolean; aoEscolher: (id: string) => void; classe?: string;
 }) {
   const id = useId();

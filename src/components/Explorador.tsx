@@ -476,7 +476,7 @@ export default function Explorador({ ano, abr, cargo: cargoSlug }: { ano: number
     if (semEleicao) {
       // UF da época: o MS era do MT (até 1979), o TO de Goiás (até 1988) e a cidade do Rio, o Distrito Federal (até 1960)
       const daEpoca = (id: string, uf: string) =>
-        id === '3304557' && ano < 1960 ? 'df' : uf === 'ms' && ano < 1979 ? 'mt' : uf === 'to' && ano < 1989 ? 'go' : uf;
+        id === '3304557' && ano < 1960 ? 'df' : uf === 'ms' && ano < 1979 ? 'mt' : uf === 'to' && ano < 1988 ? 'go' : uf;
       for (const f of malha.dados?.municipios.features ?? []) {
         const id = String(f.id);
         if (n.has(id) || juntoDe.has(id)) continue;

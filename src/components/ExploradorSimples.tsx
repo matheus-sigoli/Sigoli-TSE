@@ -6,10 +6,11 @@
  */
 import Link from 'next/link';
 import { usePathname, useRouter, useSearchParams } from 'next/navigation';
-import { useCallback, useEffect, useId, useMemo, useRef, useState } from 'react';
+import { useCallback, useId, useMemo, useRef, useState } from 'react';
 import Mapa from './Mapa';
 import Carregando from './Carregando';
 import SeletorPais from './SeletorPais';
+import { AcoesSelecao, FerramentasFiltro, filtrarMalha, itensBusca, porPrefixo, resumoSoma, useModoSoma, usePreferencias, useSo, type AcaoSelecao } from './Consulta';
 import { Alcas, useLarguras } from './Colunas';
 import { NEUTRO, textoSobre, type Faixas } from '@/lib/cores';
 import { useArquivo } from '@/lib/dados';
@@ -61,8 +62,11 @@ export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pai
     return `/${pais.id}/${e.slug}${s ? `?${s}` : ''}`;
   }, [onde, nivel.id, pais]);
 
-  const [daltonico, setDaltonico] = useState(false);
-  useEffect(() => { setDaltonico(document.documentElement.dataset.daltonico === '1'); }, []);
+  const pref = usePreferencias();
+  const daltonico = pref.daltonico;
+  const [modoSoma, alternarSoma] = useModoSoma();
+  // ?so=ids: só as áreas de dentro das escolhidas (ex.: os distritos de duas províncias)
+  const so = useSo(params);
 
   const malhaArq = useArquivo(() => buscarMalhaSimples(pais, onde), `${pais.id}-malha:${onde ?? 'pais'}`);
   const { larguras, mudar: mudarLargura } = useLarguras();
@@ -75,8 +79,10 @@ export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pai
     const areas = nivel.obj === 'n1' ? m.n1 : nivel.obj === 'n2' ? m.n2 ?? VAZIO : m.n3;
     // linhas: o nível de cima (no país, as regiões; no recorte, as províncias quando houver)
     const linhas = nivel.obj === 'n3' ? (onde ? m.n2 ?? VAZIO : m.n2 ?? m.n1) : nivel.obj === 'n2' && !onde ? m.n1 : VAZIO;
-    return { municipios: areas, linhas, bbox: m.bbox };
-  }, [malhaArq.dados, nivel.obj, onde]);
+    const dentro = porPrefixo(so);
+    return filtrarMalha({ municipios: areas, linhas, bbox: m.bbox }, so, (f) => dentro(String(f.id)),
+      (f) => !!so && [...so].some((x) => x.startsWith(String(f.id)) || String(f.id).startsWith(x)));
+  }, [malhaArq.dados, nivel.obj, onde, so]);
 
   const totalDe = useCallback((id: string): LinhaSimples | null => {
     if (!a) return null;
@@ -109,14 +115,41 @@ export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pai
   const total = useMemo<LinhaSimples | null>(() => {
     if (!a) return null;
     if (selecao.length) return somarSimples(selecao.map(totalDe).filter((t): t is LinhaSimples => !!t), n);
+    if (so && malha) return somarSimples(malha.municipios.features.map((f) => totalDe(String(f.id))).filter((t): t is LinhaSimples => !!t), n);
     if (!onde) return a.nac;
     return a.n1[onde] ?? null;
-  }, [a, selecao, totalDe, onde, n]);
+  }, [a, selecao, totalDe, onde, n, so, malha]);
 
   const un = nivel.un;
+  // nome de um código de qualquer nível (2 dígitos: nível 1; os outros, pelo arquivo)
+  const nomeDe = useCallback((id: string) => (id.length === 2 ? pais.n1[id]?.[0] ?? id : a?.nomes[id] ?? id), [pais, a]);
+  const nivelDeSo = so ? pais.niveis.find((x) => x.obj === ([...so][0].length === 2 ? 'n1' : [...so][0].length === 4 && pais.niveis.some((y) => y.obj === 'n2') ? 'n2' : 'n3')) : null;
   const titulo = selecao.length === 1 ? nomeArea(selecao[0])
     : selecao.length > 1 ? `${selecao.length} ${un[1]} ${nivel.fem ? 'somadas' : 'somados'}`
-      : onde ? pais.n1[onde][0] : pais.nome;
+      : so ? (so.size === 1 ? nomeDe([...so][0]) : `${so.size} ${nivelDeSo?.un[1] ?? 'áreas'} ${nivelDeSo?.fem ? 'escolhidas' : 'escolhidos'}`)
+        : onde ? pais.n1[onde][0] : pais.nome;
+  const resumo = selecao.length > 1 ? resumoSoma(selecao.map(nomeArea), modoSoma)
+    : !selecao.length && so && so.size > 1 ? [...so].map(nomeDe).join(' + ') : null;
+  // atalhos: as áreas escolhidas vistas num nível mais fino (só elas no mapa); ou voltar a todas
+  const acoes = useMemo<AcaoSelecao[]>(() => {
+    const r: AcaoSelecao[] = [];
+    const finos = niveisAqui.slice(niveisAqui.indexOf(nivel) + 1);
+    if (selecao.length && !soN1) {
+      for (const f of finos) {
+        r.push({
+          rotulo: selecao.length === 1 ? `Ver ${nivel.fem ? 'esta' : 'este'} ${un[0]} por ${f.rotulo.toLowerCase()}` : `Ver ${nivel.fem ? 'estas' : 'estes'} ${selecao.length} ${un[1]} por ${f.rotulo.toLowerCase()}`,
+          detalhe: `só ${selecao.length === 1 ? (nivel.fem ? 'ela' : 'ele') : (nivel.fem ? 'elas' : 'eles')} no mapa, somados no painel`,
+          acao: () => atualizar({ so: selecao.join(','), sel: null, nivel: f.id === niveisAqui[0].id ? null : f.id }),
+        });
+      }
+    }
+    if (so) r.push({ rotulo: `Mostrar ${nivel.fem ? 'todas as' : 'todos os'} ${un[1]}`, detalhe: `agora: só ${so.size === 1 ? 'dentro de ' + nomeDe([...so][0]) : `dentro de ${so.size} áreas`}`, acao: () => atualizar({ so: null, sel: null }) });
+    return r;
+  }, [selecao, soN1, niveisAqui, nivel, un, atualizar, so, nomeDe]);
+  const itens = useMemo(() => (malha ? itensBusca(malha.municipios.features.map((f) => {
+    const id = String(f.id);
+    return [id, nomeArea(id), nivel.obj === 'n1' ? pais.nome : pais.n1[id.slice(0, 2)]?.[0] ?? ''] as [string, string, string];
+  })) : null), [malha, nomeArea, nivel.obj, pais]);
   const contexto = selecao.length === 1 && nivel.obj !== 'n1' ? pais.n1[selecao[0].slice(0, 2)]?.[0] ?? null : null;
   const trilha: { rotulo: string; href?: string; acao?: () => void }[] = [];
   if (onde) trilha.push({ rotulo: pais.nome, href: hrefDe(eleicao, null, pais.niveis[0].id) });
@@ -124,13 +157,13 @@ export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pai
 
   const aoSelecionar = useCallback((id: string | null, somar?: boolean) => {
     if (!id) return atualizar({ sel: null });
-    if (somar) {
+    if (somar || modoSoma) {
       const s = new Set(selecao);
       if (s.has(id)) s.delete(id); else s.add(id);
       return atualizar({ sel: [...s].join(',') || null });
     }
     atualizar({ sel: selecao.length === 1 && selecao[0] === id ? null : id });
-  }, [selecao, atualizar]);
+  }, [selecao, atualizar, modoSoma]);
   const aoAbrir = useCallback((id: string) => {
     if (soN1) return;
     const r = id.slice(0, 2);
@@ -212,12 +245,16 @@ export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pai
             <p className="marca-sub" style={{ marginTop: 8 }}>Tom mais escuro: vitória com mais votos (de 10% em 10%).</p>
           </div>
         ) : null}
+        <FerramentasFiltro
+          modoSoma={modoSoma} aoAlternarSoma={alternarSoma} unidades={un[1]} preferencias={pref}
+          busca={{ rotulo: `Buscar ${un[0]}`, placeholder: `Nome ${nivel.fem ? 'da' : 'do'} ${un[0]}`, itens, vazio: `Nenhum${nivel.fem ? 'a' : ''} ${un[0]} com esse nome`, aoEscolher: (id) => aoSelecionar(id) }}
+        />
       </aside>
 
       <main className="mapa" aria-label={`Mapa da eleição presidencial de ${eleicao.ano} — ${titulo}`}>
         {malha ? (
           <Mapa
-            chave={`${pais.id}:${onde ?? 'pais'}:${nivel.id}`}
+            chave={`${pais.id}:${onde ?? 'pais'}:${nivel.id}:${so ? [...so].join(',') : ''}`}
             malha={malha}
             cores={coresMapa}
             selecionado={selecao.length === 1 ? selecao[0] : null}
@@ -242,6 +279,7 @@ export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pai
         aoMudarFocoSoVitorias={(v) => atualizar({ fv: v ? '1' : null })}
         ext={!onde && !selecao.length ? a?.ext ?? null : null} erro={!!erro}
         aoAbrirN1={selecao.length === 1 && nivel.obj === 'n1' && !soN1 ? () => aoAbrir(selecao[0]) : undefined}
+        acoes={acoes} resumo={resumo}
       />
     </div>
   );
@@ -252,7 +290,7 @@ function PainelSimples(p: {
   eleicao: EleicaoSimples; total: LinhaSimples | null; cands: CandidatoSimples[]; cores: Faixas[];
   vitorias: number[] | null; un: [string, string]; foco: number | null; focoSoVitorias: boolean;
   aoFocar: (i: number | null) => void; aoMudarFocoSoVitorias: (v: boolean) => void;
-  ext: LinhaSimples | null; erro: boolean; aoAbrirN1?: () => void;
+  ext: LinhaSimples | null; erro: boolean; aoAbrirN1?: () => void; acoes: AcaoSelecao[]; resumo: string | null;
 }) {
   const [aberta, setAberta] = useState(false);
   const [arrastando, setArrastando] = useState(false);
@@ -293,9 +331,11 @@ function PainelSimples(p: {
         ) : null}
         <h1 className="titulo">{p.titulo}</h1>
         {p.contexto ? <p className="contexto">{p.contexto}</p> : null}
+        {p.resumo ? <p className="contexto">{p.resumo}</p> : null}
         {p.aoAbrirN1 ? (
           <button type="button" className="abrir-cidade" onClick={p.aoAbrirN1}>Abrir {nivel1.fem ? 'a' : 'o'} {nivel1.un[0]}<span>{p.pais.niveis.slice(1).map((x) => x.un[1]).join(' e ')}</span></button>
         ) : null}
+        <AcoesSelecao acoes={p.acoes} />
         <p className="subtitulo">Presidente{p.eleicao.turno === 2 ? ', 2º turno' : ''}, {p.eleicao.data}. {p.pais.baseTexto}</p>
       </header>
 

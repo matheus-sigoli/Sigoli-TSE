@@ -4,6 +4,27 @@
  * `desdeAno`: primeiro ano em que a fusão vale (quando num ano mais antigo o município tinha resultado próprio).
  */
 export const FUSOES = [
+  // Tocantins 1988 (primeira eleição do estado): estes municípios, criados por lei de Goiás, só foram instalados em
+  // 1989; em novembro de 1988 ainda votavam na origem (a tabela do acervo tem 60 municípios)
+  { uf: 'to', novo: '1707108', origem: '1717503', ateAno: 1988, desdeAno: 1988 }, // Divinópolis do Tocantins ← Pium (via MARIANÓPOLIS DO TOCANTINS)
+  { uf: 'to', novo: '1715002', origem: '1706100', ateAno: 1988, desdeAno: 1988 }, // Nova Rosalândia ← Cristalândia (zona)
+  { uf: 'to', novo: '1705557', origem: '1702406', ateAno: 1988, desdeAno: 1988 }, // Combinado ← Arraias (zona)
+  { uf: 'to', novo: '1721000', origem: '1721109', ateAno: 1988, desdeAno: 1988 }, // Palmas ← Tocantínia (amc)
+  { uf: 'to', novo: '1720499', origem: '1716604', ateAno: 1988, desdeAno: 1988 }, // São Valério ← Peixe (zona)
+  { uf: 'to', novo: '1712504', origem: '1717503', ateAno: 1988, desdeAno: 1988 }, // Marianópolis do Tocantins ← Pium (fronteira)
+  { uf: 'to', novo: '1703909', origem: '1701903', ateAno: 1988, desdeAno: 1988 }, // Caseara ← Araguacema (zona)
+  { uf: 'to', novo: '1703800', origem: '1702208', ateAno: 1988, desdeAno: 1988 }, // Buriti do Tocantins ← Araguatins (zona)
+  { uf: 'to', novo: '1703206', origem: '1702307', ateAno: 1988, desdeAno: 1988 }, // Bernardo Sayão ← Arapoema (fronteira)
+  { uf: 'to', novo: '1703107', origem: '1707207', ateAno: 1988, desdeAno: 1988 }, // Barrolândia ← Dois Irmãos do Tocantins (zona)
+  { uf: 'to', novo: '1719004', origem: '1715101', ateAno: 1988, desdeAno: 1988 }, // Santa Tereza do Tocantins ← Novo Acordo (amc)
+  { uf: 'to', novo: '1718907', origem: '1720655', ateAno: 1988, desdeAno: 1988 }, // Santa Rosa do Tocantins ← Silvanópolis (fronteira)
+  { uf: 'to', novo: '1718808', origem: '1702554', ateAno: 1988, desdeAno: 1988 }, // Sampaio ← Augustinópolis (zona)
+  { uf: 'to', novo: '1718006', origem: '1707009', ateAno: 1988, desdeAno: 1988 }, // Porto Alegre do Tocantins ← Dianópolis (zona)
+  { uf: 'to', novo: '1718303', origem: '1720309', ateAno: 1988, desdeAno: 1988 }, // Praia Norte ← São Sebastião do Tocantins (amc+zona)
+  { uf: 'to', novo: '1701101', origem: '1715101', ateAno: 1988, desdeAno: 1988 }, // Aparecida do Rio Negro ← Novo Acordo (zona)
+  { uf: 'to', novo: '1708304', origem: '1716703', ateAno: 1988, desdeAno: 1988 }, // Goianorte ← Colméia (zona)
+  { uf: 'to', novo: '1700350', origem: '1709500', ateAno: 1988, desdeAno: 1988 }, // Aliança do Tocantins ← Gurupi (zona)
+  { uf: 'to', novo: '1716653', origem: '1706001', ateAno: 1988, desdeAno: 1988 }, // Pequizeiro ← Couto Magalhães (zona)
   // Boa Esperança do Norte (MT): desmembrado de Nova Ubiratã, instalado em 2025
   { uf: 'mt', novo: '5101837', origem: '5106240', ateAno: 2025 },
   // Nazária (PI): criado em 1995, instalado em 2009 (primeira eleição municipal em 2008); em 2006 votava em Teresina

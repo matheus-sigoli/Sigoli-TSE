@@ -37,7 +37,7 @@ const fechar = (flat) => {
   if (out[0] !== out[out.length - 2] || out[1] !== out[out.length - 1]) out.push(out[0], out[1]);
   return out;
 };
-const geomDe = (f) => { const ps = groupPolygons(f); return ps.length === 1 ? { type: 'Polygon', id: f.id, arcs: ps[0] } : { type: 'MultiPolygon', id: f.id, arcs: ps }; };
+const geomDe = (f) => { const ps = groupPolygons(f); const pr = f.props?.m ? { properties: { m: f.props.m } } : {}; return ps.length === 1 ? { type: 'Polygon', id: f.id, arcs: ps[0], ...pr } : { type: 'MultiPolygon', id: f.id, arcs: ps, ...pr }; };
 const usadosDe = (gs) => [...new Set(gs.flatMap((g) => (g.type === 'Polygon' ? [g.arcs] : g.arcs).flat(2).map((x) => (x < 0 ? ~x : x))))].sort((x, y) => x - y);
 const agrupar = (gs, chave) => { const m = new Map(); for (const g of gs) { const k = chave(g); (m.get(k) ?? m.set(k, []).get(k)).push(g); } return m; };
 
@@ -58,7 +58,7 @@ for (let e = 1; e <= 32 && opcao !== '--so-pais'; e++) {
     (porId.get(s) ?? porId.set(s, []).get(s)).push(...rings);
     munDe.set(s, `${EE}${String(Number(r.MUNICIPIO)).padStart(3, '0')}`);
   });
-  const feats = [...porId].map(([id, rings]) => ({ id, props: {}, rings }));
+  const feats = [...porId].map(([id, rings]) => ({ id, props: { m: munDe.get(id) }, rings }));
   const { arcs } = buildTopology(feats, null);
   const geoms = feats.map(geomDe);
   let txt, tol;

@@ -6,9 +6,10 @@
  */
 import Link from 'next/link';
 import { usePathname, useRouter, useSearchParams } from 'next/navigation';
-import { useCallback, useEffect, useId, useMemo, useRef, useState } from 'react';
+import { useCallback, useId, useMemo, useRef, useState } from 'react';
 import Mapa from './Mapa';
 import SeletorPais from './SeletorPais';
+import { AcoesSelecao, FerramentasFiltro, filtrarMalha, itensBusca, resumoSoma, useModoSoma, usePreferencias, useSo, type AcaoSelecao } from './Consulta';
 import Carregando from './Carregando';
 import { Alcas, useLarguras } from './Colunas';
 import { NEUTRO, textoSobre, type Faixas } from '@/lib/cores';
@@ -53,8 +54,11 @@ export default function ExploradorEUA({ ano }: { ano: number }) {
     return `/eua/${a}${s ? `?${s}` : ''}`;
   }, [uf, nivel, foco]);
 
-  const [daltonico, setDaltonico] = useState(false);
-  useEffect(() => { setDaltonico(document.documentElement.dataset.daltonico === '1'); }, []);
+  const pref = usePreferencias();
+  const daltonico = pref.daltonico;
+  const [modoSoma, alternarSoma] = useModoSoma();
+  // ?so=ids: só as áreas de dentro das escolhidas, num nível mais fino
+  const so = useSo(params);
   const cores = useMemo(() => coresUS(daltonico), [daltonico]);
 
   const arq = useArquivo(() => buscarArquivoUS(ano), `us:${ano}`);
@@ -71,7 +75,7 @@ export default function ExploradorEUA({ ano }: { ano: number }) {
     return new Map(d.ids.map((id, i) => [id, [lista[i], d.nomes[i]] as [VotosUS, string]]));
   }, [distritos.dados, ano]);
 
-  const malha = useMemo(() => {
+  const malhaBase = useMemo(() => {
     if (!uf) {
       const m = pais.dados;
       if (!m) return null;
@@ -84,6 +88,7 @@ export default function ExploradorEUA({ ano }: { ano: number }) {
     if (nivel === 'distritos') return { municipios: { ...m.vtds, features: m.vtds.features.filter((f) => !/(Z{6}|9{6})$/.test(String(f.id))) }, linhas: m.condados, bbox: caixaGeo(m.condados) };
     return { municipios: m.condados, linhas: { type: 'FeatureCollection' as const, features: [] }, bbox: caixaGeo(m.condados) };
   }, [uf, nivel, pais.dados, estado.dados]);
+  const malha = useMemo(() => (so ? filtrarMalha(malhaBase, so, (f: GeoJSON.Feature) => { const id = String(f.id); return [...so!].some((s) => (/^[A-Z]{2}$/.test(s) ? ufDoFips(id) === s : id.startsWith(s))); }, (f: GeoJSON.Feature) => { const id = String(f.id); return so!.has(id); }) : malhaBase), [malhaBase, so]);
 
   const a = arq.dados;
   const totalDe = useCallback((id: string): VotosUS | null => {
@@ -120,12 +125,13 @@ export default function ExploradorEUA({ ano }: { ano: number }) {
   const total = useMemo<VotosUS | null>(() => {
     if (!a) return null;
     if (selecao.length) return somarUS(selecao.map(totalDe).filter((t): t is VotosUS => !!t));
+    if (so && malha) return somarUS(malha.municipios.features.map((f) => totalDe(String(f.id))).filter((t): t is VotosUS => !!t));
     if (!uf) return a.nac;
     const e = a.estados[uf];
     return e ? [e[0], e[1], e[2]] : null;
-  }, [a, selecao, totalDe, uf]);
+  }, [a, selecao, totalDe, uf, so, malha]);
 
-  const titulo = selecao.length === 1 ? nomeArea(selecao[0])
+  const titulo0 = selecao.length === 1 ? nomeArea(selecao[0])
     : selecao.length > 1 ? `${selecao.length} ${nivel === 'estados' ? 'estados' : nivel === 'condados' ? 'condados' : 'distritos'} somados`
       : uf ? ESTADOS_US[uf] : 'Estados Unidos';
   const contexto = selecao.length === 1 && nivel !== 'estados' ? `${a?.nomes[selecao[0].slice(0, 5)] && nivel === 'distritos' ? `${a.nomes[selecao[0].slice(0, 5)]} · ` : ''}${ESTADOS_US[ufDoFips(selecao[0])] ?? ''}` : null;
@@ -136,13 +142,13 @@ export default function ExploradorEUA({ ano }: { ano: number }) {
   const ufDe = useCallback((id: string) => (nivel === 'estados' ? id : ufDoFips(id)), [nivel]);
   const aoSelecionar = useCallback((id: string | null, somar?: boolean) => {
     if (!id) return atualizar({ sel: null });
-    if (somar) {
+    if (somar || modoSoma) {
       const s = new Set(selecao);
       if (s.has(id)) s.delete(id); else s.add(id);
       return atualizar({ sel: [...s].join(',') || null });
     }
     atualizar({ sel: selecao.length === 1 && selecao[0] === id ? null : id });
-  }, [selecao, atualizar]);
+  }, [selecao, atualizar, modoSoma]);
   const aoAbrir = useCallback((id: string) => {
     const u = ufDe(id);
     if (!u || u === uf) {
@@ -170,6 +176,30 @@ export default function ExploradorEUA({ ano }: { ano: number }) {
   const semDistritos = nivel === 'distritos' && distritos.dados && !distritos.dados.v[String(ano)];
   const fonteUF = uf && a ? a.fontes[uf] : null;
   const deleg = a ? (uf ? (a.estados[uf] ? { D: a.estados[uf][3], R: a.estados[uf][4] } : null) : a.deleg) : null;
+
+  // consulta (como no Brasil): soma, áreas escolhidas vistas num nível mais fino, busca
+  const ordemNiveis = uf ? ['condados', 'distritos'] : ['estados', 'condados'];
+  const ROT: Record<string, [string, string, string, boolean]> = { estados: ['Estados', 'estado', 'estados', false], condados: ['Condados', 'condado', 'condados', false], distritos: ['Distritos de votação', 'distrito', 'distritos', false] };
+  const nomeDeSo = (id: string) => (/^[A-Z]{2}$/.test(id) ? ESTADOS_US[id] ?? id : a?.nomes[id] ?? id);
+  const titulo = !selecao.length && so ? (so.size === 1 ? nomeDeSo([...so][0]) : `${so.size} áreas escolhidas`) : titulo0;
+  const resumo = selecao.length > 1 ? resumoSoma(selecao.map(nomeArea), modoSoma) : !selecao.length && so && so.size > 1 ? [...so].map(nomeDeSo).join(' + ') : null;
+  const acoes: AcaoSelecao[] = [];
+  if (selecao.length) {
+    for (const f of ordemNiveis.slice(ordemNiveis.indexOf(nivel) + 1)) {
+      const [rot, , , fem] = ROT[f];
+      const [, u1, uN, femA] = ROT[nivel];
+      acoes.push({
+        rotulo: selecao.length === 1 ? `Ver ${femA ? 'esta' : 'este'} ${u1} por ${rot.toLowerCase()}` : `Ver ${femA ? 'estas' : 'estes'} ${selecao.length} ${uN} por ${rot.toLowerCase()}`,
+        detalhe: `só ${fem ? 'as' : 'os'} de dentro no mapa, somados no painel`,
+        acao: () => atualizar({ so: selecao.join(','), sel: null, nivel: f }),
+      });
+    }
+  }
+  if (so) acoes.push({ rotulo: `Mostrar ${ROT[nivel][3] ? 'todas as' : 'todos os'} ${ROT[nivel][2]}`, detalhe: `agora: só dentro de ${so.size === 1 ? nomeDeSo([...so][0]) : `${so.size} áreas`}`, acao: () => atualizar({ so: null, sel: null }) });
+  const itens = useMemo(() => (malha ? itensBusca(malha.municipios.features.map((f) => {
+    const id = String(f.id);
+    return [id, nomeArea(id), nivel === 'estados' ? 'Estados Unidos' : ESTADOS_US[uf ?? ufDoFips(id)] ?? ''] as [string, string, string];
+  })) : null), [malha, nomeArea, nivel, uf]);
 
   return (
     <div className="app" style={{ '--col-esq': `${larguras.esq}px`, '--col-dir': `${larguras.dir}px` } as React.CSSProperties}>
@@ -229,12 +259,16 @@ export default function ExploradorEUA({ ano }: { ano: number }) {
             <p className="marca-sub" style={{ marginTop: 8 }}>Tom mais escuro: vitória com mais votos (de 10% em 10%).</p>
           </div>
         ) : null}
+        <FerramentasFiltro
+          modoSoma={modoSoma} aoAlternarSoma={alternarSoma} unidades={ROT[nivel][2]} preferencias={pref}
+          busca={{ rotulo: `Buscar ${ROT[nivel][1]}`, placeholder: `Nome ${ROT[nivel][3] ? 'da' : 'do'} ${ROT[nivel][1]}`, itens, vazio: `Nenhum resultado com esse nome`, aoEscolher: (id) => aoSelecionar(id) }}
+        />
       </aside>
 
       <main className="mapa" aria-label={`Mapa da eleição presidencial de ${ano} — ${titulo}`}>
         {malha ? (
           <Mapa
-            chave={`us:${uf ?? 'us'}:${nivel}`}
+            chave={`us:${uf ?? 'us'}:${nivel}:${so ? [...so].join(',') : ''}`}
             malha={malha}
             cores={coresMapa}
             selecionado={selecao.length === 1 ? selecao[0] : null}
@@ -261,6 +295,7 @@ export default function ExploradorEUA({ ano }: { ano: number }) {
         deleg={selecao.length ? null : deleg} nacional={!uf && !selecao.length}
         fonteUF={fonteUF} erro={!!erro}
         aoAbrirEstado={selecao.length === 1 && nivel === 'estados' ? () => aoAbrir(selecao[0]) : undefined}
+        acoes={acoes} resumo={resumo}
       />
     </div>
   );
@@ -271,7 +306,7 @@ function PainelUS(p: {
   total: VotosUS | null; cands: { k: string; n: string; s: string }[]; cores: Faixas[];
   vitorias: number[] | null; unidade: [string, string]; foco: number | null; focoSoVitorias: boolean;
   aoFocar: (i: number | null) => void; aoMudarFocoSoVitorias: (v: boolean) => void;
-  deleg: { D: number; R: number } | null; nacional: boolean; fonteUF: string | null; erro: boolean; aoAbrirEstado?: () => void;
+  deleg: { D: number; R: number } | null; nacional: boolean; fonteUF: string | null; erro: boolean; aoAbrirEstado?: () => void; acoes: AcaoSelecao[]; resumo: string | null;
 }) {
   const [aberta, setAberta] = useState(false);
   const [arrastando, setArrastando] = useState(false);
@@ -314,6 +349,8 @@ function PainelUS(p: {
         ) : null}
         <h1 className="titulo">{p.titulo}</h1>
         {p.contexto ? <p className="contexto">{p.contexto}</p> : null}
+        {p.resumo ? <p className="contexto">{p.resumo}</p> : null}
+        <AcoesSelecao acoes={p.acoes} />
         {p.aoAbrirEstado ? (
           <button type="button" className="abrir-cidade" onClick={p.aoAbrirEstado}>Abrir o estado<span>condados e distritos de votação</span></button>
         ) : null}

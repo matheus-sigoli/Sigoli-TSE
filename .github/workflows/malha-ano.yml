@@ -6,6 +6,7 @@ on:
     paths:
       - .github/workflows/malha-ano.yml
       - .github/ano-malha
+      - scripts/lib/fusoes.mjs
 permissions:
   contents: write
 concurrency:
