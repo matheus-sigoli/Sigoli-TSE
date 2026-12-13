@@ -1239,7 +1239,9 @@
     "fixos": [
       "PL",
       "PT",
-      "MISSÃO"
+      "MISSÃO",
+      "PT-CH",
+      "PTPR-André Ventura"
     ]
   },
   "nota_reservas": "reservas: cores-base (hex, 50%) de reserva do partido, em ordem; as 10 faixas são geradas a partir delas. Ordem de troca: principal → extra → reservas → paleta neutra.",
