@@ -1,3 +1,5 @@
 # destino URL
-gb/PER-ADM3-hum.zip https://github.com/wmgeolab/geoBoundaries/raw/main/releaseData/gbHumanitarian/PER/ADM3/geoBoundaries-PER-ADM3-all.zip
-gb/PER-ADM3-auth.zip https://github.com/wmgeolab/geoBoundaries/raw/main/releaseData/gbAuthoritative/PER/ADM3/geoBoundaries-PER-ADM3-all.zip
+# distritos do INEI (2025), publicados pelo PNUD num ArcGIS FeatureServer (ubigeo); em páginas de 1000
+inei/distritos-0.geojson https://geosmarthosting.undp.org/arcgis/rest/services/Hosted/Distritos_INEI_2025_IDE_2024/FeatureServer/0/query?where=1%3D1&outFields=*&outSR=4326&geometryPrecision=5&f=geojson&resultOffset=0&resultRecordCount=1000
+inei/distritos-1.geojson https://geosmarthosting.undp.org/arcgis/rest/services/Hosted/Distritos_INEI_2025_IDE_2024/FeatureServer/0/query?where=1%3D1&outFields=*&outSR=4326&geometryPrecision=5&f=geojson&resultOffset=1000&resultRecordCount=1000
+inei/camada.json https://geosmarthosting.undp.org/arcgis/rest/services/Hosted/Distritos_INEI_2025_IDE_2024/FeatureServer/0?f=json
