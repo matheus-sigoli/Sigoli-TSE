@@ -31,9 +31,14 @@ export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pai
   const pathname = usePathname();
   const params = useSearchParams();
   const ondeSlug = params.get('onde') ?? '';
-  const onde = Object.entries(pais.n1).find(([, x]) => x[1] === ondeSlug)?.[0] ?? null;
-  // no recorte não há o nível 1 (a própria região); no país, o último nível fica de fora se for fino demais? não: todos
-  const niveisAqui = onde ? pais.niveis.filter((n) => n.obj !== 'n1') : pais.niveis;
+  const ondeUrl = Object.entries(pais.n1).find(([, x]) => x[1] === ondeSlug)?.[0] ?? null;
+  const arq = useArquivo(() => buscarArquivoSimples(pais, eleicao.slug), `${pais.id}:${eleicao.slug}`);
+  const a = arq.dados;
+  // níveis que esta eleição tem (no Peru, até 2016 só há departamentos); no recorte não há o nível 1
+  const temNivel = (n: NivelSimples) => n.obj === 'n1' || !a || Object.keys(a[n.obj] ?? {}).length > 0;
+  const soN1 = !!a && !pais.niveis.slice(1).some(temNivel);
+  const onde = soN1 ? null : ondeUrl;
+  const niveisAqui = (onde ? pais.niveis.filter((n) => n.obj !== 'n1') : pais.niveis).filter(temNivel);
   const nivel: NivelSimples = niveisAqui.find((n) => n.id === params.get('nivel')) ?? niveisAqui[0];
   const selecao = useMemo(() => (params.get('sel') ?? '').split(',').filter(Boolean), [params]);
   const focoParam = params.get('foco');
@@ -59,10 +64,8 @@ export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pai
   const [daltonico, setDaltonico] = useState(false);
   useEffect(() => { setDaltonico(document.documentElement.dataset.daltonico === '1'); }, []);
 
-  const arq = useArquivo(() => buscarArquivoSimples(pais, eleicao.slug), `${pais.id}:${eleicao.slug}`);
   const malhaArq = useArquivo(() => buscarMalhaSimples(pais, onde), `${pais.id}-malha:${onde ?? 'pais'}`);
   const { larguras, mudar: mudarLargura } = useLarguras();
-  const a = arq.dados;
   const n = a?.cands.length ?? 0;
   const cores = useMemo(() => (a ? coresSimples(pais, a, daltonico) : []), [a, daltonico, pais]);
 
@@ -78,7 +81,7 @@ export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pai
   const totalDe = useCallback((id: string): LinhaSimples | null => {
     if (!a) return null;
     const t = a[nivel.obj];
-    return t?.[id] ?? null;
+    return t?.[id] ?? (nivel.obj === 'n1' && a.alias?.[id] ? t?.[a.alias[id]] ?? null : null);
   }, [a, nivel.obj]);
   const nomeArea = useCallback((id: string) => (nivel.obj === 'n1' ? pais.n1[id]?.[0] ?? id : a?.nomes[id] ?? id), [nivel.obj, pais, a]);
 
@@ -129,13 +132,14 @@ export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pai
     atualizar({ sel: selecao.length === 1 && selecao[0] === id ? null : id });
   }, [selecao, atualizar]);
   const aoAbrir = useCallback((id: string) => {
+    if (soN1) return;
     const r = id.slice(0, 2);
     if (r === onde || !pais.n1[r]) return;
     const q = new URLSearchParams({ onde: pais.n1[r][1] });
     if (nivel.obj !== 'n1') { q.set('sel', id); if (nivel.id !== pais.niveis[1].id) q.set('nivel', nivel.id); }
     if (foco !== null) q.set('foco', String(foco));
     router.push(`/${pais.id}/${eleicao.slug}?${q.toString()}`, { scroll: false });
-  }, [onde, pais, nivel, foco, router, eleicao.slug]);
+  }, [onde, pais, nivel, foco, router, eleicao.slug, soN1]);
   const descrever = useCallback((id: string) => {
     const t = totalDe(id);
     const nome = nomeArea(id);
@@ -181,7 +185,7 @@ export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pai
         </div>
         <div className="campo campo-onde">
           <label htmlFor={idOnde}>Onde</label>
-          <select id={idOnde} className="select" value={onde ?? 'pais'}
+          <select id={idOnde} className="select" value={onde ?? 'pais'} disabled={soN1}
             onChange={(e) => router.push(hrefDe(eleicao, e.target.value === 'pais' ? null : e.target.value, e.target.value === 'pais' ? pais.niveis[0].id : pais.niveis[1].id), { scroll: false })}>
             <option value="pais">{pais.nome}</option>
             {Object.entries(pais.n1).sort((x, y) => x[1][0].localeCompare(y[1][0], 'es')).map(([k, x]) => <option key={k} value={k}>{x[0]}</option>)}
@@ -195,7 +199,8 @@ export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pai
             ))}
           </div>
           <p className="marca-sub dica-nivel" style={{ marginTop: 6 }}>
-            Clique numa área para ver o resultado; shift + clique soma várias.{onde ? '' : ` Dois cliques abrem ${pais.niveis[0].fem ? 'a' : 'o'} ${pais.niveis[0].un[0]}.`}
+            Clique numa área para ver o resultado; shift + clique soma várias.{onde || soN1 ? '' : ` Dois cliques abrem ${pais.niveis[0].fem ? 'a' : 'o'} ${pais.niveis[0].un[0]}.`}
+            {soN1 ? ` Nesta eleição a fonte só traz o resultado por ${pais.niveis[0].un[0]}.` : ''}
           </p>
         </div>
         {a && foco === null ? (
@@ -236,7 +241,7 @@ export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pai
         aoFocar={(i) => atualizar({ foco: i === null || i === foco ? null : String(i) })}
         aoMudarFocoSoVitorias={(v) => atualizar({ fv: v ? '1' : null })}
         ext={!onde && !selecao.length ? a?.ext ?? null : null} erro={!!erro}
-        aoAbrirN1={selecao.length === 1 && nivel.obj === 'n1' ? () => aoAbrir(selecao[0]) : undefined}
+        aoAbrirN1={selecao.length === 1 && nivel.obj === 'n1' && !soN1 ? () => aoAbrir(selecao[0]) : undefined}
       />
     </div>
   );

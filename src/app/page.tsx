@@ -509,7 +509,7 @@ export default function Inicio() {
               </>
             ) },
             abaSimples(PAIS_CHILE, 'Eleições presidenciais de 1989 a 2025, 1º e 2º turnos, por região e comuna. Dados da SERVEL (sitio histórico e resultados por mesa).'),
-            ...(PAIS_PERU.eleicoes.length ? [abaSimples(PAIS_PERU, 'Eleições presidenciais por departamento, província e distrito. Dados do Infogob (JNE) e da ONPE.')] : []),
+            ...(PAIS_PERU.eleicoes.length ? [abaSimples(PAIS_PERU, 'Eleições presidenciais de 1931 a 2026 por departamento e, em 2021 e 2026, por província e distrito. Dados da Base de Datos do Infogob (JNE).')] : []),
           ]} />
         </section>
 

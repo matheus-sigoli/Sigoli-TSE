@@ -51,6 +51,8 @@ export interface ArquivoSimples {
   n2?: Record<string, LinhaSimples>;
   n3: Record<string, LinhaSimples>;
   nomes: Record<string, string>;
+  /** unidade do nível 1 que ainda não existia, pintada com a de origem (Peru: Pasco em Junín, Ucayali em Loreto) */
+  alias?: Record<string, string>;
   /** votos no exterior (somados ao total do país, sem lugar no mapa) */
   ext?: LinhaSimples;
 }

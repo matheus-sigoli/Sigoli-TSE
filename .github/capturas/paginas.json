@@ -1,9 +1,9 @@
 {
-  "cl-2025-2v": "/chile/2025-2v",
-  "cl-2021-comunas": "/chile/2021?nivel=comunas",
-  "cl-1989-rm": "/chile/1989?onde=metropolitana",
-  "cl-2017-cel@cel": "/chile/2017?nivel=comunas",
-  "seletor@tab": "/portugal/legislativas-2025",
-  "seletor-desk": "/mexico/2024",
-  "inicio-cl@cel": { "url": "/", "cliques": ["#aba-chile", "#aba-chile"] }
+  "pe-2026-2v": "/peru/2026-2v?nivel=distritos",
+  "pe-2021-lima": "/peru/2021?onde=lima&nivel=distritos",
+  "pe-1985": "/peru/1985",
+  "pe-1931@cel": "/peru/1931",
+  "pe-2026-prov@cel": "/peru/2026?nivel=provincias",
+  "cl-2025@cel": "/chile/2025?nivel=comunas",
+  "inicio-pe@cel": { "url": "/", "cliques": ["#aba-peru", "#aba-peru"] }
 }
