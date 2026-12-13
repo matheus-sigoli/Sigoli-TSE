@@ -51,7 +51,7 @@ for r in range(1, 16):
     st, _ = baixar(f'{H}/g-region{r}.htm', d)
     if st != 200: continue
     txt = open(d, encoding='latin-1').read()
-    for cod, nome in re.findall(r"Consulta\(\"\+'(\d{4})'\+\"\)' >([^<]+)<", txt):
+    for cod, nome in re.findall(r"Consulta\([\"'+]*(\d{4})[\"'+]*\)[^>]*>([^<]+)<", txt):
         codigos[cod] = nome.replace('&nbsp;', ' ').strip()
 json.dump(codigos, open(os.path.join(SAIDA, 'historico', 'comunas.json'), 'w'), ensure_ascii=False, indent=0)
 print(len(codigos), 'comunas')
@@ -68,6 +68,11 @@ for e in HIST:
 with cf.ThreadPoolExecutor(12) as ex:
     for (u, d), (st, n) in zip(tarefas, ex.map(lambda t: baixar(*t), tarefas)):
         rel.append(f'{st} {d[len(SAIDA) + 1:]} {n}')
+# malhas: geoBoundaries (comunas do Chile e distritos do Peru)
+for pais in ('CHL', 'PER'):
+    u = f'https://github.com/wmgeolab/geoBoundaries/raw/main/releaseData/gbOpen/{pais}/ADM3/geoBoundaries-{pais}-ADM3-all.zip'
+    st, n = baixar(u, os.path.join(SAIDA, 'malha', f'{pais}-ADM3.zip'))
+    rel.append(f'{st} malha/{pais}-ADM3.zip {n}')
 for m in MESA:
     st, n = baixar(f'{S3}/{m}', os.path.join(SAIDA, 'mesa', os.path.basename(m)))
     rel.append(f'{st} mesa/{os.path.basename(m)} {n}')
