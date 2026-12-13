@@ -9,6 +9,7 @@ import { usePathname, useRouter, useSearchParams } from 'next/navigation';
 import { useCallback, useEffect, useId, useMemo, useRef, useState } from 'react';
 import Mapa from './Mapa';
 import SeletorPais from './SeletorPais';
+import { AcoesSelecao, FerramentasFiltro, filtrarMalha, itensBusca, resumoSoma, useModoSoma, usePreferencias, useSo, type AcaoSelecao } from './Consulta';
 import Carregando from './Carregando';
 import { Alcas, useLarguras } from './Colunas';
 import { textoSobre } from '@/lib/cores';
@@ -57,8 +58,11 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
     return `/argentina/${slug}${s ? `?${s}` : ''}`;
   }, [onde, nivel]);
 
-  const [daltonico, setDaltonico] = useState(false);
-  useEffect(() => { setDaltonico(document.documentElement.dataset.daltonico === '1'); }, []);
+  const pref = usePreferencias();
+  const daltonico = pref.daltonico;
+  const [modoSoma, alternarSoma] = useModoSoma();
+  // ?so=ids: só os municípios/departamentos das províncias escolhidas
+  const so = useSo(params);
 
   const bruto = useArquivo(() => buscarArquivoAR(eleicao), `ar:${eleicao}`);
   const arq = useMemo(() => (bruto.dados ? (agrupar ? porAgrupacao(bruto.dados) : bruto.dados) : null), [bruto.dados, agrupar]);
@@ -70,7 +74,7 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
   const cores = useMemo(() => (arq ? coresAR(arq, daltonico) : []), [arq, daltonico]);
   const foco = focoParam !== null && Number(focoParam) < n ? Number(focoParam) : null;
 
-  const malha = useMemo(() => {
+  const malhaBase = useMemo(() => {
     const m = malhaAR.dados;
     if (!m || !arq) return null;
     const naProv = (p: unknown) => onde.tipo === 'ar' || p === onde.cod;
@@ -85,6 +89,7 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
       bbox: onde.tipo === 'ar' ? m.bbox : caixaGeo(fc),
     };
   }, [malhaAR.dados, arq, nivel, onde]);
+  const malha = useMemo(() => (so ? filtrarMalha(malhaBase, so, (f) => so.has(String(f.id).slice(0, 2)), (f) => so.has(String(f.id))) : malhaBase), [malhaBase, so]);
 
   const totalDe = useCallback((id: string): TotalAR | null => {
     if (!arq) return null;
@@ -119,14 +124,15 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
   const total = useMemo<TotalAR | null>(() => {
     if (!arq) return null;
     if (selecao.length) return somarAR(selecao.map(totalDe).filter((t): t is TotalAR => !!t), n);
+    if (so && malha) return somarAR(malha.municipios.features.map((f) => totalDe(String(f.id))).filter((t): t is TotalAR => !!t), n);
     if (onde.tipo === 'ar') return arq.nac;
     return arq.prov[onde.cod] ?? null;
-  }, [arq, selecao, totalDe, onde, n]);
+  }, [arq, selecao, totalDe, onde, n, so, malha]);
   const linhas = useMemo(() => (arq && total ? linhasAR(arq, cores, total) : []), [arq, cores, total]);
 
   const nomeArea = useCallback((id: string) => (nivel === 'provincias' ? nomeProvinciaAR(id) : arq?.nomes[id] ?? id), [nivel, arq]);
   const provDe = useCallback((id: string) => (nivel === 'provincias' ? id : id.slice(0, 2)), [nivel]);
-  const titulo = selecao.length === 1 ? nomeArea(selecao[0])
+  const titulo0 = selecao.length === 1 ? nomeArea(selecao[0])
     : selecao.length > 1 ? `${selecao.length} ${nivel === 'provincias' ? 'províncias' : 'departamentos'} somados`
       : onde.tipo === 'ar' ? 'Argentina' : nomeProvinciaAR(onde.cod);
   const trilha: { rotulo: string; href?: string; acao?: () => void }[] = [];
@@ -137,13 +143,13 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
 
   const aoSelecionar = useCallback((id: string | null, somarSel?: boolean) => {
     if (!id) return atualizar({ dep: null });
-    if (somarSel) {
+    if (somarSel || modoSoma) {
       const s = new Set(selecao);
       if (s.has(id)) s.delete(id); else s.add(id);
       return atualizar({ dep: [...s].join(',') || null });
     }
     atualizar({ dep: selecao.length === 1 && selecao[0] === id ? null : id });
-  }, [selecao, atualizar]);
+  }, [selecao, atualizar, modoSoma]);
   const extraQ = `${agrupar ? '&ag=1' : ''}${foco !== null ? `&foco=${foco}` : ''}`;
   const aoAbrir = useCallback((id: string) => {
     const prov = provDe(id);
@@ -166,6 +172,21 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
   const erro = bruto.erro || malhaAR.erro;
   const idOnde = useId();
   const irmas = irmasAR(eleicao);
+
+  // consulta (como no Brasil): soma, províncias escolhidas vistas por departamentos, busca
+  const titulo = !selecao.length && so ? (so.size === 1 ? nomeProvinciaAR([...so][0]) : `${so.size} províncias escolhidas`) : titulo0;
+  const resumo = selecao.length > 1 ? resumoSoma(selecao.map(nomeArea), modoSoma) : !selecao.length && so && so.size > 1 ? [...so].map(nomeProvinciaAR).join(' + ') : null;
+  const acoes: AcaoSelecao[] = [];
+  if (selecao.length && nivel === 'provincias') acoes.push({
+    rotulo: selecao.length === 1 ? 'Ver esta província por departamentos' : `Ver estas ${selecao.length} províncias por departamentos`,
+    detalhe: 'só os de dentro no mapa, somados no painel',
+    acao: () => atualizar({ so: selecao.join(','), dep: null, nivel: null }),
+  });
+  if (so) acoes.push({ rotulo: 'Mostrar todos os departamentos', detalhe: `agora: só dentro de ${so.size === 1 ? nomeProvinciaAR([...so][0]) : `${so.size} províncias`}`, acao: () => atualizar({ so: null, dep: null }) });
+  const itens = useMemo(() => (malha ? itensBusca(malha.municipios.features.map((f) => {
+    const id = String(f.id);
+    return [id, nomeArea(id), nivel === 'provincias' ? 'Argentina' : nomeProvinciaAR(id.slice(0, 2))] as [string, string, string];
+  })) : null), [malha, nomeArea, nivel]);
 
   return (
     <div className="app" style={{ '--col-esq': `${larguras.esq}px`, '--col-dir': `${larguras.dir}px` } as React.CSSProperties}>
@@ -224,12 +245,16 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
             <p className="marca-sub" style={{ marginTop: 8 }}>Tom mais escuro: vitória com mais votos (de 10% em 10%).</p>
           </div>
         ) : null}
+        <FerramentasFiltro
+          modoSoma={modoSoma} aoAlternarSoma={alternarSoma} unidades={nivel === 'provincias' ? 'províncias' : 'departamentos'} preferencias={pref}
+          busca={{ rotulo: nivel === 'provincias' ? 'Buscar província' : 'Buscar departamento', placeholder: 'Nome', itens, vazio: 'Nenhum resultado com esse nome', aoEscolher: (id) => aoSelecionar(id) }}
+        />
       </aside>
 
       <main className="mapa" aria-label={`Mapa da eleição presidencial — ${titulo}`}>
         {malha ? (
           <Mapa
-            chave={`ar:${nomeMalha}:${nivel}:${onde.tipo === 'ar' ? 'ar' : onde.cod}`}
+            chave={`ar:${nomeMalha}:${nivel}:${onde.tipo === 'ar' ? 'ar' : onde.cod}:${so ? [...so].join(',') : ''}`}
             malha={malha}
             cores={coresMapa}
             selecionado={selecao.length === 1 ? selecao[0] : null}
@@ -269,6 +294,7 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
         fonte={arq?.fonte ?? ''}
         nacional={onde.tipo === 'ar' && !selecao.length}
         aoAbrirProvincia={selecao.length === 1 && nivel === 'provincias' && onde.tipo !== 'prov' ? () => aoAbrir(selecao[0]) : undefined}
+        acoes={acoes} resumo={resumo}
       />
     </div>
   );
@@ -338,6 +364,8 @@ function PainelAR(p: {
   fonte: string;
   nacional: boolean;
   aoAbrirProvincia?: () => void;
+  acoes: AcaoSelecao[];
+  resumo: string | null;
 }) {
   const [aberta, setAberta] = useState(false);
   const [arrastando, setArrastando] = useState(false);
@@ -386,6 +414,8 @@ function PainelAR(p: {
         ) : null}
         <h1 className="titulo">{p.titulo}</h1>
         {p.contexto ? <p className="contexto">{p.contexto}</p> : null}
+        {p.resumo ? <p className="contexto">{p.resumo}</p> : null}
+        <AcoesSelecao acoes={p.acoes} />
         {p.aoAbrirProvincia ? (
           <button type="button" className="abrir-cidade" onClick={p.aoAbrirProvincia}>
             Abrir os departamentos da província<span>mapa por departamento</span>

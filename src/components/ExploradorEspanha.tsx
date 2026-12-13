@@ -9,6 +9,7 @@ import { usePathname, useRouter, useSearchParams } from 'next/navigation';
 import { useCallback, useEffect, useId, useMemo, useRef, useState } from 'react';
 import Mapa from './Mapa';
 import SeletorPais from './SeletorPais';
+import { AcoesSelecao, FerramentasFiltro, filtrarMalha, itensBusca, resumoSoma, useModoSoma, usePreferencias, useSo, type AcaoSelecao } from './Consulta';
 import Carregando from './Carregando';
 import { Alcas, useLarguras } from './Colunas';
 import { textoSobre } from '@/lib/cores';
@@ -56,8 +57,11 @@ export default function ExploradorEspanha({ eleicao }: { eleicao: string }) {
   }, [eleicao, nivel]);
 
   // tema e daltônico (como no Brasil: escolhidos na página do Brasil e guardados no navegador)
-  const [daltonico, setDaltonico] = useState(false);
-  useEffect(() => { setDaltonico(document.documentElement.dataset.daltonico === '1'); }, []);
+  const pref = usePreferencias();
+  const daltonico = pref.daltonico;
+  const [modoSoma, alternarSoma] = useModoSoma();
+  // ?so=ids: só os municípios/departamentos das províncias escolhidas
+  const so = useSo(params);
 
   const arq = useArquivo(() => buscarArquivoES(eleicao), `es:${eleicao}`);
   const nomes = useArquivo(() => buscarNomesES(eleicao), `es-nomes:${eleicao}`);
@@ -76,7 +80,7 @@ export default function ExploradorEspanha({ eleicao }: { eleicao: string }) {
   const foco = focoParam !== null && Number(focoParam) < n ? Number(focoParam) : null;
 
   // malha da tela
-  const malha = useMemo(() => {
+  const malhaBase = useMemo(() => {
     const m = malhaES.dados;
     if (!m) return null;
     if (nivel === 'provincias') {
@@ -93,6 +97,7 @@ export default function ExploradorEspanha({ eleicao }: { eleicao: string }) {
       bbox: onde.tipo === 'es' ? m.bbox : caixaGeo(fc),
     };
   }, [malhaES.dados, nivel, naProv, onde, provsNoRecorte]);
+  const malha = useMemo(() => (so ? filtrarMalha(malhaBase, so, (f) => so.has(String(f.id).slice(0, 2)), (f) => so.has(String(f.id))) : malhaBase), [malhaBase, so]);
 
   // total de cada área da tela (município ou província)
   const totalDe = useCallback((id: string): TotalES | null => {
@@ -132,13 +137,14 @@ export default function ExploradorEspanha({ eleicao }: { eleicao: string }) {
     const a = arq.dados;
     if (!a) return null;
     if (selecao.length) return somar(selecao.map(totalDe).filter((t): t is TotalES => !!t), a.partidos.length, nivel === 'provincias');
+    if (so && malha) return somar(malha.municipios.features.map((f) => totalDe(String(f.id))).filter((t): t is TotalES => !!t), a.partidos.length, nivel === 'provincias');
     if (onde.tipo === 'es') return a.es;
     return somar(provsNoRecorte.map((p) => a.prov[p]).filter(Boolean), a.partidos.length, true);
-  }, [arq.dados, selecao, totalDe, onde, provsNoRecorte, nivel]);
+  }, [arq.dados, selecao, totalDe, onde, provsNoRecorte, nivel, so, malha]);
   const linhas = useMemo(() => (arq.dados && total ? linhasES(arq.dados, cores, total) : []), [arq.dados, cores, total]);
 
   const nomeArea = useCallback((id: string) => (nivel === 'provincias' ? nomeProvincia(id) : nomes.dados?.[id] ?? id), [nivel, nomes.dados]);
-  const titulo = selecao.length === 1 ? nomeArea(selecao[0])
+  const titulo0 = selecao.length === 1 ? nomeArea(selecao[0])
     : selecao.length > 1 ? `${selecao.length} ${nivel === 'provincias' ? 'províncias' : 'municípios'} somados`
       : onde.tipo === 'es' ? 'Espanha' : onde.tipo === 'cc' ? nomeComunidade(onde.cod) : nomeProvincia(onde.cod);
   const trilha: { rotulo: string; href?: string; acao?: () => void }[] = [];
@@ -152,13 +158,13 @@ export default function ExploradorEspanha({ eleicao }: { eleicao: string }) {
 
   const aoSelecionar = useCallback((id: string | null, somarSel?: boolean) => {
     if (!id) return atualizar({ mun: null });
-    if (somarSel) {
+    if (somarSel || modoSoma) {
       const s = new Set(selecao);
       if (s.has(id)) s.delete(id); else s.add(id);
       return atualizar({ mun: [...s].join(',') || null });
     }
     atualizar({ mun: selecao.length === 1 && selecao[0] === id ? null : id });
-  }, [selecao, atualizar]);
+  }, [selecao, atualizar, modoSoma]);
   const aoAbrir = useCallback((id: string) => {
     const prov = nivel === 'provincias' ? id : id.slice(0, 2);
     if (onde.tipo === 'prov' && onde.cod === prov) return;
@@ -179,6 +185,21 @@ export default function ExploradorEspanha({ eleicao }: { eleicao: string }) {
   const carregando = arq.carregando || malhaES.carregando || !malha;
   const erro = arq.erro || malhaES.erro;
   const idOnde = useId();
+
+  // consulta (como no Brasil): soma, províncias escolhidas vistas por municípios, busca
+  const titulo = !selecao.length && so ? (so.size === 1 ? nomeProvincia([...so][0]) : `${so.size} províncias escolhidas`) : titulo0;
+  const resumo = selecao.length > 1 ? resumoSoma(selecao.map(nomeArea), modoSoma) : !selecao.length && so && so.size > 1 ? [...so].map(nomeProvincia).join(' + ') : null;
+  const acoes: AcaoSelecao[] = [];
+  if (selecao.length && nivel === 'provincias') acoes.push({
+    rotulo: selecao.length === 1 ? 'Ver esta província por municípios' : `Ver estas ${selecao.length} províncias por municípios`,
+    detalhe: 'só os de dentro no mapa, somados no painel',
+    acao: () => atualizar({ so: selecao.join(','), mun: null, nivel: null }),
+  });
+  if (so) acoes.push({ rotulo: 'Mostrar todos os municípios', detalhe: `agora: só dentro de ${so.size === 1 ? nomeProvincia([...so][0]) : `${so.size} províncias`}`, acao: () => atualizar({ so: null, mun: null }) });
+  const itens = useMemo(() => (malha ? itensBusca(malha.municipios.features.map((f) => {
+    const id = String(f.id);
+    return [id, nomeArea(id), nivel === 'provincias' ? 'Espanha' : nomeProvincia(id.slice(0, 2))] as [string, string, string];
+  })) : null), [malha, nomeArea, nivel]);
 
   return (
     <div className="app" style={{ '--col-esq': `${larguras.esq}px`, '--col-dir': `${larguras.dir}px` } as React.CSSProperties}>
@@ -242,12 +263,16 @@ export default function ExploradorEspanha({ eleicao }: { eleicao: string }) {
             <p className="marca-sub" style={{ marginTop: 8 }}>Tom mais escuro: vitória com mais votos (de 10% em 10%).</p>
           </div>
         ) : null}
+        <FerramentasFiltro
+          modoSoma={modoSoma} aoAlternarSoma={alternarSoma} unidades={nivel === 'provincias' ? 'províncias' : 'municípios'} preferencias={pref}
+          busca={{ rotulo: nivel === 'provincias' ? 'Buscar província' : 'Buscar município', placeholder: 'Nome', itens, vazio: 'Nenhum resultado com esse nome', aoEscolher: (id) => aoSelecionar(id) }}
+        />
       </aside>
 
       <main className="mapa" aria-label={`Mapa do Congreso — ${titulo}`}>
         {malha ? (
           <Mapa
-            chave={`es:${nivel}:${onde.tipo === 'es' ? 'es' : onde.cod}`}
+            chave={`es:${nivel}:${onde.tipo === 'es' ? 'es' : onde.cod}:${so ? [...so].join(',') : ''}`}
             malha={malha}
             cores={coresMapa}
             selecionado={selecao.length === 1 ? selecao[0] : null}
@@ -278,7 +303,7 @@ export default function ExploradorEspanha({ eleicao }: { eleicao: string }) {
         linhas={linhas}
         temCadeiras={temCadeiras}
         cadeirasTotal={cadeirasTotal}
-        maioria={onde.tipo === 'es' && !selecao.length ? 176 : null}
+        maioria={onde.tipo === 'es' && !selecao.length && !so ? 176 : null}
         vitorias={selecao.length ? null : vitorias}
         unidade={nivel === 'provincias' ? ['província', 'províncias'] : ['município', 'municípios']}
         foco={foco}
@@ -286,8 +311,9 @@ export default function ExploradorEspanha({ eleicao }: { eleicao: string }) {
         aoFocar={(i) => atualizar({ foco: i === null || i === foco ? null : String(i) })}
         aoMudarFocoSoVitorias={(v) => atualizar({ fv: v ? '1' : null })}
         erro={!!erro}
-        mostrarInclui={onde.tipo === 'es' && !selecao.length}
+        mostrarInclui={onde.tipo === 'es' && !selecao.length && !so}
         aoAbrirProvincia={selecao.length === 1 && nivel === 'provincias' && onde.tipo !== 'prov' ? () => aoAbrir(selecao[0]) : undefined}
+        acoes={acoes} resumo={resumo}
       />
     </div>
   );
@@ -357,6 +383,8 @@ function PainelES(p: {
   /** "Inclui: PSC, PSdeG-PSOE…" só na Espanha inteira (num recorte, só uma delas concorre) */
   mostrarInclui: boolean;
   aoAbrirProvincia?: () => void;
+  acoes: AcaoSelecao[];
+  resumo: string | null;
 }) {
   // gaveta (celular), como no painel do Brasil
   const [aberta, setAberta] = useState(false);
@@ -404,6 +432,8 @@ function PainelES(p: {
         ) : null}
         <h1 className="titulo">{p.titulo}</h1>
         {p.contexto ? <p className="contexto">{p.contexto}</p> : null}
+        {p.resumo ? <p className="contexto">{p.resumo}</p> : null}
+        <AcoesSelecao acoes={p.acoes} />
         {p.aoAbrirProvincia ? (
           <button type="button" className="abrir-cidade" onClick={p.aoAbrirProvincia}>
             Abrir os municípios da província<span>mapa por município, com as cadeiras dela</span>

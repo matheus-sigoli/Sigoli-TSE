@@ -89,6 +89,12 @@ export const ELEICOES: Eleicao[] = [
     fonte: 'Geografia do Voto (IpeaData com correções), conferido com o TSE por UF',
   },
   {
+    ano: 1988, titulo: 'Eleição de 1988 no Tocantins', datas: '15 de novembro',
+    cargos: 'Governador do Tocantins (primeira eleição do estado, criado pela Constituição de 1988)', disponivel: true, rota: '/1988/to/governador',
+    semLocais: true, semZonas: true, soCargos: ['governador'],
+    fonte: 'Acervo Sigoli.TSE (votos válidos por município)',
+  },
+  {
     ano: 1986, titulo: 'Eleições 1986', datas: '15 de novembro',
     cargos: 'Governador (por enquanto BA, CE, ES, MA, MG, MS, MT, PB, PE, RJ, RS, SE e SP), Senador (CE, MS, PB, PE e RS) e Deputados (CE e RS)', disponivel: true, rota: '/1986/sp/governador', semLocais: true, semZonas: true, soCargos: ['governador', 'senador', 'deputado-federal', 'deputado-estadual'],
     fonte: 'Acervo Sigoli.TSE e TREs (por município)',

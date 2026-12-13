@@ -6,9 +6,10 @@
  */
 import Link from 'next/link';
 import { usePathname, useRouter, useSearchParams } from 'next/navigation';
-import { useCallback, useEffect, useId, useMemo, useRef, useState } from 'react';
+import { useCallback, useId, useMemo, useRef, useState } from 'react';
 import Mapa from './Mapa';
 import SeletorPais from './SeletorPais';
+import { AcoesSelecao, FerramentasFiltro, filtrarMalha, itensBusca, resumoSoma, useModoSoma, usePreferencias, useSo, type AcaoSelecao } from './Consulta';
 import Carregando from './Carregando';
 import { Alcas, useLarguras } from './Colunas';
 import { NEUTRO, textoSobre, type Faixas } from '@/lib/cores';
@@ -52,8 +53,11 @@ export default function ExploradorPortugal({ eleicao }: { eleicao: EleicaoPT }) 
     return `/portugal/${e.slug}${s ? `?${s}` : ''}`;
   }, [circ, nivel]);
 
-  const [daltonico, setDaltonico] = useState(false);
-  useEffect(() => { setDaltonico(document.documentElement.dataset.daltonico === '1'); }, []);
+  const pref = usePreferencias();
+  const daltonico = pref.daltonico;
+  const [modoSoma, alternarSoma] = useModoSoma();
+  // ?so=ids: só as áreas de dentro das escolhidas, num nível mais fino
+  const so = useSo(params);
 
   const arq = useArquivo(() => buscarArquivoPT(eleicao), `pt:${eleicao.slug}`);
   const pais = useArquivo(circ ? null : () => buscarMalhaPaisPT(eleicao.caop), `pt-malha:${eleicao.caop}`);
@@ -63,7 +67,7 @@ export default function ExploradorPortugal({ eleicao }: { eleicao: EleicaoPT }) 
   const n = a?.partidos.length ?? 0;
   const cores = useMemo(() => (a ? coresPT(a, daltonico) : []), [a, daltonico]);
 
-  const malha = useMemo(() => {
+  const malhaBase = useMemo(() => {
     if (!circ) {
       const m = pais.dados;
       if (!m) return null;
@@ -76,6 +80,7 @@ export default function ExploradorPortugal({ eleicao }: { eleicao: EleicaoPT }) 
     if (nivel === 'freguesias') return { municipios: m.freguesias, linhas: m.concelhos, bbox: m.bbox };
     return { municipios: m.concelhos, linhas: VAZIO, bbox: m.bbox };
   }, [circ, nivel, pais.dados, distrito.dados]);
+  const malha = useMemo(() => (so ? filtrarMalha(malhaBase, so, (f: GeoJSON.Feature) => { const id = String(f.id); return [...so!].some((s) => (s.length === 2 ? circuloDe(id) === s : id.startsWith(s))); }, (f: GeoJSON.Feature) => { const id = String(f.id); return [...so!].some((s) => (s.length === 2 ? (id.length === 2 ? id === s : circuloDe(id) === s) : id === s)); }) : malhaBase), [malhaBase, so]);
 
   const nomes = useMemo(() => {
     const r = new Map<string, string>();
@@ -118,12 +123,13 @@ export default function ExploradorPortugal({ eleicao }: { eleicao: EleicaoPT }) 
   const total = useMemo<TotalPT | null>(() => {
     if (!a) return null;
     if (selecao.length) return somarPT(selecao.map(totalDe).filter((t): t is TotalPT => !!t), n);
+    if (so && malha) return somarPT(malha.municipios.features.map((f) => totalDe(String(f.id))).filter((t): t is TotalPT => !!t), n);
     if (!circ) return a.nac;
     return a.circ[circ] ?? null;
-  }, [a, selecao, totalDe, circ, n]);
+  }, [a, selecao, totalDe, circ, n, so, malha]);
 
   const unidade: [string, string] = nivel === 'circulos' ? ['círculo', 'círculos'] : nivel === 'concelhos' ? ['concelho', 'concelhos'] : ['freguesia', 'freguesias'];
-  const titulo = selecao.length === 1 ? nomeArea(selecao[0])
+  const titulo0 = selecao.length === 1 ? nomeArea(selecao[0])
     : selecao.length > 1 ? `${selecao.length} ${unidade[1]} somados`.replace('freguesias somados', 'freguesias somadas')
       : circ ? CIRCULOS_PT[circ] : 'Portugal';
   const contexto = selecao.length === 1 && nivel !== 'circulos'
@@ -135,13 +141,13 @@ export default function ExploradorPortugal({ eleicao }: { eleicao: EleicaoPT }) 
 
   const aoSelecionar = useCallback((id: string | null, somar?: boolean) => {
     if (!id) return atualizar({ sel: null });
-    if (somar) {
+    if (somar || modoSoma) {
       const s = new Set(selecao);
       if (s.has(id)) s.delete(id); else s.add(id);
       return atualizar({ sel: [...s].join(',') || null });
     }
     atualizar({ sel: selecao.length === 1 && selecao[0] === id ? null : id });
-  }, [selecao, atualizar]);
+  }, [selecao, atualizar, modoSoma]);
   const aoAbrir = useCallback((id: string) => {
     const c = nivel === 'circulos' ? id : circuloDe(id);
     if (c === circ) {
@@ -173,6 +179,30 @@ export default function ExploradorPortugal({ eleicao }: { eleicao: EleicaoPT }) 
   const emig = a?.circ['60'];
   const nacional = !circ && !selecao.length;
   const lugares = a?.tipo === 'ar' && total?.m && total.m.some((x) => x > 0) && (nivel === 'circulos' || !selecao.length) ? total.m : null;
+
+  // consulta (como no Brasil): soma, áreas escolhidas vistas num nível mais fino, busca
+  const ordemNiveis = circ ? ['concelhos', 'freguesias'] : ['circulos', 'concelhos', 'freguesias'];
+  const ROT: Record<string, [string, string, string, boolean]> = { circulos: ['Círculos', 'círculo', 'círculos', false], concelhos: ['Concelhos', 'concelho', 'concelhos', false], freguesias: ['Freguesias', 'freguesia', 'freguesias', true] };
+  const nomeDeSo = (id: string) => (id.length === 2 ? CIRCULOS_PT[id] ?? id : nomes.get(id) ?? id);
+  const titulo = !selecao.length && so ? (so.size === 1 ? nomeDeSo([...so][0]) : `${so.size} áreas escolhidas`) : titulo0;
+  const resumo = selecao.length > 1 ? resumoSoma(selecao.map(nomeArea), modoSoma) : !selecao.length && so && so.size > 1 ? [...so].map(nomeDeSo).join(' + ') : null;
+  const acoes: AcaoSelecao[] = [];
+  if (selecao.length) {
+    for (const f of ordemNiveis.slice(ordemNiveis.indexOf(nivel) + 1)) {
+      const [rot, , , fem] = ROT[f];
+      const [, u1, uN, femA] = ROT[nivel];
+      acoes.push({
+        rotulo: selecao.length === 1 ? `Ver ${femA ? 'esta' : 'este'} ${u1} por ${rot.toLowerCase()}` : `Ver ${femA ? 'estas' : 'estes'} ${selecao.length} ${uN} por ${rot.toLowerCase()}`,
+        detalhe: `só ${fem ? 'as' : 'os'} de dentro no mapa, somados no painel`,
+        acao: () => atualizar({ so: selecao.join(','), sel: null, nivel: f }),
+      });
+    }
+  }
+  if (so) acoes.push({ rotulo: `Mostrar ${ROT[nivel][3] ? 'todas as' : 'todos os'} ${ROT[nivel][2]}`, detalhe: `agora: só dentro de ${so.size === 1 ? nomeDeSo([...so][0]) : `${so.size} áreas`}`, acao: () => atualizar({ so: null, sel: null }) });
+  const itens = useMemo(() => (malha ? itensBusca(malha.municipios.features.map((f) => {
+    const id = String(f.id);
+    return [id, nomeArea(id), nivel === 'circulos' ? 'Portugal' : CIRCULOS_PT[circuloDe(id)] ?? ''] as [string, string, string];
+  })) : null), [malha, nomeArea, nivel, circ]);
 
   return (
     <div className="app" style={{ '--col-esq': `${larguras.esq}px`, '--col-dir': `${larguras.dir}px` } as React.CSSProperties}>
@@ -233,12 +263,16 @@ export default function ExploradorPortugal({ eleicao }: { eleicao: EleicaoPT }) 
             <p className="marca-sub" style={{ marginTop: 8 }}>Tom mais escuro: vitória com mais votos (de 10% em 10%).</p>
           </div>
         ) : null}
+        <FerramentasFiltro
+          modoSoma={modoSoma} aoAlternarSoma={alternarSoma} unidades={ROT[nivel][2]} preferencias={pref}
+          busca={{ rotulo: `Buscar ${ROT[nivel][1]}`, placeholder: `Nome ${ROT[nivel][3] ? 'da' : 'do'} ${ROT[nivel][1]}`, itens, vazio: `Nenhum resultado com esse nome`, aoEscolher: (id) => aoSelecionar(id) }}
+        />
       </aside>
 
       <main className="mapa" aria-label={`Mapa — ${nomeTipoPT(eleicao)}, ${eleicao.data} — ${titulo}`}>
         {malha ? (
           <Mapa
-            chave={`pt:${eleicao.caop}:${circ ?? 'pt'}:${nivel}`}
+            chave={`pt:${eleicao.caop}:${circ ?? 'pt'}:${nivel}:${so ? [...so].join(',') : ''}`}
             malha={malha}
             cores={coresMapa}
             selecionado={selecao.length === 1 ? selecao[0] : null}
@@ -263,6 +297,7 @@ export default function ExploradorPortugal({ eleicao }: { eleicao: EleicaoPT }) 
         aoMudarFocoSoVitorias={(v) => atualizar({ fv: v ? '1' : null })}
         lugares={lugares} nacional={nacional} emig={nacional && emig ? emig : null} antiga={eleicao.ano < 2013} erro={!!erro}
         aoAbrirCirculo={selecao.length === 1 && nivel === 'circulos' ? () => aoAbrir(selecao[0]) : undefined}
+        acoes={acoes} resumo={resumo}
       />
     </div>
   );
@@ -273,7 +308,7 @@ function PainelPT(p: {
   total: TotalPT | null; partidos: PartidoPT[]; cores: Faixas[];
   vitorias: number[] | null; unidade: [string, string]; foco: number | null; focoSoVitorias: boolean;
   aoFocar: (i: number | null) => void; aoMudarFocoSoVitorias: (v: boolean) => void;
-  lugares: number[] | null; nacional: boolean; emig: TotalPT | null; antiga: boolean; erro: boolean; aoAbrirCirculo?: () => void;
+  lugares: number[] | null; nacional: boolean; emig: TotalPT | null; antiga: boolean; erro: boolean; aoAbrirCirculo?: () => void; acoes: AcaoSelecao[]; resumo: string | null;
 }) {
   const [aberta, setAberta] = useState(false);
   const [arrastando, setArrastando] = useState(false);
@@ -316,6 +351,8 @@ function PainelPT(p: {
         ) : null}
         <h1 className="titulo">{p.titulo}</h1>
         {p.contexto ? <p className="contexto">{p.contexto}</p> : null}
+        {p.resumo ? <p className="contexto">{p.resumo}</p> : null}
+        <AcoesSelecao acoes={p.acoes} />
         {p.aoAbrirCirculo ? (
           <button type="button" className="abrir-cidade" onClick={p.aoAbrirCirculo}>Abrir o círculo<span>concelhos e freguesias</span></button>
         ) : null}
