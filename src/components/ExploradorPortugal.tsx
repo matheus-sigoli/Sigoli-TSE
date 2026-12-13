@@ -181,16 +181,14 @@ export default function ExploradorPortugal({ eleicao }: { eleicao: EleicaoPT }) 
           <Link href="/#portugal" className="marca" aria-label="Sigoli.TSE, página inicial"><b>Sigoli</b><span>.TSE</span></Link>
           <p className="marca-sub">Portugal · Presidenciais e legislativas, até a freguesia</p>
         </div>
-        <div className="campo">
+        <div className="campo campo-ano">
           <span className="campo-rotulo">Eleição</span>
           <div className="segmentado nivel" role="group" aria-label="Eleição">
             <button aria-pressed={eleicao.tipo === 'pr'} onClick={() => eleicao.tipo !== 'pr' && router.push(hrefDe(outroTipo), { scroll: false })}>Presidenciais</button>
             <button aria-pressed={eleicao.tipo === 'ar'} onClick={() => eleicao.tipo !== 'ar' && router.push(hrefDe(outroTipo), { scroll: false })}>Legislativas</button>
           </div>
-        </div>
-        <div className="campo">
-          <label htmlFor={idAno}>Ano</label>
-          <select id={idAno} className="select" value={irmas[0]?.slug ?? eleicao.slug}
+          <label htmlFor={idAno} className="sr-only">Ano</label>
+          <select id={idAno} className="select" style={{ marginTop: 8 }} value={irmas[0]?.slug ?? eleicao.slug}
             onChange={(e) => router.push(hrefDe(ELEICOES_PT.find((x) => x.slug === e.target.value)!), { scroll: false })}>
             {anos.map((e) => <option key={e.slug} value={e.slug}>{e.ano}{e.tipo === 'ar' && e.ano === 1975 ? ' (Constituinte)' : ''} · {e.data}</option>)}
           </select>

@@ -1,9 +1,5 @@
 {
-  "mx2-2024-mun": "/mexico/2024?nivel=municipios",
-  "mx2-1994-est": "/mexico/1994",
-  "mx2-2012-jal": "/mexico/2012?estado=jalisco&sel=14039",
-  "pt2-ar1975-lisboa": "/portugal/legislativas-1975?circulo=11&nivel=freguesias",
-  "pt2-pr1986-porto@cel": "/portugal/presidenciais-1986?circulo=13&nivel=freguesias",
-  "pt2-ar2015-conc": "/portugal/legislativas-2015?nivel=concelhos&foco=1",
-  "inicio2-mx@tab": "/#mexico"
+  "pt3-pr1986-porto@cel": "/portugal/presidenciais-1986?circulo=13&nivel=freguesias",
+  "pt3-ar2025-circ": "/portugal/legislativas-2025?circulo=40",
+  "mx3-2024-jal@cel": "/mexico/2024?estado=jalisco"
 }

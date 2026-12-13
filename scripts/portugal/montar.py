@@ -36,7 +36,7 @@ ELEICOES = [
     ('1975', 'ar', 'ar/AC_1975.xls', '25/04/1975', '2024'),
 ]
 # concelhos criados depois de 1975: o antigo continha a área do novo
-SUCESSORES = {'1107': ['1116'], '1312': ['1318'], '0308': ['0314'], '0304': ['0314'], '1305': ['0314'], '1110': ['1115']}
+SUCESSORES = {'1107': ['1116'], '1314': ['1318'], '0308': ['0314'], '0304': ['0314'], '1305': ['0314'], '1110': ['1115']}
 # códigos antigos das ilhas (distritos de Angra, Horta, Ponta Delgada e Funchal) -> círculos atuais
 CIRC_ANTIGO = {'19': '40', '20': '40', '21': '40', '22': '30'}
 
