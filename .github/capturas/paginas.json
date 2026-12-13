@@ -1,3 +1,4 @@
 {
-  "pt4-pr1986-2v": "/portugal/presidenciais-1986-2v?circulo=13"
+  "eua2-de-vtd-clique": { "url": "/eua/2020?estado=de", "cliques": ["button:has-text('Distritos de votação')", ".titulo", ".titulo", ".titulo", ".titulo"] },
+  "inicio2-abas@cel": { "url": "/", "cliques": ["#aba-mexico", "#aba-mexico"] }
 }

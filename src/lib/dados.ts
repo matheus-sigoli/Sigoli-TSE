@@ -111,9 +111,10 @@ export function useArquivo<T>(carregar: (() => Promise<T>) | null, chave: string
       (erro: Error) => vivo && setEstado({ dados: null, erro, carregando: false }),
     );
     return () => { vivo = false; };
-    // a chave identifica a requisição; `carregar` muda a cada render
+    // a chave identifica a requisição; `carregar` muda a cada render. Passar de null (nível desligado) para um
+    // carregador com a mesma chave também precisa buscar (ex.: distritos de votação dos EUA na mesma UF)
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [chave]);
+  }, [chave, !!carregar]);
   return estado;
 }
 

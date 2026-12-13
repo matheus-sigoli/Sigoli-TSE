@@ -8,6 +8,7 @@ import Link from 'next/link';
 import { usePathname, useRouter, useSearchParams } from 'next/navigation';
 import { useCallback, useEffect, useId, useMemo, useRef, useState } from 'react';
 import Mapa from './Mapa';
+import SeletorPais from './SeletorPais';
 import Carregando from './Carregando';
 import { Alcas, useLarguras } from './Colunas';
 import { textoSobre } from '@/lib/cores';
@@ -189,6 +190,7 @@ export default function ExploradorEspanha({ eleicao }: { eleicao: string }) {
           </Link>
           <p className="marca-sub">Espanha · Congreso de los Diputados, município por município</p>
         </div>
+        <SeletorPais atual="espanha" />
         <div className="campo campo-ano">
           <span className="campo-rotulo">Eleição</span>
           <SeletorEleicaoES atual={eleicao} hrefDe={(s) => { const q = new URLSearchParams(); const so = slugOndeES(onde); if (so) q.set('onde', so); if (nivel === 'provincias') q.set('nivel', 'provincias'); const t = q.toString(); return `/espanha/${s}${t ? `?${t}` : ''}`; }} />
@@ -240,9 +242,6 @@ export default function ExploradorEspanha({ eleicao }: { eleicao: string }) {
             <p className="marca-sub" style={{ marginTop: 8 }}>Tom mais escuro: vitória com mais votos (de 10% em 10%).</p>
           </div>
         ) : null}
-        <p className="marca-sub" style={{ marginTop: 'auto' }}>
-          <Link href="/2026/br/presidente?t=2">Ir para o Brasil</Link>
-        </p>
       </aside>
 
       <main className="mapa" aria-label={`Mapa do Congreso — ${titulo}`}>

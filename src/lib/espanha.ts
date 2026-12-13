@@ -92,9 +92,9 @@ export const provinciaPorSlug = (slug: string) => Object.entries(PROVINCIAS).fin
 /** Cor de cada família de partido: [principal, extra, ...reservas]; as faixas de 10% a 100% saem dela, como no Brasil.
  * A extra só entra quando dois que pintam o mesmo mapa ficam parecidos (ADR 0014). */
 export const ES_CORES: Record<string, string | string[]> = {
-  PSOE: '#E30613', PP: '#1D84CE', UCD: ['#2E9E46', '#00897B'], CDS: ['#3FA34D', '#827717'], IU: ['#A3171C', '#8E244D', '#5D4037'],
+  PSOE: '#E30613', PP: '#00A3E0', CIU: ['#18307B', '#3949AB'], UCD: ['#2E9E46', '#00897B'], CDS: ['#3FA34D', '#827717'], IU: ['#A3171C', '#8E244D', '#5D4037'],
   PODEMOS: ['#6B2C91', '#9C27B0'], SUMAR: ['#E5156D', '#AD1457'], CS: ['#EB6109', '#FF8A65'], UPYD: ['#E4007C', '#880E4F'],
-  VOX: '#5AC035', JUNTS: ['#00B7A8', '#18307B'], ERC: ['#F4B400', '#FF8F00'], PNV: ['#2F8A3A', '#006064', '#1B5E20'],
+  VOX: '#5AC035', JUNTS: ['#00B7A8', '#00838F'], ERC: ['#F4B400', '#FF8F00'], PNV: ['#2F8A3A', '#006064', '#1B5E20'],
   BILDU: ['#9BC31C', '#00897B', '#AD1457'], EE: ['#C62828', '#6A1B9A'], EA: ['#7CB342', '#33691E'], BNG: ['#7FB3D5', '#0277BD'],
   CC: ['#F2D600', '#C0CA33'], PA: ['#3E9C35', '#8BC34A'], COMPROMIS: ['#F08A1C', '#E65100'], MASPAIS: ['#14B8A6', '#00695C'],
   PRC: ['#BFD200', '#827717'], EXISTE: ['#0B6B4E', '#004D40'], UPN: ['#2B4C9B', '#5C6BC0'], GEROABAI: ['#C9283E', '#880E4F'],
@@ -102,8 +102,10 @@ export const ES_CORES: Record<string, string | string[]> = {
   UV: ['#0072BC', '#01579B'], PAR: ['#F7A800', '#EF6C00'], CHA: ['#155E3B', '#2E7D32'], PSP: ['#D84315', '#BF360C'], PSOEH: ['#B71C1C', '#6D4C41'],
 };
 registrarCoresPais('ES', ES_CORES);
-/** a chave de cor no sistema de cores (cores.ts) é "ES" + família, para não cruzar com siglas brasileiras */
-export const siglaCorES = (k: string | null, s: string) => (k ? `ES${k}` : `ESX${s}`);
+/** a chave de cor no sistema de cores (cores.ts) é "ES" + família, para não cruzar com siglas brasileiras;
+ * CiU e as siglas que a sucederam antes do Junts (PDPC, DL, CDC, PDeCAT) têm cor própria */
+export const siglaCorES = (k: string | null, s: string) =>
+  (k === 'JUNTS' && s !== 'Junts' ? 'ESCIU' : k ? `ES${k}` : /CiU/.test(s) ? 'ESCIU' : `ESX${s}`);
 
 export interface PartidoES { k: string | null; s: string; n: string; inclui?: string[] }
 export interface TotalES { censo: number; votantes: number; blancos: number; nulos: number; v: number[]; e?: number[] }

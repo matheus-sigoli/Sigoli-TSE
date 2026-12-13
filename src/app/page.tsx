@@ -11,8 +11,8 @@ import './inicio.css';
 import { BotaoApoie } from '@/components/Doacao';
 import Melhorias from '@/components/Melhorias';
 import AbasPaises from '@/components/AbasPaises';
-import { ELEICOES_ES, ES_CORES, type ArquivoES } from '@/lib/espanha';
-import { ELEICOES_AR, type ArquivoAR } from '@/lib/argentina';
+import { ELEICOES_ES, ES_CORES, siglaCorES, type ArquivoES } from '@/lib/espanha';
+import { ELEICOES_AR, corFrenteAR, type ArquivoAR } from '@/lib/argentina';
 import { ANOS_US, COR_D, COR_R, DATAS_US, type ArquivoUS } from '@/lib/eua';
 import { ELEICOES_PT, type ArquivoPT } from '@/lib/portugal';
 import { ANOS_MX, DATAS_MX, type ArquivoMX } from '@/lib/mexico';
@@ -64,7 +64,7 @@ function numeros() {
 function resumoES(slug: string) {
   try {
     const a = JSON.parse(readFileSync(join(process.cwd(), 'public/data/es/congreso', `${slug}.json`), 'utf8')) as ArquivoES;
-    return a.partidos.map((p, i) => ({ s: p.s, cor: (p.k && [ES_CORES[p.k]].flat()[0]) || '#888', e: a.es.e?.[i] ?? 0 })).sort((x, y) => y.e - x.e).slice(0, 2);
+    return a.partidos.map((p, i) => ({ s: p.s, cor: [ES_CORES[siglaCorES(p.k, p.s).slice(2)]].flat()[0] || '#888', e: a.es.e?.[i] ?? 0 })).sort((x, y) => y.e - x.e).slice(0, 2);
   } catch { return null; }
 }
 
@@ -76,9 +76,9 @@ function resumoAR(slug: string) {
     if (a.agrup) {
       const soma = new Map<string, number>();
       a.cands.forEach((c, i) => soma.set(c.ag!, (soma.get(c.ag!) ?? 0) + a.nac.v[i]));
-      return a.agrup.map((g) => ({ n: g.n, cor: g.cor, p: (soma.get(g.k) ?? 0) / pos })).sort((x, y) => y.p - x.p).slice(0, 2);
+      return a.agrup.map((g) => ({ n: g.n, cor: corFrenteAR(a.eleicao, g.n) ?? g.cor, p: (soma.get(g.k) ?? 0) / pos })).sort((x, y) => y.p - x.p).slice(0, 2);
     }
-    return a.cands.slice(0, 2).map((c, i) => ({ n: c.n.split(' ').slice(-1)[0], cor: c.cor ?? '#888', p: a.nac.v[i] / pos }));
+    return a.cands.slice(0, 2).map((c, i) => ({ n: c.n.split(' ').slice(-1)[0], cor: corFrenteAR(a.eleicao, c.s) ?? c.cor ?? '#888', p: a.nac.v[i] / pos }));
   } catch { return null; }
 }
 

@@ -162,13 +162,24 @@ const misturar = (hex: string, alvo: number, t: number) => {
   const ch = [0, 2, 4].map((i) => Math.round(parseInt(c.slice(i, i + 2), 16) * (1 - t) + alvo * t));
   return `#${ch.map((x) => x.toString(16).padStart(2, '0')).join('')}`;
 };
+/** cores fixas das grandes frentes (pedido do Matheus), por cima das do atlas */
+export function corFrenteAR(eleicao: string, texto: string): string | null {
+  if (eleicao === '1946' && /Laborismo/i.test(texto)) return '#002270';
+  if (/La Libertad Avanza/i.test(texto)) return '#6c4c99';
+  if (/Cambiemos|Juntos por el Cambio|\bJxC\b|\bPRO\b|Propuesta Republicana/i.test(texto)) return '#FFD700';
+  if (/Uni[oó]n por la Patria|Frente de Todos|Frente para la Victoria|Concertaci[oó]n Justicialista|Partido Justicialista|\bPJ\b|FREJUPO/i.test(texto)
+    || (eleicao.startsWith('1973') && /FREJULI/.test(texto))) return '#5baee0';
+  return null;
+}
+
 /** cores do atlas (as das frentes); listas da mesma frente na PASO: a 1ª com a cor da frente, as outras mais escuras/claras */
 export function coresAR(a: ArquivoAR, daltonico: boolean): Faixas[] {
   const vistos = new Map<string, number>();
   const bases: Record<string, string | string[]> = {};
   const chaves = a.cands.map((c) => {
     const k = `AR${a.eleicao}-${c.k}`;
-    const cor = c.cor ?? a.agrup?.find((g) => g.k === c.ag)?.cor;
+    const g = a.agrup?.find((x) => x.k === c.ag);
+    const cor = corFrenteAR(a.eleicao, `${c.s} | ${g?.n ?? ''} | ${c.ag ? '' : c.n}`) ?? c.cor ?? g?.cor;
     if (cor && cor.toLowerCase() !== CINZA_ATLAS) {
       const grupo = c.ag ?? c.k;
       const j = vistos.get(grupo) ?? 0;
