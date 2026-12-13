@@ -411,6 +411,21 @@ html.arrastando-coluna, html.arrastando-coluna * { cursor: col-resize !important
   .mapa-baixar { top: 54px; bottom: auto; right: 8px; }
 }
 
+/* troca de país nos mapas: faixa de bandeiras que rola para o lado */
+.seletor-pais {
+  display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; scroll-snap-type: x proximity;
+  margin: -4px 0 0; padding: 2px; -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain;
+  mask-image: linear-gradient(to right, #000 85%, transparent);
+}
+.seletor-pais::-webkit-scrollbar { display: none; }
+.seletor-pais a {
+  flex: 0 0 auto; scroll-snap-align: start; white-space: nowrap; text-decoration: none; color: var(--muted);
+  font-size: var(--fs-1); font-weight: 600; padding: 5px 10px; border-radius: 999px; border: 1px solid var(--line);
+}
+.seletor-pais a:hover { color: var(--text); }
+.seletor-pais a[aria-current='page'] { background: var(--text); color: var(--bg); border-color: var(--text); }
+.seletor-pais a:focus-visible { outline: 2px solid var(--text); outline-offset: 1px; }
+
 /* ------------------------------------------------------------ celular (até 700px): topo compacto, mapa em destaque
    Topo em 6 colunas: marca + anos numa linha; estado + busca de município; cidade aberta + Zonas/Locais numa linha;
    busca de local. A gaveta recolhida mostra só cargos, trilha e título (--espiada menor), e o mapa ocupa o resto. */
@@ -424,6 +439,8 @@ html.arrastando-coluna, html.arrastando-coluna * { cursor: col-resize !important
   .filtros .bloco-marca { grid-column: span 2; }
   .filtros .campo-ano { grid-column: span 4; }
   .filtros .campo-onde, .filtros .busca-municipio { grid-column: span 3; }
+  .filtros .seletor-pais { order: 0; margin: 0 -12px; padding: 0 12px; mask-image: none; }
+  .filtros .seletor-pais a { padding: 4px 9px; }
   .filtros .bloco-marca { order: 1; } .filtros .campo-ano { order: 2; } .filtros .campo-onde { order: 3; }
   .filtros .busca-municipio { order: 4; } .filtros .campo-nivel { order: 5; } .filtros .campo-regiao, .filtros .campo-regiao-pais { order: 6; } .filtros .busca-local { order: 7; }
   .filtros .seletor-ano-painel { position: fixed; left: 8px; right: 8px; top: 56px; width: auto; max-height: calc(100dvh - 72px); }

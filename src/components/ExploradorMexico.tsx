@@ -8,6 +8,7 @@ import Link from 'next/link';
 import { usePathname, useRouter, useSearchParams } from 'next/navigation';
 import { useCallback, useEffect, useId, useMemo, useRef, useState } from 'react';
 import Mapa from './Mapa';
+import SeletorPais from './SeletorPais';
 import Carregando from './Carregando';
 import { Alcas, useLarguras } from './Colunas';
 import { NEUTRO, textoSobre, type Faixas } from '@/lib/cores';
@@ -176,6 +177,7 @@ export default function ExploradorMexico({ ano }: { ano: number }) {
           <Link href="/#mexico" className="marca" aria-label="Sigoli.TSE, página inicial"><b>Sigoli</b><span>.TSE</span></Link>
           <p className="marca-sub">México · Presidente, até a seção eleitoral</p>
         </div>
+        <SeletorPais atual="mexico" />
         <div className="campo campo-ano">
           <span className="campo-rotulo">Eleição</span>
           <div className="segmentado nivel" role="group" aria-label="Ano">
@@ -225,7 +227,6 @@ export default function ExploradorMexico({ ano }: { ano: number }) {
             <p className="marca-sub" style={{ marginTop: 8 }}>Tom mais escuro: vitória com mais votos (de 10% em 10%).</p>
           </div>
         ) : null}
-        <p className="marca-sub" style={{ marginTop: 'auto' }}><Link href="/2026/br/presidente?t=2">Ir para o Brasil</Link></p>
       </aside>
 
       <main className="mapa" aria-label={`Mapa da eleição presidencial de ${ano} — ${titulo}`}>

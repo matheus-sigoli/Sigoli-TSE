@@ -1,3 +1,10 @@
 {
-  "pt4-pr1986-2v": "/portugal/presidenciais-1986-2v?circulo=13"
+  "eua-de-vtd-clique": { "url": "/eua/2020?estado=delaware", "cliques": ["button:has-text('Distritos de votação')", ".titulo", ".titulo", ".titulo", ".titulo"] },
+  "inicio-paises@cel": "/#mexico",
+  "inicio-paises-arrasto@cel": { "url": "/#portugal", "arrastar": [{ "sel": "#portugal", "dx": -200 }] },
+  "pt-seletor@cel": "/portugal/legislativas-1980",
+  "es-cores": "/espanha/1996-03",
+  "ar-cores": "/argentina/2015-2t",
+  "br-seletor": "/2026/br/presidente?t=2",
+  "mx-cores": "/mexico/2012"
 }

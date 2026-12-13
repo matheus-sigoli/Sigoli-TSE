@@ -8,6 +8,7 @@ import Link from 'next/link';
 import { usePathname, useRouter, useSearchParams } from 'next/navigation';
 import { useCallback, useEffect, useId, useMemo, useRef, useState } from 'react';
 import Mapa from './Mapa';
+import SeletorPais from './SeletorPais';
 import Carregando from './Carregando';
 import { Alcas, useLarguras } from './Colunas';
 import { textoSobre } from '@/lib/cores';
@@ -176,6 +177,7 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
           </Link>
           <p className="marca-sub">Argentina · Presidente, departamento por departamento</p>
         </div>
+        <SeletorPais atual="argentina" />
         <div className="campo campo-ano">
           <span className="campo-rotulo">Eleição</span>
           <SeletorEleicaoAR atual={eleicao} hrefDe={(s) => hrefDe(s)} />
@@ -222,9 +224,6 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
             <p className="marca-sub" style={{ marginTop: 8 }}>Tom mais escuro: vitória com mais votos (de 10% em 10%).</p>
           </div>
         ) : null}
-        <p className="marca-sub" style={{ marginTop: 'auto' }}>
-          <Link href="/2026/br/presidente?t=2">Ir para o Brasil</Link>
-        </p>
       </aside>
 
       <main className="mapa" aria-label={`Mapa da eleição presidencial — ${titulo}`}>

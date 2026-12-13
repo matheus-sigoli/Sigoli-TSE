@@ -180,7 +180,19 @@ a.ano-cartao:focus-visible { outline: 2px solid var(--text); outline-offset: 2px
 .melhorias-ok button { background: none; border: 0; padding: 0; color: inherit; font: inherit; text-decoration: underline; cursor: pointer; }
 
 /* países (abas da seção "Outras eleições", ADR 0031) */
-.paises-abas { display: inline-flex; gap: 4px; padding: 4px; margin: 0 0 22px; border-radius: 999px; background: var(--surface); border: 1px solid var(--line); }
+.paises-abas {
+  display: inline-flex; max-width: 100%; gap: 4px; padding: 4px; margin: 0 0 22px; border-radius: 999px; background: var(--surface);
+  border: 1px solid var(--line); overflow-x: auto; scrollbar-width: none; scroll-snap-type: x proximity; overscroll-behavior-x: contain;
+}
+.paises-abas::-webkit-scrollbar { display: none; }
+.paises-abas button { flex: 0 0 auto; white-space: nowrap; scroll-snap-align: center; }
+.paises-painel { touch-action: pan-y; }
+@media (max-width: 700px) {
+  .paises-abas { display: flex; border-radius: 14px; }
+  .paises .paises-abas button { padding: 8px 14px; }
+  .paises-dica { display: block; color: var(--muted); font-size: var(--fs-1); margin: -14px 0 16px; }
+}
+.paises-dica { display: none; }
 .paises-abas button {
   border: 0; background: none; color: var(--muted); font: inherit; font-weight: 600; padding: 8px 18px; border-radius: 999px; cursor: pointer;
 }

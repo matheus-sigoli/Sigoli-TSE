@@ -9,6 +9,7 @@ import type { Linha } from '@/lib/resultados';
 import { semAcento, titulo } from '@/lib/formato';
 import { ELEICOES, temLocais, temZonas } from '@/lib/anos';
 import SeletorAno from './SeletorAno';
+import SeletorPais from './SeletorPais';
 import { BotaoApoie } from './Doacao';
 
 interface Props {
@@ -149,6 +150,7 @@ function Filtros(p: Props) {
         </Link>
         <p className="marca-sub">Eleições {p.ano}, {p.detalheEstado?.fixo ? 'estado por estado' : 'município por município'}</p>
       </div>
+      <SeletorPais atual="brasil" />
 
       {ANOS_NO_AR.length > 1 ? (
         <div className="campo campo-ano">
