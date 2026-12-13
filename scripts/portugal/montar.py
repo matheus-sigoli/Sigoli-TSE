@@ -10,6 +10,7 @@ anteriores a 2013 cada freguesia antiga vai para a freguesia (ou união de fregu
 Uso: python3 scripts/portugal/montar.py FONTES_DIR CAOP2024.json CAOP2024_1.json
 Saída: public/data/pt/{pr,ar}/{slug}.json
 """
+import io
 import collections, difflib, json, os, re, sys, unicodedata
 sys.path.insert(0, os.path.dirname(__file__))
 from ler import ler
@@ -166,8 +167,43 @@ def mapear_concelhos(linhas, conc):
     return m
 
 
-def mapear_freguesias(linhas, freg, por_conc, mapa_conc):
+def ler_ine(path):
+    """tabela do INE de correspondência das freguesias antes e depois da reorganização de 2013:
+    {código antigo: (nome antigo normalizado, código novo)} só onde a freguesia antiga foi inteira para uma só nova,
+    e {(concelho, nome antigo normalizado): código novo}"""
+    if not path or not os.path.exists(path): return {}, {}
+    import openpyxl
+    with open(path, 'rb') as fh: wb = openpyxl.load_workbook(io.BytesIO(fh.read()), read_only=True)
+    rs = [tuple(str(x).strip() if x is not None else '' for x in r[:4]) for r in wb.worksheets[0].iter_rows(values_only=True)][1:]
+    destinos = collections.defaultdict(set)
+    for cod, nome, _, novo in rs:
+        if cod and novo: destinos[cod].add(novo)
+    por_cod, por_nome = {}, collections.defaultdict(list)
+    for cod, nome, _, novo in rs:
+        if not cod or len(destinos[cod]) != 1 or '(parte)' in nome: continue
+        por_cod[cod] = (norm(nome), norm_inteiro(nome), novo)
+        por_nome[novo[:4]].append((norm(nome), norm_inteiro(nome), novo))
+    return por_cod, por_nome
+
+
+def norm_inteiro(s):
+    """norm sem tirar o que está entre parênteses: 'Torres Vedras (São Pedro e Santiago)'"""
+    return norm(str(s or '').replace('(', ' ').replace(')', ' '))
+
+
+def palavras_contidas(k, inteiro):
+    """as palavras do nome da planilha (sem as abreviaturas de 1–3 letras) estão no nome do INE: 'TV S PEDRO E S TIAGO'"""
+    ws = [w for w in k.split() if len(w) >= 4]
+    return all(w in inteiro for w in ws), bool(ws)
+
+
+def nomes_compativeis(a, b):
+    return bool(a and b) and (a == b or a[:10] == b[:10] or difflib.SequenceMatcher(None, a, b).ratio() >= 0.8)
+
+
+def mapear_freguesias(linhas, freg, por_conc, mapa_conc, ine=({}, {})):
     m, falhas = {}, []
+    ine_cod, ine_nome = ine
     for l in linhas:
         if l['nivel'] != 'F': continue
         c_novo = mapa_conc.get(l['cod'][:4])
@@ -176,6 +212,18 @@ def mapear_freguesias(linhas, freg, por_conc, mapa_conc):
         f = freg.get(l['cod'])
         if f and f['id'][:4] == c_novo and (not k or any(k == p or k[:12] == p[:12] for p, _ in [(norm(x), 0) for x in partes_uniao(f['n'])]) or norm(f['n']) == k):
             m[l['cod']] = l['cod']; continue
+        # correspondência oficial do INE (2013): pelo código, se o nome confere, ou pelo nome no mesmo concelho
+        ccs = [c_novo] + SUCESSORES.get(c_novo, [])
+        ki = norm_inteiro(l['nome'])
+        x = ine_cod.get(l['cod'])
+        if x and x[2] in freg and x[2][:4] in ccs and (nomes_compativeis(k, x[0]) or nomes_compativeis(ki, x[1]) or palavras_contidas(ki, x[1])[0]):
+            m[l['cod']] = x[2]; continue
+        ops = [e for cc in ccs for e in ine_nome.get(cc, [])]
+        alvo = {e[2] for e in ops if k and (k == e[0] or ki == e[1])}
+        if not alvo:
+            alvo = {e[2] for e in ops if all(palavras_contidas(ki, e[1]))}
+        if len(alvo) == 1 and next(iter(alvo)) in freg:
+            m[l['cod']] = next(iter(alvo)); continue
         cands = [(p, i) for cc in [c_novo] + SUCESSORES.get(c_novo, []) for p, i in por_conc.get(cc, [])]
         hit = [i for p, i in cands if p == k]
         if not hit and len(k) >= 10: hit = [i for p, i in cands if p.startswith(k) or k.startswith(p)]
@@ -198,13 +246,14 @@ def mapear_freguesias(linhas, freg, por_conc, mapa_conc):
 
 def principal(fontes, caop24, caop241):
     caops = {'2024': preparar_caop(caop24), '2024_1': preparar_caop(caop241)}
+    ine = ler_ine(os.path.join(fontes, 'ine', 'correspondencia_2013.bin'))
     resumo = []
     for slug, tipo, arq, data, versao in ELEICOES:
         ano = int(slug[:4])
         linhas = ler(os.path.join(fontes, arq))
         freg, conc, por_conc = caops[versao]
         mapa_conc = mapear_concelhos(linhas, conc)
-        mapa_freg, falhas = mapear_freguesias(linhas, freg, por_conc, mapa_conc)
+        mapa_freg, falhas = mapear_freguesias(linhas, freg, por_conc, mapa_conc, ine if versao == '2024' else ({}, {}))
         siglas = sorted({s for l in linhas for s in l['v']})
         fam = {s: familia(s, ano, siglas) for s in siglas} if tipo == 'ar' else {s: s for s in siglas}
         ordem_f = collections.Counter()

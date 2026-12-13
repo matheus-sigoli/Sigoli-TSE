@@ -28,6 +28,7 @@ Secretaria-Geral do MAI (sg.mai.gov.pt, Resultados eleitorais) e o eleicoes.mai.
   resultados oficiais.
 
 ## Consequências
-- Antes de 2013 uma parte das freguesias antigas (cerca de 6–12% dos votos) não tem par seguro na divisão atual: esses
-  votos contam no concelho e no círculo, e a freguesia atual pode mostrar resultado parcial (nota no painel).
+- Antes de 2013 algumas freguesias antigas não têm par seguro na divisão atual (as divididas entre várias novas, como
+  Bicos ou Buraca): menos de 1% dos votos na maioria dos anos (cerca de 2% em 1975, 1976 e 1986). Esses votos contam no
+  concelho e no círculo, e a freguesia atual pode mostrar resultado parcial (nota no painel).
 - Os totais, as percentagens e os deputados batem com os oficiais (ex.: 2025 AD 91, PS 58, Chega 60).

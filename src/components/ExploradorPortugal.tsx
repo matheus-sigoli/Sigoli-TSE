@@ -14,7 +14,7 @@ import { NEUTRO, textoSobre, type Faixas } from '@/lib/cores';
 import { useArquivo } from '@/lib/dados';
 import { pct, votos } from '@/lib/formato';
 import {
-  CIRCULOS_PT, ELEICOES_PT, NOME_EMIGRACAO, buscarArquivoPT, buscarMalhaCirculoPT, buscarMalhaPaisPT, circuloDe, corDaAreaPT,
+  CIRCULOS_PT, ELEICOES_PT, buscarArquivoPT, buscarMalhaCirculoPT, buscarMalhaPaisPT, circuloDe, corDaAreaPT,
   coresPT, irmasPT, nomeTipoPT, somarPT, totalCompacto, type EleicaoPT, type PartidoPT, type TotalPT,
 } from '@/lib/portugal';
 
@@ -344,8 +344,14 @@ function PainelPT(p: {
         <dl className="indicadores">
           <div><dt>Votantes</dt><dd className="num">{votos(t.vot)}</dd></div>
           <div><dt>Participação</dt><dd className="num">{t.ins ? pct(t.vot / t.ins, 1) : '–'}</dd></div>
-          <div><dt>Brancos</dt><dd className="num">{t.vot ? pct(t.bra / t.vot, 1) : '–'}</dd></div>
-          <div><dt>Nulos</dt><dd className="num">{t.vot ? pct(t.nul / t.vot, 1) : '–'}</dd></div>
+          {p.eleicao.ano === 1975 ? (
+            <div><dt>Brancos e nulos</dt><dd className="num">{t.vot ? pct((t.bra + t.nul) / t.vot, 1) : '–'}</dd></div>
+          ) : (
+            <>
+              <div><dt>Brancos</dt><dd className="num">{t.vot ? pct(t.bra / t.vot, 1) : '–'}</dd></div>
+              <div><dt>Nulos</dt><dd className="num">{t.vot ? pct(t.nul / t.vot, 1) : '–'}</dd></div>
+            </>
+          )}
         </dl>
       ) : null}
 
@@ -389,8 +395,9 @@ function PainelPT(p: {
           Fonte: <a href="https://www.sg.mai.gov.pt/pt/AdministracaoEleitoral/Resultadoseleitorais/Pages/default.aspx" target="_blank" rel="noreferrer">SGMAI
           — Administração Eleitoral</a> (resultados do apuramento por freguesia). Malha: <a href="https://www.dgterritorio.gov.pt/cartografia/cartografia-tematica/caop" target="_blank" rel="noreferrer">CAOP</a>,
           Direção-Geral do Território.
-          {p.emig ? ` O total de Portugal inclui a emigração: ${votos(p.emig.vot)} votantes${ar && p.emig.m ? ` e ${p.emig.m.reduce((x, y) => x + y, 0)} deputados` : ''} (${NOME_EMIGRACAO.toLowerCase().replace('emigração ', '')}), sem lugar no mapa.` : ''}
-          {p.antiga ? ' As freguesias da época foram somadas às da divisão atual (reorganização de 2013); onde a correspondência não foi possível, o voto conta só no concelho, e a freguesia atual pode aparecer com o resultado parcial.' : ''}
+          {p.emig ? ` O total de Portugal inclui os círculos da emigração (Europa e Fora da Europa): ${votos(p.emig.vot)} votantes${ar && p.emig.m ? ` e ${p.emig.m.reduce((x, y) => x + y, 0)} deputados` : ''}, sem lugar no mapa.` : ''}
+          {p.eleicao.ano === 1975 ? ' Em 1975 o apuramento juntou os votos brancos e nulos.' : ''}
+          {p.antiga ? ' As freguesias da época foram somadas às da divisão atual pela tabela de correspondência do INE (reorganização de 2013); as poucas sem par seguro (menos de 1% dos votos na maioria dos anos) contam só no concelho.' : ''}
           {ar ? ' Listas da mesma coligação nos vários círculos aparecem somadas (por exemplo, PPD/PSD.CDS-PP e PPD/PSD.CDS-PP.PPM como AD).' : ''}
         </p>
       </footer>

@@ -3,14 +3,15 @@
  * Malha do México (ADR 0035): seções eleitorais da cartografia federal de 2006 (emagar/mxDistritos, a partir do IFE),
  * uma por estado em UTM (zona no .prj), convertidas para lon/lat. Municípios = seções fundidas pelo município do
  * SECCION.dbf; estados = municípios fundidos.
- * Uso: node --max-old-space-size=6000 scripts/mexico/malha.mjs MXDISTRITOS_DIR
+ * Uso: node --max-old-space-size=6000 scripts/mexico/malha.mjs MXDISTRITOS_DIR [--so-pais]
+ * (o país é montado dos municípios de cada estado já gravados; --so-pais refaz só ele)
  * Saídas: public/geo/mx/{EE}.json (seções e municípios do estado) e public/geo/mx/mexico.json (municípios e estados).
  */
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { buildTopology, encodeTopo, groupPolygons, readDbf, readShp, signedArea } from '../lib/shp.mjs';
 import { fundirGeometrias } from '../lib/fundir-topo.mjs';
 
-const [mxd] = process.argv.slice(2);
+const [mxd, opcao] = process.argv.slice(2);
 const PASTA = ['', 'ags', 'bc', 'bcs', 'cam', 'coa', 'col', 'cps', 'cua', 'df', 'dgo', 'gua', 'gue', 'hgo', 'jal', 'mex', 'mic', 'mor', 'nay', 'nl', 'oax', 'pue', 'que', 'qui', 'san', 'sin', 'son', 'tab', 'tam', 'tla', 'ver', 'yuc', 'zac'];
 
 // UTM (WGS84, hemisfério norte) -> lon/lat
@@ -42,7 +43,7 @@ const agrupar = (gs, chave) => { const m = new Map(); for (const g of gs) { cons
 
 mkdirSync('public/geo/mx', { recursive: true });
 const nacionais = [];
-for (let e = 1; e <= 32; e++) {
+for (let e = 1; e <= 32 && opcao !== '--so-pais'; e++) {
   const dir = `${mxd}/mapasComparados/fed/shp/disfed2006/${PASTA[e]}`;
   const zona = Number(readFileSync(`${dir}/SECCION.prj`, 'utf8').match(/UTM_Zone_(\d+)N/)[1]);
   const linhas = readDbf(readFileSync(`${dir}/SECCION.dbf`));
@@ -60,13 +61,6 @@ for (let e = 1; e <= 32; e++) {
   const feats = [...porId].map(([id, rings]) => ({ id, props: {}, rings }));
   const { arcs } = buildTopology(feats, null);
   const geoms = feats.map(geomDe);
-  // municípios com os arcos crus, para a malha do país
-  const bruto = { arcs: arcs.map((x) => { const p = []; for (let i = 0; i < x.pts.length; i += 2) p.push([x.pts[i], x.pts[i + 1]]); return p; }) };
-  for (const [m, gs] of agrupar(geoms, (g) => munDe.get(g.id))) {
-    const g = fundirGeometrias(bruto, gs);
-    const polys = g.type === 'Polygon' ? [g.arcs] : g.arcs;
-    nacionais.push({ id: m, props: {}, rings: polys.flatMap((p) => p.map((r) => fechar(r.flatMap((ref) => (ref < 0 ? bruto.arcs[~ref].slice().reverse() : bruto.arcs[ref]).flat())))) });
-  }
   let txt, tol;
   for (tol of [0.0001, 0.0002, 0.0004, 0.0008]) {
     const topo = encodeTopo({ secoes: { geometries: structuredClone(geoms) } }, arcs, tol, usadosDe(geoms));
@@ -77,9 +71,20 @@ for (let e = 1; e <= 32; e++) {
   writeFileSync(`public/geo/mx/${EE}.json`, txt);
   process.stdout.write(`${EE} ${PASTA[e]} (UTM ${zona}): ${feats.length} seções, ${(txt.length / 1e6).toFixed(1)} MB (tol ${tol})\n`);
 }
+// país: os municípios já fundidos de cada estado (arquivos acima), decodificados e juntados numa topologia só
+for (let e = 1; e <= 32; e++) {
+  const t = JSON.parse(readFileSync(`public/geo/mx/${String(e).padStart(2, '0')}.json`, 'utf8'));
+  const [sx, sy] = t.transform.scale, [tx, ty] = t.transform.translate;
+  const arcs = t.arcs.map((a) => { let x = 0, y = 0; return a.map(([dx, dy]) => [(x += dx) * sx + tx, (y += dy) * sy + ty]); });
+  const anel = (r) => fechar(r.flatMap((i, k) => { const a = i < 0 ? arcs[~i].slice().reverse() : arcs[i]; return (k ? a.slice(1) : a).flat(); }));
+  for (const g of t.objects.municipios.geometries) {
+    const polys = g.type === 'Polygon' ? [g.arcs] : g.type === 'MultiPolygon' ? g.arcs : [];
+    nacionais.push({ id: g.id, props: {}, rings: polys.flatMap((p) => p.map(anel)) });
+  }
+}
 const { arcs: arcsN } = buildTopology(nacionais, null);
 const gN = nacionais.map(geomDe);
-const topoN = encodeTopo({ municipios: { geometries: gN } }, arcsN, 0.004, usadosDe(gN));
+const topoN = encodeTopo({ municipios: { geometries: gN } }, arcsN, 0.0025, usadosDe(gN));
 topoN.objects.estados = { type: 'GeometryCollection', geometries: [...agrupar(topoN.objects.municipios.geometries, (g) => g.id.slice(0, 2))].map(([e, gs]) => ({ ...fundirGeometrias(topoN, gs), id: e })) };
 const txtN = JSON.stringify(topoN);
 writeFileSync('public/geo/mx/mexico.json', txtN);
