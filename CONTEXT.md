@@ -67,6 +67,7 @@ com dados oficiais do TSE. Referência de produto: electomaps.com.br.
 | 0033 | Estados Unidos: presidente 2008–2024 por estado, condado e distrito de votação, rota `/eua/{ano}` |
 | 0034 | Portugal: presidenciais 1976–2026 e legislativas 1975–2025 por círculo, concelho e freguesia, rota `/portugal/{eleicao}` |
 | 0035 | México: presidente 1994–2024 por estado, município e seção eleitoral, rota `/mexico/{ano}` |
+| 0036 | Chile (1989–2025, região e comuna) e Peru (1931–2026, departamento; 2021/2026 província e distrito), presidente, rotas `/chile/{eleicao}` e `/peru/{eleicao}` |
 
 ## Glossário
 
