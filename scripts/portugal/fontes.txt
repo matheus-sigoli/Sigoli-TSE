@@ -39,3 +39,5 @@ caop/RAM_2024.gpkg.zip https://geo2.dgterritorio.gov.pt/caop/CAOP_RAM_2024-gpkg.
 caop/RAM_2024_1.gpkg.zip https://geo2.dgterritorio.gov.pt/caop/CAOP_RAM_2024_1-gpkg.zip
 caop/RAA_2024.gpkg.zip https://geo2.dgterritorio.gov.pt/caop/CAOP_RAA_2024-gpkg.zip
 caop/RAA_2024_1.gpkg.zip https://geo2.dgterritorio.gov.pt/caop/CAOP_RAA_2024_1-gpkg.zip
+# INE: correspondência entre as freguesias antes e depois da reorganização de 2013
+ine/correspondencia_2013.bin https://smi.ine.pt/Versao/Download/9160
