@@ -79,7 +79,7 @@ NOMES = {'PS': 'Partido Socialista', 'PSD': 'Partido Social Democrata', 'CDS': '
          'PCTP/MRPP': 'PCTP/MRPP', 'ADN': 'Alternativa Democrática Nacional', 'JPP': 'Juntos pelo Povo', 'R.I.R.': 'Reagir Incluir Reciclar',
          'MPT': 'Partido da Terra', 'NC': 'Nós, Cidadãos!', 'PNR': 'Partido Nacional Renovador', 'A': 'Aliança', 'VP': 'Volt Portugal',
          'E': 'Ergue-te', 'PSN': 'Partido de Solidariedade Nacional', 'POUS': 'POUS', 'PDA': 'Partido Democrático do Atlântico'}
-CORES = [(r'^PS$', '#ff66ff'), (r'^PSD$', '#f08a00'), (r'^(AD|PAF)$', '#0135ad'), (r'^CDS$', '#018bd6'), (r'^CDU$', '#ff0000'),
+CORES = [(r'^PS$', '#ff66ff'), (r'^PSD$', '#f08a00'), (r'^(AD|PAF)$', '#f08a00'), (r'^CDS$', '#018bd6'), (r'^CDU$', '#ff0000'),
          (r'^BE$', '#5c0a29'), (r'^CH$', '#2e2662'), (r'^IL$', '#00b0f0'), (r'^L$', '#8bc53f'), (r'^PAN$', '#008b8b'),
          (r'^PRD$', '#226c32'), (r'^UDP$', '#ffff1f'), (r'^MDP', '#c62828'), (r'^PPM$', '#2b5596'), (r'^FUP', '#7e32ca'),
          (r'^JPP$', '#2e7d32'), (r'^ADN$', '#6d4c41')]
@@ -124,7 +124,9 @@ def rotulo(f, ano, siglas):
     return (siglas[0] if len(siglas) == 1 else f, NOMES.get(f, NOMES.get(siglas[0], siglas[0])))
 
 
-def cor_de(f, tipo, nome):
+def cor_de(f, tipo, nome, ano=None):
+    # a Aliança Democrática de 1979–1980 (Sá Carneiro) fica azul-escuro; as coligações PSD/CDS depois (PàF, AD 2024) no laranja do PSD
+    if tipo != 'pr' and f == 'AD' and ano in (1979, 1980): return '#0135ad'
     if tipo == 'pr':
         n = norm(nome)
         return next((c for r, c in CANDIDATOS if re.search(r if r.startswith('^') else norm(r), n)), None)
@@ -319,7 +321,7 @@ def principal(fontes, caop24, caop241):
                 if len(sigs) > 1 or sigs[0] != s_: item['inclui'] = sigs
             else:
                 item = {'k': f, 's': titulo_nome(f), 'n': titulo_nome(f)}
-            c = cor_de(f, tipo, f)
+            c = cor_de(f, tipo, f, ano)
             if c: item['cor'] = c
             partidos.append(item)
         out = {

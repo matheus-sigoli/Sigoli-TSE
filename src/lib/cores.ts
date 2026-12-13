@@ -187,7 +187,12 @@ export const chavePartido = (sigla: string) => {
 const OUTROS_PAISES_BASE: Record<string, string[]> = {};
 const OUTROS_CACHE = new Map<string, EntradaPaleta>();
 export const registrarCoresPais = (prefixo: string, bases: Record<string, string | string[]>) => {
-  for (const [k, v] of Object.entries(bases)) OUTROS_PAISES_BASE[prefixo + normaliza(k)] = Array.isArray(v) ? v : [v];
+  for (const [k, v] of Object.entries(bases)) {
+    const ch = prefixo + normaliza(k), nova = Array.isArray(v) ? v : [v];
+    // a mesma sigla pode mudar de cor entre eleições (AD de 1979 azul-escuro × AD de 2024 laranja): refaz a paleta
+    if (OUTROS_PAISES_BASE[ch]?.join() !== nova.join()) OUTROS_CACHE.delete(ch);
+    OUTROS_PAISES_BASE[ch] = nova;
+  }
 };
 export function paletaDoPartido(sigla: string): EntradaPaleta {
   const k = chavePartido(sigla);
