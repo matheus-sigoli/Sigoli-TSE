@@ -1,0 +1,115 @@
+/**
+ * Países com um só cargo (presidente) e divisão em dois níveis, mais um intermediário opcional (ADR 0036):
+ * Chile (regiões → comunas) e Peru (departamentos → províncias → distritos).
+ * Dados em /data/{pais}/presidente/{eleicao}.json; malha em /geo/{pais}/pais.json (o país inteiro) e
+ * /geo/{pais}/{n1}.json (uma região ou departamento, com mais detalhe).
+ */
+import { atribuirCores, corDaFaixa, NEUTRO, registrarCoresPais, type Faixas } from './cores';
+import { buscar } from './dados';
+import { toGeoJSON, type Topology } from './topojson';
+
+export interface NivelSimples {
+  /** objeto na malha e no arquivo de dados: n1, n2 ou n3 */
+  obj: 'n1' | 'n2' | 'n3';
+  /** na URL (?nivel=) e nos botões */
+  id: string;
+  rotulo: string;
+  un: [string, string];
+  /** feminino (para "somadas", "na região") */
+  fem?: boolean;
+}
+export interface EleicaoSimples { slug: string; ano: number; data: string; turno: 1 | 2; rotulo: string }
+export interface PaisSimples {
+  id: 'chile' | 'peru';
+  /** pasta em /data e /geo */
+  pasta: string;
+  nome: string;
+  bandeira: string;
+  eleicoes: EleicaoSimples[];
+  padrao: string;
+  niveis: NivelSimples[];
+  /** nome do nível 1 no seletor "Onde" e na URL (?onde=slug) */
+  n1: Record<string, [string, string]>;
+  /** % sobre os votos válidos (Chile e Peru publicam assim) */
+  baseTexto: string;
+  /** rodapé: texto e links das fontes */
+  fonte: string;
+  links: [string, string][];
+  creditoMapa: string;
+  notas?: (e: EleicaoSimples) => string;
+}
+
+export interface CandidatoSimples { k: string; n: string; s: string; cor?: string }
+/** [inscritos (0: sem dado), votos emitidos, brancos, nulos, votos de cada candidato...] */
+export type LinhaSimples = number[];
+export interface ArquivoSimples {
+  eleicao: string;
+  data: string;
+  cands: CandidatoSimples[];
+  nac: LinhaSimples;
+  n1: Record<string, LinhaSimples>;
+  n2?: Record<string, LinhaSimples>;
+  n3: Record<string, LinhaSimples>;
+  nomes: Record<string, string>;
+  /** votos no exterior (somados ao total do país, sem lugar no mapa) */
+  ext?: LinhaSimples;
+}
+
+export const buscarArquivoSimples = (p: PaisSimples, e: string) => buscar<ArquivoSimples>(`/data/${p.pasta}/presidente/${e}.json`);
+
+const malhas = new Map<string, Promise<Topology>>();
+const topoDe = (arq: string) => {
+  let pr = malhas.get(arq);
+  if (!pr) {
+    pr = buscar<Topology>(arq);
+    pr.catch(() => malhas.delete(arq));
+    malhas.set(arq, pr);
+  }
+  return pr;
+};
+export interface MalhaSimples { n1: GeoJSON.FeatureCollection; n2?: GeoJSON.FeatureCollection; n3: GeoJSON.FeatureCollection; bbox: [number, number, number, number] }
+export const buscarMalhaSimples = (p: PaisSimples, onde: string | null): Promise<MalhaSimples> =>
+  topoDe(`/geo/${p.pasta}/${onde ?? 'pais'}.json`).then((t) => ({
+    n1: t.objects.n1 ? toGeoJSON(t, 'n1') : { type: 'FeatureCollection', features: [] },
+    n2: t.objects.n2 ? toGeoJSON(t, 'n2') : undefined,
+    n3: toGeoJSON(t, 'n3'),
+    bbox: t.bbox as [number, number, number, number],
+  }));
+
+export const validosDe = (l: LinhaSimples) => { let s = 0; for (let i = 4; i < l.length; i++) s += l[i] || 0; return s; };
+export const somarSimples = (ls: LinhaSimples[], n: number): LinhaSimples => {
+  const r = new Array<number>(4 + n).fill(0);
+  for (const l of ls) l.forEach((x, i) => { r[i] += x || 0; });
+  return r;
+};
+export const vencedorSimples = (l: LinhaSimples) => {
+  let max = 0, iv = -1;
+  for (let i = 4; i < l.length; i++) if (l[i] > max) { max = l[i]; iv = i - 4; }
+  return iv;
+};
+
+export function coresSimples(p: PaisSimples, a: ArquivoSimples, daltonico: boolean): Faixas[] {
+  const bases: Record<string, string> = {};
+  const chaves = a.cands.map((c) => {
+    const k = `${p.pasta.toUpperCase()}-${c.k}`;
+    if (c.cor) bases[k] = c.cor;
+    return k;
+  });
+  registrarCoresPais('', bases);
+  return atribuirCores(chaves, daltonico);
+}
+
+/** % sobre os votos válidos */
+export function corDaAreaSimples(l: LinhaSimples | null, cores: Faixas[], foco: number | null, soVitorias: boolean): string | null {
+  if (!l) return null;
+  const t = validosDe(l);
+  if (!t) return NEUTRO['10'];
+  const iv = vencedorSimples(l);
+  const max = iv >= 0 ? l[4 + iv] : 0;
+  if (foco !== null) {
+    const x = l[4 + foco] ?? 0;
+    if (soVitorias && !(x > 0 && x >= max)) return NEUTRO['30'];
+    return x > 0 ? corDaFaixa(cores[foco], x / t) : NEUTRO['10'];
+  }
+  return iv >= 0 ? corDaFaixa(cores[iv], max / t) : NEUTRO['10'];
+}

@@ -1,4 +1,9 @@
 {
-  "eua2-de-vtd-clique": { "url": "/eua/2020?estado=de", "cliques": ["button:has-text('Distritos de votação')", ".titulo", ".titulo", ".titulo", ".titulo"] },
-  "inicio2-abas@cel": { "url": "/", "cliques": ["#aba-mexico", "#aba-mexico"] }
+  "cl-2025-2v": "/chile/2025-2v",
+  "cl-2021-comunas": "/chile/2021?nivel=comunas",
+  "cl-1989-rm": "/chile/1989?onde=metropolitana",
+  "cl-2017-cel@cel": "/chile/2017?nivel=comunas",
+  "seletor@tab": "/portugal/legislativas-2025",
+  "seletor-desk": "/mexico/2024",
+  "inicio-cl@cel": { "url": "/", "cliques": ["#aba-chile", "#aba-chile"] }
 }

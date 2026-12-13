@@ -16,6 +16,9 @@ import { ELEICOES_AR, corFrenteAR, type ArquivoAR } from '@/lib/argentina';
 import { ANOS_US, COR_D, COR_R, DATAS_US, type ArquivoUS } from '@/lib/eua';
 import { ELEICOES_PT, type ArquivoPT } from '@/lib/portugal';
 import { ANOS_MX, DATAS_MX, type ArquivoMX } from '@/lib/mexico';
+import { PAIS_CHILE } from '@/lib/chile';
+import { PAIS_PERU } from '@/lib/peru';
+import type { ArquivoSimples, PaisSimples } from '@/lib/simples';
 import { FORMULARIO_MELHORIAS } from '@/lib/melhorias';
 
 export const metadata: Metadata = {
@@ -111,6 +114,46 @@ function resumoMX(ano: number) {
     const t = a.nac[1] || 1;
     return a.cands.map((c, i) => ({ n: c.n, cor: c.cor ?? '#888', p: a.nac[4 + i] / t })).sort((x, y) => y.p - x.p).slice(0, 2);
   } catch { return null; }
+}
+
+/** Chile e Peru: os dois primeiros (sobre os válidos), lidos no build */
+function resumoSimples(p: PaisSimples, slug: string) {
+  try {
+    const a = JSON.parse(readFileSync(join(process.cwd(), 'public/data', p.pasta, 'presidente', `${slug}.json`), 'utf8')) as ArquivoSimples;
+    const val = a.nac.slice(4).reduce((x, y) => x + y, 0) || 1;
+    return a.cands.map((c, i) => ({ n: c.n, cor: c.cor ?? '#888', p: a.nac[4 + i] / val })).sort((x, y) => y.p - x.p).slice(0, 2);
+  } catch { return null; }
+}
+
+function abaSimples(p: PaisSimples, intro: string) {
+  return {
+    id: p.id, rotulo: p.nome, bandeira: p.bandeira, conteudo: (
+      <>
+        <p className="anos-pais-intro">{intro}</p>
+        <ul className="anos-lista">
+          {p.eleicoes.map((e) => {
+            const r = resumoSimples(p, e.slug);
+            const corpo = (
+              <>
+                <span className="ano-num num">{e.ano}</span>
+                <span className="ano-titulo">Presidente{e.turno === 2 ? ' (2º turno)' : ''}</span>
+                <span className="ano-meta">
+                  {e.data}
+                  {r ? <> · {r.map((x, i) => <span key={x.n}>{i ? ', ' : ''}<i className="ano-cor" style={{ background: x.cor }} />{x.n} {(x.p * 100).toFixed(1).replace('.', ',')}%</span>)}</> : null}
+                </span>
+                <span className="ano-selo">{r ? 'Ver o mapa' : 'Em breve'}</span>
+              </>
+            );
+            return (
+              <li key={e.slug} className="ano" data-disponivel={!!r}>
+                {r ? <Link href={`/${p.id}/${e.slug}`} className="ano-cartao">{corpo}</Link> : <div className="ano-cartao" aria-disabled="true">{corpo}</div>}
+              </li>
+            );
+          })}
+        </ul>
+      </>
+    ),
+  };
 }
 
 const corDe = (sigla: string) =>
@@ -465,6 +508,8 @@ export default function Inicio() {
                 </ul>
               </>
             ) },
+            abaSimples(PAIS_CHILE, 'Eleições presidenciais de 1989 a 2025, 1º e 2º turnos, por região e comuna. Dados da SERVEL (sitio histórico e resultados por mesa).'),
+            ...(PAIS_PERU.eleicoes.length ? [abaSimples(PAIS_PERU, 'Eleições presidenciais por departamento, província e distrito. Dados do Infogob (JNE) e da ONPE.')] : []),
           ]} />
         </section>
 

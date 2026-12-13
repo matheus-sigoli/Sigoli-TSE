@@ -13,10 +13,11 @@ export const PAISES = [
   { id: 'eua', rotulo: 'EUA', bandeira: '🇺🇸', href: '/eua' },
   { id: 'portugal', rotulo: 'Portugal', bandeira: '🇵🇹', href: '/portugal' },
   { id: 'mexico', rotulo: 'México', bandeira: '🇲🇽', href: '/mexico' },
+  { id: 'chile', rotulo: 'Chile', bandeira: '🇨🇱', href: '/chile' },
 ] as const;
 export type IdPais = (typeof PAISES)[number]['id'];
 
-export default function SeletorPais({ atual }: { atual: IdPais }) {
+export default function SeletorPais({ atual }: { atual: string }) {
   const ref = useRef<HTMLElement>(null);
   useEffect(() => {
     const el = ref.current?.querySelector<HTMLElement>('[aria-current="page"]');

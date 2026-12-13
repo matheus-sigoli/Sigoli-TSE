@@ -379,6 +379,7 @@ html.arrastando-coluna, html.arrastando-coluna * { cursor: col-resize !important
   .filtros .marca-sub, .filtros .legenda-bloco, .filtros .preferencias, .filtros .autor-mini { display: none; }
   .filtros .marca b, .filtros .marca span { font-size: var(--fs-4); }
   .filtros .campo { flex: 1 1 140px; }
+  .filtros .seletor-pais { flex: 1 1 100%; order: -1; margin: 0; }
   .filtros .soma-varios { flex: 1 1 100%; }
   .filtros .soma-varios small { display: inline; margin-left: 4px; }
   .select, .entrada { font-size: 16px; } /* evita zoom automático no iOS */
@@ -413,9 +414,8 @@ html.arrastando-coluna, html.arrastando-coluna * { cursor: col-resize !important
 
 /* troca de país nos mapas: faixa de bandeiras que rola para o lado */
 .seletor-pais {
-  display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; scroll-snap-type: x proximity;
-  margin: -4px 0 0; padding: 2px; -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain;
-  mask-image: linear-gradient(to right, #000 85%, transparent);
+  /* telas largas: as bandeiras quebram em linhas, todas à vista; no celular a faixa rola para o lado (abaixo) */
+  display: flex; flex-wrap: wrap; gap: 4px; margin: -4px 0 0; padding: 2px;
 }
 .seletor-pais::-webkit-scrollbar { display: none; }
 .seletor-pais a {
@@ -439,7 +439,11 @@ html.arrastando-coluna, html.arrastando-coluna * { cursor: col-resize !important
   .filtros .bloco-marca { grid-column: span 2; }
   .filtros .campo-ano { grid-column: span 4; }
   .filtros .campo-onde, .filtros .busca-municipio { grid-column: span 3; }
-  .filtros .seletor-pais { order: 0; margin: 0 -12px; padding: 0 12px; mask-image: none; }
+  .filtros .seletor-pais {
+    order: 0; margin: 0 -12px; padding: 0 12px; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none;
+    scroll-snap-type: x proximity; overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch;
+  }
+  .filtros .seletor-pais a { scroll-snap-align: start; }
   .filtros .seletor-pais a { padding: 4px 9px; }
   .filtros .bloco-marca { order: 1; } .filtros .campo-ano { order: 2; } .filtros .campo-onde { order: 3; }
   .filtros .busca-municipio { order: 4; } .filtros .campo-nivel { order: 5; } .filtros .campo-regiao, .filtros .campo-regiao-pais { order: 6; } .filtros .busca-local { order: 7; }
