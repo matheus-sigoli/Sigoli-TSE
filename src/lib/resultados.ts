@@ -16,7 +16,7 @@ export const CODIGO_UF: Record<string, string> = {
 export const ufDoIbge = (ibge: string, ano?: number) => {
   const uf = CODIGO_UF[ibge.slice(0, 2)];
   if (ano && uf === 'ms' && ano < 1979) return 'mt';
-  if (ano && uf === 'to' && ano < 1989) return 'go';
+  if (ano && uf === 'to' && ano < 1988) return 'go'; // o Tocantins existe desde 5/10/1988 (1ª eleição: 15/11/1988)
   return uf;
 };
 

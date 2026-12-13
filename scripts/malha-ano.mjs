@@ -9,7 +9,7 @@
  * Saída: public/geo/{ano}/uf/{uf}.json e public/geo/{ano}/br.json (só quando o ano tem fusões)
  *        e public/geo/{ano}/malhas.json (lista dos arquivos trocados, lida pelo site).
  *
- * Antes de 1989 o Tocantins era o norte de Goiás: a malha de GO do ano junta os municípios de GO e de TO.
+ * Antes de 1988 o Tocantins era o norte de Goiás: a malha de GO do ano junta os municípios de GO e de TO.
  *
  * Uso: node scripts/malha-ano.mjs --ano 2022
  */
@@ -43,8 +43,8 @@ function fundir(caminho, destino, objeto) {
   trocados.push(destino.replace(`public/geo/${ANO}/`, ''));
   console.log(`${destino}: ${fusoes.length} fusão(ões)`);
 }
-// GO com TO (antes de 1989): nova topologia com os municípios dos dois e o contorno de tudo
-const GO_COM_TO = ANO < 1989;
+// GO com TO (antes de 1988): nova topologia com os municípios dos dois e o contorno de tudo
+const GO_COM_TO = ANO < 1988; // o Tocantins existe desde 5/10/1988
 if (GO_COM_TO) {
   const ler = (uf) => JSON.parse(readFileSync(`public/geo/uf/${uf}.json`, 'utf8'));
   const go = ler('go'), to = ler('to');

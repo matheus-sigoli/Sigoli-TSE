@@ -145,7 +145,7 @@ const ufs = [];
 const nomesUf = Object.keys(TODAS[PADRAO]).filter((uf) => !(Number(ANO) < 1979 && uf === 'ms'));
 for (const uf of nomesUf) {
   const lerUf = (m) => [...(TODAS[m][uf] ?? []), ...(Number(ANO) < 1979 && uf === 'mt' ? TODAS[m].ms ?? [] : []),
-    ...(Number(ANO) < 1989 && uf === 'go' ? TODAS[m].to ?? [] : [])];
+    ...(Number(ANO) < 1988 && uf === 'go' ? TODAS[m].to ?? [] : [])];
   const comDado = DADOS[uf];
   let escolha = PADRAO, feats = lerUf(PADRAO), fora = 0;
   if (comDado?.size) {
