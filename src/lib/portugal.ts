@@ -41,7 +41,7 @@ export const ELEICOES_PT: EleicaoPT[] = [
 ];
 export const ELEICAO_PT_PADRAO = 'legislativas-2025';
 export const eleicaoPT = (slug: string) => ELEICOES_PT.find((e) => e.slug === slug) ?? null;
-export const irmasPT = (e: EleicaoPT) => ELEICOES_PT.filter((x) => x.tipo === e.tipo && x.ano === e.ano).reverse();
+export const irmasPT = (e: EleicaoPT) => ELEICOES_PT.filter((x) => x.tipo === e.tipo && x.ano === e.ano);
 export const nomeTipoPT = (e: EleicaoPT) => (e.tipo === 'pr' ? 'Presidente da República' : e.ano === 1975 ? 'Assembleia Constituinte' : 'Assembleia da República');
 
 /** círculos eleitorais (distritos e regiões autónomas); 60: emigração (Europa e Fora da Europa) */

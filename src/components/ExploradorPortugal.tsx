@@ -188,7 +188,7 @@ export default function ExploradorPortugal({ eleicao }: { eleicao: EleicaoPT }) 
             <button aria-pressed={eleicao.tipo === 'ar'} onClick={() => eleicao.tipo !== 'ar' && router.push(hrefDe(outroTipo), { scroll: false })}>Legislativas</button>
           </div>
           <label htmlFor={idAno} className="sr-only">Ano</label>
-          <select id={idAno} className="select" style={{ marginTop: 8 }} value={irmas[0]?.slug ?? eleicao.slug}
+          <select id={idAno} className="select" style={{ marginTop: 8 }} value={irmas.find((x) => !x.aba || x.aba === '1ª volta')?.slug ?? eleicao.slug}
             onChange={(e) => router.push(hrefDe(ELEICOES_PT.find((x) => x.slug === e.target.value)!), { scroll: false })}>
             {anos.map((e) => <option key={e.slug} value={e.slug}>{e.ano}{e.tipo === 'ar' && e.ano === 1975 ? ' (Constituinte)' : ''} · {e.data}</option>)}
           </select>
