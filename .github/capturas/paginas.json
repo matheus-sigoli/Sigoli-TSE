@@ -1,23 +1,4 @@
 {
-  "cs-cl-so": "/chile/2021?so=13,05&nivel=comunas",
-  "cs-mx-so": "/mexico/2024?nivel=municipios&so=09,15",
-  "cs-mx-sec": "/mexico/2018?estado=cdmx&nivel=secoes&so=09005,09015",
-  "cs-pt-so": "/portugal/legislativas-2025?nivel=freguesias&so=1106,1312",
-  "cs-us-so": "/eua/2020?nivel=condados&so=DE,MD",
-  "cs-es-so": "/espanha/2023-07?so=28,08",
-  "cs-ar-so": "/argentina/2023-2t?so=02,06",
-  "cs-pe-sel": "/peru/2026-2v?nivel=provincias&sel=1501,0701",
-  "cs-cl-acao": {
-    "url": "/chile/2025-2v?sel=13,05",
-    "cliques": [
-      "button:has-text('Ver estas 2 regiões por comunas')"
-    ]
-  },
-  "cs-filtros@cel": {
-    "url": "/peru/2026-2v",
-    "cliques": [
-      "text=Somar vários"
-    ]
-  },
-  "to-1988": "/1988/to/governador"
+  "to-1988": "/1988/to/governador",
+  "to-1988-br@cel": "/1988/br/governador"
 }
