@@ -18,8 +18,8 @@ jobs:
       - name: Baixar
         run: |
           python3 scripts/chile/baixar.py fontes-cl
-          # os arquivos por mesa vêm em .rar/.zip: abre aqui (bsdtar) e guarda só o conteúdo
-          for f in fontes-cl/mesa/*.rar fontes-cl/mesa/*.zip; do d="${f%.*}"; mkdir -p "$d"; bsdtar -xf "$f" -C "$d" && rm "$f"; done
+          # os arquivos por mesa vêm em .rar/.zip: abre aqui (7z) e guarda só o conteúdo
+          for f in fontes-cl/mesa/*.rar fontes-cl/mesa/*.zip; do d="${f%.*}"; mkdir -p "$d"; 7z x -y -bd -o"$d" "$f" >/dev/null && rm "$f"; done
           find fontes-cl/mesa -type f | head -40
           find fontes-cl -type f -size +95M -exec split -b 90M -d {} {}.parte- \; -exec rm {} \;
           du -sh fontes-cl; tail -12 fontes-cl/relatorio.txt; grep -c '^200' fontes-cl/relatorio.txt; grep -vc '^200' fontes-cl/relatorio.txt || true
