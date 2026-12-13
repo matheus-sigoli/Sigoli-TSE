@@ -1,0 +1,3 @@
+# destino URL
+gb/PER-ADM3-hum.zip https://github.com/wmgeolab/geoBoundaries/raw/main/releaseData/gbHumanitarian/PER/ADM3/geoBoundaries-PER-ADM3-all.zip
+gb/PER-ADM3-auth.zip https://github.com/wmgeolab/geoBoundaries/raw/main/releaseData/gbAuthoritative/PER/ADM3/geoBoundaries-PER-ADM3-all.zip
