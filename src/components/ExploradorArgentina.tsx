@@ -17,7 +17,7 @@ import { useArquivo } from '@/lib/dados';
 import { caixaGeo } from '@/lib/projecao';
 import { pct, votos } from '@/lib/formato';
 import {
-  ELEICOES_AR, PROVINCIAS_AR, buscarArquivoAR, buscarMalhaAR, corDaAreaAR, coresAR, eleicaoAR, irmasAR, linhasAR, nomeProvinciaAR,
+  ELEICOES_AR, PROVINCIAS_AR, buscarAMBA, buscarArquivoAR, buscarMalhaAMBA, buscarMalhaAR, corDaAreaAR, coresAR, eleicaoAR, irmasAR, linhasAR, nomeProvinciaAR,
   porAgrupacao, provinciaARPorSlug, somarAR, totalUni, type LinhaAR, type OndeAR, type TotalAR,
 } from '@/lib/argentina';
 
@@ -38,7 +38,11 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
   const codProv = provinciaARPorSlug(params.get('prov') ?? '');
   const onde = useMemo<OndeAR>(() => (codProv ? { tipo: 'prov', cod: codProv } : { tipo: 'ar' }), [codProv]);
   const el = eleicaoAR(eleicao)!;
-  const nivel: 'departamentos' | 'provincias' = params.get('nivel') === 'provincias' ? 'provincias' : 'departamentos';
+  const nivelUrl = params.get('nivel');
+  // circuitos e radios: só o AMBA (Capital + 40 partidos), nas eleições com o atlas do 257arg (ADR 0038)
+  const nivel: 'departamentos' | 'provincias' | 'circuitos' | 'radios' = nivelUrl === 'provincias' ? 'provincias'
+    : el.amba && (nivelUrl === 'radios' || (nivelUrl === 'circuitos' && el.slug !== '2003')) ? nivelUrl : 'departamentos';
+  const amba = nivel === 'circuitos' || nivel === 'radios';
   const selecao = useMemo(() => (params.get('dep') ?? '').split(',').filter(Boolean), [params]);
   const focoParam = params.get('foco');
   const focoSoVitorias = params.get('fv') === '1';
@@ -54,9 +58,10 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
     const q = new URLSearchParams();
     if (o.tipo === 'prov') q.set('prov', PROVINCIAS_AR[o.cod][1]);
     if (nivel === 'provincias' && o.tipo === 'ar') q.set('nivel', 'provincias');
+    if (amba && eleicaoAR(slug)?.amba && (nivel === 'radios' || slug !== '2003')) { q.delete('prov'); q.set('nivel', nivel); }
     const s = q.toString();
     return `/argentina/${slug}${s ? `?${s}` : ''}`;
-  }, [onde, nivel]);
+  }, [onde, nivel, amba]);
 
   const pref = usePreferencias();
   const daltonico = pref.daltonico;
@@ -67,7 +72,15 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
   const bruto = useArquivo(() => buscarArquivoAR(eleicao), `ar:${eleicao}`);
   const arq = useMemo(() => (bruto.dados ? (agrupar ? porAgrupacao(bruto.dados) : bruto.dados) : null), [bruto.dados, agrupar]);
   const nomeMalha = bruto.dados?.malha ?? null;
-  const malhaAR = useArquivo(nomeMalha ? () => buscarMalhaAR(nomeMalha) : null, `ar-malha:${nomeMalha}`);
+  const malhaAR = useArquivo(nomeMalha && !amba ? () => buscarMalhaAR(nomeMalha) : null, `ar-malha:${amba ? '' : nomeMalha}`);
+  const ambaArq = useArquivo(amba ? () => buscarAMBA(eleicao) : null, `ar-amba:${amba ? eleicao : ''}`);
+  const ambaMalha = useArquivo(amba ? () => buscarMalhaAMBA(eleicao) : null, `ar-amba-malha:${amba ? eleicao : ''}`);
+  // PASO por agrupação: as linhas do AMBA passam pela mesma soma das listas
+  const ambaUni = useMemo(() => {
+    const u = ambaArq.dados?.uni;
+    if (!u || !bruto.dados) return null;
+    return agrupar ? porAgrupacao({ ...bruto.dados, uni: u }).uni : u;
+  }, [ambaArq.dados, bruto.dados, agrupar]);
   const { larguras, mudar: mudarLargura } = useLarguras();
 
   const n = arq?.cands.length ?? 0;
@@ -75,6 +88,11 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
   const foco = focoParam !== null && Number(focoParam) < n ? Number(focoParam) : null;
 
   const malhaBase = useMemo(() => {
+    if (amba) {
+      const m = ambaMalha.dados;
+      if (!m || !arq) return null;
+      return { municipios: nivel === 'radios' ? m.radios : m.circuitos, linhas: m.partidos, bbox: m.bbox };
+    }
     const m = malhaAR.dados;
     if (!m || !arq) return null;
     const naProv = (p: unknown) => onde.tipo === 'ar' || p === onde.cod;
@@ -88,15 +106,15 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
       linhas: { type: 'FeatureCollection' as const, features: m.provincias.features.filter((f) => naProv(String(f.id))) },
       bbox: onde.tipo === 'ar' ? m.bbox : caixaGeo(fc),
     };
-  }, [malhaAR.dados, arq, nivel, onde]);
+  }, [malhaAR.dados, ambaMalha.dados, amba, arq, nivel, onde]);
   const malha = useMemo(() => (so ? filtrarMalha(malhaBase, so, (f) => so.has(String(f.id).slice(0, 2)), (f) => so.has(String(f.id))) : malhaBase), [malhaBase, so]);
 
   const totalDe = useCallback((id: string): TotalAR | null => {
     if (!arq) return null;
     if (nivel === 'provincias') return arq.prov[id] ?? null;
-    const lin = arq.uni[id];
+    const lin = amba ? ambaUni?.[id] : arq.uni[id];
     return lin ? totalUni(lin, arq.cands.length) : null;
-  }, [arq, nivel]);
+  }, [arq, nivel, amba, ambaUni]);
 
   const coresMapa = useMemo(() => {
     if (!malha || !arq) return null;
@@ -124,22 +142,24 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
   const total = useMemo<TotalAR | null>(() => {
     if (!arq) return null;
     if (selecao.length) return somarAR(selecao.map(totalDe).filter((t): t is TotalAR => !!t), n);
-    if (so && malha) return somarAR(malha.municipios.features.map((f) => totalDe(String(f.id))).filter((t): t is TotalAR => !!t), n);
+    if ((so || amba) && malha) return somarAR(malha.municipios.features.map((f) => totalDe(String(f.id))).filter((t): t is TotalAR => !!t), n);
     if (onde.tipo === 'ar') return arq.nac;
     return arq.prov[onde.cod] ?? null;
   }, [arq, selecao, totalDe, onde, n, so, malha]);
   const linhas = useMemo(() => (arq && total ? linhasAR(arq, cores, total) : []), [arq, cores, total]);
 
-  const nomeArea = useCallback((id: string) => (nivel === 'provincias' ? nomeProvinciaAR(id) : arq?.nomes[id] ?? id), [nivel, arq]);
+  const nomeArea = useCallback((id: string) => (nivel === 'provincias' ? nomeProvinciaAR(id) : amba ? ambaArq.dados?.nomes[id] ?? id : arq?.nomes[id] ?? id), [nivel, arq, amba, ambaArq.dados]);
+  const rotNivel: Record<typeof nivel, [string, string]> = { provincias: ['província', 'províncias'], departamentos: ['departamento', 'departamentos'], circuitos: ['circuito', 'circuitos'], radios: ['radio censal', 'radios censais'] };
   const provDe = useCallback((id: string) => (nivel === 'provincias' ? id : id.slice(0, 2)), [nivel]);
   const titulo0 = selecao.length === 1 ? nomeArea(selecao[0])
-    : selecao.length > 1 ? `${selecao.length} ${nivel === 'provincias' ? 'províncias' : 'departamentos'} somados`
-      : onde.tipo === 'ar' ? 'Argentina' : nomeProvinciaAR(onde.cod);
+    : selecao.length > 1 ? `${selecao.length} ${rotNivel[nivel][1]} somados`
+      : amba ? 'Grande Buenos Aires (AMBA)' : onde.tipo === 'ar' ? 'Argentina' : nomeProvinciaAR(onde.cod);
   const trilha: { rotulo: string; href?: string; acao?: () => void }[] = [];
   if (onde.tipo !== 'ar') trilha.push({ rotulo: 'Argentina', href: hrefDe(eleicao, { tipo: 'ar' }) });
-  if (selecao.length) trilha.push({ rotulo: onde.tipo === 'ar' ? 'Argentina' : nomeProvinciaAR(onde.cod), acao: () => atualizar({ dep: null }) });
+  if (selecao.length) trilha.push({ rotulo: amba ? 'AMBA' : onde.tipo === 'ar' ? 'Argentina' : nomeProvinciaAR(onde.cod), acao: () => atualizar({ dep: null }) });
   if (onde.tipo === 'ar' && selecao.length) trilha.splice(0, trilha.length - 1);
-  const contexto = selecao.length === 1 && nivel === 'departamentos' ? nomeProvinciaAR(provDe(selecao[0])) : null;
+  const contexto = selecao.length === 1 && amba ? ambaArq.dados?.p[selecao[0]] || null
+    : selecao.length === 1 && nivel === 'departamentos' ? nomeProvinciaAR(provDe(selecao[0])) : null;
 
   const aoSelecionar = useCallback((id: string | null, somarSel?: boolean) => {
     if (!id) return atualizar({ dep: null });
@@ -152,10 +172,11 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
   }, [selecao, atualizar, modoSoma]);
   const extraQ = `${agrupar ? '&ag=1' : ''}${foco !== null ? `&foco=${foco}` : ''}`;
   const aoAbrir = useCallback((id: string) => {
+    if (amba) return;
     const prov = provDe(id);
     if (onde.tipo === 'prov' && onde.cod === prov) return;
     router.push(`/argentina/${eleicao}?prov=${PROVINCIAS_AR[prov][1]}${nivel === 'departamentos' ? `&dep=${id}` : ''}${extraQ}`, { scroll: false });
-  }, [provDe, onde, router, eleicao, nivel, extraQ]);
+  }, [provDe, onde, router, eleicao, nivel, extraQ, amba]);
   const descrever = useCallback((id: string) => {
     const t = totalDe(id);
     const nome = nomeArea(id);
@@ -165,11 +186,13 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
     for (let i = 0; i < n; i++) if ((t.v[i] ?? 0) > (t.v[iv] ?? 0)) iv = i;
     const c = arq.cands[foco ?? iv];
     const parte = `${sobrenome(c.n)}: ${pct((t.v[foco ?? iv] ?? 0) / (pos || 1), 1)}`;
-    return { titulo: nivel === 'departamentos' && onde.tipo === 'ar' ? `${nome} (${nomeProvinciaAR(provDe(id))})` : nome, linha: parte };
-  }, [totalDe, nomeArea, arq, foco, nivel, onde, provDe, n]);
+    const titulo = amba ? `${nome}${ambaArq.dados?.p[id] && !nome.includes('Comuna') ? ` (${ambaArq.dados.p[id]})` : ''}`
+      : nivel === 'departamentos' && onde.tipo === 'ar' ? `${nome} (${nomeProvinciaAR(provDe(id))})` : nome;
+    return { titulo, linha: nivel === 'radios' ? `${parte} (estimativa)` : parte };
+  }, [totalDe, nomeArea, arq, foco, nivel, onde, provDe, n, amba, ambaArq.dados]);
 
-  const carregando = bruto.carregando || malhaAR.carregando || !malha;
-  const erro = bruto.erro || malhaAR.erro;
+  const carregando = bruto.carregando || malhaAR.carregando || ambaArq.carregando || ambaMalha.carregando || !malha;
+  const erro = bruto.erro || malhaAR.erro || ambaArq.erro || ambaMalha.erro;
   const idOnde = useId();
   const irmas = irmasAR(eleicao);
 
@@ -185,8 +208,8 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
   if (so) acoes.push({ rotulo: 'Mostrar todos os departamentos', detalhe: `agora: só dentro de ${so.size === 1 ? nomeProvinciaAR([...so][0]) : `${so.size} províncias`}`, acao: () => atualizar({ so: null, dep: null }) });
   const itens = useMemo(() => (malha ? itensBusca(malha.municipios.features.map((f) => {
     const id = String(f.id);
-    return [id, nomeArea(id), nivel === 'provincias' ? 'Argentina' : nomeProvinciaAR(id.slice(0, 2))] as [string, string, string];
-  })) : null), [malha, nomeArea, nivel]);
+    return [id, nomeArea(id), nivel === 'provincias' ? 'Argentina' : amba ? ambaArq.dados?.p[id] ?? 'AMBA' : nomeProvinciaAR(id.slice(0, 2))] as [string, string, string];
+  })) : null), [malha, nomeArea, nivel, amba, ambaArq.dados]);
 
   return (
     <div className="app" style={{ '--col-esq': `${larguras.esq}px`, '--col-dir': `${larguras.dir}px` } as React.CSSProperties}>
@@ -207,7 +230,7 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
           <label htmlFor={idOnde}>Onde</label>
           <select
             id={idOnde} className="select"
-            value={onde.tipo === 'ar' ? 'ar' : onde.cod}
+            value={onde.tipo === 'ar' ? 'ar' : onde.cod} disabled={amba}
             onChange={(e) => router.push(hrefDe(eleicao, e.target.value === 'ar' ? { tipo: 'ar' } : { tipo: 'prov', cod: e.target.value }), { scroll: false })}
           >
             <option value="ar">Argentina</option>
@@ -222,6 +245,12 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
             <button aria-pressed={nivel === 'departamentos'} onClick={() => atualizar({ nivel: null, dep: null })}>Departamentos</button>
             <button aria-pressed={nivel === 'provincias'} disabled={onde.tipo === 'prov'} onClick={() => atualizar({ nivel: 'provincias', dep: null })}>Províncias</button>
           </div>
+          {el.amba ? (
+            <div className="segmentado nivel" role="group" aria-label="Grande Buenos Aires" style={{ marginTop: 8 }}>
+              {el.slug !== '2003' ? <button aria-pressed={nivel === 'circuitos'} onClick={() => atualizar({ nivel: 'circuitos', dep: null, prov: null, so: null })}>Circuitos (AMBA)</button> : null}
+              <button aria-pressed={nivel === 'radios'} onClick={() => atualizar({ nivel: 'radios', dep: null, prov: null, so: null })}>Radios (AMBA)</button>
+            </div>
+          ) : null}
           {el.tipo === 'paso' ? (
             <div className="segmentado nivel" role="group" aria-label="Na PASO, mostrar" style={{ marginTop: 8 }}>
               <button aria-pressed={!agrupar} onClick={() => atualizar({ ag: null, foco: null })}>Pré-candidatos</button>
@@ -229,14 +258,18 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
             </div>
           ) : null}
           <p className="marca-sub dica-nivel" style={{ marginTop: 6 }}>
-            {nivel === 'provincias'
+            {nivel === 'radios'
+              ? 'Grande Buenos Aires por radio censal: estimativa do 257arg (votos de cada circuito repartidos pelas escolas e pelos radios ao redor), não resultado observado. Shift + clique soma vários.'
+              : nivel === 'circuitos'
+              ? 'Grande Buenos Aires por circuito eleitoral: resultado oficial somado por circuito. Shift + clique soma vários.'
+              : nivel === 'provincias'
               ? 'Clique numa província para ver o resultado dela; dois cliques abrem os departamentos.'
               : 'Clique num departamento para ver o resultado dele; shift + clique soma vários. Dois cliques abrem a província.'}
           </p>
         </div>
         {arq && foco === null ? (
           <div className="campo legenda-bloco">
-            <span className="campo-rotulo">Vencedor {nivel === 'provincias' ? 'na província' : 'no departamento'}</span>
+            <span className="campo-rotulo">Vencedor {nivel === 'provincias' ? 'na província' : nivel === 'radios' ? 'no radio censal' : nivel === 'circuitos' ? 'no circuito' : 'no departamento'}</span>
             <div className="legenda">
               {linhas.filter((l) => l.cand && vitorias.get(l.i)).sort((a, b) => (vitorias.get(b.i) ?? 0) - (vitorias.get(a.i) ?? 0)).slice(0, 10).map((l) => (
                 <div key={l.i} className="legenda-item"><i style={{ background: l.faixas['50'] }} /><span>{l.cand!.n}</span></div>
@@ -246,8 +279,8 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
           </div>
         ) : null}
         <FerramentasFiltro
-          modoSoma={modoSoma} aoAlternarSoma={alternarSoma} unidades={nivel === 'provincias' ? 'províncias' : 'departamentos'} preferencias={pref}
-          busca={{ rotulo: nivel === 'provincias' ? 'Buscar província' : 'Buscar departamento', placeholder: 'Nome', itens, vazio: 'Nenhum resultado com esse nome', aoEscolher: (id) => aoSelecionar(id) }}
+          modoSoma={modoSoma} aoAlternarSoma={alternarSoma} unidades={rotNivel[nivel][1]} preferencias={pref}
+          busca={{ rotulo: `Buscar ${rotNivel[nivel][0]}`, placeholder: 'Nome', itens, vazio: 'Nenhum resultado com esse nome', aoEscolher: (id) => aoSelecionar(id) }}
         />
       </aside>
 
@@ -264,13 +297,15 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
             aoSelecionar={aoSelecionar}
             aoAbrir={aoAbrir}
             descrever={descrever}
-            nomeArquivo={`sigoli-argentina-${eleicao}${agrupar ? '-agrupacoes' : ''}${onde.tipo === 'prov' ? `-${PROVINCIAS_AR[onde.cod][1]}` : ''}${nivel === 'provincias' ? '-provincias' : ''}`}
-            tracoArea={nivel === 'departamentos' && onde.tipo === 'ar' ? 0.25 : undefined}
+            nomeArquivo={`sigoli-argentina-${eleicao}${agrupar ? '-agrupacoes' : ''}${onde.tipo === 'prov' && !amba ? `-${PROVINCIAS_AR[onde.cod][1]}` : ''}${nivel !== 'departamentos' ? `-${amba ? `amba-${nivel}` : nivel}` : ''}`}
+            tracoArea={nivel === 'radios' ? 0.1 : nivel === 'departamentos' && onde.tipo === 'ar' ? 0.25 : undefined}
           />
         ) : null}
         {carregando && !erro ? <Carregando texto={`Carregando a eleição de ${el.data}…`} /> : null}
         <p className="creditos-mapa">
-          Malha: IGN (via geoBoundaries) e departamentos históricos de Rodríguez e De Grande (CEUR-CONICET) · Resultados: 257arg
+          {amba
+            ? <>Radios censais {ambaArq.dados?.censo ?? ''}: Rodríguez (CEUR-CONICET), CC BY 2.5 AR · Circuitos e estimativa por radio: <a href="https://github.com/azha2005/257arg" target="_blank" rel="noreferrer">257arg</a> (DINE, PolAr de Andy Tow) · CC BY 4.0</>
+            : 'Malha: IGN (via geoBoundaries) e departamentos históricos de Rodríguez e De Grande (CEUR-CONICET) · Resultados: 257arg'}
         </p>
       </main>
 
@@ -285,14 +320,15 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
         total={total}
         linhas={linhas}
         vitorias={selecao.length ? null : vitorias}
-        unidade={nivel === 'provincias' ? ['província', 'províncias'] : ['departamento', 'departamentos']}
+        unidade={rotNivel[nivel]}
+        nota={nivel === 'radios' ? 'Por radio censal: estimativa do 257arg, não resultado observado. Os votos de cada circuito foram repartidos entre as escolas de votação e delas entre os radios ao redor (peso 1/distância²); só a soma por circuito e por partido é exata.' : nivel === 'circuitos' ? 'Por circuito eleitoral: resultado oficial (DINE; PolAr até 2009) somado por circuito, Grande Buenos Aires.' : null}
         foco={foco}
         focoSoVitorias={focoSoVitorias}
         aoFocar={(i) => atualizar({ foco: i === null || i === foco ? null : String(i) })}
         aoMudarFocoSoVitorias={(v) => atualizar({ fv: v ? '1' : null })}
         erro={!!erro}
         fonte={arq?.fonte ?? ''}
-        nacional={onde.tipo === 'ar' && !selecao.length}
+        nacional={onde.tipo === 'ar' && !selecao.length && !amba}
         aoAbrirProvincia={selecao.length === 1 && nivel === 'provincias' && onde.tipo !== 'prov' ? () => aoAbrir(selecao[0]) : undefined}
         acoes={acoes} resumo={resumo}
       />
@@ -351,6 +387,7 @@ function PainelAR(p: {
   abas: { rotulo: string; href: string; atual: boolean }[];
   data: string;
   tipo: 'presidente' | 'segundo' | 'paso';
+  nota?: string | null;
   agrupar: boolean;
   total: TotalAR | null;
   linhas: LinhaAR[];
@@ -425,6 +462,7 @@ function PainelAR(p: {
           {nomeCargo}, {p.data}. Percentuais sobre os votos positivos (sem brancos e nulos), como na Argentina.
           {p.tipo === 'paso' ? (p.agrupar ? ' Cada agrupação soma as suas listas internas.' : ' Cada pré-candidato é uma lista interna da sua agrupação.') : ''}
         </p>
+        {p.nota ? <p className="subtitulo aviso-estimativa">{p.nota}</p> : null}
       </header>
 
       {p.erro ? (
