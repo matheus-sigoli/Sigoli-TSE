@@ -1,0 +1,33 @@
+# Baixa da Wikipedia as tabelas de presidente por condado (anos antes de 2008) e grava no branch eua-fontes.
+name: EUA fontes (Wikipedia)
+on:
+  push:
+    branches: [eua-wiki]
+    paths: [.github/workflows/eua-fontes.yml, scripts/eua/wiki-baixar.py]
+permissions:
+  contents: write
+jobs:
+  baixar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      matrix:
+        faixa: [['1789','1860'], ['1864','1900'], ['1904','1936'], ['1940','1972'], ['1976','2004']]
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install beautifulsoup4
+      - run: python3 scripts/eua/wiki-baixar.py ${{ matrix.faixa[0] }} ${{ matrix.faixa[1] }}
+      - uses: actions/upload-artifact@v4
+        with: { name: 'wiki-${{ matrix.faixa[0] }}', path: data/eua-wiki }
+  gravar:
+    needs: baixar
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { path: baixado }
+      - run: |
+          mkdir -p data/eua-wiki; for d in baixado/*; do cp -r $d/* data/eua-wiki/; done
+          du -sh data/eua-wiki
+          git init -q; git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -q -b eua-fontes; git add data; git commit -qm "Wikipedia: presidente por condado [skip ci]"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" eua-fontes
