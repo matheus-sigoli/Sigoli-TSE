@@ -24,11 +24,14 @@ for p in PACOTES:
         ano = '2023' if '2023' in p else '2019'
         tipo = 'paso' if 'PASO' in nome.upper() else '2t' if 'SEGUNDA' in nome.upper() else 'gen'
         slug = {('2023', 'gen'): '2023', ('2023', '2t'): '2023-2t', ('2023', 'paso'): '2023-paso', ('2019', 'gen'): '2019', ('2019', 'paso'): '2019-paso'}.get((ano, tipo))
-        if not slug or os.path.exists(f'data/ar-dine/{slug}.csv'): continue
+        if not slug: continue
         try: z = zipfile.ZipFile(io.BytesIO(get(url)))
         except Exception as e: print('  falhou', e); continue
         arqs = [n for n in z.namelist() if n.lower().endswith('.csv')]
         print('  csv:', arqs, flush=True)
+        for a in arqs:
+            if 'ambito' in a.lower():
+                open(f'data/ar-dine/{slug}-ambitos.csv', 'wb').write(z.read(a))
         soma = collections.Counter(); eleit = {}
         for a in arqs:
             with z.open(a) as f:
