@@ -239,9 +239,9 @@ export default function ExploradorEspanha({ eleicao }: { eleicao: string }) {
               ))}
             </optgroup>
           </select>
-          {onde.tipo === 'prov' && nomes.dados ? (
+          {onde.tipo !== 'es' && nomes.dados ? (
             <EscolhaUnidade rotulo="Município" todos="Todos os municípios"
-              itens={Object.entries(nomes.dados).filter(([id]) => id.length === 5 && id.startsWith(onde.cod))}
+              itens={Object.entries(nomes.dados).filter(([id]) => id.length === 5 && (onde.tipo === 'prov' ? id.startsWith(onde.cod) : PROVINCIAS[id.slice(0, 2)]?.[2] === onde.cod))}
               valor={so && so.size === 1 && [...so][0].length === 5 ? [...so][0] : ''}
               aoEscolher={(id) => atualizar({ so: id, sel: null, nivel: 'municipios' })} />
           ) : null}
