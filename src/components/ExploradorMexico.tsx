@@ -27,11 +27,13 @@ export default function ExploradorMexico({ ano }: { ano: number }) {
   const router = useRouter();
   const pathname = usePathname();
   const params = useSearchParams();
-  const ee = estadoMXPorSlug(params.get('estado') ?? '');
+  // antes de 1994 só há o resultado por estado (Wikipedia)
+  const soEstados = ano < 1994;
+  const ee = soEstados ? null : estadoMXPorSlug(params.get('estado') ?? '');
   const nivelParam = params.get('nivel');
   const nivel: Nivel = ee
     ? (nivelParam === 'secoes' ? 'secoes' : 'municipios')
-    : (nivelParam === 'municipios' ? 'municipios' : 'estados');
+    : (nivelParam === 'municipios' && !soEstados ? 'municipios' : 'estados');
   const selecao = useMemo(() => (params.get('sel') ?? '').split(',').filter(Boolean), [params]);
   const focoParam = params.get('foco');
   const foco = focoParam !== null && /^\d$/.test(focoParam) ? Number(focoParam) : null;
@@ -210,18 +212,18 @@ export default function ExploradorMexico({ ano }: { ano: number }) {
         <SeletorPais atual="mexico" />
         <div className="campo campo-ano">
           <span className="campo-rotulo">Eleição</span>
-          <div className="segmentado nivel" role="group" aria-label="Ano">
-            {[...ANOS_MX].reverse().map((x) => (
-              <Link key={x} href={hrefDe(x)} aria-current={x === ano ? 'page' : undefined} scroll={false} prefetch={false}
-                style={{ flex: 1, textAlign: 'center', padding: '6px 0', fontWeight: x === ano ? 700 : 400, textDecoration: 'none', color: 'inherit', borderBottom: x === ano ? '2px solid currentColor' : '2px solid transparent' }}>
-                {x}
-              </Link>
-            ))}
-          </div>
+          <select className="select" aria-label="Ano" value={ano} onChange={(e) => router.push(hrefDe(Number(e.target.value)), { scroll: false })}>
+            <optgroup label="Até a seção eleitoral">
+              {ANOS_MX.filter((x) => x >= 1994).map((x) => <option key={x} value={x}>{x}</option>)}
+            </optgroup>
+            <optgroup label="Por estado (Wikipedia)">
+              {ANOS_MX.filter((x) => x < 1994).map((x) => <option key={x} value={x}>{x}</option>)}
+            </optgroup>
+          </select>
         </div>
         <div className="campo campo-onde">
           <label htmlFor={idEstado}>Onde</label>
-          <select id={idEstado} className="select" value={ee ?? 'mx'}
+          <select id={idEstado} className="select" value={ee ?? 'mx'} disabled={soEstados}
             onChange={(e) => router.push(hrefDe(ano, e.target.value === 'mx' ? null : e.target.value, e.target.value === 'mx' ? 'estados' : 'municipios'), { scroll: false })}>
             <option value="mx">México</option>
             {Object.entries(ESTADOS_MX).sort((x, y) => x[1][0].localeCompare(y[1][0], 'pt')).map(([k, e]) => <option key={k} value={k}>{e[0]}</option>)}
@@ -238,7 +240,7 @@ export default function ExploradorMexico({ ano }: { ano: number }) {
             ) : (
               <>
                 <button aria-pressed={nivel === 'estados'} onClick={() => atualizar({ nivel: null, sel: null })}>Estados</button>
-                <button aria-pressed={nivel === 'municipios'} onClick={() => atualizar({ nivel: 'municipios', sel: null })}>Municípios</button>
+                <button aria-pressed={nivel === 'municipios'} disabled={soEstados} title={soEstados ? 'Só de 1994 em diante' : undefined} onClick={() => atualizar({ nivel: 'municipios', sel: null })}>Municípios</button>
               </>
             )}
           </div>
