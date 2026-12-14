@@ -1,6 +1,8 @@
 {
-  "se-2024": "/2024/se/prefeito",
-  "aracaju-2024": "/2024/se/prefeito?cid=2800308",
-  "socorro-2024": "/2024/se/prefeito?cid=2804805",
-  "barra-2024@cel": "/2024/se/prefeito?cid=2800605"
+  "ar-2023-radios": "/argentina/2023?nivel=radios",
+  "ar-2023-circ": "/argentina/2023?nivel=circuitos",
+  "ar-2003-radios": "/argentina/2003?nivel=radios",
+  "ar-2007-circ": "/argentina/2007?nivel=circuitos",
+  "ar-paso-ag-radios@cel": "/argentina/2023-paso?nivel=radios&ag=1",
+  "ar-2015-2t-sel": "/argentina/2015-2t?nivel=circuitos&dep=c15200"
 }

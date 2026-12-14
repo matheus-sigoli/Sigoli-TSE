@@ -20,21 +20,23 @@ export interface EleicaoAR {
   /** rótulo da aba (1º turno, 2º turno, PASO; 1973 teve duas eleições) */
   aba: string;
   periodo: string;
+  /** tem o AMBA por circuito eleitoral e por radio censal (atlas do 257arg; ADR 0038) */
+  amba?: boolean;
 }
 
 export const ELEICOES_AR: EleicaoAR[] = [
-  { slug: '2023', ano: 2023, tipo: 'presidente', data: '22/10/2023', aba: '1º turno', periodo: 'Desde 2003' },
-  { slug: '2023-2t', ano: 2023, tipo: 'segundo', data: '19/11/2023', aba: '2º turno', periodo: 'Desde 2003' },
-  { slug: '2023-paso', ano: 2023, tipo: 'paso', data: '13/08/2023', aba: 'PASO', periodo: 'Desde 2003' },
-  { slug: '2019', ano: 2019, tipo: 'presidente', data: '27/10/2019', aba: '1º turno', periodo: 'Desde 2003' },
+  { slug: '2023', ano: 2023, tipo: 'presidente', data: '22/10/2023', aba: '1º turno', periodo: 'Desde 2003', amba: true },
+  { slug: '2023-2t', ano: 2023, tipo: 'segundo', data: '19/11/2023', aba: '2º turno', periodo: 'Desde 2003', amba: true },
+  { slug: '2023-paso', ano: 2023, tipo: 'paso', data: '13/08/2023', aba: 'PASO', periodo: 'Desde 2003', amba: true },
+  { slug: '2019', ano: 2019, tipo: 'presidente', data: '27/10/2019', aba: '1º turno', periodo: 'Desde 2003', amba: true },
   { slug: '2019-paso', ano: 2019, tipo: 'paso', data: '11/08/2019', aba: 'PASO', periodo: 'Desde 2003' },
-  { slug: '2015', ano: 2015, tipo: 'presidente', data: '25/10/2015', aba: '1º turno', periodo: 'Desde 2003' },
-  { slug: '2015-2t', ano: 2015, tipo: 'segundo', data: '22/11/2015', aba: '2º turno', periodo: 'Desde 2003' },
+  { slug: '2015', ano: 2015, tipo: 'presidente', data: '25/10/2015', aba: '1º turno', periodo: 'Desde 2003', amba: true },
+  { slug: '2015-2t', ano: 2015, tipo: 'segundo', data: '22/11/2015', aba: '2º turno', periodo: 'Desde 2003', amba: true },
   { slug: '2015-paso', ano: 2015, tipo: 'paso', data: '09/08/2015', aba: 'PASO', periodo: 'Desde 2003' },
-  { slug: '2011', ano: 2011, tipo: 'presidente', data: '23/10/2011', aba: '1º turno', periodo: 'Desde 2003' },
+  { slug: '2011', ano: 2011, tipo: 'presidente', data: '23/10/2011', aba: '1º turno', periodo: 'Desde 2003', amba: true },
   { slug: '2011-paso', ano: 2011, tipo: 'paso', data: '14/08/2011', aba: 'PASO', periodo: 'Desde 2003' },
-  { slug: '2007', ano: 2007, tipo: 'presidente', data: '28/10/2007', aba: '1º turno', periodo: 'Desde 2003' },
-  { slug: '2003', ano: 2003, tipo: 'presidente', data: '27/04/2003', aba: '1º turno', periodo: 'Desde 2003' },
+  { slug: '2007', ano: 2007, tipo: 'presidente', data: '28/10/2007', aba: '1º turno', periodo: 'Desde 2003', amba: true },
+  { slug: '2003', ano: 2003, tipo: 'presidente', data: '27/04/2003', aba: '1º turno', periodo: 'Desde 2003', amba: true },
   { slug: '1999', ano: 1999, tipo: 'presidente', data: '24/10/1999', aba: '1º turno', periodo: '1983–1999' },
   { slug: '1995', ano: 1995, tipo: 'presidente', data: '14/05/1995', aba: '1º turno', periodo: '1983–1999' },
   { slug: '1989', ano: 1989, tipo: 'presidente', data: '14/05/1989', aba: 'Presidente', periodo: '1983–1999' },
@@ -90,6 +92,34 @@ export interface ArquivoAR {
 }
 
 export const buscarArquivoAR = (slug: string) => buscar<ArquivoAR>(`/data/ar/presidente/${slug}.json`);
+
+/** AMBA (Capital + 40 partidos) por circuito eleitoral (resultado oficial somado) e por radio censal (estimativa do
+ * 257arg), em /data/ar/amba/{eleicao}.json e /geo/ar/amba-{eleicao}.json (scripts/argentina/amba.py; ADR 0038) */
+export interface ArquivoAMBA {
+  censo: number;
+  fonte: string;
+  /** ids: r{n} radios, c{n} circuitos; linhas como em ArquivoAR.uni */
+  uni: Record<string, number[]>;
+  nomes: Record<string, string>;
+  /** partido (ou Capital) de cada unidade */
+  p: Record<string, string>;
+}
+export const buscarAMBA = (slug: string) => buscar<ArquivoAMBA>(`/data/ar/amba/${slug}.json`);
+export interface MalhaAMBA { radios: GeoJSON.FeatureCollection; circuitos: GeoJSON.FeatureCollection; partidos: GeoJSON.FeatureCollection; bbox: [number, number, number, number] }
+const malhasAMBA = new Map<string, Promise<MalhaAMBA>>();
+export function buscarMalhaAMBA(slug: string): Promise<MalhaAMBA> {
+  let p = malhasAMBA.get(slug);
+  if (!p) {
+    p = buscar<Topology>(`/geo/ar/amba-${slug}.json`).then((t) => ({
+      radios: toGeoJSON(t, 'radios'),
+      circuitos: t.objects.circuitos ? toGeoJSON(t, 'circuitos') : { type: 'FeatureCollection', features: [] },
+      partidos: toGeoJSON(t, 'partidos'), bbox: t.bbox,
+    }));
+    p.catch(() => malhasAMBA.delete(slug));
+    malhasAMBA.set(slug, p);
+  }
+  return p;
+}
 
 export interface MalhaAR {
   departamentos: GeoJSON.FeatureCollection;
