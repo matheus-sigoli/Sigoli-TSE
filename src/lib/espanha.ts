@@ -21,16 +21,18 @@ export interface EleicaoES {
   disponivel: boolean;
   /** só por província (1989 e 1993, das tabelas da Wikipedia; ADR 0040) */
   soProv?: boolean;
+  /** por seção censal (ADR 0042): ano do seccionado do INE usado no desenho */
+  secoes?: string;
 }
 
 export const ELEICOES_ES: EleicaoES[] = [
   { slug: '2026-11', ano: 2026, data: '29/11/2026', rotulo: '2026', periodo: 'Atual', provisorio: true, disponivel: true },
   { slug: '2023-07', ano: 2023, data: '23/07/2023', rotulo: '2023', periodo: 'Atual', disponivel: true },
-  { slug: '2019-11', ano: 2019, data: '10/11/2019', rotulo: '2019 (nov.)', periodo: 'Atual', disponivel: true },
-  { slug: '2019-04', ano: 2019, data: '28/04/2019', rotulo: '2019 (abr.)', periodo: 'Atual', disponivel: true },
-  { slug: '2016-06', ano: 2016, data: '26/06/2016', rotulo: '2016', periodo: 'Fim do bipartidarismo', disponivel: true },
-  { slug: '2015-12', ano: 2015, data: '20/12/2015', rotulo: '2015', periodo: 'Fim do bipartidarismo', disponivel: true },
-  { slug: '2011-11', ano: 2011, data: '20/11/2011', rotulo: '2011', periodo: 'Bipartidarismo', disponivel: true },
+  { slug: '2019-11', ano: 2019, data: '10/11/2019', rotulo: '2019 (nov.)', periodo: 'Atual', disponivel: true, secoes: '2019' },
+  { slug: '2019-04', ano: 2019, data: '28/04/2019', rotulo: '2019 (abr.)', periodo: 'Atual', disponivel: true, secoes: '2019' },
+  { slug: '2016-06', ano: 2016, data: '26/06/2016', rotulo: '2016', periodo: 'Fim do bipartidarismo', disponivel: true, secoes: '2016' },
+  { slug: '2015-12', ano: 2015, data: '20/12/2015', rotulo: '2015', periodo: 'Fim do bipartidarismo', disponivel: true, secoes: '2015' },
+  { slug: '2011-11', ano: 2011, data: '20/11/2011', rotulo: '2011', periodo: 'Bipartidarismo', disponivel: true, secoes: '2011' },
   { slug: '2008-03', ano: 2008, data: '09/03/2008', rotulo: '2008', periodo: 'Bipartidarismo', disponivel: true },
   { slug: '2004-03', ano: 2004, data: '14/03/2004', rotulo: '2004', periodo: 'Bipartidarismo', disponivel: true },
   { slug: '2000-03', ano: 2000, data: '12/03/2000', rotulo: '2000', periodo: 'Bipartidarismo', disponivel: true },
@@ -144,6 +146,23 @@ export function buscarMalhaES(arquivo = 'espanha'): Promise<MalhaES> {
   }
   return p;
 }
+
+/** seções censais de uma província (ADR 0042): {uni: CUSEC → linha como em ArquivoES.mun} */
+export const buscarSecoesES = (slug: string, prov: string) => buscar<{ uni: Record<string, number[]> }>(`/data/es/secoes/${slug}/${prov}.json`);
+const malhasSecoes = new Map<string, Promise<{ secoes: GeoJSON.FeatureCollection; municipios: GeoJSON.FeatureCollection; bbox: [number, number, number, number] }>>();
+/** seccionado do INE de um ano, por província: seções (propriedade m = município) e as divisas entre municípios */
+export function buscarMalhaSecoesES(ano: string, prov: string) {
+  const k = `${ano}/${prov}`;
+  let p = malhasSecoes.get(k);
+  if (!p) {
+    p = buscar<Topology>(`/geo/es/secoes/${k}.json`).then((t) => ({ secoes: toGeoJSON(t, 'secoes'), municipios: toGeoJSON(t, 'municipios'), bbox: t.bbox }));
+    p.catch(() => malhasSecoes.delete(k));
+    malhasSecoes.set(k, p);
+  }
+  return p;
+}
+/** nome de uma seção censal (CUSEC = província 2 + município 3 + distrito 2 + seção 3) */
+export const nomeSecaoES = (id: string, mun?: string) => `${mun ?? id.slice(0, 5)} — distrito ${Number(id.slice(5, 7))}, seção ${Number(id.slice(7))}`;
 
 /** votos de cada partido num município (array denso) */
 export function votosMun(lin: number[], n: number): number[] {

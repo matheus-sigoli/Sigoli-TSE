@@ -73,6 +73,7 @@ com dados oficiais do TSE. Referência de produto: electomaps.com.br.
 | 0039 | EUA: presidente de 1824 a 2004 por estado e condado (Wikipedia); formato dos EUA generalizado para N candidatos |
 | 0040 | Eleições antigas pela Wikipedia: Argentina 1916/1931/1951, México 1920–1988 e Espanha 1989/1993, só por província/estado |
 | 0041 | Argentina por circuito eleitoral no país todo (2019 e 2023), uma província por vez: DINE por mesa + desenhos de 2021 do tartagalensis |
+| 0042 | Espanha por seção censal (2011–2019): mesa do infoelectoral somada por seção, seccionado do INE, uma província por vez |
 
 ## Glossário
 
