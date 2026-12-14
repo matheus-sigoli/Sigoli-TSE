@@ -1,8 +1,6 @@
 {
-  "pe-1990-sen": "/1990/pe/senador",
-  "br-1990-sen": "/1990/br/senador",
-  "pt-ar-1979": "/portugal/legislativas-1979",
-  "pt-ar-2024": "/portugal/legislativas-2024",
-  "pt-ar-2015": "/portugal/legislativas-2015",
-  "pt-pr-2026": "/portugal/presidenciais-2026"
+  "se-2024": "/2024/se/prefeito",
+  "aracaju-2024": "/2024/se/prefeito?cid=2800308",
+  "socorro-2024": "/2024/se/prefeito?cid=2804805",
+  "barra-2024@cel": "/2024/se/prefeito?cid=2800605"
 }
