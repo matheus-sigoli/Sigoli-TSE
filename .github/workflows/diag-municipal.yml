@@ -1,0 +1,22 @@
+name: Diagnóstico municipal 2024
+on:
+  push:
+    branches: [diag-municipal]
+    paths: [.github/workflows/diag-municipal.yml]
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          curl -sSL -o s.zip https://cdn.tse.jus.br/estatistica/sead/odsele/votacao_secao/votacao_secao_2024_SE.zip
+          unzip -o -q s.zip; iconv -f latin1 -t utf8 votacao_secao_2024_SE.csv | grep ';"31950";' | grep '"Prefeito"' > soc.csv
+          awk -F';' '$6==1' soc.csv > soc1.csv; wc -l soc1.csv
+          echo "distintos DT_GERACAO/CD_ELEICAO/TIPO/DT_ELEICAO:"; cut -d';' -f1,4,5,7,9 soc1.csv | sort | uniq -c
+          echo "votáveis:"; awk -F';' '{s[$20" "$21]+=$22} END{for(k in s) print k, s[k]}' soc1.csv
+          echo "chaves repetidas zona/secao/votavel:"; cut -d';' -f16,17,20 soc1.csv | sort | uniq -d | wc -l
+          cut -d';' -f16,17,20 soc1.csv | sort | uniq -d | head -3
+          k=$(cut -d';' -f16,17,20 soc1.csv | sort | uniq -d | head -1); echo "exemplo $k"; grep -F "$(echo $k | cut -d';' -f1);$(echo $k | cut -d';' -f2);" soc1.csv | head -8
+          echo "seções por zona:"; cut -d';' -f16,17 soc1.csv | sort -u | cut -d';' -f1 | uniq -c
+          curl -sSL -o c.zip https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2024.zip; unzip -o -q c.zip '*_SE.csv'
+          iconv -f latin1 -t utf8 consulta_cand_2024_SE.csv | head -1
+          iconv -f latin1 -t utf8 consulta_cand_2024_SE.csv | grep ';"31950";' | grep '"PREFEITO"\|"Prefeito"' | cut -c1-900
