@@ -215,18 +215,42 @@ for (const [uf, alvo] of faltam) {
     k.votos += v;
     const m = munDe(g, ibge);
     m.c.set(id, (m.c.get(id) ?? 0) + v);
-    if (!k.anulado) {
-      let p = g.partidos.get(k.partido);
-      if (!p) g.partidos.set(k.partido, (p = { sg: k.partido, n: info.npart, fed: info.fed, coligacao: '', votos: 0 }));
-      p.votos += v;
-      m.p.set(k.partido, (m.p.get(k.partido) ?? 0) + v);
-    }
   });
+  // a retotalização do TSE anulou os votos de algum candidato depois da eleição: o voto por seção é a apuração original,
+  // e o total oficial de válidos (detalhe) já não os conta. Os anulados são o grupo de candidatos cuja soma é a diferença.
   for (const chave of alvo) {
     const [turno, tse] = chave.split('|');
-    const m = grupos.get(`prefeito/${turno}/${uf}`).mun.get(ibgeDe.get(tse));
-    const soma = [...m.c.entries()].filter(([id]) => !grupos.get(`prefeito/${turno}/${uf}`).cands.get(id)?.anulado).reduce((a, [, v]) => a + v, 0);
-    console.log(`  ${uf} ${tse} ${turno}º turno: ${m.c.size} candidatos, ${soma} votos válidos (detalhe: ${m.t[3]})`);
+    const ibge = ibgeDe.get(tse), g = grupos.get(`prefeito/${turno}/${uf}`), m = g.mun.get(ibge);
+    const ks = [...m.c.keys()].map((id) => g.cands.get(id)).filter((k) => !k.anulado);
+    const dif = ks.reduce((a, k) => a + m.c.get(k.id), 0) - m.t[3];
+    if (dif > 0) {
+      let melhor = null;
+      for (let mask = 1; mask < 1 << ks.length; mask++) {
+        const sub = ks.filter((_, i) => mask & (1 << i));
+        if (sub.reduce((a, k) => a + m.c.get(k.id), 0) === dif && (!melhor || sub.length < melhor.length)) melhor = sub;
+      }
+      if (melhor) for (const k of melhor) k.anulado = 'Anulado (retotalização do TSE)';
+      else console.warn(`  ${uf} ${tse}: ${dif} votos a mais que o total oficial, sem candidato que explique a diferença`);
+    }
+    // situação: o consulta_cand ainda não tem a da retotalização (#NULO); vem da ordem dos votos válidos
+    const validos = [...m.c.keys()].map((id) => g.cands.get(id)).filter((k) => !k.anulado).sort((x, y) => m.c.get(y.id) - m.c.get(x.id));
+    const vaiAo2 = Number(turno) === 1 && grupos.get(`prefeito/2/${uf}`)?.mun.has(ibge);
+    for (const k of m.c.keys()) {
+      const c = g.cands.get(k);
+      if (c.situacao && c.situacao !== '#nulo') continue;
+      const pos = validos.indexOf(c);
+      c.situacao = pos < 0 ? 'Não eleito' : vaiAo2 ? (pos < 2 ? '2º turno' : 'Não eleito') : pos === 0 ? 'Eleito' : 'Não eleito';
+      c.eleito = ehEleito(c.situacao);
+    }
+    for (const k of validos) {
+      const info = prefeitos.get(`${turno}|${k.id}`) ?? prefeitos.get(`1|${k.id}`);
+      let p = g.partidos.get(k.partido);
+      if (!p) g.partidos.set(k.partido, (p = { sg: k.partido, n: info.npart, fed: info.fed, coligacao: '', votos: 0 }));
+      p.votos += m.c.get(k.id);
+      m.p.set(k.partido, (m.p.get(k.partido) ?? 0) + m.c.get(k.id));
+    }
+    const soma = validos.reduce((a, k) => a + m.c.get(k.id), 0);
+    console.log(`  ${uf} ${tse} ${turno}º turno: ${m.c.size} candidatos, ${soma} votos válidos (detalhe: ${m.t[3]})${dif > 0 ? `; anulados: ${[...m.c.keys()].map((id) => g.cands.get(id)).filter((k) => k.anulado).map((k) => `${k.nome} ${m.c.get(k.id)}`).join(', ')}` : ''}; ${validos.map((k) => `${k.nome} ${k.situacao}`).join(' | ')}`);
   }
 }
 
