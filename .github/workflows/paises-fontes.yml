@@ -1,0 +1,33 @@
+# Baixa da Wikipedia as tabelas das eleições antigas de Argentina, Peru, Chile, México e Espanha (ramo paises-fontes).
+name: Países fontes (Wikipedia)
+on:
+  push:
+    branches: [paises-wiki]
+    paths: [.github/workflows/paises-fontes.yml, scripts/paises/wiki-baixar.py]
+permissions:
+  contents: write
+jobs:
+  baixar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      matrix:
+        pais: [ar, pe, cl, mx, es]
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install beautifulsoup4
+      - run: python3 scripts/paises/wiki-baixar.py ${{ matrix.pais }}
+      - uses: actions/upload-artifact@v4
+        with: { name: 'wiki-${{ matrix.pais }}', path: data/paises-wiki }
+  gravar:
+    needs: baixar
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { path: baixado }
+      - run: |
+          mkdir -p data/paises-wiki; for d in baixado/*; do cp -r $d/* data/paises-wiki/; done
+          du -sh data/paises-wiki
+          git init -q; git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -q -b paises-fontes; git add data; git commit -qm "Wikipedia: eleições antigas [skip ci]"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" paises-fontes
