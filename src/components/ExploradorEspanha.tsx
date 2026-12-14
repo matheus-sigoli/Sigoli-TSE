@@ -9,7 +9,7 @@ import { usePathname, useRouter, useSearchParams } from 'next/navigation';
 import { useCallback, useEffect, useId, useMemo, useRef, useState } from 'react';
 import Mapa from './Mapa';
 import SeletorPais from './SeletorPais';
-import { AcoesSelecao, FerramentasFiltro, filtrarMalha, itensBusca, resumoSoma, useModoSoma, usePreferencias, useSo, type AcaoSelecao } from './Consulta';
+import { AcoesSelecao, EscolhaUnidade, FerramentasFiltro, filtrarMalha, itensBusca, resumoSoma, useModoSoma, usePreferencias, useSo, type AcaoSelecao } from './Consulta';
 import Carregando from './Carregando';
 import { Alcas, useLarguras } from './Colunas';
 import { textoSobre } from '@/lib/cores';
@@ -97,7 +97,7 @@ export default function ExploradorEspanha({ eleicao }: { eleicao: string }) {
       bbox: onde.tipo === 'es' ? m.bbox : caixaGeo(fc),
     };
   }, [malhaES.dados, nivel, naProv, onde, provsNoRecorte]);
-  const malha = useMemo(() => (so ? filtrarMalha(malhaBase, so, (f) => so.has(String(f.id).slice(0, 2)), (f) => so.has(String(f.id))) : malhaBase), [malhaBase, so]);
+  const malha = useMemo(() => (so ? filtrarMalha(malhaBase, so, (f) => so.has(String(f.id).slice(0, 2)) || so.has(String(f.id)), (f) => so.has(String(f.id))) : malhaBase), [malhaBase, so]);
 
   // total de cada área da tela (município ou província)
   const totalDe = useCallback((id: string): TotalES | null => {
@@ -187,15 +187,16 @@ export default function ExploradorEspanha({ eleicao }: { eleicao: string }) {
   const idOnde = useId();
 
   // consulta (como no Brasil): soma, províncias escolhidas vistas por municípios, busca
-  const titulo = !selecao.length && so ? (so.size === 1 ? nomeProvincia([...so][0]) : `${so.size} províncias escolhidas`) : titulo0;
-  const resumo = selecao.length > 1 ? resumoSoma(selecao.map(nomeArea), modoSoma) : !selecao.length && so && so.size > 1 ? [...so].map(nomeProvincia).join(' + ') : null;
+  const nomeDeSo = (id: string) => (id.length === 2 ? nomeProvincia(id) : nomes.dados?.[id] ?? id);
+  const titulo = !selecao.length && so ? (so.size === 1 ? nomeDeSo([...so][0]) : `${so.size} áreas escolhidas`) : titulo0;
+  const resumo = selecao.length > 1 ? resumoSoma(selecao.map(nomeArea), modoSoma) : !selecao.length && so && so.size > 1 ? [...so].map(nomeDeSo).join(' + ') : null;
   const acoes: AcaoSelecao[] = [];
   if (selecao.length && nivel === 'provincias') acoes.push({
     rotulo: selecao.length === 1 ? 'Ver esta província por municípios' : `Ver estas ${selecao.length} províncias por municípios`,
     detalhe: 'só os de dentro no mapa, somados no painel',
     acao: () => atualizar({ so: selecao.join(','), mun: null, nivel: null }),
   });
-  if (so) acoes.push({ rotulo: 'Mostrar todos os municípios', detalhe: `agora: só dentro de ${so.size === 1 ? nomeProvincia([...so][0]) : `${so.size} províncias`}`, acao: () => atualizar({ so: null, mun: null }) });
+  if (so) acoes.push({ rotulo: 'Mostrar todos os municípios', detalhe: `agora: só dentro de ${so.size === 1 ? nomeDeSo([...so][0]) : `${so.size} áreas`}`, acao: () => atualizar({ so: null, mun: null }) });
   const itens = useMemo(() => (malha ? itensBusca(malha.municipios.features.map((f) => {
     const id = String(f.id);
     return [id, nomeArea(id), nivel === 'provincias' ? 'Espanha' : nomeProvincia(id.slice(0, 2))] as [string, string, string];
@@ -239,6 +240,12 @@ export default function ExploradorEspanha({ eleicao }: { eleicao: string }) {
               ))}
             </optgroup>
           </select>
+          {onde.tipo !== 'es' && nomes.dados ? (
+            <EscolhaUnidade rotulo="Município" todos="Todos os municípios"
+              itens={Object.entries(nomes.dados).filter(([id]) => id.length === 5 && (onde.tipo === 'prov' ? id.startsWith(onde.cod) : PROVINCIAS[id.slice(0, 2)]?.[2] === onde.cod))}
+              valor={so && so.size === 1 && [...so][0].length === 5 ? [...so][0] : ''}
+              aoEscolher={(id) => atualizar({ so: id, sel: null, nivel: 'municipios' })} />
+          ) : null}
         </div>
         <div className="campo campo-nivel">
           <span className="campo-rotulo">Ver por</span>
@@ -283,7 +290,7 @@ export default function ExploradorEspanha({ eleicao }: { eleicao: string }) {
             aoAbrir={aoAbrir}
             descrever={descrever}
             nomeArquivo={`sigoli-espanha-${eleicao}-congreso${onde.tipo === 'es' ? '' : `-${onde.tipo === 'prov' ? PROVINCIAS[onde.cod][1] : slugComunidade(onde.cod)}`}${nivel === 'provincias' ? '-provincias' : ''}`}
-            tracoArea={nivel === 'municipios' && onde.tipo === 'es' ? 0.2 : undefined}
+            tracoArea={undefined}
           />
         ) : null}
         {carregando && !erro ? <Carregando texto={`Carregando a eleição de ${el.data}…`} /> : null}

@@ -298,7 +298,7 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
             aoAbrir={aoAbrir}
             descrever={descrever}
             nomeArquivo={`sigoli-argentina-${eleicao}${agrupar ? '-agrupacoes' : ''}${onde.tipo === 'prov' && !amba ? `-${PROVINCIAS_AR[onde.cod][1]}` : ''}${nivel !== 'departamentos' ? `-${amba ? `amba-${nivel}` : nivel}` : ''}`}
-            tracoArea={nivel === 'radios' ? 0.1 : nivel === 'departamentos' && onde.tipo === 'ar' ? 0.25 : undefined}
+            tracoArea={nivel === 'radios' || nivel === 'circuitos' ? 0.1 : undefined}
           />
         ) : null}
         {carregando && !erro ? <Carregando texto={`Carregando a eleição de ${el.data}…`} /> : null}

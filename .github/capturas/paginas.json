@@ -1,9 +1,8 @@
 {
-    "us-1968": "/eua/1968",
-    "us-1912-cond": "/eua/1912?nivel=condados",
-    "us-1860": "/eua/1860",
-    "us-1992-tx": "/eua/1992?estado=tx",
-    "us-2024": "/eua/2024",
-    "us-1824@cel": "/eua/1824",
-    "us-1960": "/eua/1960"
+  "us-cond": "/eua/2024?estado=ca&so=06037&nivel=distritos",
+  "pt-conc": "/portugal/legislativas-2025?circulo=11&so=1106&nivel=freguesias",
+  "pe-prov": "/peru/2021?onde=lima&so=1501&nivel=distritos",
+  "es-mun": "/espanha/2023-07?onde=madrid&so=28079&nivel=municipios",
+  "cl-2025": "/chile/2025",
+  "br-sp": "/2024/sp/prefeito"
 }
