@@ -69,6 +69,7 @@ com dados oficiais do TSE. Referência de produto: electomaps.com.br.
 | 0035 | México: presidente 1994–2024 por estado, município e seção eleitoral, rota `/mexico/{ano}` |
 | 0036 | Chile (1989–2025, região e comuna) e Peru (1931–2026, departamento; 2021/2026 província e distrito), presidente, rotas `/chile/{eleicao}` e `/peru/{eleicao}` |
 | 0037 | Consulta do Brasil nos outros países (somar vários, `?so=` escolhidos num nível mais fino, busca); Tocantins 1988 (Governador) |
+| 0038 | Argentina: Grande Buenos Aires por circuito eleitoral (oficial) e por radio censal (estimativa do 257arg), 2003–2023 |
 
 ## Glossário
 
