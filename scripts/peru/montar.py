@@ -178,14 +178,7 @@ for ano, v2, f in sorted(ELEICOES):
         c = {'k': norm(o).lower()[:24], 'n': cand or titulo(o), 's': titulo(o) if cand else ''}
         if cor: c['cor'] = cor
         cands.append(c)
-    # só os 12 mais votados no país; o resto vira "Outros"
-    if len(cands) > 12:
-        def corta(l): return l[:4 + 12] + [sum(l[4 + 12:])]
-        out['nac'] = corta(out['nac'])
-        for k in ('n1', 'n2', 'n3'):
-            if k in out: out[k] = {u: corta(l) for u, l in out[k].items()}
-        if 'ext' in out: out['ext'] = corta(out['ext'])
-        cands = cands[:12] + [{'k': 'outros', 'n': 'Outros', 's': f'{len(cands) - 12} organizações', 'cor': '#9e9e9e'}]
+    # todos os candidatos (sem "Outros"), na ordem de votos no país
     out['cands'] = cands
     json.dump(out, open(os.path.join(SAIDA, f'{slug}.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
     val = sum(out['nac'][4:])

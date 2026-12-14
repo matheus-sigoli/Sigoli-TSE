@@ -1,4 +1,4 @@
-# Espanha por seção censal: mesa 2023 do infoelectoral e seccionado do INE (ramo espanha-secoes).
+# Espanha por seção censal: seccionado do INE de 2008 e 2001 pela API OGC (ramo espanha-secoes-2).
 name: Espanha seções
 on:
   push:
@@ -15,6 +15,7 @@ jobs:
       - run: python3 scripts/espanha/baixar-secoes.py
       - run: |
           ls -la secoes-es; find secoes-es -size +95M -print -delete
-          cd secoes-es && git init -q -b espanha-secoes && git add .
+          gzip -9 secoes-es/*.geojson || true
+          cd secoes-es && git init -q -b espanha-secoes-2 && git add .
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "seções da Espanha [skip ci]"
-          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" espanha-secoes
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" espanha-secoes-2

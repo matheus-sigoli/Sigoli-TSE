@@ -1,28 +1,21 @@
 #!/usr/bin/env python3
 """
-Espanha por seção censal: baixa no GitHub Actions (espanha-secoes.yml) o que não está no acervo de JaimeObregon:
-o resultado por mesa do Congreso 2023 (infoelectoral, 02202307_MESA.zip) e o seccionado do INE de cada ano de eleição
-(contornos das seções censais, shapefile). Grava em secoes-es/ (ramo espanha-secoes).
+Espanha por seção censal: baixa no GitHub Actions (espanha-secoes.yml) o seccionado do INE dos anos de eleição que não
+têm o shapefile em zip (2008, e o do censo de 2001 para 2004), pela API OGC Features do INE, em GeoJSON.
+Grava em secoes-es/ (ramo espanha-secoes-2). O resultado por mesa vem do acervo de JaimeObregon/infoelectoral.
 """
-import os, urllib.request, json
-UA = {'User-Agent': 'Mozilla/5.0 (Sigoli.TSE; dados eleitorais)'}
+import json, os, urllib.request
+UA = {'User-Agent': 'SigoliTSE/1.0 (github.com/matheus-sigoli/Sigoli-TSE)'}
 def get(url, t=900):
     return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=t).read()
 os.makedirs('secoes-es', exist_ok=True)
-for f in ['02202307_MESA', '02202611_MESA']:
-    try:
-        b = get(f'https://infoelectoral.interior.gob.es/estaticos/docxl/apliextr/{f}.zip'); open(f'secoes-es/{f}.zip', 'wb').write(b); print('ok', f, len(b))
-    except Exception as e: print('falhou', f, e)
-for ano in (2011, 2015, 2016, 2019, 2023, 2026):
-    ok = False
-    for url in (f'https://www.ine.es/prodyser/cartografia/seccionado_{ano}.zip', f'https://www.ine.es/prodyser/cartografia/seccionado_{ano}_V2.zip',
-                f'https://www.ine.es/censos2011_datos/cartografia_censo2011_nacional.zip' if ano == 2011 else ''):
-        if not url: continue
+for nome, col in (('2008', 'Secciones_2008'), ('2001', 'Secciones_Censo_Poblacion_Viviendas_2001')):
+    feats, off = [], 0
+    while True:
         try:
-            b = get(url); open(f'secoes-es/seccionado_{ano}.zip', 'wb').write(b); print('ok', url, len(b)); ok = True; break
-        except Exception as e: print('falhou', url, e)
-    if not ok: print('sem seccionado', ano)
-try:
-    c = json.loads(get('https://www.ine.es/geoserver/ogc/features/v1/collections?f=json'))
-    print('coleções', [x['id'] for x in c.get('collections', [])])
-except Exception as e: print('coleções falhou', e)
+            d = json.loads(get(f'https://www.ine.es/geoserver/ogc/features/v1/collections/WMS_INE_SECCIONES_G01:{col}/items?f=json&limit=5000&offset={off}'))
+        except Exception as e: print('falhou', col, off, e); break
+        fs = d.get('features', []); feats += fs; off += len(fs)
+        print(col, off, flush=True)
+        if len(fs) < 5000: break
+    if feats: json.dump({'type': 'FeatureCollection', 'features': feats}, open(f'secoes-es/secciones_{nome}.geojson', 'w'))
