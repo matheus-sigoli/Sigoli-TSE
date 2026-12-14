@@ -1,0 +1,20 @@
+# Espanha por seção censal: mesa 2023 do infoelectoral e seccionado do INE (ramo espanha-secoes).
+name: Espanha seções
+on:
+  push:
+    branches: [peru-uruguai]
+    paths: [.github/workflows/espanha-secoes.yml, scripts/espanha/baixar-secoes.py]
+permissions:
+  contents: write
+jobs:
+  baixar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/espanha/baixar-secoes.py
+      - run: |
+          ls -la secoes-es; find secoes-es -size +95M -print -delete
+          cd secoes-es && git init -q -b espanha-secoes && git add .
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "seções da Espanha [skip ci]"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" espanha-secoes
