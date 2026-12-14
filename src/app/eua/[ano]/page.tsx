@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   if (!ANOS_US.includes(Number(ano) as (typeof ANOS_US)[number])) return {};
   return {
     title: `Presidente — Estados Unidos (${DATAS_US[Number(ano)]})`,
-    description: `Resultado da eleição presidencial dos Estados Unidos de ${ano} por estado, condado e distrito de votação, com os delegados do colégio eleitoral.`,
+    description: `Resultado da eleição presidencial dos Estados Unidos de ${ano} por estado${Number(ano) >= 2008 ? ', condado e distrito de votação' : ' e condado'}, com os delegados do colégio eleitoral.`,
     alternates: { canonical: `/eua/${ano}` },
   };
 }
