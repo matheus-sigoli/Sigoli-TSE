@@ -9,7 +9,7 @@ import { usePathname, useRouter, useSearchParams } from 'next/navigation';
 import { useCallback, useId, useMemo, useRef, useState } from 'react';
 import Mapa from './Mapa';
 import SeletorPais from './SeletorPais';
-import { AcoesSelecao, FerramentasFiltro, filtrarMalha, itensBusca, resumoSoma, useModoSoma, usePreferencias, useSo, type AcaoSelecao } from './Consulta';
+import { AcoesSelecao, EscolhaUnidade, FerramentasFiltro, filtrarMalha, itensBusca, resumoSoma, useModoSoma, usePreferencias, useSo, type AcaoSelecao } from './Consulta';
 import Carregando from './Carregando';
 import { Alcas, useLarguras } from './Colunas';
 import { NEUTRO, textoSobre, type Faixas } from '@/lib/cores';
@@ -242,6 +242,12 @@ export default function ExploradorPortugal({ eleicao }: { eleicao: EleicaoPT }) 
             <option value="pt">Portugal</option>
             {Object.entries(CIRCULOS_PT).sort((x, y) => x[1].localeCompare(y[1], 'pt')).map(([k, nm]) => <option key={k} value={k}>{nm}</option>)}
           </select>
+          {circ ? (
+            <EscolhaUnidade rotulo="Concelho" todos="Todos os concelhos"
+              itens={[...nomes].filter(([id]) => id.length === 4 && circuloDe(id) === circ)}
+              valor={so && so.size === 1 && [...so][0].length === 4 ? [...so][0] : ''}
+              aoEscolher={(id) => atualizar({ so: id, sel: null, nivel: id ? 'freguesias' : 'concelhos' })} />
+          ) : null}
         </div>
         <div className="campo campo-nivel">
           <span className="campo-rotulo">Ver por</span>
@@ -283,7 +289,7 @@ export default function ExploradorPortugal({ eleicao }: { eleicao: EleicaoPT }) 
             aoAbrir={aoAbrir}
             descrever={descrever}
             nomeArquivo={`sigoli-portugal-${eleicao.slug}${circ ? `-${circ}` : ''}-${nivel}`}
-            tracoArea={nivel === 'freguesias' ? (circ ? 0.15 : 0.05) : nivel === 'concelhos' && !circ ? 0.25 : undefined}
+            tracoArea={nivel === 'freguesias' ? 0.1 : undefined}
           />
         ) : null}
         {carregando && !erro ? <Carregando texto={`Carregando as ${eleicao.tipo === 'pr' ? 'presidenciais' : 'legislativas'} de ${eleicao.ano}…`} /> : null}
