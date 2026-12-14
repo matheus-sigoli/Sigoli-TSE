@@ -304,7 +304,7 @@ export default function ExploradorEUA({ ano }: { ano: number }) {
         vitorias={selecao.length ? null : vitorias} unidade={unidade} foco={foco} focoSoVitorias={focoSoVitorias}
         aoFocar={(i) => atualizar({ foco: i === null || i === foco ? null : String(i) })}
         aoMudarFocoSoVitorias={(v) => atualizar({ fv: v ? '1' : null })}
-        deleg={selecao.length ? null : deleg} nacional={!uf && !selecao.length} faltam={uf && a?.faltam ? a.faltam[uf] ?? null : null}
+        deleg={selecao.length || so ? null : deleg} nacional={!uf && !selecao.length} faltam={uf && a?.faltam ? a.faltam[uf] ?? null : null}
         fonteUF={fonteUF} erro={!!erro}
         aoAbrirEstado={selecao.length === 1 && nivel === 'estados' ? () => aoAbrir(selecao[0]) : undefined}
         acoes={acoes} resumo={resumo}

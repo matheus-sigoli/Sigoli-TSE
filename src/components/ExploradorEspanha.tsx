@@ -187,15 +187,16 @@ export default function ExploradorEspanha({ eleicao }: { eleicao: string }) {
   const idOnde = useId();
 
   // consulta (como no Brasil): soma, províncias escolhidas vistas por municípios, busca
-  const titulo = !selecao.length && so ? (so.size === 1 ? nomeProvincia([...so][0]) : `${so.size} províncias escolhidas`) : titulo0;
-  const resumo = selecao.length > 1 ? resumoSoma(selecao.map(nomeArea), modoSoma) : !selecao.length && so && so.size > 1 ? [...so].map(nomeProvincia).join(' + ') : null;
+  const nomeDeSo = (id: string) => (id.length === 2 ? nomeProvincia(id) : nomes.dados?.[id] ?? id);
+  const titulo = !selecao.length && so ? (so.size === 1 ? nomeDeSo([...so][0]) : `${so.size} áreas escolhidas`) : titulo0;
+  const resumo = selecao.length > 1 ? resumoSoma(selecao.map(nomeArea), modoSoma) : !selecao.length && so && so.size > 1 ? [...so].map(nomeDeSo).join(' + ') : null;
   const acoes: AcaoSelecao[] = [];
   if (selecao.length && nivel === 'provincias') acoes.push({
     rotulo: selecao.length === 1 ? 'Ver esta província por municípios' : `Ver estas ${selecao.length} províncias por municípios`,
     detalhe: 'só os de dentro no mapa, somados no painel',
     acao: () => atualizar({ so: selecao.join(','), mun: null, nivel: null }),
   });
-  if (so) acoes.push({ rotulo: 'Mostrar todos os municípios', detalhe: `agora: só dentro de ${so.size === 1 ? nomeProvincia([...so][0]) : `${so.size} províncias`}`, acao: () => atualizar({ so: null, mun: null }) });
+  if (so) acoes.push({ rotulo: 'Mostrar todos os municípios', detalhe: `agora: só dentro de ${so.size === 1 ? nomeDeSo([...so][0]) : `${so.size} áreas`}`, acao: () => atualizar({ so: null, mun: null }) });
   const itens = useMemo(() => (malha ? itensBusca(malha.municipios.features.map((f) => {
     const id = String(f.id);
     return [id, nomeArea(id), nivel === 'provincias' ? 'Espanha' : nomeProvincia(id.slice(0, 2))] as [string, string, string];
