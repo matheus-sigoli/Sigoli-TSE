@@ -49,10 +49,10 @@ export default function ExploradorEUA({ ano }: { ano: number }) {
     if (estado) q.set('estado', estado.toLowerCase());
     const n = nv ?? (estado === uf ? nivel : null);
     if (n && n !== (estado ? 'condados' : 'estados')) q.set('nivel', n);
-    if (foco !== null) q.set('foco', String(foco));
+    if (focoNum !== null) q.set('foco', String(focoNum));
     const s = q.toString();
     return `/eua/${a}${s ? `?${s}` : ''}`;
-  }, [uf, nivel, foco]);
+  }, [uf, nivel, focoNum]);
 
   const pref = usePreferencias();
   const daltonico = pref.daltonico;
