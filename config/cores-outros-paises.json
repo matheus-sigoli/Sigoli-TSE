@@ -1,0 +1,96 @@
+{
+ "partidos": {
+  "Argentina": {
+   "UNA": "#8b008b",
+   "Unidos por una Nueva Alternativa": "#8b008b",
+   "Hacemos por Nuestro País": "#9acf36"
+  },
+  "Chile": {
+   "Republicano": "#31446c",
+   "DC": "#fea500",
+   "Alianza / Chile Vamos (RN)": "#135bb8",
+   "Alianza (UDI)": "#000080",
+   "Alianza / Chile Vamos (UDI)": "#000080",
+   "Democracia y Progreso": "#000080",
+   "Unión por el Progreso": "#000080",
+   "Chile Podemos Más": "#fed700",
+   "Partido Nacional Libertario": "#f28500",
+   "Independiente": "#b22222",
+   "Apruebo Dignidad (CS)": "#fa4864",
+   "Frente Amplio": "#00b771",
+   "Unidad por Chile (PC)": "#ff0000",
+   "Concertación / Nueva Mayoría (PS)": "#ff0000",
+   "Concertación (DC)": "#fea500",
+   "Concertación (PPD)": "#fea500",
+   "Fuerza de Mayoría": "#ff0000",
+   "Nuevo Pacto Social (DC)": "#fea500",
+   "PDG": "#33334d",
+   "Humanista": "#ff8f00"
+  },
+  "Peru": {
+   "Movimiento Independiente Somos Peru": "#214991",
+   "Partido Democratico Somos Peru": "#214991",
+   "Alianza Electoral Unidad Nacional": "#008000",
+   "Unidad Nacional": "#008000",
+   "Convergencia Democratica": "#008000",
+   "Partido Popular Cristiano": "#008000",
+   "Partido Popular Cristiano - Ppc": "#008000",
+   "Alianza Para el Progreso": "#0058c8",
+   "Peruanos Por el Kambio": "#ff0079",
+   "Frente Democratico Nacional": "#ffaec9",
+   "Accion Popular": "#737373",
+   "Renovacion Popular": "#00a0e2",
+   "Juntos Por el Peru": "#92d629",
+   "el Frente Amplio Por Justicia, Vida y Libertad": "#92d629",
+   "Partido Restaurador": "#fde200",
+   "Union Nacional Odriista": "#fde200",
+   "Union Revolucionaria": "#201e1e",
+   "Peru Posible": "#e5057c",
+   "Gana Peru": "#ed1c24",
+   "Union Por el Peru": "#3c40a8",
+   "Partido Politico Nacional Peru Libre": "#a2122f",
+   "Partido Aprista Peruano": "#ff6165",
+   "Alianza Popular": "#ff6165",
+   "Alianza Solidaridad Nacional": "#fde80c",
+   "Solidaridad Nacional": "#fde80c",
+   "Fuerza Popular": "#fc9529",
+   "Fuerza 2011": "#fc9529",
+   "Alianza Electoral Peru 2000": "#fc9529",
+   "Cambio 90 - Nueva Mayoria": "#fc9529",
+   "Cambio 90": "#fc9529",
+   "Concentracion Nacional": "#d6bb84",
+   "Movimiento Democratico Pradista": "#d6bb84",
+   "Fredemo": "#2e75b6"
+  }
+ },
+ "candidatos": [
+  {
+   "pais": "Portugal",
+   "eleicao": "Presidenciais 1986",
+   "candidato": "Salgado Zenha",
+   "partido": "PRD",
+   "cor": null
+  },
+  {
+   "pais": "Portugal",
+   "eleicao": "Presidenciais 1986",
+   "candidato": "Lurdes Pintasilgo",
+   "partido": "UDP",
+   "cor": null
+  },
+  {
+   "pais": "Portugal",
+   "eleicao": "Presidenciais 1986-2v",
+   "candidato": "Mário Soares",
+   "partido": "PS",
+   "cor": null
+  },
+  {
+   "pais": "Portugal",
+   "eleicao": "Presidenciais 1986-2v",
+   "candidato": "Freitas do Amaral",
+   "partido": "CDS",
+   "cor": null
+  }
+ ]
+}

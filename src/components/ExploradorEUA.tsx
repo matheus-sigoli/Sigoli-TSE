@@ -9,7 +9,7 @@ import { usePathname, useRouter, useSearchParams } from 'next/navigation';
 import { useCallback, useId, useMemo, useRef, useState } from 'react';
 import Mapa from './Mapa';
 import SeletorPais from './SeletorPais';
-import { AcoesSelecao, FerramentasFiltro, filtrarMalha, itensBusca, resumoSoma, useModoSoma, usePreferencias, useSo, type AcaoSelecao } from './Consulta';
+import { AcoesSelecao, EscolhaUnidade, FerramentasFiltro, filtrarMalha, itensBusca, resumoSoma, useModoSoma, usePreferencias, useSo, type AcaoSelecao } from './Consulta';
 import Carregando from './Carregando';
 import { Alcas, useLarguras } from './Colunas';
 import { NEUTRO, textoSobre, type Faixas } from '@/lib/cores';
@@ -232,6 +232,12 @@ export default function ExploradorEUA({ ano }: { ano: number }) {
             <option value="us">Estados Unidos</option>
             {Object.entries(ESTADOS_US).sort((x, y) => x[1].localeCompare(y[1], 'pt')).map(([k, n]) => <option key={k} value={k}>{n}</option>)}
           </select>
+          {uf && a ? (
+            <EscolhaUnidade rotulo="Condado" todos="Todos os condados"
+              itens={Object.entries(a.nomes).filter(([f]) => f.length === 5 && ufDoFips(f) === uf)}
+              valor={so && so.size === 1 && [...so][0].length === 5 ? [...so][0] : ''}
+              aoEscolher={(id) => atualizar({ so: id, sel: null, nivel: id && temDistritos ? 'distritos' : 'condados' })} />
+          ) : null}
         </div>
         <div className="campo campo-nivel">
           <span className="campo-rotulo">Ver por</span>
@@ -283,7 +289,7 @@ export default function ExploradorEUA({ ano }: { ano: number }) {
             aoAbrir={aoAbrir}
             descrever={descrever}
             nomeArquivo={`sigoli-eua-${ano}${uf ? `-${uf.toLowerCase()}` : ''}-${nivel}`}
-            tracoArea={nivel === 'distritos' ? 0.1 : nivel === 'condados' && !uf ? 0.2 : undefined}
+            tracoArea={nivel === 'distritos' ? 0.1 : undefined}
           />
         ) : null}
         {carregando && !erro ? <Carregando texto={`Carregando a eleição de ${ano}…`} /> : null}
@@ -298,7 +304,7 @@ export default function ExploradorEUA({ ano }: { ano: number }) {
         vitorias={selecao.length ? null : vitorias} unidade={unidade} foco={foco} focoSoVitorias={focoSoVitorias}
         aoFocar={(i) => atualizar({ foco: i === null || i === foco ? null : String(i) })}
         aoMudarFocoSoVitorias={(v) => atualizar({ fv: v ? '1' : null })}
-        deleg={selecao.length ? null : deleg} nacional={!uf && !selecao.length} faltam={uf && a?.faltam ? a.faltam[uf] ?? null : null}
+        deleg={selecao.length || so ? null : deleg} nacional={!uf && !selecao.length} faltam={uf && a?.faltam ? a.faltam[uf] ?? null : null}
         fonteUF={fonteUF} erro={!!erro}
         aoAbrirEstado={selecao.length === 1 && nivel === 'estados' ? () => aoAbrir(selecao[0]) : undefined}
         acoes={acoes} resumo={resumo}

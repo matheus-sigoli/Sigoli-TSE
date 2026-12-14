@@ -10,7 +10,7 @@ import { useCallback, useId, useMemo, useRef, useState } from 'react';
 import Mapa from './Mapa';
 import Carregando from './Carregando';
 import SeletorPais from './SeletorPais';
-import { AcoesSelecao, FerramentasFiltro, filtrarMalha, itensBusca, porPrefixo, resumoSoma, useModoSoma, usePreferencias, useSo, type AcaoSelecao } from './Consulta';
+import { AcoesSelecao, EscolhaUnidade, FerramentasFiltro, filtrarMalha, itensBusca, porPrefixo, resumoSoma, useModoSoma, usePreferencias, useSo, type AcaoSelecao } from './Consulta';
 import { Alcas, useLarguras } from './Colunas';
 import { NEUTRO, textoSobre, type Faixas } from '@/lib/cores';
 import { useArquivo } from '@/lib/dados';
@@ -38,6 +38,8 @@ export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pai
   // níveis que esta eleição tem (no Peru, até 2016 só há departamentos); no recorte não há o nível 1
   const temNivel = (n: NivelSimples) => n.obj === 'n1' || !a || Object.keys(a[n.obj] ?? {}).length > 0;
   const soN1 = !!a && !pais.niveis.slice(1).some(temNivel);
+  const n2 = pais.niveis.find((x) => x.obj === 'n2');
+  const n3 = pais.niveis.find((x) => x.obj === 'n3');
   const onde = soN1 ? null : ondeUrl;
   const niveisAqui = (onde ? pais.niveis.filter((n) => n.obj !== 'n1') : pais.niveis).filter(temNivel);
   const nivel: NivelSimples = niveisAqui.find((n) => n.id === params.get('nivel')) ?? niveisAqui[0];
@@ -223,6 +225,12 @@ export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pai
             <option value="pais">{pais.nome}</option>
             {Object.entries(pais.n1).sort((x, y) => x[1][0].localeCompare(y[1][0], 'es')).map(([k, x]) => <option key={k} value={k}>{x[0]}</option>)}
           </select>
+          {onde && a && n2 && n3 && temNivel(n2) ? (
+            <EscolhaUnidade rotulo={n2.un[0][0].toUpperCase() + n2.un[0].slice(1)} todos={`${n2.fem ? 'Todas as' : 'Todos os'} ${n2.un[1]}`}
+              itens={Object.entries(a.nomes).filter(([id]) => id.length === 4 && id.startsWith(onde))}
+              valor={so && so.size === 1 && [...so][0].length === 4 ? [...so][0] : ''}
+              aoEscolher={(id) => atualizar({ so: id, sel: null, nivel: id && temNivel(n3) ? n3.id : n2.id })} />
+          ) : null}
         </div>
         <div className="campo campo-nivel">
           <span className="campo-rotulo">Ver por</span>
@@ -265,7 +273,7 @@ export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pai
             aoAbrir={aoAbrir}
             descrever={descrever}
             nomeArquivo={`sigoli-${pais.id}-${eleicao.slug}${onde ? `-${pais.n1[onde][1]}` : ''}-${nivel.id}`}
-            tracoArea={nivel.obj === 'n3' ? (onde ? 0.15 : 0.08) : undefined}
+            tracoArea={pais.id === 'peru' && nivel.obj === 'n3' ? 0.1 : undefined}
           />
         ) : null}
         {carregando && !erro ? <Carregando texto={`Carregando a eleição de ${eleicao.ano}…`} /> : null}

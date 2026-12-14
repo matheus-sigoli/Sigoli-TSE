@@ -12,8 +12,10 @@ import type { Malha } from '@/lib/dados';
 import { caixa, caminho, criarProjecao, type Caixa } from '@/lib/projecao';
 
 /** bordas (px na tela e no arquivo): entre municípios (e zonas, bairros, locais) e nas divisas (entre estados) */
-const TRACO_MUNICIPIO = 0.5;
-const TRACO_DIVISA = 1;
+// contornos (regra do Matheus): 0,8 px nas divisões maiores (entre cidades, condados, estados) e 0,1 px nas menores
+// (entre locais de votação, seções, distritos de votação, freguesias, radios), passado em tracoArea
+const TRACO_MUNICIPIO = 0.8;
+const TRACO_DIVISA = 0.8;
 /** largura do SVG baixado; o PNG sai com o dobro */
 const LARGURA_ARQUIVO = 1600;
 const ESCALA_PNG = 2;
@@ -403,7 +405,7 @@ function Mapa({ chave, malha, fundo = null, pontos = null, cores, selecionado, s
     img.src = url;
   }, [montarSvg]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  // bordas fixas na tela (vector-effect: non-scaling-stroke): 0,5 px entre municípios, 1 px nas divisas
+  // bordas fixas na tela (vector-effect: non-scaling-stroke): 0,8 px entre municípios e nas divisas, 0,1 px entre locais
   const z = vista.k / (kBase.current || 1);
   const traco = tracoAreaPx;
   // área do círculo ∝ eleitorado; pequeno na cidade inteira, cresce com o zoom para separar os vizinhos

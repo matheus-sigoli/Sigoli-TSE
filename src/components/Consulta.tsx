@@ -4,7 +4,7 @@
  * "Somar vários" (cada toque põe ou tira da soma), busca por nome, "ver só os escolhidos" num nível mais fino
  * (?so=ids), tema claro e cores para daltonismo, autor e apoio.
  */
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useId, useMemo, useState } from 'react';
 import { Busca, type ItemBusca } from './Filtros';
 import { BotaoApoie } from './Doacao';
 import { semAcento } from '@/lib/formato';
@@ -117,3 +117,18 @@ export function filtrarMalha<M extends { municipios: FC; linhas: FC; bbox: [numb
 }
 /** o código começa com algum dos escolhidos (regiões → comunas, estados → municípios…) */
 export const porPrefixo = (so: Set<string> | null) => (id: string) => !so || [...so].some((s) => id.startsWith(s));
+
+/** "Onde", segundo nível: escolher uma unidade só (condado, concelho, província, município) e ver só ela, já no nível
+ * mais fino que houver dentro dela (como a cidade no Brasil) */
+export function EscolhaUnidade(p: { rotulo: string; todos: string; itens: [string, string][]; valor: string; aoEscolher: (id: string | null) => void }) {
+  const id = useId();
+  return (
+    <>
+      <label htmlFor={id} className="campo-rotulo" style={{ marginTop: 8, display: 'block' }}>{p.rotulo}</label>
+      <select id={id} className="select" value={p.valor} onChange={(e) => p.aoEscolher(e.target.value || null)}>
+        <option value="">{p.todos}</option>
+        {[...p.itens].sort((x, y) => x[1].localeCompare(y[1], 'pt')).map(([k, n]) => <option key={k} value={k}>{n}</option>)}
+      </select>
+    </>
+  );
+}

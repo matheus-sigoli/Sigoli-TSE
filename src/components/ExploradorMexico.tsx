@@ -277,7 +277,7 @@ export default function ExploradorMexico({ ano }: { ano: number }) {
             aoAbrir={aoAbrir}
             descrever={descrever}
             nomeArquivo={`sigoli-mexico-${ano}${ee ? `-${ESTADOS_MX[ee][1]}` : ''}-${nivel}`}
-            tracoArea={nivel === 'secoes' ? 0.1 : nivel === 'municipios' && !ee ? 0.15 : undefined}
+            tracoArea={nivel === 'secoes' ? 0.1 : undefined}
           />
         ) : null}
         {carregando && !erro ? <Carregando texto={`Carregando a eleição de ${ano}…`} /> : null}
