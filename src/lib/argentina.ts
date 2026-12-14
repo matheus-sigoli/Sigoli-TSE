@@ -22,14 +22,16 @@ export interface EleicaoAR {
   periodo: string;
   /** tem o AMBA por circuito eleitoral e por radio censal (atlas do 257arg; ADR 0038) */
   amba?: boolean;
+  /** circuitos no país todo, por província (DINE por mesa + desenhos de 2021; ADR 0041) */
+  circ?: boolean;
 }
 
 export const ELEICOES_AR: EleicaoAR[] = [
-  { slug: '2023', ano: 2023, tipo: 'presidente', data: '22/10/2023', aba: '1º turno', periodo: 'Desde 2003', amba: true },
-  { slug: '2023-2t', ano: 2023, tipo: 'segundo', data: '19/11/2023', aba: '2º turno', periodo: 'Desde 2003', amba: true },
+  { slug: '2023', ano: 2023, tipo: 'presidente', data: '22/10/2023', aba: '1º turno', periodo: 'Desde 2003', amba: true, circ: true },
+  { slug: '2023-2t', ano: 2023, tipo: 'segundo', data: '19/11/2023', aba: '2º turno', periodo: 'Desde 2003', amba: true, circ: true },
   { slug: '2023-paso', ano: 2023, tipo: 'paso', data: '13/08/2023', aba: 'PASO', periodo: 'Desde 2003', amba: true },
-  { slug: '2019', ano: 2019, tipo: 'presidente', data: '27/10/2019', aba: '1º turno', periodo: 'Desde 2003', amba: true },
-  { slug: '2019-paso', ano: 2019, tipo: 'paso', data: '11/08/2019', aba: 'PASO', periodo: 'Desde 2003' },
+  { slug: '2019', ano: 2019, tipo: 'presidente', data: '27/10/2019', aba: '1º turno', periodo: 'Desde 2003', amba: true, circ: true },
+  { slug: '2019-paso', ano: 2019, tipo: 'paso', data: '11/08/2019', aba: 'PASO', periodo: 'Desde 2003', circ: true },
   { slug: '2015', ano: 2015, tipo: 'presidente', data: '25/10/2015', aba: '1º turno', periodo: 'Desde 2003', amba: true },
   { slug: '2015-2t', ano: 2015, tipo: 'segundo', data: '22/11/2015', aba: '2º turno', periodo: 'Desde 2003', amba: true },
   { slug: '2015-paso', ano: 2015, tipo: 'paso', data: '09/08/2015', aba: 'PASO', periodo: 'Desde 2003' },
@@ -120,6 +122,19 @@ export function buscarMalhaAMBA(slug: string): Promise<MalhaAMBA> {
     }));
     p.catch(() => malhasAMBA.delete(slug));
     malhasAMBA.set(slug, p);
+  }
+  return p;
+}
+
+/** circuitos de uma província (ADR 0041): mesmas linhas de ArquivoAMBA, ids {província}{circuito} */
+export const buscarCirc = (slug: string, prov: string) => buscar<ArquivoAMBA>(`/data/ar/circ/${slug}/${prov}.json`);
+const malhasCirc = new Map<string, Promise<{ circuitos: GeoJSON.FeatureCollection; bbox: [number, number, number, number] }>>();
+export function buscarMalhaCirc(prov: string) {
+  let p = malhasCirc.get(prov);
+  if (!p) {
+    p = buscar<Topology>(`/geo/ar/circ/${prov}.json`).then((t) => ({ circuitos: toGeoJSON(t, 'circuitos'), bbox: t.bbox }));
+    p.catch(() => malhasCirc.delete(prov));
+    malhasCirc.set(prov, p);
   }
   return p;
 }

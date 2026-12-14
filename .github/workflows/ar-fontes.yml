@@ -1,0 +1,20 @@
+# Argentina: resultado da DINE por mesa (datos.gob.ar) somado por circuito, presidente 2019 e 2023 (ramo ar-fontes).
+name: Argentina fontes (DINE por circuito)
+on:
+  push:
+    branches: [ar-circuitos]
+    paths: [.github/workflows/ar-fontes.yml, scripts/argentina/dine-circuitos.py]
+permissions:
+  contents: write
+jobs:
+  baixar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/argentina/dine-circuitos.py
+      - run: |
+          ls -la data/ar-dine; du -sh data/ar-dine
+          cd data && git init -q && git config user.name "github-actions[bot]" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -q -b ar-fontes && git add ar-dine && git commit -qm "DINE por circuito [skip ci]"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" ar-fontes
