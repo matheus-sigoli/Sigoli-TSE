@@ -90,10 +90,11 @@ function resumoUS(ano: number) {
   try {
     const a = JSON.parse(readFileSync(join(process.cwd(), 'public/data/us/presidente', `${ano}.json`), 'utf8')) as ArquivoUS;
     const t = a.nac[0] || 1;
-    return [
-      { n: a.cands[0].n.split(' ').slice(-1)[0], cor: COR_D, p: a.nac[1] / t, d: a.deleg.D },
-      { n: a.cands[1].n.split(' ').slice(-1)[0], cor: COR_R, p: a.nac[2] / t, d: a.deleg.R },
-    ].sort((x, y) => y.d - x.d);
+    // os dois com mais delegados (antes de 2008 pode haver um terceiro, como Wallace em 1968 ou Roosevelt em 1912)
+    return a.cands.map((c, i) => ({
+      n: c.n.split(' ').slice(-1)[0].replace(')', ''), cor: c.k === 'D' ? COR_D : c.k === 'R' ? COR_R : c.cor ?? '#8e8e8e',
+      p: (a.nac[i + 1] ?? 0) / t, d: a.deleg[c.k] ?? 0,
+    })).sort((x, y) => y.d - x.d || y.p - x.p).slice(0, 2);
   } catch { return null; }
 }
 
@@ -424,8 +425,9 @@ export default function Inicio() {
             { id: 'eua', rotulo: 'Estados Unidos', bandeira: '🇺🇸', conteudo: (
               <>
                 <p className="anos-pais-intro">
-                  Eleições presidenciais de 2008 a 2024 por estado, condado e distrito de votação, com os delegados do
-                  colégio eleitoral. Dados do Voting and Election Science Team (Universidade da Flórida) e do Dave&apos;s Redistricting.
+                  Eleições presidenciais de 1824 a 2024, com os delegados do colégio eleitoral: de 2008 em diante por estado, condado
+                  e distrito de votação (Voting and Election Science Team, Universidade da Flórida, e Dave&apos;s Redistricting); de 1824
+                  a 2004 por estado e condado, das páginas de cada eleição na Wikipedia.
                 </p>
                 <ul className="anos-lista">
                   {ANOS_US.map((ano) => {

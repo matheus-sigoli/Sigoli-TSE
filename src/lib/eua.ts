@@ -8,9 +8,18 @@ import { atribuirCores, corDaFaixa, NEUTRO, registrarCoresPais, type Faixas } fr
 import { buscar } from './dados';
 import { toGeoJSON, type Topology } from './topojson';
 
-export const ANOS_US = [2024, 2020, 2016, 2012, 2008] as const;
+/** 2008–2024: estados, condados e distritos (DRA/VEST); 1824–2004: estados e condados da Wikipedia (ADR 0039) */
+export const ANOS_US: number[] = Array.from({ length: (2024 - 1824) / 4 + 1 }, (_, i) => 2024 - 4 * i);
 export const ANO_US_PADRAO = 2024;
-export const DATAS_US: Record<number, string> = { 2008: '04/11/2008', 2012: '06/11/2012', 2016: '08/11/2016', 2020: '03/11/2020', 2024: '05/11/2024' };
+const pad = (n: number) => String(n).padStart(2, '0');
+/** dia da eleição: desde 1848, a terça-feira depois da primeira segunda de novembro; antes, cada estado votava num dia */
+export function dataUS(ano: number): string {
+  if (ano < 1848) return `outono de ${ano}`;
+  const d1 = new Date(Date.UTC(ano, 10, 1)).getUTCDay(); // dia da semana de 1º de novembro
+  const segunda = 1 + ((8 - d1) % 7);
+  return `${pad(segunda + 1)}/11/${ano}`;
+}
+export const DATAS_US: Record<number, string> = Object.fromEntries(ANOS_US.map((a) => [a, dataUS(a)]));
 /** votação do colégio eleitoral quando difere dos delegados conquistados (delegados "infiéis") */
 export const NOTA_COLEGIO: Record<number, string> = {
   2016: 'No colégio eleitoral, 7 delegados votaram em outros nomes: o resultado oficial foi Trump 304 × Clinton 227.',
@@ -34,20 +43,23 @@ const FIPS_UF: Record<string, string> = {
 };
 export const ufDoFips = (id: string) => FIPS_UF[id.slice(0, 2)] ?? '';
 
-export interface CandidatoUS { k: 'D' | 'R'; n: string; s: string }
-/** [total, democrata, republicano] (outros = total − D − R) */
-export type VotosUS = [number, number, number];
+export interface CandidatoUS { k: string; n: string; s: string; cor?: string }
+/** [total, votos de cada candidato na ordem de cands] (outros = total − soma); 2008–2024: [total, D, R] */
+export type VotosUS = number[];
 export interface ArquivoUS {
   ano: number;
   cands: CandidatoUS[];
   nac: VotosUS;
-  deleg: { D: number; R: number };
-  /** [total, D, R, delegados D, delegados R] */
-  estados: Record<string, [number, number, number, number, number]>;
+  deleg: Record<string, number>;
+  /** [total, votos de cada candidato..., delegados de cada candidato...] */
+  estados: Record<string, number[]>;
   condados: Record<string, VotosUS>;
   nomes: Record<string, string>;
-  /** de onde vêm os números do estado: dra (distritos), tonmcg (condados, só 2008/2012) ou oficial */
+  /** de onde vêm os números do estado: dra (distritos), tonmcg (condados, só 2008/2012), oficial, wiki (condados da
+   * Wikipedia) ou wiki-estado (só o total do estado) */
   fontes: Record<string, string>;
+  /** 1824–2004: condados da tabela que não acharam par entre os de hoje (extintos ou renomeados) */
+  faltam?: Record<string, string[]>;
 }
 export interface DistritosUS { anos: number[]; ids: string[]; nomes: string[]; v: Record<string, VotosUS[]> }
 
@@ -76,24 +88,32 @@ export const buscarMalhaEstadoUS = (uf: string) => topoDe(uf).then(({ topo }) =>
 
 export const COR_D = '#2a63c9';
 export const COR_R = '#d22d2d';
-export function coresUS(daltonico: boolean): Faixas[] {
-  registrarCoresPais('US', { D: [COR_D, '#1b3f8f', '#6f9be6'], R: [COR_R, '#8f1b1b', '#e67a7a'] });
-  return atribuirCores(['USD', 'USR'], daltonico);
+export function coresUS(cands: CandidatoUS[], daltonico: boolean): Faixas[] {
+  const bases: Record<string, string | string[]> = { D: [COR_D, '#1b3f8f', '#6f9be6'], R: [COR_R, '#8f1b1b', '#e67a7a'] };
+  for (const c of cands) if (c.cor && c.k !== 'D' && c.k !== 'R') bases[c.k] = c.cor;
+  registrarCoresPais('US', bases);
+  return atribuirCores(cands.map((c) => `US${c.k}`), daltonico);
+}
+/** índice do mais votado (−1 sem votos) */
+export function vencedorUS(v: VotosUS): number {
+  let iv = -1, max = 0;
+  for (let i = 1; i < v.length; i++) if (v[i] > max) { max = v[i]; iv = i - 1; }
+  return iv;
 }
 
 /** % sobre o total de votos, como nos Estados Unidos */
 export function corDaAreaUS(v: VotosUS | null, cores: Faixas[], foco: number | null, soVitorias: boolean): string | null {
   if (!v) return null;
-  const [t, d, r] = v;
+  const t = v[0];
   if (!t) return NEUTRO['10'];
-  const iv = d >= r ? 0 : 1;
-  const max = Math.max(d, r);
+  const iv = vencedorUS(v);
+  const max = iv >= 0 ? v[iv + 1] : 0;
   if (foco !== null) {
-    const x = foco === 0 ? d : r;
+    const x = v[foco + 1] ?? 0;
     if (soVitorias && !(x > 0 && x >= max)) return NEUTRO['30'];
     return x > 0 ? corDaFaixa(cores[foco], x / t) : NEUTRO['10'];
   }
   return max > 0 ? corDaFaixa(cores[iv], max / t) : NEUTRO['10'];
 }
 
-export const somarUS = (vs: VotosUS[]): VotosUS => vs.reduce<VotosUS>((a, v) => [a[0] + v[0], a[1] + v[1], a[2] + v[2]], [0, 0, 0]);
+export const somarUS = (vs: VotosUS[]): VotosUS => vs.reduce<VotosUS>((a, v) => { v.forEach((x, i) => { a[i] = (a[i] ?? 0) + x; }); return a; }, []);
