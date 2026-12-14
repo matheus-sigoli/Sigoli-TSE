@@ -306,7 +306,7 @@ export default function ExploradorEspanha({ eleicao }: { eleicao: string }) {
         trilha={trilha}
         contexto={contexto}
         data={el.data}
-        provisorio={!!arq.dados?.provisorio}
+        provisorio={!!arq.dados?.provisorio} wiki={!!el.soProv}
         total={total}
         linhas={linhas}
         temCadeiras={temCadeiras}
@@ -376,6 +376,7 @@ function PainelES(p: {
   contexto: string | null;
   data: string;
   provisorio: boolean;
+  wiki?: boolean;
   total: TotalES | null;
   linhas: LinhaES[];
   temCadeiras: boolean;
@@ -449,7 +450,7 @@ function PainelES(p: {
         ) : null}
         <p className="subtitulo">
           Congreso de los Diputados, {p.data}.{' '}
-          {p.provisorio ? 'Escrutínio provisório do Ministerio del Interior (o definitivo sai depois, pelas Juntas Electorales).' : 'Resultado definitivo do Ministerio del Interior.'}
+          {p.wiki ? 'Tabelas da Wikipedia em espanhol (por província, só os partidos que elegeram deputados nela).' : p.provisorio ? 'Escrutínio provisório do Ministerio del Interior (o definitivo sai depois, pelas Juntas Electorales).' : 'Resultado definitivo do Ministerio del Interior.'}
           {' '}Percentuais sobre os votos válidos (candidaturas + brancos), como na Espanha.
         </p>
       </header>

@@ -229,7 +229,7 @@ for ano, slug in [(1989, '1989-10'), (1993, '1993-06')]:
             i = idx(sig)
             if i is not None: v[i] += x
         validos = round(max((x / (pc / 100) for _, x, pc in lst if pc > 0), default=sum(v)))
-        saida_prov[cod] = {'censo': 0, 'votantes': validos, 'blancos': 0, 'nulos': 0, 'v': v + [max(0, validos - sum(v))]}
+        saida_prov[cod] = {'censo': 0, 'votantes': validos, 'blancos': 0, 'nulos': 0, 'v': v + [0]}  # 'Outros' só no total nacional: por província não se sabe quem são
     lista = [{'k': p['k'], 's': p['s'], 'n': p['n'], 'inclui': []} for p in partidos] + [{'k': None, 's': 'Outros', 'n': 'Outros partidos', 'inclui': []}]
     tot_out = sum(p['v'] for p in nac) - sum(p['v'] for p in partidos)
     es = {'censo': 0, 'votantes': sum(p['v'] for p in nac), 'blancos': 0, 'nulos': 0, 'v': [p['v'] for p in partidos] + [tot_out]}
