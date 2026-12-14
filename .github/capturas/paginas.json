@@ -1,8 +1,9 @@
 {
-  "us-1968": "/eua/1968",
-  "us-1912-cond": "/eua/1912?nivel=condados",
-  "us-1860": "/eua/1860",
-  "us-1992-tx": "/eua/1992?estado=tx",
-  "us-2024": "/eua/2024",
-  "us-1824@cel": "/eua/1824"
+    "us-1968": "/eua/1968",
+    "us-1912-cond": "/eua/1912?nivel=condados",
+    "us-1860": "/eua/1860",
+    "us-1992-tx": "/eua/1992?estado=tx",
+    "us-2024": "/eua/2024",
+    "us-1824@cel": "/eua/1824",
+    "us-1960": "/eua/1960"
 }
