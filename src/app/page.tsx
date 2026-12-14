@@ -484,8 +484,8 @@ export default function Inicio() {
             { id: 'mexico', rotulo: 'México', bandeira: '🇲🇽', conteudo: (
               <>
                 <p className="anos-pais-intro">
-                  Eleições presidenciais de 1994 a 2024 por estado, município e seção eleitoral. Cómputos do INE (antes IFE)
-                  reunidos por Eric Magar (ITAM).
+                  Eleições presidenciais de 1994 a 2024 por estado, município e seção eleitoral (cómputos do INE, antes IFE,
+                  reunidos por Eric Magar, ITAM) e de 1920 a 1988 por estado, das tabelas da Wikipedia.
                 </p>
                 <ul className="anos-lista">
                   {ANOS_MX.map((ano) => {

@@ -19,6 +19,8 @@ export interface EleicaoES {
   provisorio?: boolean;
   /** sem arquivo ainda (ex.: microdados do Ministerio fora do ar): aparece desabilitada */
   disponivel: boolean;
+  /** só por província (1989 e 1993, das tabelas da Wikipedia; ADR 0040) */
+  soProv?: boolean;
 }
 
 export const ELEICOES_ES: EleicaoES[] = [
@@ -33,8 +35,8 @@ export const ELEICOES_ES: EleicaoES[] = [
   { slug: '2004-03', ano: 2004, data: '14/03/2004', rotulo: '2004', periodo: 'Bipartidarismo', disponivel: true },
   { slug: '2000-03', ano: 2000, data: '12/03/2000', rotulo: '2000', periodo: 'Bipartidarismo', disponivel: true },
   { slug: '1996-03', ano: 1996, data: '03/03/1996', rotulo: '1996', periodo: 'Bipartidarismo', disponivel: true },
-  { slug: '1993-06', ano: 1993, data: '06/06/1993', rotulo: '1993', periodo: 'Bipartidarismo', disponivel: false },
-  { slug: '1989-10', ano: 1989, data: '29/10/1989', rotulo: '1989', periodo: 'Bipartidarismo', disponivel: false },
+  { slug: '1993-06', ano: 1993, data: '06/06/1993', rotulo: '1993', periodo: 'Bipartidarismo', disponivel: true, soProv: true },
+  { slug: '1989-10', ano: 1989, data: '29/10/1989', rotulo: '1989', periodo: 'Bipartidarismo', disponivel: true, soProv: true },
   { slug: '1986-06', ano: 1986, data: '22/06/1986', rotulo: '1986', periodo: 'Bipartidarismo', disponivel: true },
   { slug: '1982-10', ano: 1982, data: '28/10/1982', rotulo: '1982', periodo: 'Transição', disponivel: true },
   { slug: '1979-03', ano: 1979, data: '01/03/1979', rotulo: '1979', periodo: 'Transição', disponivel: true },

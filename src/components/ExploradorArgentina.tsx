@@ -40,7 +40,9 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
   const el = eleicaoAR(eleicao)!;
   const nivelUrl = params.get('nivel');
   // circuitos e radios: só o AMBA (Capital + 40 partidos), nas eleições com o atlas do 257arg (ADR 0038)
-  const nivel: 'departamentos' | 'provincias' | 'circuitos' | 'radios' = nivelUrl === 'provincias' ? 'provincias'
+  // 1916, 1931 e 1951: só por província (tabelas da Wikipedia; ADR 0040)
+  const soProv = ['1916', '1931', '1951'].includes(el.slug);
+  const nivel: 'departamentos' | 'provincias' | 'circuitos' | 'radios' = nivelUrl === 'provincias' || soProv ? 'provincias'
     : el.amba && (nivelUrl === 'radios' || (nivelUrl === 'circuitos' && el.slug !== '2003')) ? nivelUrl : 'departamentos';
   const amba = nivel === 'circuitos' || nivel === 'radios';
   const selecao = useMemo(() => (params.get('dep') ?? '').split(',').filter(Boolean), [params]);
@@ -172,11 +174,11 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
   }, [selecao, atualizar, modoSoma]);
   const extraQ = `${agrupar ? '&ag=1' : ''}${foco !== null ? `&foco=${foco}` : ''}`;
   const aoAbrir = useCallback((id: string) => {
-    if (amba) return;
+    if (amba || soProv) return;
     const prov = provDe(id);
     if (onde.tipo === 'prov' && onde.cod === prov) return;
     router.push(`/argentina/${eleicao}?prov=${PROVINCIAS_AR[prov][1]}${nivel === 'departamentos' ? `&dep=${id}` : ''}${extraQ}`, { scroll: false });
-  }, [provDe, onde, router, eleicao, nivel, extraQ, amba]);
+  }, [provDe, onde, router, eleicao, nivel, extraQ, amba, soProv]);
   const descrever = useCallback((id: string) => {
     const t = totalDe(id);
     const nome = nomeArea(id);
@@ -230,7 +232,7 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
           <label htmlFor={idOnde}>Onde</label>
           <select
             id={idOnde} className="select"
-            value={onde.tipo === 'ar' ? 'ar' : onde.cod} disabled={amba}
+            value={onde.tipo === 'ar' ? 'ar' : onde.cod} disabled={amba || soProv}
             onChange={(e) => router.push(hrefDe(eleicao, e.target.value === 'ar' ? { tipo: 'ar' } : { tipo: 'prov', cod: e.target.value }), { scroll: false })}
           >
             <option value="ar">Argentina</option>
@@ -242,7 +244,7 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
         <div className="campo campo-nivel">
           <span className="campo-rotulo">Ver por</span>
           <div className="segmentado nivel" role="group" aria-label="Ver por">
-            <button aria-pressed={nivel === 'departamentos'} onClick={() => atualizar({ nivel: null, dep: null })}>Departamentos</button>
+            <button aria-pressed={nivel === 'departamentos'} disabled={soProv} title={soProv ? 'Nesta eleição só há o resultado por província' : undefined} onClick={() => atualizar({ nivel: null, dep: null })}>Departamentos</button>
             <button aria-pressed={nivel === 'provincias'} disabled={onde.tipo === 'prov'} onClick={() => atualizar({ nivel: 'provincias', dep: null })}>Províncias</button>
           </div>
           {el.amba ? (

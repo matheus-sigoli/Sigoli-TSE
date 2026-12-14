@@ -9,9 +9,11 @@ import { atribuirCores, corDaFaixa, NEUTRO, registrarCoresPais, type Faixas } fr
 import { buscar } from './dados';
 import { toGeoJSON, type Topology } from './topojson';
 
-export const ANOS_MX = [2024, 2018, 2012, 2006, 2000, 1994] as const;
+/** 1994–2024 até a seção (INE/IFE); 1920–1988 só por estado, da Wikipedia (ADR 0040) */
+export const ANOS_MX = [2024, 2018, 2012, 2006, 2000, 1994, 1988, 1982, 1976, 1970, 1964, 1920] as const;
 export const ANO_MX_PADRAO = 2024;
 export const DATAS_MX: Record<number, string> = {
+  1920: '05/09/1920', 1964: '05/07/1964', 1970: '05/07/1970', 1976: '04/07/1976', 1982: '04/07/1982', 1988: '06/07/1988',
   1994: '21/08/1994', 2000: '02/07/2000', 2006: '02/07/2006', 2012: '01/07/2012', 2018: '01/07/2018', 2024: '02/06/2024',
 };
 

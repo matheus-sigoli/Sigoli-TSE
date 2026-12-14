@@ -36,7 +36,7 @@ export default function ExploradorEspanha({ eleicao }: { eleicao: string }) {
   const slugOnde = params.get('onde');
   const onde = useMemo<OndeES>(() => lerOndeES(slugOnde), [slugOnde]);
   const el = eleicaoES(eleicao)!;
-  const nivel: 'municipios' | 'provincias' = params.get('nivel') === 'provincias' ? 'provincias' : 'municipios';
+  const nivel: 'municipios' | 'provincias' = params.get('nivel') === 'provincias' || el.soProv ? 'provincias' : 'municipios';
   const selecao = useMemo(() => (params.get('mun') ?? '').split(',').filter(Boolean), [params]);
   const focoParam = params.get('foco');
   const focoSoVitorias = params.get('fv') === '1';
@@ -166,10 +166,11 @@ export default function ExploradorEspanha({ eleicao }: { eleicao: string }) {
     atualizar({ mun: selecao.length === 1 && selecao[0] === id ? null : id });
   }, [selecao, atualizar, modoSoma]);
   const aoAbrir = useCallback((id: string) => {
+    if (el.soProv) return;
     const prov = nivel === 'provincias' ? id : id.slice(0, 2);
     if (onde.tipo === 'prov' && onde.cod === prov) return;
     router.push(`/espanha/${eleicao}?onde=${PROVINCIAS[prov][1]}${nivel === 'municipios' ? `&mun=${id}` : ''}`, { scroll: false });
-  }, [nivel, onde, router, eleicao]);
+  }, [nivel, onde, router, eleicao, el.soProv]);
   const descrever = useCallback((id: string) => {
     const t = totalDe(id);
     const nome = nomeArea(id);
@@ -250,7 +251,7 @@ export default function ExploradorEspanha({ eleicao }: { eleicao: string }) {
         <div className="campo campo-nivel">
           <span className="campo-rotulo">Ver por</span>
           <div className="segmentado nivel" role="group" aria-label="Ver por">
-            <button aria-pressed={nivel === 'municipios'} onClick={() => atualizar({ nivel: null, mun: null })}>Municípios</button>
+            <button aria-pressed={nivel === 'municipios'} disabled={el.soProv} title={el.soProv ? 'Nesta eleição só há o resultado por província' : undefined} onClick={() => atualizar({ nivel: null, mun: null })}>Municípios</button>
             <button aria-pressed={nivel === 'provincias'} disabled={onde.tipo === 'prov'} onClick={() => atualizar({ nivel: 'provincias', mun: null })}>Províncias</button>
           </div>
           <p className="marca-sub dica-nivel" style={{ marginTop: 6 }}>

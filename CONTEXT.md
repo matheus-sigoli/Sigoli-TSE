@@ -71,6 +71,7 @@ com dados oficiais do TSE. Referência de produto: electomaps.com.br.
 | 0037 | Consulta do Brasil nos outros países (somar vários, `?so=` escolhidos num nível mais fino, busca); Tocantins 1988 (Governador) |
 | 0038 | Argentina: Grande Buenos Aires por circuito eleitoral (oficial) e por radio censal (estimativa do 257arg), 2003–2023 |
 | 0039 | EUA: presidente de 1824 a 2004 por estado e condado (Wikipedia); formato dos EUA generalizado para N candidatos |
+| 0040 | Eleições antigas pela Wikipedia: Argentina 1916/1931/1951, México 1920–1988 e Espanha 1989/1993, só por província/estado |
 
 ## Glossário
 
