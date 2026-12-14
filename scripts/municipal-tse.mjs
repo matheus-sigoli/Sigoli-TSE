@@ -76,7 +76,16 @@ function munDe(g, ibge) {
 // 1) vice-prefeitos
 const vices = new Map(); // `${ue}|${nr}` → [{tipo, nome, partido}]
 const vistos = new Set();
+const prefeitos = new Map(); // `${turno}|${SQ_CANDIDATO}` → linha do consulta_cand (para completar com o voto por seção, passo 5)
 await lerCsvDoZip(zip('cons'), porUf, (f, c) => {
+  if (ordinaria(f[c.DT_ELEICAO]) && num(f[c.CD_CARGO]) === 11) {
+    const g = (k) => f[c[k]];
+    prefeitos.set(`${num(g('NR_TURNO'))}|${g('SQ_CANDIDATO')}`, {
+      nr: String(num(g('NR_CANDIDATO'))), nome: texto(g('NM_URNA_CANDIDATO')) || texto(g('NM_CANDIDATO')), partido: texto(g('SG_PARTIDO')),
+      npart: String(num(g('NR_PARTIDO'))), fed: texto(g('SG_FEDERACAO')), sit: g('DS_SIT_TOT_TURNO'), destino: texto(g('NM_TIPO_DESTINACAO_VOTOS')),
+      col: /colig/i.test(g('TP_AGREMIACAO') ?? '') ? texto(g('NM_COLIGACAO')) : '', comp: /colig/i.test(g('TP_AGREMIACAO') ?? '') ? texto(g('DS_COMPOSICAO_COLIGACAO')) : '',
+    });
+  }
   if (!ordinaria(f[c.DT_ELEICAO]) || num(f[c.CD_CARGO]) !== 12 || vistos.has(f[c.SQ_CANDIDATO])) return;
   vistos.add(f[c.SQ_CANDIDATO]);
   const k = `${pad5(f[c.SG_UE])}|${num(f[c.NR_CANDIDATO])}`;
@@ -164,6 +173,87 @@ await lerCsvDoZip(zip('det'), porUf, (f, c) => {
   t[3] += Math.max(tot, num(f[c.QT_VOTOS_NOMINAIS_VALIDOS]) + leg);
   t[4] += num(f[c.QT_VOTOS_BRANCOS]); t[5] += nulos;
 });
+// 5) Prefeito: cidades com totais mas sem nenhum voto de candidato no votacao_candidato_munzona (o arquivo do TSE perdeu
+//    o 1º turno de Aracaju, Barra dos Coqueiros, Nossa Senhora do Socorro e outras em 2024): soma o voto por seção
+//    (votacao_secao_{ANO}_{UF}.zip, o mesmo que o zonas-locais usa) e os dados do candidato vêm do consulta_cand
+const faltam = new Map(); // uf → Set(`${turno}|${tse}`)
+const tseDe = new Map(mun2026.filter((m) => m.uf !== 'zz').map((m) => [m.ibge, m.tse]));
+for (const g of grupos.values()) {
+  if (g.slug !== 'prefeito') continue;
+  for (const [ibge, m] of g.mun) if (m.t[3] > 0 && ![...m.c.values()].some((v) => v > 0)) {
+    if (!faltam.has(g.uf)) faltam.set(g.uf, new Set());
+    faltam.get(g.uf).add(`${g.turno}|${tseDe.get(ibge)}`);
+  }
+}
+for (const [uf, alvo] of faltam) {
+  console.warn(`Prefeito sem votos de candidatos no munzona (${uf}): ${[...alvo].join(', ')} — completando pelo voto por seção`);
+  const arqSecao = join(CACHE, `votacao_secao_${ANO}_${uf.toUpperCase()}.zip`);
+  await baixar(`${CDN}/votacao_secao/votacao_secao_${ANO}_${uf.toUpperCase()}.zip`, arqSecao);
+  await lerCsvDoZip(arqSecao, porUf, (f, c) => {
+    if (num(f[c.CD_CARGO]) !== 11 || !ordinaria(f[c.DT_ELEICAO])) return;
+    const turno = num(f[c.NR_TURNO]), tse = pad5(f[c.CD_MUNICIPIO]);
+    if (!alvo.has(`${turno}|${tse}`)) return;
+    const nrv = num(f[c.NR_VOTAVEL]);
+    if (nrv >= 95 && nrv <= 98) return; // branco, nulo, anulado (já nos totais do detalhe)
+    const id = String(f[c.SQ_CANDIDATO]).trim();
+    const info = prefeitos.get(`${turno}|${id}`) ?? prefeitos.get(`1|${id}`);
+    if (!info) return naoMapeados.set(`${uf}-${tse}-cand${nrv}`, texto(f[c.NM_VOTAVEL]));
+    const ibge = ibgeDe.get(tse);
+    const g = grupo('prefeito', turno, uf);
+    g.atualizado ||= `${f[c.DT_GERACAO]} ${f[c.HH_GERACAO]}`;
+    let k = g.cands.get(id);
+    if (!k) {
+      k = {
+        id, n: info.nr, mun: ibge, tse, nome: info.nome, partido: info.partido, situacao: situacao(info.sit),
+        ...(info.destino && !votoValido(info.destino) ? { anulado: info.destino } : {}),
+        vices: vices.get(`${tse}|${info.nr}`) ?? [], col: info.col, comp: info.comp, votos: 0,
+      };
+      k.eleito = ehEleito(k.situacao);
+      g.cands.set(id, k);
+    }
+    const v = num(f[c.QT_VOTOS]);
+    k.votos += v;
+    const m = munDe(g, ibge);
+    m.c.set(id, (m.c.get(id) ?? 0) + v);
+  });
+  // a retotalização do TSE anulou os votos de algum candidato depois da eleição: o voto por seção é a apuração original,
+  // e o total oficial de válidos (detalhe) já não os conta. Os anulados são o grupo de candidatos cuja soma é a diferença.
+  for (const chave of alvo) {
+    const [turno, tse] = chave.split('|');
+    const ibge = ibgeDe.get(tse), g = grupos.get(`prefeito/${turno}/${uf}`), m = g.mun.get(ibge);
+    const ks = [...m.c.keys()].map((id) => g.cands.get(id)).filter((k) => !k.anulado);
+    const dif = ks.reduce((a, k) => a + m.c.get(k.id), 0) - m.t[3];
+    if (dif > 0) {
+      let melhor = null;
+      for (let mask = 1; mask < 1 << ks.length; mask++) {
+        const sub = ks.filter((_, i) => mask & (1 << i));
+        if (sub.reduce((a, k) => a + m.c.get(k.id), 0) === dif && (!melhor || sub.length < melhor.length)) melhor = sub;
+      }
+      if (melhor) for (const k of melhor) k.anulado = 'Anulado (retotalização do TSE)';
+      else console.warn(`  ${uf} ${tse}: ${dif} votos a mais que o total oficial, sem candidato que explique a diferença`);
+    }
+    // situação: o consulta_cand ainda não tem a da retotalização (#NULO); vem da ordem dos votos válidos
+    const validos = [...m.c.keys()].map((id) => g.cands.get(id)).filter((k) => !k.anulado).sort((x, y) => m.c.get(y.id) - m.c.get(x.id));
+    const vaiAo2 = Number(turno) === 1 && grupos.get(`prefeito/2/${uf}`)?.mun.has(ibge);
+    for (const k of m.c.keys()) {
+      const c = g.cands.get(k);
+      if (c.situacao && c.situacao !== '#nulo') continue;
+      const pos = validos.indexOf(c);
+      c.situacao = pos < 0 ? 'Não eleito' : vaiAo2 ? (pos < 2 ? '2º turno' : 'Não eleito') : pos === 0 ? 'Eleito' : 'Não eleito';
+      c.eleito = ehEleito(c.situacao);
+    }
+    for (const k of validos) {
+      const info = prefeitos.get(`${turno}|${k.id}`) ?? prefeitos.get(`1|${k.id}`);
+      let p = g.partidos.get(k.partido);
+      if (!p) g.partidos.set(k.partido, (p = { sg: k.partido, n: info.npart, fed: info.fed, coligacao: '', votos: 0 }));
+      p.votos += m.c.get(k.id);
+      m.p.set(k.partido, (m.p.get(k.partido) ?? 0) + m.c.get(k.id));
+    }
+    const soma = validos.reduce((a, k) => a + m.c.get(k.id), 0);
+    console.log(`  ${uf} ${tse} ${turno}º turno: ${m.c.size} candidatos, ${soma} votos válidos (detalhe: ${m.t[3]})${dif > 0 ? `; anulados: ${[...m.c.keys()].map((id) => g.cands.get(id)).filter((k) => k.anulado).map((k) => `${k.nome} ${m.c.get(k.id)}`).join(', ')}` : ''}; ${validos.map((k) => `${k.nome} ${k.situacao}`).join(' | ')}`);
+  }
+}
+
 if (naoMapeados.size) console.warn(`municípios sem código IBGE (fora dos mapas): ${[...naoMapeados].slice(0, 20).map(([k, n]) => `${k} ${n}`).join(', ')}`);
 
 // ------------------------------------------------------------------ montagem

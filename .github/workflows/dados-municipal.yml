@@ -50,7 +50,7 @@ jobs:
           node -e "
           const fs = require('fs');
           const ler = (p) => JSON.parse(fs.readFileSync('public/data/$ANO/' + p, 'utf8'));
-          for (const [uf, ibge] of [['sp', '3550308'], ['rj', '3304557'], ['mg', '3106200']]) {
+          for (const [uf, ibge] of [['sp', '3550308'], ['rj', '3304557'], ['mg', '3106200'], ['se', '2800308'], ['se', '2804805'], ['se', '2800605']]) {
             for (const t of [1, 2]) {
               if (!fs.existsSync('public/data/$ANO/prefeito/' + t + '/' + uf + '.json')) continue;
               const a = ler('prefeito/' + t + '/' + uf + '.json');
