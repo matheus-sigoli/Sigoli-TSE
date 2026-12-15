@@ -1,0 +1,20 @@
+# Uruguai: tabelas da Wikipedia das eleições gerais (ramo uy-wiki).
+name: Uruguai Wikipedia
+on:
+  push:
+    branches: [peru-uruguai]
+    paths: [.github/workflows/uy-wiki.yml]
+permissions:
+  contents: write
+jobs:
+  baixar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install beautifulsoup4
+      - run: python3 scripts/paises/wiki-baixar.py uy
+      - run: |
+          cd data && git init -q && git config user.name "github-actions[bot]" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -q -b uy-wiki && git add paises-wiki && git commit -qm "Wikipedia: Uruguai [skip ci]"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" uy-wiki
