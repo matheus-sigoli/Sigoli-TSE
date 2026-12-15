@@ -76,7 +76,8 @@ def totais_crv(arq):
         k = (r['Departamento'], r['Serie'])
         g = {norm(a): b for a, b in r.items()}
         x = t[k]
-        x[0] += num(g['totalhabilitados']); x[1] += num(g['totalvotosemitidos'])
+        # nas CRVs das séries "?ZZ" de 2024 o campo de emitidos vem zerado: usa observados + não observados
+        x[0] += num(g['totalhabilitados']); x[1] += max(num(g['totalvotosemitidos']), num(g['totalvotosnoobservados']) + num(g['totalvotosobservados']))
         x[2] += num(g['totalenblanco']) + num(g.get('totalsolosi'))
         x[3] += num(g['totalanulados'])
     return t
@@ -106,7 +107,8 @@ def balotaje(ano, arq, data, formulas):
         k = (r['Departamento'], r['Serie'])
         g = {norm(a): b for a, b in r.items()}
         x = t[k]
-        x[0] += num(g['totalhabilitados']); x[1] += num(g['totalvotosemitidos']); x[2] += num(g['totalenblanco']); x[3] += num(g['totalanulados'])
+        x[0] += num(g['totalhabilitados']); x[1] += max(num(g['totalvotosemitidos']), num(g['totalvotosnoobservados']) + num(g['totalvotosobservados']))
+        x[2] += num(g['totalenblanco']); x[3] += num(g['totalanulados'])
         for c in cols: votos[k][c] += num(r[c])
     cands = [cand(ano, lema, nome) for nome, lema in formulas]
     return montar_series(f'{ano}-2v', ano, data, cands, cols, t, votos)
