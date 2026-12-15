@@ -1,0 +1,24 @@
+# geoBoundaries (gbOpen, versão mais recente do repositório = "nightly"): malhas simplificadas ADM1 (estados) e ADM2
+# (municípios) dos países do site, para scripts/paises/gb-malhas.py (ramo gb-fontes).
+name: geoBoundaries fontes
+on:
+  push:
+    branches: [gb-malhas]
+    paths: [.github/workflows/gb-fontes.yml]
+permissions:
+  contents: write
+jobs:
+  baixar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - run: |
+          mkdir -p gb && cd gb
+          for iso in BRA ARG CHL PER MEX ESP PRT USA URY; do for adm in ADM1 ADM2 ADM3; do
+            for f in "geoBoundaries-$iso-${adm}_simplified.geojson" "geoBoundaries-$iso-$adm-metaData.json"; do
+              curl -sSL --fail -o "$f" "https://github.com/wmgeolab/geoBoundaries/raw/main/releaseData/gbOpen/$iso/$adm/$f" && echo "ok $f $(stat -c%s $f)" || { echo "falhou $f"; rm -f "$f"; }
+            done
+          done; done
+          gzip -9 *.geojson; ls -la
+          git init -q -b gb-fontes && git add . && git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "geoBoundaries [skip ci]"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" gb-fontes
