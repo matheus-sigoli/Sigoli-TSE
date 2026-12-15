@@ -9,8 +9,7 @@ def get(url, t=300):
     return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=t).read()
 os.makedirs('data/uy', exist_ok=True)
 # séries eleitorais (camadas WFS da Corte Electoral na IDE Uruguay; nomes das fichas de metadados)
-CANDIDATAS = [('CorteElectoral', 'series_electorales_20241216'), ('CorteElectoral', 'series_electorales_20240523'),
-              ('grupolimitelectoral', 'series_20250129'), ('CorteElectoral', 'series_electorales')]
+CANDIDATAS = [('CorteElectoral', 'series_electorales_20241216')]
 for host in ('https://mapas.ide.uy/geoserver-vectorial', 'https://visualizador.ide.uy/geoserver-vectorial'):
     for ws, nome in CANDIDATAS:
         for base in (f'{host}/{ws}/wfs', f'{host}/wfs', f'{host}/ows'):
