@@ -17,7 +17,7 @@ import { useArquivo } from '@/lib/dados';
 import { caixaGeo } from '@/lib/projecao';
 import { pct, votos } from '@/lib/formato';
 import {
-  COMUNIDADES_SLUG, ELEICOES_ES, PROVINCIAS, slugComunidade, type OndeES, buscarArquivoES, buscarMalhaES, buscarNomesES, corDaArea, coresES, eleicaoES,
+  COMUNIDADES_SLUG, ELEICOES_ES, PROVINCIAS, slugComunidade, type OndeES, buscarArquivoES, buscarMalhaES, buscarMalhaSecoesES, buscarNomesES, buscarSecoesES, nomeSecaoES, corDaArea, coresES, eleicaoES,
   linhasES, lerOndeES, slugOndeES, nomeComunidade, nomeProvincia, provinciasDaComunidade, somar, totalMun, type LinhaES, type TotalES,
 } from '@/lib/espanha';
 
@@ -36,7 +36,10 @@ export default function ExploradorEspanha({ eleicao }: { eleicao: string }) {
   const slugOnde = params.get('onde');
   const onde = useMemo<OndeES>(() => lerOndeES(slugOnde), [slugOnde]);
   const el = eleicaoES(eleicao)!;
-  const nivel: 'municipios' | 'provincias' = params.get('nivel') === 'provincias' || el.soProv ? 'provincias' : 'municipios';
+  // seções censais: uma província por vez (resultado por mesa somado por seção; ADR 0042)
+  const nivel: 'municipios' | 'provincias' | 'secoes' = params.get('nivel') === 'provincias' || el.soProv ? 'provincias'
+    : params.get('nivel') === 'secoes' && onde.tipo === 'prov' && el.secoes ? 'secoes' : 'municipios';
+  const secoes = nivel === 'secoes';
   const selecao = useMemo(() => (params.get('mun') ?? '').split(',').filter(Boolean), [params]);
   const focoParam = params.get('foco');
   const focoSoVitorias = params.get('fv') === '1';
@@ -52,9 +55,10 @@ export default function ExploradorEspanha({ eleicao }: { eleicao: string }) {
     const so = slugOndeES(o);
     if (so) q.set('onde', so);
     if (nivel === 'provincias' && o.tipo !== 'prov') q.set('nivel', 'provincias');
+    if (secoes && o.tipo === 'prov') q.set('nivel', 'secoes');
     const s = q.toString() + extra;
     return `/espanha/${eleicao}${s ? `?${s.replace(/^&/, '')}` : ''}`;
-  }, [eleicao, nivel]);
+  }, [eleicao, nivel, secoes]);
 
   // tema e daltônico (como no Brasil: escolhidos na página do Brasil e guardados no navegador)
   const pref = usePreferencias();
@@ -68,6 +72,9 @@ export default function ExploradorEspanha({ eleicao }: { eleicao: string }) {
   // Espanha inteira: malha de detalhe médio; comunidade ou província: a da comunidade, com detalhe fino
   const arqMalha = onde.tipo === 'es' ? 'espanha' : `cc/${onde.tipo === 'cc' ? onde.cod : PROVINCIAS[onde.cod][2]}`;
   const malhaES = useArquivo(() => buscarMalhaES(arqMalha), `es-malha:${arqMalha}`);
+  const provSec = secoes && onde.tipo === 'prov' ? onde.cod : '';
+  const secArq = useArquivo(provSec ? () => buscarSecoesES(eleicao, provSec) : null, `es-sec:${provSec ? `${eleicao}:${provSec}` : ''}`);
+  const secMalha = useArquivo(provSec ? () => buscarMalhaSecoesES(el.secoes!, provSec) : null, `es-sec-malha:${provSec ? `${el.secoes}:${provSec}` : ''}`);
   const { larguras, mudar: mudarLargura } = useLarguras();
 
   const provsNoRecorte = useMemo(
@@ -81,6 +88,11 @@ export default function ExploradorEspanha({ eleicao }: { eleicao: string }) {
 
   // malha da tela
   const malhaBase = useMemo(() => {
+    if (secoes) {
+      const c = secMalha.dados;
+      if (!c) return null;
+      return { municipios: c.secoes, linhas: c.municipios, bbox: caixaGeo(c.secoes) };
+    }
     const m = malhaES.dados;
     if (!m) return null;
     if (nivel === 'provincias') {
@@ -96,17 +108,17 @@ export default function ExploradorEspanha({ eleicao }: { eleicao: string }) {
       linhas: { type: 'FeatureCollection' as const, features: m.provincias.features.filter((f) => naProv.has(String(f.id))) },
       bbox: onde.tipo === 'es' ? m.bbox : caixaGeo(fc),
     };
-  }, [malhaES.dados, nivel, naProv, onde, provsNoRecorte]);
-  const malha = useMemo(() => (so ? filtrarMalha(malhaBase, so, (f) => so.has(String(f.id).slice(0, 2)) || so.has(String(f.id)), (f) => so.has(String(f.id))) : malhaBase), [malhaBase, so]);
+  }, [malhaES.dados, secMalha.dados, secoes, nivel, naProv, onde, provsNoRecorte]);
+  const malha = useMemo(() => (so ? filtrarMalha(malhaBase, so, secoes ? (f) => so.has(String(f.properties?.m)) : (f) => so.has(String(f.id).slice(0, 2)) || so.has(String(f.id)), secoes ? undefined : (f) => so.has(String(f.id))) : malhaBase), [malhaBase, so, secoes]);
 
   // total de cada área da tela (município ou província)
   const totalDe = useCallback((id: string): TotalES | null => {
     const a = arq.dados;
     if (!a) return null;
     if (nivel === 'provincias') return a.prov[id] ?? null;
-    const lin = a.mun[id];
+    const lin = secoes ? secArq.dados?.uni[id] : a.mun[id];
     return lin ? totalMun(lin, a.partidos.length) : null;
-  }, [arq.dados, nivel]);
+  }, [arq.dados, nivel, secoes, secArq.dados]);
 
   const coresMapa = useMemo(() => {
     if (!malha || !arq.dados) return null;
@@ -143,16 +155,16 @@ export default function ExploradorEspanha({ eleicao }: { eleicao: string }) {
   }, [arq.dados, selecao, totalDe, onde, provsNoRecorte, nivel, so, malha]);
   const linhas = useMemo(() => (arq.dados && total ? linhasES(arq.dados, cores, total) : []), [arq.dados, cores, total]);
 
-  const nomeArea = useCallback((id: string) => (nivel === 'provincias' ? nomeProvincia(id) : nomes.dados?.[id] ?? id), [nivel, nomes.dados]);
+  const nomeArea = useCallback((id: string) => (nivel === 'provincias' ? nomeProvincia(id) : secoes ? nomeSecaoES(id, nomes.dados?.[id.slice(0, 5)]) : nomes.dados?.[id] ?? id), [nivel, secoes, nomes.dados]);
   const titulo0 = selecao.length === 1 ? nomeArea(selecao[0])
-    : selecao.length > 1 ? `${selecao.length} ${nivel === 'provincias' ? 'províncias' : 'municípios'} somados`
+    : selecao.length > 1 ? `${selecao.length} ${nivel === 'provincias' ? 'províncias' : secoes ? 'seções' : 'municípios'} somados`
       : onde.tipo === 'es' ? 'Espanha' : onde.tipo === 'cc' ? nomeComunidade(onde.cod) : nomeProvincia(onde.cod);
   const trilha: { rotulo: string; href?: string; acao?: () => void }[] = [];
   if (onde.tipo !== 'es') trilha.push({ rotulo: 'Espanha', href: hrefOnde({ tipo: 'es' }) });
   if (onde.tipo === 'prov' && slugComunidade(PROVINCIAS[onde.cod][2])) trilha.push({ rotulo: nomeComunidade(PROVINCIAS[onde.cod][2]), href: hrefOnde({ tipo: 'cc', cod: PROVINCIAS[onde.cod][2] }) });
   if (selecao.length) trilha.push({ rotulo: onde.tipo === 'es' ? 'Espanha' : onde.tipo === 'cc' ? nomeComunidade(onde.cod) : nomeProvincia(onde.cod), acao: () => atualizar({ mun: null }) });
   if (onde.tipo === 'es' && selecao.length) trilha.splice(0, trilha.length - 1);
-  const contexto = selecao.length === 1 && nivel === 'municipios' ? `${nomeProvincia(selecao[0].slice(0, 2))} · ${nomeComunidade(PROVINCIAS[selecao[0].slice(0, 2)]?.[2] ?? '')}` : null;
+  const contexto = selecao.length === 1 && nivel !== 'provincias' ? `${nomeProvincia(selecao[0].slice(0, 2))} · ${nomeComunidade(PROVINCIAS[selecao[0].slice(0, 2)]?.[2] ?? '')}` : null;
   const temCadeiras = !!total?.e;
   const cadeirasTotal = total?.e?.reduce((a, b) => a + b, 0) ?? 0;
 
@@ -166,15 +178,15 @@ export default function ExploradorEspanha({ eleicao }: { eleicao: string }) {
     atualizar({ mun: selecao.length === 1 && selecao[0] === id ? null : id });
   }, [selecao, atualizar, modoSoma]);
   const aoAbrir = useCallback((id: string) => {
-    if (el.soProv) return;
+    if (el.soProv || secoes) return;
     const prov = nivel === 'provincias' ? id : id.slice(0, 2);
     if (onde.tipo === 'prov' && onde.cod === prov) return;
     router.push(`/espanha/${eleicao}?onde=${PROVINCIAS[prov][1]}${nivel === 'municipios' ? `&mun=${id}` : ''}`, { scroll: false });
-  }, [nivel, onde, router, eleicao, el.soProv]);
+  }, [nivel, onde, router, eleicao, el.soProv, secoes]);
   const descrever = useCallback((id: string) => {
     const t = totalDe(id);
     const nome = nomeArea(id);
-    if (!t || !arq.dados) return { titulo: nome, linha: nivel === 'municipios' ? 'Sem resultado (município criado depois desta eleição ou território compartilhado)' : 'Sem resultado' };
+    if (!t || !arq.dados) return { titulo: nome, linha: secoes ? 'Sem resultado (seção sem mesa nesta eleição)' : nivel === 'municipios' ? 'Sem resultado (município criado depois desta eleição ou território compartilhado)' : 'Sem resultado' };
     const validos = t.v.reduce((a, b) => a + b, 0) + t.blancos;
     let iv = 0;
     t.v.forEach((x, i) => { if (x > t.v[iv]) iv = i; });
@@ -183,8 +195,8 @@ export default function ExploradorEspanha({ eleicao }: { eleicao: string }) {
     return { titulo: nivel === 'municipios' && onde.tipo === 'es' ? `${nome} (${nomeProvincia(id.slice(0, 2))})` : nome, linha: `${parte}${cad}` };
   }, [totalDe, nomeArea, arq.dados, foco, nivel, onde]);
 
-  const carregando = arq.carregando || malhaES.carregando || !malha;
-  const erro = arq.erro || malhaES.erro;
+  const carregando = arq.carregando || malhaES.carregando || secArq.carregando || secMalha.carregando || !malha;
+  const erro = arq.erro || malhaES.erro || secArq.erro || secMalha.erro;
   const idOnde = useId();
 
   // consulta (como no Brasil): soma, províncias escolhidas vistas por municípios, busca
@@ -216,7 +228,7 @@ export default function ExploradorEspanha({ eleicao }: { eleicao: string }) {
         <SeletorPais atual="espanha" />
         <div className="campo campo-ano">
           <span className="campo-rotulo">Eleição</span>
-          <SeletorEleicaoES atual={eleicao} hrefDe={(s) => { const q = new URLSearchParams(); const so = slugOndeES(onde); if (so) q.set('onde', so); if (nivel === 'provincias') q.set('nivel', 'provincias'); const t = q.toString(); return `/espanha/${s}${t ? `?${t}` : ''}`; }} />
+          <SeletorEleicaoES atual={eleicao} hrefDe={(s) => { const q = new URLSearchParams(); const so = slugOndeES(onde); if (so) q.set('onde', so); if (nivel === 'provincias') q.set('nivel', 'provincias'); if (secoes && eleicaoES(s)?.secoes) { q.set('nivel', 'secoes'); if (so) q.set('so', [...so].join(',')); } const t = q.toString(); return `/espanha/${s}${t ? `?${t}` : ''}`; }} />
         </div>
         <div className="campo campo-onde">
           <label htmlFor={idOnde}>Onde</label>
@@ -245,7 +257,7 @@ export default function ExploradorEspanha({ eleicao }: { eleicao: string }) {
             <EscolhaUnidade rotulo="Município" todos="Todos os municípios"
               itens={Object.entries(nomes.dados).filter(([id]) => id.length === 5 && (onde.tipo === 'prov' ? id.startsWith(onde.cod) : PROVINCIAS[id.slice(0, 2)]?.[2] === onde.cod))}
               valor={so && so.size === 1 && [...so][0].length === 5 ? [...so][0] : ''}
-              aoEscolher={(id) => atualizar({ so: id, sel: null, nivel: 'municipios' })} />
+              aoEscolher={(id) => atualizar({ so: id, sel: null, mun: null, nivel: el.secoes && onde.tipo === 'prov' ? (id ? 'secoes' : nivel === 'secoes' ? 'secoes' : null) : 'municipios' })} />
           ) : null}
         </div>
         <div className="campo campo-nivel">
@@ -253,16 +265,22 @@ export default function ExploradorEspanha({ eleicao }: { eleicao: string }) {
           <div className="segmentado nivel" role="group" aria-label="Ver por">
             <button aria-pressed={nivel === 'municipios'} disabled={el.soProv} title={el.soProv ? 'Nesta eleição só há o resultado por província' : undefined} onClick={() => atualizar({ nivel: null, mun: null })}>Municípios</button>
             <button aria-pressed={nivel === 'provincias'} disabled={onde.tipo === 'prov'} onClick={() => atualizar({ nivel: 'provincias', mun: null })}>Províncias</button>
+            {el.secoes ? (
+              <button aria-pressed={secoes} disabled={onde.tipo !== 'prov'} title={onde.tipo !== 'prov' ? 'Escolha uma província em "Onde" para ver as seções censais dela' : undefined}
+                onClick={() => atualizar({ nivel: 'secoes', mun: null })}>Seções</button>
+            ) : null}
           </div>
           <p className="marca-sub dica-nivel" style={{ marginTop: 6 }}>
-            {nivel === 'provincias'
+            {secoes
+              ? 'Por seção censal: o resultado oficial de cada mesa somado na seção (a menor divisão do INE). Escolha um município em "Onde" para ver só as seções dele; shift + clique soma várias.'
+              : nivel === 'provincias'
               ? 'Cada província é uma circunscrição: as cadeiras do Congreso são divididas dentro dela (método D’Hondt). Dois cliques abrem os municípios dela.'
               : 'Clique num município para ver o resultado dele; shift + clique soma vários. Dois cliques abrem a província.'}
           </p>
         </div>
         {arq.dados && foco === null ? (
           <div className="campo legenda-bloco">
-            <span className="campo-rotulo">Vencedor {nivel === 'provincias' ? 'na província' : 'no município'}</span>
+            <span className="campo-rotulo">Vencedor {nivel === 'provincias' ? 'na província' : secoes ? 'na seção' : 'no município'}</span>
             <div className="legenda">
               {linhas.filter((l) => vitorias.get(l.i)).sort((a, b) => (vitorias.get(b.i) ?? 0) - (vitorias.get(a.i) ?? 0)).slice(0, 10).map((l) => (
                 <div key={l.i} className="legenda-item"><i style={{ background: l.faixas['50'] }} /><span>{l.partido.s}</span></div>
@@ -272,15 +290,15 @@ export default function ExploradorEspanha({ eleicao }: { eleicao: string }) {
           </div>
         ) : null}
         <FerramentasFiltro
-          modoSoma={modoSoma} aoAlternarSoma={alternarSoma} unidades={nivel === 'provincias' ? 'províncias' : 'municípios'} preferencias={pref}
-          busca={{ rotulo: nivel === 'provincias' ? 'Buscar província' : 'Buscar município', placeholder: 'Nome', itens, vazio: 'Nenhum resultado com esse nome', aoEscolher: (id) => aoSelecionar(id) }}
+          modoSoma={modoSoma} aoAlternarSoma={alternarSoma} unidades={nivel === 'provincias' ? 'províncias' : secoes ? 'seções' : 'municípios'} preferencias={pref}
+          busca={{ rotulo: nivel === 'provincias' ? 'Buscar província' : secoes ? 'Buscar seção (município)' : 'Buscar município', placeholder: 'Nome', itens, vazio: 'Nenhum resultado com esse nome', aoEscolher: (id) => aoSelecionar(id) }}
         />
       </aside>
 
       <main className="mapa" aria-label={`Mapa do Congreso — ${titulo}`}>
         {malha ? (
           <Mapa
-            chave={`es:${nivel}:${onde.tipo === 'es' ? 'es' : onde.cod}:${so ? [...so].join(',') : ''}`}
+            chave={`es:${nivel}:${secoes ? el.secoes : ''}:${onde.tipo === 'es' ? 'es' : onde.cod}:${so ? [...so].join(',') : ''}`}
             malha={malha}
             cores={coresMapa}
             selecionado={selecao.length === 1 ? selecao[0] : null}
@@ -290,13 +308,13 @@ export default function ExploradorEspanha({ eleicao }: { eleicao: string }) {
             aoSelecionar={aoSelecionar}
             aoAbrir={aoAbrir}
             descrever={descrever}
-            nomeArquivo={`sigoli-espanha-${eleicao}-congreso${onde.tipo === 'es' ? '' : `-${onde.tipo === 'prov' ? PROVINCIAS[onde.cod][1] : slugComunidade(onde.cod)}`}${nivel === 'provincias' ? '-provincias' : ''}`}
-            tracoArea={undefined}
+            nomeArquivo={`sigoli-espanha-${eleicao}-congreso${onde.tipo === 'es' ? '' : `-${onde.tipo === 'prov' ? PROVINCIAS[onde.cod][1] : slugComunidade(onde.cod)}`}${nivel === 'provincias' ? '-provincias' : secoes ? `-secoes${so && so.size === 1 ? `-${[...so][0]}` : ''}` : ''}`}
+            tracoArea={secoes ? 0.1 : undefined}
           />
         ) : null}
         {carregando && !erro ? <Carregando texto={`Carregando a eleição de ${el.data}…`} /> : null}
         <p className="creditos-mapa">
-          Malha: IGN (via geoBoundaries) · Resultados: {arq.dados?.fonte ?? 'Ministerio del Interior'}
+          {secoes ? `Seções censais: INE, seccionado de ${el.secoes} · Resultados por mesa: Ministerio del Interior (infoelectoral)` : <>Malha: IGN (via geoBoundaries) · Resultados: {arq.dados?.fonte ?? 'Ministerio del Interior'}</>}
           {nivel === 'municipios' ? ' · Canárias deslocadas para perto da península' : ''}
         </p>
       </main>
@@ -313,7 +331,7 @@ export default function ExploradorEspanha({ eleicao }: { eleicao: string }) {
         cadeirasTotal={cadeirasTotal}
         maioria={onde.tipo === 'es' && !selecao.length && !so ? 176 : null}
         vitorias={selecao.length ? null : vitorias}
-        unidade={nivel === 'provincias' ? ['província', 'províncias'] : ['município', 'municípios']}
+        unidade={nivel === 'provincias' ? ['província', 'províncias'] : secoes ? ['seção', 'seções'] : ['município', 'municípios']}
         foco={foco}
         focoSoVitorias={focoSoVitorias}
         aoFocar={(i) => atualizar({ foco: i === null || i === foco ? null : String(i) })}

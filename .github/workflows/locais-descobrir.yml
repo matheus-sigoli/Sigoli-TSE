@@ -1,0 +1,13 @@
+# Procura camadas públicas de locais de votação (Chile, Peru, Uruguai); só imprime o que achou.
+name: Locais de votação (descobrir)
+on:
+  push:
+    branches: [peru-uruguai]
+    paths: [.github/workflows/locais-descobrir.yml, scripts/paises/locais-descobrir.py]
+jobs:
+  procurar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -u scripts/paises/locais-descobrir.py

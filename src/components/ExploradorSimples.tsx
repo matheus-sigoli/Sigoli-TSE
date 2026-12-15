@@ -21,11 +21,12 @@ import {
 } from '@/lib/simples';
 import { PAIS_CHILE } from '@/lib/chile';
 import { PAIS_PERU } from '@/lib/peru';
+import { PAIS_URUGUAI } from '@/lib/uruguai';
 
 const VAZIO = { type: 'FeatureCollection' as const, features: [] };
-const PAISES = { chile: PAIS_CHILE, peru: PAIS_PERU };
+const PAISES = { chile: PAIS_CHILE, peru: PAIS_PERU, uruguai: PAIS_URUGUAI };
 
-export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pais: 'chile' | 'peru'; eleicao: string }) {
+export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pais: 'chile' | 'peru' | 'uruguai'; eleicao: string }) {
   const pais: PaisSimples = PAISES[idPais];
   const eleicao = pais.eleicoes.find((e) => e.slug === slug)!;
   const router = useRouter();
@@ -198,7 +199,7 @@ export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pai
       <aside className="filtros" aria-label="Filtros">
         <div className="bloco-marca">
           <Link href={`/#${pais.id}`} className="marca" aria-label="Sigoli.TSE, página inicial"><b>Sigoli</b><span>.TSE</span></Link>
-          <p className="marca-sub">{pais.nome} · Presidente, até {pais.niveis[pais.niveis.length - 1].un[0] === 'comuna' ? 'a comuna' : 'o distrito'}</p>
+          <p className="marca-sub">{pais.nome} · Presidente, até {pais.niveis[pais.niveis.length - 1].fem ? 'a' : 'o'} {pais.niveis[pais.niveis.length - 1].un[0]}</p>
         </div>
         <SeletorPais atual={pais.id} />
         <div className="campo campo-ano">

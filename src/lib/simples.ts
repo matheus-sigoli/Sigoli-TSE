@@ -1,6 +1,6 @@
 /**
  * Países com um só cargo (presidente) e divisão em dois níveis, mais um intermediário opcional (ADR 0036):
- * Chile (regiões → comunas) e Peru (departamentos → províncias → distritos).
+ * Chile (regiões → comunas), Peru (departamentos → províncias → distritos) e Uruguai (departamentos → séries).
  * Dados em /data/{pais}/presidente/{eleicao}.json; malha em /geo/{pais}/pais.json (o país inteiro) e
  * /geo/{pais}/{n1}.json (uma região ou departamento, com mais detalhe).
  */
@@ -20,7 +20,7 @@ export interface NivelSimples {
 }
 export interface EleicaoSimples { slug: string; ano: number; data: string; turno: 1 | 2; rotulo: string }
 export interface PaisSimples {
-  id: 'chile' | 'peru';
+  id: 'chile' | 'peru' | 'uruguai';
   /** pasta em /data e /geo */
   pasta: string;
   nome: string;

@@ -13,6 +13,7 @@ PAGINAS = {
     'cl': ('es', range(1830, 1989), ['Elección presidencial de Chile de {a}']),
     'mx': ('es', range(1917, 1995), ['Elecciones federales de México de {a}', 'Elecciones presidenciales de México de {a}']),
     'es': ('es', [1989, 1993], ['Elecciones generales de España de {a}']),
+    'uy': ('es', range(1900, 2025), ['Elecciones generales de Uruguay de {a}', 'Elecciones presidenciales de Uruguay de {a}', 'Balotaje en Uruguay de {a}', 'Segunda vuelta electoral de Uruguay de {a}']),
 }
 def pagina(lang, titulo):
     q = urllib.parse.urlencode({'action': 'parse', 'page': titulo, 'prop': 'text', 'format': 'json', 'redirects': 1, 'formatversion': 2})

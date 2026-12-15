@@ -1,0 +1,20 @@
+# Uruguai: dados abertos da Corte Electoral e séries eleitorais (ramo uy-fontes).
+name: Uruguai fontes
+on:
+  push:
+    branches: [peru-uruguai]
+    paths: [.github/workflows/uy-fontes.yml, scripts/uruguai/baixar.py]
+permissions:
+  contents: write
+jobs:
+  baixar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - run: SO_SERIES=1 timeout 60m python3 -u scripts/uruguai/baixar.py || true
+      - run: |
+          gzip -9 data/uy/*.geojson || true; du -sh data/uy; find data/uy -size +95M -delete
+          cd data && git init -q && git config user.name "github-actions[bot]" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -q -b uy-series && git add uy && git commit -qm "Uruguai fontes [skip ci]"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" uy-series
