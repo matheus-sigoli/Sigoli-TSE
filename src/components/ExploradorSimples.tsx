@@ -199,7 +199,7 @@ export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pai
       <aside className="filtros" aria-label="Filtros">
         <div className="bloco-marca">
           <Link href={`/#${pais.id}`} className="marca" aria-label="Sigoli.TSE, página inicial"><b>Sigoli</b><span>.TSE</span></Link>
-          <p className="marca-sub">{pais.nome} · Presidente, até {pais.niveis[pais.niveis.length - 1].un[0] === 'comuna' ? 'a comuna' : 'o distrito'}</p>
+          <p className="marca-sub">{pais.nome} · Presidente, até {pais.niveis[pais.niveis.length - 1].fem ? 'a' : 'o'} {pais.niveis[pais.niveis.length - 1].un[0]}</p>
         </div>
         <SeletorPais atual={pais.id} />
         <div className="campo campo-ano">
