@@ -1,0 +1,69 @@
+{
+    "atributos": [
+        {
+            "descripcion": "Departamento del circuito",
+            "informacionAdicional": "",
+            "tipoDeDato": "String",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "Departamento"
+        },
+        {
+            "descripcion": "Número de Circuito",
+            "informacionAdicional": "",
+            "tipoDeDato": "Integer",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "NroCircuito"
+        },
+        {
+            "descripcion": "Serie del Circuito",
+            "informacionAdicional": "",
+            "tipoDeDato": "String",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "Serie"
+        },
+        {
+            "descripcion": "indica las credenciales comprendidas de la serie hablilitadas para votar",
+            "informacionAdicional": "",
+            "tipoDeDato": "Integer",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "Desde"
+        },
+        {
+            "descripcion": "indica las credenciales comprendidas de la serie hablilitadas para votar",
+            "informacionAdicional": "",
+            "tipoDeDato": "Integer",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "Hasta"
+        },
+        {
+            "descripcion": "Localidad del circuito",
+            "informacionAdicional": "",
+            "tipoDeDato": "String",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "Localidad"
+        },
+        {
+            "descripcion": "Indica el nombre del local y su dirección",
+            "informacionAdicional": "",
+            "tipoDeDato": "String",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "Local "
+        },
+        {
+            "descripcion": "Indica si el circuito es accesible (S) o si no lo es (N)",
+            "informacionAdicional": "",
+            "tipoDeDato": "String",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "Accesibilidad"
+        },
+        {
+            "descripcion": "Indica si el circuito es urbano (U) o rural",
+            "informacionAdicional": "",
+            "tipoDeDato": "String",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "TipoCircuito"
+        }
+    ],
+    "titulo": "Metadatos de plan circuital",
+    "descripcion": "Metadatos de plan circuital"
+}

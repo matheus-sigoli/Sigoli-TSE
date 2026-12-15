@@ -1,0 +1,83 @@
+{
+    "atributos": [
+        {
+            "descripcion": "Número que identifica la hoja de votación.",
+            "informacionAdicional": "",
+            "tipoDeDato": "Integer",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "Numero"
+        },
+        {
+            "descripcion": "Departamento de la hoja de votación.",
+            "informacionAdicional": "",
+            "tipoDeDato": "String",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "Departamento"
+        },
+        {
+            "descripcion": "Partido Político al que corresponde la hoja de votación.",
+            "informacionAdicional": "",
+            "tipoDeDato": "String",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "PartidoPolitico"
+        },
+        {
+            "descripcion": "Nombre de la agrupación que registró la hoja de votación. ",
+            "informacionAdicional": "",
+            "tipoDeDato": "String",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "Agrupacion"
+        },
+        {
+            "descripcion": "Describe la calidad de la candidatura, siendo los valores posibles: Presidencial, Vicepresidencial, Senador, Representante y Junta Electoral.",
+            "informacionAdicional": "",
+            "tipoDeDato": "String",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "Candidatura"
+        },
+        {
+            "descripcion": "Sistema de suplentes de la lista de candidatos.",
+            "informacionAdicional": "",
+            "tipoDeDato": "String",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "SistemaSuplentes"
+        },
+        {
+            "descripcion": "Sublema que acompaña la nómina de candidatos que integra dicho candidato.",
+            "informacionAdicional": "",
+            "tipoDeDato": "String",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "Sublema"
+        },
+        {
+            "descripcion": "Nombres y apellidos del candidato.",
+            "informacionAdicional": "",
+            "tipoDeDato": "String",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "Nombre"
+        },
+        {
+            "descripcion": "Sexo del candidato. 1 representa Masculino y 2 representa Femenino. ",
+            "informacionAdicional": "",
+            "tipoDeDato": "String",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "Sexo"
+        },
+        {
+            "descripcion": "Lugar que ocupa en la lista de candidatos.",
+            "informacionAdicional": "",
+            "tipoDeDato": "String",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "Ordinal"
+        },
+        {
+            "descripcion": "Calidad de la candidatura, titular o suplente, en el caso del sistema Ordinal no aplica.",
+            "informacionAdicional": "",
+            "tipoDeDato": "String",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "TitularSuplente"
+        }
+    ],
+    "titulo": "Metadatos - Integración de hojas de votación Nacionales",
+    "descripcion": "Metadatos"
+}

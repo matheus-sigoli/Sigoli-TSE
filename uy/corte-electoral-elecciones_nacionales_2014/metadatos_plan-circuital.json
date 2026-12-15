@@ -1,0 +1,62 @@
+{
+    "atributos": [
+        {
+            "descripcion": "Departamento del circuito",
+            "informacionAdicional": "",
+            "tipoDeDato": "String",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "Departamento"
+        },
+        {
+            "descripcion": "Número de Circuito",
+            "informacionAdicional": "",
+            "tipoDeDato": "Integer",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "NroCircuito"
+        },
+        {
+            "descripcion": "Serie del Circuito",
+            "informacionAdicional": "",
+            "tipoDeDato": "String",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "Serie"
+        },
+        {
+            "descripcion": "indica las credenciales comprendidas de la serie hablilitadas para votar",
+            "informacionAdicional": "",
+            "tipoDeDato": "Integer",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "Desde"
+        },
+        {
+            "descripcion": "indica las credenciales comprendidas de la serie hablilitadas para votar",
+            "informacionAdicional": "",
+            "tipoDeDato": "Integer",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "Hasta"
+        },
+        {
+            "descripcion": "Localidad del circuito",
+            "informacionAdicional": "",
+            "tipoDeDato": "String",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "Localidad"
+        },
+        {
+            "descripcion": "Dirección del circuito",
+            "informacionAdicional": "",
+            "tipoDeDato": "String",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "Direccion"
+        },
+        {
+            "descripcion": "Indica si el circuito es rural o urbano",
+            "informacionAdicional": "",
+            "tipoDeDato": "String",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "TipoCircuito"
+        }
+    ],
+    "titulo": "Metadatos de plan circuital",
+    "descripcion": "Metadatos de plan circuital"
+}

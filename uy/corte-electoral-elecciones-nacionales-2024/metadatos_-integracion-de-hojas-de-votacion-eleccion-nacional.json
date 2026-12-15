@@ -1,0 +1,97 @@
+{
+    "atributos": [
+        {
+            "descripcion": "Número que identifica la hoja de votación.",
+            "informacionAdicional": "",
+            "tipoDeDato": "Integer",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "Numero"
+        },
+        {
+            "descripcion": "Departamento de la hoja de votación.",
+            "informacionAdicional": "",
+            "tipoDeDato": "String",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "Departamento"
+        },
+        {
+            "descripcion": "Partido Político al que corresponde la hoja de votación.",
+            "informacionAdicional": "",
+            "tipoDeDato": "String",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "PartidoPolitico"
+        },
+        {
+            "descripcion": "Nombre de la agrupación que registró la hoja de votación. ",
+            "informacionAdicional": "",
+            "tipoDeDato": "String",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "Agrupacion"
+        },
+        {
+            "descripcion": "Describe la calidad de la candidatura, siendo los valores posibles: Presidencial, Vicepresidencial, Senador, Representante y Junta Electoral.",
+            "informacionAdicional": "",
+            "tipoDeDato": "String",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "Candidatura"
+        },
+        {
+            "descripcion": "Sistema de suplentes de la lista de candidatos.",
+            "informacionAdicional": "",
+            "tipoDeDato": "String",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "SistemaSuplentes"
+        },
+        {
+            "descripcion": "Sublema que acompaña la nómina de candidatos que integra dicho candidato, aplica únicamente para Senado y Junta Electoral",
+            "informacionAdicional": "",
+            "tipoDeDato": "String",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "Sublema"
+        },
+        {
+            "descripcion": "Nombres y apellidos del candidato.",
+            "informacionAdicional": "",
+            "tipoDeDato": "String",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "Nombre"
+        },
+        {
+            "descripcion": "Serie de credencial del candidato",
+            "informacionAdicional": "",
+            "tipoDeDato": "String",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "CredencialSerie"
+        },
+        {
+            "descripcion": "Número de credencial del candidato",
+            "informacionAdicional": "",
+            "tipoDeDato": "Integer",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "CredencialNumero"
+        },
+        {
+            "descripcion": "Sexo del candidato. M representa Masculino y F representa Femenino. ",
+            "informacionAdicional": "",
+            "tipoDeDato": "String",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "Sexo"
+        },
+        {
+            "descripcion": "Lugar que ocupa en la lista de candidatos. Para los sistemas respectivo y mixto 3.2 significa segundo suplente del tercer titular.",
+            "informacionAdicional": "",
+            "tipoDeDato": "String",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "Ordinal"
+        },
+        {
+            "descripcion": "Calidad de la candidatura, titular o suplente",
+            "informacionAdicional": "",
+            "tipoDeDato": "String",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "TitularSuplente"
+        }
+    ],
+    "titulo": "Metadatos de  integración de hojas de votación elección nacional",
+    "descripcion": "Metadatos de  integración de hojas de votación elección nacional"
+}

@@ -1,0 +1,76 @@
+{
+    "atributos": [
+        {
+            "descripcion": "Departamento del circuito",
+            "informacionAdicional": "",
+            "tipoDeDato": "String",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "Departamento"
+        },
+        {
+            "descripcion": "Comisión Receptora de Votos",
+            "informacionAdicional": "",
+            "tipoDeDato": "Integer",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "CRV"
+        },
+        {
+            "descripcion": "Series con habilitados para votar en la CRV. Se utiliza el carácter espacio como separador cuando en la CRV pueden votar varias series. ",
+            "informacionAdicional": "",
+            "tipoDeDato": "String",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "Serie"
+        },
+        {
+            "descripcion": "Cantidad de personas habilitadas para votar en la CRV",
+            "informacionAdicional": "",
+            "tipoDeDato": "Integer",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "TotalHabilitados"
+        },
+        {
+            "descripcion": "Cantidad de votos emitidos en la CRV",
+            "informacionAdicional": "",
+            "tipoDeDato": "Integer",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "TotalVotosEmitidos"
+        },
+        {
+            "descripcion": "Cantidad de votos NO observados emitidos en la CRV",
+            "informacionAdicional": "",
+            "tipoDeDato": "Integer",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "TotalVotosNOObservados"
+        },
+        {
+            "descripcion": "Cantidad de votos observados emitidos en la CRV",
+            "informacionAdicional": "",
+            "tipoDeDato": "Integer",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "TotalVotosObservados"
+        },
+        {
+            "descripcion": "Cantidad de sobres cuyas hojas de votación fueron anuladas. Cantidad comprendida dentro de los NO observados",
+            "informacionAdicional": "",
+            "tipoDeDato": "Integer",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "TotalAnulados"
+        },
+        {
+            "descripcion": "Cantidad de sobres que no contenían hojas de votación a la Elección Nacional, no incluye los sobres que contenían únicamente la hoja del sí del plebiscito. Cantidad comprendida dentro de los NO observados",
+            "informacionAdicional": "",
+            "tipoDeDato": "Integer",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "TotalEnBlanco"
+        },
+        {
+            "descripcion": "Cantidad de sobres que contenían únicamente la hoja del sí del plebiscito. Cantidad comprendida dentro de los NO observados",
+            "informacionAdicional": "",
+            "tipoDeDato": "Integer",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "TotalSoloSi"
+        }
+    ],
+    "titulo": "Metadatos de totales generales por comisión receptora de votos",
+    "descripcion": "Metadatos de totales generales por comisión receptora de votos"
+}

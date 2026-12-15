@@ -1,0 +1,55 @@
+{
+    "atributos": [
+        {
+            "descripcion": "Describe el tipo de dato al que corresponde la cantidad de votos. Detalle:\n1. HOJA_EN – Votos de una hoja a la Elección Nacional.\n2. VOTO_LEMA – Votos que contenían dos o más hojas del mismo lema.\n",
+            "informacionAdicional": "",
+            "tipoDeDato": "String",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "TipoRegistro"
+        },
+        {
+            "descripcion": "Departamento de la CRV.",
+            "informacionAdicional": "",
+            "tipoDeDato": "String",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "Departamento"
+        },
+        {
+            "descripcion": "Comisión Receptora de Votos",
+            "informacionAdicional": "",
+            "tipoDeDato": "Integer",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "CRV"
+        },
+        {
+            "descripcion": "Series con habilitados para votar en la CRV. Se utiliza el espacio como separador para los circuitos que comprenden más de una serie. ",
+            "informacionAdicional": "",
+            "tipoDeDato": "String",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "Series"
+        },
+        {
+            "descripcion": "Lema de la hoja de votación",
+            "informacionAdicional": "",
+            "tipoDeDato": "String",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "Lema"
+        },
+        {
+            "descripcion": "Dependiendo el TIPO_REGISTRO la información contenida. Detalle:\n1. HOJA_EN – Número de la hoja de votación\n2. VOTO_LEMA – contiene los diferentes números de las hojas de votación que    componen el voto, separados con espacio entre las hojas del voto y separados con (-) entre los diferentes votos al lema\n",
+            "informacionAdicional": "",
+            "tipoDeDato": "String",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "Descripcion1"
+        },
+        {
+            "descripcion": "Cantidad de votos que recibió cada hoja",
+            "informacionAdicional": "",
+            "tipoDeDato": "Integer",
+            "recursoRelacionado": "",
+            "nombreDeAtributo": "CantidadVotos"
+        }
+    ],
+    "titulo": "Metadatos de desglose de votos",
+    "descripcion": "Metadatos de desglose de votos"
+}

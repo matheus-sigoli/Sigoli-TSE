@@ -1,0 +1,450 @@
+[
+ {
+  "pacote": "corte-electoral-balotaje_2014",
+  "titulo": "Balotaje 2014",
+  "recurso": "Balotaje 2014",
+  "formato": "XLSX",
+  "url": "https://catalogodatos.gub.uy/dataset/6455b729-be2e-47d7-9205-b9355a593252/resource/26a88f8b-e3a8-4384-b729-5706cdfeef22/download/balotaje-2014.xlsx",
+  "arquivo": "balotaje-2014.xlsx"
+ },
+ {
+  "pacote": "corte-electoral-balotaje_2014",
+  "titulo": "Balotaje 2014",
+  "recurso": "Balotaje 2014",
+  "formato": "CSV",
+  "url": "https://catalogodatos.gub.uy/dataset/6455b729-be2e-47d7-9205-b9355a593252/resource/5a0b3b75-890b-401e-a44a-08546a043576/download/balotaje-2014.csv",
+  "arquivo": "balotaje-2014.csv"
+ },
+ {
+  "pacote": "corte-electoral-balotaje_2014",
+  "titulo": "Balotaje 2014",
+  "recurso": "Balotaje 2014",
+  "formato": "XML",
+  "url": "https://catalogodatos.gub.uy/dataset/6455b729-be2e-47d7-9205-b9355a593252/resource/62661b6c-0b5d-48d8-a484-fa76a40ba752/download/balotaje-2014.xml",
+  "arquivo": "balotaje-2014.xml"
+ },
+ {
+  "pacote": "corte-electoral-balotaje_2014",
+  "titulo": "Balotaje 2014",
+  "recurso": "Metadatos de balotaje 2014",
+  "formato": "JSON",
+  "url": "https://catalogodatos.gub.uy/dataset/6455b729-be2e-47d7-9205-b9355a593252/resource/e7d21888-88db-4f94-bcd9-ea96b86e6969/download/metadatos_balotaje-2014.json",
+  "arquivo": "metadatos_balotaje-2014.json"
+ },
+ {
+  "pacote": "corte-electoral-balotaje_2024",
+  "titulo": "Balotaje 2024",
+  "recurso": "Balotaje 2024",
+  "formato": "XLSX",
+  "url": "https://catalogodatos.gub.uy/dataset/2dc312e4-f3f7-41aa-b56d-74389083e7e1/resource/8724102f-7c6d-4ebe-b15c-8498e4ab95f3/download/balotaje-2024.xlsx",
+  "arquivo": "balotaje-2024.xlsx"
+ },
+ {
+  "pacote": "corte-electoral-balotaje_2024",
+  "titulo": "Balotaje 2024",
+  "recurso": "Balotaje 2024",
+  "formato": "CSV",
+  "url": "https://catalogodatos.gub.uy/dataset/2dc312e4-f3f7-41aa-b56d-74389083e7e1/resource/ac4cbd7c-dc15-4d3f-87ba-c00fb47604b7/download/balotaje-2024.csv",
+  "arquivo": "balotaje-2024.csv"
+ },
+ {
+  "pacote": "corte-electoral-balotaje_2024",
+  "titulo": "Balotaje 2024",
+  "recurso": "Balotaje 2024",
+  "formato": "XML",
+  "url": "https://catalogodatos.gub.uy/dataset/2dc312e4-f3f7-41aa-b56d-74389083e7e1/resource/62c32045-8b23-4344-bc7b-bdf91f1908b5/download/balotaje-2024.xml",
+  "arquivo": "balotaje-2024.xml"
+ },
+ {
+  "pacote": "corte-electoral-balotaje_2024",
+  "titulo": "Balotaje 2024",
+  "recurso": "Metadatos de balotaje 2024",
+  "formato": "JSON",
+  "url": "https://catalogodatos.gub.uy/dataset/2dc312e4-f3f7-41aa-b56d-74389083e7e1/resource/ad61ab13-b7a9-499d-8df4-bf38c56646ae/download/metadatos_balotaje-2024.json",
+  "arquivo": "metadatos_balotaje-2024.json"
+ },
+ {
+  "pacote": "corte-electoral-balotaje_2019",
+  "titulo": "Balotaje 2019",
+  "recurso": "Metadatos de Balotaje 2019",
+  "formato": "JSON",
+  "url": "https://catalogodatos.gub.uy/dataset/8a20dcc5-77c7-499d-9932-5d0ebea4df37/resource/a64ac0c7-c162-4bea-909e-79f334d44d2d/download/metadatos_corte-electoral-balotaje_2019.json",
+  "arquivo": "metadatos_corte-electoral-balotaje_2019.json"
+ },
+ {
+  "pacote": "corte-electoral-balotaje_2019",
+  "titulo": "Balotaje 2019",
+  "recurso": "Balotaje 2019",
+  "formato": "CSV",
+  "url": "https://catalogodatos.gub.uy/dataset/8a20dcc5-77c7-499d-9932-5d0ebea4df37/resource/a71df2ea-b075-40e7-80b5-1df4c781bb99/download/balotaje-2019.csv",
+  "arquivo": "balotaje-2019.csv"
+ },
+ {
+  "pacote": "corte-electoral-balotaje_2019",
+  "titulo": "Balotaje 2019",
+  "recurso": "Balotaje 2019",
+  "formato": "XLS",
+  "url": "https://catalogodatos.gub.uy/dataset/8a20dcc5-77c7-499d-9932-5d0ebea4df37/resource/15af18e6-c10a-497d-8a12-d68624dfae57/download/modelo-ta_00-balotaje-2019.xlsx",
+  "arquivo": "modelo-ta_00-balotaje-2019.xlsx"
+ },
+ {
+  "pacote": "corte-electoral-balotaje_2019",
+  "titulo": "Balotaje 2019",
+  "recurso": "Balotaje 2019",
+  "formato": "XML",
+  "url": "https://catalogodatos.gub.uy/dataset/8a20dcc5-77c7-499d-9932-5d0ebea4df37/resource/2b6e4db9-4885-46fa-a482-a8484b6619bc/download/balotaje-2019.xml",
+  "arquivo": "balotaje-2019.xml"
+ },
+ {
+  "pacote": "corte-electoral-elecciones-nacionales-2019",
+  "titulo": "Elecciones Nacionales 2019",
+  "recurso": "Metadatos - Integración de hojas de votación Nacionales",
+  "formato": "JSON",
+  "url": "https://catalogodatos.gub.uy/dataset/7c3caf30-b59e-43de-b928-547030cc682b/resource/072f213e-ce52-42c7-a9cd-8c12d75f0c0d/download/metadatos_corte-electoral-elecciones-nacionales-2019.json",
+  "arquivo": "metadatos_corte-electoral-elecciones-nacionales-2019.json"
+ },
+ {
+  "pacote": "corte-electoral-elecciones-nacionales-2019",
+  "titulo": "Elecciones Nacionales 2019",
+  "recurso": "Integración de hojas de votación Nacionales",
+  "formato": "CSV",
+  "url": "https://catalogodatos.gub.uy/dataset/7c3caf30-b59e-43de-b928-547030cc682b/resource/8cca61dc-7f7e-4694-a690-97ad5fbe91df/download/integracin-de-hojas-de-votacin-nacionales.csv",
+  "arquivo": "integracin-de-hojas-de-votacin-nacionales.csv"
+ },
+ {
+  "pacote": "corte-electoral-elecciones-nacionales-2019",
+  "titulo": "Elecciones Nacionales 2019",
+  "recurso": "Integración de hojas de votación Nacionales",
+  "formato": "XLS",
+  "url": "https://catalogodatos.gub.uy/dataset/7c3caf30-b59e-43de-b928-547030cc682b/resource/8e78e837-bdb7-4177-9142-1fefbb9098bd/download/integracion-de-hojas.xlsx",
+  "arquivo": "integracion-de-hojas.xlsx"
+ },
+ {
+  "pacote": "corte-electoral-elecciones-nacionales-2019",
+  "titulo": "Elecciones Nacionales 2019",
+  "recurso": "Integración de hojas de votación Nacionales",
+  "formato": "XML",
+  "url": "https://catalogodatos.gub.uy/dataset/7c3caf30-b59e-43de-b928-547030cc682b/resource/6b56316c-643c-44b7-9271-59daeb8b2b71/download/integracin-de-hojas-de-votacin-nacionales.xml",
+  "arquivo": "integracin-de-hojas-de-votacin-nacionales.xml"
+ },
+ {
+  "pacote": "corte-electoral-elecciones-nacionales-2019",
+  "titulo": "Elecciones Nacionales 2019",
+  "recurso": "Totales generales por Comisión Receptora de Votos",
+  "formato": "XLSX",
+  "url": "https://catalogodatos.gub.uy/dataset/7c3caf30-b59e-43de-b928-547030cc682b/resource/a48be614-8e13-4aba-8516-740bfe89cdf6/download/totales-generales-por-comision-receptora-de-votos.xlsx",
+  "arquivo": "totales-generales-por-comision-receptora-de-votos.xlsx"
+ },
+ {
+  "pacote": "corte-electoral-elecciones-nacionales-2019",
+  "titulo": "Elecciones Nacionales 2019",
+  "recurso": "Totales generales por Comisión Receptora de Votos",
+  "formato": "CSV",
+  "url": "https://catalogodatos.gub.uy/dataset/7c3caf30-b59e-43de-b928-547030cc682b/resource/4e6c2564-a178-4802-b7ed-59be68485146/download/totales-generales-por-comision-receptora-de-votos.csv",
+  "arquivo": "totales-generales-por-comision-receptora-de-votos.csv"
+ },
+ {
+  "pacote": "corte-electoral-elecciones-nacionales-2019",
+  "titulo": "Elecciones Nacionales 2019",
+  "recurso": "Totales generales por Comisión Receptora de Votos",
+  "formato": "XML",
+  "url": "https://catalogodatos.gub.uy/dataset/7c3caf30-b59e-43de-b928-547030cc682b/resource/b6d30dd9-629c-4692-8173-f8b6e98077eb/download/totales-generales-por-comision-receptora-de-votos.xml",
+  "arquivo": "totales-generales-por-comision-receptora-de-votos.xml"
+ },
+ {
+  "pacote": "corte-electoral-elecciones-nacionales-2019",
+  "titulo": "Elecciones Nacionales 2019",
+  "recurso": "Metadatos de totales generales por comisión receptora de votos",
+  "formato": "JSON",
+  "url": "https://catalogodatos.gub.uy/dataset/7c3caf30-b59e-43de-b928-547030cc682b/resource/2ab92fda-9643-42e4-90f2-ece438599f8f/download/metadatos_totales-generales-por-comision-receptora-de-votos.json",
+  "arquivo": "metadatos_totales-generales-por-comision-receptora-de-votos.json"
+ },
+ {
+  "pacote": "corte-electoral-elecciones-nacionales-2019",
+  "titulo": "Elecciones Nacionales 2019",
+  "recurso": "Plan Circuital",
+  "formato": "XLSX",
+  "url": "https://catalogodatos.gub.uy/dataset/7c3caf30-b59e-43de-b928-547030cc682b/resource/b9f5e5f7-4209-405b-85bf-30647be02dbd/download/plan-circuital.xlsx",
+  "arquivo": "plan-circuital.xlsx"
+ },
+ {
+  "pacote": "corte-electoral-elecciones-nacionales-2019",
+  "titulo": "Elecciones Nacionales 2019",
+  "recurso": "Plan Circuital",
+  "formato": "CSV",
+  "url": "https://catalogodatos.gub.uy/dataset/7c3caf30-b59e-43de-b928-547030cc682b/resource/d97706f7-36df-4f79-8eea-a096a47b1bf1/download/plan-circuital.csv",
+  "arquivo": "plan-circuital.csv"
+ },
+ {
+  "pacote": "corte-electoral-elecciones-nacionales-2019",
+  "titulo": "Elecciones Nacionales 2019",
+  "recurso": "Plan Circuital",
+  "formato": "XML",
+  "url": "https://catalogodatos.gub.uy/dataset/7c3caf30-b59e-43de-b928-547030cc682b/resource/b1661a9e-b651-4de2-b0cf-5272704f5115/download/plan-circuital.xml",
+  "arquivo": "plan-circuital.xml"
+ },
+ {
+  "pacote": "corte-electoral-elecciones-nacionales-2019",
+  "titulo": "Elecciones Nacionales 2019",
+  "recurso": "Metadatos de plan circuital",
+  "formato": "JSON",
+  "url": "https://catalogodatos.gub.uy/dataset/7c3caf30-b59e-43de-b928-547030cc682b/resource/4c99cdf9-f5c2-4266-b964-d835a027b363/download/metadatos_plan-circuital.json",
+  "arquivo": "metadatos_plan-circuital.json"
+ },
+ {
+  "pacote": "corte-electoral-elecciones-nacionales-2019",
+  "titulo": "Elecciones Nacionales 2019",
+  "recurso": "Desglose de votos",
+  "formato": "XLSX",
+  "url": "https://catalogodatos.gub.uy/dataset/7c3caf30-b59e-43de-b928-547030cc682b/resource/599f2d43-37a4-4a10-ae47-f99e48747550/download/desglose-de-votos.xlsx",
+  "arquivo": "desglose-de-votos.xlsx"
+ },
+ {
+  "pacote": "corte-electoral-elecciones-nacionales-2019",
+  "titulo": "Elecciones Nacionales 2019",
+  "recurso": "Desglose de votos",
+  "formato": "CSV",
+  "url": "https://catalogodatos.gub.uy/dataset/7c3caf30-b59e-43de-b928-547030cc682b/resource/fae2be5e-44db-4763-8b32-9c18679d3aad/download/desglose-de-votos.csv",
+  "arquivo": "desglose-de-votos.csv"
+ },
+ {
+  "pacote": "corte-electoral-elecciones-nacionales-2019",
+  "titulo": "Elecciones Nacionales 2019",
+  "recurso": "Desglose de votos",
+  "formato": "XML",
+  "url": "https://catalogodatos.gub.uy/dataset/7c3caf30-b59e-43de-b928-547030cc682b/resource/4d61073f-2b7a-4672-af8a-e0e977a3a72e/download/desglose-de-votos.xml",
+  "arquivo": "desglose-de-votos.xml"
+ },
+ {
+  "pacote": "corte-electoral-elecciones-nacionales-2019",
+  "titulo": "Elecciones Nacionales 2019",
+  "recurso": "Metadatos de desglose de votos",
+  "formato": "JSON",
+  "url": "https://catalogodatos.gub.uy/dataset/7c3caf30-b59e-43de-b928-547030cc682b/resource/8676c2c3-68da-4da2-bac9-32208121ff2f/download/metadatos_desglose-de-votos.json",
+  "arquivo": "metadatos_desglose-de-votos.json"
+ },
+ {
+  "pacote": "corte-electoral-elecciones_nacionales_2014",
+  "titulo": "Elecciones Nacionales 2014",
+  "recurso": "Totales generales por Comisión Receptora de Votos",
+  "formato": "CSV",
+  "url": "https://catalogodatos.gub.uy/dataset/1d025bf7-5b0d-42c5-8a9a-0696e24f7634/resource/1e851dea-cd81-4ca5-82d2-55fa8920fc1f/download/totales-generales-por-comision-receptora-de-votos.csv",
+  "arquivo": "totales-generales-por-comision-receptora-de-votos.csv"
+ },
+ {
+  "pacote": "corte-electoral-elecciones_nacionales_2014",
+  "titulo": "Elecciones Nacionales 2014",
+  "recurso": "Totales generales por Comisión Receptora de Votos",
+  "formato": "XLSX",
+  "url": "https://catalogodatos.gub.uy/dataset/1d025bf7-5b0d-42c5-8a9a-0696e24f7634/resource/918ed3ae-73ef-464e-a7bf-9b659b58fe08/download/totales-generales-por-comision-receptora-de-votos.xlsx",
+  "arquivo": "totales-generales-por-comision-receptora-de-votos.xlsx"
+ },
+ {
+  "pacote": "corte-electoral-elecciones_nacionales_2014",
+  "titulo": "Elecciones Nacionales 2014",
+  "recurso": "Totales generales por Comisión Receptora de Votos",
+  "formato": "XML",
+  "url": "https://catalogodatos.gub.uy/dataset/1d025bf7-5b0d-42c5-8a9a-0696e24f7634/resource/3d736bef-6139-4259-a44d-3eefdb3dd719/download/totales-generales-por-comision-receptora-de-votos.xml",
+  "arquivo": "totales-generales-por-comision-receptora-de-votos.xml"
+ },
+ {
+  "pacote": "corte-electoral-elecciones_nacionales_2014",
+  "titulo": "Elecciones Nacionales 2014",
+  "recurso": "Metadatos de totales generales por comisión receptora de votos",
+  "formato": "JSON",
+  "url": "https://catalogodatos.gub.uy/dataset/1d025bf7-5b0d-42c5-8a9a-0696e24f7634/resource/246ba4c7-09b6-4a0b-8257-4cb821c9f22e/download/metadatos_totales-generales-por-comision-receptora-de-votos.json",
+  "arquivo": "metadatos_totales-generales-por-comision-receptora-de-votos.json"
+ },
+ {
+  "pacote": "corte-electoral-elecciones_nacionales_2014",
+  "titulo": "Elecciones Nacionales 2014",
+  "recurso": "Plan circuital",
+  "formato": "CSV",
+  "url": "https://catalogodatos.gub.uy/dataset/1d025bf7-5b0d-42c5-8a9a-0696e24f7634/resource/10303650-c3d0-49d9-b212-a5a10b2a70bc/download/plan-circuital.csv",
+  "arquivo": "plan-circuital.csv"
+ },
+ {
+  "pacote": "corte-electoral-elecciones_nacionales_2014",
+  "titulo": "Elecciones Nacionales 2014",
+  "recurso": "Plan circuital",
+  "formato": "XLSX",
+  "url": "https://catalogodatos.gub.uy/dataset/1d025bf7-5b0d-42c5-8a9a-0696e24f7634/resource/766fb082-4d93-4fe6-8927-558ae15a17b4/download/plan-circuital.xlsx",
+  "arquivo": "plan-circuital.xlsx"
+ },
+ {
+  "pacote": "corte-electoral-elecciones_nacionales_2014",
+  "titulo": "Elecciones Nacionales 2014",
+  "recurso": "Plan circuital",
+  "formato": "XML",
+  "url": "https://catalogodatos.gub.uy/dataset/1d025bf7-5b0d-42c5-8a9a-0696e24f7634/resource/a9cf1ada-bb60-4901-9bc1-1b71be2bae58/download/plan-circuital.xml",
+  "arquivo": "plan-circuital.xml"
+ },
+ {
+  "pacote": "corte-electoral-elecciones_nacionales_2014",
+  "titulo": "Elecciones Nacionales 2014",
+  "recurso": "Metadatos de plan circuital",
+  "formato": "JSON",
+  "url": "https://catalogodatos.gub.uy/dataset/1d025bf7-5b0d-42c5-8a9a-0696e24f7634/resource/fbc62b47-45b0-4672-a9e3-371d069c082b/download/metadatos_plan-circuital.json",
+  "arquivo": "metadatos_plan-circuital.json"
+ },
+ {
+  "pacote": "corte-electoral-elecciones_nacionales_2014",
+  "titulo": "Elecciones Nacionales 2014",
+  "recurso": "Desglose de votos",
+  "formato": "CSV",
+  "url": "https://catalogodatos.gub.uy/dataset/1d025bf7-5b0d-42c5-8a9a-0696e24f7634/resource/91bc8eeb-227a-47a3-96e9-c2fe4e4a3e1c/download/desglose-de-votos.csv",
+  "arquivo": "desglose-de-votos.csv"
+ },
+ {
+  "pacote": "corte-electoral-elecciones_nacionales_2014",
+  "titulo": "Elecciones Nacionales 2014",
+  "recurso": "Desglose de votos",
+  "formato": "XLSX",
+  "url": "https://catalogodatos.gub.uy/dataset/1d025bf7-5b0d-42c5-8a9a-0696e24f7634/resource/5f40c7e2-449f-4146-95fa-d2dea509d107/download/desglose-de-votos.xlsx",
+  "arquivo": "desglose-de-votos.xlsx"
+ },
+ {
+  "pacote": "corte-electoral-elecciones_nacionales_2014",
+  "titulo": "Elecciones Nacionales 2014",
+  "recurso": "Desglose de votos",
+  "formato": "XML",
+  "url": "https://catalogodatos.gub.uy/dataset/1d025bf7-5b0d-42c5-8a9a-0696e24f7634/resource/f7eebf0b-88bd-4d3b-9ddb-dda685ff4e3e/download/desglose-de-votos.xml",
+  "arquivo": "desglose-de-votos.xml"
+ },
+ {
+  "pacote": "corte-electoral-elecciones_nacionales_2014",
+  "titulo": "Elecciones Nacionales 2014",
+  "recurso": "Metadatos de desglose de votos",
+  "formato": "JSON",
+  "url": "https://catalogodatos.gub.uy/dataset/1d025bf7-5b0d-42c5-8a9a-0696e24f7634/resource/fea056a7-eee4-4dde-9e72-3beb35cc03d8/download/metadatos_desglose-de-votos.json",
+  "arquivo": "metadatos_desglose-de-votos.json"
+ },
+ {
+  "pacote": "corte-electoral-elecciones-nacionales-2024",
+  "titulo": "Elecciones Nacionales 2024",
+  "recurso": "Plan Circuital",
+  "formato": "XLSX",
+  "url": "https://catalogodatos.gub.uy/dataset/7aaa1ff0-8ea5-4302-a3e6-c2d589b484a3/resource/8efbea44-6406-4875-9e92-921a9de37d49/download/plan-circuital.xlsx",
+  "arquivo": "plan-circuital.xlsx"
+ },
+ {
+  "pacote": "corte-electoral-elecciones-nacionales-2024",
+  "titulo": "Elecciones Nacionales 2024",
+  "recurso": "Plan Circuital",
+  "formato": "CSV",
+  "url": "https://catalogodatos.gub.uy/dataset/7aaa1ff0-8ea5-4302-a3e6-c2d589b484a3/resource/cd75fe38-2668-4487-992f-e39ea25ee1b6/download/plan-circuital.csv",
+  "arquivo": "plan-circuital.csv"
+ },
+ {
+  "pacote": "corte-electoral-elecciones-nacionales-2024",
+  "titulo": "Elecciones Nacionales 2024",
+  "recurso": "Plan Circuital",
+  "formato": "XML",
+  "url": "https://catalogodatos.gub.uy/dataset/7aaa1ff0-8ea5-4302-a3e6-c2d589b484a3/resource/ca38754b-6526-41fb-8b2d-b2a81f06a1ca/download/plan-circuital.xml",
+  "arquivo": "plan-circuital.xml"
+ },
+ {
+  "pacote": "corte-electoral-elecciones-nacionales-2024",
+  "titulo": "Elecciones Nacionales 2024",
+  "recurso": "Metadatos de plan circuital",
+  "formato": "JSON",
+  "url": "https://catalogodatos.gub.uy/dataset/7aaa1ff0-8ea5-4302-a3e6-c2d589b484a3/resource/9eae4518-50e1-43ec-889a-8b3cbb86d8ac/download/metadatos_plan-circuital.json",
+  "arquivo": "metadatos_plan-circuital.json"
+ },
+ {
+  "pacote": "corte-electoral-elecciones-nacionales-2024",
+  "titulo": "Elecciones Nacionales 2024",
+  "recurso": "Totales generales por Comisión Receptora de Votos Y Plebiscitos Constitucionales",
+  "formato": "XLSX",
+  "url": "https://catalogodatos.gub.uy/dataset/7aaa1ff0-8ea5-4302-a3e6-c2d589b484a3/resource/99a0d192-a0b8-4376-9d97-ec5302fdd9b5/download/totales-generales-por-comision-receptora-de-votos-y-plebiscitos-constitucionales.xlsx",
+  "arquivo": "totales-generales-por-comision-receptora-de-votos-y-plebiscitos-constitucionales.xlsx"
+ },
+ {
+  "pacote": "corte-electoral-elecciones-nacionales-2024",
+  "titulo": "Elecciones Nacionales 2024",
+  "recurso": "Totales generales por Comisión Receptora de Votos Y Plebiscitos Constitucionales",
+  "formato": "CSV",
+  "url": "https://catalogodatos.gub.uy/dataset/7aaa1ff0-8ea5-4302-a3e6-c2d589b484a3/resource/0f149bb6-4fff-463b-bc3a-8ab671bcdf34/download/totales-generales-por-comision-receptora-de-votos-y-plebiscitos-constitucionales.csv",
+  "arquivo": "totales-generales-por-comision-receptora-de-votos-y-plebiscitos-constitucionales.csv"
+ },
+ {
+  "pacote": "corte-electoral-elecciones-nacionales-2024",
+  "titulo": "Elecciones Nacionales 2024",
+  "recurso": "Totales generales por Comisión Receptora de Votos Y Plebiscitos Constitucionales",
+  "formato": "XML",
+  "url": "https://catalogodatos.gub.uy/dataset/7aaa1ff0-8ea5-4302-a3e6-c2d589b484a3/resource/7fa26426-194e-4bdc-8ba8-603fc44d56b9/download/totales-generales-por-comision-receptora-de-votos-y-plebiscitos-constitucionales.xml",
+  "arquivo": "totales-generales-por-comision-receptora-de-votos-y-plebiscitos-constitucionales.xml"
+ },
+ {
+  "pacote": "corte-electoral-elecciones-nacionales-2024",
+  "titulo": "Elecciones Nacionales 2024",
+  "recurso": "Metadatos de totales generales por comisión receptora de votos y plebiscitos constitucionales",
+  "formato": "JSON",
+  "url": "https://catalogodatos.gub.uy/dataset/7aaa1ff0-8ea5-4302-a3e6-c2d589b484a3/resource/83a77d8a-1708-4295-a7e8-5cee25fdc1a2/download/metadatos_totales-generales-por-comision-receptora-de-votos-y-plebiscitos-constitucionales.json",
+  "arquivo": "metadatos_totales-generales-por-comision-receptora-de-votos-y-plebiscitos-constitucionales.json"
+ },
+ {
+  "pacote": "corte-electoral-elecciones-nacionales-2024",
+  "titulo": "Elecciones Nacionales 2024",
+  "recurso": " Integración de hojas de votación Elección Nacional",
+  "formato": "XLSX",
+  "url": "https://catalogodatos.gub.uy/dataset/7aaa1ff0-8ea5-4302-a3e6-c2d589b484a3/resource/3edcaab1-4d3f-4dab-90fc-c8c7e50ef24b/download/-integracion-de-hojas-de-votacion-eleccion-nacional.xlsx",
+  "arquivo": "-integracion-de-hojas-de-votacion-eleccion-nacional.xlsx"
+ },
+ {
+  "pacote": "corte-electoral-elecciones-nacionales-2024",
+  "titulo": "Elecciones Nacionales 2024",
+  "recurso": " Integración de hojas de votación Elección Nacional",
+  "formato": "CSV",
+  "url": "https://catalogodatos.gub.uy/dataset/7aaa1ff0-8ea5-4302-a3e6-c2d589b484a3/resource/7bf5feeb-3d75-41e2-b21a-0a9706174f18/download/-integracion-de-hojas-de-votacion-eleccion-nacional.csv",
+  "arquivo": "-integracion-de-hojas-de-votacion-eleccion-nacional.csv"
+ },
+ {
+  "pacote": "corte-electoral-elecciones-nacionales-2024",
+  "titulo": "Elecciones Nacionales 2024",
+  "recurso": " Integración de hojas de votación Elección Nacional",
+  "formato": "XML",
+  "url": "https://catalogodatos.gub.uy/dataset/7aaa1ff0-8ea5-4302-a3e6-c2d589b484a3/resource/7a796f39-867e-45f0-86f1-cdc3bf37c87a/download/-integracion-de-hojas-de-votacion-eleccion-nacional.xml",
+  "arquivo": "-integracion-de-hojas-de-votacion-eleccion-nacional.xml"
+ },
+ {
+  "pacote": "corte-electoral-elecciones-nacionales-2024",
+  "titulo": "Elecciones Nacionales 2024",
+  "recurso": "Metadatos de  integración de hojas de votación elección nacional",
+  "formato": "JSON",
+  "url": "https://catalogodatos.gub.uy/dataset/7aaa1ff0-8ea5-4302-a3e6-c2d589b484a3/resource/94a6c3f1-7824-48e1-b77b-edcccbc0a9f4/download/metadatos_-integracion-de-hojas-de-votacion-eleccion-nacional.json",
+  "arquivo": "metadatos_-integracion-de-hojas-de-votacion-eleccion-nacional.json"
+ },
+ {
+  "pacote": "corte-electoral-elecciones-nacionales-2024",
+  "titulo": "Elecciones Nacionales 2024",
+  "recurso": "Desglose de votos",
+  "formato": "XLSX",
+  "url": "https://catalogodatos.gub.uy/dataset/7aaa1ff0-8ea5-4302-a3e6-c2d589b484a3/resource/5d8a09cb-a963-4ab3-aca8-f52985b9bf2b/download/desglose-de-votos.xlsx",
+  "arquivo": "desglose-de-votos.xlsx"
+ },
+ {
+  "pacote": "corte-electoral-elecciones-nacionales-2024",
+  "titulo": "Elecciones Nacionales 2024",
+  "recurso": "Desglose de votos",
+  "formato": "CSV",
+  "url": "https://catalogodatos.gub.uy/dataset/7aaa1ff0-8ea5-4302-a3e6-c2d589b484a3/resource/f74aa981-47d3-4165-81be-5d2abcc5f6d5/download/desglose-de-votos.csv",
+  "arquivo": "desglose-de-votos.csv"
+ },
+ {
+  "pacote": "corte-electoral-elecciones-nacionales-2024",
+  "titulo": "Elecciones Nacionales 2024",
+  "recurso": "Desglose de votos",
+  "formato": "XML",
+  "url": "https://catalogodatos.gub.uy/dataset/7aaa1ff0-8ea5-4302-a3e6-c2d589b484a3/resource/9eb6860e-68e2-4d80-a478-d772c9c0a9e9/download/desglose-de-votos.xml",
+  "arquivo": "desglose-de-votos.xml"
+ },
+ {
+  "pacote": "corte-electoral-elecciones-nacionales-2024",
+  "titulo": "Elecciones Nacionales 2024",
+  "recurso": "Metadatos de desglose de votos",
+  "formato": "JSON",
+  "url": "https://catalogodatos.gub.uy/dataset/7aaa1ff0-8ea5-4302-a3e6-c2d589b484a3/resource/cb2d61f5-d29f-4074-93fb-6377e479df9e/download/metadatos_desglose-de-votos.json",
+  "arquivo": "metadatos_desglose-de-votos.json"
+ }
+]
