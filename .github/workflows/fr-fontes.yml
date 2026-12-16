@@ -12,10 +12,10 @@ jobs:
     timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
-      - run: python3 -u scripts/franca/baixar.py || true
+      - run: SO_DELEGUEES=1 python3 -u scripts/franca/baixar.py || true
       - if: always()
         run: |
           ls -la fr; for f in fr/*.csv fr/*.geojson; do [ -f "$f" ] && gzip -9 "$f"; done; find fr -size +95M -print -delete; du -sh fr
-          cd fr && git init -q -b fr-fontes && git add .
+          cd fr && git init -q -b fr-deleguees && git add .
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "França fontes [skip ci]"
-          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" fr-fontes
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" fr-deleguees
