@@ -328,7 +328,7 @@ export default function ExploradorEspanha({ eleicao }: { eleicao: string }) {
         ) : null}
         {carregando && !erro ? <Carregando texto={`Carregando a eleição de ${el.data}…`} /> : null}
         <p className="creditos-mapa">
-          {secoes ? `Seções censais: INE, seccionado de ${el.secoes} · Resultados por mesa: Ministerio del Interior (infoelectoral)` : <>Malha: IGN (via geoBoundaries) · Resultados: {arq.dados?.fonte ?? 'Ministerio del Interior'}</>}
+          {secoes ? `Seções censais: INE, seccionado de ${el.secoes}${Number(el.secoes) > el.ano ? ' (seções que mudaram até lá ficam sem desenho; os votos delas seguem nos totais)' : ''} · Resultados por mesa: Ministerio del Interior (infoelectoral)` : <>Malha: IGN (via geoBoundaries) · Resultados: {arq.dados?.fonte ?? 'Ministerio del Interior'}</>}
           {nivel === 'municipios' ? ' · Canárias deslocadas para perto da península' : ''}
         </p>
       </main>
