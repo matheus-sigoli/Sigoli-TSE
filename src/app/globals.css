@@ -622,6 +622,8 @@ html.arrastando-coluna, html.arrastando-coluna * { cursor: col-resize !important
 .sim-tabela { display: flex; flex-direction: column; gap: 4px; }
 .sim-linha { display: flex; gap: 4px; align-items: center; margin-bottom: 4px; }
 .sim-linha-quebra { flex-wrap: wrap; }
+.sim-incluido { border-left: 2px solid var(--line); padding-left: 6px; margin-bottom: 8px; }
+.sim-uf { padding-left: 32px; }
 .sim-linha input[type='color'] { width: 28px; height: 28px; padding: 0; border: 1px solid var(--line); border-radius: var(--r-1); background: none; }
 .sim-texto, .sim-num {
   min-width: 0; padding: 5px 6px; border: 1px solid var(--line); border-radius: var(--r-1); background: var(--surface-2); color: var(--text);
