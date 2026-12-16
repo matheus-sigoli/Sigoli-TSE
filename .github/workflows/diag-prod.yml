@@ -6,18 +6,15 @@ jobs:
   ver:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-save --no-audit --no-fund playwright@1.49.1 && (npx playwright install --with-deps chromium || npx playwright install chromium)
       - run: |
-          S=https://sigoli-tse.dev-matheussigoli.workers.dev
-          for u in \
-            https://sigoli-tse-municipal-2020.dev-matheussigoli.workers.dev/data/2020/prefeito/1/sp.json \
-            https://sigoli-tse-municipal-2020.dev-matheussigoli.workers.dev/data/2020/prefeito/1/cidade/3550308.json \
-            https://sigoli-tse-municipal-2016.dev-matheussigoli.workers.dev/data/2016/prefeito/1/sp.json \
-            https://sigoli-tse-municipal-2008.dev-matheussigoli.workers.dev/data/2008/prefeito/1/sp.json \
-            https://sigoli-tse-municipal-2000.dev-matheussigoli.workers.dev/data/2000/prefeito/1/sp.json \
-            https://sigoli-tse-municipal.dev-matheussigoli.workers.dev/data/2024/prefeito/1/sp.json \
-            https://sigoli-tse-municipal-2020.dev-matheussigoli.workers.dev/geo/2020/zonas/sp.json \
-            $S/2020/sp/prefeito ; do
-            echo "== $u"; curl -s -o /tmp/r -w "%{http_code} %{size_download} %{content_type}\n" -H "Origin: $S" -D /tmp/h "$u"; grep -i "access-control" /tmp/h; head -c 200 /tmp/r; echo
-          done
-          curl -s $S/2020/sp/prefeito | grep -o 'src="[^"]*page[^"]*"' | head -3
-          curl -s $S/ | grep -o 'https://[a-z0-9.-]*workers.dev' | sort -u
+          BASE=https://sigoli-tse.dev-matheussigoli.workers.dev PAGINAS='{"p2020":"/2020/sp/prefeito","p2020c":"/2020/sp/prefeito?cid=3550308","p2008":"/2008/rj/prefeito","p2016v":"/2016/mg/vereador","p2024":"/2024/sp/prefeito"}' node .github/capturas/capturar.mjs || true
+      - if: always()
+        run: |
+          cd capturas && git init -q -b capturas-prod && git add .
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "prod [skip ci]"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" capturas-prod

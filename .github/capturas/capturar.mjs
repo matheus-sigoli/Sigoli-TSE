@@ -26,7 +26,7 @@ for (const [nome, item] of Object.entries(PAGINAS)) {
   pg.on('pageerror', (e) => erros.push(`pageerror: ${e.message}`));
   pg.on('response', (r) => { if (r.status() >= 400) erros.push(`${r.status()} ${r.url()}`); });
   const t0 = Date.now();
-  await pg.goto(`http://localhost:3000${url}`, { waitUntil: 'networkidle', timeout: 120000 }).catch((e) => erros.push(`goto: ${e.message}`));
+  await pg.goto(`${process.env.BASE ?? 'http://localhost:3000'}${url}`, { waitUntil: 'networkidle', timeout: 120000 }).catch((e) => erros.push(`goto: ${e.message}`));
   await pg.waitForFunction(() => !document.querySelector('.carregando, [class*="Carregando"]'), null, { timeout: 90000 }).catch(() => erros.push('ainda carregando'));
   await pg.waitForTimeout(doacao ? 2500 : 1500);
   for (const sel of cliques ?? []) {
