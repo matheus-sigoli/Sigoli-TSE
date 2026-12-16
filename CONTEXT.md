@@ -76,6 +76,7 @@ com dados oficiais do TSE. Referência de produto: electomaps.com.br.
 | 0042 | Espanha por seção censal (2011–2019): mesa do infoelectoral somada por seção, seccionado do INE, uma província por vez |
 | 0043 | Uruguai: departamentos e séries eleitorais (Corte Electoral, 2014–2024) e departamentos pela Wikipedia (1984–2009) |
 | 0044 | Simulador eleitoral (/simulador): eleição real ou do zero, ajustes por região, coligações e apuração animada |
+| 0045 | Mapa por eleitores (?cor=eleitores): 7 faixas de roxo pelos quantis do eleitorado das unidades na tela |
 
 ## Glossário
 
