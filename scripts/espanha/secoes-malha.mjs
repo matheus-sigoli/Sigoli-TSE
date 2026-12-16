@@ -8,6 +8,7 @@
  * Uso: node --max-old-space-size=8000 scripts/espanha/secoes-malha.mjs seccionado_2023.zip 2023
  */
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { gunzipSync } from 'node:zlib';
 import { unzip, readDbf, readShp, buildTopology, encodeTopo, groupPolygons } from '../lib/shp.mjs';
 
 const [arq, ano] = process.argv.slice(2);
@@ -31,10 +32,25 @@ function inv(x, y) {
   return [lon0 + lam * 180 / Math.PI, phi * 180 / Math.PI];
 }
 
-const z = unzip(readFileSync(arq));
-const k = (ext) => [...z.keys()].find((x) => x.toLowerCase().endsWith(ext));
-const rows = readDbf(z.get(k('.dbf')));
-const shapes = readShp(z.get(k('.shp')));
+// shapefile do INE em zip, ou GeoJSON (.geojson.gz) do WFS do INE (seccionado do censo de 2001: só as feições "SECCIONADO")
+let rows, shapes;
+if (arq.endsWith('.geojson.gz')) {
+  const g = JSON.parse(gunzipSync(readFileSync(arq)).toString('utf8'));
+  const fs0 = g.features.filter((f) => f.properties.TIPO !== 'DISTRITO');
+  rows = fs0.map((f) => f.properties);
+  // anéis no sentido do SHP (externo horário) a partir do GeoJSON: o externo de cada polígono e os buracos
+  const area = (r) => { let a2 = 0; for (let i = 0; i < r.length - 1; i++) a2 += r[i][0] * r[i + 1][1] - r[i + 1][0] * r[i][1]; return a2 / 2; };
+  shapes = fs0.map((f) => (f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates).flatMap((pol) => pol.map((r, i) => {
+    const horario = area(r) < 0;
+    const rr = (i === 0) === horario ? r : [...r].reverse();
+    return rr.flat();
+  })));
+} else {
+  const z = unzip(readFileSync(arq));
+  const k = (ext) => [...z.keys()].find((x) => x.toLowerCase().endsWith(ext));
+  rows = readDbf(z.get(k('.dbf')));
+  shapes = readShp(z.get(k('.shp')));
+}
 const porProv = new Map();
 rows.forEach((r, i) => {
   const rings = shapes[i].map((ring) => {

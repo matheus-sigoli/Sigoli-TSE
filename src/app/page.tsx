@@ -371,7 +371,7 @@ export default function Inicio() {
               <>
                 <p className="anos-pais-intro">
                   Eleições gerais para o Congreso de los Diputados (350 cadeiras), município por município e província por
-                  província, com os dados do Ministerio del Interior. De 2011 a 2019 também por seção censal (mesa a mesa,
+                  província, com os dados do Ministerio del Interior. Em 2000, 2004 e de 2011 a 2019 também por seção censal (mesa a mesa,
                   no país inteiro ou numa província): botão &ldquo;Seções censais&rdquo; em &ldquo;Ver por&rdquo;.
                 </p>
                 <ul className="anos-lista">
