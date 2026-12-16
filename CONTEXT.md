@@ -75,6 +75,7 @@ com dados oficiais do TSE. Referência de produto: electomaps.com.br.
 | 0041 | Argentina por circuito eleitoral no país todo (2019 e 2023), uma província por vez: DINE por mesa + desenhos de 2021 do tartagalensis |
 | 0042 | Espanha por seção censal (2011–2019): mesa do infoelectoral somada por seção, seccionado do INE, uma província por vez |
 | 0043 | Uruguai: departamentos e séries eleitorais (Corte Electoral, 2014–2024) e departamentos pela Wikipedia (1984–2009) |
+| 0044 | Simulador eleitoral (/simulador): eleição real ou do zero, ajustes por região, coligações e apuração animada |
 
 ## Glossário
 

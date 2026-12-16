@@ -214,6 +214,7 @@ export default function Inicio() {
           <a href="#como-ler">Como ler o mapa</a>
           <a href="#outros-anos">Outros anos</a>
           {FORMULARIO_MELHORIAS ? <a href="#melhorias">Melhorias</a> : null}
+          <Link href="/simulador">Simulador</Link>
           <Link href="/2026/br/presidente?t=2" className="botao">Abrir o mapa</Link>
         </nav>
       </header>
@@ -230,6 +231,7 @@ export default function Inicio() {
             <div className="acoes">
               <Link href="/2026/br/presidente?t=2" className="botao grande">Ver o mapa do 2º turno</Link>
               <Link href="/2026/br/governador" className="link-secundario">Governadores eleitos</Link>
+              <Link href="/simulador" className="link-secundario">Simulador eleitoral</Link>
             </div>
           </div>
           <figure className="abertura-mapa">

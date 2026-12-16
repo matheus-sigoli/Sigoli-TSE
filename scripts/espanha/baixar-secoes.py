@@ -8,11 +8,11 @@ import os, urllib.request
 UA = {'User-Agent': 'SigoliTSE/1.0 (github.com/matheus-sigoli/Sigoli-TSE)'}
 os.makedirs('secoes-es', exist_ok=True)
 BASE = 'https://www.ine.es/geoserver/WMS_INE_SECCIONES_G01/wfs?service=WFS&version=1.0.0&request=GetFeature'
-for nome, col in (('2008', 'Secciones_2008'), ('2004', 'Secciones_2004'), ('2001', 'Secciones_Censo_Poblacion_Viviendas_2001')):
+for nome, col in (('2008', 'Secciones_2008'), ('2001', 'Secciones_Censo_Poblacion_Viviendas_2001')):
     for fmt, ext in (('SHAPE-ZIP', 'zip'), ('application/json', 'geojson')):
         url = f'{BASE}&typeName=WMS_INE_SECCIONES_G01:{col}&outputFormat={fmt}'
         try:
-            b = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=3000).read()
+            b = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=3000).read()  # o servidor do INE às vezes devolve 502: tenta de novo no laço abaixo
             if len(b) < 10000: print('pequeno', nome, fmt, b[:300], flush=True); continue
             open(f'secoes-es/secciones_{nome}.{ext}', 'wb').write(b); print('ok', nome, fmt, len(b), flush=True); break
         except Exception as e: print('falhou', nome, fmt, e, flush=True)

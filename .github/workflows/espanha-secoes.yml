@@ -14,8 +14,8 @@ jobs:
       - uses: actions/checkout@v4
       - run: python3 -u scripts/espanha/baixar-secoes.py || true
       - run: |
-          ls -la secoes-es; find secoes-es -size +95M -print -delete
           gzip -9 secoes-es/*.geojson || true
+          ls -la secoes-es; find secoes-es -size +95M -print -delete
           cd secoes-es && git init -q -b espanha-secoes-2 && git add .
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "seções da Espanha [skip ci]"
           git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" espanha-secoes-2
