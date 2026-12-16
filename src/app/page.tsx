@@ -19,6 +19,7 @@ import { ANOS_MX, DATAS_MX, type ArquivoMX } from '@/lib/mexico';
 import { PAIS_CHILE } from '@/lib/chile';
 import { PAIS_PERU } from '@/lib/peru';
 import { PAIS_URUGUAI } from '@/lib/uruguai';
+import { PAIS_FRANCA } from '@/lib/franca';
 import type { ArquivoSimples, PaisSimples } from '@/lib/simples';
 import { FORMULARIO_MELHORIAS } from '@/lib/melhorias';
 
@@ -118,7 +119,7 @@ function resumoMX(ano: number) {
   } catch { return null; }
 }
 
-/** Chile, Peru e Uruguai: os dois primeiros (sobre os válidos), lidos no build */
+/** Chile, Peru, Uruguai e França: os dois primeiros (sobre os válidos), lidos no build */
 function resumoSimples(p: PaisSimples, slug: string) {
   try {
     const a = JSON.parse(readFileSync(join(process.cwd(), 'public/data', p.pasta, 'presidente', `${slug}.json`), 'utf8')) as ArquivoSimples;
@@ -517,6 +518,7 @@ export default function Inicio() {
             abaSimples(PAIS_CHILE, 'Eleições presidenciais de 1989 a 2025, 1º e 2º turnos, por região e comuna. Dados da SERVEL (sitio histórico e resultados por mesa).'),
             ...(PAIS_PERU.eleicoes.length ? [abaSimples(PAIS_PERU, 'Eleições presidenciais de 1931 a 2026 por departamento e, em 2021 e 2026, por província e distrito. Dados da Base de Datos do Infogob (JNE).')] : []),
             abaSimples(PAIS_URUGUAI, 'Eleições presidenciais de 1984 a 2024 por departamento e, desde 2014, por série eleitoral, com os dados abertos da Corte Electoral (antes de 2014, tabelas da Wikipedia).'),
+            abaSimples(PAIS_FRANCA, 'Eleições presidenciais de 2002 a 2022 por departamento e por comuna (35 mil comunas), com os resultados por bureau de vote do Ministère de l\'Intérieur.'),
           ]} />
         </section>
 

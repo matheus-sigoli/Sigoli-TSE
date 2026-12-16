@@ -22,11 +22,12 @@ import {
 import { PAIS_CHILE } from '@/lib/chile';
 import { PAIS_PERU } from '@/lib/peru';
 import { PAIS_URUGUAI } from '@/lib/uruguai';
+import { PAIS_FRANCA } from '@/lib/franca';
 
 const VAZIO = { type: 'FeatureCollection' as const, features: [] };
-const PAISES = { chile: PAIS_CHILE, peru: PAIS_PERU, uruguai: PAIS_URUGUAI };
+const PAISES = { chile: PAIS_CHILE, peru: PAIS_PERU, uruguai: PAIS_URUGUAI, franca: PAIS_FRANCA };
 
-export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pais: 'chile' | 'peru' | 'uruguai'; eleicao: string }) {
+export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pais: 'chile' | 'peru' | 'uruguai' | 'franca'; eleicao: string }) {
   const pais: PaisSimples = PAISES[idPais];
   const eleicao = pais.eleicoes.find((e) => e.slug === slug)!;
   const router = useRouter();
@@ -71,7 +72,7 @@ export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pai
   // ?so=ids: só as áreas de dentro das escolhidas (ex.: os distritos de duas províncias)
   const so = useSo(params);
 
-  const malhaArq = useArquivo(() => buscarMalhaSimples(pais, onde), `${pais.id}-malha:${onde ?? 'pais'}`);
+  const malhaArq = useArquivo(() => buscarMalhaSimples(pais, onde, eleicao.malha), `${pais.id}-malha:${eleicao.malha ?? ''}:${onde ?? 'pais'}`);
   const { larguras, mudar: mudarLargura } = useLarguras();
   const n = a?.cands.length ?? 0;
   const cores = useMemo(() => (a ? coresSimples(pais, a, daltonico) : []), [a, daltonico, pais]);

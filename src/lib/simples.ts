@@ -1,6 +1,7 @@
 /**
  * Países com um só cargo (presidente) e divisão em dois níveis, mais um intermediário opcional (ADR 0036):
- * Chile (regiões → comunas), Peru (departamentos → províncias → distritos) e Uruguai (departamentos → séries).
+ * Chile (regiões → comunas), Peru (departamentos → províncias → distritos), Uruguai (departamentos → séries) e França
+ * (departamentos → comunas).
  * Dados em /data/{pais}/presidente/{eleicao}.json; malha em /geo/{pais}/pais.json (o país inteiro) e
  * /geo/{pais}/{n1}.json (uma região ou departamento, com mais detalhe).
  */
@@ -18,9 +19,13 @@ export interface NivelSimples {
   /** feminino (para "somadas", "na região") */
   fem?: boolean;
 }
-export interface EleicaoSimples { slug: string; ano: number; data: string; turno: 1 | 2; rotulo: string }
+export interface EleicaoSimples {
+  slug: string; ano: number; data: string; turno: 1 | 2; rotulo: string;
+  /** malha própria da eleição: /geo/{pais}/{malha}/pais.json (França: as comunas mudam de um ano para o outro) */
+  malha?: string;
+}
 export interface PaisSimples {
-  id: 'chile' | 'peru' | 'uruguai';
+  id: 'chile' | 'peru' | 'uruguai' | 'franca';
   /** pasta em /data e /geo */
   pasta: string;
   nome: string;
@@ -70,8 +75,8 @@ const topoDe = (arq: string) => {
   return pr;
 };
 export interface MalhaSimples { n1: GeoJSON.FeatureCollection; n2?: GeoJSON.FeatureCollection; n3: GeoJSON.FeatureCollection; bbox: [number, number, number, number] }
-export const buscarMalhaSimples = (p: PaisSimples, onde: string | null): Promise<MalhaSimples> =>
-  topoDe(`/geo/${p.pasta}/${onde ?? 'pais'}.json`).then((t) => ({
+export const buscarMalhaSimples = (p: PaisSimples, onde: string | null, malha?: string): Promise<MalhaSimples> =>
+  topoDe(`/geo/${p.pasta}/${malha ? `${malha}/` : ''}${onde ?? 'pais'}.json`).then((t) => ({
     n1: t.objects.n1 ? toGeoJSON(t, 'n1') : { type: 'FeatureCollection', features: [] },
     n2: t.objects.n2 ? toGeoJSON(t, 'n2') : undefined,
     n3: toGeoJSON(t, 'n3'),
