@@ -1,0 +1,23 @@
+name: Diagnóstico produção
+on:
+  push:
+    branches: [diag-prod]
+jobs:
+  ver:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          S=https://sigoli-tse.dev-matheussigoli.workers.dev
+          for u in \
+            https://sigoli-tse-municipal-2020.dev-matheussigoli.workers.dev/data/2020/prefeito/1/sp.json \
+            https://sigoli-tse-municipal-2020.dev-matheussigoli.workers.dev/data/2020/prefeito/1/cidade/3550308.json \
+            https://sigoli-tse-municipal-2016.dev-matheussigoli.workers.dev/data/2016/prefeito/1/sp.json \
+            https://sigoli-tse-municipal-2008.dev-matheussigoli.workers.dev/data/2008/prefeito/1/sp.json \
+            https://sigoli-tse-municipal-2000.dev-matheussigoli.workers.dev/data/2000/prefeito/1/sp.json \
+            https://sigoli-tse-municipal.dev-matheussigoli.workers.dev/data/2024/prefeito/1/sp.json \
+            https://sigoli-tse-municipal-2020.dev-matheussigoli.workers.dev/geo/2020/zonas/sp.json \
+            $S/2020/sp/prefeito ; do
+            echo "== $u"; curl -s -o /tmp/r -w "%{http_code} %{size_download} %{content_type}\n" -H "Origin: $S" -D /tmp/h "$u"; grep -i "access-control" /tmp/h; head -c 200 /tmp/r; echo
+          done
+          curl -s $S/2020/sp/prefeito | grep -o 'src="[^"]*page[^"]*"' | head -3
+          curl -s $S/ | grep -o 'https://[a-z0-9.-]*workers.dev' | sort -u
