@@ -18,3 +18,10 @@ pertence a uma **seção censal** do INE, cujo contorno o INE publica todo ano (
 - Seções sem desenho no seccionado do ano: no máximo 0,08% dos votos (2011).
 - 2023 e 2026: o ficheiro por mesa do infoelectoral não pôde ser baixado daqui (403); 1982–2008 têm mesa no acervo,
   mas o seccionado de antes de 2011 só existe pela API do INE e fica para depois.
+
+## Atualização (dez/2026)
+- O país inteiro também por seção (um arquivo nacional por ano, com detalhe menor e as Canárias deslocadas), e várias
+  províncias juntas.
+- 2000 e 2004: mesa do acervo, sobre o seccionado do censo de 2001 (WFS do INE). Ficam fora do mapa 0,25% (2000) e
+  1,84% (2004) dos votos, de seções criadas depois de 2001.
+- 2008: o WFS do INE devolve 502 para o seccionado de 2008, então essa eleição ainda não tem seções.
