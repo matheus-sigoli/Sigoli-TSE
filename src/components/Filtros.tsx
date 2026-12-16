@@ -53,6 +53,9 @@ interface Props {
   /** "somar vários": cada toque no mapa ou na busca põe ou tira da soma (no celular não há shift) */
   modoSoma: boolean;
   aoAlternarSoma?: () => void;
+  /** mapa pintado pela quantidade de eleitores (mais escuro = mais eleitores) */
+  mapaEleitores?: boolean;
+  aoAlternarEleitores?: () => void;
   /** Brasil: mapa por município ou por estado (fixo: o ano só tem resultado por estado) */
   detalheEstado?: { ativo: boolean; fixo: boolean; aoMudar: (porEstado: boolean) => void } | null;
 }
@@ -289,6 +292,13 @@ function Filtros(p: Props) {
           classe="busca-municipio"
           aoEscolher={p.aoEscolherExterior}
         />
+      ) : null}
+
+      {p.aoAlternarEleitores ? (
+        <label className="campo soma-varios">
+          <input type="checkbox" checked={!!p.mapaEleitores} onChange={p.aoAlternarEleitores} />
+          <span>Mapa por eleitores <small>mais escuro onde há mais eleitores (pelo eleitorado de cada {p.cidade ? 'zona, bairro ou local' : 'município ou local'})</small></span>
+        </label>
       ) : null}
 
       {p.aoAlternarSoma ? (

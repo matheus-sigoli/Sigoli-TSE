@@ -1,1 +1,1 @@
-{"m2004-cid": "/2004/mg/prefeito?cid=3106200&nivel=zonas", "m2000-sp": "/2000/sp/prefeito?t=2", "m2000-cid": "/2000/rj/prefeito?t=2&cid=3304557&nivel=zonas"}
+{"eleit-sp": "/2024/sp/prefeito?cid=3550308&nivel=bairros&cor=eleitores", "eleit-loc": "/2024/sp/prefeito?cid=3550308&nivel=locais&cor=eleitores", "eleit-est": "/2022/sp/presidente?cor=eleitores", "sup-gov": {"url": "/simulador", "cliques": ["button:has-text(\"Do zero\")"]}}

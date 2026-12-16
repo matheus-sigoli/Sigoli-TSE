@@ -33,6 +33,8 @@ export interface Cenario {
   ruido: number; semente: number;
   /** comparecimento (do zero) e brancos + nulos, em % */
   comparecimento: number; invalidos: number;
+  /** do zero: onde é a eleição — 'br' (o país inteiro, Presidente) ou a sigla de um estado (Governador) */
+  ambito?: string;
 }
 
 export const GRANDES_REGIOES: Record<string, { nome: string; d: string }> = {
@@ -95,15 +97,19 @@ export function fatias(c: Cenario, u: UnidadeSim, ruidoU: number[] | null): numb
 export interface Projecao {
   /** votos de cada candidato em cada unidade (mesma ordem de `unidades`) */
   votos: number[][];
-  validos: number[]; comparecimento: number[];
-  /** momento (0..1) em que cada unidade termina de ser apurada */
-  quando: number[];
+  validos: number[]; comparecimento: number[]; eleitorado: number[];
+  /** momento (0..1) em que a primeira urna da unidade chega e em que a última chega */
+  inicio: number[]; quando: number[];
 }
+
+/** parte (0..1) das urnas de uma unidade já apurada no momento t */
+export const parteApurada = (p: Projecao, k: number, t: number) =>
+  t >= p.quando[k] ? 1 : t <= p.inicio[k] ? 0 : (t - p.inicio[k]) / (p.quando[k] - p.inicio[k]);
 
 export function projetar(c: Cenario, unidades: UnidadeSim[]): Projecao {
   const rnd = sorteio(c.semente || 1);
   const n = c.cands.length;
-  const votos: number[][] = [], validos: number[] = [], comparecimento: number[] = [], quando: number[] = [];
+  const votos: number[][] = [], validos: number[] = [], comparecimento: number[] = [], eleitorado: number[] = [], inicio: number[] = [], quando: number[] = [];
   for (const u of unidades) {
     // variação local do modo do zero: cada candidato ganha um fator entre 1 − r e 1 + r, mais forte nas cidades pequenas
     const peso = Math.min(1, 4000 / Math.max(u.eleitorado, 1)) * 0.5 + 0.5;
@@ -113,27 +119,35 @@ export function projetar(c: Cenario, unidades: UnidadeSim[]): Projecao {
     const val = c.modo === 'real' ? u.validos : Math.round(comp * (1 - c.invalidos / 100));
     comparecimento.push(comp);
     validos.push(val);
+    eleitorado.push(u.eleitorado);
     votos.push(s.map((x) => Math.round(x * val)));
-    // ordem da apuração: cada urna fecha num momento sorteado; as cidades grandes têm mais urnas e terminam mais tarde
-    const r = rnd();
-    quando.push(Math.min(1, Math.pow(r, 0.85) * (0.55 + 0.45 * Math.min(1, Math.log10(Math.max(u.eleitorado, 10)) / 6.5))));
+    // como numa apuração de verdade: as urnas chegam aos poucos, muitas no começo e cada vez menos no fim; a cidade
+    // pequena (poucas urnas) aparece de uma vez num momento sorteado, a grande começa cedo e vai até o fim
+    const tam = Math.min(1, Math.log10(Math.max(u.eleitorado, 10)) / 6.5); // 0 (vila) a 1 (São Paulo)
+    const ini = Math.pow(rnd(), 1.7) * (0.75 - 0.55 * tam);
+    const dur = 0.01 + 0.9 * Math.pow(tam, 3) * (0.6 + 0.4 * rnd());
+    inicio.push(ini);
+    quando.push(Math.min(1, ini + dur));
   }
-  return { votos, validos, comparecimento, quando };
+  return { votos, validos, comparecimento, eleitorado, inicio, quando };
 }
 
 /** totais apurados até o momento t (0..1): parte das urnas de cada cidade, proporcional ao tempo dela */
 export function apuradoAte(p: Projecao, t: number, n: number) {
   const votos = new Array<number>(n).fill(0);
-  let validos = 0, comp = 0, feitas = 0;
+  let validos = 0, comp = 0, feitas = 0, eleit = 0, eleitApurado = 0;
   for (let k = 0; k < p.votos.length; k++) {
-    const f = p.quando[k] <= 0 ? 1 : Math.min(1, t / p.quando[k]);
+    eleit += p.eleitorado[k];
+    const f = parteApurada(p, k, t);
     if (f <= 0) continue;
     for (let i = 0; i < n; i++) votos[i] += p.votos[k][i] * f;
     validos += p.validos[k] * f;
     comp += p.comparecimento[k] * f;
+    eleitApurado += p.eleitorado[k] * f;
     feitas += f >= 1 ? 1 : 0;
   }
-  return { votos, validos, comparecimento: comp, cidadesFechadas: feitas };
+  // "seções apuradas": parte do eleitorado cujas urnas já chegaram
+  return { votos, validos, comparecimento: comp, cidadesFechadas: feitas, urnas: eleit ? eleitApurado / eleit : 0 };
 }
 
 /** cenário ↔ texto da URL (#c=...) */

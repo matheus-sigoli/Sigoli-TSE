@@ -43,6 +43,9 @@ function lerFoco(s: string | null): Foco {
   return m ? { tipo: m[1] as 'c' | 'p', idx: Number(m[2]) } : null;
 }
 
+/** mapa por eleitores: do mais claro (menos eleitores) ao mais escuro */
+const ESCALA_ELEITORES = ['#f2f0f7', '#dadaeb', '#bcbddc', '#9e9ac8', '#807dba', '#6a51a3', '#3f007d'];
+
 export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { ano: number; abr: string; cargo: CargoSlug }) {
   const cargo = cargoPorSlug(cargoSlug)!;
   const router = useRouter();
@@ -74,6 +77,8 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
   const baiParam = params.get('bai');
   const bairrosFiltro = useMemo(() => (baiParam ? new Set(baiParam.split(',').filter(Boolean)) : null), [baiParam]);
   const foco = lerFoco(params.get('foco'));
+  // ?cor=eleitores: o mapa pintado pela quantidade de eleitores (mais escuro = mais eleitores), não pelo vencedor
+  const mapaEleitores = params.get('cor') === 'eleitores';
   const focoSoVitorias = params.get('fv') === '1';
   // visão da cidade (duplo clique num município): ?cid={ibge}&nivel=zonas|bairros|locais
   // o DF é um município só (Brasília): abre direto na visão da cidade, com as zonas do DF.svg (ADR 0013)
@@ -480,8 +485,31 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
     const l = SEM_ELEICAO_GOVERNADOR[`${ano}-${turno}`];
     return l?.length ? new Set(l) : null;
   }, [abr, cargoSlug, ano, turno]);
+  // mapa por eleitores: 7 faixas pelos quantis do eleitorado das unidades na tela (sem eleitorado, o comparecimento)
+  const eleitoresMapa = useMemo(() => {
+    const a = resultado.dados;
+    if (!mapaEleitores || !a || a.resumo) return null;
+    const arq = gruposAreas.size ? agruparLocais(a, gruposAreas) : a;
+    // as faixas saem das áreas desenhadas (os círculos de bairros e locais sem área usam as mesmas faixas)
+    const areas = new Set<string>();
+    for (const f of malha.dados?.municipios.features ?? []) areas.add(String((f.properties as { id?: string } | null)?.id ?? f.id));
+    const val = new Map<string, number>();
+    for (const [id, r] of Object.entries(arq.mun)) {
+      if (recorteMunicipios && nivel === 'municipios' && !recorteMunicipios.has(id)) continue;
+      const v = r.t[0] || r.t[1];
+      if (v > 0) val.set(id, v);
+    }
+    if (!val.size) return null;
+    const dasAreas = [...val].filter(([id]) => areas.has(id)).map(([, v]) => v);
+    const ord = (dasAreas.length >= 7 ? dasAreas : [...val.values()]).sort((x, y) => x - y);
+    const q = (f: number) => ord[Math.min(ord.length - 1, Math.floor(f * ord.length))];
+    const limites = [1, 2, 3, 4, 5, 6].map((k) => q(k / 7));
+    const cores = new Map<string, string>();
+    for (const [id, v] of val) cores.set(id, ESCALA_ELEITORES[limites.filter((l) => v >= l).length]);
+    return { cores, limites, min: ord[0], max: ord[ord.length - 1] };
+  }, [mapaEleitores, resultado.dados, gruposAreas, recorteMunicipios, nivel, malha.dados]);
   const coresMapa = useMemo(() => {
-    const c = visao?.cores ?? null;
+    const c = eleitoresMapa?.cores ?? visao?.cores ?? null;
     if (!c || (!juntoDe.size && !semEleicao)) return c;
     const n = new Map(c);
     for (const [i, z] of juntoDe) { const cor = c.get(z); if (cor) n.set(i, cor); }
@@ -497,7 +525,7 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
       }
     }
     return n;
-  }, [visao?.cores, juntoDe, semEleicao, malha.dados, porEstado, ano]);
+  }, [visao?.cores, eleitoresMapa, juntoDe, semEleicao, malha.dados, porEstado, ano]);
   // ---- contador de vitórias (ADR 0024): em quantas unidades do mapa cada concorrente venceu, contando como o mapa pinta
   // (quem votou junto conta com o resultado da sede). A capital (do estado; no Brasil, a do país) vem à parte. Unidade sem
   // resultado deixa o mapa parcial: o painel avisa que a contagem pode mudar.
@@ -837,6 +865,8 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
         aoEscolherLocal={(id) => (modoSoma && nivel === 'locais' ? aoSelecionar(id) : atualizarBusca({ nivel: 'locais', mun: id, foco: null }))}
         aoEscolherExterior={(id) => aoSelecionar(id)}
         modoSoma={modoSoma}
+        mapaEleitores={mapaEleitores}
+        aoAlternarEleitores={resultado.dados && !resultado.dados.resumo ? () => atualizarBusca({ cor: mapaEleitores ? null : 'eleitores', foco: null }) : undefined}
         aoAlternarSoma={abr !== 'br' ? () => setModoSoma((x) => !x) : undefined}
         aoFecharCidade={cidadeUnica ? undefined : () => atualizarBusca({ cid: null, nivel: null, mun: cid, bai: null, foco: null })}
         aoAlternarTema={alternarTema}
@@ -863,6 +893,15 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
             aoExportar={resultado.dados && !resultado.dados.resumo ? exportar : undefined}
             tracoArea={regiaoLocais || regiaoBairros ? 0.1 : undefined}
           />
+        ) : null}
+        {eleitoresMapa ? (
+          <div className="legenda-eleitores" aria-label="Legenda: quantidade de eleitores">
+            <span>Eleitores</span>
+            {ESCALA_ELEITORES.map((c, i) => (
+              <i key={c} style={{ background: c }} title={i === 0 ? `até ${votos(eleitoresMapa.limites[0])}` : i === 6 ? `${votos(eleitoresMapa.limites[5])} ou mais` : `${votos(eleitoresMapa.limites[i - 1])} a ${votos(eleitoresMapa.limites[i])}`} />
+            ))}
+            <small>{votos(eleitoresMapa.min)} → {votos(eleitoresMapa.max)}</small>
+          </div>
         ) : null}
         {carregando ? <Carregando texto={`Carregando ${cargo.nome.toLowerCase()}, ${cid ? nomeCidade(cid) : nomeAbrangencia(abr)}…`} /> : null}
         <p className="creditos-mapa">

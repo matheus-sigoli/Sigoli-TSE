@@ -11,19 +11,24 @@ import { Alcas, useLarguras } from './Colunas';
 import Carregando from './Carregando';
 import { atribuirCores, corDaFaixa, gerarFaixas, NEUTRO, SEM_DADOS, textoSobre, type Faixas } from '@/lib/cores';
 import { buscar, buscarMalha, urlResultado, useArquivo, type Malha } from '@/lib/dados';
-import type { ArquivoResultado, Municipio } from '@/lib/dominio';
+import { nomeAbrangencia, type ArquivoResultado, type Municipio } from '@/lib/dominio';
 import { ELEICOES, soEstados, temCargo } from '@/lib/anos';
 import { pct, titulo, votos } from '@/lib/formato';
 import { ufDoIbge } from '@/lib/resultados';
+import paleta from '@config/paleta-partidos.json';
 import {
-  GRANDES_REGIOES, UFS_SIGLA, apuradoAte, cenarioParaTexto, projetar, textoParaCenario,
+  GRANDES_REGIOES, UFS_SIGLA, apuradoAte, cenarioParaTexto, parteApurada, projetar, textoParaCenario,
   type AjusteSim, type Cenario, type RetiradaSim, type UnidadeSim,
 } from '@/lib/simulador';
 
 const Mapa = dynamic(() => import('./Mapa'), { ssr: false, loading: () => <div className="mapa-canvas" /> });
 
 const ANOS_REAIS = ELEICOES.filter((e) => e.disponivel && temCargo(e.ano, 'presidente') && !soEstados(e.ano) && e.ano >= 1989).map((e) => e.ano).sort((a, b) => b - a);
-const VELOCIDADES: [number, string][] = [[10, '10 segundos'], [30, '30 segundos'], [60, '1 minuto'], [180, '3 minutos']];
+const VELOCIDADES: [number, string][] = [[20, '20 segundos'], [60, '1 minuto'], [180, '3 minutos'], [600, '10 minutos']];
+/** partidos pré-definidos (sigla, número e cor da paleta do site): os atuais primeiro, depois os extintos */
+const PARTIDOS = (paleta.partidos as { sigla: string; numero: number | null; nome: string; principal: Record<string, string> }[])
+  .filter((x) => x.numero !== null).map((x) => ({ sigla: x.sigla, numero: x.numero as number, nome: x.nome, cor: x.principal['50'] }));
+const ATUAIS = 30;
 
 const CENARIO_ZERO: Cenario = {
   modo: 'zero', ano: 2022, turno: 1,
@@ -51,7 +56,9 @@ export default function Simulador() {
   const anoBase = cen.modo === 'real' ? cen.ano : 2022;
   const turnoBase = cen.modo === 'real' ? cen.turno : 1;
   const arq = useArquivo(() => buscar<ArquivoResultado>(urlResultado(anoBase, 'presidente', turnoBase, 'br')), `sim:${anoBase}:${turnoBase}`);
-  const malha = useArquivo<Malha>(() => buscarMalha('br', cen.modo === 'real' ? anoBase : 2026), `sim-malha:${cen.modo === 'real' ? anoBase : 2026}`);
+  // do zero: o país inteiro (Presidente) ou um estado (Governador)
+  const ambito = cen.modo === 'zero' && cen.ambito && cen.ambito !== 'br' ? cen.ambito : 'br';
+  const malha = useArquivo<Malha>(() => buscarMalha(ambito, cen.modo === 'real' ? anoBase : 2026), `sim-malha:${ambito}:${cen.modo === 'real' ? anoBase : 2026}`);
   const municipios = useArquivo(() => buscar<Municipio[]>(`/data/${anoBase}/municipios.json`), `sim-mun:${anoBase}`);
   const a = arq.dados && !(arq.dados as { resumo?: boolean }).resumo ? arq.dados : null;
   // eleição real: os candidatos vêm do arquivo (o cenário guarda só os ajustes)
@@ -65,14 +72,14 @@ export default function Simulador() {
       return reais.length !== cs.length || reais.some((x, i) => x.nome !== cs[i].nome) ? { ...c, cands: [...cs, ...inc], ajustes: [], retiradas: [] } : c;
     });
   }, [a, cen.modo]);
-  const unidades = useMemo(() => (a ? unidadesDe(a) : []), [a]);
+  const unidades = useMemo(() => (a ? unidadesDe(a).filter((u) => ambito === 'br' || u.uf === ambito) : []), [a, ambito]);
   const n = cen.cands.length;
 
   // ---- projeção e apuração
   const proj = useMemo(() => (unidades.length && n ? projetar(cen, unidades) : null), [cen, unidades, n]);
   const [t, setT] = useState(1);
   const [rodando, setRodando] = useState(false);
-  const [duracao, setDuracao] = useState(30);
+  const [duracao, setDuracao] = useState(60);
   const inicio = useRef<{ t0: number; ref: number } | null>(null);
   useEffect(() => {
     if (!rodando) return;
@@ -109,7 +116,7 @@ export default function Simulador() {
       const ibge = String((f.properties as { id?: string } | null)?.id ?? f.id);
       const k = idxUnidade.get(ibge);
       if (k === undefined) { r.set(fid, SEM_DADOS); continue; }
-      const q = proj.quando[k] <= 0 ? 1 : Math.min(1, t / proj.quando[k]);
+      const q = parteApurada(proj, k, t);
       if (q <= 0) { r.set(fid, NEUTRO['10']); continue; }
       const v = proj.votos[k];
       let iv = 0; for (let i = 1; i < n; i++) if (v[i] > v[iv]) iv = i;
@@ -125,7 +132,7 @@ export default function Simulador() {
     const k = idxUnidade.get(ibge);
     const nome = nomes.get(ibge) ?? ibge;
     if (k === undefined || !proj) return { titulo: nome, linha: 'Sem dado' };
-    const q = proj.quando[k] <= 0 ? 1 : Math.min(1, t / proj.quando[k]);
+    const q = parteApurada(proj, k, t);
     if (q <= 0) return { titulo: nome, linha: 'Ainda não apurado' };
     const v = proj.votos[k];
     let iv = 0; for (let i = 1; i < n; i++) if (v[i] > v[iv]) iv = i;
@@ -151,7 +158,7 @@ export default function Simulador() {
       <aside className="filtros simulador" aria-label="Cenário">
         <div className="bloco-marca">
           <Link href="/" className="marca" aria-label="Sigoli.TSE, página inicial"><b>Sigoli</b><span>.TSE</span></Link>
-          <p className="marca-sub">Supositório eleitoral · Presidente, município a município</p>
+          <p className="marca-sub">Supositório eleitoral · {ambito === 'br' ? 'Presidente' : `Governador · ${nomeAbrangencia(ambito)}`}, município a município</p>
         </div>
 
         <div className="campo">
@@ -175,10 +182,10 @@ export default function Simulador() {
             <EditorIncluidos cen={cen} mudar={mudar} />
           </div>
         ) : (
-          <EditorCandidatos cen={cen} mudar={mudar} />
+          <EditorCandidatos cen={cen} mudar={mudar} unidades={unidades} />
         )}
 
-        <EditorAjustes cen={cen} mudar={mudar} />
+        <EditorAjustes cen={cen} mudar={mudar} ambito={ambito} />
         <EditorRetiradas cen={cen} mudar={mudar} />
 
         <div className="campo">
@@ -200,7 +207,7 @@ export default function Simulador() {
       <main className="mapa" aria-label="Mapa da simulação">
         {malha.dados ? (
           <Mapa
-            chave={`sim:${cen.modo === 'real' ? anoBase : 2026}`} malha={malha.dados} cores={coresMapa}
+            chave={`sim:${ambito}:${cen.modo === 'real' ? anoBase : 2026}`} malha={malha.dados} cores={coresMapa}
             selecionado={null} destaque={null} mundo={false} aoSelecionar={() => {}} descrever={descrever}
             nomeArquivo={`sigoli-simulacao-${cen.modo}-${anoBase}`}
           />
@@ -274,49 +281,98 @@ function EditorIncluidos({ cen, mudar }: { cen: Cenario; mudar: Mudar }) {
   );
 }
 
-function EditorCandidatos({ cen, mudar }: { cen: Cenario; mudar: Mudar }) {
+function EditorCandidatos({ cen, mudar, unidades }: { cen: Cenario; mudar: Mudar; unidades: UnidadeSim[] }) {
   const setCand = (i: number, campo: 'nome' | 'partido' | 'cor', v: string) => mudar((c) => ({ ...c, cands: c.cands.map((x, k) => (k === i ? { ...x, [campo]: v } : x)) }));
+  // partido pré-definido: sigla e cor da paleta do site (o número aparece na lista)
+  const escolherPartido = (i: number, sigla: string) => {
+    const p = PARTIDOS.find((x) => x.sigla === sigla);
+    mudar((c) => ({ ...c, cands: c.cands.map((x, k) => (k === i ? { ...x, partido: sigla, ...(p ? { cor: p.cor } : {}) } : x)) }));
+  };
+  const idLista = useId();
+  const soma = cen.base.reduce((x, y) => x + Math.max(0, y), 0);
+  const eleitorado = unidades.reduce((x, u) => x + u.eleitorado, 0);
+  const comp = Math.round(eleitorado * cen.comparecimento / 100);
+  const validos = Math.round(comp * (1 - cen.invalidos / 100));
+  const ambito = cen.ambito ?? 'br';
   return (
     <div className="campo">
-      <span className="campo-rotulo">Candidatos e % nacional</span>
+      <label className="campo-rotulo" htmlFor={`${idLista}-amb`}>Onde é a eleição</label>
+      <select id={`${idLista}-amb`} className="select" value={ambito}
+        onChange={(e) => mudar((c) => ({ ...c, ambito: e.target.value, ajustes: c.ajustes.filter((a) => a.alvo === 'br' || a.alvo === e.target.value) }))}>
+        <option value="br">Brasil inteiro (Presidente)</option>
+        {UFS_SIGLA.map((u) => <option key={u} value={u}>{nomeAbrangencia(u)} (Governador)</option>)}
+      </select>
+
+      <span className="campo-rotulo" style={{ marginTop: 10 }}>Candidatos e % dos votos válidos</span>
+      <datalist id={idLista}>{PARTIDOS.map((p, k) => <option key={p.sigla} value={p.sigla}>{`${p.numero} · ${p.nome}${k >= ATUAIS ? ' (extinto)' : ''}`}</option>)}</datalist>
       <div className="sim-tabela">
-        {cen.cands.map((c, i) => (
-          <div key={i} className="sim-linha">
-            <input type="color" value={c.cor ?? '#888888'} aria-label={`Cor de ${c.nome}`} onChange={(e) => setCand(i, 'cor', e.target.value)} />
-            <input className="sim-texto" value={c.nome} aria-label="Nome" onChange={(e) => setCand(i, 'nome', e.target.value)} />
-            <input className="sim-texto sim-curto" value={c.partido} aria-label="Partido" onChange={(e) => setCand(i, 'partido', e.target.value)} />
-            <input className="sim-num" type="number" min={0} max={100} value={cen.base[i] ?? 0} aria-label="% nacional"
-              onChange={(e) => mudar((x) => ({ ...x, base: x.base.map((b, k) => (k === i ? Number(e.target.value) : b)) }))} />
-            <button type="button" className="sim-x" aria-label={`Tirar ${c.nome}`} disabled={cen.cands.length <= 2}
-              onClick={() => mudar((x) => ({
-                ...x, cands: x.cands.filter((_, k) => k !== i), base: x.base.filter((_, k) => k !== i),
-                ajustes: x.ajustes.filter((a) => a.cand !== i).map((a) => ({ ...a, cand: a.cand > i ? a.cand - 1 : a.cand })),
-                retiradas: x.retiradas.filter((r) => r.cand !== i && r.para !== i).map((r) => ({ ...r, cand: r.cand > i ? r.cand - 1 : r.cand, para: r.para !== null && r.para > i ? r.para - 1 : r.para })),
-              }))}>×</button>
-          </div>
-        ))}
+        {cen.cands.map((c, i) => {
+          const p = PARTIDOS.find((x) => x.sigla === c.partido);
+          return (
+            <div key={i} className="sim-linha">
+              <input type="color" value={c.cor ?? '#888888'} aria-label={`Cor de ${c.nome}`} onChange={(e) => setCand(i, 'cor', e.target.value)} />
+              <input className="sim-texto" value={c.nome} aria-label="Nome" onChange={(e) => setCand(i, 'nome', e.target.value)} />
+              <input className="sim-texto sim-curto" list={idLista} value={c.partido} aria-label="Partido (escolha da lista ou digite)" title={p ? `${p.numero} · ${p.nome}` : 'Partido próprio'}
+                onChange={(e) => escolherPartido(i, e.target.value)} />
+              <input className="sim-num" type="number" min={0} max={100} step={0.5} value={cen.base[i] ?? 0} aria-label="% dos votos válidos"
+                onChange={(e) => mudar((x) => ({ ...x, base: x.base.map((b, k) => (k === i ? Number(e.target.value) : b)) }))} />
+              <button type="button" className="sim-x" aria-label={`Tirar ${c.nome}`} disabled={cen.cands.length <= 2}
+                onClick={() => mudar((x) => ({
+                  ...x, cands: x.cands.filter((_, k) => k !== i), base: x.base.filter((_, k) => k !== i),
+                  ajustes: x.ajustes.filter((a) => a.cand !== i).map((a) => ({ ...a, cand: a.cand > i ? a.cand - 1 : a.cand })),
+                  retiradas: x.retiradas.filter((r) => r.cand !== i && r.para !== i).map((r) => ({ ...r, cand: r.cand > i ? r.cand - 1 : r.cand, para: r.para !== null && r.para > i ? r.para - 1 : r.para })),
+                }))}>×</button>
+            </div>
+          );
+        })}
       </div>
+      <p className={`marca-sub dica-nivel${Math.abs(soma - 100) > 0.05 ? ' sim-aviso' : ''}`}>
+        Soma: {soma.toLocaleString('pt-BR', { maximumFractionDigits: 1 })}%{Math.abs(soma - 100) > 0.05 ? ' — o simulador reparte na proporção (cada um vale % ÷ soma).' : ' ✓'}
+        {Math.abs(soma - 100) > 0.05 && soma > 0 ? (
+          <button type="button" className="botao-pequeno" style={{ marginLeft: 6 }}
+            onClick={() => mudar((c) => { const sm = c.base.reduce((x, y) => x + Math.max(0, y), 0) || 1; return { ...c, base: c.base.map((b) => Math.round(Math.max(0, b) / sm * 1000) / 10) }; })}>Ajustar para 100%</button>
+        ) : null}
+      </p>
       <div className="sim-botoes">
         <button type="button" className="botao-pequeno" disabled={cen.cands.length >= 12}
-          onClick={() => mudar((c) => ({ ...c, cands: [...c.cands, { nome: `Candidato ${String.fromCharCode(65 + c.cands.length)}`, partido: String.fromCharCode(65 + c.cands.length), cor: '#6b8e23' }], base: [...c.base, 5] }))}>+ Candidato</button>
+          onClick={() => mudar((c) => ({ ...c, cands: [...c.cands, { nome: `Candidato ${String.fromCharCode(65 + c.cands.length)}`, partido: '', cor: '#6b8e23' }], base: [...c.base, 5] }))}>+ Candidato</button>
         <button type="button" className="botao-pequeno" onClick={() => mudar((c) => ({ ...c, semente: Math.floor(Math.random() * 1e9) }))}>Sortear o mapa de novo</button>
       </div>
-      <label className="sim-deslizante">Variação entre municípios: {pct(cen.ruido, 0)}
-        <input type="range" min={0} max={1} step={0.05} value={cen.ruido} onChange={(e) => mudar((c) => ({ ...c, ruido: Number(e.target.value) }))} />
-      </label>
-      <label className="sim-deslizante">Comparecimento: {cen.comparecimento}%
-        <input type="range" min={40} max={100} step={1} value={cen.comparecimento} onChange={(e) => mudar((c) => ({ ...c, comparecimento: Number(e.target.value) }))} />
-      </label>
-      <label className="sim-deslizante">Brancos e nulos: {cen.invalidos}%
-        <input type="range" min={0} max={30} step={0.5} value={cen.invalidos} onChange={(e) => mudar((c) => ({ ...c, invalidos: Number(e.target.value) }))} />
-      </label>
+
+      <span className="campo-rotulo" style={{ marginTop: 10 }}>Votação</span>
+      <div className="sim-votacao">
+        <label>Comparecimento
+          <span><input className="sim-num" type="number" min={30} max={100} step={0.5} value={cen.comparecimento} onChange={(e) => mudar((c) => ({ ...c, comparecimento: Math.min(100, Math.max(30, Number(e.target.value))) }))} />% do eleitorado</span>
+        </label>
+        <input type="range" min={30} max={100} step={0.5} value={cen.comparecimento} aria-label="Comparecimento" onChange={(e) => mudar((c) => ({ ...c, comparecimento: Number(e.target.value) }))} />
+        <label>Brancos e nulos
+          <span><input className="sim-num" type="number" min={0} max={50} step={0.5} value={cen.invalidos} onChange={(e) => mudar((c) => ({ ...c, invalidos: Math.min(50, Math.max(0, Number(e.target.value))) }))} />% de quem votou</span>
+        </label>
+        <input type="range" min={0} max={50} step={0.5} value={cen.invalidos} aria-label="Brancos e nulos" onChange={(e) => mudar((c) => ({ ...c, invalidos: Number(e.target.value) }))} />
+        <label>Variação entre municípios
+          <span>{pct(cen.ruido, 0)}</span>
+        </label>
+        <input type="range" min={0} max={1} step={0.05} value={cen.ruido} aria-label="Variação entre municípios" onChange={(e) => mudar((c) => ({ ...c, ruido: Number(e.target.value) }))} />
+      </div>
+      {eleitorado ? (
+        <dl className="sim-conta">
+          <div><dt>Eleitorado (2022)</dt><dd className="num">{votos(eleitorado)}</dd></div>
+          <div><dt>Votam</dt><dd className="num">{votos(comp)}</dd></div>
+          <div><dt>Brancos e nulos</dt><dd className="num">{votos(comp - validos)}</dd></div>
+          <div><dt>Votos válidos</dt><dd className="num">{votos(validos)}</dd></div>
+          {cen.cands.map((c, i) => (
+            <div key={i}><dt>{c.nome || '—'}</dt><dd className="num">≈ {votos(Math.round(validos * Math.max(0, cen.base[i] ?? 0) / (soma || 1)))}</dd></div>
+          ))}
+        </dl>
+      ) : null}
     </div>
   );
 }
 
 const ALVOS: [string, string][] = [['br', 'Brasil inteiro'], ...Object.entries(GRANDES_REGIOES).map(([k, r]) => [k, r.nome] as [string, string]), ...UFS_SIGLA.map((u) => [u, u.toUpperCase()] as [string, string])];
 
-function EditorAjustes({ cen, mudar }: { cen: Cenario; mudar: Mudar }) {
+function EditorAjustes({ cen, mudar, ambito }: { cen: Cenario; mudar: Mudar; ambito: string }) {
+  const alvos = ambito === 'br' ? ALVOS : ALVOS.filter(([k]) => k === 'br' || k === ambito);
   const set = (i: number, d: Partial<AjusteSim>) => mudar((c) => ({ ...c, ajustes: c.ajustes.map((a, k) => (k === i ? { ...a, ...d } : a)) }));
   if (!cen.cands.length) return null;
   return (
@@ -328,7 +384,7 @@ function EditorAjustes({ cen, mudar }: { cen: Cenario; mudar: Mudar }) {
             {cen.cands.map((c, k) => <option key={k} value={k}>{c.nome}</option>)}
           </select>
           <select className="select sim-sel" value={a.alvo} aria-label="Onde" onChange={(e) => set(i, { alvo: e.target.value })}>
-            {ALVOS.map(([k, r]) => <option key={k} value={k}>{r}</option>)}
+            {alvos.map(([k, r]) => <option key={k} value={k}>{k === 'br' && ambito !== 'br' ? 'Estado inteiro' : r}</option>)}
           </select>
           <input className="sim-num" type="number" min={-50} max={50} step={0.5} value={a.pp} aria-label="Pontos percentuais" onChange={(e) => set(i, { pp: Number(e.target.value) })} />
           <button type="button" className="sim-x" aria-label="Tirar o ajuste" onClick={() => mudar((c) => ({ ...c, ajustes: c.ajustes.filter((_, k) => k !== i) }))}>×</button>
@@ -380,8 +436,8 @@ function Placar({ cen, apurado, final, faixas, t, erro, total }: {
     <aside className="painel" aria-label="Placar da simulação">
       <header className="painel-topo">
         <h1 className="titulo">{t >= 1 ? 'Resultado da simulação' : 'Apurando…'}</h1>
-        <p className="contexto">{pct(t, 1)} das urnas apuradas{apurado ? ` · ${votos(apurado.cidadesFechadas)} de ${votos(total)} municípios e lugares fechados` : ''}</p>
-        <div className="sim-progresso" aria-hidden><i style={{ transform: `scaleX(${t})` }} /></div>
+        <p className="contexto">{pct(t >= 1 ? 1 : apurado?.urnas ?? 0, 2)} das seções apuradas{apurado ? ` · ${votos(apurado.cidadesFechadas)} de ${votos(total)} municípios com tudo apurado` : ''}</p>
+        <div className="sim-progresso" aria-hidden><i style={{ transform: `scaleX(${t >= 1 ? 1 : apurado?.urnas ?? 0})` }} /></div>
         {fim ? (
           <p className="sim-veredito">
             {venceu ? <>Eleito: <strong>{fl[0].c.nome}</strong> ({pct(fl[0].v / fval, 2)})</> : <>2º turno: <strong>{fl[0].c.nome}</strong> × <strong>{fl[1].c.nome}</strong></>}
@@ -419,7 +475,7 @@ function Placar({ cen, apurado, final, faixas, t, erro, total }: {
           Cenário simulado, não é resultado oficial. {cen.modo === 'real'
             ? `Parte dos votos reais de Presidente em ${cen.ano}${cen.turno === 2 ? ' (2º turno)' : ''} em cada município (TSE); os ajustes somam pontos à fatia de cada candidato e as desistências passam os votos adiante.`
             : 'Candidatos inventados, espalhados pelo eleitorado real de 2022 (TSE) com a variação escolhida entre os municípios.'}{' '}
-          A ordem da apuração é sorteada: as cidades grandes, com mais urnas, tendem a fechar mais tarde.
+          As urnas chegam aos poucos, como numa apuração de verdade: as cidades pequenas aparecem de uma vez num momento sorteado e as grandes, com mais urnas, começam cedo e vão até o fim.
         </p>
       </footer>
     </aside>
