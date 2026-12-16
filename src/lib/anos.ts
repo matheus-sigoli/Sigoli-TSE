@@ -42,6 +42,10 @@ export const ELEICOES: Eleicao[] = [
     cargos: 'Presidente, Governador, Senador, Deputados', disponivel: true, rota: '/2022/br/presidente?t=2',
   },
   {
+    ano: 2020, titulo: 'Eleições Municipais 2020', datas: '15 e 29 de novembro',
+    cargos: 'Prefeito e Vereador', disponivel: true, rota: '/2020/sp/prefeito', soCargos: ['prefeito', 'vereador'],
+  },
+  {
     ano: 2018, titulo: 'Eleições Gerais 2018', datas: '7 e 28 de outubro',
     cargos: 'Presidente, Governador, Senador, Deputados', disponivel: true, rota: '/2018/br/presidente?t=2',
   },
@@ -60,6 +64,10 @@ export const ELEICOES: Eleicao[] = [
   {
     ano: 2010, titulo: 'Eleições Gerais 2010', datas: '3 e 31 de outubro',
     cargos: 'Presidente, Governador, Senador, Deputados', disponivel: true, rota: '/2010/br/presidente?t=2',
+  },
+  {
+    ano: 2008, titulo: 'Eleições Municipais 2008', datas: '5 e 26 de outubro',
+    cargos: 'Prefeito e Vereador', disponivel: true, rota: '/2008/sp/prefeito', soCargos: ['prefeito', 'vereador'],
   },
   {
     ano: 2006, titulo: 'Eleições Gerais 2006', datas: '1º e 29 de outubro',
