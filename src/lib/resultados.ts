@@ -80,6 +80,8 @@ export function chavesDaAbrangencia(arq: ArquivoResultado, abr: string, ano?: nu
   const todas = Object.keys(arq.mun);
   // arquivo de uma cidade (eleição municipal): zonas, bairros e locais dela (os locais têm o código do TSE)
   if (abr === 'br' || abr === 'exterior' || arq.abr === abr || (arq.municipal && arq.uf === abr)) return todas;
+  // vários estados juntos ("sp+rj")
+  if (abr.includes('+')) { const ufs = new Set(abr.split('+')); return todas.filter((k) => ufs.has(ufDoIbge(k, ano)) || !/^\d{7}$/.test(k)); }
   return todas.filter((k) => ufDoIbge(k, ano) === abr);
 }
 

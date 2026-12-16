@@ -9,7 +9,7 @@ import { usePathname, useRouter, useSearchParams } from 'next/navigation';
 import { useCallback, useId, useMemo, useRef, useState } from 'react';
 import Mapa from './Mapa';
 import SeletorPais from './SeletorPais';
-import { AcoesSelecao, EscolhaUnidade, FerramentasFiltro, filtrarMalha, itensBusca, resumoSoma, useModoSoma, usePreferencias, useSo, type AcaoSelecao } from './Consulta';
+import { AcoesSelecao, EscolhaUnidade, FerramentasFiltro, SeletorEstados, filtrarMalha, itensBusca, resumoSoma, useModoSoma, usePreferencias, useSo, type AcaoSelecao } from './Consulta';
 import Carregando from './Carregando';
 import { Alcas, useLarguras } from './Colunas';
 import { NEUTRO, textoSobre, type Faixas } from '@/lib/cores';
@@ -247,7 +247,12 @@ export default function ExploradorPortugal({ eleicao }: { eleicao: EleicaoPT }) 
               itens={[...nomes].filter(([id]) => id.length === 4 && circuloDe(id) === circ)}
               valor={so && so.size === 1 && [...so][0].length === 4 ? [...so][0] : ''}
               aoEscolher={(id) => atualizar({ so: id, sel: null, nivel: id ? 'freguesias' : 'concelhos' })} />
-          ) : null}
+          ) : (
+            <SeletorEstados rotulo="Vários círculos juntos" nivelFino="freguesia"
+              itens={Object.entries(CIRCULOS_PT).filter(([k]) => Number(k) < 80).map(([k, v]) => [k, v] as [string, string])}
+              valor={so && [...so].every((x) => x.length === 2) ? so : null}
+              aoAplicar={(ids) => atualizar({ so: ids ? ids.join(',') : null, sel: null, nivel: ids ? 'freguesias' : null })} />
+          )}
         </div>
         <div className="campo campo-nivel">
           <span className="campo-rotulo">Ver por</span>

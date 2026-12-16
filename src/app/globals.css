@@ -595,3 +595,19 @@ html.arrastando-coluna, html.arrastando-coluna * { cursor: col-resize !important
 .mapa-baixar button:hover { background: var(--surface-2); }
 .mapa-baixar strong { font-size: var(--fs-3); }
 .mapa-baixar span { font-size: var(--fs-1); color: var(--muted); }
+
+/* "Estados": vários estados juntos no nível mais fino (Consulta.tsx, SeletorEstados) */
+.seletor-estados { margin-top: 10px; }
+.seletor-estados summary { cursor: pointer; list-style: revert; }
+.seletor-estados-lista {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 2px 8px; max-height: 220px; overflow-y: auto;
+  margin: 6px 0; padding: 6px 8px; border: 1px solid var(--line); border-radius: var(--r-1); background: var(--surface-2);
+  font-size: var(--fs-1);
+}
+.seletor-estados-lista label { display: flex; gap: 6px; align-items: center; cursor: pointer; }
+.seletor-estados-acoes { display: flex; gap: 6px; flex-wrap: wrap; }
+.seletor-estados-acoes .botao-pequeno {
+  padding: 6px 10px; border-radius: var(--r-1); border: 1px solid var(--line); background: var(--surface-2); color: var(--text);
+  font: inherit; font-size: var(--fs-1); cursor: pointer;
+}
+.seletor-estados-acoes .botao-pequeno:disabled { opacity: 0.5; cursor: default; }

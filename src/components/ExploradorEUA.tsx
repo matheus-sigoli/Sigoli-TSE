@@ -9,7 +9,7 @@ import { usePathname, useRouter, useSearchParams } from 'next/navigation';
 import { useCallback, useId, useMemo, useRef, useState } from 'react';
 import Mapa from './Mapa';
 import SeletorPais from './SeletorPais';
-import { AcoesSelecao, EscolhaUnidade, FerramentasFiltro, filtrarMalha, itensBusca, resumoSoma, useModoSoma, usePreferencias, useSo, type AcaoSelecao } from './Consulta';
+import { AcoesSelecao, EscolhaUnidade, FerramentasFiltro, SeletorEstados, filtrarMalha, itensBusca, resumoSoma, useModoSoma, usePreferencias, useSo, type AcaoSelecao } from './Consulta';
 import Carregando from './Carregando';
 import { Alcas, useLarguras } from './Colunas';
 import { NEUTRO, textoSobre, type Faixas } from '@/lib/cores';
@@ -30,9 +30,13 @@ export default function ExploradorEUA({ ano }: { ano: number }) {
   const ufParam = (params.get('estado') ?? '').toUpperCase();
   const uf = ESTADOS_US[ufParam] ? ufParam : null;
   const nivelParam = params.get('nivel');
+  // vários estados juntos por distrito de votação (?so=PA,OH&nivel=distritos, sem ?estado)
+  const soBruto = params.get('so');
+  const estadosJuntos = !uf && ano >= 2008 && nivelParam === 'distritos' && soBruto && soBruto.split(',').every((x) => /^[A-Z]{2}$/.test(x))
+    ? soBruto.split(',').filter((x) => ESTADOS_US[x]).sort() : null;
   const nivel: Nivel = uf
     ? (nivelParam === 'distritos' && ano >= 2008 ? 'distritos' : 'condados')
-    : (nivelParam === 'condados' ? 'condados' : 'estados');
+    : estadosJuntos?.length ? 'distritos' : (nivelParam === 'condados' ? 'condados' : 'estados');
   const selecao = useMemo(() => (params.get('sel') ?? '').split(',').filter(Boolean), [params]);
   const focoParam = params.get('foco');
   const focoNum = focoParam !== null && /^\d+$/.test(focoParam) ? Number(focoParam) : null;
@@ -68,17 +72,35 @@ export default function ExploradorEUA({ ano }: { ano: number }) {
   const pais = useArquivo(uf ? null : buscarMalhaPaisUS, 'us-malha');
   const estado = useArquivo(uf ? () => buscarMalhaEstadoUS(uf) : null, `us-malha:${uf}`);
   const distritos = useArquivo(uf && nivel === 'distritos' ? () => buscarDistritosUS(uf) : null, `us-vtd:${uf}`);
+  const juntos = useArquivo(estadosJuntos?.length
+    ? () => Promise.all(estadosJuntos.map((e) => Promise.all([buscarMalhaEstadoUS(e), buscarDistritosUS(e)]).then(([m, d]) => ({ m, d }))))
+    : null, `us-juntos:${estadosJuntos?.join(',') ?? ''}`);
   const { larguras, mudar: mudarLargura } = useLarguras();
 
   const vtdIdx = useMemo(() => {
+    if (juntos.dados) {
+      const r = new Map<string, [VotosUS, string]>();
+      for (const { d } of juntos.dados) {
+        const lista = d.v[String(ano)];
+        if (lista) d.ids.forEach((id, i) => r.set(id, [lista[i], d.nomes[i]]));
+      }
+      return r;
+    }
     const d = distritos.dados;
     if (!d) return null;
     const lista = d.v[String(ano)];
     if (!lista) return new Map<string, [VotosUS, string]>();
     return new Map(d.ids.map((id, i) => [id, [lista[i], d.nomes[i]] as [VotosUS, string]]));
-  }, [distritos.dados, ano]);
+  }, [distritos.dados, juntos.dados, ano]);
 
   const malhaBase = useMemo(() => {
+    if (estadosJuntos?.length) {
+      const j = juntos.dados;
+      if (!j) return null;
+      const vtds = { type: 'FeatureCollection' as const, features: j.flatMap(({ m }) => m.vtds.features.filter((f) => !/(Z{6}|9{6})$/.test(String(f.id)))) };
+      const cond = { type: 'FeatureCollection' as const, features: j.flatMap(({ m }) => m.condados.features) };
+      return { municipios: vtds, linhas: cond, bbox: caixaGeo(cond) };
+    }
     if (!uf) {
       const m = pais.dados;
       if (!m) return null;
@@ -90,8 +112,8 @@ export default function ExploradorEUA({ ano }: { ano: number }) {
     // distritos "ZZZZZZ"/"999999" do censo são água (lagos, baías), sem eleitor
     if (nivel === 'distritos') return { municipios: { ...m.vtds, features: m.vtds.features.filter((f) => !/(Z{6}|9{6})$/.test(String(f.id))) }, linhas: m.condados, bbox: caixaGeo(m.condados) };
     return { municipios: m.condados, linhas: { type: 'FeatureCollection' as const, features: [] }, bbox: caixaGeo(m.condados) };
-  }, [uf, nivel, pais.dados, estado.dados]);
-  const malha = useMemo(() => (so ? filtrarMalha(malhaBase, so, (f: GeoJSON.Feature) => { const id = String(f.id); return [...so!].some((s) => (/^[A-Z]{2}$/.test(s) ? ufDoFips(id) === s : id.startsWith(s))); }, (f: GeoJSON.Feature) => { const id = String(f.id); return so!.has(id); }) : malhaBase), [malhaBase, so]);
+  }, [uf, nivel, pais.dados, estado.dados, juntos.dados, estadosJuntos?.join(',')]);
+  const malha = useMemo(() => (so && !estadosJuntos ? filtrarMalha(malhaBase, so, (f: GeoJSON.Feature) => { const id = String(f.id); return [...so!].some((s) => (/^[A-Z]{2}$/.test(s) ? ufDoFips(id) === s : id.startsWith(s))); }, (f: GeoJSON.Feature) => { const id = String(f.id); return so!.has(id); }) : malhaBase), [malhaBase, so]);
 
   const a = arq.dados;
   const totalDe = useCallback((id: string): VotosUS | null => {
@@ -129,6 +151,8 @@ export default function ExploradorEUA({ ano }: { ano: number }) {
   const total = useMemo<VotosUS | null>(() => {
     if (!a) return null;
     if (selecao.length) return somarUS(selecao.map(totalDe).filter((t): t is VotosUS => !!t));
+    // vários estados juntos: o total oficial de cada um (a soma dos distritos deixa de fora o voto sem distrito)
+    if (estadosJuntos?.length) return somarUS(estadosJuntos.map((e) => a.estados[e]?.slice(0, a.cands.length + 1)).filter((t): t is VotosUS => !!t));
     if (so && malha) return somarUS(malha.municipios.features.map((f) => totalDe(String(f.id))).filter((t): t is VotosUS => !!t));
     if (!uf) return a.nac;
     const e = a.estados[uf];
@@ -173,8 +197,8 @@ export default function ExploradorEUA({ ano }: { ano: number }) {
     return { titulo: tit, linha: `${a.cands[i].n.split(' ').slice(-1)[0]}: ${pct(t[i + 1] / t[0], 1)}` };
   }, [totalDe, nomeArea, nivel, uf, a, foco]);
 
-  const carregando = arq.carregando || (uf ? estado.carregando : pais.carregando) || distritos.carregando || !malha;
-  const erro = arq.erro || pais.erro || estado.erro || distritos.erro;
+  const carregando = arq.carregando || (uf ? estado.carregando : pais.carregando) || distritos.carregando || juntos.carregando || !malha;
+  const erro = arq.erro || pais.erro || estado.erro || distritos.erro || juntos.erro;
   const idEstado = useId();
   const unidade: [string, string] = nivel === 'estados' ? ['estado', 'estados'] : nivel === 'condados' ? ['condado', 'condados'] : ['distrito', 'distritos'];
   const semDistritos = nivel === 'distritos' && distritos.dados && !distritos.dados.v[String(ano)];
@@ -237,6 +261,12 @@ export default function ExploradorEUA({ ano }: { ano: number }) {
               itens={Object.entries(a.nomes).filter(([f]) => f.length === 5 && ufDoFips(f) === uf)}
               valor={so && so.size === 1 && [...so][0].length === 5 ? [...so][0] : ''}
               aoEscolher={(id) => atualizar({ so: id, sel: null, nivel: id && temDistritos ? 'distritos' : 'condados' })} />
+          ) : null}
+          {!uf && temDistritos ? (
+            <SeletorEstados rotulo="Vários estados juntos" nivelFino="distrito de votação"
+              itens={Object.entries(ESTADOS_US).map(([k, n]) => [k, n] as [string, string])}
+              valor={estadosJuntos?.length ? new Set(estadosJuntos) : null}
+              aoAplicar={(ids) => atualizar({ so: ids ? ids.join(',') : null, sel: null, nivel: ids ? 'distritos' : null })} />
           ) : null}
         </div>
         <div className="campo campo-nivel">

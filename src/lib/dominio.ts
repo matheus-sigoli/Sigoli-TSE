@@ -72,7 +72,9 @@ export const UFS: Record<string, string> = {
 export type Abrangencia = 'br' | 'exterior' | keyof typeof UFS;
 
 export const nomeAbrangencia = (abr: string) =>
-  abr === 'br' ? 'Brasil' : abr === 'exterior' ? 'Exterior' : UFS[abr] ?? abr.toUpperCase();
+  abr === 'br' ? 'Brasil' : abr === 'exterior' ? 'Exterior'
+    : abr.includes('+') ? abr.split('+').map((u) => u.toUpperCase()).join(' + ') // vários estados juntos
+      : UFS[abr] ?? abr.toUpperCase();
 
 export const abrangenciaValida = (abr: string, cargo: Cargo) =>
   abr === 'br' || (abr === 'exterior' ? cargo.slug === 'presidente' : abr in UFS && !(cargo.municipal && abr === 'df'));

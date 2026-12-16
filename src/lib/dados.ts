@@ -4,7 +4,8 @@
  * deduplicação de requisições em andamento.
  */
 import { useEffect, useState } from 'react';
-import type { Arquivo, CargoSlug, Municipio, Turno } from './dominio';
+import type { Arquivo, ArquivoResultado, CargoSlug, Municipio, Partido, Turno } from './dominio';
+import { ufDoIbge } from './resultados';
 import { caixaGeo } from './projecao';
 import polygonClipping from 'polygon-clipping';
 import { toGeoJSON, type Topology } from './topojson';
@@ -23,7 +24,12 @@ const BASE_DADOS = process.env.NEXT_PUBLIC_DADOS_URL ?? '';
 /** eleições municipais (um arquivo por cidade): Worker próprio, para não passar do limite de arquivos do outro */
 const BASE_MUNICIPAL = process.env.NEXT_PUBLIC_DADOS_MUNICIPAL_URL ?? BASE_DADOS;
 const MUNICIPAL = /^\/(data|geo)\/(1996|2000|2004|2008|2012|2016|2020|2024)\//;
-const urlDe = (url: string) => (MUNICIPAL.test(url) ? BASE_MUNICIPAL + url : url.startsWith('/data/') || url.startsWith('/geo/') ? BASE_DADOS + url : url);
+/** cada ano municipal tem o seu Worker (≈11 mil arquivos por ano): sigoli-tse-municipal (2024) e sigoli-tse-municipal-{ano} */
+const baseMunicipal = (url: string) => {
+  const ano = MUNICIPAL.exec(url)?.[2];
+  return ano === '2024' || !BASE_MUNICIPAL.includes('sigoli-tse-municipal') ? BASE_MUNICIPAL : BASE_MUNICIPAL.replace('sigoli-tse-municipal', `sigoli-tse-municipal-${ano}`);
+};
+const urlDe = (url: string) => (MUNICIPAL.test(url) ? baseMunicipal(url) + url : url.startsWith('/data/') || url.startsWith('/geo/') ? BASE_DADOS + url : url);
 
 export function buscar<T>(url: string): Promise<T> {
   let p = cache.get(url) as Promise<T> | undefined;
@@ -48,6 +54,44 @@ export const preCarregar = (url: string) => void buscar(url).catch(() => {});
  * Municípios, UFs, bairros do IBGE e regiões são os mesmos em todos os anos.
  */
 export const geoDoAno = (ano: number, nome: string) => (ano === 2026 ? `/geo/${nome}` : `/geo/${ano}/${nome}`);
+
+/**
+ * Vários estados juntos (no Brasil, ?ufs=sp,rj): a "UF" composta "sp+rj". Cada busca por UF junta os arquivos de cada
+ * estado (malhas, locais, bairros, resultados); o resto do explorador trata a composta como um estado só.
+ */
+export const ufsDe = (abr: string) => abr.split('+');
+export const ehComposta = (abr: string | null | undefined) => !!abr && abr.includes('+');
+const juntarFC = (fcs: GeoJSON.FeatureCollection[]): GeoJSON.FeatureCollection => ({ type: 'FeatureCollection', features: fcs.flatMap((f) => f.features) });
+const juntarCaixas = (bs: [number, number, number, number][]): [number, number, number, number] =>
+  [Math.min(...bs.map((b) => b[0])), Math.min(...bs.map((b) => b[1])), Math.max(...bs.map((b) => b[2])), Math.max(...bs.map((b) => b[3]))];
+
+/** junta arquivos de resultado de estados diferentes: candidatos e partidos pela identidade, votos reindexados */
+export function juntarArquivos(arqs: ArquivoResultado[]): ArquivoResultado {
+  if (arqs.length === 1) return arqs[0];
+  const cands: ArquivoResultado['cands'] = [], idxC = new Map<string, number>();
+  const partidos: Partido[] = [], idxP = new Map<string, number>();
+  const mapas = arqs.map((a) => ({
+    c: a.cands.map((c) => { if (!idxC.has(c.id)) { idxC.set(c.id, cands.length); cands.push(c); } return idxC.get(c.id)!; }),
+    p: a.partidos.map((x) => { if (!idxP.has(x.sg)) { idxP.set(x.sg, partidos.length); partidos.push(x); } return idxP.get(x.sg)!; }),
+  }));
+  const nc = cands.length, np = partidos.length;
+  const maj = arqs[0].tipo === 'maj';
+  const densa = (v: number[], m: number[], n: number) => { const r = new Array<number>(n).fill(0); v.forEach((x, i) => { if (m[i] !== undefined) r[m[i]] += x; }); return r; };
+  const pares = (v: number[], m: number[]) => { const r: number[] = []; for (let i = 0; i < v.length; i += 2) r.push(m[v[i]], v[i + 1]); return r; };
+  const mun: ArquivoResultado['mun'] = {};
+  const t = [0, 0, 0, 0, 0, 0] as ArquivoResultado['total']['t'];
+  const tc = new Array<number>(nc).fill(0), tp = new Array<number>(np).fill(0);
+  arqs.forEach((a, k) => {
+    const m = mapas[k];
+    for (const [id, r] of Object.entries(a.mun)) {
+      mun[id] = { t: r.t, c: maj ? densa(r.c, m.c, nc) : pares(r.c, m.c), ...(r.p ? { p: densa(r.p, m.p, np) } : {}) };
+    }
+    a.total.t.forEach((x, i) => { t[i] += x; });
+    densa(a.total.c, m.c, nc).forEach((x, i) => { tc[i] += x; });
+    densa(a.total.p ?? [], m.p, np).forEach((x, i) => { tp[i] += x; });
+  });
+  return { ...arqs[0], abr: arqs.map((a) => a.abr).join('+'), cands, partidos, mun, total: { t, c: tc, p: tp }, pintam: undefined, oficial: undefined };
+}
 
 export const urlResultado = (ano: number, cargo: CargoSlug, turno: Turno, abr: string) =>
   `/data/${ano}/${cargo}/${turno}/${abr === 'exterior' ? 'zz' : abr}.json`;
@@ -74,6 +118,12 @@ const malhas = new Map<string, Promise<Malha>>();
 export function buscarMalha(abr: string, ano = 2026): Promise<Malha> {
   const k = `${ano}:${abr}`;
   let p = malhas.get(k);
+  if (!p && ehComposta(abr)) {
+    p = Promise.all(ufsDe(abr).map((u) => buscarMalha(u, ano))).then((ms) => ({
+      municipios: juntarFC(ms.map((m) => m.municipios)), linhas: juntarFC(ms.map((m) => m.linhas)), bbox: juntarCaixas(ms.map((m) => m.bbox)),
+    }));
+    malhas.set(k, p);
+  }
   if (!p) {
     p = urlMalha(abr, ano).then((url) => buscar<Topology>(url)).then((topo) => {
       const nomes = Object.keys(topo.objects);
@@ -145,13 +195,25 @@ export const urlResultadoNivel = (ano: number, cargo: CargoSlug, turno: Turno, a
 
 export const useResultado = (ano: number, cargo: CargoSlug, turno: Turno, abr: string, nivel: NivelArquivo = 'municipios', cid?: string | null) => {
   const url = urlResultadoNivel(ano, cargo, turno, abr, nivel, cid);
-  return useArquivo<Arquivo>(() => buscar<Arquivo>(url), url);
+  if (ehComposta(abr) && !cid) {
+    // vários estados: um arquivo por estado (o Presidente por município já é o nacional, um só)
+    const urls = [...new Set(ufsDe(abr).map((u) => urlResultadoNivel(ano, cargo, turno, u, nivel)))];
+    return useArquivo<Arquivo>(() => (urls.length === 1 ? buscar<Arquivo>(urls[0])
+      : Promise.all(urls.map((u) => buscar<ArquivoResultado>(u))).then(juntarArquivos)), urls.join('|')); // eslint-disable-line react-hooks/rules-of-hooks
+  }
+  return useArquivo<Arquivo>(() => buscar<Arquivo>(url), url); // eslint-disable-line react-hooks/rules-of-hooks
 };
 
 /** Áreas das zonas eleitorais da UF, com as divisas dos municípios por cima. */
 function buscarMalhaZonas(ano: number, uf: string): Promise<Malha> {
   const k = `zonas:${ano}:${uf}`;
   let p = malhas.get(k);
+  if (!p && ehComposta(uf)) {
+    p = Promise.all(ufsDe(uf).map((u) => buscarMalhaZonas(ano, u))).then((ms) => ({
+      municipios: juntarFC(ms.map((m) => m.municipios)), linhas: juntarFC(ms.map((m) => m.linhas)), bbox: juntarCaixas(ms.map((m) => m.bbox)),
+    }));
+    malhas.set(k, p);
+  }
   if (!p) {
     // zonas do estado presas a uma cidade (ADR 0025): as áreas de zonas-cidade ("{ibge}-{zona}"); a cidade com uma zona só
     // é o município inteiro, a com várias, dividida
@@ -198,6 +260,12 @@ const bairrosCache = new Map<string, Promise<Bairros>>();
 function buscarBairros(ano: number, uf: string): Promise<Bairros> {
   const k = `${ano}:${uf}`;
   let p = bairrosCache.get(k);
+  if (!p && ehComposta(uf)) {
+    p = Promise.all(ufsDe(uf).map((u) => buscarBairros(ano, u).catch((): Bairros => ({ lista: [], porId: new Map(), porCidade: new Map() })))).then((bs) => ({
+      lista: bs.flatMap((b) => b.lista), porId: new Map(bs.flatMap((b) => [...b.porId])), porCidade: new Map(bs.flatMap((b) => [...b.porCidade])),
+    }));
+    bairrosCache.set(k, p);
+  }
   if (!p) {
     p = buscar<{ b: (string | number | null)[][] }>(`/data/${ano}/bairros/${uf}.json`).then(({ b }) => {
       const lista: Bairro[] = b.map(([id, ibge, nome, origem, lon, lat, eleitorado, locais]) => ({
@@ -312,7 +380,9 @@ function trocarIds(fc: GeoJSON.FeatureCollection, troca: TrocaAreas): GeoJSON.Fe
 }
 
 const cidadesCache = new Map<string, Promise<MalhaCidade>>();
-function buscarMalhaCidade(ano: number, uf: string, ibge: string, nivel: 'zonas' | 'bairros' | 'locais'): Promise<MalhaCidade> {
+function buscarMalhaCidade(ano: number, ufPedida: string, ibge: string, nivel: 'zonas' | 'bairros' | 'locais'): Promise<MalhaCidade> {
+  // vários estados juntos: a cidade é do estado dela
+  const uf = ehComposta(ufPedida) ? ufDoIbge(ibge) : ufPedida;
   const k = `${ano}:${uf}:${ibge}:${nivel}`;
   let p = cidadesCache.get(k);
   if (!p) {
@@ -417,6 +487,12 @@ const locaisCache = new Map<string, Promise<Locais>>();
 function buscarLocais(ano: number, uf: string): Promise<Locais> {
   const k = `${ano}:${uf}`;
   let p = locaisCache.get(k);
+  if (!p && ehComposta(uf)) {
+    p = Promise.all(ufsDe(uf).map((u) => buscarLocais(ano, u))).then((ls) => ({
+      lista: ls.flatMap((l) => l.lista), porId: new Map(ls.flatMap((l) => [...l.porId])), porCidade: new Map(ls.flatMap((l) => [...l.porCidade])),
+    }));
+    locaisCache.set(k, p);
+  }
   if (!p) {
     p = buscar<{ l: (string | number | null)[][] }>(`${geoDoAno(ano, 'locais')}/${uf}.json`).then(({ l }) => {
       const lista: Local[] = l.map((r) => ({

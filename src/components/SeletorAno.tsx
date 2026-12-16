@@ -2,10 +2,12 @@
 
 /**
  * Escolha da eleição (ADR 0020): um botão só com o ano aberto; ao clicar, um painel com os anos por período da
- * história do Brasil. Fecha ao escolher, com Esc ou clicando fora.
+ * história do Brasil, separados em eleições gerais (federais e estaduais) e municipais (Prefeito e Vereador). Fecha ao
+ * escolher, com Esc ou clicando fora.
  */
 import Link from 'next/link';
 import { useEffect, useId, useRef, useState } from 'react';
+import { anoMunicipal } from '@/lib/anos';
 
 export const ERAS: { nome: string; de: number; ate: number }[] = [
   { nome: 'Nova República', de: 1985, ate: 9999 },
@@ -23,6 +25,10 @@ interface Props {
 
 export default function SeletorAno({ ano, anos, hrefAno }: Props) {
   const [aberto, setAberto] = useState(false);
+  const temMunicipais = anos.some(anoMunicipal);
+  const [tipo, setTipo] = useState<'gerais' | 'municipais'>(anoMunicipal(ano) ? 'municipais' : 'gerais');
+  useEffect(() => { setTipo(anoMunicipal(ano) ? 'municipais' : 'gerais'); }, [ano]);
+  const doTipo = anos.filter((a) => !temMunicipais || anoMunicipal(a) === (tipo === 'municipais'));
   const caixa = useRef<HTMLDivElement>(null);
   const botao = useRef<HTMLButtonElement>(null);
   const idPainel = useId();
@@ -48,13 +54,19 @@ export default function SeletorAno({ ano, anos, hrefAno }: Props) {
         aria-controls={idPainel} onClick={() => setAberto((v) => !v)}
       >
         <strong>{ano}</strong>
-        {era ? <span>{era.nome}</span> : null}
+        {temMunicipais && anoMunicipal(ano) ? <span>Municipais</span> : era ? <span>{era.nome}</span> : null}
         <i aria-hidden="true">▾</i>
       </button>
       {aberto ? (
         <div className="seletor-ano-painel" id={idPainel} role="dialog" aria-label="Escolher a eleição">
+          {temMunicipais ? (
+            <div className="segmentado" role="group" aria-label="Tipo de eleição">
+              <button type="button" aria-pressed={tipo === 'gerais'} onClick={() => setTipo('gerais')}>Gerais</button>
+              <button type="button" aria-pressed={tipo === 'municipais'} onClick={() => setTipo('municipais')}>Municipais</button>
+            </div>
+          ) : null}
           {ERAS.map((e) => {
-            const lista = anos.filter((a) => a >= e.de && a <= e.ate);
+            const lista = doTipo.filter((a) => a >= e.de && a <= e.ate);
             if (!lista.length) return null;
             return (
               <section key={e.nome}>

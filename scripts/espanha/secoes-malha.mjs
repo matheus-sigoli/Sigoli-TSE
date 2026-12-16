@@ -73,3 +73,31 @@ for (const [prov, fs] of [...porProv].sort()) {
   console.log(ano, prov, `${(txt.length / 1e6).toFixed(2)} MB`, geometries.length, 'seções');
 }
 writeFileSync(`public/geo/es/secoes/${ano}/municipios.json`, JSON.stringify(nomesMun));
+
+// o país inteiro num arquivo só (detalhe menor), com as Canárias deslocadas como em /geo/es/espanha.json e as divisas
+// entre províncias para o traço maior
+{
+  const todos = [];
+  for (const [prov, fs] of porProv) for (const f of fs) {
+    const can = prov === '35' || prov === '38';
+    todos.push({ id: f.id, prov, rings: can ? f.rings.map((r) => r.map((v, i) => v + (i % 2 ? 6.5 : 6.0))) : f.rings });
+  }
+  const { arcs } = buildTopology(todos, null);
+  const provDoArco = new Map(), uso = new Map();
+  for (const f of todos) for (const r of f.ringArcs) for (const x of r) {
+    const i = x < 0 ? ~x : x;
+    uso.set(i, (uso.get(i) ?? 0) + 1);
+    if (!provDoArco.has(i)) provDoArco.set(i, new Set());
+    provDoArco.get(i).add(f.prov);
+  }
+  const divisas = [...uso.keys()].filter((i) => uso.get(i) === 1 || provDoArco.get(i).size > 1);
+  const geometries = todos.map((f) => {
+    const ps = groupPolygons(f);
+    return ps.length === 1 ? { type: 'Polygon', id: f.id, arcs: ps[0] } : { type: 'MultiPolygon', id: f.id, arcs: ps };
+  });
+  const topo = encodeTopo({ secoes: { geometries }, municipios: { geometries: [{ type: 'MultiLineString', id: 'provincias', arcs: divisas.map((i) => [i]) }] } },
+    arcs, 0.0012, [...uso.keys()].sort((x, y) => x - y));
+  const txt = JSON.stringify(topo);
+  writeFileSync(`public/geo/es/secoes/${ano}/es.json`, txt);
+  console.log(ano, 'país', `${(txt.length / 1e6).toFixed(2)} MB`, geometries.length, 'seções');
+}
