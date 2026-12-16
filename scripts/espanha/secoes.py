@@ -26,11 +26,15 @@ for i, p in enumerate(cong['partidos']):
 fam = {}
 for l in linhas('03'):
     fam[campo(l, 9, 6)] = familia(campo(l, 15, 50).strip(), ano)
+def secao(l):
+    # seção: 4 posições (19–22). Até 1993 são 4 dígitos ("0048" = seção 048); depois, 3 dígitos e a subseção ("001A", "001 ")
+    x = campo(l, 19, 4)
+    return x[1:] if x.isdigit() else x[:3]
 sec = collections.defaultdict(lambda: [0, 0, 0, 0, collections.Counter()])
 for l in linhas('09'):
     mun = campo(l, 14, 3)
     if mun == '999': continue
-    k = campo(l, 12, 2) + mun + campo(l, 17, 2) + campo(l, 19, 3)
+    k = campo(l, 12, 2) + mun + campo(l, 17, 2) + secao(l)
     x = sec[k]
     x[0] += num(l, 31, 7); bl, nu, ca = num(l, 66, 7), num(l, 73, 7), num(l, 80, 7)
     x[1] += bl + nu + ca; x[2] += bl; x[3] += nu
@@ -38,7 +42,7 @@ perdidos = collections.Counter()
 for l in linhas('10'):
     mun = campo(l, 14, 3)
     if mun == '999': continue
-    k = campo(l, 12, 2) + mun + campo(l, 17, 2) + campo(l, 19, 3)
+    k = campo(l, 12, 2) + mun + campo(l, 17, 2) + secao(l)
     c, v = campo(l, 24, 6), num(l, 30, 7)
     i = idx.get(fam.get(c))
     if i is None: perdidos[fam.get(c)] += v; continue
