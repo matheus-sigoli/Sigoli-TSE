@@ -1,0 +1,13 @@
+// Eleições municipais de 2016 (Prefeito e Vereador: public/data/2016 e public/geo/2016, um arquivo por cidade) num Worker
+// próprio de arquivos estáticos, com CORS para o site: cada ano municipal tem ≈11 mil arquivos e o limite é de 20 mil por
+// Worker (src/lib/dados.ts troca sigoli-tse-municipal por sigoli-tse-municipal-2016). O build da Cloudflare roda
+// "ANO_MUNICIPAL=2016 npm run build:municipal-ano".
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "sigoli-tse-municipal-2016",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./dist-municipal",
+    "not_found_handling": "none"
+  }
+}

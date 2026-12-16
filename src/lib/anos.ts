@@ -50,6 +50,10 @@ export const ELEICOES: Eleicao[] = [
     cargos: 'Presidente, Governador, Senador, Deputados', disponivel: true, rota: '/2014/br/presidente?t=2',
   },
   {
+    ano: 2012, titulo: 'Eleições Municipais 2012', datas: '7 e 28 de outubro',
+    cargos: 'Prefeito e Vereador', disponivel: true, rota: '/2012/sp/prefeito', soCargos: ['prefeito', 'vereador'],
+  },
+  {
     ano: 2010, titulo: 'Eleições Gerais 2010', datas: '3 e 31 de outubro',
     cargos: 'Presidente, Governador, Senador, Deputados', disponivel: true, rota: '/2010/br/presidente?t=2',
   },
