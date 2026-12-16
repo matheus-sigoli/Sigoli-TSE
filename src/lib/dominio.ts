@@ -2,6 +2,10 @@
 import SEGUNDO_TURNO_2024 from './segundo-turno-prefeito-2024.json';
 import SEGUNDO_TURNO_2012 from './segundo-turno-prefeito-2012.json';
 import SEGUNDO_TURNO_2016 from './segundo-turno-prefeito-2016.json';
+import SEGUNDO_TURNO_2020 from './segundo-turno-prefeito-2020.json';
+import SEGUNDO_TURNO_2008 from './segundo-turno-prefeito-2008.json';
+import SEGUNDO_TURNO_2004 from './segundo-turno-prefeito-2004.json';
+import SEGUNDO_TURNO_2000 from './segundo-turno-prefeito-2000.json';
 
 export type CargoSlug = 'presidente' | 'vice-presidente' | 'governador' | 'vice-governador' | 'senador' | 'deputado-federal' | 'deputado-estadual' | 'prefeito' | 'vereador' | 'forma' | 'sistema' | 'camara' | 'regente';
 export type Turno = 1 | 2;
@@ -42,7 +46,7 @@ export const CARGOS: Cargo[] = [
 ];
 
 /** cidades com 2º turno de Prefeito, por ano e UF (public/data/{ano}/segundo-turno.json, scripts/municipal-tse.mjs) */
-export const SEGUNDO_TURNO_PREFEITO: Record<number, Record<string, string[]>> = { 2024: SEGUNDO_TURNO_2024, 2012: SEGUNDO_TURNO_2012, 2016: SEGUNDO_TURNO_2016 };
+export const SEGUNDO_TURNO_PREFEITO: Record<number, Record<string, string[]>> = { 2024: SEGUNDO_TURNO_2024, 2012: SEGUNDO_TURNO_2012, 2016: SEGUNDO_TURNO_2016, 2020: SEGUNDO_TURNO_2020, 2008: SEGUNDO_TURNO_2008, 2004: SEGUNDO_TURNO_2004, 2000: SEGUNDO_TURNO_2000 };
 
 export const cargoPorSlug = (s: string) => CARGOS.find((c) => c.slug === s);
 

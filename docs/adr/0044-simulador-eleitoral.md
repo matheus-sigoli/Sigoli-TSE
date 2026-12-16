@@ -1,4 +1,4 @@
-# 0044 — Simulador eleitoral
+# 0044 — Supositório eleitoral (simulador)
 
 ## Contexto
 Pedido: um "simulador eleitoral" no site para definir candidatos, coligações e regiões e ver uma apuração "em tempo
@@ -19,3 +19,9 @@ real". A pessoa escolheu ter os dois pontos de partida: uma eleição real e um 
 ## Consequências
 - Só o Brasil (Presidente) por enquanto. O motor não depende do país, e os outros países podem entrar depois com os
   mesmos arquivos do site.
+
+## Atualização: Supositório eleitoral
+- Nome na tela: "Supositório eleitoral" (a rota continua `/simulador`).
+- Na eleição real dá para **incluir candidatos à mão**: um político real (sugestões tiradas dos candidatos a Presidente,
+  Governador e Senador dos arquivos do site, `public/data/politicos.json`, `scripts/politicos.py`) ou um nome próprio,
+  com o % no país e, se quiser, um % por estado. Os votos dele saem dos demais candidatos na proporção que já tinham.

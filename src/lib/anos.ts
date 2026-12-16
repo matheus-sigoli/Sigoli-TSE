@@ -42,6 +42,10 @@ export const ELEICOES: Eleicao[] = [
     cargos: 'Presidente, Governador, Senador, Deputados', disponivel: true, rota: '/2022/br/presidente?t=2',
   },
   {
+    ano: 2020, titulo: 'Eleições Municipais 2020', datas: '15 e 29 de novembro',
+    cargos: 'Prefeito e Vereador', disponivel: true, rota: '/2020/sp/prefeito', soCargos: ['prefeito', 'vereador'],
+  },
+  {
     ano: 2018, titulo: 'Eleições Gerais 2018', datas: '7 e 28 de outubro',
     cargos: 'Presidente, Governador, Senador, Deputados', disponivel: true, rota: '/2018/br/presidente?t=2',
   },
@@ -62,12 +66,24 @@ export const ELEICOES: Eleicao[] = [
     cargos: 'Presidente, Governador, Senador, Deputados', disponivel: true, rota: '/2010/br/presidente?t=2',
   },
   {
+    ano: 2008, titulo: 'Eleições Municipais 2008', datas: '5 e 26 de outubro',
+    cargos: 'Prefeito e Vereador', disponivel: true, rota: '/2008/sp/prefeito', soCargos: ['prefeito', 'vereador'], semLocais: true,
+  },
+  {
     ano: 2006, titulo: 'Eleições Gerais 2006', datas: '1º e 29 de outubro',
     cargos: 'Presidente, Governador, Senador, Deputados', disponivel: true, rota: '/2006/br/presidente?t=2',
   },
   {
+    ano: 2004, titulo: 'Eleições Municipais 2004', datas: '3 e 31 de outubro',
+    cargos: 'Prefeito e Vereador', disponivel: true, rota: '/2004/sp/prefeito', soCargos: ['prefeito', 'vereador'], semLocais: true,
+  },
+  {
     ano: 2002, titulo: 'Eleições Gerais 2002', datas: '6 e 27 de outubro',
     cargos: 'Presidente, Governador, Senador, Deputados', disponivel: true, rota: '/2002/br/presidente?t=2',
+  },
+  {
+    ano: 2000, titulo: 'Eleições Municipais 2000', datas: '1º e 29 de outubro',
+    cargos: 'Prefeito e Vereador', disponivel: true, rota: '/2000/sp/prefeito', soCargos: ['prefeito', 'vereador'], semLocais: true,
   },
   {
     ano: 1998, titulo: 'Eleições Gerais 1998', datas: '4 e 25 de outubro',

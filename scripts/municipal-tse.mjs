@@ -54,6 +54,9 @@ const SITUACAO = {
   'ELEITO': 'Eleito', 'ELEITO POR QP': 'Eleito por QP', 'ELEITO POR MÉDIA': 'Eleito por média', 'ELEITO POR MEDIA': 'Eleito por média',
   '2º TURNO': '2º turno', 'NÃO ELEITO': 'Não eleito', 'NAO ELEITO': 'Não eleito', 'SUPLENTE': 'Suplente',
 };
+/** id do candidato: até 2008 o SQ_CANDIDATO só é único dentro do município (ex.: Pimentel, BH 2004, tinha o mesmo SQ de
+ * um candidato de outra cidade e os votos dele caíam no outro): nesses anos o id leva o código TSE da cidade na frente */
+const idCand = (sq, tse) => { const s = String(sq).trim(); return s.length < 9 ? `${tse}-${s}` : s; };
 const situacao = (s) => SITUACAO[texto(s).toUpperCase()] ?? (texto(s) ? texto(s)[0] + texto(s).slice(1).toLowerCase() : '');
 
 const mun2026 = JSON.parse(readFileSync('public/data/2026/municipios.json', 'utf8'));
@@ -108,7 +111,7 @@ await lerCsvDoZip(zip('cand'), porUf, (f, c) => {
   const turno = num(f[c.NR_TURNO]);
   const g = grupo(slug, turno, uf);
   g.atualizado ||= `${f[c.DT_GERACAO]} ${f[c.HH_GERACAO]}`;
-  const id = f[c.SQ_CANDIDATO];
+  const id = idCand(f[c.SQ_CANDIDATO], tse);
   let k = g.cands.get(id);
   if (!k) {
     const destino = texto(f[c.NM_TIPO_DESTINACAO_VOTOS]);
@@ -196,8 +199,9 @@ for (const [uf, alvo] of faltam) {
     if (!alvo.has(`${turno}|${tse}`)) return;
     const nrv = num(f[c.NR_VOTAVEL]);
     if (nrv >= 95 && nrv <= 98) return; // branco, nulo, anulado (já nos totais do detalhe)
-    const id = String(f[c.SQ_CANDIDATO]).trim();
-    const info = prefeitos.get(`${turno}|${id}`) ?? prefeitos.get(`1|${id}`);
+    const sq = String(f[c.SQ_CANDIDATO]).trim();
+    const id = idCand(sq, tse);
+    const info = prefeitos.get(`${turno}|${sq}`) ?? prefeitos.get(`1|${sq}`);
     if (!info) return naoMapeados.set(`${uf}-${tse}-cand${nrv}`, texto(f[c.NM_VOTAVEL]));
     const ibge = ibgeDe.get(tse);
     const g = grupo('prefeito', turno, uf);

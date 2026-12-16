@@ -1,5 +1,5 @@
 /**
- * Simulador eleitoral (ADR 0044): monta um cenário e "apura" município a município.
+ * Supositório eleitoral (ADR 0044): monta um cenário e "apura" município a município.
  *
  * Dois pontos de partida:
  * - eleição real: os votos de cada candidato a Presidente em cada município (o arquivo nacional do ano);
@@ -10,7 +10,12 @@
  */
 import { CODIGO_UF } from './resultados';
 
-export interface CandSim { nome: string; partido: string; cor?: string }
+export interface CandSim {
+  nome: string; partido: string; cor?: string;
+  /** eleição real: candidato incluído à mão (político real ou próprio), com o % que recebe no país e, se quiser, por
+   *  estado; os votos dele saem dos demais, na proporção que já tinham */
+  incluido?: { pct: number; porUf?: Record<string, number> };
+}
 /** pp = pontos percentuais somados à fatia do candidato onde vale o alvo ('br', grande região 'NE'... ou UF 'sp') */
 export interface AjusteSim { cand: number; alvo: string; pp: number }
 /** candidato retirado: `para` recebe `pct`% dos votos dele; o resto vai para os demais na proporção que já tinham */
@@ -58,7 +63,14 @@ export function fatias(c: Cenario, u: UnidadeSim, ruidoU: number[] | null): numb
   let s: number[];
   if (c.modo === 'real') {
     const tot = u.votos.reduce((x, y) => x + y, 0);
-    s = u.votos.map((v) => (tot ? v / tot : 0));
+    const reais = c.cands.filter((x) => !x.incluido).length;
+    const base = u.votos.slice(0, reais).map((v) => (tot ? v / tot : 0));
+    // incluídos à mão: a fatia do estado, se houver, senão a do país (juntos no máximo 95%)
+    const inc = c.cands.filter((x) => x.incluido).map((x) => Math.max(0, x.incluido!.porUf?.[u.uf] ?? x.incluido!.pct) / 100);
+    const somaInc = inc.reduce((a, b) => a + b, 0);
+    const f = somaInc > 0.95 ? 0.95 / somaInc : 1;
+    const resto = 1 - somaInc * f;
+    s = [...base.map((x) => x * resto), ...inc.map((x) => x * f)];
   } else {
     const soma = c.base.reduce((x, y) => x + Math.max(0, y), 0) || 1;
     s = c.base.map((b, i) => Math.max(0, b) / soma * (ruidoU ? ruidoU[i] : 1));

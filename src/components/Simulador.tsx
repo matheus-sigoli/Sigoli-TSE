@@ -1,6 +1,7 @@
 'use client';
 /**
- * Simulador eleitoral (ADR 0044): o cenário à esquerda (eleição de partida, candidatos, ajustes por região, coligações),
+ * Supositório eleitoral (ADR 0044): o cenário à esquerda (eleição de partida, candidatos — os da eleição, políticos reais
+ * ou próprios incluídos à mão —, ajustes por região, coligações),
  * o mapa no meio pintando os municípios conforme a apuração avança, e o placar à direita. Motor em lib/simulador.ts.
  */
 import Link from 'next/link';
@@ -57,7 +58,12 @@ export default function Simulador() {
   useEffect(() => {
     if (cen.modo !== 'real' || !a) return;
     const cs = a.cands.map((c) => ({ nome: titulo(c.nome), partido: c.partido }));
-    setCen((c) => (c.modo === 'real' && (c.cands.length !== cs.length || c.cands.some((x, i) => x.nome !== cs[i].nome)) ? { ...c, cands: cs, ajustes: [], retiradas: [] } : c));
+    setCen((c) => {
+      if (c.modo !== 'real') return c;
+      const reais = c.cands.filter((x) => !x.incluido);
+      const inc = c.cands.filter((x) => x.incluido);
+      return reais.length !== cs.length || reais.some((x, i) => x.nome !== cs[i].nome) ? { ...c, cands: [...cs, ...inc], ajustes: [], retiradas: [] } : c;
+    });
   }, [a, cen.modo]);
   const unidades = useMemo(() => (a ? unidadesDe(a) : []), [a]);
   const n = cen.cands.length;
@@ -145,7 +151,7 @@ export default function Simulador() {
       <aside className="filtros simulador" aria-label="Cenário">
         <div className="bloco-marca">
           <Link href="/" className="marca" aria-label="Sigoli.TSE, página inicial"><b>Sigoli</b><span>.TSE</span></Link>
-          <p className="marca-sub">Simulador eleitoral · Presidente, município a município</p>
+          <p className="marca-sub">Supositório eleitoral · Presidente, município a município</p>
         </div>
 
         <div className="campo">
@@ -159,13 +165,14 @@ export default function Simulador() {
         {cen.modo === 'real' ? (
           <div className="campo">
             <label className="campo-rotulo" htmlFor={ids.ano}>Eleição</label>
-            <select id={ids.ano} className="select" value={cen.ano} onChange={(e) => setCen(cenarioReal(Number(e.target.value), cen.turno))}>
+            <select id={ids.ano} className="select" value={cen.ano} onChange={(e) => { const x = Number(e.target.value); setCen((c) => ({ ...cenarioReal(x, c.turno), cands: c.cands.filter((k) => k.incluido) })); }}>
               {ANOS_REAIS.map((x) => <option key={x} value={x}>Presidente {x}</option>)}
             </select>
             <div className="segmentado nivel" role="group" aria-label="Turno" style={{ marginTop: 6 }}>
-              <button type="button" aria-pressed={cen.turno === 1} onClick={() => setCen(cenarioReal(cen.ano, 1))}>1º turno</button>
-              <button type="button" aria-pressed={cen.turno === 2} onClick={() => setCen(cenarioReal(cen.ano, 2))}>2º turno</button>
+              <button type="button" aria-pressed={cen.turno === 1} onClick={() => setCen((c) => ({ ...cenarioReal(c.ano, 1), cands: c.cands.filter((k) => k.incluido) }))}>1º turno</button>
+              <button type="button" aria-pressed={cen.turno === 2} onClick={() => setCen((c) => ({ ...cenarioReal(c.ano, 2), cands: c.cands.filter((k) => k.incluido) }))}>2º turno</button>
             </div>
+            <EditorIncluidos cen={cen} mudar={mudar} />
           </div>
         ) : (
           <EditorCandidatos cen={cen} mudar={mudar} />
@@ -199,7 +206,7 @@ export default function Simulador() {
           />
         ) : null}
         {carregando ? <Carregando texto="Carregando a eleição de partida…" /> : null}
-        <p className="creditos-mapa">Simulação: não é resultado oficial · Base: TSE (Presidente {anoBase}{turnoBase === 2 ? ', 2º turno' : ''})</p>
+        <p className="creditos-mapa">Supositório: não é resultado oficial · Base: TSE (Presidente {anoBase}{turnoBase === 2 ? ', 2º turno' : ''})</p>
       </main>
 
       <Placar cen={cen} apurado={apurado} final={final} faixas={faixas} t={t} erro={erroArq} total={unidades.length} />
@@ -208,6 +215,64 @@ export default function Simulador() {
 }
 
 type Mudar = (f: (c: Cenario) => Cenario) => void;
+
+/** políticos reais (candidatos a Presidente, Governador e Senador nos arquivos do site), para sugerir nomes */
+let politicos: Promise<[string, string, string][]> | null = null;
+const buscarPoliticos = () => (politicos ??= buscar<[string, string, string][]>('/data/politicos.json').catch(() => []));
+
+/** eleição real: candidatos incluídos à mão (políticos reais ou próprios), com o % no país e, se quiser, por estado */
+function EditorIncluidos({ cen, mudar }: { cen: Cenario; mudar: Mudar }) {
+  const [lista, setLista] = useState<[string, string, string][]>([]);
+  const idLista = useId();
+  useEffect(() => { buscarPoliticos().then(setLista); }, []);
+  const porNome = useMemo(() => new Map(lista.map((p) => [p[0].toUpperCase(), p])), [lista]);
+  const idx = cen.cands.map((c, i) => [c, i] as const).filter(([c]) => c.incluido);
+  const set = (i: number, f: (c: Cenario['cands'][number]) => Cenario['cands'][number]) => mudar((c) => ({ ...c, cands: c.cands.map((x, k) => (k === i ? f(x) : x)) }));
+  const tirar = (i: number) => mudar((x) => ({
+    ...x, cands: x.cands.filter((_, k) => k !== i),
+    ajustes: x.ajustes.filter((a) => a.cand !== i).map((a) => ({ ...a, cand: a.cand > i ? a.cand - 1 : a.cand })),
+    retiradas: x.retiradas.filter((r) => r.cand !== i && r.para !== i).map((r) => ({ ...r, cand: r.cand > i ? r.cand - 1 : r.cand, para: r.para !== null && r.para > i ? r.para - 1 : r.para })),
+  }));
+  return (
+    <div style={{ marginTop: 10 }}>
+      <span className="campo-rotulo">Incluir candidatos</span>
+      <datalist id={idLista}>{lista.map((p) => <option key={p[0]} value={p[0]}>{`${p[1]} · ${p[2]}`}</option>)}</datalist>
+      {idx.map(([c, i]) => (
+        <div key={i} className="sim-incluido">
+          <div className="sim-linha">
+            <input type="color" value={c.cor ?? '#888888'} aria-label={`Cor de ${c.nome}`} onChange={(e) => set(i, (x) => ({ ...x, cor: e.target.value }))} />
+            <input className="sim-texto" list={idLista} value={c.nome} aria-label="Nome (político real ou próprio)" placeholder="Nome"
+              onChange={(e) => { const v = e.target.value; const p = porNome.get(v.toUpperCase()); set(i, (x) => ({ ...x, nome: v, partido: p && !x.partido ? p[1] : x.partido })); }} />
+            <input className="sim-texto sim-curto" value={c.partido} aria-label="Partido" placeholder="Partido" onChange={(e) => set(i, (x) => ({ ...x, partido: e.target.value }))} />
+            <input className="sim-num" type="number" min={0} max={95} step={0.5} value={c.incluido!.pct} aria-label="% no país"
+              onChange={(e) => set(i, (x) => ({ ...x, incluido: { ...x.incluido!, pct: Number(e.target.value) } }))} />
+            <button type="button" className="sim-x" aria-label={`Tirar ${c.nome}`} onClick={() => tirar(i)}>×</button>
+          </div>
+          {Object.entries(c.incluido!.porUf ?? {}).map(([uf, v]) => (
+            <div key={uf} className="sim-linha sim-uf">
+              <select className="select sim-sel" value={uf} aria-label="Estado"
+                onChange={(e) => set(i, (x) => { const m = { ...x.incluido!.porUf }; const val = m[uf]; delete m[uf]; m[e.target.value] = val; return { ...x, incluido: { ...x.incluido!, porUf: m } }; })}>
+                {UFS_SIGLA.map((u) => <option key={u} value={u}>{u.toUpperCase()}</option>)}
+              </select>
+              <input className="sim-num" type="number" min={0} max={95} step={0.5} value={v} aria-label={`% em ${uf.toUpperCase()}`}
+                onChange={(e) => set(i, (x) => ({ ...x, incluido: { ...x.incluido!, porUf: { ...x.incluido!.porUf, [uf]: Number(e.target.value) } } }))} />
+              <span className="marca-sub">% neste estado</span>
+              <button type="button" className="sim-x" aria-label="Tirar o estado"
+                onClick={() => set(i, (x) => { const m = { ...x.incluido!.porUf }; delete m[uf]; return { ...x, incluido: { ...x.incluido!, porUf: m } }; })}>×</button>
+            </div>
+          ))}
+          <button type="button" className="botao-pequeno" onClick={() => set(i, (x) => {
+            const livre = UFS_SIGLA.find((u) => !(x.incluido!.porUf ?? {})[u]) ?? 'sp';
+            return { ...x, incluido: { ...x.incluido!, porUf: { ...x.incluido!.porUf, [livre]: x.incluido!.pct } } };
+          })}>+ % num estado</button>
+        </div>
+      ))}
+      <button type="button" className="botao-pequeno" disabled={cen.cands.length >= 16}
+        onClick={() => mudar((c) => ({ ...c, cands: [...c.cands, { nome: '', partido: '', cor: '#6b8e23', incluido: { pct: 10 } }] }))}>+ Incluir candidato</button>
+      <p className="marca-sub dica-nivel">Um político real (digite para ver as sugestões) ou um nome seu. O % dele sai dos demais, na proporção que já tinham; o % por estado vale no lugar do nacional naquele estado.</p>
+    </div>
+  );
+}
 
 function EditorCandidatos({ cen, mudar }: { cen: Cenario; mudar: Mudar }) {
   const setCand = (i: number, campo: 'nome' | 'partido' | 'cor', v: string) => mudar((c) => ({ ...c, cands: c.cands.map((x, k) => (k === i ? { ...x, [campo]: v } : x)) }));
