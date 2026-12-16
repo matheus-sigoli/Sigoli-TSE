@@ -629,7 +629,7 @@ html.arrastando-coluna, html.arrastando-coluna * { cursor: col-resize !important
   min-width: 0; padding: 5px 6px; border: 1px solid var(--line); border-radius: var(--r-1); background: var(--surface-2); color: var(--text);
   font: inherit; font-size: var(--fs-1);
 }
-.sim-texto { flex: 1; }
+.sim-texto { flex: 1; min-width: 0; }
 .sim-curto { flex: 0 0 52px; }
 .sim-num { width: 58px; font-variant-numeric: tabular-nums; }
 .sim-sel { flex: 1; min-width: 0; font-size: var(--fs-1); padding-top: 4px; padding-bottom: 4px; }

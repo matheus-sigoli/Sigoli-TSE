@@ -490,6 +490,9 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
     const a = resultado.dados;
     if (!mapaEleitores || !a || a.resumo) return null;
     const arq = gruposAreas.size ? agruparLocais(a, gruposAreas) : a;
+    // as faixas saem das áreas desenhadas (os círculos de bairros e locais sem área usam as mesmas faixas)
+    const areas = new Set<string>();
+    for (const f of malha.dados?.municipios.features ?? []) areas.add(String((f.properties as { id?: string } | null)?.id ?? f.id));
     const val = new Map<string, number>();
     for (const [id, r] of Object.entries(arq.mun)) {
       if (recorteMunicipios && nivel === 'municipios' && !recorteMunicipios.has(id)) continue;
@@ -497,13 +500,14 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
       if (v > 0) val.set(id, v);
     }
     if (!val.size) return null;
-    const ord = [...val.values()].sort((x, y) => x - y);
+    const dasAreas = [...val].filter(([id]) => areas.has(id)).map(([, v]) => v);
+    const ord = (dasAreas.length >= 7 ? dasAreas : [...val.values()]).sort((x, y) => x - y);
     const q = (f: number) => ord[Math.min(ord.length - 1, Math.floor(f * ord.length))];
     const limites = [1, 2, 3, 4, 5, 6].map((k) => q(k / 7));
     const cores = new Map<string, string>();
     for (const [id, v] of val) cores.set(id, ESCALA_ELEITORES[limites.filter((l) => v >= l).length]);
     return { cores, limites, min: ord[0], max: ord[ord.length - 1] };
-  }, [mapaEleitores, resultado.dados, gruposAreas, recorteMunicipios, nivel]);
+  }, [mapaEleitores, resultado.dados, gruposAreas, recorteMunicipios, nivel, malha.dados]);
   const coresMapa = useMemo(() => {
     const c = eleitoresMapa?.cores ?? visao?.cores ?? null;
     if (!c || (!juntoDe.size && !semEleicao)) return c;
