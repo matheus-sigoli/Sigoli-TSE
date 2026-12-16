@@ -37,8 +37,10 @@ export default function ExploradorEspanha({ eleicao }: { eleicao: string }) {
   const onde = useMemo<OndeES>(() => lerOndeES(slugOnde), [slugOnde]);
   const el = eleicaoES(eleicao)!;
   // seções censais: uma província por vez (resultado por mesa somado por seção; ADR 0042)
-  const nivel: 'municipios' | 'provincias' | 'secoes' = params.get('nivel') === 'provincias' || el.soProv ? 'provincias'
-    : params.get('nivel') === 'secoes' && el.secoes ? 'secoes' : 'municipios';
+  // uma província abre direto por seção (quando a eleição tem); ?nivel=municipios volta aos municípios
+  const nivelUrl = params.get('nivel');
+  const nivel: 'municipios' | 'provincias' | 'secoes' = nivelUrl === 'provincias' || el.soProv ? 'provincias'
+    : el.secoes && (nivelUrl === 'secoes' || (!nivelUrl && onde.tipo === 'prov')) ? 'secoes' : 'municipios';
   const secoes = nivel === 'secoes';
   const selecao = useMemo(() => (params.get('mun') ?? '').split(',').filter(Boolean), [params]);
   const focoParam = params.get('foco');
@@ -55,10 +57,11 @@ export default function ExploradorEspanha({ eleicao }: { eleicao: string }) {
     const so = slugOndeES(o);
     if (so) q.set('onde', so);
     if (nivel === 'provincias' && o.tipo !== 'prov') q.set('nivel', 'provincias');
-    if (secoes) q.set('nivel', 'secoes');
+    if (secoes && o.tipo !== 'prov') q.set('nivel', 'secoes');
+    if (nivelUrl === 'municipios' && o.tipo === 'prov') q.set('nivel', 'municipios');
     const s = q.toString() + extra;
     return `/espanha/${eleicao}${s ? `?${s.replace(/^&/, '')}` : ''}`;
-  }, [eleicao, nivel, secoes]);
+  }, [eleicao, nivel, secoes, nivelUrl]);
 
   // tema e daltônico (como no Brasil: escolhidos na página do Brasil e guardados no navegador)
   const pref = usePreferencias();
@@ -233,7 +236,7 @@ export default function ExploradorEspanha({ eleicao }: { eleicao: string }) {
         <SeletorPais atual="espanha" />
         <div className="campo campo-ano">
           <span className="campo-rotulo">Eleição</span>
-          <SeletorEleicaoES atual={eleicao} hrefDe={(s) => { const q = new URLSearchParams(); const sl = slugOndeES(onde); if (sl) q.set('onde', sl); if (nivel === 'provincias') q.set('nivel', 'provincias'); if (secoes && eleicaoES(s)?.secoes) { q.set('nivel', 'secoes'); if (so) q.set('so', [...so].join(',')); } const t = q.toString(); return `/espanha/${s}${t ? `?${t}` : ''}`; }} />
+          <SeletorEleicaoES atual={eleicao} hrefDe={(s) => { const q = new URLSearchParams(); const sl = slugOndeES(onde); if (sl) q.set('onde', sl); if (nivel === 'provincias') q.set('nivel', 'provincias'); if (nivelUrl === 'municipios') q.set('nivel', 'municipios'); if (secoes && eleicaoES(s)?.secoes) { q.set('nivel', 'secoes'); if (so) q.set('so', [...so].join(',')); } const t = q.toString(); return `/espanha/${s}${t ? `?${t}` : ''}`; }} />
         </div>
         <div className="campo campo-onde">
           <label htmlFor={idOnde}>Onde</label>
@@ -274,7 +277,7 @@ export default function ExploradorEspanha({ eleicao }: { eleicao: string }) {
         <div className="campo campo-nivel">
           <span className="campo-rotulo">Ver por</span>
           <div className="segmentado nivel" role="group" aria-label="Ver por">
-            <button aria-pressed={nivel === 'municipios'} disabled={el.soProv} title={el.soProv ? 'Nesta eleição só há o resultado por província' : undefined} onClick={() => atualizar({ nivel: null, mun: null })}>Municípios</button>
+            <button aria-pressed={nivel === 'municipios'} disabled={el.soProv} title={el.soProv ? 'Nesta eleição só há o resultado por província' : undefined} onClick={() => atualizar({ nivel: onde.tipo === 'prov' && el.secoes ? 'municipios' : null, mun: null })}>Municípios</button>
             <button aria-pressed={nivel === 'provincias'} disabled={onde.tipo === 'prov'} onClick={() => atualizar({ nivel: 'provincias', mun: null })}>Províncias</button>
             {el.secoes ? (
               <button aria-pressed={secoes} title="Seções censais: o resultado de cada mesa somado na menor divisão do INE"

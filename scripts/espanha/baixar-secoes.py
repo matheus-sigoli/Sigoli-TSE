@@ -1,18 +1,32 @@
 #!/usr/bin/env python3
 """
-Espanha por seção censal: baixa no GitHub Actions (espanha-secoes.yml) o seccionado do INE dos anos de eleição sem o
-shapefile em zip (2008, e 2004 com o de 2004/2001), pelo WFS do INE num pedido só (shape-zip ou GeoJSON).
-Grava em secoes-es/ (ramo espanha-secoes-2). O resultado por mesa vem do acervo de JaimeObregon/infoelectoral.
+Espanha por seção censal: baixa no GitHub Actions (espanha-secoes.yml) o seccionado do INE de 2008 (para a eleição de
+2008; os de 2001 e de 2011 em diante já estão no ramo espanha-secoes(-2)). Tenta o WFS num pedido só e, se falhar, a API
+OGC Features em páginas de 500. Grava em secoes-es/ (ramo espanha-secoes-3).
 """
-import os, urllib.request
+import json, os, time, urllib.request
 UA = {'User-Agent': 'SigoliTSE/1.0 (github.com/matheus-sigoli/Sigoli-TSE)'}
+def get(url, t=1800):
+    return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=t).read()
 os.makedirs('secoes-es', exist_ok=True)
-BASE = 'https://www.ine.es/geoserver/WMS_INE_SECCIONES_G01/wfs?service=WFS&version=1.0.0&request=GetFeature'
-for nome, col in (('2008', 'Secciones_2008'), ('2001', 'Secciones_Censo_Poblacion_Viviendas_2001')):
-    for fmt, ext in (('SHAPE-ZIP', 'zip'), ('application/json', 'geojson')):
-        url = f'{BASE}&typeName=WMS_INE_SECCIONES_G01:{col}&outputFormat={fmt}'
-        try:
-            b = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=3000).read()  # o servidor do INE às vezes devolve 502: tenta de novo no laço abaixo
-            if len(b) < 10000: print('pequeno', nome, fmt, b[:300], flush=True); continue
-            open(f'secoes-es/secciones_{nome}.{ext}', 'wb').write(b); print('ok', nome, fmt, len(b), flush=True); break
-        except Exception as e: print('falhou', nome, fmt, e, flush=True)
+col = 'Secciones_2008'
+WFS = f'https://www.ine.es/geoserver/WMS_INE_SECCIONES_G01/wfs?service=WFS&version=1.0.0&request=GetFeature&typeName=WMS_INE_SECCIONES_G01:{col}&outputFormat=SHAPE-ZIP'
+feito = False
+for t in range(3):
+    try:
+        b = get(WFS)
+        if len(b) > 10000: open('secoes-es/secciones_2008.zip', 'wb').write(b); print('ok wfs', len(b), flush=True); feito = True; break
+        print('pequeno', b[:300], flush=True)
+    except Exception as e: print('falhou wfs', t, e, flush=True); time.sleep(30)
+if not feito:
+    feats, off = [], 0
+    while True:
+        d = None
+        for t in range(6):
+            try:
+                d = json.loads(get(f'https://www.ine.es/geoserver/ogc/features/v1/collections/WMS_INE_SECCIONES_G01:{col}/items?f=json&limit=500&offset={off}', 600)); break
+            except Exception as e: print('tentativa', t, off, e, flush=True); time.sleep(15 * (t + 1))
+        if d is None: print('desistiu em', off); break
+        fs = d.get('features', []); feats += fs; off += len(fs); print(off, flush=True)
+        if len(fs) < 500: break
+    if feats and d is not None: json.dump({'type': 'FeatureCollection', 'features': feats}, open('secoes-es/secciones_2008.geojson', 'w'))
