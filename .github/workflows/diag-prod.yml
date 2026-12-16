@@ -2,6 +2,8 @@ name: Diagnóstico produção
 on:
   push:
     branches: [diag-prod]
+permissions:
+  contents: write
 jobs:
   ver:
     runs-on: ubuntu-latest
