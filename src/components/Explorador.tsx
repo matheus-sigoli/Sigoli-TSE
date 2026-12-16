@@ -43,17 +43,22 @@ function lerFoco(s: string | null): Foco {
   return m ? { tipo: m[1] as 'c' | 'p', idx: Number(m[2]) } : null;
 }
 
-export default function Explorador({ ano, abr, cargo: cargoSlug }: { ano: number; abr: string; cargo: CargoSlug }) {
+export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { ano: number; abr: string; cargo: CargoSlug }) {
   const cargo = cargoPorSlug(cargoSlug)!;
   const router = useRouter();
   const caminho = usePathname();
   const params = useSearchParams();
+  // vários estados juntos (no Brasil, ?ufs=sp,rj): a "UF" composta "sp+rj" (lib/dados.ts junta os arquivos de cada um)
+  const ufsParam = abrRota === 'br' && !cargo.municipal ? params.get('ufs') : null;
+  const ufsJuntos = useMemo(() => (ufsParam ? ufsParam.split(',').filter((u) => u in CODIGO_DA_UF && u.length === 2).sort() : []), [ufsParam]);
+  const abr = ufsJuntos.length ? ufsJuntos.join('+') : abrRota;
+  const composta = ufsJuntos.length > 0;
   const [, iniciarTransicao] = useTransition();
 
   const turnoPedido = (Number(params.get('t')) === 2 ? 2 : 1) as Turno;
   // eleição municipal: o 2º turno de Prefeito é por cidade (?cid=)
   const cidPedida = params.get('cid');
-  const turno: Turno = turnoDisponivel(cargo, abr, turnoPedido, ano, cargo.municipal ? cidPedida : null) ? turnoPedido : 1;
+  const turno: Turno = turnoDisponivel(cargo, abrRota, turnoPedido, ano, cargo.municipal ? cidPedida : null) ? turnoPedido : 1;
   // seleção: uma unidade (?mun=id) ou várias somadas com shift + clique (?mun=id1,id2,...)
   const munParam = params.get('mun');
   const selecao = useMemo(() => (munParam ? munParam.split(',').filter(Boolean) : []), [munParam]);
@@ -76,7 +81,7 @@ export default function Explorador({ ano, abr, cargo: cargoSlug }: { ano: number
   const cidadeUnica = CIDADE_UNICA[abr] ?? null;
   // ano sem zonas: só municípios, sem visão da cidade (1994: zonas só no Presidente, nas 17 UFs da votação por seção)
   const comZonas = temZonas(ano, cargoSlug, abr);
-  const cid = abr !== 'br' && abr !== 'exterior' && comZonas ? params.get('cid') ?? cidadeUnica : null;
+  const cid = abr !== 'br' && abr !== 'exterior' && !composta && comZonas ? params.get('cid') ?? cidadeUnica : null;
   const nivelUrl = lerNivel(params.get('nivel'), abr, !!cid, !cid && comZonas, !cid && comZonas && !!(reg || cidsParam));
   // ano sem locais (1998): a cidade abre por zonas (sem locais, sem bairros)
   // eleição municipal: no estado só há municípios (zonas, bairros e locais ficam na visão da cidade, arquivo da cidade)
@@ -163,8 +168,9 @@ export default function Explorador({ ano, abr, cargo: cargoSlug }: { ano: number
   const hrefCargo = useCallback(
     (c: CargoSlug) => {
       const destino = cargoPorSlug(c)!;
-      const a = abr === 'exterior' && c !== 'presidente' ? 'br' : abr;
+      const a = (abr === 'exterior' && c !== 'presidente') || composta ? 'br' : abr;
       const p = new URLSearchParams();
+      if (composta) p.set('ufs', ufsJuntos.join(','));
       if (turno === 2 && turnoDisponivel(destino, a, 2, ano)) p.set('t', '2');
       if (cid && a === abr) p.set('cid', cid);
       if (porEstado && a === 'br' && !soUf) p.set('det', 'uf');
@@ -172,7 +178,7 @@ export default function Explorador({ ano, abr, cargo: cargoSlug }: { ano: number
       const q = p.toString();
       return `${rotaDe(a, c, ano)}${q ? `?${q}` : ''}`;
     },
-    [abr, turno, nivel, cid, ano, porEstado, soUf],
+    [abr, turno, nivel, cid, ano, porEstado, soUf, composta, ufsJuntos],
   );
   // outro ano: mesmo cargo, lugar e nível; a seleção (mun, foco) é do arquivo do ano e fica para trás
   const hrefAno = useCallback(
@@ -182,6 +188,12 @@ export default function Explorador({ ano, abr, cargo: cargoSlug }: { ano: number
       if (cid && cid !== cidadeUnica) p.set('cid', cid);
       if (nivel !== 'municipios') p.set('nivel', nivel);
       if (porEstado && !soUf) p.set('det', 'uf');
+      if (composta) {
+        // vários estados juntos: o mesmo recorte no outro ano (se o ano tiver o cargo)
+        p.set('ufs', ufsJuntos.join(','));
+        const q0 = p.toString();
+        return temCargo(outro, cargoSlug) && !soEstados(outro) ? `${rotaDe('br', cargoSlug, outro)}?${q0}` : rotaDe('br', 'presidente', outro);
+      }
       const q = p.toString();
       // ano só por estado: sempre o Brasil, no mesmo cargo se o ano tiver, senão no primeiro cargo dele
       if (soEstados(outro)) {
@@ -204,7 +216,7 @@ export default function Explorador({ ano, abr, cargo: cargoSlug }: { ano: number
       }
       return `${rotaDe(abr, cargoSlug, outro)}${q ? `?${q}` : ''}`;
     },
-    [abr, cargo, cargoSlug, turno, nivel, cid, cidadeUnica, porEstado, soUf],
+    [abr, cargo, cargoSlug, turno, nivel, cid, cidadeUnica, porEstado, soUf, composta, ufsJuntos],
   );
 
   // ---- dados
@@ -662,8 +674,10 @@ export default function Explorador({ ano, abr, cargo: cargoSlug }: { ano: number
 
   // ---- interações do mapa
   const abrirCidade = useCallback(
-    (ibge: string) => atualizarBusca({ cid: ibge, nivel: null, mun: null, reg: null, bai: null, foco: null }),
-    [atualizarBusca],
+    // vários estados juntos: a cidade abre no estado dela
+    (ibge: string) => (composta ? irPara(ufDoIbge(ibge, ano), cargoSlug, { cid: ibge })
+      : atualizarBusca({ cid: ibge, nivel: null, mun: null, reg: null, bai: null, foco: null })),
+    [atualizarBusca, composta, irPara, ano, cargoSlug],
   );
 
   const aoSelecionar = useCallback(
@@ -792,6 +806,11 @@ export default function Explorador({ ano, abr, cargo: cargoSlug }: { ano: number
         abr={abr}
         cargo={cargo}
         regiaoSelecionada={reg}
+        estadosJuntos={abrRota === 'br' && !cargo.municipal && !soUf ? {
+          valor: composta ? new Set(ufsJuntos) : null,
+          nivelFino: temLocais(ano) ? 'local de votação' : 'município',
+          aoAplicar: (ids) => atualizarBusca({ ufs: ids ? ids.join(',') : null, nivel: ids && temLocais(ano) ? 'locais' : null, mun: null, reg: null, det: null, foco: null }),
+        } : null}
         regioesPais={(abr === 'br' && !cid && nivel === 'municipios' && !!resultado.dados && (porEstado || !resultado.dados.resumo)) || (abr === 'exterior' && !!resultado.dados)}
         detalheEstado={abr === 'br' && !cargo.municipal ? { ativo: porEstado, fixo: soUf, aoMudar: (v) => atualizarBusca({ det: v ? 'uf' : null, mun: null, foco: null }) } : null}
         malha={malhaUf.dados}

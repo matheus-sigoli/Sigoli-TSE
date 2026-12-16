@@ -132,3 +132,6 @@ export function EscolhaUnidade(p: { rotulo: string; todos: string; itens: [strin
     </>
   );
 }
+
+
+export { default as SeletorEstados } from './SeletorEstados';

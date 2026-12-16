@@ -9,11 +9,12 @@ import { usePathname, useRouter, useSearchParams } from 'next/navigation';
 import { useCallback, useId, useMemo, useRef, useState } from 'react';
 import Mapa from './Mapa';
 import SeletorPais from './SeletorPais';
-import { AcoesSelecao, FerramentasFiltro, filtrarMalha, itensBusca, resumoSoma, useModoSoma, usePreferencias, useSo, type AcaoSelecao } from './Consulta';
+import { AcoesSelecao, FerramentasFiltro, SeletorEstados, filtrarMalha, itensBusca, resumoSoma, useModoSoma, usePreferencias, useSo, type AcaoSelecao } from './Consulta';
 import Carregando from './Carregando';
 import { Alcas, useLarguras } from './Colunas';
 import { NEUTRO, textoSobre, type Faixas } from '@/lib/cores';
 import { useArquivo } from '@/lib/dados';
+import { caixaGeo } from '@/lib/projecao';
 import { pct, votos } from '@/lib/formato';
 import {
   ANOS_MX, DATAS_MX, ESTADOS_MX, buscarArquivoMX, buscarMalhaEstadoMX, buscarMalhaPaisMX, buscarSecoesMX, corDaAreaMX, coresMX,
@@ -31,9 +32,13 @@ export default function ExploradorMexico({ ano }: { ano: number }) {
   const soEstados = ano < 1994;
   const ee = soEstados ? null : estadoMXPorSlug(params.get('estado') ?? '');
   const nivelParam = params.get('nivel');
+  // vários estados juntos por seção (?so=14,15&nivel=secoes, sem ?estado)
+  const soBruto = params.get('so');
+  const estadosJuntos = !ee && !soEstados && nivelParam === 'secoes' && soBruto && soBruto.split(',').every((x) => x.length === 2)
+    ? soBruto.split(',').filter((x) => ESTADOS_MX[x]).sort() : null;
   const nivel: Nivel = ee
     ? (nivelParam === 'secoes' ? 'secoes' : 'municipios')
-    : (nivelParam === 'municipios' && !soEstados ? 'municipios' : 'estados');
+    : estadosJuntos?.length ? 'secoes' : (nivelParam === 'municipios' && !soEstados ? 'municipios' : 'estados');
   const selecao = useMemo(() => (params.get('sel') ?? '').split(',').filter(Boolean), [params]);
   const focoParam = params.get('foco');
   const foco = focoParam !== null && /^\d$/.test(focoParam) ? Number(focoParam) : null;
@@ -64,20 +69,39 @@ export default function ExploradorMexico({ ano }: { ano: number }) {
   const pais = useArquivo(ee ? null : buscarMalhaPaisMX, 'mx-malha');
   const estado = useArquivo(ee ? () => buscarMalhaEstadoMX(ee) : null, `mx-malha:${ee}`);
   const secoes = useArquivo(ee && nivel === 'secoes' ? () => buscarSecoesMX(ee) : null, `mx-secoes:${ee}`);
+  const juntos = useArquivo(estadosJuntos?.length
+    ? () => Promise.all(estadosJuntos.map((e) => Promise.all([buscarMalhaEstadoMX(e), buscarSecoesMX(e)]).then(([m, d]) => ({ e, m, d }))))
+    : null, `mx-juntos:${estadosJuntos?.join(',') ?? ''}`);
   const { larguras, mudar: mudarLargura } = useLarguras();
   const a = arq.dados;
   const n = a?.cands.length ?? 0;
   const cores = useMemo(() => (a ? coresMX(a, daltonico) : []), [a, daltonico]);
 
   const secIdx = useMemo(() => {
+    if (juntos.dados) {
+      // ids de seção se repetem entre estados: no mapa de vários estados, "{estado}-{seção}"
+      const r = new Map<string, LinhaMX>();
+      for (const { e, d } of juntos.dados) {
+        const lista = d.v[String(ano)];
+        if (lista) d.ids.forEach((id, i) => r.set(`${e}-${id}`, lista[i]));
+      }
+      return r;
+    }
     const d = secoes.dados;
     if (!d) return null;
     const lista = d.v[String(ano)];
     if (!lista) return new Map<string, LinhaMX>();
     return new Map(d.ids.map((id, i) => [String(id), lista[i]]));
-  }, [secoes.dados, ano]);
+  }, [secoes.dados, juntos.dados, ano]);
 
   const malhaBase = useMemo(() => {
+    if (estadosJuntos?.length) {
+      const j = juntos.dados;
+      if (!j) return null;
+      const sec = { type: 'FeatureCollection' as const, features: j.flatMap(({ e, m }) => m.secoes.features.map((f) => ({ ...f, id: `${e}-${f.id}` }))) };
+      const mun = { type: 'FeatureCollection' as const, features: j.flatMap(({ m }) => m.municipios.features) };
+      return { municipios: sec, linhas: mun, bbox: caixaGeo(sec) };
+    }
     if (!ee) {
       const m = pais.dados;
       if (!m) return null;
@@ -88,8 +112,8 @@ export default function ExploradorMexico({ ano }: { ano: number }) {
     if (!m) return null;
     if (nivel === 'secoes') return { municipios: m.secoes, linhas: m.municipios, bbox: m.bbox };
     return { municipios: m.municipios, linhas: VAZIO, bbox: m.bbox };
-  }, [ee, nivel, pais.dados, estado.dados]);
-  const malha = useMemo(() => (so ? filtrarMalha(malhaBase, so, (f: GeoJSON.Feature) => { const id = String(f.id); const m = (f.properties as { m?: string } | null)?.m; return [...so!].some((s) => (s.length === 2 ? id.startsWith(s) : m === s || id === s)); }, (f: GeoJSON.Feature) => so!.has(String(f.id))) : malhaBase), [malhaBase, so]);
+  }, [ee, nivel, pais.dados, estado.dados, juntos.dados, estadosJuntos?.join(',')]);
+  const malha = useMemo(() => (so && !estadosJuntos ? filtrarMalha(malhaBase, so, (f: GeoJSON.Feature) => { const id = String(f.id); const m = (f.properties as { m?: string } | null)?.m; return [...so!].some((s) => (s.length === 2 ? id.startsWith(s) : m === s || id === s)); }, (f: GeoJSON.Feature) => so!.has(String(f.id))) : malhaBase), [malhaBase, so]);
 
   const totalDe = useCallback((id: string): LinhaMX | null => {
     if (!a) return null;
@@ -100,6 +124,7 @@ export default function ExploradorMexico({ ano }: { ano: number }) {
   const nomeArea = useCallback((id: string) => {
     if (nivel === 'estados') return nomeEstadoMX(id);
     if (nivel === 'municipios') return a?.nomes[id] ?? id;
+    if (id.includes('-')) return `Seção ${id.slice(3)} (${nomeEstadoMX(id.slice(0, 2))})`;
     return `Seção ${id}`;
   }, [nivel, a]);
 
@@ -127,6 +152,7 @@ export default function ExploradorMexico({ ano }: { ano: number }) {
   const total = useMemo<LinhaMX | null>(() => {
     if (!a) return null;
     if (selecao.length) return somarMX(selecao.map(totalDe).filter((t): t is LinhaMX => !!t), n);
+    if (estadosJuntos?.length) return somarMX(estadosJuntos.map((e) => a.estados[e]).filter((t): t is LinhaMX => !!t), n);
     if (so && malha) return somarMX(malha.municipios.features.map((f) => totalDe(String(f.id))).filter((t): t is LinhaMX => !!t), n);
     if (!ee) return a.nac;
     return a.estados[ee] ?? null;
@@ -173,8 +199,8 @@ export default function ExploradorMexico({ ano }: { ano: number }) {
     return { titulo: tit, linha: `${a.cands[i]?.n ?? '–'}: ${pct((t[4 + i] ?? 0) / t[1], 1)}` };
   }, [totalDe, nomeArea, nivel, ee, a, foco]);
 
-  const carregando = arq.carregando || (ee ? estado.carregando : pais.carregando) || secoes.carregando || !malha;
-  const erro = arq.erro || pais.erro || estado.erro || secoes.erro;
+  const carregando = arq.carregando || (ee ? estado.carregando : pais.carregando) || secoes.carregando || juntos.carregando || !malha;
+  const erro = arq.erro || pais.erro || estado.erro || secoes.erro || juntos.erro;
   const idEstado = useId();
 
   // consulta (como no Brasil): soma, áreas escolhidas vistas num nível mais fino, busca
@@ -228,6 +254,12 @@ export default function ExploradorMexico({ ano }: { ano: number }) {
             <option value="mx">México</option>
             {Object.entries(ESTADOS_MX).sort((x, y) => x[1][0].localeCompare(y[1][0], 'pt')).map(([k, e]) => <option key={k} value={k}>{e[0]}</option>)}
           </select>
+          {!ee && !soEstados ? (
+            <SeletorEstados rotulo="Vários estados juntos" nivelFino="seção"
+              itens={Object.entries(ESTADOS_MX).map(([k, e]) => [k, e[0]] as [string, string])}
+              valor={estadosJuntos?.length ? new Set(estadosJuntos) : null}
+              aoAplicar={(ids) => atualizar({ so: ids ? ids.join(',') : null, sel: null, nivel: ids ? 'secoes' : null })} />
+          ) : null}
         </div>
         <div className="campo campo-nivel">
           <span className="campo-rotulo">Ver por</span>
@@ -239,8 +271,9 @@ export default function ExploradorMexico({ ano }: { ano: number }) {
               </>
             ) : (
               <>
-                <button aria-pressed={nivel === 'estados'} onClick={() => atualizar({ nivel: null, sel: null })}>Estados</button>
-                <button aria-pressed={nivel === 'municipios'} disabled={soEstados} title={soEstados ? 'Só de 1994 em diante' : undefined} onClick={() => atualizar({ nivel: 'municipios', sel: null })}>Municípios</button>
+                <button aria-pressed={nivel === 'estados'} onClick={() => atualizar({ nivel: null, sel: null, so: estadosJuntos ? null : params.get('so') })}>Estados</button>
+                <button aria-pressed={nivel === 'municipios'} disabled={soEstados} title={soEstados ? 'Só de 1994 em diante' : undefined} onClick={() => atualizar({ nivel: 'municipios', sel: null, so: estadosJuntos ? null : params.get('so') })}>Municípios</button>
+                {estadosJuntos?.length ? <button aria-pressed={true}>Seções</button> : null}
               </>
             )}
           </div>

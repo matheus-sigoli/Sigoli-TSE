@@ -214,6 +214,7 @@ export default function Inicio() {
           <a href="#como-ler">Como ler o mapa</a>
           <a href="#outros-anos">Outros anos</a>
           {FORMULARIO_MELHORIAS ? <a href="#melhorias">Melhorias</a> : null}
+          <Link href="/simulador">Simulador</Link>
           <Link href="/2026/br/presidente?t=2" className="botao">Abrir o mapa</Link>
         </nav>
       </header>
@@ -230,6 +231,7 @@ export default function Inicio() {
             <div className="acoes">
               <Link href="/2026/br/presidente?t=2" className="botao grande">Ver o mapa do 2º turno</Link>
               <Link href="/2026/br/governador" className="link-secundario">Governadores eleitos</Link>
+              <Link href="/simulador" className="link-secundario">Simulador eleitoral</Link>
             </div>
           </div>
           <figure className="abertura-mapa">
@@ -369,7 +371,8 @@ export default function Inicio() {
               <>
                 <p className="anos-pais-intro">
                   Eleições gerais para o Congreso de los Diputados (350 cadeiras), município por município e província por
-                  província, com os dados do Ministerio del Interior.
+                  província, com os dados do Ministerio del Interior. De 2011 a 2019 também por seção censal (mesa a mesa,
+                  no país inteiro ou numa província): botão &ldquo;Seções censais&rdquo; em &ldquo;Ver por&rdquo;.
                 </p>
                 <ul className="anos-lista">
                   {ELEICOES_ES.map((e) => {
@@ -377,7 +380,7 @@ export default function Inicio() {
                     const corpo = (
                       <>
                         <span className="ano-num num">{e.rotulo.replace(/ \(.*\)$/, '')}</span>
-                        <span className="ano-titulo">Congreso{e.rotulo.includes('(') ? ` · ${e.rotulo.match(/\((.*)\)/)![1]}` : ''}{e.provisorio ? ' · provisório' : ''}</span>
+                        <span className="ano-titulo">Congreso{e.rotulo.includes('(') ? ` · ${e.rotulo.match(/\((.*)\)/)![1]}` : ''}{e.provisorio ? ' · provisório' : ''}{e.secoes ? ' · por seção' : ''}</span>
                         <span className="ano-meta">
                           {e.data}
                           {r ? <> · {r.map((x, i) => <span key={x.s}>{i ? ', ' : ''}<i className="ano-cor" style={{ background: x.cor }} />{x.s} {x.e}</span>)}</> : null}

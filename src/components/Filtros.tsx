@@ -9,6 +9,7 @@ import type { Linha } from '@/lib/resultados';
 import { semAcento, titulo } from '@/lib/formato';
 import { ELEICOES, temLocais, temZonas } from '@/lib/anos';
 import SeletorAno from './SeletorAno';
+import SeletorEstados from './SeletorEstados';
 import SeletorPais from './SeletorPais';
 import { BotaoApoie } from './Doacao';
 
@@ -21,6 +22,8 @@ interface Props {
   regiaoSelecionada: string | null;
   /** no Brasil, com resultado por município: mostra as grandes regiões */
   regioesPais?: boolean;
+  /** vários estados juntos (?ufs=): o seletor e o que fazer ao aplicar */
+  estadosJuntos?: { valor: Set<string> | null; nivelFino: string; aoAplicar: (ids: string[] | null) => void } | null;
   malha: Malha | null;
   regioes: Regioes | null;
   municipios: Municipio[] | null;
@@ -161,11 +164,16 @@ function Filtros(p: Props) {
 
       <div className="campo campo-onde">
         <label htmlFor={idAbr}>Onde</label>
-        <select id={idAbr} className="select" value={p.abr} onChange={(e) => p.aoMudarAbrangencia(e.target.value)}>
+        <select id={idAbr} className="select" value={p.abr.includes('+') ? 'br' : p.abr} onChange={(e) => p.aoMudarAbrangencia(e.target.value)}>
           <option value="br">Brasil</option>
           {UFS_ORDENADAS.filter(([uf]) => abrangenciaValida(uf, p.cargo) && !p.detalheEstado?.fixo).map(([uf, nome]) => <option key={uf} value={uf}>{nome}</option>)}
           {p.cargo.slug === 'presidente' && !p.detalheEstado?.fixo ? <option value="exterior">Exterior</option> : null}
         </select>
+        {p.estadosJuntos ? (
+          <SeletorEstados rotulo="Vários estados juntos" nivelFino={p.estadosJuntos.nivelFino}
+            itens={UFS_ORDENADAS.map(([uf, nome]) => [uf, nome] as [string, string])}
+            valor={p.estadosJuntos.valor} aoAplicar={p.estadosJuntos.aoAplicar} />
+        ) : null}
       </div>
 
       {p.detalheEstado ? (

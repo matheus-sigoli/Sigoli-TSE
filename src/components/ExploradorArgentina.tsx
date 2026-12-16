@@ -9,7 +9,7 @@ import { usePathname, useRouter, useSearchParams } from 'next/navigation';
 import { useCallback, useEffect, useId, useMemo, useRef, useState } from 'react';
 import Mapa from './Mapa';
 import SeletorPais from './SeletorPais';
-import { AcoesSelecao, FerramentasFiltro, filtrarMalha, itensBusca, resumoSoma, useModoSoma, usePreferencias, useSo, type AcaoSelecao } from './Consulta';
+import { AcoesSelecao, FerramentasFiltro, SeletorEstados, filtrarMalha, itensBusca, resumoSoma, useModoSoma, usePreferencias, useSo, type AcaoSelecao } from './Consulta';
 import Carregando from './Carregando';
 import { Alcas, useLarguras } from './Colunas';
 import { textoSobre } from '@/lib/cores';
@@ -43,7 +43,12 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
   // 1916, 1931 e 1951: só por província (tabelas da Wikipedia; ADR 0040)
   const soProv = ['1916', '1931', '1951'].includes(el.slug);
   // circuitos no país todo: uma província por vez (DINE por mesa + desenhos de 2021; ADR 0041)
-  const circPais = nivelUrl === 'circuitos' && onde.tipo === 'prov' && !!el.circ;
+  // ou várias províncias juntas: Argentina com ?so=06,14&nivel=circuitos
+  const soCirc = params.get('so');
+  const provsCirc = !el.circ || nivelUrl !== 'circuitos' ? []
+    : onde.tipo === 'prov' ? [onde.cod]
+      : soCirc && soCirc.split(',').every((x) => x.length === 2) ? soCirc.split(',').filter((x) => PROVINCIAS_AR[x]).sort() : [];
+  const circPais = provsCirc.length > 0;
   const nivel: 'departamentos' | 'provincias' | 'circuitos' | 'radios' = nivelUrl === 'provincias' || soProv ? 'provincias'
     : circPais ? 'circuitos'
     : el.amba && (nivelUrl === 'radios' || (nivelUrl === 'circuitos' && el.slug !== '2003')) ? nivelUrl : 'departamentos';
@@ -82,9 +87,13 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
   const malhaAR = useArquivo(nomeMalha && !amba ? () => buscarMalhaAR(nomeMalha) : null, `ar-malha:${amba ? '' : nomeMalha}`);
   const ambaArq0 = useArquivo(amba ? () => buscarAMBA(eleicao) : null, `ar-amba:${amba ? eleicao : ''}`);
   const ambaMalha = useArquivo(amba ? () => buscarMalhaAMBA(eleicao) : null, `ar-amba-malha:${amba ? eleicao : ''}`);
-  const codCirc = circPais && onde.tipo === 'prov' ? onde.cod : '';
-  const circArq = useArquivo(codCirc ? () => buscarCirc(eleicao, codCirc) : null, `ar-circ:${codCirc ? `${eleicao}:${codCirc}` : ''}`);
-  const circMalha = useArquivo(codCirc ? () => buscarMalhaCirc(codCirc) : null, `ar-circ-malha:${codCirc}`);
+  const codCirc = provsCirc.join(',');
+  const circArq = useArquivo(codCirc ? () => Promise.all(provsCirc.map((p) => buscarCirc(eleicao, p))).then((ls) => ({
+    ...ls[0], uni: Object.assign({}, ...ls.map((l) => l.uni)), nomes: Object.assign({}, ...ls.map((l) => l.nomes)), p: Object.assign({}, ...ls.map((l) => l.p)),
+  })) : null, `ar-circ:${codCirc ? `${eleicao}:${codCirc}` : ''}`);
+  const circMalha = useArquivo(codCirc ? () => Promise.all(provsCirc.map(buscarMalhaCirc)).then((ls) => ({
+    circuitos: { type: 'FeatureCollection' as const, features: ls.flatMap((l) => l.circuitos.features) },
+  })) : null, `ar-circ-malha:${codCirc}`);
   // AMBA ou circuitos da província: o mesmo formato (unidades, nomes e a seção/partido de cada uma)
   const ambaArq = circPais ? circArq : ambaArq0;
   // PASO por agrupação: as linhas do AMBA passam pela mesma soma das listas
@@ -110,7 +119,7 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
     if (circPais) {
       const c = circMalha.dados;
       if (!c) return null;
-      return { municipios: c.circuitos, linhas: { type: 'FeatureCollection' as const, features: m.departamentos.features.filter((f) => f.properties?.p === onde.cod) }, bbox: caixaGeo(c.circuitos) };
+      return { municipios: c.circuitos, linhas: { type: 'FeatureCollection' as const, features: m.departamentos.features.filter((f) => provsCirc.includes(String(f.properties?.p))) }, bbox: caixaGeo(c.circuitos) };
     }
     const naProv = (p: unknown) => onde.tipo === 'ar' || p === onde.cod;
     if (nivel === 'provincias') {
@@ -123,7 +132,7 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
       linhas: { type: 'FeatureCollection' as const, features: m.provincias.features.filter((f) => naProv(String(f.id))) },
       bbox: onde.tipo === 'ar' ? m.bbox : caixaGeo(fc),
     };
-  }, [malhaAR.dados, ambaMalha.dados, circMalha.dados, amba, circPais, arq, nivel, onde]);
+  }, [malhaAR.dados, ambaMalha.dados, circMalha.dados, amba, circPais, codCirc, arq, nivel, onde]);
   const malha = useMemo(() => (so ? filtrarMalha(malhaBase, so, (f) => so.has(String(f.id).slice(0, 2)), (f) => so.has(String(f.id))) : malhaBase), [malhaBase, so]);
 
   const totalDe = useCallback((id: string): TotalAR | null => {
@@ -159,6 +168,7 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
   const total = useMemo<TotalAR | null>(() => {
     if (!arq) return null;
     if (selecao.length) return somarAR(selecao.map(totalDe).filter((t): t is TotalAR => !!t), n);
+    if (circPais && onde.tipo === 'ar') return somarAR(provsCirc.map((p) => arq.prov[p]).filter((t): t is TotalAR => !!t), n);
     if ((so || amba) && malha) return somarAR(malha.municipios.features.map((f) => totalDe(String(f.id))).filter((t): t is TotalAR => !!t), n);
     if (onde.tipo === 'ar') return arq.nac;
     return arq.prov[onde.cod] ?? null;
@@ -175,7 +185,7 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
   if (onde.tipo !== 'ar') trilha.push({ rotulo: 'Argentina', href: hrefDe(eleicao, { tipo: 'ar' }) });
   if (selecao.length) trilha.push({ rotulo: amba ? 'AMBA' : onde.tipo === 'ar' ? 'Argentina' : nomeProvinciaAR(onde.cod), acao: () => atualizar({ dep: null }) });
   if (onde.tipo === 'ar' && selecao.length) trilha.splice(0, trilha.length - 1);
-  const contexto = selecao.length === 1 && circPais ? [ambaArq.dados?.p[selecao[0]], nomeProvinciaAR(onde.tipo === 'prov' ? onde.cod : '')].filter(Boolean).join(', ')
+  const contexto = selecao.length === 1 && circPais ? [ambaArq.dados?.p[selecao[0]], nomeProvinciaAR(selecao[0].slice(0, 2))].filter(Boolean).join(', ')
     : selecao.length === 1 && amba ? ambaArq.dados?.p[selecao[0]] || null
     : selecao.length === 1 && nivel === 'departamentos' ? nomeProvinciaAR(provDe(selecao[0])) : null;
 
@@ -256,6 +266,12 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
               <option key={cod} value={cod}>{p[0]}</option>
             ))}
           </select>
+          {onde.tipo === 'ar' && el.circ ? (
+            <SeletorEstados rotulo="Várias províncias juntas" nivelFino="circuito"
+              itens={Object.entries(PROVINCIAS_AR).map(([k, p]) => [k, p[0]] as [string, string])}
+              valor={circPais ? new Set(provsCirc) : null}
+              aoAplicar={(ids) => atualizar({ so: ids ? ids.join(',') : null, sel: null, dep: null, nivel: ids ? 'circuitos' : null })} />
+          ) : null}
         </div>
         <div className="campo campo-nivel">
           <span className="campo-rotulo">Ver por</span>
@@ -264,8 +280,8 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
             <button aria-pressed={nivel === 'provincias'} disabled={onde.tipo === 'prov'} onClick={() => atualizar({ nivel: 'provincias', dep: null })}>Províncias</button>
             {el.circ ? (
               <button
-                aria-pressed={circPais} disabled={onde.tipo !== 'prov'}
-                title={onde.tipo !== 'prov' ? 'Escolha uma província em "Onde" para ver os circuitos dela' : undefined}
+                aria-pressed={circPais} disabled={onde.tipo !== 'prov' && !circPais}
+                title={onde.tipo !== 'prov' && !circPais ? 'Escolha uma província em "Onde" (ou várias em "Várias províncias juntas") para ver os circuitos' : undefined}
                 onClick={() => atualizar({ nivel: 'circuitos', dep: null, so: null })}
               >Circuitos</button>
             ) : null}

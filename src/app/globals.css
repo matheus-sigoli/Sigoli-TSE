@@ -595,3 +595,47 @@ html.arrastando-coluna, html.arrastando-coluna * { cursor: col-resize !important
 .mapa-baixar button:hover { background: var(--surface-2); }
 .mapa-baixar strong { font-size: var(--fs-3); }
 .mapa-baixar span { font-size: var(--fs-1); color: var(--muted); }
+
+/* "Estados": vários estados juntos no nível mais fino (Consulta.tsx, SeletorEstados) */
+.seletor-estados { margin-top: 10px; }
+.seletor-estados summary { cursor: pointer; list-style: revert; }
+.seletor-estados-lista {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 2px 8px; max-height: 220px; overflow-y: auto;
+  margin: 6px 0; padding: 6px 8px; border: 1px solid var(--line); border-radius: var(--r-1); background: var(--surface-2);
+  font-size: var(--fs-1);
+}
+.seletor-estados-lista label { display: flex; gap: 6px; align-items: center; cursor: pointer; }
+.seletor-estados-acoes { display: flex; gap: 6px; flex-wrap: wrap; }
+.seletor-estados-acoes .botao-pequeno {
+  padding: 6px 10px; border-radius: var(--r-1); border: 1px solid var(--line); background: var(--surface-2); color: var(--text);
+  font: inherit; font-size: var(--fs-1); cursor: pointer;
+}
+.seletor-estados-acoes .botao-pequeno:disabled { opacity: 0.5; cursor: default; }
+
+/* Simulador eleitoral (Simulador.tsx) */
+.simulador .botao-pequeno, .sim-botoes .botao-pequeno {
+  padding: 6px 10px; border-radius: var(--r-1); border: 1px solid var(--line); background: var(--surface-2); color: var(--text);
+  font: inherit; font-size: var(--fs-1); cursor: pointer;
+}
+.simulador .botao-pequeno:disabled { opacity: 0.5; cursor: default; }
+.sim-botoes { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.sim-tabela { display: flex; flex-direction: column; gap: 4px; }
+.sim-linha { display: flex; gap: 4px; align-items: center; margin-bottom: 4px; }
+.sim-linha-quebra { flex-wrap: wrap; }
+.sim-linha input[type='color'] { width: 28px; height: 28px; padding: 0; border: 1px solid var(--line); border-radius: var(--r-1); background: none; }
+.sim-texto, .sim-num {
+  min-width: 0; padding: 5px 6px; border: 1px solid var(--line); border-radius: var(--r-1); background: var(--surface-2); color: var(--text);
+  font: inherit; font-size: var(--fs-1);
+}
+.sim-texto { flex: 1; }
+.sim-curto { flex: 0 0 52px; }
+.sim-num { width: 58px; font-variant-numeric: tabular-nums; }
+.sim-sel { flex: 1; min-width: 0; font-size: var(--fs-1); padding-top: 4px; padding-bottom: 4px; }
+.sim-x { border: 0; background: none; color: var(--muted); font-size: 18px; cursor: pointer; padding: 0 4px; }
+.sim-x:disabled { opacity: 0.3; cursor: default; }
+.sim-pct { font-size: var(--fs-1); color: var(--muted); display: flex; gap: 4px; align-items: center; }
+.sim-deslizante { display: block; margin-top: 8px; font-size: var(--fs-1); color: var(--muted); }
+.sim-deslizante input { width: 100%; }
+.sim-progresso { height: 6px; border-radius: 3px; background: var(--surface-2); overflow: hidden; margin: 8px 0 4px; }
+.sim-progresso i { display: block; height: 100%; background: var(--accent, #2e9e5b); transform-origin: left; }
+.sim-veredito { margin: 8px 0 0; font-size: var(--fs-3, 16px); }

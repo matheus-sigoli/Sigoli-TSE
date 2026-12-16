@@ -10,7 +10,7 @@ import { useCallback, useId, useMemo, useRef, useState } from 'react';
 import Mapa from './Mapa';
 import Carregando from './Carregando';
 import SeletorPais from './SeletorPais';
-import { AcoesSelecao, EscolhaUnidade, FerramentasFiltro, filtrarMalha, itensBusca, porPrefixo, resumoSoma, useModoSoma, usePreferencias, useSo, type AcaoSelecao } from './Consulta';
+import { AcoesSelecao, EscolhaUnidade, FerramentasFiltro, SeletorEstados, filtrarMalha, itensBusca, porPrefixo, resumoSoma, useModoSoma, usePreferencias, useSo, type AcaoSelecao } from './Consulta';
 import { Alcas, useLarguras } from './Colunas';
 import { NEUTRO, textoSobre, type Faixas } from '@/lib/cores';
 import { useArquivo } from '@/lib/dados';
@@ -231,6 +231,12 @@ export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pai
               itens={Object.entries(a.nomes).filter(([id]) => id.length === 4 && id.startsWith(onde))}
               valor={so && so.size === 1 && [...so][0].length === 4 ? [...so][0] : ''}
               aoEscolher={(id) => atualizar({ so: id, sel: null, nivel: id && temNivel(n3) ? n3.id : n2.id })} />
+          ) : null}
+          {!onde && !soN1 && n3 && temNivel(n3) ? (
+            <SeletorEstados rotulo={pais.niveis[0].fem ? `Várias ${pais.niveis[0].un[1]} juntas` : `Vários ${pais.niveis[0].un[1]} juntos`} nivelFino={n3.un[0]}
+              itens={Object.entries(pais.n1).map(([k, x]) => [k, x[0]] as [string, string])}
+              valor={so && [...so].every((x) => x.length === 2) ? so : null}
+              aoAplicar={(ids) => atualizar({ so: ids ? ids.join(',') : null, sel: null, nivel: ids ? n3.id : null })} />
           ) : null}
         </div>
         <div className="campo campo-nivel">

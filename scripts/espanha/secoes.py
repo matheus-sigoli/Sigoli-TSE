@@ -53,4 +53,6 @@ out = RAIZ / f'public/data/es/secoes/{slug}'
 out.mkdir(parents=True, exist_ok=True)
 for p, u in por_prov.items():
     (out / f'{p}.json').write_text(json.dumps({'uni': u}, separators=(',', ':')))
+# o país inteiro (visão "Seções" com Espanha em "Onde")
+(out / 'es.json').write_text(json.dumps({'uni': {k: v for u in por_prov.values() for k, v in u.items()}}, separators=(',', ':')))
 print(slug, len(sec), 'seções;', 'votos sem partido no site:', sum(perdidos.values()), perdidos.most_common(3))
