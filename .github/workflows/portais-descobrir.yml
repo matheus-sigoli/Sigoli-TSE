@@ -1,0 +1,18 @@
+# Abre os portais de resultados e lista pedidos de dados e links de download (só imprime).
+name: Portais (descobrir)
+on:
+  push:
+    branches: [america-latina]
+    paths: [.github/workflows/portais-descobrir.yml, scripts/paises/portais-descobrir.mjs]
+jobs:
+  ver:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-save --no-audit --no-fund playwright@1.49.1 && (npx playwright install --with-deps chromium || npx playwright install chromium)
+      - run: |
+          PORTAIS='["https://cedae.registraduria.gov.co/datos-para-la-democracia/resultados-electorales/descarga-datos","https://atlaselectoral.oep.org.bo/","https://resultados.tsje.gov.py/","https://www.tse.go.cr/resultados.htm","https://www.cne.gob.ec/resultados/","https://datos.tsje.gov.py/"]' node scripts/paises/portais-descobrir.mjs
