@@ -1,3 +1,4 @@
-https://www.datos.gov.co/api/catalog/v1?q=presidente&limit=100&only=dataset
-https://www.datos.gov.co/api/catalog/v1?q=presidencia%20vuelta&limit=100&only=dataset
-https://www.datos.gov.co/api/catalog/v1?attribution=Registradur%C3%ADa%20Nacional%20del%20Estado%20Civil&limit=200
+https://www.datos.gov.co/api/catalog/v1?q=resultados%20electorales&limit=100&only=dataset
+https://www.datos.gov.co/api/catalog/v1?q=resultados%20electorales&limit=100&offset=100&only=dataset
+https://www.datos.gov.co/api/catalog/v1?q=registraduria&limit=100&only=dataset
+https://www.datos.gov.co/api/catalog/v1?q=presidencia&limit=100&only=dataset
