@@ -12,4 +12,6 @@ for p in 2025/2025_12_Presidencial_2V_Datos_Eleccion_v2 2025/2025_12_Presidencia
   echo "$code $p $(wc -c < $f)"; [ "$code" = 200 ] || rm -f $f
 done
 curl -sS -m 60 "https://recursos-powerbi.s3.us-east-1.amazonaws.com/?list-type=2&prefix=download/" | head -c 3000; echo
-for f in out/*.zip; do echo "== $f"; unzip -l $f | head -20; done
+
+
+python3 scripts/chile/powerbi-locais.py || echo 'falhou locais'
