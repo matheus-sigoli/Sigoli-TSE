@@ -14,7 +14,7 @@ datos.gob.ar para 2019 e 2023; a PASO 2023 deu 404.
 - `scripts/argentina/circuitos.py` casa os circuitos da DINE com os desenhos de 2021 (mesmo código; circuito novo com
   letra vai para o circuito-mãe; em Santa Fe, onde a numeração da DINE de 2023 é outra, a unidade é o número-base) e
   grava `public/data/ar/circ/{eleição}/{província}.json`; `circuitos-malha.mjs` grava `public/geo/ar/circ/{província}.json`.
-- As divisas maiores (0,8 px) são as dos departamentos do site; as dos circuitos, 0,1 px.
+- As divisas maiores (0,8 px) são as dos departamentos do site; as dos circuitos, 0,05 px (antes 0,1 px).
 
 ## Consequências
 - Ficam fora do mapa cerca de 1,2% dos votos em 2023 e 0,5% em 2019 (circuitos sem desenho, sobretudo Terra do Fogo,

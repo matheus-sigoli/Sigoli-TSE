@@ -11,7 +11,7 @@ pertence a uma **seção censal** do INE, cujo contorno o INE publica todo ano (
 - Eleições: 2011, 2015, 2016 e as duas de 2019 (mesa do acervo JaimeObregon/infoelectoral; seccionado do ano).
 - `scripts/espanha/secoes.py` soma as mesas por seção (CUSEC) com os mesmos índices de partido do arquivo do Congreso;
   `scripts/espanha/secoes-malha.mjs` converte o seccionado (ETRS89 UTM 30N → graus, série de Krüger) e grava uma topologia
-  por província, com as divisas entre municípios (0,8 px) tiradas da própria topologia; as seções, 0,1 px.
+  por província, com as divisas entre municípios (0,8 px) tiradas da própria topologia; as seções, 0,05 px (antes 0,1 px).
 
 ## Consequências
 - O voto do exterior (CERA) não tem seção: fica só no total da província.

@@ -12,7 +12,7 @@ import SeletorPais from './SeletorPais';
 import { AcoesSelecao, EscolhaUnidade, FerramentasFiltro, SeletorEstados, filtrarMalha, itensBusca, resumoSoma, useModoSoma, usePreferencias, useSo, type AcaoSelecao } from './Consulta';
 import Carregando from './Carregando';
 import { Alcas, useLarguras } from './Colunas';
-import { NEUTRO, textoSobre, type Faixas } from '@/lib/cores';
+import { NEUTRO, textoSobre, type Faixas, TRACO_FINO } from '@/lib/cores';
 import { useArquivo } from '@/lib/dados';
 import { pct, votos } from '@/lib/formato';
 import {
@@ -294,7 +294,7 @@ export default function ExploradorPortugal({ eleicao }: { eleicao: EleicaoPT }) 
             aoAbrir={aoAbrir}
             descrever={descrever}
             nomeArquivo={`sigoli-portugal-${eleicao.slug}${circ ? `-${circ}` : ''}-${nivel}`}
-            tracoArea={nivel === 'freguesias' ? 0.1 : undefined}
+            tracoArea={nivel === 'freguesias' ? TRACO_FINO : undefined}
           />
         ) : null}
         {carregando && !erro ? <Carregando texto={`Carregando as ${eleicao.tipo === 'pr' ? 'presidenciais' : 'legislativas'} de ${eleicao.ano}…`} /> : null}

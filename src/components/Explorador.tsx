@@ -18,7 +18,7 @@ import {
   type Local, type Nivel, type NivelArquivo,
 } from '@/lib/dados';
 import { agruparLocais, calcularVisao, CODIGO_UF, ufDoIbge, type Foco } from '@/lib/resultados';
-import { definirAnoCores, definirCoresEscolhidas, SEM_ELEICAO } from '@/lib/cores';
+import { definirAnoCores, definirCoresEscolhidas, SEM_ELEICAO, TRACO_FINO } from '@/lib/cores';
 import { capitalDoEstado, capitalDoPais } from '@/lib/capitais';
 import { montarCsv } from '@/lib/exportar';
 import { caixaGeo } from '@/lib/projecao';
@@ -891,7 +891,7 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
             nomeArquivo={`sigoli-${ano}-${cargoSlug}${turno === 2 ? '-2turno' : ''}-${cid ?? abr}${porEstado ? '-estados' : ''}${nivel !== 'municipios' ? `-${nivel}` : ''}${reg ? `-${reg.replace(/,/g, '-')}` : ''}`}
             descrever={descreverFeicao}
             aoExportar={resultado.dados && !resultado.dados.resumo ? exportar : undefined}
-            tracoArea={regiaoLocais || regiaoBairros ? 0.1 : undefined}
+            tracoArea={regiaoLocais || regiaoBairros ? TRACO_FINO : undefined}
           />
         ) : null}
         {eleitoresMapa ? (

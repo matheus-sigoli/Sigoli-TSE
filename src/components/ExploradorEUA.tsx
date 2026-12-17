@@ -12,7 +12,7 @@ import SeletorPais from './SeletorPais';
 import { AcoesSelecao, EscolhaUnidade, FerramentasFiltro, SeletorEstados, filtrarMalha, itensBusca, resumoSoma, useModoSoma, usePreferencias, useSo, type AcaoSelecao } from './Consulta';
 import Carregando from './Carregando';
 import { Alcas, useLarguras } from './Colunas';
-import { NEUTRO, textoSobre, type Faixas } from '@/lib/cores';
+import { NEUTRO, textoSobre, type Faixas, TRACO_FINO } from '@/lib/cores';
 import { useArquivo } from '@/lib/dados';
 import { caixaGeo } from '@/lib/projecao';
 import { pct, votos } from '@/lib/formato';
@@ -319,7 +319,7 @@ export default function ExploradorEUA({ ano }: { ano: number }) {
             aoAbrir={aoAbrir}
             descrever={descrever}
             nomeArquivo={`sigoli-eua-${ano}${uf ? `-${uf.toLowerCase()}` : ''}-${nivel}`}
-            tracoArea={nivel === 'distritos' ? 0.1 : undefined}
+            tracoArea={nivel === 'distritos' ? TRACO_FINO : undefined}
           />
         ) : null}
         {carregando && !erro ? <Carregando texto={`Carregando a eleição de ${ano}…`} /> : null}

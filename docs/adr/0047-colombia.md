@@ -23,4 +23,4 @@ IPs de nuvem) não têm, por ora, fonte aberta que os robôs do site alcancem.
 
 ## Consequências
 - 22 eleições, ~1,5 MB de dados e ~10 MB de malha.
-- Próximos passos: 2022 (2ª volta) e 2026 quando houver fonte alcançável; mesas/puestos não têm malha pública.
+- Próximos passos: 2022 (2ª volta) e 2026 entraram só por departamento, das tabelas da Wikipedia (scripts/colombia/wiki.py); falta o município quando houver fonte alcançável. Mesas/puestos não têm malha pública.

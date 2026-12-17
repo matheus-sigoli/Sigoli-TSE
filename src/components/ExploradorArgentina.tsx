@@ -12,7 +12,7 @@ import SeletorPais from './SeletorPais';
 import { AcoesSelecao, FerramentasFiltro, SeletorEstados, filtrarMalha, itensBusca, resumoSoma, useModoSoma, usePreferencias, useSo, type AcaoSelecao } from './Consulta';
 import Carregando from './Carregando';
 import { Alcas, useLarguras } from './Colunas';
-import { textoSobre } from '@/lib/cores';
+import { textoSobre, TRACO_FINO } from '@/lib/cores';
 import { useArquivo } from '@/lib/dados';
 import { caixaGeo } from '@/lib/projecao';
 import { pct, votos } from '@/lib/formato';
@@ -341,7 +341,7 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
             aoAbrir={aoAbrir}
             descrever={descrever}
             nomeArquivo={`sigoli-argentina-${eleicao}${agrupar ? '-agrupacoes' : ''}${onde.tipo === 'prov' && !amba ? `-${PROVINCIAS_AR[onde.cod][1]}` : ''}${nivel !== 'departamentos' ? `-${amba ? `amba-${nivel}` : nivel}` : ''}`}
-            tracoArea={nivel === 'radios' || nivel === 'circuitos' ? 0.1 : undefined}
+            tracoArea={nivel === 'radios' || nivel === 'circuitos' ? TRACO_FINO : undefined}
           />
         ) : null}
         {carregando && !erro ? <Carregando texto={`Carregando a eleição de ${el.data}…`} /> : null}

@@ -1,4 +1,4 @@
-/** Colômbia: eleição presidencial por departamento e município, 1958–2022 (ADR 0047). */
+/** Colômbia: eleição presidencial por departamento e município, 1958–2022, e só por departamento em 2022 (2º turno) e 2026 (ADR 0047). */
 import type { EleicaoSimples, PaisSimples } from './simples';
 
 const e = (ano: number, data: string, turno: 1 | 2 = 1): EleicaoSimples =>
@@ -7,14 +7,14 @@ const e = (ano: number, data: string, turno: 1 | 2 = 1): EleicaoSimples =>
 export const PAIS_COLOMBIA: PaisSimples = {
   id: 'colombia', pasta: 'co', nome: 'Colômbia', bandeira: '🇨🇴',
   eleicoes: [
-    e(2022, '29/05/2022'),
+    e(2026, '31/05/2026'), e(2026, '21/06/2026', 2), e(2022, '29/05/2022'), e(2022, '19/06/2022', 2),
     e(2018, '27/05/2018'), e(2018, '17/06/2018', 2), e(2014, '25/05/2014'), e(2014, '15/06/2014', 2),
     e(2010, '30/05/2010'), e(2010, '20/06/2010', 2), e(2006, '28/05/2006'), e(2002, '26/05/2002'),
     e(1998, '31/05/1998'), e(1998, '21/06/1998', 2), e(1994, '29/05/1994'), e(1994, '19/06/1994', 2),
     e(1990, '27/05/1990'), e(1986, '25/05/1986'), e(1982, '30/05/1982'), e(1978, '04/06/1978'), e(1974, '21/04/1974'),
     e(1970, '19/04/1970'), e(1966, '01/05/1966'), e(1962, '06/05/1962'), e(1958, '04/05/1958'),
   ],
-  padrao: '2022',
+  padrao: '2026-2t',
   niveis: [
     { obj: 'n1', id: 'departamentos', rotulo: 'Departamentos', un: ['departamento', 'departamentos'] },
     { obj: 'n3', id: 'municipios', rotulo: 'Municípios', un: ['município', 'municípios'] },
@@ -55,8 +55,10 @@ export const PAIS_COLOMBIA: PaisSimples = {
     '99': ['Vichada', 'vichada'],
   },
   baseTexto: 'Percentuais sobre os votos dados a candidatos (sem brancos e nulos). Na Colômbia o voto em branco conta como válido, por isso os percentuais oficiais são um pouco menores.',
-  fonte: 'Fontes: Registraduría Nacional del Estado Civil — CEDAE, «Datos para la democracia» (resultados por município, 1958–2018); 2022: escrutínio definitivo mesa a mesa da Registraduría, publicado pela MOE (Misión de Observación Electoral), somado por município.',
+  fonte: 'Fontes: Registraduría Nacional del Estado Civil — CEDAE, «Datos para la democracia» (resultados por município, 1958–2018); 2022: escrutínio definitivo mesa a mesa da Registraduría, publicado pela MOE (Misión de Observación Electoral), somado por município. 2022 (2º turno) e 2026: tabelas por departamento da Wikipedia em espanhol.',
   links: [
+    ['Wikipedia — Elecciones presidenciales de Colombia de 2026', 'https://es.wikipedia.org/wiki/Elecciones_presidenciales_de_Colombia_de_2026'],
+    ['Wikipedia — Elecciones presidenciales de Colombia de 2022', 'https://es.wikipedia.org/wiki/Elecciones_presidenciales_de_Colombia_de_2022'],
     ['Registraduría — CEDAE, resultados electorales', 'https://cedae.registraduria.gov.co/datos-para-la-democracia/resultados-electorales/descarga-datos'],
     ['MOE — escrutinio definitivo 1ª vuelta 2022', 'https://www.moe.org.co/wp-content/uploads/2022/06/Escrutinio-definitivo-1ra-vuelta-presidencial-2022.xlsx'],
   ],
@@ -64,6 +66,6 @@ export const PAIS_COLOMBIA: PaisSimples = {
   notas: (x) => [
     'A fonte não traz o eleitorado de cada município, por isso não há comparecimento. Municípios criados depois da eleição aparecem em cinza.',
     x.ano <= 1970 ? 'Frente Nacional (1958–1974): liberais e conservadores se alternavam na Presidência; em 1962 os votos em Alfonso López Michelsen (MRL), liberal num ano reservado aos conservadores, foram anulados.' : '',
-    x.ano === 2022 ? 'O 2º turno de 2022 (Petro × Hernández) e as eleições de 2026 ainda não têm resultado por município em dados abertos que este site consiga baixar.' : '',
+    x.ano === 2026 || (x.ano === 2022 && x.turno === 2) ? 'Esta eleição está só por departamento, com as tabelas da Wikipedia em espanhol (contagem da Registraduría): o resultado por município ainda não está em dados abertos que o site consiga baixar.' : '',
   ].filter(Boolean).join(' '),
 };
