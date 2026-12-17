@@ -12,13 +12,35 @@ Fontes (ramo cl-servel, scripts/chile/servel-baixar.sh e escolas-baixar.sh):
 Saída: public/data/cl/locais/{eleicao}/{regiao}.json =
   {cands: [k...], lv: {id: linha}, nomes: {id: nome}, com: {id: comuna}, pts: {id: [lon, lat]}}
 (linha como no arquivo da eleição: inscritos, votos emitidos, brancos, nulos, votos de cada candidato na ordem de cands).
-Uso: python3 scripts/chile/locais.py PASTA_SERVEL
+Distritos censais (como os bairros do Brasil): se houver PASTA_INE/distritos-2017.geojson.gz (manzanas urbanas do Censo
+2017 juntadas por distrito, scripts/chile/ine-distritos.py), cada local com ponto entra no distrito que o contém e o
+arquivo ganha `bai` (linhas por distrito) e `nomesBai`; a malha vai para public/geo/cl/distritos/{regiao}.json.
+Uso: python3 scripts/chile/locais.py PASTA_SERVEL [PASTA_INE]
 """
 import collections, json, os, re, sys, unicodedata
 import openpyxl
 from rapidfuzz import fuzz, process
 
 PASTA = sys.argv[1]
+INE = sys.argv[2] if len(sys.argv) > 2 else None
+distritos = None
+if INE:
+    import gzip
+    from shapely.geometry import shape, Point
+    from shapely.strtree import STRtree
+    fc = json.load(gzip.open(f'{INE}/distritos-2017.geojson.gz'))
+    feats = [f for f in fc['features'] if f['geometry']]
+    geoms = [shape(f['geometry']) for f in feats]
+    arvore = STRtree(geoms)
+    distritos = {'ids': [f['properties']['id'] for f in feats], 'geoms': geoms, 'arvore': arvore,
+                 'nomes': {f['properties']['id']: (f['properties'].get('nome') or '').title() for f in feats}, 'feats': feats}
+
+    def distrito_de(lon, lat):
+        p = Point(lon, lat)
+        for i in arvore.query(p):
+            if geoms[i].contains(p):
+                return distritos['ids'][i]
+        return None
 ELEICOES = {'2025': '2025_11_Presidencial_1V_Datos_Eleccion_v2.xlsx', '2025-2v': '2025_12_Presidencial_2V_Datos_Eleccion_v2.xlsx'}
 GENERICAS = set('ESCUELA LICEO COLEGIO INSTITUTO BASICA PARTICULAR CENTRO EDUCACIONAL EDUCACION JARDIN INFANTIL SALA CUNA '
                 'UNIVERSIDAD SEDE DE DEL LA LAS LOS EL Y SAN SANTA CHILE COMPLEJO POLIVALENTE BICENTENARIO TECNICO PROFESIONAL '
@@ -131,11 +153,29 @@ for slug, xlsx in ELEICOES.items():
         g['com'][i] = com[i]
         if i in pts:
             g['pts'][i] = pts[i]
+            if distritos:
+                d = distrito_de(*pts[i])
+                # o distrito tem de ser da mesma comuna do local (evita ponto de escola homônima perto da divisa)
+                if d and d[:5] == com[i]:
+                    g.setdefault('bai', {})
+                    g.setdefault('nomesBai', {})
+                    g['bai'][d] = [a + b for a, b in zip(g['bai'].get(d, [0] * len(l)), l)]
+                    g['nomesBai'][d] = distritos['nomes'].get(d) or d
     os.makedirs(f'public/data/cl/locais/{slug}', exist_ok=True)
     for reg, g in por_reg.items():
         json.dump(g, open(f'public/data/cl/locais/{slug}/{reg}.json', 'w'), ensure_ascii=False, separators=(',', ':'))
+    if distritos:
+        nb = sum(len(g.get('bai', {})) for g in por_reg.values())
+        print(slug, nb, 'distritos censais com local')
     tv = sum(l[1] for l in linhas.values())
     tp = sum(l[1] for i, l in linhas.items() if i in pts)
     soma = [sum(c) for c in zip(*linhas.values())]
     print(slug, len(linhas), 'locais;', len(pts), f'com ponto ({tp * 100 / tv:.1f}% dos votos); sem comuna: {sorted(sem_comuna)}')
     print('  total locais', soma[:4], 'cands', soma[4:], '| arquivo da eleição (país sem exterior):', [a - (b or 0) for a, b in zip(base['nac'], base.get('ext', [0] * len(base['nac'])))][:6])
+
+
+# malha dos distritos por região (para scripts/paises/malha-simples.mjs)
+if distritos:
+    prep = {'n1': [], 'n3': [{'id': f['properties']['id'], 'n1': f['properties']['id'][:2], 'g': f['geometry']} for f in distritos['feats']]}
+    json.dump(prep, open('/tmp/cl-distritos-prep.json', 'w'))
+    print('prep dos distritos em /tmp/cl-distritos-prep.json')
