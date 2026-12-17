@@ -5,7 +5,7 @@ mkdir -p out
 while read -r t; do
   [ -z "$t" ] && continue
   f=$(echo "$t" | tr '/ ' '__')
-  curl -sS -A 'SigoliTSE/1.0 (https://github.com/matheus-sigoli/Sigoli-TSE)' -m 120 -o "out/$f.wiki" "https://es.wikipedia.org/w/index.php?title=$t&action=raw"
-  curl -sS -A 'SigoliTSE/1.0 (https://github.com/matheus-sigoli/Sigoli-TSE)' -m 120 -o "out/$f.html" "https://es.wikipedia.org/api/rest_v1/page/html/$t"
+  curl -sS -L -A 'SigoliTSE/1.0 (https://github.com/matheus-sigoli/Sigoli-TSE)' -m 120 -o "out/$f.wiki" "https://es.wikipedia.org/w/index.php?title=$t&action=raw&redirect=yes"
+  curl -sS -L -A 'SigoliTSE/1.0 (https://github.com/matheus-sigoli/Sigoli-TSE)' -m 120 -o "out/$f.html" "https://es.wikipedia.org/api/rest_v1/page/html/$t?redirect=true"
   echo "$t $(wc -c < out/$f.wiki) $(wc -c < out/$f.html)"
 done < scripts/paises/wiki-paginas.txt

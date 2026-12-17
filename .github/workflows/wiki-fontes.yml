@@ -3,7 +3,7 @@ name: Fontes Wikipedia
 on:
   workflow_dispatch:
   push:
-    branches: [wikipedia-paises]
+    branches: [wikipedia-paises, paises-2]
     paths: [scripts/paises/wiki-paginas.txt]
 jobs:
   baixar:
