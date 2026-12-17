@@ -1,5 +1,9 @@
 #!/bin/bash
 # Diagnóstico de fontes (roda no Actions).
-for f in docs/preconteo-escrutinios-api.md docs/historical-elections-data-sources.md docs/registraduria-e14-architecture.md; do
-  echo "## $f"; curl -sS "https://raw.githubusercontent.com/dertilo/elecciones-colombia-2026/HEAD/$f"
-done
+while read -r u; do
+  [ -z "$u" ] && continue
+  echo "## $u"
+  curl -sS -L -m 90 -o /tmp/r -w 'HTTP %{http_code} %{content_type} %{size_download}\n' "$u" || echo ERRO
+  file /tmp/r | cut -c1-120
+  grep -aoE 'https?://[^"'"'"' <>]*(uploads|cmscedae)[^"'"'"' <>]*\.(csv|xlsx|xls|zip|dta)' /tmp/r | sort -u | head -300
+done < scripts/paises/urls.txt
