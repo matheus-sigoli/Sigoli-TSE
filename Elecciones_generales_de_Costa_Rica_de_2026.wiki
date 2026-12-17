@@ -1,0 +1,4330 @@
+{{Ficha de elección
+|país                = Costa Rica
+|ancho               = 53
+|nombre_elección     = Elecciones generales de 2026
+|fecha_elección      = Domingo 1 de febrero de 2026
+|endisputa           = <small>[[Presidente de Costa Rica|Presidente]] y [[Vicepresidentes de Costa Rica|Vicepresidentes de la República]]<br/>'''57 escaños en la [[Asamblea Legislativa de Costa Rica|Asamblea Legislativa]]'''<br/>29 escaños necesarios para [[mayoría absoluta]] <br/> 38 escaños necesarios para [[mayoría calificada]]</small>
+|período             = 8 de mayo de 2026 al<br>8 de mayo de 2030 
+|elección_anterior   = Elecciones generales de Costa Rica de 2022
+|fecha_anterior      = 2022
+|siguiente_elección = Elecciones generales de Costa Rica de 2030
+|siguiente_fecha     = 2030 
+|tipo                = Presidencial y parlamentaria
+|habitantes          = {{formatnum|5327387}}
+|registrados         = {{Abbr|{{formatnum|3731788}}|Incluye {{formatnum|67270}} personas empadronadas en las 91 juntas receptoras de votos habilitadas en el extranjero.}}
+|votantes            = {{formatnum|2583185}}
+|participación       = 69.22
+|participación_ant   = 59.96
+|participación2_ant  = 56.79
+|válidos             = {{formatnum|2561343}}
+|blancos             = 9018
+|nulos               = 12824
+
+|ancho1              = 58
+|imagen1             = Archivo:Laura Fernández March 2026.jpg
+|color1              = #0da4b5
+|candidato1          = [[Laura Fernández Delgado]]
+|partido1            = [[Partido Pueblo Soberano|PPSO]]
+|votos1              = 1243141
+|votos1_ant          = 
+|porcentaje1         = 48.53
+|diputados1          = 31 
+|diputados1_ant      = 
+
+|imagen2             = Archivo:Alvaro Ramos Chaves ALCR 14 marzo 2023 (5) (cropped).jpg
+|ancho2              = 45
+|color2              = #187048
+|candidato2          = [[Álvaro Ramos Chaves]]
+|partido2            = [[Partido Liberación Nacional|PLN]]
+|votos2              = 861879
+|votos2_ant          = 571518 
+|porcentaje2         = 33.65
+|diputados2          = 17 
+|diputados2_ant      = 19
+
+|imagen3             = Archivo:Claudia_Dobles_Camargo_(2025).jpg
+|color3              = #E02329
+|ancho3              = 58
+|candidato3          = [[Claudia Dobles Camargo]]
+|partido3            = [[Partido Acción Ciudadana|PAC]]
+|coalición3          = [[Coalición Agenda Ciudadana]]
+|partido1_coalición3 = [[Partido Acción Ciudadana]]
+|partido2_coalición3 = [[Agenda Democrática Nacional]]
+|partido3_coalición3 = [[Partido Republicano Social Cristiano]]{{refn|group="n"|name=apoyo-jara|El partido respalda la candidatura de Claudia Dobles pero no participa dentro de la coalición.}}
+|votos3              = 125714 
+|votos3_ant          = 26027
+|porcentaje3         = 4.91
+|diputados3          = 1 
+|diputados3_ant      = 0
+
+|imagen4             = Archivo:Ariel Robles Barrantes copia.png
+|color4              = #F7DF00
+|candidato4          = [[Ariel Robles Barrantes]]
+|partido4            = [[Frente Amplio (Costa Rica)|FA]]
+|votos4              = 96384 
+|votos4_ant          = 182789
+|porcentaje4         = 3.76
+|diputados4          = 7 
+|diputados4_ant      = 6
+
+|imagen5             = Archivo:Juan carlos hidalgo cropped.png
+|color5              = #00447b
+|candidato5          = [[Juan Carlos Hidalgo Bogantes|Juan Carlos Hidalgo]]
+|partido5            = [[Partido Unidad Social Cristiana|PUSC]]
+|votos5              = 68188      
+|votos5_ant          = 259767 
+|porcentaje5         = 2.66
+|diputados5          = 1 
+|diputados5_ant      = 9
+|mapa = Archivo:Elección Presidencial de Costa Rica (2026) (Distritos Electorales).svg
+|mapa_tamaño =300px
+|mapa_título = Resultados por distrito electoral
+|leyenda_mapa1 = 
+{{leyenda|#48c4ca|[[Laura Fernández Delgado|Fernández]]|texto2=1748|vertical=0}} {{leyenda|#66bd99|[[Álvaro Ramos Chaves|Ramos]]|texto2=354|vertical=0}} {{leyenda|#e6cf00|[[Claudia Dobles Camargo|Dobles]]|texto2=1|vertical=0}}<br />
+{{leyenda|#e6b235|[[Ariel Robles Barrantes|Robles]]|texto2=1|vertical=0}} {{leyenda|#758ee7|Hidalgo|texto2=7|vertical=0}} {{leyenda|#66b3e1|[[Fabricio Alvarado|Alvarado]]|texto2=7|vertical=0}}<br />
+{{leyenda|#ffb74d|Zamora|texto2=1|vertical=0}} {{leyenda|#c7c7c7|Empate|texto2=10|vertical=0}} {{leyenda|#9A9A9A|Sin datos|texto2=1|vertical=0}}
+
+|diagrama            = File:Asamblea Legislativa Costa Rica 2026-2030.svg |thumb|<nowiki>Composición de la asamblea legislativa de Costa Rica 2026-2030 por partido</nowiki>
+|diagrama_título     = Composición de la Asamblea Legislativa 
+|diagrama_tamaño     = 300px
+|leyenda1            = {{leyenda|#0DA4B5|[[Partido Pueblo Soberano|PPSO]]|color2=white|texto2=31}}{{leyenda|#187048|[[Partido Liberación Nacional|PLN]]|color2=white|texto2=17}}{{leyenda|#F7DF00|[[Frente Amplio (Costa Rica)|FA]]|color2=black|texto2=&nbsp;7&nbsp;}}
+|leyenda2            = {{leyenda|#E02329|[[Coalición Agenda Ciudadana|CAC]]||color2=white|texto2=&nbsp;1&nbsp;}}{{leyenda|#204E93|[[Partido Unidad Social Cristiana|PUSC]]|color2=white|texto2=&nbsp;1&nbsp;}}
+|diagrama2           = 
+|diagrama2_tamaño    = 
+
+|cargo               = [[Archivo:Coat_of_arms_of_Costa_Rica.svg|50px]]<br/>[[Presidente de Costa Rica|Presidente de la República de Costa Rica]]
+|predecesor          = [[Rodrigo Chaves|Rodrigo Chaves Robles]]
+|partido_predecesor  = [[Archivo:Bandera Partido Progreso Social Democrático Costa Rica.svg|22px]] [[Partido Progreso Social Democrático|PPSD]] 
+|sucesor             = [[Laura Fernández Delgado]]
+|partido_sucesor     = [[Archivo:Logotipo Partido Pueblo Soberano (PPSO).jpg|22px]] [[Partido Pueblo Soberano|PPSO]]
+|sitio_web           = [https://www.tse.go.cr/SVR2026/ Tribunal Supremo de Elecciones]
+}}
+
+Las '''elecciones generales de [[Costa Rica]] de 2026''' se celebraron el 1 de febrero de 2026, conforme a lo establecido en la vigente [[Constitución Política de Costa Rica|Constitución Política de Costa Rica de 1949]]. En ellas, se eligieron al [[Presidente de Costa Rica|presidente]], a dos [[Vicepresidentes de Costa Rica|vicepresidentes]] y a los 57 diputados que integran la [[Asamblea Legislativa de Costa Rica|Asamblea Legislativa]].<ref>{{Cita web|url=https://www.tse.go.cr/comunicado998.htm|título=TSE aprueba cronograma electoral para Elecciones Nacionales 2026|fechaacceso=2025-02-13|apellido=octubre 2016|nombre=Tribunal Supremo de Elecciones, República de Costa Rica, Versión del sitio publicada el 04 de|sitioweb=www.tse.go.cr|idioma=es}}</ref> Estas elecciones representaron los decimonovenos comicios de este tipo realizados en el país desde la entrada en vigor de la Constitución de 1949.
+
+Los resultados de la jornada electoral se empezaron a emitir por el TSE a las 20:45 ([[UTC-06:00]]), los cuales definieron que [[Laura Fernández Delgado]] superó ampliamente el umbral del 40%, convirtiéndose así en la segunda presidenta electa sin necesidad de segunda vuelta, escenario que no se daba desde las [[Elecciones generales de Costa Rica de 2010|elecciones de 2010]], cuando [[Laura Chinchilla]] ganó con el 46,91% de los votos.
+
+Además, el partido [[Partido Pueblo Soberano|Pueblo Soberano]] obtuvo 31 diputados, siendo la primera vez desde [[Elecciones generales de Costa Rica de 1990|1990]] en donde un partido político obtiene la [[mayoría absoluta]] en la [[Asamblea Legislativa de Costa Rica|Asamblea Legislativa]] (se ocupa un mínimo de 29 diputaciones), y la fracción legislativa más grande desde las [[Elecciones generales de Costa Rica de 1982|elecciones de 1982]].
+
+== Sistema electoral ==
+{{AP|Sistema electoral de Costa Rica|elecciones primarias en Costa Rica}}
+=== Presidencia ===
+Según lo establecido en el Título X de la [[Constitución Política de Costa Rica|Constitución Política de]] [[Constitución Política de Costa Rica|Costa Rica de 1949]], en el país se celebrará, cada cuatro años, una [[Elecciones|elección popular]] el primer domingo de febrero. En dicha elección, se elegirá una fórmula compuesta por la [[Presidente de Costa Rica|presidencia]] y dos [[Vicepresidentes de Costa Rica|vicepresidencias]], las cuales serán elegidas de manera simultánea mediante una mayoría de votos válidos superior al cuarenta por ciento. En caso de que ninguna fórmula alcance dicha mayoría, se realizará una segunda vuelta el primer domingo de abril del mismo año. 
+
+Competirán en ella las dos fórmulas que hayan obtenido la mayor cantidad de votos, quedando electas las personas candidatas de la fórmula que logre el mayor número de sufragios.<ref name=":8">{{Cita web|url=https://www.pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?nValor1=1&nValor2=871|título=Constitución Política de Costa Rica|fechaacceso=12 de enero de 2025|fecha=7 de noviembre de 1949|sitioweb=Sistema Costarricense de Información Jurídica}}</ref>
+
+Para ejercer la presidencia de la República, se requiere que la persona deberá ser costarricense por nacimiento y ciudadana en ejercicio, pertenecer al estado seglar, y tener al menos 30 años de edad. Las personas interesadas deben buscar la nominación de alguno de los partidos políticos, que generalmente se concede mediante procesos internos, como la designación por la asamblea superior del partido o, en algunos casos, a través de una [[Convención política|convención partidaria]]. Dichas convenciones pueden ser de carácter abierto o cerrado, y en ellas las personas afiliadas votan por una lista compuesta por dos o más candidaturas que aspiren a representar al partido en la elección presidencial. Posteriormente, la persona candidata electa designará a una nómina de candidaturas a la vicepresidencia y, en determinadas circunstancias, también podrá seleccionar un número determinado de candidaturas a diputaciones, las cuales en algunos casos deberán ser ratificadas por la asamblea del partido.<ref>{{Cita web|url=http://www.pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param2=NRTC&nValor1=1&nValor2=66148|título=Código Electoral de la República de Costa Rica|fechaacceso=12 de enero de 2025|fecha=19 de agosto de 2009|sitioweb=Sistema Costarricense de Información Jurídica}}</ref>
+
+La Constitución Política prohíbe a la presidencia de la República en ejercicio reelegirse en su cargo de manera consecutiva. En consecuencia, [[Rodrigo Chaves|Rodrigo Chaves Robles]], actual mandatario, no es elegible para un nuevo período. Además, se dispone que las personas ministras de Gobierno y directoras o gerentes de las Instituciones Autónomas deben renunciar al cargo doce meses antes de la elección si desean postularse para la presidencia o vicepresidencias de la República.
+
+=== Asamblea Legislativa ===
+La [[Asamblea Legislativa de Costa Rica|Asamblea Legislativa]] es elegida por [[Representación proporcional con lista de partidos|representación proporcional]] por [[listas cerradas]] en cada una de las siete [[Organización territorial de Costa Rica|provincias del país]] con el [[Cociente Hare|reparto Hare]]. Los escaños están asignados a cada provincia en proporción a su población.
+
+== Partidos habilitados ==
+<!-- No incluyas a la Coalición Agenda Ciudadana en esta lista ya que es una coalición y no un partido -->
+Para esta elección se inscribieron cinco agrupaciones de tendencia rodriguista o chavista, es decir, afines al presidente [[Rodrigo Chaves]]. Algo inusual en la política costarricense, sin embargo, solo [[Partido Pueblo Soberano|Pueblo Soberano]] propuso candidaturas.<ref>https://www.teletica.com/politica/pilar-cisneros-confirma-cinco-partidos-que-conforman-bloque-rodriguista_386293</ref><ref>https://observador.cr/pueblo-soberano-es-finalista-dice-pilar-cisneros-sobre-partido-que-llevara-candidatura-del-chavismo/</ref>
+
+Para poder participar, los partidos han de inscribirse completamente antes del 31 de julio de 2025. Esto es, tener culminadas todas sus asambleas y no tener impugnaciones pendientes.<ref>{{Cita web|url=https://www.tse.go.cr/comunicado998.htm|título=TSE aprueba cronograma electoral para Elecciones Nacionales 2026|fechaacceso=2025-01-13|apellido=octubre 2016|nombre=Tribunal Supremo de Elecciones, República de Costa Rica, Versión del sitio publicada el 04 de|sitioweb=www.tse.go.cr|idioma=es}}</ref>
+
+A continuación, se muestra una tabla con todos los partidos políticos a escala nacional, habilitados para competir en las elecciones nacionales 2026:<ref>{{Cita web|url=https://semanariouniversidad.com/pais/37-partidos-politicos-podrian-buscar-la-presidencia-dentro-de-un-ano/|título=39 partidos políticos podrían buscar la Presidencia dentro de un año • Semanario Universidad|fechaacceso=2025-02-13|fecha=2025-02-03|sitioweb=semanariouniversidad.com|idioma=es}}</ref><ref>{{Cita web|url=https://www.tse.go.cr/partidos_inscritos.htm|título=Tribunal Supremo de Elecciones, Partidos políticos inscritos|fechaacceso=2025-02-13|sitioweb=www.tse.go.cr}}</ref><ref>https://ameliarueda.com/noticia/43-partidos-politicos-posibilidad-presentar-candidaturas-elecciones-2026-tse-noticias-costa-rica</ref>
+
+{| class="wikitable"
+! colspan="4" |Partido
+|-
+| align="center" |[[Archivo:Bandera Partido Acción Ciudadana Costa Rica.svg|75x75px]]
+|'''[[Coalición Agenda Ciudadana|Acción Ciudadana]]'''
+| align="center" |[[Archivo:Bandera Partido Agenda Democrática Nacional Costa Rica (2020-Presente).svg|78x78px]]
+|'''[[Agenda Democrática Nacional]]'''
+|-
+| align="center" |[[Archivo:Bandera de la Alianza Costa Rica Primero.jpg|75x75px]]
+|'''Alianza Costa Rica Primero'''
+| align="center" |[[Archivo:Bandera Aquí Costa Rica Manda.svg|75x75px]]
+|'''Aquí Costa Rica Manda'''
+|-
+| align="center" |[[Archivo:Bandera Partido Avanza.jpg|75x75px]]
+|'''Avanza'''
+| align="center" |[[Archivo:Bandera Centro Democrático y Social Costa Rica.svg|75x75px]]
+|'''Centro Democrático y Social'''
+|-
+| align="center" |[[Archivo:Bandera del Partido de la Clase Trabajadora.jpg|75x75px]]
+|'''[[Partido de los Trabajadores (Costa Rica)|De La Clase Trabajadora]]'''
+| align="center" |[[Archivo:Bandera Partido Esperanza y Libertad.jpg|75x75px]]
+|'''Esperanza y Libertad'''
+|-
+| align="center" |[[Archivo:Bandera Partido Esperanza Nacional.png|78x78px]]
+|'''Esperanza Nacional'''
+| align="center" |[[Archivo:Flag of Frente Amplio (Costa Rica) 2013.svg|75x75px]]
+|'''[[Frente Amplio (Costa Rica)|Frente Amplio]]'''
+|-
+| align="center" |[[Archivo:Bandera Partido Integración Nacional Costa Rica.svg|75x75px]]
+|'''[[Partido Integración Nacional|Integración Nacional]]'''
+| align="center" |[[Archivo:Bandera Partido Justicia Social Costarricense Costa Rica.svg|75x75px]]
+|'''Justicia Social Costarricense'''
+|-
+| align="center" |[[Archivo:Bandera de Partido Liberación Nacional.svg|75x75px]]
+|'''[[Partido Liberación Nacional|Liberación Nacional]]'''
+| align="center" |[[Archivo:Bandera Partido Liberal Progresista Costa Rica.svg|79x79px]]
+|'''[[Partido Liberal Progresista (Costa Rica, 2016)|Liberal Progresista]]'''
+|-
+| align="center" |[[Archivo:Bandera Partido Movimiento Tiempo de Valientes.png|75x75px]]
+|'''Movimiento Tiempo de Valientes'''
+| align="center" |[[Archivo:Logo Partido Nueva Generación Costa Rica.svg|85x85px]]
+|'''[[Partido Nueva Generación|Nueva Generación]]'''
+|-
+| align="center" |[[Archivo:Bandera del Partido Nueva República Costa Rica.svg|85x85px]]
+|'''[[Partido Nueva República|Nueva República]]'''
+| align="center" |[[Archivo:Bandera Partido Progreso Social Democrático Costa Rica.svg|75x75px]]
+|'''[[Partido Progreso Social Democrático|Progreso Social Democrático]]'''
+|-
+| align="center" | [[Archivo:Logotipo Partido Pueblo Soberano (PPSO).jpg|85x85px]]
+|'''[[Partido Pueblo Soberano|Pueblo Soberano]]'''
+| align="center" |[[Archivo:Bandera Partido Republicano Social Cristiano Costa Rica.svg|75x75px]]
+|'''[[Partido Republicano Social Cristiano|Republicano Social Cristiano]]'''
+|-
+| align="center" |[[Archivo:Bandera del Partido Unidad Social Cristiana.svg|65x65px]]
+|'''[[Partido Unidad Social Cristiana|Unidad Social Cristiana]]'''
+| align="center" |[[Archivo:Bandera Partido Unidos Podemos CR.svg|75x75px]]
+|'''[[Unidos Podemos (Costa Rica)|Unidos Podemos]]'''
+|-
+| align="center" |[[Archivo:Bandera Partido Unión Costarricense Democrática.svg|75x75px]]
+|'''Unión Costarricense Democrática'''
+| colspan="2" align="center" |
+|}
+
+== Candidaturas a la presidencia ==
+Por orden alfabético según partido:
+
+{| class="wikitable" style="text-align:center"
+! colspan="4" |Partido
+!Candidatura
+!Nombre
+!Cargos públicos previos
+!Candidaturas a vicepresidentes
+!Lema
+! {{Abreviatura|Ref.|Referencias}}
+|-
+|rowspan="2" bgcolor="#DC143C" |
+|rowspan="2" |[[Archivo:Bandera de la coalición Agenda Ciudadana.svg|50x50px]]<br>'''[[Coalición Agenda Ciudadana|Agenda Ciudadana]]'''
+| bgcolor="FFD700" |
+|[[Archivo:Bandera Partido Acción Ciudadana Costa Rica.svg|centro|50x50px]]'''[[Partido Acción Ciudadana|Acción Ciudadana]]'''
+|rowspan="2" |[[Archivo:Claudia Dobles Camargo (2025).jpg|centro|100px]]
+|rowspan="2" |'''[[Claudia Dobles Camargo|Claudia Vanessa Dobles Camargo]]'''<br><small>Arquitecta<br>(45 años)</small>
+|rowspan="2" |
+* [[Primera dama o primer caballero de Costa Rica|Primera dama de la República]] (2018-2022). *Cargo protocolar
+|rowspan="2" |
+* '''Andrea Centeno Rodríguez''', relacionista pública y mercadóloga, presidenta ejecutiva de JAPDEVA en la administración [[Anexo:Gabinete de Carlos Alvarado Quesada|Alvarado Quesada]] (2018-2022).
+* '''Luis Felipe Arauz Cavallini''', agrónomo, biólogo y docente universitario, [[Ministerio de Agricultura y Ganadería (Costa Rica)|ministro de Agricultura y Ganadería]] en la administración [[Anexo:Gabinete de Luis Guillermo Solís|Solís Rivera]] (2014-2018).<ref>{{Cita web|url=https://crhoy.com/claudia-dobles-apuesta-a-expresidenta-de-japdeva-y-a-exministro-del-mag-para-formula-presidencial/|título=Claudia Dobles apuesta a expresidenta de Japdeva y a exministro del MAG para fórmula presidencial {{!}} CR Hoy|fechaacceso=2025-10-14|apellido=Mora|nombre=Carlos|fecha=2025-09-25|sitioweb=CR Hoy {{!}} Periodico Digital {{!}} Costa Rica Noticias 24/7|idioma=es}}</ref>
+
+*
+|rowspan="2" |''No perdamos más tiempo''
+|rowspan="2" |<ref>{{Cita noticia|título=Ex primera dama Claudia Dobles confirma que aspirará a ser candidata presidencial del PAC|url=https://observador.cr/ex-primera-dama-claudia-dobles-confirma-que-aspirara-a-ser-candidata-presidencial-del-pac/|periódico=El Observador CR|fecha=2025-01-13|fechaacceso=2025-02-01|urlarchivo=https://web.archive.org/web/20250114030141/https://observador.cr/ex-primera-dama-claudia-dobles-confirma-que-aspirara-a-ser-candidata-presidencial-del-pac/|fechaarchivo=2025-01-14|idioma=es-ES|nombre=Tomás|apellidos=Gómez|deadurl=no}}</ref>
+|-
+| bgcolor="00FFFF" |
+|[[Archivo:Bandera Partido Agenda Democrática Nacional Costa Rica (2020-Presente).svg|centro|50x50px]]'''[[Agenda Democrática Nacional]]'''
+|-
+| bgcolor="FF1493" |
+|colspan="3"|[[Archivo:Bandera de la Alianza Costa Rica Primero.jpg|centro|50x50px]]'''Alianza Costa Rica Primero'''
+| align="center" | [[Archivo:Male portrait placeholder cropped.jpg|centro|149x149px]]
+|'''Douglas Caamaño Quirós'''<br><small>Empresario<br></small><small>(</small><small>56 años</small><small>)</small>
+|
+* Ninguno
+|
+* '''Lissa Ivannia Freckleton Owens''', administradora de empresas y gerente de proyectos, vicealcaldesa (2007-2011), regidora (2020-2024) y presidenta municipal (2020-2022) de [[Cantón de Limón|Limón]].
+* '''Carlos Moya Bonilla''', diplomado en Administración de Negocios, gerente de empresas y excandidato a alcalde de [[Cantón de Turrialba|Turrialba]].<ref>{{Cita web|url=https://elmundo.cr/costa-rica/estos-son-los-aspirantes-presidenciales-definidos-al-dia-de-hoy-para-las-elecciones-2026/|título=Estos son los aspirantes presidenciales definidos al día de hoy para las elecciones 2026|fechaacceso=2025-10-14|apellido=Redacción|fecha=2025-09-07|sitioweb=El Mundo CR|idioma=es-CR}}</ref>
+|''Costa Rica es primero.''
+|<ref name=":2">{{Cita web|url=https://adiariocr.com/nacionales/nuevos-candidatos-para-elecciones-2026/,%20https://adiariocr.com/nacionales/nuevos-candidatos-para-elecciones-2026/|título=Nuevos candidatos para elecciones 2026 - aDiarioCR.com - Costa Rica|fechaacceso=2025-09-09|apellido=Redacción|fecha=2025-09-08|idioma=es}}</ref>
+|-
+| bgcolor="#191970" |
+|colspan="3"|[[Archivo:Bandera Aquí Costa Rica Manda.svg|centro|50x50px]]'''Aquí Costa Rica Manda'''
+| align="center" | [[Archivo:Male portrait placeholder cropped.jpg|centro|149x149px]]
+|'''Ronny Castillo González'''<br><small>Administrador de Empresas<br></small><small>(</small><small>43 años</small><small>)</small>
+|
+* Ninguno
+|
+* '''Hazel Arias Mata''', administradora de empresas ecoturísticas y académica de la [[Universidad Estatal a Distancia]].
+* '''William Martín Anderson Lewis''', abogado y administrador de empresas.<ref>{{Cita web|url=https://delfino.cr/2025/09/partido-aqui-costa-rica-manda-designo-a-ronny-castillo-como-candidato-presidencial|título=Partido Aquí Costa Rica Manda designó a Ronny Castillo como candidato presidencial|fechaacceso=2025-10-14|sitioweb=delfino.cr|idioma=es}}</ref>
+|
+|<ref>{{Cita web|url=https://elmundo.cr/costa-rica/ronny-castillo-anuncia-su-precandidatura-presidencial-por-aqui-costa-rica-manda/|título=
+Ronny Castillo anuncia su precandidatura presidencial por Aquí Costa Rica Manda}}</ref>
+|-
+| bgcolor="#4169E1" |
+|colspan="3"|[[Archivo:Logo Partido Avanza.png|50x50px]]<br>'''Avanza'''
+| align="center" | [[Archivo:Male portrait placeholder cropped.jpg|centro|149x149px]]
+|'''Jose Miguel Aguilar Berrocal'''<br><small>Psicólogo<br>(47 años)</small>
+|
+* Ninguno
+|
+* '''Evita Arguedas Maklouf''', abogada y diputada [[Período legislativo de 2006 a 2010 de Costa Rica|(2006-2010)]], fue directora general del [[Banco de Costa Rica]].
+* '''Marcela Ortiz Bonilla''', abogada y criminóloga, fue directora general adjunta&nbsp;del [[Instituto Costarricense Sobre Drogas|Instituto Costarricense sobre Drogas]].<ref>{{Cita web|url=https://crhoy.com/exdiputada-evita-arguedas-se-suma-a-formula-de-jose-aguilar-en-partido-avanza/|título=Exdiputada Evita Arguedas se suma a fórmula de José Aguilar en partido Avanza {{!}} CR Hoy|fechaacceso=2025-10-14|apellido=Mora|nombre=Carlos|fecha=2025-09-18|sitioweb=CR Hoy {{!}} Periodico Digital {{!}} Costa Rica Noticias 24/7|idioma=es}}</ref><ref>{{Cita web|url=https://www.nacion.com/politica/jose-aguilar-berrocal-candidato-presidencial-de/Y5JQ2SPXWFHK7GYCQPJPYKP7RE/story/|título=José Aguilar Berrocal, candidato presidencial de Avanza, presenta candidata a primera vicepresidenta|fechaacceso=2025-10-14|apellido=Sequeira|nombre=Aarón|fecha=2025-09-04|sitioweb=La Nación|idioma=es}}</ref>
+|
+|<ref>{{Cita web|url=https://observador.cr/partido-avanza-ratifica-a-jose-aguilar-como-su-candidato-presidencial-para-las-elecciones-2026/|título=Partido Avanza ratifica a José Aguilar como su candidato presidencial para las elecciones 2026|fechaacceso=2026-03-04|apellido=Observador|nombre=Redacción El|fecha=2025-08-23|sitioweb=El Observador CR|idioma=es}}</ref>
+|-
+| bgcolor="#FFFFFF" |
+|colspan="3"|[[Archivo:Bandera Centro Democrático y Social Costa Rica.svg|50x50px]]<br>'''Centro Democrático y Social'''
+|[[Archivo:Female portrait placeholder cropped.jpg|150x150px]]
+|'''Ana Virginia Calzada Miranda'''<br><small>Abogada<br>(72 años)</small>
+|
+* Presidenta de la [[Sala Constitucional de la Corte Suprema de Justicia de Costa Rica|Sala Constitucional de la Corte Suprema de Justica]] (2008-2013).
+|
+* '''Oldemar Rodríguez Rojas''', licenciado en Matemática y máster en Ciencias de la Computación, catedrático de la [[Universidad de Costa Rica]] y la [[Universidad Nacional de Costa Rica|Universidad Nacional]].
+* '''Heilen Díaz Gutiérrez''', trabajadora social, economista, docente e investigadora de la [[Universidad de Costa Rica]] y la [[Universidad Nacional de Costa Rica|Universidad Nacional]].<ref>{{Cita web|url=https://delfino.cr/2025/09/exmagistrada-ana-virginia-calzada-encabezara-formula-presidencial-del-centro-democratico-y-social|título=Exmagistrada Ana Virginia Calzada encabezará fórmula presidencial del Centro Democrático y Social|fechaacceso=2025-10-14|sitioweb=delfino.cr|idioma=es}}</ref>
+|''Llegó la    ley''
+|<ref name=":3">{{Cita web|url=https://www.teletica.com/politica/ana-virginia-calzada-buscara-la-presidencia-es-mas-una-obligacion-que-una-aspiracion_392045|título=Ana Virginia Calzada buscará la Presidencia: “Es más una obligación que una aspiración”|fechaacceso=2025-09-09|fecha=2025-09-08|sitioweb=Teletica|idioma=es-ES}}</ref>
+|-
+| bgcolor="#FF0000" |
+|colspan="3"|[[Archivo:Bandera del Partido de la Clase Trabajadora.jpg|50x50px]]<br>'''[[Partido de la Clase Trabajadora|De la Clase Trabajadora]]'''
+| align="center" |[[Archivo:Male portrait placeholder cropped.jpg|centro|149x149px]]
+|'''David Hernández Brenes'''<br><small>Docente<br>(38 años)</small>
+| Ninguno
+|
+* '''Jeimy María Castro Valverde''', docente, sindicalista y trabajadora del sector tecnológico en el área de gestión del conocimiento y desarrollo.
+* '''Obeth Morales Barquero''', abogado laboralista y dirigente sindical.<ref>{{Cita web|url=https://delfino.cr/2025/09/pt-designa-a-david-hernandez-brenes-como-candidato-presidencial|título=PT designa a David Hernández Brenes como candidato presidencial|fechaacceso=2025-10-14|sitioweb=delfino.cr|idioma=es}}</ref>
+|''Nuestras vidas valen más que sus ganancias''
+|<ref>{{Cita web|url=https://www.nacion.com/politica/el-partido-de-la-clase-trabajadora-es-el-ultimo-en/K74U234WV5HSNNIALVRKKVFEPM/story/|título=El Partido de la Clase Trabajadora es el último en definir candidatos antes de que venza el plazo|fechaacceso=2026-03-04|apellido=Astorga|nombre=Lucía|fecha=2025-09-28|sitioweb=La Nación|idioma=es}}</ref>
+|-
+| bgcolor="#FFFFF0" |
+|colspan="3"|[[Archivo:Bandera Partido Esperanza Nacional.png|50x50px]]<br>'''Esperanza Nacional'''
+| align="center" |[[Archivo:Male portrait placeholder cropped.jpg|centro|149x149px]]
+|'''Claudio Alberto Alpízar Otoya'''<br><small>Politólogo<br>(63 años)</small>
+|
+* Ninguno
+|
+* '''Andrés Castillo Saborío''', médico cirujano, fue presidente del [[Colegio de Médicos y Cirujanos de Costa Rica]].
+* '''Nora Elena González Chacón''', politóloga y abogada, docente e investigadora de la [[Universidad Estatal a Distancia]].<ref>{{Cita web|url=https://ncrnoticias.com/politica/claudio-alpizar-ratificado-como-candidato-presidencial-del-partido-esperanza-nacional-para-2026/|título=Claudio Alpízar ratificado como candidato presidencial del Partido Esperanza Nacional para 2026 - NCR Noticias - Noticias Costa Rica|fechaacceso=2025-10-14|fecha=2025-08-31|idioma=es}}</ref>
+|''Una senda de esperanza''
+|<ref>{{Cita web|url=https://elmundo.cr/costa-rica/camino-a-la-presidencia-2026-estos-son-los-aspirantes-por-ahora/|título=Camino a la presidencia 2026: Estos son los aspirantes por ahora|fechaacceso=2025-06-22|apellido=Angulo|nombre=Yamileth|fecha=2025-06-19|sitioweb=El Mundo CR|idioma=es-CR}}</ref>
+|-
+| bgcolor="#084f97" |
+|colspan="3"|[[Archivo:Bandera Partido Esperanza y Libertad.jpg|50x50px]]<br>'''Esperanza y Libertad'''
+| align="center" |[[Archivo:Male portrait placeholder cropped.jpg|centro|149x149px]]
+|'''Marco David Rodríguez Badilla'''<br><small>Administrador Público<br>(40 años)</small>
+|
+* Jefe de la Unidad de Desarrollo Estratégico del Consejo Nacional de la Persona Adulta Mayor (2018-2025).
+|
+* '''Carlos Francisco Palacios Franco''', empresario y excandidato a alcalde de [[Cantón de San José|San José]].
+* '''Karla Fabiola Romero Cruz''', internacionalista y abogada, [[Dirección Nacional de Desarrollo de la Comunidad|presidenta ejecutiva de la Dirección Nacional de Desarrollo de la Comunidad]] en la administración [[Anexo:Gabinete de Rodrigo Chaves|Chaves Robles]] (2022-2026).<ref>{{Cita web|url=https://gammadigital.uia.ac.cr/partido-que-abandono-coalicion-chavista-ya-eligio-candidato/|título=Partido que abandonó coalición chavista ya eligió candidato|fechaacceso=2025-10-14|apellido=Solano|nombre=Pamela|fecha=2025-09-01|sitioweb=Gamma Digital|idioma=es-CR}}</ref>
+|''Costa Rica va a cambiar''
+|<ref name=":4">{{Cita web|url=https://www.facebook.com/share/v/1YvsBGXKax/|título=🔴#NoticiasTrivision{{!}} El Partido Esperanza y Libertad realizó su asamblea nacional donde ratificó a su candidato presidencial y sus candidatos a diputados.}}</ref>
+|-
+| bgcolor="#f9ec00" |
+|colspan="3"|[[Archivo:Logo del Partido Frente Amplio (Costa Rica).svg|50x50px]]<br>'''[[Frente Amplio (Costa Rica)|Frente Amplio]]'''
+|[[Archivo:Ariel Robles Barrantes copia.png|centro|100px]]
+|'''[[Ariel Robles Barrantes|Andrés Ariel Robles Barrantes]]'''<br><small>Docente<br>(34 años)</small>
+|
+*Diputado por la [[provincia de San José]] (2022-presente).
+*Regidor del [[Cantón de Pérez Zeledón]] (2020-2022).
+|
+* '''Margarita Salas Guzmán''', psicóloga y administradora pública, fue docente e investigadora de la [[Universidad de Costa Rica]] y comisionada LGBTIQ+ en la administración [[Anexo:Gabinete de Carlos Alvarado Quesada|Alvarado Quesada]] (2018-2022).
+* '''Guillermo Arroyo Muñoz''', historiador y criminólogo, fue consultor del [[ILANUD|Instituto Latinoamericano de las Naciones Unidas para la Prevención del Delito y el Tratamiento del Delincuente]].<ref>{{Cita web|url=https://gammadigital.uia.ac.cr/ariel-robles-anuncio-sus-candidatos-a-la-vicepresidencia/|título=Ariel Robles anunció sus candidatos a la vicepresidencia|fechaacceso=2025-10-14|apellido=Solano|nombre=Pamela|fecha=2025-09-06|sitioweb=Gamma Digital|idioma=es-CR}}</ref>
+|''La Costa Rica que merecemos''
+|<ref>{{Cita web|url=https://www.elpais.cr/2025/06/18/ariel-robles-se-lanza-como-precandidato-presidencial-del-frente-amplio/|título=Ariel Robles se lanza como precandidato presidencial del Frente Amplio|fechaacceso=2025-06-19|apellido=Elpais.cr|fecha=2025-06-18|sitioweb=Diario Digital Nuestro País|idioma=es}}</ref><ref>https://culturacr.net/pac-y-frente-amplio-confirman-candidaturas-unicas/</ref>
+|-
+| bgcolor="#122562" |
+|colspan="3"|[[Archivo:Bandera Partido Integración Nacional Costa Rica.svg|50x50px]]<br>'''[[Partido Integración Nacional|Integración Nacional]]'''
+|[[Archivo:Retrato Oficial, Luis Amador Jiménez (cropped).jpg|centro|100px]]
+|'''Luis Esteban Amador Jiménez'''<br><small>Ingeniero Civil<br>(49 años)</small>
+|
+* [[Ministerio de Obras Públicas y Transportes|Ministro de Obras Públicas y Transportes]] (2022-2024)
+|
+*'''Jorge Mario Borbón Rojas''', administrador de empresas y empresario, excandidato a alcalde de [[Cantón de San José|San José]].
+* '''Katya Berdugo Ulate''', empresaria gastronómica y excandidata a alcaldesa de [[Cantón de Puntarenas|Puntarenas]].<ref>{{Cita web|url=https://adiariocr.com/nacionales/luis-amador-candidato-del-pin/,%20https://adiariocr.com/nacionales/luis-amador-candidato-del-pin/|título=Luis Amador ratificado como candidato presidencial del PIN - aDiarioCR.com - Costa Rica|fechaacceso=2025-10-14|apellido=Redacción|fecha=2025-09-27|idioma=es}}</ref>
+|''Lo mejor está por venir''
+|<ref>{{Cita web|url=https://www.larepublica.net/noticia/luis-amador-confirma-que-sera-candidato-presidencial-por-el-pin/|título=Luis Amador confirma que será candidato presidencial por el PIN|fechaacceso=2026-03-04|apellido=Arrieta|nombre=Esteban|fecha=2025-09-23|sitioweb=Periodico La República}}</ref>
+|-
+| bgcolor="#228B22"¨|
+|colspan="3"|[[Archivo:Bandera Partido Justicia Social Costarricense Costa Rica.svg|50x50px]]<br>'''Justicia Social Costarricense'''
+| align="center" |[[Archivo:Male portrait placeholder cropped.jpg|centro|149x149px]]
+|'''Walter Rubén Hernández Juárez'''<br><small>Abogado<br>(67 años)</small>
+|
+* Viceministro de [[Ministerio de Justicia y Paz (Costa Rica)|Justicia y Gracia]] (2002).
+* Presidente del Consejo Latinoamericano del [[Sistema Económico Latinoamericano y del Caribe]] (2004–2006)
+* Embajador Extraordinario y Plenipotenciario en [[Venezuela]] (2003–2008).
+|
+* '''Shirley González Mora''', abogada y notaria, con experiencia en el ámbito jurídico, penal, policial y de seguridad pública.
+* '''Eduardo Rojas Murillo''', profesional en Comercio Internacional y presidente y director ejecutivo de Trust Service Corporation limitada.<ref>{{Cita web|url=https://elmundo.cr/costa-rica/walter-ruben-hernandez-sera-candidato-presidencial-por-justicia-social/|título=Walter Rubén Hernández será candidato presidencial por Justicia Social|fechaacceso=2025-10-14|apellido=Angulo|nombre=Yamileth|fecha=2025-09-20|sitioweb=El Mundo CR|idioma=es-CR}}</ref>
+|
+|<ref>{{Cita web|url=https://elmundo.cr/costa-rica/walter-ruben-hernandez-sera-candidato-presidencial-por-justicia-social/|título=Walter Rubén Hernández será candidato presidencial por Justicia Social|fechaacceso=2025-09-21|apellido=Angulo|nombre=Yamileth|fecha=2025-09-20|sitioweb=El Mundo CR|idioma=es-CR}}</ref>
+|-
+| bgcolor="{{color político|Partido Liberación Nacional}}" |
+|colspan="3"|[[Archivo:Bandera de Partido Liberación Nacional.svg|centro|50x50px]]'''[[Partido Liberación Nacional|Liberación Nacional]]'''
+|[[Archivo:Alvaro Ramos Chaves ALCR 14 marzo 2023 (4).jpg|centro|100px]]
+|'''[[Álvaro Ramos Chaves|Álvaro Roberto Ramos Chaves]]'''<br><small>Economista<br>(42 años)</small>
+|
+*Presidente Ejecutivo de la [[Caja Costarricense de Seguro Social]] (2022).
+*Superintendente de Pensiones (2015-2020).
+*Viceministro de [[Ministerio de Hacienda (Costa Rica)|Hacienda]] (2012-2014).
+|
+* '''Karen Segura Fernández''', educadora, politóloga y administradora de negocios, académica y coordinadora de políticas públicas en seguridad ciudadana, drogas y gestión de riesgos.
+* '''Xinia María Chaves Quirós''', abogada, fue [[Ministerio de Agricultura y Ganadería (Costa Rica)|viceministra de Agricultura y Ganadería]] en la administración [[Anexo:Gabinete de Laura Chinchilla|Chinchilla Miranda]] (2010-2014).<ref>{{Cita web|url=https://semanariouniversidad.com/pais/alvaro-ramos-prioriza-seguridad-y-agro-al-escoger-candidaturas-a-vicepresidencias-en-un-convulso-pln/|título=Álvaro Ramos prioriza seguridad y agro al escoger candidaturas a vicepresidencias en un convulso PLN • Semanario Universidad|fechaacceso=2025-10-14|fecha=2025-09-13|idioma=es}}</ref>
+|''Álvaro, un presidente diferente''
+|<ref>{{Cita web|url=https://www.larepublica.net/noticia/alvaro-ramos-se-impone-en-eleccion-interna-del-pln|título=Álvaro Ramos se impone en “deslucida” elección interna del PLN|fechaacceso=2025-04-08|sitioweb=www.larepublica.net|idioma=es}}</ref>
+|-
+| bgcolor="{{color político|Partido Liberal Progresista (Costa Rica)}}" |
+|colspan="3"|[[Archivo:Bandera Partido Liberal Progresista Costa Rica.svg|centro|50x50px]]'''[[Partido Liberal Progresista (Costa Rica, 2016)|Liberal Progresista]]'''
+|[[Archivo:Eli Feinzaig Mintz.png|centro|125x125px]]
+|'''[[Eliécer Feinzaig Mintz]]'''<br><small>Economista<br>(60 años)</small>
+|
+* Diputado por la [[provincia de San José]] (2022-presente).
+* Viceministro de [[Ministerio de Obras Públicas y Transportes|Obras Públicas y Transporte]] (2001-2002).
+* Presidente del Consejo Técnico de Aviación Civil (2001-2002).
+* Presidente del Consejo de Transporte Público (2001-2002).
+|
+* '''Tannia Molina Rojas''', criminóloga, comunicadora y escritora, es consultora en criminología y seguridad.
+* '''Gabriel Zamora Baudrit''', abogado y administrador de empresas, es asesor fiscal.<ref>{{Cita web|url=https://www.lateja.cr/nacional/politica/este-es-el-candidato-a-la-segunda-vicepresidencia/Q4QOVPNDJRFXLOLXJ5YB5MTS7Y/story/|título=Este es el candidato a la segunda vicepresidencia de Eli Feinzaig|fechaacceso=2025-10-14|apellido=Hidalgo|nombre=Ingrid|fecha=2025-09-27|sitioweb=La Teja|idioma=es}}</ref><ref>{{Cita web|url=https://crhoy.com/eli-feinzaig-volvera-a-buscar-la-presidencia-en-2026-con-tania-molina-en-la-vicepresidencia/|título=Eli Feinzaig volverá a buscar la presidencia en 2026 con Tania Molina en la vicepresidencia {{!}} CR Hoy|fechaacceso=2025-10-14|apellido=Segura|nombre=Ambar|fecha=2025-08-30|sitioweb=CR Hoy {{!}} Periodico Digital {{!}} Costa Rica Noticias 24/7|idioma=es}}</ref>
+|''Para vivir sin miedo''
+|<ref name="dup-0-69">{{Cita web|url=https://www.teletica.com/politica/feinzaig-lanza-precandidatura-junto-a-denuncia-contra-ccss_391335|título=Feinzaig lanza precandidatura junto a denuncia contra CCSS|fechaacceso=2025-08-28|fecha=2025-08-27|sitioweb=Teletica|idioma=es-ES}}</ref>
+|-
+| bgcolor="#1169b4" |
+|colspan="3"|[[Archivo:Logo Partido Nueva Generación Costa Rica.svg|centro|50x50px]]'''[[Partido Nueva Generación|Nueva Generación]]'''
+| align="center" |[[Archivo:Male portrait placeholder cropped.jpg|centro|149x149px]]
+|'''Fernando Dionisio Zamora Castellanos'''<br><small>Abogado<br>(57 años)</small>
+|
+* Ninguno
+|
+* '''[[Lisbeth Quesada Tristán]]''', médico cirujana, fue [[Defensoría de los Habitantes de la República de Costa Rica|Defensora de los Habitantes]] (2005-2009) y candidata a la vicepresidencia en las [[Elecciones generales de Costa Rica de 2014|elecciones generales del 2014]].
+* '''Yeudy Sulem Araya Herrera''', médico odontóloga y empresaria, excandidata a alcaldesa de [[Cantón de Puntarenas|Puntarenas]].<ref>{{Cita web|url=https://www.lavozdegoicoechea.info/2025/07/fernando-zamora-lisbeth-quesada-y-yeudy.html|título=Fernando Zamora, Lisbeth Quesada y Yeudy Sulem integran la fórmula presidencial del Partido Nueva Generación|fechaacceso=2025-10-14|sitioweb=La Voz de Goicoechea}}</ref>
+|''Nueva Costa Rica''
+|<ref>{{Cita web|url=https://observador.cr/exsecretario-del-pln-sera-candidato-con-nueva-generacion-fernando-zamora-dice-que-pasado-liberacionista-no-deberia-ser-obstaculo/|título=Exsecretario del PLN será candidato con Nueva Generación: Fernando Zamora dice que pasado liberacionista no debería ser obstáculo}}</ref>
+|-
+| bgcolor="#82b5d6" |
+|colspan="3"|[[Archivo:Divisa del Partido Nueva República.svg|64x64px]]<br>'''[[Partido Nueva República|Nueva República]]'''
+|[[Archivo:Fabricio Alvarado Muñoz 2.png|centro|100px]]
+|'''[[Fabricio Alvarado|Gerardo Fabricio Alvarado Muñoz]]'''<br><small>Periodista<br>(51 años)</small>
+|
+* Diputado por la [[provincia de San José]] (2022-presente) y (2014-2018).
+|
+* '''David Lorenzo Segura Gamboa''', abogado y diputado ([[Anexo:Diputados del periodo legislativo 2022-2026 en Costa Rica|2022-2026]]).
+* '''Rosalía Brown Young''', administradora y diputada ([[Anexo:Diputados del periodo legislativo 2022-2026 en Costa Rica|2022-2026]]).<ref>{{Cita web|url=https://www.teletica.com/politica/formula-de-fabricio-alvarado-designa-a-dos-diputados-como-vicepresidentes_392803|título=Fórmula de Fabricio Alvarado designa a dos diputados como vicepresidentes|fechaacceso=2025-10-14|fecha=2025-09-20|sitioweb=Teletica|idioma=es-ES}}</ref>
+|''Una sola Costa Rica''
+|<ref name="dup-1-22">{{Cita web|url=https://adiariocr.com/nacionales/costa-rica-20-nombres-de-posibles-precandidatos-presidenciales/|título=Costa Rica: 20 nombres de posibles precandidatos presidenciales - aDiarioCR.com - Costa Rica|fechaacceso=2025-02-02|apellido=costarricense|nombre=RedacciónComunidad informativa con propósito Informamos a la población|fecha=2025-01-10|sitioweb=adiariocr.com|idioma=es}}</ref>
+|-
+| bgcolor="#008B8B" |
+|colspan="3"| [[Archivo:Logotipo Partido Pueblo Soberano (PPSO).jpg|50x50px]]<br>'''[[Partido Pueblo Soberano|Pueblo Soberano]]'''
+| [[Archivo:Laura_Fernández_March_2026.jpg|100px]]
+|'''[[Laura Fernández Delgado]]'''<br><small>Politóloga<br>(39 años)</small>
+|
+* Ministra de la [[Ministerio de la Presidencia (Costa Rica)|Presidencia]] (2024-2025).
+* Ministra de [[Ministerio de Planificación Nacional y Política Económica|Planificación Nacional y Política Económica]] (2022-2025).
+|
+* '''[[Francisco Gamboa Soto|Francisco Ernesto Gamboa Soto]]''', economista y [[Ministerio de Economía, Industria y Comercio (Costa Rica)|ministro de Economía, Industria y Comercio]] en la administración [[Anexo:Gabinete de Rodrigo Chaves|Chaves Robles]] (2022-2026).
+* '''[[Douglas Soto Campos]]''', abogado y empresario.<ref>{{Cita web|url=https://www.teletica.com/politica/laura-fernandez-anuncia-a-sus-candidatos-a-la-vicepresidencia_389358|título=Laura Fernández anuncia a sus candidatos a la vicepresidencia|fechaacceso=2025-10-14|fecha=2025-07-28|sitioweb=Teletica|idioma=es-ES}}</ref>
+|''Para seguir adelante'' 
+|<ref>https://observador.cr/posibles-candidatos-chavistas-figuran-en-video-publicado-por-partido-pueblo-soberano/</ref><ref>{{Cita web|url=https://ameliarueda.com/noticia/tras-salida-gobierno-exministros-chaves-reaparecen-video-promocional-partido-pueblo-soberano-noticias-costa-rica|título=Tras su salida del Gobierno, exministros de Chaves reaparecen en video promocional del Partido Pueblo Soberano|fechaacceso=2026-03-04|sitioweb=ameliarueda.com|idioma=en}}</ref><ref>{{Cita web|url=https://www.diarioextra.com/noticia/pueblo-soberano-sera-el-partido-del-rodriguismo/|título=Pueblo Soberano será el partido del Rodriguismo|fechaacceso=2026-03-04|apellido=Quirós|nombre=Bharley|fecha=2025-07-12|sitioweb=Diario Extra|idioma=es}}</ref><ref>{{Cita web|url=https://www.nacion.com/politica/laura-fernandez-anuncia-a-sus-candidatos-a-las/F5CHGOEUHFBHXNBNGBEKLAIJ5E/story/|título=Laura Fernández anuncia a sus candidatos a las vicepresidencias|fechaacceso=2025-07-28|fecha=2025-07-28|sitioweb=La Nación|idioma=es}}</ref>
+|-
+| bgcolor="#44d62c" |
+|colspan="3"|[[Archivo:Bandera Partido Progreso Social Democrático Costa Rica.svg|50x50px]]<br>'''[[Partido Progreso Social Democrático|Progreso Social Demócratico]]'''
+| align="center" |[[Archivo:Luz Mary Alpízar Loaiza.png|centro|125x125px]]
+|'''Luz Mary Alpízar Loaiza'''<br><small>Ingeniera Química<br>(58 años)</small>
+|
+* Diputada por la [[provincia de San José]] (2022-presente).
+|
+* '''Frank Alberto Mc Kenzie Peterkin''', ingeniero forestal y abogado, juez de la República y catedrático de la Universidad Castro Carazo.
+* '''Maritza Bustamante Venegas''', abogada y exjueza de la República.<ref>{{Cita noticia|título=PPSD ratifica a Luz Mary Alpízar como candidata presidencial y espera obtener 10 diputaciones en próxima Asamblea - Monumental|url=https://www.monumental.co.cr/2025/08/24/ppsd-ratifica-a-luz-mary-alpizar-como-candidata-presidencial-y-espera-obtener-10-diputaciones-en-proxima-asamblea/|periódico=Monumental|fecha=2025-08-24|fechaacceso=2025-10-14|urlarchivo=https://web.archive.org/web/20250917054828/https://www.monumental.co.cr/2025/08/24/ppsd-ratifica-a-luz-mary-alpizar-como-candidata-presidencial-y-espera-obtener-10-diputaciones-en-proxima-asamblea/|fechaarchivo=2025-09-17|idioma=es-ES|deadurl=no}}</ref>
+|''El futuro es Progreso''
+|<ref name=":5">{{Cita web|url=https://www.larepublica.net/noticia/luz-mary-alpizar-se-lanza-a-la-contienda-electoral-en-el-partido-progreso-social-democratico/|título=Luz Mary Alpízar se lanza a la contienda electoral en el partido Progreso Social Democrático|fechaacceso=2025-08-20|apellido=Wa-Chong|nombre=Tatiana Gutiérrez|fecha=2025-08-19|sitioweb=Periodico La República|idioma=en}}</ref>
+|-
+| bgcolor="#204e93" |
+|colspan="3"|[[Archivo:Bandera del Partido Unidad Social Cristiana.svg|centro|50x50px]]'''[[Partido Unidad Social Cristiana|Unidad Social Cristiana]]'''
+| align="center" | [[Archivo:Juan carlos hidalgo cropped.png|centro|149x149px]]
+|'''Juan Carlos Hidalgo Bogantes'''<br><small>Internacionalista<br>(46 años)
+|
+* Ninguno
+|
+* '''Yolanda Fernández Ochoa''', relacionista pública e internacionalista, profesora universitaria y asesora empresarial.
+* '''Steven Alberto Barrantes Núñez''', ingeniero industrial y alcalde de [[Cantón de Coto Brus|Coto Brus]] (2020-2024).<ref>{{Cita web|url=https://www.diarioextra.com/noticia/juan-carlos-hidalgo-anuncia-candidatos-a-la-vicepresidencia/|título=Juan Carlos Hidalgo anuncia candidatos a la vicepresidencia|fechaacceso=2025-10-14|apellido=Ruiz|nombre=Byron Agüero|fecha=2025-09-20|sitioweb=Diario Extra|idioma=es}}</ref>
+|''La fuerza de la unidad''
+|<ref>{{Cita web|url=https://observador.cr/pusc-ratifica-a-juan-carlos-hidalgo-como-su-candidato-presidencial-para-las-elecciones-de-2026/|título=PUSC ratifica a Juan Carlos Hidalgo como su candidato presidencial para las elecciones de 2026}}</ref>
+|-
+| bgcolor="#6f4097" |
+|colspan="3"|[[Archivo:Bandera Partido Unidos Podemos CR.svg|50x50px]]<br>'''[[Unidos Podemos (Costa Rica)|Unidos Podemos]]'''
+|[[Archivo:Retrato Oficial, Natalia Díaz Quintana (cropped).jpg|centro|100px]]
+|'''[[Natalia Díaz Quintana]]'''<br><small>Administradora de empresas y mercadóloga<br>(41 años)
+|
+*Ministra de la [[Ministerio de la Presidencia (Costa Rica)|Presidencia]] (2022-2024).
+*Diputada por la [[provincia de San José]] (2014-2018).
+|
+* '''Jorge Ernesto Ocampo Sánchez''', abogado, ejecutivo municipal y alcalde de [[Cantón de Alajuela|Alajuela]] (1998-2002, fue [[Instituto de Fomento y Asesoría Municipal|presidente del Instituto de Fomento y Asesoría Municipal]] en la administración [[Anexo:Gabinete de Rodrigo Chaves|Chaves Robles]] (2022-2026).
+
+* '''Luis Diego Vargas Rodríguez''', ingeniero civil y diputado ([[Anexo:Diputados del periodo legislativo 2022-2026 en Costa Rica|2022-2026]]).<ref>{{Cita web|url=https://www.larepublica.net/noticia/diputado-que-abandono-al-partido-liberal-y-a-eli-feinzaig-es-candidato-a-vicepresidente-de-natalia-diaz/|título=Diputado que abandonó al Partido Liberal y a Eli Feinzaig es candidato a vicepresidente de Natalia Díaz|fechaacceso=2025-10-14|apellido=Arrieta|nombre=Esteban|fecha=2025-06-29|sitioweb=Periodico La República|idioma=}}</ref>
+|''El siguiente paso''
+|<ref name="dup-1-22" /><ref name=":0">{{Cita web|url=https://www.larepublica.net/noticia/diputado-que-abandono-al-partido-liberal-y-a-eli-feinzaig-es-candidato-a-vicepresidente-de-natalia-diaz/|título=Diputado que abandonó al Partido Liberal y a Eli Feinzaig es candidato a vicepresidente de Natalia Díaz|fechaacceso=2025-06-30|apellido=Arrieta|nombre=Esteban|fecha=2025-06-29|sitioweb=Periodico La República|idioma=en}}</ref>
+|-
+| bgcolor="c0c0c0" |
+|colspan="3"|[[Archivo: Bandera Partido Unión Costarricense Democrática.svg|50x50px]]<br>'''Unión Costarricense Democrática'''
+| align="center" |[[Archivo:Male portrait placeholder cropped.jpg|centro|149x149px]]
+|'''Boris Molina Acevedo'''<br><small>Abogado<br>(58 años)</small>
+|
+* Ninguno
+|
+* '''José Edgardo Morales Romero''', educador y director del Colegio Técnico Profesional de Flores.
+* '''Maricela Morales Mora''', educadora y candidata a la presidencia de la República en las [[Elecciones generales de Costa Rica de 2022|elecciones generales del 2022]].<ref>{{Cita web|url=https://www.teletica.com/politica/abogado-boris-molina-aspirara-a-la-presidencia-no-queremos-que-siga-este-gobierno_390918|título=Abogado Boris Molina aspirará a la Presidencia: “No queremos que siga este Gobierno”|fechaacceso=2025-10-14|fecha=2025-08-23|sitioweb=Teletica|idioma=es-ES}}</ref>
+|''Costa Rica merece más''
+|<ref>{{Cita web|url=https://www.teletica.com/politica/abogado-boris-molina-aspirara-a-la-presidencia-no-queremos-que-siga-este-gobierno_390918|título=Abogado Boris Molina aspirará a la Presidencia: “No queremos que siga este Gobierno”|fechaacceso=2025-08-30|fecha=2025-08-23|sitioweb=Teletica|idioma=es-ES}}</ref>
+|}
+
+== Precampaña, convenciones y asambleas ==
+===Oficialismo===
+Tras la ruptura entre el presidente [[Rodrigo Chaves]] y el [[Partido Progreso Social Democrático]], los diputados que se mantuvieron leales al mandatario, encabezados por [[Pilar Cisneros Gallo]], iniciaron gestiones para conformar una nueva agrupación política con miras a las elecciones de 2026. 
+
+En enero de 2025, varios jerarcas del gobierno presentaron su renuncia en la fecha límite establecida para postularse a la presidencia de la República. Entre ellos se encontraban [[Francisco Gamboa Soto]] ([[Ministerio de Economía, Industria y Comercio (Costa Rica)|ministro de Economía, Industria y Comercio]]), [[Laura Fernández Delgado]] ([[Ministerio de la Presidencia (Costa Rica)|ministra de la Presidencia]]), Ana Katherine Müller Castro ([[Ministerio de Educación Pública (Costa Rica)|ministra de Educación Pública]]), [[Osvaldo Artavia Carballo]] ([[Instituto de Desarrollo Rural|presidente ejecutivo del Instituto de Desarrollo Rural]]) y Mauricio Batalla Otárola ([[Ministerio de Obras Públicas y Transportes|ministro de Obras Públicas y Transportes]]).<ref>{{Cita web|url=https://delfino.cr/2025/01/cinco-jerarcas-renuncian-en-fecha-limite-para-aspirar-a-la-presidencia-en-2026|título=Cinco jerarcas renuncian en fecha límite para aspirar a la presidencia en 2026|fechaacceso=2025-08-28|sitioweb=delfino.cr|idioma=es}}</ref> 
+
+Batalla, quien en ese momento era considerado como posible candidato presidencial del oficialismo, se retiró de la política tras darse a conocer que, en noviembre de 2024, cuando aún ejercía como ministro, realizó un pago de tres millones de colones (US$ 6.000) a una mujer para solicitar el archivo de un expediente judicial en su contra por presuntos delitos de abuso sexual.<ref>{{Cita web|url=https://www.nacion.com/politica/exministro-chavista-mauricio-batalla-se-retira-de/C35RUUKPPNDINOHXU75IE6ZLZA/story/|título=Exministro Mauricio Batalla renuncia a la política luego de pagar a mujer para que se archivara caso de presuntos abusos sexuales|fechaacceso=2026-03-04|apellido=Sequeira|nombre=Aarón|fecha=2025-03-26|sitioweb=La Nación|idioma=es}}</ref> 
+
+En julio de 2025, se anunció la conformación de una coalición informal entre cinco agrupaciones identificadas como cercanas al oficialismo: [[Partido Pueblo Soberano|Pueblo Soberano]], Creemos, Esperanza y Libertad, Movimiento Tiempo de Valientes y Renacer Democrático. 
+
+Según lo informado, el acuerdo implicaba apoyar una papeleta unificada encabezada por Pueblo Soberano, que sería la organización encargada de inscribir las candidaturas.<ref>{{Cita web|url=https://www.monumental.co.cr/2025/07/12/pueblo-soberano-es-el-partido-elegido-por-el-movimiento-rodriguista-para-proximas-elecciones-nacionales/|título=Pueblo Soberano es el partido elegido por el ‘movimiento rodriguista’ para próximas elecciones nacionales|fechaacceso=2026-03-04|fecha=2025-07-12|sitioweb=Monumental|idioma=es}}</ref> Días después, Esperanza y Libertad, así como Renacer Democrático, se retiraron del acuerdo.<ref>{{Cita web|url=https://semanariouniversidad.com/pais/salida-de-esperanza-y-libertad-de-alianza-oficialista-evidencia-diferencias-sin-resolver-dentro-de-proyecto-continuista/|título=Salida de Esperanza y Libertad de alianza oficialista evidencia diferencias sin resolver dentro de proyecto continuista • Semanario Universidad|fechaacceso=2026-03-04|fecha=2025-07-17|idioma=es}}</ref><ref>{{Cita web|url=https://crhoy.com/nacionales/nueva-baja-en-alianza-chavista-renacer-democratico-deja-la-agrupacion/|título=Nueva baja en alianza chavista: Renacer Democrático deja la agrupación {{!}} CR Hoy|fechaacceso=2026-03-04|apellido=Martínez|nombre=Gustavo|fecha=2025-07-29|sitioweb=CR Hoy {{!}} Periodico Digital {{!}} Costa Rica Noticias 24/7|idioma=es}}</ref>
+
+Finalmente, el 14 de julio de 2025, [[Laura Fernández Delgado|Laura Fernández]] anunció su aspiración presidencial. El 28 de julio del mismo año comunicó que la fórmula estaría integrada además por el exministro Francisco Gamboa Soto y por [[Douglas Soto Campos]], abogado que previamente había manifestado interés en una candidatura dentro del [[Partido Unidad Social Cristiana]].
+
+=== Partido Liberación Nacional ===
+''<small>Artículo principal: [[Convención Nacional Liberacionista de 2025]]</small>''
+
+El [[Partido Liberación Nacional]] efectuó su Convención Nacional el 6 de abril de 2025, eligiendo como candidato para la presidencia al expresidente de la [[Caja Costarricense de Seguro Social|Caja Costarricense del Seguro Social]], [[Álvaro Ramos Chaves|Álvaro Ramos]]. En este proceso participaron también el economista Marvin Taylor, y las diputaciones del período 2022-2026 [[Gilbert Jiménez Siles|Gilbert Jiménez]] y Carolina Delgado.<ref>{{Cita web|url=https://www.larepublica.net/noticia/pln-definira-hoy-a-su-candidato-presidencial-todo-lo-que-debe-saber|título=PLN definirá hoy a su candidato presidencial: Todo lo que debe saber|fechaacceso=2025-04-08|sitioweb=www.larepublica.net|idioma=es}}</ref>
+
+=== Partido Unidad Social Cristiana ===
+A falta de otros competidores, el [[Partido Unidad Social Cristiana|PUSC]] confirmó el pasado 14 de febrero de 2025 que Juan Carlos Hidalgo Bogantes será su candidato presidencial para las elecciones. 
+
+Hidalgo fue el único precandidato en inscribirse dentro del período establecido, asegurando su postulación sin necesidad de una contienda interna, posterior de la retirada de su principal contendiente, el diputado Leslye Bojorges, tras su iniciarse una investigación en su contra por el [[Organismo de Investigación Judicial]].<ref name=":1">{{Cita web|url=https://elmundo.cr/costa-rica/alcalde-de-barva-jorge-acuna-seria-candidato-presidencial-por-el-partido-republicano/|título=Alcalde de Barva Jorge Acuña sería candidato presidencial por el Partido Republicano|sitioweb=elmundo.cr|idioma=es}}</ref><ref>{{Cita web|url=https://semanariouniversidad.com/pais/bojorges-se-retira-de-contienda-electoral-tras-escandalo-por-caso-madre-patria/|título=Bojorges se retira de contienda electoral, tras escándalo por caso Madre Patria • Semanario Universidad|fechaacceso=2025-04-08|fecha=2025-01-28|sitioweb=semanariouniversidad.com|idioma=es}}</ref>
+
+=== Nueva República ===
+El líder del partido, [[Fabricio Alvarado]], anunció el 9 de julio de 2025 su intención de aspirar nuevamente a la presidencia de Costa Rica, mediante un video difundido en redes sociales en el que criticó a los políticos que han gobernado el país. Esta sería su tercera candidatura consecutiva a la presidencia: en [[Elecciones generales de Costa Rica de 2018|2018]] fue postulado por [[Restauración Nacional (Costa Rica)|Restauración Nacional]], alcanzando la segunda vuelta y quedando en segundo lugar; y en [[Elecciones generales de Costa Rica de 2022|2022]] participó con su agrupación [[Partido Nueva República|Nueva República]], obteniendo el tercer lugar.<ref>{{Cita web|url=https://observador.cr/video-fabricio-alvarado-confirma-aspiracion-presidencial-con-nueva-republica-para-el-2026/|título=Video {{!}} Fabricio Alvarado confirma aspiración presidencial con Nueva República para el 2026}}</ref> El pasado 9 de agosto de 2025 fue ratificado por la asamblea de su partido junto a la candidaturas a diputados.<ref>{{Cita web|url=https://www.nacion.com/politica/fabricio-alvarado-es-ratificado-candidato/PGGXQ7KY3BC55PFXVEOGTGWHNI/story/|título=Fabricio Alvarado es ratificado candidato presidencial de Nueva República por unanimidad|fechaacceso=2025-09-01|apellido=Montero|nombre=Christian|fecha=2025-08-09|sitioweb=La Nación|idioma=es}}</ref> El 20 de septiembre de 2025, mediante redes sociales, Alvarado anunció su fórmula vicepresidencial, integrada por los diputados en ejercicio David Segura y Rosalía Brown.<ref>{{Cita web|url=https://www.nacion.com/politica/fabricio-alvarado-presenta-sus-candidatos-a/LPUXTMPQVZANDD4QADJSRCIAVE/story/|título=Fabricio Alvarado presenta sus candidatos a vicepresidencias para elecciones de 2026|fechaacceso=2025-09-20|apellido=Vargas|nombre=Roger Bolaños|fecha=2025-09-20|sitioweb=La Nación|idioma=es}}</ref>
+
+=== Unidos Podemos ===
+La agrupación tras obtener un resultado favorable en las [[Elecciones municipales de Costa Rica de 2024|municipales]] más recientes ha tenido un crecimiento paulatino en las encuestas y su cercanía con el foco oficialista aunque tiempo después confirmarían distancia. El partido confirmó como candidata presidencial a su líder y fundadora, la exministra de la Presidencia [[Natalia Díaz Quintana|Natalia Díaz]], durante la Asamblea Nacional celebrada el 29 de junio de 2025. En esa misma instancia se ratificaron las candidaturas a las vicepresidencias, recayendo en Jorge Ocampo, expresidente del [[Instituto de Fomento y Asesoría Municipal|IFAM]] en el actual Gobierno, y en el diputado independiente Luis Diego Vargas, quien se desvinculó del [[Partido Liberal Progresista (Costa Rica, 2016)|Partido Liberal Progresista]].<ref name=":0" />
+
+=== Frente Amplio ===
+En un principio, la agrupación contempló una contienda entre los diputados del periodo 2022-2026: Sofía Guillén, Jonathan Acuña y Ariel Robles, siendo este último el único en oficializar sus aspiraciones el pasado 18 de junio de 2025. El 3 de agosto de 2025 la agrupación celebró una convención interna para la selección de los principales puestos de la candidaturas a diputados en las 7 provincias destacando los primeros lugares en San José y Alajuela para los exdiputados [[José María Villalta]] y [[Edgardo Araya Sibaja|Edgardo Araya]]. El sábado 6 de septiembre, Robles anunciaría a Margarita Salas exdelegada LGBTQ+ del [[Administración de Carlos Alvarado|Gobierno de Carlos Alvarado]] y Guillermo Arroyo quien ejercicio como viceministro de Justicia y Paz.<ref>{{Cita web|url=https://observador.cr/frente-amplio-se-alista-para-las-elecciones-ariel-robles-no-descarta-postulacion-presidencial-sofia-guillen-sin-definirlo/|título=Frente Amplio se alista para las elecciones: Ariel Robles no descarta postulación presidencial, Sofía Guillén sin definirlo}}</ref><ref>{{Cita web|url=https://observador.cr/diputado-ariel-robles-oficializa-su-intencion-de-ser-candidato-presidencial-del-frente-amplio/|título=Diputado Ariel Robles oficializa su intención de ser candidato presidencial del Frente Amplio}}</ref><ref>{{Cita web|url=https://ameliarueda.com/noticia/frente-amplio-eligio-candidatos-diputados-congreso-edgardo-araya-primer-lugar-alajuela-noticias-costa-rica|título=Frente Amplio eligió a sus candidatos al Congreso; José María Villalta ocupa el primer lugar por San José|fechaacceso=2025-08-07|sitioweb=ameliarueda.com|idioma=en}}</ref><ref>{{Cita web|url=https://www.nacion.com/politica/frente-amplio-ratifica-a-ariel-robles-como/T26DP7DHPRDOLARQFYOUYD6C6Y/story/|título=Ariel Robles anuncia a sus candidatos a las vicepresidencias|fechaacceso=2025-10-20|apellido=Mora|nombre=Cristian|fecha=2025-09-06|sitioweb=La Nación|idioma=es}}</ref>
+
+=== Partido Liberal Progresista ===
+La agrupación sufrió una reducción en su bancada legislativa al pasar de seis a dos curules, luego de que varias diputaciones se declararan independientes. Entre ellas se encuentran Kattia Cambronero, Johanna Obando, Jorge Dengo —quien renunció a su curul en 2024 y fue sustituido por Cynthia Córdoba, que posteriormente también renunció junto con Obando— y Luis Diego Vargas. Como consecuencia, el partido estableció como requisito para las personas interesadas en ser candidatas a diputaciones la firma de un compromiso en el que se obligan a no renunciar al partido ni declararse independientes en caso de resultar electas para el Congreso.<ref>{{Cita web|url=https://www.teletica.com/politica/plp-pide-a-sus-candidatos-a-diputados-firmar-compromiso-de-que-no-se-declararan-independientes_390459|título=PLP pide a sus candidatos a diputados firmar compromiso de que no se declararán independientes|fechaacceso=2025-08-28|fecha=2025-08-16|sitioweb=Teletica|idioma=es-ES}}</ref> 
+
+El 27 de agosto de 2025, el líder del partido, [[Eliécer Feinzaig Mintz|Eli Feinzaig]], anunció el lanzamiento de su precandidatura presidencial y denunció una presunta persecución política en su contra. En un comunicado de prensa, el economista afirmó que la administración de la [[Caja Costarricense de Seguro Social]] (CCSS) le adjudicó una deuda que, según él, no existe, lo que calificó como un posible intento de “instrumentalizar la institución” para frenar sus aspiraciones. El PLP definiría sus candidaturas el 30 de agosto de 2025, sin embargo la asamblea sería anulada por el TSE obligando su repetición llevándose a cabo el 27 y 28 donde se ratificará a Feinzaig como candidato presidencial acompañado por la criminóloga Tania Molina.<ref name="dup-0-69" /><ref>{{Cita web|url=https://elmundo.cr/costa-rica/tse-ordena-al-plp-repetir-eleccion-de-candidatos-a-diputados/|título=TSE ordena al PLP repetir elección de candidatos a diputados|fechaacceso=2025-09-19|apellido=Edmundo|fecha=2025-09-18|sitioweb=El Mundo CR|idioma=es-CR}}</ref>
+=== Otras agrupaciones ===
+
+* '''[[Coalición Agenda Ciudadana|Agenda Ciudadana]]:''' Las agrupaciones [[Partido Acción Ciudadana|Acción Ciudadana]] y [[Agenda Democrática Nacional]] anunciaron la conformación de una coalición política, la cual será encabezada por [[Claudia Dobles Camargo|Claudia Dobles]]. Esta alianza marca un hecho inédito en la historia electoral costarricense, al constituirse en la primera coalición que impulsa una candidatura presidencial liderada por una mujer. El 25 de septiembre de 2025, Dobles anunciaría a Andrea Centeno, expresidenta de JAPDEVA y Luis Felipe Arauz, exministro de Agricultura y Ganadería ambos en la [[administración de Luis Guillermo Solís]] como candidatos de formula presidencial.<ref>{{Cita web|url=https://www.larepublica.net/noticia/coalicion-agenda-ciudadana-que-dirige-claudia-dobles-se-inscribe-para-elecciones-2026/|título=Coalición Agenda Ciudadana que dirige Claudia Dobles se inscribe para elecciones 2026|fechaacceso=2025-09-09|apellido=Arrieta|nombre=Esteban|fecha=2025-09-08|sitioweb=Periodico La República|idioma=en}}</ref><ref>{{Cita web|url=https://www.larepublica.net/noticia/dos-fichas-del-pac-seran-los-candidatos-a-la-vicepresidencia-de-claudia-dobles/|título=Dos fichas del PAC serán los candidatos a la Vicepresidencia de Claudia Dobles en coalición Agenda Ciudadana|fechaacceso=2025-10-20|apellido=Arrieta|nombre=Esteban|fecha=2025-09-25|sitioweb=Periodico La República|idioma=en}}</ref>
+* '''Alianza Costa Rica Primero:''' La agrupación ratificó como candidato presidencial a Douglas Caamaño. Tiene trayectoria en política y candidaturas, habiendo militado en el [[Partido Unidad Social Cristiana|PUSC]] y postulado como candidato a diputado por ese partido entre 2002 y 2006, quien asumió la postulación luego de que inicialmente se promoviera a Yolanda Fernández, expresidenta de la Cámara de Comercio como precandidata.<ref name=":2" />
+* '''Aquí Costa Rica Manda:''' Se ratificó como candidato a la presidencia a Ronny Castillo González, administrador de empresas especializado en desarrollar modelos financieros regenerativos que promueven la integración entre ganancia económica, restauración ecológica y fortalecimiento comunitario. Además, el partido designó a Camilo Rodríguez como cabeza de lista para las diputaciones por San José, perfilando una propuesta de liderazgo basado en la sostenibilidad y la renovación institucional.<ref>{{Cita web|url=https://delfino.cr/2025/09/partido-aqui-costa-rica-manda-designo-a-ronny-castillo-como-candidato-presidencial|título=Partido Aquí Costa Rica Manda designó a Ronny Castillo como candidato presidencial|fechaacceso=2025-09-09|sitioweb=delfino.cr|idioma=es}}</ref>
+* '''Centro Democrático y Social:''' Presentó como aspirante a la Presidencia a Ana Virginia Calzada Miranda, abogada y primera mujer en presidir la Sala Constitucional (2008–2013).<ref name=":3" />
+* '''[[Partido de la Clase Trabajadora|De la Clase Trabajadora]]:''' El 28 de septiembre de 2025, el Partido de los Trabajadores (PT) ratificó a al docente y sindicalista David Hernández Brenes como candidato presidencial, acompañado por Obeth Morales Barquero y Jeimy Castro Valverde en las vicepresidencias.<ref>{{Cita web|url=https://delfino.cr/2025/09/pt-designa-a-david-hernandez-brenes-como-candidato-presidencial|título=PT designa a David Hernández Brenes como candidato presidencial|fechaacceso=2025-10-20|sitioweb=delfino.cr|idioma=es}}</ref>
+* '''Esperanza y Libertad:''' Ratificó a Marco David Rodríguez Badilla, administrador público y exjefe de la Unidad de Desarrollo Estratégico del Consejo Nacional de la Persona Adulta Mayor (2018–2025), como su candidato presidencial. La fórmula incluye como vicepresidentes a Carlos Francisco Palacios Franco y Karla Fabiola Romero Cruz.<ref name=":4" />
+* '''Esperanza Nacional:''' El politólogo Claudio Alpízar fue ratificado el 30 de agosto de 2025 como candidato presidencial por el partido Esperanza Nacional, partido que fundaría tras abandonar las filas de Liberación Nacional. Además de su postulación a la presidencia, fue designado simultáneamente como candidato a diputado por la misma agrupación.<ref>{{Cita web|url=https://www.monumental.co.cr/2025/08/31/diputado-eliecer-feinzaig-y-politologo-claudio-alpizar-fueron-ratificados-como-candidatos-presidenciales-este-fin-de-semana/|título=Diputado Eliécer Feinzaig y politólogo Claudio Alpízar fueron ratificados como candidatos presidenciales este fin de semana|fechaacceso=2025-09-01|fecha=2025-08-31|sitioweb=Monumental|idioma=es}}</ref>
+* '''[[Partido Integración Nacional|Integración Nacional]]:''' Luis Amador, exministro de Obras Públicas y Transportes en la administración actual, fue nombrado como su candidato presidencial, acompañado por Jorge Borbón y Kathya Berdugo en la fórmula vicepresidencial.<ref>{{Cita web|url=https://observador.cr/pin-ratifico-a-luis-amador-como-candidato-arranco-campana-con-criticas-a-chaves-y-laura-fernandez/|título=PIN designó a Luis Amador como candidato: arrancó campaña con críticas a Chaves y Laura Fernández}}</ref>
+* '''[[Partido Nueva Generación]]:''' El exsecretario general de [[Partido Liberación Nacional|Liberación Nacional]] entre 2015 y 2019, Fernando Zamora, fue ratificado el 20 de julio de 2025 como candidato presidencial por la agrupación fundada por [[Sergio Mena Díaz|Sergio Mena]]. En la fórmula presidencial lo acompañan la [[Defensoría de los Habitantes de la República de Costa Rica|exdefensora de los Habitantes]] [[Lisbeth Quesada Tristán|Lisbeth Quesada]] y la odontóloga Yeudy Araya.<ref>{{Cita web|url=https://www.nacion.com/politica/partido-nueva-generacion-ratifica-a-fernando/2TALRFVQDVDA5PYVH442LWNJYE/story/|título=Partido Nueva Generación ratifica a Fernando Zamora como candidato presidencial para elecciones 2026|fechaacceso=2025-09-01|apellido=Gómez|nombre=Mónica Cerdas|fecha=2025-07-20|sitioweb=La Nación|idioma=es}}</ref>
+* '''Justicia Social Costarricense:''' El partido proclamó al abogado y exministro de Justicia Walter Rubén Hernández como su candidato presidencial para las elecciones de 2026, acompañado por Shirley González y Eduardo Rojas en la fórmula vicepresidencial.<ref>{{Cita web|url=https://elmundo.cr/costa-rica/walter-ruben-hernandez-sera-candidato-presidencial-por-justicia-social/|título=Walter Rubén Hernández será candidato presidencial por Justicia Social|fechaacceso=2025-10-20|apellido=Angulo|nombre=Yamileth|fecha=2025-09-20|sitioweb=El Mundo CR|idioma=es-CR}}</ref>
+* '''[[Partido Progreso Social Democrático|Progreso Social Democrático]]:''' El partido que llevó al actual presidente al poder, ratificó a su presidenta de la agrupación la diputada Luz Mary Alpízar Loaiza, ingeniera química y actual legisladora por San José, como su candidata presidencial. También definieron sus nombres para vicepresidencias y diputaciones.<ref name=":5" />
+* '''Partido Unión Costarricense Democrática:''' La agrupación eligió sus candidaturas el 25 de agosto de 2025, donde fue electo el abogado Boris Molina, siendo acompañado en la fórmula vicepresidencial por José Edgardo Morales y Maricela Morales (presidenta de la agrupación y candidata presidencial en los pasados comicios).<ref>{{Cita web|url=https://columbia.co.cr/a-boris-molina-no-le-preocupa-estar-bajo-el-margen-de-error/|título=A Boris Molina no le preocupa estar bajo el margen de error|fechaacceso=2025-09-19|apellido=Hernandez|nombre=Alfonso|fecha=2025-08-25|sitioweb=Radio Columbia|idioma=es}}</ref>
+
+== Debates ==
+
+Entre el 9 y el 12 de enero de 2026, el [[Tribunal Supremo de Elecciones]] realizó cuatro espacios televisivos de presentación oficial de las candidaturas presidenciales de las Elecciones Generales de Costa Rica de 2026. Todos los 20 candidatos presidenciales inscritos participaron en los debates, los cuales se dividieron en cuatro bloques de cinco candidatos cada uno, siguiendo el orden de la papeleta electoral. Los programas se transmitieron en directo entre las 7:00 p.&nbsp;m. y las 9:00 p.&nbsp;m. por [[Canal 13 (Costa Rica)|Canal 13]], Canal 1, [[Canal 15 (Costa Rica)|Canal 15]], Trivisión (Canal 36), y las plataformas oficiales del TSE en redes sociales.
+
+Durante los debates, se abordaron temas de interés nacional como seguridad, salud, educación, empleo y costo de vida. Cada día se realizaron preguntas diferentes sobre estos temas, y además hubo espacios para que los candidatos se formularan preguntas entre ellos. Los espacios se desarrollaron bajo un formato definido por el TSE, con tiempos iguales para todas las candidaturas.<ref>{{Cita web |url=https://www.tse.go.cr/comunicado1132.html |título=Comunicado TSE sobre debates presidenciales 2026 |editor=Tribunal Supremo de Elecciones |fecha=9 de enero de 2026 |fechaacceso=14 de enero de 2026}}</ref>
+
+Además de los espacios organizados por el Tribunal Supremo de Elecciones, el 18 de enero de 2026 se celebró un debate presidencial organizado por el canal ¡OPA! (Canal 38), en el cual fueron invitados ocho aspirantes presidenciales. El encuentro tuvo lugar en un establecimiento del barrio La California y fue transmitido por la señal del canal y por plataformas digitales. Entre los candidatos invitados asistieron José Aguilar (Avanza), Fabricio Alvarado (Nueva República),  Natalia Díaz (Unidos Podemos) Claudia Dobles (Coalición Agenda Ciudadana), Eliécer Feinzaig (Liberal Progresista), Juan Carlos Hidalgo (Unidad Social Cristiana), Álvaro Ramos (Liberación Nacional) y Ariel Robles (Frente Amplio). La candidata Laura Fernández Delgado (Pueblo Soberano) declinó participar en este debate.<ref>{{Cita web |url=https://www.observador.cr/laura-fernandez-declina-su-asistencia-a-debate-organizado-por-canal-opa/ |título=Laura Fernández declina su asistencia a debate organizado por canal OPA |editor=El Observador |fecha=5 de enero de 2026 |fechaacceso=18 de enero de 2026}}</ref> El encuentro presentó un formato distinto al tradicional, con mesas de trabajo temáticas evaluadas por especialistas, segmentos de confrontación directa entre aspirantes y preguntas del público.<ref>{{Cita web |url=https://www.nacion.com/politica/debate-presidencial-en-el-canal-opa-siga-aqui-los/MHZ5OOIMXFCOVOMVHNGDNH2T3Q/story/ |título=Debate presidencial en el canal ¡OPA!: Siga aquí los principales acontecimientos |editor=La Nación |fecha=18 de enero de 2026 |fechaacceso=18 de enero de 2026}}</ref>
+== Encuestas ==
+
+=== Presidenciales ===
+
+==== Inicio de la campaña política ====
+{| class="wikitable" style="text-align:center; font-size:81%; line-height:13px;"
+! rowspan="4" |Encuestadora
+! rowspan="4" |Fecha
+! rowspan="4" |Muestra
+![[Archivo:Fabricio Alvarado Muñoz Asamblea Legislativa 2 (cropped).jpg|74x74px|link=Fabricio Alvarado]]
+![[Archivo:Claudia Dobles Camargo (2025).jpg|74x74px]]
+![[Archivo:Laura_Fernández_March_2026.jpg|74x74px]]
+![[Archivo:Alvaro Ramos Chaves ALCR 14 marzo 2023 (8).jpg|74x74px]]
+![[Archivo:Ariel Robles Barrantes copia.png|74x74px]]
+! rowspan="4" |Otros
+! rowspan="4" |{{Abbr|NS/NR|No sabe, no responde}}
+! rowspan="4" |Ninguno
+|-
+![[Fabricio Alvarado|Alvarado]]<br><small>[[Partido Nueva República|PNR]]</small>
+![[Claudia Dobles Camargo|Dobles]]<br><small>[[Coalición Agenda Ciudadana|CAC]]</small>
+![[Laura Fernández Delgado|Fernández]]<br><small>[[Partido Pueblo Soberano|PPSO]]</small>
+![[Álvaro Ramos Chaves|Ramos]]<br><small>[[Partido Liberación Nacional|PLN]]</small>
+![[Ariel Robles Barrantes|Robles]]<br><small>[[Frente Amplio (Costa Rica)|FA]]</small>
+|-
+![[Archivo:Bandera del Partido Nueva República Costa Rica.svg|27x27px]]
+![[Archivo:Bandera de Coalición Agenda Ciudadana.jpg|27x27px]]
+![[Archivo:Logotipo Partido Pueblo Soberano (PPSO).jpg|27x27px]]
+![[Archivo:Bandera de Partido Liberación Nacional.svg|27x27px]]
+![[Archivo:Flag of Frente Amplio (Costa Rica) 2013.svg|27x27px]]
+|-
+| bgcolor="#458bc0" |
+| bgcolor="#DC143C" |
+| bgcolor="#019ba3" |
+| bgcolor="#187048" |
+| bgcolor="#F7Df00" |
+|-
+|OPOL<ref>{{Cita web|url=https://elmundo.cr/costa-rica/encuesta-opol-laura-fernandez-arrasaria-en-primera-ronda/|título=ENCUESTA OPOL: Laura Fernández arrasaría en primera ronda|apellido=Angulo|nombre=Yamileth||fecha=28 de enero de 2026}}</ref>
+|28 de enero de 2026
+|3224
+|1.8%
+|5.2%
+| bgcolor="#95cdd2" |'''42.7%'''
+|8.8%
+|3.6%
+|5.7%
+|31.6%
+|0.6%
+|-
+|Demoscopía<ref>{{Cita web|url=https://www.diarioextra.com/noticia/encuesta-demoscopia-laura-fernandez-no-ganaria-en-primera-ronda/|título=Encuesta Demoscopía: Laura Fernández no ganaría en primera ronda|apellido=Suarez|nombre=Daniel||fecha=28 de enero de 2026}}</ref>
+|28 de enero de 2026
+|600
+|2.2%
+|4.0%
+| bgcolor="#95cdd2" |'''34.5%'''
+|11.3%
+|4.5%
+|12.0%
+|27.8%
+|3.7%
+|-
+|CIEP<ref name="dup-0-5">{{Cita web|url=https://ciep.ucr.ac.cr/wp-content/uploads/2026/01/INFORME-DE-RESULTADOS-DE-LA-ENCUESTA-CIEP-UCR-28-ENERO-2026.html|título=NFORME DE RESULTADOS DE LA ENCUESTA DE OPINIÓN PÚBLICA|fechaacceso=2025-01-28|autor=CIEP|fecha=28 de enero de 2026}}</ref>
+|27 de enero de 2026
+|1501
+|1.5%
+|8.6%
+| bgcolor="#95cdd2" |'''43.8%'''
+|9.2%
+|3.8%
+|6.2%
+|25.9%
+|1.0%
+|-
+|IDESPO<ref>{{Cita web|url=https://repositorio.una.ac.cr/server/api/core/bitstreams/cc34285a-392e-4328-9f74-9a5164c5a420/content|título=INFORME DE RESULTADOS DE LA ENCUESTA DE OPINIÓN PÚBLICA|autor=IDESPO, UNA|fecha=22 de enero de 2026}}</ref>
+|22 de enero de 2026
+|805
+|1.7%
+|5.2%
+| bgcolor="#95cdd2" |'''39.9%'''
+|6.0%
+|3.5%
+|4.2%
+|38.8%
+|0.7%
+|-
+|OPOL<ref>{{Cita web|url=https://elmundo.cr/costa-rica/encuesta-opol-laura-fernandez-a-las-puertas-de-victoria-historica/|título=ENCUESTA OPOL: Laura Fernández a las puertas de victoria histórica|apellido=Angulo|nombre=Yamileth||fecha=21 de enero de 2026}}</ref>
+|21 de enero de 2026
+|3075
+|3.5%
+|3.6%
+| bgcolor="#95cdd2" |'''43.2%'''
+|6.6%
+|2.6%
+|10.4%
+|29.8%
+|0.3%
+|-
+|CIEP<ref name="dup-0-34">{{Cita web|url=https://ciep.ucr.ac.cr/wp-content/uploads/2026/01/INFORME-DE-RESULTADOS-DE-LA-ENCUESTA-CIEP-UCR-21-ENERO-2026.html|título=INFORME DE RESULTADOS DE LA ENCUESTA DE OPINIÓN PÚBLICA||autor=CIEP, UCR|fecha=21 de enero de 2026}}</ref>
+|21 de enero de 2026
+|1006
+|4.0%
+|5.0%
+| bgcolor="#95cdd2" |'''40.0%'''
+|8.0%
+|4.0%
+|6.7%
+|32.0%
+|0.3%
+|-
+|OPOL<ref>{{Cita web|url=https://elmundo.cr/costa-rica/encuesta-laura-fernandez-sigue-subiendo-mientras-rivales-se-estancan/|título=ENCUESTA: Laura Fernández sigue subiendo mientras rivales se estancan|apellido=Angulo|nombre=Yamileth||fecha=14 de enero de 2026}}</ref>
+|14 de enero de 2026
+|3070
+|4.2%
+|3.1%
+| bgcolor="#95cdd2" |'''42.5%'''
+|6.2%
+|3.0%
+|9.2%
+|29.0%
+|2.8%
+|-
+|OPOL<ref>{{Cita web|url=https://elmundo.cr/costa-rica/encuesta-laura-fernandez-duplica-en-apoyo-a-todos-sus-rivales-juntos|título=ENCUESTA: Laura Fernández duplica en apoyo a todos sus rivales juntos|apellido=Angulo|nombre=Yamileth||fecha=7 de enero de 2026}}</ref>
+|7 de enero de 2026
+|3008
+|3.3%
+|2.7%
+| bgcolor="#95cdd2" |'''40.3%'''
+|6.0%
+|3.1%
+|9.6%
+|34.5%
+|0.5%
+|-
+|CID Gallup<ref>{{Cita web|url=https://www.monumental.co.cr/2026/01/06/laura-fernandez-lidera-intencion-de-voto-con-41-en-ultima-encuesta-de-cid-gallup/|título=Laura Fernández lidera intención de voto con 41% en última encuesta de Cid Gallup|apellido=Romero|nombre=Fernanda||fecha=6 de enero de 2026}}</ref>
+|6 de enero de 2026
+|1200
+|5.9%
+|3.6%
+| bgcolor="#95cdd2" |'''40.7%'''
+|9.0%
+|4.3%
+|11.1%
+|11.0%
+|14.4%
+|-
+|OPOL<ref>{{Cita web|url=https://elmundo.cr/costa-rica/encuesta-laura-fernandez-termina-el-ano-con-arrolladora-ventaja-que-la-pone-a-ganar-en-primera-ronda/|título=ENCUESTA: Laura Fernández termina el año con arrolladora ventaja que la pone a ganar en primera ronda|apellido=Angulo|nombre=Yamileth||fecha=23 de diciembre de 2025}}</ref>
+|23 de diciembre de 2025
+|3241
+|3.0%
+|2.6%
+| bgcolor="#95cdd2" |'''39.4%'''
+|5.6%
+|3.1%
+|9.6%
+|33.8%
+|2.9%
+|-
+|Demoscopía<ref>{{Cita web|url=https://www.larepublica.net/noticia/lucha-por-entrar-al-desempate-electoral-es-a-muerte-segun-demoscopia|título=Lucha por entrar al desempate electoral “es a muerte”, según Demoscopía|apellido=Arrieta|nombre=Esteban||fecha=15 de diciembre de 2025}}</ref>
+|15 de diciembre de 2025
+|1200
+|3.5%
+|3.1%
+| bgcolor="#95cdd2" |'''27.4%'''
+|11.3%
+|4.8%
+|8.2%
+|41.7%
+| align="center" | -
+|-
+|OPOL<ref>{{Cita web|url=https://elmundo.cr/costa-rica/encuesta-laura-fernandez-se-perfila-a-ganar-en-primera-ronda-sin-rivales-cerca/|título=ENCUESTA: Laura Fernández se perfila a ganar en primera ronda sin rivales cerca|autor=OPOL|fecha=10 de diciembre de 2025}}</ref>
+|10 de diciembre de 2025
+|2965
+|3.8%
+|2.4%
+| bgcolor="#95cdd2" |'''38.0%'''
+|6.1%
+|3.6%
+|11.2%
+|32.7%
+|2.2%
+|-
+|IDESPO<ref name="dup-0-65">{{Cita web|url=https://repositorio.una.ac.cr/server/api/core/bitstreams/3ddea712-c77b-4fde-af0f-fab1c70db248/content|título=INFORME DE RESULTADOS DE LA ENCUESTA DE OPINIÓN PÚBLICA|autor=IDESPO, UNA|fecha=08 de diciembre de 2025}}</ref>
+|8 de diciembre de 2025
+|805
+|1.5%
+|5.2%
+| bgcolor="#95cdd2" |'''32.8%'''
+|6.6%
+|3.7%
+|2.9%
+|45.5%
+|1.8%
+|-
+|CIEP<ref>{{Cita web|url=https://ciep.ucr.ac.cr/wp-content/uploads/2025/12/INFORME-RESULTADOS-DE-ENCUESTA-CIEP-UCR-DICIEMBRE-PANEL-2025.html|título=INFORME DE RESULTADOS DE LA ENCUESTA DE OPINIÓN PÚBLICA|autor=CIEP, UCR|fecha=03 de diciembre de 2025}}</ref>
+|3 de diciembre de 2025
+|1759
+|1.0%
+|4.0%
+| bgcolor="#95cdd2" |'''30.0%'''
+|8.0%
+|5.0%
+|4.4%
+|45.0%
+|2.6%
+|-
+|OPOL<ref>{{Cita web|url=https://elmundo.cr/costa-rica/encuesta-laura-fernandez-mantiene-un-fuerte-apoyo-a-dos-meses-de-las-elecciones/|título=ENCUESTA: Laura Fernández mantiene un fuerte apoyo a dos meses de las elecciones|fechaacceso=2025-11-26|apellido=Angulo|nombre=Yamileth|fecha=2025-11-26|sitioweb=El Mundo CR|idioma=es-CR}}</ref>
+|26 de noviembre de 2025
+|3040
+|3.7%
+|2.8%
+| bgcolor="#95cdd2" |'''37.7%'''
+|6.9%
+|3.4%
+|10.5%
+|34.1%
+|0.9%
+|-
+|Demoscopía<ref>{{Cita web|url=https://www.diarioextra.com/noticia/nueva-encuesta-reafirma-primer-lugar-de-fernandez-pero-perfila-el-balotaje/|título=Nueva encuesta reafirma primer lugar de Fernández, pero perfila el balotaje|fechaacceso=2025-11-17|apellido=Quirós|nombre=Bharley|fecha=2025-11-17|sitioweb=Diario Extra|idioma=es-CR}}</ref>
+|17 de noviembre de 2025
+|1200
+|5.0%
+|3.0%
+| bgcolor="#95cdd2" |'''21.4%'''
+|9.0%
+|4.0%
+|10.5%
+|19.4%
+|27.7%
+|-
+|OPOL<ref>{{Cita web|url=https://elmundo.cr/costa-rica/encuesta-laura-fernandez-tiene-mas-apoyo-que-todos-sus-rivales-juntos/|título=ENCUESTA: Laura Fernández tiene más apoyo que todos sus rivales juntos|fechaacceso=2025-11-12|apellido=Angulo|nombre=Yamileth|fecha=2025-11-12|sitioweb=El Mundo CR|idioma=es-CR}}</ref>
+|12 de noviembre de 2025
+|3072
+|4.0%
+|1.3%
+| bgcolor="#95cdd2" |'''37.8%'''
+|7.2%
+|2.4%
+|8.4%
+|37.9%
+|1.0%
+|-
+|IDESPO<ref>{{Cita web|url=https://repositorio.una.ac.cr/items/451014ee-2b0e-420c-beab-d8458c4d456e|título=Informe de la encuesta "Percepción sobre la coyuntura política y el proceso electoral nacional, 2026|fechaacceso=2025-11-06|sitioweb=Universidad Nacional de Costa Rica|idioma=en}}</ref>
+|6 de noviembre de 2025
+|832
+|0.6%
+|2.3%
+| bgcolor="#95cdd2" |'''28.1%'''
+|6.2%
+|2.9%
+|3.9%
+|54.0%
+|2.0%
+|-
+|OPOL<ref>{{Cita web|url=https://elmundo.cr/costa-rica/laura-fernandez-aumenta-ventaja-a-tres-meses-de-las-elecciones/|título=Laura Fernández aumenta ventaja a tres meses de las elecciones|fechaacceso=2025-10-30|apellido=Angulo|nombre=Yamileth|fecha=2025-10-30|sitioweb=El Mundo CR|idioma=es}}</ref>
+|29 de octubre de 2025
+|2951
+|4.8%
+|2.9%
+| bgcolor="#95cdd2" |'''31.2%'''
+|7.4%
+|3.7%
+|9.2%
+|39.0%
+|1.8%
+|-
+|CIEP<ref name=":7">{{Cita web|url=https://ciep.ucr.ac.cr/wp-content/uploads/2025/10/INFORME-DE-RESULTADOS-DE-LA-ENCUESTA-CIEP-UCR-OCTUBRE-2025.html|título=INFORME DE RESULTADOS DE LA ENCUESTA CIEP UCR OCTUBRE 2025}}</ref>
+|22 de octubre de 2025
+|1333
+|0.6%
+|3.0%
+| bgcolor="#95cdd2" |'''25.0%'''
+|7.0%
+|3.0%
+|3.9%
+|55.0%
+|2.5%
+|}
+
+==== Previo al inicio de la campaña política ====
+{| class="wikitable" style="text-align:center; font-size:81%; line-height:13px;"
+! rowspan="4" |Encuestadora
+! rowspan="4" |Fecha
+! rowspan="4" |Muestra
+![[Archivo:Fabricio Alvarado Muñoz Asamblea Legislativa 2 (cropped).jpg|74x74px|link=Fabricio Alvarado]]
+![[Archivo:Claudia Dobles Camargo (2025).jpg|74x74px]]
+![[Archivo:Laura_Fernández_March_2026.jpg|74x74px]]
+![[Archivo:Alvaro Ramos Chaves ALCR 14 marzo 2023 (8).jpg|74x74px]]
+![[Archivo:Ariel Robles Barrantes copia.png|74x74px]]
+! rowspan="4" |Otros
+! rowspan="4" |{{Abbr|NS/NR|No sabe, no responde}}
+! rowspan="4" |Ninguno
+|-
+![[Fabricio Alvarado|Alvarado]]<br><small>[[Partido Nueva República|PNR]]</small>
+![[Claudia Dobles Camargo|Dobles]]<br><small>[[Coalición Agenda Ciudadana|CAC]]</small>
+![[Laura Fernández Delgado|Fernández]]<br><small>[[Partido Pueblo Soberano|PPSO]]</small>
+![[Álvaro Ramos Chaves|Ramos]]<br><small>[[Partido Liberación Nacional|PLN]]</small>
+![[Ariel Robles Barrantes|Robles]]<br><small>[[Frente Amplio (Costa Rica)|FA]]</small>
+|-
+![[Archivo:Bandera del Partido Nueva República Costa Rica.svg|27x27px]]
+![[Archivo:Bandera de Coalición Agenda Ciudadana.jpg|27x27px]]
+![[Archivo:Logotipo Partido Pueblo Soberano (PPSO).jpg|27x27px]]
+![[Archivo:Bandera de Partido Liberación Nacional.svg|27x27px]]
+![[Archivo:Flag of Frente Amplio (Costa Rica) 2013.svg|27x27px]]
+|-
+| bgcolor="#458bc0" |
+| bgcolor="#DC143C" |
+| bgcolor="#019ba3" |
+| bgcolor="#187048" |
+| bgcolor="#F7Df00" |
+|-
+|OPOL<ref>{{Cita web|url=https://elmundo.cr/costa-rica/encuesta-laura-fernandez-ganaria-con-amplia-ventaja-en-primera-ronda/|título=ENCUESTA: Laura Fernández ganaría con amplia ventaja en primera ronda|fechaacceso=2025-09-30|sitioweb=elmundo.cr|idioma=es}}</ref>
+|30 de septiembre de 2025
+|3000
+|8.7%
+|5.5%
+| bgcolor="#95cdd2" |'''45.1%'''
+|9.4%
+|6.4%
+|24.9%
+| colspan="2" align="center" | -
+|-
+|Enfoques Investigaciones MP<ref>{{Cita web|url=https://ameliarueda.com/noticia/sin-favorito-claro-elecciones-2026-laura-fernandez-encabeza-intencion-voto-encuesta-noticias-costa-rica|título=Aún sin favorito claro para 2026, Laura Fernández encabeza intención de voto, según encuesta|fechaacceso=2025-09-18|sitioweb=ameliarueda.com|idioma=en}}</ref>
+|18 de septiembre de 2025
+|800
+|13.0%
+|5.0%
+| bgcolor="#95cdd2" |'''26.0%'''
+|9.0%
+|3.0%
+|12.0%
+|32.0%
+| -
+|-
+|CID Gallup<ref>{{Cita web|url=https://elmundo.cr/costa-rica/encuesta-cid-gallup-laura-fernandez-lidera-intencion-de-voto-a-poco-mas-de-cuatro-meses-de-las-elecciones//|título=ENCUESTA CID-Gallup: Laura Fernández lidera intención de voto a poco más de cuatro meses de las elecciones|fechaacceso=2025-09-11|apellido=Angulo|nombre=Yamileth|fecha=2025-09-11|sitioweb=El Mundo CR|idioma=es-CR}}</ref>
+|11 de septiembre de 2025
+|1205
+|15.0%
+|5.0%
+| bgcolor="#95cdd2" |'''20.0%'''
+|8.0%
+|4.0%
+|12.0%
+|12.0%
+|24.0%
+|-
+|CIEP<ref name=":6">{{Cita web|url=https://ciep.ucr.ac.cr/wp-content/uploads/2025/09/INFORME-DE-RESULTADOS-DE-LA-ENCUESTA-CIEP-UCR-SEPTIEMBRE-2025.html|título=INFORME DE RESULTADOS DE LA ENCUESTA DE OPINIÓN PÚBLICA}}</ref>
+|10 de septiembre de 2025
+|1003
+|1.0%
+|2.0%
+| bgcolor="#95cdd2" |'''12.0%'''
+|6.0%
+|5.0%
+|12.0%
+|57.0%
+|5.0%
+|-
+|OPOL<ref>{{Cita web|url=https://elmundo.cr/costa-rica/laura-fernandez-lidera-intencion-de-voto-rumbo-a-elecciones-2026/|título=Laura Fernández lidera intención de voto rumbo a elecciones 2026|fechaacceso=2025-09-03|apellido=Angulo|nombre=Yamileth|fecha=2025-09-03|sitioweb=ElMundo CR|idioma=es}}</ref>
+|3 de septiembre de 2025
+|3000
+|6.8%
+|3.9%
+| bgcolor="#95cdd2" |'''27.6%'''
+|8.4%
+|4.2%
+|14.8%
+|5.6%
+|28.7%
+|-
+|Sondeo CIOdD-UCR<ref>{{Cita web|url=https://semanariouniversidad.com/pais/sondeo-observatorio-ucr-si-las-elecciones-fueran-hoy-por-partido-la-ventaja-la-lleva-el-frente-amplio-y-por-candidato-alvaro-ramos/|título=Sondeo Observatorio UCR: Si las elecciones fueran hoy, por partido la ventaja la lleva el Frente Amplio y por candidato Álvaro Ramos|fechaacceso=2025-09-03|apellido=Nuñez|nombre=María|fecha=2025-09-02|sitioweb=Semanario Universidad|idioma=es|cita=El Centro de Investigación Observatorio del Desarrollo (CIOdD-UCR) de la Universidad de Costa Rica (UCR) desarrolló un sondeo con cuestionarios por redes sociales y correo interno de la UCR, cuya representatividad no corresponde al electorado nacional, por lo cual no debería compararse con encuestas probabilísticas de otros centros de investigación o empresas.}}</ref>
+|2 de septiembre de 2025
+|4111
+|0.8%
+|17.2%
+|13.1%
+| bgcolor="#2bcd83" |'''24.7%'''
+|20.8%
+|15.3%
+|8.1%
+| align="center" | - 
+|-
+|OPOL<ref>{{Cita web|url=https://elmundo.cr/costa-rica/encuesta-laura-fernandez-arriba-en-preferencias-electorales-a-seis-meses-de-las-elecciones/|título=ENCUESTA: Laura Fernández arriba en preferencias electorales a seis meses de las elecciones|fechaacceso=2025-08-05|apellido=Muñoz|nombre=Mauricio|fecha=2025-08-05|sitioweb=El Mundo CR|idioma=es-CR}}</ref>
+|5 de agosto de 2025
+|3020
+|7.2%
+|3.4%
+| bgcolor="#95cdd2" |'''24.0%'''
+|7.1%
+|3.2%
+|11.9%
+|14.7%
+|28.5%
+|-
+|OPOL<ref>{{Cita web|url=https://www.larepublica.net/noticia/quien-lidera-eleccion-presidencial-a-siete-meses-de-las-votaciones-esto-dice-la-primera-encuesta-de-opol-consultores/|título=¿Quién lidera elección presidencial a 7 meses de las votaciones? Esto dice la primera encuesta de Opol Consultores|fechaacceso=2025-07-09|apellido=Arrieta|nombre=Esteban|fecha=2025-07-08|sitioweb=Periodico La República|idioma=es}}</ref>
+|8 de julio de 2025
+|1800
+|10.3%
+|3.8%
+| bgcolor="#95cdd2" |'''13.1%'''
+|7.6%
+|2.9%
+|17.6%
+|9.3%
+|35.4%
+|}
+
+==== Previo a la Convención de Liberación Nacional ====
+{| class="wikitable" style="text-align:center; font-size:81%; line-height:13px;"
+! rowspan="4" |Encuestadora
+! rowspan="4" |Fecha
+! rowspan="4" |Muestra
+![[Archivo:Fabricio Alvarado Muñoz Asamblea Legislativa 2 (cropped).jpg|71x71px|link=Fabricio Alvarado]]
+![[Archivo:Retrato Oficial, Luis Amador Jiménez (cropped).jpg|sinmarco|73x73px]]
+![[Archivo:Mauricio Batalla Ministro MOPT Foto Julieth Méndez 8-7-2024-3.jpg|75x75px]]
+![[Archivo:Carolina Delgado Ramírez.png|75x75px]]
+![[Archivo:Retrato Oficial, Natalia Díaz Quintana (cropped).jpg|74x74px]]
+![[Archivo:Claudia Dobles Camargo (2025).jpg|74x74px]]
+![[Archivo:Marta Eugenia Esquivel.jpg|75x75px]]
+![[Archivo:Eli Feinzaig Mintz.png|73x73px]]
+![[Archivo:Laura_Fernández_March_2026.jpg|74x74px]]
+![[Archivo:Alvaro Ramos Chaves ALCR 14 marzo 2023 (8).jpg|75x75px]]
+! rowspan="4" |Otros
+! rowspan="4" |{{Abbr|NS/NR|No sabe, no responde}}
+! rowspan="4" |Ninguno
+|-
+![[Fabricio Alvarado|Alvarado]]<br><small>[[Partido Nueva República|PNR]]</small>
+!Amador<br>[[Candidato independiente|<small>Ind.</small>]]
+!Batalla<br>[[Candidato independiente|<small>Ind.</small>]]
+!Delgado<br><small>[[Partido Liberación Nacional|PLN]]</small>
+![[Natalia Díaz Quintana|Díaz]]<br><small>[[Unidos Podemos (Costa Rica)|PUP]]</small>
+![[Claudia Dobles Camargo|Dobles]]<br><small>[[Coalición Agenda Ciudadana|CAC]]</small>
+![[Marta Esquivel Rodríguez|Esquivel]]<br>[[Candidato independiente|<small>Ind.</small>]]
+![[Eliécer Feinzaig Mintz|Feinzaig]]<br><small>[[Partido Liberal Progresista (Costa Rica, 2016)|PLP]]</small>
+![[Laura Fernández Delgado|Fernández]]<br>[[Candidato independiente|<small>Ind.</small>]]
+![[Álvaro Ramos Chaves|Ramos]]<br><small>[[Partido Liberación Nacional|PLN]]</small>
+|-
+![[Archivo:Bandera del Partido Nueva República Costa Rica.svg|27x27px]]
+! colspan="1" |Independiente
+! colspan="1" |Independiente
+![[Archivo:Bandera de Partido Liberación Nacional.svg|27x27px]]
+![[Archivo:Bandera Partido Unidos Podemos CR.svg|32x32px]]
+![[Archivo:Bandera de Coalición Agenda Ciudadana.jpg|27x27px]]
+! colspan="1" |Independiente
+![[Archivo:Bandera Partido Liberal Progresista Costa Rica.svg|32x32px]]
+! colspan="1" |Independiente
+![[Archivo:Bandera de Partido Liberación Nacional.svg|27x27px]]
+|-
+| bgcolor="#7396FA" |
+| bgcolor="#A5A5A5" |
+| bgcolor="#A5A5A5" |
+| bgcolor="#198200" |
+| bgcolor="#9B00CD" |
+| bgcolor="#DC143C" |
+| bgcolor="#A5A5A5" |
+| bgcolor="#F59646" |
+| bgcolor="#A5A5A5" |
+| bgcolor="#198200" |
+|-
+|OPOL<ref>{{Cita web|url=https://elmundo.cr/costa-rica/encuesta-por-quien-votarian-los-costarricenses-si-las-elecciones-fueran-hoy/|título=ENCUESTA: ¿Por quién votarían los costarricenses si las elecciones fueran hoy?|fechaacceso=2025-03-17|apellido=Angulo|nombre=Yamileth|fecha=2025-03-05|sitioweb=El Mundo CR|idioma=es-CR}}</ref>
+|5 de marzo de 2025
+| rowspan="2" |2400
+|9.2%
+|2.8%
+|11.4%
+|1.1%
+|1.9%
+|2.1%
+| rowspan="2" align="center" | - 
+|1.6%
+| bgcolor="#D3D3D3" |'''12.3%'''
+|3.8%
+|7.9%
+|12.8%
+|33.1%
+|-
+|OPOL<ref>{{Cita web|url=https://elmundo.cr/costa-rica/encuesta-candidatos-chavistas-fernandez-y-batalla-encabezan-intencion-de-voto-rumbo-al-2026/|título=Candidatos chavistas Fernández y Batalla encabezan intención de voto rumbo al 2026|fechaacceso=2025-03-17|apellido=Angulo|nombre=Yamileth|fecha=2025-02-10|sitioweb=El Mundo CR|idioma=es-CR}}</ref>
+|10 de febrero de 2025
+|9.3%
+|5.7%
+|7.3%
+|1.2%
+|1.5%
+|3.9%
+|2.7%
+| bgcolor="#D3D3D3" |'''9.4%'''
+|3.4%
+|11.1%
+|9.9%
+|34.6%
+|-
+|[[CID Gallup]]<ref>{{Cita web|url=https://ameliarueda.com/noticia/luis-amador-encuesta-cid-gallup-apoyo-politico-elecciones-2026-noticias-costa-rica|título=Luis Amador, figura política con mayor apoyo “si las elecciones fueran hoy”, según encuesta de CID Gallup|fechaacceso=2025-03-17|fecha=2025-01-11|sitioweb=ameliarueda.com|idioma=es}}</ref>
+|11 de enero de 2025
+|1202
+| align="center" | -
+| bgcolor = "#D3D3D3" |'''7.0%'''
+|5.0%
+|1.0%
+|5.0%
+|align="center" |-
+|4.0%
+|align="center" |-
+|3.0%
+|5.0%
+|4.0%
+|align="center" |-
+|66.0%
+|}
+
+=== Legislativas ===
+{| class="wikitable" style="text-align:center; font-size:81%; line-height:13px;"
+|-
+! rowspan="3" |Encuestadora
+! rowspan="3" |Fecha
+! rowspan="3" |Muestra 
+!PA
+![[Partido Progreso Social Democrático|PPSD]]
+![[Partido Nueva República|PNR]]
+![[Partido Integración Nacional|PIN]]
+!CR1
+![[Unidos Podemos (Costa Rica)|PUP]]
+![[Coalición Agenda Ciudadana|CAC]]
+![[Partido Liberal Progresista (Costa Rica, 2016)|PLP]]
+![[Partido Pueblo Soberano|PPSO]]
+![[Partido Unidad Social Cristiana|PUSC]]
+![[Partido Liberación Nacional|PLN]]
+![[Frente Amplio (Costa Rica)|FA]]
+!PEL
+![[Partido Nueva Generación|PNG]]
+![[Partido Unión Guanacasteca|PUG]]
+! rowspan="3" |Otros
+! rowspan="3" |{{Abbr|NS/NR|No sabe, no responde}}
+! rowspan="3" |Ninguno
+|-
+![[Archivo:Bandera Partido Avanza.jpg|27x27px]]
+![[Archivo:Bandera Partido Progreso Social Democrático Costa Rica.svg|27x27px]]
+![[Archivo:Bandera del Partido Nueva República Costa Rica.svg|27x27px]]
+![[Archivo:Bandera Partido Integración Nacional Costa Rica.svg|27x27px]]
+![[Archivo:Bandera de la Alianza Costa Rica Primero.jpg|27x27px]]
+![[Archivo:Bandera Partido Unidos Podemos CR.svg|27x27px]]
+![[Archivo:Bandera de Coalición Agenda Ciudadana.jpg|27x27px]]
+![[Archivo:Bandera Partido Liberal Progresista Costa Rica.svg|27x27px]]
+![[Archivo:Logotipo Partido Pueblo Soberano (PPSO).jpg|27x27px]]
+![[Archivo:Bandera del Partido Unidad Social Cristiana.svg|27x27px]]
+![[Archivo:Bandera de Partido Liberación Nacional.svg|27x27px]]
+![[Archivo:Flag of Frente Amplio (Costa Rica) 2013.svg|27x27px]]
+![[Archivo:Bandera Partido Esperanza y Libertad.jpg|27x27px]]
+![[Archivo:Logo Partido Nueva Generación Costa Rica.svg|27x27px]]
+![[Archivo:Bandera_Partido_Unión_Guanacasteca_Costa_Rica.svg|27x27px]]
+|-
+| bgcolor="#4169E1" |
+| bgcolor="#44d62c" |
+| bgcolor="#458bc0" |
+| bgcolor="#122562" |
+| bgcolor="FF1493"  |
+| bgcolor="#6f4098" |
+| bgcolor="#DC143C" |
+| bgcolor="{{color político|Partido Liberal Progresista (Costa Rica)}}" |
+| bgcolor="#019ba3" |
+| bgcolor="#204e93" |
+| bgcolor="#3C7D22" |
+| bgcolor="#F7Df00" |
+| bgcolor="#1169b4" |
+| bgcolor="#6495ED" |
+| bgcolor="saddlebrown" |
+|-
+|CIEP<ref name="dup-0-5" />
+|28 de enero de 2026
+|1501
+|1.5%
+<sub>1</sub>
+|1.1%
+<sub>1</sub>
+|1.0%
+<sub>1</sub>
+|0.0%
+<sub>0</sub>
+|0.1%
+<sub>0</sub>
+|0.8%
+<sub>1</sub>
+|3.9%
+<sub>4</sub>
+|0.3%
+<sub>0</sub>
+| bgcolor="#95cdd2" |'''29.5%'''
+<sub>28</sub>
+|3.7%
+<sub>4</sub>
+|9.2%
+<sub>9</sub>
+|8.3%
+<sub>8</sub>
+|0.2%
+<sub>0</sub>
+|0.1%
+<sub>0</sub>
+|0.1%
+<sub>0</sub>
+|0.3%
+<sub>0</sub>
+|39.6%
+|0.3%
+|-
+|CIEP<ref name="dup-0-34" />
+|21 de enero de 2026
+|1006
+|1.0%
+<sub>1</sub>
+|0.6%
+<sub>1</sub>
+|1.0%
+<sub>1</sub>
+|0.1%
+<sub>0</sub>
+|0.0%
+<sub>0</sub>
+|0.1%
+<sub>0</sub>
+|1.5%
+<sub>2</sub>
+|0.6%
+<sub>1</sub>
+| bgcolor="#95cdd2" |'''29.0%'''
+<sub>31</sub>
+|2.0%
+<sub>2</sub>
+|9.0%
+<sub>10</sub>
+|7.0%
+<sub>8</sub>
+|0.0%
+<sub>0</sub>
+|0.1%
+<sub>0</sub>
+|0.1%
+<sub>0</sub>
+|0.4%
+<sub>0</sub>
+|46.0%
+|1.1%
+|-
+|IDESPO<ref name="dup-0-65" />
+|8 de diciembre de 2025
+|805
+|0.2%
+<sub>0</sub>
+|2.3%
+<sub>2</sub>
+|1.6%
+<sub>2</sub>
+|0.1%
+<sub>0</sub>
+|0.2%
+<sub>0</sub>
+|0.1%
+<sub>0</sub>
+|1.8%
+<sub>2</sub>
+|0.9%
+<sub>1</sub>
+| bgcolor="#95cdd2" |'''29.5%'''
+<sub>30</sub>
+|2.8%
+<sub>3</sub>
+|10.8%
+<sub>11</sub>
+|6.1%
+<sub>6</sub>
+|0.0%
+<sub>0</sub>
+|0.0%
+<sub>0</sub>
+|0.0%
+<sub>0</sub>
+|0.7%
+<sub>0</sub>
+|41.1%
+|1.8%
+|-
+|CIEP<ref name=":7" />
+|22 de octubre de 2025
+|1333
+|0.1%
+<sub>0</sub>
+|2.0%
+<sub>3</sub>
+|0.2%
+<sub>0</sub>
+|0.3%
+<sub>1</sub>
+|0.0%
+<sub>0</sub>
+|0.3%
+<sub>1</sub>
+|1.2%
+<sub>2</sub>
+|0.5%
+<sub>1</sub>
+| bgcolor="#95cdd2" |'''14.0%'''
+<sub>22</sub>
+|2.0%
+<sub>3</sub>
+|8.0%
+<sub>12</sub>
+|6.0%
+<sub>9</sub>
+|0.2%
+<sub>0</sub>
+|0.1%
+<sub>0</sub>
+|0.1%
+<sub>0</sub>
+|2.1%
+<sub>3</sub>
+|60.0%
+|3.0%
+|-
+|CIEP<ref name=":6" />
+|10 de septiembre de 2025
+|1003
+|0.1%
+<sub>0</sub>
+|5.0%
+<sub>10</sub>
+|0.5%
+<sub>1</sub>
+| 0.0%
+<sub>0</sub>
+| 0.0%
+<sub>0</sub>
+|0.2%
+<sub>0</sub>
+|1.0%
+<sub>2</sub>
+|1.0%
+<sub>2</sub>
+| bgcolor="#95cdd2" |'''7.0%'''
+<sub>13</sub>
+|2.0%
+<sub>4</sub>
+|5.0%
+<sub>10</sub>
+| bgcolor="#F7Df00" |'''7.0%'''
+<sub>13</sub>
+|0.0%
+<sub>0</sub>
+|0.5%
+<sub>1</sub>
+|0.0%
+<sub>0</sub>
+|0.7%
+<sub>1</sub>
+|70.0%
+| align="center" | -
+|}
+
+==Resultados presidenciales==
+{| class="wikitable"
+! colspan="3" |Fórmula
+! colspan="2" rowspan="2" |Partido
+! rowspan="2" style="width:90px;" |Votos
+! rowspan="2" | %
+|-
+!Presidente
+!{{ord|1.|er}} vicepresidente
+!2.º vicepresidente
+|-
+| [[Laura Fernández Delgado]]
+| [[Francisco Gamboa Soto|Francisco Ernesto Gamboa Soto]]
+| [[Douglas Soto Campos]]
+| bgcolor="008B8B" |
+| [[Partido Pueblo Soberano|Pueblo Soberano]] (PPSO)
+| align="right" |1 243 141
+|{{barra de porcentaje|48.53||008B8B}}
+|-
+| [[Álvaro Ramos Chaves|Álvaro Roberto Ramos Chaves]]
+| Karen Segura Fernández
+| Xinia María Chaves Quirós
+| bgcolor="{{color político|Partido Liberación Nacional}}" |
+|[[Partido Liberación Nacional|Liberación Nacional]] (PLN)
+| align="right" |861 879
+|{{Barra de porcentaje|33.64||hex=008024}}
+|-
+| [[Claudia Dobles Camargo|Claudia Vanessa Dobles Camargo]]
+| Andrea Centeno Rodríguez
+| Luis Felipe Arauz Cavallini
+| bgcolor="DC143C" |
+|[[Coalición Agenda Ciudadana|Agenda Ciudadana]] (CAC)
+| align="right" |125 714
+|{{barra de porcentaje|4.90||DC143C}}
+|-
+| [[Ariel Robles Barrantes|Andrés Ariel Robles Barrantes]]
+| Margarita Salas Guzmán
+| Guillermo Arroyo Muñoz
+| bgcolor="{{color político|Frente Amplio (Costa Rica)}}" |
+|[[Frente Amplio (Costa Rica)|Frente Amplio]] (FA)
+| align="right" |96 384
+|{{barra de porcentaje|3.76||FFEF00}}
+|-
+| Juan Carlos Hidalgo Bogantes
+| Yolanda Fernández Ochoa
+| Steven Alberto Barrantes Núñez
+| bgcolor="{{color político|Partido Unidad Social Cristiana}}" |
+|[[Partido Unidad Social Cristiana|Unidad Social Cristiana]] (PUSC)
+| align="right" |68 188
+|{{porcentaje|2.66|hex=0454A3}}
+|-
+| [[Fabricio Alvarado|Gerardo Fabricio Alvarado Muñoz]]
+| David Lorenzo Segura Gamboa 
+| Rosalía Brown Young
+| bgcolor="{{color político|Partido Nueva República}}" |
+|[[Partido Nueva República|Nueva República]] (PNR)
+| align="right" |56 159
+|{{barra de porcentaje|2.19||87CEFA}}
+|-
+| José Miguel Aguilar Berrocal
+| Evita Arguedas Maklouf
+| Marcela Ortiz Bonilla
+| bgcolor="4169E1" |
+| Avanza (PA)
+| align="right" |45 893
+|{{barra de porcentaje|1.79||4169E1}}
+|-
+| [[Natalia Díaz Quintana]]
+| Jorge Ernesto Ocampo Sánchez
+| Luis Diego Vargas Rodríguez
+| bgcolor="{{color político|Unidos Podemos (Costa Rica)}}" |
+| [[Unidos Podemos (Costa Rica)|Unidos Podemos]] (UP)
+| align="right" |21 492
+|{{barra de porcentaje|0.83||8806CE}}
+|-
+| [[Eliécer Feinzaig Mintz]]
+| Tannia Molina Rojas
+| Gabriel Zamora Baudrit
+| bgcolor="{{color político|Partido Liberal Progresista (Costa Rica)}}" |
+|[[Partido Liberal Progresista (Costa Rica, 2016)|Liberal Progresista]] (PLP)
+| align="right" |8648
+|{{barra de porcentaje|0.33||FF5308 }}
+|-
+| Luz Mary Alpízar Loaiza
+| Frank Alberto Mc Kenzie Peter
+| Maritza Bustamante Venegas
+| bgcolor="{{color político|Partido Progreso Social Democrático}}" |
+| [[Partido Progreso Social Democrático|Progreso Social Democrático]] (PPSD)
+| align="right" |6552
+|{{barra de porcentaje|0.25||00FF00}}
+|-
+| Fernando Dionisio Zamora Castellanos
+| [[Lisbeth Quesada Tristán]]
+| Yeudy Sulem Araya Herrera
+| bgcolor="{{color político|Partido Nueva Generación}}" |
+| [[Partido Nueva Generación|Nueva Generación]] (PNG)
+| align="right" |5516
+|{{barra de porcentaje|0.21||0070B8}}
+|-
+| Ana Virginia Calzada Miranda
+| Oldemar Rodríguez Rojas
+| Heilen Díaz Gutiérrez
+| bgcolor="FFFFFF" |
+| Centro Democrático y Social (CDS)
+| align="right" |5408
+|{{barra de porcentaje|0.21||FFFFFF}}
+|-
+| Luis Esteban Amador Jiménez
+| Jorge Mario Borbón Rojas
+| Katya Berdugo Ulate
+| bgcolor="{{color político|Partido Integración Nacional}}" |
+|[[Partido Integración Nacional|Integración Nacional]] (PIN)
+| align="right" |3873
+|{{barra de porcentaje|0.15||122562}}
+|-
+| David Hernández Brenes
+| Yeimy María Castro Valverde
+| Obeth Morales Barquero
+| bgcolor="{{color político|Partido de los Trabajadores (Costa Rica)}}" |
+|[[Partido de la Clase Trabajadora|De la Clase Trabajadora]] (PT)
+| align="right" |2456
+|{{barra de porcentaje|0.09||FF0000}}
+|-
+| Walter Rubén Hernández Juárez
+| Shirley González Mora
+| Eduardo Rojas Murillo
+| bgcolor="#228B22" |
+| Justicia Social Costarricense (PJSC)
+| align="right" |2183
+|{{barra de porcentaje|0.08||FFEF00}}
+|-
+| Boris Molina Acevedo
+| José Edgardo Morales Romero
+| Maricela Morales Mora
+| bgcolor="c0c0c0" |
+| Unión Costarricense Democrática (PUCD)
+| align="right" |1917
+|{{barra de porcentaje|0.07||8806CE}}
+|-
+| Claudio Alberto Alpízar Otoya
+| Andrés Castillo Saborío
+| Nora Elena González Chacón
+| bgcolor="FFFFF0" |
+| Esperanza Nacional (PENAC)
+| align="right" |1826
+|{{barra de porcentaje|0.07||F5F5F5}}
+|-
+| Marco David Rodríguez Badilla
+| Carlos Francisco Palacios Franco
+| Karla Fabiola Romero Cruz
+| bgcolor="#084f97" |
+| Esperanza y Libertad (PEL)
+| align="right" |1415
+|{{barra de porcentaje|0.05||#084f97}}
+|-
+| Douglas Caamaño Quirós
+| Lissa Ivannia Freckleton Owens
+| Carlos Moya Bonilla
+| bgcolor="FF1493" |
+| Alianza Costa Rica Primero (CR1)
+| align="right" |1365
+|{{barra de porcentaje|0.05||FF1493}}
+|-
+| Ronny Castillo González
+| Hazel Arias Mata
+| William Martín Anderson Lewis
+| bgcolor="191970" |
+| Aquí Costa Rica Manda (ACRM)
+| align="right" |1334
+|{{barra de porcentaje|0.05||191970}}
+|-
+| colspan="7" |
+|-
+| colspan="5" |'''Votos válidos'''
+|'''2 561 343'''
+|
+|-
+| colspan="5" |'''Votos nulos'''
+|'''12 824'''
+|
+|-
+| colspan="5" |'''Votos en blanco'''
+|'''9018'''
+|-
+| colspan="5" |'''Votos emitidos'''
+|'''2 583 185'''
+|{{porcentaje|100.00|hex=808080}}
+|-
+| colspan="5" |'''Empadronados y porcentaje de participación'''
+|'''3 731 788'''
+|{{porcentaje|69.22|hex=808080}}
+|}
+====Por provincia====
+{{Gráfico circular
+|título    = Voto presidencial
+|etiqueta1 = Fernández 48.53%
+|valor1    = 48.53
+|color1    = #0da4b5
+|etiqueta2 = Ramos 33.64%
+|valor2    = 33.64
+|color2    = #187048
+|etiqueta3 = Dobles 4.91%
+|valor3    = 4.91
+|color3    = #E02329
+|etiqueta6 = Hidalgo 2.66%
+|valor6    = 2.66
+|color6    = #0454A3
+|etiqueta5 = Robles 3.76%
+|valor5    = 3.76
+|color5    = #FFEF00
+|etiqueta7 = Otros 6.5%
+|valor7    = 6.5
+|color7    = #DDD
+}}
+{| class="wikitable col6der" style="text-align:right; font-size:80%"
+! Partido
+!width=70px| {{bandera2|San José}}
+!width=70px| {{bandera2|Alajuela}}
+!width=70px| {{bandera2|Cartago}}
+!width=70px| {{bandera2|Heredia}}
+!width=70px| {{bandera2|Guanacaste}}
+!width=70px| {{bandera2|Puntarenas}}
+!width=70px| {{bandera2|Limón}}
+!width=70px| Total
+|-
+| align="left"| '''PPSO'''
+| style="background: #0da4b5; color:white;"| 41.54 %
+| style="background:#0da4b5; color:white;"| 54.73 %
+| 37.93 %
+| style="background:#0da4b5; color:white;"| 42.12 %
+| style="background:#0da4b5; color:white;"| 57.49 %
+| style="background:#0da4b5; color:white;"| 63.64 %
+| style="background:#0da4b5; color:white;"| 63.23 %
+| style="background:#0da4b5; color:white;"| 48.53 %
+|-
+| align="left"| '''PLN'''
+| 38.15 %
+| 30.22 %
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;"|40.85 %
+| 38.21 %
+| 27.17 %
+| 21.75 %
+| 18.42 %
+| 33.44 %
+|-
+| align="left"| '''CAC'''
+| 5.82%
+| 3.43 %
+| 7.09 %
+| 6.13 %
+| 3.09 %
+| 2.23 %
+| 2.32 %
+| 4.85 %
+|-
+| align="left"| '''FA'''
+| 4.40 %
+| 3.27 %
+| 3.97 %
+| 4.55 %
+| 2.47 %
+| 2.64 %
+| 2.67 %
+| 3.76%
+|-
+| align="left"| '''PUSC'''
+| 3.02 %
+| 2.50 %
+| 3.09 %
+| 2.65 %
+| 2.27 %
+| 2.60 %
+| 2.89 %
+| 279 %
+|-
+| align="left"| '''Otros'''
+| 7.07 %
+| 5.85 %
+| 7.07 %
+| 6.34 %
+| 7.51 %
+| 6.78 %
+| 10.47 %
+| 6.50%
+|-
+| colspan="9" align="left"| Fuente: TSE<ref>{{cite news |title=RESULTADOS PROVISIONALES PARA LA ELECCIÓN DE PRESIDENTE A NIVEL NACIONAL |url=https://www.tse.go.cr/SVR2026/ |access-date=2026-04-06 |agency=TSE |date=2026-02-01}}</ref>
+|}
+
+=== Resultados por localidad: segunda ronda de 2022 y primera ronda de 2026 ===
+{| class="wikitable sortable" style="text-align: center; margin-left: auto; margin-right: auto;"
+|+
+|
+| colspan="5" |'''Segunda ronda de 2022'''
+| colspan="5" |'''Primera ronda de 2026'''
+|-
+|'''Provincia, cantón y extranjero'''
+|'''% Participación'''
+|'''% Abstención'''
+|'''% PLN'''
+|'''% PPSD'''
+|'''Margen del ganador'''
+|'''% Participación'''
+|'''% Abstención'''
+|'''% PLN'''
+|'''% PPSO'''
+|'''Margen del ganador'''
+|-
+|'''Costa Rica'''
+|56,8
+|43,2
+|47.18
+|52.82
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +5.6
+|69,2
+|30,8
+|33.65
+|48.53
+| style="background:#0da4b5; color:white;" | PPSO +14.9
+|-
+|'''Provincia de San José'''
+|59,6
+|40,4
+|51.16
+|48.84
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;" | PLN +2.3
+|72,4
+|27,6
+|38.53
+|41.80
+| style="background:#0da4b5; color:white;" | PPSO +3.3
+|-
+|{{Bandera2|Cantón de San José}}
+|57,4
+|42,6
+|51.54
+|48.46
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;" | PLN +3.1
+|70,3
+|29,7
+|38.56
+|41.45
+| style="background:#0da4b5; color:white;" | PPSO +2.9
+|-
+|{{Bandera2|Cantón de Escazú}}
+|64,5
+|35,5
+|59.07
+|40.93
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;" | PLN +18.1
+|75,1
+|24,9
+|48.41
+|32.03
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;" | PLN +16.4
+|-
+|{{Bandera2|Cantón de Desamparados}}
+|59,3
+|40,7
+|50.71
+|49.29
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;" | PLN +1.4
+|71,6
+|28,4
+|37.08
+|44.52
+| style="background:#0da4b5; color:white;" | PPSO +7.4
+|-
+|{{Bandera2|Cantón de Puriscal}}
+|63,6
+|36,4
+|51.16
+|48.84
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;" | PLN +2.3
+|74,8
+|25,2
+|39.66
+|44.75
+| style="background:#0da4b5; color:white;" | PPSO +5.1
+|-
+|{{Bandera2|Cantón de Tarrazú}}
+|60,6
+|39,4
+|50.10
+|49.90
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;" | PLN +0.2
+|73,1
+|26,9
+|42.35
+|36.29
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;" | PLN +6.1
+|-
+|{{Bandera2|Cantón de Aserrí}}
+|58,9
+|41,1
+|52.98
+|47.02
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;" | PLN +6.0
+|71,4
+|28,6
+|38.18
+|44.76
+| style="background:#0da4b5; color:white;" | PPSO +6.6
+|-
+|{{Bandera2|Cantón de Mora}}
+|61,9
+|38,1
+|48.38
+|51.62
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +3.2
+|74,9
+|25,1
+|39.64
+|42.76
+| style="background:#0da4b5; color:white;" | PPSO +3.1
+|-
+|{{Bandera2|Cantón de Goicoechea}}
+|58,1
+|41,9
+|50.38
+|49.62
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;" | PLN +0.8
+|72,1
+|27,9
+|39.04
+|39.71
+| style="background:#0da4b5; color:white;" | PPSO +0.7
+|-
+|{{Bandera2|Cantón de Santa Ana (Costa Rica)}}
+|64,0
+|36,0
+|56.90
+|43.10
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;" | PLN +13.8
+|75,7
+|24,3
+|45.16
+|35.78
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;" | PLN +9.4
+|-
+|{{Bandera2|Cantón de Alajuelita}}
+|54,3
+|45,7
+|44.04
+|55.96
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +11.9
+|67,2
+|32,8
+|31.23
+|50.29
+| style="background:#0da4b5; color:white;" | PPSO +19.1
+|-
+|{{Bandera2|Cantón de Vázquez de Coronado}}
+|62,8
+|37,2
+|51.79
+|48.21
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;" | PLN +3.6
+|76,0
+|24,0
+|40.96
+|38.47
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;" | PLN +2.5
+|-
+|{{Bandera2|Cantón de Acosta}}
+|60,2
+|39,8
+|53.26
+|46.74
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;" | PLN +6.5
+|72,8
+|27,2
+|35.34
+|49.66
+| style="background:#0da4b5; color:white;" | PPSO +14.3
+|-
+|{{Bandera2|Cantón de Tibás}}
+|60,8
+|39,2
+|51.34
+|48.66
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;" | PLN +2.7
+|73,5
+|26,5
+|40.22
+|39.10
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;" | PLN +1.1
+|-
+|{{Bandera2|Cantón de Moravia}}
+|64,5
+|35,5
+|54.46
+|45.54
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;" | PLN +8.9
+|77,1
+|22,9
+|43.64
+|34.64
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;" | PLN +9.0
+|-
+|{{Bandera2|Cantón de Montes de Oca}}
+|64,1
+|35,9
+|60.59
+|39.41
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;" | PLN +21.2
+|78,2
+|21,8
+|46.40
+|26.65
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;" | PLN +19.8
+|-
+|{{Bandera2|Cantón de Turrubares}}
+|57,9
+|42,1
+|52.77
+|47.23
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;" | PLN +5.5
+|68,5
+|31,5
+|35.89
+|50.87
+| style="background:#0da4b5; color:white;" | PPSO +15.0
+|-
+|{{Bandera2|Cantón de Dota}}
+|61,5
+|38,5
+|52.43
+|47.57
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;" | PLN +4.9
+|74,5
+|25,5
+|43.83
+|32.10
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;" | PLN +11.7
+|-
+|{{Bandera2|Cantón de Curridabat}}
+|63,0
+|37,0
+|58.86
+|41.14
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;" | PLN +17.7
+|74,8
+|25,2
+|44.05
+|33.85
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;" | PLN +10.2
+|-
+|{{Bandera2|Cantón de Pérez Zeledón}}
+|56,1
+|43,9
+|37.96
+|62.04
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +24.1
+|70,3
+|29,7
+|25.13
+|57.35
+| style="background:#0da4b5; color:white;" | PPSO +32.2
+|-
+|{{Bandera2|Cantón de León Cortés Castro}}
+|61,8
+|38,2
+|58.01
+|41.99
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;" | PLN +16.0
+|71,7
+|28,3
+|44.31
+|34.26
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;" | PLN +10.1
+|-
+|'''Provincia de Alajuela'''
+|59,6
+|40,4
+|43.57
+|56.43
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +12.9
+|72,1
+|27,9
+|30.42
+|54.70
+| style="background:#0da4b5; color:white;" | PPSO +24.3
+|-
+|{{Bandera2|Cantón de Alajuela}}
+|58,5
+|41,5
+|44.64
+|55.36
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +10.7
+|72,1
+|27,9
+|31.82
+|51.96
+| style="background:#0da4b5; color:white;" | PPSO +20.1
+|-
+|{{Bandera2|Cantón de San Ramón}}
+|61,6
+|38,4
+|38.94
+|61.06
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +22.1
+|73,7
+|26,3
+|30.23
+|54.09
+| style="background:#0da4b5; color:white;" | PPSO +23.9
+|-
+|{{Bandera2|Cantón de Grecia}}
+|64,5
+|35,5
+|43.21
+|56.79
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +13.6
+|77,3
+|22,7
+|31.12
+|53.55
+| style="background:#0da4b5; color:white;" | PPSO +22.4
+|-
+|{{Bandera2|Cantón de San Mateo}}
+|59,3
+|40,7
+|48.57
+|51.43
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +2.9
+|73,5
+|26,5
+|32.55
+|56.22
+| style="background:#0da4b5; color:white;" | PPSO +23.7
+|-
+|{{Bandera2|Cantón de Atenas}}
+|63,3
+|36,7
+|43.22
+|56.78
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +13.6
+|76,7
+|23,3
+|37.16
+|47.23
+| style="background:#0da4b5; color:white;" | PPSO +10.1
+|-
+|{{Bandera2|Cantón de Naranjo}}
+|62,9
+|37,1
+|44.61
+|55.39
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +10.8
+|75,7
+|24,3
+|33.16
+|52.44
+| style="background:#0da4b5; color:white;" | PPSO +19.3
+|-
+|{{Bandera2|Cantón de Palmares}}
+|63,8
+|36,2
+|45.72
+|54.28
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +8.6
+|77,5
+|22,5
+|36.40
+|48.87
+| style="background:#0da4b5; color:white;" | PPSO +12.5
+|-
+|{{Bandera2|Cantón de Poás}}
+|63,7
+|36,3
+|47.05
+|52.95
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +5.9
+|76,6
+|23,4
+|32.37
+|53.83
+| style="background:#0da4b5; color:white;" | PPSO +21.5
+|-
+|{{Bandera2|Cantón de Orotina}}
+|50,7
+|49,3
+|46.26
+|53.74
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +7.5
+|66,0
+|34,0
+|29.34
+|57.66
+| style="background:#0da4b5; color:white;" | PPSO +28.3
+|-
+|{{Bandera2|Cantón de San Carlos}}
+|60,9
+|39,1
+|41.76
+|58.24
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +16.5
+|72,3
+|27,7
+|26.23
+|60.92
+| style="background:#0da4b5; color:white;" | PPSO +34.7
+|-
+|{{Bandera2|Cantón de Zarcero}}
+|73,7
+|26,3
+|55.97
+|44.03
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;" | PLN +11.9
+|82,8
+|17,2
+|46.90
+|40.44
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;" | PLN +6.5
+|-
+|{{Bandera2|Cantón de Sarchí}}
+|58,8
+|41,2
+|41.23
+|58.77
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +17.5
+|72,1
+|27,9
+|29.42
+|54.63
+| style="background:#0da4b5; color:white;" | PPSO +25.2
+|-
+|{{Bandera2|Cantón de Upala}}
+|45,0
+|55,0
+|40.96
+|59.04
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +18.1
+|56,8
+|43,2
+|20.47
+|63.40
+| style="background:#0da4b5; color:white;" | PPSO +42.9
+|-
+|{{Bandera2|Cantón de Los Chiles}}
+|46,9
+|53,1
+|40.00
+|60.00
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +20.0
+|54,6
+|45,4
+|21.61
+|66.04
+| style="background:#0da4b5; color:white;" | PPSO +44.4
+|-
+|{{Bandera2|Cantón de Guatuso}}
+|52,7
+|47,3
+|49.36
+|50.64
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +1.3
+|60,3
+|39,7
+|22.77
+|64.53
+| style="background:#0da4b5; color:white;" | PPSO +41.8
+|-
+|{{Bandera2|Cantón de Río Cuarto}}
+|58,7
+|41,3
+|46.92
+|53.08
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +6.2
+|64,3
+|35,7
+|23.91
+|64.98
+| style="background:#0da4b5; color:white;" | PPSO +41.1
+|-
+|'''Provincia de Cartago'''
+|64,1
+|35,9
+|52.11
+|47.89
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;" | PLN +4.2
+|75,4
+|24,6
+|41.22
+|38.22
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;" | PLN +3.0
+|-
+|{{Bandera2|Cantón de Cartago}}
+|67,5
+|32,5
+|54.11
+|45.89
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;" | PLN +8.2
+|78,3
+|21,7
+|43.89
+|35.79
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;" | PLN +8.1
+|-
+|{{Bandera2|Cantón de Paraíso}}
+|63,5
+|36,5
+|47.51
+|52.49
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +5.0
+|76,4
+|23,6
+|37.18
+|41.10
+| style="background:#0da4b5; color:white;" | PPSO +3.9
+|-
+|{{Bandera2|Cantón de La Unión}}
+|61,8
+|38,2
+|52.85
+|47.15
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;" | PLN +5.7
+|74,5
+|25,5
+|39.04
+|40.60
+| style="background:#0da4b5; color:white;" | PPSO +1.6
+|-
+|{{Bandera2|Cantón de Jiménez}}
+|60,0
+|40,0
+|48.53
+|51.47
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +2.9
+|72,5
+|27,5
+|35.73
+|45.27
+| style="background:#0da4b5; color:white;" | PPSO +9.5
+|-
+|{{Bandera2|Cantón de Turrialba}}
+|58,1
+|41,9
+|49.77
+|50.23
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +0.5
+|68,2
+|31,8
+|38.42
+|40.88
+| style="background:#0da4b5; color:white;" | PPSO +2.5
+|-
+|{{Bandera2|Cantón de Alvarado}}
+|63,0
+|37,0
+|50.61
+|49.39
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;" | PLN +1.2
+|73,2
+|26,8
+|50.04
+|29.96
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;" | PLN +20.1
+|-
+|{{Bandera2|Cantón de Oreamuno}}
+|64,8
+|35,2
+|51.92
+|48.08
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;" | PLN +3.8
+|75,2
+|24,8
+|43.71
+|33.80
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;" | PLN +9.9
+|-
+|{{Bandera2|Cantón de El Guarco}}
+|68,1
+|31,9
+|54.62
+|45.38
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;" | PLN +9.2
+|78,9
+|21,1
+|42.04
+|39.14
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;" | PLN +2.9
+|-
+|'''Provincia de Heredia'''
+|62,8
+|37,2
+|48.59
+|51.41
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +2.8
+|75,7
+|24,3
+|38.42
+|42.26
+| style="background:#0da4b5; color:white;" | PPSO +3.8
+|-
+|{{Bandera2|Cantón de Heredia}}
+|61,1
+|38,9
+|49.21
+|50.79
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +1.6
+|75,1
+|24,9
+|39.87
+|39.49
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;" | PLN +0.4
+|-
+|{{Bandera2|Cantón de Barva}}
+|67,1
+|32,9
+|47.27
+|52.73
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +5.5
+|79,1
+|20,9
+|39.22
+|41.76
+| style="background:#0da4b5; color:white;" | PPSO +2.5
+|-
+|{{Bandera2|Cantón de Santo Domingo (Costa Rica)}}
+|67,4
+|32,6
+|51.75
+|48.25
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;" | PLN +3.5
+|78,5
+|21,5
+|44.31
+|35.61
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;" | PLN +8.7
+|-
+|{{Bandera2|Cantón de Santa Bárbara}}
+|64,6
+|35,4
+|46.09
+|53.91
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +7.8
+|77,2
+|22,8
+|35.02
+|47.63
+| style="background:#0da4b5; color:white;" | PPSO +12.6
+|-
+|{{Bandera2|Cantón de San Rafael}}
+|62,5
+|37,5
+|47.06
+|52.94
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +5.9
+|76,4
+|23,6
+|39.65
+|40.24
+| style="background:#0da4b5; color:white;" | PPSO +0.6
+|-
+|{{Bandera2|Cantón de San Isidro}}
+|65,1
+|34,9
+|51.55
+|48.45
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;" | PLN +3.1
+|77,4
+|22,6
+|42.18
+|37.16
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;" | PLN +5.0
+|-
+|{{Bandera2|Cantón de Belén}}
+|67,4
+|32,6
+|53.00
+|47.00
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;" | PLN +6.0
+|79,4
+|20,6
+|41.88
+|38.84
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;" | PLN +3.0
+|-
+|{{Bandera2|Cantón de Flores}}
+|68,4
+|31,6
+|50.42
+|49.58
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;" | PLN +0.8
+|80,5
+|19,5
+|41.57
+|40.30
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;" | PLN +1.3
+|-
+|{{Bandera2|Cantón de San Pablo (Costa Rica)}}
+|65,3
+|34,7
+|52.00
+|48.00
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;" | PLN +4.0
+|78,1
+|21,9
+|42.74
+|35.36
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;" | PLN +7.4
+|-
+|{{Bandera2|Cantón de Sarapiquí}}
+|50,1
+|49,9
+|39.61
+|60.39
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +20.8
+|63,6
+|36,4
+|18.21
+|68.32
+| style="background:#0da4b5; color:white;" | PPSO +50.1
+|-
+|'''Provincia de Guanacaste'''
+|49,7
+|50,3
+|44.48
+|55.52
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +11.0
+|63,5
+|36,5
+|27.17
+|57.69
+| style="background:#0da4b5; color:white;" | PPSO +30.5
+|-
+|{{Bandera2|Cantón de Liberia}}
+|47,2
+|52,8
+|46.62
+|53.38
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +6.8
+|61,3
+|38,7
+|28.39
+|54.95
+| style="background:#0da4b5; color:white;" | PPSO +26.6
+|-
+|{{Bandera2|Cantón de Nicoya}}
+|52,0
+|48,0
+|46.27
+|53.73
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +7.5
+|67,4
+|32,6
+|29.47
+|55.18
+| style="background:#0da4b5; color:white;" | PPSO +25.7
+|-
+|{{Bandera2|Cantón de Santa Cruz (Costa Rica)}}
+|49,3
+|50,7
+|40.45
+|59.55
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +19.1
+|63,2
+|36,8
+|23.98
+|60.25
+| style="background:#0da4b5; color:white;" | PPSO +36.3
+|-
+|{{Bandera2|Cantón de Bagaces}}
+|48,5
+|51,5
+|39.28
+|60.72
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +21.4
+|62,1
+|37,9
+|27.42
+|58.73
+| style="background:#0da4b5; color:white;" | PPSO +31.3
+|-
+|{{Bandera2|Cantón de Carrillo}}
+|45,5
+|54,5
+|43.36
+|56.64
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +13.3
+|60,3
+|39,7
+|23.39
+|62.77
+| style="background:#0da4b5; color:white;" | PPSO +39.4
+|-
+|{{Bandera2|Cantón de Cañas}}
+|48,2
+|51,8
+|42.87
+|57.13
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +14.3
+|61,7
+|38,3
+|27.13
+|59.14
+| style="background:#0da4b5; color:white;" | PPSO +32.0
+|-
+|{{Bandera2|Cantón de Abangares}}
+|53,5
+|46,5
+|41.09
+|58.91
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +17.8
+|64,6
+|35,4
+|22.20
+|66.08
+| style="background:#0da4b5; color:white;" | PPSO +43.9
+|-
+|{{Bandera2|Cantón de Tilarán}}
+|60,4
+|39,6
+|47.09
+|52.91
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +5.8
+|70,6
+|29,4
+|34.26
+|50.99
+| style="background:#0da4b5; color:white;" | PPSO +16.7
+|-
+|{{Bandera2|Cantón de Nandayure}}
+|58,2
+|41,8
+|50.11
+|49.89
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;" | PLN +0.2
+|70,6
+|29,4
+|27.56
+|56.93
+| style="background:#0da4b5; color:white;" | PPSO +29.4
+|-
+|{{Bandera2|Cantón de La Cruz}}
+|40,2
+|59,8
+|49.13
+|50.87
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +1.7
+|53,3
+|46,7
+|22.95
+|58.53
+| style="background:#0da4b5; color:white;" | PPSO +35.6
+|-
+|{{Bandera2|Cantón de Hojancha}}
+|55,8
+|44,2
+|47.02
+|52.98
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +6.0
+|72,9
+|27,1
+|36.99
+|51.28
+| style="background:#0da4b5; color:white;" | PPSO +14.3
+|-
+|'''Provincia de Puntarenas'''
+|47,3
+|52,7
+|39.41
+|60.59
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +21.2
+|60,3
+|39,7
+|21.77
+|64.14
+| style="background:#0da4b5; color:white;" | PPSO +42.4
+|-
+|{{Bandera2|Cantón de Puntarenas}}
+|47,7
+|52,3
+|45.47
+|54.53
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +9.1
+|61,3
+|38,7
+|23.15
+|63.01
+| style="background:#0da4b5; color:white;" | PPSO +39.9
+|-
+|{{Bandera2|Cantón de Esparza}}
+|55,0
+|45,0
+|40.74
+|59.26
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +18.5
+|70,5
+|29,5
+|26.68
+|60.34
+| style="background:#0da4b5; color:white;" | PPSO +33.7
+|-
+|{{Bandera2|Cantón de Buenos Aires}}
+|48,4
+|51,6
+|27.62
+|72.38
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +44.8
+|57,4
+|42,6
+|15.81
+|71.50
+| style="background:#0da4b5; color:white;" | PPSO +55.7
+|-
+|{{Bandera2|Cantón de Montes de Oro}}
+|54,6
+|45,4
+|44.01
+|55.99
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +12.0
+|69,8
+|30,2
+|28.64
+|59.33
+| style="background:#0da4b5; color:white;" | PPSO +30.7
+|-
+|{{Bandera2|Cantón de Osa}}
+|46,4
+|53,6
+|33.25
+|66.75
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +33.5
+|58,5
+|41,5
+|17.86
+|67.88
+| style="background:#0da4b5; color:white;" | PPSO +50.0
+|-
+|{{Bandera2|Cantón de Quepos}}
+|45,5
+|54,5
+|30.55
+|69.45
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +38.9
+|60,4
+|39,6
+|18.72
+|67.34
+| style="background:#0da4b5; color:white;" | PPSO +48.6
+|-
+|{{Bandera2|Cantón de Golfito}}
+|43,2
+|56,8
+|38.42
+|61.58
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +23.2
+|55,3
+|44,7
+|20.41
+|60.71
+| style="background:#0da4b5; color:white;" | PPSO +40.3
+|-
+|{{Bandera2|Cantón de Coto Brus}}
+|49,2
+|50,8
+|40.12
+|59.88
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +19.8
+|60,4
+|39,6
+|24.09
+|63.44
+| style="background:#0da4b5; color:white;" | PPSO +39.4
+|-
+|{{Bandera2|Cantón de Parrita}}
+|45,9
+|54,1
+|43.73
+|56.27
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +12.5
+|62,6
+|37,4
+|22.94
+|62.99
+| style="background:#0da4b5; color:white;" | PPSO +40.0
+|-
+|{{Bandera2|Cantón de Corredores}}
+|42,9
+|57,1
+|40.14
+|59.86
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +19.7
+|55,8
+|44,2
+|20.22
+|64.37
+| style="background:#0da4b5; color:white;" | PPSO +44.2
+|-
+|{{Bandera2|Cantón de Garabito}}
+|45,2
+|54,8
+|40.38
+|59.62
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +19.2
+|56,9
+|43,1
+|19.74
+|67.28
+| style="background:#0da4b5; color:white;" | PPSO +47.5
+|-
+|{{Bandera2|Cantón de Monteverde}}
+|—
+|—
+|—
+|—
+|—
+|71,9
+|28,1
+|35.84
+|42.36
+| style="background:#0da4b5; color:white;" | PPSO +6.5
+|-
+|{{Bandera2|Cantón de Puerto Jiménez}}
+|—
+|—
+|—
+|—
+|—
+|54,7
+|45,3
+|15.25
+|70.06
+| style="background:#0da4b5; color:white;" | PPSO +54.8
+|-
+|'''Provincia de Limón'''
+|46,7
+|53,3
+|37.20
+|62.80
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +25.6
+|60,1
+|39,9
+|18.81
+|64.97
+| style="background:#0da4b5; color:white;" | PPSO +46.2
+|-
+|{{Bandera2|Cantón de Limón}}
+|44,1
+|55,9
+|36.49
+|63.51
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +27.0
+|56,4
+|43,6
+|19.96
+|62.62
+| style="background:#0da4b5; color:white;" | PPSO +42.7
+|-
+|{{Bandera2|Cantón de Pococí}}
+|51,9
+|48,1
+|35.37
+|64.63
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +29.3
+|66,0
+|34,0
+|19.78
+|66.65
+| style="background:#0da4b5; color:white;" | PPSO +46.9
+|-
+|{{Bandera2|Cantón de Siquirres}}
+|46,0
+|54,0
+|40.30
+|59.70
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +19.4
+|59,6
+|40,4
+|20.16
+|64.21
+| style="background:#0da4b5; color:white;" | PPSO +44.1
+|-
+|{{Bandera2|Cantón de Talamanca}}
+|37,4
+|62,6
+|40.40
+|59.60
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +19.2
+|50,0
+|50,0
+|14.74
+|61.20
+| style="background:#0da4b5; color:white;" | PPSO +46.5
+|-
+|{{Bandera2|Cantón de Matina}}
+|44,1
+|55,9
+|42.11
+|57.89
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +15.8
+|57,3
+|42,7
+|15.84
+|62.67
+| style="background:#0da4b5; color:white;" | PPSO +46.8
+|-
+|{{Bandera2|Cantón de Guácimo}}
+|46,5
+|53,5
+|35.55
+|64.45
+| style="background:{{color político|Partido Progreso Social Democrático}}; color:white;" | PPSD +28.9
+|61,3
+|38,7
+|16.27
+|69.30
+| style="background:#0da4b5; color:white;" | PPSO +53.0
+|-
+|'''Voto en el extranjero'''
+|10,9
+|89,1
+|58.74
+|41.26
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;" | PLN +17.5
+|18,7
+|81,3
+|39.06
+|29.99
+| style="background:{{color político|Partido Liberación Nacional}}; color:white;" | PLN +9.1
+|}
+
+==Elecciones legislativas==
+A finales de julio justo al margen de la fecha mínima otorgada por la Constitución para renunciar que permite ser candidato en las elecciones, siete miembros del [[Administración de Rodrigo Chaves|gabinete de Rodrigo Chaves]] interpusieron la renuncia con la intención de ser candidatos a diputados, incluyendo al [[Vicepresidentes de Costa Rica|exvicepresidente]] [[Stephan Brunner]], [[Marta Esquivel Rodríguez|Marta Esquivel]] ([[Ministerio de Planificación Nacional y Política Económica|Planificación y Política Económica]]), Ángela Mata ([[Ministerio de Vivienda y Asentamientos Humanos|Vivienda]]), Cindy Quesada ([[Instituto Nacional de las Mujeres (Costa Rica)|Condición de la Mujer]]), Esmeralda Britton ([[Junta de Protección Social]]) y [[Juan Manuel Quesada Espinoza|Juan Manuel Quesada]] ([[Instituto Costarricense de Acueductos y Alcantarillados|Acueductos y Alcantarillados]]).<ref>{{Cita web|url=https://www.infobae.com/america/america-latina/2025/07/30/renuncia-masiva-en-costa-rica-dimitieron-siete-miembros-de-gabinete/|título=Renuncia masiva en Costa Rica: dimitieron siete miembros de gabinete|fechaacceso=2026-03-04|apellido=|nombre=|fecha=2025-07-30|sitioweb=infobae|idioma=es-ES}}</ref>
+
+El controversial abogado penalista [[Juan Diego Castro]], excandidato presidencial, anunció su postulación como diputado por el partido provincial de su creación Compatriotas.<ref>{{Cita web|url=https://www.larepublica.net/noticia/juan-diego-castro-buscara-una-diputacion-por-el-partido-compatriotas/|título=Juan Diego Castro buscará una diputación por el partido Compatriotas|fechaacceso=2026-03-04|apellido=Arrieta|nombre=Esteban|fecha=2025-07-28|sitioweb=Periodico La República|idioma=en}}</ref>
+
+Paralelamente, han resonado las intenciones de los líderes históricos del partido, [[José María Villalta]] y [[Edgardo Araya Sibaja|Edgardo Araya]] —ambos exdiputados—, de regresar a ocupar una curul: Villalta por San José, por tercera ocasión, y Araya por Alajuela, por segunda vez.<ref>{{Cita web|url=https://elmundo.cr/costa-rica/frente-amplio-presenta-su-lista-de-candidatos-para-2026-con-rostros-conocidos-y-nuevos-liderazgos/|título=Frente Amplio presenta su lista de candidatos para 2026 con rostros conocidos y nuevos liderazgos}}</ref>
+
+{| class="wikitable sortable" style="text-align:right"
+| colspan="8" |[[Archivo:Elecciones legislativas de Costa Rica de 2026 - Diputados por Provincia.svg|centro|sinmarco|560x560px]]
+|-
+! colspan="3" |Partido
+!Escala
+!Votos
+!%
+!Escaños
+!+/–
+|-
+| data-sort-value="PSD" bgcolor="008B8B" |
+| [[Archivo:Logotipo Partido Pueblo Soberano (PPSO).jpg|borde|40x40px]]
+| align="left" |[[Partido Pueblo Soberano|Pueblo Soberano]] (PPSO)
+| data-sort-value="0" align="left" |Nacional
+|1 150 147
+|{{porcentaje|45.20|hex=008B8B}}
+|{{Escaños|31|57|hex=#008B8B}}
+|Nuevo
+|-
+| data-sort-value="LN" bgcolor="{{color político|Partido Liberación Nacional}}" |
+|[[Archivo:Bandera de Partido Liberación Nacional.svg|40px]]
+| align="left" |[[Partido Liberación Nacional|Liberación Nacional]] (PLN)
+| data-sort-value="0" align="left" |Nacional
+|591 604
+|{{porcentaje|23.25|hex=008024}}
+|{{Escaños|17|57|hex=#008024}}
+| {{decreciente}} 2
+|-
+| data-sort-value="FA" bgcolor="{{color político|Frente Amplio (Costa Rica)}}" |
+|[[Archivo:Flag of Frente Amplio (Costa Rica) 2013.svg|40px]]
+| align="left" |[[Frente Amplio (Costa Rica)|Frente Amplio]] (FA)
+| data-sort-value="0" align="left" |Nacional
+|313 868
+|{{porcentaje|12.33|hex=F1C40F}}
+|{{Escaños|7|57|hex=#F1C40F}}
+| {{creciente}} 1
+|-
+| data-sort-value="USC" bgcolor="{{color político|Partido Unidad Social Cristiana}}" |
+|[[Archivo:Bandera del Partido Unidad Social Cristiana.svg|40px]]
+| align="left" |[[Partido Unidad Social Cristiana|Unidad Social Cristiana]] (PUSC)
+| align="left" data-sort-value="0" |Nacional
+|115 135
+|{{porcentaje|4.52|hex=0454A3}}
+|{{Escaños|1|57|hex=#0454A3}}
+| {{decreciente}} 8
+|-
+| data-sort-value="AC" bgcolor="DC143C" |
+|[[Archivo:Bandera de Coalición Agenda Ciudadana.jpg|40px]]
+| align="left" |[[Coalición Agenda Ciudadana]] (CAC)
+| align="left" data-sort-value="0" |Nacional
+|103 560
+|{{porcentaje|4.07|hex=DC143C}}
+|{{Escaños|1|57|hex=#DC143C}}
+| {{creciente}} 1
+|-
+| data-sort-value="NR" bgcolor="{{Color político|Partido Nueva República}}" |
+|[[Archivo:Bandera del Partido Nueva República Costa Rica.svg|borde|40x40px]]
+| align="left" |[[Partido Nueva República|Nueva República]] (PNR)
+| data-sort-value="0" align="left" |Nacional
+|62 703
+|{{porcentaje|2.46|hex=06E3F9}}
+|{{Escaños|0|57|hex=#06E3F9}}
+| {{decreciente}} 6
+|-
+| data-sort-value="ANCR" bgcolor="4169E1" |
+|[[Archivo:Bandera Partido Avanza.jpg|40px]]
+| align="left" |Avanza (PA)
+| data-sort-value="1" align="left" |Nacional
+|43 886
+|{{porcentaje|1.72|hex=483D8B}}
+|{{Escaños|0|57|hex=#483D8B}}
+| Nuevo
+|-
+| bgcolor="#6f4097" |
+|[[Archivo:Bandera Partido Unidos Podemos CR.svg|40x40px]]
+| align="left" |[[Unidos Podemos (Costa Rica)|Unidos Podemos]] (UP)
+| align="left" |Nacional
+|30 421
+|{{porcentaje|1.20|hex=6f4097}}
+|{{Escaños|0|57|hex=#6f4097}}
+|{{estable}}
+|-
+| data-sort-value="AY" bgcolor="#E25F23" |
+|[[Archivo:Bandera Partido Actuemos Ya Costa Rica.svg|40px]]
+| align="left" |Actuemos Ya (PAY)
+| align="left" data-sort-value="3" |Cartago
+|12 612
+|{{porcentaje|0.49|hex=E25F23}}
+|{{Escaños|0|57|hex=#AD0430}}
+|{{estable}}
+|-
+| data-sort-value="ANCR" bgcolor="00BFFF" |
+|[[Archivo:Bandera del Partido Compatriotas.jpg|40px]]
+| align="left" |Compatriotas (C)
+| data-sort-value="1" align="left" |San José
+|7 842
+|{{porcentaje|0.31|hex=483D8B}}
+|{{Escaños|0|57|hex=#483D8B}}
+| Nuevo
+|-
+| data-sort-value="LP" bgcolor="{{color político|Partido Liberal Progresista (Costa Rica)}}" |
+|[[Archivo:Bandera Partido Liberal Progresista Plus Costa Rica.svg|40px]]
+| align="left" |[[Partido Liberal Progresista (Costa Rica, 2016)|Liberal Progresista]] (PLP)
+| data-sort-value="0" align="left" |Nacional
+|17 526
+|{{porcentaje|0.69|hex=FF7F3B}}
+|{{Escaños|0|57|hex=#FF7F3B}}
+| {{decreciente}} 6
+|-
+| data-sort-value="UG" bgcolor="saddlebrown" |
+|[[Archivo:Bandera Partido Unión Guanacasteca Costa Rica.svg|40px]]
+| align="left" |[[Partido Unión Guanacasteca|Unión Guanacasteca]] (PUG)
+| data-sort-value="5" align="left" |Guanacaste
+|5 637
+|{{porcentaje|0.22|hex=8b4513}}
+|{{Escaños|0|57|hex=#AD0430}}
+|{{estable}}
+|-
+| data-sort-value="PSD" bgcolor="{{color político|Partido Progreso Social Democrático}}" |
+|[[Archivo:Bandera Partido Progreso Social Democrático Costa Rica.svg|40px|borde]]
+| align="left" |[[Partido Progreso Social Democrático|Progreso Social Democrático]] (PPSD)
+| data-sort-value="0" align="left" |Nacional
+|14 832
+|{{porcentaje|0.58|hex=00FF00}}
+|{{Escaños|0|57|hex=#00FF00}}
+| {{decreciente}} 10
+|-
+| data-sort-value="NG" bgcolor="{{color político|Partido Nueva Generación}}" |
+|[[Archivo:Bandera Partido Nueva Generación Costa Rica.svg|40px|borde]]
+| align="left" |[[Partido Nueva Generación|Nueva Generación]] (PNG)
+| data-sort-value="0" align="left" |Nacional
+|17 758
+|{{porcentaje|0.70|hex=AD0430}}
+|{{Escaños|0|57|hex=#AD0430}}
+|{{estable}}
+|-
+| data-sort-value="IN" bgcolor="{{color político|Partido Integración Nacional}}" |
+|[[Archivo:Bandera Partido Integración Nacional Costa Rica.svg|40px]]
+| align="left" |[[Partido Integración Nacional|Integración Nacional]] (PIN)
+| data-sort-value="0" align="left" |Nacional
+|7 295
+|{{porcentaje|0.29|hex=122562}}
+|{{Escaños|0|57|hex=#122562}}
+| style="color:black;" |{{estable}}
+|-
+| data-sort-value="JSC" bgcolor="#228B22" |
+|[[Archivo:Bandera Partido Justicia Social Costarricense Costa Rica.svg|40px]]
+| align="left" |Justicia Social Costarricense (PJSC)
+| data-sort-value="0" align="left" |Nacional
+|7 915
+|{{porcentaje|0.31|hex=#ff0000}}
+|{{Escaños|0|57|hex=#ff0000}}
+|{{estable}}
+|-
+| data-sort-value="ANCR" bgcolor="FFFFFF" |
+|[[Archivo:Bandera Centro Democrático y Social Costa Rica.svg|40px]]
+| align="left" |Centro Democrático y Social (CDS)
+| data-sort-value="1" align="left" |Nacional
+|8 089
+|{{porcentaje|0.32|hex=483D8B}}
+|{{Escaños|0|57|hex=#483D8B}}
+|{{estable}}
+|-
+| data-sort-value="Trab" bgcolor="{{color político|Partido de los Trabajadores (Costa Rica)}}" |
+|[[Archivo:Bandera del Partido de la Clase Trabajadora.jpg|40px]]
+| align="left" |[[Partido de los Trabajadores (Costa Rica)|De la Clase Trabajadora]] (PT)
+| data-sort-value="0" align="left" |Nacional
+|5 829
+|{{porcentaje|0.23|hex=FF0000}}
+|{{Escaños|0|57|hex=#AD0430}}
+|{{estable}}
+|-
+| data-sort-value="UG" bgcolor="silver" |
+|  [[Archivo:Bandera Partido Unión Costarricense Democrática.svg|40x40px]]
+| align="left" |Unión Costarricense Democrática (PUCD)
+| data-sort-value="0" align="left" |Nacional
+|4 674
+|{{porcentaje|0.18|hex=c0c0c0}}
+|{{Escaños|0|57|hex=#c0c0c0}}
+|{{estable}}
+|-
+| data-sort-value="EN" bgcolor="#084f97" |
+|[[Archivo:Bandera Partido Esperanza y Libertad.jpg|borde|40px]]
+| align="left" |Esperanza y Libertad (PEL)
+| data-sort-value="0" align="left" |Nacional
+|4 349
+|{{porcentaje|0.17|hex=#084f97}}
+|{{Escaños|0|57|hex=#084f97}}
+|Nuevo
+|-
+| data-sort-value="EN" bgcolor="FFFFF0" |
+|[[Archivo:Bandera Partido Esperanza Nacional.png|borde|40px]]
+| align="left" |Esperanza Nacional (PENAC)
+| data-sort-value="0" align="left" |Nacional
+|6 318
+|{{porcentaje|0.25|hex=FFFFF0}}
+|{{Escaños|0|57|hex=#FFFFF0}}
+|Nuevo
+|-
+| data-sort-value="ANCR" bgcolor="191970" |
+|[[Archivo:Bandera Aquí Costa Rica Manda.svg|40px]]
+| align="left" |Aquí Costa Rica Manda (ACRM)
+| data-sort-value="1" align="left" |Nacional
+|4 008
+|{{porcentaje|0.16|hex=483D8B}}
+|{{Escaños|0|57|hex=#483D8B}}
+|Nuevo
+|-
+| data-sort-value="ANCR" bgcolor="054c8c" |
+|[[Archivo:Bandera Partido Anticorrupción Costarricense Costa Rica.svg|40px]]
+| align="left" |[[Partidos cantonales de Costa Rica|Anticorrupción Costarricense]] (PACO)
+| data-sort-value="1" align="left" |San José
+|1 040
+|{{porcentaje|0.04|hex=483D8B}}
+|{{Escaños|0|57|hex=#483D8B}}
+|{{estable}}
+|-
+| data-sort-value="AC" bgcolor="FF1493" |
+|[[Archivo:Bandera de la Alianza Costa Rica Primero.jpg|40px]]
+| align="left" |Alianza Costa Rica Primero (CR1)
+| data-sort-value="0" align="left" |Nacional
+|7 578
+|{{porcentaje|0.30|hex=FFD700}}
+|{{Escaños|0|57|hex=#FFD700}}
+|{{estable}}
+|-
+| colspan="8" align="left" |'''Fuente: TSE<ref>{{Cita web|url=https://www.tse.go.cr/juris/electorales/2363-E11-2026.html|título=TSE, 2363-E11-2026|fechaacceso=2026-03-23|sitioweb=www.tse.go.cr}}</ref>'''
+|}
+
+=== Resultados por provincia ===
+
+==== Provincia de San José ====
+{| class="wikitable" style="text-align:center; line-height:13px;"
+|+Escaños a elegir: 18 | Escaños a elegir: 18 | Votos válidos emitidos: {{Formatnum|856190}} | Cociente: {{Formatnum|47566.11}} votos | Subcociente: {{Formatnum|23783.05}} votos | Votos en blanco: {{Formatnum|2183}} | Votos nulos: {{Formatnum|4448}}
+|-
+! colspan="3" |Partido
+!Votos recibidos
+!%
+!{{Abbr|Escaños electos por cociente|(votos recibidos ÷ cociente provincial, redondeado hacia abajo)}}
+!{{Abbr|Votos gastados| (escaños electos por cociente × cociente provincial)}}
+!{{Abbr|Residuo|(votos recibidos − votos gastados)}}
+!Escaños electos por residuo mayor
+!Total escaños obtenidos
+|-
+| data-sort-value="PSD" bgcolor="008B8B" |
+| [[Archivo:Logotipo Partido Pueblo Soberano (PPSO).jpg|borde|40x40px]]
+| align="left" |[[Partido Pueblo Soberano|PPSO]] 
+|{{Formatnum|337084}}
+|{{porcentaje|39.37|hex=008B8B}}
+|{{Escaños|7|18|hex=#008B8B}}
+|{{Formatnum|332962.78}}
+|{{Formatnum|4121.22}}
+|{{Escaños|1|5|hex=#008B8B}}
+|{{Escaños|8|18|hex=#008B8B}}
+|-
+| data-sort-value="LN" bgcolor="{{color político|Partido Liberación Nacional}}" |
+|[[Archivo:Bandera de Partido Liberación Nacional.svg|40px]]
+| align="left" |[[Partido Liberación Nacional|PLN]]
+|{{Formatnum|216426}}
+|{{porcentaje|25.28|hex=008024}}
+|{{Escaños|4|18|hex=#008024}}
+|{{Formatnum|190264.44}}
+|{{Formatnum|26161.56}}
+|{{Escaños|1|5|hex=#008024}}
+|{{Escaños|5|18|hex=#008024}}
+|-
+| data-sort-value="FA" bgcolor="{{color político|Frente Amplio (Costa Rica)}}" |
+|[[Archivo:Flag of Frente Amplio (Costa Rica) 2013.svg|40px]]
+| align="left" |[[Frente Amplio (Costa Rica)|FA]]
+|{{Formatnum|136067}}
+|{{porcentaje|15.89|hex=F1C40F}}
+|{{Escaños|2|18|hex=#F1C40F}}
+|{{Formatnum|95132.22}}
+|{{Formatnum|40934.78}}
+|{{Escaños|1|5|hex=#F1C40F}}
+|{{Escaños|3|18|hex=#F1C40F}}
+|-
+| data-sort-value="AC" bgcolor="DC143C" |
+|[[Archivo:Bandera de Coalición Agenda Ciudadana.jpg|40px]]
+| align="left" |[[Coalición Agenda Ciudadana|CAC]]
+|{{Formatnum|43507}}
+|{{porcentaje|5.08|hex=DC143C}}
+|{{Escaños|0|18|hex=#DC143C}}
+|0
+|{{Formatnum|43507}}
+|{{Escaños|1|5|hex=#DC143C}}
+|{{Escaños|1|18|hex=#DC143C}}
+|-
+| data-sort-value="USC" bgcolor="{{color político|Partido Unidad Social Cristiana}}" |
+|[[Archivo:Bandera del Partido Unidad Social Cristiana.svg|40px]]
+| align="left" |[[Partido Unidad Social Cristiana|PUSC]]
+|{{Formatnum|40168}}
+|{{porcentaje|4.69|hex=0454A3}}
+| {{Escaños|0|18|hex=#0454A3}}
+|0
+|{{Formatnum|40168}}
+|{{Escaños|1|5|hex=#0454A3}}
+|{{Escaños|1|18|hex=#0454A3}}
+|-
+| data-sort-value="NR" bgcolor="{{Color político|Partido Nueva República}}" |
+|[[Archivo:Bandera del Partido Nueva República Costa Rica.svg|borde|40x40px]]
+| align="left" |[[Partido Nueva República|PNR]]
+|{{Formatnum|21412}}
+|{{porcentaje|2.50|hex=06E3F9}}
+| {{Escaños|0|18|hex=#DC143C}}
+| colspan="3" rowspan="17" |''No participan en la elección de diputaciones por residuo mayor, al haber obtenido una votación inferior al subcociente provincial.''
+|{{Escaños|0|18|hex=#DC143C}}
+|-
+| data-sort-value="ANCR" bgcolor="4169E1" |
+|[[Archivo:Bandera Partido Avanza.jpg|40px]]
+| align="left" |Avanza
+|{{Formatnum|17326}}
+|{{porcentaje|2.02|hex=483D8B}}
+| {{Escaños|0|18|hex=#DC143C}}
+|{{Escaños|0|18|hex=#DC143C}}
+|-
+| bgcolor="#6f4097" |
+|[[Archivo:Bandera Partido Unidos Podemos CR.svg|40x40px]]
+| align="left" |[[Unidos Podemos (Costa Rica)|UP]]
+|{{Formatnum|8063}}
+|{{porcentaje|0.94|hex=6f4097}}
+|{{Escaños|0|18|hex=#DC143C}}
+|{{Escaños|0|18|hex=#DC143C}}
+|-
+| data-sort-value="ANCR" bgcolor="00BFFF" |
+|[[Archivo:Bandera del Partido Compatriotas.jpg|40px]]
+| align="left" |C
+|{{Formatnum|7842}}
+|{{porcentaje|0.92|hex=483D8B}}
+| {{Escaños|0|18|hex=#DC143C}}
+|{{Escaños|0|18|hex=#DC143C}}
+|-
+| data-sort-value="LP" bgcolor="{{color político|Partido Liberal Progresista (Costa Rica)}}" |
+|[[Archivo:Bandera Partido Liberal Progresista Plus Costa Rica.svg|40px]]
+| align="left" |[[Partido Liberal Progresista (Costa Rica, 2016)|PLP]]
+|{{Formatnum|5851}}
+|{{porcentaje|0.68|hex=FF7F3B}}
+| {{Escaños|0|18|hex=#DC143C}}
+|{{Escaños|0|18|hex=#DC143C}}
+|-
+| data-sort-value="PSD" bgcolor="{{color político|Partido Progreso Social Democrático}}" |
+|[[Archivo:Bandera Partido Progreso Social Democrático Costa Rica.svg|40px|borde]]
+| align="left" |[[Partido Progreso Social Democrático|PPSD]]
+|{{Formatnum|4052}}
+|{{porcentaje|0.47|hex=00FF00}}
+| {{Escaños|0|18|hex=#DC143C}}
+|{{Escaños|0|18|hex=#DC143C}}
+|-
+| data-sort-value="NG" bgcolor="{{color político|Partido Nueva Generación}}" |
+|[[Archivo:Bandera Partido Nueva Generación Costa Rica.svg|40px|borde]]
+| align="left" |[[Partido Nueva Generación|PNG]]
+|{{Formatnum|3685}}
+|{{porcentaje|0.43|hex=AD0430}}
+|{{Escaños|0|18|hex=#DC143C}}
+|{{Escaños|0|18|hex=#DC143C}}
+|-
+| data-sort-value="IN" bgcolor="{{color político|Partido Integración Nacional}}" |
+|[[Archivo:Bandera Partido Integración Nacional Costa Rica.svg|40px]]
+| align="left" |[[Partido Integración Nacional|PIN]]
+|{{Formatnum|2217}}
+|{{porcentaje|0.26|hex=122562}}
+| style="color:black;" |{{Escaños|0|18|hex=#DC143C}}
+|{{Escaños|0|18|hex=#DC143C}}
+|-
+| data-sort-value="ANCR" bgcolor="FFFFFF" |
+|[[Archivo:Bandera Centro Democrático y Social Costa Rica.svg|40px]]
+| align="left" |{{Abbr|PCDS|Centro Democrático y Social}}
+|{{Formatnum|1987}}
+|{{porcentaje|0.23|hex=483D8B}}
+|{{Escaños|0|18|hex=#DC143C}}
+|{{Escaños|0|18|hex=#DC143C}}
+|-
+| data-sort-value="JSC" bgcolor="#228B22" |
+|[[Archivo:Bandera Partido Justicia Social Costarricense Costa Rica.svg|40px]]
+| align="left" |{{Abbr|PJSC|Justicia Social Costarricense}}
+|{{Formatnum|1960}}
+|{{porcentaje|0.23|hex=#ff0000}}
+|{{Escaños|0|18|hex=#DC143C}}
+|{{Escaños|0|18|hex=#DC143C}}
+|-
+| data-sort-value="Trab" bgcolor="{{color político|Partido de los Trabajadores (Costa Rica)}}" |
+|[[Archivo:Bandera del Partido de la Clase Trabajadora.jpg|40px]]
+| align="left" |[[Partido de los Trabajadores (Costa Rica)|PT]]
+|{{Formatnum|1941}}
+|{{porcentaje|0.23|hex=FF0000}}
+|{{Escaños|0|18|hex=#DC143C}}
+|{{Escaños|0|18|hex=#DC143C}}
+|-
+| data-sort-value="UG" bgcolor="silver" |
+|  [[Archivo:Bandera Partido Unión Costarricense Democrática.svg|40x40px]]
+| align="left" |{{Abbr|PUCD|Unión Costarricense Democrática}}
+|{{Formatnum|1345}}
+|{{porcentaje|0.16|hex=c0c0c0}}
+|{{Escaños|0|18|hex=#DC143C}}
+|{{Escaños|0|18|hex=#DC143C}}
+|-
+| data-sort-value="EN" bgcolor="FFFFF0" |
+|[[Archivo:Bandera Partido Esperanza Nacional.png|borde|40px]]
+| align="left" |{{Abbr|PENAC|Esperanza Nacional}}
+|{{Formatnum|1279}}
+|{{porcentaje|0.15|hex=FFFFF0}}
+|{{Escaños|0|18|hex=#DC143C}}
+|{{Escaños|0|18|hex=#DC143C}}
+|-
+| data-sort-value="EN" bgcolor="#084f97" |
+|[[Archivo:Bandera Partido Esperanza y Libertad.jpg|borde|40px]]
+| align="left" |{{Abbr|PEL|Esperanza y Libertad}}
+|{{Formatnum|1060}}
+|{{porcentaje|0.12|hex=#084f97}}
+|{{Escaños|0|18|hex=#DC143C}}
+|{{Escaños|0|18|hex=#DC143C}}
+|-
+| data-sort-value="ANCR" bgcolor="191970" |
+|[[Archivo:Bandera Aquí Costa Rica Manda.svg|40px]]
+| align="left" |{{Abbr|ACRM|Aquí Costa Rica Manda}}
+|{{Formatnum|1050}}
+|{{porcentaje|0.12|hex=483D8B}}
+|{{Escaños|0|18|hex=#DC143C}}
+|{{Escaños|0|18|hex=#DC143C}}
+|-
+| data-sort-value="ANCR" bgcolor="054c8c" |
+|[[Archivo:Bandera Partido Anticorrupción Costarricense Costa Rica.svg|40px]]
+| align="left" |[[Partidos cantonales de Costa Rica|PACO]]
+|{{Formatnum|1040}}
+|{{porcentaje|0.12|hex=483D8B}}
+|{{Escaños|0|18|hex=#DC143C}}
+|{{Escaños|0|18|hex=#DC143C}}
+|-
+| data-sort-value="AC" bgcolor="FF1493" |
+|[[Archivo:Bandera de la Alianza Costa Rica Primero.jpg|40px]]
+| align="left" |{{Abbr|CR1|Alianza Costa Rica Primero}}
+|{{Formatnum|828}}
+|{{porcentaje|0.10|hex=483D8B}}
+|{{Escaños|0|18|hex=#DC143C}}
+|{{Escaños|0|18|hex=#DC143C}}
+|-
+| colspan="3" |'''Total'''
+|'''{{Formatnum|856190}}'''
+|{{porcentaje|100|hex=483D8B}}
+|{{Escaños|13|18|hex=#8fb8cc}}
+|
+|
+|{{Escaños|5|5|hex=#8fb8cc}}
+|{{Escaños|18|18|hex=#8fb8cc}}
+|}
+
+==== Provincia de Alajuela ====
+{| class="wikitable" style="text-align:center; line-height:13px;"
+|+Escaños a elegir: 12 | Escaños a elegir: 12 | Votos válidos emitidos: {{Formatnum|516686}} | Cociente: {{Formatnum|43057.17}} votos | Subcociente: {{Formatnum|21528.58}} votos | Votos en blanco: {{Formatnum|1837}} | Votos nulos: {{Formatnum|2966}}
+|-
+! colspan="3" |Partido
+!Votos recibidos
+!%
+!{{Abbr|Escaños electos por cociente|(votos recibidos ÷ cociente provincial, redondeado hacia abajo)}}
+!{{Abbr|Votos gastados| (escaños electos por cociente × cociente provincial)}}
+!{{Abbr|Residuo|(votos recibidos − votos gastados)}}
+!Escaños electos por residuo mayor
+!Total escaños obtenidos
+|-
+| data-sort-value="PSD" bgcolor="008B8B" |
+| [[Archivo:Logotipo Partido Pueblo Soberano (PPSO).jpg|borde|40x40px]]
+| align="left" |[[Partido Pueblo Soberano|PPSO]]
+|{{Formatnum|269708}}
+|{{porcentaje|52.20|hex=008B8B}}
+|{{Escaños|6|12|hex=#008B8B}}
+|{{Formatnum|258343.02}}
+|{{Formatnum|11364.98}}
+|{{Escaños|1|3|hex=#008B8B}}
+|{{Escaños|7|12|hex=#008B8B}}
+|-
+| data-sort-value="LN" bgcolor="{{color político|Partido Liberación Nacional}}" |
+|[[Archivo:Bandera de Partido Liberación Nacional.svg|40px]]
+| align="left" |[[Partido Liberación Nacional|PLN]]
+|{{Formatnum|116984}}
+|{{porcentaje|22.64|hex=008024}}
+|{{Escaños|2|12|hex=#008024}}
+|{{Formatnum|86114.34}}
+|{{Formatnum|30869.66}}
+|{{Escaños|1|3|hex=#008024}}
+|{{Escaños|3|12|hex=#008024}}
+|-
+| data-sort-value="FA" bgcolor="{{color político|Frente Amplio (Costa Rica)}}" |
+|[[Archivo:Flag of Frente Amplio (Costa Rica) 2013.svg|40px]]
+| align="left" |[[Frente Amplio (Costa Rica)|FA]]
+|{{Formatnum|55524}}
+|{{porcentaje|10.75|hex=F1C40F}}
+|{{Escaños|1|12|hex=#F1C40F}}
+|{{Formatnum|43057.17}}
+|{{Formatnum|12466.83}}
+|{{Escaños|1|3|hex=#F1C40F}}
+|{{Escaños|2|12|hex=#F1C40F}}
+|-
+| data-sort-value="USC" bgcolor="{{color político|Partido Unidad Social Cristiana}}" |
+|[[Archivo:Bandera del Partido Unidad Social Cristiana.svg|40px]]
+| align="left" |[[Partido Unidad Social Cristiana|PUSC]]
+|{{Formatnum|17616}}
+|{{porcentaje|3.41|hex=0454A3}}
+| {{Escaños|0|12|hex=#DC143C}}
+| colspan="3" rowspan="17" |''No participan en la elección de diputaciones por residuo mayor, al haber obtenido una votación inferior al subcociente provincial.''
+|{{Escaños|0|12|hex=#DC143C}}
+|-
+| data-sort-value="AC" bgcolor="DC143C" |
+|[[Archivo:Bandera de Coalición Agenda Ciudadana.jpg|40px]]
+| align="left" |[[Coalición Agenda Ciudadana|CAC]]
+|{{Formatnum|13644}}
+|{{porcentaje|2.64|hex=DC143C}}
+| {{Escaños|0|12|hex=#DC143C}}
+|{{Escaños|0|12|hex=#DC143C}}
+|-
+| data-sort-value="NR" bgcolor="{{Color político|Partido Nueva República}}" |
+|[[Archivo:Bandera del Partido Nueva República Costa Rica.svg|borde|40x40px]]
+| align="left" |[[Partido Nueva República|PNR]]
+|{{Formatnum|12567}}
+|{{porcentaje|2.43|hex=06E3F9}}
+| {{Escaños|0|12|hex=#DC143C}}
+|{{Escaños|0|12|hex=#DC143C}}
+|-
+| data-sort-value="ANCR" bgcolor="4169E1" |
+|[[Archivo:Bandera Partido Avanza.jpg|40px]]
+| align="left" |Avanza
+|{{Formatnum|8378}}
+|{{porcentaje|1.62|hex=483D8B}}
+| {{Escaños|0|12|hex=#DC143C}}
+|{{Escaños|0|12|hex=#DC143C}}
+|-
+| bgcolor="#6f4097" |
+|[[Archivo:Bandera Partido Unidos Podemos CR.svg|40x40px]]
+| align="left" |[[Unidos Podemos (Costa Rica)|UP]]
+|{{Formatnum|3951}}
+|{{porcentaje|0.76|hex=6f4097}}
+|{{Escaños|0|12|hex=#DC143C}}
+|{{Escaños|0|12|hex=#DC143C}}
+|-
+| data-sort-value="LP" bgcolor="{{color político|Partido Liberal Progresista (Costa Rica)}}" |
+|[[Archivo:Bandera Partido Liberal Progresista Plus Costa Rica.svg|40px]]
+| align="left" |[[Partido Liberal Progresista (Costa Rica, 2016)|PLP]]
+|{{Formatnum|2812}}
+|{{porcentaje|0.54|hex=FF7F3B}}
+| {{Escaños|0|12|hex=#DC143C}}
+|{{Escaños|0|12|hex=#DC143C}}
+|-
+| data-sort-value="EN" bgcolor="FFFFF0" |
+|[[Archivo:Bandera Partido Esperanza Nacional.png|borde|40px]]
+| align="left" |{{Abbr|PENAC|Esperanza Nacional}}
+|{{Formatnum|2779}}
+|{{porcentaje|0.54|hex=FFFFF0}}
+|{{Escaños|0|12|hex=#DC143C}}
+|{{Escaños|0|12|hex=#DC143C}}
+|-
+| data-sort-value="PSD" bgcolor="{{color político|Partido Progreso Social Democrático}}" |
+|[[Archivo:Bandera Partido Progreso Social Democrático Costa Rica.svg|40px|borde]]
+| align="left" |[[Partido Progreso Social Democrático|PPSD]]
+|{{Formatnum|2394}}
+|{{porcentaje|0.46|hex=00FF00}}
+| {{Escaños|0|12|hex=#DC143C}}
+|{{Escaños|0|12|hex=#DC143C}}
+|-
+| data-sort-value="NG" bgcolor="{{color político|Partido Nueva Generación}}" |
+|[[Archivo:Bandera Partido Nueva Generación Costa Rica.svg|40px|borde]]
+| align="left" |[[Partido Nueva Generación|PNG]]
+|{{Formatnum|2343}}
+|{{porcentaje|0.45|hex=AD0430}}
+|{{Escaños|0|12|hex=#DC143C}}
+|{{Escaños|0|12|hex=#DC143C}}
+|-
+| data-sort-value="ANCR" bgcolor="FFFFFF" |
+|[[Archivo:Bandera Centro Democrático y Social Costa Rica.svg|40px]]
+| align="left" |{{Abbr|PDCS|Centro Democrático y Social}}
+|{{Formatnum|1544}}
+|{{porcentaje|0.30|hex=483D8B}}
+|{{Escaños|0|12|hex=#DC143C}}
+|{{Escaños|0|12|hex=#DC143C}}
+|-
+| data-sort-value="IN" bgcolor="{{color político|Partido Integración Nacional}}" |
+|[[Archivo:Bandera Partido Integración Nacional Costa Rica.svg|40px]]
+| align="left" |[[Partido Integración Nacional|PIN]]
+|{{Formatnum|1543}}
+|{{porcentaje|0.30|hex=122562}}
+| style="color:black;" |{{Escaños|0|12|hex=#DC143C}}
+|{{Escaños|0|12|hex=#DC143C}}
+|-
+| data-sort-value="JSC" bgcolor="#228B22" |
+|[[Archivo:Bandera Partido Justicia Social Costarricense Costa Rica.svg|40px]]
+| align="left" |{{Abbr|PJSC|Justicia Social Costarricense}}
+|{{Formatnum|953}}
+|{{porcentaje|0.18|hex=#ff0000}}
+|{{Escaños|0|12|hex=#DC143C}}
+|{{Escaños|0|12|hex=#DC143C}}
+|-
+| data-sort-value="Trab" bgcolor="{{color político|Partido de los Trabajadores (Costa Rica)}}" |
+|[[Archivo:Bandera del Partido de la Clase Trabajadora.jpg|40px]]
+| align="left" |[[Partido de los Trabajadores (Costa Rica)|PT]]
+|{{Formatnum|942}}
+|{{porcentaje|0.18|hex=FF0000}}
+|{{Escaños|0|12|hex=#DC143C}}
+|{{Escaños|0|12|hex=#DC143C}}
+|-
+| data-sort-value="UG" bgcolor="silver" |
+| [[Archivo:Bandera Partido Unión Costarricense Democrática.svg|40x40px]]
+| align="left" |{{Abbr|PUCD|Unión Costarricense Democrática}}
+|{{Formatnum|891}}
+|{{porcentaje|0.17|hex=c0c0c0}}
+|{{Escaños|0|12|hex=#DC143C}}
+|{{Escaños|0|12|hex=#DC143C}}
+|-
+| data-sort-value="ANCR" bgcolor="191970" |
+|[[Archivo:Bandera Aquí Costa Rica Manda.svg|40px]]
+| align="left" |{{Abbr|ACRM|Aquí Costa Rica Manda}}
+|{{Formatnum|744}}
+|{{porcentaje|0.14|hex=483D8B}}
+|{{Escaños|0|12|hex=#DC143C}}
+|{{Escaños|0|12|hex=#DC143C}}
+|-
+| data-sort-value="EN" bgcolor="#084f97" |
+|[[Archivo:Bandera Partido Esperanza y Libertad.jpg|borde|40px]]
+| align="left" |{{Abbr|PEL|Esperanza y Libertad}}
+|{{Formatnum|710}}
+|{{porcentaje|0.14|hex=#084f97}}
+|{{Escaños|0|12|hex=#DC143C}}
+|{{Escaños|0|12|hex=#DC143C}}
+|-
+| data-sort-value="AC" bgcolor="FF1493" |
+|[[Archivo:Bandera de la Alianza Costa Rica Primero.jpg|40px]]
+| align="left" |{{Abbr|CR1|Alianza Costa Rica Primero}}
+|{{Formatnum|659}}
+|{{porcentaje|0.13|hex=483D8B}}
+|{{Escaños|0|12|hex=#DC143C}}
+|{{Escaños|0|12|hex=#DC143C}}
+|-
+| colspan="3" |'''Total'''
+|'''{{Formatnum|516686}}'''
+|{{porcentaje|100|hex=483D8B}}
+|{{Escaños|9|12|hex=#8fb8cc}}
+|
+|
+|{{Escaños|3|3|hex=#8fb8cc}}
+|{{Escaños|12|12|hex=#8fb8cc}}
+|}
+
+==== Provincia de Cartago ====
+{| class="wikitable" style="text-align:center; line-height:13px;"
+|+Escaños a elegir: 6 | Escaños a elegir: 6 | Votos válidos emitidos: {{Formatnum|319478}} | Cociente: {{Formatnum|53246.33}} votos | Subcociente: {{Formatnum|26623.17}} votos | Votos en blanco: {{Formatnum|1220}} | Votos nulos: {{Formatnum|2487}}
+|-
+! colspan="3" |Partido
+!Votos recibidos
+!%
+!{{Abbr|Escaños electos por cociente|(votos recibidos ÷ cociente provincial, redondeado hacia abajo)}}
+!{{Abbr|Votos gastados| (escaños electos por cociente × cociente provincial)}}
+!{{Abbr|Residuo|(votos recibidos − votos gastados)}}
+!Escaños electos por residuo mayor
+!Total escaños obtenidos
+|-
+| data-sort-value="PSD" bgcolor="008B8B" |
+| [[Archivo:Logotipo Partido Pueblo Soberano (PPSO).jpg|borde|40x40px]]
+| align="left" |[[Partido Pueblo Soberano|PPSO]] 
+|{{Formatnum|111325}}
+|{{porcentaje|34.85|hex=008B8B}}
+|{{Escaños|2|6|hex=#008B8B}}
+|{{Formatnum|106492.66}}
+|{{Formatnum|4832.34}}
+|{{Escaños|1|3|hex=#008B8B}}
+|{{Escaños|3|6|hex=#008B8B}}
+|-
+| data-sort-value="LN" bgcolor="{{color político|Partido Liberación Nacional}}" |
+|[[Archivo:Bandera de Partido Liberación Nacional.svg|40px]]
+| align="left" |[[Partido Liberación Nacional|PLN]] 
+|{{Formatnum|89895}}
+|{{porcentaje|28.14|hex=008024}}
+|{{Escaños|1|6|hex=#008024}}
+|{{Formatnum|53246.33}}
+|{{Formatnum|36648.67}}
+|{{Escaños|1|3|hex=#008024}}
+|{{Escaños|2|6|hex=#008024}}
+|-
+| data-sort-value="FA" bgcolor="{{color político|Frente Amplio (Costa Rica)}}" |
+|[[Archivo:Flag of Frente Amplio (Costa Rica) 2013.svg|40px]]
+| align="left" |[[Frente Amplio (Costa Rica)|FA]]
+|{{Formatnum|43515}}
+|{{porcentaje|13.62|hex=F1C40F}}
+|{{Escaños|0|6|hex=#F1C40F}}
+|0
+|{{Formatnum|43515}}
+|{{Escaños|1|3|hex=#F1C40F}}
+|{{Escaños|1|6|hex=#F1C40F}}
+|-
+| data-sort-value="AC" bgcolor="DC143C" |
+|[[Archivo:Bandera de Coalición Agenda Ciudadana.jpg|40px]]
+| align="left" |[[Coalición Agenda Ciudadana|CAC]]
+|{{Formatnum|18193}}
+|{{porcentaje|5.69|hex=DC143C}}
+| {{Escaños|0|6|hex=#DC143C}}
+| colspan="3" rowspan="18" |''No participan en la elección de diputaciones por residuo mayor, al haber obtenido una votación inferior al subcociente provincial.''
+|{{Escaños|0|6|hex=#DC143C}}
+|-
+| data-sort-value="USC" bgcolor="{{color político|Partido Unidad Social Cristiana}}" |
+|[[Archivo:Bandera del Partido Unidad Social Cristiana.svg|40px]]
+| align="left" |[[Partido Unidad Social Cristiana|PUSC]]
+|{{Formatnum|12615}}
+|{{porcentaje|3.95|hex=0454A3}}
+| {{Escaños|0|6|hex=#DC143C}}
+|{{Escaños|0|6|hex=#DC143C}}
+|-
+| data-sort-value="AY" bgcolor="#E25F23" |
+|[[Archivo:Bandera Partido Actuemos Ya Costa Rica.svg|40px]]
+| align="left" |PAY
+|{{Formatnum|12612}}
+|{{porcentaje|3.95|hex=E25F23}}
+| {{Escaños|0|6|hex=#DC143C}}
+|{{Escaños|0|6|hex=#DC143C}}
+|-
+| bgcolor="#6f4097" |
+|[[Archivo:Bandera Partido Unidos Podemos CR.svg|40x40px]]
+| align="left" |[[Unidos Podemos (Costa Rica)|UP]]
+|{{Formatnum|6930}}
+|{{porcentaje|2.17|hex=6f4097}}
+|{{Escaños|0|6|hex=#DC143C}}
+|{{Escaños|0|6|hex=#DC143C}}
+|-
+| data-sort-value="ANCR" bgcolor="4169E1" |
+|[[Archivo:Bandera Partido Avanza.jpg|40px]]
+| align="left" |Avanza
+|{{Formatnum|5487}}
+|{{porcentaje|1.72|hex=483D8B}}
+| {{Escaños|0|6|hex=#DC143C}}
+|{{Escaños|0|6|hex=#DC143C}}
+|-
+| data-sort-value="NR" bgcolor="{{Color político|Partido Nueva República}}" |
+|[[Archivo:Bandera del Partido Nueva República Costa Rica.svg|borde|40x40px]]
+| align="left" |[[Partido Nueva República|PNR]]
+|{{Formatnum|4728}}
+|{{porcentaje|1.48|hex=06E3F9}}
+| {{Escaños|0|6|hex=#DC143C}}
+|{{Escaños|0|6|hex=#DC143C}}
+|-
+| data-sort-value="NG" bgcolor="{{color político|Partido Nueva Generación}}" |
+|[[Archivo:Bandera Partido Nueva Generación Costa Rica.svg|40px|borde]]
+| align="left" |[[Partido Nueva Generación|PNG]]
+|{{Formatnum|3099}}
+|{{porcentaje|0.97|hex=AD0430}}
+|{{Escaños|0|6|hex=#DC143C}}
+|{{Escaños|0|6|hex=#DC143C}}
+|-
+| data-sort-value="PSD" bgcolor="{{color político|Partido Progreso Social Democrático}}" |
+|[[Archivo:Bandera Partido Progreso Social Democrático Costa Rica.svg|40px|borde]]
+| align="left" |[[Partido Progreso Social Democrático|PPSD]]
+|{{Formatnum|2381}}
+|{{porcentaje|0.75|hex=00FF00}}
+| {{Escaños|0|6|hex=#DC143C}}
+|{{Escaños|0|6|hex=#DC143C}}
+|-
+| data-sort-value="LP" bgcolor="{{color político|Partido Liberal Progresista (Costa Rica)}}" |
+|[[Archivo:Bandera Partido Liberal Progresista Plus Costa Rica.svg|40px]]
+| align="left" |[[Partido Liberal Progresista (Costa Rica, 2016)|PLP]]
+|{{Formatnum|2234}}
+|{{porcentaje|0.70|hex=FF7F3B}}
+| {{Escaños|0|6|hex=#DC143C}}
+|{{Escaños|0|6|hex=#DC143C}}
+|-
+| data-sort-value="Trab" bgcolor="{{color político|Partido de los Trabajadores (Costa Rica)}}" |
+|[[Archivo:Bandera del Partido de la Clase Trabajadora.jpg|40px]]
+| align="left" |[[Partido de los Trabajadores (Costa Rica)|PT]]
+|{{Formatnum|1000}}
+|{{porcentaje|0.31|hex=FF0000}}
+|{{Escaños|0|6|hex=#DC143C}}
+|{{Escaños|0|6|hex=#DC143C}}
+|-
+| data-sort-value="IN" bgcolor="{{color político|Partido Integración Nacional}}" |
+|[[Archivo:Bandera Partido Integración Nacional Costa Rica.svg|40px]]
+| align="left" |[[Partido Integración Nacional|PIN]]
+|{{Formatnum|908}}
+|{{porcentaje|0.28|hex=122562}}
+| style="color:black;" |{{Escaños|0|6|hex=#DC143C}}
+|{{Escaños|0|6|hex=#DC143C}}
+|-
+| data-sort-value="JSC" bgcolor="#228B22" |
+|[[Archivo:Bandera Partido Justicia Social Costarricense Costa Rica.svg|40px]]
+| align="left" |{{Abbr|PJSC|Justicia Social Costarricense}}
+|{{Formatnum|855}}
+|{{porcentaje|0.27|hex=#ff0000}}
+|{{Escaños|0|6|hex=#DC143C}}
+|{{Escaños|0|6|hex=#DC143C}}
+|-
+| data-sort-value="AC" bgcolor="FF1493" |
+|[[Archivo:Bandera de la Alianza Costa Rica Primero.jpg|40px]]
+| align="left" |{{Abbr|CR1|Alianza Costa Rica Primero}}
+|{{Formatnum|837}}
+|{{porcentaje|0.26|hex=483D8B}}
+|{{Escaños|0|6|hex=#DC143C}}
+|{{Escaños|0|6|hex=#DC143C}}
+|-
+| data-sort-value="ANCR" bgcolor="FFFFFF" |
+|[[Archivo:Bandera Centro Democrático y Social Costa Rica.svg|40px]]
+| align="left" |{{Abbr|PCDS|Centro Democrático y Social}}
+|{{Formatnum|786}}
+|{{porcentaje|0.25|hex=483D8B}}
+|{{Escaños|0|6|hex=#DC143C}}
+|{{Escaños|0|6|hex=#DC143C}}
+|-
+| data-sort-value="EN" bgcolor="FFFFF0" |
+|[[Archivo:Bandera Partido Esperanza Nacional.png|borde|40px]]
+| align="left" |{{Abbr|PENAC|Esperanza Nacional}}
+|{{Formatnum|723}}
+|{{porcentaje|0.23|hex=FFFFF0}}
+|{{Escaños|0|6|hex=#DC143C}}
+|{{Escaños|0|6|hex=#DC143C}}
+|-
+| data-sort-value="EN" bgcolor="#084f97" |
+|[[Archivo:Bandera Partido Esperanza y Libertad.jpg|borde|40px]]
+| align="left" |{{Abbr|PEL|Esperanza y Libertad}}
+|{{Formatnum|497}}
+|{{porcentaje|0.16|hex=#084f97}}
+|{{Escaños|0|6|hex=#DC143C}}
+|{{Escaños|0|6|hex=#DC143C}}
+|-
+| data-sort-value="ANCR" bgcolor="191970" |
+|[[Archivo:Bandera Aquí Costa Rica Manda.svg|40px]]
+| align="left" |{{Abbr|ACRM|Aquí Costa Rica Manda}}
+|{{Formatnum|437}}
+|{{porcentaje|0.14|hex=483D8B}}
+|{{Escaños|0|6|hex=#DC143C}}
+|{{Escaños|0|6|hex=#DC143C}}
+|-
+| data-sort-value="UG" bgcolor="silver" |
+| [[Archivo:Bandera Partido Unión Costarricense Democrática.svg|40x40px]]
+| align="left" |{{Abbr|PUCD|Unión Costarricense Democrática}}
+|{{Formatnum|421}}
+|{{porcentaje|0.13|hex=c0c0c0}}
+|{{Escaños|0|6|hex=#DC143C}}
+|{{Escaños|0|6|hex=#DC143C}}
+|-
+| colspan="3" |'''Total'''
+|'''{{Formatnum|319478}}'''
+|{{porcentaje|100|hex=483D8B}}
+|{{Escaños|3|6|hex=#8fb8cc}}
+|
+|
+|{{Escaños|3|3|hex=#8fb8cc}}
+|{{Escaños|6|6|hex=#8fb8cc}}
+|}
+
+==== Provincia de Heredia ====
+{| class="wikitable" style="text-align:center; line-height:13px;"
+|+Escaños a elegir: 5 | Escaños a elegir: 5 | Votos válidos emitidos: {{Formatnum|284059}} | Cociente: {{Formatnum|56811.80}} votos | Subcociente: {{Formatnum|28405.90}} votos | Votos en blanco: {{Formatnum|636}} | Votos nulos: {{Formatnum|1414}}
+|-
+! colspan="3" |Partido
+!Votos recibidos
+!%
+!{{Abbr|Escaños electos por cociente|(votos recibidos ÷ cociente provincial, redondeado hacia abajo)}}
+!{{Abbr|Votos gastados| (escaños electos por cociente × cociente provincial)}}
+!{{Abbr|Residuo|(votos recibidos − votos gastados)}}
+!Escaños electos por residuo mayor
+!Total escaños obtenidos
+|-
+| data-sort-value="PSD" bgcolor="008B8B" |
+| [[Archivo:Logotipo Partido Pueblo Soberano (PPSO).jpg|borde|40x40px]]
+| align="left" |[[Partido Pueblo Soberano|PPSO]]
+|{{Formatnum|114754}}
+|{{porcentaje|40.40|hex=008B8B}}
+|{{Escaños|2|5|hex=#008B8B}}
+|{{Formatnum|113623.60}}
+|{{Formatnum|1130.40}}
+|{{Escaños|0|2|hex=#008B8B}}
+|{{Escaños|2|5|hex=#008B8B}}
+|-
+| data-sort-value="LN" bgcolor="{{color político|Partido Liberación Nacional}}" |
+|[[Archivo:Bandera de Partido Liberación Nacional.svg|40px]]
+| align="left" |[[Partido Liberación Nacional|PLN]]
+|{{Formatnum|75062}}
+|{{porcentaje|26.42|hex=008024}}
+|{{Escaños|1|5|hex=#008024}}
+|{{Formatnum|56811.80}}
+|{{Formatnum|18250.20}}
+|{{Escaños|1|2|hex=#008024}}
+|{{Escaños|2|5|hex=#008024}}
+|-
+| data-sort-value="FA" bgcolor="{{color político|Frente Amplio (Costa Rica)}}" |
+|[[Archivo:Flag of Frente Amplio (Costa Rica) 2013.svg|40px]]
+| align="left" |[[Frente Amplio (Costa Rica)|FA]]
+|{{Formatnum|46202}}
+|{{porcentaje|16.26|hex=F1C40F}}
+|{{Escaños|0|5|hex=#F1C40F}}
+|0
+|{{Formatnum|46202}}
+|{{Escaños|1|2|hex=#F1C40F}}
+|{{Escaños|1|5|hex=#F1C40F}}
+|-
+| data-sort-value="AC" bgcolor="DC143C" |
+|[[Archivo:Bandera de Coalición Agenda Ciudadana.jpg|40px]]
+| align="left" |[[Coalición Agenda Ciudadana|CAC]]
+|{{Formatnum|13805}}
+|{{porcentaje|4.86|hex=DC143C}}
+| {{Escaños|0|5|hex=#DC143C}}
+| colspan="3" rowspan="17" |''No participan en la elección de diputaciones por residuo mayor, al haber obtenido una votación inferior al subcociente provincial.''
+|{{Escaños|0|5|hex=#DC143C}}
+|-
+| data-sort-value="USC" bgcolor="{{color político|Partido Unidad Social Cristiana}}" |
+|[[Archivo:Bandera del Partido Unidad Social Cristiana.svg|40px]]
+| align="left" |[[Partido Unidad Social Cristiana|PUSC]]
+|{{Formatnum|10249}}
+|{{porcentaje|3.61|hex=0454A3}}
+| {{Escaños|0|5|hex=#DC143C}}
+|{{Escaños|0|5|hex=#DC143C}}
+|-
+| data-sort-value="NR" bgcolor="{{Color político|Partido Nueva República}}" |
+|[[Archivo:Bandera del Partido Nueva República Costa Rica.svg|borde|40x40px]]
+| align="left" |[[Partido Nueva República|PNR]]
+|{{Formatnum|6222}}
+|{{porcentaje|2.19|hex=06E3F9}}
+| {{Escaños|0|5|hex=#DC143C}}
+|{{Escaños|0|5|hex=#DC143C}}
+|-
+| data-sort-value="ANCR" bgcolor="4169E1" |
+|[[Archivo:Bandera Partido Avanza.jpg|40px]]
+| align="left" |Avanza
+|{{Formatnum|5441}}
+|{{porcentaje|1.92|hex=483D8B}}
+| {{Escaños|0|5|hex=#DC143C}}
+|{{Escaños|0|5|hex=#DC143C}}
+|-
+| bgcolor="#6f4097" |
+|[[Archivo:Bandera Partido Unidos Podemos CR.svg|40x40px]]
+| align="left" |[[Unidos Podemos (Costa Rica)|UP]]
+|{{Formatnum|2461}}
+|{{porcentaje|0.87|hex=6f4097}}
+|{{Escaños|0|5|hex=#DC143C}}
+|{{Escaños|0|5|hex=#DC143C}}
+|-
+| data-sort-value="LP" bgcolor="{{color político|Partido Liberal Progresista (Costa Rica)}}" |
+|[[Archivo:Bandera Partido Liberal Progresista Plus Costa Rica.svg|40px]]
+| align="left" |[[Partido Liberal Progresista (Costa Rica, 2016)|PLP]]
+|{{Formatnum|2387}}
+|{{porcentaje|0.84|hex=FF7F3B}}
+| {{Escaños|0|5|hex=#DC143C}}
+|{{Escaños|0|5|hex=#DC143C}}
+|-
+| data-sort-value="PSD" bgcolor="{{color político|Partido Progreso Social Democrático}}" |
+|[[Archivo:Bandera Partido Progreso Social Democrático Costa Rica.svg|40px|borde]]
+| align="left" |[[Partido Progreso Social Democrático|PPSD]]
+|{{Formatnum|1361}}
+|{{porcentaje|0.48|hex=00FF00}}
+| {{Escaños|0|5|hex=#DC143C}}
+|{{Escaños|0|5|hex=#DC143C}}
+|-
+| data-sort-value="AC" bgcolor="FF1493" |
+|[[Archivo:Bandera de la Alianza Costa Rica Primero.jpg|40px]]
+| align="left" |{{Abbr|CR1|Alianza Costa Rica Primero}}
+|{{Formatnum|984}}
+|{{porcentaje|0.35|hex=483D8B}}
+|{{Escaños|0|5|hex=#DC143C}}
+|{{Escaños|0|5|hex=#DC143C}}
+|-
+| data-sort-value="ANCR" bgcolor="FFFFFF" |
+|[[Archivo:Bandera Centro Democrático y Social Costa Rica.svg|40px]]
+| align="left" |{{Abbr|PCDS|Centro Democrático y Social}}
+|{{Formatnum|838}}
+|{{porcentaje|0.30|hex=483D8B}}
+|{{Escaños|0|5|hex=#DC143C}}
+|{{Escaños|0|5|hex=#DC143C}}
+|-
+| data-sort-value="NG" bgcolor="{{color político|Partido Nueva Generación}}" |
+|[[Archivo:Bandera Partido Nueva Generación Costa Rica.svg|40px|borde]]
+| align="left" |[[Partido Nueva Generación|PNG]]
+|{{Formatnum|775}}
+|{{porcentaje|0.27|hex=AD0430}}
+|{{Escaños|0|5|hex=#DC143C}}
+|{{Escaños|0|5|hex=#DC143C}}
+|-
+| data-sort-value="IN" bgcolor="{{color político|Partido Integración Nacional}}" |
+|[[Archivo:Bandera Partido Integración Nacional Costa Rica.svg|40px]]
+| align="left" |[[Partido Integración Nacional|PIN]]
+|{{Formatnum|757}}
+|{{porcentaje|0.27|hex=122562}}
+| style="color:black;" |{{Escaños|0|5|hex=#DC143C}}
+|{{Escaños|0|5|hex=#DC143C}}
+|-
+| data-sort-value="JSC" bgcolor="#228B22" |
+|[[Archivo:Bandera Partido Justicia Social Costarricense Costa Rica.svg|40px]]
+| align="left" |{{Abbr|PJSC|Justicia Social Costarricense}}
+|{{Formatnum|709}}
+|{{porcentaje|0.25|hex=#ff0000}}
+|{{Escaños|0|5|hex=#DC143C}}
+|{{Escaños|0|5|hex=#DC143C}}
+|-
+| data-sort-value="Trab" bgcolor="{{color político|Partido de los Trabajadores (Costa Rica)}}" |
+|[[Archivo:Bandera del Partido de la Clase Trabajadora.jpg|40px]]
+| align="left" |[[Partido de los Trabajadores (Costa Rica)|PT]]
+|{{Formatnum|581}}
+|{{porcentaje|0.20|hex=FF0000}}
+|{{Escaños|0|5|hex=#DC143C}}
+|{{Escaños|0|5|hex=#DC143C}}
+|-
+| data-sort-value="EN" bgcolor="#084f97" |
+|[[Archivo:Bandera Partido Esperanza y Libertad.jpg|borde|40px]]
+| align="left" |{{Abbr|PEL|Esperanza y Libertad}}
+|{{Formatnum|492}}
+|{{porcentaje|0.17|hex=#084f97}}
+|{{Escaños|0|5|hex=#DC143C}}
+|{{Escaños|0|5|hex=#DC143C}}
+|-
+| data-sort-value="EN" bgcolor="FFFFF0" |
+|[[Archivo:Bandera Partido Esperanza Nacional.png|borde|40px]]
+| align="left" |{{Abbr|PENAC|Esperanza Nacional}}
+|{{Formatnum|408}}
+|{{porcentaje|0.14|hex=FFFFF0}}
+|{{Escaños|0|5|hex=#DC143C}}
+|{{Escaños|0|5|hex=#DC143C}}
+|-
+| data-sort-value="UG" bgcolor="silver" |
+| [[Archivo:Bandera Partido Unión Costarricense Democrática.svg|40x40px]]
+| align="left" |{{Abbr|PUCD|Unión Costarricense Democrática}}
+|{{Formatnum|309}}
+|{{porcentaje|0.11|hex=c0c0c0}}
+|{{Escaños|0|5|hex=#DC143C}}
+|{{Escaños|0|5|hex=#DC143C}}
+|-
+| data-sort-value="ANCR" bgcolor="191970" |
+|[[Archivo:Bandera Aquí Costa Rica Manda.svg|40px]]
+| align="left" |{{Abbr|ACRM|Aquí Costa Rica Manda}}
+|{{Formatnum|262}}
+|{{porcentaje|0.09|hex=483D8B}}
+|{{Escaños|0|5|hex=#DC143C}}
+|{{Escaños|0|5|hex=#DC143C}}
+|-
+| colspan="3" |'''Total'''
+|'''{{Formatnum|284059}}'''
+|{{porcentaje|100|hex=483D8B}}
+|{{Escaños|3|5|hex=#8fb8cc}}
+|
+|
+|{{Escaños|2|2|hex=#8fb8cc}}
+|{{Escaños|5|5|hex=#8fb8cc}}
+|}
+
+==== Provincia de Guanacaste ====
+{| class="wikitable" style="text-align:center; line-height:13px;"
+|+Escaños a elegir: 5 | Escaños a elegir: 5 | Votos válidos emitidos: {{Formatnum|174232}} | Cociente: {{Formatnum|34846.40}} votos | Subcociente: {{Formatnum|17423.20}} votos | Votos en blanco: {{Formatnum|939}} | Votos nulos: {{Formatnum|1636}}
+|-
+! colspan="3" |Partido
+!Votos recibidos
+!%
+!{{Abbr|Escaños electos por cociente|(votos recibidos ÷ cociente provincial, redondeado hacia abajo)}}
+!{{Abbr|Votos gastados| (escaños electos por cociente × cociente provincial)}}
+!{{Abbr|Residuo|(votos recibidos − votos gastados)}}
+!Escaños electos por residuo mayor
+!Total escaños obtenidos
+|-
+| data-sort-value="PSD" bgcolor="008B8B" |
+| [[Archivo:Logotipo Partido Pueblo Soberano (PPSO).jpg|borde|40x40px]]
+| align="left" |[[Partido Pueblo Soberano|PPSO]]
+|{{Formatnum|87950}}
+|{{porcentaje|50.48|hex=008B8B}}
+|{{Escaños|2|5|hex=#008B8B}}
+|{{Formatnum|69692.80}}
+|{{Formatnum|18257.20}}
+|{{Escaños|1|3|hex=#008B8B}}
+|{{Escaños|3|5|hex=#008B8B}}
+|-
+| data-sort-value="LN" bgcolor="{{color político|Partido Liberación Nacional}}" |
+|[[Archivo:Bandera de Partido Liberación Nacional.svg|40px]]
+| align="left" |[[Partido Liberación Nacional|PLN]]
+|{{Formatnum|32155}}
+|{{porcentaje|18.46|hex=008024}}
+|{{Escaños|0|5|hex=#008024}}
+|0
+|{{Formatnum|32155}}
+|{{Escaños|2|3|hex=#008024}}
+|{{Escaños|2|5|hex=#008024}}
+|-
+| data-sort-value="FA" bgcolor="{{color político|Frente Amplio (Costa Rica)}}" |
+|[[Archivo:Flag of Frente Amplio (Costa Rica) 2013.svg|40px]]
+| align="left" |[[Frente Amplio (Costa Rica)|FA]]
+|{{Formatnum|9995}}
+|{{porcentaje|5.74|hex=F1C40F}}
+| {{Escaños|0|5|hex=#DC143C}}
+| colspan="3" rowspan="19" |''No participan en la elección de diputaciones por residuo mayor, al haber obtenido una votación inferior al subcociente provincial.''
+|{{Escaños|0|5|hex=#DC143C}}
+|-
+| data-sort-value="USC" bgcolor="{{color político|Partido Unidad Social Cristiana}}" |
+|[[Archivo:Bandera del Partido Unidad Social Cristiana.svg|40px]]
+| align="left" |[[Partido Unidad Social Cristiana|PUSC]]
+|{{Formatnum|9643}}
+|{{porcentaje|5.53|hex=0454A3}}
+| {{Escaños|0|5|hex=#DC143C}}
+|{{Escaños|0|5|hex=#DC143C}}
+|-
+| data-sort-value="AC" bgcolor="DC143C" |
+|[[Archivo:Bandera de Coalición Agenda Ciudadana.jpg|40px]]
+| align="left" |[[Coalición Agenda Ciudadana|CAC]]
+|{{Formatnum|5945}}
+|{{porcentaje|3.41|hex=DC143C}}
+| {{Escaños|0|5|hex=#DC143C}}
+|{{Escaños|0|5|hex=#DC143C}}
+|-
+| data-sort-value="UG" bgcolor="saddlebrown" |
+|[[Archivo:Bandera Partido Unión Guanacasteca Costa Rica.svg|40px]]
+| align="left" |[[Partido Unión Guanacasteca|UG]]
+|{{Formatnum|5637}}
+|{{porcentaje|3.24|hex=saddlebrown}}
+| {{Escaños|0|5|hex=#DC143C}}
+|{{Escaños|0|5|hex=#DC143C}}
+|-
+| data-sort-value="NG" bgcolor="{{color político|Partido Nueva Generación}}" |
+|[[Archivo:Bandera Partido Nueva Generación Costa Rica.svg|40px|borde]]
+| align="left" |[[Partido Nueva Generación|PNG]]
+|{{Formatnum|5364}}
+|{{porcentaje|3.08|hex=AD0430}}
+|{{Escaños|0|5|hex=#DC143C}}
+|{{Escaños|0|5|hex=#DC143C}}
+|-
+| data-sort-value="NR" bgcolor="{{Color político|Partido Nueva República}}" |
+|[[Archivo:Bandera del Partido Nueva República Costa Rica.svg|borde|40x40px]]
+| align="left" |[[Partido Nueva República|PNR]]
+|{{Formatnum|4089}}
+|{{porcentaje|2.35|hex=06E3F9}}
+| {{Escaños|0|5|hex=#DC143C}}
+|{{Escaños|0|5|hex=#DC143C}}
+|-
+| data-sort-value="ANCR" bgcolor="4169E1" |
+|[[Archivo:Bandera Partido Avanza.jpg|40px]]
+| align="left" |Avanza
+|{{Formatnum|3771}}
+|{{porcentaje|2.16|hex=483D8B}}
+| {{Escaños|0|5|hex=#DC143C}}
+|{{Escaños|0|5|hex=#DC143C}}
+|-
+| bgcolor="#6f4097" |
+|[[Archivo:Bandera Partido Unidos Podemos CR.svg|40x40px]]
+| align="left" |[[Unidos Podemos (Costa Rica)|UP]]
+|{{Formatnum|2045}}
+|{{porcentaje|1.17|hex=6f4097}}
+|{{Escaños|0|5|hex=#DC143C}}
+|{{Escaños|0|5|hex=#DC143C}}
+|-
+| data-sort-value="PSD" bgcolor="{{color político|Partido Progreso Social Democrático}}" |
+|[[Archivo:Bandera Partido Progreso Social Democrático Costa Rica.svg|40px|borde]]
+| align="left" |[[Partido Progreso Social Democrático|PPSD]]
+|{{Formatnum|1829}}
+|{{porcentaje|1.05|hex=00FF00}}
+| {{Escaños|0|5|hex=#DC143C}}
+|{{Escaños|0|5|hex=#DC143C}}
+|-
+| data-sort-value="LP" bgcolor="{{color político|Partido Liberal Progresista (Costa Rica)}}" |
+|[[Archivo:Bandera Partido Liberal Progresista Plus Costa Rica.svg|40px]]
+| align="left" |[[Partido Liberal Progresista (Costa Rica, 2016)|PLP]]
+|{{Formatnum|1206}}
+|{{porcentaje|0.69|hex=FF7F3B}}
+| {{Escaños|0|5|hex=#DC143C}}
+|{{Escaños|0|5|hex=#DC143C}}
+|-
+| data-sort-value="AC" bgcolor="FF1493" |
+|[[Archivo:Bandera de la Alianza Costa Rica Primero.jpg|40px]]
+| align="left" |{{Abbr|CR1|Alianza Costa Rica Primero}}
+|{{Formatnum|1063}}
+|{{porcentaje|0.61|hex=483D8B}}
+|{{Escaños|0|5|hex=#DC143C}}
+|{{Escaños|0|5|hex=#DC143C}}
+|-
+| data-sort-value="IN" bgcolor="{{color político|Partido Integración Nacional}}" |
+|[[Archivo:Bandera Partido Integración Nacional Costa Rica.svg|40px]]
+| align="left" |[[Partido Integración Nacional|PIN]]
+|{{Formatnum|604}}
+|{{porcentaje|0.35|hex=122562}}
+| style="color:black;" |{{Escaños|0|5|hex=#DC143C}}
+|{{Escaños|0|5|hex=#DC143C}}
+|-
+| data-sort-value="ANCR" bgcolor="191970" |
+|[[Archivo:Bandera Aquí Costa Rica Manda.svg|40px]]
+| align="left" |{{Abbr|ACRM|Aquí Costa Rica Manda}}
+|{{Formatnum|577}}
+|{{porcentaje|0.33|hex=483D8B}}
+|{{Escaños|0|5|hex=#DC143C}}
+|{{Escaños|0|5|hex=#DC143C}}
+|-
+| data-sort-value="JSC" bgcolor="#228B22" |
+|[[Archivo:Bandera Partido Justicia Social Costarricense Costa Rica.svg|40px]]
+| align="left" |{{Abbr|PJSC|Justicia Social Costarricense}}
+|{{Formatnum|568}}
+|{{porcentaje|0.33|hex=#ff0000}}
+|{{Escaños|0|5|hex=#DC143C}}
+|{{Escaños|0|5|hex=#DC143C}}
+|-
+| data-sort-value="ANCR" bgcolor="FFFFFF" |
+|[[Archivo:Bandera Centro Democrático y Social Costa Rica.svg|40px]]
+| align="left" |{{Abbr|PCDS|Centro Democrático y Social}}
+|{{Formatnum|535}}
+|{{porcentaje|0.31|hex=483D8B}}
+|{{Escaños|0|5|hex=#DC143C}}
+|{{Escaños|0|5|hex=#DC143C}}
+|-
+| data-sort-value="UG" bgcolor="silver" |
+| [[Archivo:Bandera Partido Unión Costarricense Democrática.svg|40x40px]]
+| align="left" |{{Abbr|PUCD|Unión Costarricense Democrática}}
+|{{Formatnum|497}}
+|{{porcentaje|0.29|hex=c0c0c0}}
+|{{Escaños|0|5|hex=#DC143C}}
+|{{Escaños|0|5|hex=#DC143C}}
+|-
+| data-sort-value="Trab" bgcolor="{{color político|Partido de los Trabajadores (Costa Rica)}}" |
+|[[Archivo:Bandera del Partido de la Clase Trabajadora.jpg|40px]]
+| align="left" |[[Partido de los Trabajadores (Costa Rica)|PT]]
+|{{Formatnum|350}}
+|{{porcentaje|0.20|hex=FF0000}}
+|{{Escaños|0|5|hex=#DC143C}}
+|{{Escaños|0|5|hex=#DC143C}}
+|-
+| data-sort-value="EN" bgcolor="#084f97" |
+|[[Archivo:Bandera Partido Esperanza y Libertad.jpg|borde|40px]]
+| align="left" |{{Abbr|PEL|Esperanza y Libertad}}
+|{{Formatnum|208}}
+|{{porcentaje|0.12|hex=#084f97}}
+|{{Escaños|0|5|hex=#DC143C}}
+|{{Escaños|0|5|hex=#DC143C}}
+|-
+| data-sort-value="EN" bgcolor="FFFFF0" |
+|[[Archivo:Bandera Partido Esperanza Nacional.png|borde|40px]]
+| align="left" |{{Abbr|PENAC|Esperanza Nacional}}
+|{{Formatnum|201}}
+|{{porcentaje|0.12|hex=FFFFF0}}
+|{{Escaños|0|5|hex=#DC143C}}
+|{{Escaños|0|5|hex=#DC143C}}
+|-
+| colspan="3" |'''Total'''
+|'''{{Formatnum|174232}}'''
+|{{porcentaje|100|hex=483D8B}}
+|{{Escaños|2|5|hex=#8fb8cc}}
+|
+|
+|{{Escaños|3|3|hex=#8fb8cc}}
+|{{Escaños|5|5|hex=#8fb8cc}}
+|}
+
+==== Provincia de Puntarenas ====
+{| class="wikitable" style="text-align:center; line-height:13px;"
+|+Escaños a elegir: 6 | Escaños a elegir: 6 | Votos válidos emitidos: {{Formatnum|208692}} | Cociente: {{Formatnum|34782.00}} votos | Subcociente: {{Formatnum|17391.00}} votos | Votos en blanco: {{Formatnum|1115}} | Votos nulos: {{Formatnum|1923}}
+|-
+! colspan="3" |Partido
+!Votos recibidos
+!%
+!{{Abbr|Escaños electos por cociente|(votos recibidos ÷ cociente provincial, redondeado hacia abajo)}}
+!{{Abbr|Votos gastados| (escaños electos por cociente × cociente provincial)}}
+!{{Abbr|Residuo|(votos recibidos − votos gastados)}}
+!Escaños electos por residuo mayor
+!Total escaños obtenidos
+|-
+| data-sort-value="PSD" bgcolor="008B8B" |
+| [[Archivo:Logotipo Partido Pueblo Soberano (PPSO).jpg|borde|40x40px]]
+| align="left" |[[Partido Pueblo Soberano|PPSO]]
+|{{Formatnum|123860}}
+|{{porcentaje|59.35|hex=008B8B}}
+|{{Escaños|3|6|hex=#008B8B}}
+|{{Formatnum|104346}}
+|{{Formatnum|19514}}
+|{{Escaños|1|3|hex=#008B8B}}
+|{{Escaños|4|6|hex=#008B8B}}
+|-
+| data-sort-value="LN" bgcolor="{{color político|Partido Liberación Nacional}}" |
+|[[Archivo:Bandera de Partido Liberación Nacional.svg|40px]]
+| align="left" |[[Partido Liberación Nacional|PLN]]
+|{{Formatnum|33262}}
+|{{porcentaje|15.94|hex=008024}}
+|{{Escaños|0|6|hex=#008024}}
+|0
+|{{Formatnum|33262}}
+|{{Escaños|2|3|hex=#008024}}
+|{{Escaños|2|6|hex=#008024}}
+|-
+| data-sort-value="FA" bgcolor="{{color político|Frente Amplio (Costa Rica)}}" |
+|[[Archivo:Flag of Frente Amplio (Costa Rica) 2013.svg|40px]]
+| align="left" |[[Frente Amplio (Costa Rica)|FA]]
+|{{Formatnum|13040}}
+|{{porcentaje|6.25|hex=F1C40F}}
+| {{Escaños|0|6|hex=#DC143C}}
+| colspan="3" rowspan="18" |''No participan en la elección de diputaciones por residuo mayor, al haber obtenido una votación inferior al subcociente provincial.''
+|{{Escaños|0|6|hex=#DC143C}}
+|-
+| data-sort-value="USC" bgcolor="{{color político|Partido Unidad Social Cristiana}}" |
+|[[Archivo:Bandera del Partido Unidad Social Cristiana.svg|40px]]
+| align="left" |[[Partido Unidad Social Cristiana|PUSC]]
+|{{Formatnum|11200}}
+|{{porcentaje|5.37|hex=0454A3}}
+| {{Escaños|0|6|hex=#DC143C}}
+|{{Escaños|0|6|hex=#DC143C}}
+|-
+| data-sort-value="NR" bgcolor="{{Color político|Partido Nueva República}}" |
+|[[Archivo:Bandera del Partido Nueva República Costa Rica.svg|borde|40x40px]]
+| align="left" |[[Partido Nueva República|PNR]]
+|{{Formatnum|7774}}
+|{{porcentaje|3.73|hex=06E3F9}}
+| {{Escaños|0|6|hex=#DC143C}}
+|{{Escaños|0|6|hex=#DC143C}}
+|-
+| data-sort-value="AC" bgcolor="DC143C" |
+|[[Archivo:Bandera de Coalición Agenda Ciudadana.jpg|40px]]
+| align="left" |[[Coalición Agenda Ciudadana|CAC]]
+|{{Formatnum|4116}}
+|{{porcentaje|1.97|hex=DC143C}}
+| {{Escaños|0|6|hex=#DC143C}}
+|{{Escaños|0|6|hex=#DC143C}}
+|-
+| data-sort-value="ANCR" bgcolor="4169E1" |
+|[[Archivo:Bandera Partido Avanza.jpg|40px]]
+| align="left" |Avanza
+|{{Formatnum|1868}}
+|{{porcentaje|0.90|hex=483D8B}}
+| {{Escaños|0|6|hex=#DC143C}}
+|{{Escaños|0|6|hex=#DC143C}}
+|-
+| data-sort-value="LP" bgcolor="{{color político|Partido Liberal Progresista (Costa Rica)}}" |
+|[[Archivo:Bandera Partido Liberal Progresista Plus Costa Rica.svg|40px]]
+| align="left" |[[Partido Liberal Progresista (Costa Rica, 2016)|PLP]]
+|{{Formatnum|1812}}
+|{{porcentaje|0.87|hex=FF7F3B}}
+| {{Escaños|0|6|hex=#DC143C}}
+|{{Escaños|0|6|hex=#DC143C}}
+|-
+| data-sort-value="AC" bgcolor="FF1493" |
+|[[Archivo:Bandera de la Alianza Costa Rica Primero.jpg|40px]]
+| align="left" |{{Abbr|CR1|Alianza Costa Rica Primero}}
+|{{Formatnum|1789}}
+|{{porcentaje|0.86|hex=483D8B}}
+|{{Escaños|0|6|hex=#DC143C}}
+|{{Escaños|0|6|hex=#DC143C}}
+|-
+| bgcolor="#6f4097" |
+|[[Archivo:Bandera Partido Unidos Podemos CR.svg|40x40px]]
+| align="left" |[[Unidos Podemos (Costa Rica)|UP]]
+|{{Formatnum|1787}}
+|{{porcentaje|0.86|hex=6f4097}}
+|{{Escaños|0|6|hex=#DC143C}}
+|{{Escaños|0|6|hex=#DC143C}}
+|-
+| data-sort-value="ANCR" bgcolor="FFFFFF" |
+|[[Archivo:Bandera Centro Democrático y Social Costa Rica.svg|40px]]
+| align="left" |{{Abbr|PCDS|Centro Democrático y Social}}
+|{{Formatnum|1612}}
+|{{porcentaje|0.77|hex=483D8B}}
+|{{Escaños|0|6|hex=#DC143C}}
+|{{Escaños|0|6|hex=#DC143C}}
+|-
+| data-sort-value="NG" bgcolor="{{color político|Partido Nueva Generación}}" |
+|[[Archivo:Bandera Partido Nueva Generación Costa Rica.svg|40px|borde]]
+| align="left" |[[Partido Nueva Generación|PNG]]
+|{{Formatnum|1228}}
+|{{porcentaje|0.59|hex=AD0430}}
+|{{Escaños|0|6|hex=#DC143C}}
+|{{Escaños|0|6|hex=#DC143C}}
+|-
+| data-sort-value="PSD" bgcolor="{{color político|Partido Progreso Social Democrático}}" |
+|[[Archivo:Bandera Partido Progreso Social Democrático Costa Rica.svg|40px|borde]]
+| align="left" |[[Partido Progreso Social Democrático|PPSD]]
+|{{Formatnum|1164}}
+|{{porcentaje|0.56|hex=00FF00}}
+| {{Escaños|0|6|hex=#DC143C}}
+|{{Escaños|0|6|hex=#DC143C}}
+|-
+| data-sort-value="IN" bgcolor="{{color político|Partido Integración Nacional}}" |
+|[[Archivo:Bandera Partido Integración Nacional Costa Rica.svg|40px]]
+| align="left" |[[Partido Integración Nacional|PIN]]
+|{{Formatnum|791}}
+|{{porcentaje|0.38|hex=122562}}
+| style="color:black;" |{{Escaños|0|6|hex=#DC143C}}
+|{{Escaños|0|6|hex=#DC143C}}
+|-
+| data-sort-value="UG" bgcolor="silver" |
+| [[Archivo:Bandera Partido Unión Costarricense Democrática.svg|40x40px]]
+| align="left" |{{Abbr|PUCD|Unión Costarricense Democrática}}
+|{{Formatnum|738}}
+|{{porcentaje|0.35|hex=c0c0c0}}
+|{{Escaños|0|6|hex=#DC143C}}
+|{{Escaños|0|6|hex=#DC143C}}
+|-
+| data-sort-value="EN" bgcolor="#084f97" |
+|[[Archivo:Bandera Partido Esperanza y Libertad.jpg|borde|40px]]
+| align="left" |{{Abbr|PEL|Esperanza y Libertad}}
+|{{Formatnum|662}}
+|{{porcentaje|0.32|hex=#084f97}}
+|{{Escaños|0|6|hex=#DC143C}}
+|{{Escaños|0|6|hex=#DC143C}}
+|-
+| data-sort-value="Trab" bgcolor="{{color político|Partido de los Trabajadores (Costa Rica)}}" |
+|[[Archivo:Bandera del Partido de la Clase Trabajadora.jpg|40px]]
+| align="left" |[[Partido de los Trabajadores (Costa Rica)|PT]]
+|{{Formatnum|515}}
+|{{porcentaje|0.25|hex=FF0000}}
+|{{Escaños|0|6|hex=#DC143C}}
+|{{Escaños|0|6|hex=#DC143C}}
+|-
+| data-sort-value="EN" bgcolor="FFFFF0" |
+|[[Archivo:Bandera Partido Esperanza Nacional.png|borde|40px]]
+| align="left" |{{Abbr|PENAC|Esperanza Nacional}}
+|{{Formatnum|511}}
+|{{porcentaje|0.24|hex=FFFFF0}}
+|{{Escaños|0|6|hex=#DC143C}}
+|{{Escaños|0|6|hex=#DC143C}}
+|-
+| data-sort-value="ANCR" bgcolor="191970" |
+|[[Archivo:Bandera Aquí Costa Rica Manda.svg|40px]]
+| align="left" |{{Abbr|ACRM|Aquí Costa Rica Manda}}
+|{{Formatnum|486}}
+|{{porcentaje|0.23|hex=483D8B}}
+|{{Escaños|0|6|hex=#DC143C}}
+|{{Escaños|0|6|hex=#DC143C}}
+|-
+| data-sort-value="JSC" bgcolor="#228B22" |
+|[[Archivo:Bandera Partido Justicia Social Costarricense Costa Rica.svg|40px]]
+| align="left" |{{Abbr|PJSC|Justicia Social Costarricense}}
+|{{Formatnum|477}}
+|{{porcentaje|0.23|hex=#ff0000}}
+|{{Escaños|0|6|hex=#DC143C}}
+|{{Escaños|0|6|hex=#DC143C}}
+|-
+| colspan="3" |'''Total'''
+|'''{{Formatnum|208692}}'''
+|{{porcentaje|100|hex=483D8B}}
+|{{Escaños|3|6|hex=#8fb8cc}}
+|
+|
+|{{Escaños|3|3|hex=#8fb8cc}}
+|{{Escaños|6|6|hex=#8fb8cc}}
+|}
+
+==== Provincia de Limón ====
+{| class="wikitable" style="text-align:center; line-height:13px;"
+|+Escaños a elegir: 5 | Escaños a elegir: 5 | Votos válidos emitidos: {{Formatnum|185289}} | Cociente: {{Formatnum|37057.80}} votos | Subcociente: {{Formatnum|18528.90}} votos | Votos en blanco: {{Formatnum|1062}} | Votos nulos: {{Formatnum|2117}}
+|-
+! colspan="3" |Partido
+!Votos recibidos
+!%
+!{{Abbr|Escaños electos por cociente|(votos recibidos ÷ cociente provincial, redondeado hacia abajo)}}
+!{{Abbr|Votos gastados| (escaños electos por cociente × cociente provincial)}}
+!{{Abbr|Residuo|(votos recibidos − votos gastados)}}
+!Escaños electos por residuo mayor
+!Total escaños obtenidos
+|-
+| data-sort-value="PSD" bgcolor="008B8B" |
+| [[Archivo:Logotipo Partido Pueblo Soberano (PPSO).jpg|borde|40x40px]]
+| align="left" |[[Partido Pueblo Soberano|PPSO]]
+|{{Formatnum|105466}}
+|{{porcentaje|56.92|hex=008B8B}}
+|{{Escaños|2|5|hex=#008B8B}}
+|{{Formatnum|74115.60}}
+|{{Formatnum|31350.40}}
+|{{Escaños|2|3|hex=#008B8B}}
+|{{Escaños|4|5|hex=#008B8B}}
+|-
+| data-sort-value="LN" bgcolor="{{color político|Partido Liberación Nacional}}" |
+|[[Archivo:Bandera de Partido Liberación Nacional.svg|40px]]
+| align="left" |[[Partido Liberación Nacional|PLN]]
+|{{Formatnum|27820}}
+|{{porcentaje|15.01|hex=008024}}
+|{{Escaños|0|5|hex=#008024}}
+|0
+|{{Formatnum|27820}}
+|{{Escaños|1|3|hex=#008024}}
+|{{Escaños|1|5|hex=#008024}}
+|-
+| data-sort-value="USC" bgcolor="{{color político|Partido Unidad Social Cristiana}}" |
+|[[Archivo:Bandera del Partido Unidad Social Cristiana.svg|40px]]
+| align="left" |[[Partido Unidad Social Cristiana|PUSC]]
+|{{Formatnum|13644}}
+|{{porcentaje|7.36|hex=0454A3}}
+| {{Escaños|0|5|hex=#DC143C}}
+| colspan="3" rowspan="18" |''No participan en la elección de diputaciones por residuo mayor, al haber obtenido una votación inferior al subcociente provincial.''
+|{{Escaños|0|5|hex=#DC143C}}
+|-
+| data-sort-value="FA" bgcolor="{{color político|Frente Amplio (Costa Rica)}}" |
+|[[Archivo:Flag of Frente Amplio (Costa Rica) 2013.svg|40px]]
+| align="left" |[[Frente Amplio (Costa Rica)|FA]]
+|{{Formatnum|9525}}
+|{{porcentaje|5.14|hex=F1C40F}}
+| {{Escaños|0|5|hex=#DC143C}}
+|{{Escaños|0|5|hex=#DC143C}}
+|-
+| data-sort-value="NR" bgcolor="{{Color político|Partido Nueva República}}" |
+|[[Archivo:Bandera del Partido Nueva República Costa Rica.svg|borde|40x40px]]
+| align="left" |[[Partido Nueva República|PNR]]
+|{{Formatnum|5911}}
+|{{porcentaje|3.19|hex=06E3F9}}
+| {{Escaños|0|5|hex=#DC143C}}
+|{{Escaños|0|5|hex=#DC143C}}
+|-
+| bgcolor="#6f4097" |
+|[[Archivo:Bandera Partido Unidos Podemos CR.svg|40x40px]]
+| align="left" |[[Unidos Podemos (Costa Rica)|UP]]
+|{{Formatnum|5184}}
+|{{porcentaje|2.80|hex=6f4097}}
+|{{Escaños|0|5|hex=#DC143C}}
+|{{Escaños|0|5|hex=#DC143C}}
+|-
+| data-sort-value="AC" bgcolor="DC143C" |
+|[[Archivo:Bandera de Coalición Agenda Ciudadana.jpg|40px]]
+| align="left" |[[Coalición Agenda Ciudadana|CAC]]
+|{{Formatnum|4350}}
+|{{porcentaje|2.35|hex=DC143C}}
+| {{Escaños|0|5|hex=#DC143C}}
+|{{Escaños|0|5|hex=#DC143C}}
+|-
+| data-sort-value="JSC" bgcolor="#228B22" |
+|[[Archivo:Bandera Partido Justicia Social Costarricense Costa Rica.svg|40px]]
+| align="left" |{{Abbr|PJSC|Justicia Social Costarricense}}
+|{{Formatnum|2393}}
+|{{porcentaje|1.29|hex=#ff0000}}
+|{{Escaños|0|5|hex=#DC143C}}
+|{{Escaños|0|5|hex=#DC143C}}
+|-
+| data-sort-value="PSD" bgcolor="{{color político|Partido Progreso Social Democrático}}" |
+|[[Archivo:Bandera Partido Progreso Social Democrático Costa Rica.svg|40px|borde]]
+| align="left" |[[Partido Progreso Social Democrático|PPSD]]
+|{{Formatnum|1651}}
+|{{porcentaje|0.89|hex=00FF00}}
+| {{Escaños|0|5|hex=#DC143C}}
+|{{Escaños|0|5|hex=#DC143C}}
+|-
+| data-sort-value="ANCR" bgcolor="4169E1" |
+|[[Archivo:Bandera Partido Avanza.jpg|40px]]
+| align="left" |Avanza
+|{{Formatnum|1615}}
+|{{porcentaje|0.87|hex=483D8B}}
+| {{Escaños|0|5|hex=#DC143C}}
+|{{Escaños|0|5|hex=#DC143C}}
+|-
+| data-sort-value="AC" bgcolor="FF1493" |
+|[[Archivo:Bandera de la Alianza Costa Rica Primero.jpg|40px]]
+| align="left" |{{Abbr|CR1|Alianza Costa Rica Primero}}
+|{{Formatnum|1418}}
+|{{porcentaje|0.77|hex=483D8B}}
+|{{Escaños|0|5|hex=#DC143C}}
+|{{Escaños|0|5|hex=#DC143C}}
+|-
+| data-sort-value="NG" bgcolor="{{color político|Partido Nueva Generación}}" |
+|[[Archivo:Bandera Partido Nueva Generación Costa Rica.svg|40px|borde]]
+| align="left" |[[Partido Nueva Generación|PNG]]
+|{{Formatnum|1264}}
+|{{porcentaje|0.68|hex=AD0430}}
+|{{Escaños|0|5|hex=#DC143C}}
+|{{Escaños|0|5|hex=#DC143C}}
+|-
+| data-sort-value="LP" bgcolor="{{color político|Partido Liberal Progresista (Costa Rica)}}" |
+|[[Archivo:Bandera Partido Liberal Progresista Plus Costa Rica.svg|40px]]
+| align="left" |[[Partido Liberal Progresista (Costa Rica, 2016)|PLP]]
+|{{Formatnum|1224}}
+|{{porcentaje|0.66|hex=FF7F3B}}
+| {{Escaños|0|5|hex=#DC143C}}
+|{{Escaños|0|5|hex=#DC143C}}
+|-
+| data-sort-value="ANCR" bgcolor="FFFFFF" |
+|[[Archivo:Bandera Centro Democrático y Social Costa Rica.svg|40px]]
+| align="left" |{{Abbr|PCDS|Centro Democrático y Social}}
+|{{Formatnum|787}}
+|{{porcentaje|0.42|hex=483D8B}}
+|{{Escaños|0|5|hex=#DC143C}}
+|{{Escaños|0|5|hex=#DC143C}}
+|-
+| data-sort-value="EN" bgcolor="#084f97" |
+|[[Archivo:Bandera Partido Esperanza y Libertad.jpg|borde|40px]]
+| align="left" |{{Abbr|PEL|Esperanza y Libertad}}
+|{{Formatnum|720}}
+|{{porcentaje|0.39|hex=#084f97}}
+|{{Escaños|0|5|hex=#DC143C}}
+|{{Escaños|0|5|hex=#DC143C}}
+|-
+| data-sort-value="Trab" bgcolor="{{color político|Partido de los Trabajadores (Costa Rica)}}" |
+|[[Archivo:Bandera del Partido de la Clase Trabajadora.jpg|40px]]
+| align="left" |[[Partido de los Trabajadores (Costa Rica)|PT]]
+|{{Formatnum|500}}
+|{{porcentaje|0.27|hex=FF0000}}
+|{{Escaños|0|5|hex=#DC143C}}
+|{{Escaños|0|5|hex=#DC143C}}
+|-
+| data-sort-value="IN" bgcolor="{{color político|Partido Integración Nacional}}" |
+|[[Archivo:Bandera Partido Integración Nacional Costa Rica.svg|40px]]
+| align="left" |[[Partido Integración Nacional|PIN]]
+|{{Formatnum|475}}
+|{{porcentaje|0.26|hex=122562}}
+| style="color:black;" |{{Escaños|0|5|hex=#DC143C}}
+|{{Escaños|0|5|hex=#DC143C}}
+|-
+| data-sort-value="UG" bgcolor="silver" |
+| [[Archivo:Bandera Partido Unión Costarricense Democrática.svg|40x40px]]
+| align="left" |{{Abbr|PUCD|Unión Costarricense Democrática}}
+|{{Formatnum|473}}
+|{{porcentaje|0.26|hex=c0c0c0}}
+|{{Escaños|0|5|hex=#DC143C}}
+|{{Escaños|0|5|hex=#DC143C}}
+|-
+| data-sort-value="ANCR" bgcolor="191970" |
+|[[Archivo:Bandera Aquí Costa Rica Manda.svg|40px]]
+| align="left" |{{Abbr|ACRM|Aquí Costa Rica Manda}}
+|{{Formatnum|452}}
+|{{porcentaje|0.24|hex=483D8B}}
+|{{Escaños|0|5|hex=#DC143C}}
+|{{Escaños|0|5|hex=#DC143C}}
+|-
+| data-sort-value="EN" bgcolor="FFFFF0" |
+|[[Archivo:Bandera Partido Esperanza Nacional.png|borde|40px]]
+| align="left" |{{Abbr|PENAC|Esperanza Nacional}}
+|{{Formatnum|417}}
+|{{porcentaje|0.23|hex=FFFFF0}}
+|{{Escaños|0|5|hex=#DC143C}}
+|{{Escaños|0|5|hex=#DC143C}}
+|-
+| colspan="3" |'''Total'''
+|'''{{Formatnum|185289}}'''
+|{{porcentaje|100|hex=483D8B}}
+|{{Escaños|2|5|hex=#8fb8cc}}
+|
+|
+|{{Escaños|3|3|hex=#8fb8cc}}
+|{{Escaños|5|5|hex=#8fb8cc}}
+|}
+
+== Notas ==
+<references group="n" />
+
+== Referencias ==
+{{listaref|3}}
+
+{{Control de autoridades}}
+[[Categoría:Elecciones presidenciales de Costa Rica|2026]]
+[[Categoría:Elecciones en América en 2026|Costa Rica]]
+[[Categoría:Costa Rica en 2026]]

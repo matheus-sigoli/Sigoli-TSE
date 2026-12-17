@@ -1,0 +1,977 @@
+{{Ficha de elección
+|país                = Ecuador
+|ancho               = 53
+|nombre_elección     = Elecciones presidenciales de 2021
+|fecha_elección      = Domingo {{fecha|7|2|2021}} (Primera vuelta)<br>Domingo {{fecha|11|4|2021}} (Segunda vuelta)
+|endisputa           = <small>[[Presidente del Ecuador|Presidente]] y [[Vicepresidente del Ecuador|Vicepresidente de la República]]</small>
+|endisputa2          = 
+|período             = 24 de mayo de 2021 -<br>24 de mayo de 2025
+|elección_anterior   = Elecciones presidenciales de Ecuador de 2017
+|fecha_anterior      = 2017
+|siguiente_elección  = Elecciones presidenciales de Ecuador de 2023
+|siguiente_fecha     = 2023
+|tipo                = Presidencial
+|campaña             = '''Primera vuelta'''<br>31 de diciembre de 2020 al 4 de febrero de 2021<br>'''Segunda vuelta'''<br>16 de marzo al 8 de abril de 2021
+|debate              = '''Primera vuelta'''<br>16 al 17 de enero de 2021<br>'''Segunda vuelta'''<br>21 de marzo de 2021
+|habitantes          = 17751277
+|registrados         = 13107457<ref>{{Cita web|url=https://resultados2v.cne.gob.ec/Resultados/VentanaReporte|título=Reporte de resultados preliminares|fechaacceso=18 de abril de 2021|fecha=18 de abril de 2021|sitioweb=CNE|idioma=es}}</ref>
+|votantes            = 10616263
+|votantes2           = 10829823
+|participación       = 80.99
+|participación_ref   = 
+|participación_ant   = 81.63
+|participación2      = 82.62
+|participación2_ref  =
+|válidos             = 9273423
+|válidos2            = 8894041
+|blancos             = 329445
+|blancos2            = 174349
+|nulos               = 1013395
+|nulos2              = 1761433
+
+|imagen1             = Archivo:President Guillermo Lasso 2022.jpg
+|color1              = {{Color político|Movimiento CREO}}
+|candidato1          = [[Guillermo Lasso]]
+|coalición1          = Alianza CREO-PSC
+|partido1            = [[Movimiento CREO|CREO]]
+|partido1_coalición1 = [[Movimiento CREO]]
+|partido2_coalición1 = [[Partido Social Cristiano (Ecuador)|Partido Social Cristiano]]
+|votos1              = 1830172
+|votos2v1            = 4656426
+|porcentaje1         = 19.74
+|porcentaje2v1       = 52.36
+|imagen2             = Archivo:Andrés Arauz (cropped).jpg
+|color2              = #FF4500
+|candidato2          = [[Andrés Arauz]]
+|coalición2          = [[Unión por la Esperanza]]
+|partido2            = [[Fuerza Compromiso Social|FCS]]
+|partido1_coalición2 = [[Movimiento Centro Democrático]]
+|partido2_coalición2 = [[Fuerza Compromiso Social]]
+|votos2              = 3033791
+|votos2v2            = 4236515
+|porcentaje2v2       = 47.64
+|porcentaje2         = 32.72
+
+|imagen3             = Archivo:Yaku perez guartambel foto (cropped).jpg
+|color3              = {{Color político|Pachakutik}}
+|candidato3          = [[Yaku Pérez]]
+|partido3            = [[Pachakutik|MUPP]]
+|votos3              = 1798057
+|votos3v3_ant        = 634033
+|porcentaje3         = 19.39
+
+|imagen4             = Archivo:Xavier Hervas en entrevista (cropped).png
+|color4              = {{Color político|Izquierda Democrática (Ecuador)}}
+|candidato4          = [[Xavier Hervas]]
+|coalición4          = 
+|partido4            = [[Izquierda Democrática (Ecuador)|ID]]
+|votos4              = 1453915
+|porcentaje4         = 15.68
+|imagen5             = Archivo:Pedro Freile en entrevista (cropped).png
+|color5              = {{Color político|Movimiento AMIGO}}
+|candidato5          = [[Pedro José Freile|Pedro Freile]]
+|partido5            = [[Movimiento AMIGO|AMIGO]]
+|votos5              = 192763
+|porcentaje5         = 2.08
+|imagen10            = Archivo:HSSamarbete.svg
+|color10             = Gray
+|partido10           = Otros candidatos
+|votos10             = 963336
+|porcentaje10        = 9.94
+
+|mapa_título         = Resultados de la primera vuelta por provincia
+|mapa                = Archivo:Votos Presidente por Provincia Ecuador primera vuelta 2021.svg 
+|mapa_tamaño         = 300px
+|leyenda_mapa1       = {{leyenda|orangered|'''[[Andrés Arauz]]'''|texto2='''8'''|color2=white}}{{leyenda|{{Color político|Movimiento CREO}}|[[Guillermo Lasso]]|texto2=2|color2=white}}<small>'''2 circunscripciones del exterior (Estados Unidos, Canadá; Europa, Asia y Oceanía) fueron ganadas por [[Andrés Arauz|Arauz]]''' </small>
+|leyenda_mapa2       =  {{leyenda|{{Color político|Pachakutik}}|[[Yaku Pérez]]|texto2=13|color2=white}}{{leyenda|{{Color político|Izquierda Democrática (Ecuador)}}|[[Xavier Hervas]]|texto2=1|color2=black}}<small>1 circunscripción del exterior (América Latina, El Caribe y África) fue ganada por [[Guillermo Lasso|Lasso]]</small>
+|mapa_subtítulo      = 
+|diagrama_título     = Resultados del balotaje por provincia
+|diagrama            = Archivo:Votos Presidente por Provincia Ecuador segunda vuelta 2021.svg 
+|diagrama_tamaño     = 300px
+|leyenda1            = {{leyenda|{{Color político|Movimiento CREO}}|'''[[Guillermo Lasso]]'''|texto2='''17'''|color2=white}}<small>'''2 circunscripciones del exterior (Estados Unidos, Canadá; América Latina, Caribe y África) fueron ganadas por [[Guillermo Lasso|Lasso]]'''.</small>
+|leyenda2            =  {{leyenda|orangered|[[Andrés Arauz]]|texto2=7|color2=white}} <small> 1 circunscripción del exterior (Europa, Asia y Oceanía) fue ganada por [[Andrés Arauz|Arauz]]</small>
+|cargo               = [[Archivo:National Standard of Ecuador.svg|50px]]<br>[[Presidente de Ecuador|Presidente de la República del Ecuador]]
+|predecesor          = [[Lenín Moreno]]
+|partido_predecesor  = Independiente
+|sucesor             = [[Guillermo Lasso]]
+|partido_sucesor     = [[Archivo: Política de Ecuador - Movimiento CREO Logo 2021.svg|30px|link=Movimiento CREO]][[Archivo:Partido Social Cristiano 02.svg|30px|link=Partido Social Cristiano (Ecuador)]]
+|sitio_web           = [https://resultados.cne.gob.ec/ CNE] (Primera vuelta)<br>[https://resultados2v.cne.gob.ec/ CNE] (Segunda vuelta)
+|subdivisión_tipo1=Compañero/a de fórmula|gobernaciones1={{Small|[[Alfredo Borrero]]}}|gobernaciones2={{Small|[[Carlos&nbsp;Rabascall]]}}|gobernaciones3={{Small|[[Virna Cedeño Escobar|Virma Cedeño]]}}|gobernaciones4={{Small|María Sara Jijón}}|gobernaciones5={{Small|Byron Solís}}}}
+Las '''elecciones presidenciales de Ecuador de 2021''' se realizaron el 7 de febrero de 2021 para elegir al [[Presidente del Ecuador|presidente constitucional]] y [[Vicepresidente del Ecuador|vicepresidente constitucional]] de la [[Ecuador|República del Ecuador]] para el período 2021-2025. A la par de la primera vuelta se realizaron las [[Elecciones legislativas de Ecuador de 2021|elecciones legislativas]] en que se eligieron a los representantes al [[Parlamento Andino]] y los [[Asamblea Nacional de Ecuador|Asambleístas]] para el mismo período.
+
+Debido a que ningún binomio logró ser elegido en primera vuelta, el 11 de abril se realizó un balotaje en el que [[Guillermo Lasso]], candidato de la alianza entre el [[Movimiento CREO]] y el [[Partido Social Cristiano (Ecuador)|Partido Social Cristiano]], ganó la contienda con el 52,36% de los votos contra [[Andrés Arauz]], candidato de la coalición [[Unión por la Esperanza|UNES]], quien obtuvo el 47,64%. El binomio presidencial ganador tomó posesión de sus funciones el 24 de mayo de 2021.<ref>{{Cita web|url=https://cnnespanol.cnn.com/2021/05/24/guillermo-lasso-ya-es-presidente-de-ecuador/|título=Guillermo Lasso ya es presidente de Ecuador|fechaacceso=2021-05-25|fecha=2021-05-24|sitioweb=CNN|idioma=es}}</ref>
+
+== Antecedentes ==
+El proceso preelectoral y de preparación para las elecciones inició a finales del 2019, etapa en la cual el [[Consejo Nacional Electoral (Ecuador)|Consejo Nacional Electoral]] (CNE) estudia y realiza el presupuesto para los comicios, determina los montos, costos y requisitos de los candidatos, determinación de los partidos habilitados para participar y establecer las fechas de las elecciones.
+
+=== 2019 ===
+El 31 de octubre de 2019, el CNE eliminó del registro electoral al [[Partido Adelante Ecuatoriano Adelante]] lista 7, ex [[Partido Renovador Institucional Acción Nacional|PRIAN]], del empresario y excandidato presidencial [[Álvaro Noboa]] por no cumplir con los requisitos para su existencia, siendo estos no alcanzar el 4% de los votos válidos en dos elecciones pluripersonales consecutivas a escala nacional, o al menos tres representantes a la [[Asamblea Nacional del Ecuador|Asamblea Nacional]], ni el 8% de alcaldías, así como tampoco un concejal o concejala en cada uno de, por lo menos, el 10% de los cantones del país.<ref name=":1">{{Cita web|url=https://www.elcomercio.com/actualidad/adelante-ecuatoriano-eliminacion-contratos-cne.html|título=Adelante Ecuatoriano impugna eliminación; funcionarios del CNE a la espera de una salida por sus contratos|fechaacceso=5 de noviembre de 2019|sitioweb=El Comercio}}</ref>
+
+El mismo día, el CNE anunció la terminación de los contratos provisionales de 570 empleados de la institución por falta de presupuesto, creando una crisis en la institución poniendo en riesgo la correcta realización de los comicios de 2021.<ref name=":1" />
+
+==== Cambios al Código de la Democracia ====
+El 4 de diciembre de 2019, la Asamblea Nacional aprobó varias reformas al código de la democracia, entre las cuales se encuentran:<ref>{{Cita web|url=https://www.eluniverso.com/noticias/2019/12/03/nota/7633049/binomios-presidenciales-hombre-mujer-elecciones-2021-ecuador|título=Binomios presidenciales de hombre y mujer deberán postularse para las elecciones del 2025 en Ecuador|fechaacceso=4 de diciembre de 2019|fecha=3 de diciembre de 2019|sitioweb=El Universo|idioma=es}}</ref>
+
+* Se prohíbe la votación entre listas.<ref>{{Cita web|url=https://www.elcomercio.com/actualidad/diana-atamaint-voto-plancha-elecciones.html|título=Diana Atamaint: ‘Vuelve el voto en plancha en las elecciones del 2021’|fechaacceso=22 de septiembre de 2020|sitioweb=El Comercio}}</ref> La votación en plancha obligatoria derogó el resultado de la pregunta 6 del [[Referéndum de Ecuador de 1997]].
+* El cambio del [[Sistema D'Hondt|método D' Hondt]] al [[Método Sainte-Laguë|método Webster]] para la asignación de escaños de asambleístas, parlamentarios andinos, consejeros provinciales, concejales cantonales y vocales de juntas parroquiales y el cambio a votación por listas cerradas o voto en plancha, no por candidato.<ref>{{Cita web|url=https://www.eluniverso.com/noticias/2019/12/03/nota/7632605/asamblea-cambia-metodo-asignacion-escanos-proceso-eleccionario|título=Asamblea Nacional cambia al método Webster para asignación de escaños en las elecciones del 2021|fechaacceso=4 de diciembre de 2019|fecha=3 de diciembre de 2019|sitioweb=El Universo|idioma=es}}</ref>
+* Los sujetos políticos que alcancen menos del 4% en dos elecciones seguidas deberán devolver el 50% del fondo de promoción electoral recibido.<ref>{{Cita web|url=https://www.elcomercio.com/actualidad/reforma-candidaturas-presidencia-elecciones-2021.html|título=La reforma no evitó la ola de candidaturas|fechaacceso=22 de septiembre de 2020|sitioweb=El Comercio}}</ref>
+* Los dignatarios que postulen a la reelección deben tomar licencia sin sueldo. Si postulan a otro cargo, deben renunciar antes de inscribirse.<ref>{{Cita web|url=https://www.eluniverso.com/noticias/2020/09/26/nota/7991827/licencia-sueldo-obligatoria-asambleistas-reeleccion-elecciones|título=Licencia sin sueldo vuelve a ser obligatoria para asambleístas que buscan la reelección|fechaacceso=2020-09-27|fecha=2020-09-27|sitioweb=El Universo|idioma=es}}</ref>
+* Los binomios presidenciales deberán ser conformados obligatoriamente entre un hombre y una mujer a partir de las elecciones presidenciales del 2025.
+* Paridad y alternabilidad de género en las cabezas de listas para las elecciones pluripersonales, debiendo encabezar una mujer el 50% de las listas y un 25% de jóvenes.
+* Mayores regulaciones al financiamiento y control de los fondos electorales, bancarización de los recursos de los partidos políticos, creación de sistemas contables que deben llevar las organizaciones políticas y de interconexión entre Fiscalía, Contraloría, Unidad de Análisis Financiero y Económico (UAFE), para monitorear los recursos.<ref>{{Cita web|url=https://www.elcomercio.com/actualidad/cne-unidad-antilavado-financiamiento-partidos.html|título=CNE crea Unidad Antilavado para controlar financiamiento de grupos políticos|fechaacceso=22 de septiembre de 2020|sitioweb=El Comercio}}</ref>
+
+=== 2020 ===
+==== Caso Sobornos 2012-2016 ====
+{{AP|Caso Sobornos 2012-2016}}
+El 3 de enero de 2020, la jueza Daniela Camacho llamó a juicio a 21 de los 24 acusados en el [[Caso Sobornos 2012-2016]] por el delito de cohecho, incluyendo al expresidente [[Rafael Correa Delgado]], junto con varios de sus excolaboradores y exmiembros del gabinete, entre ellos Alexis Mera, [[María de los Ángeles Duarte]] y la asambleísta [[Viviana Bonilla]]. Al haber sido declarados culpables en primera instancia y siendo ratificada la sentencia en las instancias de apelación y casación, están inhabilitados de participar en las elecciones de 2021, como lo dictan el artículo 113 de la constitución y el 233, así como lo establecido por la pregunta 1 de la [[Referéndum constitucional y consulta popular de Ecuador de 2018|consulta popular de 2018]].<ref>{{Cita web|url=https://www.expreso.ec/actualidad/caso-sobornos-jueza-camacho-dicta-sobreseimiento-procesada-2606.html|título=Rafael Correa afrontará su segundo juicio penal en Caso Sobornos 2012-2016}}</ref>
+
+==== Informe de la Contraloría General del Estado ====
+La [[Contraloría General del Estado]] emitió un informe preliminar en el que recomienda al CNE que invalidara el registro de 4 de las 24 organizaciones políticas nacionales: Los movimientos [[Movimiento Revolución Ciudadana|Fuerza Compromiso Social]] (5); Libertad es Pueblo (9); Justicia Social (11) y [[Movimiento RETO|Juntos Podemos]] (33) La Contraloría determinó que los cuatro movimientos no cumplen con el 1,5% de afiliados, que estipula como requisito el artículo 109 de la Constitución para ser legalizados, de acuerdo con el padrón del último proceso electoral.
+
+La recomendación forma parte de un borrador de examen especial que se encuentra en su etapa de descargo. La Contraloría, en agosto de 2019, ordenó el inicio de un proceso de control a los sistemas informáticos, infraestructura tecnológica, así como al registro y extinción de organizaciones políticas, entre el 1 de febrero del 2013 y el 31 de agosto de 2018.<ref>{{Cita web |título=De los 24 partidos y movimientos nacionales de Ecuador, cuatro podrían quedar fuera de las elecciones 2021 |url=https://www.elcomercio.com/actualidad/elecciones-presidencial-partidos-cne-inscripcion.html |sitioweb=El Comercio |fecha=11 de marzo de 2020 |fechaacceso=13 de marzo de 2020}}</ref>
+
+El CNE deberá obligatoriamente acoger la decisión, tras lo cual los correístas agrupados en Fuerza Compromiso Social presentaron una denuncia en la [[Defensoría del Pueblo (Ecuador)|Defensoría del Pueblo]].<ref>{{Cita web |título=Cuatro movimientos políticos deberán ser eliminados por orden de la Contraloría |url=https://www.ecuavisa.com/articulo/noticias/nacional/579931-cuatro-movimientos-politicos-deberan-ser-eliminados-orden |sitioweb=Ecuavisa |fecha=11 de marzo de 2020 |fechaacceso=13 de marzo de 2020}}</ref>
+
+El 16 de septiembre de 2020, el CNE ratificó la eliminación de los cuatro movimientos políticos del registro electoral, impidiendo así su participación en los comicios del 2021.<ref>{{Cita web|url=https://www.elcomercio.com/actualidad/cne-elimino-cuatro-movimientos-observados.html|título=CNE eliminó a cuatro movimientos observados por Contraloría; tras comprobar irregularidades en su inscripción|fechaacceso=17 de septiembre de 2020|sitioweb=El Comercio}}</ref>
+
+== Calendario Electoral ==
+El 12 de marzo de 2020 el pleno del CNE aprobó el siguiente calendario electoral para las elecciones de 2021
+{| class="wikitable"
+|+ Calendario electoral para las elecciones generales del 7 de febrero de 2021<ref>{{Cita web |título=CNE declara inicio de proceso electoral y aprueba calendario de las Elecciones 2021 |url=http://cne.gob.ec/es/institucion/sala-de-prensa/noticias/5170-cne-declara-inicio-de-proceso-electoral-y-aprueba-calendario-de-las-elecciones-2021 |sitioweb=CNE |fecha=12 de marzo de 2020 |fechaacceso=13 de marzo de 2020}}</ref>
+!<small>N.º</small>
+!<small>Fechas</small>
+!<small>Eventos</small>
+|-
+|'''<small>1</small>'''
+|<small>12 de marzo de 2020</small>
+|<small>Inicio del proceso electoral y periodo electoral conforme la resolución PLE-CNE-20-12-3-2020.</small>
+|-
+|'''<small>2</small>'''
+|<small>26 de marzo de 2020 al 24 de mayo de 2021</small>
+|<small>Consejos Consultivos de Organizaciones Políticas.</small>
+|-
+|'''<small>3</small>'''
+| <small>28 de abril de 2020</small>
+| <small>Cierre de zonificación y organización territorial electoral.</small>
+|-
+|'''<small>4</small>'''
+|<small>1 de mayo de 2020 al 24 de mayo de 2021</small>
+|<small>Auditorías de las Organizaciones Políticas.</small>
+|-
+|'''<small>5</small>'''
+| <small>5 de mayo al 14 de junio de 2020</small>
+| <small>Campaña de cambios de domicilio electoral.</small>
+|-
+|'''<small>6</small>'''
+| rowspan="2" | <small>19 de junio de 2020</small>
+| <small>Entrega de Registro Electoral depurado a Organizaciones Políticas.</small>
+|-
+|<small>'''7'''</small>
+| <small>Cierre de inscripción de las organizaciones políticas en el Registro Permanente.</small>
+|-
+|'''<small>8</small>'''
+| <small>7 al 16 de agosto de 2020</small>
+| <small>Cierre del Registro Electoral.</small>
+|-
+|'''<small>9</small>'''
+|<small>18 de agosto de 2020</small>
+|<small>Aprobación y Publicación del Registro Electoral.</small>
+|-
+|'''<small>10</small>'''
+| <small>9 al 23 de agosto de 2020</small>
+| <small>Procesos de Democracia Interna de las Organizaciones Políticas (Primarias).</small>
+|-
+|'''<small>11</small>'''
+|<small>24 de agosto al 2 de septiembre de 2020</small>
+|<small>Aceptación de precandidaturas y registro de alianzas ante el Consejo Nacional Electoral.</small>
+|-
+|'''<small>12</small>'''
+| <small>17 de septiembre de 2020</small>
+| <small>Publicación de Convocatoria a Elecciones.</small>
+|-
+|'''<small>13</small>'''
+| <small>18 de septiembre al 7 de octubre de 2020</small>
+| <small>Inscripción de candidaturas.</small>
+|-
+|'''<small>14</small>'''
+|<small>20 de septiembre al 8 de noviembre de 2020</small>
+|<small>Calificación de candidaturas y apelaciones al Tribunal Contencioso Electoral.</small>
+|-
+|'''<small>15</small>'''
+|<small>9 de noviembre de 2020</small>
+|<small>Selección de Miembros de las Juntas Receptoras del Voto (MJRV).</small>
+|-
+|'''<small>16</small>'''
+|<small>10 de noviembre al 24 de diciembre de 2020</small>
+|<small>Notificación a MJRV.</small>
+|-
+|'''<small>17</small>'''
+|<small>17 de noviembre de 2020 al 7 de febrero de 2021</small>
+|<small>Capacitación a MJRV.</small>
+|-
+|'''<small>18</small>'''
+| <small>31 de diciembre de 2020 al 4 de febrero de 2021</small>
+| <small>Campaña electoral (Primera Vuelta).</small>
+|-
+|'''<small>19</small>'''
+| <small>16 y 17 de enero de 2021</small>
+| <small>Debate Presidencial (Primera Vuelta).</small>
+|-
+|'''<small>20</small>'''
+|<small>4 de febrero de 2021</small>
+|<small>Sufragio de Personas Privadas de Libertad (PPL - Primera Vuelta).</small>
+|-
+|'''<small>21</small>'''
+|<small>5 de febrero de 2021</small>
+|<small>Sufragio Voto en Casa (Primera Vuelta).</small>
+|-
+|'''<small>22</small>'''
+| <small>7 de febrero de 2021</small>
+| <small>Sufragio Primera Vuelta.</small>
+|-
+|'''<small>23</small>'''
+|<small>16 de marzo al 8 de abril de 2021</small>
+|<small>Campaña electoral (Segunda Vuelta).</small>
+|-
+|'''<small>24</small>'''
+| <small>21 de marzo de 2021</small>
+| <small>Debate Presidencial (Segunda Vuelta).</small>
+|-
+|'''<small>25</small>'''
+|<small>8 de abril de 2021</small>
+|<small>Sufragio de Personas Privadas de Libertad (PPL - Segunda Vuelta).</small>
+|-
+|'''<small>26</small>'''
+|<small>9 de abril de 2021</small>
+|<small>Sufragio Voto en Casa (Segunda Vuelta).</small>
+|-
+|'''<small>27</small>'''
+| <small>11 de abril de 2021</small>
+| <small>Sufragio Segunda Vuelta.</small>
+|-
+|<small>'''28'''</small>
+| <small>14 de mayo de 2021</small>
+| <small>Posesión de los Asambleístas.</small>
+|-
+|<small>'''29'''</small>
+|<small>19 de mayo de 2021</small>
+|<small>Posesión de los Parlamentarios Andinos.</small>
+|-
+|'''<small>30</small>'''
+| <small>24 de mayo de 2021</small>
+| <small>Posesión Presidencial.</small>
+|}
+
+== Precandidaturas retiradas ==
+=== Presidente ===
+{| class="wikitable"
+|-
+!<small>Lista</small>!! <small>Logo</small> !!<small>Partido / Movimiento / Coalición</small> !! <small>Presidente</small>
+!<small>Cargos previos</small>
+!<small>Motivo</small>
+|-
+| rowspan="2" align="center" |'''1'''<br>'''5'''
+| rowspan="2" align="center" |[[Archivo:Centro democratico ecuador.png|40px]]<br> 
+| rowspan="2" align="center" |<small>[[Unión por la Esperanza]]</small>
+* <small>[[Movimiento Centro Democrático|Centro Democrático]]</small>
+* <small>[[Fuerza Compromiso Social]]</small>
+| align="center" |<small>[[Jimmy Jairala|Jimmy Jairala Vallazza]]<ref name=":7">{{Cita web|url=https://www.elcomercio.com/actualidad/ecuador-elecciones-precandidatos-presidencia-politica.html|título=Al menos 24 nombres aparecen como precandidatos para la Presidencia el 2021}}</ref></small>
+| align="center" |<small>[[Anexo:Prefectos de Guayas|Prefecto de Guayas]]</small><br><small>(2009 - 2018)</small>
+| align="center" |<small>Rechaza candidatura</small><ref>{{Cita web|url=https://www.expreso.ec/actualidad/jimmy-jairala-anuncia-sera-candidato-proximas-elecciones-86830.html|título=Jimmy Jairala anuncia que no será candidato a ninguna dignidad en la próxima elección|fechaacceso=28 de julio de 2020|sitioweb=www.expreso.ec}}</ref>
+|-
+|align="center" |<small>[[Carlos Rabascall|Carlos Rabascall Salazar]]</small>
+|align="center" |<small>Periodista</small>
+|align="center" |<small>Partido designa a Andrés Arauz</small><ref name="extra_candidato">{{Cita web|url=https://www.extra.ec/noticia/actualidad/andres-arauz-correismo-candidato-elecciones-2021-40717.html|título=El correísmo ya tiene candidato para las elecciones del 2021|fechaacceso=2020-10-03|sitioweb=www.extra.ec}}</ref>
+|-
+| rowspan="2" align="center" |'''6'''
+| rowspan="2" align="center | [[Archivo:Partido Social Cristiano 01.svg|30px]]
+| rowspan="2" align="center" |<small>[[Partido Social Cristiano (Ecuador)|Partido Social Cristiano]]</small> || align="center" |[[Jaime Nebot|<small>Jaime Nebot Saadi</small>]]
+| align="center" |[[Alcaldesa de Guayaquil|<small>Alcalde de Guayaquil</small>]]<br><small>(2000 - 2019)</small>
+|align="center" |<small>Decisión personal</small><ref>{{Cita web|url=https://www.eluniverso.com/noticias/2020/06/25/nota/7884744/candidatura-presidencial-jaime-nebot-elecciones-generales-2021|título=Jaime Nebot descarta candidatura para elecciones presidenciales de 2021|fechaacceso=26 de junio de 2020|fecha=25 de junio de 2020|sitioweb=El Universo|idioma=es}}</ref>
+|-
+| align="center" |[[Cristina Reyes|<small>Cristina Reyes Hidalgo</small>]]
+| align="center" |<small>Asambleísta Nacional</small><br><small>(2017-presente)</small>
+| align="center" |<small>Endosa a Guillermo Lasso</small><ref>{{Cita web|url=https://www.elcomercio.com/actualidad/precandidatura-cristina-reyes-parlamento-andino.html|título=Tras declinar su precandidatura presidencial, Cristina Reyes irá por el Parlamento Andino|fechaacceso=2020-10-03|sitioweb=El Comercio}}</ref>
+|-
+| rowspan="3" align="center" |'''9'''
+| rowspan="3" align="center" |[[Archivo:Libertad es pueblo ecuador.png|30px]]
+| rowspan="3" align="center" |<small>Libertad es Pueblo</small>
+|align="center" |[[Fernando Balda|<small>Fernando Balda Flores</small>]]
+|align="center" |<small>Asambleísta Nacional Alterno</small><br><small>(2009 - 2010)</small>
+|align="center" |<small>Acepta candidatura a la</small><br><small>Asamblea Nacional</small><ref>{{Cita web|url=https://www.elcomercio.com/actualidad/fernando-balda-precandidatura-presidencial-asambleista.html|título=Álvaro Noboa declina a su candidatura presidencial|fechaacceso=22 de agosto de 2020|sitioweb=El Universo}}</ref>
+|-
+|align="center" |[[Esteban Quirola|<small>Esteban Quirola Bustos</small>]]
+|align="center" |<small>[[Anexo:Prefectos de El Oro|Prefecto de El Oro]]</small><br><small>(2014 - 2019)</small>
+|align="center" |<small>Partido retira respaldo</small><ref>{{Cita web|url=https://www.elcomercio.com/actualidad/libertad-pueblo-respaldo-precandidatura-quirola.html|título=Libertad es Pueblo retira respaldo a precandidatura de Esteban Quirola; el aspirante se aferra|fechaacceso=17 de septiembre de 2020|sitioweb=El Comercio}}</ref>
+|-
+| align="center" |<small>Juan Carlos Machuca Arroba</small>
+| align="center" |<small>Abogado</small>
+| align="center" |<small>Candidatura rechazada por CNE<br>por incumplimiento de requisitos</small>
+|-
+
+| rowspan="2" align="center" |'''10'''
+| rowspan="2" align="center" |[[Archivo:Fuerza.ec.svg|30px]]
+| rowspan="2" align="center" |[[Fuerza Ecuador|<small>Partido Fuerza Ec</small>]]
+|align="center" |[[Abdalá Bucaram|<small>Abdalá Bucaram Ortiz</small>]] 
+|align="center" |<small>'''[[Presidente del Ecuador|Presidente de la República]]'''</small>'''<br><small>(1996 - 1997)</small>'''
+|align="center" |<small>Impedido por los procesos legales</small> <small>activos en su contra.</small><ref>{{Cita web|url=https://www.elcomercio.com/actualidad/correa-bucaram-precandidaturas-procesos-judiciales.html|título=Correa y Bucaram no han podido aceptar sus precandidaturas para el 2021 por sus procesos judiciales|fechaacceso=3 de septiembre de 2020|sitioweb=El Comercio}}</ref>
+|-
+|align="center" |<small>Miguel Salem Kronfle</small>
+|align="center" |<small>[[Anexo:Secretarios de Administración Pública de Ecuador|Secretario de la Administración Pública]]</small><br><small>(1996 - 1997)</small>
+|align="center" |<small>Candidatura rechazada por<br> no aceptarla personalmente<ref name="eluniverso_elecciones">{{Cita web|url=https://www.eluniverso.com/noticias/2020/10/16/nota/8016307/elecciones-presidenciales-ecuador-2021-sagnay-bastida-fe|título=FE reemplaza a Miguel Salem y Gustavo Bucaram por Carlos Sagnay y Narda Ortiz en binomio presidencial|fechaacceso=2020-10-16|fecha=2020-10-16|sitioweb=El Universo|idioma=es}}</ref></small>
+|-
+| rowspan="3" align="center" |'''11'''
+| rowspan="3" align="center" |[[Archivo:Justicia social 11.png|40px]]
+| rowspan="3" align="center" |<small>Movimiento Justicia Social</small>
+| align="center" |<small>Fabricio Correa Delgado</small>
+| align="center" |<small>Empresario</small>
+| align="center" |<small>Declina su candidatura</small><ref name=":0">{{Cita web|url=https://www.eluniverso.com/noticias/2020/09/21/nota/7985911/fabricio-correa-justicia-social-elecciones-2021-renuncia|título=Fabricio Correa renuncia a precandidatura presidencial por Justicia Social|fechaacceso=21 de septiembre de 2020|fecha=21 de septiembre de 2020|sitioweb=El Universo|idioma=es}}</ref>
+|-
+| align="center" |<small>Carlos Cassanello Villamar</small>
+| align="center" |<small>Abogado</small>
+| align="center" |<small>Movimiento designa a Álvaro Noboa</small>
+|-
+| align="center" |[[Álvaro Noboa|<small>Álvaro Noboa Pontón</small>]]
+| align="center" |<small>Asambleísta Nacional Constituyente<br>(2007 - 2008)</small>
+| align="center" |<small>Candidatura rechazada por CNE<br>por incumplimiento de plazos</small>
+|-
+| align="center" |'''12'''
+| align="center" |[[Archivo:Izquierda democratica 2018.png|30px]]
+| align="center" |[[Izquierda Democrática (Ecuador)|<small>Izquierda Democrática</small>]]
+| align="center" |<small>[[Inty Grønneberg|Inty Grønneberg Ipiales]]</small><ref>{{Cita web|url=https://www.elcomercio.com/actualidad/partidos-candidatos-vicepresidencia-elecciones-cne.html|título=Partidos políticos van a la caza de prospectos para la Vicepresidencia|fechaacceso=22 de agosto de 2020|sitioweb=El Comercio}}</ref>
+| align="center" |<small>Científico</small>
+| align="center" |<small>Declina su candidatura</small><ref>{{Cita web|url=https://twitter.com/groninty/status/1297202850087436289|título=Cuenta de Twitter de Inty Grønneberg|fechaacceso=22 de agosto de 2020|sitioweb=Twitter}}</ref>
+|-
+| rowspan="3" align="center" |'''18'''
+| rowspan="3" align="center" |[[Archivo:Pachakutik.svg|30px]]
+| rowspan="3" align="center" |<small>[[Pachakutik]]</small>
+| align="center" |[[Salvador Quishpe|<small>Salvador Quishpe Lozano</small>]]
+| align="center" |<small>[[Anexo:Prefectos de Zamora Chinchipe|Prefecto de Zamora Chinchipe]]</small><br><small>(2009 - 2019)</small>
+|align="center" |<small>Endosa a Yaku Pérez</small><ref>{{Cita web|url=https://www.primicias.ec/noticias/politica/pachakutik-elige-yaku-perez-unico-precandidato-presidencial/|título=Pachakutik elige a Yaku Pérez como su único precandidato presidencial|fechaacceso=31 de julio de 2020|sitioweb=Primicias|idioma=es-ES}}</ref>
+|-
+| align="center" |<small>[[Jaime Vargas (líder indígena)|Jaime Vargas Vargas]]</small>
+| align="center" |<small>Presidente de la [[Confederación de Nacionalidades Indígenas del Ecuador|CONAIE]]</small><br><small>(2017 - 2021)</small>
+| rowspan="2" align="center" |<small>Declinan candidatura</small>
+|-
+|align="center" |[[Leonidas Iza|<small>Leonidas Iza Salazar</small>]]
+|align="center" |<small>Presidente del Movimiento Indígena y Campesino de Cotopaxi<br>(2016 - 2021)</small>
+|-
+|align="center" |'''19'''
+|align="center" | 
+|align="center" |<small>[[Unión Ecuatoriana]]</small>
+|align="center" |[[Washington Pesántez|<small>Washington Pesántez Muñoz</small>]]
+|align="center" |<small>[[Fiscalía General del Estado (Ecuador)|Fiscal General del Estado]]</small><br><small>(2007 - 2011)</small>
+| align="center" |<small>Candidatura rechazada por CNE<br>por incumplimiento de requisitos</small>
+|-
+|align="center" |'''35'''
+|align="center" |[[Archivo:La35PAIS.svg|30px]]
+|align="center" |<small>[[Alianza País|Alianza PAIS]]</small>
+|align="center" |<small>[[José Serrano Salgado]]</small>
+|align="center" |<small>[[Presidente del Poder Legislativo de Ecuador|Presidente de la Asamblea Nacional]]</small><br><small>(2017 - 2018)</small>
+|align="center" |<small>Declina candidatura<ref>{{Cita web|url=https://www.eluniverso.com/noticias/2020/08/21/nota/7950667/asambleista-jose-serrano-declino-candidatura-presidencial|título=Asambleísta José Serrano declinó candidatura presidencial para las elecciones generales del 2021|fechaacceso=22 de agosto de 2020|fecha=21 de agosto de 2020|sitioweb=El Universo|idioma=es}}</ref></small>
+|-
+| rowspan="3"  align="center" | -
+| colspan="2" rowspan="3"  align="center" |<small>Independiente</small>
+| align="center" |[[Otto Sonnenholzner|<small>Otto Sonnenholzner Sper</small>]]
+| align="center" |<small>[[Vicepresidente del Ecuador|Vicepresidente de la República]]</small><br><small>(2018 - 2020)</small>
+| align="center" |<small>Decisión personal<ref>{{Cita web|url=https://www.larepublica.ec/blog/portada/2020/08/20/sonnenholzner-anuncia-que-no-sera-candidato/|título=Sonnenholzner anuncia que no será candidato {{!}} La República EC|fechaacceso=21 de agosto de 2020|fecha=21 de agosto de 2020|idioma=es}}</ref></small>
+|-
+| align="center" |<small>Richard Intriago Barreno</small>
+| align="center" |<small>Presidente del Movimiento Nacional Campesino</small>
+| align="center" |<small>No recibe apoyo partidista</small>
+|-
+| align="center" |[[Andrés Páez|<small>Andrés Páez Benalcázar</small>]]
+| align="center" |<small>Asambleísta por Pichincha</small><br><small>(2009 - 2016)</small>
+| align="center" |<small>Decisión personal</small><ref>{{Cita web|url=https://www.larepublica.ec/blog/politica/2020/08/21/andres-paez-anuncia-sera-candidato/|título=Andrés Páez anuncia que no será candidato {{!}} La República EC|fechaacceso=22 de agosto de 2020|fecha=22 de agosto de 2020|idioma=es}}</ref>
+|-
+|}
+'''Fuentes:'''<ref>{{Cita web|url=https://www.expreso.ec/actualidad/campana-electoral-primeros-brotes-guillermolasso-FH3108362|título=Copia archivada|fechaacceso=6 de septiembre de 2019|sitioweb=www.expreso.ec|urlarchivo=https://web.archive.org/web/20190906144630/https://www.expreso.ec/actualidad/campana-electoral-primeros-brotes-guillermolasso-FH3108362|fechaarchivo=6 de septiembre de 2019}}</ref><ref>{{Cita web|url=https://www.eluniverso.com/noticias/2019/09/05/nota/7504642/creo-no-hara-alianzas-politicas-reconoce-guillermo-lasso|título=CREO no hará alianzas políticas, reconoce Guillermo Lasso|fechaacceso=6 de septiembre de 2019|fecha=5 de septiembre de 2019|sitioweb=El Universo|idioma=es}}</ref><ref>{{Cita web|url=https://www.ultimasnoticias.ec/las-ultimas/elecciones-presidente-lenin-moreno-cne.html|título=Ya suenan nombres para reemplazar a Lenín Moreno|fechaacceso=20 de septiembre de 2019|sitioweb=www.ultimasnoticias.ec}}</ref><ref>{{Cita web|url=https://www.primicias.ec/noticias/politica/candidatos-presidenciales-ecuador-elecciones-2021/|título=Ya empiezan a aparecer los candidatos presidenciales|fechaacceso=21 de septiembre de 2019|sitioweb=Primicias|idioma=es-ES}}</ref><ref>{{Cita web|url=https://www.ultimasnoticias.ec/las-ultimas/elecciones-presidente-lenin-moreno-cne.html|título=Ya suenan nombres para reemplazar a Lenín Moreno|fechaacceso=21 de septiembre de 2019|sitioweb=El Comercio}}</ref><ref>{{Cita web|url=https://www.eureknow.com/post/percepci%C3%B3n-de-la-situaci%C3%B3n-actual-del-ecuador|título=Post|fechaacceso=25 de octubre de 2019|sitioweb=eureknow|idioma=es}}</ref><ref>{{Cita web|url=https://www.expreso.ec/actualidad/gobierno-tendra-candidato-1069.html|título=El Gobierno tendrá candidato|fechaacceso=10 de diciembre de 2019|sitioweb=www.expreso.ec}}</ref><ref>{{Cita web|url=https://www.expreso.ec/actualidad/2020-abre-camino-electoral-2413.html|título=El 2020 abre el camino electoral|fechaacceso=2 de enero de 2020|sitioweb=www.expreso.ec}}</ref><ref>{{Cita web|url=https://www.eltelegrafo.com.ec/noticias/politica/3/candidatos-comicios2021|título=Candidatos anticipados buscan alianzas}}</ref><ref>{{Cita web|url=https://www.elcomercio.com/actualidad/unidad-reto-movimiento-indigena-conaie.html|título=La unidad, reto del movimiento indígena|fechaacceso=4 de junio de 2020|sitioweb=El Comercio}}</ref><ref>{{Cita web|url=https://www.eltelegrafo.com.ec/noticias/economia/4/asamblea-nacional-agropecuaria|título=Asamblea Nacional Agropecuaria elige a su precandidato para la elecciones 2021}}</ref><ref>{{Cita web|url=https://www.eluniverso.com/noticias/2020/06/25/nota/7884177/rafael-correa-confirma-que-sera-candidato-vicepresidencia-republica|título=Rafael Correa confirma que será candidato a la Vicepresidencia de la República en las elecciones del 2021|fechaacceso=25 de junio de 2020|fecha=25 de junio de 2020|sitioweb=El Universo|idioma=es}}</ref><ref>{{Cita web|url=https://www.primicias.ec/noticias/politica/dos-asambleistas-precandidaturas-presidenciales-psc/|título=Dos asambleístas anuncian sus precandidaturas presidenciales por el PSC|fechaacceso=1 de julio de 2020|sitioweb=Primicias|idioma=es-ES}}</ref><ref>{{Cita web|url=https://www.eluniverso.com/noticias/2020/07/09/nota/7900995/precandidatos-presidencia-ecuador-elecciones-2021-gobierno|título=Estos son los precandidatos que se perfilan a participar de las elecciones presidenciales Ecuador 2021|fechaacceso=10 de julio de 2020|fecha=10 de julio de 2020|sitioweb=El Universo|idioma=es}}</ref><ref>{{Cita web|url=https://www.eluniverso.com/noticias/2020/08/13/nota/7940524/correismo-candidatos-presidenciales-elecciones-ecuador|título=Correísmo baraja al menos cinco nombres para la Presidencia de la República|fechaacceso=14 de agosto de 2020|fecha=14 de agosto de 2020|sitioweb=El Universo|idioma=es}}</ref><ref>{{Cita web|autor1=Tipanluisa, G.|fecha=15 de septiembre de 2020|título=UNES elegirá al reemplazo de Rafael Correa este 16 de septiembre; María Elsa Viteri declinó una aspiración para la Vicepresidencia|obra=El Comercio|url=https://www.elcomercio.com/actualidad/unes-reemplazo-correa-viteri-vicepresidencia.html|fechaacceso=15 de septiembre de 2020}}</ref>
+
+=== Vicepresidente ===
+{| class="wikitable"
+|-
+!<small>Lista</small>!! <small>Logo</small> !!<small>Partido / Movimiento / Coalición</small>!! <small>Vicepresidente</small>
+!<small>Cargos previos</small>
+!<small>Motivo</small>
+|-
+| rowspan="2" align="center" |'''1<br>5'''
+| rowspan="2" align="center" |[[Archivo:Centro democratico ecuador.png|40px]]<br> 
+| rowspan="2" align="center" |<small>[[Unión por la Esperanza]]</small>
+* <small>[[Movimiento Centro Democrático|Centro Democrático]]</small>
+* <small>[[Fuerza Compromiso Social]]</small>
+| align="center" |[[Rafael Correa|<small>Rafael Correa Delgado</small>]]<ref>{{Cita web|url=https://www.eluniverso.com/noticias/2020/08/22/nota/7951264/andres-arauz-rafael-correa-elecciones-presidenciales-2021|título=Centro Democrático eligió al binomio Andrés Arauz-Rafael Correa para participar en elecciones presidenciales}}</ref>
+| align="center" |<small>[[Presidente del Ecuador|Presidente de la República]]</small><br><small>(2007 - 2017)</small>
+| align="center" |<small>Candidatura rechazada por no<br>inscribirse presencialmente ante el CNE</small><ref>{{Cita web|url=https://www.elcomercio.com/actualidad/precandidatura-correa-vicepresidencia-cne-elecciones.html|título=CNE no proclamó la precandidatura a la Vicepresidencia de Rafael Correa, pese al intento de Centro Democrático|fechaacceso=3 de septiembre de 2020|sitioweb=El Comercio}}</ref>
+|-
+|align="center" |[[María Elsa Viteri|<small>María Elsa Viteri Acaiturri</small>]]
+|align="center" |<small>[[Ministerio de Economía y Finanzas (Ecuador)|Ministra de Economía y Finanzas]]</small><br><small>(2008 - 2010) / (2018)</small>
+|align="center" |<small>Declina candidatura<ref>{{Cita web|url=https://www.elcomercio.com/actualidad/unes-reemplazo-correa-viteri-vicepresidencia.html|título=UNES elegirá al reemplazo de Rafael Correa este 16 de septiembre; María Elsa Viteri declinó una aspiración para la Vicepresidencia|fechaacceso=16 de septiembre de 2020|sitioweb=El Comercio}}</ref></small>
+|-
+| align="center" |'''6'''
+| align="center" | [[Archivo:Partido Social Cristiano 01.svg|30px]]
+| align="center" |[[Partido Social Cristiano (Ecuador)|<small>Partido Social Cristiano</small>]]
+| align="center" |<small>Diego Salgado Ribadeneira</small>
+| align="center" |<small>Asambleísta por Pichincha</small><br><small>(2013 - 2017)</small>
+| align="center" |<small>Endosa a Alfredo Borrero</small><ref>{{Cita web|url=https://www.primicias.ec/noticias/politica/psc-creo-sellan-acuerdo-apoyar-candidatura-lasso/|título=PSC y Creo sellan acuerdo para apoyar candidatura de Guillermo Lasso|fechaacceso=2020-10-03|sitioweb=Primicias|idioma=es-ES}}</ref>
+|-
+| rowspan="2" align="center" |'''9'''
+| rowspan="2" align="center" |[[Archivo:Libertad es pueblo ecuador.png|30px]]
+| rowspan="2" align="center" |<small>Libertad es Pueblo</small>
+| align="center" |<small>Juan Carlos Machuca Arroba</small>
+| align="center" |<small>Abogado</small>
+| align="center" |<small>Asume candidatura presidencial</small>
+|-
+| align="center" |<small>Cristóbal Luna Almeida</small>
+| align="center" |<small>Empresario</small>
+| rowspan="2" align="center" |<small>Candidaturas rechazadas por CNE<br>por incumplimiento de requisitos</small>
+|-
+| align="center" |'''10'''
+| align="center" |[[Archivo:Fuerza.ec.svg|30px]]
+| align="center" |[[Fuerza Ecuador|<small>Partido Fuerza Ec</small>]]
+| align="center" |<small>Gustavo Bucaram Ortiz</small>
+| align="center" |<small>Dirigente Político</small>
+|-
+| rowspan="3" align="center" |'''11'''
+| rowspan="3" align="center" |[[Archivo:Justicia social 11.png|40px]]
+| rowspan="3" align="center" |<small>Movimiento Justicia Social</small>
+| align="center" |<small>Marcia Yazbek Apolo</small>
+| align="center" |<small>Empresaria</small>
+| align="center" |<small>Declina su candidatura</small><ref name=":0" />
+|-
+| align="center" |<small>Marien Segura Reascos</small>
+| align="center" |<small>Jueza de la [[Corte Constitucional del Ecuador|Corte Constitucional]]<br>(2016 - 2018)</small>
+| align="center" |<small>Movimiento designa a Gino Cornejo</small>
+|-
+| align="center" |<small>Gino Cornejo Marcos</small>
+| align="center" |<small>Decano de la Facultad<br>de Ciencias Económicas y Empresariales<br>[[Universidad Ecotec]]<br>(2018-2020)</small>
+| align="center" |<small>Candidatura rechazada por CNE<br>por incumplimiento de plazos</small>
+|-
+| align="center" |'''18'''
+| align="center" |[[Archivo:Pachakutik.svg|30px]]
+| align="center" |<small>[[Pachakutik]]</small>
+| align="center" |<small>Larissa Marangoni Bertini</small>
+| align="center" |<small>Miembro del Frente de Lucha de Transparencia<br> y Lucha contra</small> <small>la Corrupción</small><br><small>(2017)</small><ref name=":8">{{Cita web|url=https://www.presidencia.gob.ec/nuestra-lucha-contra-la-corrupcion-sera-implacable-lenin-moreno-decreto/|título=Presidencia de la República del Ecuador » “Nuestra lucha contra la corrupción será implacable”: Lenín Moreno (DECRETO)|fechaacceso=2023-05-19|sitioweb=www.presidencia.gob.ec}}</ref>
+| align="center" |<small>Decisión personal</small><ref>{{Cita web|url=https://www.elcomercio.com/actualidad/marangoni-precandidatura-vicepresidencia-pachakutik-yaku.html|título=Larissa Marangoni declinó su precandidatura para la Vicepresidencia por Pachakutik|fechaacceso=2020-10-03|sitioweb=El Comercio}}</ref>
+|-
+| rowspan="2" align="center" |'''19'''
+| rowspan="2" align="center" | 
+| rowspan="2" align="center" |<small>[[Unión Ecuatoriana]]</small>
+|align="center" |<small>José Díaz Montenegro</small>
+|align="center" |<small>Economista</small>
+|align="center" |<small>Declina candidatura<ref name=":10">{{Cita web|url=https://www.elcomercio.com/actualidad/union-ecuatoriana-pesantes-binomio.html|título=Unión Ecuatoriana, movimiento de Washington Pesántez, no presentó binomio|fechaacceso=3 de septiembre de 2020|sitioweb=El Comercio}}</ref></small>
+|-
+|align="center" |<small>Ramiro Orna Espín</small>
+|align="center" |<small>Coordinador de [[Unión Ecuatoriana]]</small>
+| align="center" |<small>Candidatura rechazada por CNE<br>por incumplimiento de requisitos</small>
+|-
+|}
+
+== Candidaturas presidenciales ==
+Los siguientes candidatos a presidente y vicepresidente son inscritos oficialmente en el Consejo Nacional Electoral, detallando sus cargos más representativos y su lema de campaña. Esta elección tiene la particularidad de ser la que tiene el mayor número de binomios de la historia electoral del Ecuador con 16. Se especifica el partido, movimiento o alianza política que patrocina a los candidatos como fueron inscritos, siendo estos ordenados de acuerdo con el número de lista:
+
+{| class="wikitable" style="font-size: 95%"
+|-
+!<small>Lista</small>!! <small>Logo</small>
+!<small>Partido / Movimiento / Coalición</small>
+! colspan="2" |<small>Presidente(a)</small>
+! <small>Cargos previos</small>
+! '''<small>Vicepresidente(a)</small>'''
+!<small>Cargos previos</small>
+!<small>Eslogan</small>
+|-
+| rowspan="2" align="center" | '''1'''<br>'''5'''
+| rowspan="2" align="center" |[[Archivo:Centro democratico ecuador.png|40px]]<br> 
+| rowspan="2" align="center" |[[Unión por la Esperanza]]
+* [[Movimiento Centro Democrático|Centro Democrático]]
+* [[Fuerza Compromiso Social]]
+! rowspan="2" align="center" |<small>[[Archivo:Andrés Arauz (cropped).jpg|50px]]</small>
+| rowspan="2" align="center" |[[Andrés Arauz Galarza]]<br>([[Fuerza Compromiso Social|FCS]])
+| rowspan="2" align="center" |<small>Ministro Coordinador de Conocimiento</small><br><small>(2015 - 2017)</small>
+| rowspan="2" align="center" |[[Carlos Rabascall|Carlos Rabascall Salazar]]<br>([[Candidato independiente|Ind.]])
+| rowspan="2" align="center" |<small>Miembro del Frente de Lucha de Transparencia y Lucha contra</small><br> <small>la Corrupción</small><br><small>(2017)</small><ref name=":8" />
+| align="center" |<small>¡A Recuperar el Futuro!</small><br> <small>(Primera Vuelta)</small>
+|-
+| align="center" |<small>Contigo, Con Todos, Ahora<br> (Balotaje)</small>
+|-
+| align="center" |'''3'''
+| align="center" |[[Archivo:Logo - Partido Sociedad Patriótica.png|30px]]
+| align="center" |[[Partido Sociedad Patriótica]]
+! align="center" |<small>[[Archivo:Lucio Gutiérrez-Asambleísta (headshot).jpg|50px]]</small>
+| align="center" |[[Lucio Gutiérrez|Lucio Gutiérrez Borbúa]]<br>([[Partido Sociedad Patriótica|PSP]])
+| align="center" |<small>'''[[Presidente del Ecuador|Presidente de la República]]'''</small>'''<br><small>(2003 - 2005)</small>'''
+| align="center" |David Norero Calvo<br>([[Candidato independiente|Ind.]])
+| align="center" |<small>Abogado</small>
+| align="center" |<small>¡A la Orden mi Ecuador!</small>
+|-
+| align="center" |'''4'''
+| align="center" |[[Archivo:Logo MEU.png|30px]]
+| align="center" |[[Ecuatoriano Unido]]
+! align="center" |[[Archivo:Fotos Gerson 1 (cropped).jpg|74x74px]]
+| align="center" |Gerson Almeida Espinoza<br>([[Candidato independiente|Ind.]])
+| align="center" |<small>Pastor evangélico</small>
+| align="center" |Martha Villafuerte López<br>([[Candidato independiente|Ind.]])
+| align="center" |<small>[[Provida|Activista provida]]</small>
+| align="center" |<small>¡Vamos por la Vida!</small>
+|-
+| align="center" |'''8'''
+| align="center" |[[Archivo:LogoPartido_Político_Avanza.png|30x30px]]
+| align="center" |[[Avanza|Partido Avanza]]
+! align="center" |[[Archivo:Isidro Romero en entrevista (cropped).png|50px]]
+| align="center" |[[Isidro Romero|Isidro Romero Carbo]] <br>([[Candidato independiente|Ind.]])
+| align="center" |<small>Diputado por Guayas</small><br><small>(1996 - 1998)</small>
+| align="center" |Sofía Merino Rivadeneira <br>([[Candidato independiente|Ind.]])
+| align="center" |<small>Asesora de Comunicación del</small> <br><small>[[Municipio del Distrito Metropolitano de Quito|Municipio de Quito]]</small>
+| align="center" |<small>El Presidente del Empleo</small>
+|-
+| align="center" |'''10'''
+| align="center" |[[Archivo:Fuerza.ec.svg|30px]]
+| align="center" |[[Fuerza Ecuador|Partido Fuerza Ec]]<br><small>(Retirado el apoyo)<ref>{{Cita web|url=https://www.expreso.ec/actualidad/abdala-bucaram-desmarca-candidato-presidencial-carlos-sagnay-98017.html|título=Abdalá Bucaram se desmarca de su candidato presidencial Carlos Sagnay|fechaacceso=2021-02-01|sitioweb=www.expreso.ec}}</ref></small>
+! align="center" |[[Archivo:Ing. Carlos Sagnay delaBastida.JPG|50px]]
+| align="center" |Carlos Sagnay de la Bastida<br> ([[Candidato independiente|Ind.]])
+| align="center" |<small>Miembro del Consejo Administrativo de [[Petroecuador]]<br>(2005)<ref name=":4">{{Cita web|url=https://www.eluniverso.com/2006/09/23/0001/8/F54B9DEDC67B4C339C0E2BE39854A207.html|título=Revisar contratos petroleros, el plan fuerte de Sagnay|fecha=23 de septiembre de 2006|autor=El Universo|obra=eluniverso.com}}</ref></small>
+| align="center" |Narda Ortiz Roa <br>([[Candidato independiente|Ind.]])
+| align="center" |<small>Empresaria<ref name="eluniverso_elecciones" /></small>
+| align="center" |<small>¡El Presidente que el Ecuador necesita!</small>
+|-
+| align="center" |'''12'''
+| align="center" |[[Archivo:Izquierda democratica 2018.png|30px]]
+| align="center" |[[Izquierda Democrática (Ecuador)|Izquierda Democrática]]
+! align="center" |[[Archivo:Xavier Hervas en entrevista (cropped).png|50px]]
+| align="center" |[[Xavier Hervas|Xavier Hervas Mora]] <br>([[Candidato independiente|Ind.]])
+| align="center" |<small>Empresario</small>
+| align="center" |María Sara Jijón Calderón<br> ([[Izquierda Democrática (Ecuador)|ID]])
+| align="center" |<small>Subsecretaria de Gobernanza</small> <br><small>de la [[Vicepresidente del Ecuador|Vicepresidencia]]</small>[[Vicepresidente del Ecuador|<br> <small>de la República</small>]]<ref name=":92">{{Cita web|url=https://gk.city/2020/10/08/quien-es-maria-sara-jijon/|título=María Sara Jijón aspira a ser Vicepresidenta de la República por la Izquierda Democrática|fechaacceso=14 de octubre de 2020|sitioweb=GK|idioma=es}}</ref><br><small>(2019-2020)</small>
+| align="center" |<small>¡Atrévete! Somos Gente Nueva </small>
+|-
+| align="center" |'''16'''
+| align="center" |[[Archivo:Logo del Movimiento AMIGO.svg|40px]]
+| align="center" |[[Movimiento AMIGO]]
+! align="center" |[[Archivo:Pedro Freile en entrevista (cropped).png|50px]]
+| align="center" |[[Pedro José Freile|Pedro José Freile Vallejo]]<br>([[Movimiento AMIGO|AMIGO]])
+| align="center" |<small>Miembro del consejo directivo de SOLCA</small><br><small>(2013-2015)</small>
+| align="center" |Byron Solís Figueroa <br>([[Candidato independiente|Ind.]])
+| align="center" |<small>Director Ejecutivo del BID</small><br><small>en Ecuador</small><ref>{{Cita web|url=https://gk.city/2020/10/07/quien-es-byron-solis/|título=Byron Solís es el binomio de Pedro Freile por el movimiento AMIGO|fechaacceso=14 de octubre|fecha=07 de octubre|sitioweb=GK|idioma=es}}</ref><br><small>(2004-2005)</small>
+| align="center" |<small>El Futuro de la Patria</small>
+|-
+| align="center" |'''17<br>51'''
+| align="center" | <br>[[Archivo:Concertacionec.png|30px]]
+| align="center" |[[Alianza Honestidad]]
+* [[Partido Socialista Ecuatoriano]]
+* [[Movimiento Concertación|Concertación]]
+! align="center" |<small>[[Archivo:César Montúfar 2018 (cropped).jpg|50px]]</small>
+| align="center" |[[César Montúfar|César Montúfar Mancheno]]<br> ([[Movimiento Concertación|MC]])
+| align="center" |<small>Asambleísta por Pichincha</small><br><small>(2009 - 2013)</small>
+| align="center" |Julio Villacreses Guillém<br> ([[Partido Socialista Ecuatoriano|PSE]])
+| align="center" |<small>Coordinador de la Comisión</small> <small>Nacional</small>  <small>Anticorrupción</small> <small>(</small><small>Manabí</small><small>)</small>
+| align="center" |<small>Honestidad ¡Para Hacer Más!</small>
+|-
+| align="center" |'''18'''
+| align="center" |[[Archivo:Pachakutik.svg|30px]]
+| align="center" |[[Pachakutik]]
+! align="center" |<small>[[Archivo:Yaku perez guartambel foto (cropped).jpg|50px]]</small>
+| align="center" |[[Yaku Pérez Guartambel]]<br> ([[Pachakutik|MUPP]])
+| align="center" |[[Anexo:Prefectos de Azuay|<small>Prefecto de Azuay</small>]]<br><small>(2019 - 2020)</small>
+| align="center" |[[Virna Cedeño Escobar]]<br> ([[Candidato independiente|Ind.]])
+| align="center" |<small>Bióloga Molecular</small>
+| align="center" |<small>¡Claro que se Puede!</small>
+|-
+| align="center" |'''19'''
+| align="center" | 
+| align="center" |[[Unión Ecuatoriana]]<br><small>(Retirado el apoyo)</small>
+! align="center" |[[Archivo:Giovanny Andrade en entrevista (cropped).png|50px]]
+| align="center" |Geovanny Andrade Salvador<br> ([[Candidato independiente|Ind.]])
+| align="center" |<small>Empresario</small>
+| align="center" |Katherine Mata Echeverría<br> ([[Candidato independiente|Ind.]])
+| align="center" |<small>Asesora Jurídica del [[Ministerio de Educación de Ecuador|Ministerio de Educación]]</small><ref>{{Cita web|url=https://gk.city/2020/10/12/quien-es-katherine-mata/|título=Katherine Mata es candidata a la vicepresidencia por el movimiento Unión Ecuatoriana|fechaacceso=14 de octubre|fecha=12 de octubre|sitioweb=GK}}</ref><br><small>(2012-2013)</small>
+| align="center" |<small>El Amanecer de un Nuevo Ecuador</small>
+|-
+| align="center" |'''20'''
+| align="center" |[[Archivo:Logo Movimiento Democracia Si.png|30px]]
+| align="center" |[[Democracia Sí]]
+! align="center" |<small>[[Archivo:Gustavo Larrea.jpg|50px]]</small>
+| align="center" |[[Gustavo Larrea|Gustavo Larrea Cabrera]]<br> ([[Democracia Sí|DSÍ]])
+| align="center" |<small>[[Ministerio de Gobierno de Ecuador|Ministro de Gobierno]]</small><br><small>(2007)</small>
+| align="center" |Alexandra Peralta Marín <br>([[Democracia Sí|DSÍ]])
+| align="center" |<small>Viceministra de Agricultura</small><ref>{{Cita web|url=https://gk.city/2020/10/07/quien-es-alexandra-peralta/|título=Alexandra Peralta será la candidata a vicepresidenta por el movimiento Democracia Sí|fechaacceso=13 de octubre de 2020|fecha=7 de octubre de 2020|sitioweb=GK}}</ref><br><small>(2018-2019)</small>
+| align="center" |<small>Sí es Posible</small>
+|-
+| rowspan="2" align="center" |'''21<br>6'''
+| rowspan="2" align="center" |[[Archivo:Política de Ecuador - Movimiento CREO Logo 2021.svg|30px]]<br> [[Archivo:Partido Social Cristiano 01.svg|30px]]
+| rowspan="2" align="center" |[[Movimiento CREO]]
+[[Partido Social Cristiano (Ecuador)|Partido Social Cristiano]]
+! rowspan="2" |<small>[[Archivo:Guillermo Lasso 2023.jpg|50px]]</small>
+| rowspan="2" align="center" |[[Guillermo Lasso|Guillermo Lasso Mendoza]]<br> ([[Movimiento CREO|CREO]])
+| rowspan="2" align="center" |<small>Ministro Secretario de Economía</small><br><small>(1999)</small>
+| rowspan="2" align="center" |[[Alfredo Borrero Vega]]<br> ([[Candidato independiente|Ind.]])
+| rowspan="2" align="center" |<small>Neurocirujano</small><ref>{{Cita web|url=https://www.larepublica.ec/blog/portada/2020/08/11/alfredo-borrero-binomio-guillermo-lasso/|título=Alfredo Borrero es el binomio de Guillermo Lasso {{!}} La República EC|fechaacceso=12 de agosto de 2020|fecha=12 de agosto de 2020|idioma=es}}</ref>
+| align="center" |<small>Capacidad para Cambiar<br> (Primera Vuelta)</small><ref>{{cita web|url=https://www.primicias.ec/noticias/politica/psc-creo-sellan-acuerdo-apoyar-candidatura-lasso/|título=PSC y Creo sellan acuerdo para apoyar candidatura de Guillermo Lasso}}</ref>
+|-
+| align="center" |<small>Encontrémonos para Lograrlo</small> <br><small>(Balotaje)</small>
+|-
+| align="center" |'''23'''
+| align="center" |[[Archivo:Suma Ecuador.svg|30px]]
+| align="center" |[[Movimiento SUMA|Partido SUMA]]
+! align="center" |<small>[[Archivo:Guillermo Celi (cropped).jpg|50px]]</small>
+| align="center" |[[Guillermo Celi|Guillermo Celi Santos]]<br> ([[Partido SUMA|SUMA]])
+| align="center" |<small>Asambleísta Nacional</small><br><small>(2017 - 2020)</small>
+| align="center" |Verónica Sevilla Ledergerber<br> ([[Partido SUMA|SUMA]])
+| align="center" |<small>Gerente General de Quito Turismo</small><ref>{{Cita web|url=https://gk.city/2020/10/07/veronica-sevilla-elecciones-2021/|título=Verónica Sevilla, empresaria y ex Miss Ecuador aspira a la Vicepresidencia de la República|fechaacceso=14 de octubre|fecha=10 de octubre|sitioweb=GK|idioma=es}}</ref><br><small>(2017-2019)</small>
+| align="center" |<small>Digamos la Verdad ¡Carajo!</small>
+|-
+| align="center" |'''25'''
+| align="center" |[[Archivo:Logo_construye_ecuador.jpg|30x30px]]
+| align="center" |[[Construye Ecuador|Movimiento Construye]]
+! align="center" |<small>[[Archivo:Juan Fernando Velasco MINISTRO DE CULTURA DE ECUADOR.jpg|50px]]</small>
+| align="center" |[[Juan Fernando Velasco|Juan Fernando Velasco Torres]]<br> ([[Candidato independiente|Ind.]])
+| align="center" |[[Ministerio de Cultura y Patrimonio de Ecuador|<small>Ministro de Cultura</small>]]<br><small>(2019 - 2020)</small>
+| align="center" |Ana María Pesántes Salazar<br> ([[Candidato independiente|Ind.]])
+| align="center" |<small>Empresaria</small>
+| align="center" |<small>Piensa Nuevo</small>
+|-
+| align="center" |'''33'''
+| align="center" |
+| align="center" |[[Juntos Podemos (Ecuador)|Movimiento Nacional Juntos Podemos]]
+! align="center" |[[Archivo:Paul Carrasco prefecto de Azuay.jpg|50px]]
+| align="center" |[[Paúl Carrasco|Paul Carrasco Carpio]]<br>([[Juntos Podemos (Ecuador)|MNJP]])
+| align="center" |<small>[[Anexo:Prefectos de Azuay|Prefecto de Azuay]]</small><br><small>(2005 - 2018)</small>
+| align="center" |Frank Vargas Anda<br>([[Candidato independiente|Ind.]])
+| align="center" |<small>Director general del [[Instituto Ecuatoriano de Seguridad Social|IESS]]</small><small><ref>{{Cita web|url=https://gk.city/2020/10/12/quien-es-frank-vargas/|título=Frank Vargas Anda, candidato a la vicepresidencia por el movimiento Juntos Podemos|fechaacceso=14 de octubre|fecha=12 de octubre|sitioweb=GK}}</ref><br>(2015 - 2016)</small>
+| align="center" |<small>Juntos de Ley</small>
+|-
+| align="center" |'''35'''
+| align="center" |[[Archivo:La35PAIS.svg|30px]]
+| align="center" |[[Alianza País|Alianza PAIS]]
+! align="center" |<small>[[Archivo:Ximena Peña 2016 (cropped).JPG|50px]]</small>
+| align="center" |[[Ximena Peña|Ximena Peña Pacheco]] <br>([[Alianza País|PAIS]])
+| align="center" |<small>Asambleísta por Estados Unidos y Europa</small><br><small>(2013 - 2020)</small>
+| align="center" |Patricio Barriga Jaramillo <br>([[Alianza País|PAIS]])
+| align="center" |<small>[[Anexo:Secretarios de Comunicación de Ecuador|Secretario de Comunicación]]</small><br><small>(2015 - 2017)</small>
+| align="center" |<small>Vuelve la 35</small>
+|-
+|}
+
+=== Apoyos partidistas a candidatos presidenciales ===
+{| class="wikitable"
+|-
+! rowspan="2" |<small>Lista</small>
+! rowspan="2" |<small>Partido</small>
+! colspan="2" rowspan="2" |<small>Coalición</small>
+! width= 300 colspan="2" |<small>Candidato(a) presidencial</small>
+|-
+! <small>1.ª vuelta</small>
+! <small>2.ª vuelta</small>
+|-
+|align="center" |'''1'''
+|[[Movimiento Centro Democrático|Centro Democrático]]
+| colspan="2" rowspan="2" align="center" |[[Unión por la Esperanza]]
+|align="center" rowspan=2|[[Andrés Arauz|Andrés Arauz Galarza]]
+|align="center" rowspan=2|[[Andrés Arauz|Andrés Arauz Galarza]]
+|-
+|align="center" |'''5'''
+|[[Fuerza Compromiso Social]]
+|-
+|align="center" |'''3'''
+|[[Partido Sociedad Patriótica 21 de Enero|Partido Sociedad Patriótica]]
+|align="center"  colspan="2" rowspan="6" |N/A
+|align="center" |[[Lucio Gutiérrez|Lucio Gutiérrez Borbúa]]
+|align="center" |[[Guillermo Lasso|Guillermo Lasso Mendoza]]
+|-
+|align="center" |'''4'''
+|[[Ecuatoriano Unido]]
+|align="center" |Gerson Almeida Espinoza
+|align="center" rowspan=4|No apoya a ningún candidato
+|-
+|align="center" |'''8'''
+|[[Partido Avanza]]
+|align="center" |[[Isidro Romero|Isidro Romero Carbo]]
+|-
+|align="center" |'''10'''
+|[[Fuerza Ecuador|Partido Fuerza Ec]] 
+|align="center" |Carlos Sagnay de la Bastida'''<br>'''<small>(Retirado el apoyo)</small>
+|-
+|align="center" |'''12'''
+|[[Izquierda Democrática (Ecuador)|Izquierda Democrática]]
+|align="center" |[[Xavier Hervas|Xavier Hervas Mora]] 
+|-
+|align="center" |'''16'''
+|[[Movimiento AMIGO]]
+|align="center" |Pedro Freile Vallejo 
+|align="center" |[[Guillermo Lasso|Guillermo Lasso Mendoza]] 
+|-
+|align="center" |'''17'''
+|[[Partido Socialista Ecuatoriano]]
+|align="center"  rowspan="2" |[[Archivo:HONESTIDAD2020.png|40px]]
+|align="center"  rowspan="2" |[[Alianza Honestidad]]
+|align="center" rowspan=2|[[César Montúfar|César Montúfar Mancheno]]
+|align="center" |No apoya a ningún candidato
+|-
+|align="center" |'''51'''
+|[[Movimiento Concertación|Concertación]]
+|align="center" |[[Guillermo Lasso|Guillermo Lasso Mendoza]]
+|-
+|align="center" |'''18'''
+|[[Pachakutik]]
+|align="center"  colspan="2" |N/A
+|align="center" rowspan=2|[[Yaku Pérez|Yaku Pérez Guartambel]]
+|align="center" rowspan=3|No apoya a ningún candidato
+|-
+|align="center" |'''2'''
+|[[Unidad Popular (Ecuador)|Unidad Popular]]
+|align="center"  colspan="2" |No participa
+|-
+|align="center" |'''19'''
+|[[Unión Ecuatoriana]]
+|align="center"  colspan="2" rowspan="2" |N/A
+|align="center" |Giovanny Andrade Salvador <br><small>(Retirado el apoyo)</small>
+|-
+|align="center" |'''20'''
+|[[Democracia Sí]]
+|align="center" |[[Gustavo Larrea|Gustavo Larrea Cabrera]]
+|align="center" rowspan=4|[[Guillermo Lasso|Guillermo Lasso Mendoza]]
+|-
+|align="center" |'''21'''
+|[[Movimiento CREO]]
+| align="center"  colspan="2" rowspan="2" |CREO-PSC
+| align="center" rowspan=2|[[Guillermo Lasso|Guillermo Lasso Mendoza]]
+|-
+|align="center" |'''6'''
+|[[Partido Social Cristiano (Ecuador)|Partido Social Cristiano]]
+|-
+|align="center" |'''23'''
+|[[Partido SUMA]]
+| align="center"  colspan="2" rowspan="4" |N/A
+| align="center" |[[Guillermo Celi|Guillermo Celi Santos]]
+|-
+|align="center" |'''25'''
+|[[Construye Ecuador|Movimiento Construye]]
+| align="center" |[[Juan Fernando Velasco|Juan Fernando Velasco Torres]]
+| align="center" |No apoya a ningún candidato
+|-
+|align="center" |'''33'''
+|[[Juntos Podemos (Ecuador)|Juntos Podemos]]
+| align="center" |[[Paúl Carrasco Carpio]]
+| align="center" |[[Guillermo Lasso|Guillermo Lasso Mendoza]]
+|-
+|align="center" |'''35'''
+|[[Alianza PAIS]]
+| align="center" |[[Ximena Peña|Ximena Peña Pacheco]]
+| align="center" rowspan=2|No apoya a ningún candidato
+|-
+|align="center" |'''11'''
+|Movimiento Justicia Social
+| colspan="2"  align="center" |No participa
+| align="center" |No apoya a ningún candidato
+|-
+|}
+'''Fuente:<ref>{{Cita web|url=https://www.expreso.ec/actualidad/elecciones-2021-apoyo-excandidatos-sinonimo-transferir-votos-100766.html|título=Elecciones 2021: El apoyo de excandidatos no es sinónimo de transferir los votos|fechaacceso=2021-03-18|sitioweb=www.expreso.ec}}</ref>'''<ref>{{Cita web|url=http://www.pichinchacomunicaciones.com.ec/dejamos-a-la-militancia-de-pais-que-escoja-otra-opcion-diferente-a-la-de-lasso-puede-ser-nulo-blanco-o-andres-arauz-ximena-pena/|título=Dejamos a la militancia de PAIS que escoja otra opción diferente a la de Lasso, puede ser nulo, blanco o Andrés Arauz: Ximena Peñaa|fechaacceso=2021-03-29|sitioweb=Pichincha Universal}}</ref><ref>{{Cita web|url=https://www.expreso.ec/actualidad/elecciones-2021-cuatro-excandidato-quedan-margen-apoyos-andres-arauz-guillermo-lasso-101908.html|título=Elecciones 2021: Cuatro excandidatos se quedan al margen de los apoyos a Andrés Arauz y Guillermo Lasso en segunda vuelta|fechaacceso=2021-04-05|sitioweb=www.expreso.ec}}</ref>'''<ref>{{Cita web|url=https://www.expreso.ec/actualidad/elecciones-2021-izquierda-democratica-respaldara-candidato-segunda-vuelta-99333.html|título=Elecciones 2021: Izquierda Democrática no respaldará a ningún candidato en la segunda vuelta|fechaacceso=2021-03-23|sitioweb=www.expreso.ec}}</ref>'''
+
+== Campaña electoral ==
+Estas elecciones tienen la particularidad de tener la mayor cantidad de candidatos presidenciales hasta la fecha en la historia del país con 16, además de contar con medidas de bioseguridad y limitaciones en las campañas por realizarse mientras cursaba la [[Pandemia de COVID-19]]:
+
+=== [[Guillermo Lasso]] - Alianza [[Movimiento CREO|CREO]]-[[Partido Social Cristiano (Ecuador)|PSC]] ===
+La precampaña de Lasso se centró en realizar caravanas en distintas ciudades de la Sierra central y mítines políticos en barrios populares de [[Guayaquil]] junto a los candidatos a asambleístas por [[Movimiento CREO|CREO]] y el [[Partido Social Cristiano (Ecuador)|Partido Social Cristiano]], siendo acompañado en varias ocasiones por el ex[[Alcaldesa de Guayaquil|alcalde de Guayaquil]] [[Jaime Nebot]]. El enfoque de su campaña fue fortalecer la alianza entre su candidatura y el PSC, además de presentar su plan de gobierno centrado en la generación de empleo, prometiendo que a través de la apertura del mercado y relajamiento de las contrataciones se logrará crear 2 millones de nuevas plazas de trabajo en el país, potenciar la inversión extranjera, liberalización económica, mayor asociación entre el sector público y el privado, reactivación económica a través de la reducción de impuestos, implementación de [[Zona franca|zonas francas]], concesionar la gestión de las empresas públicas al sector privado, lucha contra la corrupción y garantizar un mejor servicio de salud pública coordinado por su candidato vicepresidencial [[Alfredo Borrero]] a través de la concesión de estos servicios al sector privado.<ref>{{Cita web|url=https://www.elcomercio.com/actualidad/lasso-nebot-bicentenario-guayaquil.html|título=Guillermo Lasso y Jaime Nebot estuvieron juntos durante un evento del bicentenario de Guayaquil|fechaacceso=2020-11-19|sitioweb=El Comercio}}</ref><ref name="eluniverso_candidatos">{{Cita web|url=https://www.eluniverso.com/noticias/2020/11/16/nota/8051170/ecuador-candidatos-precampana-electoral-redes-sociales-recorridos|título=La pandemia no frena la precampaña de aspirantes a la Presidencia, que se activan en redes sociales y en recorridos|fechaacceso=2020-11-19|fecha=2020-11-19|sitioweb=El Universo|idioma=es}}</ref> 
+
+Además, Lasso adoptó las propuestas de Nebot sobre la reactivación industrial y de la agricultura, implementación de 40.000 puntos de internet gratuito por todo el país, creación de una aplicación pública de [[telemedicina]] y que 400.000 familias pobres del país reciban una computadora gratis, además de enfocar políticas públicas sobre la promoción y capacitación en tecnología y uso de las redes para el estudio.<ref>{{Cita web|url=https://www.eluniverso.com/noticias/2020/11/05/nota/8038720/propuesta-jaime-nebot-candidatos-asambleistas-elecciones-2021|título=Jaime Nebot presentó propuestas de candidatos para elecciones 2021|fechaacceso=2020-11-19|fecha=2020-11-05|sitioweb=El Universo|idioma=es}}</ref> Recibió el respaldo una facción de la Red de Educadores por la Revolución Educativa, gremio de docentes públicos creado durante el [[gobierno de Rafael Correa]].<ref>{{Cita web|url=https://ecuadorendirecto.com/2020/11/04/agustin-lindao-la-red-de-maestros-a-nivel-del-ecuador-esta-en-este-momento-respaldando-la-candidatura-de-guillermo-lasso/|título=Agustín Lindao: “La Red de Maestros a nivel del Ecuador, está en este momento respaldando la candidatura de Guillermo Lasso” – Ecuador en Directo|fechaacceso=2020-11-19|apellido=editor|idioma=es}}</ref>
+
+Su candidatura tuvo masiva presencia en redes sociales, gastando más de 420.000 dólares solamente en [[Facebook]].<ref>{{Cita web|url=https://propuestasec.com/2021/02/18/andres-arauz-propone-acuerdo-soberano-al-fmi/|título=Facebook: Guillermo Lasso, el que más gastó en publicidad; Pedro Freile, el que menos|fechaacceso=2021-03-30|sitioweb=Criterios Digital|idioma=es|fechaarchivo=22 de febrero de 2021|urlarchivo=https://web.archive.org/web/20210222024701/https://propuestasec.com/2021/02/18/andres-arauz-propone-acuerdo-soberano-al-fmi/|deadurl=yes}}</ref> Es la tercera ocasión que Lasso presenta su candidatura presidencial. Al finalizar la campaña de la primera vuelta, Lasso propuso el incremento del salario básico unificado a 500 dólares y la llegada de 9 millones de dosis de las diferentes vacunas contra el [[COVID-19|COVID 19]] para los 100 días de su gobierno, sin especificar los mecanismos para lograrlo. Su campaña fue desconcentrada, realizando Lasso y Borrero campaña simultáneamente en distintas partes del país, al igual que los candidatos a asambleístas de la coalición. Lasso realizó varias conferencias de prensa elaboradas para presentar candidatos y planes de gobierno, aunque durante sus mítines incumplió las normas de bioseguridad.<ref name="eluniverso_candidatos" />
+
+Al confirmarse su paso al balotaje, Lasso cambió a sus asesores de campaña y empezó buscar la unión de las distintas corrientes políticas y sociales que votaron por otras opciones en la primera vuelta, indicando que acogería propuestas de otros candidatos en su plan de gobierno y utilizando la frase "El Ecuador del Encuentro" para representar la nueva visión de la campaña. En su inicio de la campaña del balotaje, indicó que asumirá las propuestas progresistas de otros candidatos como son la protección del medio ambiente y del agua, el apoyo a los colectivos [[animalista]]s y la primacía del diálogo. Sumó a su equipo de campaña al exdirector de la campaña presidencial de [[Xavier Hervas]], encargándose de la promoción de Lasso en las redes sociales, incluyendo abrir una cuenta de TikTok del candidato.<ref>{{Cita web|url=https://www.eluniverso.com/noticias/politica/exjefe-de-la-campana-de-xavier-hervas-se-suma-al-equipo-de-guillermo-lasso-nota/|título=Exjefe de la campaña de Xavier Hervas se suma al equipo de Guillermo Lasso|fechaacceso=2021-02-28|apellido=Febrero|nombre=26 De|fecha=2021-02-26|sitioweb=El Universo|idioma=es}}</ref>
+
+Lasso concluyó su campaña con un discurso en el [[Malecón 2000]] de [[Guayaquil]], a las orillas del [[río Guayas]], acompañado de una concentración de canoas de pescadores. Lasso es el primer presidente electo por votación popular ideológicamente de derecha desde [[Sixto Durán-Ballén|Sixto Durán Ballén]], electo en las [[Elecciones presidenciales de Ecuador de 1992|elecciones de 1992]]. Además, es el primer presidente del Ecuador sin un título universitario o militar.
+
+=== [[Andrés Arauz Galarza|Andrés Arauz]] - [[Unión por la Esperanza]] ===
+[[Archivo:Andrés Arauz en Manta.jpg|thumb|300px|Campaña electoral de Andrés Arauz en [[Manta (Ecuador)|Manta]].]]
+La precampaña de [[Andrés Arauz Galarza|Andrés Arauz]] se destacó por defender la inscripción del binomio presidencial, al ser negada en primera instancia su inscripción junto al expresidente [[Rafael Correa]] como candidato vicepresidencial por tener sentencia penal ejecutoriada, posteriormente tuvo dificultad en la aceptación del binomio Arauz-Rabascall por supuestos errores en la documentación de inscripción, además de varias impugnaciones a su candidatura.<ref>{{Cita web|url=https://www.expreso.ec/actualidad/controversial-desliz-andrez-arauz-91323.html|título=El controversial desliz de Andréz Arauz|fechaacceso=2020-11-19|sitioweb=www.expreso.ec}}</ref> Se enfocó en presentarse como el candidato de la [[Revolución Ciudadana]], siendo predominante en sus cuñas y afiches la figura del expresidente Correa, además de la propuesta de una forma de gestión gubernamental similar al gobierno de Correa. Arauz y [[Carlos Rabascall|Rabascall]] realizaron mítines y caravanas en varias ciudades del país, en particular en la [[provincia de Manabí]]. En diciembre tuvo diagnóstico positivo de [[COVID-19]], por lo que suspendió sus actos proselitistas mientras se recuperaba de la enfermedad.<ref name=":6">{{Cita web|url=https://www.eluniverso.com/noticias/2020/12/23/nota/8686252/elecciones-presidenciales-ecuador-2021-gustavo-larrea-covid-19|título=Candidato presidencial Gustavo Larrea también da positivo para COVID-19|fechaacceso=2020-12-23|fecha=2020-12-23|sitioweb=El Universo|idioma=es}}</ref>
+
+Arauz presentó como propuestas la reversión de medidas económicas y políticas del [[gobierno de Lenín Moreno]], un plan de [[Vacuna contra la COVID-19|vacunación contra el COVID-19]],<ref>{{Cita web|url=https://www.primicias.ec/noticias/lo-ultimo/arauz-promete-vacunas-covid-junio|título=Arauz promete más vacunas contra Covid-19 para junio|fechaacceso=2020-04-10|sitioweb=www.primicias.ec}}</ref> la generación de 800.000 plazas de trabajo<ref>{{Cita web|url=https://andresarauz.ec/trabajo/|título=Trabajo - -Andrés Arauz|fechaacceso=2020-04-10|sitioweb=www.andresarauz.ec|fechaarchivo=11 de abril de 2021|urlarchivo=https://web.archive.org/web/20210411040400/https://andresarauz.ec/trabajo/|deadurl=yes}}</ref> la implementación de dinero electrónico, convocatoria a una Asamblea Constituyente, incremento de impuestos a la [[salida de divisas]], la conformación del plan de gobierno a través de propuestas de la ciudadanía denominado como Wikiplan.<ref>{{Cita web|url=https://confirmado.net/2020/10/13/el-progresismo-anuncia-lanzamiento-del-plan-de-gobierno-wiki-que-sera-una-construccion-colectiva/|título=El progresismo anuncia lanzamiento del Plan de Gobierno WIKI que será una construcción colectiva|fechaacceso=2020-11-19|apellido=Confirmado.net|nombre=Roger|fecha=2020-10-13|sitioweb=Confirmado.net|idioma=es}}</ref> Durante su campaña tuvo prevalencia el [[Movimiento Centro Democrático]], utilizando el logo, número de lista y colores del partido para representar su candidatura, mientras que el movimiento en alianza, [[Fuerza Compromiso Social]] que agrupa a los partidarios del correísmo y logró mantener su personería jurídica, tuvo casi la totalidad de las candidaturas de la alianza [[Unión por la Esperanza|UNES]], siendo Arauz de esta agrupación al igual que los candidatos a asambleístas.<ref>{{Cita web|url=https://www.primicias.ec/noticias/politica/correismo-mejores-candidaturas-centro-democratico/|título=Correísmo toma las mejores posiciones en las listas de Centro Democrático|fechaacceso=2020-12-11|sitioweb=www.primicias.ec}}</ref>  Al inicio de la campaña electoral, la estrategia de Arauz se reenfocó en consolidar la idea de que mantener y fortalecer la [[dolarización]] durante su gestión y la otorgación de un bono de 1000 dólares a un millón de familias del país, financiados por el Banco Central. Para el final de su campaña, esta fue reenfocada en promover la imagen del expresidente Correa para impulsar la candidatura de Arauz y sus asambleístas. 
+
+Al concluir la primera vuelta electoral, Arauz tomó una postura más conciliadora, promoviendo esfuerzos para lograr alianzas con Pachakutik y la Izquierda Democrática. Viajó a Estados Unidos para reunirse con los migrantes y tener reuniones con financistas americanos y con organizaciones financieras como el Fondo Monetario Internacional, expresando haber mantenido una reunión para proponer un "Acuerdo Soberano", y sin aceptar las condiciones que Lenín Moreno ha acordado durante su gobierno.<ref>{{Cita web|url=https://propuestasec.com/2021/02/18/andres-arauz-propone-acuerdo-soberano-al-fmi/|título=Propuestas - Andrés Arauz propone Acuerdo Soberano al FMI|fechaacceso=2021-02-22|fecha=2021-02-18|sitioweb=Propuestas|idioma=es|fechaarchivo=22 de febrero de 2021|urlarchivo=https://web.archive.org/web/20210222024701/https://propuestasec.com/2021/02/18/andres-arauz-propone-acuerdo-soberano-al-fmi/|deadurl=yes}}</ref> Concluyó su campaña del balotaje con una caravana náutica en botes pesqueros en la provincia de [[Provincia de Manabí|Manabí]] y una concentración de simpatizantes en el parque Cumandá de [[Quito]]. Tras la publicación de resultados, Arauz reconoció y felicito a Guillermo Lasso por su triunfo electoral momentos luego de confirmarse la tendencia electoral.
+
+=== [[Yaku Pérez Guartambel|Yaku Pérez]] - [[Pachakutik]] ===
+Durante su precampaña realizó caravanas en bicicleta y visitando poblaciones pequeñas en la Sierra central y la Costa. En una de sus caravanas, Pérez sufrió un aparatoso accidente al estrellar una motocicleta que conducía, recibiendo heridas que hicieron que se ausentara de sus recorridos por unas semanas.<ref>{{Cita web|url=https://www.elcomercio.com/actualidad/yaku-perez-retomara-recorridos-accidente.html|título=Yaku Pérez retomará recorridos proselitistas tras recuperarse de un accidente en motocicleta|fechaacceso=2020-11-19|sitioweb=El Comercio}}</ref> Las candidaturas de Pérez y de [[Salvador Quishpe]] como primer asambleísta nacional causaron malestar en la dirigencia de la [[Confederación de Nacionalidades Indígenas del Ecuador|Conaie]], liderada por [[Jaime Vargas Vargas|Jaime Vargas]], provocando un distanciamiento entre la organización indígena y Pachakutik.<ref>{{Cita web|url=https://www.primicias.ec/noticias/politica/pachakutik-defiende-salvador-quishpe-jaime-vargas/|título=Pachakutik defiende a Salvador Quishpe mientras Jaime Vargas espera|fechaacceso=2020-11-19|sitioweb=Primicias|idioma=es-ES}}</ref> 
+
+Sus propuestas se enfocaron en la protección del medio ambiente, [[economía verde]], uso de energías alternativas, prohibición de minería en lugares sensibles y promoción de un estado plurinacional. Al inicio de la campaña oficial, Pérez reenfocó su imagen como un personaje nuevo y diferente a los políticos que gobernaron el país en los últimos años y que su gobierno mantendrá la dolarización y creará trabajo. Utilizó frecuentemente las redes sociales, en particular TikTok realizando videos con su pareja [[Manuela Picq]], y realizando caravanas animadas de sus viajes por el país en bicicleta.
+
+Pérez, ante la poca diferencia porcentual entre él y Lasso para llegar al balotaje, solicitó un recuento de votos al 100% en Guayas y al 50% en otras 16 provincias, indicando que se había cometido fraude en su contra para beneficiar a Lasso, llegándose a un acuerdo preliminar entre él, Lasso y el CNE para realizar el reconteo, pero hubo discrepancias entre ambos candidatos y el CNE finalmente no logró aprobar el informe técnico del reconteo, por lo que no se pudo realizar, a pesar de los más de 20000 inconsistencias presentadas por Pachakutik,<ref>{{Cita web|url=https://www.elcomercio.com/actualidad/juez-tce-acepta-tramite-yaku.html|título=Juez del TCE acepta a trámite recurso de Yaku Pérez; corren 15 días para resolver pedido de recuento|fechaacceso=2021-04-05|sitioweb=El Comercio}}</ref> pasando a 2.ª vuelta el candidato Lasso. Pérez declaró que hubo [[fraude electoral]], convocó a manifestaciones de las organizaciones indígenas ante el CNE y que no apoyará a Lasso ni a Arauz en el balotaje.<ref>{{Cita web|url=https://www.eluniverso.com/noticias/politica/ni-suenen-que-vamos-a-apoyar-a-guillermo-lasso-dijo-yaku-perez-quien-sigue-mencionando-que-le-hicieron-fraude-y-que-van-a-seguir-hasta-mostrar-la-verdad-nota/|título=“Ni sueñen que vamos a apoyar a Guillermo Lasso”, dijo Yaku Pérez, quien sigue mencionando que le hicieron fraude y que continuarán hasta mostrar la ‘verdad’|fechaacceso=2021-02-17|apellido=Febrero|nombre=17 De|fecha=2021-02-17|sitioweb=El Universo|idioma=es}}</ref> El 3 de marzo, Yaku Pérez y el juez electoral Ángel Torres se reunieron en el departamento de Darwin Seraquive, ex secretario del Consejo de Participación Ciudadana transitorio.<ref>{{Cita web|url=https://www.eluniverso.com/noticias/politica/yaku-perez-y-juez-angel-torres-coinciden-en-que-fue-casual-su-encuentro-en-un-edificio-de-quito-nota/|título=Yaku Pérez y juez Ángel Torres coinciden en que fue ‘casual’ su encuentro en un edificio de Quito|fechaacceso=2021-03-15|apellido=Marzo|nombre=4 De|fecha=2021-03-05|sitioweb=El Universo|idioma=es}}</ref> Pérez dijo que se trató de un encuentro casual de poco tiempo.<ref>{{Cita web|url=https://www.elcomercio.com/actualidad/yaku-perez-juez-torres-tce.html|título=Yaku Pérez: 'Jamás me he reunido previo acuerdo, previo pacto con el Juez Ángel Torres'|fechaacceso=2021-03-15|sitioweb=El Comercio}}</ref> El Presidente del Tribunal Contencioso Electoral publicó un comunicado apartándose de tal reunión y recordando que la normativa prohíbe a jueces electorales reunirse con una parte procesal.<ref>{{Cita web|url=https://www.elcomercio.com/actualidad/tce-reunion-juez-yaku-perez.html|título=TCE desconoce de supuesta reunión del juez Ángel Torres con Yaku Pérez|fechaacceso=2021-03-15|sitioweb=El Comercio}}</ref> El 11 de marzo de 2020, el Pleno del Consejo Nacional Electoral aprobó por unanimidad los resultados electorales nacionales.<ref>{{Cita web|url=http://portal.cne.gob.ec/es/institucion/sala-de-prensa/noticias/5550-pleno-del-cne-proclama-resultados-numericos-definitivos-para-la-dignidad-de-asambleistas-nacionales|título=Pleno del CNE proclama resultados numéricos definitivos para la dignidad de asambleístas nacionales|fechaacceso=2021-03-15|sitioweb=portal.cne.gob.ec|idioma=es-es|fechaarchivo=11 de marzo de 2021|urlarchivo=https://web.archive.org/web/20210311182000/http://portal.cne.gob.ec/es/institucion/sala-de-prensa/noticias/5550-pleno-del-cne-proclama-resultados-numericos-definitivos-para-la-dignidad-de-asambleistas-nacionales|deadurl=yes}}</ref> El 14 de marzo de 2020, el Pleno del Tribunal Contencioso Electoral rechazó por unanimidad el recurso planteado por Yaku Pérez y Marlon Santi, candidato y representante de Pachakutik, respectivamente, consolidando el resultado proclamado por el Consejo Nacional Electoral.<ref>{{Cita noticia|título=TCE niega el recurso interpuesto por Yaku Pérez y ratifica la proclamación de resultados del CNE|url=https://www.eltelegrafo.com.ec/noticias/elecciones-2021/1/tce-yaku-perez-ratifica-cne|fecha=14-03-2021|fechaacceso=15-03-2021|periódico=El Telégrafo}}</ref> Tras la confirmación del balotaje entre Lasso y Arauz, Pachakutik y Pérez determinaron que apoyaran y harán campaña por el [[voto nulo]] en rechazo a ambos candidatos y el CNE.
+
+=== [[Xavier Hervas]] - [[Izquierda Democrática (Ecuador)|Izquierda Democrática]] ===
+Hervas fue el candidato con mayor presencia en las redes sociales, utilizando frecuentemente [[Twitter]], [[Instagram]], [[Facebook]] y [[TikTok]], ganando notoriedad por realizar videos en [[TikTok]] siguiendo las tendencias populares en la plataforma para promocionar su candidatura. Hervas utilizó personalmente sus cuentas de redes sociales, contestando de forma personalizada en las diferentes redes a los comentarios de los electores en estas utilizando lenguaje coloquial, [[Hashtag|hashtags]] y [[Emoji|emojis]].
+
+Se presentó como un candidato no político, empresario que ha creado empleos a diferencia de los demás candidatos, enfocando su propuesta en la población joven, de las generaciones de los [[Generación Y|mileniales]] y [[Generación Z|centeniales]]. Sus caravanas las realizó en un [[scooter]] eléctrico junto a sus candidatos a asambleístas, presentándose como un candidato progresista de enfoque ambientalista. Hervas tras la primera vuelta se afilió a la ID. Durante la campaña del balotaje, Hervas expresó su apoyo personal a la candidatura de Lasso, causando conflictos entre él y la dirigencia del partido, al ser la postura oficial de la ID no apoyar a ningún candidato y dejar en libertad a sus miembros de votar como consideren apropiado.
+
+=== [[Pedro José Freile]] - [[Movimiento AMIGO|AMIGO]] ===
+Freile y su binomio vicepresidencial fueron los únicos candidatos presentados por el cuestionado movimiento AMIGO, relacionado con el exasambleísta [[Daniel Mendoza Arévalo|Daniel Mendoza]], siendo acusado este movimiento político de haber sido aprobado como favor político a Mendoza por parte de la presidenta del CNE [[Diana Atamaint]] por evitar con su voto en contra en la comisión de fiscalización de la [[Asamblea Nacional de Ecuador|Asamblea Nacional]] que pase al pleno un juicio político en su contra, no teniendo estructura, dirigentes ni afiliados, por lo que Freile indicó que tomó control del movimiento al aceptar su candidatura.<ref>{{Cita web|url=https://www.primicias.ec/noticias/politica/amigo-movimiento-politico-papel-daniel-mendoza/|título=Amigo: el movimiento político ‘de papel’ de Daniel Mendoza|fechaacceso=2021-01-08|sitioweb=www.primicias.ec}}</ref> Tuvo muy poca presencia en redes sociales, realizando principalmente entrevistas radiales.
+
+=== [[Isidro Romero]] - [[Avanza|Partido Avanza]] ===
+La precampaña de Isidro Romero se centró en presentarse como un candidato "outsider", alejado de la política proveniente del sector empresarial, realizando principalmente entrevistas radiales y utilizando frecuentemente las redes sociales para criticar y denostar a otros candidatos, en particular a Guillermo Lasso, asociándolo al gobierno de Lenín Moreno y dándole su apoyo al [[Alcalde Metropolitano de Quito|alcalde de Quito]] [[Jorge Yunda]].<ref>{{Cita web|url=http://www.pichinchacomunicaciones.com.ec/isidro-romero-a-guillermo-lasso-yunda-ha-ganado-mas-de-una-votacion-popular-algo-que-tu-no-has-logrado/|título=Isidro Romero a Guillermo Lasso: "Yunda ha ganado más de una votación popular, algo que tú no has logrado" - Pichincha Universal|fechaacceso=2020-11-19|apellido=Espinosa|nombre=Bryan|fecha=2020-11-06|sitioweb=Pichincha Comunicaciones EP|idioma=es}}</ref> Propone convertir al Ecuador en un centro financiero y la reactivación de la industria y agricultura. Destacó su gestión como expresidente del equipo de fútbol [[Barcelona Sporting Club]] como ejemplo exitoso de lo que sería su gobierno, expresando que si el gana la presidencia, el equipo ganará la [[Copa Libertadores de América|Copa Libertadores]].<ref>{{Cita web|url=https://www.elcomercio.com/actualidad/isidro-romero-candidato-presidencia-avanza.html|título=Isidro Romero basa su campaña en dos propuestas económicas|fechaacceso=2020-11-19|sitioweb=El Comercio}}</ref>
+
+=== [[Lucio Gutiérrez]] - [[Partido Sociedad Patriótica 21 de Enero|Sociedad Patriótica]] ===
+Esta fue la cuarta candidatura presidencial de Gutiérrez, en la que retomó los colores originales de Sociedad Patriótica, utilizando el expresidente uniforme militar y retórica militar, enfocándose en el [[patriotismo]], realizando una campaña similar a la de las elecciones del 2002, con caravanas en provincias de la amazonía y la costa en vehículos militares. Inscribió su candidatura mientras estaba enfermo de COVID-19, necesitando realizar sus primeros actos proselitistas con un tanque de oxígeno.<ref name=":6" /> Gutiérrez durante su campaña utilizó activamente las redes sociales, en particular TikTok para promocionar su candidatura y se enfocó en presentar a su gobierno como el mejor de la historia en materia económica.
+
+=== Gerson Almeida - [[Ecuatoriano Unido]] ===
+El MEU presentó, para las elecciones presidenciales y legislativas, candidatos independientes asociados a los movimientos provida, [[Fundamentalismo cristiano|cristianos conservadores]] y [[Conservadurismo social|social conservadores]], siendo Gerson Almeida pastor [[Evangelicalismo|evangélico]] y su binomio vicepresidencial miembro de grupos provida, teniendo gran presencia en su campaña este discurso, mediante la promoción de valores tradicionales, la espiritualidad, y proponiendo la creación del Ministerio de la Familia. Sus posturas han causado el rechazo del los activistas de la comunidad [[LGBT|LGBTI]], al declarar en entrevistas que la [[homosexualidad]] es comparable a crímenes como el robo, apoyando la [[conversión]] de las personas, resultando en una denuncia al Tribunal Contenciosos Electoral por parte de colectivos LGBTI por violencia política de género.<ref>{{Cita web|url=https://www.expreso.ec/actualidad/activistas-denuncian-candidato-gerson-almeida-supuesta-violencia-politica-genero-96252.html|título=Activistas denuncian a Gerson Almeida por supuesta violencia de género}}</ref>
+
+Tuvo poca presencia en redes sociales, realizando Almeida entrevistas radiales, mítines poco tradicionales y utilizando un discurso religioso para promover su candidatura, recibiendo cuestionamientos también de parte de la Confraternidad Evangélica Ecuatoriana cuyo representante considera “que no se debe involucrar a la iglesia para promocionar sus candidaturas.”<ref>{{Cita web|url=https://www.eluniverso.com/noticias/2020/11/17/nota/8051911/gerson-almeida-candidato-presidencial-campana-electoral|título=Gerson Almeida, el abogado y pastor que predica mientras está en campaña|fechaacceso=15 de enero de 2021|fecha=18 de noviembre de 2020|editor=Diario El Universo}}</ref>
+
+=== [[Ximena Peña]] - [[Alianza País|Alianza PAIS]] ===
+Peña fue la única candidata presidencial de sexo femenino, lo cual utilizó como estrategia de campaña, indicando que su candidatura representa a las mujeres. Fue la primera candidata presidencial representante de la población migrante, al haber ejercido como asambleísta por el exterior en dos períodos. Su campaña se enfocó en separarse de la figura del presidente [[Lenín Moreno]], indicando que su candidatura no es oficialista a pesar de que Moreno era presidente de PAIS, diciendo que el presidente debería renunciar como líder del movimiento al estar separado de este, prometiendo que su gobierno retomaría las propuestas e ideologías originales de [[progresismo]] y justicia social del movimiento político PAIS.
+
+Su campaña tomó una postura neutral entre los conflictos del gobierno y el correísmo, mostrándo mayor cercanía a las propuestas y miembros del gobierno de Correa y apertura al diálogo con el correísmo, siendo varios de estos candidatos a asambleístas al igual que el candidato vicepresidencial Patricio Barriga, ex secretario de comunicación de Correa, teniendo de igual manera cercanía con miembros del gobierno de Moreno, realizando alianzas en varias provincias con el movimiento Construye. La pobre aceptación de Moreno al final de su período, además de crecientes acusaciones de corrupción, acabó dinamitando su candidatura obteniendo el noveno lugar.
+
+=== [[Guillermo Celi]] - [[Partido SUMA|SUMA]] ===
+Celi presentó una campaña enfocada en el uso de las redes sociales, el uso de lenguaje sencillo para presentar sus propuestas, notando que los polìticos tradicionales incumplen sus promesas y mienten al electorado. El partido SUMA durante su campaña tomó una dirección más cercana a la derecha política, candidatizando para asambleístas a muchas personas ligadas a movimientos provida y conservadores. Su campaña se enfocó principalmente en la provincia de [[Provincia de Manabí|Manabí]]. Al finalizar la campaña electoral, Celi confirmó que se había contagiado de COVID-19.<ref>{{Cita web|url=https://www.eldiario.ec/noticias-manabi-ecuador/526453-guillermo-celi-afirma-que-dio-positivo-para-covid-19/|título=Guillermo Celi afirma que dio positivo para covid-19|fechaacceso=2021-02-07|apellido=S.A|nombre=El Diario, Grupo Ediasa|fecha=2021-02-06|sitioweb=El Diario Ecuador}}</ref>
+
+=== [[Juan Fernando Velasco]] - [[Construye Ecuador|Construye]] ===
+Músico y exministro de cultura del [[gobierno de Lenín Moreno]], aunque Velasco negó ser el candidato [[Gobierno|oficialista]]. En sus cuñas Velasco utilizó sus canciones y producciones artísticas para presentar como sería el país durante su gobierno, evocándo la memoria de su padre, el pensador político de izquierda Fernando Velasco Abad, quien murió a los 29 años en 1978. 
+
+Tuvo fuerte presencia en las redes sociales, en particular en YouTube, realizando mítines y caravanas en pueblos pequeños de la Amazonía y la Sierra, presentándose como un candidato que no es político, utilizando su imagen como cantautor reconocido internacionalmente, enfocando su campaña en la promoción de empleo. Su movimiento tiene relación cercana con [[Alianza PAIS]], teniendo varias alianzas provinciales, candidatizando el Movimiento Construye a varios exgobernadores y colaboradores del gobierno de Moreno.
+
+=== [[César Montúfar]] - [[Alianza Honestidad]] ===
+Centralizó su campaña en la lucha contra la corrupción, la reinstitucionalización del estado, el cambio del legislativo a un modelo [[Bicameralidad|bicameral]] con menos asambleístas y con esto lograr la reactivación económica del país, integrando su campaña y candidaturas con miembros de la Comisión Anticorrupción y del [[Partido Socialista Ecuatoriano|PSE]], incluyendo a su candidato a vicepresidente Julio Villacreses.<ref>{{Cita web|url=https://www.elcomercio.com/actualidad/entrevista-cesar-montufar-candidato-presidencia.html|título=César Montúfar: 'El país tiene que entrar en una lógica política diferente'|fechaacceso=2020-11-19|sitioweb=El Comercio}}</ref> Su campaña se centró en realizar caravanas en bicicleta recorriendo el país, comunicando su plan de gobierno en distintas localidades, utilizando vestimenta de ejercicio del color de su partido.<ref>{{Cita web|url=https://www.eltelegrafo.com.ec/noticias/candidatos/1/cesar-montufar-luchar-contra-la-corrupcion-recuperar-lo-robado|título=César Montúfar: Lucha contra la corrupción, recuperar lo robado, demoler la Asamblea y cuidar del ambiente}}</ref>
+
+En enero, Villacreses fue internado en una clínica de Portoviejo por complicaciones relacionadas al COVID-19.<ref>{{Cita web|url=https://www.elcomercio.com/actualidad/candidato-vicepresidencia-julio-villacreses-coronavirus.html|título=Candidato a la Vicepresidencia, Julio Villacreses, es internado por complicaciones del covid-19|fechaacceso=2021-01-05|sitioweb=El Comercio}}</ref> En el debate presidencial, Montúfar criticó a [[Andrés Arauz]], calificándolo como el candidato de la delincuencia organizada y a [[Guillermo Lasso]], asociándolo a un esquema de corrupción del Instituto de Seguridad Social de la Policía Nacional a través del [[Banco Guayaquil]], aunque en el balotaje, Montúfar anunció el apoyo de su movimiento a la candidatura de Lasso,<ref>https://www.elcomercio.com/actualidad/excandidatos-apoyo-elecciones-arauz-lasso.html</ref> 
+
+=== [[Gustavo Larrea]] - [[Democracia Sí]] ===
+Larrea realizó una campaña electoral tradicional, enfocándose en caravanas, entrevistas radiales y televisivas, sin mucha presencia en las redes sociales, presentando propuestas y planes a largo plazo para el desarrollo del país, realizando críticas moderadas a los últimos gobiernos. En diciembre tuvo diagnóstico positivo de COVID-19, por lo que suspendió sus actos proselitistas mientras se recuperaba de la enfermedad.<ref name=":6" /> Su candidata a la vicepresidencia solicitó a los seguidores de Larrea que se unan a una cadena de oración por la salud del candidato.
+
+=== Carlos Sagnay - [[Fuerza Ecuador|Partido FE]] ===
+Sagnay presentó su tercera candidatura presidencial inicialmente de forma independiente, siendo esta acogida por el Partido FE tras la descalificación de la candidatura original de Miguel Salem Kronfle por no haber aceptado su candidatura. Sagnay enfocó su campaña en promover el empleo, la lucha contra la corrupción, el avance en el ámbito petrolero del país, realizando pequeños mítines en barrios populares de la Costa, teniendo poca presencia en redes sociales y apoyo partidista, teniendo mayor protagonismo la candidatura a asambleísta de [[Abdalá Bucaram Ortiz|Abdalá Bucaram]]. Sagnay marcó distancia con las acusaciones y juicios penales recientes en contra de Bucaram y sus hijos [[Dalo Bucaram|Dalo]], Michel y Jacobo por [[Anexo:Corrupción durante la pandemia de COVID-19 en Ecuador|corrupción en ventas de insumos médicos durante la pandemia de COVID 19]], indicando que su candidatura es independiente auspiciada por FE, no siendo parte del partido, pero aceptando el apoyo de Bucaram. Sin embargo, durante la última semana de campaña, Bucaram retiró el respaldo de su partido a Sagnay.<ref>{{Cita web|url=https://www.eluniverso.com/noticias/2021/02/01/nota/9609441/abdala-bucaram-carlos-sagnay-fe-andres-arauz-elecciones-2021|título=Abdalá Bucaram se aleja de Carlos Sagnay y pide votar por otros candidatos presidenciales; Sagnay se defiende|fechaacceso=2021-02-17|apellido=Febrero|nombre=1 De|fecha=2021-02-01|sitioweb=El Universo|idioma=es}}</ref>
+
+=== Geovanny Andrade - [[Unión Ecuatoriana]] ===
+Andrade fue elegido candidato a última hora por Unión Ecuatoriana tras rechazar el CNE la candidatura original de [[Washington Pesántez]], al no ser aceptada personalmente. No tuvo presencia en redes sociales, ni realizó caravanas, enfocándose principalmente en entrevistas radiales y televisivas a promover su propuesta minera para el país, teniendo su candidata vicepresidencial mayor presencia mediática y apoyo partidista. 
+
+Su campaña sufrió reclamos porque su plan de trabajo fue mayormente copiado directamente de la página de [[Wikipedia]] sobre Ecuador, negando Andrade que haya tenido conocimiento de este hecho, esto provocó que UE solicitará al CNE que elimine su candidatura y le retiró su apoyo por deshonestidad sobre su currículo y plan de trabajo, siendo esto rechazado por el CNE al estar ya en firme su candidatura, por lo que era irrenunciable, indicando el movimiento que no hará campaña en favor de Andrade. El 20 de enero durante la campaña electoral, la candidata a la vicepresidencia de Andrade renunció a su candidatura por desacuerdos con el candidato presidencial.<ref>{{Cita web|url=https://www.eluniverso.com/noticias/2021/01/20/nota/9596308/elecciones-presidenciales-ecuador-2021-giovanny-andrade-katherine|título=Katherine Mata renuncia a candidatura vicepresidencial de Unión Ecuatoriana|fechaacceso=2021-01-21|fecha=2021-01-20|sitioweb=El Universo|idioma=es}}</ref> Causó polémica al indicar en entrevistas radiales que fue drogado con [[escopolamina]] por los organizadores del debate del Consejo Nacional Electoral y que esto afectó a sus respuestas en el mismo.<ref name="Escop">{{cita web|título=Candidato presidencial Giovanny Andrade sospecha que fue drogado en el debate del CNE: "Estaba perdido, no me acuerdo de nada"|url=https://www.eluniverso.com/noticias/2021/01/19/nota/9594679/giovanny-andrade-candidato-presidencial-drogado-debate-cne|obra=Diario El Universo|idioma=español|fecha=19 de enero de 2021|fechaacceso=31 de enero de 2021}}</ref>
+
+=== [[Paúl Carrasco]] - [[Movimiento RETO|Movimiento Nacional Juntos Podemos]] ===
+Carrasco fue uno de los últimos candidatos en ser confirmado, porque su movimiento fue reinstaurado por el [[Tribunal Contencioso Electoral]], tras haber sido eliminado por el CNE, por «recomendación» de la Contraloría General del Estado, debido a supuestas inconsistencias en las firmas de respaldo del movimiento. Carrasco tuvo poca presencia en las redes sociales, realizando visitas a barrios de la Sierra, proponiendo la creación de nuevos hospitales públicos.
+
+== Sondeos de intención de voto ==
+{{AP|Anexo:Sondeos de intención de voto para las elecciones generales de Ecuador de 2021}}
+
+== Resultados ==
+{{VT|Anexo:Resultados de las elecciones presidenciales de Ecuador de 2021 por nivel seccional}}
+{| class="wikitable sortable col5der col6der"
+|-
+! colspan="2" rowspan="2" |Lista
+! rowspan="2" |Binomio Presidencial
+! rowspan="2" |Partido o coalición 
+! colspan="2" |Primera vuelta
+! colspan="2" |Segunda vuelta
+|-
+! align="center" |Votos
+! align="center" |Porcentaje
+!Votos
+!Porcentaje
+|-
+| bgcolor="{{Color político|Movimiento CREO}}" | || <center>'''21<br>6'''</center> || '''[[Guillermo Lasso]] / [[Alfredo Borrero]]''' || <center>'''[[Movimiento CREO]]<br>[[Partido Social Cristiano (Ecuador)|Partido Social Cristiano]]'''</center> || {{Nts|1830172}} || {{porcentaje|c={{Color político|Movimiento CREO}}|19.74}} 
+|style="color:white; background:{{Color político|Movimiento CREO}}"| '''{{Nts|4656426}}''' || {{porcentaje|c={{Color político|Movimiento CREO}}|52.36}}
+|-
+| bgcolor="{{Color político|Movimiento Centro Democrático}}" | || <center>'''1<br>5'''</center> || [[Andrés Arauz]] / [[Carlos Rabascall]] || <center>[[Unión por la Esperanza]]<br>([[Movimiento Centro Democrático|CD]] - [[Fuerza Compromiso Social|FCS]])</center>
+|style="color:white; background:{{Color político|Movimiento Centro Democrático}}"| '''{{Nts|3033791}}''' || {{porcentaje|c={{Color político|Movimiento Centro Democrático}}|32.72}}
+|| 4 236 515 || {{porcentaje|c={{Color político|Movimiento Centro Democrático}}|47.64}}
+|-
+| bgcolor="{{Color político|Pachakutik}}" | || <center>'''18'''</center> || |[[Yaku Pérez]] / [[Virna Cedeño Escobar|Virna Cedeño]] || <center>[[Pachakutik]]</center> || {{Nts|1798057}} || {{porcentaje|c={{Color político|Pachakutik}}|19.39}}
+|-
+| bgcolor="{{Color político|Izquierda Democrática (Ecuador)}}" | || <center>'''12'''</center> || [[Xavier Hervas]] / María Sara Jijón || <center>[[Izquierda Democrática (Ecuador)|Izquierda Democrática]]</center> || {{Nts|1453915}} || {{porcentaje|c={{Color político|Izquierda Democrática (Ecuador)}}|15.68}}
+|-
+| bgcolor="{{Color político|Movimiento AMIGO}}" | || <center>'''16'''</center> || [[Pedro José Freile]] / Byron Solís || <center>[[Movimiento AMIGO]]</center> || {{Nts|192763}} || {{porcentaje|c={{Color político|Movimiento AMIGO}}|2.08}}
+|-
+| bgcolor="{{Color político|Avanza}}" | || <center>'''8'''</center> || [[Isidro Romero]] / Sofía Merino || <center>[[Avanza]]</center> || {{Nts|172714}} || {{porcentaje|c={{Color político|Avanza}}|1.86}}
+|-
+| bgcolor="{{Color político|Partido Sociedad Patriótica}}" | || <center>'''3'''</center> || [[Lucio Gutiérrez]] / David Norero || <center>[[Partido Sociedad Patriótica]]</center> || {{Nts|164800}} || {{porcentaje|c={{Color político|Partido Sociedad Patriótica}}|1.78}}
+|-
+| bgcolor="{{Color político|Movimiento Ecuatoriano Unido}}" | || <center>'''4'''</center> || Gerson Almeida / Martha Villafuerte || <center>[[Ecuatoriano Unido]]</center> || {{Nts|160572}} || {{porcentaje|c={{Color político|Movimiento Ecuatoriano Unido}}|1.73}}
+|-
+| bgcolor="{{Color político|Alianza País}}" | || <center>'''35'''</center> || [[Ximena Peña]] / Patricio Barriga || <center>[[Movimiento MOVER|Alianza PAIS]]</center> || {{Nts|143160}} || {{porcentaje|c={{Color político|Avanza}}|1.54}}
+|-
+| bgcolor="{{Color político|Partido SUMA}}" | || <center>'''23'''</center> || [[Guillermo Celi]] / Verónica Sevilla || <center>[[Partido SUMA]]</center> || {{Nts|84640}} || {{porcentaje|c={{Color político|Partido SUMA}}|0.91}}
+|-
+| bgcolor="{{Color político|Movimiento Construye}}" | || <center>'''25'''</center> || [[Juan Fernando Velasco]] / Ana María Pesántes || <center>[[Movimiento Construye]]</center> || {{Nts|76349}} || {{porcentaje|c={{Color político|Movimiento Construye}}|0.82}}
+|-
+| bgcolor="{{Color político|Movimiento Concertación}}" | || <center>'''17<br>51'''</center> || [[César Montúfar]] / Julio Villacreses || <center>[[Alianza Honestidad]]<br>([[Partido Socialista Ecuatoriano|PSE]] - [[Movimiento Concertación|MC]])</center> || {{Nts|57620}} || {{porcentaje|c={{Color político|Movimiento Concertación}}|0.62}}
+|-
+| bgcolor="{{Color político|Movimiento Democracia Sí}}" | || <center>'''20'''</center> || [[Gustavo Larrea]] / Alexandra Peralta || <center>[[Democracia Sí]]</center> || {{Nts|36903}} || {{porcentaje|c={{Color político|Movimiento Democracia Sí}}|0.40}}
+|-
+| bgcolor="{{Color político|Fuerza Ecuador}}" | || <center>'''10'''</center> || Carlos Sagnay / Narda Ortiz || <center>[[Fuerza Ecuador]]</center> || {{Nts|26524}} || {{porcentaje|c={{Color político|Fuerza Ecuador}}|0.29}}
+|-
+| bgcolor="{{Color político|Movimiento Unión Ecuatoriana}}" | || <center>'''19'''</center> || Giovanny Andrade / Katherine Mata || <center>[[Unión Ecuatoriana]]</center> || {{Nts|20245}} || {{porcentaje|c={{Color político|Movimiento Unión Ecuatoriana}}|0.22}}
+|-
+| bgcolor="{{Color político|Movimiento Nacional Juntos Podemos}}" | || <center>'''33'''</center> || [[Paúl Carrasco]] / Frank Vargas Anda || <center>[[Movimiento RETO|Movimiento Nacional Juntos Podemos]]</center> || {{Nts|19809}} || {{porcentaje|c={{Color político|Movimiento Nacional Juntos Podemos}}|0.21}}
+|- class="sortbottom"
+! colspan="4" |Votos válidos|| {{Nts|9272423}} || {{porcentaje|100|c=LightGray}} 
+|| '''8 894 041''' || {{porcentaje|100|c=LightGray}}
+|- class="sortbottom"
+! colspan="4" |Votos en blanco|| colspan="2" | {{Nts|329445}} || colspan="2" | {{Nts|174349}}
+|- class="sortbottom"
+! colspan="4" |Votos nulos|| colspan="2" | {{Nts|1013395}} || colspan="2" | {{Nts|1761433}}
+|- class="sortbottom"
+! colspan="4" |Total|| colspan="2" | {{Nts|10616263}}|| colspan="2" | {{Nts|10829823}}
+|}
+
+=== Gráficos de resultados a nivel cantonal ===
+{{Imagen múltiple
+ | posición_tabla = center
+ | foto1= Votos Presidente por Cantón Ecuador primera vuelta 2021.png
+ | ancho1 = 350
+ | alt1 = 
+ | texto1 = Resultados de la primera vuelta por cantones: {{leyenda|orangered|'''[[Andrés Arauz]]'''|texto2='''104'''|color2=white}}{{leyenda|{{Color político|Movimiento CREO}}|[[Guillermo Lasso]]|texto2=6|color2=white}}{{leyenda|{{Color político|Pachakutik}}|[[Yaku Pérez]]|texto2=99|color2=white}}{{leyenda|{{Color político|Izquierda Democrática (Ecuador)}}|[[Xavier Hervas]]|texto2=12|color2=black}}
+ | alineación_texto1 = left
+ | foto2= Votos Presidente por Cantón Ecuador segunda vuelta 2021.png
+ | ancho2 = 350
+ | alt2 = 
+ | texto2  = Resultados de la segunda vuelta por cantones: {{leyenda|{{Color político|Movimiento CREO}}|'''[[Guillermo Lasso]]'''|texto2='''112'''|color2=white}}{{leyenda|orangered|[[Andrés Arauz]]|texto2=109|color2=white}}
+ | alineación_texto2 = left
+}}
+
+=== Gráficos de resultados en el exterior ===
+{{Imagen múltiple
+| posición_tabla    = center
+| foto1             = Elecciones Ecuador 2021 exterior (1ra vuelta).svg
+| ancho1            = 550
+| alt1              = 
+| texto1            = Resultados de la primera vuelta por país: {{leyenda|orangered|'''[[Andrés Arauz]]''' <ref group="nota" name=fn1>Empate técnico en Austria entre los 2 primeros candidatos (33,33%)</ref>|texto2='''15'''|color2=white}}{{leyenda|{{Color político|Movimiento CREO}}|[[Guillermo Lasso]]<ref group="nota" name=fn1/>|texto2=24|color2=white}}{{leyenda|{{Color político|Izquierda Democrática (Ecuador)}}|Xavier Hervas|texto2=1|color2=black}}
+| alineación_texto1 = left
+| foto2             = Elecciones Ecuador 2021 exterior (2da vuelta).svg
+| ancho2            = 550
+| alt2              = 
+| texto2            = Resultados de la segunda vuelta por país: {{leyenda|{{Color político|Movimiento CREO}}|'''[[Guillermo Lasso]]'''|texto2='''28'''|color2=white}}{{leyenda|orangered|[[Andrés Arauz]]|texto2=12|color2=white}}
+| alineación_texto2 = left
+}}
+
+:<small>'''Nota:'''
+<references group="nota" responsive="" /></small>
+
+== Reacciones ==
+=== Internacionales ===
+* '''{{bandera2|Argentina}}''': El [[presidente de Argentina]] [[Alberto Fernández]] felicitó al presidente electo [[Guillermo Lasso]] y lo instó «a trabajar juntos para la región en una agenda común para fortalecer la unidad».&nbsp;{{Sic}}.<ref>{{cita nota de prensa|título=Presidente argentino Alberto Fernández felicitó a Guillermo Lasso tras su triunfo en las elecciones del 11 de abril|url=https://www.eluniverso.com/noticias/politica/presidente-argentino-alberto-fernandez-felicito-a-guillermo-lasso-tras-su-triunfo-en-las-elecciones-del-11-de-abril-nota/?outputType=amp|fecha=12 de abril de 2021|fechaacceso=13 de abril de 2021|editorial=eluniverso.com}}</ref><ref>{{cita nota de prensa|título=Elecciones en Ecuador: Alberto Fernández felicitó con una carta a Guillermo Lasso por ser electo presidente|url=https://www.lanacion.com.ar/politica/elecciones-en-ecuador-alberto-fernandez-felicito-con-una-carta-a-guillermo-lasso-por-ser-electo-nid12042021/|fecha=12 de abril de 2021|fechaacceso=13 de abril de 2021|editorial=lanacion.com.ar}}</ref><ref>{{cita nota de prensa|título=Alberto Fernández felicitó al presidente electo de Ecuador, Guillermo Lasso|url=https://www.infobae.com/politica/2021/04/12/alberto-fernandez-felicito-al-presidente-electo-de-ecuador-guillermo-lasso/|fecha=12 de abril de 2021|fechaacceso=13 de abril de 2021|editorial=infobae.com}}</ref>
+* '''{{bandera2|Brasil}}''': El [[presidente de Brasil]] [[Jair Bolsonaro]] felicitó al presidente electo Guillermo Lasso y al vicepresidente [[Alfredo Borrero]] y destacó la participación de los observadores de la [[Organización de los Estados Americanos]] para el desarrollo del proceso electoral. Así mismo, Bolsonaro celebró que «las elecciones ecuatorianas se hayan llevado en un clima de paz y gran  tranquilidad».&nbsp;{{Sic}}.<ref>{{cita nota de prensa|título=Presidente brasileño, Jair Bolsonaro, felicita a Guillermo Lasso por triunfo electoral|url=https://www.eluniverso.com/noticias/internacional/presidente-brasileno-jair-bolsonaro-felicita-a-guillermo-lasso-por-triunfo-electoral-nota/|fecha=12 de abril de 2021|fechaacceso=13 de abril de 2021|editorial=eluniverso.com}}</ref><ref>{{cita nota de prensa|título=Bolsonaro felicita a Lasso por victoria en Ecuador y destaca el papel de la OEA|url=https://www.elcomercio.com/actualidad/bolsonaro-felicita-lasso-victoria-ecuador.html|fecha=12 de abril de 2021|fechaacceso=13 de abril de 2021|editorial=ElComercio.com}}</ref><ref>{{cita nota de prensa|título=Presidente brasileño, Jair Bolsonaro, felicita a Guillermo Lasso por triunfo electoral en Ecuador|url=https://www.canal10.com.ni/noticia/presidente-brasileno-jair-bolsonaro-felicita-a-guillermo-lasso-por-triunfo-electoral-en-ecuador/|fecha=12 de abril de 2021|fechaacceso=13 de abril de 2021|editorial=canal10.com}}</ref>
+* '''{{bandera2|Chile}}''': El [[presidente de Chile]] [[Sebastián Piñera]] extendió sus felicitaciones a «su buen amigo personal» y presidente electo [[Guillermo Lasso]] y le deseó mucha suerte en sus futuras  funciones ya que según Piñera «Lasso tendrá un gran desafío en sacar adelante a Ecuador y mejorar la vida del gran pueblo ecuatoriano».{{Sic}}.<ref>{{cita nota de prensa|título=Sebastián Piñera felicita a Guillermo Lasso por su victoria en las elecciones de Ecuador|url=https://www.infobae.com/america/agencias/2021/04/12/pinera-felicita-a-lasso-por-su-victoria-en-las-elecciones-de-ecuador/|fecha=12 de abril de 2021|fechaacceso=13 de abril de 2021|editorial=infobae.com}}</ref><ref>{{cita nota de prensa|título=Piñera felicita a Lasso por su victoria en las elecciones de Ecuador|url=https://www.elcomercio.com/actualidad/pinera-chile-victoria-lasso-elecciones.html|fecha=12 de abril de 2021|fechaacceso=13 de abril de 2021|editorial=ElComercio.com}}</ref><ref>{{cita nota de prensa|título=Sebaatian Piñera lo felicitó: Guillermo Lasso es elegido como el nuevo presidente de Ecuador|url=https://www.meganoticias.cl/mundo/332902-guillermo-lasso-nuevo-presidente-ecuador-segunda-vuelta-elecciones-dax13.html|fecha=12 de abril de 2021|fechaacceso=13 de abril de 2021|editorial=meganoticias.cl}}</ref>
+* '''{{bandera2|Colombia}}''': El [[presidente de Colombia]] [[Iván Duque]] felicitó al presidente electo Guillermo Lasso y le señaló que «Colombia y Ecuador continuarán fortaleciendo sus relaciones comerciales, de seguridad y de integración andina para el beneficio de ambos países».{{Sic}}.<ref>{{cita nota de prensa|título=Iván Duque felicita a Guillermo Lasso por victoria en elecciones en Ecuador|url=https://www.eltiempo.com/mundo/latinoamerica/duque-felicita-a-lasso-por-victoria-en-elecciones-en-ecuador-580224|fecha=12 de abril de 2021|fechaacceso=13 de abril de 2021|editorial=eltiempo.com}}</ref><ref>{{cita nota de prensa|título=Duque felicita a Lasso por su victoria en las elecciones de Ecuador|url=https://www.elcomercio.com/actualidad/duque-felicita-lasso-victoria-elecciones.html|fecha=12 de abril de 2021|fechaacceso=13 de abril de 2021|editorial=ElComercio.com}}</ref><ref>{{cita nota de prensa|título=Felicitaciones de Duque y Uribe al elegido presidente de Ecuador|url=https://www.infobae.com/america/colombia/2021/04/12/felicitaciones-de-duque-y-uribe-al-elegido-presidente-de-ecuador/|fecha=12 de abril de 2021|fechaacceso=13 de abril de 2021|editorial=infobae.com}}</ref>
+**Posteriormente, el presidente Iván Duque invitó al mandatario electo Guillermo Lasso a una [[visita oficial]] a la [[Casa de Nariño]] en [[Bogotá]] programada para el día 20 de abril de 2021, la misma que fue aceptada y se llevó a cabo entre comisiones de delegados de ambas naciones, al final del encuentro ambos mandatarios se manifestaron diciendo haber marcado una hoja de ruta y [[cooperación internacional]] en temas como [[Seguridad nacional|seguridad trasnacional]], asuntos de la [[Frontera entre Colombia y Ecuador|frontera común]], [[Comercio internacional|comercio]], y puntualizaron el apoyo imprescindible del [[Gobierno de Colombia|gobierno colombiano]] al ingreso de Ecuador en la [[Alianza del Pacífico]] de forma inminente. De esta forma, se convirtió en la primera visita internacional de Lasso como jefe de Estado electo.<ref>{{Cita web|url=https://gk.city/2021/04/20/lasso-visita-presidente-duque-colombia/|título=Guillermo Lasso visita al presidente colombiano Iván Duque|fechaacceso=2021-05-05|fecha=2021-04-20|sitioweb=GK|idioma=es}}</ref><ref>{{Cita web|url=https://www.elcomercio.com/actualidad/lasso-retomara-control-frontera-colombia.html|título=Guillermo Lasso dice que retomará el control de la frontera con Colombia|fechaacceso=2021-05-05|sitioweb=El Comercio}}</ref><ref>{{Cita web|url=https://www.primicias.ec/noticias/politica/ivan-duque-guillermo-lasso-ecuador-colombia/|título=Lasso aboga por el ingreso de Ecuador a la Alianza del Pacífico|fechaacceso=2021-05-05|sitioweb=Primicias|idioma=es-MX}}</ref>
+*'''{{bandera2|Costa Rica}}''': El [[presidente de Costa Rica]] [[Carlos Alvarado Quesada|Carlos Alvarado]] anunció por medio de un comunicado oficial que «El Gobierno costarricense expresa su convencimiento de que Ecuador y Costa Rica continuarán profundizando sus tradicionales relaciones de amistad y cooperación, así como una agenda común de valores y propósitos compartidos en el plano regional y mundial».{{Sic}}.<ref>{{Cita web|url=https://www.rree.go.cr/?sec=servicios&cat=prensa&cont=593&id=5955|título=Costa Rica saluda y felicita al Presidente Electo del Ecuador Guillermo Lasso Mendoza}}</ref> Además el mandatario confirmó que llamó al presidente electo Lasso para acordar puntos trascedentales entre la nación centroamericana y la sudamericana como el [[Protección del medio ambiente|cuidado medioambiental]], la [[Conservación ambiental|protección marina]], y la lucha contra la pesca ilegal en el Corredor Marino del Pacífico Este Tropical.<ref>{{Cita web|url=https://www.larepublica.ec/blog/2021/04/12/costa-rica-felicita-a-guillermo-lasso-por-su-victoria-electoral-en-ecuador/|título=Costa Rica felicita a Guillermo Lasso por victoria electoral|fechaacceso=2021-04-17|fecha=2021-04-12|idioma=es}}</ref>
+*'''{{bandera2|España}}''': El [[Presidente del Gobierno de España|presidente del gobierno español]] [[Pedro Sánchez]] felicitó a Guillermo Lasso y al pueblo ecuatoriano, y señaló que «El Gobierno de España confía en seguir fortaleciendo las relaciones con la región, por el impulso del desarrollo sostenible y la recuperación post COVID-19».{{Sic}}.<ref>{{Cita web|url=https://www.elcomercio.com/actualidad/sanchez-felicita-lasso-victoria-ecuador.html|título=Sánchez felicita a Lasso por su victoria electoral y al pueblo ecuatoriano}}</ref><ref>{{Cita web|url=https://mundo.sputniknews.com/20210412/el-presidente-espanol-pedro-sanchez-felicita-a-guillermo-lasso-por-su-victoria-1111048997.html|título=El presidente español, Pedro Sánchez, felicita a Guillermo Lasso por su victoria}}</ref>
+*'''{{bandera2|Estados Unidos}}''': Mediante un anuncio de la [[Casa Blanca]], el [[presidente de los Estados Unidos]] [[Joe Biden]] saludó el triunfo de Guillermo Lasso y felicita la fiesta democrática vivida en Ecuador aplaudiendo al pueblo ecuatoriano por «demostrar el poder de la participación política pacífica e inclusiva y abrazar los ideales de la democracia».<ref>{{Cita web|url=https://www.elcomercio.com/actualidad/casa-blanca-felicitacion-guillermo-lasso.html|título=La Casa Blanca felicitó a Guillermo Lasso por su triunfo|fechaacceso=2021-04-17|sitioweb=El Comercio}}</ref><ref>{{Cita web|url=https://www.eluniverso.com/noticias/politica/joe-biden-felicita-a-guillermo-lasso-por-su-eleccion-como-presidente-de-ecuador-nota/|título=Joe Biden felicita a Guillermo Lasso por su elección como presidente de Ecuador|fechaacceso=2021-04-17|apellido=Abril|nombre=13 De|fecha=2021-04-14|sitioweb=El Universo|idioma=es}}</ref><ref>{{Cita web|url=https://www.larepublica.ec/blog/2021/04/13/biden-felicita-lasso-expresa-deseo-trabajar-juntos/|título=Biden felicita a Lasso y expresa su deseo de trabajar juntos|fechaacceso=2021-04-17|fecha=2021-04-14|idioma=es}}</ref>
+**De igual forma, el [[Secretario de Estado de los Estados Unidos|secretario de Estado]] de los Estados Unidos [[Antony Blinken|Antony J. Blinken]] se pronunció en un comunicado oficial diciendo ''“En nombre del pueblo de los Estados Unidos, felicito a Guillermo Lasso por su elección como próximo Presidente del Ecuador, También extendemos nuestras felicitaciones al pueblo ecuatoriano, por ejercer su derecho a elegir su liderazgo, en especial durante estos tiempos de desafíos únicos”'', a su vez que, felicitó al candidato perdedor [[Andrés Arauz|Andrés Araúz]] por respetar y apoyar los principios democráticos.<ref>{{Cita web|url=https://mundo.sputniknews.com/20210413/secretario-de-estado-de-eeuu-felicita-a-lasso-por-su-victoria-electoral-en-ecuador-1111134930.html|título=Secretario de Estado de EEUU felicita a Lasso por su victoria electoral en Ecuador|fechaacceso=2021-04-17|apellido=Mundo|nombre=Sputnik|fecha=20210413T2149+0000|sitioweb=Sputnik Mundo|idioma=es}}</ref><ref>{{Cita web|url=https://www.expreso.ec/actualidad/casa-blanca-felicito-guillermo-lasso-102632.html|título=La Casa Blanca también felicitó a Guillermo Lasso|fechaacceso=2021-04-17|sitioweb=www.expreso.ec}}</ref>
+**Adicionalmente, la [[Oficina de Asuntos del Hemisferio Occidental]] por medio de su representante Julie Chung, además del embajador de los Estados Unidos en Ecuador Michael Fitzpatrick desde [[Quito]] felicitaron enérgicamente la victoria obtenida por Guillermo Lasso y [[Alfredo Borrero]] y aplaudieron la jornada democrática pacífica y cívica de los ecuatorianos durante las elecciones dominicales.<ref>{{Cita web|url=https://www.eltelegrafo.com.ec/noticias/actualidad/44/presidente-electo-guillermo-lasso-promete-alianza-ee-uu|título=Guillermo Lasso: EE.UU. y Ecuador volverán a ser aliados|fechaacceso=2021-04-17|apellido=Telégrafo|nombre=El|fecha=2021-04-13|sitioweb=El Telégrafo|idioma=es-es}}</ref><ref>{{Cita web|url=https://ec.usembassy.gov/es/secretario-de-estado-antony-j-blinken-felicitaciones-al-presidente-electo-del-ecuador-guillermo-lasso/|título=Secretario de Estado Antony J. Blinken: Felicitaciones al presidente electo del Ecuador, Guillermo Lasso|fechaacceso=2021-04-17|fecha=2021-04-13|sitioweb=Embajada y Consulado de EE.UU. en Ecuador|idioma=es-ES}}</ref>
+* '''{{bandera2|Guatemala}}''': El [[presidente de Guatemala]] [[Alejandro Giammattei]] felicitó al presidente electo Guillermo Lasso por su triunfo obtenido en las elecciones, y le deseó «el mayor de los éxitos para el beneficio del pueblo ecuatoriano y el fortalecimiento de las relaciones de amistad que han unido a [[Guatemala]] y [[Ecuador]] por alrededor de 131 años desde 1890».&nbsp;{{Sic}}.<ref>{{cita nota de prensa|título=Presidente Giammattei felicita a Guillermo Lasso por su triunfo en las elecciones de Ecuador|url=https://agn.gt/presidente-giammattei-felicita-a-guillermo-lasso-por-su-triunfo-en-las-elecciones-de-ecuador/|fecha=12 de abril de 2021|fechaacceso=13 de abril de 2021|editorial=agn.gt}}</ref><ref>{{cita nota de prensa|título=Alejandro Giammattei habla con el presidente electo de Ecuador Guillermo Lasso y lo felicita|url=https://republica.gt/2021/04/11/elecciones-ecuador-guillermo-lasso/|fecha=12 de abril de 2021|fechaacceso=13 de abril de 2021|editorial=republica.gt}}</ref><ref>{{cita nota de prensa|título=El presidente de Guatemala, Alejandro Giammattei, felicitó a Guillermo Lasso por su elección como presidente de Ecuador|url=https://alejandrogiammattei.presidencia.gob.gt/presidente-giammattei-felicita-a-guillermo-lasso-por-su-triunfo-en-las-elecciones-de-ecuador/|fecha=12 de abril de 2021|fechaacceso=13 de abril de 2021|editorial=alejandrogiammattei.presidencia.gob.gt}}</ref>
+* '''{{bandera2|Honduras}}''': El [[presidente de Honduras]] [[Juan Orlando Hernández]] mandó sus felicitaciones al nuevo presidente electo Guillermo Lasso y calificó su victoria como un «contundente triunfo». A su vez, Hernández envió a nombre del pueblo hondureño «Un fuerte abrazo al pueblo ecuatoriano por esta gran muestra de democracia».&nbsp;{{Sic}}.<ref>{{cita nota de prensa|título=Juan Orlando Hernández felicita a Guillermo Lasso tras «contundente triunfo» en Ecuador|url=https://archivo.tiempo.hn/joh-felicita-a-guillermo-lasso-triunfo-en-ecuador/|fecha=12 de abril de 2021|fechaacceso=13 de abril de 2021|editorial=tiempo.hn}}</ref><ref>{{cita nota de prensa|título=El presidente de Honduras felicita a Lasso por su triunfo en Ecuador|url=https://www.infobae.com/america/agencias/2021/04/12/el-presidente-de-honduras-felicita-a-lasso-por-su-triunfo-en-ecuador/|fecha=12 de abril de 2021|fechaacceso=13 de abril de 2021|editorial=infobae.com}}</ref><ref>{{cita nota de prensa|título=Presidente Hernández felicita a Guillermo Lasso, presidente electo en Ecuador|url=https://www.elheraldo.hn/pais/1456074-466/presidente-honduras-juan-orlando-hernandez-felicita-presidente-electo-ecuador-lasso|fecha=12 de abril de 2021|fechaacceso=13 de abril de 2021|editorial=elheraldo.hn}}</ref>
+*'''{{bandera2|México}}''': A través de las redes sociales, la cancillería mexicana felicitó a Guillermo Lasso por su triunfo en la elección presidencial de Ecuador. En su comunicado: «El gobierno mexicano felicita a Guillermo Lasso y Alfredo Borrero por su elección como presidente y vicepresidente de Ecuador. México y Ecuador continuaremos trabajando en el fortalecimiento de la relación bilateral en beneficio de nuestros pueblos».<ref>{{citaweb|título=México felicita a Lasso por su triunfo en elección en Ecuador |url=https://www.jornada.com.mx/notas/2021/04/12/politica/mexico-felicita-a-lasso-por-su-triunfo-en-eleccion-en-ecuador/|fecha=12 de abril de 2021|fechaacceso=13 de abril de 2021|editorial=Jornada}}</ref>
+*'''{{bandera2|Panamá}}:''' El presidente, [[Laurentino Cortizo]], se pronunció ante el triunfo del candidato ecuatoriano: «Extiendo mis felicitaciones al presidente electo del Ecuador @LassoGuillermo, con quien continuaremos reforzando los tradicionales e históricos lazos de amistad y fraternidad que unen a nuestras naciones».<ref>{{Cita web|url=https://www.eloriente.com/articulo/lideres-latinoamericanos-felicitan-a-lasso-por-su-victoria/17226|título=Líderes latinoamericanos felicitan a Lasso por su victoria|fechaacceso=2021-04-14|sitioweb=www.eloriente.com|idioma=en}}</ref>
+* '''{{bandera2|Paraguay}}''': El [[presidente de Paraguay]] [[Mario Abdo Benítez]] felicitó al ganador  Guillermo Lassso exclamando lo siguiente: «Nuestras felicitaciones al presidente electo del Ecuador Guillermo Lasso y al pueblo ecuatoriano por esta jornada democrática.».&nbsp;{{Sic}}.<ref>{{cita nota de prensa|título=Presidente de Paraguay felicita a Lasso por su victoria en Ecuador|url=https://www.lapatilla.com/2021/04/11/presidente-de-paraguay-felicita-a-lasso-por-su-victoria-en-ecuador/|fecha=12 de abril de 2021|fechaacceso=16 de mayo de 2021|editorial=lapatilla.com}}</ref><ref>{{cita nota de prensa|título=Presidente de Paraguay felicita a Lasso por su victoria en Ecuador|url=https://albertonews.com/internacionales/presidente-de-paraguay-felicita-a-lasso-por-su-victoria-en-ecuador/|fecha=12 de abril de 2021|fechaacceso=16 de mayo de 2021|editorial=albertonews.com}}</ref><ref>{{cita nota de prensa|título=Mario Abdo felicita a Lasso, nuevo presidente de la República ecuatoriana|url=https://www.unicanal.com.py/mundo/mario-abdo-felicita-a-lasso|fecha=12 de abril de 2021|fechaacceso=16 de mayo de 2021|editorial=unicanal.com.py}}</ref>
+* '''{{bandera2|Perú}}''': El [[presidente de Perú]] [[Francisco Sagasti]] envió sus más «afectuosas felicitaciones» al presidente electo Guillermo Lasso y al pueblo ecuatoriano por una jornada democrática ejemplar. Además, Sagasti señaló que «El Perú renueva su compromiso con las relaciones de hermandad, cooperación y voluntad de integración que existen con Ecuador que unen a nuestros pueblos y benefician su desarrollo».&nbsp;{{Sic}}.<ref>{{cita nota de prensa|título=Francisco Sagasti envía “afectuosas felicitaciones” a Guillermo Lasso, el nuevo presidente electo de Ecuador|url=https://elcomercio.pe/politica/peru-francisco-sagasti-envia-afectuosas-felicitaciones-a-guillermo-lasso-nuevo-presidente-electo-de-ecuador-tras-derrotar-a-andres-arauz-nndc-noticia/|fecha=12 de abril de 2021|fechaacceso=13 de abril de 2021|editorial=elcomercio.pe}}</ref><ref>{{cita nota de prensa|título=Sagasti felicita a Guillermo Lasso y expresa deseo de mayor cooperación|url=https://larepublica.pe/politica/2021/04/12/sagasti-felicita-a-guillermo-lasso-y-expresa-deseo-de-mayor-cooperacion-atmp/|fecha=12 de abril de 2021|fechaacceso=13 de abril de 2021|editorial=larepublica.pe}}</ref><ref>{{cita nota de prensa|título=Francisco Sagasti felicita a Guillermo Lasso por su triunfo electoral en Ecuador|url=https://rpp.pe/mundo/latinoamerica/francisco-sagasti-felicita-a-guillermo-lasso-por-su-triunfo-electoral-en-ecuador-noticia-1331095|fecha=12 de abril de 2021|fechaacceso=13 de abril de 2021|editorial=rpp.pe}}</ref>
+*'''{{bandera2|Unión Europea}}''': El [[Alto representante de la Unión para Asuntos Exteriores y Política de Seguridad|Alto Representante de la Política Exterior de la Unión Europea]] [[Josep Borrell]] felicitó en nombre del [[Unión Europea|bloque comunitario]] por el triunfo electoral en Ecuador que dio como resultado la victoria de Guillermo Lasso y Alfredo Borrero, dando la enhorabuena al presidente electo y mencionando que «La UE espera fortalecer aún más sus relaciones con el futuro gobierno de Ecuador», enfatizando la cooperación en temas como la pandemia, el fortalecimiento del comercio, el diálogo político y los derechos humanos.<ref>{{Cita web|url=https://www.elcomercio.com/actualidad/union-europea-felicita-guillermo-lasso.html|título=La Unión Europea felicita a Guillermo Lasso por su victoria en Ecuador y 'espera fortalecer aún más' relaciones|fechaacceso=2021-04-17|sitioweb=El Comercio}}</ref><ref>{{Cita web|url=https://www.eluniverso.com/noticias/politica/union-europea-felicita-a-guillermo-lasso-por-victoria-electoral-nota/|título=Unión Europea felicita a Guillermo Lasso por victoria electoral|fechaacceso=2021-04-17|apellido=abril|nombre=AFP14 de|fecha=2021-04-14|sitioweb=El Universo|idioma=es}}</ref><ref>{{Cita web|url=https://www.vistazo.com/seccion/politica-nacional/la-union-europea-felicita-lasso-por-su-victoria-en-las-elecciones-de|título=La Unión Europea felicita a Lasso por su victoria en las elecciones de Ecuador|fechaacceso=2021-04-17|fecha=2021-04-14|sitioweb=Vistazo|idioma=es}}</ref>
+*'''{{bandera2|Uruguay}}''': El [[presidente de Uruguay]], [[Luis Lacalle Pou]], felicitó  a Lasso por su victoria en las elecciones presidenciales de Ecuador. Comentó: «Acabo de hablar con @LassoGuillermo para felicitarlo por su triunfo y para ponernos a trabajar en conjunto en los temas que tengamos en común nuestros países».<ref>{{cita nota de prensa|título=Lacalle Pou felicita a Lasso por su victoria en las elecciones de Ecuador|url=https://www.efe.com/efe/america/politica/lacalle-pou-felicita-a-lasso-por-su-victoria-en-las-elecciones-de-ecuador/20000035-4509336|fecha=12 de abril de 2021|fechaacceso=13 de abril de 2021|sitioweb=EFE}}</ref>
+*'''{{bandera2|Venezuela}}''': El [[Presidente de Venezuela|presidente interino de Venezuela]] (reconocido por el Estado ecuatoriano) [[Juan Guaidó]] mencionó en su cuenta de [[Twitter]] «Felicitaciones a Ecuador por la jornada electoral de hoy, y al Presidente electo Guillermo Lasso por su triunfo. Contamos con su apoyo a la lucha venezolana. Es vital la unión de quienes queremos libertad y democracia para la región, amenazada por dictaduras como la de (Nicolás) Maduro».{{Sic}}.<ref>{{Cita web|url=https://elcomercio.pe/mundo/latinoamerica/elecciones-ecuador-2021-juan-guaido-felicita-a-guillermo-lasso-por-su-triunfo-en-ecuador-andres-arauz-rafael-correa-noticia/|título=Elecciones Ecuador 2021 {{!}} Juan Guaidó felicita a Guillermo Lasso por su “triunfo” en Ecuador {{!}} Andrés Arauz {{!}} Rafael Correa {{!}} MUNDO|fechaacceso=2021-04-17|apellido=PERÚ|nombre=NOTICIAS EL COMERCIO|fecha=2021-04-11|sitioweb=El Comercio Perú|idioma=es}}</ref>
+
+== Véase también ==
+* [[Elecciones en Ecuador]]
+* [[Presidente del Ecuador]]
+* [[Elecciones legislativas de Ecuador de 2021]]
+* [[Elecciones al Parlamento Andino de 2021 (Ecuador)|Elecciones al Parlamento Andino de 2021]]
+
+== Referencias ==
+{{listaref|4}}
+
+{{Control de autoridades}}
+[[Categoría:Elecciones presidenciales de Ecuador]]
+[[Categoría:Elecciones en Ecuador de 2021|Presidenciales]]

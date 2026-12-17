@@ -1,0 +1,724 @@
+{{Ficha de elección
+|país                = Ecuador
+|ancho               = 53
+|nombre_elección     = Elecciones presidenciales de 2023
+|fecha_elección      = Domingo {{fecha|20|8|2023}} (primera vuelta)<ref>{{cita web |apellido=Cañizales |nombre= Ana maría|título= Ocho binomios presidenciales se inscribieron para las elecciones anticipadas en Ecuador|url= https://cnnespanol.cnn.com/2023/06/14/elecciones-ecuador-2023-ocho-binomios-presidenciales-se-inscribieron-votacion-anticipada-orix/|sitioweb= CNN en español|fecha= 14 de junio de 2023|editorial= |isbn= |ubicación= |idioma= |fechaacceso=2023-07-21 |cita= }} </ref><br>Domingo {{fecha|15|10|2023}} (segunda vuelta)
+|endisputa           = <small>[[Presidente del Ecuador|Presidente]] y [[Vicepresidente del Ecuador|Vicepresidente de la República]]</small>
+|endisputa2          = 
+|período             = 23 de noviembre de 2023-<br>24 de mayo de 2025
+|elección_anterior   = Elecciones presidenciales de Ecuador de 2021
+|fecha_anterior      = 2021
+|siguiente_elección  = Elecciones presidenciales de Ecuador de 2025
+|siguiente_fecha     = 2025
+|tipo                = [[Presidente del Ecuador|Presidencial]]
+|campaña             = '''Primera vuelta'''<br>13 de julio al 17 de agosto de 2023<br>'''Segunda vuelta'''<br>24 de septiembre al 12 de octubre de 2023
+|debate              = '''Primera vuelta'''<br>13 de agosto de 2023<br>'''Segunda vuelta'''<br>1 de octubre de 2023
+|subdivisión_tipo1   = Compañero/a de fórmula
+|habitantes          = 18058218
+|registrados         = 13453978
+|votantes            = 10819475
+|votantes2           = 11076052
+|participación       = 80.42
+|participación_ant   = 82.62 
+|participación2      = 82.33
+|válidos             = 9866279
+|válidos2            = 10133478
+|blancos             = 220717
+|blancos2            = 84178
+|nulos               = 732478
+|nulos2              = 858394
+
+|candidato1          = [[Daniel Noboa]]
+|gobernaciones1      = {{small|[[Verónica Abad]]}}
+|partido1            = [[Pueblo, Igualdad y Democracia|PID]]
+|coalición1          = [[Acción Democrática Nacional (Ecuador)|Acción Democrática Nacional]]
+|partido1_coalición1 = '''[[Pueblo, Igualdad y Democracia|PID]]'''
+|partido2_coalición1 = [[Movimiento MOVER|MOVER]]
+|imagen1             = Archivo:Daniel Noboa 2022 (1).jpg
+|color1              = yellow
+|votos1              = 2315296
+|votos2v1            = 5251695
+|porcentaje1         = 23.47
+|porcentaje2v1       = 51.83
+
+|candidato2          = [[Luisa González]]
+|gobernaciones2      = {{small|[[Andrés Arauz]]}}
+|partido2            = [[Movimiento Revolución Ciudadana|RC]]
+|imagen2             = Archivo:Luisa González 2022.jpg
+|color2              = {{Color político|Revolución Ciudadana}}
+|votos2              = 3315663
+|votos2_ant          = 3033791
+|votos2v2            = 4880531
+|porcentaje2         = 33.61
+|porcentaje2v2       = 48.17
+
+|candidato3          = [[Christian Zurita]]{{refn|group=nota|name=segunda|[[Fernando Villavicencio]] fue el candidato presente en la papeleta electoral al haber sido estas impresas antes de su [[Asesinato de Fernando Villavicencio|asesinato]]. Todos sus votos fueron adjudicados a [[Christian Zurita]] acorde a la ley.}}
+|gobernaciones3      = {{small|[[Andrea González Nader|Andrea&nbsp;González]]}}
+|partido3            = [[Movimiento Construye|MC25]]
+|imagen3             = File:Christian zurita (cropped).png
+|color3              = {{Color político|Movimiento Construye}}
+|votos3              = 1614434
+|votos3_ant          = 76349
+|porcentaje3         = 16.37
+
+|candidato4          = [[Jan Topić]]
+|gobernaciones4      = {{small|Diana Jácome}}
+|partido4            = [[Partido Social Cristiano (Ecuador)|PSC]]
+|imagen4             = File:FOTOS PERFIL-03 JAN TOPIC.png
+|color4              = {{Color político|Partido Social Cristiano}}
+|coalición4          = Por Un País Sin Miedo
+|partido1_coalición4 = '''[[Partido Social Cristiano (Ecuador)|PSC]]'''
+|partido2_coalición4 = [[Partido Sociedad Patriótica|PSP]]
+|partido3_coalición4 = [[Movimiento Centro Democrático|CD]]
+|votos4              = 1446817
+|votos4_ant          = 1830172
+|porcentaje4         = 14.41
+
+|candidato5          = [[Otto Sonnenholzner]]
+|gobernaciones5      = {{small|Erika Paredes}}
+|partido5            = [[Avanza]]
+|imagen5             = Archivo:Otto Sonnenholzner.jpg
+|color5              = {{Color político|Avanza}}
+|coalición5          = Actuemos
+|partido1_coalición5 = '''[[Avanza]]'''
+|partido2_coalición5 = [[Partido SUMA|SUMA]]
+|votos5              = 696548
+|votos5_ant          = 172714
+|porcentaje5         = 7.06
+
+|candidato6          = [[Yaku Pérez]]
+|gobernaciones6      = {{small|Nory Pinela}}
+|partido6            = [[Democracia Sí|DSÍ]]
+|imagen6             = Archivo:Yaku_Perez_Guartambel_foto_(cropped).jpg
+|color6              = #DC143C
+|coalición6          = Claro Que Se Puede
+|partido1_coalición6 = [[Unidad Popular (Ecuador)|UP]]
+|partido2_coalición6 = [[Partido Socialista Ecuatoriano|PSE]]
+|partido3_coalición6 = '''[[Democracia Sí|DSÍ]]'''
+|votos6              = 391674
+|votos6_ant          = 1798057
+|porcentaje6         = 3.97
+
+|imagen7            = Archivo:HSSamarbete.svg
+|color7             = Gray
+|partido7           = Otros candidatos
+|votos7             = 84213
+|porcentaje7        = 0.85
+
+|mapa_título         = Resultados de la primera vuelta por provincia
+|mapa                = Archivo:Votos Presidente por Provincia Ecuador 2023.svg
+|mapa_tamaño         = 300px
+|leyenda_mapa1       = {{Leyenda|{{Color político|Revolución Ciudadana}}|'''[[Luisa González]]'''|texto2='''14'''|color2=white}}{{Leyenda|yellow|[[Daniel Noboa Azin|Daniel Noboa]]|texto2=6|color2=green}}{{Leyenda|{{Color político|Movimiento Construye}}|[[Christian Zurita]]|texto2=4|color2=white}}
+|leyenda_mapa2       = <small>Los resultados electorales de las circunscripciones del exterior fueron anulados </small>
+|diagrama_título     = Resultados del balotaje por provincia
+|diagrama            = Archivo:Votos Presidente por Provincia Ecuador segunda vuelta 2023.svg
+|diagrama_tamaño     = 300px
+|leyenda1            = {{Leyenda|yellow|'''[[Daniel Noboa Azin|Daniel Noboa]]'''|texto2='''16'''|color2=green}}<small>'''2 circunscripciones del exterior (Estados Unidos, Canadá; América Latina, Caribe y África) fueron ganadas por [[Daniel Noboa Azin|Noboa]]'''.</small>
+|leyenda2            = {{Leyenda|{{Color político|Revolución Ciudadana}}|[[Luisa González]]|texto2=8|color2=white}}<small> 1 circunscripción del exterior (Europa, Asia y Oceanía) fue ganada por [[Luisa González|González]]</small>
+|extra_encabezado    = Notas
+|extra_contenido     = {{Listaref|group=nota}}
+|cargo               = [[Archivo:National Standard of Ecuador.svg|50px]]<br>[[Presidente de Ecuador|Presidente de la República del Ecuador]]
+|predecesor          = [[Guillermo Lasso]]
+|partido_predecesor  = [[Archivo: Política de Ecuador - Movimiento CREO Logo 2021.svg|30px|link=Movimiento CREO]]
+|sucesor             = [[Daniel Noboa]]
+|partido_sucesor     = [[Archivo:Pueblo Igualdad y Democracia.svg|30px|link=Pueblo, Igualdad y Democracia]][[Archivo:MOVER-35.svg|30px|link=Movimiento MOVER]]
+
+|sitio_web           = [https://elecciones2023v2.cne.gob.ec/ CNE]
+}}
+
+Las '''elecciones presidenciales de Ecuador de 2023''' fueron llevadas a cabo el domingo 20 de agosto para elegir al [[Presidente del Ecuador|presidente constitucional]] y [[Vicepresidente del Ecuador|vicepresidente constitucional]] de la [[Ecuador|República del Ecuador]] para completar el período constitucional 2021 - 2025. Estas elecciones fueron convocadas tras el decreto presidencial del [[gobierno de Guillermo Lasso]] en el que se activó un mecanismo constitucional, denominado [[muerte cruzada]], que otorga la facultad para convocar elecciones extraordinarias para renovar la [[Presidente del Ecuador|Presidencia]], [[Vicepresidente del Ecuador|Vicepresidencia]] y [[Asamblea Nacional del Ecuador|Asamblea Nacional]].
+
+Fueron los primeros comicios extraordinarios en Ecuador desde [[Elecciones presidenciales de Ecuador de 1940|1940]]. Asimismo, fueron las primeras elecciones de la historia del país en ser convocadas bajo el mecanismo constitucional del artículo 148 de la [[Constitución del Ecuador de 2008|Constitución nacional]], la muerte cruzada. Por su carácter extraordinario, estas elecciones tuvieron un proceso abreviado. El nuevo presidente y vicepresidente serán posesionados en sus cargos el 23 de noviembre de 2023, tras recibir las credenciales electorales.<ref name=":02">{{Cita web|url=https://www.eluniverso.com/noticias/politica/este-es-el-texto-del-decreto-presidencial-con-el-cual-guillermo-lasso-mando-a-muerte-cruzada-nota/|título=Este es el texto del decreto presidencial con el cual Guillermo Lasso mandó a muerte cruzada|fechaacceso=2023-05-17|fecha=2023-05-17|sitioweb=El Universo|idioma=es}}</ref> Además, son las primeras elecciones en la historia que se realizaron bajo un [[estado de excepción]], decretado por el presidente Lasso tras el [[asesinato de Fernando Villavicencio]], uno de los candidatos presidenciales.
+
+Paralelamente a la primera vuelta, se realizaron las [[Elecciones legislativas de Ecuador de 2023|elecciones legislativas]] para completar el periodo constitucional del [[Cuarto período legislativo de la Asamblea Nacional del Ecuador|IV Periodo Legislativo]], interrumpido por la muerte cruzada decretada por Lasso. Asimismo, se realizó simultáneamente una [[Consulta popular de Ecuador de 2023|consulta popular]] sobre la continuidad de la explotación petrolera en un bloque del [[parque nacional Yasuní]].
+
+Debido a que ningún binomio logró ser elegido en primera vuelta, el 15 de octubre se realizó un balotaje entre los dos candidatos más votados en la primera vuelta: [[Luisa González]], del [[Movimiento Revolución Ciudadana]]; y [[Daniel Noboa]], de la [[coalición política|coalición]] [[Acción Democrática Nacional (Ecuador)|Acción Democrática Nacional]], conformada por el Movimiento [[Pueblo, Igualdad y Democracia]] y el [[Movimiento MOVER]]. En dicho balotaje, Noboa resultó electo, con el 51,83 % de los votos, por lo que asumió el cargo en noviembre de 2023.<ref>https://www.primicias.ec/noticias/elecciones-presidenciales-2023/cambio-gobierno-presidente-fecha-posesion-cne/</ref>
+
+== Antecedentes ==
+{{AP|Crisis política en Ecuador de 2023}}
+En las [[Elecciones presidenciales de Ecuador de 2021|elecciones presidenciales de 2021]], [[Guillermo Lasso]] fue electo para el periodo 2021-2025. No obstante, en 2023, tras el estallido mediático del [[Caso Encuentro]], en el que salieron a la luz los vínculos del [[Gobierno de Guillermo Lasso|gobierno de Lasso]] con la [[mafia albanesa]], la [[Asamblea Nacional del Ecuador|Asamblea Nacional]] empezó a tramitar un [[Juicio político de Guillermo Lasso|juicio político]] en contra del presidente Lasso, por [[peculado]]. Tras una votación aprobatoria, el juicio político contra Lasso se inició el 16 de mayo, con la comparecencia del presidente Lasso ante el parlamento.<ref>{{Cita web|url=https://www.radiopichincha.com/guillermo-lasso-llega-a-la-asamblea-nacional-para-comparecer-en-el-juicio-politico/|título=Guillermo Lasso llega a la Asamblea Nacional para comparecer en su juicio político|fechaacceso=8 de junio de 2023|fecha=16 de mayo de 2023|sitioweb=Radio Pichincha}}</ref> Sin embargo, al día siguiente, Guillermo Lasso expidió el Decreto 741, que ordena la disolución de la Asamblea Nacional y convocó a elecciones presidenciales y legislativas extraordinarias para completar el período, proceso conocido como [[muerte cruzada]].<ref name=":0">{{Cita web|url=https://www.eluniverso.com/noticias/politica/este-es-el-texto-del-decreto-presidencial-con-el-cual-guillermo-lasso-mando-a-muerte-cruzada-nota/|título=Este es el texto del decreto presidencial con el cual Guillermo Lasso mandó a muerte cruzada|fechaacceso=2023-05-17|fecha=2023-05-17|sitioweb=El Universo|idioma=es}}</ref>
+
+El artículo 148 de la Constitución indica que:<ref name=":3">{{Cita web|url=https://www.cec-epn.edu.ec/wp-content/uploads/2016/03/Constitucion.pdf|título=Constitucion Ecuador 2008}}</ref>
+{{cita|La Presidenta o Presidente de la República podrá disolver la Asamblea Nacional cuando, a su juicio, ésta se hubiera arrogado funciones que no le competan constitucionalmente, previo dictamen favorable de la Corte Constitucional; o si de forma reiterada e injustificada obstruye la ejecución del Plan Nacional de Desarrollo, o por grave crisis política y conmoción interna.
+
+Esta facultad podrá ser ejercida por una sola vez en los tres primeros años de su mandato. En un plazo máximo de siete días después de la publicación del decreto de disolución, el Consejo Nacional Electoral convocará para una misma fecha a elecciones legislativas y presidenciales para el resto de los respectivos períodos.
+
+Hasta la instalación de la Asamblea Nacional, la Presidenta o Presidente de la República podrá, previo dictamen favorable de la Corte Constitucional, expedir decretos-leyes de urgencia económica, que podrán ser aprobados o derogados por el órgano legislativo.}}
+
+El presidente Lasso argumentó la disolución de la Asamblea aduciendo una grave crisis política y conmoción interna, no requiriendo dictamen previo de la Corte Constitucional. Los exasambleístas de la [[Izquierda Democrática (Ecuador)|Izquierda Democrática]] y el [[Partido Social Cristiano (Ecuador)|Partido Social Cristiano]] solicitaron a la Corte que se dictamine la inconstitucionalidad del decreto, demandas que fueron inadmitidas por la Corte.<ref>{{Cita web|url=https://www.eltelegrafo.com.ec/noticias/actualidad/44/corte-constitucional-rechaza-demandas-sobre-muerte-cruzada|título=Corte Constitucional rechaza demandas sobre muerte cruzada|fechaacceso=2023-05-19|apellido=Telégrafo|nombre=El|fecha=2023-05-19|sitioweb=El Telégrafo|idioma=es-es}}</ref>
+
+== Desarrollo ==
+Una vez decretada la [[muerte cruzada]], el [[Consejo Nacional Electoral (Ecuador)|Consejo Nacional Electoral]] (CNE) tiene 7 días para convocar a elecciones presidenciales y legislativas. Es así, el 17 de mayo, los consejeros del CNE se reunieron para preparar las nuevas elecciones extraordinarias. En una rueda de prensa, la [[Anexo:Presidentes de la Función Electoral del Ecuador|presidenta del CNE]], [[Diana Atamaint]] indicó que «en las próximas horas tendremos un calendario electoral coordinado con el [[Tribunal Contencioso Electoral]]», para celebrar dichos comicios; además de señalar que el CNE iba a hacer la convocatoria oficial a elecciones, en los próximos días.<ref>{{Cita web|url=https://www.primicias.ec/noticias/politica/cne-muerte-cruzada-elecciones/|título=Muerte cruzada: el CNE convocará a elecciones hasta el 24 de mayo|fechaacceso=10 de junio de 2023|fecha=17 de mayo de 2023|sitioweb=Telesur}}</ref> Al día siguiente, Atamaint informó que la primera vuelta electoral se realizaría el 20 de agosto, y en caso de haber un balotaje, este se daría el 15 de octubre, por lo que tentativamente el nuevo presidente sería posesionado en noviembre del 2023. Además de ello, se convocó al Primer Consejo Consultiva de Organizaciones Políticas para el 23 de mayo.<ref>{{Cita web|url=https://www.eltelegrafo.com.ec/noticias/actualidad/44/cne-declaro-inicio-del-proceso-electoral-para-comicios-presidenciales-y-legislativas-2023|título=CNE declaró inicio del Proceso Electoral para comicios presidenciales y legislativas 2023|fechaacceso=2023-05-19|apellido=Telégrafo|nombre=El|fecha=2023-05-19|sitioweb=El Telégrafo|idioma=es-es}}</ref>
+
+Para el 22 de mayo, el CNE aprobó unificar la fecha de las elecciones presidenciales y legislativas con la Consulta Popular sobre la prohibición de explotación petrolera en un bloque del [[Parque nacional Yasuní|Parque Nacional Yasuní]], la cual es la primera consulta popular solicitada por la ciudadanía de la historia del país, representada por el Colectivo Yasunidos.<ref>{{Cita web|url=https://www.elcomercio.com/actualidad/politica/cne-sesionara-resolucion-elecciones-presidenciales.html|título=CNE unificará consulta popular Yasuní y elecciones presidenciales|fechaacceso=2023-05-22|apellido=Puga|nombre=Kevin|fecha=2023-05-22|sitioweb=El Comercio|idioma=es-EC}}</ref> De igual manera, durante este proceso electoral, en el [[Distrito Metropolitano de Quito]] tendrá lugar una [[Consulta popular en el Distrito Metropolitano de Quito de 2023|consulta popular sobre la prohibición de la minería]] metálica en las parroquias del [[Reservas de biosfera en Ecuador|Chocó andino]] al noroccidente de la ciudad capital. Esta consulta al igual que la del Yasuní, fue convocada por la ciudadanía tras una recolección de firmas, promovida por el colectivo Quito Sin Minería.<ref>{{Cita web|url=https://www.ecuavisa.com/noticias/quito/elecciones-ecuador-2023-en-quito-tambien-se-votara-por-una-consulta-popular-sobre-el-choco-andino-de-que-se-trata-JK5297568|título=Elecciones Ecuador 2023: en Quito también se votará por una consulta popular sobre el Chocó Andino, ¿de qué se trata?|fechaacceso=2023-06-09|fecha=2023-06-03|sitioweb=Ecuavisa|idioma=es-EC|urlarchivo=https://web.archive.org/web/20230609063752/https://www.ecuavisa.com/noticias/quito/elecciones-ecuador-2023-en-quito-tambien-se-votara-por-una-consulta-popular-sobre-el-choco-andino-de-que-se-trata-JK5297568|fechaarchivo=2023-06-09|deadurl=yes}}</ref>
+
+Al quedar en firme las 8 candidaturas presidenciales, el CNE decidió adelantar la campaña electoral, iniciando el 13 de julio hasta el 17 de agosto.<ref>{{Cita web|url=https://www.eltelegrafo.com.ec/noticias/actualidad/44/campana-electoral-para-binomios-presidenciales-arrancara-este-13-de-julio|título=Campaña electoral para binomios presidenciales arrancará el jueves, 13 de julio de 2023|fechaacceso=2023-07-13|apellido=Telégrafo|nombre=El|fecha=2023-07-13|sitioweb=El Telégrafo|idioma=es-es}}</ref>
+
+=== Precandidaturas retiradas ===
+==== Presidente ====
+{| class="wikitable"
+! colspan="3" |Partido
+!Presidente/a
+!Cargos previos
+!Razón
+!Ref.
+|-
+| align="center" |'''1'''
+| align="center" |[[Archivo:Centro_democratico_ecuador.png|30px]]
+| align="center" |[[Centro Democrático Nacional|<small>Centro Democrático</small>]]
+| align="center" |<small>[[Eduardo Maruri|Eduardo Maruri Miranda]]</small>
+| align="center" |<small>Asambleísta constituyente por Guayas</small><br><small>(2007-2008)</small>
+| align="center" |<small>Endosa candidatura de [[Otto Sonnenholzner]]</small>
+|<ref>{{Cita web|url=https://www.eluniverso.com/noticias/politica/centro-democratico-tiene-al-empresario-guayaquileno-eduardo-maruri-como-su-opcion-para-la-presidencia-de-la-republica-nota/|título=Centro Democrático tiene al empresario guayaquileño Eduardo Maruri como su opción para la presidencia de la República|fechaacceso=2023-05-27|fecha=2023-05-26|sitioweb=El Universo|idioma=es}}</ref><ref>{{Cita web|url=https://www.larepublica.ec/blog/2023/06/07/maruri-declina-la-candidatura-presidencial-por-centro-democratico/|título=Maruri declina la candidatura presidencial por Centro Democrático {{!}} La República EC|fechaacceso=2023-06-07|fecha=2023-06-07|idioma=es}}</ref>
+|-
+| rowspan="3" align="center" |'''5'''
+| rowspan="3" align="center" |[[Archivo:Movimiento RC5.svg|30px]]
+| rowspan="3" align="center" |[[Movimiento Revolución Ciudadana|<small>Revolución Ciudadana</small>]]
+| align="center" |[[Jorge Glas|<small>Jorge Glas Espinel</small>]]
+| align="center" |<small>[[Vicepresidente del Ecuador|Vicepresidente de la República]]</small><br><small>(2013-2018)</small>
+| align="center" |<small>Declina la candidatura</small>
+|<ref name=":2">{{Cita web|url=https://www.expreso.ec/actualidad/rafael-correa-sera-encargado-anunciar-binomio-revolucion-ciudadana-162721.html|título=Rafael Correa anunciará el binomio de la Revolución Ciudadana el 10 de junio|fechaacceso=2023-06-13|sitioweb=www.expreso.ec}}</ref>
+|-
+|align="center" |[[Andrés Arauz Galarza|<small>Andrés Arauz Galarza</small>]] 
+|align="center" |<small>Ministro Coordinador de Conocimiento</small><br><small>(2015-2017)</small>
+| align="center" |<small>Designado como candidato a vicepresidente</small>
+|<ref>{{Cita web|url=https://www.eluniverso.com/noticias/politica/andres-arauz-mi-interes-no-es-la-candidatura-es-la-presidencia-del-ecuador-nota/|título=Andrés Arauz: Mi interés no es la candidatura, es la Presidencia del Ecuador|fechaacceso=2023-05-23|fecha=2023-05-23|sitioweb=El Universo|idioma=es}}</ref>
+|-
+|align="center" |[[Carlos Rabascall|<small>Carlos Rabascall Salazar</small>]]
+|align="center" |<small>Miembro del Frente de Lucha de Transparencia<br>y Lucha contra la Corrupción</small><br><small>(2017)</small>
+| align="center" |<small>Movimiento escoge a Jorge Glas</small>
+|<ref>{{Obra citada|título=Carlos Rabascall: Si no soy candidato de la RC no me postularé para no dividir al progresismo|idioma=es-ES|url=https://www.youtube.com/watch?v=cYNaisAjd8Q|fechaacceso=2023-05-23}}</ref>
+|-
+| align="center" |'''12'''
+| align="center" |[[Archivo:Izquierda_democratica_2018.png|30px]]
+| align="center" |[[Izquierda Democrática (Ecuador)|<small>Izquierda Democrática</small>]]
+| align="center" |<small>Dalton Bacigalupo Buenaventura</small>
+| align="center" |<small>Asambleísta por Cotopaxi</small><br><small>(2021-2023)</small>
+| align="center" |<small>Descarta su candidatura</small>
+|<ref>{{Cita web|url=https://www.elcomercio.com/actualidad/politica/izquierda-democratica-bacigalupo-declina-candidatura.html|título=Izquierda Democrática confirma que Dalton Bacigalupo declinó precandidatura|fechaacceso=2023-06-13|apellido=Jara|nombre=Mónica|fecha=2023-05-22|sitioweb=El Comercio|idioma=es-EC}}</ref>
+|-
+| align="center" |'''17'''
+| align="center" | [[Archivo:Logo Partido Socialista Ecuatoriano.png|30px]]
+| align="center" |[[Partido Socialista Ecuatoriano|<small>Partido Socialista Ecuatoriano</small>]]
+| align="center" |<small>Elsa Guerra Rodríguez</small>
+| align="center" |<small>Docente universitaria</small>
+| align="center" |<small>Endosa candidatura de [[Yaku Pérez Guartambel|Yaku Pérez]]</small>
+|<ref>{{Cita web|url=https://www.expreso.ec/actualidad/elsa-guerra-precandidata-presidencia-161476.html|título=Elsa Guerra: "soy precandidata a la Presidencia"|fechaacceso=2023-05-25|sitioweb=www.expreso.ec}}</ref>
+|-
+| rowspan="2"  align="center" |'''18'''
+| rowspan="2"  align="center" |[[Archivo:Pachakutik.svg|30px]]
+| rowspan="2"  align="center" |<small>[[Movimiento de Unidad Plurinacional Pachakutik|Pachakutik]]</small>
+| align="center" |[[Salvador Quishpe|<small>Salvador Quishpe Lozano</small>]] 
+| align="center" |<small>Asambleísta nacional</small><br><small>(2021-2023)</small>
+| align="center" |<small>Movimiento decide no inscribir candidato</small>
+| <ref name=":pk">{{Cita web|url=https://www.elcomercio.com/actualidad/politica/pachakutik-no-presentara-candidato-presidencial-elecciones-anticipadas.html|título=Pachakutik no presentará candidato presidencial en las elecciones anticipadas|access-date=2023-06-07|nombre=Kevin Puga|fecha=2023-06-07|sitioweb=El Comercio|idioma=es-EC}}</ref>
+|-
+| align="center" |[[Leonidas Iza|<small>Leonidas Iza Salazar</small>]]
+| align="center" |[[Confederación de Nacionalidades Indígenas del Ecuador|<small>Presidente de la CONAIE</small>]]<br><small>(desde 2021)</small>
+| rowspan="2" align="center" |<small>Descarta su candidatura</small>
+|<ref>{{Cita web|url=https://elmercurio.com.ec/2023/06/02/retiro-candidatura-leonidas-iza-presidencia/|título=Movimiento indígena retira la precandidatura de Leonidas Iza para la presidencia|fechaacceso=2023-06-02|sitioweb=elmercurio.com.ec}}</ref>
+|-
+| align="center" |'''21'''
+| align="center" |<small>[[Archivo:Política_de_Ecuador_-_Movimiento_CREO_Logo_2021.svg|41x41px]]</small>
+| align="center" |[[Movimiento CREO|<small>Movimiento</small> <small>CREO</small>]]
+| align="center" |[[Guillermo Lasso|<small>Guillermo Lasso Mendoza</small>]]
+| align="center" |<small>[[Presidente del Ecuador|'''Presidente de la República''']]</small><br>'''<small>(desde 2021)</small>'''
+|<ref name=":6">{{Cita web|url=https://www.eluniverso.com/noticias/politica/guillermo-lasso-no-sera-candidato-a-la-reeleccion-y-apoyara-a-otro-candidato-revela-el-washington-post-nota/|título=Guillermo Lasso no será candidato y apoyará a otro perfil de CREO, revela The Washington Post|fechaacceso=2023-05-19|fecha=2023-05-19|sitioweb=El Universo|idioma=es}}</ref>
+|}
+
+==== Vicepresidente ====
+{| class="wikitable"
+|+
+! colspan="3" |Partido
+!Vicepresidente
+!Cargos previos
+!Razón
+!Ref.
+|-
+| align="center" |'''6'''
+| align="center" | [[Archivo:Partido Social Cristiano 01.svg|30x30px]]
+| align="center" |[[Partido Social Cristiano (Ecuador)|<small>Partido Social Cristiano</small>]]
+| align="center" |<small>[[Pedro José Freile|Pedro José Freile Vallejo]]</small>
+| align="center" |<small>Miembro del consejo directivo de SOLCA<br>(2013-2015)</small>
+| rowspan="2" |<small>Descartado por incumplimiento de paridad de género</small>
+|<ref>{{Cita web|url=https://www.ecuavisa.com/noticias/politica/elecciones-ecuador-2023-pedro-jose-freile-seria-el-binomio-del-precandidato-jan-topic-BC5260232|título=Elecciones Ecuador 2023: Pedro José Freile sería el binomio del precandidato Jan Topic|fechaacceso=2023-05-30|apellido=Redacción|fecha=2023-05-29|sitioweb=www.ecuavisa.com|idioma=es-EC}}</ref>
+|-
+| align="center" |'''16'''
+| align="center" |[[Archivo:Logo_del_Movimiento_AMIGO.svg|40x40px]]
+| align="center" |[[Movimiento AMIGO|<small>Movimiento AMIGO</small>]]
+| align="center" |<small>Gerson Almeida Espinoza</small>
+| align="center" |<small>Pastor evangélico</small>
+|<ref>{{Cita web|url=https://www.expreso.ec/actualidad/expresidenciable-gerson-almeida-sera-binomio-bolivar-armijos-162332.html|título=Elecciones 2023: el excandidato Gerson Almeida será el binomio de Bolívar Armijos|fechaacceso=2023-06-01|sitioweb=www.expreso.ec}}</ref>
+|}
+
+== Candidaturas ==
+{| class="wikitable" style="font-size: 95%"
+|+
+! colspan="3" |Partido
+! colspan="2" |Presidente
+!Cargos previos
+!Vicepresidente
+!Cargos previos
+!Lema
+!Ref.
+|-
+| align="center" |'''2<br>17<br>20'''
+| align="center" |[[Archivo:Uplogo2transparente-sinnombre.png|30px]]<br>[[Archivo:Logo Partido Socialista Ecuatoriano.png|30px]]<br>[[File:Logo Movimiento Democracia Si.png|30px]]
+| align="center" |Claro Que Se Puede:
+* [[Unidad Popular (Ecuador)|Unidad Popular]]
+* [[Partido Socialista Ecuatoriano]]
+* [[Democracia Sí]]
+! align="center" |[[Archivo:Yaku Perez Guartambel foto (cropped).jpg|50px]]
+| align="center" |[[Yaku Pérez Guartambel]]<br>(Ind.)
+| align="center" |<small>[[Anexo:Prefectos de Azuay|Prefecto de Azuay]]<br>(2019-2020)</small>
+| align="center" |Nory Pinela Morán<br>(Ind.)
+| align="center" |<small>Vicerrectora de la [[Universidad Ecotec]]<br>(2022)</small>
+| align="center" |<small>Somos Ecuador</small>
+|<ref>{{Cita web|url=https://www.larepublica.ec/blog/2023/06/12/yaku-perez-inscribe-candidatura-y-recibe-respaldo-de-pachakutik/|título=Yaku Pérez inscribe candidatura y recibe respaldo Pachakutik|fechaacceso=2023-06-13|fecha=2023-06-12|idioma=es}}</ref>
+|-
+| align="center" |'''4<br>35'''
+| align="center" | [[Archivo:Pueblo Igualdad y Democracia.svg|30px]]<br>[[Archivo:MOVER-35.svg|30x30px]]
+| align="center" |[[Acción Democrática Nacional (Ecuador)|Acción Democrática Nacional]], ADN:
+* [[Pueblo, Igualdad y Democracia]]
+* [[Movimiento MOVER]]
+! align="center" |[[Archivo:Daniel Noboa 2022 (1).jpg|50px]]
+| align="center" |[[Daniel Noboa|Daniel Noboa Azin]]<br>(Ind.)
+| align="center" |<small>Asambleísta por Santa Elena<br>(2021-2023)</small>
+| align="center" |[[Verónica Abad|Verónica Abad Rojas]]<br>(Ind.)
+| align="center" |<small>Asesora de la [[Anexo:Secretarios de Desarrollo de Ecuador|Secretaría Técnica Ecuador Crece sin Desnutrición Infantil]]</small>
+| align="center" |<small>Por un Nuevo Ecuador</small>
+|<ref>{{Obra citada|título=SESIÓN DE PLENO ORDINARIA No. 36-PLE-CNE-2023|idioma=es-ES|url=https://www.youtube.com/watch?v=fH80_ndnS5I|fechaacceso=2023-06-12}}</ref>
+|-
+| rowspan="2" align="center" |'''5'''
+| rowspan="2" align="center" |[[Archivo:Movimiento RC5.svg|30px]]
+| rowspan="2" align="center" |[[Movimiento Revolución Ciudadana|Revolución Ciudadana]]
+! rowspan="2" align="center" | [[Archivo:Luisa González 2022.jpg|50px]]
+| rowspan="2" align="center" |[[Luisa González|Luisa González Alcívar]]<br>(RC)
+| rowspan="2" align="center" |<small>[[Anexo:Secretarios de Administración Pública de Ecuador|Secretaria de la Administración Pública]]<br>(2017)</small>
+| rowspan="2" align="center" |[[Andrés Arauz|Andrés Arauz Galarza]]<br>(RC)
+| rowspan="2" align="center" |<small>Ministro Coordinador de Conocimiento</small><br><small>(2015 - 2017)</small>
+| align="center" |<small>El Resurgir de la Patria<br>(Primera Vuelta)</small>
+| rowspan="2" |<ref name=":1">{{Cita web|url=https://www.eltelegrafo.com.ec/noticias/actualidad/44/elecciones-2023-cne-califica-los-binomios-presidenciales-de-luisa-gonzalez-y-fernando-villavicencio|título=Elecciones 2023: CNE califica los binomios presidenciales de Luisa González y Fernando Villavicencio|fechaacceso=2023-06-21|apellido=Telégrafo|nombre=El|fecha=2023-06-21|sitioweb=El Telégrafo|idioma=es-es}}</ref>
+|-
+| align="center" |<small>Por El Bien de Todos<br>(Balotaje)</small>
+|-
+| align="center" |'''6<br>3<br>1'''
+| align="center" |[[Archivo:Partido Social Cristiano 01.svg|30x30px]]<br>[[Archivo:Logo_-_Partido_Sociedad_Patriótica.png|30x30px]]<br>[[Archivo:Centro_democratico_ecuador.png|30x30px]]
+| align="center" |Por un País Sin Miedo:
+* [[Partido Social Cristiano (Ecuador)|Partido Social Cristiano]]
+* [[Partido Sociedad Patriótica]]
+* [[Movimiento Centro Democrático|Centro Democrático]]
+! align="center" |[[Archivo:FOTOS PERFIL-03 JAN TOPIC.png|50px]]
+| align="center" |[[Jan Topić|Jan Topić Feraud]]<br>(Ind.)
+| align="center" |<small>Empresario</small>
+| align="center" |Diana Jácome Silva<br>(Ind.)
+| align="center" |<small>Subsecretaria de Empleo y Salarios<br>(2020)</small>
+| align="center" |<small>Todo va a estar Bien</small>
+|<ref>{{Cita web|url=https://www.eluniverso.com/noticias/politica/jan-topic-completa-la-formula-presidencial-con-diana-jacome-nota/|título=Jan Topic completa la fórmula presidencial con Diana Jácome|fechaacceso=2023-06-06|fecha=2023-06-06|sitioweb=El Universo|idioma=es}}</ref>
+|-
+| align="center" |'''8<br>23'''
+| align="center" |[[Archivo:LogoPartido_Político_Avanza.png|30x30px]]<br>[[Archivo:Suma Ecuador.svg|30px]]
+| align="center" |Actuemos:
+* [[Avanza|Partido Avanza]]
+* [[Partido SUMA]]
+! align="center" |[[Archivo:Otto Sonnenholzner.jpg|50px]]
+| align="center" |[[Otto Sonnenholzner|Otto Sonnenholzner Sper]]<br>(Ind.)
+| align="center" |<small>[[Vicepresidente del Ecuador|Vicepresidente de la República]]</small><br><small>(2018-2020)</small>
+| align="center" |Erika Paredes Sánchez<br>(Ind.)
+| align="center" |<small>Jefa de Alianzas para Latinoamérica y el Caribe de la [[Oficina de las Naciones Unidas de Servicios para Proyectos|UNOPS]]<br>(2020-2022)</small>
+| align="center" |<small>Paz, Plata y Progreso</small>
+|<ref>{{Cita web|url=https://www.vistazo.com/politica/nacional/el-binomio-otto-sonnenholzner-erika-paredes-acepto-la-precandidatura-en-el-cne-XA5354752|título=El binomio Otto Sonnenholzner - Erika Paredes aceptó la precandidatura en el CNE|fechaacceso=2023-06-13|sitioweb=www.vistazo.com|idioma=es-EC}}</ref>
+|-
+| align="center" |'''16'''
+| align="center" |[[Archivo:Logo_del_Movimiento_AMIGO.svg|40x40px]]
+| align="center" |[[Movimiento AMIGO]]
+! align="center" |[[Archivo:APOYO A BINOMIO MORENO-GLAS (33516221615).jpg|50px]]
+| align="center" |Bolívar Armijos Velasco<br>(Ind.)
+| align="center" |<small>Presidente del Consejo Nacional de Gobiernos Parroquiales Rurales<br>(2014-2019)</small>
+| align="center" |Linda Romero Espinoza<br>(Ind.)
+| align="center" |<small>Periodista</small>
+| align="center" |<small>Hay que Darle Chance al Pueblo</small>
+|<ref>{{Cita web|url=https://www.eluniverso.com/noticias/politica/binomio-armijos-romero-aceptan-precandidaturas-a-la-presidencia-de-la-republica-para-los-comicios-de-agosto-proximo-nota/|título=Binomio Armijos-Romero acepta precandidatura a la Presidencia de la República para los comicios de agosto próximo|fechaacceso=2023-06-10|fecha=2023-06-08|sitioweb=El Universo|idioma=es}}</ref>
+|-
+| rowspan="2" align="center" |'''25'''
+| rowspan="2" align="center" |[[Archivo:Logo_construye_ecuador.jpg|30x30px]]
+| rowspan="2" align="center" |[[Movimiento Construye]]
+! align="center" |[[Archivo:Fernando Villavicencio 2023.jpg|50px]]
+| align="center" |''[[Fernando Villavicencio|Fernando Villavicencio Valencia]]*<br>(Ind.)''
+| align="center" |<small>Asambleísta Nacional</small><br><small>(2021-2023)</small>
+| rowspan="2" align="center" |[[Andrea González Nader]]<br>(Ind.)
+| rowspan="2" align="center" |<small>Ambientalista</small>
+| align="center" |<small>Es Tiempo de Valientes</small>
+|<ref name=":1" />
+|-
+! align="center" |[[Archivo:Christian zurita (cropped).png|50px]]
+|align="center" |[[Christian Zurita|Christian Zurita Ron]]<br>(Ind.)
+|align="center" |<small>Periodista</small>
+| align="center" |<small>Fernando Vive!</small>
+|<ref name=":7">{{Cita web|url=https://www.primicias.ec/noticias/elecciones-presidenciales-2023/christian-zurita-candidato-presidente-fernando-villavicencio/|título=Construye elige al periodista Christian Zurita como candidato presidencial|fechaacceso=2023-08-13|sitioweb=Primicias|idioma=es-MX}}</ref>
+|-
+| align="center" |'''33'''
+| align="center" | [[Archivo:Reto ecuador.png|30x30px]]
+| align="center" |[[Movimiento RETO]]
+! align="center" |[[Archivo:Xavier Hervas en entrevista (cropped).png|50px]]
+| align="center" |[[Xavier Hervas|Xavier Hervas Mora]]<br>(Ind.)
+| align="center" |<small>Empresario</small>
+| align="center" |Luz Marina Vega Conejo<br>(Ind.)
+| align="center" |<small>Presidenta del Patronato de [[Cotacachi]]</small><br><small>(1996-2009)<br> (2019-2023)</small>
+| align="center" |<small>Seguridad. Obras. Salud.</small>
+|<ref>{{Cita web|url=https://www.lahora.com.ec/pais/binomio-presidencial-xavier-hervas-luz-marina-vega-queda-en-firme-cne-nego-objecion-de-la-revolucion-ciudadana/|título=Binomio presidencial Xavier Hervas-Luz Marina Vega queda en firme; CNE negó objeción de la Revolución Ciudadana|fechaacceso=2023-06-20|sitioweb=www.lahora.com.ec|idioma=es}}</ref>
+|}
+
+* Fernando Villavicencio fue asesinado antes de las elecciones, el Movimiento Construye acorde a la ley electoral, a través de su directiva, designó a Christian Zurita como su reemplazo.
+
+=== Apoyos partidistas ===
+{| class="wikitable"
+|+
+! colspan="2" |Partido/Movimiento
+! colspan="2" |Alianza
+!Primera vuelta
+!Segunda Vuelta
+|-
+|'''2'''
+|[[Unidad Popular (Ecuador)|Unidad Popular]]
+| rowspan="3" align="center" |[[Archivo:Alianza CQSP.png|30px]]
+| rowspan="3" align="center" |Claro Que Se Puede
+|rowspan=4 align="center" |[[Yaku Pérez Guartambel|Yaku Pérez]]
+| align="center" |Nulo<ref>{{Obra citada|título=Organizaciones políticas ya definen sus posturas en segunda vuelta {{!}} Televistazo {{!}} Ecuavisa|idioma=es-ES|url=https://www.youtube.com/watch?v=efjVGmLIPK0|fechaacceso=2023-09-14}}</ref>
+|-
+|'''17'''
+|[[Partido Socialista Ecuatoriano]]
+|No apoya a ningún candidato
+|-
+|'''20'''
+|[[Democracia Sí]]
+| align="center" |[[Daniel Noboa]]
+|-
+|'''18'''
+|[[Movimiento de Unidad Plurinacional Pachakutik|Pachakutik]]
+| colspan="2" align="center" |No participa
+|No apoya a ningún candidato
+|-
+|'''4'''
+|[[Pueblo, Igualdad y Democracia]]
+| rowspan="2" align="center" | [[Archivo:Acción Democrática Nacional.png|30px]]
+| rowspan="2" align="center" |[[Acción Democrática Nacional (Ecuador)|Acción Democrática Nacional]]
+|rowspan=2 align="center" |[[Daniel Noboa Azin|Daniel Noboa]] 
+| rowspan="2"  align="center" |[[Daniel Noboa]]
+|-
+|'''35'''
+|[[Movimiento MOVER]]
+|-
+|'''5'''
+|[[Movimiento Revolución Ciudadana|Revolución Ciudadana]]
+| colspan="2" align="center" |N/A
+|align="center" |[[Luisa González]]
+|align=center|[[Luisa González]]
+|-
+|'''6'''
+|[[Partido Social Cristiano (Ecuador)|Partido Social Cristiano]]
+| colspan="2" rowspan="3" align="center" |Por Un País Sin Miedo
+|align="center" rowspan=3|[[Jan Topić]]
+| align="center" |[[Daniel Noboa]]
+|-
+|'''3'''
+|[[Partido Sociedad Patriótica]]
+| rowspan="2" |No apoya a ningún candidato
+|-
+|'''1'''
+|[[Movimiento Centro Democrático|Centro Democrático]]
+|-
+|'''8'''
+|[[Partido Avanza]]
+| rowspan="2"  align="center" |[[Archivo:Actuemos otto sonnenholzner.jpg|30x30px]]
+| rowspan="2"  align="center" |Actuemos
+| align="center" rowspan=3|[[Otto Sonnenholzner]]
+| rowspan="2" align="center" |[[Daniel Noboa]]
+|-
+|'''23'''
+|[[Partido SUMA]]
+|-
+|'''12'''
+|[[Izquierda Democrática (Ecuador)|Izquierda Democrática]]
+| colspan="2" align="center" |No participa 
+| rowspan="6" |No apoya a ningún candidato
+|-
+|'''16'''
+|[[Movimiento AMIGO]]
+| colspan="2" rowspan="4" align="center" |N/A
+|align="center" |Bolívar Armijos
+|-
+| rowspan="2" |'''25'''
+| rowspan="2" |[[Movimiento Construye]]
+|align="center" |''[[Fernando Villavicencio]]''*
+|-
+|align="center" |[[Christian Zurita]]
+|-
+|'''33'''
+|[[Movimiento RETO]]
+|align="center" |[[Xavier Hervas]]
+|-
+|'''21'''
+|[[Movimiento CREO]]
+| colspan="2" align="center" |No participa
+|align="center" |No apoya a ningún candidato<ref>{{Cita web|url=https://www.teleamazonas.com/creo-no-presentara-candidatos-presidencia-asamblea/|título=CREO no presentará candidatos a la Presidencia ni a la Asamblea|fechaacceso=2023-06-15|apellido=Amaguaya|nombre=Karina|fecha=2023-06-06|sitioweb=Teleamazonas|idioma=es}}</ref>
+|}
+
+== Campaña electoral ==
+[[Archivo:Papeletas segunda vuelta elecciones anticipadas 2023.jpg|thumb|Papeletas de la segunda vuelta]]
+Estas son las primeras elecciones presidenciales extraordinarias de elección popular en Ecuador desde [[Elecciones presidenciales de Ecuador de 1940|1940]]. Además, tienen la particularidad de que siete de ocho binomios presidenciales están compuestos de candidatos independientes y ser las primeras elecciones presidenciales con paridad de género en todos los binomios.
+
+Esta elección es la primera en la historia del país donde un [[asesinato de Fernando Villavicencio|candidato presidencial es asesinado antes]] de las votaciones de la primera vuelta, ocurriendo con anterioridad el asesinato de [[Abdón Calderón Muñoz]] tras la primera vuelta electoral en las [[Elecciones presidenciales de Ecuador de 1978-1979|elecciones presidenciales de 1978]].
+
+=== Daniel Noboa (Acción Democrática Nacional) ===
+Daniel Noboa, ex asambleísta e hijo del empresario [[Álvaro Noboa]], se encontraba formando su tienda política propia, llamada Acción Democrática Nacional (ADN), al momento del llamamiento a elecciones. Como su agrupación política aún no está inscrita en el CNE, presentó su candidatura presidencial bajo el patrocinio del [[Pueblo, Igualdad y Democracia|Movimiento Pueblo, Igualdad y Democracia]] y el [[Movimiento MOVER]] (ex Alianza PAIS). Dicha coalición política fue inscrita con el nombre de la agrupación política de Noboa. Durante la precampaña, Noboa recorrió el país de forma tradicional, promocionando su imagen en redes sociales, promoviendo el trabajo social y médico realizado por las fundaciones del Grupo Noboa coordinados por su madre [[Annabella Azín]]. 
+
+Entre sus principales propuestas, se encuentran: invertir en infraestructura para mejorar las condiciones de los centros penitenciarios, establecer regulaciones para proteger datos personales y capacitaciones y recursos para que el sistema judicial y las fuerzas de seguridad puedan enfrentar y prevenir delitos cibernéticos; no obstante, destaca la ausencia de políticas en su plan de gobierno para combatir el [[narcotráfico]] y el crimen organizado.<ref>https://ecuador-decide.org/sobre-las-propuestas/daniel-noboa/</ref> El 17 de agosto, durante una caravana de cierre de campaña, el candidato y su equipo estuvieron expuestos a un enfrentamiento armado en [[Durán (Ecuador)|Durán]], resultando ileso Noboa tras la actuación de su equipo de seguridad.<ref>{{Cita web|url=https://www.eltelegrafo.com.ec/noticias/actualidad/44/en-duran-se-registro-balacera-en-recorrido-de-daniel-noboa|título=En Durán se registró balacera en recorrido de Daniel Noboa|fechaacceso=2023-08-17|apellido=Telégrafo|nombre=El|fecha=2023-08-17|sitioweb=El Telégrafo|idioma=es-es}}</ref>
+
+Tras un gran desempeño en el debate presidencial, acorde a la opinión de analistas y periodistas, el candidato consiguió una gran cantidad de votos de indecisos, logrando obtener el 2.º lugar en las elecciones, llegando a la segunda vuelta electoral de forma sorpresiva, al ubicarse en los últimos lugares en las encuestas previas a la primera vuelta. Con 35 años, Noboa es el candidato más joven en llegar a un balotaje.
+
+En la etapa de precampaña del balotaje, Noboa empezó a utilizar las cuñas e imágenes de las candidaturas pasadas de su padre Álvaro Noboa por el [[Partido Renovador Institucional Acción Nacional|PRIAN]], adaptadas a su imagen. La campaña empezó a utilizar los memes sobre Noboa y la [[Quaker Oats Company|Avena Quaker]], debido a que la familia Noboa es la propietaría de la franquicia en Ecuador, superponiendo la cara de Noboa en el logo de Quaker y el equipo del candidato empezó a regalar botellas de la bebida de avena en sus mítines.<ref>{{Cita web|url=https://www.eluniverso.com/noticias/la-politica-vuelve-tendencia-a-quaker-la-franquicia-estadounidense-que-luis-noboa-naranjo-trajo-a-ecuador-en-1961-nota/|título=La política vuelve tendencia a Quaker, la franquicia estadounidense que Luis Noboa Naranjo trajo a Ecuador en 1961|fechaacceso=2023-09-04|fecha=2023-08-23|sitioweb=El Universo|idioma=es}}</ref> La campaña de Noboa mantuvo su lema y estrategia para la 2.ª vuelta, realizando mítines masivos y caravanas en cantones no céntricos de la Costa, Sierra y Amazonía, mientras que los asambleístas electos de su alianza se encargaron de realizar la campaña en Quito, Guayaquil y Cuenca.<ref name=":3" />
+
+Noboa utilizó ampliamente las redes sociales de TikTok e Instagram con videos y mensajes cortos de temática cómica, interactuando con los usuarios contestando mensajes y replicando videos realizados por personas no relacionadas con la campaña electoral. Su esposa, Lavinia Valbonesi, tuvo un papel protagónico en la campaña, realizando visitas y labor social en su provincia natal, Manabí, e interactuando de forma constante por la red social TikTok. Al finalizar la campaña electoral, se volvió tendencia en los usuarios de TikTok utilizar impresiones a cuerpo completo de tamaño real de Noboa usados en la campaña para realizar videos cómicos.<ref name=":3" /> El cierre de campaña del balotaje, fue realizado en un mitin en [[José Luis Tamayo (Muey)|Muey]], parroquia del [[Cantón Salinas]].<ref name="dup-0-77">https://www.telesurtv.net/news/ecuador-cierre-campana-candidatos-elecciones-presidenciales--20231013-0008.html</ref>
+
+Con su triunfo, Noboa se convierte en el 2.º presidente más joven de la historia del Ecuador con 35 años, superado únicamente por [[Juan José Flores]], 1° Presidente del país, quien tenía 29 años al iniciar su primer período tras la [[Disolución de la Gran Colombia|separación de Ecuador de la Gran Colombia]]. Noboa es el tercer presidente del Ecuador nacido en [[Estados Unidos]] y el primer presidente sin afiliación política partidista electo por votación popular desde [[Galo Plaza Lasso]] en [[Elecciones presidenciales de Ecuador de 1948|1948]].
+
+=== Luisa González (Revolución Ciudadana) ===
+[[Archivo:Movimiento Revolución Ciudadana. Propaganda electoral.jpg|thumb|230px|left|Afiche de [[Luisa González]] en [[Murcia]] ([[España]]).]]
+La candidatura presidencial del Movimiento Revolución Ciudadana (RC) fue originalmente para el exvicepresidente [[Jorge Glas]], pero este declinó la candidatura y nominó a la ex asambleísta por Manabí, [[Luisa González]], como candidata presidencial, siendo esta confirmada por el movimiento.<ref name=":2" /> Durante la etapa de precampaña, González se enfocó en recorrer el país junto a su binomio y los candidatos a asambleístas en caravanas en vehículos y bicicletas.
+
+Su estrategia de campaña y cuñas electorales en la primera vuelta, se enfocaron en evocar al [[gobierno de Rafael Correa]], teniendo como eslogan «El resurgir de la patria». Su campaña en redes sociales se enfocó en presentar sus cuñas, teniendo el apoyo de las autoridades seccionales del movimiento y utilizando [[Inteligencia artificial|imágenes producidas por inteligencia artificial]] de borregos caricaturizados como respuesta a la oposición a su movimiento. Asimismo, promovió su imagen por redes sociales, con una interacción activa con sus seguidores, principalmente mediante la generación de contenido en [[TikTok]]. La premisa de su campaña en primera vuelta fue contrastar el gobierno de Correa, con los de Lenín Moreno y Guillermo Lasso, posicionando a Lasso como el adversario político a vencer en la jornada electoral. Su cierre de campaña lo realizó en [[Guayaquil]], con una caravana por las calles de la urbe, finalizando en una concentración en el sector del Cristo del Consuelo.<ref>https://www.eluniverso.com/noticias/politica/elecciones-presidenciales-2023-consejo-nacional-electoral-candidatos-campana-electoral-luisa-gonzalez-nota/</ref>
+
+La principal propuesta de González, ha sido retomar el proyecto político del gobierno de Correa, permitiendo la recuperación de las obras públicas construidas en aquel gobierno y la eficiencia en las instituciones públicas. En el ámbito de la seguridad, ha planteado la declaración de emergencia de la seguridad nacional, invirtiendo en una etapa inicial 500 millones de dólares para dotar a la fuerza pública de los implementos necesarios en la lucha contra la delincuencia; además de realizar una reestructuración de los Ministerios del Interior y de Gobierno, y depurar a las filas de las fuerzas de seguridad.<ref>https://ecuador-decide.org/wp-content/uploads/2023/08/LUISA-GONZALEZ-5.pdf</ref>  Otras de sus principales propuestas han sido: la reubicación de la Penitenciaria del Litoral, fuera del perímetro urbano de Guayaquil; la creación de dos universidades, una al sur de Quito y otra en [[Santo Domingo (Ecuador)|Santo Domingo]]; y la extensión del [[metro de Quito]] a [[Calderón (parroquia)|Calderón]]<ref>{{Cita web |url=https://radiolacalle.com/la-universidad-del-sur-una-promesa-de-luisa-gonzalez-para-los-quitenos/ |título=Copia archivada |fechaacceso=2023-08-15 |urlarchivo=https://web.archive.org/web/20230816001345/https://radiolacalle.com/la-universidad-del-sur-una-promesa-de-luisa-gonzalez-para-los-quitenos/ |fechaarchivo=2023-08-16 |deadurl=yes}}</ref>
+
+González obtuvo el primer lugar en la primera vuelta electoral, convirtiéndose en la primera mujer en la historia del país en pasar al balotaje. En el balotaje, la campaña de González empezó a relacionar la imagen de la candidata con el té de [[Cymbopogon|hierbaluisa]], como respuesta a la campaña de Noboa y su uso de la Avena Quaker.<ref>{{Cita web|url=https://www.primicias.ec/noticias/elecciones-presidenciales-2023/campana-gonzalez-hierba-luisa-noboa-avena/|título=González hace campaña con hierba luisa frente a la avena de Noboa|fechaacceso=2023-09-04|sitioweb=Primicias|idioma=es-MX}}</ref> En la campaña de 2.ª vuelta, González renovó por completo su estrategia, reduciendo el papel de expresidente Correa en esta y de su candidato a vicepresidente, enfocándose en la unidad de los ecuatorianos bajo su nuevo lema de campaña "Por el Bien de Todos", presentándose como la candidata más preparada para asumir la presidencia por su experiencia en el sector público. En la 2.ª vuelta, la campaña de González se enfocó principalmente en realizar conversatorios con jóvenes en universidades y apoyarse en los prefectos y alcaldes de la Revolución Ciudadana para apoyar su mensaje.<ref name=":3"/> Luisa González cerró la campaña del balotaje, con un evento multitudinario en [[Guayaquil]].<ref name="dup-0-77" />
+
+=== Fernando Villavicencio (Movimiento Construye) ===
+{{AP|Asesinato de Fernando Villavicencio}}
+El exasambleísta, presidente de la Comisión de Fiscalización, presentó su candidatura presidencial por su movimiento político Gente Buena, sin personería jurídica, recibiendo el auspicio del Movimiento Construye. Su precampaña se ha basado en realizar mítines en diferentes ciudades del país junto a sus simpatizantes y congregaciones con diferentes movimientos ciudadanos. 
+
+Su campaña se ha basado en la lucha contra la corrupción en el país, denunciando los casos de corrupción investigados por la Fiscalía General del Estado ocurridos durante el [[gobierno de Rafael Correa]], prometiendo que encarcelará y perseguirá a los políticos corruptos vinculados a mafias políticos y del narcotráfico, cambiar la institucionalidad del país por considerarla corrupta y cero tolerancia a la corrupción en el sector público como privado. Su retórica ha sido cuestionada por diferentes gremios de empresarios privados, por acusarlos de corruptos sin sustento, de igual manera ha sido cuestionado por acusar a otros candidatos presidenciales de tener vínculos con el correísmo, presentándose como la única opción del anticorreísmo.
+
+El 9 de agosto, el candidato fue asesinado en un atentado con disparos a la camineta de la Policía en donde ingresaba el candidato tras finalizar un mitin político en la ciudad de Quito. Villavicencio es el primer candidato presidencial asesinado en Ecuador desde 1978, siendo victimado durante ese proceso el candidato [[Abdón Calderón Muñoz]].<ref>{{Cita web|url=https://www.eltelegrafo.com.ec/noticias/actualidad/44/fernando-villavicencio-sufrio-ataque-armado|título=Fernando Villavicencio fue asesinado en un ataque armado, según Ministro del Interior|fechaacceso=2023-08-10|apellido=Telégrafo|nombre=El|fecha=2023-08-09|sitioweb=El Telégrafo|idioma=es-es}}</ref>
+
+==== Designación de Christian Zurita como candidato presidencial ====
+Dos días tras el asesinato de Villavicencio, el Movimiento Construye realizó varias consultas al CNE sobre como proceder ante este hecho con su candidatura presidencial. En principio propuso inicialmente a la candidata vicepresidencial Andrea González como el reemplazo de Villavicencio, pero dicha postura recibió cuestionamientos de varios juristas, indicando que la propuesta sería rechazada por el ente electoral, pues ya era candidata, y acorde a la ley, las candidaturas ya registradas son irrenunciables.<ref>{{Cita web|url=https://www.primicias.ec/noticias/elecciones-presidenciales-2023/contruye-andrea-gonzalez-reemplazo-villavicencio-consulta-cne/|título=Construye quiere que Andrea González reemplace a Villavicencio en la elección|fechaacceso=2023-08-14|sitioweb=Primicias|idioma=es-MX}}</ref>
+
+El 14 de agosto, el movimiento desistió de presentar a González como candidata e inscribió al periodista Christian Zurita como su candidato presidencial, debido a la cercanía que tenía este con Villavicencio y ser su colaborador en las distintas investigaciones periodísticas sobre la corrupción en el gobierno de Rafael Correa. Zurita no fue permitido participar del debate presidencial efectuado el mismo día de su inscripción al todavía no encontrarse en firme su candidatura, debiendo superar la etapa de impugnación.<ref name=":7" />
+
+La candidatura de Zurita fue impugnada por la RC, al estar afiliado al [[Movimiento RETO]], lo que le impedía ser candidato por otra tienda política;<ref>{{cita noticia|apellidos1=Trucco|nombre1=Florencia|título=El correísmo impugnó la candidatura a la presidencia de Christian Zurita, el reemplazante del asesinado Fernando Villavicencio|url=https://cnnespanol.cnn.com/2023/08/16/correismo-impugna-candidatura-presidencia-christian-zurita-cne-trax/|fechaacceso=17 de agosto de 2023|agencia=CNN en Español|fecha=16 de agosto de 2023}}</ref> sin embargo, el 16 de agosto, el CNE calificó por unanimidad la candidatura de Zurita, alegando que la afilición de Christian Zurita a RETO es nula.<ref>{{cita noticia|título=CNE califico por unanimidad la candidatura de Cristian Zurita|url=https://www.primicias.ec/noticias/elecciones-presidenciales-2023/revolucion-ciudadana-impugna-christian-zurita/|fechaacceso=17 de agosto de 2023|agencia=Primicias|fecha=17 de agosto de 2023}}</ref>
+
+Debido a las circunstancias, ni el nombre, ni la foto de Christian Zurita no constaron en la papeleta electoral, puesto que ya se había impreso las papeletas con Villavicencio como candidato. No obstante, los votos que recibió el casillero electoral del Movimiento Construye fueron endosados a Zurita.<ref>{{Cita web|url=https://www.eluniverso.com/noticias/politica/alianza-gente-buena-construye-podra-reemplazar-a-fernando-villavicencio-como-candidato-presidencial-nota/|título=¿Qué pasará con las papeletas electorales ya impresas tras la muerte de Fernando Villavicencio?|fechaacceso=2023-08-14|sitioweb=El Universo|fecha=9 de agosto de 2023}}</ref><ref>{{Cita web|url=https://www.dw.com/es/ecuador-votar%C3%A1-con-un-candidato-asesinado-en-la-papeleta-electoral/a-66498491|título=Ecuador: Un candidato asesinado en la papeleta electoral|fechaacceso=2023-08-14|sitioweb=DW-Deutsche Welle|fecha=10 de agosto de 2023}}</ref>
+
+=== Jan Topić (Por Un País Sin Miedo) ===
+[[Archivo:Quito Calle García Moreno Supporters of Jan Topić presidential candidate 2023.jpg|thumb|right|Seguidores de [[Jan Topić]] en el [[centro histórico de Quito]].]]
+Jan Topić, fundador de empresas de seguridad, hijo de Tomislav Topić, fundador de la empresa de telecomunicaciones Telconet, ganó reconocimiento público al haber sido nominado por el presidente [[Guillermo Lasso]] como Secretario de Seguridad en reemplazo de Diego Ordóñez,<ref>{{Cita web|url=https://lacontra.ec/2023/04/12/asi-lee-google-a-jan-topic-el-nuevo-secretario-nacional-de-seguridad/|título=Así aparece en Google a Jan Topic, el 'candidato' a Secretario Nacional de Seguridad|fechaacceso=2023-05-31|apellido=lacontraec|fecha=2023-04-12|sitioweb=La Contra|idioma=es|fechaarchivo=31 de mayo de 2023|urlarchivo=https://web.archive.org/web/20230531065312/https://lacontra.ec/2023/04/12/asi-lee-google-a-jan-topic-el-nuevo-secretario-nacional-de-seguridad/|deadurl=yes}}</ref> no siendo designado por haber surgido cuestionamientos a su nombramiento por las investigaciones realizadas por la Fiscalía General del Estado a él y su padre por los cargos de lavado de dinero en el [[Caso Odebrecht]].<ref>{{Cita web|url=https://www.eluniverso.com/noticias/2019/04/08/nota/7275683/sigue-investigacion-tomislav-jan-topic-su-empresa-telconet|título=Sigue investigación a Tomislav y Jan Topic y su empresa Telconet|fechaacceso=2023-05-30|fecha=2019-04-08|sitioweb=El Universo|idioma=es}}</ref>
+
+Topić presentó su candidatura en redes sociales, recibiendo inmediatamente el apoyo del [[Partido Social Cristiano (Ecuador)|Partido Social Cristiano]] (PSC). Posteriormente, se sumaron el [[Partido Sociedad Patriótica]] y el [[Movimiento Centro Democrático]], formando entre las tres tiendas políticas, la coalición Por Un País Sin Miedo. La campaña de Topić se orientó en presentar una imagen de experto en seguridad al ser fundador de empresas especializadas en este ámbito, por haber recibido formación militar en la [[Legión Extranjera Francesa]] y haber participado en varios conflictos bélicos, incluyendo la [[Invasión rusa de Ucrania|guerra entre Rusia y Ucrania]]. Es así que, ha basado ampliamente su campaña en la seguridad del país, presentando videos de diagnósticos in situ de las problemáticas asociadas a la inseguridad y al narcotráfico. Por tal motivo, Jan Topić ha sido fuertemente criticado por su desconocimiento sobre otros ámbitos, y su actitud evasiva para hablar de otros temas.<ref>{{cita noticia|título=Noboa critica a Topic, por sus respuestas a los estudiantes de la UEES|url=https://www.radiopichincha.com/noboa-critica-a-topic-por-sus-respuestas-a-los-estudiantes-de-la-uees/|fechaacceso=17 de agosto de 2023|agencia=Radio Pichincha|editorial=Pichincha Comunicaciones|fecha=24 de junio de 2023}}</ref>
+
+El 19 de julio, protagonizó una polémica, por haber difundido un video en sus redes sociales, en las que aparece fumando [[cannabidiol]], junto a [[Pedro José Freile]], uno de sus principales colaboradores. Inclusive, el máximo líder del PSC, [[Jaime Nebot]], desaprobó aquel video. Posteriormente Topić se disculpó por el hecho en su Twitter.<ref>{{cita noticia|título=Polémica en Ecuador por candidato presidencial que fumó "cigarros medicinales" de cannabis|url=https://www.swissinfo.ch/spa/ecuador-elecciones_pol%C3%A9mica-en-ecuador-por-candidato-presidencial-que-fum%C3%B3--cigarros-medicinales--de-cannabis/48677742|fechaacceso=17 de agosto de 2023|agencia=Swissinfo|editorial=EFE|fecha=20 de julio de 2023}}</ref> Para el 16 de agosto, el candidato presidencial del [[Movimiento Construye]], [[Christian Zurita]], realizó una denuncia en una rueda de prensa, sobre un supuesto negociado de 30 millones de dólares entre Telconet, de la familia de Jan Topic, y el [[Municipio de Guayaquil]], durante la administración de [[Cynthia Viteri]] (del PSC).<ref>{{cita noticia|título=La versión del Municipio de Guayaquil sobre las cámaras compradas a la empresa de Topic|url=https://www.primicias.ec/noticias/politica/municipio-guayaquil-camaras-telconet-topic/|fechaacceso=17 de agosto de 2023|agencia=Primicias|fecha=17 de agosto de 2023}}</ref> Por su parte, la familia desvirtuó dicho señalamiento, alegando campaña sucia por parte de Zurita.<ref>{{cita noticia|título=Zurita denuncia presunto "negociado" de Telconet, pero Topic lo desmiente|url=https://www.primicias.ec/noticias/elecciones-presidenciales-2023/christian-zurita-denuncia-telconet-guayaquil/|fechaacceso=17 de agosto de 2023|editorial=Primicias|fecha=16 de agosto de 2023}}</ref> Jan Topić cerró su campaña, mediante una concentración en el Centro de Convenciones de Guayaquil.<ref>{{Cita web|url=https://www.eluniverso.com/noticias/politica/jan-topic-cerro-su-campana-en-el-centro-de-convenciones-junto-su-familia-y-simpatizantes-de-varias-provincias-nota/|título=Jan Topic cerró su campaña en el Centro de Convenciones, junto a su familia y simpatizantes de varias provincias|fechaacceso=2025-02-11|fecha=2023-08-17|sitioweb=El Universo|idioma=es}}</ref>
+
+=== Otto Sonnenholzner (Actuemos) ===
+El exvicepresidente de [[Lenín Moreno]], [[Otto Sonnenholzner]] inscribió su candidatura presidencial, formando una coalición denominada Actuemos, conformada por los partidos [[Avanza]] y [[Partido SUMA|SUMA]]; además, contó con el respaldo de una facción de la [[Izquierda Democrática (Ecuador)|Izquierda Democrática]].<ref>{{Cita web|url=https://www.eluniverso.com/noticias/politica/izquierda-democratica-ratifica-respaldo-electoral-al-pre-candidato-presidencial-otto-sonnenholzner-nota/|título=Izquierda Democrática ratifica respaldo electoral al precandidato presidencial Otto Sonnenholzner|fechaacceso=2025-02-11|fecha=2023-06-07|sitioweb=El Universo|idioma=es}}</ref> Su etapa de precampaña se enfocó en realizar recorridos a las diferentes ciudades del país, realizar conversatorios y promover su imagen por redes sociales, principalmente TikTok e [[Instagram]], presentando un mensaje de unidad y reconciliación, rechazando definirse en ideologías políticas. Eligió como binomio presidencial a Erika Paredes, una excompañera suya, durante sus estudios en Estados Unidos. La nominación de Paredes recibió cuestionamientos de ciertos sectores por haberse desempeñado como asesora en relaciones internacionales del expresidente [[Rafael Correa]]. Ante esta coyuntura, Sonnenholzner ha alegado que su equipo de trabajo no es definido por ideologías políticas, sino por la aptitud, coniderando a Paredes como alguien con la capacidad y experiencia para el cargo.<ref>{{Cita web|url=https://planv.com.ec/historias/perfiles/erika-paredes-busca-desmarcarse-la-sombra-del-correato-con-otto-sonnenholzner/|título=Érika Paredes busca desmarcarse de la sombra del correato con Otto Sonnenholzner - Plan V|fechaacceso=2025-02-11|fecha=2023-08-08|sitioweb=planv.com.ec|idioma=es}}</ref>
+
+Al ser Sonnenholzner uno de los candidatos más jóvenes de la contienda electoral, una de sus principales estrategias de campaña fue utilizar ese recurso, evocando un cambio generacional en la política ecuatoriana. Realizó caravanas motorizadas y en bicicleta, participando en foros ciudadanos en universidades y mítines, principalmente en la [[región Costa]]. Su cierrede campaña fue en el Coliseo Modelo Sport, en Guayaquil.<ref>{{Cita web|url=https://www.swissinfo.ch/spa/otto-sonnenholzner-asegura-tener-un-proyecto-de-pa%c3%ads-para-devolver-la-paz-a-ecuador/48744396|título=Otto Sonnenholzner asegura tener un "proyecto de país" para "devolver la paz" a Ecuador|fechaacceso=2025-02-11|apellido=swissinfo.ch|nombre=S. W. I.|fecha=2023-08-18|sitioweb=SWI swissinfo.ch|idioma=es-ES}}</ref> En cuanto a su plan de gobierno, propuso retomar el control de las cárceles del país, a través de una colaboración con el sector privado; promover reformas de leyes para dotar a la fuerza pública de una capacidad; promover la desvinculación de miembros de organizaciones criminales. En el ámbito económico, sus principales propuestas son: impulsar la inversión privada, fomentar la formalización empresarial e incrementar la renta petrolera estatal.<ref>https://ecuador-decide.org/wp-content/uploads/2023/08/OTTO-SONNENHOLZNER-8-23.pdf</ref>
+
+=== Yaku Pérez (Claro Que Se Puede) ===
+Yaku Pérez había demostrado su intención de volver a participar en una elección presidencial, apenas culminaron los comicios de 2021. Se desafilió de [[Pachakutik]], creando su propia tienda política, llamada "Somos Agua", la cual no se ha inscrito en el CNE. Poco antes de la convocatoria a elecciones, Pérez había llegado a un pacto con [[Gustavo Larrea]], líder de [[Democracia Sí]], para crear una alianza entre Somos Agua y el movimiento de Larrea que le permita participar.<ref>{{Cita web|url=https://planv.com.ec/historias/politica/yaku-perez-y-gustavo-larrea-consolidan-un-acuerdo-politico-entre-somos-agua-y/|título=Yaku Pérez y Gustavo Larrea consolidan un acuerdo político entre Somos Agua y Democracia Sí - Plan V|fechaacceso=2025-02-11|fecha=2023-03-28|sitioweb=planv.com.ec|idioma=es}}</ref> Una vez se realizó la convocatoria a elecciones, Pérez fue uno de los primeros en proclamar su candidatura. A su alianza electoral, se sumaron [[Unidad Popular (Ecuador)|Unidad Popular]] y el [[Partido Socialista Ecuatoriano]]; formando la coalición Claro Que Se Puede. Pérez anunció a su pareja, [[Manuela Picq]], como coordinadora de campaña, e inició la precampaña con caravanas en bicicleta por Quito y recorriendo las principales ciudades del país presentando a sus candidatos a asambleístas. 
+
+Retomó la campaña en redes sociales de su candidatura anterior, enfocado principalmente en TikTok, Instagram y Facebook. Su campaña se orientó en el [[Ecologismo|ambientalismo]], [[política verde]] y la [[justicia social]]; realizando foros ciudadanos en varias universidades del país, enfocando sus estrategias en buscar el voto de la juventud. Es el único candidato que hizo campaña abiertamente a favor del Sí, en la paralela [[Consulta popular de Ecuador de 2023|consulta popular]] sobre la continuidad de la explotación petrolera en un bloque del [[Parque Nacional Yasuní]]. El cierre de campaña de Pérez fue realizado en [[El Panecillo]], en Quito, en un mitin con sus simpatizantes.<ref>{{Cita web|url=https://www.eluniverso.com/noticias/politica/elecciones-presidenciales-2023-yaku-perez-presidencia-de-la-republica-campana-electoral-candidaturas-politicas-nota/|título=Yaku Pérez cierra su campaña confiado en que correrá en una posible segunda vuelta electoral presidencial|fechaacceso=2025-02-11|fecha=2023-08-17|sitioweb=El Universo|idioma=es}}</ref> Su plan de gobierno es el que menos trata sobre medidas para resolver la [[Crisis de seguridad de Ecuador de 2021-2023|crisis de seguridad]], optando por enfocarse en el desarrollo sostenible, con un enfoque ecologista.<ref>https://ecuador-decide.org/wp-content/uploads/2023/08/YAKU-PEREZ-2-17-20.pdf</ref>
+
+=== Xavier Hervas (Movimiento RETO) ===
+Hervas aceptó la invitación del Movimiento RETO para nuevamente participar como candidato presidencial. La etapa de precampaña se ha enfocado en realizar foros ciudadanos en las diferentes ciudades del país y promover su imagen por redes sociales, en particular por [[TikTok]] e Instagram. 
+
+Su campaña se basa en presentar un programa denominado Ecuador SOS, Salud Obras y Seguridad, indicando que fomentará que el estado reactive la economía del país y entregue los fondos suficientes para resolver las dificultades del país. Su campaña se vio obstaculizada al inicio por los intentos del movimiento Revolución Ciudadana por impugnar su candidatura ante el Consejo Nacional Electoral y el Tribunal Contencioso Electoral, acusándolo de tener acciones en empresas en paraísos fiscales usando un nombre diferente, impidiéndolo de ser candidato a cualquier cargo público tras ganar la [[Consulta popular de Ecuador de 2017|Consulta Popular del 2017]], pero estas acusasiones fueron desestimadas por ambos organismos, confirmando su candidatura.
+
+=== Bolívar Armijos (Movimiento AMIGO) ===
+El movimiento Fuerza Rural de Armijos, líder rural y expresidente del CONAGOPARE, estableció una alianza con el Movimiento AMIGO para auspiciar su candidatura a la presidencia, indicando que es tiempo que las personas provenientes de la ruralidad sean tomadas en cuenta para los cargos de mayor trascendencia en el país.
+
+== Narrativas del miedo en la campaña electoral ==
+
+Las narrativas del miedo en la [[comunicación política]] se refieren al uso de mensajes que apelan a emociones como el temor, la inseguridad o la incertidumbre con el objetivo de influir en la [[opinión pública]]. Este tipo de estrategias ha sido estudiado en distintos contextos, especialmente en situaciones donde la percepción de riesgo o amenaza ocupa un lugar central en el debate público.<ref>{{cita publicación
+ |apellido=Witte
+ |nombre=Kim
+ |apellido2=Allen
+ |nombre2=Mike
+ |año=2000
+ |título=A meta-analysis of fear appeals: Implications for effective public health campaigns
+ |url=https://archive.org/details/sim_health-education-and-behavior_2000-10_27_5/page/591
+ |publicación=Health Education & Behavior
+ |volumen=27
+ |número=5
+ |páginas=591–615
+ |doi=10.1177/109019810002700506
+}}</ref>
+Durante las elecciones presidenciales de Ecuador de 2023, estos elementos adquirieron relevancia en el contexto de crisis de seguridad y violencia.
+El proceso estuvo marcado por el asesinato del candidato presidencial Fernando Villavicencio, lo que evidenció el contexto de [[violencia política]] en el país.<ref>{{cita web
+ |url=https://www.bbc.com/mundo/articles/c516m1pe40jo
+ |título=Elecciones en Ecuador: cómo el asesinato del candidato Fernando Villavicencio cambió el rumbo de los comicios presidenciales
+ |fecha=2023-08-21
+ |sitioweb=BBC News Mundo
+ |idioma=es
+}}</ref>
+Asimismo, distintos informes destacaron el impacto del [[crimen organizado]] y el aumento de la percepción de inseguridad en la ciudadanía.<ref>{{cita web
+ |url=https://www.oas.org/es/sap/deco/moe_ecuador.asp
+ |título=Misión de Observación Electoral en Ecuador
+ |sitioweb=Organización de los Estados Americanos
+}}</ref>
+En este contexto, varios candidatos centraron sus propuestas en temas relacionados con la [[seguridad ciudadana]] y el control del crimen.
+
+De forma paralela, el uso intensivo de [[redes sociales]] amplificó estos mensajes, configurando un entorno donde las emociones, incluido el miedo, tuvieron un papel relevante en la campaña.<ref>{{cita web
+ |url=https://elpais.com/internacional/2023-08-13/ecuador-elecciones-bajo-el-terror-de-la-narcoviolencia.html
+ |título=Ecuador, elecciones bajo el terror de la narcoviolencia
+ |fecha=2023-08-13
+ |sitioweb=El País
+ |idioma=es
+}}</ref>
+
+== Controversias ==
+=== Voto telemático en el exterior ===
+Pese a que las elecciones fueron convocadas 3 meses antes de la primera vuelta, el CNE alegó falta de tiempo para poder realizar un sufragio en recintos electorales en las tres circunscripciones del exterior, por lo que los ecuatorianos en el exterior ejercieron su derecho al voto por primera vez de manera completamente virtual. Desde que el CNE emitió dicha disposición, hubo varios pronunciamientos en contra del voto telemático, puesto que para participar en la votación, había que hacer un registro previo, el cual fue muy poco socializado, debido al corto tiempo entre el llamamiento a elecciones y la jornada electoral. A esto se suma el [[analfabetismo digital]] de gran parte de la diáspora ecuatoriana, lo que dificultó aún más la implementación de la votación telemática. Ante todos estos cuestionamientos, la presidenta del CNE, Diana Atamaint, realizó un pronunciamiento el 19 de julio, en el que garantizó «eficiencia técnica, transparencia y seguridad jurídica, para ejercer el derecho al voto». No obstante, para ese entonces, de los 409.250 ecuatorianos del padrón electoral de las circunscripciones del exterior, apenas 35.262 se encontraban inscritos para realizar el voto telemático.<ref>{{Cita noticia|título=CNE de Ecuador garantiza seguridad del voto telemático|url=https://www.telesurtv.net/news/ecuador-garantiza-seguridad-voto-telematico-20230719-0027.html|fechaacceso=2025-02-11|urlarchivo=https://web.archive.org/web/20240418021152/https://www.telesurtv.net/news/ecuador-garantiza-seguridad-voto-telematico-20230719-0027.html|fechaarchivo=2024-04-18|idioma=es|apellidos=teleSUR - odr - YSM|deadurl=no}}</ref>
+
+Finalmente, el día de la primera vuelta electoral, apenas empezó la jornada, se registraron un sinnúmero de problemas y errores en la plataforma electoral. Las denuncias de los migrantes ecuatorianos que no podían ejercer su derecho al voto se publicaron masivamente en las redes sociales, principalmente en Facebook y Twitter, incluso hubo personas que realizaron transmisiones en vivo, tratando de hacer efectivo su sufragio sin éxito.<ref>{{Cita web|url=https://www.radiopichincha.com/migrantes-denuncian-problemas-y-errores-con-el-voto-telematico/|título=Migrantes denuncian problemas y errores con el voto telemático|fechaacceso=2025-02-11|apellido=Cabezas|nombre=Juan|fecha=2023-08-20|sitioweb=RADIO PICHINCHA|idioma=es}}</ref> Debido a aquello, Diana Atamaint realizó una declaración alrededor de las 10h00, en la que dijo que el CNE revisará reclamos sobre las dificultades en el voto telemático.<ref>{{Cita web|url=https://www.radiopichincha.com/cne-revisara-reclamos-sobre-las-dificultades-en-el-voto-telematico/|título=CNE revisará reclamos sobre las dificultades en el voto telemático|fechaacceso=2025-02-11|apellido=Cabezas|nombre=Juan|fecha=2023-08-20|sitioweb=RADIO PICHINCHA|idioma=es}}</ref> Sin embargo, las dificultades para acceder al voto persistieron durante todo el día, a pesar del malestar ciudadano. De parte de los observadores internacionales, la [[OEA]] exhortó al CNE a solucionar «de manera expedita» los problemas en el voto telemático.<ref>https://www.lahora.com.ec/pais/oea-voto-telematico-extranjeros-ecuador-votaciones-anticipadas/</ref> No obstante, una vez finalizada la jornada electoral, la presidenta del CNE, Diana Atamaint, justificó los problemas presentados en la plataforma electoral, alegando que el sistema recibió «ataques cibernéticos» y que como medida de protección se adoptaron algunos ajustes en el sistema.<ref>{{Cita web|url=https://www.elnacional.com/mundo/sistema-de-voto-telematico-en-el-exterior-de-ecuador-sufrio-ciberataques/|título=El sistema de voto telemático en el exterior de Ecuador sufrió ciberataques|fechaacceso=2025-02-11|apellido=EFE|fecha=2023-08-21|sitioweb=EL NACIONAL|idioma=es}}</ref>
+
+Tras la jornada electoral, menos del 10% del padrón electoral de las circuscripciones del exterior, pudieron ejercer su derecho al voto, por lo que desde varios sectores, se pidió la repetición de las elecciones en el exterior.<ref>https://www.telesurtv.net/news/ecuador-elecciones-reclamacion-repeticion-voto-exterior-20230823-0021.html</ref> Se realizaron manifestaciones tanto en los exteriores de la sede del CNE en Quito, como en varias ciudades en el exterior, en las que se exigía repetir las votaciones.<ref>{{Cita web|url=https://www.expreso.ec/actualidad/voto-exterior-ecuatorianos-genova-alistan-protesta-cne-170946.html|título=Elecciones 2023: Ecuatorianos en Génova alistan una marcha por su derecho a votar|fechaacceso=2025-02-11|sitioweb=Diario Expreso|idioma=español}}</ref> A consecuencia de ello, el 25 de agosto el CNE tomó la resolución de anular los resultados de las elecciones en las tres circuscripciones del exterior, ordenando repetir las votaciones legislativas el día del balotaje.<ref>{{Cita noticia|título=Ecuador aprueba repetir las elecciones legislativas en el exterior de forma presencial|url=https://elcomercio.pe/mundo/latinoamerica/elecciones-ecuador-2023-consejo-nacional-electoral-aprueba-repetir-las-elecciones-legislativas-en-el-exterior-de-forma-presencial-cne-voto-telematico-asamblea-nacional-ultimas-noticia/|periódico=El Comercio|fecha=2023-08-30|fechaacceso=2025-02-11|issn=1605-3052|idioma=es-PE|apellidos=Agencia EFE}}</ref>
+
+== Sondeos de intención de voto ==
+{{AP|Anexo:Sondeos de intención de voto para las elecciones presidenciales de Ecuador de 2023}}
+=== Primera vuelta ===
+{{Wide image|Encuestas de intención de voto Ecuador 2023.png|700px|Gráfico de tendencias de los sondeos de intención de voto para la primera vuelta de las elecciones.}}
+=== Segunda vuelta ===
+{{Wide image|Encuestas de intención de voto Ecuador 2023 (Segunda vuelta).png|700px|Gráfico de tendencias de los sondeos de intención de voto para la segunda vuelta de las elecciones.}}
+
+== Resultados ==
+{{VT|Anexo:Resultados de las elecciones presidenciales de Ecuador de 2023 por nivel seccional}}
+{| class="wikitable sortable col5der col6der"
+|-
+! colspan="2" rowspan="2" |Lista
+! rowspan="2" |Binomio Presidencial
+! rowspan="2" |Partido o coalición 
+! colspan="2" |Primera vuelta
+! colspan="2" |Segunda vuelta
+|-
+! align="center" |Votos
+! align="center" |Porcentaje
+!Votos
+!Porcentaje
+|-
+|bgcolor="yellow" |
+| align="center" |'''4<br>35'''
+| align="center" |'''[[Daniel Noboa]] / [[Verónica Abad]]'''
+| align="center" |'''[[Acción Democrática Nacional (Ecuador)|Acción Democrática Nacional]]<br>([[Pueblo, Igualdad y Democracia|PID]] - [[Movimiento MOVER|MOVER]])'''
+| align="center" |2 315 296
+| align="center" |{{porcentaje|23,47||FFFF00}}
+| align="center"  align="center" style="background:yellow; color:green;" |'''5 251 695'''
+| align="center" |{{porcentaje|51,83||FFFF00}}
+|-
+| bgcolor="{{Color político|Revolución Ciudadana}}" |
+| align="center" |'''5'''
+| align="center" |[[Luisa González]] / [[Andrés Arauz]]
+| align="center" |[[Movimiento Revolución Ciudadana|Revolución Ciudadana]]
+| align="center" style="color:white; background:{{Color político|Revolución Ciudadana}}"|'''3 315 663'''
+| align="center" |{{porcentaje|33,61||c={{Color político|Revolución Ciudadana}}}}
+| align="center" |4 880 531
+| align="center" |{{porcentaje|48,17||c={{Color político|Revolución Ciudadana}}}}
+|-
+| bgcolor="{{Color político|Movimiento Construye}}" |
+| align="center" |'''25'''
+| align="center" |[[Christian Zurita]]* / [[Andrea González Nader|Andrea González]]
+| align="center" |[[Movimiento Construye]]
+| align="center" |1 614 434
+| align="center" |{{porcentaje|16,37||c={{Color político|Movimiento Construye}}}}
+! colspan="2" rowspan="6" align="center" |
+|-
+|bgcolor="{{Color político|Partido Social Cristiano}}" |
+| align="center" |'''6<br>3<br>1'''
+| align="center" |[[Jan Topić|Jan Topic]] / Diana Jácome
+| align="center" |Por Un País Sin Miedo<br>([[Partido Social Cristiano (Ecuador)|PSC]] - [[Partido Sociedad Patriótica|PSP]] - [[Movimiento Centro Democrático|CD]])
+| align="center" |1 446 812
+| align="center" |{{porcentaje|14,67||c={{Color político|Partido Social Cristiano}}}}
+|-
+| bgcolor="{{Color político|Avanza}}" |
+| align="center" |'''8<br>23'''
+| align="center" |[[Otto Sonnenholzner]] / Erika Paredes
+| align="center" |Actuemos<br>([[Avanza]] - [[Partido SUMA|SUMA]])
+| align="center" |696 548
+| align="center" |{{porcentaje|7,06||c={{Color político|Avanza}}}}
+|-
+|bgcolor="{{Color político|Unidad Popular (Ecuador)}}" |
+| align="center" |'''2<br>17<br>20'''
+| align="center" |[[Yaku Pérez Guartambel|Yaku Pérez]] / Nory Pinela
+| align="center" |Claro Que Se Puede<br>([[Unidad Popular (Ecuador)|UP]] - [[Partido Socialista Ecuatoriano|PSE]] - [[Democracia Sí|DSÍ]])
+| align="center" |391 674
+| align="center" |{{porcentaje|3,97||c={{Color político|Unidad Popular (Ecuador)}}}}
+|-
+| bgcolor="{{Color político|Movimiento Nacional Juntos Podemos}}" |
+| align="center" |'''33'''
+| align="center" |[[Xavier Hervas]] / Luz Marina Vega
+| align="center" |[[Movimiento RETO]]
+| align="center" |48 428
+| align="center" |{{porcentaje|0,49||c={{Color político|Movimiento Nacional Juntos Podemos}}}}
+|-
+| bgcolor="{{Color político|Movimiento AMIGO}}" |
+| align="center" |'''16'''
+| align="center" |Bolívar Armijos / Linda Romero
+| align="center" |[[Movimiento AMIGO]]
+| align="center" |35 785
+| align="center" |{{porcentaje|0,36||c={{Color político|Movimiento AMIGO}}}}
+|- class="sortbottom"
+! colspan="4" |Votos válidos
+! {{Nts|9 866 279}} 
+! {{porcentaje|100|c=LightGray}} 
+! {{Nts|10 133 478}}
+! {{porcentaje|100|c=LightGray}}
+|- class="sortbottom"
+! colspan="4" |Votos en blanco || colspan="2" | {{Nts|220717}} || colspan="2" | 84 178
+|- class="sortbottom"
+! colspan="4" |Votos nulos || colspan="2" | {{Nts|732478}} || colspan="2" | 858 394
+|- class="sortbottom"
+! colspan="4" |Total || colspan="2" | {{Nts|10819475}} || colspan="2" | 11 076 052
+|}
+* Fernando Villavicencio fue el candidato presente en la papeleta electoral al haber sido estas impresas antes de su asesinato. Todos sus votos fueron adjudicados a [[Christian Zurita]] acorde a la ley.<ref>{{Cita web|url=https://www.lahora.com.ec/pais/voto-fernando-villavicencio-vale-christian-zurita/|título=El voto por Fernando Villavicencio vale: Christian Zurita|fechaacceso=2023-08-18|sitioweb=www.lahora.com.ec|idioma=es}}</ref>
+
+=== Gráficos de resultados a nivel cantonal ===
+{{Imagen múltiple
+ | posición_tabla = center
+ | foto1= Votos Presidente por Cantón Ecuador 2023.png
+ | ancho1 = 350
+ | alt1 = 
+ | texto1 = Resultados de la primera vuelta por cantones: {{leyenda|{{Color político|Revolución Ciudadana}}|'''[[Luisa González]]'''|texto2='''153'''|color2=white}}{{leyenda|yellow|[[Daniel Noboa]]|texto2=40|color2=green}}{{leyenda|{{Color político|Movimiento Construye}}|[[Christian Zurita]]|texto2=22|color2=white}}{{leyenda|{{Color político|Unidad Popular (Ecuador)}}|[[Yaku Pérez]]|texto2=6|color2=white}}
+ | alineación_texto1 = left
+ | foto2= Votos Presidente por Cantón Ecuador 2023 (segunda vuelta).png
+ | ancho2 = 350
+ | alt2 = 
+ | texto2  = Resultados de la segunda vuelta por cantones: {{leyenda|yellow|'''[[Daniel Noboa]]'''|texto2='''107'''|color2=green}}{{leyenda|{{Color político|Revolución Ciudadana}}|[[Luisa González]]|texto2=114|color2=white}}
+ | alineación_texto2 = left
+}}
+
+=== Gráficos de resultados a nivel parroquial===
+{{Imagen múltiple
+| posición_tabla    = center
+| foto1             = Elecciones Presidenciales 2023 Primera Vuelta por Parroquia.svg
+| ancho1            = 350
+| alt1              = 
+| texto1            = Resultados de la primera vuelta por parroquias: {{leyenda|{{Color político|Revolución Ciudadana}}|'''[[Luisa González]]'''|texto2='''805'''|color2=white}}{{leyenda|yellow|[[Daniel Noboa]]|texto2=259|color2=green}}{{leyenda|{{Color político|Movimiento Construye}}|[[Christian Zurita]]|texto2=133|color2=white}}{{leyenda|{{Color político|Unidad Popular (Ecuador)}}|[[Yaku Pérez]]|texto2=35|color2=white}}{{leyenda|{{Color político|Partido Social Cristiano}}|[[Jan Topic]]|texto2=2|color2=white}}{{leyenda|{{Color político|Avanza}}|[[Otto Sonnenholzner]]|texto2=1|color2=white}}
+| alineación_texto1 = left
+| foto2             = Elecciones Presidenciales 2023 Segunda Vuelta por Parroquia.svg
+| ancho2            = 350
+| alt2              = 
+| texto2            = Resultados de la segunda vuelta por parroquias: {{leyenda|yellow|'''[[Daniel Noboa]]'''|texto2=641|color2=green}} {{leyenda|{{Color político|Revolución Ciudadana}}|[[Luisa González]]|texto2=594|color2=white}}
+| alineación_texto2 = left
+}}
+
+== Véase también ==
+* [[Elecciones en Ecuador]]
+* [[Presidente del Ecuador]]
+* [[Elecciones legislativas de Ecuador de 2023]]
+* [[Crisis política en Ecuador de 2023]]
+
+== Referencias ==
+{{Listaref|3}}
+
+{{Control de autoridades}}
+[[Categoría:Elecciones presidenciales de Ecuador]]
+[[Categoría:Elecciones en Ecuador de 2023|Presidenciales]]

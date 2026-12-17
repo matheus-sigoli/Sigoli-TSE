@@ -1,0 +1,988 @@
+{{Ficha de elección
+| país = Paraguay
+| tipo = [[Presidente de Paraguay|Presidencial]] y [[Congreso de Paraguay|Legislativa]]
+| nombre_elección = Elecciones generales de 2018
+| elección_anterior = Elecciones generales de Paraguay de 2013
+| fecha_anterior = 2013
+| siguiente_elección = Elecciones generales de Paraguay de 2023
+| siguiente_fecha = 2023
+| fecha_elección = Domingo 22 de abril de 2018
+| habitantes = 7 052 983<ref>{{Cita web|url=https://www.ine.gov.py/publicacion/2/poblacion|título=Población total del Paraguay estimada y proyectada 2000-2025|fechaacceso=2023-04-63|sitioweb=ine.gov.py|idioma=es-ES|autor=[[Instituto Nacional de Estadística del Paraguay]]|urlarchivo=https://web.archive.org/web/20231202224921/https://www.ine.gov.py/publicacion/2/poblacion|fechaarchivo=2023-12-02|deadurl=yes}}</ref>
+| registrados = 4260816<ref>http://tsje.gov.py/noticias/leer/6609-un-total-de-4-260-816-electores-habilitados-para-las-elecciones-generales-2018.html</ref>
+| ancho = 53
+|período=15 de agosto de 2018 al<br/>15 de agosto de 2023
+|campaña = 19 de diciembre de 2017 al<br />25 de abril de 2018
+|debate = 15 de abril de 2018<ref>{{Cita web|url=https://www.ultimahora.com/marito-y-efrain-prometen-no-buscar-reeleccion-y-despolitizar-la-justicia-n1143057|título=Marito y Efraín prometen no buscar reelección y despolitizar la Justicia|fechaacceso=2023-04-63|sitioweb=ine.gov.py|idioma=es-ES|autor=[[Última Hora (Paraguay)]]}}</ref>
+|endisputa=<small>[[Presidente de Paraguay|Presidente]] y [[Vicepresidente del Paraguay|Vicepresidente de la República]]<br/>'''45 escaños del [[Senado de Paraguay]]'''<br/>23 escaños necesarios para la mayoría absoluta<br/>'''80 escaños de la [[Cámara de Diputados de Paraguay|Cámara de Diputados]]'''<br/>41 escaños necesarios para la mayoría absoluta<br>'''17 [[Departamentos de Paraguay|Gobernadores]]'''</small>
+|endisputa2={{Desplegable|título=Ver cargos en disputa|[[Presidente de Paraguay|Presidente]], Vicepresidente, Senadores, Diputados y Gobernadores}}
+| participación= 61.25
+| participación_ant= 68.52 
+| votantes = 2595465
+| válidos = 2463441
+| nulos = 71821
+| blancos = 62052
+
+|subdivisión_tipo1= Compañero de formula
+
+| imagen1 = File:Mario Abdo Benítez com Michel Temer (cropped).jpg
+| candidato1 = [[Mario Abdo Benítez]]
+| color1 = #ee1d23
+| partido1 = [[Partido Colorado (Paraguay)|ANR-PC]] 
+| porcentaje1 = 48.96
+| votos1 = 1206067
+| senadores1 = 17
+| senadores1_ant = 19
+| diputados1 = 42
+| diputados1_ant = 44
+| votos1_ant= 1124976 
+| gobernaciones1 = {{small|[[Hugo&nbsp;Velázquez]]}}
+
+| imagen2 =File:Pedro Efraín Alegre Sasiain (cropped).jpg
+| candidato2 = [[Efraín Alegre]]
+| color2 = #2E3092
+| partido2 = [[Partido Liberal Radical Auténtico|PLRA]]
+| coalición2 = [[Gran Alianza Nacional Renovada]]
+|partido1_coalición2 = [[Partido Liberal Radical Auténtico]]
+|partido2_coalición2 = [[Frente Guasú]]
+|partido3_coalición2 = [[Partido Democrático Progresista (Paraguay)|Partido Democrático Progresista]]
+|partido4_coalición2 = [[Partido Revolucionario Febrerista]]
+|partido5_coalición2 = [[Partido Encuentro Nacional]]
+|partido6_coalición2 = [[Partido del Movimiento al Socialismo]]
+|partido7_coalición2 = ''Avancemos País''
+| porcentaje2 = 45.08
+| votos2 = 1110464
+| senadores2 = 13
+| diputados2 = 30
+| diputados2_ant = 27
+| votos2_ant= 879204
+| gobernaciones2 = {{small|[[Leo Rubin]]}}
+
+|mapa_título=Resultados por departamento
+|mapa=File:Resultados de las elecciones presidenciales de Paraguay de 2018.svg
+|mapa_tamaño=300px
+|leyenda_mapa1 = {{leyenda|#ee1d23|[[Mario Abdo Benítez|Abdo Benítez]]|texto2=13 + [[Asunción|{{color|white|Asunción}}]]|color2=white}}
+|leyenda_mapa2 = {{leyenda|#2E3092|[[Efraín Alegre|Alegre]]|texto2=4+Exterior|color2=white}}
+
+|mapa2_título=Resultados por municipio
+|mapa2=File: Mapa Electoral Elecciones Paraguay Municipios 2018.png
+|mapa2_tamaño=300px
+|leyenda_mapa1_2 = {{leyenda|#ee1d23|[[Mario Abdo Benítez|Abdo Benítez]]|texto2=157 + [[Asunción|{{color|white|Asunción}}]]|color2=white}} {{leyenda|#008f39|[[Juan Ybañez|Ybañez]]|texto2=3|color2=white}}
+|leyenda_mapa2_2 = {{leyenda|#2E3092|[[Efraín Alegre|Alegre]]|texto2=89|color2=white}}
+|diagrama_título     = Distribución de escaños en el [[Senado de Paraguay|Senado]]
+|diagrama            = File:SenatePY2018.svg
+|diagrama_tamaño     = 300px
+|leyenda1            = {{legend|#b57edc|FG|texto2=6|color2=white}}{{legend|#7fba27|PDP|texto2=2}}{{legend|#5dc1b9|Hagamos|texto2=2}}{{legend|#2E3092|PLRA|texto2=13|color2=white}}
+|leyenda2            = {{legend|#00ffff|PAP|texto2=3}}{{legend|#b31b1b|UNACE|texto2=1|color2=white}}{{legend|#EE1D23|ANR-PC|texto2=17|color2=white}} {{legend|#000000|CN|texto2=1|color2=white}}
+|diagrama2_título    = Distribución de escaños en la [[Cámara de Diputados de Paraguay|Cámara de Diputados]]
+|diagrama2           = File:Composición de la Cámara de Diputados.svg
+|diagrama2_tamaño    = 300px
+|leyenda1_2          = {{legend|#f7ff00|PEN|texto2=2}}{{legend|#5dc1b9|Hagamos|texto2=2}}{{legend|#2E3092|PLRA|texto2=30|color2=white}}
+|leyenda2_2          = {{legend|#00ffff|PAP|texto2=3}}{{legend|#EE1D23|ANR-PC|texto2=42|color2=white}} {{legend|#000000|CN|texto2=1|color2=white}}
+
+| cargo = [[Archivo:Flag of the President of Paraguay.svg|60px]]<br/> [[Presidente de Paraguay|Presidente de la República del Paraguay]]
+| predecesor = [[Horacio Cartes]]
+| partido_predecesor = [[Archivo: Emblema Partido Colorado Paraguay.png|50x50px|link=Partido Colorado (Paraguay)|ANR-PC]]
+| sucesor = [[Mario Abdo Benítez]]
+| partido_sucesor = [[Archivo: Emblema Partido Colorado Paraguay.png|50x50px|link=Partido Colorado (Paraguay)|ANR-PC]]
+| sitio_web=[https://resultados.tsje.gov.py/publicacion/divulgacion.html TSJE]
+|debates=15 de abril de 2018<br/>|senadores2_ant=13}}
+
+Las '''elecciones generales de [[Paraguay]] de 2018''' se realizaron el 22 de abril de 2018 para elegir al [[Presidente de Paraguay|presidente]], [[Vicepresidente del Paraguay|vicepresidente]], [[Congreso Nacional del Paraguay|Congreso Nacional]] y [[Departamentos de Paraguay|gobernadores departamentales]].<ref name=":0" />Fueron el séptimo evento electoral general y nacional que se realiza en dicho país desde el [[Golpe de Estado en Paraguay de 1989|golpe de Estado]] que puso fin a la dictadura de [[Alfredo Stroessner]] en febrero de 1989. Su planificación y organización estuvo a cargo del [[Tribunal Superior de Justicia Electoral de Paraguay|Tribunal Superior de Justicia Electoral]] (TSJE).
+
+Las elecciones fueron ganadas por el candidato del [[Partido Colorado (Paraguay)|Partido Colorado]] [[Mario Abdo Benítez]] y su compañero de fórmula [[Hugo Velázquez]] para la [[Anexo:Presidentes de Paraguay|Presidencia]] y [[Vicepresidente del Paraguay|Vicepresidencia]] de la República, quienes derrotaron a [[Efraín Alegre]] y [[Leo Rubin]] de la [[Gran Alianza Nacional Renovada]], en las que fueron las elecciones con el resultado más estrecho desde el regreso de la democracia en 1989.
+
+== Antecedentes ==
+{{VT|Crisis política en Paraguay de 2017}}
+A principios de 2017, el entonces presidente [[Horacio Cartes]] intentó enmendar la [[Constitución de Paraguay|constitución de 1992]] para eliminar el límite a un único mandato presidencial de cinco años. La enmienda constitucional fue votada en el Senado por sus aliados del [[Partido Colorado (Paraguay)|Partido Colorado]] el 1 de abril. Se suponía que un referéndum debía ratificarlo.<ref>{{Cita noticia|título=Santula se ratifica: “Fue el marzo paraguayo de Cartes” » Ñanduti|url=http://www.nanduti.com.py:80/2017/06/26/santula-se-ratifica-fue-el-marzo-paraguayo-de-cartes/|periódico=Ñanduti|fecha=2017-06-26|fechaacceso=2026-11-11|urlarchivo=https://web.archive.org/web/20200216141226/http://www.nanduti.com.py:80/2017/06/26/santula-se-ratifica-fue-el-marzo-paraguayo-de-cartes/|fechaarchivo=2020-02-16|idioma=es-ES|nombre=Sofía|apellidos=Alonzo}}</ref> 
+
+El intento de enmendar la constitución adoptada durante la transición democrática tras la dictadura militar del general [[Alfredo Stroessner]] entre 1954 y 1989 y establecida de tal manera que evitara el regreso de tal precedente desencadenó una oleada de violentas manifestaciones populares en el país.<ref>{{Cita noticia|título=Protests Erupt in Paraguay Over Efforts to Extend President’s Term|url=https://www.nytimes.com/2017/03/31/world/americas/paraguay-protests-horacio-cartes.html|periódico=The New York Times|fecha=2017-04-01|fechaacceso=2026-11-11|issn=0362-4331|idioma=en-US|nombre=Simon|apellidos=Romero}}</ref> La [[Iglesia católica en Paraguay|Iglesia Católica]] intentó mediar, pero las manifestaciones continuaron. El 23 de abril de 2017, Cartes abandonó su plan de enmendar la constitución y anunció que no se presentaría como candidato para las elecciones de 2018.<ref>{{Cita web|url=https://www.la-croix.com/Monde/Ameriques/Au-Paraguay-fait-plier-president-Cartes-2017-04-18-1200840378|título=Au Paraguay, la rue fait plier le président Cartès|fechaacceso=2026-11-11|apellido=La-Croix.com|fecha=2017-04-18|sitioweb=La Croix|idioma=fr}}</ref>
+
+== Sistema electoral ==
+Según la [[Gobierno y política del Paraguay|organización política]], en las elecciones generales se eligen el [[Presidente de Paraguay|presidente]], el [[Vicepresidente de Paraguay|vicepresidente]], 45 senadores (más 30 suplentes), 80 diputados (más 80 suplentes), 17 gobernadores, 17 juntas [[Organización territorial de Paraguay|departamentales]] y los 18 miembros del [[Parlamento del Mercosur|Parlamento]] del [[Mercosur]] (más 18 suplentes).<ref name=":0">{{Cita web|url=https://tsje.gov.py/elecciones-generales-2018.html|título=Elecciones Generales 2018|fechaacceso=26 de noviembre de 2017|autor=Gov.py|enlaceautor=|fecha=|sitioweb=|editorial=|idioma=español}}</ref>
+
+El presidente electo asumió el cargo el 15 de agosto del 2018 y lo dejará en agosto de 2023, sin posibilidad de [[Reelección presidencial|reelección]]. Lo mismo ocurrió con el otro integrante de la misma dupla, que se posesionó como [[Vicepresidente del Paraguay|vicepresidente]]. Estos reemplazaron a [[Horacio Cartes]] y a [[Juan Afara]], del [[Partido Colorado (Paraguay)|Partido Colorado]], que gobernaban desde el 15 de agosto de 2013.
+
+En agosto de 2018 también asumieron los 17 gobernadores electos con sus correspondientes concejales. Los senadores y diputados tomaron posesión el 1 de julio de 2018. Todos fueron elegidos por un mandato de cinco años.
+
+== Candidatos ==
+{| class=wikitable style=text-align:left
+!width="50"|Listas
+!width="300"|Partido/Alianza
+!Presidente
+!Vicepresidente
+|-
+|Lista 1
+|[[Asociación Nacional Republicana]]
+|[[Mario Abdo Benítez]]
+|[[Hugo Velázquez]]
+|-
+|Lista 5
+|[[Gran Alianza Nacional Renovada]]
+|[[Efraín Alegre]]
+|[[Leo Rubin]]
+|-
+|Lista 12
+|[[Frente Amplio (Paraguay)|Partido Frente Amplio]]
+|Pedro Almada
+|Carlos Raúl Galeano 
+|-
+|Lista 15
+|Movimiento Nacional de Artistas del Paraguay
+|Jaro Anzoátegui 
+|José Aníbal Cabello 
+|-
+|Lista 22
+|Movimiento Político Soberanía Nacional
+|Efraín Enríquez
+|Juan Bernardino Mendez
+|-
+|Lista 23
+|Partido Verde Paraguayo
+|Juan Bautista Ybañez
+|Cantalicio Invernizzi 
+|-
+|Lista 30
+|Movimiento Nacional Reserva Patriótica
+|Ramón  Benítez  
+|Carlos Duarte Torres
+|-
+|Lista 45
+|Partido Socialista Democrático Herederos
+|Justo Ortega Maqueda 
+|Juan Roberto Velázquez 
+|-
+|Lista 50 
+|Partido del Movimiento Patriótico Popular
+|Atanasio Galeano
+|Irma Vera de Viera
+|-
+|Lista 60
+|Movimiento Político Cívico Nacional Unámonos
+|Celino Ferreira Sanabria
+|Juan Carlos Gimenez 
+|}
+
+== Encuestas ==
+=== Presidenciales ===
+<center>
+{| class="wikitable" style="text-align:center; font-size:90%; line-height:16px"
+|- style="height:30px; background-color:#E9E9E9"
+! rowspan="2" style="width:110px; " | Encuestadora
+! rowspan="2" style="width:100px; " | Fecha
+! rowspan="2" style="width:100px; " | Muestra
+! <span style="font-size:95%;">[[ANR]]</span>
+! <span style="font-size:95%;">[[Gran Alianza Nacional Renovada|GANR]]</span>
+! rowspan="2" style="width:50px; " | <span style="font-size:95%;">Otro/Ninguno</span>
+! rowspan="2" style="width:75px; " | <span style="font-size:95%;">NC/NS</span>
+! rowspan="2" style="width:100px; " | <span style="font-size:95%;">Margen de error</span>
+|-
+| bgcolor="#E60026" | 
+| bgcolor=Orange |
+|-
+|First{{cita requerida}}
+|{{Nowrap|Febrero de 2018}}
+|1001 casos
+| bgcolor="#E60026" |'''50,4%'''
+|37,2%
+|5,7%
+|13,7%
+|3%
+|-
+|Ati Snead Consultores{{cita requerida}}
+|{{Nowrap|Marzo de 2018}}
+|1300 casos
+|41,0%
+| bgcolor=Orange |'''45,5%'''
+|1,5%
+|12,1%
+|<nowiki>---</nowiki>
+|-
+|First{{cita requerida}}
+|{{Nowrap|Marzo de 2018}}
+|1001 casos
+| bgcolor="#E60026" |'''53,2%'''
+|39,9%
+|<nowiki>---</nowiki>
+|<nowiki>---</nowiki>
+|<nowiki>---</nowiki>
+|-
+|ABC Color<ref>{{Cita web|url=https://www.abc.com.py/edicion-impresa/politica/en-encuesta-marito-lleva-una-ventaja-de-26-puntos-1690446.html|título=En encuesta Marito lleva una ventaja de 26 puntos - Política - ABC Color|sitioweb=www.abc.com.py|idioma=es}}</ref>
+|{{Nowrap|6 de abril de 2018}}
+|Sin datos
+| bgcolor="#E60026" |'''51,9%'''
+|35,8%
+|<nowiki>---</nowiki>
+|<nowiki>---</nowiki>
+|<nowiki>---</nowiki>
+|-
+|MARKET - Diario La República ([[Uruguay]])<ref>{{cita web|título=En Paraguay, sondeos dan ganador a Efraín Alegre para presidente|url=http://www.republica.com.uy/en-paraguay/|fecha=4 de abril de 2018}}</ref>
+|{{Nowrap|Marzo de 2018}}
+|1300 casos
+|42,2%
+| bgcolor=Orange |'''46,3%'''
+|3,5%
+|8,0%
+| ---
+|}
+</center>
+
+== Resultados ==
+=== Presidente ===
+
+{| class=wikitable style=text-align:right
+! colspan="3" |Candidatos
+! rowspan="2" |Partido/Alianza
+! rowspan="2" |Votos
+! rowspan="2" |%
+|-
+! colspan="2" rowspan="1" |Presidente
+!Vicepresidente
+|-
+| style="background-color:#ee1d23" | 
+| align="left" |[[Mario Abdo Benítez]]
+| align="left" |[[Hugo Velázquez]]
+| align="left" |[[Partido Colorado (Paraguay)|Asociación Nacional Republicana]]
+|1.206.067
+|{{Barra de porcentaje|48.96|c=#ee1d23}}
+|-
+| style="background-color:Orange" | 
+| align="left" |[[Efraín Alegre]]
+| align="left" |[[Leo Rubin]]
+| align="left" |[[Gran Alianza Nacional Renovada]]
+|1.115.464
+|{{Barra de porcentaje|45.08|c=orange}}
+|-
+| style="background-color:#90EE90" | 
+| align="left" |Juan Bautista Ybañez
+| align="left" |Cantalicio Invernizzi
+| align="left" |Partido Verde Paraguayo
+|84.045
+|{{Barra de porcentaje|3.24|c=#90ee90}}
+|-
+| style="background-color:green" | 
+| align="left" |Jaro Anzoátegui
+| align="left" |José Aníbal Cabello
+| align="left" |Movimiento Nacional Artistas del Paraguay
+|15.490||{{Barra de porcentaje|0.60|c=green}}
+|-
+| style="background-color:#FFE5B4" | 
+| align="left" |Anastasio Galeano
+| align="left" |Irma Vera de Viera
+| align="left" |Partido del Movimiento Patriótico Popular
+|9.908
+|{{Barra de porcentaje|0.38|c=}}
+|-
+| style="background-color:gray" | 
+| align="left" |Ramón Ernesto Benítez
+| align="left" |Carlos Duarte
+| align="left" |Movimiento Nacional Reserva Patriótica
+|9.361
+|{{Barra de porcentaje|0.36|c=}}
+|-
+| style="background-color:#704214" | 
+| align="left" |Pedro Almada
+| align="left" |Carlos Galeano
+| align="left" |[[Frente Amplio (Paraguay)|Partido Frente Amplio]]
+|8.590
+|{{Barra de porcentaje|0.33|c=}}
+|-
+| style="background-color:#E2725B" | 
+| align="left" |Efraín Enríquez
+| align="left" |Juan Mendez
+| align="left" |Movimiento Político Soberanía Nacional
+|7.291
+|{{Barra de porcentaje|0.28|c=}}
+|-
+| style="background-color:#FBEC5D" | 
+| align="left" |Celino Ferreira
+| align="left" |Juan Carlos Gimenez
+| align="left" |Movimiento Político Cívico Nacional Unámonos||6.295
+|{{Barra de porcentaje|0.24|c=green}}
+|-
+| style="background-color:#EC5800" | 
+| align="left" |Justo Germán Ortega
+| align="left" |Juan Vélasquez
+| align="left" |Partido Socialista Democrático Herederos
+|5.930
+|{{Barra de porcentaje|0.23|c=}}
+|-
+| colspan="4" align="left" |Votos nulos/en blanco||134.548||{{Barra de porcentaje|5.18|c=gray}}
+|-
+| colspan="4" align="left" |'''Total'''||'''2.597.989'''||{{Barra de porcentaje|100.0|c=gray}}
+|-
+| colspan="4" align="left" |Participación de votantes registrados||2.597.989||{{Barra de porcentaje|60.97|c=green}}
+|-
+| colspan="8" align="left" |Fuente: [http://tsje.gov.py/elecciones-generales-2018.html TSJE]
+|}
+
+'''Votos en el extranjero'''
+{| class="wikitable sortable" style="text-align:right; font-size:95%"
+! rowspan=2| País
+!width=60px| ANR 
+!width=60px| GANR 
+!width=60px| PFA 
+!width=60px| MNAP 
+!width=60px| MPSN 
+!width=60px| PVP 
+!width=60px| MNRP 
+!width=60px| PSDH 
+!width=60px| PMPP
+!width=60px| MPCNU 
+!width=60px| Nulos/en blanco 
+TOTAL: 
+|-
+!style="background:#ee1d23"|
+!style="background:orange"|
+!style="background:#704214"|
+!style="background:green"|
+!style="background:#E2725B"|
+!style="background:#90EE90"|
+!style="background:gray"|
+!style="background:#EC5800"|
+!style="background:#FFE5B4"|
+!style="background:#FBEC5D"|
+!style="background:white"|
+|-
+| align="left"| {{ARG}}
+| 2.912
+| 3.023
+| 32
+| 47
+| 33
+| 61
+| 15
+| 15
+| 19
+| 26
+| 417
+|-
+| align="left"| {{BRA}}
+| 45
+| 66
+| 1
+| 1
+| -0-
+| 3
+| -0-
+| -0-
+| -0-
+| -0-
+| 3
+|-
+| align="left"| {{ESP}}
+| 586
+| 1221
+| 14
+| 18
+| 27
+| 151
+| 10
+| 4
+| 19
+| 20
+| 175
+|-
+| align="left"| {{EUA}}
+| 525
+| 372
+| 2
+| 3
+| 2
+| 25
+| 1
+| 2
+| 2
+| 5
+| 25
+|-
+|'''Total de Votos:''' 
+|'''2.849'''
+|'''4.444'''
+|'''49'''
+|'''59'''
+|'''66'''
+|'''247'''
+|'''28'''
+|'''22'''
+|'''39'''
+|'''53'''
+|'''8.617'''
+|-
+|align=left colspan=11|Fuente: [http://tsje.gov.py/elecciones-generales-2018.html TSJE] https://resultados.tsje.gov.py/publicacion/consulta-certificados.html
+|
+|}
+
+=== Parlasur ===
+{| class="wikitable"
+|+
+
+![[Archivo:Parlasur- Paraguay 2018.svg|miniaturadeimagen|457x457px|Parlasur - Paraguay ]]
+{| class="wikitable"
+|+
+! colspan="2" |Partido/Concertación/Movimiento
+!Votos
+!%
+!Bancas
+!+/-
+|-
+| bgcolor="#ee1d23" |
+|[[Partido Colorado (Paraguay)|Partido Colorado]]
+|954.341
+|36,84%
+|10 
+| 0
+|-
+| bgcolor="#2e3092" |
+|[[Partido Liberal Radical Auténtico]]
+|685.219
+|26,45%
+|7
+| style="color:green;" | +1
+|-
+| bgcolor="#B57EDC" |
+|[[Frente Guasú]]
+|105.770
+|4,08%
+|1
+| 0
+|-
+| colspan="2" |Votos nulos/en blanco
+|''Nulos:101.429''
+''Blanco:219.619''
+| ---
+| ---
+| ---
+|-
+| colspan="2" |'''Total'''
+|2.590.444
+|100%
+|18
+|0
+|-
+| colspan="2" |Participación de votantes registrados
+|4.260.816
+|61,07%
+|18
+| ---
+|}
+Fuente:[https://www.abc.com.py/edicion-impresa/politica/la-anr-y-el-plra-copan-el-parlasur-1700338.html ABC Color]
+|}
+
+=== Diputados ===
+{| class="wikitable"
+|+
+
+![[Archivo:Composición de la Cámara de Diputados.svg|center|miniaturadeimagen|489x489px|Diputados]]
+{| class="wikitable"
+|+
+! colspan="2" |Partido/Concertación/Movimiento
+!Votos
+!%
+!Bancas
+!+/-
+|-
+| bgcolor="#ee1d23" |
+|[[Partido Colorado (Paraguay)|Partido Colorado]]
+|927.183
+|24,94%
+|42  || style="color:red;" | -4
+|-
+| bgcolor="#2e3092" |
+|[[Partido Liberal Radical Auténtico]]
+|420.821
+|10,86%
+|30 || style="color:green;" | +3
+|-
+| bgcolor="#00FFFF" |
+|[[Partido Patria Querida]]
+|105.765
+|2,73%
+|3 || style="color:green;" | +3
+|-
+| bgcolor="Yellow" |
+|[[Partido Encuentro Nacional]]
+|75.514
+|1,95%
+|2
+|0
+|-
+| bgcolor="#00becc" |
+|[[Partido Político Hagamos|Partido Hagamos]]
+|75.601
+|1,95%
+|2
+|Nuevo
+|-
+| bgcolor="Black" |
+|[[Movimiento Cruzada Nacional]]
+|33.417
+|0.86%
+|1
+|Nuevo
+|-
+| colspan="2" |Votos nulos/en blanco
+|''Nulos:78.457''
+''Blanco:132.296''
+| ---
+| ---
+| ---
+|-
+| colspan="2" |'''Total'''
+|2.582.360
+|100 %
+|80
+|0
+|-
+| colspan="2" |Participación de votantes registrados
+|4.260.816
+|60,88%
+|80
+| ---
+|}
+Fuente: [https://www.abc.com.py/edicion-impresa/politica/colorados-logran-mayoria-propia-por-segundo-periodo-1700113.html ABC Color]
+|}
+
+=== Senadores ===
+{| class="wikitable" style="text-align:right"
+| colspan="6" |[[Archivo:SenatePY2018.svg|center]]
+|-
+! colspan="2" rowspan="1" |Partido/Concertación/Movimiento
+! rowspan="1" |Votos
+! rowspan="1" |%
+! rowspan="1" |Bancas
+! rowspan="1" |+/-
+|-
+| bgcolor="#ee1d23" | || align="left" |[[Partido Colorado (Paraguay)|Partido Colorado]]|| 748.915
+| 29.64 % 
+|17 || style="color:red;" | –2
+|-
+| bgcolor="#2e3092" | || align="left" |[[Partido Liberal Radical Auténtico]]|| 558.509
+| 22.10 % 
+|13 || 0
+|-
+| bgcolor="#B57EDC" | || align="left" |[[Frente Guasú]]|| 269.850
+| 10.68 % 
+|6 || style="color:green;" | +1
+|-
+| bgcolor="#00FFFF" | || align="left" |[[Partido Patria Querida]]|| 156.274
+| 6.18 % 
+|3 || style="color:green;" | +3
+|-
+| bgcolor="#00becc" | || align="left" |[[Partido Político Hagamos|Partido Hagamos]]|| 103.229
+| 4.08 % 
+|2 ||Nuevo
+|-
+| bgcolor="#7FBA27" | || align="left" |[[Partido Democrático Progresista (Paraguay)|Partido Democrático Progresista]]|| 83.841
+| 3.32 % 
+|2 || style="color:red;" | –1
+|-
+| bgcolor="Black" | || align="left" |[[Movimiento Cruzada Nacional]]|| 56.427
+| 2.23 % 
+|1 ||Nuevo
+|-
+| bgcolor="#B31B1B" | || align="left" |[[Unión Nacional de Ciudadanos Éticos]]|| 48.801
+| 1.93 % 
+|1 || style="color:red;" | –1
+|-
+| colspan="2" align="left" |Votos nulos/en blanco|| Nulos: 90.477
+
+Blanco: 132.511
+| ---    || ---   || ---
+|-
+| colspan="2" align="left" |'''Total'''||'''2.527.122 '''||'''100 %'''||'''45'''||'''0'''
+|-
+| colspan="2" align="left" |Participación de votantes registrados||4.260.816|| 61.21 %
+|45||---
+|-
+| colspan="6" align="left" |Fuente: [https://www.ultimahora.com/ningun-sector-cuenta-mayoria-propia-el-senado-n1144294.html UltimaHora.com] y [http://tsje.gov.py/static/ups/docs/archivos/2018/abril/TREP.pdf TSJE]
+|}
+
+===Gobernadores y Junta Departamental===
+{|class=wikitable style=text-align:left
+!Departamento
+!Gobernador<ref>[https://www.abc.com.py/edicion-impresa/politica/colorados-administraran-13-de-los-17-gobiernos-regionales-del-pais-1696020.html Colorados administrarán 13 de los 17 gobiernos regionales del país]</ref>
+!colspan=2|Partido
+!Votos
+!%
+!Juntas Departamentales
+![[Partido Colorado (Paraguay)|ANR]]
+![[Partido Liberal Radical Auténtico|PLRA]]
+![[Gran Alianza Nacional Renovada|GANAR]]
+![[Partido Verde Paraguay|PVP]]
+![[Frente Guasú|FG]]
+![[Alianza Itapúa para Todos|AITP]]
+![[Partido Cruzada Nacional|CN]]
+![[Partido Patria Querida|PPQ]]
+![[Unión Nacional de Ciudadanos Éticos|UNACE]]
+![[Alianza Sigamos Construyendo|ASC]]
+![[Avanza País Paraguay|AP]]
+![[Partido Encuentro Nacional|PEN]]
+|-
+|[[Archivo:Flag of Concepción Department.svg|20px|border]] [[Departamento de Concepción (Paraguay)|Concepción]]
+|Edgar Idalino López Ruíz
+|bgcolor=#2e3092| ||align=left|[[Partido Liberal Radical Auténtico|Liberal]]
+|43.881
+|49.78%
+|Total: 14 miembros
+|6.
+|8.
+| ---
+| ---
+| ---
+| ---
+| ---
+| ---
+| ---
+| ---
+| ---
+| ---
+|-
+|[[Archivo:Bandera del Departamento de San Pedro.JPG|20px|border]] [[Departamento de San Pedro (Paraguay)|San Pedro]]
+|Carlos Alcibiades Giménez Díaz
+|bgcolor=#ee1d23| ||align=left|[[Partido Colorado (Paraguay)|Colorado]]
+|56,493
+|39.66%
+|Total: 21 miembros
+|10.
+| ---
+|8.
+|3.
+| ---
+| ---
+| ---
+| ---
+| ---
+| ----
+| ---
+| ---
+|-
+|[[Archivo:Bandera del Departamento de Cordillera.JPG|20px|border]] [[Departamento de Cordillera|Cordillera]]
+|Hugo Alberto Fleitas Ovelar
+|bgcolor=#2e3092| ||align=left|[[Partido Liberal Radical Auténtico|Liberal]]
+|58,998
+|45.10%
+|Total: 18 miembros
+|9.
+|9.
+| ---
+| ---
+| ---
+| ---
+| ---
+| ---
+| ---
+| ---
+| ---
+| ---
+|-
+|[[Archivo:Flag of Guairá Department.svg|20px|border]] [[Departamento de Guairá|Guairá]]
+|Juan Carlos Vera Báez
+|bgcolor=#ee1d23| ||align=left|[[Partido Colorado (Paraguay)|Colorado]]
+|50,115
+|58.26%
+|Total: 14 miembros
+|8.
+|5.
+| ---
+| ---
+|1.[[PCPS]]
+| ---
+| ---
+| ---
+| ---
+| ---
+| ---
+| ---
+|-
+|[[Archivo:Flag of Caaguazú Department.svg|20px|border]] [[Departamento de Caaguazú|Caaguazú]]
+|Alejo Rios Medina
+|bgcolor=Orange| ||align=left|[[Gran Alianza Nacional Renovada|Alianza Ganar]]
+|88,651
+|46.17%
+|Total: 21 miembros
+|11.
+| ---
+|10.
+| ---
+| ---
+| ---
+| ---
+| ---
+| ---
+| ---
+| ---
+| ---
+|-
+| [[Departamento de Caazapá|Caazapá]]
+|Pedro Alejandro Díaz Veron
+|bgcolor=#ee1d23| ||align=left|[[Partido Colorado (Paraguay)|Colorado]]
+|30.638
+|49.32%
+|Total: 12 miembros
+|7.
+| ---
+|5.
+| ---
+| ---
+| ---
+| ---
+| ---
+| ---
+| ---
+| ---
+| ---
+|-
+|[[Archivo:Itapflag.PNG|20px|border]] [[Itapúa]]
+|Juan Alberto Schmalko Palacios
+|bgcolor=#ee1d23| ||align=left|[[Partido Colorado (Paraguay)|Colorado]]
+|87,441
+|44.38%
+|Total: 21 miembros
+|12.
+|8.
+| ---
+| ---
+| ---
+|1.
+| ---
+| ---
+| ---
+| ---
+| ---
+| ---
+|-
+|[[Archivo:Flag of Misiones, Paraguay.svg|20px|border]] [[Departamento de Misiones|Misiones]]
+|Carlos María Arrechea Ortiz
+|bgcolor=#ee1d23| ||align=left|[[Partido Colorado (Paraguay)|Colorado]]
+|29,364
+|48.28%
+|Total: 11 miembros
+|6.
+| ---
+|5.
+| ---
+| ---
+| ---
+| ---
+| ---
+| ---
+| ---
+| ---
+| ---
+|-
+|[[Archivo:Flag of Paraguarí Department.svg|20px|border]] [[Departamento de Paraguarí|Paraguarí]]
+|Juan Carlos Baruja Fernandez
+|bgcolor=#ee1d23| ||align=left|[[Partido Colorado (Paraguay)|Colorado]]
+|49,416
+|46.10%
+|Total: 16 miembros
+|10.
+| ---
+|6.
+| ---
+| ---
+| ---
+| ---
+| ---
+| ---
+| ---
+| ---
+| ---
+|-
+| [[Alto Paraná]]
+|Roberto Luis González Vaesken
+|bgcolor=#ee1d23| ||align=left|[[Partido Colorado (Paraguay)|Colorado]]
+|104,539
+|37.47%
+|Total: 21 miembros
+|11.
+| ---
+|8.
+| ---
+| ---
+| ---
+|1.
+|1.
+| ---
+| ---
+| ---
+| ---
+|-
+|[[Archivo:Flag of Central Department, Paraguay.svg|20px|border]] [[Departamento Central|Central]]
+|Hugo Javier González Alegre
+|bgcolor=#ee1d23| ||align=left|[[Partido Colorado (Paraguay)|Colorado]]
+|314,314
+|43.99%
+|Total: 21 miembros
+|10.
+|10.
+| ---
+| ---
+| ---
+| ---
+| ---
+|1.
+| ---
+| ---
+| ---
+| ---
+|-
+| [[Ñeembucú]]
+|Luis Federico Benítez Cuevas
+|bgcolor=#ee1d23| ||align=left|[[Partido Colorado (Paraguay)|Colorado]]
+|20,881
+|47.89%
+|Total: 9 miembros
+|5.
+|4.
+| ---
+| ---
+| ---
+| ---
+| ---
+| ---
+| ---
+| ---
+| ---
+| ---
+|-
+|[[Archivo:Flag of Amambay.svg|20px|border]] [[Amambay]]
+|Ronald Enrique Acevedo Quevedo
+|bgcolor=#2e3092| ||align=left|[[Partido Liberal Radical Auténtico|Liberal]]
+|31,119
+|47.95%
+|Total: 11 miembros
+|5.
+|6.
+| ---
+| ---
+| ---
+| ---
+| ---
+| ---
+| ---
+| ---
+| ---
+| ---
+|-
+| [[Canindeyú]]
+|César Ramírez Caje
+|bgcolor=#ee1d23| ||align=left|[[Partido Colorado (Paraguay)|Colorado]]
+|36,516
+|53.16%
+|Total: 12 miembros
+|8.
+|4.
+| ---
+| ---
+| ---
+| ---
+| ---
+| ---
+| ---
+| ---
+| ----
+| ---
+|-
+| [[Presidente Hayes]]
+|Rubén Antonio Roussillon Blaires
+|bgcolor=#ee1d23| ||align=left|[[Partido Colorado (Paraguay)|Colorado]]
+|13,710
+|32.37%
+|Total: 10 miembros
+|4.
+| ---
+|3.
+| ---
+| ---
+| ---
+| ---
+| ---
+|1.
+|1.
+| ---
+| ---
+|-
+|[[Archivo:Bandera de Alto Paraguay.png|20px|border]] [[Alto Paraguay]]
+|José Domingo Adorno Mazacotte
+|bgcolor=#ee1d23| ||align=left|[[Partido Colorado (Paraguay)|Colorado]]
+|3.910
+|50.16%
+|Total: 7 miembros
+|4.
+|1.
+| ---
+| ---
+| ---
+| ---
+| ---
+| ---
+| ---
+| ---
+|1.
+|1.
+|-
+|[[Archivo:Bandera de Boquerón.png|20px|border]] [[Boquerón (Paraguay)|Boquerón]]
+|Dario Rafael Medina Velázquez
+|bgcolor=#ee1d23| ||align=left|[[Partido Colorado (Paraguay)|Colorado]]
+|9,051
+|49.40%
+|Total: 7 miembros
+|4.
+| ---
+|3.
+| ---
+| ---
+| ---
+| ---
+| ---
+| ----
+| ---
+| ----
+| ---
+|-
+| 
+| 
+| 
+| 
+| 
+| 
+|Total: 245 miembros  
+|130
+|55
+|48
+|3
+|1
+|1
+|1
+|2
+|1
+|1
+|1
+|1
+|}
+
+== Controversias ==
+
+El candidato presidencial y líder de la alianza GANAR, [[Efraín Alegre]], y su dupla a vicepresidente, [[Leo Rubín]], no reconocieron oficialmente la victoria de [[Mario Abdo Benítez]], alegando un supuesto [[fraude electoral]] a partir de los resultados del sistema de Transmisión de Resultados Electorales Preliminares (TREP), siendo la diferencia alrededor de 91&nbsp;000 votos y 99,67% de votos escrutados, un 3,70% diferencia a favor de Mario Abdo Benítez.<ref>{{cita noticia|url=http://www.hoy.com.py/politica/no-reconocen-derrota-y-efran-dice-ser-vencedor-moral-de-las-elecciones|título=No reconocen derrota y Efraín dice ser "vencedor moral" de las elecciones|obra=Hoy|fecha=25 de abril de 2018}}</ref> A estos hechos luego se sumó la denuncia formal presentada por el senador electo [[Paraguayo Cubas]] del Movimiento Cruzada Nacional ante un juzgado, basada en lo que afirmó eran «graves irregularidades en el proceso eleccionario» y «fraudes».<ref>{{cita noticia|título=Payo pide anular elecciones|url=https://www.abc.com.py/nacionales/payo-solicita-anular-elecciones-1700480.html|obra=[[ABC Color]]|fecha=7 de mayo de 2018}}</ref>
+
+En contrapartida, el expresidente de Paraguay, [[Fernando Lugo]], uno de los aliados de la alianza GANAR, terminó felicitando al presidente electo Abdo Benítez por la elección y lo calificó de «presidente virtual» de Paraguay.<ref>{{cita noticia|url=http://www.paraguay.com/nacionales/mientras-su-sector-habla-de-fraude-lugo-llamo-y-felicito-a-marito-177073|título=Mientras su sector habla de fraude, Lugo llamó y felicitó a Marito|obra=Paraguay.com|fecha=26 de abril de 2018}}</ref>
+
+El 21 de mayo de 2018, el TSJE difundió los cómputos definitivos, dando oficialmente como ganador a Abdo Benítez por más de 95&nbsp;603 votos de diferencia, afirmando que la diferencia porcentual entre el computo definitivo y el TREP del día de las elecciones tuvo un margen de error del 0,02%.<ref>{{cita noticia|url=https://www.abc.com.py/nacionales/difunden-computos-oficiales-1704868.html|título=Difunden cómputos oficiales|obra=[[ABC Color]]|fecha=21 de mayo de 2018}}</ref><ref>{{cita noticia|url=https://www.ultimahora.com/tsje-proclama-ganadores-las-elecciones-generales-n1148842.html|título=TSJE proclama a ganadores de las elecciones generales|obra=[[Última Hora (Paraguay)|Última Hora]]|fecha=21 de mayo de 2018}}</ref><ref>{{cita noticia|url=https://www.lanacion.com.py/politica/2018/05/21/tsje-divulga-computo-definitivo-de-eleccion-presidencial-y-ratifica-fiabilidad-del-trep/|título=TSJE divulga cómputo definitivo de elección presidencial y ratifica fiabilidad del TREP|obra=[[La Nación (Paraguay)|La Nación]]|fecha=22 de mayo de 2018}}</ref> Alegre no se pronunció de nuevo, dejando entrever que continuaba con su postura de «no reconocimiento de las elecciones», declarando «fraude electoral» pero sin presentar pruebas concretas sobre los supuestos hechos fraudulentos.<ref>{{cita noticia|url=https://www.abc.com.py/edicion-impresa/politica/efrain-insiste-en-fraude-pero-no-presenta-denuncia-al-tsje-1697054.html|título=Efraín insiste en fraude, pero no presenta denuncia al TSJE|obra=[[ABC Color]]|fecha=26 de abril de 2018}}</ref>
+
+== Véase también ==
+* [[Gobierno de Mario Abdo Benítez]]
+* [[Elecciones internas del Partido Colorado (Paraguay)]]
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://tsje.gov.py/boletines-de-voto-2018.html Boletines de Voto 2018]
+* [https://tsje.gov.py/static/ups/docs/archivos/2018/mayo/acuerdo-sentencia-17-2018-completo.pdf Juazgamiento y cómputo definitivo de las elecciones generales de 2018]
+*[https://www.datos.gov.py/dataset/resultados-de-las-elecciones-municipales-y-generales-1996-2021-por-distrito/ Resultados por Distrito/Municipio]
+
+{{Control de autoridades}}
+[[Categoría:Elecciones en América en 2018|Paraguay]]
+[[Categoría:Elecciones en Paraguay|2018]]
+[[Categoría:Paraguay en 2018]]
