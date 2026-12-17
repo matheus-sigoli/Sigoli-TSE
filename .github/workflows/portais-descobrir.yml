@@ -14,4 +14,4 @@ jobs:
         with:
           node-version: 22
       - run: npm install --no-save --no-audit --no-fund playwright@1.49.1 && (npx playwright install --with-deps chromium || npx playwright install chromium)
-      - run: PORTAIS='["https://elecciones.servel.cl/","https://resultados.tsje.gov.py/publicacion/divulgacion.html"]' node scripts/paises/portais-descobrir.mjs
+      - run: PORTAIS='["https://elecciones.servel.cl/","https://segundavotacion.servel.cl/","https://elecciones2.servel.cl/"]' node scripts/paises/portais-descobrir.mjs
