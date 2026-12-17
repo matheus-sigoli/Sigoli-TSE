@@ -1,7 +1,9 @@
 #!/bin/bash
-# Procura no ArcGIS Online as camadas públicas de locais de votação do Chile (IDE Chile / SERVEL). Só imprime.
-for q in "locales votacion servel" "locales de votacion 2025" "recintos votacion chile" "areas influencia locales votacion" "local votacion IDE Chile"; do
+# Procura a camada pública de locais de votação do Chile (IDE Chile / SERVEL). Só imprime.
+for q in 'votacion type:"Feature Service"' 'votación type:"Feature Service" chile' 'servel' 'Locales_Votacion' 'LocalesVotacion' 'recintos electorales chile' 'owner:IDEChile' 'IDE Chile Bienes Nacionales elecciones'; do
   echo "## $q"
-  curl -sS -G "https://www.arcgis.com/sharing/rest/search" --data-urlencode "q=$q" --data-urlencode "num=25" --data-urlencode "f=json" \
-   | jq -r '.results[]?|"IT \(.id) | \(.type) | \(.title) | \(.owner) | \(.url // "")"'
+  curl -sS -m 60 -G "https://www.arcgis.com/sharing/rest/search" --data-urlencode "q=$q" --data-urlencode "num=50" --data-urlencode "f=json" \
+   | jq -r '.results[]?|"IT \(.id) | \(.type) | \(.title) | \(.owner) | \(.url // "")"' | grep -iE "vot|servel|elec|recint|local" | head -30
 done
+echo "## gob.cl"
+curl -sS -m 60 -L https://www.gob.cl/locales-de-votacion/ | grep -oE 'https?://[^"'"'"' ]*(arcgis|ide\.cl|geoportal|experience)[^"'"'"' ]*' | sort -u | head
