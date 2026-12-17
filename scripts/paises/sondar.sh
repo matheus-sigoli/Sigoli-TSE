@@ -1,9 +1,9 @@
 #!/bin/bash
-# Procura a camada pública de locais de votação do Chile (IDE Chile / SERVEL). Só imprime.
-for q in 'votacion type:"Feature Service"' 'votación type:"Feature Service" chile' 'servel' 'Locales_Votacion' 'LocalesVotacion' 'recintos electorales chile' 'owner:IDEChile' 'IDE Chile Bienes Nacionales elecciones'; do
-  echo "## $q"
-  curl -sS -m 60 -G "https://www.arcgis.com/sharing/rest/search" --data-urlencode "q=$q" --data-urlencode "num=50" --data-urlencode "f=json" \
-   | jq -r '.results[]?|"IT \(.id) | \(.type) | \(.title) | \(.owner) | \(.url // "")"' | grep -iE "vot|servel|elec|recint|local" | head -30
+# Lista os serviços públicos do ArcGIS da SERVEL (Servel_Admin) e os campos das camadas de locais. Só imprime.
+B=https://services5.arcgis.com/mp0UD2GIPJpWAmKu/arcgis/rest/services
+curl -sS -m 60 "$B?f=json" | jq -r '.services[]|"SV \(.name) \(.type)"' > /tmp/sv.txt; wc -l < /tmp/sv.txt; cat /tmp/sv.txt
+for s in $(grep -iE "local|recint|2025|presiden" /tmp/sv.txt | awk '{print $2}' | head -15); do
+  echo "## $s"
+  curl -sS -m 60 "$B/$s/FeatureServer/0?f=json" | jq -r '"CAMPOS \(.name) \(.geometryType) " + ([.fields[]?.name]|join(","))'
+  curl -sS -m 60 "$B/$s/FeatureServer/0/query?where=1%3D1&returnCountOnly=true&f=json"; echo
 done
-echo "## gob.cl"
-curl -sS -m 60 -L https://www.gob.cl/locales-de-votacion/ | grep -oE 'https?://[^"'"'"' ]*(arcgis|ide\.cl|geoportal|experience)[^"'"'"' ]*' | sort -u | head
