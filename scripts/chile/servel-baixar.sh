@@ -1,13 +1,15 @@
 #!/bin/bash
-# Chile: baixa os arquivos do portal de resultados da SERVEL (elecciones.servel.cl), que a própria página carrega
-# (config, territórios com os locais de votação, candidaturas e a votação mesa a mesa por eleição). Roda no Actions.
+# Chile: baixa os pacotes "Descargar datos de elección" dos relatórios Power BI da SERVEL (bucket público
+# recursos-powerbi), com a votação mesa a mesa e os locais de votação com coordenadas. Roda no Actions.
 mkdir -p out
-b=https://elecciones.servel.cl
-for f in config territorios territorios_ext candidaturas iteracion; do curl -sS -m 300 -o out/$f.zip "$b/$f.zip" && echo "$f $(wc -c < out/$f.zip)"; done
-for i in $(seq 1 12); do
-  for f in nomina_completa nomina_completa_ext total_votacion; do
-    code=$(curl -sS -m 600 -o out/${f}_$i.zip -w '%{http_code}' "$b/${f}_$i.zip")
-    if [ "$code" = 200 ] && unzip -tq out/${f}_$i.zip >/dev/null 2>&1; then echo "${f}_$i $(wc -c < out/${f}_$i.zip)"; else rm -f out/${f}_$i.zip; fi
-  done
+b=https://recursos-powerbi.s3.us-east-1.amazonaws.com/download
+for p in 2025/2025_12_Presidencial_2V_Datos_Eleccion_v2 2025/2025_12_Presidencial_2V_Datos_Eleccion \
+         2025/2025_11_Presidencial_1V_Datos_Eleccion 2025/2025_11_Presidencial_Datos_Eleccion 2025/2025_11_Presidencial_1V_Datos_Eleccion_v2 \
+         2025/2025_11_Parlamentaria_Presidencial_Datos_Eleccion 2025/2025_11_Elecciones_Generales_Datos_Eleccion \
+         2021/2021_12_Presidencial_2V_Datos_Eleccion 2021/2021_11_Presidencial_1V_Datos_Eleccion; do
+  f=out/$(basename $p).zip
+  code=$(curl -sS -m 900 -o $f -w '%{http_code}' "$b/$p.zip")
+  echo "$code $p $(wc -c < $f)"; [ "$code" = 200 ] || rm -f $f
 done
-ls -la out
+curl -sS -m 60 "https://recursos-powerbi.s3.us-east-1.amazonaws.com/?list-type=2&prefix=download/" | head -c 3000; echo
+for f in out/*.zip; do echo "== $f"; unzip -l $f | head -20; done
