@@ -1,9 +1,7 @@
 # Colômbia: baixa as fontes oficiais e grava no ramo co-fontes (para montar os mapas fora do Actions).
 name: Fontes Colômbia
 on:
-  push:
-    branches: [america-latina]
-    paths: [.github/workflows/co-fontes.yml, scripts/paises/co-baixar.sh]
+  workflow_dispatch:
 jobs:
   baixar:
     runs-on: ubuntu-latest
