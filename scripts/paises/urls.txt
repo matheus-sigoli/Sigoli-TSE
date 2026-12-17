@@ -1,4 +1,5 @@
-https://www.datos.gov.co/api/catalog/v1?q=resultados%20electorales&limit=100&only=dataset
-https://www.datos.gov.co/api/catalog/v1?q=resultados%20electorales&limit=100&offset=100&only=dataset
-https://www.datos.gov.co/api/catalog/v1?q=registraduria&limit=100&only=dataset
-https://www.datos.gov.co/api/catalog/v1?q=presidencia&limit=100&only=dataset
+https://resultados.registraduria.gov.co/
+https://resultadospreconteo.registraduria.gov.co/
+https://resultados.registraduria.gov.co/json/ACT/PR/00.json
+https://divulgacione14presidencia.registraduria.gov.co/
+https://e14_pres1v_2022.registraduria.gov.co/
