@@ -4,11 +4,11 @@ on:
   workflow_dispatch:
   push:
     branches: [chile-ine]
-    paths: [scripts/chile/ine-baixar.sh]
+    paths: [scripts/chile/ine-baixar.sh, scripts/chile/ine-distritos.py]
 jobs:
   baixar:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 120
     permissions:
       contents: write
     steps:
