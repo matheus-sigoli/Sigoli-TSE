@@ -1,8 +1,8 @@
-/** Chile: eleição presidencial 1989–2025 por região e comuna (ADR 0036). */
+/** Chile: eleição presidencial 1989–2025 por região e comuna (ADR 0036) e, em 2025, por local de votação (ADR 0049). */
 import type { EleicaoSimples, PaisSimples } from './simples';
 
 const e = (ano: number, data: string, turno: 1 | 2 = 1): EleicaoSimples =>
-  ({ slug: turno === 2 ? `${ano}-2v` : String(ano), ano, data, turno, rotulo: turno === 2 ? '2º turno' : '1º turno' });
+  ({ slug: turno === 2 ? `${ano}-2v` : String(ano), ano, data, turno, rotulo: turno === 2 ? '2º turno' : '1º turno', ...(ano === 2025 ? { locais: true } : {}) });
 
 export const PAIS_CHILE: PaisSimples = {
   id: 'chile', pasta: 'cl', nome: 'Chile', bandeira: '🇨🇱',
@@ -16,6 +16,7 @@ export const PAIS_CHILE: PaisSimples = {
   niveis: [
     { obj: 'n1', id: 'regioes', rotulo: 'Regiões', un: ['região', 'regiões'], fem: true },
     { obj: 'n3', id: 'comunas', rotulo: 'Comunas', un: ['comuna', 'comunas'], fem: true },
+    { obj: 'lv', id: 'locais', rotulo: 'Locais', un: ['local de votação', 'locais de votação'] },
   ],
   n1: {
     15: ['Arica y Parinacota', 'arica-y-parinacota'], '01': ['Tarapacá', 'tarapaca'], '02': ['Antofagasta', 'antofagasta'],
@@ -26,9 +27,11 @@ export const PAIS_CHILE: PaisSimples = {
   },
   baseTexto: 'Percentuais sobre os votos válidos, como na SERVEL.',
   fonte: 'Fonte: SERVEL (Servicio Electoral de Chile): sitio histórico (1989–2009) e resultados por mesa (2013–2025).',
-  links: [['historial.servel.cl', 'https://historial.servel.cl/SitioHistorico/index1989_pres.htm'], ['servel.cl', 'https://www.servel.cl/biblioteca-de-documentos/resultados-electorales-historicos/']],
+  links: [['SERVEL — Power BI, segunda votación presidencial 2025', 'https://app.powerbi.com/view?r=eyJrIjoiNDBlMzM3MjUtMjY1Mi00MDMxLTk3MjktYjQ5ZTgyNWFiMjM5IiwidCI6IjI0ODMxZWJlLWQyNmQtNGQzMC05ZmE4LWVmM2MwMjQzYjMyZSIsImMiOjR9'], ['historial.servel.cl', 'https://historial.servel.cl/SitioHistorico/index1989_pres.htm'], ['servel.cl', 'https://www.servel.cl/biblioteca-de-documentos/resultados-electorales-historicos/']],
   creditoMapa: 'Malha: geoBoundaries (comunas) · Isla de Pascua e Juan Fernández fora de posição · Resultados: SERVEL',
   notas: (x) => (x.ano <= 2009
     ? 'Até 2009 as comunas seguem a divisão da época (as regiões de Arica y Parinacota, Los Ríos e Ñuble aparecem na divisão atual).'
-    : ''),
+    : x.ano === 2025
+      ? 'Locais de votação (escolha uma região): votação mesa a mesa da SERVEL («Descargar datos de elección»), somada por local. A SERVEL não publica as coordenadas dos locais; cada um foi posto no ponto da escola de mesmo nome na mesma comuna (diretório georreferenciado do Mineduc). Cerca de 10% dos votos estão em locais sem par (estádios, ginásios, cárceres e outros prédios) e ficam fora do mapa de locais, mas continuam na comuna.'
+      : ''),
 };

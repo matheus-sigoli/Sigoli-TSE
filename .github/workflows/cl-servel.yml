@@ -1,0 +1,23 @@
+# Chile: baixa os arquivos do portal da SERVEL e grava no ramo cl-servel.
+name: Fontes Chile (SERVEL)
+on:
+  workflow_dispatch:
+  push:
+    branches: [paises-2]
+    paths: [scripts/chile/servel-baixar.sh, scripts/chile/escolas-baixar.sh]
+jobs:
+  baixar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash scripts/chile/servel-baixar.sh
+      - run: bash scripts/chile/escolas-baixar.sh
+      - run: |
+          cd out && git init -q && git checkout -q -b cl-servel
+          find . -size +95M -delete
+          git -c user.name="Matheus Sigoli" -c user.email="224589668+matheus-sigoli@users.noreply.github.com" add -A
+          git -c user.name="Matheus Sigoli" -c user.email="224589668+matheus-sigoli@users.noreply.github.com" commit -qm "Fontes SERVEL"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" cl-servel
