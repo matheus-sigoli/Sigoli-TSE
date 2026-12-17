@@ -1,9 +1,10 @@
 #!/bin/bash
-# Lista os serviços públicos do ArcGIS da SERVEL (Servel_Admin) e os campos das camadas de locais. Só imprime.
+# Campos e amostra das camadas de locais da SERVEL no ArcGIS. Só imprime.
 B=https://services5.arcgis.com/mp0UD2GIPJpWAmKu/arcgis/rest/services
-curl -sS -m 60 "$B?f=json" | jq -r '.services[]|"SV \(.name) \(.type)"' > /tmp/sv.txt; wc -l < /tmp/sv.txt; cat /tmp/sv.txt
-for s in $(grep -iE "local|recint|2025|presiden" /tmp/sv.txt | awk '{print $2}' | head -15); do
+for s in DEFINITIVAS_2022_vista DEFINITIVAS_2021_CAPA_VISOR Colegios CAPAS_BASE; do
   echo "## $s"
+  curl -sS -m 60 "$B/$s/FeatureServer?f=json" | jq -r '[.layers[]?|"\(.id):\(.name)"]|join(" ")'
   curl -sS -m 60 "$B/$s/FeatureServer/0?f=json" | jq -r '"CAMPOS \(.name) \(.geometryType) " + ([.fields[]?.name]|join(","))'
   curl -sS -m 60 "$B/$s/FeatureServer/0/query?where=1%3D1&returnCountOnly=true&f=json"; echo
+  curl -sS -m 60 "$B/$s/FeatureServer/0/query?where=1%3D1&outFields=*&resultRecordCount=2&outSR=4326&f=json" | jq -c '.features[]?' | cut -c1-700
 done
