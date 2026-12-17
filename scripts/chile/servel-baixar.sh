@@ -14,4 +14,4 @@ done
 curl -sS -m 60 "https://recursos-powerbi.s3.us-east-1.amazonaws.com/?list-type=2&prefix=download/" | head -c 3000; echo
 
 
-python3 scripts/chile/powerbi-locais.py || echo 'falhou locais'
+
