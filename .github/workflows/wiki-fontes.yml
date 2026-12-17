@@ -1,0 +1,21 @@
+# Baixa artigos da Wikipedia (tabelas de resultados) e grava no ramo wiki-fontes.
+name: Fontes Wikipedia
+on:
+  workflow_dispatch:
+  push:
+    branches: [wikipedia-paises]
+    paths: [scripts/paises/wiki-paginas.txt]
+jobs:
+  baixar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash scripts/paises/wiki-baixar.sh
+      - run: |
+          cd out && git init -q && git checkout -q -b wiki-fontes
+          git -c user.name="Matheus Sigoli" -c user.email="224589668+matheus-sigoli@users.noreply.github.com" add -A
+          git -c user.name="Matheus Sigoli" -c user.email="224589668+matheus-sigoli@users.noreply.github.com" commit -qm "Fontes Wikipedia"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" wiki-fontes

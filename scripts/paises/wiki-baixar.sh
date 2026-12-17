@@ -1,0 +1,11 @@
+#!/bin/bash
+# Baixa o wikitexto e o HTML de artigos da Wikipedia (lista em scripts/paises/wiki-paginas.txt) para ./out.
+# Roda no Actions (wiki-fontes.yml), porque o ambiente de trabalho não alcança a Wikipedia.
+mkdir -p out
+while read -r t; do
+  [ -z "$t" ] && continue
+  f=$(echo "$t" | tr '/ ' '__')
+  curl -sS -A 'SigoliTSE/1.0 (https://github.com/matheus-sigoli/Sigoli-TSE)' -m 120 -o "out/$f.wiki" "https://es.wikipedia.org/w/index.php?title=$t&action=raw"
+  curl -sS -A 'SigoliTSE/1.0 (https://github.com/matheus-sigoli/Sigoli-TSE)' -m 120 -o "out/$f.html" "https://es.wikipedia.org/api/rest_v1/page/html/$t"
+  echo "$t $(wc -c < out/$f.wiki) $(wc -c < out/$f.html)"
+done < scripts/paises/wiki-paginas.txt

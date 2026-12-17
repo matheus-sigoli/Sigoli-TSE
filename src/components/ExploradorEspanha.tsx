@@ -12,7 +12,7 @@ import SeletorPais from './SeletorPais';
 import { AcoesSelecao, EscolhaUnidade, FerramentasFiltro, SeletorEstados, filtrarMalha, itensBusca, resumoSoma, useModoSoma, usePreferencias, useSo, type AcaoSelecao } from './Consulta';
 import Carregando from './Carregando';
 import { Alcas, useLarguras } from './Colunas';
-import { textoSobre } from '@/lib/cores';
+import { textoSobre, TRACO_FINO } from '@/lib/cores';
 import { useArquivo } from '@/lib/dados';
 import { caixaGeo } from '@/lib/projecao';
 import { pct, votos } from '@/lib/formato';
@@ -323,7 +323,7 @@ export default function ExploradorEspanha({ eleicao }: { eleicao: string }) {
             aoAbrir={aoAbrir}
             descrever={descrever}
             nomeArquivo={`sigoli-espanha-${eleicao}-congreso${onde.tipo === 'es' ? '' : `-${onde.tipo === 'prov' ? PROVINCIAS[onde.cod][1] : slugComunidade(onde.cod)}`}${nivel === 'provincias' ? '-provincias' : secoes ? `-secoes${so && so.size === 1 ? `-${[...so][0]}` : ''}` : ''}`}
-            tracoArea={secoes ? 0.1 : undefined}
+            tracoArea={secoes ? TRACO_FINO : undefined}
           />
         ) : null}
         {carregando && !erro ? <Carregando texto={`Carregando a eleição de ${el.data}…`} /> : null}

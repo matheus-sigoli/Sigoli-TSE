@@ -12,7 +12,7 @@ import Carregando from './Carregando';
 import SeletorPais from './SeletorPais';
 import { AcoesSelecao, EscolhaUnidade, FerramentasFiltro, SeletorEstados, filtrarMalha, itensBusca, porPrefixo, resumoSoma, useModoSoma, usePreferencias, useSo, type AcaoSelecao } from './Consulta';
 import { Alcas, useLarguras } from './Colunas';
-import { NEUTRO, textoSobre, type Faixas } from '@/lib/cores';
+import { NEUTRO, textoSobre, type Faixas, TRACO_FINO } from '@/lib/cores';
 import { useArquivo } from '@/lib/dados';
 import { pct, votos } from '@/lib/formato';
 import {
@@ -282,7 +282,7 @@ export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pai
             aoAbrir={aoAbrir}
             descrever={descrever}
             nomeArquivo={`sigoli-${pais.id}-${eleicao.slug}${onde ? `-${pais.n1[onde][1]}` : ''}-${nivel.id}`}
-            tracoArea={pais.id === 'peru' && nivel.obj === 'n3' ? 0.1 : undefined}
+            tracoArea={pais.id === 'peru' && nivel.obj === 'n3' ? TRACO_FINO : undefined}
           />
         ) : null}
         {carregando && !erro ? <Carregando texto={`Carregando a eleição de ${eleicao.ano}…`} /> : null}

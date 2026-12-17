@@ -12,9 +12,11 @@ import type { Malha } from '@/lib/dados';
 import { caixa, caminho, criarProjecao, type Caixa } from '@/lib/projecao';
 
 /** bordas (px na tela e no arquivo): entre municípios (e zonas, bairros, locais) e nas divisas (entre estados) */
-// contornos (regra do Matheus): 0,8 px nas divisões maiores (entre cidades, condados, estados) e 0,1 px nas menores
-// (entre locais de votação, seções, distritos de votação, freguesias, radios), passado em tracoArea
+// contornos (regra do Matheus): 0,8 px nas divisões maiores (entre cidades, condados, estados) e 0,05 px nas menores
+// (entre locais de votação, seções, distritos de votação, freguesias, radios), passado em tracoArea (TRACO_FINO)
 const TRACO_MUNICIPIO = 0.8;
+/** preferência de esconder as divisas (linhas entre estados/regiões), guardada no navegador */
+const CHAVE_DIVISAS = 'sigoli-sem-divisas';
 const TRACO_DIVISA = 0.8;
 /** largura do SVG baixado; o PNG sai com o dobro */
 const LARGURA_ARQUIVO = 1600;
@@ -77,6 +79,15 @@ function Mapa({ chave, malha, fundo = null, pontos = null, cores, selecionado, s
   // com uma região escolhida: esconder o resto do mapa (em vez de deixá-lo apagado), também no SVG baixado
   const [soRegiao, setSoRegiao] = useState(false);
   const recortar = soRegiao && !!destaque;
+  // esconder as divisas (a malha dos estados por cima das áreas), para ler melhor as áreas pequenas
+  const [semDivisas, setSemDivisas] = useState(false);
+  useEffect(() => {
+    try { setSemDivisas(window.localStorage.getItem(CHAVE_DIVISAS) === '1'); } catch { /* sem armazenamento */ }
+  }, []);
+  const alternarDivisas = useCallback(() => setSemDivisas((x) => {
+    try { window.localStorage.setItem(CHAVE_DIVISAS, x ? '0' : '1'); } catch { /* sem armazenamento */ }
+    return !x;
+  }), []);
   const cb = useRef({ aoSelecionar, aoAbrir, descrever });
   cb.current = { aoSelecionar, aoAbrir, descrever };
   const ultimoClique = useRef<{ id: string | null; t: number }>({ id: null, t: 0 });
@@ -360,7 +371,7 @@ function Mapa({ chave, malha, fundo = null, pontos = null, cores, selecionado, s
       partes.push(`<path id="a${esc(a.id)}" d="${a.d}" fill="${cores?.get(a.id) ?? SEM_DADOS}"${op}/>`);
     }
     partes.push('</g>');
-    if (linhas) partes.push(`<path d="${linhas}" fill="none" stroke="${BORDA_MUNICIPIO}" stroke-width="${(TRACO_DIVISA * px).toFixed(4)}" stroke-linejoin="round"${recortar ? ' clip-path="url(#regiao)"' : ''}/>`);
+    if (linhas && !semDivisas) partes.push(`<path d="${linhas}" fill="none" stroke="${BORDA_MUNICIPIO}" stroke-width="${(TRACO_DIVISA * px).toFixed(4)}" stroke-linejoin="round"${recortar ? ' clip-path="url(#regiao)"' : ''}/>`);
     if (circulos.length) {
       const k = kBase.current || 1;
       partes.push(`<g stroke="${BORDA_MUNICIPIO}" stroke-width="${tracoArea.toFixed(4)}" fill-opacity="0.88">`);
@@ -372,7 +383,7 @@ function Mapa({ chave, malha, fundo = null, pontos = null, cores, selecionado, s
     }
     partes.push('</svg>');
     return { svg: partes.join('\n'), w: Math.round(LARGURA_ARQUIVO * (w + 2 * folga) / larg), h: Math.round(LARGURA_ARQUIVO * (h + 2 * folga) / larg) };
-  }, [areas, linhas, circulos, cores, destaque, recortar, dRegiao, caixaDe, fundoD, semContornoFundo, nomeArquivo, tracoAreaPx]);
+  }, [areas, linhas, circulos, cores, destaque, recortar, dRegiao, caixaDe, fundoD, semContornoFundo, nomeArquivo, tracoAreaPx, semDivisas]);
 
   const salvar = (blob: Blob, ext: string) => {
     const url = URL.createObjectURL(blob);
@@ -405,7 +416,7 @@ function Mapa({ chave, malha, fundo = null, pontos = null, cores, selecionado, s
     img.src = url;
   }, [montarSvg]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  // bordas fixas na tela (vector-effect: non-scaling-stroke): 0,8 px entre municípios e nas divisas, 0,1 px entre locais
+  // bordas fixas na tela (vector-effect: non-scaling-stroke): 0,8 px entre municípios e nas divisas, 0,05 px entre locais
   const z = vista.k / (kBase.current || 1);
   const traco = tracoAreaPx;
   // área do círculo ∝ eleitorado; pequeno na cidade inteira, cresce com o zoom para separar os vizinhos
@@ -442,7 +453,7 @@ function Mapa({ chave, malha, fundo = null, pontos = null, cores, selecionado, s
           <g className="mapa-areas" fillRule="evenodd" stroke={BORDA_MUNICIPIO} strokeWidth={traco} strokeOpacity={areas.length > 2000 ? 0.75 : 0.95}>
             {camadaAreas}
           </g>
-          {linhas ? <path className="mapa-linhas" d={linhas} stroke={BORDA_MUNICIPIO} strokeWidth={TRACO_DIVISA} clipPath={recortar ? 'url(#mapa-regiao)' : undefined} /> : null}
+          {linhas && !semDivisas ? <path className="mapa-linhas" d={linhas} stroke={BORDA_MUNICIPIO} strokeWidth={TRACO_DIVISA} clipPath={recortar ? 'url(#mapa-regiao)' : undefined} /> : null}
           {circulos.length ? (
             <g className="mapa-pontos" stroke={BORDA_MUNICIPIO} strokeWidth={tracoAreaPx}>
               {circulos.filter((c) => !recortar || destaque!.has(c.id)).map((c) => (
@@ -475,6 +486,14 @@ function Mapa({ chave, malha, fundo = null, pontos = null, cores, selecionado, s
         {destaque ? (
           <button type="button" aria-pressed={soRegiao} aria-label={soRegiao ? 'Mostrar o mapa inteiro' : 'Mostrar só a região escolhida'} title={soRegiao ? 'Mostrar o mapa inteiro' : 'Mostrar só a região escolhida'} onClick={() => setSoRegiao((x) => !x)}>
             <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden><path d="M4 1v11h11M1 4h11v11" fill="none" stroke="currentColor" strokeWidth="1.6" /></svg>
+          </button>
+        ) : null}
+        {linhas ? (
+          <button type="button" aria-pressed={semDivisas} aria-label={semDivisas ? 'Mostrar as divisas' : 'Esconder as divisas'} title={semDivisas ? 'Mostrar as divisas (linhas entre estados e regiões)' : 'Esconder as divisas (linhas entre estados e regiões)'} onClick={alternarDivisas}>
+            <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden>
+              <path d="M1.5 5.5h13M1.5 10.5h13M5.5 1.5v13M10.5 1.5v13" fill="none" stroke="currentColor" strokeWidth={semDivisas ? 0.8 : 1.6} />
+              {semDivisas ? null : <path d="M2 14 14 2" fill="none" stroke="currentColor" strokeWidth="1.6" />}
+            </svg>
           </button>
         ) : null}
         <button type="button" aria-label="Baixar o mapa" title="Baixar o mapa (SVG ou PNG) ou os resultados (planilha)" aria-haspopup="menu" aria-expanded={menuBaixar} onClick={() => setMenuBaixar((v) => !v)}>

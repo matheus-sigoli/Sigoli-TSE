@@ -22,6 +22,9 @@ import re
 import sys
 import unicodedata
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from nomes import usual  # noqa: E402
+
 FONTES, NOMES = sys.argv[1], sys.argv[2]
 nomes_cut = json.load(open(NOMES))
 SAIDA = 'public/data/cl/presidente'
@@ -193,7 +196,7 @@ def montar(slug, data, votos, ordem, extra, ext=None):
     cands = []
     for i, n in enumerate(ordem):
         s, cor = info_cand(n)
-        c = {'k': re.sub(r'[^a-z]', '', norm(n).lower())[:24], 'n': titulo(n), 's': s}
+        c = {'k': re.sub(r'[^a-z]', '', norm(n).lower())[:24], 'n': usual(titulo(n)), 's': s}
         if cor: c['cor'] = cor
         cands.append(c)
     n3 = {}

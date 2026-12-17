@@ -12,6 +12,8 @@ const CHAVES = ['10', '20', '30', '40', '50', '60', '70', '80', '90', '100'] as 
 
 export const FUNDO_MAPA = paleta.mapa.fundo; // #666666
 export const BORDA_MUNICIPIO = paleta.mapa.borda_municipio; // #FFFFFF
+/** contorno das divisões menores (locais, seções, distritos, freguesias, radios), em px na tela (regra do Matheus) */
+export const TRACO_FINO = 0.05;
 export const SEM_DADOS = '#BDBDBD'; // sem informação
 export const SEM_ELEICAO = '#000000'; // estado sem eleição naquele ano (mapa do Brasil, Governador)
 export const NEUTRO: Faixas = paleta.neutro;
