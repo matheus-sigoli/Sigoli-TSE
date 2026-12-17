@@ -10,8 +10,8 @@ import { buscar } from './dados';
 import { toGeoJSON, type Topology } from './topojson';
 
 export interface NivelSimples {
-  /** objeto na malha e no arquivo de dados: n1, n2 ou n3 */
-  obj: 'n1' | 'n2' | 'n3';
+  /** objeto na malha e no arquivo de dados: n1, n2 ou n3; lv = locais de votação (pontos, só dentro de um n1) */
+  obj: 'n1' | 'n2' | 'n3' | 'lv';
   /** na URL (?nivel=) e nos botões */
   id: string;
   rotulo: string;
@@ -23,6 +23,8 @@ export interface EleicaoSimples {
   slug: string; ano: number; data: string; turno: 1 | 2; rotulo: string;
   /** malha própria da eleição: /geo/{pais}/{malha}/pais.json (França: as comunas mudam de um ano para o outro) */
   malha?: string;
+  /** há resultado por local de votação: /data/{pais}/locais/{eleicao}/{n1}.json (ADR 0049) */
+  locais?: boolean;
 }
 export interface PaisSimples {
   id: 'chile' | 'peru' | 'uruguai' | 'franca' | 'colombia';
@@ -61,6 +63,23 @@ export interface ArquivoSimples {
   /** votos no exterior (somados ao total do país, sem lugar no mapa) */
   ext?: LinhaSimples;
 }
+
+/** resultado por local de votação de um n1: linhas, nomes, comuna (n3) e ponto [lon, lat] de cada local */
+export interface ArquivoLocais {
+  cands: string[];
+  lv: Record<string, LinhaSimples>;
+  nomes: Record<string, string>;
+  com: Record<string, string>;
+  pts: Record<string, [number, number]>;
+}
+export const buscarLocaisSimples = (p: PaisSimples, e: string, n1: string) => buscar<ArquivoLocais>(`/data/${p.pasta}/locais/${e}/${n1}.json`);
+/** pontos dos locais (GeoJSON), com o eleitorado para o tamanho do círculo */
+export const pontosLocais = (l: ArquivoLocais): GeoJSON.FeatureCollection => ({
+  type: 'FeatureCollection',
+  features: Object.entries(l.pts).map(([id, c]) => ({
+    type: 'Feature', id, properties: { eleitorado: l.lv[id]?.[0] ?? 0 }, geometry: { type: 'Point', coordinates: c },
+  })),
+});
 
 export const buscarArquivoSimples = (p: PaisSimples, e: string) => buscar<ArquivoSimples>(`/data/${p.pasta}/presidente/${e}.json`);
 

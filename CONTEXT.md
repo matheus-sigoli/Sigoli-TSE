@@ -80,6 +80,7 @@ com dados oficiais do TSE. Referência de produto: electomaps.com.br.
 | 0046 | França: presidenciais 2002–2022 por departamento e comuna (Ministère de l'Intérieur por bureau; comunas de 2024 + delegadas, malha por ano) |
 | 0047 | Colômbia: presidenciais 1958–2022 por departamento e município (CEDAE/Registraduría; 2022 1ª volta mesa a mesa da MOE; malha DANE via COD-AB) |
 | 0048 | Botão para esconder as divisas (linhas entre estados/regiões) e traço fino de 0,05 px nas divisões menores |
+| 0049 | Chile 2025 por local de votação (mesas da SERVEL; locais posicionados pelas escolas do Mineduc) |
 
 ## Glossário
 
