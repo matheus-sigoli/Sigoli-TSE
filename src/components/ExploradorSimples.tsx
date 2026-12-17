@@ -16,7 +16,7 @@ import { NEUTRO, textoSobre, type Faixas, TRACO_FINO } from '@/lib/cores';
 import { useArquivo } from '@/lib/dados';
 import { pct, votos } from '@/lib/formato';
 import {
-  buscarArquivoSimples, buscarLocaisSimples, buscarMalhaSimples, corDaAreaSimples, pontosLocais, coresSimples, somarSimples, validosDe, vencedorSimples,
+  buscarArquivoSimples, buscarDistritosSimples, buscarLocaisSimples, buscarMalhaSimples, corDaAreaSimples, pontosLocais, coresSimples, somarSimples, validosDe, vencedorSimples,
   type CandidatoSimples, type EleicaoSimples, type LinhaSimples, type NivelSimples, type PaisSimples,
 } from '@/lib/simples';
 import { PAIS_CHILE } from '@/lib/chile';
@@ -42,8 +42,8 @@ export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pai
   const arq = useArquivo(() => buscarArquivoSimples(pais, eleicao.slug), `${pais.id}:${eleicao.slug}`);
   const a = arq.dados;
   // níveis que esta eleição tem (no Peru, até 2016 só há departamentos); no recorte não há o nível 1
-  const temNivel = (n: NivelSimples) => n.obj === 'lv' ? !!eleicao.locais && !!ondeUrl : n.obj === 'n1' || !a || Object.keys(a[n.obj] ?? {}).length > 0;
-  const soN1 = !!a && !pais.niveis.slice(1).filter((n) => n.obj !== 'lv').some(temNivel);
+  const temNivel = (n: NivelSimples) => n.obj === 'lv' || n.obj === 'bai' ? !!eleicao.locais && !!ondeUrl : n.obj === 'n1' || !a || Object.keys(a[n.obj] ?? {}).length > 0;
+  const soN1 = !!a && !pais.niveis.slice(1).filter((n) => n.obj !== 'lv' && n.obj !== 'bai').some(temNivel);
   const n2 = pais.niveis.find((x) => x.obj === 'n2');
   const n3 = pais.niveis.find((x) => x.obj === 'n3');
   const onde = soN1 ? null : ondeUrl;
@@ -78,7 +78,9 @@ export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pai
 
   const malhaArq = useArquivo(() => buscarMalhaSimples(pais, onde, eleicao.malha), `${pais.id}-malha:${eleicao.malha ?? ''}:${onde ?? 'pais'}`);
   // locais de votação (ADR 0049): pontos sobre as comunas, só dentro de um nível 1
-  const ehLocais = nivel.obj === 'lv' && !!onde;
+  const ehLocais = (nivel.obj === 'lv' || nivel.obj === 'bai') && !!onde;
+  const ehBairros = nivel.obj === 'bai' && !!onde;
+  const distArq = useArquivo(ehBairros ? () => buscarDistritosSimples(pais, onde!) : null, `${pais.id}-bai:${ehBairros ? onde : ''}`);
   const locaisArq = useArquivo(ehLocais ? () => buscarLocaisSimples(pais, eleicao.slug, onde!) : null, `${pais.id}-lv:${ehLocais ? `${eleicao.slug}:${onde}` : ''}`);
   const lv = ehLocais ? locaisArq.dados : null;
   const pontos = useMemo(() => (lv ? pontosLocais(lv) : null), [lv]);
@@ -91,21 +93,29 @@ export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pai
     if (!m) return null;
     // locais: as comunas ficam de fundo (cinza, com as divisas), os locais são os círculos
     if (nivel.obj === 'lv') return { municipios: VAZIO, linhas: m.n3, bbox: m.bbox };
+    // distritos (bairros): só os que têm local de votação; comunas de fundo e como divisas
+    if (nivel.obj === 'bai') {
+      const d = distArq.dados;
+      if (!d) return null;
+      return { municipios: { type: 'FeatureCollection' as const, features: d.features.filter((f) => lv?.bai?.[String(f.id)]) }, linhas: m.n3, bbox: m.bbox };
+    }
     const areas = nivel.obj === 'n1' ? m.n1 : nivel.obj === 'n2' ? m.n2 ?? VAZIO : m.n3;
     // linhas: o nível de cima (no país, as regiões; no recorte, as províncias quando houver)
     const linhas = nivel.obj === 'n3' ? (onde ? m.n2 ?? VAZIO : m.n2 ?? m.n1) : nivel.obj === 'n2' && !onde ? m.n1 : VAZIO;
     const dentro = porPrefixo(so);
     return filtrarMalha({ municipios: areas, linhas, bbox: m.bbox }, so, (f) => dentro(String(f.id)),
       (f) => !!so && [...so].some((x) => x.startsWith(String(f.id)) || String(f.id).startsWith(x)));
-  }, [malhaArq.dados, nivel.obj, onde, so]);
+  }, [malhaArq.dados, nivel.obj, onde, so, distArq.dados, lv]);
 
   const totalDe = useCallback((id: string): LinhaSimples | null => {
     if (!a) return null;
     if (nivel.obj === 'lv') return lv?.lv[id] ?? null;
+    if (nivel.obj === 'bai') return lv?.bai?.[id] ?? null;
     const t = a[nivel.obj];
     return t?.[id] ?? (nivel.obj === 'n1' && a.alias?.[id] ? t?.[a.alias[id]] ?? null : null);
   }, [a, nivel.obj, lv]);
-  const nomeArea = useCallback((id: string) => (nivel.obj === 'n1' ? pais.n1[id]?.[0] ?? id : nivel.obj === 'lv' ? lv?.nomes[id] ?? id : a?.nomes[id] ?? id), [nivel.obj, pais, a, lv]);
+  const nomeArea = useCallback((id: string) => (nivel.obj === 'n1' ? pais.n1[id]?.[0] ?? id : nivel.obj === 'lv' ? lv?.nomes[id] ?? id
+    : nivel.obj === 'bai' ? lv?.nomesBai?.[id] || `Distrito ${Number(id.slice(5))}` : a?.nomes[id] ?? id), [nivel.obj, pais, a, lv]);
   // o que se pinta e se conta no mapa: as áreas do nível ou, nos locais, os pontos
   const feicoes = useMemo(() => (nivel.obj === 'lv' ? pontos?.features ?? [] : malha?.municipios.features ?? []), [nivel.obj, pontos, malha]);
 
@@ -170,7 +180,8 @@ export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pai
     if (!malha || !a) return null;
     const lista: [string, string, string][] = feicoes.map((f) => {
       const id = String(f.id);
-      return [id, nomeArea(id), nivel.obj === 'n1' ? pais.nome : nivel.obj === 'lv' ? `Local · ${a.nomes[lv?.com[id] ?? ''] ?? ''}` : pais.n1[id.slice(0, 2)]?.[0] ?? ''];
+      return [id, nomeArea(id), nivel.obj === 'n1' ? pais.nome : nivel.obj === 'lv' ? `Local · ${a.nomes[lv?.com[id] ?? ''] ?? ''}`
+        : nivel.obj === 'bai' ? `Distrito · ${a.nomes[id.slice(0, 5)] ?? ''}` : pais.n1[id.slice(0, 2)]?.[0] ?? ''];
     });
     const rot = (obj: NivelSimples['obj']) => pais.niveis.find((n) => n.obj === obj)?.un[0] ?? '';
     const cap = (x: string) => x.charAt(0).toUpperCase() + x.slice(1);
@@ -183,7 +194,7 @@ export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pai
     }
     return itensBusca(lista);
   }, [malha, a, feicoes, naTela, nomeArea, nivel.obj, pais, lv]);
-  const contexto = selecao.length === 1 && nivel.obj === 'lv' ? `${a?.nomes[lv?.com[selecao[0]] ?? ''] ?? ''}, ${pais.n1[selecao[0].slice(0, 2)]?.[0] ?? ''}`
+  const contexto = selecao.length === 1 && (nivel.obj === 'lv' || nivel.obj === 'bai') ? `${a?.nomes[nivel.obj === 'bai' ? selecao[0].slice(0, 5) : lv?.com[selecao[0]] ?? ''] ?? ''}, ${pais.n1[selecao[0].slice(0, 2)]?.[0] ?? ''}`
     : selecao.length === 1 && nivel.obj !== 'n1' ? pais.n1[selecao[0].slice(0, 2)]?.[0] ?? null : null;
   const trilha: { rotulo: string; href?: string; acao?: () => void }[] = [];
   if (onde) trilha.push({ rotulo: pais.nome, href: hrefDe(eleicao, null, pais.niveis[0].id) });
@@ -229,6 +240,7 @@ export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pai
     const t = totalDe(id);
     const nome = nomeArea(id);
     const tit = nivel.obj === 'lv' ? `${nome} (${a?.nomes[lv?.com[id] ?? ''] ?? ''})`
+      : nivel.obj === 'bai' ? `${nome} (${a?.nomes[id.slice(0, 5)] ?? ''})`
       : nivel.obj !== 'n1' && !onde ? `${nome} (${pais.n1[id.slice(0, 2)]?.[0] ?? ''})` : nome;
     const val = t ? validosDe(t) : 0;
     if (!t || !val || !a) return { titulo: tit, linha: 'Sem dado desta eleição' };
@@ -236,8 +248,8 @@ export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pai
     return { titulo: tit, linha: `${a.cands[i]?.n ?? '–'}: ${pct((t[4 + i] ?? 0) / val, 1)}` };
   }, [totalDe, nomeArea, nivel.obj, onde, pais, a, foco, lv]);
 
-  const carregando = arq.carregando || malhaArq.carregando || !malha || (ehLocais && locaisArq.carregando);
-  const erro = arq.erro || malhaArq.erro || (ehLocais && locaisArq.erro);
+  const carregando = arq.carregando || malhaArq.carregando || !malha || (ehLocais && locaisArq.carregando) || (ehBairros && distArq.carregando);
+  const erro = arq.erro || malhaArq.erro || (ehLocais && locaisArq.erro) || (ehBairros && distArq.erro);
   const idOnde = useId();
   const idEleicao = useId();
   const anos = [...new Set(pais.eleicoes.map((e) => e.ano))];
@@ -325,7 +337,7 @@ export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pai
           <Mapa
             chave={`${pais.id}:${onde ?? 'pais'}:${nivel.id}:${so ? [...so].join(',') : ''}`}
             malha={malha}
-            fundo={nivel.obj === 'lv' ? malhaArq.dados?.n3 ?? null : null}
+            fundo={nivel.obj === 'lv' || nivel.obj === 'bai' ? malhaArq.dados?.n3 ?? null : null}
             pontos={nivel.obj === 'lv' ? pontos : null}
             cores={coresMapa}
             selecionado={selecao.length === 1 ? selecao[0] : null}
@@ -336,7 +348,7 @@ export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pai
             aoAbrir={aoAbrir}
             descrever={descrever}
             nomeArquivo={`sigoli-${pais.id}-${eleicao.slug}${onde ? `-${pais.n1[onde][1]}` : ''}-${nivel.id}`}
-            tracoArea={(pais.id === 'peru' && nivel.obj === 'n3') || nivel.obj === 'lv' ? TRACO_FINO : undefined}
+            tracoArea={(pais.id === 'peru' && nivel.obj === 'n3') || nivel.obj === 'lv' || nivel.obj === 'bai' ? TRACO_FINO : undefined}
           />
         ) : null}
         {carregando && !erro ? <Carregando texto={`Carregando a eleição de ${eleicao.ano}…`} /> : null}

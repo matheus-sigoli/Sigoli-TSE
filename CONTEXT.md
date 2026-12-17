@@ -82,6 +82,7 @@ com dados oficiais do TSE. Referência de produto: electomaps.com.br.
 | 0048 | Botão para esconder as divisas (linhas entre estados/regiões) e traço fino de 0,05 px nas divisões menores |
 | 0049 | Chile 2025 por local de votação (mesas da SERVEL; locais posicionados pelas escolas do Mineduc) |
 | 0050 | Bolívia, Paraguai e Costa Rica por departamento/província, das tabelas da Wikipedia (ramo wiki-fontes; malha ADM1 do geoBoundaries) |
+| 0051 | Chile: distritos censais urbanos do Censo 2017 (INE) com a soma dos locais de votação, nível «Distritos» |
 
 ## Glossário
 

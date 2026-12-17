@@ -10,8 +10,9 @@ import { buscar } from './dados';
 import { toGeoJSON, type Topology } from './topojson';
 
 export interface NivelSimples {
-  /** objeto na malha e no arquivo de dados: n1, n2 ou n3; lv = locais de votação (pontos, só dentro de um n1) */
-  obj: 'n1' | 'n2' | 'n3' | 'lv';
+  /** objeto na malha e no arquivo de dados: n1, n2 ou n3; lv = locais de votação (pontos, só dentro de um n1);
+   * bai = distritos/bairros somados dos locais (áreas, só dentro de um n1; ADR 0051) */
+  obj: 'n1' | 'n2' | 'n3' | 'lv' | 'bai';
   /** na URL (?nivel=) e nos botões */
   id: string;
   rotulo: string;
@@ -71,7 +72,13 @@ export interface ArquivoLocais {
   nomes: Record<string, string>;
   com: Record<string, string>;
   pts: Record<string, [number, number]>;
+  /** soma dos locais por distrito censal (bairro) e o nome de cada um */
+  bai?: Record<string, LinhaSimples>;
+  nomesBai?: Record<string, string>;
 }
+/** malha dos distritos/bairros de um n1 (objeto n3 da topologia) */
+export const buscarDistritosSimples = (p: PaisSimples, n1: string): Promise<GeoJSON.FeatureCollection> =>
+  topoDe(`/geo/${p.pasta}/distritos/${n1}.json`).then((t) => toGeoJSON(t, 'n3'));
 export const buscarLocaisSimples = (p: PaisSimples, e: string, n1: string) => buscar<ArquivoLocais>(`/data/${p.pasta}/locais/${e}/${n1}.json`);
 /** pontos dos locais (GeoJSON), com o eleitorado para o tamanho do círculo */
 export const pontosLocais = (l: ArquivoLocais): GeoJSON.FeatureCollection => ({

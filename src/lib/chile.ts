@@ -16,6 +16,7 @@ export const PAIS_CHILE: PaisSimples = {
   niveis: [
     { obj: 'n1', id: 'regioes', rotulo: 'Regiões', un: ['região', 'regiões'], fem: true },
     { obj: 'n3', id: 'comunas', rotulo: 'Comunas', un: ['comuna', 'comunas'], fem: true },
+    { obj: 'bai', id: 'distritos', rotulo: 'Distritos', un: ['distrito censal', 'distritos censais'] },
     { obj: 'lv', id: 'locais', rotulo: 'Locais', un: ['local de votação', 'locais de votação'] },
   ],
   n1: {
@@ -32,6 +33,6 @@ export const PAIS_CHILE: PaisSimples = {
   notas: (x) => (x.ano <= 2009
     ? 'Até 2009 as comunas seguem a divisão da época (as regiões de Arica y Parinacota, Los Ríos e Ñuble aparecem na divisão atual).'
     : x.ano === 2025
-      ? 'Locais de votação (escolha uma região): votação mesa a mesa da SERVEL («Descargar datos de elección»), somada por local. A SERVEL não publica as coordenadas dos locais; cada um foi posto no ponto da escola de mesmo nome na mesma comuna (diretório georreferenciado do Mineduc). Cerca de 10% dos votos estão em locais sem par (estádios, ginásios, cárceres e outros prédios) e ficam fora do mapa de locais, mas continuam na comuna.'
+      ? 'Locais de votação (escolha uma região): votação mesa a mesa da SERVEL («Descargar datos de elección»), somada por local. A SERVEL não publica as coordenadas dos locais; cada um foi posto no ponto da escola de mesmo nome na mesma comuna (diretório georreferenciado do Mineduc). Cerca de 10% dos votos estão em locais sem par (estádios, ginásios, cárceres e outros prédios) e ficam fora do mapa de locais, mas continuam na comuna. Distritos: os distritos censais urbanos do Censo 2017 (INE, manzanas juntadas por distrito), cada um com a soma dos locais de dentro dele, como os bairros do Brasil.'
       : ''),
 };
