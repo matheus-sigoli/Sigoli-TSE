@@ -1,0 +1,23 @@
+# Colômbia: baixa as fontes oficiais e grava no ramo co-fontes (para montar os mapas fora do Actions).
+name: Fontes Colômbia
+on:
+  push:
+    branches: [america-latina]
+    paths: [.github/workflows/co-fontes.yml, scripts/paises/co-baixar.sh]
+jobs:
+  baixar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash scripts/paises/co-baixar.sh
+      - name: Gravar no ramo co-fontes
+        run: |
+          cd out
+          git init -q && git checkout -q -b co-fontes
+          git -c user.name="Matheus Sigoli" -c user.email="224589668+matheus-sigoli@users.noreply.github.com" add -A
+          find . -size +95M -not -path './.git/*' -exec git rm -q --cached {} \;
+          git -c user.name="Matheus Sigoli" -c user.email="224589668+matheus-sigoli@users.noreply.github.com" commit -qm "Fontes Colômbia"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" co-fontes
