@@ -8,10 +8,10 @@ for L in 3 4 5; do
   : > out/escolas-$L.ndjson
   off=0
   while :; do
-    curl -sS -m 120 "$B/$L/query?where=1%3D1&outFields=*&returnGeometry=false&resultOffset=$off&resultRecordCount=2000&orderByFields=OBJECTID_1&f=json" -o /tmp/p.json
+    curl -sS -m 120 "$B/$L/query?where=1%3D1&outFields=*&returnGeometry=false&resultOffset=$off&resultRecordCount=1000&orderByFields=OBJECTID_1&f=json" -o /tmp/p.json
     n=$(jq '.features|length' /tmp/p.json)
     jq -c '.features[].attributes' /tmp/p.json >> out/escolas-$L.ndjson
-    off=$((off+n)); [ "$n" -lt 2000 ] && break
+    off=$((off+n)); [ "$n" -lt 1000 ] && break
   done
   echo "camada $L: $(wc -l < out/escolas-$L.ndjson)"
 done
