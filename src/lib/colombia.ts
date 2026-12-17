@@ -62,7 +62,7 @@ export const PAIS_COLOMBIA: PaisSimples = {
   ],
   creditoMapa: 'Malha: departamentos e municípios do DANE (COD-AB, OCHA/HDX, 2020) · Resultados: Registraduría Nacional del Estado Civil',
   notas: (x) => [
-    'A fonte não traz o eleitorado de cada município, por isso não há comparecimento. O voto nos consulados entra no total do país, sem lugar no mapa. Municípios criados depois da eleição aparecem em cinza.',
+    'A fonte não traz o eleitorado de cada município, por isso não há comparecimento. Municípios criados depois da eleição aparecem em cinza.',
     x.ano <= 1970 ? 'Frente Nacional (1958–1974): liberais e conservadores se alternavam na Presidência; em 1962 os votos em Alfonso López Michelsen (MRL), liberal num ano reservado aos conservadores, foram anulados.' : '',
     x.ano === 2022 ? 'O 2º turno de 2022 (Petro × Hernández) e as eleições de 2026 ainda não têm resultado por município em dados abertos que este site consiga baixar.' : '',
   ].filter(Boolean).join(' '),

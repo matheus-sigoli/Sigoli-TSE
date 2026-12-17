@@ -6,6 +6,7 @@ Corrige os nomes em public/data/fr/presidente/*.json:
 2. sem o código (comuna que deixou de existir): pelo nome de 2024 do mesmo departamento que bate com o nome quebrado,
    lendo cada "?" como uma letra qualquer;
 3. palavras comuns (nomes de regiões do exterior, "Département").
+Também põe os acentos que faltam em alguns candidatos.
 Uso: python3 scripts/franca/corrigir-nomes.py COMUNAS.geojson.gz DELEGADAS.geojson.gz
 """
 import glob, gzip, json, re, sys, unicodedata
@@ -44,9 +45,14 @@ def corrigir(k, v):
     return v
 
 
+# candidatos que a fonte de 2002/2012 escreve sem acento
+CAND = {'Francois Bayrou': 'François Bayrou', 'Bruno Megret': 'Bruno Mégret', 'Jean-Luc Melenchon': 'Jean-Luc Mélenchon',
+        'Jean-Pierre Chevenement': 'Jean-Pierre Chevènement', 'Noel Mamere': 'Noël Mamère'}
 resto = set()
 for f in sorted(glob.glob('public/data/fr/presidente/*.json')):
     d = json.load(open(f))
+    for c in d['cands']:
+        c['n'] = CAND.get(c['n'], c['n'])
     for k, v in d['nomes'].items():
         if '?' in v:
             d['nomes'][k] = corrigir(k, v)
