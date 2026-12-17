@@ -1,0 +1,22 @@
+# Chile: baixa a cartografia censal de 2017 e grava no ramo cl-ine.
+name: Fontes Chile (INE)
+on:
+  workflow_dispatch:
+  push:
+    branches: [chile-ine]
+    paths: [scripts/chile/ine-baixar.sh]
+jobs:
+  baixar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash scripts/chile/ine-baixar.sh
+      - run: |
+          cd out && git init -q && git checkout -q -b cl-ine
+          find . -size +95M -delete
+          git -c user.name="Matheus Sigoli" -c user.email="224589668+matheus-sigoli@users.noreply.github.com" add -A
+          git -c user.name="Matheus Sigoli" -c user.email="224589668+matheus-sigoli@users.noreply.github.com" commit -qm "INE"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" cl-ine
