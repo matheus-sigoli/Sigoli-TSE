@@ -14,6 +14,3 @@ jobs:
         with:
           node-version: 22
       - run: bash scripts/paises/sondar.sh
-      - run: npm install --no-save --no-audit --no-fund playwright@1.49.1 && (npx playwright install --with-deps chromium || npx playwright install chromium)
-      - run: |
-          PORTAIS='["https://resultados.tsje.gov.py/publicacion/divulgacion.html","https://computo.oep.org.bo/"]' node scripts/paises/portais-descobrir.mjs
