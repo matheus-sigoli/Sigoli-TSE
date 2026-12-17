@@ -4,8 +4,10 @@
 mkdir -p out
 while read -r t; do
   [ -z "$t" ] && continue
+  # "fr:Título" baixa da Wikipedia em francês; sem prefixo, da em espanhol
+  w=es; case "$t" in fr:*) w=fr; t=${t#fr:};; esac
   f=$(echo "$t" | tr '/ ' '__')
-  curl -sS -L -A 'SigoliTSE/1.0 (https://github.com/matheus-sigoli/Sigoli-TSE)' -m 120 -o "out/$f.wiki" "https://es.wikipedia.org/w/index.php?title=$t&action=raw&redirect=yes"
-  curl -sS -L -A 'SigoliTSE/1.0 (https://github.com/matheus-sigoli/Sigoli-TSE)' -m 120 -o "out/$f.html" "https://es.wikipedia.org/api/rest_v1/page/html/$t?redirect=true"
+  curl -sS -L -A 'SigoliTSE/1.0 (https://github.com/matheus-sigoli/Sigoli-TSE)' -m 120 -o "out/$f.wiki" "https://$w.wikipedia.org/w/index.php?title=$t&action=raw&redirect=yes"
+  curl -sS -L -A 'SigoliTSE/1.0 (https://github.com/matheus-sigoli/Sigoli-TSE)' -m 120 -o "out/$f.html" "https://$w.wikipedia.org/api/rest_v1/page/html/$t?redirect=true"
   echo "$t $(wc -c < out/$f.wiki) $(wc -c < out/$f.html)"
 done < scripts/paises/wiki-paginas.txt

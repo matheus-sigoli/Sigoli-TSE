@@ -163,10 +163,26 @@ export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pai
     if (so) r.push({ rotulo: `Mostrar ${nivel.fem ? 'todas as' : 'todos os'} ${un[1]}`, detalhe: `agora: só ${so.size === 1 ? 'dentro de ' + nomeDe([...so][0]) : `dentro de ${so.size} áreas`}`, acao: () => atualizar({ so: null, sel: null }) });
     return r;
   }, [selecao, soN1, niveisAqui, nivel, un, atualizar, so, nomeDe]);
-  const itens = useMemo(() => (malha ? itensBusca(feicoes.map((f) => {
-    const id = String(f.id);
-    return [id, nomeArea(id), nivel.obj === 'n1' ? pais.nome : nivel.obj === 'lv' ? a?.nomes[lv?.com[id] ?? ''] ?? '' : pais.n1[id.slice(0, 2)]?.[0] ?? ''] as [string, string, string];
-  })) : null), [malha, feicoes, nomeArea, nivel.obj, pais, a, lv]);
+  // consulta em todo o país (como a busca de município do Brasil): as áreas do mapa e, de qualquer nível, todo
+  // departamento/região, província e município/comuna do arquivo da eleição; escolher fora do mapa abre o lugar
+  const naTela = useMemo(() => new Set(feicoes.map((f) => String(f.id))), [feicoes]);
+  const itens = useMemo(() => {
+    if (!malha || !a) return null;
+    const lista: [string, string, string][] = feicoes.map((f) => {
+      const id = String(f.id);
+      return [id, nomeArea(id), nivel.obj === 'n1' ? pais.nome : nivel.obj === 'lv' ? `Local · ${a.nomes[lv?.com[id] ?? ''] ?? ''}` : pais.n1[id.slice(0, 2)]?.[0] ?? ''];
+    });
+    const rot = (obj: NivelSimples['obj']) => pais.niveis.find((n) => n.obj === obj)?.un[0] ?? '';
+    const cap = (x: string) => x.charAt(0).toUpperCase() + x.slice(1);
+    for (const [id, n] of Object.entries(pais.n1)) if (!naTela.has(id)) lista.push([id, n[0], cap(rot('n1'))]);
+    for (const obj of ['n2', 'n3'] as const) {
+      for (const id of Object.keys(a[obj] ?? {})) {
+        if (naTela.has(id) || !pais.n1[id.slice(0, 2)]) continue;
+        lista.push([id, a.nomes[id] ?? id, `${cap(rot(obj))} · ${pais.n1[id.slice(0, 2)][0]}`]);
+      }
+    }
+    return itensBusca(lista);
+  }, [malha, a, feicoes, naTela, nomeArea, nivel.obj, pais, lv]);
   const contexto = selecao.length === 1 && nivel.obj === 'lv' ? `${a?.nomes[lv?.com[selecao[0]] ?? ''] ?? ''}, ${pais.n1[selecao[0].slice(0, 2)]?.[0] ?? ''}`
     : selecao.length === 1 && nivel.obj !== 'n1' ? pais.n1[selecao[0].slice(0, 2)]?.[0] ?? null : null;
   const trilha: { rotulo: string; href?: string; acao?: () => void }[] = [];
@@ -191,6 +207,24 @@ export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pai
     if (foco !== null) q.set('foco', String(foco));
     router.push(`/${pais.id}/${eleicao.slug}?${q.toString()}`, { scroll: false });
   }, [onde, pais, nivel, foco, router, eleicao.slug, soN1]);
+  const consultar = useCallback((id: string) => {
+    if (naTela.has(id)) return aoSelecionar(id);
+    const n1 = id.slice(0, 2);
+    if (!pais.n1[n1]) return;
+    const obj = id.length <= 2 ? 'n1' : a?.n3?.[id] ? 'n3' : 'n2';
+    const q = new URLSearchParams();
+    if (obj === 'n1' && soN1) q.set('sel', id);
+    else {
+      q.set('onde', pais.n1[n1][1]);
+      const nv = pais.niveis.find((n) => n.obj === obj);
+      if (obj !== 'n1' && nv) {
+        q.set('sel', id);
+        if (nv.id !== pais.niveis[1]?.id) q.set('nivel', nv.id);
+      }
+    }
+    if (foco !== null) q.set('foco', String(foco));
+    router.push(`/${pais.id}/${eleicao.slug}?${q.toString()}`, { scroll: false });
+  }, [naTela, pais, a, soN1, foco, router, eleicao.slug, aoSelecionar]);
   const descrever = useCallback((id: string) => {
     const t = totalDe(id);
     const nome = nomeArea(id);
@@ -278,7 +312,11 @@ export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pai
         ) : null}
         <FerramentasFiltro
           modoSoma={modoSoma} aoAlternarSoma={alternarSoma} unidades={un[1]} preferencias={pref}
-          busca={{ rotulo: `Buscar ${un[0]}`, placeholder: `Nome ${nivel.fem ? 'da' : 'do'} ${un[0]}`, itens, vazio: `Nenhum${nivel.fem ? 'a' : ''} ${un[0]} com esse nome`, aoEscolher: (id) => aoSelecionar(id) }}
+          busca={{
+            rotulo: 'Consultar',
+            placeholder: `${pais.niveis.map((n) => n.un[0]).filter((x, i, l) => l.indexOf(x) === i).slice(-3).map((x, i) => (i ? x : x.charAt(0).toUpperCase() + x.slice(1))).join(', ')}…`,
+            itens, vazio: 'Nada com esse nome', aoEscolher: consultar,
+          }}
         />
       </aside>
 

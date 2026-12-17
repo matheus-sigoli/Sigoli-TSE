@@ -56,6 +56,10 @@ PAISES = {
         'iso': 'CRI', 'artigo': 'Elecciones_generales_de_Costa_Rica_de_{ano}',
         'n1': {'01': 'San José', '02': 'Alajuela', '03': 'Cartago', '04': 'Heredia', '05': 'Guanacaste', '06': 'Puntarenas', '07': 'Limón'},
         'eleicoes': [
+            ('1986', 1986, '02/02/1986', 'html', 18, None), ('1990', 1990, '04/02/1990', 'html', 23, None),
+            ('1994', 1994, '06/02/1994', 'html', 25, None), ('1998', 1998, '01/02/1998', 'html', 24, None),
+            ('2002', 2002, '03/02/2002', 'html', 29, None), ('2002-2t', 2002, '07/04/2002', 'html', 39, None),
+            ('2006', 2006, '05/02/2006', 'html', 23, None),
             ('2010', 2010, '07/02/2010', 'html', 29, [('Chinchilla', 'Laura Chinchilla', 'PLN', '#00843d'), ('Solís', 'Ottón Solís', 'PAC', '#f4c300'),
                 ('Guevara', 'Otto Guevara', 'ML', '#c11f2f'), ('Fishman', 'Luis Fishman', 'PUSC', '#1f3a93'), ('López', 'Óscar López', 'PASE', None), ('Otros', 'Outros', '', '#9e9e9e')]),
             ('2014', 2014, '02/02/2014', 'html', 45, [('Solís', 'Luis Guillermo Solís', 'PAC', '#f4c300'), ('Araya', 'Johnny Araya', 'PLN', '#00843d'),
@@ -112,6 +116,37 @@ def extrair(cfg, ano, fonte, idx):
     return out
 
 
+COR_SIGLA = {'PLN': '#00843d', 'PUSC': '#1f3a93', 'PAC': '#f4c300', 'ML': '#c11f2f', 'FA': '#b8860b', 'PIN': '#6a1b9a',
+             'FD': '#ff6f00', 'PRN': '#1e88e5', 'PUN': '#455a64'}
+
+
+def candidatos_do_artigo(dados, wikitexto):
+    """Candidatos pelos rótulos "Sobrenome (SIGLA) / Votos" da tabela; o nome completo vem do primeiro link do
+    artigo que contém o sobrenome (ex.: [[Óscar Arias Sánchez|Óscar Arias]])."""
+    rot = []
+    for d in dados.values():
+        for k in d:
+            r = k.split(' / ')[0]
+            if r not in rot and not sa(r).startswith(('total', 'votos', 'electores', 'abstenc', 'nulos', 'blancos', 'emitidos', 'validos')):
+                rot.append(r)
+        break
+    out = []
+    for r in rot:
+        m = re.match(r'(.+?)\s*\(([^)]+)\)', r)
+        sob, sig = (m.group(1).strip(), m.group(2).strip()) if m else (r, '')
+        if sa(sob) == 'otros':
+            out.append((r, 'Outros', '', '#9e9e9e'))
+            continue
+        nome = sob
+        for lk in re.findall(r'\[\[([^\]|#]+)(?:\|([^\]]+))?\]\]', wikitexto):
+            alvo = (lk[1] or lk[0]).strip()
+            if re.search(r'\b' + re.escape(sob) + r'\b', alvo) and len(alvo.split()) >= 2 and not re.search(r'[Ee]lecci|[Pp]artido|[Uu]nidad|[Aa]lianza|[Ff]uerza', alvo):
+                nome = re.sub(r'\s*\(.*\)$', '', alvo)
+                break
+        out.append((r, nome, sig, COR_SIGLA.get(sig)))
+    return out
+
+
 def col(d, *chaves):
     for k, v in d.items():
         if any(sa(k).startswith(sa(c)) or sa(k).endswith(sa(c)) for c in chaves):
@@ -124,6 +159,8 @@ for pasta, cfg in PAISES.items():
     os.makedirs(f'public/data/{pasta}/presidente', exist_ok=True)
     for slug, ano, data, fonte, idx, cands in cfg['eleicoes']:
         dados = extrair(cfg, ano, fonte, idx)
+        if cands is None:
+            cands = candidatos_do_artigo(dados, open(f"{WIKI}/{cfg['artigo'].format(ano=ano)}.wiki", encoding='utf-8').read())
         assert len(dados) == len(cfg['n1']), (pasta, slug, len(dados), set(cfg['n1'].values()) - set(dados))
         n1 = {}
         for nome, d in dados.items():

@@ -3,7 +3,7 @@ name: Fontes Wikipedia
 on:
   workflow_dispatch:
   push:
-    branches: [wikipedia-paises, paises-2]
+    branches: [consulta-wiki]
     paths: [scripts/paises/wiki-paginas.txt]
 jobs:
   baixar:
@@ -13,6 +13,10 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v4
+      - name: Manter os artigos já baixados
+        run: |
+          git fetch -q origin wiki-fontes && mkdir -p out && git --work-tree=out checkout FETCH_HEAD -- . || true
+          git reset -q
       - run: bash scripts/paises/wiki-baixar.sh
       - run: |
           cd out && git init -q && git checkout -q -b wiki-fontes

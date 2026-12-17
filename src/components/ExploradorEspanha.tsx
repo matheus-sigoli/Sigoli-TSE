@@ -218,10 +218,24 @@ export default function ExploradorEspanha({ eleicao }: { eleicao: string }) {
     acao: () => atualizar({ so: selecao.join(','), mun: null, nivel: null }),
   });
   if (so) acoes.push({ rotulo: 'Mostrar todos os municípios', detalhe: `agora: só dentro de ${so.size === 1 ? nomeDeSo([...so][0]) : `${so.size} áreas`}`, acao: () => atualizar({ so: null, mun: null }) });
-  const itens = useMemo(() => (malha ? itensBusca(malha.municipios.features.map((f) => {
-    const id = String(f.id);
-    return [id, nomeArea(id), nivel === 'provincias' ? 'Espanha' : nomeProvincia(id.slice(0, 2))] as [string, string, string];
-  })) : null), [malha, nomeArea, nivel]);
+  // consulta em todo o país: as áreas do mapa e qualquer província ou município (abre a província com ele marcado)
+  const naTela = useMemo(() => new Set(malha?.municipios.features.map((f) => String(f.id)) ?? []), [malha]);
+  const itens = useMemo(() => {
+    if (!malha) return null;
+    const lista: [string, string, string][] = malha.municipios.features.map((f) => {
+      const id = String(f.id);
+      return [id, nomeArea(id), nivel === 'provincias' ? 'Espanha' : `${secoes ? 'Seção · ' : ''}${nomeProvincia(id.slice(0, 2))}`];
+    });
+    for (const p of Object.keys(PROVINCIAS)) if (!naTela.has(p)) lista.push([p, nomeProvincia(p), 'Província']);
+    for (const [id, nome] of Object.entries(nomes.dados ?? {})) if (!naTela.has(id) && PROVINCIAS[id.slice(0, 2)]) lista.push([id, nome, `Município · ${nomeProvincia(id.slice(0, 2))}`]);
+    return itensBusca(lista);
+  }, [malha, naTela, nomeArea, nivel, secoes, nomes.dados]);
+  const consultar = useCallback((id: string) => {
+    if (naTela.has(id)) return aoSelecionar(id);
+    const prov = id.slice(0, 2);
+    if (!PROVINCIAS[prov]) return;
+    router.push(`/espanha/${eleicao}?onde=${PROVINCIAS[prov][1]}${id.length > 2 ? `&nivel=municipios&mun=${id}` : ''}`, { scroll: false });
+  }, [naTela, aoSelecionar, router, eleicao]);
 
   return (
     <div className="app" style={{ '--col-esq': `${larguras.esq}px`, '--col-dir': `${larguras.dir}px` } as React.CSSProperties}>
@@ -305,7 +319,7 @@ export default function ExploradorEspanha({ eleicao }: { eleicao: string }) {
         ) : null}
         <FerramentasFiltro
           modoSoma={modoSoma} aoAlternarSoma={alternarSoma} unidades={nivel === 'provincias' ? 'províncias' : secoes ? 'seções' : 'municípios'} preferencias={pref}
-          busca={{ rotulo: nivel === 'provincias' ? 'Buscar província' : secoes ? 'Buscar seção (município)' : 'Buscar município', placeholder: 'Nome', itens, vazio: 'Nenhum resultado com esse nome', aoEscolher: (id) => aoSelecionar(id) }}
+          busca={{ rotulo: 'Consultar', placeholder: secoes ? 'Seção, município, província…' : 'Município, província…', itens, vazio: 'Nada com esse nome', aoEscolher: consultar }}
         />
       </aside>
 

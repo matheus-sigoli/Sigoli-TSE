@@ -234,10 +234,24 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
     acao: () => atualizar({ so: selecao.join(','), dep: null, nivel: null }),
   });
   if (so) acoes.push({ rotulo: 'Mostrar todos os departamentos', detalhe: `agora: só dentro de ${so.size === 1 ? nomeProvinciaAR([...so][0]) : `${so.size} províncias`}`, acao: () => atualizar({ so: null, dep: null }) });
-  const itens = useMemo(() => (malha ? itensBusca(malha.municipios.features.map((f) => {
-    const id = String(f.id);
-    return [id, nomeArea(id), nivel === 'provincias' ? 'Argentina' : sub ? ambaArq.dados?.p[id] || (amba ? 'AMBA' : nomeProvinciaAR(id.slice(0, 2))) : nomeProvinciaAR(id.slice(0, 2))] as [string, string, string];
-  })) : null), [malha, nomeArea, nivel, sub, amba, ambaArq.dados]);
+  // consulta em todo o país: as áreas do mapa e qualquer província ou departamento (abre a província com ele marcado)
+  const naTela = useMemo(() => new Set(malha?.municipios.features.map((f) => String(f.id)) ?? []), [malha]);
+  const itens = useMemo(() => {
+    if (!malha) return null;
+    const lista: [string, string, string][] = malha.municipios.features.map((f) => {
+      const id = String(f.id);
+      return [id, nomeArea(id), nivel === 'provincias' ? 'Argentina' : sub ? ambaArq.dados?.p[id] || (amba ? 'AMBA' : nomeProvinciaAR(id.slice(0, 2))) : nomeProvinciaAR(id.slice(0, 2))];
+    });
+    for (const p of Object.keys(PROVINCIAS_AR)) if (!naTela.has(p)) lista.push([p, nomeProvinciaAR(p), 'Província']);
+    for (const [id, nome] of Object.entries(arq?.nomes ?? {})) if (!naTela.has(id) && PROVINCIAS_AR[id.slice(0, 2)]) lista.push([id, nome, `Departamento · ${nomeProvinciaAR(id.slice(0, 2))}`]);
+    return itensBusca(lista);
+  }, [malha, naTela, nomeArea, nivel, sub, amba, ambaArq.dados, arq]);
+  const consultar = useCallback((id: string) => {
+    if (naTela.has(id)) return aoSelecionar(id);
+    const prov = id.slice(0, 2);
+    if (!PROVINCIAS_AR[prov]) return;
+    router.push(`/argentina/${eleicao}?prov=${PROVINCIAS_AR[prov][1]}${id.length > 2 ? `&dep=${id}` : ''}${extraQ}`, { scroll: false });
+  }, [naTela, aoSelecionar, router, eleicao, extraQ]);
 
   return (
     <div className="app" style={{ '--col-esq': `${larguras.esq}px`, '--col-dir': `${larguras.dir}px` } as React.CSSProperties}>
@@ -323,7 +337,7 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
         ) : null}
         <FerramentasFiltro
           modoSoma={modoSoma} aoAlternarSoma={alternarSoma} unidades={rotNivel[nivel][1]} preferencias={pref}
-          busca={{ rotulo: `Buscar ${rotNivel[nivel][0]}`, placeholder: 'Nome', itens, vazio: 'Nenhum resultado com esse nome', aoEscolher: (id) => aoSelecionar(id) }}
+          busca={{ rotulo: 'Consultar', placeholder: `${rotNivel[nivel][0].charAt(0).toUpperCase() + rotNivel[nivel][0].slice(1)}, departamento, província…`, itens, vazio: 'Nada com esse nome', aoEscolher: consultar }}
         />
       </aside>
 

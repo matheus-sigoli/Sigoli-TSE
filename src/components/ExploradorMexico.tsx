@@ -222,10 +222,27 @@ export default function ExploradorMexico({ ano }: { ano: number }) {
     }
   }
   if (so) acoes.push({ rotulo: `Mostrar ${ROT[nivel][3] ? 'todas as' : 'todos os'} ${ROT[nivel][2]}`, detalhe: `agora: só dentro de ${so.size === 1 ? nomeDeSo([...so][0]) : `${so.size} áreas`}`, acao: () => atualizar({ so: null, sel: null }) });
-  const itens = useMemo(() => (malha ? itensBusca(malha.municipios.features.map((f) => {
-    const id = String(f.id);
-    return [id, nomeArea(id), nivel === 'estados' ? 'México' : nomeEstadoMX(ee ?? id.slice(0, 2))] as [string, string, string];
-  })) : null), [malha, nomeArea, nivel, ee]);
+  // consulta em todo o país: as áreas do mapa e qualquer estado ou município (abre o estado com ele marcado)
+  const naTela = useMemo(() => new Set(malha?.municipios.features.map((f) => String(f.id)) ?? []), [malha]);
+  const itens = useMemo(() => {
+    if (!malha) return null;
+    const lista: [string, string, string][] = malha.municipios.features.map((f) => {
+      const id = String(f.id);
+      return [id, nomeArea(id), nivel === 'estados' ? 'México' : nomeEstadoMX(ee ?? id.slice(0, 2))];
+    });
+    for (const e of Object.keys(ESTADOS_MX)) if (!naTela.has(e)) lista.push([e, nomeEstadoMX(e), 'Estado']);
+    for (const [id, nome] of Object.entries(a?.nomes ?? {})) if (!naTela.has(id) && ESTADOS_MX[id.slice(0, 2)]) lista.push([id, nome, `Município · ${nomeEstadoMX(id.slice(0, 2))}`]);
+    return itensBusca(lista);
+  }, [malha, naTela, nomeArea, nivel, ee, a]);
+  const consultar = useCallback((id: string) => {
+    if (naTela.has(id)) return aoSelecionar(id);
+    const e = id.slice(0, 2);
+    if (!ESTADOS_MX[e]) return;
+    const q = new URLSearchParams({ estado: ESTADOS_MX[e][1] });
+    if (id.length > 2) q.set('sel', id);
+    if (foco !== null) q.set('foco', String(foco));
+    router.push(`/mexico/${ano}?${q.toString()}`, { scroll: false });
+  }, [naTela, aoSelecionar, router, ano, foco]);
 
   return (
     <div className="app" style={{ '--col-esq': `${larguras.esq}px`, '--col-dir': `${larguras.dir}px` } as React.CSSProperties}>
@@ -294,7 +311,7 @@ export default function ExploradorMexico({ ano }: { ano: number }) {
         ) : null}
         <FerramentasFiltro
           modoSoma={modoSoma} aoAlternarSoma={alternarSoma} unidades={ROT[nivel][2]} preferencias={pref}
-          busca={{ rotulo: `Buscar ${ROT[nivel][1]}`, placeholder: `Nome ${ROT[nivel][3] ? 'da' : 'do'} ${ROT[nivel][1]}`, itens, vazio: `Nenhum resultado com esse nome`, aoEscolher: (id) => aoSelecionar(id) }}
+          busca={{ rotulo: 'Consultar', placeholder: nivel === 'secoes' ? 'Seção, município, estado…' : 'Município, estado…', itens, vazio: 'Nada com esse nome', aoEscolher: consultar }}
         />
       </aside>
 

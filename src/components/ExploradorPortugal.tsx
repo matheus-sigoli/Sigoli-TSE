@@ -199,10 +199,27 @@ export default function ExploradorPortugal({ eleicao }: { eleicao: EleicaoPT }) 
     }
   }
   if (so) acoes.push({ rotulo: `Mostrar ${ROT[nivel][3] ? 'todas as' : 'todos os'} ${ROT[nivel][2]}`, detalhe: `agora: só dentro de ${so.size === 1 ? nomeDeSo([...so][0]) : `${so.size} áreas`}`, acao: () => atualizar({ so: null, sel: null }) });
-  const itens = useMemo(() => (malha ? itensBusca(malha.municipios.features.map((f) => {
-    const id = String(f.id);
-    return [id, nomeArea(id), nivel === 'circulos' ? 'Portugal' : CIRCULOS_PT[circuloDe(id)] ?? ''] as [string, string, string];
-  })) : null), [malha, nomeArea, nivel, circ]);
+  // consulta: as áreas do mapa e (no país inteiro) qualquer círculo, concelho ou freguesia, que abre o círculo com ele
+  const naTela = useMemo(() => new Set(malha?.municipios.features.map((f) => String(f.id)) ?? []), [malha]);
+  const itens = useMemo(() => {
+    if (!malha) return null;
+    const lista: [string, string, string][] = malha.municipios.features.map((f) => {
+      const id = String(f.id);
+      return [id, nomeArea(id), nivel === 'circulos' ? 'Portugal' : CIRCULOS_PT[circuloDe(id)] ?? ''];
+    });
+    for (const [c, nome] of Object.entries(CIRCULOS_PT)) if (!naTela.has(c)) lista.push([c, nome, 'Círculo']);
+    for (const [id, nome] of nomes) if (!naTela.has(id) && id.length > 2) lista.push([id, nome, `${id.length > 4 ? 'Freguesia' : 'Concelho'} · ${CIRCULOS_PT[circuloDe(id)] ?? ''}`]);
+    return itensBusca(lista);
+  }, [malha, naTela, nomeArea, nivel, nomes]);
+  const consultar = useCallback((id: string) => {
+    if (naTela.has(id)) return aoSelecionar(id);
+    const c = id.length === 2 ? id : circuloDe(id);
+    if (!CIRCULOS_PT[c]) return;
+    const q = new URLSearchParams({ circulo: c });
+    if (id.length > 2) { q.set('sel', id); if (id.length > 4) q.set('nivel', 'freguesias'); }
+    if (foco !== null) q.set('foco', String(foco));
+    router.push(`/portugal/${eleicao.slug}?${q.toString()}`, { scroll: false });
+  }, [naTela, aoSelecionar, router, eleicao.slug, foco]);
 
   return (
     <div className="app" style={{ '--col-esq': `${larguras.esq}px`, '--col-dir': `${larguras.dir}px` } as React.CSSProperties}>
@@ -276,7 +293,7 @@ export default function ExploradorPortugal({ eleicao }: { eleicao: EleicaoPT }) 
         ) : null}
         <FerramentasFiltro
           modoSoma={modoSoma} aoAlternarSoma={alternarSoma} unidades={ROT[nivel][2]} preferencias={pref}
-          busca={{ rotulo: `Buscar ${ROT[nivel][1]}`, placeholder: `Nome ${ROT[nivel][3] ? 'da' : 'do'} ${ROT[nivel][1]}`, itens, vazio: `Nenhum resultado com esse nome`, aoEscolher: (id) => aoSelecionar(id) }}
+          busca={{ rotulo: 'Consultar', placeholder: 'Freguesia, concelho, círculo…', itens, vazio: 'Nada com esse nome', aoEscolher: consultar }}
         />
       </aside>
 
