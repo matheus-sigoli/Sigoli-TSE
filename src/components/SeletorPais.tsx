@@ -18,6 +18,9 @@ export const PAISES = [
   { id: 'uruguai', rotulo: 'Uruguai', bandeira: '🇺🇾', href: '/uruguai' },
   { id: 'franca', rotulo: 'França', bandeira: '🇫🇷', href: '/franca' },
   { id: 'colombia', rotulo: 'Colômbia', bandeira: '🇨🇴', href: '/colombia' },
+  { id: 'bolivia', rotulo: 'Bolívia', bandeira: '🇧🇴', href: '/bolivia' },
+  { id: 'paraguai', rotulo: 'Paraguai', bandeira: '🇵🇾', href: '/paraguai' },
+  { id: 'costarica', rotulo: 'Costa Rica', bandeira: '🇨🇷', href: '/costarica' },
 ] as const;
 export type IdPais = (typeof PAISES)[number]['id'];
 

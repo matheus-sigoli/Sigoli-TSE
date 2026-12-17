@@ -5,7 +5,7 @@ import { PAIS_COLOMBIA } from '@/lib/colombia';
 
 export const metadata: Metadata = {
   title: 'Colômbia — eleição presidencial por departamento e município',
-  description: 'Eleições presidenciais da Colômbia de 1958 a 2022 em mapas por departamento e por município.',
+  description: 'Eleições presidenciais da Colômbia de 1958 a 2026 em mapas por departamento e por município.',
   alternates: { canonical: `/colombia/${PAIS_COLOMBIA.padrao}` },
 };
 

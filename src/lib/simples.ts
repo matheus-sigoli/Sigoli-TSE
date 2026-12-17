@@ -27,7 +27,7 @@ export interface EleicaoSimples {
   locais?: boolean;
 }
 export interface PaisSimples {
-  id: 'chile' | 'peru' | 'uruguai' | 'franca' | 'colombia';
+  id: 'chile' | 'peru' | 'uruguai' | 'franca' | 'colombia' | 'bolivia' | 'paraguai' | 'costarica';
   /** pasta em /data e /geo */
   pasta: string;
   nome: string;

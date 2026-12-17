@@ -1,0 +1,22 @@
+# Baixa as malhas do geoBoundaries dos países novos e grava no ramo geo-fontes.
+name: Fontes geoBoundaries
+on:
+  workflow_dispatch:
+  push:
+    branches: [paises-3]
+    paths: [scripts/paises/geo-baixar.sh]
+jobs:
+  baixar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash scripts/paises/geo-baixar.sh
+      - run: |
+          cd out && git init -q && git checkout -q -b geo-fontes
+          find . -size +95M -delete
+          git -c user.name="Matheus Sigoli" -c user.email="224589668+matheus-sigoli@users.noreply.github.com" add -A
+          git -c user.name="Matheus Sigoli" -c user.email="224589668+matheus-sigoli@users.noreply.github.com" commit -qm "geoBoundaries"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" geo-fontes

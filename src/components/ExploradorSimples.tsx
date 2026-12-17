@@ -24,11 +24,14 @@ import { PAIS_PERU } from '@/lib/peru';
 import { PAIS_URUGUAI } from '@/lib/uruguai';
 import { PAIS_FRANCA } from '@/lib/franca';
 import { PAIS_COLOMBIA } from '@/lib/colombia';
+import { PAIS_BOLIVIA } from '@/lib/bolivia';
+import { PAIS_PARAGUAI } from '@/lib/paraguai';
+import { PAIS_COSTARICA } from '@/lib/costarica';
 
 const VAZIO = { type: 'FeatureCollection' as const, features: [] };
-const PAISES = { chile: PAIS_CHILE, peru: PAIS_PERU, uruguai: PAIS_URUGUAI, franca: PAIS_FRANCA, colombia: PAIS_COLOMBIA };
+const PAISES = { chile: PAIS_CHILE, peru: PAIS_PERU, uruguai: PAIS_URUGUAI, franca: PAIS_FRANCA, colombia: PAIS_COLOMBIA, bolivia: PAIS_BOLIVIA, paraguai: PAIS_PARAGUAI, costarica: PAIS_COSTARICA };
 
-export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pais: 'chile' | 'peru' | 'uruguai' | 'franca' | 'colombia'; eleicao: string }) {
+export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pais: PaisSimples['id']; eleicao: string }) {
   const pais: PaisSimples = PAISES[idPais];
   const eleicao = pais.eleicoes.find((e) => e.slug === slug)!;
   const router = useRouter();

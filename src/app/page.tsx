@@ -21,6 +21,9 @@ import { PAIS_PERU } from '@/lib/peru';
 import { PAIS_URUGUAI } from '@/lib/uruguai';
 import { PAIS_FRANCA } from '@/lib/franca';
 import { PAIS_COLOMBIA } from '@/lib/colombia';
+import { PAIS_BOLIVIA } from '@/lib/bolivia';
+import { PAIS_PARAGUAI } from '@/lib/paraguai';
+import { PAIS_COSTARICA } from '@/lib/costarica';
 import type { ArquivoSimples, PaisSimples } from '@/lib/simples';
 import { FORMULARIO_MELHORIAS } from '@/lib/melhorias';
 
@@ -521,6 +524,9 @@ export default function Inicio() {
             abaSimples(PAIS_URUGUAI, 'Eleições presidenciais de 1984 a 2024 por departamento e, desde 2014, por série eleitoral, com os dados abertos da Corte Electoral (antes de 2014, tabelas da Wikipedia).'),
             abaSimples(PAIS_FRANCA, 'Eleições presidenciais de 2002 a 2022 por departamento e por comuna (35 mil comunas), com os resultados por bureau de vote do Ministère de l\'Intérieur.'),
             abaSimples(PAIS_COLOMBIA, 'Eleições presidenciais de 1958 a 2026: por município até 2022 (Registraduría/CEDAE e escrutínio mesa a mesa publicado pela MOE) e por departamento no 2º turno de 2022 e em 2026 (Wikipedia).'),
+            abaSimples(PAIS_BOLIVIA, 'Eleições presidenciais de 2005 a 2025 por departamento (Órgano Electoral Plurinacional, via Wikipedia).'),
+            abaSimples(PAIS_PARAGUAI, 'Eleição presidencial de 2023 por departamento (TSJE, via Wikipedia).'),
+            abaSimples(PAIS_COSTARICA, 'Eleições presidenciais de 2010 a 2018 por província (Tribunal Supremo de Elecciones, via Wikipedia).'),
           ]} />
         </section>
 
