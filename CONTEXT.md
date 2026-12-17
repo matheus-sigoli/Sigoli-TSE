@@ -78,6 +78,7 @@ com dados oficiais do TSE. Referência de produto: electomaps.com.br.
 | 0044 | Simulador eleitoral (/simulador): eleição real ou do zero, ajustes por região, coligações e apuração animada |
 | 0045 | Mapa por eleitores (?cor=eleitores): 7 faixas de roxo pelos quantis do eleitorado das unidades na tela |
 | 0046 | França: presidenciais 2002–2022 por departamento e comuna (Ministère de l'Intérieur por bureau; comunas de 2024 + delegadas, malha por ano) |
+| 0047 | Colômbia: presidenciais 1958–2022 por departamento e município (CEDAE/Registraduría; 2022 1ª volta mesa a mesa da MOE; malha DANE via COD-AB) |
 
 ## Glossário
 

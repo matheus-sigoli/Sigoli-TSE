@@ -25,7 +25,7 @@ export interface EleicaoSimples {
   malha?: string;
 }
 export interface PaisSimples {
-  id: 'chile' | 'peru' | 'uruguai' | 'franca';
+  id: 'chile' | 'peru' | 'uruguai' | 'franca' | 'colombia';
   /** pasta em /data e /geo */
   pasta: string;
   nome: string;

@@ -20,6 +20,7 @@ import { PAIS_CHILE } from '@/lib/chile';
 import { PAIS_PERU } from '@/lib/peru';
 import { PAIS_URUGUAI } from '@/lib/uruguai';
 import { PAIS_FRANCA } from '@/lib/franca';
+import { PAIS_COLOMBIA } from '@/lib/colombia';
 import type { ArquivoSimples, PaisSimples } from '@/lib/simples';
 import { FORMULARIO_MELHORIAS } from '@/lib/melhorias';
 
@@ -519,6 +520,7 @@ export default function Inicio() {
             ...(PAIS_PERU.eleicoes.length ? [abaSimples(PAIS_PERU, 'Eleições presidenciais de 1931 a 2026 por departamento e, em 2021 e 2026, por província e distrito. Dados da Base de Datos do Infogob (JNE).')] : []),
             abaSimples(PAIS_URUGUAI, 'Eleições presidenciais de 1984 a 2024 por departamento e, desde 2014, por série eleitoral, com os dados abertos da Corte Electoral (antes de 2014, tabelas da Wikipedia).'),
             abaSimples(PAIS_FRANCA, 'Eleições presidenciais de 2002 a 2022 por departamento e por comuna (35 mil comunas), com os resultados por bureau de vote do Ministère de l\'Intérieur.'),
+            abaSimples(PAIS_COLOMBIA, 'Eleições presidenciais de 1958 a 2022 por departamento e por município, com os dados da Registraduría Nacional (CEDAE) e, em 2022, o escrutínio mesa a mesa publicado pela MOE.'),
           ]} />
         </section>
 
