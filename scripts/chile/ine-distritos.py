@@ -12,8 +12,8 @@ print(shp)
 g = gpd.read_file(shp[0])
 print(len(g), list(g.columns)); print(g.drop(columns='geometry').head(3).to_string())
 col = {c.upper(): c for c in g.columns}
-com = next(col[c] for c in ('COMUNA', 'CUT', 'COD_COMUNA', 'CODIGO_COMUNA') if c in col)
-dis = next(col[c] for c in ('DISTRITO', 'COD_DISTRITO', 'DIST') if c in col)
+com = col['CUT']  # código da comuna (COMUNA é o nome)
+dis = col['CODIGO_DIS']
 g['id'] = g[com].astype(int).astype(str).str.zfill(5) + g[dis].astype(int).astype(str).str.zfill(2)
 pop = next((col[c] for c in ('TOTAL_PERS', 'PERSONAS', 'TOTAL_PERSONAS', 'POB') if c in col), None)
 agg = {pop: 'sum'} if pop else {}
