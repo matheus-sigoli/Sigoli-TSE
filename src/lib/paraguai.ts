@@ -22,5 +22,5 @@ export const PAIS_PARAGUAI: PaisSimples = {
     ['TSJE — resultados', 'https://resultados.tsje.gov.py/'],
   ],
   creditoMapa: 'Malha: geoBoundaries (departamentos) · Resultados: TSJE, via Wikipedia',
-  notas: () => 'Por enquanto só por departamento; o resultado por distrito vem do TSJE.',
+  notas: () => 'Por enquanto só por departamento.',
 };
