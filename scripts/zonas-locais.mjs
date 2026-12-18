@@ -435,7 +435,8 @@ function lerSecaoSemCadastro(E, f, c) {
   const mun = pad5(f[c.CD_MUNICIPIO]);
   const zona = num(f[c.NR_ZONA]);
   const secao = num(f[c.NR_SECAO]);
-  const nr = c.NR_LOCAL_VOTACAO === undefined ? localEmprestado.get(`${mun}-${zona}-${secao}`) ?? 0 : num(f[c.NR_LOCAL_VOTACAO]);
+  // 2000: a coluna vem vazia ou com -1/0; o local é o da mesma seção em 2004
+  const nr = LOCAL_DE ? localEmprestado.get(`${mun}-${zona}-${secao}`) ?? 0 : num(f[c.NR_LOCAL_VOTACAO]);
   const id = `${mun}-${zona}-${nr}`;
   const chave = `${turno}|${mun}-${zona}-${secao}`;
   E.secaoLocal.set(chave, id);
