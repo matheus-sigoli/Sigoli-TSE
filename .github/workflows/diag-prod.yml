@@ -1,8 +1,9 @@
 # Abre páginas do site publicado e grava capturas + erros no ramo capturas-prod (diagnóstico).
 name: Diagnóstico em produção
 on:
+  workflow_dispatch:
   push:
-    branches: [muni-antigas]
+    branches-ignore: [main]
     paths: [.github/capturas/paginas-prod.json, .github/workflows/diag-prod.yml]
 jobs:
   ver:
