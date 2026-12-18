@@ -1,1 +1,1 @@
-{"campos":["id","ibge","zona","nome","bairro","lon","lat","eleitorado","idBairro","aprox"],"l":[]}
+{"campos":["id","ibge","zona","nome","bairro","lon","lat","eleitorado","idBairro","aprox"],"l":[["06050-10--3","1600303",10,"LOCAL -3 (ZONA 10)","",null,null,49786,"1600303-t-sem-bairro",0],["06050-2--3","1600303",2,"LOCAL -3 (ZONA 2)","",null,null,94607,"1600303-t-sem-bairro",0]]}

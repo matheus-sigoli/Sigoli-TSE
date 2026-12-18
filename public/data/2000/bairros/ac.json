@@ -1,1 +1,1 @@
-{"campos":["id","ibge","nome","origem","lon","lat","eleitorado","locais"],"b":[]}
+{"campos":["id","ibge","nome","origem","lon","lat","eleitorado","locais"],"b":[["1200138-t-sem-bairro","1200138","Sem bairro informado","t",null,null,3071,1],["1200401-t-sem-bairro","1200401","Sem bairro informado","t",null,null,153161,3],["1200807-t-sem-bairro","1200807","Sem bairro informado","t",null,null,8020,1]]}
