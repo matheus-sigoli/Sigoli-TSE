@@ -174,16 +174,20 @@ if (!ibgeDe.has('91065')) ibgeDe.set('91065', '5106240');
 // locais vêm do detalhe da votação por seção (QT_APTOS, NR_LOCAL_VOTACAO) e o nome/ponto do mesmo código em 2010+
 const SEM_CADASTRO = ANO < 2010;
 const zipLocais = SEM_CADASTRO ? join(CACHE, `detalhe_votacao_secao_${ANO}.zip`) : join(CACHE, `eleitorado_local_votacao_${ANO}.zip`);
+// 2000: o detalhe por seção não traz NR_LOCAL_VOTACAO; a seção vai para o local em que a mesma seção (município,
+// zona e número) votou em 2004 (ADR 0052). Seção que não existia em 2004 fica num local sem ponto da sua zona
+const LOCAL_DE = ANO === 2000 ? 2004 : null;
 const zipVotos = (UF) => join(CACHE, `votacao_secao_${ANO}_${UF}.zip`);
 if (argv.includes('--baixar')) {
   await baixar(SEM_CADASTRO ? `${CDN}/detalhe_votacao_secao/detalhe_votacao_secao_${ANO}.zip` : `${CDN}/eleitorado_locais_votacao/eleitorado_local_votacao_${ANO}.zip`, zipLocais);
   // BR = Presidente (todas as UFs); cada UF = cargos estaduais
   for (const UF of [...(MUNICIPAL ? [] : ['BR']), ...UFS.map((u) => u.toUpperCase())]) await baixar(`${CDN}/votacao_secao/votacao_secao_${ANO}_${UF}.zip`, zipVotos(UF));
+  if (LOCAL_DE) await baixar(`${CDN}/detalhe_votacao_secao/detalhe_votacao_secao_${LOCAL_DE}.zip`, join(CACHE, `detalhe_votacao_secao_${LOCAL_DE}.zip`));
 }
 // locais geocodificados de 2006 a 2024 (Hidalgo et al., github.com/fdhidalgo/geocode_br_polling_stations, v0.16):
 // nome, endereço e ponto de cada local por eleição — ponto do TSE quando há, senão o do modelo (conf_dist_km = erro)
 const GEOCODE = join(CACHE, 'geocoded_polling_stations_v0.16.csv.gz');
-if (argv.includes('--baixar') && ANO >= 2002 && ANO <= 2024) await baixar('https://github.com/fdhidalgo/geocode_br_polling_stations/releases/download/v0.16/geocoded_polling_stations.csv.gz', GEOCODE);
+if (argv.includes('--baixar') && ANO >= 2000 && ANO <= 2024) await baixar('https://github.com/fdhidalgo/geocode_br_polling_stations/releases/download/v0.16/geocoded_polling_stations.csv.gz', GEOCODE);
 
 /** Estado de processamento de uma UF. */
 function novaUf(uf) {
@@ -425,12 +429,14 @@ function lerLocal(E, f, c) {
 const secoesContadas = new Set();
 function lerSecaoSemCadastro(E, f, c) {
   const cargo = num(f[c.CD_CARGO]);
-  if (!ordinaria(f[c.DT_ELEICAO]) || (cargo !== 3 && cargo !== 1)) return;
+  // eleição geral: o local vem das seções de Governador/Presidente; municipal (2008, 2004, 2000): das de Prefeito/Vereador
+  if (!ordinaria(f[c.DT_ELEICAO]) || (MUNICIPAL ? cargo !== 11 && cargo !== 13 : cargo !== 3 && cargo !== 1)) return;
   const turno = num(f[c.NR_TURNO]);
   const mun = pad5(f[c.CD_MUNICIPIO]);
   const zona = num(f[c.NR_ZONA]);
   const secao = num(f[c.NR_SECAO]);
-  const nr = num(f[c.NR_LOCAL_VOTACAO]);
+  // 2000: a coluna vem vazia ou com -1/0; o local é o da mesma seção em 2004
+  const nr = LOCAL_DE ? localEmprestado.get(`${mun}-${zona}-${secao}`) ?? 0 : num(f[c.NR_LOCAL_VOTACAO]);
   const id = `${mun}-${zona}-${nr}`;
   const chave = `${turno}|${mun}-${zona}-${secao}`;
   E.secaoLocal.set(chave, id);
@@ -444,6 +450,15 @@ function lerSecaoSemCadastro(E, f, c) {
   }
   if (turno === 1 && !secoesContadas.has(chave)) { secoesContadas.add(chave); l.eleitorado += num(f[c.QT_APTOS]); }
 }
+const localEmprestado = new Map();
+if (LOCAL_DE) {
+  await lerCsvDoZip(join(CACHE, `detalhe_votacao_secao_${LOCAL_DE}.zip`), (n) => /_[A-Z]{2}\.csv$/i.test(n) && !/_(ZZ|VT)\.csv$/i.test(n), (f, c) => {
+    const cargo = num(f[c.CD_CARGO]);
+    if (!new RegExp(`^\\d{2}/10/${LOCAL_DE}$`).test(String(f[c.DT_ELEICAO]).trim()) || (cargo !== 11 && cargo !== 13) || num(f[c.NR_TURNO]) !== 1) return;
+    localEmprestado.set(`${pad5(f[c.CD_MUNICIPIO])}-${num(f[c.NR_ZONA])}-${num(f[c.NR_SECAO])}`, num(f[c.NR_LOCAL_VOTACAO]));
+  });
+  console.log(`seções de ${LOCAL_DE} com local: ${localEmprestado.size}`);
+}
 if (SEM_CADASTRO) {
   await lerCsvDoZip(zipLocais, (n) => /_[A-Z]{2}\.csv$/i.test(n) && !/_(ZZ|VT)\.csv$/i.test(n), (f, c) => {
     const E = estados.get(String(f[c.SG_UF]).toLowerCase());
@@ -452,7 +467,8 @@ if (SEM_CADASTRO) {
   // nome, bairro e ponto: o local com o mesmo código no cadastro mais próximo (2010, depois 2014…)
   for (const E of estados.values()) {
     const conta = { codigo: 0, sem: 0 };
-    for (const y of [2010, 2014, 2018, 2022, 2026]) {
+    // anos com cadastro (ou locais já montados), do mais próximo de ANO para o mais distante
+    for (const y of [...(LOCAL_DE ? [LOCAL_DE] : []), ...[2002, 2006, 2010, 2014, 2018, 2022, 2026].filter((y) => y !== ANO).sort((x, z) => Math.abs(x - ANO) - Math.abs(z - ANO) || x - z)]) {
       const p = y === 2026 ? `public/geo/locais/${E.uf}.json` : `public/geo/${y}/locais/${E.uf}.json`;
       if (!existsSync(p)) continue;
       const { campos, l: linhas } = JSON.parse(readFileSync(p, 'utf8'));
@@ -465,7 +481,7 @@ if (SEM_CADASTRO) {
         conta.codigo++;
       }
     }
-    for (const l of E.locais.values()) if (!l.nome) { l.nome = `LOCAL ${l.nr} (ZONA ${l.zona})`; conta.sem++; }
+    for (const l of E.locais.values()) if (!l.nome) { l.nome = l.nr ? `LOCAL ${l.nr} (ZONA ${l.zona})` : `SEÇÕES SEM LOCAL CONHECIDO (ZONA ${l.zona})`; conta.sem++; }
     console.log(`${E.uf}: ${E.locais.size} locais de ${ANO}; ${conta.codigo} com nome e ponto do mesmo código em outro ano, ${conta.sem} sem`);
   }
 } else if (ANO === 2026) {
@@ -479,10 +495,11 @@ if (SEM_CADASTRO) {
   });
 }
 
-// 1·) locais geocodificados (2006–2024): ponto de quem não tem o do TSE; em 2006 (sem cadastro do TSE) também o nome
-// e o bairro. 2002: o local de mesmo código em 2006 (nome e ponto), como faz o cadastro de outros anos
+// 1·) locais geocodificados (2006–2024): ponto de quem não tem o do TSE; em 2006 e 2008 (sem cadastro do TSE) também o
+// nome e o bairro. 2002, 2004 e 2000: o local de mesmo código em 2006 (nome e ponto), como faz o cadastro de outros anos
 if (existsSync(GEOCODE)) {
-  const anoGeo = ANO === 2002 ? 2006 : ANO;
+  // antes de 2006 a base não tem o ano: usa a de 2006 pelo mesmo código (2002 geral; 2004 e 2000 municipais)
+  const anoGeo = ANO < 2006 ? 2006 : ANO;
   const { createGunzip } = await import('node:zlib');
   const { createReadStream } = await import('node:fs');
   const csv = (l) => { const o = []; let v = '', q = false; for (let i = 0; i < l.length; i++) { const ch = l[i]; if (q) { if (ch === '"' && l[i + 1] === '"') { v += '"'; i++; } else if (ch === '"') q = false; else v += ch; } else if (ch === '"') q = true; else if (ch === ',') { o.push(v); v = ''; } else v += ch; } o.push(v); return o; };
