@@ -453,7 +453,7 @@ const localEmprestado = new Map();
 if (LOCAL_DE) {
   await lerCsvDoZip(join(CACHE, `detalhe_votacao_secao_${LOCAL_DE}.zip`), (n) => /_[A-Z]{2}\.csv$/i.test(n) && !/_(ZZ|VT)\.csv$/i.test(n), (f, c) => {
     const cargo = num(f[c.CD_CARGO]);
-    if (!ordinaria(f[c.DT_ELEICAO]) || (cargo !== 11 && cargo !== 13) || num(f[c.NR_TURNO]) !== 1) return;
+    if (!new RegExp(`^\\d{2}/10/${LOCAL_DE}$`).test(String(f[c.DT_ELEICAO]).trim()) || (cargo !== 11 && cargo !== 13) || num(f[c.NR_TURNO]) !== 1) return;
     localEmprestado.set(`${pad5(f[c.CD_MUNICIPIO])}-${num(f[c.NR_ZONA])}-${num(f[c.NR_SECAO])}`, num(f[c.NR_LOCAL_VOTACAO]));
   });
   console.log(`seções de ${LOCAL_DE} com local: ${localEmprestado.size}`);
