@@ -1043,3 +1043,7 @@ Fonte: {0}	Source: {0}	Fuente: {0}	Source : {0}
 Eleições {0}, município por município	{0} Elections, municipality by municipality	Elecciones {0}, municipio por municipio	Élections {0}, commune par commune
 {0}, município por município	{0}, municipality by municipality	{0}, municipio por municipio	{0}, commune par commune
 Municipais	Municipal	Municipales	Municipales
+Em	In	En	En
+Em {0}	In {0}	En {0}	En {0}
+municípios + Brasília	municipalities + Brasília	municipios + Brasilia	communes + Brasilia
+Vencedor em {0} municípios + Brasília	Winner in {0} municipalities + Brasília	Ganador en {0} municipios + Brasilia	Vainqueur dans {0} communes + Brasilia

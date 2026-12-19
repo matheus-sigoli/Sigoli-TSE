@@ -48,12 +48,16 @@ export default function Tradutor() {
       if (irmaos.length > 1 && irmaos.every((x) => x.nodeType === Node.TEXT_NODE)) {
         const textos = irmaos as Text[];
         const origs = textos.map(origDe);
-        const t = traduzirInteiro(dic, lang, origs.join(''));
-        if (t !== null) {
-          textos.forEach((x, i) => por(x, i === 0 ? t : ''));
-          return;
+        const junto = origs.join('');
+        let t = traduzirInteiro(dic, lang, junto);
+        const cada = origs.map((o) => traduzir(dic!, lang, o));
+        // pedaço com letras que ficou igual: tenta a frase inteira, partida em « · » e frases
+        if (t === null && cada.some((x, i) => x === origs[i] && /[A-Za-zÀ-ú]{2}/.test(x))) {
+          const j = traduzir(dic, lang, junto);
+          if (j !== junto) t = j;
         }
-        textos.forEach((x, i) => por(x, traduzir(dic!, lang, origs[i])));
+        if (t !== null) { textos.forEach((x, i) => por(x, i === 0 ? t! : '')); return; }
+        textos.forEach((x, i) => por(x, cada[i]));
         return;
       }
       const o = origDe(n);
