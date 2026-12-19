@@ -139,6 +139,12 @@ a.ano-cartao:focus-visible { outline: 2px solid var(--text); outline-offset: 2px
   .fatos { grid-template-columns: 1fr 1fr; }
   .ler-grade { grid-template-columns: 1fr; }
   .inicio-topo nav a:not(.botao) { display: none; }
+  .inicio-topo nav { gap: 10px; }
+  .inicio-topo nav .botao { white-space: nowrap; }
+}
+@media (max-width: 480px) {
+  .inicio-topo { flex-wrap: wrap; row-gap: 10px; }
+  .inicio-topo nav { flex: 1 1 100%; justify-content: space-between; }
 }
 @media (max-width: 560px) {
   .placar { grid-template-columns: 1fr; }

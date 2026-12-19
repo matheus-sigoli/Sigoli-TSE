@@ -5,6 +5,7 @@
  */
 import Link from 'next/link';
 import { useEffect, useRef } from 'react';
+import Idioma from './Idioma';
 
 export const PAISES = [
   { id: 'brasil', rotulo: 'Brasil', bandeira: '🇧🇷', href: '/2026/br/presidente?t=2' },
@@ -32,6 +33,8 @@ export default function SeletorPais({ atual }: { atual: string }) {
     if (el && nav) nav.scrollLeft = el.offsetLeft - (nav.clientWidth - el.offsetWidth) / 2;
   }, []);
   return (
+    <>
+    <Idioma />
     <nav ref={ref} className="seletor-pais" aria-label="País">
       {PAISES.map((p) => (
         <Link key={p.id} href={p.href} prefetch={false} aria-current={p.id === atual ? 'page' : undefined}>
@@ -39,5 +42,6 @@ export default function SeletorPais({ atual }: { atual: string }) {
         </Link>
       ))}
     </nav>
+    </>
   );
 }

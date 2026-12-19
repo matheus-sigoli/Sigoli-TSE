@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from 'next';
 import { Archivo } from 'next/font/google';
 import './globals.css';
 import Doacao from '@/components/Doacao';
+import Tradutor from '@/components/Tradutor';
 
 const archivo = Archivo({
   subsets: ['latin'],
@@ -29,7 +30,7 @@ export const viewport: Viewport = {
 };
 
 // Aplica tema e modo daltônico antes da pintura (sem piscar).
-const preferencias = `try{var d=document.documentElement,t=localStorage.getItem('sigoli:tema');d.dataset.theme=t==='claro'?'claro':'escuro';if(localStorage.getItem('sigoli:daltonico')==='1')d.dataset.daltonico='1'}catch(e){document.documentElement.dataset.theme='escuro'}`;
+const preferencias = `try{var d=document.documentElement,t=localStorage.getItem('sigoli:tema');d.dataset.theme=t==='claro'?'claro':'escuro';if(localStorage.getItem('sigoli:daltonico')==='1')d.dataset.daltonico='1';var l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('sigoli:idioma');if(l&&l!=='pt'&&/^(en|es|fr)$/.test(l))d.lang=l}catch(e){document.documentElement.dataset.theme='escuro'}`;
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
@@ -37,7 +38,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <head>
         <script dangerouslySetInnerHTML={{ __html: preferencias }} />
       </head>
-      <body>{children}<Doacao /></body>
+      <body>{children}<Doacao /><Tradutor /></body>
     </html>
   );
 }

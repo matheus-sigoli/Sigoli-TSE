@@ -381,6 +381,7 @@ html.arrastando-coluna, html.arrastando-coluna * { cursor: col-resize !important
   .filtros .marca b, .filtros .marca span { font-size: var(--fs-4); }
   .filtros .campo { flex: 1 1 140px; }
   .filtros .seletor-pais { flex: 1 1 100%; order: -1; margin: 0; }
+  .filtros .seletor-idioma { order: -2; margin: 0 0 0 auto; }
   .filtros .soma-varios { flex: 1 1 100%; }
   .filtros .soma-varios small { display: inline; margin-left: 4px; }
   .select, .entrada { font-size: 16px; } /* evita zoom automático no iOS */
@@ -414,6 +415,15 @@ html.arrastando-coluna, html.arrastando-coluna * { cursor: col-resize !important
 }
 
 /* troca de país nos mapas: faixa de bandeiras que rola para o lado */
+.seletor-idioma { display: inline-flex; align-self: flex-start; gap: 2px; padding: 2px; border: 1px solid var(--line); border-radius: 999px; margin-bottom: 8px; }
+.seletor-idioma button {
+  font: inherit; font-size: var(--fs-1, 12px); font-weight: 600; letter-spacing: 0.04em; color: var(--muted);
+  background: transparent; border: 0; border-radius: 999px; padding: 3px 9px; cursor: pointer;
+}
+.seletor-idioma button:hover { color: var(--text); }
+.seletor-idioma button[aria-pressed='true'] { background: var(--text); color: var(--bg); }
+.seletor-idioma button:focus-visible { outline: 2px solid var(--text); outline-offset: 1px; }
+.seletor-idioma.no-topo { margin: 0; align-self: center; }
 .seletor-pais {
   /* telas largas: as bandeiras quebram em linhas, todas à vista; no celular a faixa rola para o lado (abaixo) */
   display: flex; flex-wrap: wrap; gap: 4px; margin: -4px 0 0; padding: 2px;
