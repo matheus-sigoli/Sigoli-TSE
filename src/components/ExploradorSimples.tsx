@@ -471,7 +471,7 @@ function PainelSimples(p: {
         {linhas.map((l) => {
           const pc = val ? l.v / val : 0;
           const venc = p.vitorias ? p.vitorias[l.i] : 0;
-          const ini = l.c.n.split(' ').filter((x) => x.length > 2).map((x) => x[0]).join('').slice(0, 2).toUpperCase();
+          const ini = (l.c.n.replace(/\s*\(.*\)\s*$/, '').split(/[\s-]+/).filter((x) => x.length > 2 && /^[A-Za-zÀ-ú]/.test(x)).map((x) => x[0]).join('').slice(0, 2) || l.c.n.slice(0, 2)).toUpperCase();
           return (
             <li key={l.i}>
               <button className="linha" aria-pressed={p.foco === l.i} onClick={() => p.aoFocar(l.i)}>
