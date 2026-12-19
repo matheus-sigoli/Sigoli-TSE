@@ -1,0 +1,13 @@
+# França: lista os recursos do data.gouv.fr (log do job).
+name: França explorar
+on:
+  push:
+    branches: [franca-bv]
+    paths: [scripts/franca/explorar.py, .github/workflows/fr-explorar.yml]
+jobs:
+  ver:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -u scripts/franca/explorar.py
