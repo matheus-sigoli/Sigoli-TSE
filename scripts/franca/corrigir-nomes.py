@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 França: a fonte dos resultados troca as letras acentuadas por "?" no nome de ~20% das comunas ("Cl?Menciat").
-Corrige os nomes em public/data/fr/presidente/*.json:
+Corrige os nomes em public/data/fr/{presidente,legislativas,europeias}/*.json:
 1. pelo código, com o nome das comunas e comunas delegadas de 2024 (Etalab);
 2. sem o código (comuna que deixou de existir): pelo nome de 2024 do mesmo departamento que bate com o nome quebrado,
    lendo cada "?" como uma letra qualquer;
@@ -49,7 +49,7 @@ def corrigir(k, v):
 CAND = {'Francois Bayrou': 'François Bayrou', 'Bruno Megret': 'Bruno Mégret', 'Jean-Luc Melenchon': 'Jean-Luc Mélenchon',
         'Jean-Pierre Chevenement': 'Jean-Pierre Chevènement', 'Noel Mamere': 'Noël Mamère'}
 resto = set()
-for f in sorted(glob.glob('public/data/fr/presidente/*.json')):
+for f in sorted(glob.glob('public/data/fr/presidente/*.json') + glob.glob('public/data/fr/legislativas/*.json') + glob.glob('public/data/fr/europeias/*.json')):
     d = json.load(open(f))
     for c in d['cands']:
         c['n'] = CAND.get(c['n'], c['n'])
