@@ -72,11 +72,17 @@ function trecho(c: Compilado, s: string, prof = 0): string | null {
   }
   if (r === null && prof === 0) {
     // frases juntadas no código: traduz cada uma que se conhece
-    const partes = s.split(/(?<=[.;:!?])\s+|\s+(?=·\s)|(?<=\s·)\s+/);
+    // separadores ficam como estão (pares do split, com o grupo de captura)
+    const partes = s.split(/(\s+·\s+|(?<=[.;!?])\s+|^·\s+)/);
     if (partes.length > 1) {
       let algum = false;
-      const t = partes.map((p) => { const x = trecho(c, p, 1); if (x !== null) algum = true; return x ?? p; });
-      if (algum) r = t.join(' ');
+      const t = partes.map((p, i) => {
+        if (i % 2 === 1 || !p) return p;
+        const x = trecho(c, p, 1);
+        if (x !== null) algum = true;
+        return x ?? p;
+      });
+      if (algum) r = t.join('');
     }
   }
   c.cache.set(s, r);

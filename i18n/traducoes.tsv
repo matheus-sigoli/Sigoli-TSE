@@ -104,7 +104,7 @@ Abstenção	Abstention	Abstención	Abstention
 acervo de planilhas de Matheus Sigoli (votos válidos por município)	Matheus Sigoli's spreadsheet archive (valid votes by municipality)	acervo de planillas de Matheus Sigoli (votos válidos por municipio)	archives de tableurs de Matheus Sigoli (suffrages exprimés par commune)
 acervo Sigoli.TSE	Sigoli.TSE archive	acervo Sigoli.TSE	archives Sigoli.TSE
 Achou um número errado, sentiu falta de algum ano ou função, ou algo não funcionou no seu celular? Conte aqui: cada mensagem é lida e entra na lista de melhorias.	Found a wrong number, missed a year or feature, or something didn't work on your phone? Tell us here: every message is read and goes into the list of improvements.	¿Encontraste un número equivocado, extrañaste algún año o función, o algo no funcionó en tu celular? Cuéntalo aquí: cada mensaje se lee y entra en la lista de mejoras.	Vous avez trouvé un chiffre erroné, il manque une année ou une fonction, ou quelque chose n'a pas marché sur votre téléphone ? Dites-le ici : chaque message est lu et entre dans la liste des améliorations.
-Afastar	Zoom in	Acercar	Zoomer
+Afastar	Zoom out	Alejar	Dézoomer
 Agora não	Not now	Ahora no	Pas maintenant
 agora: só dentro de {0}	now: only inside {0}	ahora: solo dentro de {0}	maintenant : seulement à l'intérieur de {0}
 agora: só os de {0} {1}	now: only those of {0} {1}	ahora: solo los de {0} {1}	maintenant : seulement ceux de {0} {1}
@@ -125,6 +125,7 @@ Ano	Year	Año	Année
 Apoia	Backs	Apoya	Soutient
 Apoie o projeto (PIX)	Support the project (PIX)	Apoya el proyecto (PIX)	Soutenez le projet (PIX)
 Apoie o Sigoli.TSE	Support Sigoli.TSE	Apoya Sigoli.TSE	Soutenez Sigoli.TSE
+Aproximar	Zoom in	Acercar	Zoomer
 Apurando…	Counting…	Escrutando…	Dépouillement…
 Apuração	Count	Escrutinio	Dépouillement
 Argentina · Presidente, departamento por departamento	Argentina · President, department by department	Argentina · Presidente, departamento por departamento	Argentine · Président, département par département
@@ -132,8 +133,6 @@ Argentina — eleições presidenciais, departamento por departamento	Argentina 
 Arquivo não encontrado: {0}	File not found: {0}	Archivo no encontrado: {0}	Fichier introuvable : {0}
 Arraste para mudar a largura · duplo clique: padrão	Drag to change the width · double click: default	Arrastra para cambiar el ancho · doble clic: predeterminado	Faites glisser pour changer la largeur · double clic : par défaut
 Arraste para o lado para ver outros países.	Swipe sideways to see other countries.	Desliza hacia un lado para ver otros países.	Faites glisser sur le côté pour voir d'autres pays.
-ArrowDown	Neighborhoods	Barrios	Quartiers
-ArrowUp	Elections	Elecciones	Élections
 As freguesias da época foram somadas às da divisão atual pela tabela de correspondência do INE (reorganização de 2013); as poucas sem par seguro (menos de 1% dos votos na maioria dos anos) contam só no concelho.	The parishes of the time were added to those of the current division using INE's correspondence table (2013 reorganization); the few without a safe match (under 1% of the votes in most years) count only in the municipality.	Las freguesias de la época se sumaron a las de la división actual con la tabla de correspondencia del INE (reorganización de 2013); las pocas sin par seguro (menos del 1% de los votos en la mayoría de los años) cuentan solo en el concelho.	Les paroisses de l'époque ont été additionnées à celles du découpage actuel avec la table de correspondance de l'INE (réorganisation de 2013) ; les rares sans correspondance sûre (moins de 1 % des voix la plupart des années) ne comptent que dans la commune.
 As respostas ficam num formulário do Google, vistas só pelo autor do site.	Answers go to a Google form, seen only by the site's author.	Las respuestas quedan en un formulario de Google, vistas solo por el autor del sitio.	Les réponses vont dans un formulaire Google, vues seulement par l'auteur du site.
 As urnas chegam aos poucos, como numa apuração de verdade: as cidades pequenas aparecem de uma vez num momento sorteado e as grandes, com mais urnas, começam cedo e vão até o fim.	Ballot boxes arrive little by little, as in a real count: small cities appear at once at a random moment and big ones, with more boxes, start early and go until the end.	Las urnas llegan de a poco, como en un escrutinio real: las ciudades pequeñas aparecen de una vez en un momento sorteado y las grandes, con más urnas, empiezan temprano y van hasta el final.	Les urnes arrivent petit à petit, comme lors d'un vrai dépouillement : les petites villes apparaissent d'un coup à un moment tiré au sort et les grandes, avec plus d'urnes, commencent tôt et vont jusqu'au bout.
@@ -152,6 +151,7 @@ Bairro	Neighborhood	Barrio	Quartier
 bairro	neighborhood	barrio	quartier
 bairro informado pelo TSE	neighborhood given by the TSE	barrio informado por el TSE	quartier indiqué par le TSE
 bairros	neighborhoods	barrios	quartiers
+Bairros	Neighborhoods	Barrios	Quartiers
 Bairros com área vêm do IBGE; os demais, do cadastro do TSE, aparecem como círculos.	Neighborhoods with an area come from IBGE; the others, from the TSE register, appear as circles.	Los barrios con área vienen del IBGE; los demás, del registro del TSE, aparecen como círculos.	Les quartiers avec une zone viennent de l'IBGE ; les autres, du registre du TSE, apparaissent en cercles.
 Baixar o mapa	Download the map	Descargar el mapa	Télécharger la carte
 Baixar o mapa (SVG ou PNG) ou os resultados (planilha)	Download the map (SVG or PNG) or the results (spreadsheet)	Descargar el mapa (SVG o PNG) o los resultados (planilla)	Télécharger la carte (SVG ou PNG) ou les résultats (tableur)
@@ -346,7 +346,7 @@ Eleição Presidencial de {0}	{0} Presidential Election	Elección Presidencial d
 Eleição Presidencial {0}	{0} Presidential Election	Elección Presidencial {0}	Élection présidentielle {0}
 Eleição real	Real election	Elección real	Élection réelle
 Eleição Suplementar de {0}	{0} Supplementary Election	Elección Suplementaria de {0}	Élection complémentaire de {0}
-Eleições	Polling places	Locales	Bureaux
+Eleições	Elections	Elecciones	Élections
 Eleições gerais da Espanha de 1977 a 2026 para o Congreso de los Diputados, em mapas por município e província, com dados do Ministerio del Interior.	Spain's general elections from 1977 to 2026 for the Congreso de los Diputados, in maps by municipality and province, with data from the Ministerio del Interior.	Elecciones generales de España de 1977 a 2026 para el Congreso de los Diputados, en mapas por municipio y provincia, con datos del Ministerio del Interior.	Élections générales en Espagne de 1977 à 2026 pour le Congreso de los Diputados, en cartes par commune et province, avec les données du Ministerio del Interior.
 Eleições Gerais de 1884 (Império)	1884 General Elections (Empire)	Elecciones Generales de 1884 (Imperio)	Élections générales de 1884 (Empire)
 Eleições Gerais de 1886 (Império)	1886 General Elections (Empire)	Elecciones Generales de 1886 (Imperio)	Élections générales de 1886 (Empire)
@@ -484,7 +484,7 @@ Limpar	Clear	Limpiar	Effacer
 Link copiado	Link copied	Enlace copiado	Lien copié
 Lisboa	Lisbon	Lisboa	Lisbonne
 Listas da mesma coligação nos vários círculos aparecem somadas (por exemplo, PPD/PSD.CDS-PP e PPD/PSD.CDS-PP.PPM como AD).	Lists of the same coalition in the various constituencies appear added up (for example, PPD/PSD.CDS-PP and PPD/PSD.CDS-PP.PPM as AD).	Las listas de la misma coalición en los varios círculos aparecen sumadas (por ejemplo, PPD/PSD.CDS-PP y PPD/PSD.CDS-PP.PPM como AD).	Les listes d'une même coalition dans les différentes circonscriptions sont additionnées (par exemple, PPD/PSD.CDS-PP et PPD/PSD.CDS-PP.PPM comme AD).
-Locais	Region	Región	Région
+Locais	Polling places	Locales	Bureaux
 locais	polling places	locales	bureaux
 locais de votação	polling places	locales de votación	bureaux de vote
 Locais de votação (escolha uma região): votação mesa a mesa da SERVEL («Descargar datos de elección»), somada por local. A SERVEL não publica as coordenadas dos locais; cada um foi posto no ponto da escola de mesmo nome na mesma comuna (diretório georreferenciado do Mineduc). Cerca de 10% dos votos estão em locais sem par (estádios, ginásios, cárceres e outros prédios) e ficam fora do mapa de locais, mas continuam na comuna. Distritos: os distritos censais urbanos do Censo 2017 (INE, manzanas juntadas por distrito), cada um com a soma dos locais de dentro dele, como os bairros do Brasil.	Polling places (choose a region): SERVEL station-by-station vote («Descargar datos de elección»), added up by polling place. SERVEL does not publish the coordinates of polling places; each was placed at the point of the school with the same name in the same commune (Mineduc georeferenced directory). About 10% of the votes are in polling places without a match (stadiums, gyms, prisons and other buildings) and stay off the polling-place map, but remain in the commune. Districts: the urban census districts of the 2017 Census (INE, blocks merged by district), each with the sum of the polling places inside it, like Brazil's neighborhoods.	Locales de votación (elige una región): votación mesa a mesa del SERVEL («Descargar datos de elección»), sumada por local. El SERVEL no publica las coordenadas de los locales; cada uno se ubicó en el punto de la escuela del mismo nombre en la misma comuna (directorio georreferenciado del Mineduc). Cerca del 10% de los votos están en locales sin par (estadios, gimnasios, cárceles y otros edificios) y quedan fuera del mapa de locales, pero siguen en la comuna. Distritos: los distritos censales urbanos del Censo 2017 (INE, manzanas unidas por distrito), cada uno con la suma de los locales que contiene, como los barrios de Brasil.	Bureaux de vote (choisissez une région) : vote bureau par bureau du SERVEL (« Descargar datos de elección »), additionné par lieu de vote. Le SERVEL ne publie pas les coordonnées des lieux ; chacun a été placé au point de l'école du même nom dans la même commune (répertoire géoréférencé du Mineduc). Environ 10 % des voix sont dans des lieux sans correspondance (stades, gymnases, prisons et autres bâtiments) et restent hors de la carte des bureaux, mais comptent dans la commune. Districts : les districts urbains du recensement 2017 (INE, îlots regroupés par district), chacun avec la somme des bureaux qu'il contient, comme les quartiers au Brésil.
@@ -538,7 +538,6 @@ Mapa — {0}, {1} — {2}	Map — {0}, {1} — {2}	Mapa — {0}, {1} — {2}	Car
 Margem	Margin	Margen	Marge
 Março	March	Marzo	Mars
 Melhorias	Improvements	Mejoras	Améliorations
-Melilla	Madrid	Madrid	Madrid
 Mesma regra do Presidente, dentro de cada estado e do Distrito Federal.	Same rule as for President, within each state and the Federal District.	Misma regla que la de Presidente, dentro de cada estado y del Distrito Federal.	Même règle que pour le Président, dans chaque État et le District fédéral.
 Mesmo sistema proporcional, para as Assembleias Legislativas. No DF o cargo se chama Deputado Distrital.	Same proportional system, for the Legislative Assemblies. In the DF the office is called District Deputy.	Mismo sistema proporcional, para las Asambleas Legislativas. En el DF el cargo se llama Diputado Distrital.	Même système proportionnel, pour les Assemblées législatives. Dans le DF, le poste s'appelle Député de district.
 Mesorregião	Mesoregion	Mesorregión	Mésorégion
@@ -642,6 +641,7 @@ outono de {0}	fall of {0}	otoño de {0}	automne {0}
 Outras cores da tabela	Other colors in the table	Otros colores de la tabla	Autres couleurs du tableau
 Outras eleições	Other elections	Otras elecciones	Autres élections
 Outro	Other	Otro	Autre
+Outros	Others	Otros	Autres
 Outros anos	Other years	Otros años	Autres années
 Outros candidatos	Other candidates	Otros candidatos	Autres candidats
 Outros partidos	Other parties	Otros partidos	Autres partis
@@ -653,7 +653,12 @@ Participação	Turnout	Participación	Participation
 Partido	Party	Partido	Parti
 partido	party	partido	parti
 Partido (escolha da lista ou digite)	Party (choose from the list or type)	Partido (elige de la lista o escribe)	Parti (choisissez dans la liste ou tapez)
+Partido Democrata	Democratic Party	Partido Demócrata	Parti démocrate
+Partido Democrata-Republicano	Democratic-Republican Party	Partido Demócrata-Republicano	Parti démocrate-républicain
+Partido Federalista	Federalist Party	Partido Federalista	Parti fédéraliste
 Partido próprio	Own party	Partido propio	Parti personnel
+Partido Republicano	Republican Party	Partido Republicano	Parti républicain
+Partido Whig	Whig Party	Partido Whig	Parti whig
 Partidos	Parties	Partidos	Partis
 partidos	parties	partidos	partis
 Partidos menores e votos dispersos	Minor parties and scattered votes	Partidos menores y votos dispersos	Petits partis et voix dispersées
@@ -751,7 +756,7 @@ Recolher resultados	Collapse results	Contraer resultados	Réduire les résultats
 Regente	Regent	Regente	Régent
 Regente do Império	Regent of the Empire	Regente del Imperio	Régent de l'Empire
 Regente do Império (Regência Una), votos por colégio eleitoral (cada eleitor votava em dois nomes); por município (a vila de cada colégio) e por província	Regent of the Empire (single Regency), votes by electoral college (each elector voted for two names); by municipality (the town of each college) and by province	Regente del Imperio (Regencia Una), votos por colegio electoral (cada elector votaba por dos nombres); por municipio (la villa de cada colegio) y por provincia	Régent de l'Empire (Régence une), voix par collège électoral (chaque électeur votait pour deux noms) ; par commune (la ville de chaque collège) et par province
-Região	Zones	Zonas	Zones
+Região	Region	Región	Région
 região	region	región	région
 Região do país	Region of the country	Región del país	Région du pays
 Região imediata	Immediate region	Región inmediata	Région immédiate
@@ -929,6 +934,7 @@ Vice	Vice	Vice	Vice
 Vice-Governador	Vice Governor	Vicegobernador	Vice-gouverneur
 Vice-Presidente	Vice President	Vicepresidente	Vice-président
 Vice-Presidente (suplementar; só por estado)	Vice President (supplementary; by state only)	Vicepresidente (suplementaria; solo por estado)	Vice-président (complémentaire ; par État seulement)
+Vice: {0}	Vice: {0}	Vice: {0}	Vice : {0}
 Virgínia	Virginia	Virginia	Virginie
 Virgínia Ocidental	West Virginia	Virginia Occidental	Virginie-Occidentale
 Volta	Round	Vuelta	Tour
@@ -955,7 +961,7 @@ Zona {0}	Zone {0}	Zona {0}	Zone {0}
 Zona {0} (a cidade inteira)	Zone {0} (the whole city)	Zona {0} (toda la ciudad)	Zone {0} (toute la ville)
 Zona {0}{1}	Zone {0}{1}	Zona {0}{1}	Zone {0}{1}
 zona, bairro ou local	zone, neighborhood or polling place	zona, barrio o local	zone, quartier ou bureau
-Zonas	Zoom out	Alejar	Dézoomer
+Zonas	Zones	Zonas	Zones
 zonas	zones	zonas	zones
 Zonas eleitorais dentro da cidade. Clique numa zona para ver o resultado dela.	Electoral zones inside the city. Click a zone to see its result.	Zonas electorales dentro de la ciudad. Haz clic en una zona para ver su resultado.	Zones électorales dans la ville. Cliquez sur une zone pour voir son résultat.
 zonas, bairros e locais de votação	zones, neighborhoods and polling places	zonas, barrios y locales de votación	zones, quartiers et bureaux de vote
@@ -976,6 +982,7 @@ zonas, bairros ou locais	zones, neighborhoods or polling places	zonas, barrios o
 {0} províncias	{0} provinces	{0} provincias	{0} provinces
 {0} províncias escolhidas	{0} provinces selected	{0} provincias elegidas	{0} provinces choisies
 {0} resultados	{0} results	{0} resultados	{0} résultats
+{0} votos	{0} votes	{0} votos	{0} voix
 {0} zonas	{0} zones	{0} zonas	{0} zones
 {0} {1} de votação	{0} {1} for voting	{0} {1} de votación	{0} {1} de vote
 {0} {1} somados	{0} {1} added up	{0} {1} sumados	{0} {1} additionnés
@@ -1015,12 +1022,3 @@ zonas, bairros ou locais	zones, neighborhoods or polling places	zonas, barrios o
 ⏸ Pausar	⏸ Pause	⏸ Pausar	⏸ Pause
 ▶ Apurar	▶ Count	▶ Escrutar	▶ Dépouiller
 ▶ Continuar	▶ Continue	▶ Continuar	▶ Continuer
-Partido Republicano	Republican Party	Partido Republicano	Parti républicain
-Partido Democrata	Democratic Party	Partido Demócrata	Parti démocrate
-Partido Democrata-Republicano	Democratic-Republican Party	Partido Demócrata-Republicano	Parti démocrate-républicain
-Partido Whig	Whig Party	Partido Whig	Parti whig
-Partido Federalista	Federalist Party	Partido Federalista	Parti fédéraliste
-Outros	Others	Otros	Autres
-votos	votes	votos	voix
-{0} votos	{0} votes	{0} votos	{0} voix
-Vice: {0}	Vice: {0}	Vice: {0}	Vice : {0}
