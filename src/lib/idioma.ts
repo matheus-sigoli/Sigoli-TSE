@@ -80,9 +80,9 @@ function porGlossario(c: Compilado, s: string): string | null {
 }
 
 /** frases juntadas no código («A · B», «Frase. Outra.»): traduz cada parte que se conhece */
-function partirFrases(c: Compilado, s: string): string | null {
+function partirFrases(c: Compilado, s: string, soPonto = false): string | null {
   // separadores ficam como estão (posições ímpares do split, pelo grupo de captura)
-  const partes = s.split(/(\s+·\s+|(?<=[.;!?])\s+|^·\s+)/);
+  const partes = s.split(soPonto ? /(\s+·\s+|^·\s+)/ : /(\s+·\s+|(?<=[.;!?])\s+|^·\s+)/);
   if (partes.length < 2) return null;
   let algum = false;
   const t = partes.map((p, i) => {
@@ -102,7 +102,7 @@ function trecho(c: Compilado, s: string, prof = 0, partir = true): string | null
   if (guardado !== undefined) return guardado;
   let r: string | null = c.exato.get(s) ?? null;
   if (r === null && prof === 0) r = porGlossario(c, s);
-  if (r === null && prof === 0 && partir && s.includes(' · ')) r = partirFrases(c, s);
+  if (r === null && prof === 0 && s.includes(' · ')) r = partirFrases(c, s, !partir);
   if (r === null && prof < 3) {
     for (const p of c.padroes) {
       const m = p.re.exec(s);
