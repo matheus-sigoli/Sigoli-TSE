@@ -52,9 +52,10 @@ export function compilar(d: Dicionario): Compilado {
 }
 
 /** traduz um trecho já sem espaços nas pontas; null se não sabe */
-function trecho(c: Compilado, s: string, prof = 0): string | null {
+function trecho(c: Compilado, s: string, prof = 0, partir = true): string | null {
   if (!/[A-Za-zÀ-ú]/.test(s)) return null;
-  const guardado = c.cache.get(s);
+  const chave = partir ? s : `\u0000${s}`;
+  const guardado = c.cache.get(chave);
   if (guardado !== undefined) return guardado;
   let r: string | null = c.exato.get(s) ?? null;
   if (r === null && prof < 3) {
@@ -70,7 +71,7 @@ function trecho(c: Compilado, s: string, prof = 0): string | null {
       break;
     }
   }
-  if (r === null && prof === 0) {
+  if (r === null && prof === 0 && partir) {
     // frases juntadas no código: traduz cada uma que se conhece
     // separadores ficam como estão (pares do split, com o grupo de captura)
     const partes = s.split(/(\s+·\s+|(?<=[.;!?])\s+|^·\s+)/);
@@ -85,7 +86,7 @@ function trecho(c: Compilado, s: string, prof = 0): string | null {
       if (algum) r = t.join('');
     }
   }
-  c.cache.set(s, r);
+  c.cache.set(chave, r);
   return r;
 }
 
@@ -94,6 +95,14 @@ function numeros(s: string, lang: Idioma) {
   if (lang === 'en') return s.replace(/\d{1,3}(?:\.\d{3})+(?:,\d+)?|\d+,\d+/g, (n) => n.replace(/\./g, '\u0001').replace(/,/g, '.').replace(/\u0001/g, ','));
   if (lang === 'fr') return s.replace(/\d{1,3}(?:\.\d{3})+(?=\D|$)/g, (n) => n.replace(/\./g, '\u202f'));
   return s;
+}
+
+/** inteiro: só aceita a tradução da frase inteira (sem partir em frases); devolve null se não há */
+export function traduzirInteiro(c: Compilado, lang: Idioma, texto: string): string | null {
+  const m = /^(\s*)([\s\S]*?)(\s*)$/.exec(texto)!;
+  const nucleo = m[2].replace(/\s+/g, ' ');
+  const t = nucleo ? trecho(c, nucleo, 0, false) : null;
+  return t === null ? null : m[1] + numeros(t, lang) + m[3];
 }
 
 export function traduzir(c: Compilado, lang: Idioma, texto: string): string {

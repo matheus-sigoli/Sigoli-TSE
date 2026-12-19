@@ -4,7 +4,7 @@
  * as mudanças que o React faz. Guarda o original de cada nó para voltar ao português.
  */
 import { useEffect } from 'react';
-import { EVENTO_IDIOMA, IDIOMAS, compilar, idiomaAtual, traduzir, type Idioma } from '@/lib/idioma';
+import { EVENTO_IDIOMA, IDIOMAS, compilar, idiomaAtual, traduzir, traduzirInteiro, type Idioma } from '@/lib/idioma';
 
 const ATRIBUTOS = ['placeholder', 'title', 'aria-label', 'alt'];
 const PULA = new Set(['SCRIPT', 'STYLE', 'NOSCRIPT', 'TEXTAREA', 'CODE', 'PRE']);
@@ -45,9 +45,8 @@ export default function Tradutor() {
       if (irmaos.length > 1 && irmaos.every((x) => x.nodeType === Node.TEXT_NODE)) {
         const textos = irmaos as Text[];
         const origs = textos.map(origDe);
-        const junto = origs.join('');
-        const t = traduzir(dic, lang, junto);
-        if (t !== junto && t.replace(/\s+/g, ' ').trim() !== junto.replace(/\s+/g, ' ').trim()) {
+        const t = traduzirInteiro(dic, lang, origs.join(''));
+        if (t !== null) {
           textos.forEach((x, i) => por(x, i === 0 ? t : ''));
           return;
         }
