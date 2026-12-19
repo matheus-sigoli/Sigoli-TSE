@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
+import Idioma from '@/components/Idioma';
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import paleta from '@config/paleta-partidos.json';
@@ -221,6 +222,7 @@ export default function Inicio() {
           {FORMULARIO_MELHORIAS ? <a href="#melhorias">Melhorias</a> : null}
           <Link href="/simulador">Supositório</Link>
           <Link href="/2026/br/presidente?t=2" className="botao">Abrir o mapa</Link>
+          <Idioma classe="no-topo" />
         </nav>
       </header>
 
