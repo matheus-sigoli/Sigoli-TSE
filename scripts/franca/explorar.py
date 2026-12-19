@@ -1,18 +1,24 @@
 #!/usr/bin/env python3
-"""Lista os recursos dos conjuntos de dados da França no data.gouv.fr (para escolher o que baixar)."""
-import json, urllib.request, urllib.parse, sys
+"""Mostra as colunas e as eleições dos dados agregados (data.gouv.fr) e um pedaço dos contornos dos bureaux."""
+import json, urllib.request, subprocess, sys
+import pandas as pd
 UA = {'User-Agent': 'SigoliTSE/1.0 (github.com/matheus-sigoli/Sigoli-TSE)'}
-def get(u):
-    return json.load(urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=120))
-for ds in ['donnees-des-elections-agregees', '649db7717013c57353de997a', 'bureaux-de-vote-et-adresses-de-leurs-electeurs']:
-    try:
-        d = get(f'https://www.data.gouv.fr/api/1/datasets/{ds}/')
-        print('##', ds, '|', d['title'], '|', d.get('last_update'))
-        for r in d['resources']:
-            print('  ', r['title'], '|', r.get('format'), '|', r.get('filesize'), '|', r['url'])
-    except Exception as e: print('erro', ds, e)
-for q in ['contours bureaux de vote', 'resultats elections legislatives bureau de vote', 'elections europeennes bureau de vote']:
-    d = get('https://www.data.gouv.fr/api/1/datasets/?q=' + urllib.parse.quote(q) + '&page_size=15')
-    print('## busca', q)
-    for x in d['data']:
-        print('  ', x['id'], '|', x['slug'], '|', x['title'], '|', (x.get('organization') or {}).get('name'), '|', x.get('last_update'))
+B = 'https://data-pipeline-open.s3.sbg.io.cloud.ovh.net/elections/'
+for f in ['general_results.parquet', 'candidats_results.parquet']:
+    subprocess.run(['curl', '-sSL', '-o', f, B + f], check=True)
+g = pd.read_parquet('general_results.parquet')
+print(g.dtypes); print(g.head(3).T)
+ids = g['id_election'].value_counts().sort_index()
+print(ids.to_string())
+c = pd.read_parquet('candidats_results.parquet')
+print(c.dtypes); print(c.head(3).T)
+for e in ['2022_pres_t1', '2024_legi_t1', '2024_euro_t1', '2002_legi_t1']:
+    s = c[c.id_election == e]
+    print('##', e, len(s)); print(s.head(5).T)
+    for col in s.columns:
+        if s[col].dtype == object and s[col].nunique() < 60: print(' ', col, s[col].value_counts().head(40).to_dict())
+gg = g[g.id_election == '2022_pres_t1']; print(gg.head(10).to_string())
+print(urllib.request.urlopen(urllib.request.Request('https://static.data.gouv.fr/resources/donnees-des-elections-agregees/20260324-132009/nuances.csv', headers=UA)).read().decode()[:4000])
+# contornos: primeiros bytes
+r = urllib.request.urlopen(urllib.request.Request('https://data-pipeline-open.s3.sbg.io.cloud.ovh.net/reu/contours-france-entiere-latest-v2.geojson', headers=UA))
+print(r.read(3000).decode('utf-8', 'replace'))
