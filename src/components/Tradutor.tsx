@@ -28,14 +28,33 @@ export default function Tradutor() {
       }
       return false;
     };
-    const noTexto = (n: Text) => {
-      if (!dic || pular(n.parentElement)) return;
+    const origDe = (n: Text) => {
       const atual = n.nodeValue ?? '';
       if (postos.get(n) !== atual) originais.set(n, atual); // o React escreveu de novo
-      const orig = originais.get(n) ?? atual;
-      const t = traduzir(dic, lang, orig);
+      return originais.get(n) ?? atual;
+    };
+    const por = (n: Text, t: string) => {
       postos.set(n, t);
-      if (t !== atual) { n.nodeValue = t; mexidos.add(new WeakRef(n)); }
+      if (t !== n.nodeValue) { n.nodeValue = t; mexidos.add(new WeakRef(n)); }
+    };
+    const noTexto = (n: Text) => {
+      if (!dic || pular(n.parentElement)) return;
+      // vários textos seguidos num elemento só ({n}º turno, «Vencedor em {n} locais»): traduz a frase inteira
+      const pai = n.parentElement;
+      const irmaos = pai ? Array.from(pai.childNodes) : [];
+      if (irmaos.length > 1 && irmaos.every((x) => x.nodeType === Node.TEXT_NODE)) {
+        const textos = irmaos as Text[];
+        const origs = textos.map(origDe);
+        const junto = origs.join('');
+        const t = traduzir(dic, lang, junto);
+        if (t !== junto && t.replace(/\s+/g, ' ').trim() !== junto.replace(/\s+/g, ' ').trim()) {
+          textos.forEach((x, i) => por(x, i === 0 ? t : ''));
+          return;
+        }
+        textos.forEach((x, i) => por(x, traduzir(dic!, lang, origs[i])));
+        return;
+      }
+      por(n, traduzir(dic, lang, origDe(n)));
     };
     const noElemento = (el: Element) => {
       if (!dic || pular(el)) return;
