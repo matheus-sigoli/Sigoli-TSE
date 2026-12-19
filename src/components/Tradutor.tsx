@@ -116,7 +116,7 @@ export default function Tradutor() {
         try {
           const r = await fetch(`/i18n/${novo}.json`);
           if (!r.ok) return;
-          c = compilar(await r.json());
+          c = compilar(await r.json(), novo);
           cacheDic.set(novo, c);
         } catch { return; }
       }

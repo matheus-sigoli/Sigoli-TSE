@@ -1022,3 +1022,24 @@ zonas, bairros ou locais	zones, neighborhoods or polling places	zonas, barrios o
 ⏸ Pausar	⏸ Pause	⏸ Pausar	⏸ Pause
 ▶ Apurar	▶ Count	▶ Escrutar	▶ Dépouiller
 ▶ Continuar	▶ Continue	▶ Continuar	▶ Continuer
+e mais	and	y	et
+por	by	por	par
+SGMAI — Administração Eleitoral	SGMAI — Electoral Administration	SGMAI — Administración Electoral	SGMAI — Administration électorale
+Governador — {0}	Governor — {0}	Gobernador — {0}	Gouverneur — {0}
+Presidente — {0}	President — {0}	Presidente — {0}	Président — {0}
+Prefeito — {0}	Mayor — {0}	Alcalde — {0}	Maire — {0}
+Vereador — {0}	City council — {0}	Concejal — {0}	Conseiller municipal — {0}
+Senador — {0}	Senator — {0}	Senador — {0}	Sénateur — {0}
+Deputado Federal — {0}	Federal Deputy — {0}	Diputado Federal — {0}	Député fédéral — {0}
+Deputado Estadual — {0}	State Deputy — {0}	Diputado Estatal — {0}	Député d'État — {0}
+Senador {0}	Senator {0}	Senador {0}	Sénateur {0}
+Governador {0}	Governor {0}	Gobernador {0}	Gouverneur {0}
+Prefeito {0}	Mayor {0}	Alcalde {0}	Maire {0}
+Presidente {0}	President {0}	Presidente {0}	Président {0}
+Forma de governo (República ou Monarquia) e sistema de governo (Presidencialismo ou Parlamentarismo); por município: SP, GO, DF, BA, SC e PI (os outros estados só no total do Brasil)	Form of government (Republic or Monarchy) and system of government (Presidentialism or Parliamentarism); by municipality: SP, GO, DF, BA, SC and PI (the other states only in Brazil's total)	Forma de gobierno (República o Monarquía) y sistema de gobierno (Presidencialismo o Parlamentarismo); por municipio: SP, GO, DF, BA, SC y PI (los otros estados solo en el total de Brasil)	Forme de gouvernement (République ou Monarchie) et système de gouvernement (présidentialisme ou parlementarisme) ; par commune : SP, GO, DF, BA, SC et PI (les autres États seulement dans le total du Brésil)
+Malha: {0}	Map: {0}	Mapa: {0}	Fond de carte : {0}
+Resultados: {0}	Results: {0}	Resultados: {0}	Résultats : {0}
+Fonte: {0}	Source: {0}	Fuente: {0}	Source : {0}
+Eleições {0}, município por município	{0} Elections, municipality by municipality	Elecciones {0}, municipio por municipio	Élections {0}, commune par commune
+{0}, município por município	{0}, municipality by municipality	{0}, municipio por municipio	{0}, commune par commune
+Municipais	Municipal	Municipales	Municipales
