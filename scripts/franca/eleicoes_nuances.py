@@ -1,0 +1,50 @@
+"""Nuances do Ministère de l'Intérieur: nome e cor (eleicoes.py e antigas.py)."""
+# nuances do Ministério (legislativas e listas das europeias): nome e cor
+N = {
+    'EXG': ('Extrema esquerda', '#8b0000'), 'LEXG': ('Extrema esquerda', '#8b0000'), 'LO': ('Lutte ouvrière', '#7b1fa2'),
+    'FI': ('La France insoumise', '#c9462c'), 'LFI': ('La France insoumise', '#c9462c'), 'FG': ('Front de gauche', '#c9462c'),
+    'LFG': ('Front de gauche', '#c9462c'), 'COM': ('PCF', '#d10000'), 'LCOM': ('PCF', '#d10000'), 'PC': ('PCF', '#d10000'),
+    'SOC': ('Parti socialiste', '#f06292'), 'LSOC': ('Parti socialiste', '#f06292'), 'PS': ('Parti socialiste', '#f06292'),
+    'UG': ('Union de la gauche', '#e4475b'), 'LUG': ('Union de la gauche', '#e4475b'), 'NUP': ('NUPES', '#e4475b'), 'LUGE': ('Union de la gauche', '#e4475b'),
+    'RDG': ('Parti radical de gauche', '#ec407a'), 'PRG': ('Parti radical de gauche', '#ec407a'), 'GEN': ('Génération.s', '#ad1457'),
+    'VEC': ('Écologistes', '#3aa357'), 'LVEC': ('Écologistes', '#3aa357'), 'VER': ('Verts', '#3aa357'), 'LVE': ('Europe Écologie', '#3aa357'),
+    'ECO': ('Écologistes (outros)', '#7cb342'), 'LECO': ('Écologistes (outros)', '#7cb342'),
+    'DVG': ('Divers gauche', '#f48fb1'), 'LDVG': ('Divers gauche', '#f48fb1'), 'REG': ('Regionalistas', '#8d6e63'), 'LREG': ('Regionalistas', '#8d6e63'),
+    'DIV': ('Divers', '#9e9e9e'), 'LDIV': ('Divers', '#9e9e9e'), 'AUT': ('Outros', '#9e9e9e'),
+    'REN': ('Renaissance', '#ffd600'), 'ENS': ('Ensemble', '#ffd600'), 'LENS': ('Ensemble', '#ffd600'), 'REM': ('La République en marche', '#ffd600'),
+    'LREM': ('La République en marche', '#ffd600'), 'LMAJ': ('Majorité présidentielle', '#ffd600'), 'MAJ': ('Majorité présidentielle', '#ffd600'),
+    'MDM': ('MoDem', '#ff8f00'), 'MODM': ('MoDem', '#ff8f00'), 'LMDM': ('MoDem', '#ff8f00'), 'UDF': ('UDF', '#ff8f00'), 'LUDF': ('UDF', '#ff8f00'),
+    'CEN': ('Centro', '#ffb74d'), 'LCMD': ('Centro', '#ffb74d'), 'NCE': ('Nouveau Centre', '#ffb74d'), 'HOR': ('Horizons', '#26c6da'),
+    'UDI': ('UDI', '#4fc3f7'), 'LUDI': ('UDI', '#4fc3f7'), 'DVC': ('Divers centre', '#ffcc80'), 'LDVC': ('Divers centre', '#ffcc80'),
+    'ALLI': ('Alliance centriste', '#ffcc80'), 'PRV': ('Parti radical', '#ffcc80'),
+    'LR': ('Les Républicains', '#2b6fd1'), 'LLR': ('Les Républicains', '#2b6fd1'), 'UMP': ('UMP', '#2b6fd1'), 'LUMP': ('UMP', '#2b6fd1'),
+    'RPR': ('RPR', '#2b6fd1'), 'LRPR': ('RPR', '#2b6fd1'), 'UDC': ('Union des démocrates et du centre', '#5c8fd6'), 'LUD': ('Union de la droite', '#2b6fd1'),
+    'DVD': ('Divers droite', '#90caf9'), 'LDVD': ('Divers droite', '#90caf9'), 'DSV': ('Droite souverainiste', '#5b8db8'), 'DLF': ('Debout la France', '#5b8db8'),
+    'LDLF': ('Debout la France', '#5b8db8'), 'MPF': ('MPF', '#283593'), 'LMPF': ('MPF', '#283593'), 'CPNT': ('CPNT', '#6d4c41'), 'LCPNT': ('CPNT', '#6d4c41'),
+    'RN': ('Rassemblement national', '#0d2c6b'), 'LRN': ('Rassemblement national', '#0d2c6b'), 'FN': ('Front national', '#0d2c6b'), 'LFN': ('Front national', '#0d2c6b'),
+    'UXD': ('Union de l\'extrême droite', '#1a237e'), 'UDR': ('Union des droites pour la République', '#1a237e'), 'REC': ('Reconquête', '#3a3a3a'),
+    'LREC': ('Reconquête', '#3a3a3a'), 'EXD': ('Extrema direita', '#37474f'), 'LEXD': ('Extrema direita', '#37474f'), 'MNR': ('MNR', '#37474f'),
+}
+N.update({
+    'UDFD': ('UDF-MoDem', '#ff8f00'), 'PREP': ('Pôle républicain', '#ad1457'), 'DXG': ('Divers extrême gauche', '#b71c1c'),
+    'LCR': ('LCR', '#8b0000'), 'DL': ('Démocratie libérale', '#1565c0'), 'RPF': ('RPF', '#283593'), 'LPS': ('Parti socialiste', '#f06292'),
+    'LDD': ('Divers droite', '#90caf9'), 'LPC': ('PCF', '#d10000'), 'LDV': ('Divers', '#9e9e9e'), 'LXG': ('Extrema esquerda', '#8b0000'),
+    'LCP': ('CPNT', '#6d4c41'), 'LDG': ('Divers gauche', '#f48fb1'), 'LEC': ('Écologistes (outros)', '#7cb342'), 'LXD': ('Extrema direita', '#37474f'),
+    'LCOP': ('Front de gauche (PCF-PG)', '#c9462c'), 'LAUT': ('Outras listas', '#9e9e9e'), 'LUC': ('UDI-MoDem', '#ffb74d'),
+})
+N.update({
+    # IVe e começo da Ve República (CDSP)
+    'UFD': ('Union des forces démocratiques', '#ec407a'), 'SFIO': ('SFIO', '#f06292'), 'RADSOC': ('Radicaux socialistes', '#ffb74d'),
+    'RADCENT': ('Radicaux centristes', '#ffcc80'), 'RADUFD': ('Radicaux (UFD)', '#ffcc80'), 'UDSRMIN': ('UDSR', '#ffcc80'),
+    'UNR': ('UNR (gaullistas)', '#1a237e'), 'UNR-UDT': ('UNR-UDT (gaullistas)', '#1a237e'), 'UD5': ('UD-Ve (gaullistas)', '#1a237e'),
+    'UDR': ('UDR (gaullistas)', '#1a237e'), 'RIUDR': ('RI-UDR', '#283593'), 'UDRURP': ('UDR-URP', '#1a237e'), 'CRR': ('Centre réformateur républicain', '#90caf9'),
+    'DIVGAUL': ('Divers gaullistes', '#3949ab'), 'DIVGAULL': ('Divers gaullistes', '#3949ab'), 'GAULOPP': ("Gaullistes d'opposition", '#3949ab'),
+    'MRP': ('MRP', '#ff8f00'), 'MRPVREP': ('MRP-Ve République', '#ff8f00'), 'CNI': ('CNI', '#5c8fd6'), 'INDVREP': ('Indépendants-Ve République', '#5c8fd6'),
+    'MOD': ('Modérés', '#90caf9'), 'POUJ': ('Poujadistes', '#795548'), 'PSU': ('PSU', '#ec407a'), 'FGDS': ('FGDS', '#f06292'),
+    'RADDROIT': ('Radicaux de droite', '#ffcc80'), 'RI': ('Républicains indépendants', '#2b6fd1'), 'RIURP': ('RI-URP', '#2b6fd1'),
+    'RALLIE': ('Centristes ralliés', '#ffcc80'), 'CENTDEM': ('Centre démocrate', '#ff8f00'), 'CPDM': ('Progrès et démocratie moderne', '#ff8f00'),
+    'CDP': ('Centre démocratie et progrès', '#ff8f00'), 'CDPURP': ('CDP-URP', '#ff8f00'), 'ALLREP': ('Alliance républicaine', '#37474f'),
+    'OCI': ('OCI', '#8b0000'), 'MRG': ('Radicaux de gauche', '#ec407a'), 'REFRAD': ('Radicaux réformateurs', '#ffb74d'),
+    'DIVREF': ('Divers réformateurs', '#ffcc80'), 'DIVURP': ('Divers URP', '#5c8fd6'), 'PSMRG': ('PS-MRG', '#f06292'),
+    'UDF-RPR': ('UDF-RPR', '#3f6fc9'), 'FRN': ('Front national', '#0d2c6b'),
+})

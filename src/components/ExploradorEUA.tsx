@@ -402,6 +402,7 @@ function PainelUS(p: {
       <button className="puxador" aria-label={aberta ? 'Recolher resultados' : 'Expandir resultados'} aria-expanded={aberta}
         onPointerDown={aoApertar} onPointerMove={aoMover} onPointerUp={aoSoltar}
         onKeyDown={(e) => (e.key === 'Enter' || e.key === ' ') && setAberta((a) => !a)} />
+      <nav className="abas" aria-label="Cargo"><a aria-current="page">Presidente</a></nav>
       <header className="painel-topo">
         {p.trilha.length ? (
           <nav className="trilha" aria-label="Voltar para">

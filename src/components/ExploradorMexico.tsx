@@ -386,6 +386,7 @@ function PainelMX(p: {
       <button className="puxador" aria-label={aberta ? 'Recolher resultados' : 'Expandir resultados'} aria-expanded={aberta}
         onPointerDown={aoApertar} onPointerMove={aoMover} onPointerUp={aoSoltar}
         onKeyDown={(e) => (e.key === 'Enter' || e.key === ' ') && setAberta((a) => !a)} />
+      <nav className="abas" aria-label="Cargo"><a aria-current="page">Presidente</a></nav>
       <header className="painel-topo">
         {p.trilha.length ? (
           <nav className="trilha" aria-label="Voltar para">
@@ -408,8 +409,10 @@ function PainelMX(p: {
 
       {t ? (
         <dl className="indicadores">
-          <div><dt>Votos</dt><dd className="num">{votos(t[1])}</dd></div>
-          <div><dt>Participação</dt><dd className="num">{t[0] ? pct(t[1] / t[0], 1) : '–'}</dd></div>
+          {t[0] ? <>
+            <div><dt>Comparecimento</dt><dd className="num">{pct(t[1] / t[0], 1)}</dd></div>
+            <div><dt>Abstenção</dt><dd className="num">{pct(1 - t[1] / t[0], 1)}</dd></div>
+          </> : <div><dt>Votantes</dt><dd className="num">{votos(t[1])}</dd></div>}
           <div><dt>Nulos</dt><dd className="num">{t[1] ? pct(t[2] / t[1], 1) : '–'}</dd></div>
         </dl>
       ) : null}

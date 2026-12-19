@@ -524,11 +524,11 @@ export default function Inicio() {
             abaSimples(PAIS_CHILE, 'Eleições presidenciais de 1989 a 2025, 1º e 2º turnos, por região e comuna. Dados da SERVEL (sitio histórico e resultados por mesa).'),
             ...(PAIS_PERU.eleicoes.length ? [abaSimples(PAIS_PERU, 'Eleições presidenciais de 1931 a 2026 por departamento e, em 2021 e 2026, por província e distrito. Dados da Base de Datos do Infogob (JNE).')] : []),
             abaSimples(PAIS_URUGUAI, 'Eleições presidenciais de 1984 a 2024 por departamento e, desde 2014, por série eleitoral, com os dados abertos da Corte Electoral (antes de 2014, tabelas da Wikipedia).'),
-            abaSimples(PAIS_FRANCA, 'Presidenciais (2002–2022), legislativas (2002–2024) e europeias (1999–2024) por departamento, por comuna (35 mil comunas) e por bureau de vote, com os resultados do Ministère de l\'Intérieur.'),
+            abaSimples(PAIS_FRANCA, 'Presidenciais (1965–2022), legislativas (1958–2024) e europeias (1999–2024) por departamento, por comuna (35 mil comunas, desde 1993) e por bureau de vote, com os resultados do Ministère de l\'Intérieur.'),
             abaSimples(PAIS_COLOMBIA, 'Eleições presidenciais de 1958 a 2026: por município até 2022 (Registraduría/CEDAE e escrutínio mesa a mesa publicado pela MOE) e por departamento no 2º turno de 2022 e em 2026 (Wikipedia).'),
             abaSimples(PAIS_BOLIVIA, 'Eleições presidenciais de 2005 a 2025 por departamento (Órgano Electoral Plurinacional, via Wikipedia).'),
             abaSimples(PAIS_PARAGUAI, 'Eleição presidencial de 2023 por departamento (TSJE, via Wikipedia).'),
-            abaSimples(PAIS_COSTARICA, 'Eleições presidenciais de 1986 a 2018 por província (Tribunal Supremo de Elecciones, via Wikipedia).'),
+            abaSimples(PAIS_COSTARICA, 'Eleições presidenciais de 1953 a 2018 por província (Tribunal Supremo de Elecciones, via Wikipedia).'),
           ]} />
         </section>
 

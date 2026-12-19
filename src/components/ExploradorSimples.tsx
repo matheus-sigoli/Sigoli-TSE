@@ -269,38 +269,12 @@ export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pai
           <p className="marca-sub">{pais.nome} · {cargo.marca}, até {pais.niveis[pais.niveis.length - 1].fem ? 'a' : 'o'} {pais.niveis[pais.niveis.length - 1].un[0]}</p>
         </div>
         <SeletorPais atual={pais.id} />
-        {cargos.length > 1 ? (
-          <div className="campo campo-nivel">
-            <span className="campo-rotulo">Tipo de eleição</span>
-            <div className="segmentado nivel" role="group" aria-label="Tipo de eleição">
-              {cargos.map((c) => {
-                const doTipo = pais.eleicoes.filter((e) => (e.cargo ?? 'presidente') === c);
-                const alvo = doTipo.find((e) => e.ano === eleicao.ano && e.turno === eleicao.turno) ?? doTipo.find((e) => e.ano === eleicao.ano) ?? doTipo[0];
-                return (
-                  <button key={c} aria-pressed={(eleicao.cargo ?? 'presidente') === c} onClick={() => router.push(hrefDe(alvo), { scroll: false })}>
-                    {pais.cargos?.[c]?.rotulo ?? c}
-                  </button>
-                );
-              })}
-            </div>
-          </div>
-        ) : null}
         <div className="campo campo-ano">
           <label htmlFor={idEleicao} className="campo-rotulo">Eleição</label>
           <select id={idEleicao} className="select" value={irmas[0].slug}
             onChange={(e) => router.push(hrefDe(pais.eleicoes.find((x) => x.slug === e.target.value)!), { scroll: false })}>
             {anos.map((ano) => { const e = pais.eleicoes.find((x) => x.ano === ano && x.turno === 1 && mesmoCargo(x)) ?? pais.eleicoes.find((x) => x.ano === ano && mesmoCargo(x))!; return <option key={ano} value={e.slug}>{ano}</option>; })}
           </select>
-          {irmas.length > 1 ? (
-            <div className="segmentado nivel" role="group" aria-label="Turno" style={{ marginTop: 8 }}>
-              {irmas.map((e) => (
-                <Link key={e.slug} href={hrefDe(e)} scroll={false} prefetch={false} aria-current={e.slug === eleicao.slug ? 'page' : undefined}
-                  style={{ flex: 1, textAlign: 'center', padding: '6px 0', fontWeight: e.slug === eleicao.slug ? 700 : 400, textDecoration: 'none', color: 'inherit', borderBottom: e.slug === eleicao.slug ? '2px solid currentColor' : '2px solid transparent' }}>
-                  {e.rotulo}
-                </Link>
-              ))}
-            </div>
-          ) : null}
         </div>
         <div className="campo campo-onde">
           <label htmlFor={idOnde}>Onde</label>
@@ -384,6 +358,12 @@ export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pai
         ext={!onde && !selecao.length ? a?.ext ?? null : null} erro={!!erro}
         aoAbrirN1={selecao.length === 1 && nivel.obj === 'n1' && !soN1 ? () => aoAbrir(selecao[0]) : undefined}
         acoes={acoes} resumo={resumo}
+        abas={cargos.map((c) => {
+          const doTipo = pais.eleicoes.filter((e) => (e.cargo ?? 'presidente') === c);
+          const alvo = doTipo.find((e) => e.ano === eleicao.ano && e.turno === eleicao.turno) ?? doTipo.find((e) => e.ano === eleicao.ano) ?? doTipo[0];
+          return { rotulo: pais.cargos?.[c]?.marca ?? 'Presidente', href: hrefDe(alvo), atual: (eleicao.cargo ?? 'presidente') === c };
+        })}
+        turnos={irmas.length > 1 ? irmas.map((e) => ({ rotulo: e.rotulo, href: hrefDe(e), atual: e.slug === eleicao.slug })) : []}
       />
     </div>
   );
@@ -395,6 +375,8 @@ function PainelSimples(p: {
   vitorias: number[] | null; un: [string, string]; foco: number | null; focoSoVitorias: boolean;
   aoFocar: (i: number | null) => void; aoMudarFocoSoVitorias: (v: boolean) => void;
   ext: LinhaSimples | null; erro: boolean; aoAbrirN1?: () => void; acoes: AcaoSelecao[]; resumo: string | null;
+  /** abas de cargo e turnos no topo do painel, como no Brasil */
+  abas: { rotulo: string; href: string; atual: boolean }[]; turnos: { rotulo: string; href: string; atual: boolean }[];
 }) {
   const [aberta, setAberta] = useState(false);
   const [arrastando, setArrastando] = useState(false);
@@ -425,6 +407,9 @@ function PainelSimples(p: {
       <button className="puxador" aria-label={aberta ? 'Recolher resultados' : 'Expandir resultados'} aria-expanded={aberta}
         onPointerDown={aoApertar} onPointerMove={aoMover} onPointerUp={aoSoltar}
         onKeyDown={(e) => (e.key === 'Enter' || e.key === ' ') && setAberta((a) => !a)} />
+      <nav className="abas" aria-label="Cargo">
+        {p.abas.map((x) => <Link key={x.rotulo} href={x.href} scroll={false} prefetch={false} aria-current={x.atual ? 'page' : undefined}>{x.rotulo}</Link>)}
+      </nav>
       <header className="painel-topo">
         {p.trilha.length ? (
           <nav className="trilha" aria-label="Voltar para">
@@ -440,17 +425,28 @@ function PainelSimples(p: {
           <button type="button" className="abrir-cidade" onClick={p.aoAbrirN1}>Abrir {nivel1.fem ? 'a' : 'o'} {nivel1.un[0]}<span>{p.pais.niveis.slice(1).map((x) => x.un[1]).join(' e ')}</span></button>
         ) : null}
         <AcoesSelecao acoes={p.acoes} />
-        <p className="subtitulo">{cargoDe(p.pais, p.eleicao).titulo}{p.eleicao.turno === 2 ? ', 2º turno' : ''}, {p.eleicao.data}. {p.pais.baseTexto}</p>
+        <p className="subtitulo">{cargoDe(p.pais, p.eleicao).titulo}{p.turnos.length ? `, ${p.eleicao.turno}º turno` : ''}, {p.eleicao.data}. {p.pais.baseTexto}</p>
+        {p.turnos.length ? (
+          <div className="segmentado" role="group" aria-label="Turno">
+            {p.turnos.map((x) => <Link key={x.href} href={x.href} scroll={false} prefetch={false} aria-current={x.atual ? 'page' : undefined}>{x.rotulo}</Link>)}
+          </div>
+        ) : null}
       </header>
 
       {p.erro ? <div className="aviso" role="alert"><p>Não foi possível carregar os resultados.</p><p>Verifique sua conexão e recarregue a página.</p></div> : null}
 
       {t ? (
         <dl className="indicadores">
-          <div><dt>Votos</dt><dd className="num">{votos(t[1] || val)}</dd></div>
-          <div><dt>Participação</dt><dd className="num">{t[0] && t[1] ? pct(t[1] / t[0], 1) : '–'}</dd></div>
-          <div><dt>Brancos</dt><dd className="num">{t[1] && (t[2] || t[3]) ? pct(t[2] / t[1], 1) : '–'}</dd></div>
-          <div><dt>Nulos</dt><dd className="num">{t[1] && (t[2] || t[3]) ? pct(t[3] / t[1], 1) : '–'}</dd></div>
+          {/* como no Brasil: comparecimento e abstenção sobre o eleitorado; sem eleitorado, o número de votantes */}
+          {t[0] && t[1] ? <>
+            <div><dt>Comparecimento</dt><dd className="num">{pct(t[1] / t[0], 1)}</dd></div>
+            <div><dt>Abstenção</dt><dd className="num">{pct(1 - t[1] / t[0], 1)}</dd></div>
+          </> : <div><dt>Votantes</dt><dd className="num">{votos(t[1] || val)}</dd></div>}
+          {/* fontes que juntam brancos e nulos (França até 2012): um número só, como no Brasil */}
+          {!t[2] && !t[3] ? null : t[2] && !t[3] ? <div><dt>Brancos e nulos</dt><dd className="num">{t[1] ? pct(t[2] / t[1], 1) : '–'}</dd></div> : <>
+            <div><dt>Brancos</dt><dd className="num">{t[1] && (t[2] || t[3]) ? pct(t[2] / t[1], 1) : '–'}</dd></div>
+            <div><dt>Nulos</dt><dd className="num">{t[1] && (t[2] || t[3]) ? pct(t[3] / t[1], 1) : '–'}</dd></div>
+          </>}
         </dl>
       ) : null}
 

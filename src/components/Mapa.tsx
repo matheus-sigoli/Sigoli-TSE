@@ -3,7 +3,7 @@
  * Mapa em SVG (ADR 0010). Sem biblioteca de mapas: a malha do IBGE é projetada uma vez
  * (Mercator, src/lib/projecao.ts) e o zoom/arraste é uma transformação no <g> de cima.
  * Sem fundo (o mapa fica direto sobre a página), áreas sem informação em #BDBDBD e bordas brancas (ADR 0004). Camadas, de baixo para cima:
- *   fundo (cidade em cinza, no nível bairros) → áreas (cor do vencedor) → linhas (divisas)
+ *   fundo (só o contorno da cidade ou da região, sem preenchimento: o cinza aparecia como uma faixa na beira de dentro) → áreas (cor do vencedor) → linhas (divisas)
  *   → círculos (bairros sem área) → contorno de hover e de seleção.
  */
 import { memo, useCallback, useEffect, useMemo, useRef, useState } from 'react';
@@ -364,7 +364,7 @@ function Mapa({ chave, malha, fundo = null, pontos = null, cores, selecionado, s
     partes.push(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="${(c[0] - folga).toFixed(2)} ${(c[1] - folga).toFixed(2)} ${(w + 2 * folga).toFixed(2)} ${(h + 2 * folga).toFixed(2)}" width="${Math.round(LARGURA_ARQUIVO * (w + 2 * folga) / larg)}" height="${Math.round(LARGURA_ARQUIVO * (h + 2 * folga) / larg)}">`);
     partes.push(`<title>${esc(nomeArquivo)}</title>`);
     if (recortar) partes.push(`<defs><clipPath id="regiao"><path d="${dRegiao}"/></clipPath></defs>`);
-    if (fundoD && !recortar) partes.push(`<path d="${fundoD}" fill="${SEM_DADOS}" stroke="${semContornoFundo ? 'none' : BORDA_MUNICIPIO}" stroke-width="${tracoArea}"/>`);
+    if (fundoD && !recortar) partes.push(`<path d="${fundoD}" fill="${!areas.length && circulos.length ? SEM_DADOS : 'none'}" stroke="${semContornoFundo ? 'none' : BORDA_MUNICIPIO}" stroke-width="${tracoArea}"/>`);
     partes.push(`<g fill-rule="evenodd" stroke="${BORDA_MUNICIPIO}" stroke-width="${tracoArea.toFixed(4)}" stroke-linejoin="round">`);
     for (const a of visiveis) {
       const op = destaque && !destaque.has(a.id) ? ' fill-opacity="0.28"' : '';
@@ -449,7 +449,7 @@ function Mapa({ chave, malha, fundo = null, pontos = null, cores, selecionado, s
       >
         <g transform={`translate(${vista.x},${vista.y}) scale(${vista.k})`}>
           {recortar ? <defs><clipPath id="mapa-regiao"><path d={dRegiao} /></clipPath></defs> : null}
-          {fundoD && !recortar ? <path className={semContornoFundo ? 'mapa-fundo sem-contorno' : 'mapa-fundo'} d={fundoD} /> : null}
+          {fundoD && !recortar ? <path className={`mapa-fundo${semContornoFundo ? ' sem-contorno' : ''}${!areas.length && circulos.length ? ' sob-pontos' : ''}`} d={fundoD} /> : null}
           <g className="mapa-areas" fillRule="evenodd" stroke={BORDA_MUNICIPIO} strokeWidth={traco} strokeOpacity={areas.length > 2000 ? 0.75 : 0.95}>
             {camadaAreas}
           </g>

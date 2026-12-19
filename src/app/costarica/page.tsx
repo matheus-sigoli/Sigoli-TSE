@@ -5,7 +5,7 @@ import { PAIS_COSTARICA } from '@/lib/costarica';
 
 export const metadata: Metadata = {
   title: 'Costa Rica — eleição presidencial por província',
-  description: 'Eleições presidenciais da Costa Rica (1986 a 2018) em mapas por província.',
+  description: 'Eleições presidenciais da Costa Rica (1953 a 2018) em mapas por província.',
   alternates: { canonical: `/costarica/${PAIS_COSTARICA.padrao}` },
 };
 

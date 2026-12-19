@@ -1,0 +1,24 @@
+# França (ADR 0055): baixa as fontes das eleições antigas (CDSP/Sciences Po por circunscrição; Ministério por comuna)
+# para o ramo fr-antigas-fontes.
+name: França fontes antigas
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  baixar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - run: |
+          mkdir fr && cd fr
+          S=https://static.data.gouv.fr/resources
+          curl -sSfL -o presi-csv.zip $S/elections-presidentielles-1965-2012-1/community/20150209-113725/PRESIDENTIELLES_1965-2012-csv.zip
+          curl -sSfL -o legi-csv.zip $S/elections-legislatives-1958-2012/community/20150206-172137/LEGISLATIVES_1958-2012-csv.zip
+          curl -sSfL -o pres1995-comm.xls $S/election-presidentielle-1995-resultats-572085/e44ed516-cd60-4c42-bb18-5a791c7431ec/20140507-035922/8d1811581d90f141775293ee9d1576be0b0994f359fdeeaed9f1803433a4e1.xls
+          curl -sSfL -o legi1993-comm.xls $S/elections-legislatives-1993-resultats-572059/09a35f8b-ecdb-40b9-9248-9c3a76728bf1/20140507-035939/23cb194d0e91dc35947f0fe5eee79d42c144079b0aa93ad7b465335354c040.xls
+          curl -sSfL -o legi1997-comm.xls $S/elections-legislatives-1997-resultats-572063/0ca6433c-9cb3-42b7-b32c-75b5e0d46731/20140507-035939/98b3c54f2b3598af2973c0dffe65a188ab4a1f2fe3ddd3a7a222df07d33c6b.xls
+          for f in *.xls; do gzip -9 $f; done
+          ls -la
+          git init -q -b fr-antigas-fontes && git add . && git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "França fontes antigas [skip ci]"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" fr-antigas-fontes
