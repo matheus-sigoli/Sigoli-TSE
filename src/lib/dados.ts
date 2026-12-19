@@ -29,7 +29,9 @@ const baseMunicipal = (url: string) => {
   const ano = MUNICIPAL.exec(url)?.[2];
   return ano === '2024' || !BASE_MUNICIPAL.includes('sigoli-tse-municipal') ? BASE_MUNICIPAL : BASE_MUNICIPAL.replace('sigoli-tse-municipal', `sigoli-tse-municipal-${ano}`);
 };
-const urlDe = (url: string) => (MUNICIPAL.test(url) ? baseMunicipal(url) + url : url.startsWith('/data/') || url.startsWith('/geo/') ? BASE_DADOS + url : url);
+/** França (ADR 0054): uns 4 mil arquivos, no Worker de 2000 (o de dados já beira o limite de 20 mil) */
+const FRANCA = /^\/(data|geo)\/fr\//;
+const urlDe = (url: string) => (FRANCA.test(url) ? baseMunicipal('/data/2000/') + url : MUNICIPAL.test(url) ? baseMunicipal(url) + url : url.startsWith('/data/') || url.startsWith('/geo/') ? BASE_DADOS + url : url);
 
 export function buscar<T>(url: string): Promise<T> {
   let p = cache.get(url) as Promise<T> | undefined;

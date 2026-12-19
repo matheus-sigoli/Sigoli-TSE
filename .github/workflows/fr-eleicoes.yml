@@ -1,0 +1,67 @@
+# França (ADR 0054): legislativas e europeias por comuna, bureaux de vote de todas as eleições e os contornos dos bureaux.
+# Grava public/data/fr e public/geo/fr no ramo em que roda.
+name: França eleições
+on:
+  workflow_dispatch:
+  push:
+    branches: [franca-bv]
+    paths: [scripts/franca/eleicoes.py, .github/workflows/fr-eleicoes.yml]
+permissions:
+  contents: write
+concurrency: fr-eleicoes-${{ github.ref }}
+jobs:
+  montar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Ferramentas
+        run: pip install -q pandas pyarrow && npm i -g mapshaper@0.6 >/dev/null
+      - name: Baixar
+        run: |
+          mkdir -p /tmp/fr && cd /tmp/fr
+          B=https://data-pipeline-open.s3.sbg.io.cloud.ovh.net
+          curl -sSfL -o general.parquet $B/elections/general_results.parquet
+          curl -sSfL -o candidats.parquet $B/elections/candidats_results.parquet
+          curl -sSfL -o contours.geojson $B/reu/contours-france-entiere-latest-v2.geojson
+          for n in communes-50m departements-50m communes-associees-deleguees-50m; do curl -sSfL -o $n.geojson.gz https://etalab-datasets.geo.data.gouv.fr/contours-administratifs/2024/geojson/$n.geojson.gz; done
+          ls -la
+      - name: Contornos dos bureaux
+        run: |
+          MS="node --max-old-space-size=14000 $(npm root -g)/mapshaper/bin/mapshaper"
+          EXP="dep = codeDepartement.length === 3 ? ({'971':'ZA','972':'ZB','973':'ZC','974':'ZD','976':'ZM','988':'ZN','987':'ZP','975':'ZS','986':'ZW','977':'ZX','978':'ZX'})[codeDepartement] || codeDepartement : codeDepartement; id = (dep[0] === 'Z' ? dep : '') + codeCommune + '_' + String(numeroBureauVote).padStart(4, '0')"
+          $MS -i /tmp/fr/contours.geojson -each "$EXP" -filter-fields id,dep -o /tmp/fr/bv.geojson
+          rm /tmp/fr/contours.geojson
+          $MS -i /tmp/fr/bv.geojson -o format=csv /tmp/fr/bv.csv
+          tail -n +2 /tmp/fr/bv.csv | cut -d, -f1 > /tmp/fr/ids.txt; wc -l /tmp/fr/ids.txt; head -3 /tmp/fr/bv.csv
+          mkdir -p /tmp/fr/bvdep
+          $MS -i /tmp/fr/bv.geojson -simplify interval=12 keep-shapes -split dep -o format=topojson quantization=100000 bbox singles id-field=id /tmp/fr/bvdep/
+          ls /tmp/fr/bvdep | head; ls /tmp/fr/bvdep | wc -l
+      - name: Eleições
+        run: python3 -u scripts/franca/eleicoes.py /tmp/fr/general.parquet /tmp/fr/candidats.parquet /tmp/fr/ids.txt && cat /tmp/fr-bv.json
+      - name: Nomes e malha de 2024
+        run: |
+          python3 -u scripts/franca/corrigir-nomes.py /tmp/fr/communes-50m.geojson.gz /tmp/fr/communes-associees-deleguees-50m.geojson.gz
+          FR_MALHA_ANOS=2024 python3 -u scripts/franca/malha-prep.py /tmp/fr/communes-50m.geojson.gz /tmp/fr/communes-associees-deleguees-50m.geojson.gz /tmp/fr/departements-50m.geojson.gz /tmp/fr/prep
+          node --max-old-space-size=14000 scripts/franca/malha.mjs /tmp/fr/prep 2024
+      - name: Bureaux no site
+        run: |
+          python3 - <<'PY'
+          import json, os, glob
+          os.makedirs('public/geo/fr/distritos', exist_ok=True)
+          for f in glob.glob('/tmp/fr/bvdep/*.json'):
+              t = json.load(open(f)); k = list(t['objects'])[0]
+              t['objects'] = {'n3': t['objects'][k]}
+              dep = os.path.basename(f)[:-5]
+              json.dump(t, open(f'public/geo/fr/distritos/{dep}.json', 'w'), separators=(',', ':'))
+          print(len(glob.glob('public/geo/fr/distritos/*.json')), 'departamentos')
+          PY
+          du -sh public/data/fr public/geo/fr; find public/data/fr public/geo/fr -type f | wc -l
+      - name: Gravar no ramo
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data/fr public/geo/fr src/lib/franca-bureaux.json
+          git commit -qm "Dados: França, legislativas, europeias e bureaux de vote (gerado pelo GitHub Actions) [skip ci]" || exit 0
+          for i in 1 2 3; do git pull -q --rebase origin ${GITHUB_REF_NAME} && git push -q origin HEAD:${GITHUB_REF_NAME} && break; sleep 5; done

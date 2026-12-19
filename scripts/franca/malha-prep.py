@@ -47,10 +47,13 @@ for k, f in dlg.items():
 irmas = collections.defaultdict(set)
 for k, m in mae.items(): irmas[m].add(k)
 os.makedirs(SAIDA, exist_ok=True)
-for ano in (2002, 2007, 2012, 2017, 2022):
+# FR_MALHA_ANOS=2024: só esses anos (malha das eleições de 2024, ADR 0054); os códigos vêm de todas as eleições do ano
+import glob
+ANOS = [int(a) for a in os.environ.get('FR_MALHA_ANOS', '2002,2007,2012,2017,2022').split(',')]
+for ano in ANOS:
     codigos = set()
-    for t in ('', '-2t'):
-        d = json.load(open(f'public/data/fr/presidente/{ano}{t}.json'))
+    for arq in glob.glob(f'public/data/fr/presidente/{ano}*.json') + glob.glob(f'public/data/fr/legislativas/leg-{ano}*.json') + glob.glob(f'public/data/fr/europeias/eur-{ano}*.json'):
+        d = json.load(open(arq))
         codigos |= {k[2:] if k[:1] == 'Z' else k for k in d['n3'] if k[:2] != 'ZZ'}
     unid = []
     origem = collections.Counter()

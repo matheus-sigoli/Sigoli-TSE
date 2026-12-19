@@ -16,7 +16,7 @@ import { NEUTRO, textoSobre, type Faixas, TRACO_FINO } from '@/lib/cores';
 import { useArquivo } from '@/lib/dados';
 import { pct, votos } from '@/lib/formato';
 import {
-  buscarArquivoSimples, buscarDistritosSimples, buscarLocaisSimples, buscarMalhaSimples, corDaAreaSimples, pontosLocais, coresSimples, somarSimples, validosDe, vencedorSimples,
+  buscarArquivoSimples, buscarDistritosSimples, cargoDe, buscarLocaisSimples, buscarMalhaSimples, corDaAreaSimples, pontosLocais, coresSimples, somarSimples, validosDe, vencedorSimples,
   type CandidatoSimples, type EleicaoSimples, type LinhaSimples, type NivelSimples, type PaisSimples,
 } from '@/lib/simples';
 import { PAIS_CHILE } from '@/lib/chile';
@@ -114,8 +114,9 @@ export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pai
     const t = a[nivel.obj];
     return t?.[id] ?? (nivel.obj === 'n1' && a.alias?.[id] ? t?.[a.alias[id]] ?? null : null);
   }, [a, nivel.obj, lv]);
+  const comunaDoBai = (id: string) => (id.includes('_') ? id.split('_')[0] : id.slice(0, 5));
   const nomeArea = useCallback((id: string) => (nivel.obj === 'n1' ? pais.n1[id]?.[0] ?? id : nivel.obj === 'lv' ? lv?.nomes[id] ?? id
-    : nivel.obj === 'bai' ? lv?.nomesBai?.[id] || `Distrito ${Number(id.slice(5))}` : a?.nomes[id] ?? id), [nivel.obj, pais, a, lv]);
+    : nivel.obj === 'bai' ? lv?.nomesBai?.[id] || (id.includes('_') ? `Bureau ${Number(id.split('_')[1])}` : `Distrito ${Number(id.slice(5))}`) : a?.nomes[id] ?? id), [nivel.obj, pais, a, lv]);
   // o que se pinta e se conta no mapa: as áreas do nível ou, nos locais, os pontos
   const feicoes = useMemo(() => (nivel.obj === 'lv' ? pontos?.features ?? [] : malha?.municipios.features ?? []), [nivel.obj, pontos, malha]);
 
@@ -181,7 +182,7 @@ export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pai
     const lista: [string, string, string][] = feicoes.map((f) => {
       const id = String(f.id);
       return [id, nomeArea(id), nivel.obj === 'n1' ? pais.nome : nivel.obj === 'lv' ? `Local · ${a.nomes[lv?.com[id] ?? ''] ?? ''}`
-        : nivel.obj === 'bai' ? `Distrito · ${a.nomes[id.slice(0, 5)] ?? ''}` : pais.n1[id.slice(0, 2)]?.[0] ?? ''];
+        : nivel.obj === 'bai' ? `${nivel.un[0][0].toUpperCase() + nivel.un[0].slice(1)} · ${a.nomes[comunaDoBai(id)] ?? ''}` : pais.n1[id.slice(0, 2)]?.[0] ?? ''];
     });
     const rot = (obj: NivelSimples['obj']) => pais.niveis.find((n) => n.obj === obj)?.un[0] ?? '';
     const cap = (x: string) => x.charAt(0).toUpperCase() + x.slice(1);
@@ -194,7 +195,7 @@ export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pai
     }
     return itensBusca(lista);
   }, [malha, a, feicoes, naTela, nomeArea, nivel.obj, pais, lv]);
-  const contexto = selecao.length === 1 && (nivel.obj === 'lv' || nivel.obj === 'bai') ? `${a?.nomes[nivel.obj === 'bai' ? selecao[0].slice(0, 5) : lv?.com[selecao[0]] ?? ''] ?? ''}, ${pais.n1[selecao[0].slice(0, 2)]?.[0] ?? ''}`
+  const contexto = selecao.length === 1 && (nivel.obj === 'lv' || nivel.obj === 'bai') ? `${a?.nomes[nivel.obj === 'bai' ? comunaDoBai(selecao[0]) : lv?.com[selecao[0]] ?? ''] ?? ''}, ${pais.n1[selecao[0].slice(0, 2)]?.[0] ?? ''}`
     : selecao.length === 1 && nivel.obj !== 'n1' ? pais.n1[selecao[0].slice(0, 2)]?.[0] ?? null : null;
   const trilha: { rotulo: string; href?: string; acao?: () => void }[] = [];
   if (onde) trilha.push({ rotulo: pais.nome, href: hrefDe(eleicao, null, pais.niveis[0].id) });
@@ -240,7 +241,7 @@ export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pai
     const t = totalDe(id);
     const nome = nomeArea(id);
     const tit = nivel.obj === 'lv' ? `${nome} (${a?.nomes[lv?.com[id] ?? ''] ?? ''})`
-      : nivel.obj === 'bai' ? `${nome} (${a?.nomes[id.slice(0, 5)] ?? ''})`
+      : nivel.obj === 'bai' ? `${nome} (${a?.nomes[comunaDoBai(id)] ?? ''})`
       : nivel.obj !== 'n1' && !onde ? `${nome} (${pais.n1[id.slice(0, 2)]?.[0] ?? ''})` : nome;
     const val = t ? validosDe(t) : 0;
     if (!t || !val || !a) return { titulo: tit, linha: 'Sem dado desta eleição' };
@@ -252,8 +253,12 @@ export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pai
   const erro = arq.erro || malhaArq.erro || (ehLocais && locaisArq.erro) || (ehBairros && distArq.erro);
   const idOnde = useId();
   const idEleicao = useId();
-  const anos = [...new Set(pais.eleicoes.map((e) => e.ano))];
-  const irmas = pais.eleicoes.filter((e) => e.ano === eleicao.ano).sort((x, y) => x.turno - y.turno);
+  // tipos de eleição (França): o seletor de ano e os turnos ficam dentro do tipo escolhido
+  const mesmoCargo = (e: EleicaoSimples) => (e.cargo ?? 'presidente') === (eleicao.cargo ?? 'presidente');
+  const cargos = [...new Set(pais.eleicoes.map((e) => e.cargo ?? 'presidente'))];
+  const anos = [...new Set(pais.eleicoes.filter(mesmoCargo).map((e) => e.ano))];
+  const irmas = pais.eleicoes.filter((e) => e.ano === eleicao.ano && mesmoCargo(e)).sort((x, y) => x.turno - y.turno);
+  const cargo = cargoDe(pais, eleicao);
 
   return (
     <div className="app" style={{ '--col-esq': `${larguras.esq}px`, '--col-dir': `${larguras.dir}px` } as React.CSSProperties}>
@@ -261,14 +266,30 @@ export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pai
       <aside className="filtros" aria-label="Filtros">
         <div className="bloco-marca">
           <Link href={`/#${pais.id}`} className="marca" aria-label="Sigoli.TSE, página inicial"><b>Sigoli</b><span>.TSE</span></Link>
-          <p className="marca-sub">{pais.nome} · Presidente, até {pais.niveis[pais.niveis.length - 1].fem ? 'a' : 'o'} {pais.niveis[pais.niveis.length - 1].un[0]}</p>
+          <p className="marca-sub">{pais.nome} · {cargo.marca}, até {pais.niveis[pais.niveis.length - 1].fem ? 'a' : 'o'} {pais.niveis[pais.niveis.length - 1].un[0]}</p>
         </div>
         <SeletorPais atual={pais.id} />
+        {cargos.length > 1 ? (
+          <div className="campo campo-nivel">
+            <span className="campo-rotulo">Tipo de eleição</span>
+            <div className="segmentado nivel" role="group" aria-label="Tipo de eleição">
+              {cargos.map((c) => {
+                const doTipo = pais.eleicoes.filter((e) => (e.cargo ?? 'presidente') === c);
+                const alvo = doTipo.find((e) => e.ano === eleicao.ano && e.turno === eleicao.turno) ?? doTipo.find((e) => e.ano === eleicao.ano) ?? doTipo[0];
+                return (
+                  <button key={c} aria-pressed={(eleicao.cargo ?? 'presidente') === c} onClick={() => router.push(hrefDe(alvo), { scroll: false })}>
+                    {pais.cargos?.[c]?.rotulo ?? c}
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+        ) : null}
         <div className="campo campo-ano">
           <label htmlFor={idEleicao} className="campo-rotulo">Eleição</label>
           <select id={idEleicao} className="select" value={irmas[0].slug}
             onChange={(e) => router.push(hrefDe(pais.eleicoes.find((x) => x.slug === e.target.value)!), { scroll: false })}>
-            {anos.map((ano) => { const e = pais.eleicoes.find((x) => x.ano === ano && x.turno === 1) ?? pais.eleicoes.find((x) => x.ano === ano)!; return <option key={ano} value={e.slug}>{ano}</option>; })}
+            {anos.map((ano) => { const e = pais.eleicoes.find((x) => x.ano === ano && x.turno === 1 && mesmoCargo(x)) ?? pais.eleicoes.find((x) => x.ano === ano && mesmoCargo(x))!; return <option key={ano} value={e.slug}>{ano}</option>; })}
           </select>
           {irmas.length > 1 ? (
             <div className="segmentado nivel" role="group" aria-label="Turno" style={{ marginTop: 8 }}>
@@ -419,7 +440,7 @@ function PainelSimples(p: {
           <button type="button" className="abrir-cidade" onClick={p.aoAbrirN1}>Abrir {nivel1.fem ? 'a' : 'o'} {nivel1.un[0]}<span>{p.pais.niveis.slice(1).map((x) => x.un[1]).join(' e ')}</span></button>
         ) : null}
         <AcoesSelecao acoes={p.acoes} />
-        <p className="subtitulo">Presidente{p.eleicao.turno === 2 ? ', 2º turno' : ''}, {p.eleicao.data}. {p.pais.baseTexto}</p>
+        <p className="subtitulo">{cargoDe(p.pais, p.eleicao).titulo}{p.eleicao.turno === 2 ? ', 2º turno' : ''}, {p.eleicao.data}. {p.pais.baseTexto}</p>
       </header>
 
       {p.erro ? <div className="aviso" role="alert"><p>Não foi possível carregar os resultados.</p><p>Verifique sua conexão e recarregue a página.</p></div> : null}
@@ -450,7 +471,7 @@ function PainelSimples(p: {
         {linhas.map((l) => {
           const pc = val ? l.v / val : 0;
           const venc = p.vitorias ? p.vitorias[l.i] : 0;
-          const ini = l.c.n.split(' ').filter((x) => x.length > 2).map((x) => x[0]).join('').slice(0, 2).toUpperCase();
+          const ini = (l.c.n.replace(/\s*\(.*\)\s*$/, '').split(/[\s-]+/).filter((x) => x.length > 2 && /^[A-Za-zÀ-ú]/.test(x)).map((x) => x[0]).join('').slice(0, 2) || l.c.n.slice(0, 2)).toUpperCase();
           return (
             <li key={l.i}>
               <button className="linha" aria-pressed={p.foco === l.i} onClick={() => p.aoFocar(l.i)}>
