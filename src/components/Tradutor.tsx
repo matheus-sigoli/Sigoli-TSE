@@ -21,6 +21,9 @@ export default function Tradutor() {
     let obs: MutationObserver | null = null;
     let tituloOrig: string | null = null;
     const cacheDic = new Map<Idioma, ReturnType<typeof compilar>>();
+    // textos sem tradução (para conferir o dicionário: window.__sigoliFaltam)
+    const faltam = new Set<string>();
+    (window as unknown as { __sigoliFaltam: Set<string> }).__sigoliFaltam = faltam;
 
     const pular = (el: Element | null) => {
       for (let e = el; e; e = e.parentElement) {
@@ -53,7 +56,10 @@ export default function Tradutor() {
         textos.forEach((x, i) => por(x, traduzir(dic!, lang, origs[i])));
         return;
       }
-      por(n, traduzir(dic, lang, origDe(n)));
+      const o = origDe(n);
+      const t = traduzir(dic, lang, o);
+      if (t === o && /[A-Za-zÀ-ú]{3}/.test(o)) faltam.add(o.trim());
+      por(n, t);
     };
     const noElemento = (el: Element) => {
       if (!dic || pular(el)) return;

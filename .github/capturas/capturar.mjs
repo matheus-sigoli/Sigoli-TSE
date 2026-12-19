@@ -47,7 +47,7 @@ for (const [nome, item] of Object.entries(PAGINAS)) {
   const texto = await pg.evaluate(() => {
     const t = (s) => document.querySelector(s)?.innerText?.trim() ?? '';
     return { painel: t('.painel')?.slice(0, 1200), filtros: t('.filtros')?.slice(0, 800), creditos: t('.creditos-mapa'),
-      areas: document.querySelectorAll('.mapa svg path').length, circulos: document.querySelectorAll('.mapa svg circle').length };
+      faltam: window.__sigoliFaltam ? [...window.__sigoliFaltam].slice(0, 400) : undefined, areas: document.querySelectorAll('.mapa svg path').length, circulos: document.querySelectorAll('.mapa svg circle').length };
   });
   log.push({ nome, url, ms: Date.now() - t0, erros, ...texto });
   await pg.close();
