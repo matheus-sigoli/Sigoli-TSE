@@ -2,9 +2,7 @@
 # para o ramo fr-antigas-fontes.
 name: França fontes antigas
 on:
-  push:
-    branches: [layout-igual]
-    paths: [.github/workflows/fr-antigas-fontes.yml]
+  workflow_dispatch:
 permissions:
   contents: write
 jobs:
