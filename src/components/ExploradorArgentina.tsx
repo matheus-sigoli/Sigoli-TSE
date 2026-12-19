@@ -530,8 +530,8 @@ function PainelAR(p: {
 
       {t && t.votantes ? (
         <dl className="indicadores">
-          {t.censo ? <div><dt>Participação</dt><dd className="num">{pct(Math.min(1, t.votantes / t.censo))}</dd></div> : null}
-          {t.censo ? <div><dt>Eleitores</dt><dd className="num">{votos(t.censo)}</dd></div> : null}
+          {t.censo ? <div><dt>Comparecimento</dt><dd className="num">{pct(Math.min(1, t.votantes / t.censo))}</dd></div> : null}
+          {t.censo ? <div><dt>Abstenção</dt><dd className="num">{pct(Math.max(0, 1 - t.votantes / t.censo))}</dd></div> : null}
           {emitidos && t.blancos ? <div><dt>Brancos</dt><dd className="num">{pct(t.blancos / emitidos)}</dd></div> : null}
           {emitidos && t.nulos ? <div><dt>Nulos</dt><dd className="num">{pct(t.nulos / emitidos)}</dd></div> : null}
         </dl>

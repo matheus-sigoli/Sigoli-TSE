@@ -232,25 +232,11 @@ export default function ExploradorPortugal({ eleicao }: { eleicao: EleicaoPT }) 
         <SeletorPais atual="portugal" />
         <div className="campo campo-ano">
           <span className="campo-rotulo">Eleição</span>
-          <div className="segmentado nivel" role="group" aria-label="Eleição">
-            <button aria-pressed={eleicao.tipo === 'pr'} onClick={() => eleicao.tipo !== 'pr' && router.push(hrefDe(outroTipo), { scroll: false })}>Presidenciais</button>
-            <button aria-pressed={eleicao.tipo === 'ar'} onClick={() => eleicao.tipo !== 'ar' && router.push(hrefDe(outroTipo), { scroll: false })}>Legislativas</button>
-          </div>
           <label htmlFor={idAno} className="sr-only">Ano</label>
-          <select id={idAno} className="select" style={{ marginTop: 8 }} value={irmas.find((x) => !x.aba || x.aba === '1ª volta')?.slug ?? eleicao.slug}
+          <select id={idAno} className="select" value={irmas.find((x) => !x.aba || x.aba === '1ª volta')?.slug ?? eleicao.slug}
             onChange={(e) => router.push(hrefDe(ELEICOES_PT.find((x) => x.slug === e.target.value)!), { scroll: false })}>
             {anos.map((e) => <option key={e.slug} value={e.slug}>{e.ano}{e.tipo === 'ar' && e.ano === 1975 ? ' (Constituinte)' : ''} · {e.data}</option>)}
           </select>
-          {irmas.length > 1 ? (
-            <div className="segmentado nivel" role="group" aria-label="Volta" style={{ marginTop: 8 }}>
-              {irmas.map((e) => (
-                <Link key={e.slug} href={hrefDe(e)} scroll={false} prefetch={false} aria-current={e.slug === eleicao.slug ? 'page' : undefined}
-                  style={{ flex: 1, textAlign: 'center', padding: '6px 0', fontWeight: e.slug === eleicao.slug ? 700 : 400, textDecoration: 'none', color: 'inherit', borderBottom: e.slug === eleicao.slug ? '2px solid currentColor' : '2px solid transparent' }}>
-                  {e.aba}
-                </Link>
-              ))}
-            </div>
-          ) : null}
         </div>
         <div className="campo campo-onde">
           <label htmlFor={idOnde}>Onde</label>
@@ -326,6 +312,11 @@ export default function ExploradorPortugal({ eleicao }: { eleicao: EleicaoPT }) 
         lugares={lugares} nacional={nacional} emig={nacional && emig ? emig : null} antiga={eleicao.ano < 2013} erro={!!erro}
         aoAbrirCirculo={selecao.length === 1 && nivel === 'circulos' ? () => aoAbrir(selecao[0]) : undefined}
         acoes={acoes} resumo={resumo}
+        abas={[
+          { rotulo: 'Presidente', href: hrefDe(eleicao.tipo === 'pr' ? eleicao : outroTipo), atual: eleicao.tipo === 'pr' },
+          { rotulo: 'Assembleia da República', href: hrefDe(eleicao.tipo === 'ar' ? eleicao : outroTipo), atual: eleicao.tipo === 'ar' },
+        ]}
+        turnos={irmas.length > 1 ? irmas.map((e) => ({ rotulo: e.aba ?? '', href: hrefDe(e), atual: e.slug === eleicao.slug })) : []}
       />
     </div>
   );
@@ -337,6 +328,7 @@ function PainelPT(p: {
   vitorias: number[] | null; unidade: [string, string]; foco: number | null; focoSoVitorias: boolean;
   aoFocar: (i: number | null) => void; aoMudarFocoSoVitorias: (v: boolean) => void;
   lugares: number[] | null; nacional: boolean; emig: TotalPT | null; antiga: boolean; erro: boolean; aoAbrirCirculo?: () => void; acoes: AcaoSelecao[]; resumo: string | null;
+  abas: { rotulo: string; href: string; atual: boolean }[]; turnos: { rotulo: string; href: string; atual: boolean }[];
 }) {
   const [aberta, setAberta] = useState(false);
   const [arrastando, setArrastando] = useState(false);
@@ -369,6 +361,9 @@ function PainelPT(p: {
       <button className="puxador" aria-label={aberta ? 'Recolher resultados' : 'Expandir resultados'} aria-expanded={aberta}
         onPointerDown={aoApertar} onPointerMove={aoMover} onPointerUp={aoSoltar}
         onKeyDown={(e) => (e.key === 'Enter' || e.key === ' ') && setAberta((a) => !a)} />
+      <nav className="abas" aria-label="Cargo">
+        {p.abas.map((x) => <Link key={x.rotulo} href={x.href} scroll={false} prefetch={false} aria-current={x.atual ? 'page' : undefined}>{x.rotulo}</Link>)}
+      </nav>
       <header className="painel-topo">
         {p.trilha.length ? (
           <nav className="trilha" aria-label="Voltar para">
@@ -384,7 +379,12 @@ function PainelPT(p: {
         {p.aoAbrirCirculo ? (
           <button type="button" className="abrir-cidade" onClick={p.aoAbrirCirculo}>Abrir o círculo<span>concelhos e freguesias</span></button>
         ) : null}
-        <p className="subtitulo">{nomeTipoPT(p.eleicao)}{p.eleicao.aba ? ` (${p.eleicao.aba})` : ''}, {p.eleicao.data}. Percentuais sobre os votantes, como nos resultados oficiais.</p>
+        <p className="subtitulo">{nomeTipoPT(p.eleicao)}{p.eleicao.aba ? `, ${p.eleicao.aba}` : ''}, {p.eleicao.data}. Percentuais sobre os votantes, como nos resultados oficiais.</p>
+        {p.turnos.length ? (
+          <div className="segmentado" role="group" aria-label="Volta">
+            {p.turnos.map((x) => <Link key={x.href} href={x.href} scroll={false} prefetch={false} aria-current={x.atual ? 'page' : undefined}>{x.rotulo}</Link>)}
+          </div>
+        ) : null}
       </header>
 
       {p.erro ? <div className="aviso" role="alert"><p>Não foi possível carregar os resultados.</p><p>Verifique sua conexão e recarregue a página.</p></div> : null}
@@ -406,8 +406,10 @@ function PainelPT(p: {
 
       {t ? (
         <dl className="indicadores">
-          <div><dt>Votantes</dt><dd className="num">{votos(t.vot)}</dd></div>
-          <div><dt>Participação</dt><dd className="num">{t.ins ? pct(t.vot / t.ins, 1) : '–'}</dd></div>
+          {t.ins ? <>
+            <div><dt>Comparecimento</dt><dd className="num">{pct(t.vot / t.ins, 1)}</dd></div>
+            <div><dt>Abstenção</dt><dd className="num">{pct(1 - t.vot / t.ins, 1)}</dd></div>
+          </> : <div><dt>Votantes</dt><dd className="num">{votos(t.vot)}</dd></div>}
           {p.eleicao.ano === 1975 ? (
             <div><dt>Brancos e nulos</dt><dd className="num">{t.vot ? pct((t.bra + t.nul) / t.vot, 1) : '–'}</dd></div>
           ) : (
