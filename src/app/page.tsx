@@ -25,7 +25,7 @@ import { PAIS_COLOMBIA } from '@/lib/colombia';
 import { PAIS_BOLIVIA } from '@/lib/bolivia';
 import { PAIS_PARAGUAI } from '@/lib/paraguai';
 import { PAIS_COSTARICA } from '@/lib/costarica';
-import type { ArquivoSimples, PaisSimples } from '@/lib/simples';
+import { cargoDe, type ArquivoSimples, type PaisSimples } from '@/lib/simples';
 import { FORMULARIO_MELHORIAS } from '@/lib/melhorias';
 
 export const metadata: Metadata = {
@@ -127,7 +127,7 @@ function resumoMX(ano: number) {
 /** Chile, Peru, Uruguai e França: os dois primeiros (sobre os válidos), lidos no build */
 function resumoSimples(p: PaisSimples, slug: string) {
   try {
-    const a = JSON.parse(readFileSync(join(process.cwd(), 'public/data', p.pasta, 'presidente', `${slug}.json`), 'utf8')) as ArquivoSimples;
+    const a = JSON.parse(readFileSync(join(process.cwd(), 'public/data', p.pasta, p.eleicoes.find((e) => e.slug === slug)?.cargo ?? 'presidente', `${slug}.json`), 'utf8')) as ArquivoSimples;
     const val = a.nac.slice(4).reduce((x, y) => x + y, 0) || 1;
     return a.cands.map((c, i) => ({ n: c.n, cor: c.cor ?? '#888', p: a.nac[4 + i] / val })).sort((x, y) => y.p - x.p).slice(0, 2);
   } catch { return null; }
@@ -144,7 +144,7 @@ function abaSimples(p: PaisSimples, intro: string) {
             const corpo = (
               <>
                 <span className="ano-num num">{e.ano}</span>
-                <span className="ano-titulo">Presidente{e.turno === 2 ? ' (2º turno)' : ''}</span>
+                <span className="ano-titulo">{cargoDe(p, e).titulo.replace(/ \(.*\)$/, '')}{e.turno === 2 ? ' (2º turno)' : ''}</span>
                 <span className="ano-meta">
                   {e.data}
                   {r ? <> · {r.map((x, i) => <span key={x.n}>{i ? ', ' : ''}<i className="ano-cor" style={{ background: x.cor }} />{x.n} {(x.p * 100).toFixed(1).replace('.', ',')}%</span>)}</> : null}
@@ -524,7 +524,7 @@ export default function Inicio() {
             abaSimples(PAIS_CHILE, 'Eleições presidenciais de 1989 a 2025, 1º e 2º turnos, por região e comuna. Dados da SERVEL (sitio histórico e resultados por mesa).'),
             ...(PAIS_PERU.eleicoes.length ? [abaSimples(PAIS_PERU, 'Eleições presidenciais de 1931 a 2026 por departamento e, em 2021 e 2026, por província e distrito. Dados da Base de Datos do Infogob (JNE).')] : []),
             abaSimples(PAIS_URUGUAI, 'Eleições presidenciais de 1984 a 2024 por departamento e, desde 2014, por série eleitoral, com os dados abertos da Corte Electoral (antes de 2014, tabelas da Wikipedia).'),
-            abaSimples(PAIS_FRANCA, 'Eleições presidenciais de 2002 a 2022 por departamento e por comuna (35 mil comunas), com os resultados por bureau de vote do Ministère de l\'Intérieur.'),
+            abaSimples(PAIS_FRANCA, 'Presidenciais (2002–2022), legislativas (2002–2024) e europeias (1999–2024) por departamento, por comuna (35 mil comunas) e por bureau de vote, com os resultados do Ministère de l\'Intérieur.'),
             abaSimples(PAIS_COLOMBIA, 'Eleições presidenciais de 1958 a 2026: por município até 2022 (Registraduría/CEDAE e escrutínio mesa a mesa publicado pela MOE) e por departamento no 2º turno de 2022 e em 2026 (Wikipedia).'),
             abaSimples(PAIS_BOLIVIA, 'Eleições presidenciais de 2005 a 2025 por departamento (Órgano Electoral Plurinacional, via Wikipedia).'),
             abaSimples(PAIS_PARAGUAI, 'Eleição presidencial de 2023 por departamento (TSJE, via Wikipedia).'),

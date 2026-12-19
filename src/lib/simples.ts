@@ -26,7 +26,11 @@ export interface EleicaoSimples {
   malha?: string;
   /** há resultado por local de votação: /data/{pais}/locais/{eleicao}/{n1}.json (ADR 0049) */
   locais?: boolean;
+  /** tipo de eleição (França, ADR 0054): pasta em /data/{pais}/{cargo}/; sem ele, presidente */
+  cargo?: string;
 }
+/** tipos de eleição de um país com mais de um (França): rótulo no seletor e título no painel */
+export interface CargoSimples { rotulo: string; titulo: string; marca: string }
 export interface PaisSimples {
   id: 'chile' | 'peru' | 'uruguai' | 'franca' | 'colombia' | 'bolivia' | 'paraguai' | 'costarica';
   /** pasta em /data e /geo */
@@ -45,6 +49,7 @@ export interface PaisSimples {
   links: [string, string][];
   creditoMapa: string;
   notas?: (e: EleicaoSimples) => string;
+  cargos?: Record<string, CargoSimples>;
 }
 
 export interface CandidatoSimples { k: string; n: string; s: string; cor?: string }
@@ -88,7 +93,11 @@ export const pontosLocais = (l: ArquivoLocais): GeoJSON.FeatureCollection => ({
   })),
 });
 
-export const buscarArquivoSimples = (p: PaisSimples, e: string) => buscar<ArquivoSimples>(`/data/${p.pasta}/presidente/${e}.json`);
+export const buscarArquivoSimples = (p: PaisSimples, e: string) =>
+  buscar<ArquivoSimples>(`/data/${p.pasta}/${p.eleicoes.find((x) => x.slug === e)?.cargo ?? 'presidente'}/${e}.json`);
+/** cargo da eleição (padrão: presidente) */
+export const cargoDe = (p: PaisSimples, e: EleicaoSimples): CargoSimples =>
+  p.cargos?.[e.cargo ?? 'presidente'] ?? { rotulo: 'Presidenciais', titulo: 'Presidente', marca: 'Presidente' };
 
 const malhas = new Map<string, Promise<Topology>>();
 const topoDe = (arq: string) => {

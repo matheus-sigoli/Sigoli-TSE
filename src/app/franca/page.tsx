@@ -4,8 +4,8 @@ import ExploradorSimples from '@/components/ExploradorSimples';
 import { PAIS_FRANCA } from '@/lib/franca';
 
 export const metadata: Metadata = {
-  title: 'França — eleição presidencial por departamento e comuna',
-  description: 'Eleições presidenciais da França de 2002 a 2022 em mapas por departamento e por comuna.',
+  title: 'França — presidenciais, legislativas e europeias por departamento, comuna e bureau de vote',
+  description: 'Eleições presidenciais (2002–2022), legislativas (2002–2024) e europeias (1999–2024) da França em mapas por departamento, comuna e bureau de vote.',
   alternates: { canonical: `/franca/${PAIS_FRANCA.padrao}` },
 };
 

@@ -54,6 +54,39 @@ N = {
     'UXD': ('Union de l\'extrême droite', '#1a237e'), 'UDR': ('Union des droites pour la République', '#1a237e'), 'REC': ('Reconquête', '#3a3a3a'),
     'LREC': ('Reconquête', '#3a3a3a'), 'EXD': ('Extrema direita', '#37474f'), 'LEXD': ('Extrema direita', '#37474f'), 'MNR': ('MNR', '#37474f'),
 }
+N.update({
+    'UDFD': ('UDF-MoDem', '#ff8f00'), 'PREP': ('Pôle républicain', '#ad1457'), 'DXG': ('Divers extrême gauche', '#b71c1c'),
+    'LCR': ('LCR', '#8b0000'), 'DL': ('Démocratie libérale', '#1565c0'), 'RPF': ('RPF', '#283593'), 'LPS': ('Parti socialiste', '#f06292'),
+    'LDD': ('Divers droite', '#90caf9'), 'LPC': ('PCF', '#d10000'), 'LDV': ('Divers', '#9e9e9e'), 'LXG': ('Extrema esquerda', '#8b0000'),
+    'LCP': ('CPNT', '#6d4c41'), 'LDG': ('Divers gauche', '#f48fb1'), 'LEC': ('Écologistes (outros)', '#7cb342'), 'LXD': ('Extrema direita', '#37474f'),
+    'LCOP': ('Front de gauche (PCF-PG)', '#c9462c'), 'LAUT': ('Outras listas', '#9e9e9e'), 'LUC': ('UDI-MoDem', '#ffb74d'),
+})
+# europeias: listas de cada ano (nome com quem a encabeçou, cor)
+LISTAS = {
+    1999: {'GAU': ('PS-PRG-MDC (Hollande)', '#f06292'), 'DVD': ('RPF (Pasqua-Villiers)', '#283593'), 'DTE': ('RPR-DL (Sarkozy)', '#2b6fd1'),
+           'VEC': ('Les Verts (Cohn-Bendit)', '#3aa357'), 'UDF': ('UDF (Bayrou)', '#ff8f00'), 'CPNT': ('CPNT (Saint-Josse)', '#6d4c41'),
+           'COM': ('PCF (Hue)', '#d10000'), 'FRN': ('Front national (Le Pen)', '#0d2c6b'), 'EXG': ('LO-LCR (Laguiller-Krivine)', '#8b0000'),
+           'MNA': ('MNR (Mégret)', '#37474f')},
+    2009: {'LMAJ': ('UMP-Nouveau Centre', '#2b6fd1'), 'LCMD': ('MoDem', '#ff8f00'), 'LVEC': ('Europe Écologie', '#3aa357')},
+    2014: {'LUG': ('PS-PRG', '#f06292')},
+    2019: {'PRENEZ LE POUVOIR': ('Rassemblement national (Bardella)', '#0d2c6b'), 'RENAISSANCE': ('Renaissance (Loiseau)', '#ffd600'),
+           'EUROPE ÉCOLOGIE': ('EELV (Jadot)', '#3aa357'), 'UNION DROITE-CENTRE': ('LR (Bellamy)', '#2b6fd1'),
+           'LA FRANCE INSOUMISE': ('La France insoumise (Aubry)', '#c9462c'), "ENVIE D'EUROPE": ('PS-Place publique (Glucksmann)', '#f06292'),
+           'DEBOUT LA FRANCE': ('Debout la France (Dupont-Aignan)', '#5b8db8'), 'LISTE CITOYENNE': ('Génération.s (Hamon)', '#ad1457'),
+           'LES EUROPÉENS': ('UDI (Lagarde)', '#4fc3f7'), "POUR L'EUROPE DES GENS": ('PCF (Brossat)', '#d10000'),
+           'PARTI ANIMALISTE': ('Parti animaliste', '#8bc34a'), 'URGENCE ÉCOLOGIE': ('Urgence écologie', '#7cb342'),
+           'ENSEMBLE POUR LE FREXIT': ('UPR (Asselineau)', '#00838f'), 'LUTTE OUVRIÈRE': ('Lutte ouvrière (Arthaud)', '#7b1fa2'),
+           'ENSEMBLE PATRIOTES': ('Les Patriotes (Philippot)', '#37474f'), 'ALLIANCE JAUNE': ('Alliance jaune', '#fbc02d')},
+    2024: {'LA FRANCE REVIENT': ('Rassemblement national (Bardella)', '#0d2c6b'), "BESOIN D'EUROPE": ('Ensemble (Hayer)', '#ffd600'),
+           'REVEIL EUR': ('PS-Place publique (Glucksmann)', '#f06292'), 'LFI - UP': ('La France insoumise (Aubry)', '#c9462c'),
+           'LA DROITE POUR FAIRE ENTENDRE LA VOIX DE LA FRANCE EN EUROPE': ('LR (Bellamy)', '#2b6fd1'),
+           'EUROPE ÉCOLOGIE': ('Les Écologistes (Toussaint)', '#3aa357'),
+           'LA FRANCE FIERE, MENEE PAR MARION MARECHAL ET SOUTENUE PAR ÉRIC ZEMMOUR': ('Reconquête (Maréchal)', '#3a3a3a'),
+           'GAUCHE UNIE': ('PCF (Deffontaines)', '#d10000'), 'AR': ('Alliance rurale (Lassalle)', '#8d6e63'),
+           'PARTI ANIMALISTE': ('Parti animaliste', '#8bc34a'), 'EAC': ('Écologie au centre', '#7cb342'),
+           'LISTE ASSELINEAU-FREXIT': ('UPR (Asselineau)', '#00838f'), "L'EUROPE CA SUFFIT !": ('Les Patriotes (Philippot)', '#37474f'),
+           'LUTTE OUVRIERE': ('Lutte ouvrière (Arthaud)', '#7b1fa2'), 'ECOLOGIE POSITIVE': ('Écologie positive', '#9ccc65')},
+}
 ELEICOES = sorted(DATAS)
 
 
@@ -119,7 +152,12 @@ for e in ELEICOES:
             if k == 'AUTRES': lista.append({'k': 'AUTRES', 'n': 'Outras listas' if por_lista else 'Outros', 's': '', 'cor': '#9e9e9e'}); continue
             nu = (nuance_de.get(k, '') if por_lista else k) or ''
             nome, cor = N.get(nu.upper(), (nu or k, None))
-            ent = {'k': k, 'n': k.title() if por_lista and k.isupper() else (k if por_lista else nome), 's': nu if por_lista else k}
+            ano = int(e[:4])
+            if tipo == 'euro' and k.upper() in LISTAS.get(ano, {}):
+                nome, cor = LISTAS[ano][k.upper()]
+                ent = {'k': k, 'n': nome, 's': nu or k}
+            else:
+                ent = {'k': k, 'n': k.title() if por_lista else nome, 's': nu if por_lista else k}
             if cor: ent['cor'] = cor
             lista.append(ent)
     ks = [x['k'] for x in lista]
@@ -156,3 +194,5 @@ for e in ELEICOES:
                        'bai': {k: [int(y) for y in v] for k, v in zip(x.index, x[cols].values.tolist())}},
                       open(f'public/data/fr/locais/{slug}/{dep}.json', 'w'), separators=(',', ':'))
 json.dump(resumo, open('/tmp/fr-bv.json', 'w'), indent=1)
+# eleições com bureaux no site (src/lib/franca.ts)
+json.dump(sorted(k for k, v in resumo.items() if v['votantes'] >= 0.8), open('src/lib/franca-bureaux.json', 'w'))

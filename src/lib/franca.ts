@@ -1,8 +1,24 @@
-/** França: eleição presidencial por departamento e comuna, 2002–2022 (ADR 0046). */
+/**
+ * França: presidenciais (2002–2022), legislativas (2002–2024) e europeias (1999–2024) por departamento, comuna e,
+ * onde os códigos casam com os contornos do REU, por bureau de vote (ADR 0046, 0054).
+ */
 import type { EleicaoSimples, PaisSimples } from './simples';
+import BUREAUX_FR from './franca-bureaux.json';
 
-const e = (ano: number, data: string, turno: 1 | 2 = 1): EleicaoSimples =>
-  ({ slug: turno === 2 ? `${ano}-2t` : String(ano), ano, data, turno, rotulo: turno === 2 ? '2º turno' : '1º turno', malha: String(ano) });
+// malha de comunas de cada eleição: a do ano com malha própria mais próximo antes dela
+const MALHA = (ano: number) => String([2024, 2022, 2017, 2012, 2007, 2002].find((m) => m <= ano) ?? 2002);
+// eleições com resultado por bureau de vote (códigos que casam com os contornos do REU; scripts/franca/eleicoes.py)
+const BUREAUX = new Set<string>(BUREAUX_FR);
+const e = (ano: number, data: string, turno: 1 | 2 = 1): EleicaoSimples => {
+  const slug = turno === 2 ? `${ano}-2t` : String(ano);
+  return { slug, ano, data, turno, rotulo: turno === 2 ? '2º turno' : '1º turno', malha: MALHA(ano), locais: BUREAUX.has(slug) };
+};
+const leg = (ano: number, data: string, turno: 1 | 2 = 1): EleicaoSimples => {
+  const slug = `leg-${ano}${turno === 2 ? '-2t' : ''}`;
+  return { slug, ano, data, turno, rotulo: turno === 2 ? '2º turno' : '1º turno', malha: MALHA(ano), cargo: 'legislativas', locais: BUREAUX.has(slug) };
+};
+const eur = (ano: number, data: string): EleicaoSimples =>
+  ({ slug: `eur-${ano}`, ano, data, turno: 1, rotulo: 'Turno único', malha: MALHA(ano), cargo: 'europeias', locais: BUREAUX.has(`eur-${ano}`) });
 
 export const PAIS_FRANCA: PaisSimples = {
   id: 'franca', pasta: 'fr', nome: 'França', bandeira: '🇫🇷',
@@ -10,11 +26,22 @@ export const PAIS_FRANCA: PaisSimples = {
     e(2022, '10/04/2022'), e(2022, '24/04/2022', 2), e(2017, '23/04/2017'), e(2017, '07/05/2017', 2),
     e(2012, '22/04/2012'), e(2012, '06/05/2012', 2), e(2007, '22/04/2007'), e(2007, '06/05/2007', 2),
     e(2002, '21/04/2002'), e(2002, '05/05/2002', 2),
+    leg(2024, '30/06/2024'), leg(2024, '07/07/2024', 2), leg(2022, '12/06/2022'), leg(2022, '19/06/2022', 2),
+    leg(2017, '11/06/2017'), leg(2017, '18/06/2017', 2), leg(2012, '10/06/2012'), leg(2012, '17/06/2012', 2),
+    leg(2007, '10/06/2007'), leg(2007, '17/06/2007', 2), leg(2002, '09/06/2002'), leg(2002, '16/06/2002', 2),
+    eur(2024, '09/06/2024'), eur(2019, '26/05/2019'), eur(2014, '25/05/2014'), eur(2009, '07/06/2009'), eur(2004, '13/06/2004'),
+    eur(1999, '13/06/1999'),
   ],
+  cargos: {
+    presidente: { rotulo: 'Presidenciais', titulo: 'Presidente', marca: 'Presidente' },
+    legislativas: { rotulo: 'Legislativas', titulo: 'Assemblée nationale (votos por nuance)', marca: 'Legislativas' },
+    europeias: { rotulo: 'Europeias', titulo: 'Parlamento Europeu', marca: 'Europeias' },
+  },
   padrao: '2022-2t',
   niveis: [
     { obj: 'n1', id: 'departamentos', rotulo: 'Departamentos', un: ['departamento', 'departamentos'] },
     { obj: 'n3', id: 'comunas', rotulo: 'Comunas', un: ['comuna', 'comunas'], fem: true },
+    { obj: 'bai', id: 'bureaux', rotulo: 'Bureaux de vote', un: ['bureau de vote', 'bureaux de vote'] },
   ],
   n1: {
     '01': ['Ain', 'ain'],
@@ -128,8 +155,15 @@ export const PAIS_FRANCA: PaisSimples = {
   baseTexto: 'Percentuais sobre os votos expressos (sem brancos e nulos), como na França.',
   fonte: 'Fonte: Ministère de l\'Intérieur, resultados por bureau de vote (data.gouv.fr, «Données des élections agrégées»), somados por comuna.',
   links: [['data.gouv.fr — Données des élections agrégées', 'https://www.data.gouv.fr/fr/datasets/donnees-des-elections-agregees/'], ['Ministère de l\'Intérieur — résultats', 'https://www.resultats-elections.interieur.gouv.fr/']],
-  creditoMapa: 'Malha: comunas e departamentos de 2024 e comunas delegadas (IGN / Etalab, contours-administratifs) · Resultados: Ministère de l\'Intérieur',
-  notas: (x) => (x.ano < 2017
-    ? 'Até 2012 os brancos eram contados com os nulos. A fonte não traz o voto do exterior e de parte do ultramar (Nova Caledônia, Polinésia) nestes anos. Comunas que se juntaram depois aparecem com o contorno da comuna delegada.'
-    : 'O ultramar aparece em quadros ao lado da metrópole. O voto dos franceses no exterior entra no total, sem lugar no mapa.'),
+  creditoMapa: 'Malha: comunas e departamentos de 2024 e comunas delegadas (IGN / Etalab, contours-administratifs); bureaux de vote: contornos do Etalab a partir do REU · Resultados: Ministère de l\'Intérieur',
+  notas: (x) => [
+    x.cargo === 'legislativas'
+      ? 'Cada circunscrição tem os seus candidatos: os votos foram somados pela nuance política que o Ministério deu a cada um (a cor é da nuance, não do candidato).'
+        + (x.turno === 2 ? ' No 2º turno só votam as circunscrições sem eleito no 1º, por isso o total nacional não é comparável ao do 1º turno.' : '')
+      : x.cargo === 'europeias'
+        ? ([2004, 2009, 2014].includes(x.ano) ? 'De 2004 a 2014 as listas eram por circunscrição regional: os votos foram somados pela nuance de cada lista.' : 'Listas nacionais; as com menos de 0,3% dos votos aparecem somadas em «Outras listas».')
+        : '',
+    x.ano < 2017 ? 'Até 2012 os brancos eram contados com os nulos. Comunas que se juntaram depois aparecem com o contorno da comuna delegada.' : 'O ultramar aparece em quadros ao lado da metrópole. O voto dos franceses no exterior entra no total, sem lugar no mapa.',
+    x.locais ? 'Bureaux de vote (escolha um departamento): o resultado de cada bureau, desenhado com os contornos propostos pelo Etalab a partir dos endereços dos eleitores no Répertoire électoral unique (REU); bureaux cujo código mudou desde então ficam fora do mapa, mas contam na comuna.' : '',
+  ].filter(Boolean).join(' '),
 };
