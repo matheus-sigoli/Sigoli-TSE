@@ -1,10 +1,16 @@
 #!/usr/bin/env python3
-"""Recursos dos conjuntos do CDSP (Sciences Po) e do Ministério com resultados antigos."""
-import json, urllib.request
+"""Conjuntos do Ministère de l'Intérieur com resultados de eleições antigas por comuna."""
+import json, urllib.request, urllib.parse
 UA = {'User-Agent': 'SigoliTSE/1.0 (github.com/matheus-sigoli/Sigoli-TSE)'}
 get = lambda u: json.load(urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=120))
-for ds in ['54aeb906c751df6643de6534', '547744abc751df097472f5d4', '5369937aa3a729239d2041db', '57ba033988ee387651b627a9']:
-    d = get(f'https://www.data.gouv.fr/api/1/datasets/{ds}/')
-    print('##', d['title'], '|', d.get('license'), '|', (d.get('description') or '')[:600].replace('\n', ' '))
-    for r in d['resources']:
-        print('  ', r['title'], '|', r.get('format'), '|', r.get('filesize'), '|', r['url'])
+vistos = set()
+for q in ['Election présidentielle 1988 Résultats', 'Election présidentielle 1981 Résultats', 'Election présidentielle 1974', 'Elections législatives 1993 Résultats', 'Elections législatives 1988 Résultats', 'Elections législatives 1986', 'Elections européennes 1994 Résultats', 'Elections européennes 1989', 'Elections européennes 1984', 'Elections européennes 1979', 'Référendum 1992 Résultats']:
+    d = get('https://www.data.gouv.fr/api/1/datasets/?q=' + urllib.parse.quote(q) + '&page_size=10')
+    for x in d['data']:
+        if x['id'] in vistos: continue
+        vistos.add(x['id'])
+        org = (x.get('organization') or {}).get('name', '')
+        print('##', x['id'], '|', x['title'], '|', org, '|', (x.get('description') or '')[:150].replace('\n', ' '))
+        if 'Minist' in org:
+            for r in x['resources'][:6]:
+                print('     ', r['title'], '|', r.get('format'), '|', r.get('filesize'), '|', r['url'])
