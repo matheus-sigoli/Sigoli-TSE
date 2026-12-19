@@ -18,3 +18,6 @@ antigos da França.
     pintam os departamentos de hoje (`alias`);
   - presidenciais de 1995 e legislativas de 1993 e 1997 por comuna: arquivos do Ministère de l'Intérieur;
   - europeias antes de 1999: sem fonte aberta por departamento ou comuna.
+- Outros países pela Wikipedia: Costa Rica 1953–1982 por província (`scripts/paises/wiki_simples.py`). Uruguai antes
+  de 1984 só tem os eleitos por departamento (sem votos), Colômbia antes de 1958 não tem tabela por departamento, e o
+  Chile antes de 1989 tem tabelas pelas províncias antigas (anteriores às regiões de 1974), que não existem na malha.

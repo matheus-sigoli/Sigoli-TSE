@@ -56,6 +56,11 @@ PAISES = {
         'iso': 'CRI', 'artigo': 'Elecciones_generales_de_Costa_Rica_de_{ano}',
         'n1': {'01': 'San José', '02': 'Alajuela', '03': 'Cartago', '04': 'Heredia', '05': 'Guanacaste', '06': 'Puntarenas', '07': 'Limón'},
         'eleicoes': [
+            # 1953–1982: tabelas por província dos artigos (ADR 0055)
+            ('1953', 1953, '26/07/1953', 'html', 10, None), ('1958', 1958, '02/02/1958', 'html', 11, None),
+            ('1962', 1962, '04/02/1962', 'html', 13, None), ('1966', 1966, '06/02/1966', 'html', 11, None),
+            ('1970', 1970, '01/02/1970', 'html', 15, None), ('1974', 1974, '03/02/1974', 'html', 17, None),
+            ('1978', 1978, '05/02/1978', 'html', 23, None), ('1982', 1982, '07/02/1982', 'html', 21, None),
             ('1986', 1986, '02/02/1986', 'html', 18, None), ('1990', 1990, '04/02/1990', 'html', 23, None),
             ('1994', 1994, '06/02/1994', 'html', 25, None), ('1998', 1998, '01/02/1998', 'html', 24, None),
             ('2002', 2002, '03/02/2002', 'html', 29, None), ('2002-2t', 2002, '07/04/2002', 'html', 39, None),
@@ -117,7 +122,7 @@ def extrair(cfg, ano, fonte, idx):
 
 
 COR_SIGLA = {'PLN': '#00843d', 'PUSC': '#1f3a93', 'PAC': '#f4c300', 'ML': '#c11f2f', 'FA': '#b8860b', 'PIN': '#6a1b9a',
-             'FD': '#ff6f00', 'PRN': '#1e88e5', 'PUN': '#455a64'}
+             'FD': '#ff6f00', 'PRN': '#1e88e5', 'PUN': '#455a64', 'CU': '#1f3a93', 'PD': '#8d6e63', 'PU': '#c62828'}
 
 
 def candidatos_do_artigo(dados, wikitexto):
@@ -127,7 +132,7 @@ def candidatos_do_artigo(dados, wikitexto):
     for d in dados.values():
         for k in d:
             r = k.split(' / ')[0]
-            if r not in rot and not sa(r).startswith(('total', 'votos', 'electores', 'abstenc', 'nulos', 'blancos', 'emitidos', 'validos')):
+            if r not in rot and not sa(r).startswith(('total', 'votos', 'electores', 'abstenc', 'nulos', 'blancos', 'emitidos', 'validos', 'registrad', 'diferencia', 'participac', 'distrito', 'provincia')):
                 rot.append(r)
         break
     out = []

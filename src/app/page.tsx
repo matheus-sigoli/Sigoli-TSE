@@ -528,7 +528,7 @@ export default function Inicio() {
             abaSimples(PAIS_COLOMBIA, 'Eleições presidenciais de 1958 a 2026: por município até 2022 (Registraduría/CEDAE e escrutínio mesa a mesa publicado pela MOE) e por departamento no 2º turno de 2022 e em 2026 (Wikipedia).'),
             abaSimples(PAIS_BOLIVIA, 'Eleições presidenciais de 2005 a 2025 por departamento (Órgano Electoral Plurinacional, via Wikipedia).'),
             abaSimples(PAIS_PARAGUAI, 'Eleição presidencial de 2023 por departamento (TSJE, via Wikipedia).'),
-            abaSimples(PAIS_COSTARICA, 'Eleições presidenciais de 1986 a 2018 por província (Tribunal Supremo de Elecciones, via Wikipedia).'),
+            abaSimples(PAIS_COSTARICA, 'Eleições presidenciais de 1953 a 2018 por província (Tribunal Supremo de Elecciones, via Wikipedia).'),
           ]} />
         </section>
 
