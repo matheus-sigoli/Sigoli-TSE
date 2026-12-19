@@ -1,13 +1,10 @@
 #!/usr/bin/env python3
-"""Procura no data.gouv.fr os resultados antigos (antes de 1999) por departamento ou comuna."""
-import json, urllib.request, urllib.parse
+"""Recursos dos conjuntos do CDSP (Sciences Po) e do Ministério com resultados antigos."""
+import json, urllib.request
 UA = {'User-Agent': 'SigoliTSE/1.0 (github.com/matheus-sigoli/Sigoli-TSE)'}
 get = lambda u: json.load(urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=120))
-for q in ['elections presidentielles 1965', 'élection présidentielle 1995 résultats', 'élections législatives 1958', 'élections législatives 1997 résultats', 'élections européennes 1979', 'élections européennes 1994 résultats', 'resultats electoraux historiques', 'élection présidentielle 1988']:
-    d = get('https://www.data.gouv.fr/api/1/datasets/?q=' + urllib.parse.quote(q) + '&page_size=12')
-    print('## busca', q)
-    for x in d['data']:
-        print('  ', x['id'], '|', x['title'], '|', (x.get('organization') or {}).get('name'))
-        if (x.get('organization') or {}).get('name', '').startswith('Minist') or 'Cevipof' in str(x.get('organization')):
-            for r in x['resources'][:12]:
-                print('      ', r['title'], '|', r.get('format'), '|', r.get('filesize'), '|', r['url'])
+for ds in ['54aeb906c751df6643de6534', '547744abc751df097472f5d4', '5369937aa3a729239d2041db', '57ba033988ee387651b627a9']:
+    d = get(f'https://www.data.gouv.fr/api/1/datasets/{ds}/')
+    print('##', d['title'], '|', d.get('license'), '|', (d.get('description') or '')[:600].replace('\n', ' '))
+    for r in d['resources']:
+        print('  ', r['title'], '|', r.get('format'), '|', r.get('filesize'), '|', r['url'])
