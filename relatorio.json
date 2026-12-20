@@ -1,0 +1,68 @@
+[
+  {
+    "nome": "p-fr1965",
+    "url": "/franca/1965-2t",
+    "ms": 3453,
+    "erros": [
+      "404 https://sigoli-tse-municipal-2000.dev-matheussigoli.workers.dev/data/fr/presidente/1965-2t.json",
+      "error: Failed to load resource: the server responded with a status of 404 ()"
+    ],
+    "painel": "Presidente\nLegislativas\nEuropeias\nFrança\n\nPresidente, 2º turno, 19/12/1965. Percentuais sobre os votos expressos (sem brancos e nulos), como na França.\n\n1º turno\n2º turno\n\nNão foi possível carregar os resultados.\n\nVerifique sua conexão e recarregue a página.\n\nClique num candidato para ver onde ele teve mais votos.\n\nFonte: Ministère de l'Intérieur, resultados por bureau de vote (data.gouv.fr, «Données des élections agrégées»), somados por comuna. data.gouv.fr — Données des élections agrégées · Ministère de l'Intérieur — résultats. Por departamento: resultados por circunscrição do CDSP (Sciences Po, «Elections présidentielles 1965-2012» e «Elections législatives 1958-2012», data.gouv.fr) somados por departamento. Antes de 1968 Paris e os departamentos ao redor eram a Seine, e Essonne e Val-d'Oise faziam parte da Seine-et-Oise: aparecem com o resultado do departamento de então. A Córsega era um departamento só. Até 2012 os brancos eram contados com os nulos. Comunas que se juntaram depois aparecem com o contorno da comuna delegada.",
+    "filtros": "Sigoli\n.TSE\n\nFrança · Presidente, até o bureau de vote\n\nPT\nEN\nES\nFR\n🇧🇷 Brasil\n🇪🇸 Espanha\n🇦🇷 Argentina\n🇺🇸 EUA\n🇵🇹 Portugal\n🇲🇽 México\n🇨🇱 Chile\n🇵🇪 Peru\n🇺🇾 Uruguai\n🇫🇷 França\n🇨🇴 Colômbia\n🇧🇴 Bolívia\n🇵🇾 Paraguai\n🇨🇷 Costa Rica\nEleição\n2022\n2017\n2012\n2007\n2002\n1995\n1988\n1981\n1974\n1969\n1965\nOnde\nFrança\nAin\nAisne\nAllier\nAlpes-de-Haute-Provence\nAlpes-Maritimes\nArdèche\nArdennes\nAriège\nAube\nAude\nAveyron\nBas-Rhin\nBouches-du-Rhône\nCalvados\nCantal\nCharente\nCharente-Maritime\nCher\nCorrèze\nCorse-du-Sud\nCôte-d'Or\nCôtes-d'Armor\nCreuse\nDeux-Sèvres\nDordogne\nDoubs\nDrôme\nEssonne\nEure\nEure-et-Loir\nFinistère\nFranceses no exterior\nGard\nGers\nGironde\nGuadeloupe\nGuyane\nHaut-Rhin\nHaute-Corse\nHaute-Garonne\nHaute-Loire\nHaute-Marne\nHaute-Saône\nHaute-Savoie\nHaute-Vienne\nHautes-Alpes\nHautes-Pyrénées\n",
+    "creditos": "Malha: comunas e departamentos de 2024 e comunas delegadas (IGN / Etalab, contours-administratifs); bureaux de vote: contornos do Etalab a partir do REU · Resultados: Ministère de l'Intérieur",
+    "faltam": [],
+    "areas": 109,
+    "circulos": 0
+  },
+  {
+    "nome": "p-fr1995",
+    "url": "/franca/1995",
+    "ms": 2714,
+    "erros": [
+      "404 https://sigoli-tse-municipal-2000.dev-matheussigoli.workers.dev/data/fr/presidente/1995.json",
+      "error: Failed to load resource: the server responded with a status of 404 ()"
+    ],
+    "painel": "Presidente\nLegislativas\nEuropeias\nFrança\n\nPresidente, 1º turno, 23/04/1995. Percentuais sobre os votos expressos (sem brancos e nulos), como na França.\n\n1º turno\n2º turno\n\nNão foi possível carregar os resultados.\n\nVerifique sua conexão e recarregue a página.\n\nClique num candidato para ver onde ele teve mais votos.\n\nFonte: Ministère de l'Intérieur, resultados por bureau de vote (data.gouv.fr, «Données des élections agrégées»), somados por comuna. data.gouv.fr — Données des élections agrégées · Ministère de l'Intérieur — résultats. Por comuna: arquivos do Ministère de l'Intérieur (data.gouv.fr). Até 2012 os brancos eram contados com os nulos. Comunas que se juntaram depois aparecem com o contorno da comuna delegada.",
+    "filtros": "Sigoli\n.TSE\n\nFrança · Presidente, até o bureau de vote\n\nPT\nEN\nES\nFR\n🇧🇷 Brasil\n🇪🇸 Espanha\n🇦🇷 Argentina\n🇺🇸 EUA\n🇵🇹 Portugal\n🇲🇽 México\n🇨🇱 Chile\n🇵🇪 Peru\n🇺🇾 Uruguai\n🇫🇷 França\n🇨🇴 Colômbia\n🇧🇴 Bolívia\n🇵🇾 Paraguai\n🇨🇷 Costa Rica\nEleição\n2022\n2017\n2012\n2007\n2002\n1995\n1988\n1981\n1974\n1969\n1965\nOnde\nFrança\nAin\nAisne\nAllier\nAlpes-de-Haute-Provence\nAlpes-Maritimes\nArdèche\nArdennes\nAriège\nAube\nAude\nAveyron\nBas-Rhin\nBouches-du-Rhône\nCalvados\nCantal\nCharente\nCharente-Maritime\nCher\nCorrèze\nCorse-du-Sud\nCôte-d'Or\nCôtes-d'Armor\nCreuse\nDeux-Sèvres\nDordogne\nDoubs\nDrôme\nEssonne\nEure\nEure-et-Loir\nFinistère\nFranceses no exterior\nGard\nGers\nGironde\nGuadeloupe\nGuyane\nHaut-Rhin\nHaute-Corse\nHaute-Garonne\nHaute-Loire\nHaute-Marne\nHaute-Saône\nHaute-Savoie\nHaute-Vienne\nHautes-Alpes\nHautes-Pyrénées\n",
+    "creditos": "Malha: comunas e departamentos de 2024 e comunas delegadas (IGN / Etalab, contours-administratifs); bureaux de vote: contornos do Etalab a partir do REU · Resultados: Ministère de l'Intérieur",
+    "faltam": [],
+    "areas": 109,
+    "circulos": 0
+  },
+  {
+    "nome": "p-cr1953",
+    "url": "/costarica/1953",
+    "ms": 2531,
+    "erros": [],
+    "painel": "Presidente\nCosta Rica\n\nPresidente, 26/07/1953. Percentuais sobre os votos válidos, como no Tribunal Supremo de Elecciones.\n\nVotantes\n197.489\nBrancos e nulos\n2,2%\n\nClique num candidato para ver onde ele teve mais votos.\n\nJF\nJosé Figueres Ferrer\nPLN\nVencedor em 7 províncias\n64,77%\n123.444 votos\nFC\nFernando Castro Cervantes\nPD\n35,23%\n67.144 votos\n\nFonte: tabelas por província dos artigos da Wikipedia em espanhol, que citam o Tribunal Supremo de Elecciones (TSE). Sem brancos, nulos e voto no exterior. Wikipedia — Elecciones generales de Costa Rica de 2018 · TSE — resultados 2026. Por enquanto só por província. 2022 e 2026 ficam para quando o arquivo do TSE (por cantão e distrito) estiver aqui: a Wikipedia só traz porcentagens por província nesses anos.",
+    "filtros": "Sigoli\n.TSE\n\nCosta Rica · Presidente, até a província\n\nPT\nEN\nES\nFR\n🇧🇷 Brasil\n🇪🇸 Espanha\n🇦🇷 Argentina\n🇺🇸 EUA\n🇵🇹 Portugal\n🇲🇽 México\n🇨🇱 Chile\n🇵🇪 Peru\n🇺🇾 Uruguai\n🇫🇷 França\n🇨🇴 Colômbia\n🇧🇴 Bolívia\n🇵🇾 Paraguai\n🇨🇷 Costa Rica\nEleição\n2018\n2014\n2010\n2006\n2002\n1998\n1994\n1990\n1986\n1982\n1978\n1974\n1970\n1966\n1962\n1958\n1953\nOnde\nCosta Rica\nAlajuela\nCartago\nGuanacaste\nHeredia\nLimón\nPuntarenas\nSan José\nVer por\nProvíncias\n\nClique numa área para ver o resultado; shift + clique soma várias. Nesta eleição a fonte só traz o resultado por província.\n\nVencedor na província\nJosé Figueres Ferrer\n\nTom mais escuro: vitória com mais votos (de 10% em 10%).\n\nSomar vários\nprovíncias: cada toque põe ou tira da soma (no computador, shift + clique)\nConsultar\npor Matheus Sigoli\n♥\nApoie o projeto (P",
+    "creditos": "Malha: geoBoundaries (províncias) · Resultados: TSE, via Wikipedia",
+    "faltam": [],
+    "areas": 9,
+    "circulos": 0
+  },
+  {
+    "nome": "p-mx",
+    "url": "/mexico",
+    "ms": 2665,
+    "erros": [],
+    "painel": "Presidente\nMéxico\n\nPresidente, 02/06/2024. Percentuais sobre a votação total (com nulos), como nos cómputos do INE.\n\nComparecimento\n61,0%\nAbstenção\n39,0%\nNulos\n2,3%\n\nClique num candidato para ver onde ele teve mais votos.\n\nCS\nClaudia Sheinbaum\nSigamos Haciendo Historia (MORENA-PT-PVEM)\nVencedor em 31 estados\n59,76%\n35.924.519 votos\nXG\nXóchitl Gálvez\nFuerza y Corazón por México (PAN-PRI-PRD)\nVencedor em 1 estado\n27,45%\n16.502.697 votos\nJÁ\nJorge Álvarez Máynez\nMovimiento Ciudadano\n10,32%\n6.204.710 votos\n…\nCandidatos não registrados\nVotos escritos na cédula\n0,14%\n83.114 votos\n\nFonte: cómputos distritais do INE (IFE até 2012) por casilla, reunidos por Eric Magar em emagar/elecRetrns; malha da cartografia eleitoral de 2006 em emagar/mxDistritos. Nos votos das coligações, o candidato soma todos os partidos e combinações que o apoiaram.",
+    "filtros": "Sigoli\n.TSE\n\nMéxico · Presidente, até a seção eleitoral\n\nPT\nEN\nES\nFR\n🇧🇷 Brasil\n🇪🇸 Espanha\n🇦🇷 Argentina\n🇺🇸 EUA\n🇵🇹 Portugal\n🇲🇽 México\n🇨🇱 Chile\n🇵🇪 Peru\n🇺🇾 Uruguai\n🇫🇷 França\n🇨🇴 Colômbia\n🇧🇴 Bolívia\n🇵🇾 Paraguai\n🇨🇷 Costa Rica\nEleição\n2024\n2018\n2012\n2006\n2000\n1994\n1988\n1982\n1976\n1970\n1964\n1920\nOnde\nMéxico\nAguascalientes\nBaja California\nBaja California Sur\nCampeche\nChiapas\nChihuahua\nCidade do México\nCoahuila\nColima\nDurango\nEstado de México\nGuanajuato\nGuerrero\nHidalgo\nJalisco\nMichoacán\nMorelos\nNayarit\nNuevo León\nOaxaca\nPuebla\nQuerétaro\nQuintana Roo\nSan Luis Potosí\nSinaloa\nSonora\nTabasco\nTamaulipas\nTlaxcala\nVeracruz\nYucatán\nZacatecas\nVários estados juntos\nVer por\nEstados\nMunicípios\n\nClique numa área para ver o resultado; shift + clique soma várias. Dois cliques abrem o est",
+    "creditos": "Malha: cartografia eleitoral do IFE (2006), via emagar/mxDistritos · Resultados: INE (cómputos distritais)",
+    "faltam": [],
+    "areas": 34,
+    "circulos": 0
+  },
+  {
+    "nome": "p-br-cid",
+    "url": "/2024/sp/prefeito?cid=3550308&nivel=bairros",
+    "ms": 3155,
+    "erros": [],
+    "painel": "Prefeito\nVereador\nBrasil\n/ São Paulo\nSão Paulo\n\nSão Paulo · 96 bairros\n\nPrefeito, 1º turno. Totalização final do TSE\n\n1º turno\n2º turno\nComparecimento\n72,7%\nAbstenção\n27,3%\nBrancos\n3,6%\nNulos\n6,2%\n\nClique num nome para ver onde ele teve mais votos.\n\n15\nRicardo Nunes (MDB)2º turno\nMDB / 15\nVice: Coronel Mello Araujo (PL)\nVencedor em 25 distritos\nColigação Caminho Seguro Pra São Paulo: PP / MDB / PL / PSD / REPUBLICANOS / SOLIDARIEDADE / PODE / AVANTE / PRD / MOBILIZA / UNIÃO\n29,49%\n1.801.139 votos\n50\nGuilherme Boulos (PSOL)2º turno\nPSOL / 50\nVice: Marta Suplicy (PT)\nVencedor em 36 distritos\nColigação Amor Por São Paulo: Federação PSOL REDE (PSOL / REDE) / Federação BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV) / PDT\n29,08%\n1.776.127 votos\n28\nPablo Marçal (PRTB)\nPRTB / 28\nVice: Antonia de Jesus (PRTB)\nVencedor em 35 distritos\n28,15%\n1.719.274 votos\n40\nTabata Amaral (PSB)\nPSB / 40\nVice: Lucia França (PSB)\n9,91%\n605.552 votos\n45\nDatena (PSDB)\nPSDB / 45\nVice: Jose Anibal (PSDB)\n1,84%\n112.344 votos\n30\nMarina Helena (NOVO)\nNOVO / 30\nVice: Coronel Priell (NOVO)\n1,38%\n84.212 votos\n80\nRicardo Senese (UP)\nUP / 80\nVice: Julia Soares (UP)\n0,09%\n5.593 votos\n16\nAltino Prazeres (PSTU)\nPSTU /",
+    "filtros": "Sigoli\n.TSE\n\nEleições 2024, município por município\n\nPT\nEN\nES\nFR\n🇧🇷 Brasil\n🇪🇸 Espanha\n🇦🇷 Argentina\n🇺🇸 EUA\n🇵🇹 Portugal\n🇲🇽 México\n🇨🇱 Chile\n🇵🇪 Peru\n🇺🇾 Uruguai\n🇫🇷 França\n🇨🇴 Colômbia\n🇧🇴 Bolívia\n🇵🇾 Paraguai\n🇨🇷 Costa Rica\nEleição\n2024\nMunicipais\n▾\nOnde\nBrasil\nAcre\nAlagoas\nAmapá\nAmazonas\nBahia\nCeará\nEspírito Santo\nGoiás\nMaranhão\nMato Grosso\nMato Grosso do Sul\nMinas Gerais\nPará\nParaíba\nParaná\nPernambuco\nPiauí\nRio de Janeiro\nRio Grande do Norte\nRio Grande do Sul\nRondônia\nRoraima\nSanta Catarina\nSão Paulo\nSergipe\nTocantins\nCidade\nSão Paulo\nVoltar ao estado\nVer por\nZonas\nBairros\nLocais\n\nBairros com área vêm do IBGE; os demais, do cadastro do TSE, aparecem como círculos. Shift + clique soma várias áreas.\n\nBuscar local de votação\nMapa por eleitores\nmais escuro onde há mais ele",
+    "creditos": "Malha: IBGE (distritos e subdistritos: Censo 2022) · Resultados: TSE",
+    "faltam": [],
+    "areas": 99,
+    "circulos": 0
+  }
+]
