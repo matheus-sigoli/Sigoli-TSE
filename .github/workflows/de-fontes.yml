@@ -3,6 +3,9 @@
 name: Fontes Alemanha
 on:
   workflow_dispatch:
+  push:
+    branches-ignore: [main]
+    paths: [.github/workflows/de-fontes.yml]
 jobs:
   baixar:
     runs-on: ubuntu-latest
