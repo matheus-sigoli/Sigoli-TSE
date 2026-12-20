@@ -6,6 +6,7 @@
  * Malha: CAOP da Direção-Geral do Território (2024; 2024_1 para 2026, com as freguesias desagregadas em 2025), em
  * /geo/pt/{caop}/portugal.json (o país, com Madeira e Açores aproximados do continente) e /geo/pt/{caop}/{círculo}.json.
  */
+import { corAnotada } from './coresAnotadas';
 import { atribuirCores, corDaFaixa, NEUTRO, registrarCoresPais, type Faixas } from './cores';
 import { buscar } from './dados';
 import { toGeoJSON, type Topology } from './topojson';
@@ -120,7 +121,9 @@ export function coresPT(a: ArquivoPT, daltonico: boolean): Faixas[] {
   const bases: Record<string, string> = {};
   const chaves = a.partidos.map((p) => {
     const k = a.tipo === 'ar' ? `PT-${p.k}` : `PTPR-${p.k}`;
-    if (p.cor) bases[k] = p.cor;
+    const anot = corAnotada('Portugal', p.s || p.k, a.eleicao);
+    if (anot) bases[k] = anot;
+    else if (p.cor) bases[k] = p.cor;
     return k;
   });
   registrarCoresPais('', bases);

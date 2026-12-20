@@ -5,6 +5,7 @@
  * Malha: cartografia eleitoral do IFE de 2006 (seções e municípios), reunida em emagar/mxDistritos, em /geo/mx/mexico.json
  * (municípios e estados) e /geo/mx/{EE}.json (seções e municípios de um estado).
  */
+import { corAnotada } from './coresAnotadas';
 import { atribuirCores, corDaFaixa, NEUTRO, registrarCoresPais, type Faixas } from './cores';
 import { buscar } from './dados';
 import { toGeoJSON, type Topology } from './topojson';
@@ -75,7 +76,9 @@ export function coresMX(a: ArquivoMX, daltonico: boolean): Faixas[] {
   const bases: Record<string, string> = {};
   const chaves = a.cands.map((c) => {
     const k = `MX${a.ano}-${c.k}`;
-    if (c.cor) bases[k] = c.cor;
+    const anot = corAnotada('México', c.s || c.k, String(a.ano));
+    if (anot) bases[k] = anot;
+    else if (c.cor) bases[k] = c.cor;
     return k;
   });
   registrarCoresPais('', bases);

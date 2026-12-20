@@ -6,6 +6,7 @@
  * Malha: departamentos do geoBoundaries (IGN, 2020) agrupados nas unidades de cada eleição, em /geo/ar/{malha}.json
  * (eleições com a mesma divisão dividem o arquivo).
  */
+import { corAnotada } from './coresAnotadas';
 import { atribuirCores, corDaFaixa, NEUTRO, registrarCoresPais, type Faixas } from './cores';
 import { buscar } from './dados';
 import { toGeoJSON, type Topology } from './topojson';
@@ -227,7 +228,7 @@ export function coresAR(a: ArquivoAR, daltonico: boolean): Faixas[] {
   const chaves = a.cands.map((c) => {
     const k = `AR${a.eleicao}-${c.k}`;
     const g = a.agrup?.find((x) => x.k === c.ag);
-    const cor = corFrenteAR(a.eleicao, `${c.s} | ${g?.n ?? ''} | ${c.ag ? '' : c.n}`) ?? c.cor ?? g?.cor;
+    const cor = corAnotada('Argentina', c.ag ? g?.n : c.s, a.eleicao) ?? corFrenteAR(a.eleicao, `${c.s} | ${g?.n ?? ''} | ${c.ag ? '' : c.n}`) ?? c.cor ?? g?.cor;
     if (cor && cor.toLowerCase() !== CINZA_ATLAS) {
       const grupo = c.ag ?? c.k;
       const j = vistos.get(grupo) ?? 0;

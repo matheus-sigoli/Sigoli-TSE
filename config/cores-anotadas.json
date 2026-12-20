@@ -1,0 +1,488 @@
+{
+ "_sobre": "Cores anotadas pelo Matheus na tabela \"Cores dos partidos — Sigoli.TSE\" (aba Principais): valem por cima da cor do arquivo e da paleta automática, por país e pelo nome do partido como aparece na tabela (ADR 0063).",
+ "regras": [
+  {
+   "pais": "Argentina",
+   "partido": "Partido Peronista",
+   "cor": "#5BAEE0"
+  },
+  {
+   "pais": "Argentina",
+   "partido": "Unión por la Patria",
+   "cor": "#8B008B",
+   "obs": "FR como partido principal (Sergio Massa)"
+  },
+  {
+   "pais": "Argentina",
+   "partido": "UNA",
+   "cor": "#8B008B",
+   "obs": "FR como partido principal (Sergio Massa)"
+  },
+  {
+   "pais": "Argentina",
+   "partido": "Concertación UNA",
+   "cor": "#FF0000"
+  },
+  {
+   "pais": "Argentina",
+   "partido": "UCR",
+   "cor": "#FF0000"
+  },
+  {
+   "pais": "Argentina",
+   "partido": "UCR + CFI",
+   "cor": "#FF0000"
+  },
+  {
+   "pais": "Argentina",
+   "partido": "UCR del Pueblo",
+   "cor": "#FF0000"
+  },
+  {
+   "pais": "Argentina",
+   "partido": "UCRP",
+   "cor": "#FF0000"
+  },
+  {
+   "pais": "Argentina",
+   "partido": "UDESO",
+   "cor": "#FF0000"
+  },
+  {
+   "pais": "Argentina",
+   "partido": "Unión Cívica Radical",
+   "cor": "#FF0000"
+  },
+  {
+   "pais": "Argentina",
+   "partido": "Unión Democrática",
+   "cor": "#FF0000"
+  },
+  {
+   "pais": "Bolívia",
+   "partido": "ADN",
+   "cor": "#A91521"
+  },
+  {
+   "pais": "Bolívia",
+   "partido": "ADN-PDC-NFR",
+   "cor": "#A91521",
+   "obs": "ADN como partido prinicipal"
+  },
+  {
+   "pais": "Bolívia",
+   "partido": "AP (ADN-MIR)",
+   "cor": "#A91521",
+   "obs": "ADN como partido prinicipal"
+  },
+  {
+   "pais": "Bolívia",
+   "partido": "Comunidad Ciudadana",
+   "cor": "#F26524"
+  },
+  {
+   "pais": "Bolívia",
+   "partido": "CONDEPA",
+   "cor": "#DDB73E"
+  },
+  {
+   "pais": "Bolívia",
+   "partido": "Libre",
+   "cor": "#FF0000"
+  },
+  {
+   "pais": "Bolívia",
+   "partido": "MIR",
+   "cor": "#FF6E00"
+  },
+  {
+   "pais": "Bolívia",
+   "partido": "MNR",
+   "cor": "#FFA5CA",
+   "obs": "MNR como partido principal"
+  },
+  {
+   "pais": "Bolívia",
+   "partido": "MNR-A",
+   "cor": "#FFA5CA",
+   "obs": "MNR como partido principal"
+  },
+  {
+   "pais": "Bolívia",
+   "partido": "MNR-MBL",
+   "cor": "#FFA5CA",
+   "obs": "MNR como partido principal"
+  },
+  {
+   "pais": "Bolívia",
+   "partido": "MNR-MRTKL",
+   "cor": "#FFA5CA",
+   "obs": "MNR como partido principal"
+  },
+  {
+   "pais": "Bolívia",
+   "partido": "NFR",
+   "cor": "#8C479B"
+  },
+  {
+   "pais": "Bolívia",
+   "partido": "PDC",
+   "cor": "#016167"
+  },
+  {
+   "pais": "Bolívia",
+   "partido": "PODEMOS",
+   "cor": "#A91521"
+  },
+  {
+   "pais": "Bolívia",
+   "partido": "PPB-CN",
+   "cor": "#8C479B"
+  },
+  {
+   "pais": "Bolívia",
+   "partido": "UD",
+   "cor": "#FFB848"
+  },
+  {
+   "pais": "Bolívia",
+   "partido": "UDP",
+   "cor": "#F27A30"
+  },
+  {
+   "pais": "Bolívia",
+   "partido": "UN",
+   "cor": "#FFB848"
+  },
+  {
+   "pais": "Bolívia",
+   "partido": "UN-CP",
+   "cor": "#FFB848"
+  },
+  {
+   "pais": "Bolívia",
+   "partido": "Unidad",
+   "cor": "#FFB848"
+  },
+  {
+   "pais": "Chile",
+   "partido": "FRAP",
+   "cor": "#FF0000"
+  },
+  {
+   "pais": "Chile",
+   "partido": "Frente Popular (PR)",
+   "cor": "#CD5C5C"
+  },
+  {
+   "pais": "Chile",
+   "partido": "Independiente",
+   "cor": "#555555"
+  },
+  {
+   "pais": "Chile",
+   "partido": "Independiente (apoio Conservador-Liberal)",
+   "cor": "#000000"
+  },
+  {
+   "pais": "Chile",
+   "partido": "Partido Agrario Laborista",
+   "cor": "#000000",
+   "obs": "Ibanez era Independente, PAL apoiou a candidatura"
+  },
+  {
+   "pais": "Chile",
+   "partido": "Partido Radical",
+   "cor": "#CD5C5C"
+  },
+  {
+   "pais": "Chile",
+   "partido": "Partido Radical (Frente Democrático)",
+   "cor": "#CD5C5C"
+  },
+  {
+   "pais": "Chile",
+   "partido": "PDG",
+   "cor": "#33334D"
+  },
+  {
+   "pais": "Chile",
+   "partido": "Unidad Popular",
+   "cor": "#FF0000"
+  },
+  {
+   "pais": "Colômbia",
+   "partido": "Equipo por Colombia",
+   "cor": "#0069B3"
+  },
+  {
+   "pais": "Colômbia",
+   "partido": "Outros",
+   "cor": "#555555"
+  },
+  {
+   "pais": "Colômbia",
+   "partido": "Primero Colombia",
+   "cor": "#800080"
+  },
+  {
+   "pais": "Colômbia",
+   "partido": "Conservador",
+   "cor": "#0069B3"
+  },
+  {
+   "pais": "Colômbia",
+   "partido": "Defensores de la Patria",
+   "cor": "#000066"
+  },
+  {
+   "pais": "Colômbia",
+   "partido": "UP",
+   "cor": "#FFE500"
+  },
+  {
+   "pais": "Colômbia",
+   "partido": "Julio César Pernía",
+   "cor": "#FFE500"
+  },
+  {
+   "pais": "Colômbia",
+   "partido": "Centro Democrático",
+   "cor": "#63B9E9"
+  },
+  {
+   "pais": "Colômbia",
+   "partido": "MSN",
+   "cor": "#00FE92"
+  },
+  {
+   "pais": "Colômbia",
+   "partido": "ANAPO",
+   "cor": "#FFE500"
+  },
+  {
+   "pais": "Colômbia",
+   "partido": "Sí Colombia",
+   "cor": "#00FE92"
+  },
+  {
+   "pais": "Colômbia",
+   "partido": "Gabriel Antonio Goyeneche",
+   "cor": "#555555"
+  },
+  {
+   "pais": "Colômbia",
+   "partido": "Liberal",
+   "cor": "#C90000"
+  },
+  {
+   "pais": "Colômbia",
+   "partido": "La U",
+   "cor": "#FF8B00"
+  },
+  {
+   "pais": "Colômbia",
+   "partido": "AD M-19",
+   "cor": "#FFE500"
+  },
+  {
+   "pais": "Colômbia",
+   "partido": "Nuevo Liberalismo",
+   "cor": "#FF914D"
+  },
+  {
+   "pais": "Colômbia",
+   "partido": "Liga Anticorrupción",
+   "cor": "#FED141"
+  },
+  {
+   "pais": "Costa Rica",
+   "partido": "PLN",
+   "cor": "#008024"
+  },
+  {
+   "pais": "Costa Rica",
+   "partido": "PAC",
+   "cor": "#E02329"
+  },
+  {
+   "pais": "Espanha",
+   "partido": "Cs",
+   "cor": "#EB6109"
+  },
+  {
+   "pais": "França",
+   "partido": "RN",
+   "cor": "#555555",
+   "presidenteAte": 2002,
+   "obs": "Na eleição de presidente, use a cor nova até a eleição de 2002, pra frente seria a cor atual"
+  },
+  {
+   "pais": "França",
+   "partido": "RPR",
+   "cor": "#08206F"
+  },
+  {
+   "pais": "França",
+   "partido": "UMP",
+   "cor": "#08206F"
+  },
+  {
+   "pais": "França",
+   "partido": "LMAJ",
+   "cor": "#08206F"
+  },
+  {
+   "pais": "França",
+   "partido": "LR",
+   "cor": "#08206F"
+  },
+  {
+   "pais": "França",
+   "partido": "LUMP",
+   "cor": "#08206F"
+  },
+  {
+   "pais": "França",
+   "partido": "DTE",
+   "cor": "#08206F"
+  },
+  {
+   "pais": "França",
+   "partido": "SOC",
+   "cor": "#E3265B",
+   "obs": "PS como partido principal"
+  },
+  {
+   "pais": "França",
+   "partido": "PS",
+   "cor": "#E3265B",
+   "obs": "PS como partido principal"
+  },
+  {
+   "pais": "França",
+   "partido": "PSMRG",
+   "cor": "#E3265B",
+   "obs": "PS como partido principal"
+  },
+  {
+   "pais": "França",
+   "partido": "LPS",
+   "cor": "#E3265B",
+   "obs": "PS como partido principal"
+  },
+  {
+   "pais": "França",
+   "partido": "GAU",
+   "cor": "#E3265B",
+   "obs": "PS como partido principal"
+  },
+  {
+   "pais": "França",
+   "partido": "FGDS",
+   "cor": "#E3265B",
+   "obs": "PS como partido principal"
+  },
+  {
+   "pais": "França",
+   "partido": "LSOC",
+   "cor": "#E3265B",
+   "obs": "PS como partido principal"
+  },
+  {
+   "pais": "França",
+   "partido": "SFIO",
+   "cor": "#E3265B",
+   "obs": "PS como partido principal"
+  },
+  {
+   "pais": "França",
+   "partido": "LUG",
+   "cor": "#E3265B",
+   "obs": "PS como partido principal"
+  },
+  {
+   "pais": "França",
+   "partido": "UDF",
+   "cor": "#00CCCC"
+  },
+  {
+   "pais": "França",
+   "partido": "CD",
+   "cor": "#00CCCC"
+  },
+  {
+   "pais": "França",
+   "partido": "MRP",
+   "cor": "#00CCCC"
+  },
+  {
+   "pais": "França",
+   "partido": "UDFD",
+   "cor": "#00CCCC"
+  },
+  {
+   "pais": "França",
+   "partido": "LUDF",
+   "cor": "#00CCCC"
+  },
+  {
+   "pais": "México",
+   "partido": "Partido Liberal Constitucionalista",
+   "cor": "#CD0000"
+  },
+  {
+   "pais": "México",
+   "partido": "Partido Nacional Republicano",
+   "cor": "#009150"
+  },
+  {
+   "pais": "México",
+   "partido": "Independente",
+   "cor": "#555555"
+  },
+  {
+   "pais": "Paraguai",
+   "partido": "Alianza Patriótica para el Cambio",
+   "cor": "#BA56D4"
+  },
+  {
+   "pais": "Peru",
+   "partido": "Renovación Popular",
+   "cor": "#00A0E2"
+  },
+  {
+   "pais": "Peru",
+   "partido": "Frente de Juventudes Democraticas",
+   "cor": "#FF0000"
+  },
+  {
+   "pais": "Peru",
+   "partido": "Peru Posible",
+   "cor": "#017244"
+  },
+  {
+   "pais": "Peru",
+   "partido": "Frente Nacional",
+   "cor": "#D6BB84"
+  },
+  {
+   "pais": "Peru",
+   "partido": "Gana Peru",
+   "cor": "#FF0000"
+  },
+  {
+   "pais": "Argentina",
+   "partido": "Unidos por una Nueva Alternativa",
+   "cor": "#8B008B",
+   "obs": "FR como partido principal (Sergio Massa)"
+  },
+  {
+   "pais": "França",
+   "partido": "FN",
+   "cor": "#555555",
+   "presidenteAte": 2002,
+   "obs": "Mesma regra do RN (o partido se chamava FN): cinza nas presidenciais até 2002"
+  }
+ ]
+}
