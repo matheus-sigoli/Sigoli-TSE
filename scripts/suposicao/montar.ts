@@ -19,6 +19,8 @@ import { PAIS_BOLIVIA } from '@/lib/bolivia';
 import { PAIS_PARAGUAI } from '@/lib/paraguai';
 import { PAIS_COSTARICA } from '@/lib/costarica';
 import { PAIS_ALEMANHA } from '@/lib/alemanha';
+import { PAIS_JAPAO } from '@/lib/japao';
+import { PAIS_REINOUNIDO } from '@/lib/reinounido';
 import { PROVINCIAS } from '@/lib/espanha';
 import { PROVINCIAS_AR } from '@/lib/argentina';
 import { ESTADOS_MX } from '@/lib/mexico';
@@ -121,6 +123,10 @@ simples(PAIS_PARAGUAI, 'unico', { slug: '2023', lados: { 'ANR (Colorado)': DIR, 
   [{ slug: '2023', rotulo: '2023' }]);
 simples(PAIS_ALEMANHA, 'lista', { slug: '2025', cargo: 'zweitstimme', lados: { SPD: CE, Grüne: CE, Linke: ESQ, BSW: ESQ, CDU: CD, CSU: CD, FDP: CD, AfD: DIR } },
   [{ slug: '2025', cargo: 'zweitstimme', rotulo: '2025, 2º voto (Zweitstimme)' }]);
+simples(PAIS_JAPAO, 'lista', { slug: '2024', cargo: 'proporcional', lados: { JCP: ESQ, Reiwa: ESQ, SDP: ESQ, CDP: CE, CRA: CE, DPFP: C, Mirai: C, Komeito: CD, LDP: CD, Ishin: CD, Sanseito: DIR, CPJ: DIR } },
+  [{ slug: '2026', cargo: 'proporcional', rotulo: '2026, Representantes (proporcional)' }, { slug: '2024', cargo: 'proporcional', rotulo: '2024, Representantes (proporcional)' }]);
+simples(PAIS_REINOUNIDO, 'unico', { slug: '2024', cargo: 'comuns', lados: { Lab: CE, Green: ESQ, SNP: CE, PC: CE, SF: ESQ, SDLP: CE, WPB: ESQ, LD: C, APNI: C, Con: CD, UUP: CD, DUP: DIR, TUV: DIR, Reform: DIR } },
+  [{ slug: '2024', cargo: 'comuns', rotulo: '2024' }, { slug: '2019-nocional', cargo: 'comuns', rotulo: '2019 (nas circunscrições de 2024)' }]);
 simples(PAIS_FRANCA, 'maioria', {
   slug: '2022', lados: { LFI: ESQ, PCF: ESQ, NPA: ESQ, LO: ESQ, EELV: CE, PS: CE, LR: CD, RN: DIR, REC: DIR, DLF: DIR },
 }, [{ slug: '2022', rotulo: '2022, 1º turno' }, { slug: '2022-2t', rotulo: '2022, 2º turno', lados: { RN: DIR } }], '/geo/fr/2022/pais.json');

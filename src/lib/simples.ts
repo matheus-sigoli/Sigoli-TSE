@@ -36,7 +36,7 @@ export interface EleicaoSimples {
 /** tipos de eleição de um país com mais de um (França): rótulo no seletor e título no painel */
 export interface CargoSimples { rotulo: string; titulo: string; marca: string }
 export interface PaisSimples {
-  id: 'chile' | 'peru' | 'uruguai' | 'franca' | 'colombia' | 'bolivia' | 'paraguai' | 'costarica' | 'alemanha';
+  id: 'chile' | 'peru' | 'uruguai' | 'franca' | 'colombia' | 'bolivia' | 'paraguai' | 'costarica' | 'alemanha' | 'japao' | 'reinounido';
   /** pasta em /data e /geo */
   pasta: string;
   nome: string;

@@ -28,10 +28,12 @@ import { PAIS_COLOMBIA } from '@/lib/colombia';
 import { PAIS_BOLIVIA } from '@/lib/bolivia';
 import { PAIS_PARAGUAI } from '@/lib/paraguai';
 import { PAIS_COSTARICA } from '@/lib/costarica';
+import { PAIS_JAPAO } from '@/lib/japao';
+import { PAIS_REINOUNIDO } from '@/lib/reinounido';
 import { PAIS_ALEMANHA } from '@/lib/alemanha';
 
 const VAZIO = { type: 'FeatureCollection' as const, features: [] };
-const PAISES = { chile: PAIS_CHILE, peru: PAIS_PERU, uruguai: PAIS_URUGUAI, franca: PAIS_FRANCA, colombia: PAIS_COLOMBIA, bolivia: PAIS_BOLIVIA, paraguai: PAIS_PARAGUAI, costarica: PAIS_COSTARICA, alemanha: PAIS_ALEMANHA };
+const PAISES = { chile: PAIS_CHILE, peru: PAIS_PERU, uruguai: PAIS_URUGUAI, franca: PAIS_FRANCA, colombia: PAIS_COLOMBIA, bolivia: PAIS_BOLIVIA, paraguai: PAIS_PARAGUAI, costarica: PAIS_COSTARICA, japao: PAIS_JAPAO, reinounido: PAIS_REINOUNIDO, alemanha: PAIS_ALEMANHA };
 
 export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pais: PaisSimples['id']; eleicao: string }) {
   const base: PaisSimples = PAISES[idPais];
