@@ -217,7 +217,7 @@ if (fs.existsSync(`${D}/cr/presidente/2018-2t.json`) && ler('cr/presidente/2018-
   finalizar({
     pais: 'eua', nome: 'EUA', geo: { arq: '/geo/us/eua.json', obj: 'condados', linhas: 'estados' },
     regioes: ESTADOS_US, rotuloRegiao: ['estado', 'estados'],
-    ref: 'EUA, 2024', unidade: ['condado', 'condados'], regra: 'unico', eleitoradoDe: '2024 (votos dados: o arquivo não tem o eleitorado)', temEleitorado: false,
+    ref: 'EUA, 2024', unidade: ['condado', 'condados'], regra: 'unico', eleitoradoDe: '2024', temEleitorado: false,
     eleicoes: [{ slug: '2024', rotulo: '2024', cands: a.cands.map((c: { k: string; n: string; s: string; cor?: string }) => ({ n: c.n, s: c.s, cor: c.k === 'D' ? '#2a63c9' : c.k === 'R' ? '#d22d2d' : c.cor, lado: c.k === 'D' ? CE : c.k === 'R' ? DIR : 0 })),
       v: ids.map((id) => { const l: number[] = a.condados[id]; const cs = l.slice(1, 1 + n); return [l[0], l[0], ...cs, ...(cs.length < n ? new Array(n - cs.length).fill(0) : [])]; }) }],
   }, us);

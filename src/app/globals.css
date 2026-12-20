@@ -661,7 +661,8 @@ html.arrastando-coluna, html.arrastando-coluna * { cursor: col-resize !important
 .legenda-eleitores small { margin-left: 6px; color: var(--muted); }
 
 /* Suposição: votação do modo "do zero" */
-.sim-lado { max-width: 8.5em; flex: 0 1 auto; }
+.sim-linha:has(> .sim-lado) { flex-wrap: wrap; }
+.sim-lado { flex: 1 1 calc(100% - 64px); order: 10; margin-left: 32px; max-width: calc(100% - 64px); }
 .sim-votacao { display: grid; gap: 2px; }
 .sim-votacao label { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 13px; }
 .sim-votacao label span { display: inline-flex; align-items: center; gap: 4px; color: var(--muted); font-size: 12px; }

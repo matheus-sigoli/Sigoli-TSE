@@ -74,7 +74,8 @@ const CENARIO_ZERO: Cenario = {
   base: [42, 40, 18], ajustes: [], retiradas: [], ruido: 0.35, semente: 7, comparecimento: 79, invalidos: 4, geografia: 0.5,
 };
 const cenarioReal = (ano: number, turno: 1 | 2): Cenario => ({ ...CENARIO_ZERO, modo: 'real', ano, turno, cands: [], base: [], ajustes: [], retiradas: [] });
-const zeroDo = (pais: string): Cenario => ({ ...CENARIO_ZERO, pais: pais === 'brasil' ? undefined : pais });
+// EUA: o arquivo não tem o eleitorado, só os votos dados de 2024 (então o comparecimento começa em 100%)
+const zeroDo = (pais: string): Cenario => ({ ...CENARIO_ZERO, pais: pais === 'brasil' ? undefined : pais, ...(pais === 'eua' ? { comparecimento: 100, invalidos: 1 } : {}) });
 const realDo = (pais: string, ano: number, turno: 1 | 2, eleicao?: string): Cenario => ({ ...cenarioReal(ano, turno), pais: pais === 'brasil' ? undefined : pais, eleicao });
 
 /** unidades a partir de um arquivo de Presidente (Brasil por município, com o exterior) */
@@ -231,7 +232,7 @@ export default function Simulador() {
         <div className="campo">
           <label className="campo-rotulo" htmlFor={ids.pais}>País</label>
           <select id={ids.pais} className="select" value={pais}
-            onChange={(e) => { const p = e.target.value; setCen((c) => (c.modo === 'zero' ? { ...zeroDo(p), cands: c.cands, base: c.base, comparecimento: c.comparecimento, invalidos: c.invalidos, ruido: c.ruido, geografia: c.geografia } : realDo(p, ANOS_REAIS[0] ?? 2022, 1))); }}>
+            onChange={(e) => { const p = e.target.value; setCen((c) => (c.modo === 'zero' ? { ...zeroDo(p), cands: c.cands, base: c.base, ruido: c.ruido, geografia: c.geografia } : realDo(p, ANOS_REAIS[0] ?? 2022, 1))); }}>
             {PAISES_SIM.map(([k, nm, fl]) => <option key={k} value={k}>{fl} {nm}</option>)}
           </select>
         </div>
@@ -297,7 +298,7 @@ export default function Simulador() {
           />
         ) : null}
         {carregando ? <Carregando texto="Carregando a eleição de partida…" /> : null}
-        <p className="creditos-mapa">Suposição: não é resultado oficial · Base: {baseTexto} · Geografia: {refGeo}</p>
+        <p className="creditos-mapa">{`Suposição: não é resultado oficial · Base: ${baseTexto} · Geografia: ${refGeo}`}</p>
       </main>
 
       <Placar cen={cen} apurado={apurado} final={final} faixas={faixas} t={t} erro={erroArq} total={unidades.length}
@@ -366,7 +367,7 @@ function EditorIncluidos({ cen, mudar, regioes, br }: { cen: Cenario; mudar: Mud
       ))}
       <button type="button" className="botao-pequeno" disabled={cen.cands.length >= 16}
         onClick={() => mudar((c) => ({ ...c, cands: [...c.cands, { nome: '', partido: '', cor: '#6b8e23', lado: 0, incluido: { pct: 10 } }] }))}>+ Incluir candidato</button>
-      <p className="marca-sub dica-nivel">{br ? 'Um político real (digite para ver as sugestões) ou um nome seu.' : 'Um nome seu.'} O % dele sai dos demais, na proporção que já tinham, e se espalha pelo mapa conforme o lado dele (geografia eleitoral); o % por região vale no lugar do nacional naquela região.</p>
+      <p className="marca-sub dica-nivel">{`${br ? 'Um político real (digite para ver as sugestões) ou um nome seu.' : 'Um nome seu.'} O % dele sai dos demais, na proporção que já tinham, e se espalha pelo mapa conforme o lado dele (geografia eleitoral); o % por região vale no lugar do nacional naquela região.`}</p>
     </div>
   );
 }
@@ -484,7 +485,7 @@ function EditorGeografia({ cen, mudar, refGeo }: { cen: Cenario; mudar: Mudar; r
         <label>Geografia eleitoral<span>{g === 0 ? 'desligada' : pct(g, 0)}</span></label>
         <input type="range" min={0} max={1} step={0.05} value={g} aria-label="Força da geografia eleitoral" onChange={(e) => mudar((c) => ({ ...c, geografia: Number(e.target.value) }))} />
       </div>
-      <p className="marca-sub dica-nivel">Candidatos de esquerda vão melhor onde se vota mais à esquerda, e os de direita onde se vota mais à direita (referência: {refGeo}). O total do país continua o % de cada um.</p>
+      <p className="marca-sub dica-nivel">{`Candidatos de esquerda vão melhor onde se vota mais à esquerda, e os de direita onde se vota mais à direita (referência: ${refGeo}). O total do país continua o % de cada um.`}</p>
     </div>
   );
 }
@@ -560,7 +561,7 @@ function Placar({ cen, apurado, final, faixas, t, erro, total, unidade, regra, s
     <aside className="painel" aria-label="Placar da simulação">
       <header className="painel-topo">
         <h1 className="titulo">{t >= 1 ? 'Resultado da simulação' : 'Apurando…'}</h1>
-        <p className="contexto">{pct(t >= 1 ? 1 : apurado?.urnas ?? 0, 2)} das urnas apuradas{apurado ? ` · ${votos(apurado.cidadesFechadas)} de ${votos(total)} ${unidade[1]} com tudo apurado` : ''}</p>
+        <p className="contexto">{`${pct(t >= 1 ? 1 : apurado?.urnas ?? 0, 2)} das urnas apuradas${apurado ? ` · ${votos(apurado.cidadesFechadas)} de ${votos(total)} ${unidade[1]} com tudo apurado` : ''}`}</p>
         <div className="sim-progresso" aria-hidden><i style={{ transform: `scaleX(${t >= 1 ? 1 : apurado?.urnas ?? 0})` }} /></div>
         {fim ? (
           <p className="sim-veredito">
@@ -596,9 +597,9 @@ function Placar({ cen, apurado, final, faixas, t, erro, total, unidade, regra, s
       </ul>
       <footer className="rodape">
         <p>
-          Cenário simulado, não é resultado oficial. {rodapeBase}; os ajustes somam pontos à fatia de cada candidato e as desistências passam os votos adiante.
-          {' '}Geografia eleitoral: cada {unidade[0]} tem uma inclinação esquerda–direita tirada de {refGeo}, e cada candidato vai melhor onde ela combina com o lado dele, mantendo o total do país.
-          {' '}As urnas chegam aos poucos, como numa apuração de verdade: as áreas pequenas aparecem de uma vez num momento sorteado e as grandes, com mais urnas, começam cedo e vão até o fim.
+          <span>{`Cenário simulado, não é resultado oficial. ${rodapeBase}; os ajustes somam pontos à fatia de cada candidato e as desistências passam os votos adiante.`}</span>{' '}
+          <span>{`Geografia eleitoral: cada ${unidade[0]} tem uma inclinação esquerda–direita tirada de ${refGeo}, e cada candidato vai melhor onde ela combina com o lado dele, mantendo o total do país.`}</span>{' '}
+          <span>As urnas chegam aos poucos, como numa apuração de verdade: as áreas pequenas aparecem de uma vez num momento sorteado e as grandes, com mais urnas, começam cedo e vão até o fim.</span>
         </p>
       </footer>
     </aside>
