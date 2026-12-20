@@ -1,0 +1,26 @@
+== CEDAE (Strapi) arquivos de presidência
+presidencia HTTP 403
+2022 HTTP 403
+2026 HTTP 403
+== resultados.registraduria.gov.co
+curl: (6) Could not resolve host: resultados.registraduria.gov.co
+nomenclator HTTP 000 0
+head: cannot open 'out/nomenclator.json' for reading: No such file or directory
+
+== MOE 2ª volta 2022 (tentativas)
+404 98938 https://www.moe.org.co/wp-content/uploads/2022/06/Escrutinio-definitivo-2da-vuelta-presidencial-2022.xlsx
+404 98938 https://www.moe.org.co/wp-content/uploads/2022/07/Escrutinio-definitivo-2da-vuelta-presidencial-2022.xlsx
+404 98938 https://www.moe.org.co/wp-content/uploads/2022/06/Escrutinio-definitivo-segunda-vuelta-presidencial-2022.xlsx
+== MOE busca
+moe media HTTP 403
+jq: parse error: Invalid numeric literal at line 1, column 10
+moe media2 HTTP 403
+jq: parse error: Invalid numeric literal at line 1, column 10
+total 36
+drwxr-xr-x  2 runner runner 4096 Dec 20 13:41 .
+drwxr-xr-x 13 runner runner 4096 Dec 20 13:41 ..
+-rw-r--r--  1 runner runner   95 Dec 20 13:41 cedae-2022.json
+-rw-r--r--  1 runner runner   95 Dec 20 13:41 cedae-2026.json
+-rw-r--r--  1 runner runner   95 Dec 20 13:41 cedae-presidencia.json
+-rw-r--r--  1 runner runner 5101 Dec 20 13:41 moe-media.json
+-rw-r--r--  1 runner runner 5081 Dec 20 13:41 moe-media2.json
