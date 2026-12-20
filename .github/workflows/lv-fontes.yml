@@ -1,0 +1,24 @@
+# Locais de votação (Colômbia/Peru): baixa as fontes listadas em scripts/paises/lv-fontes.sh e grava no ramo lv-fontes.
+name: Fontes locais de votação
+on:
+  workflow_dispatch:
+  push:
+    branches-ignore: [main]
+    paths: [scripts/paises/lv-fontes.sh, .github/workflows/lv-fontes.yml]
+jobs:
+  baixar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash scripts/paises/lv-fontes.sh 2>&1 | tee log.txt; mkdir -p out; cp log.txt out/
+      - name: Gravar no ramo lv-fontes
+        run: |
+          cd out
+          git init -q && git checkout -q -b lv-fontes
+          git -c user.name="Matheus Sigoli" -c user.email="224589668+matheus-sigoli@users.noreply.github.com" add -A
+          find . -size +95M -not -path './.git/*' -exec git rm -q --cached {} \;
+          git -c user.name="Matheus Sigoli" -c user.email="224589668+matheus-sigoli@users.noreply.github.com" commit -qm "Fontes locais de votação"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" lv-fontes
