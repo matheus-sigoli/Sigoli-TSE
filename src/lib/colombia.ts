@@ -1,8 +1,8 @@
-/** Colômbia: eleição presidencial por departamento e município, 1958–2026, e só por departamento em 2022 (2º turno) (ADR 0047, 0058). */
+/** Colômbia: eleição presidencial por departamento e município, 1958–2026, e só por departamento em 2022 (2º turno) (ADR 0047, 0058) e, no 2º turno de 2026, por local de votação (ADR 0060). */
 import type { EleicaoSimples, PaisSimples } from './simples';
 
 const e = (ano: number, data: string, turno: 1 | 2 = 1): EleicaoSimples =>
-  ({ slug: turno === 2 ? `${ano}-2t` : String(ano), ano, data, turno, rotulo: turno === 2 ? '2º turno' : '1º turno' });
+  ({ slug: turno === 2 ? `${ano}-2t` : String(ano), ano, data, turno, rotulo: turno === 2 ? '2º turno' : '1º turno', ...(ano === 2026 && turno === 2 ? { locais: true } : {}) });
 
 export const PAIS_COLOMBIA: PaisSimples = {
   id: 'colombia', pasta: 'co', nome: 'Colômbia', bandeira: '🇨🇴',
@@ -18,6 +18,7 @@ export const PAIS_COLOMBIA: PaisSimples = {
   niveis: [
     { obj: 'n1', id: 'departamentos', rotulo: 'Departamentos', un: ['departamento', 'departamentos'] },
     { obj: 'n3', id: 'municipios', rotulo: 'Municípios', un: ['município', 'municípios'] },
+    { obj: 'lv', id: 'locais', rotulo: 'Locais', un: ['local de votação', 'locais de votação'] },
   ],
   n1: {
     '05': ['Antioquia', 'antioquia'],
@@ -59,13 +60,14 @@ export const PAIS_COLOMBIA: PaisSimples = {
   links: [
     ['Registraduría — preconteo 2026, 1ª vuelta', 'https://resultadosprecpresidente2026-1v.registraduria.gov.co/'],
     ['Registraduría — preconteo 2026, 2ª vuelta', 'https://resultadosprecpresidente2026-2v.registraduria.gov.co/'],
+    ['Registraduría — DIVIPOLE 2026 (puestos con coordenadas)', 'https://wapp.registraduria.gov.co/electoral/2026/congreso-de-la-republica/'],
     ['Wikipedia — Elecciones presidenciales de Colombia de 2022', 'https://es.wikipedia.org/wiki/Elecciones_presidenciales_de_Colombia_de_2022'],
     ['Registraduría — CEDAE, resultados electorales', 'https://cedae.registraduria.gov.co/datos-para-la-democracia/resultados-electorales/descarga-datos'],
     ['MOE — escrutinio definitivo 1ª vuelta 2022', 'https://www.moe.org.co/wp-content/uploads/2022/06/Escrutinio-definitivo-1ra-vuelta-presidencial-2022.xlsx'],
   ],
   creditoMapa: 'Malha: departamentos e municípios do DANE (COD-AB, OCHA/HDX, 2020) · Resultados: Registraduría Nacional del Estado Civil',
   notas: (x) => [
-    x.ano === 2026 ? 'Pré-contagem (preconteo) da Registraduría, com 100% das mesas (2º turno: 99,99%); no 1º turno a Registraduría informou 99,94% de coincidência com o escrutínio oficial. Nuevo Belén de Bajira (criado em 2022) ainda não está na malha e vai somado a Riosucio.'
+    x.ano === 2026 ? 'Pré-contagem (preconteo) da Registraduría, com 100% das mesas (2º turno: 99,99%); no 1º turno a Registraduría informou 99,94% de coincidência com o escrutínio oficial. Nuevo Belén de Bajira (criado em 2022) ainda não está na malha e vai somado a Riosucio.' + (x.turno === 2 ? ' Locais de votação (escolha um departamento): a pré-contagem de cada puesto, no ponto das coordenadas da DIVIPOLE 2026 da Registraduría.' : '')
       : 'A fonte não traz o eleitorado de cada município, por isso não há comparecimento. Municípios criados depois da eleição aparecem em cinza.',
     x.ano <= 1970 ? 'Frente Nacional (1958–1974): liberais e conservadores se alternavam na Presidência; em 1962 os votos em Alfonso López Michelsen (MRL), liberal num ano reservado aos conservadores, foram anulados.' : '',
     x.ano === 2022 && x.turno === 2 ? 'Esta eleição está só por departamento, com as tabelas da Wikipedia em espanhol (contagem da Registraduría): o resultado por município ainda não está em dados abertos que o site consiga baixar.' : '',

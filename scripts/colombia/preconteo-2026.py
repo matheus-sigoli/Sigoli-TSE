@@ -10,7 +10,7 @@ Uso: python3 scripts/colombia/preconteo-2026.py PASTA (com sigoli-co-2026-1v.txt
 """
 import glob, json, re, sys, unicodedata
 
-PASTA = sys.argv[1]
+PASTA = sys.argv[1] if __name__ == '__main__' else None
 SAIDA = 'public/data/co/presidente'
 
 
@@ -41,6 +41,35 @@ MANUAL = {
 }
 CANDS = {  # sobrenome → (nome, sigla, cor) — os mesmos do arquivo por departamento
 }
+
+
+def municipio_dane(cod, nome, reg2dane):
+    """código DANE do município pelo código da Registraduría (departamento) e pelo nome"""
+    dep = reg2dane.get(cod[:2])
+    if not dep:
+        return None
+    if dep == '11':
+        return '11001'
+    alvo = MANUAL.get(cod)
+    if not alvo:
+        n = norm(nome)
+        cand = [k for k, v in DANE.items() if k[:2] == dep and norm(v) == n]
+        if not cand:
+            cand = [k for k, v in DANE.items() if k[:2] == dep and (norm(v).startswith(n) or n.startswith(norm(v))) and len(n) > 3]
+        alvo = cand[0] if len(cand) == 1 else None
+    return alvo
+
+
+def departamentos(linhas):
+    """código do departamento da Registraduría → DANE, pelo nome"""
+    out = {}
+    for l in linhas:
+        if l[0] == '2':
+            n = norm(l[2])
+            d = [k for k, v in DEPS.items() if n.startswith(v) or v.startswith(n)]
+            if d:
+                out[l[1]] = d[0]
+    return out
 
 
 def ler(arq):
@@ -88,20 +117,10 @@ def montar(turno):
             if cod == '88':
                 ext = linha
             continue
-        dep = reg2dane.get(cod[:2])
-        if not dep:
-            continue
-        alvo = MANUAL.get(cod)
+        alvo = municipio_dane(cod, nome, reg2dane)
         if not alvo:
-            n = norm(nome)
-            cand = [k for k, v in DANE.items() if k[:2] == dep and norm(v) == n]
-            if not cand:
-                cand = [k for k, v in DANE.items() if k[:2] == dep and (norm(v).startswith(n) or n.startswith(norm(v))) and len(n) > 3]
-            alvo = cand[0] if len(cand) == 1 else None
-        if dep == '11':
-            alvo = '11001'
-        if not alvo:
-            sem.append((cod, nome, dep))
+            if cod[:2] != '88':  # consulados: no total do exterior
+                sem.append((cod, nome))
             continue
         if alvo in n3 and alvo not in ('27615', '11001'):
             raise SystemExit(f'dois municípios no mesmo código {alvo}: {nome}')
@@ -126,5 +145,6 @@ def montar(turno):
     print('  cands', [(c['n'], c.get('s')) for c in cs])
 
 
-for t in sys.argv[2:] or ['1', '2']:
-    montar(int(t))
+if __name__ == '__main__':
+    for t in sys.argv[2:] or ['1', '2']:
+        montar(int(t))

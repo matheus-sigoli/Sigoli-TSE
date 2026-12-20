@@ -1,8 +1,8 @@
-/** Peru: eleição presidencial por departamento, província e distrito (ADR 0036). */
+/** Peru: eleição presidencial por departamento, província e distrito (ADR 0036) e, no 2º turno de 2026, por local de votação (ADR 0060). */
 import type { EleicaoSimples, PaisSimples } from './simples';
 
 const e = (ano: number, data: string, turno: 1 | 2 = 1): EleicaoSimples =>
-  ({ slug: turno === 2 ? `${ano}-2v` : String(ano), ano, data, turno, rotulo: turno === 2 ? '2º turno' : '1º turno' });
+  ({ slug: turno === 2 ? `${ano}-2v` : String(ano), ano, data, turno, rotulo: turno === 2 ? '2º turno' : '1º turno', ...(ano === 2026 && turno === 2 ? { locais: true } : {}) });
 
 export const PAIS_PERU: PaisSimples = {
   id: 'peru', pasta: 'pe', nome: 'Peru', bandeira: '🇵🇪',
@@ -19,6 +19,7 @@ export const PAIS_PERU: PaisSimples = {
     { obj: 'n1', id: 'departamentos', rotulo: 'Departamentos', un: ['departamento', 'departamentos'] },
     { obj: 'n2', id: 'provincias', rotulo: 'Províncias', un: ['província', 'províncias'], fem: true },
     { obj: 'n3', id: 'distritos', rotulo: 'Distritos', un: ['distrito', 'distritos'] },
+    { obj: 'lv', id: 'locais', rotulo: 'Locais', un: ['local de votação', 'locais de votação'] },
   ],
   n1: {
     '01': ['Amazonas', 'amazonas'], '02': ['Áncash', 'ancash'], '03': ['Apurímac', 'apurimac'], '04': ['Arequipa', 'arequipa'],
@@ -30,12 +31,13 @@ export const PAIS_PERU: PaisSimples = {
   },
   baseTexto: 'Percentuais sobre os votos válidos, como na ONPE.',
   fonte: 'Fonte: Base de Datos do Infogob (Jurado Nacional de Elecciones), com os resultados oficiais da ONPE.',
-  links: [['infogob.jne.gob.pe', 'https://infogob.jne.gob.pe/'], ['onpe.gob.pe', 'https://www.onpe.gob.pe/elecciones/']],
+  links: [['infogob.jne.gob.pe', 'https://infogob.jne.gob.pe/'], ['onpe.gob.pe', 'https://www.onpe.gob.pe/elecciones/'], ['onpe-scraper-2026-2 (mesa a mesa, 2º turno 2026)', 'https://github.com/oscarzamora/onpe-scraper-2026-2'], ['ESCALE — padrão de instituições educativas (MINEDU)', 'https://escale.minedu.gob.pe/web/inicio/padron-de-iiee']],
   creditoMapa: 'Malha: distritos do INEI (2025, via PNUD) · Resultados: Infogob (JNE)',
   notas: (x) => (x.ano <= 2016
     ? 'Até 2016 o Infogob só traz o resultado por departamento (distrito electoral).'
       + (x.ano <= 1939 ? ' Pasco ainda fazia parte de Junín e aparece com o resultado dele.' : '')
       + (x.ano <= 1980 ? ' Ucayali ainda fazia parte de Loreto e aparece com o resultado dele.' : '')
-    : 'Distritos criados depois da malha usada contam só na província e no departamento.'),
+    : 'Distritos criados depois da malha usada contam só na província e no departamento.'
+      + (x.locais ? ' Locais de votação (escolha um departamento): resultados mesa a mesa da ONPE (extraídos do site da ONPE pelo projeto aberto onpe-scraper-2026-2), somados por local. A ONPE não publica as coordenadas dos locais; cada um foi posto no ponto da escola de mesmo nome no mesmo distrito (padrão de instituições educativas do MINEDU). Cerca de 4% dos votos estão em locais sem par e ficam fora do mapa de locais, mas continuam no distrito.' : '')),
 };
 export { e as eleicaoPeru };
