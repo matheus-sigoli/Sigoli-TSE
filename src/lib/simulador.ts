@@ -1,17 +1,23 @@
 /**
- * Supositório eleitoral (ADR 0044): monta um cenário e "apura" município a município.
+ * Suposição eleitoral (ADR 0044, 0062): monta um cenário e "apura" área a área, no Brasil e nos outros países do site.
  *
  * Dois pontos de partida:
- * - eleição real: os votos de cada candidato a Presidente em cada município (o arquivo nacional do ano);
- * - do zero: candidatos inventados com um % nacional, espalhados pelo eleitorado real de 2022 com uma variação local.
+ * - eleição real: os votos de cada candidato em cada área (no Brasil, o arquivo nacional de Presidente do ano);
+ * - do zero: candidatos inventados com um % nacional, espalhados pelo eleitorado real com uma variação local e com a
+ *   geografia eleitoral: cada candidato tem um lado (esquerda … direita) e cada área uma inclinação, tirada de uma eleição
+ *   de referência; um candidato de direita vai melhor onde a área vota mais à direita que o país, e vice-versa.
  * Por cima, os mesmos ajustes: pontos percentuais a mais ou a menos para um candidato no país, numa grande região ou num
  * estado; retirar candidatos, passando os votos a outro (coligação) ou repartindo entre os que ficam.
  * Tudo é calculado no navegador; o cenário cabe na URL (#c=...) para ser compartilhado.
  */
 import { CODIGO_UF } from './resultados';
 
+/** lado do candidato: −1 esquerda, −0,5 centro-esquerda, 0 centro, 0,5 centro-direita, 1 direita */
+export const LADOS: [number, string][] = [[-1, 'Esquerda'], [-0.5, 'Centro-esquerda'], [0, 'Centro'], [0.5, 'Centro-direita'], [1, 'Direita']];
 export interface CandSim {
   nome: string; partido: string; cor?: string;
+  /** lado (LADOS); sem lado = centro */
+  lado?: number;
   /** eleição real: candidato incluído à mão (político real ou próprio), com o % que recebe no país e, se quiser, por
    *  estado; os votos dele saem dos demais, na proporção que já tinham */
   incluido?: { pct: number; porUf?: Record<string, number> };
@@ -33,16 +39,25 @@ export interface Cenario {
   ruido: number; semente: number;
   /** comparecimento (do zero) e brancos + nulos, em % */
   comparecimento: number; invalidos: number;
-  /** do zero: onde é a eleição — 'br' (o país inteiro, Presidente) ou a sigla de um estado (Governador) */
+  /** do zero: onde é a eleição — 'br' (o país inteiro, Presidente) ou a sigla de um estado (Governador); só no Brasil */
   ambito?: string;
+  /** país (id do site; sem = Brasil) e, fora do Brasil, a eleição real de partida (slug da base do país) */
+  pais?: string; eleicao?: string;
+  /** força da geografia eleitoral (0 a 1); sem = 0,5 */
+  geografia?: number;
 }
+
+/** quanto a geografia mexe: com força 1, um candidato de direita numa área 20 pontos mais à direita que o país tem a
+ *  fatia multiplicada por e^(5 × 0,2) ≈ 2,7 antes de ajustar o total do país ao % pedido */
+const K_GEO = 5;
 
 export const GRANDES_REGIOES: Record<string, { nome: string; d: string }> = {
   N: { nome: 'Norte', d: '1' }, NE: { nome: 'Nordeste', d: '2' }, SE: { nome: 'Sudeste', d: '3' }, S: { nome: 'Sul', d: '4' }, CO: { nome: 'Centro-Oeste', d: '5' },
 };
 
-/** unidade apurada: município (IBGE) ou o exterior ("zz..."), com o eleitorado e os votos de partida */
-export interface UnidadeSim { id: string; uf: string; eleitorado: number; comparecimento: number; validos: number; votos: number[] }
+/** unidade apurada: município (IBGE), o exterior ("zz...") ou a área de outro país, com o eleitorado, os votos de partida,
+ *  a região (estado, província…) e a inclinação (fatia da direita menos a do país, −0,5 a +0,5) */
+export interface UnidadeSim { id: string; uf: string; eleitorado: number; comparecimento: number; validos: number; votos: number[]; incl?: number }
 
 /** gerador pseudoaleatório com semente (mulberry32): o mesmo cenário dá sempre o mesmo mapa e a mesma ordem de apuração */
 export function sorteio(semente: number) {
@@ -60,23 +75,27 @@ const alvoVale = (alvo: string, u: UnidadeSim) =>
   alvo === 'br' || alvo === u.uf || (GRANDES_REGIOES[alvo] && /^\d{7}$/.test(u.id) && u.id[0] === GRANDES_REGIOES[alvo].d);
 
 /** fatias (0..1, soma 1) de cada candidato numa unidade, já com os ajustes e as retiradas */
-export function fatias(c: Cenario, u: UnidadeSim, ruidoU: number[] | null): number[] {
+export function fatias(c: Cenario, u: UnidadeSim, ruidoU: number[] | null, cal?: number[], bruto = false): number[] {
   const n = c.cands.length;
+  const g = c.geografia ?? 0.5;
+  const geo = (i: number) => Math.exp(K_GEO * g * (c.cands[i]?.lado ?? 0) * (u.incl ?? 0)) * (cal?.[i] ?? 1);
   let s: number[];
   if (c.modo === 'real') {
     const tot = u.votos.reduce((x, y) => x + y, 0);
     const reais = c.cands.filter((x) => !x.incluido).length;
     const base = u.votos.slice(0, reais).map((v) => (tot ? v / tot : 0));
     // incluídos à mão: a fatia do estado, se houver, senão a do país (juntos no máximo 95%)
-    const inc = c.cands.filter((x) => x.incluido).map((x) => Math.max(0, x.incluido!.porUf?.[u.uf] ?? x.incluido!.pct) / 100);
+    const inc = c.cands.map((x, i) => [x, i] as const).filter(([x]) => x.incluido)
+      .map(([x, i]) => Math.max(0, x.incluido!.porUf?.[u.uf] ?? x.incluido!.pct) / 100 * (x.incluido!.porUf?.[u.uf] !== undefined ? 1 : geo(i)));
     const somaInc = inc.reduce((a, b) => a + b, 0);
     const f = somaInc > 0.95 ? 0.95 / somaInc : 1;
     const resto = 1 - somaInc * f;
     s = [...base.map((x) => x * resto), ...inc.map((x) => x * f)];
   } else {
     const soma = c.base.reduce((x, y) => x + Math.max(0, y), 0) || 1;
-    s = c.base.map((b, i) => Math.max(0, b) / soma * (ruidoU ? ruidoU[i] : 1));
+    s = c.base.map((b, i) => Math.max(0, b) / soma * (ruidoU ? ruidoU[i] : 1) * geo(i));
   }
+  if (bruto) { const sm = s.reduce((x, y) => x + y, 0) || 1; return s.map((x) => x / sm); }
   for (const a of c.ajustes) if (a.cand < n && alvoVale(a.alvo, u)) s[a.cand] = Math.max(0, s[a.cand] + a.pp / 100);
   let soma = s.reduce((x, y) => x + y, 0) || 1;
   s = s.map((x) => x / soma);
@@ -110,13 +129,31 @@ export function projetar(c: Cenario, unidades: UnidadeSim[]): Projecao {
   const rnd = sorteio(c.semente || 1);
   const n = c.cands.length;
   const votos: number[][] = [], validos: number[] = [], comparecimento: number[] = [], eleitorado: number[] = [], inicio: number[] = [], quando: number[] = [];
-  for (const u of unidades) {
-    // variação local do modo do zero: cada candidato ganha um fator entre 1 − r e 1 + r, mais forte nas cidades pequenas
+  // variação local do modo do zero: cada candidato ganha um fator entre 1 − r e 1 + r, mais forte nas cidades pequenas
+  const ruidos = unidades.map((u) => {
     const peso = Math.min(1, 4000 / Math.max(u.eleitorado, 1)) * 0.5 + 0.5;
-    const ruidoU = c.modo === 'zero' ? Array.from({ length: n }, () => Math.max(0.05, 1 + (rnd() * 2 - 1) * c.ruido * 1.6 * peso)) : null;
-    const s = fatias(c, u, ruidoU);
-    const comp = c.modo === 'real' ? u.comparecimento : Math.round(u.eleitorado * c.comparecimento / 100);
-    const val = c.modo === 'real' ? u.validos : Math.round(comp * (1 - c.invalidos / 100));
+    return c.modo === 'zero' ? Array.from({ length: n }, () => Math.max(0.05, 1 + (rnd() * 2 - 1) * c.ruido * 1.6 * peso)) : null;
+  });
+  const comps = unidades.map((u) => (c.modo === 'real' ? u.comparecimento : Math.round(u.eleitorado * c.comparecimento / 100)));
+  const vals = unidades.map((u, k) => (c.modo === 'real' ? u.validos : Math.round(comps[k] * (1 - c.invalidos / 100))));
+  // a geografia e a variação mudam o total do país: um fator por candidato traz de volta o % pedido (do zero, todos;
+  // na eleição real, os incluídos à mão sem % por estado)
+  const alvo: (number | null)[] = c.modo === 'zero'
+    ? (() => { const sm = c.base.reduce((x, y) => x + Math.max(0, y), 0) || 1; return c.base.map((b) => Math.max(0, b) / sm); })()
+    : c.cands.map((x) => (x.incluido && !Object.keys(x.incluido.porUf ?? {}).length ? x.incluido.pct / 100 : null));
+  const cal = new Array<number>(n).fill(1);
+  if (alvo.some((x) => x !== null && x > 0)) {
+    for (let it = 0; it < 6; it++) {
+      const tot = new Array<number>(n).fill(0); let tv = 0;
+      unidades.forEach((u, k) => { const s = fatias(c, u, ruidos[k], cal, true); s.forEach((x, i) => { tot[i] += x * vals[k]; }); tv += vals[k]; });
+      if (!tv) break;
+      alvo.forEach((a, i) => { if (a !== null && tot[i] > 0) cal[i] *= a / (tot[i] / tv); });
+    }
+  }
+  unidades.forEach((u, k) => {
+    const s = fatias(c, u, ruidos[k], cal);
+    const comp = comps[k];
+    const val = vals[k];
     comparecimento.push(comp);
     validos.push(val);
     eleitorado.push(u.eleitorado);
@@ -128,7 +165,7 @@ export function projetar(c: Cenario, unidades: UnidadeSim[]): Projecao {
     const dur = 0.01 + 0.9 * Math.pow(tam, 3) * (0.6 + 0.4 * rnd());
     inicio.push(ini);
     quando.push(Math.min(1, ini + dur));
-  }
+  });
   return { votos, validos, comparecimento, eleitorado, inicio, quando };
 }
 
