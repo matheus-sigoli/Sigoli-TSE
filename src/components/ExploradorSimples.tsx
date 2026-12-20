@@ -438,7 +438,7 @@ function PainelSimples(p: {
           <button type="button" className="abrir-cidade" onClick={p.aoAbrirN1}>Abrir {nivel1.fem ? 'a' : 'o'} {nivel1.un[0]}<span>{p.pais.niveis.slice(1).map((x) => x.un[1]).join(' e ')}</span></button>
         ) : null}
         <AcoesSelecao acoes={p.acoes} />
-        <p className="subtitulo">{cargoDe(p.pais, p.eleicao).titulo}{p.turnos.length ? `, ${p.eleicao.turno}º turno` : ''}, {p.eleicao.data}. {p.pais.baseTexto}</p>
+        <p className="subtitulo">{cargoDe(p.pais, p.eleicao).titulo}{p.turnos.length && p.turnos.some((x) => /º turno|Balotaje/.test(x.rotulo)) ? `, ${p.eleicao.turno}º turno` : ''}, {p.eleicao.data}. {p.pais.baseTexto}</p>
         {p.turnos.length ? (
           <div className="segmentado" role="group" aria-label="Turno">
             {p.turnos.map((x) => <Link key={x.href} href={x.href} scroll={false} prefetch={false} aria-current={x.atual ? 'page' : undefined}>{x.rotulo}</Link>)}

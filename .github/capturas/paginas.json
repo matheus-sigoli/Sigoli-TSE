@@ -1,3 +1,1 @@
-{"jp": "/japao/2026", "jp-mun": "/japao/2026?nivel=municipios", "jp-dist": "/japao/dist-2024?nivel=municipios", "jp-cons": "/japao/cons-2025", "jp-onde": "/japao/2026?onde=hokkaido", "jp-en": {"url": "/japao/2026?nivel=municipios", "local": {"sigoli:idioma": "en"}},
- "uk": "/reinounido/2024", "uk-reg": "/reinounido/2024?nivel=regioes", "uk-2010": "/reinounido/2010", "uk-noc": "/reinounido/2019-nocional", "uk-londres": "/reinounido/2024?onde=londres", "uk-fr": {"url": "/reinounido/2017", "local": {"sigoli:idioma": "fr"}},
- "home": "/"}
+{"uk-noc": "/reinounido/2019-nocional", "cl-2t": "/chile/2021-2v", "jp-pref": "/japao/consp-2022"}
