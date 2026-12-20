@@ -1,0 +1,31 @@
+# Alemanha: baixa os arquivos do GERDA (German Election Database, CC BY 4.0, github.com/awiedem/german_election_data),
+# guardados em Git LFS, e grava no ramo de-fontes (para montar os mapas fora do Actions).
+name: Fontes Alemanha
+on:
+  workflow_dispatch:
+jobs:
+  baixar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: write
+    steps:
+      - name: GERDA (LFS)
+        run: |
+          GIT_LFS_SKIP_SMUDGE=1 git clone -q --depth 1 https://github.com/awiedem/german_election_data gerda
+          cd gerda
+          git lfs pull --include="data/federal_elections/municipality_level/final/federal_muni_harm_21.csv,data/federal_elections/municipality_level/final/federal_muni_harm_21_first.csv,data/european_elections/final/european_muni_harm.csv,data/federal_elections/wahlkreis_level/final/federal_wkr_unharm_long.csv,data/federal_elections/wahlkreis_level/raw/**,data/federal_elections/municipality_level/raw/BTW25/btw25_wbz_*.csv,data/federal_elections/municipality_level/raw/BTW21/btw21_wbz_*.csv"
+          mkdir -p ../out
+          cp data/federal_elections/municipality_level/final/federal_muni_harm_21.csv data/federal_elections/municipality_level/final/federal_muni_harm_21_first.csv data/european_elections/final/european_muni_harm.csv data/federal_elections/wahlkreis_level/final/federal_wkr_unharm_long.csv ../out/
+          cp -r data/federal_elections/wahlkreis_level/raw ../out/wkr_raw
+          mkdir -p ../out/wbz && cp data/federal_elections/municipality_level/raw/BTW25/btw25_wbz_*.csv data/federal_elections/municipality_level/raw/BTW21/btw21_wbz_*.csv ../out/wbz/
+          git rev-parse HEAD > ../out/gerda-commit.txt
+          cd ../out && for f in *.csv; do echo "== $f"; head -c 1500 "$f"; echo; done; ls -laR | head -80
+      - name: Gravar no ramo de-fontes
+        run: |
+          cd out
+          git init -q && git checkout -q -b de-fontes
+          git -c user.name="Matheus Sigoli" -c user.email="224589668+matheus-sigoli@users.noreply.github.com" add -A
+          find . -size +95M -not -path './.git/*' -exec git rm -q --cached {} \;
+          git -c user.name="Matheus Sigoli" -c user.email="224589668+matheus-sigoli@users.noreply.github.com" commit -qm "Fontes Alemanha (GERDA)"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" de-fontes
