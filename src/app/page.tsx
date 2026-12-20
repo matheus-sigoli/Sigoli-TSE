@@ -26,6 +26,8 @@ import { PAIS_BOLIVIA } from '@/lib/bolivia';
 import { PAIS_PARAGUAI } from '@/lib/paraguai';
 import { PAIS_COSTARICA } from '@/lib/costarica';
 import { PAIS_ALEMANHA } from '@/lib/alemanha';
+import { PAIS_JAPAO } from '@/lib/japao';
+import { PAIS_REINOUNIDO } from '@/lib/reinounido';
 import { cargoDe, type ArquivoSimples, type PaisSimples } from '@/lib/simples';
 import { FORMULARIO_MELHORIAS } from '@/lib/melhorias';
 
@@ -531,6 +533,8 @@ export default function Inicio() {
             abaSimples(PAIS_PARAGUAI, 'Presidente (1998–2023), Senado (2003–2023) e intendentes (1996–2026) por departamento e distrito, com os dados abertos do TSJE.'),
             abaSimples(PAIS_COSTARICA, 'Presidente de 1953 a 2026 e deputados de 2002 a 2026, por província, cantão e distrito desde 2002 (Tribunal Supremo de Elecciones).'),
             abaSimples(PAIS_ALEMANHA, 'Bundestag de 1949 a 2025 (2º e 1º voto) e europeias de 2009 a 2024: por estado até 1976 e por município de 1980 em diante (GERDA, com os dados da Bundeswahlleiterin).'),
+            abaSimples(PAIS_JAPAO, 'Câmara dos Representantes (2009–2026, voto proporcional e distritos) e Câmara dos Conselheiros (2007–2025) por prefeitura e, em 2024 e 2026, por município, com as tabelas do Ministério do Interior (総務省).'),
+            abaSimples(PAIS_REINOUNIDO, 'Eleições gerais para a Câmara dos Comuns de 2010 a 2024 por circunscrição, e a estimativa de 2019 nas circunscrições de 2024, com os resultados da Câmara dos Comuns.'),
           ]} />
         </section>
 

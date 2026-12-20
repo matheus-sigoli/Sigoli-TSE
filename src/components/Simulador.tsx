@@ -54,6 +54,7 @@ const PAISES_SIM: [string, string, string][] = [
   ['brasil', 'Brasil', '🇧🇷'], ['espanha', 'Espanha', '🇪🇸'], ['argentina', 'Argentina', '🇦🇷'], ['eua', 'EUA', '🇺🇸'], ['portugal', 'Portugal', '🇵🇹'],
   ['mexico', 'México', '🇲🇽'], ['chile', 'Chile', '🇨🇱'], ['peru', 'Peru', '🇵🇪'], ['uruguai', 'Uruguai', '🇺🇾'], ['franca', 'França', '🇫🇷'],
   ['colombia', 'Colômbia', '🇨🇴'], ['bolivia', 'Bolívia', '🇧🇴'], ['paraguai', 'Paraguai', '🇵🇾'], ['costarica', 'Costa Rica', '🇨🇷'], ['alemanha', 'Alemanha', '🇩🇪'],
+  ['japao', 'Japão', '🇯🇵'], ['reinounido', 'Reino Unido', '🇬🇧'],
 ];
 const bases = new Map<string, Promise<BaseSim>>();
 const buscarBase = (pais: string) => { let p = bases.get(pais); if (!p) { p = buscar<BaseSim>(`/data/suposicao/${pais}.json`); p.catch(() => bases.delete(pais)); bases.set(pais, p); } return p; };

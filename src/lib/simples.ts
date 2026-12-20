@@ -5,6 +5,7 @@
  * Dados em /data/{pais}/presidente/{eleicao}.json; malha em /geo/{pais}/pais.json (o país inteiro) e
  * /geo/{pais}/{n1}.json (uma região ou departamento, com mais detalhe).
  */
+import { corAnotada } from './coresAnotadas';
 import { atribuirCores, corDaFaixa, NEUTRO, registrarCoresPais, type Faixas } from './cores';
 import { buscar } from './dados';
 import { toGeoJSON, type Topology } from './topojson';
@@ -35,7 +36,7 @@ export interface EleicaoSimples {
 /** tipos de eleição de um país com mais de um (França): rótulo no seletor e título no painel */
 export interface CargoSimples { rotulo: string; titulo: string; marca: string }
 export interface PaisSimples {
-  id: 'chile' | 'peru' | 'uruguai' | 'franca' | 'colombia' | 'bolivia' | 'paraguai' | 'costarica' | 'alemanha';
+  id: 'chile' | 'peru' | 'uruguai' | 'franca' | 'colombia' | 'bolivia' | 'paraguai' | 'costarica' | 'alemanha' | 'japao' | 'reinounido';
   /** pasta em /data e /geo */
   pasta: string;
   nome: string;
@@ -139,7 +140,9 @@ export function coresSimples(p: PaisSimples, a: ArquivoSimples, daltonico: boole
   const bases: Record<string, string> = {};
   const chaves = a.cands.map((c) => {
     const k = `${p.pasta.toUpperCase()}-${c.k}`;
-    if (c.cor) bases[k] = c.cor;
+    const anot = corAnotada(p.nome, c.s || c.k, a.eleicao);
+    if (anot) bases[k] = anot;
+    else if (c.cor) bases[k] = c.cor;
     return k;
   });
   registrarCoresPais('', bases);

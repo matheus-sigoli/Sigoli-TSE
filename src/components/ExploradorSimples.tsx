@@ -28,10 +28,12 @@ import { PAIS_COLOMBIA } from '@/lib/colombia';
 import { PAIS_BOLIVIA } from '@/lib/bolivia';
 import { PAIS_PARAGUAI } from '@/lib/paraguai';
 import { PAIS_COSTARICA } from '@/lib/costarica';
+import { PAIS_JAPAO } from '@/lib/japao';
+import { PAIS_REINOUNIDO } from '@/lib/reinounido';
 import { PAIS_ALEMANHA } from '@/lib/alemanha';
 
 const VAZIO = { type: 'FeatureCollection' as const, features: [] };
-const PAISES = { chile: PAIS_CHILE, peru: PAIS_PERU, uruguai: PAIS_URUGUAI, franca: PAIS_FRANCA, colombia: PAIS_COLOMBIA, bolivia: PAIS_BOLIVIA, paraguai: PAIS_PARAGUAI, costarica: PAIS_COSTARICA, alemanha: PAIS_ALEMANHA };
+const PAISES = { chile: PAIS_CHILE, peru: PAIS_PERU, uruguai: PAIS_URUGUAI, franca: PAIS_FRANCA, colombia: PAIS_COLOMBIA, bolivia: PAIS_BOLIVIA, paraguai: PAIS_PARAGUAI, costarica: PAIS_COSTARICA, japao: PAIS_JAPAO, reinounido: PAIS_REINOUNIDO, alemanha: PAIS_ALEMANHA };
 
 export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pais: PaisSimples['id']; eleicao: string }) {
   const base: PaisSimples = PAISES[idPais];
@@ -436,7 +438,7 @@ function PainelSimples(p: {
           <button type="button" className="abrir-cidade" onClick={p.aoAbrirN1}>Abrir {nivel1.fem ? 'a' : 'o'} {nivel1.un[0]}<span>{p.pais.niveis.slice(1).map((x) => x.un[1]).join(' e ')}</span></button>
         ) : null}
         <AcoesSelecao acoes={p.acoes} />
-        <p className="subtitulo">{cargoDe(p.pais, p.eleicao).titulo}{p.turnos.length ? `, ${p.eleicao.turno}º turno` : ''}, {p.eleicao.data}. {p.pais.baseTexto}</p>
+        <p className="subtitulo">{cargoDe(p.pais, p.eleicao).titulo}{p.turnos.length && p.turnos.some((x) => /º turno|Balotaje/.test(x.rotulo)) ? `, ${p.eleicao.turno}º turno` : ''}, {p.eleicao.data}. {p.pais.baseTexto}</p>
         {p.turnos.length ? (
           <div className="segmentado" role="group" aria-label="Turno">
             {p.turnos.map((x) => <Link key={x.href} href={x.href} scroll={false} prefetch={false} aria-current={x.atual ? 'page' : undefined}>{x.rotulo}</Link>)}

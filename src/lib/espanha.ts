@@ -4,6 +4,7 @@
  * este provisório), montados por scripts/espanha/montar.py em /data/es/congreso/{eleicao}.json.
  * Malha: geoBoundaries (IGN), com as Canárias deslocadas para perto da península, em /geo/es/espanha.json e /geo/es/cc/{cc}.json.
  */
+import { corAnotada } from './coresAnotadas';
 import { atribuirCores, corDaFaixa, NEUTRO, registrarCoresPais, type Faixas } from './cores';
 import { buscar } from './dados';
 import { toGeoJSON, type Topology } from './topojson';
@@ -183,6 +184,9 @@ export interface LinhaES {
 
 /** cores das famílias, na ordem dos votos na Espanha (as regras de conflito do Brasil valem aqui também) */
 export function coresES(arq: ArquivoES, daltonico: boolean): Faixas[] {
+  const anot: Record<string, string> = {};
+  for (const p of arq.partidos) { const c = corAnotada('Espanha', p.s); if (c) anot[siglaCorES(p.k, p.s)] = c; }
+  registrarCoresPais('', anot);
   return atribuirCores(arq.partidos.map((p) => siglaCorES(p.k, p.s)), daltonico);
 }
 
