@@ -33,8 +33,13 @@ const VAZIO = { type: 'FeatureCollection' as const, features: [] };
 const PAISES = { chile: PAIS_CHILE, peru: PAIS_PERU, uruguai: PAIS_URUGUAI, franca: PAIS_FRANCA, colombia: PAIS_COLOMBIA, bolivia: PAIS_BOLIVIA, paraguai: PAIS_PARAGUAI, costarica: PAIS_COSTARICA };
 
 export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pais: PaisSimples['id']; eleicao: string }) {
-  const pais: PaisSimples = PAISES[idPais];
-  const eleicao = pais.eleicoes.find((e) => e.slug === slug)!;
+  const base: PaisSimples = PAISES[idPais];
+  const eleicao = base.eleicoes.find((e) => e.slug === slug)!;
+  // eleição com divisão própria no nível 1 (Chile até 1970: províncias da época)
+  const pais: PaisSimples = useMemo(() => (eleicao.n1 ? {
+    ...base, n1: eleicao.n1,
+    niveis: base.niveis.map((n) => (n.obj === 'n1' && eleicao.nivelN1 ? { ...n, ...eleicao.nivelN1, id: n.id } : n)),
+  } : base), [base, eleicao]);
   const router = useRouter();
   const pathname = usePathname();
   const params = useSearchParams();
