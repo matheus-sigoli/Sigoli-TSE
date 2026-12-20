@@ -1,0 +1,54 @@
+curl: (28) Connection timed out after 120000 milliseconds
+https://datos.mec.gov.py/ 000 0
+out/t.bin: cannot open `out/t.bin' (No such file or directory)
+head: cannot open 'out/t.bin' for reading: No such file or directory
+
+grep: out/t.bin: No such file or directory
+curl: (28) Connection timed out after 120000 milliseconds
+https://datos.mec.gov.py/data/establecimientos 000 0
+out/t.bin: cannot open `out/t.bin' (No such file or directory)
+head: cannot open 'out/t.bin' for reading: No such file or directory
+
+grep: out/t.bin: No such file or directory
+curl: (28) Connection timed out after 120000 milliseconds
+https://datos.mec.gov.py/data/establecimientos.csv 000 0
+out/t.bin: cannot open `out/t.bin' (No such file or directory)
+head: cannot open 'out/t.bin' for reading: No such file or directory
+
+grep: out/t.bin: No such file or directory
+curl: (28) Connection timed out after 120001 milliseconds
+https://datos.mec.gov.py/data/locales_escolares 000 0
+out/t.bin: cannot open `out/t.bin' (No such file or directory)
+head: cannot open 'out/t.bin' for reading: No such file or directory
+
+grep: out/t.bin: No such file or directory
+curl: (28) Connection timed out after 120002 milliseconds
+https://datos.mec.gov.py/data/locales_escolares.csv 000 0
+out/t.bin: cannot open `out/t.bin' (No such file or directory)
+head: cannot open 'out/t.bin' for reading: No such file or directory
+
+grep: out/t.bin: No such file or directory
+curl: (28) Connection timed out after 120000 milliseconds
+https://datos.mec.gov.py/data/establecimientos_geo.csv 000 0
+out/t.bin: cannot open `out/t.bin' (No such file or directory)
+head: cannot open 'out/t.bin' for reading: No such file or directory
+
+grep: out/t.bin: No such file or directory
+total 248364
+drwxr-xr-x  2 runner runner     4096 Dec 20 18:30 .
+drwxr-xr-x 13 runner runner     4096 Dec 20 18:18 ..
+-rw-r--r--  1 runner runner 19039287 Dec 20 18:30 bol_admin_boundaries.shp.zip
+-rw-r--r--  1 runner runner     5512 Dec 20 18:30 log.txt
+-rw-r--r--  1 runner runner 61779921 Dec 20 18:30 pry_admin_boundaries.shp.zip
+-rw-r--r--  1 runner runner 89291830 Dec 20 18:30 py-08.-Padron-particip-abstenc-mesa-1996-a-2023-actualizado.csv
+-rw-r--r--  1 runner runner  1160203 Dec 20 18:30 py-Elecciones_GeneralesPadron-hasta-2018_0.csv
+-rw-r--r--  1 runner runner 14990975 Dec 20 18:30 py-Resultados-1996-a-2023-municipales-y-generales-por-distrito.csv
+-rw-r--r--  1 runner runner      600 Dec 20 18:30 py-esquema-resultados-1996-2023-por-distrito.csv
+-rw-r--r--  1 runner runner      688 Dec 20 18:30 py-esquema-resultados-2001-2021-por-local.csv
+-rw-r--r--  1 runner runner    10899 Dec 20 18:30 py-esquema-resultados-2023-por-local.xlsx
+-rw-r--r--  1 runner runner  4034159 Dec 20 18:30 py-muni-2026-intendentes.xlsx
+-rw-r--r--  1 runner runner    37783 Dec 20 18:30 py-resultados-2000-y-2011-vicepresidente-y-referendum-por-distrito.csv
+-rw-r--r--  1 runner runner  5242880 Dec 20 18:30 py-resultados-2001-2021-municipales-y-generales-por-local.csv
+-rw-r--r--  1 runner runner 52837445 Dec 20 18:30 py-resultados-2003-2021-municipales-y-generales-por-mesa.xlsx
+-rw-r--r--  1 runner runner  5795732 Dec 20 18:30 py-resultados-2023-por-local.xlsx
+-rw-r--r--  1 runner runner    64896 Dec 20 18:30 py-sedes-2026.xlsx
