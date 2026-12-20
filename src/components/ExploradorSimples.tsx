@@ -454,7 +454,7 @@ function PainelSimples(p: {
             <div><dt>Abstenção</dt><dd className="num">{pct(1 - t[1] / t[0], 1)}</dd></div>
           </> : <div><dt>Votantes</dt><dd className="num">{votos(t[1] || val)}</dd></div>}
           {/* fontes que juntam brancos e nulos (França até 2012): um número só, como no Brasil */}
-          {!t[2] && !t[3] ? null : t[2] && !t[3] ? <div><dt>Brancos e nulos</dt><dd className="num">{t[1] ? pct(t[2] / t[1], 1) : '–'}</dd></div> : <>
+          {!t[2] && !t[3] ? null : p.pais.semBrancos ? <div><dt>Nulos</dt><dd className="num">{t[1] ? pct(t[3] / t[1], 1) : '–'}</dd></div> : t[2] && !t[3] ? <div><dt>Brancos e nulos</dt><dd className="num">{t[1] ? pct(t[2] / t[1], 1) : '–'}</dd></div> : <>
             <div><dt>Brancos</dt><dd className="num">{t[1] && (t[2] || t[3]) ? pct(t[2] / t[1], 1) : '–'}</dd></div>
             <div><dt>Nulos</dt><dd className="num">{t[1] && (t[2] || t[3]) ? pct(t[3] / t[1], 1) : '–'}</dd></div>
           </>}

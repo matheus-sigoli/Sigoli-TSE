@@ -53,6 +53,8 @@ export interface PaisSimples {
   creditoMapa: string;
   notas?: (e: EleicaoSimples) => string;
   cargos?: Record<string, CargoSimples>;
+  /** o voto em branco conta como nulo (Alemanha): o painel mostra só «Nulos» */
+  semBrancos?: boolean;
 }
 
 export interface CandidatoSimples { k: string; n: string; s: string; cor?: string }

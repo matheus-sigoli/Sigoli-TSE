@@ -28,6 +28,7 @@ export const PAIS_ALEMANHA: PaisSimples = {
     europeias: { rotulo: 'Europeias', titulo: 'Parlamento Europeu', marca: 'Europeias' },
   },
   padrao: '2025',
+  semBrancos: true,
   niveis: [
     { obj: 'n1', id: 'laender', rotulo: 'Estados (Länder)', un: ['estado', 'estados'] },
     { obj: 'n2', id: 'kreise', rotulo: 'Distritos (Kreise)', un: ['distrito', 'distritos'] },

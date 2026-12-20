@@ -20,7 +20,7 @@ SAIDA = 'public/data/de'
 NOMES_KRS = json.load(open('scripts/alemanha/kreise.json', encoding='utf8'))
 
 P = {  # coluna do GERDA → (sigla, nome, cor)
-    'cdu': ('CDU', 'Christlich Demokratische Union', '#000000'), 'csu': ('CSU', 'Christlich-Soziale Union in Bayern', '#008ac5'),
+    'cdu': ('CDU', 'Christlich Demokratische Union', '#000000'), 'csu': ('CSU', 'Christlich-Soziale Union in Bayern', '#1b4f9c'),
     'spd': ('SPD', 'Sozialdemokratische Partei Deutschlands', '#e3000f'), 'gruene': ('Grüne', 'Bündnis 90/Die Grünen', '#409a3c'),
     'fdp': ('FDP', 'Freie Demokratische Partei', '#ffed00'), 'linke_pds': ('Linke', 'Die Linke (até 2005: PDS)', '#be3075'),
     'die_linke': ('Linke', 'Die Linke', '#be3075'), 'afd': ('AfD', 'Alternative für Deutschland', '#009ee0'),
