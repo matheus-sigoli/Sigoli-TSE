@@ -7,6 +7,7 @@
 import Link from 'next/link';
 import { usePathname, useRouter, useSearchParams } from 'next/navigation';
 import { useCallback, useEffect, useId, useMemo, useRef, useState } from 'react';
+import { useCoresEscolhidas, useTrocaDeCor } from './SeletorCor';
 import Mapa from './Mapa';
 import SeletorPais from './SeletorPais';
 import { AcoesSelecao, EscolhaUnidade, FerramentasFiltro, SeletorEstados, filtrarMalha, itensBusca, resumoSoma, useModoSoma, usePreferencias, useSo, type AcaoSelecao } from './Consulta';
@@ -87,7 +88,9 @@ export default function ExploradorEspanha({ eleicao }: { eleicao: string }) {
   );
   const naProv = useMemo(() => new Set(provsNoRecorte), [provsNoRecorte]);
   const n = arq.dados?.partidos.length ?? 0;
-  const cores = useMemo(() => (arq.dados ? coresES(arq.dados, daltonico) : []), [arq.dados, daltonico]);
+  const coresEsc = useCoresEscolhidas();
+  const cores = useMemo(() => (arq.dados ? coresES(arq.dados, daltonico) : []), [arq.dados, daltonico, coresEsc.versao]); // eslint-disable-line react-hooks/exhaustive-deps
+  const troca = useTrocaDeCor(cores, daltonico, coresEsc);
   const foco = focoParam !== null && Number(focoParam) < n ? Number(focoParam) : null;
 
   // malha da tela
@@ -348,6 +351,7 @@ export default function ExploradorEspanha({ eleicao }: { eleicao: string }) {
       </main>
 
       <PainelES
+        troca={troca}
         titulo={titulo}
         trilha={trilha}
         contexto={contexto}
@@ -417,6 +421,7 @@ function SeletorEleicaoES({ atual, hrefDe }: { atual: string; hrefDe: (s: string
 }
 
 function PainelES(p: {
+  troca: { botao: (i: number, nome: string, partido: string) => React.ReactNode; seletor: React.ReactNode };
   titulo: string;
   trilha: { rotulo: string; href?: string; acao?: () => void }[];
   contexto: string | null;
@@ -568,10 +573,12 @@ function PainelES(p: {
                 </span>
                 <span className="barra" aria-hidden><i style={{ background: cor, transform: `scaleX(${Math.min(1, l.pct)})` }} /></span>
               </button>
+              {p.troca.botao(l.i, (l.partido.s || l.partido.n), l.partido.n)}
             </li>
           );
         })}
       </ul>
+      {p.troca.seletor}
 
       <footer className="rodape">
         <p>

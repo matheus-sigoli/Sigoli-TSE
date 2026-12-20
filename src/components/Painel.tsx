@@ -1,7 +1,8 @@
 'use client';
 import Link from 'next/link';
 import { memo, useCallback, useEffect, useRef, useState } from 'react';
-import { faixasEmLista, opcoesDeCor, textoSobre, type Faixas, type OpcaoCor } from '@/lib/cores';
+import { textoSobre, type Faixas } from '@/lib/cores';
+import { IconeCor, SeletorCor } from './SeletorCor';
 import { preCarregar, urlResultadoNivel, type Local, type Nivel } from '@/lib/dados';
 import { temCargo } from '@/lib/anos';
 import { CARGOS, UFS, type Arquivo, type Cargo, type CargoSlug, type Turno } from '@/lib/dominio';
@@ -403,7 +404,7 @@ const Lista = memo(function Lista({ linhas, focoChave, aoFocar, mostrarSelos, se
             </button>
             {aoTrocarCor && l.partido ? (
               <button type="button" className="trocar-cor" title={l.ordemPartido ? `Trocar a cor de ${l.nome}` : `Trocar a cor do ${l.partido}`} aria-label={l.ordemPartido ? `Trocar a cor de ${l.nome}` : `Trocar a cor do ${l.partido}`} onClick={() => aoTrocarCor(l)}>
-                <svg viewBox="0 0 16 16" width="11" height="11" aria-hidden><path d="M8 1.5a6.5 6.5 0 1 0 0 13c.9 0 1.4-.6 1.4-1.3 0-.4-.2-.7-.4-1-.2-.3-.4-.6-.4-1 0-.7.6-1.2 1.3-1.2h1.6A3 3 0 0 0 14.5 7C14.5 4 11.6 1.5 8 1.5Z" fill="currentColor" /><circle cx="4.6" cy="7.4" r="1.1" fill="var(--surface)" /><circle cx="6.8" cy="4.6" r="1.1" fill="var(--surface)" /><circle cx="10.2" cy="4.8" r="1.1" fill="var(--surface)" /></svg>
+                <IconeCor />
               </button>
             ) : null}
           </li>
@@ -497,66 +498,3 @@ const MALHA_HISTORICA: Record<number, string> = {
 
 export default memo(Painel);
 
-/** Seletor de cor do partido: as faixas dele na tabela do degradê e as demais faixas da tabela. */
-function SeletorCor({ partido, nome, ordem, atual, escolhidas, aoEscolher, aoRestaurarTodas, aoFechar }: {
-  partido: string;
-  nome: string;
-  /** posição do candidato dentro do partido no mapa (1 = o mais votado do partido) */
-  ordem: number;
-  atual: Faixas;
-  escolhidas: Record<string, string[]>;
-  aoEscolher: (chave: string, faixas: string[] | null) => void;
-  aoRestaurarTodas: () => void;
-  aoFechar: () => void;
-}) {
-  const { chave, proprias, outras } = opcoesDeCor(partido, ordem);
-  const titulo = ordem > 1 ? `Cor de ${nome} (${partido})` : `Cor do ${partido}`;
-  const caixa = useRef<HTMLDivElement>(null);
-  useEffect(() => {
-    caixa.current?.focus();
-    const tecla = (e: KeyboardEvent) => { if (e.key === 'Escape') aoFechar(); };
-    window.addEventListener('keydown', tecla);
-    return () => window.removeEventListener('keydown', tecla);
-  }, [aoFechar]);
-  const base = atual['50'].toUpperCase();
-  const temEscolha = !!escolhidas[chave];
-  const nEscolhidas = Object.keys(escolhidas).length;
-  const opcao = (o: OpcaoCor) => (
-    <li key={o.rotulo + o.faixas['50']}>
-      <button
-        type="button"
-        className="opcao-cor"
-        aria-pressed={o.faixas['50'].toUpperCase() === base}
-        onClick={() => aoEscolher(chave, faixasEmLista(o.faixas))}
-      >
-        <span className="degrade" aria-hidden>
-          {faixasEmLista(o.faixas).map((c, i) => <i key={i} style={{ background: c }} />)}
-        </span>
-        <span className="opcao-rotulo">{o.rotulo}</span>
-      </button>
-    </li>
-  );
-  return (
-    <div className="seletor-fundo" onClick={aoFechar}>
-      <div className="seletor-cor" role="dialog" aria-modal="true" aria-label={titulo} tabIndex={-1} ref={caixa} onClick={(e) => e.stopPropagation()}>
-        <div className="seletor-topo">
-          <strong>{titulo}</strong>
-          <button type="button" className="fechar" aria-label="Fechar" onClick={aoFechar}>×</button>
-        </div>
-        <p className="dica">
-          {ordem > 1
-            ? `Escolha uma faixa da tabela do degradê. Vale só para este candidato, o ${ordem}º mais votado do ${partido} neste mapa: o mais votado do partido segue com a cor dele. Fica salvo neste navegador (e vale para o ${ordem}º do ${partido} em outros mapas com mais de um candidato do partido).`
-            : 'Escolha uma faixa da tabela do degradê. Vale para este partido em todos os mapas; quando ele tem mais de um candidato no mesmo mapa (Senado com duas vagas), só para o mais votado. Fica salvo neste navegador.'}
-        </p>
-        <h3>Cores do partido na tabela</h3>
-        <ul className="opcoes-cor">{proprias.map(opcao)}</ul>
-        <h3>Outras cores da tabela</h3>
-        <ul className="opcoes-cor">{outras.map(opcao)}</ul>
-        <div className="seletor-acoes">
-          {temEscolha ? <button type="button" onClick={() => aoEscolher(chave, null)}>Voltar à cor automática</button> : null}
-          {nEscolhidas > (temEscolha ? 1 : 0) ? <button type="button" onClick={aoRestaurarTodas}>Restaurar todas as cores ({nEscolhidas})</button> : null}
-        </div>
-      </div>
-    </div>
-  );
-}

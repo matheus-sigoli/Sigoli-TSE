@@ -7,6 +7,7 @@
 import Link from 'next/link';
 import { usePathname, useRouter, useSearchParams } from 'next/navigation';
 import { useCallback, useEffect, useId, useMemo, useRef, useState } from 'react';
+import { useCoresEscolhidas, useTrocaDeCor } from './SeletorCor';
 import Mapa from './Mapa';
 import SeletorPais from './SeletorPais';
 import { AcoesSelecao, FerramentasFiltro, SeletorEstados, filtrarMalha, itensBusca, resumoSoma, useModoSoma, usePreferencias, useSo, type AcaoSelecao } from './Consulta';
@@ -105,7 +106,9 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
   const { larguras, mudar: mudarLargura } = useLarguras();
 
   const n = arq?.cands.length ?? 0;
-  const cores = useMemo(() => (arq ? coresAR(arq, daltonico) : []), [arq, daltonico]);
+  const coresEsc = useCoresEscolhidas();
+  const cores = useMemo(() => (arq ? coresAR(arq, daltonico) : []), [arq, daltonico, coresEsc.versao]); // eslint-disable-line react-hooks/exhaustive-deps
+  const troca = useTrocaDeCor(cores, daltonico, coresEsc);
   const foco = focoParam !== null && Number(focoParam) < n ? Number(focoParam) : null;
 
   const malhaBase = useMemo(() => {
@@ -369,6 +372,7 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
       </main>
 
       <PainelAR
+        troca={troca}
         titulo={titulo}
         trilha={trilha}
         contexto={contexto}
@@ -440,6 +444,7 @@ function SeletorEleicaoAR({ atual, hrefDe }: { atual: string; hrefDe: (s: string
 }
 
 function PainelAR(p: {
+  troca: { botao: (i: number, nome: string, partido: string) => React.ReactNode; seletor: React.ReactNode };
   titulo: string;
   trilha: { rotulo: string; href?: string; acao?: () => void }[];
   contexto: string | null;
@@ -574,10 +579,12 @@ function PainelAR(p: {
                 </span>
                 <span className="barra" aria-hidden><i style={{ background: cor, transform: `scaleX(${Math.min(1, l.pct)})` }} /></span>
               </button>
+              {p.troca.botao(l.i, nome, (l.cand?.s ?? ''))}
             </li>
           );
         })}
       </ul>
+      {p.troca.seletor}
 
       <footer className="rodape">
         <p>

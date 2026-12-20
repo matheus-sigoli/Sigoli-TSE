@@ -455,8 +455,16 @@ export function atribuirCores(partidosEmOrdem: string[], daltonico = false, pint
     }
     ativos.push(i);
   }
-  return escolha;
+  // cada resultado sabe de que partido e posição veio (para o seletor de cor dos outros países)
+  return escolha.map((f, i) => {
+    const c = { ...f };
+    ORIGEM.set(c, { sigla: partidosEmOrdem[i], ordem: chaves.slice(0, i).filter((x) => x === chaves[i]).length + 1 });
+    return c;
+  });
 }
+const ORIGEM = new WeakMap<Faixas, { sigla: string; ordem: number }>();
+/** de que partido (a chave passada a atribuirCores) e de que posição dentro dele veio uma cor */
+export const origemDaCor = (f: Faixas | undefined) => (f ? ORIGEM.get(f) : undefined);
 
 /** Faixa pela regra da tabela: floor(pct × 10) × 10, entre 10 e 100. */
 export function corDaFaixa(faixas: Faixas, pct: number) {
