@@ -23,7 +23,7 @@ for (const [nome, item] of Object.entries(PAGINAS)) {
   if (local) await pg.addInitScript((l) => { for (const [k, v] of Object.entries(l)) localStorage.setItem(k, v); }, local);
   const erros = [];
   pg.on('console', (m) => { if (m.type() === 'error' || m.type() === 'warning') erros.push(`${m.type()}: ${m.text()}`); });
-  pg.on('pageerror', (e) => erros.push(`pageerror: ${e.message}`));
+  pg.on('pageerror', (e) => erros.push(`pageerror: ${e.message} ${(e.stack ?? '').slice(0, 600)}`));
   pg.on('response', (r) => { if (r.status() >= 400) erros.push(`${r.status()} ${r.url()}`); });
   const t0 = Date.now();
   await pg.goto(`${process.env.BASE ?? 'http://localhost:3000'}${url}`, { waitUntil: 'networkidle', timeout: 120000 }).catch((e) => erros.push(`goto: ${e.message}`));
