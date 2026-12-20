@@ -1,4 +1,4 @@
-# 0044 — Supositório eleitoral (simulador)
+# 0044 — Suposição eleitoral (simulador)
 
 ## Contexto
 Pedido: um "simulador eleitoral" no site para definir candidatos, coligações e regiões e ver uma apuração "em tempo
@@ -34,3 +34,7 @@ real". A pessoa escolheu ter os dois pontos de partida: uma eleição real e um 
 - Apuração: cada município tem o momento em que a primeira urna chega e o da última. As cidades pequenas aparecem de uma
   vez num momento sorteado (mais no começo); as grandes começam cedo e vão até o fim. O placar mostra o % das seções
   apuradas (pelo eleitorado), como no TSE.
+
+## Atualização: Suposição eleitoral, geografia e outros países (ADR 0062)
+- Nome na tela volta a ser "Suposição eleitoral" (a rota continua `/simulador`).
+- Todos os países do site, além do Brasil, com os dois pontos de partida e as mesmas ferramentas; ver ADR 0062.

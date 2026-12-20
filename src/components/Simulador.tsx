@@ -1,15 +1,17 @@
 'use client';
 /**
- * Supositório eleitoral (ADR 0044): o cenário à esquerda (eleição de partida, candidatos — os da eleição, políticos reais
- * ou próprios incluídos à mão —, ajustes por região, coligações),
- * o mapa no meio pintando os municípios conforme a apuração avança, e o placar à direita. Motor em lib/simulador.ts.
+ * Suposição eleitoral (ADR 0044, 0062): o país e o cenário à esquerda (eleição de partida, candidatos — os da eleição,
+ * políticos reais ou próprios incluídos à mão, cada um com o seu lado —, geografia eleitoral, ajustes por região,
+ * coligações), o mapa no meio pintando as áreas conforme a apuração avança, e o placar à direita.
+ * Motor em lib/simulador.ts; a base de cada país (áreas, eleitorado, inclinação e eleições) em /data/suposicao/.
  */
 import Link from 'next/link';
 import dynamic from 'next/dynamic';
 import { useCallback, useEffect, useId, useMemo, useRef, useState } from 'react';
 import { Alcas, useLarguras } from './Colunas';
 import Carregando from './Carregando';
-import { atribuirCores, corDaFaixa, gerarFaixas, NEUTRO, SEM_DADOS, textoSobre, type Faixas } from '@/lib/cores';
+import { atribuirCores, corDaFaixa, gerarFaixas, NEUTRO, SEM_DADOS, TRACO_FINO, textoSobre, type Faixas } from '@/lib/cores';
+import { toGeoJSON, type Topology } from '@/lib/topojson';
 import { buscar, buscarMalha, urlResultado, useArquivo, type Malha } from '@/lib/dados';
 import { nomeAbrangencia, type ArquivoResultado, type Municipio } from '@/lib/dominio';
 import { ELEICOES, soEstados, temCargo } from '@/lib/anos';
@@ -17,7 +19,7 @@ import { pct, titulo, votos } from '@/lib/formato';
 import { ufDoIbge } from '@/lib/resultados';
 import paleta from '@config/paleta-partidos.json';
 import {
-  GRANDES_REGIOES, UFS_SIGLA, apuradoAte, cenarioParaTexto, parteApurada, projetar, textoParaCenario,
+  GRANDES_REGIOES, LADOS, UFS_SIGLA, apuradoAte, cenarioParaTexto, parteApurada, projetar, textoParaCenario,
   type AjusteSim, type Cenario, type RetiradaSim, type UnidadeSim,
 } from '@/lib/simulador';
 
@@ -29,13 +31,51 @@ const VELOCIDADES: [number, string][] = [[20, '20 segundos'], [60, '1 minuto'], 
 const PARTIDOS = (paleta.partidos as { sigla: string; numero: number | null; nome: string; principal: Record<string, string> }[])
   .filter((x) => x.numero !== null).map((x) => ({ sigla: x.sigla, numero: x.numero as number, nome: x.nome, cor: x.principal['50'] }));
 const ATUAIS = 30;
+/** lado padrão dos partidos brasileiros no modo do zero (aproximado; cada candidato pode mudar) */
+const LADO_BR: Record<string, number> = {
+  PT: -1, PSOL: -1, PCDOB: -1, 'PC DO B': -1, PCB: -1, PSTU: -1, PCO: -1, UP: -1, REDE: -1,
+  PDT: -0.5, PSB: -0.5, PV: -0.5, SOLIDARIEDADE: -0.5,
+  UNIAO: 0.5, 'UNIÃO': 0.5, PP: 0.5, REPUBLICANOS: 0.5, PSDB: 0.5, CIDADANIA: 0, PSD: 0, MDB: 0, PODE: 0, PODEMOS: 0, AVANTE: 0, AGIR: 0.5, MOBILIZA: 0.5,
+  PL: 1, NOVO: 1, PRTB: 1, DC: 1, DEMOCRATA: 1, MISSAO: 1, 'MISSÃO': 1, PSL: 1, PTB: 1, PATRIOTA: 1,
+};
+const ladoBR = (partido: string) => LADO_BR[partido.toUpperCase()] ?? 0;
+
+/** outros países: a base gravada por scripts/suposicao/montar.ts */
+interface CandBase { n: string; s: string; cor?: string; lado: number }
+interface BaseSim {
+  pais: string; nome: string; geo: { arq: string; obj: string; linhas: string };
+  regioes: Record<string, string>; rotuloRegiao: [string, string]; unidade: [string, string];
+  regra: 'maioria' | 'ar' | 'bo' | 'cr' | 'unico' | 'lista';
+  ref: string; eleitoradoDe: string; temEleitorado: boolean;
+  unidades: [string, string, number, number][]; nomes: Record<string, string>;
+  eleicoes: { slug: string; rotulo: string; cands: CandBase[]; v: number[][] }[];
+}
+const PAISES_SIM: [string, string, string][] = [
+  ['brasil', 'Brasil', '🇧🇷'], ['espanha', 'Espanha', '🇪🇸'], ['argentina', 'Argentina', '🇦🇷'], ['eua', 'EUA', '🇺🇸'], ['portugal', 'Portugal', '🇵🇹'],
+  ['mexico', 'México', '🇲🇽'], ['chile', 'Chile', '🇨🇱'], ['peru', 'Peru', '🇵🇪'], ['uruguai', 'Uruguai', '🇺🇾'], ['franca', 'França', '🇫🇷'],
+  ['colombia', 'Colômbia', '🇨🇴'], ['bolivia', 'Bolívia', '🇧🇴'], ['paraguai', 'Paraguai', '🇵🇾'], ['costarica', 'Costa Rica', '🇨🇷'], ['alemanha', 'Alemanha', '🇩🇪'],
+];
+const bases = new Map<string, Promise<BaseSim>>();
+const buscarBase = (pais: string) => { let p = bases.get(pais); if (!p) { p = buscar<BaseSim>(`/data/suposicao/${pais}.json`); p.catch(() => bases.delete(pais)); bases.set(pais, p); } return p; };
+const buscarMalhaBase = (b: BaseSim): Promise<Malha> => buscar<Topology>(b.geo.arq).then((t) => ({
+  municipios: toGeoJSON(t, b.geo.obj), linhas: t.objects[b.geo.linhas] ? toGeoJSON(t, b.geo.linhas) : { type: 'FeatureCollection', features: [] }, bbox: t.bbox as [number, number, number, number],
+}));
+const unidadesDaBase = (b: BaseSim, slug: string | undefined): UnidadeSim[] => {
+  const e = b.eleicoes.find((x) => x.slug === slug) ?? b.eleicoes[b.eleicoes.length - 1];
+  return b.unidades.map(([id, reg, el, incl], k) => {
+    const v = e.v[k] ?? [0, 0];
+    return { id, uf: reg, eleitorado: el, incl, comparecimento: v[0], validos: v[1], votos: v.slice(2) };
+  });
+};
 
 const CENARIO_ZERO: Cenario = {
   modo: 'zero', ano: 2022, turno: 1,
-  cands: [{ nome: 'Candidata A', partido: 'A', cor: '#c0392b' }, { nome: 'Candidato B', partido: 'B', cor: '#2a63c9' }, { nome: 'Candidata C', partido: 'C', cor: '#e6a700' }],
-  base: [42, 40, 18], ajustes: [], retiradas: [], ruido: 0.35, semente: 7, comparecimento: 79, invalidos: 4,
+  cands: [{ nome: 'Candidata A', partido: 'A', cor: '#c0392b', lado: -1 }, { nome: 'Candidato B', partido: 'B', cor: '#2a63c9', lado: 1 }, { nome: 'Candidata C', partido: 'C', cor: '#e6a700', lado: 0 }],
+  base: [42, 40, 18], ajustes: [], retiradas: [], ruido: 0.35, semente: 7, comparecimento: 79, invalidos: 4, geografia: 0.5,
 };
 const cenarioReal = (ano: number, turno: 1 | 2): Cenario => ({ ...CENARIO_ZERO, modo: 'real', ano, turno, cands: [], base: [], ajustes: [], retiradas: [] });
+const zeroDo = (pais: string): Cenario => ({ ...CENARIO_ZERO, pais: pais === 'brasil' ? undefined : pais });
+const realDo = (pais: string, ano: number, turno: 1 | 2, eleicao?: string): Cenario => ({ ...cenarioReal(ano, turno), pais: pais === 'brasil' ? undefined : pais, eleicao });
 
 /** unidades a partir de um arquivo de Presidente (Brasil por município, com o exterior) */
 const unidadesDe = (a: ArquivoResultado): UnidadeSim[] => Object.entries(a.mun).map(([id, r]) => ({
@@ -51,29 +91,48 @@ export default function Simulador() {
     if (c) setCen(c);
   }, []);
   const mudar = useCallback((f: (c: Cenario) => Cenario) => setCen((c) => f(c)), []);
+  const pais = cen.pais ?? 'brasil';
+  const br = pais === 'brasil';
 
-  // ---- dados de partida
+  // ---- dados de partida: Brasil (arquivos de Presidente e a malha municipal) ou a base do país
   const anoBase = cen.modo === 'real' ? cen.ano : 2022;
   const turnoBase = cen.modo === 'real' ? cen.turno : 1;
-  const arq = useArquivo(() => buscar<ArquivoResultado>(urlResultado(anoBase, 'presidente', turnoBase, 'br')), `sim:${anoBase}:${turnoBase}`);
-  // do zero: o país inteiro (Presidente) ou um estado (Governador)
-  const ambito = cen.modo === 'zero' && cen.ambito && cen.ambito !== 'br' ? cen.ambito : 'br';
-  const malha = useArquivo<Malha>(() => buscarMalha(ambito, cen.modo === 'real' ? anoBase : 2026), `sim-malha:${ambito}:${cen.modo === 'real' ? anoBase : 2026}`);
-  const municipios = useArquivo(() => buscar<Municipio[]>(`/data/${anoBase}/municipios.json`), `sim-mun:${anoBase}`);
-  const a = arq.dados && !(arq.dados as { resumo?: boolean }).resumo ? arq.dados : null;
+  const arq = useArquivo(br ? () => buscar<ArquivoResultado>(urlResultado(anoBase, 'presidente', turnoBase, 'br')) : null, `sim:${anoBase}:${turnoBase}`);
+  const inclBR = useArquivo(br ? () => buscar<{ ref: string; incl: Record<string, number> }>('/data/suposicao/brasil.json') : null, 'sim-incl-br');
+  const base = useArquivo(br ? null : () => buscarBase(pais), `sim-base:${pais}`);
+  const b = !br && base.dados?.pais === pais ? base.dados : null;
+  // do zero no Brasil: o país inteiro (Presidente) ou um estado (Governador)
+  const ambito = br && cen.modo === 'zero' && cen.ambito && cen.ambito !== 'br' ? cen.ambito : 'br';
+  const malhaBR = useArquivo<Malha>(br ? () => buscarMalha(ambito, cen.modo === 'real' ? anoBase : 2026) : null, `sim-malha:${ambito}:${cen.modo === 'real' ? anoBase : 2026}`);
+  const malhaPais = useArquivo<Malha>(b ? () => buscarMalhaBase(b) : null, `sim-malha-pais:${b?.pais ?? ''}`);
+  const malha = br ? malhaBR : malhaPais;
+  const municipios = useArquivo(br ? () => buscar<Municipio[]>(`/data/${anoBase}/municipios.json`) : null, `sim-mun:${anoBase}`);
+  const a = br && arq.dados && !(arq.dados as { resumo?: boolean }).resumo ? arq.dados : null;
+  const eleicaoPais = b ? b.eleicoes.find((x) => x.slug === cen.eleicao) ?? b.eleicoes[b.eleicoes.length - 1] : null;
   // eleição real: os candidatos vêm do arquivo (o cenário guarda só os ajustes)
   useEffect(() => {
-    if (cen.modo !== 'real' || !a) return;
-    const cs = a.cands.map((c) => ({ nome: titulo(c.nome), partido: c.partido }));
+    if (cen.modo !== 'real') return;
+    const cs = a ? a.cands.map((c) => ({ nome: titulo(c.nome), partido: c.partido, lado: ladoBR(c.partido) }))
+      : eleicaoPais ? eleicaoPais.cands.map((c) => ({ nome: c.n, partido: c.s, lado: c.lado, ...(c.cor ? { cor: c.cor } : {}) })) : null;
+    if (!cs) return;
     setCen((c) => {
       if (c.modo !== 'real') return c;
       const reais = c.cands.filter((x) => !x.incluido);
       const inc = c.cands.filter((x) => x.incluido);
       return reais.length !== cs.length || reais.some((x, i) => x.nome !== cs[i].nome) ? { ...c, cands: [...cs, ...inc], ajustes: [], retiradas: [] } : c;
     });
-  }, [a, cen.modo]);
-  const unidades = useMemo(() => (a ? unidadesDe(a).filter((u) => ambito === 'br' || u.uf === ambito) : []), [a, ambito]);
+  }, [a, eleicaoPais, cen.modo]);
+  const unidades = useMemo(() => {
+    if (br) {
+      if (!a) return [];
+      const incl = inclBR.dados?.incl ?? {};
+      return unidadesDe(a).filter((u) => ambito === 'br' || u.uf === ambito).map((u) => ({ ...u, incl: incl[u.id] ?? 0 }));
+    }
+    return b ? unidadesDaBase(b, eleicaoPais?.slug) : [];
+  }, [br, a, inclBR.dados, ambito, b, eleicaoPais]);
   const n = cen.cands.length;
+  const regioes: [string, string][] = useMemo(() => (br ? UFS_SIGLA.map((u) => [u, u.toUpperCase()] as [string, string]) : Object.entries(b?.regioes ?? {}).sort((x, y) => x[1].localeCompare(y[1]))), [br, b]);
+  const unidadeRot: [string, string] = br ? ['município', 'municípios'] : b?.unidade ?? ['área', 'áreas'];
 
   // ---- projeção e apuração
   const proj = useMemo(() => (unidades.length && n ? projetar(cen, unidades) : null), [cen, unidades, n]);
@@ -113,7 +172,7 @@ export default function Simulador() {
     const r = new Map<string, string>();
     for (const f of m.municipios.features) {
       const fid = String(f.id);
-      const ibge = String((f.properties as { id?: string } | null)?.id ?? f.id);
+      const ibge = br ? String((f.properties as { id?: string } | null)?.id ?? f.id) : fid;
       const k = idxUnidade.get(ibge);
       if (k === undefined) { r.set(fid, SEM_DADOS); continue; }
       const q = parteApurada(proj, k, t);
@@ -124,11 +183,12 @@ export default function Simulador() {
       r.set(fid, corDaFaixa(faixas[iv], v[iv] / val));
     }
     return r;
-  }, [malha.dados, proj, faixas, idxUnidade, t, n]);
-  const nomes = useMemo(() => new Map((municipios.dados ?? []).map((m) => [m.ibge, `${titulo(m.nome)} (${m.uf.toUpperCase()})`])), [municipios.dados]);
+  }, [malha.dados, proj, faixas, idxUnidade, t, n, br]);
+  const nomes = useMemo(() => (br ? new Map((municipios.dados ?? []).map((m) => [m.ibge, `${titulo(m.nome)} (${m.uf.toUpperCase()})`]))
+    : new Map(Object.entries(b?.nomes ?? {}).map(([id, nm]) => [id, `${nm} (${b?.regioes[b.unidades[idxUnidade.get(id) ?? -1]?.[1] ?? ''] ?? ''})`]))), [br, municipios.dados, b, idxUnidade]);
   const descrever = useCallback((fid: string) => {
     const f = malha.dados?.municipios.features.find((x) => String(x.id) === fid);
-    const ibge = String((f?.properties as { id?: string } | null)?.id ?? fid);
+    const ibge = br ? String((f?.properties as { id?: string } | null)?.id ?? fid) : fid;
     const k = idxUnidade.get(ibge);
     const nome = nomes.get(ibge) ?? ibge;
     if (k === undefined || !proj) return { titulo: nome, linha: 'Sem dado' };
@@ -137,7 +197,7 @@ export default function Simulador() {
     const v = proj.votos[k];
     let iv = 0; for (let i = 1; i < n; i++) if (v[i] > v[iv]) iv = i;
     return { titulo: nome, linha: `${cen.cands[iv]?.nome}: ${pct(v[iv] / (proj.validos[k] || 1), 1)}${q < 1 ? ` · ${pct(q, 0)} das urnas` : ''}` };
-  }, [malha.dados, idxUnidade, nomes, proj, t, n, cen.cands]);
+  }, [malha.dados, idxUnidade, nomes, proj, t, n, cen.cands, br]);
 
   // ---- compartilhar
   const [copiado, setCopiado] = useState(false);
@@ -148,9 +208,16 @@ export default function Simulador() {
   }, [cen]);
 
   const { larguras, mudar: mudarLargura } = useLarguras();
-  const ids = { modo: useId(), ano: useId(), vel: useId() };
-  const carregando = arq.carregando || malha.carregando;
-  const erroArq = arq.erro || (arq.dados && !a) ? `Presidente ${anoBase}${turnoBase === 2 ? ', 2º turno,' : ''} não tem o resultado por município no site.` : null;
+  const ids = { modo: useId(), ano: useId(), vel: useId(), pais: useId() };
+  const carregando = br ? arq.carregando || malha.carregando : base.carregando || malha.carregando;
+  const erroArq = br
+    ? (arq.erro || (arq.dados && !a) ? `Presidente ${anoBase}${turnoBase === 2 ? ', 2º turno,' : ''} não tem o resultado por município no site.` : null)
+    : base.erro ? 'Não foi possível carregar a base deste país.' : null;
+  const marca = br
+    ? `Suposição eleitoral · ${ambito === 'br' ? 'Presidente' : `Governador · ${nomeAbrangencia(ambito)}`}, município a município`
+    : `Suposição eleitoral · ${b?.nome ?? ''}, ${unidadeRot[0]} a ${unidadeRot[0]}`;
+  const baseTexto = br ? `TSE (Presidente ${anoBase}${turnoBase === 2 ? ', 2º turno' : ''})` : cen.modo === 'real' ? `${b?.nome ?? ''}, ${eleicaoPais?.rotulo ?? ''}` : `eleitorado de ${b?.eleitoradoDe ?? ''}`;
+  const refGeo = br ? inclBR.dados?.ref ?? 'Brasil, Presidente 2022 (2º turno)' : b?.ref ?? '';
 
   return (
     <div className="app" style={{ '--col-esq': `${larguras.esq}px`, '--col-dir': `${larguras.dir}px` } as React.CSSProperties}>
@@ -158,34 +225,51 @@ export default function Simulador() {
       <aside className="filtros simulador" aria-label="Cenário">
         <div className="bloco-marca">
           <Link href="/" className="marca" aria-label="Sigoli.TSE, página inicial"><b>Sigoli</b><span>.TSE</span></Link>
-          <p className="marca-sub">Supositório eleitoral · {ambito === 'br' ? 'Presidente' : `Governador · ${nomeAbrangencia(ambito)}`}, município a município</p>
+          <p className="marca-sub">{marca}</p>
+        </div>
+
+        <div className="campo">
+          <label className="campo-rotulo" htmlFor={ids.pais}>País</label>
+          <select id={ids.pais} className="select" value={pais}
+            onChange={(e) => { const p = e.target.value; setCen((c) => (c.modo === 'zero' ? { ...zeroDo(p), cands: c.cands, base: c.base, comparecimento: c.comparecimento, invalidos: c.invalidos, ruido: c.ruido, geografia: c.geografia } : realDo(p, ANOS_REAIS[0] ?? 2022, 1))); }}>
+            {PAISES_SIM.map(([k, nm, fl]) => <option key={k} value={k}>{fl} {nm}</option>)}
+          </select>
         </div>
 
         <div className="campo">
           <span className="campo-rotulo" id={ids.modo}>Ponto de partida</span>
           <div className="segmentado nivel" role="group" aria-labelledby={ids.modo}>
-            <button type="button" aria-pressed={cen.modo === 'real'} onClick={() => setCen(cenarioReal(ANOS_REAIS[0] ?? 2022, 1))}>Eleição real</button>
-            <button type="button" aria-pressed={cen.modo === 'zero'} onClick={() => setCen(CENARIO_ZERO)}>Do zero</button>
+            <button type="button" aria-pressed={cen.modo === 'real'} onClick={() => setCen(realDo(pais, ANOS_REAIS[0] ?? 2022, 1))}>Eleição real</button>
+            <button type="button" aria-pressed={cen.modo === 'zero'} onClick={() => setCen(zeroDo(pais))}>Do zero</button>
           </div>
         </div>
 
         {cen.modo === 'real' ? (
           <div className="campo">
             <label className="campo-rotulo" htmlFor={ids.ano}>Eleição</label>
-            <select id={ids.ano} className="select" value={cen.ano} onChange={(e) => { const x = Number(e.target.value); setCen((c) => ({ ...cenarioReal(x, c.turno), cands: c.cands.filter((k) => k.incluido) })); }}>
-              {ANOS_REAIS.map((x) => <option key={x} value={x}>Presidente {x}</option>)}
-            </select>
-            <div className="segmentado nivel" role="group" aria-label="Turno" style={{ marginTop: 6 }}>
-              <button type="button" aria-pressed={cen.turno === 1} onClick={() => setCen((c) => ({ ...cenarioReal(c.ano, 1), cands: c.cands.filter((k) => k.incluido) }))}>1º turno</button>
-              <button type="button" aria-pressed={cen.turno === 2} onClick={() => setCen((c) => ({ ...cenarioReal(c.ano, 2), cands: c.cands.filter((k) => k.incluido) }))}>2º turno</button>
-            </div>
-            <EditorIncluidos cen={cen} mudar={mudar} />
+            {br ? (
+              <>
+                <select id={ids.ano} className="select" value={cen.ano} onChange={(e) => { const x = Number(e.target.value); setCen((c) => ({ ...cenarioReal(x, c.turno), cands: c.cands.filter((k) => k.incluido) })); }}>
+                  {ANOS_REAIS.map((x) => <option key={x} value={x}>Presidente {x}</option>)}
+                </select>
+                <div className="segmentado nivel" role="group" aria-label="Turno" style={{ marginTop: 6 }}>
+                  <button type="button" aria-pressed={cen.turno === 1} onClick={() => setCen((c) => ({ ...cenarioReal(c.ano, 1), cands: c.cands.filter((k) => k.incluido) }))}>1º turno</button>
+                  <button type="button" aria-pressed={cen.turno === 2} onClick={() => setCen((c) => ({ ...cenarioReal(c.ano, 2), cands: c.cands.filter((k) => k.incluido) }))}>2º turno</button>
+                </div>
+              </>
+            ) : (
+              <select id={ids.ano} className="select" value={eleicaoPais?.slug ?? ''} onChange={(e) => { const x = e.target.value; setCen((c) => ({ ...realDo(pais, c.ano, 1, x), cands: c.cands.filter((k) => k.incluido) })); }}>
+                {(b?.eleicoes ?? []).map((x) => <option key={x.slug} value={x.slug}>{x.rotulo}</option>)}
+              </select>
+            )}
+            <EditorIncluidos cen={cen} mudar={mudar} regioes={regioes} br={br} />
           </div>
         ) : (
-          <EditorCandidatos cen={cen} mudar={mudar} unidades={unidades} />
+          <EditorCandidatos cen={cen} mudar={mudar} unidades={unidades} br={br} eleitoradoDe={br ? '2022' : b?.eleitoradoDe ?? ''} temEleitorado={br || !!b?.temEleitorado} />
         )}
 
-        <EditorAjustes cen={cen} mudar={mudar} ambito={ambito} />
+        <EditorGeografia cen={cen} mudar={mudar} refGeo={refGeo} />
+        <EditorAjustes cen={cen} mudar={mudar} ambito={ambito} br={br} regioes={regioes} />
         <EditorRetiradas cen={cen} mudar={mudar} />
 
         <div className="campo">
@@ -207,16 +291,21 @@ export default function Simulador() {
       <main className="mapa" aria-label="Mapa da simulação">
         {malha.dados ? (
           <Mapa
-            chave={`sim:${ambito}:${cen.modo === 'real' ? anoBase : 2026}`} malha={malha.dados} cores={coresMapa}
+            chave={br ? `sim:${ambito}:${cen.modo === 'real' ? anoBase : 2026}` : `sim:${pais}`} malha={malha.dados} cores={coresMapa}
             selecionado={null} destaque={null} mundo={false} aoSelecionar={() => {}} descrever={descrever}
-            nomeArquivo={`sigoli-simulacao-${cen.modo}-${anoBase}`}
+            nomeArquivo={`sigoli-suposicao-${pais}-${cen.modo}`} tracoArea={unidades.length > 4000 ? TRACO_FINO : undefined}
           />
         ) : null}
         {carregando ? <Carregando texto="Carregando a eleição de partida…" /> : null}
-        <p className="creditos-mapa">Supositório: não é resultado oficial · Base: TSE (Presidente {anoBase}{turnoBase === 2 ? ', 2º turno' : ''})</p>
+        <p className="creditos-mapa">Suposição: não é resultado oficial · Base: {baseTexto} · Geografia: {refGeo}</p>
       </main>
 
-      <Placar cen={cen} apurado={apurado} final={final} faixas={faixas} t={t} erro={erroArq} total={unidades.length} />
+      <Placar cen={cen} apurado={apurado} final={final} faixas={faixas} t={t} erro={erroArq} total={unidades.length}
+        unidade={unidadeRot} regra={br ? 'maioria' : b?.regra ?? 'maioria'} segundoTurno={br ? cen.modo === 'real' && cen.turno === 2 : cen.modo === 'real' && /-2[tv]$/.test(eleicaoPais?.slug ?? '')}
+        rodapeBase={cen.modo === 'real'
+          ? (br ? `Parte dos votos reais de Presidente em ${cen.ano}${cen.turno === 2 ? ' (2º turno)' : ''} em cada município (TSE)` : `Parte dos votos reais de ${b?.nome ?? ''} (${eleicaoPais?.rotulo ?? ''}) em cada ${unidadeRot[0]}`)
+          : `Candidatos inventados, espalhados pelo eleitorado real (${br ? '2022, TSE' : b?.eleitoradoDe ?? ''}) com a geografia eleitoral e a variação escolhida entre ${unidadeRot[1]}`}
+        refGeo={refGeo} />
     </div>
   );
 }
@@ -228,10 +317,10 @@ let politicos: Promise<[string, string, string][]> | null = null;
 const buscarPoliticos = () => (politicos ??= buscar<[string, string, string][]>('/data/politicos.json').catch(() => []));
 
 /** eleição real: candidatos incluídos à mão (políticos reais ou próprios), com o % no país e, se quiser, por estado */
-function EditorIncluidos({ cen, mudar }: { cen: Cenario; mudar: Mudar }) {
+function EditorIncluidos({ cen, mudar, regioes, br }: { cen: Cenario; mudar: Mudar; regioes: [string, string][]; br: boolean }) {
   const [lista, setLista] = useState<[string, string, string][]>([]);
   const idLista = useId();
-  useEffect(() => { buscarPoliticos().then(setLista); }, []);
+  useEffect(() => { if (br) buscarPoliticos().then(setLista); else setLista([]); }, [br]);
   const porNome = useMemo(() => new Map(lista.map((p) => [p[0].toUpperCase(), p])), [lista]);
   const idx = cen.cands.map((c, i) => [c, i] as const).filter(([c]) => c.incluido);
   const set = (i: number, f: (c: Cenario['cands'][number]) => Cenario['cands'][number]) => mudar((c) => ({ ...c, cands: c.cands.map((x, k) => (k === i ? f(x) : x)) }));
@@ -249,44 +338,46 @@ function EditorIncluidos({ cen, mudar }: { cen: Cenario; mudar: Mudar }) {
           <div className="sim-linha">
             <input type="color" value={c.cor ?? '#888888'} aria-label={`Cor de ${c.nome}`} onChange={(e) => set(i, (x) => ({ ...x, cor: e.target.value }))} />
             <input className="sim-texto" list={idLista} value={c.nome} aria-label="Nome (político real ou próprio)" placeholder="Nome"
-              onChange={(e) => { const v = e.target.value; const p = porNome.get(v.toUpperCase()); set(i, (x) => ({ ...x, nome: v, partido: p && !x.partido ? p[1] : x.partido })); }} />
-            <input className="sim-texto sim-curto" value={c.partido} aria-label="Partido" placeholder="Partido" onChange={(e) => set(i, (x) => ({ ...x, partido: e.target.value }))} />
+              onChange={(e) => { const v = e.target.value; const p = porNome.get(v.toUpperCase()); set(i, (x) => ({ ...x, nome: v, ...(p && !x.partido ? { partido: p[1], lado: ladoBR(p[1]) } : {}) })); }} />
+            <input className="sim-texto sim-curto" value={c.partido} aria-label="Partido" placeholder="Partido" onChange={(e) => set(i, (x) => ({ ...x, partido: e.target.value, ...(br ? { lado: ladoBR(e.target.value) } : {}) }))} />
+            <SeletorLado valor={c.lado ?? 0} aoMudar={(v) => set(i, (x) => ({ ...x, lado: v }))} />
             <input className="sim-num" type="number" min={0} max={95} step={0.5} value={c.incluido!.pct} aria-label="% no país"
               onChange={(e) => set(i, (x) => ({ ...x, incluido: { ...x.incluido!, pct: Number(e.target.value) } }))} />
             <button type="button" className="sim-x" aria-label={`Tirar ${c.nome}`} onClick={() => tirar(i)}>×</button>
           </div>
           {Object.entries(c.incluido!.porUf ?? {}).map(([uf, v]) => (
             <div key={uf} className="sim-linha sim-uf">
-              <select className="select sim-sel" value={uf} aria-label="Estado"
+              <select className="select sim-sel" value={uf} aria-label="Região"
                 onChange={(e) => set(i, (x) => { const m = { ...x.incluido!.porUf }; const val = m[uf]; delete m[uf]; m[e.target.value] = val; return { ...x, incluido: { ...x.incluido!, porUf: m } }; })}>
-                {UFS_SIGLA.map((u) => <option key={u} value={u}>{u.toUpperCase()}</option>)}
+                {regioes.map(([u, nm]) => <option key={u} value={u}>{nm}</option>)}
               </select>
-              <input className="sim-num" type="number" min={0} max={95} step={0.5} value={v} aria-label={`% em ${uf.toUpperCase()}`}
+              <input className="sim-num" type="number" min={0} max={95} step={0.5} value={v} aria-label={`% em ${uf}`}
                 onChange={(e) => set(i, (x) => ({ ...x, incluido: { ...x.incluido!, porUf: { ...x.incluido!.porUf, [uf]: Number(e.target.value) } } }))} />
-              <span className="marca-sub">% neste estado</span>
+              <span className="marca-sub">% nesta região</span>
               <button type="button" className="sim-x" aria-label="Tirar o estado"
                 onClick={() => set(i, (x) => { const m = { ...x.incluido!.porUf }; delete m[uf]; return { ...x, incluido: { ...x.incluido!, porUf: m } }; })}>×</button>
             </div>
           ))}
           <button type="button" className="botao-pequeno" onClick={() => set(i, (x) => {
-            const livre = UFS_SIGLA.find((u) => !(x.incluido!.porUf ?? {})[u]) ?? 'sp';
+            const livre = regioes.find(([u]) => !(x.incluido!.porUf ?? {})[u])?.[0] ?? regioes[0]?.[0] ?? 'sp';
             return { ...x, incluido: { ...x.incluido!, porUf: { ...x.incluido!.porUf, [livre]: x.incluido!.pct } } };
-          })}>+ % num estado</button>
+          })}>+ % numa região</button>
         </div>
       ))}
       <button type="button" className="botao-pequeno" disabled={cen.cands.length >= 16}
-        onClick={() => mudar((c) => ({ ...c, cands: [...c.cands, { nome: '', partido: '', cor: '#6b8e23', incluido: { pct: 10 } }] }))}>+ Incluir candidato</button>
-      <p className="marca-sub dica-nivel">Um político real (digite para ver as sugestões) ou um nome seu. O % dele sai dos demais, na proporção que já tinham; o % por estado vale no lugar do nacional naquele estado.</p>
+        onClick={() => mudar((c) => ({ ...c, cands: [...c.cands, { nome: '', partido: '', cor: '#6b8e23', lado: 0, incluido: { pct: 10 } }] }))}>+ Incluir candidato</button>
+      <p className="marca-sub dica-nivel">{br ? 'Um político real (digite para ver as sugestões) ou um nome seu.' : 'Um nome seu.'} O % dele sai dos demais, na proporção que já tinham, e se espalha pelo mapa conforme o lado dele (geografia eleitoral); o % por região vale no lugar do nacional naquela região.</p>
     </div>
   );
 }
 
-function EditorCandidatos({ cen, mudar, unidades }: { cen: Cenario; mudar: Mudar; unidades: UnidadeSim[] }) {
+function EditorCandidatos({ cen, mudar, unidades, br, eleitoradoDe, temEleitorado }: { cen: Cenario; mudar: Mudar; unidades: UnidadeSim[]; br: boolean; eleitoradoDe: string; temEleitorado: boolean }) {
+  const setLado = (i: number, v: number) => mudar((c) => ({ ...c, cands: c.cands.map((x, k) => (k === i ? { ...x, lado: v } : x)) }));
   const setCand = (i: number, campo: 'nome' | 'partido' | 'cor', v: string) => mudar((c) => ({ ...c, cands: c.cands.map((x, k) => (k === i ? { ...x, [campo]: v } : x)) }));
   // partido pré-definido: sigla e cor da paleta do site (o número aparece na lista)
   const escolherPartido = (i: number, sigla: string) => {
     const p = PARTIDOS.find((x) => x.sigla === sigla);
-    mudar((c) => ({ ...c, cands: c.cands.map((x, k) => (k === i ? { ...x, partido: sigla, ...(p ? { cor: p.cor } : {}) } : x)) }));
+    mudar((c) => ({ ...c, cands: c.cands.map((x, k) => (k === i ? { ...x, partido: sigla, ...(p ? { cor: p.cor } : {}), ...(br ? { lado: ladoBR(sigla) } : {}) } : x)) }));
   };
   const idLista = useId();
   const soma = cen.base.reduce((x, y) => x + Math.max(0, y), 0);
@@ -296,12 +387,16 @@ function EditorCandidatos({ cen, mudar, unidades }: { cen: Cenario; mudar: Mudar
   const ambito = cen.ambito ?? 'br';
   return (
     <div className="campo">
-      <label className="campo-rotulo" htmlFor={`${idLista}-amb`}>Onde é a eleição</label>
-      <select id={`${idLista}-amb`} className="select" value={ambito}
-        onChange={(e) => mudar((c) => ({ ...c, ambito: e.target.value, ajustes: c.ajustes.filter((a) => a.alvo === 'br' || a.alvo === e.target.value) }))}>
-        <option value="br">Brasil inteiro (Presidente)</option>
-        {UFS_SIGLA.map((u) => <option key={u} value={u}>{nomeAbrangencia(u)} (Governador)</option>)}
-      </select>
+      {br ? (
+        <>
+          <label className="campo-rotulo" htmlFor={`${idLista}-amb`}>Onde é a eleição</label>
+          <select id={`${idLista}-amb`} className="select" value={ambito}
+            onChange={(e) => mudar((c) => ({ ...c, ambito: e.target.value, ajustes: c.ajustes.filter((a) => a.alvo === 'br' || a.alvo === e.target.value) }))}>
+            <option value="br">Brasil inteiro (Presidente)</option>
+            {UFS_SIGLA.map((u) => <option key={u} value={u}>{nomeAbrangencia(u)} (Governador)</option>)}
+          </select>
+        </>
+      ) : null}
 
       <span className="campo-rotulo" style={{ marginTop: 10 }}>Candidatos e % dos votos válidos</span>
       <datalist id={idLista}>{PARTIDOS.map((p, k) => <option key={p.sigla} value={p.sigla}>{`${p.numero} · ${p.nome}${k >= ATUAIS ? ' (extinto)' : ''}`}</option>)}</datalist>
@@ -312,8 +407,9 @@ function EditorCandidatos({ cen, mudar, unidades }: { cen: Cenario; mudar: Mudar
             <div key={i} className="sim-linha">
               <input type="color" value={c.cor ?? '#888888'} aria-label={`Cor de ${c.nome}`} onChange={(e) => setCand(i, 'cor', e.target.value)} />
               <input className="sim-texto" value={c.nome} aria-label="Nome" onChange={(e) => setCand(i, 'nome', e.target.value)} />
-              <input className="sim-texto sim-curto" list={idLista} value={c.partido} aria-label="Partido (escolha da lista ou digite)" title={p ? `${p.numero} · ${p.nome}` : 'Partido próprio'}
+              <input className="sim-texto sim-curto" list={br ? idLista : undefined} value={c.partido} aria-label={br ? 'Partido (escolha da lista ou digite)' : 'Partido'} title={p ? `${p.numero} · ${p.nome}` : 'Partido próprio'}
                 onChange={(e) => escolherPartido(i, e.target.value)} />
+              <SeletorLado valor={c.lado ?? 0} aoMudar={(v) => setLado(i, v)} />
               <input className="sim-num" type="number" min={0} max={100} step={0.5} value={cen.base[i] ?? 0} aria-label="% dos votos válidos"
                 onChange={(e) => mudar((x) => ({ ...x, base: x.base.map((b, k) => (k === i ? Number(e.target.value) : b)) }))} />
               <button type="button" className="sim-x" aria-label={`Tirar ${c.nome}`} disabled={cen.cands.length <= 2}
@@ -335,7 +431,7 @@ function EditorCandidatos({ cen, mudar, unidades }: { cen: Cenario; mudar: Mudar
       </p>
       <div className="sim-botoes">
         <button type="button" className="botao-pequeno" disabled={cen.cands.length >= 12}
-          onClick={() => mudar((c) => ({ ...c, cands: [...c.cands, { nome: `Candidato ${String.fromCharCode(65 + c.cands.length)}`, partido: '', cor: '#6b8e23' }], base: [...c.base, 5] }))}>+ Candidato</button>
+          onClick={() => mudar((c) => ({ ...c, cands: [...c.cands, { nome: `Candidato ${String.fromCharCode(65 + c.cands.length)}`, partido: '', cor: '#6b8e23', lado: 0 }], base: [...c.base, 5] }))}>+ Candidato</button>
         <button type="button" className="botao-pequeno" onClick={() => mudar((c) => ({ ...c, semente: Math.floor(Math.random() * 1e9) }))}>Sortear o mapa de novo</button>
       </div>
 
@@ -349,14 +445,14 @@ function EditorCandidatos({ cen, mudar, unidades }: { cen: Cenario; mudar: Mudar
           <span><input className="sim-num" type="number" min={0} max={50} step={0.5} value={cen.invalidos} onChange={(e) => mudar((c) => ({ ...c, invalidos: Math.min(50, Math.max(0, Number(e.target.value))) }))} />% de quem votou</span>
         </label>
         <input type="range" min={0} max={50} step={0.5} value={cen.invalidos} aria-label="Brancos e nulos" onChange={(e) => mudar((c) => ({ ...c, invalidos: Number(e.target.value) }))} />
-        <label>Variação entre municípios
+        <label>Variação entre áreas
           <span>{pct(cen.ruido, 0)}</span>
         </label>
-        <input type="range" min={0} max={1} step={0.05} value={cen.ruido} aria-label="Variação entre municípios" onChange={(e) => mudar((c) => ({ ...c, ruido: Number(e.target.value) }))} />
+        <input type="range" min={0} max={1} step={0.05} value={cen.ruido} aria-label="Variação entre áreas" onChange={(e) => mudar((c) => ({ ...c, ruido: Number(e.target.value) }))} />
       </div>
       {eleitorado ? (
         <dl className="sim-conta">
-          <div><dt>Eleitorado (2022)</dt><dd className="num">{votos(eleitorado)}</dd></div>
+          <div><dt>{temEleitorado ? `Eleitorado (${eleitoradoDe})` : `Votos dados (${eleitoradoDe})`}</dt><dd className="num">{votos(eleitorado)}</dd></div>
           <div><dt>Votam</dt><dd className="num">{votos(comp)}</dd></div>
           <div><dt>Brancos e nulos</dt><dd className="num">{votos(comp - validos)}</dd></div>
           <div><dt>Votos válidos</dt><dd className="num">{votos(validos)}</dd></div>
@@ -369,10 +465,34 @@ function EditorCandidatos({ cen, mudar, unidades }: { cen: Cenario; mudar: Mudar
   );
 }
 
+function SeletorLado({ valor, aoMudar }: { valor: number; aoMudar: (v: number) => void }) {
+  return (
+    <select className="select sim-sel sim-lado" value={valor} aria-label="Lado (geografia eleitoral)" title="Lado do candidato, para a geografia eleitoral" onChange={(e) => aoMudar(Number(e.target.value))}>
+      {LADOS.map(([v, r]) => <option key={v} value={v}>{r}</option>)}
+    </select>
+  );
+}
+
+/** força da geografia eleitoral: quanto o lado do candidato pesa onde a área vota mais à esquerda ou à direita */
+function EditorGeografia({ cen, mudar, refGeo }: { cen: Cenario; mudar: Mudar; refGeo: string }) {
+  const g = cen.geografia ?? 0.5;
+  const usa = cen.modo === 'zero' || cen.cands.some((c) => c.incluido);
+  if (!usa) return null;
+  return (
+    <div className="campo">
+      <div className="sim-votacao">
+        <label>Geografia eleitoral<span>{g === 0 ? 'desligada' : pct(g, 0)}</span></label>
+        <input type="range" min={0} max={1} step={0.05} value={g} aria-label="Força da geografia eleitoral" onChange={(e) => mudar((c) => ({ ...c, geografia: Number(e.target.value) }))} />
+      </div>
+      <p className="marca-sub dica-nivel">Candidatos de esquerda vão melhor onde se vota mais à esquerda, e os de direita onde se vota mais à direita (referência: {refGeo}). O total do país continua o % de cada um.</p>
+    </div>
+  );
+}
+
 const ALVOS: [string, string][] = [['br', 'Brasil inteiro'], ...Object.entries(GRANDES_REGIOES).map(([k, r]) => [k, r.nome] as [string, string]), ...UFS_SIGLA.map((u) => [u, u.toUpperCase()] as [string, string])];
 
-function EditorAjustes({ cen, mudar, ambito }: { cen: Cenario; mudar: Mudar; ambito: string }) {
-  const alvos = ambito === 'br' ? ALVOS : ALVOS.filter(([k]) => k === 'br' || k === ambito);
+function EditorAjustes({ cen, mudar, ambito, br, regioes }: { cen: Cenario; mudar: Mudar; ambito: string; br: boolean; regioes: [string, string][] }) {
+  const alvos = !br ? [['br', 'País inteiro'] as [string, string], ...regioes] : ambito === 'br' ? ALVOS : ALVOS.filter(([k]) => k === 'br' || k === ambito);
   const set = (i: number, d: Partial<AjusteSim>) => mudar((c) => ({ ...c, ajustes: c.ajustes.map((a, k) => (k === i ? { ...a, ...d } : a)) }));
   if (!cen.cands.length) return null;
   return (
@@ -384,14 +504,14 @@ function EditorAjustes({ cen, mudar, ambito }: { cen: Cenario; mudar: Mudar; amb
             {cen.cands.map((c, k) => <option key={k} value={k}>{c.nome}</option>)}
           </select>
           <select className="select sim-sel" value={a.alvo} aria-label="Onde" onChange={(e) => set(i, { alvo: e.target.value })}>
-            {alvos.map(([k, r]) => <option key={k} value={k}>{k === 'br' && ambito !== 'br' ? 'Estado inteiro' : r}</option>)}
+            {alvos.map(([k, r]) => <option key={k} value={k}>{br && k === 'br' && ambito !== 'br' ? 'Estado inteiro' : r}</option>)}
           </select>
           <input className="sim-num" type="number" min={-50} max={50} step={0.5} value={a.pp} aria-label="Pontos percentuais" onChange={(e) => set(i, { pp: Number(e.target.value) })} />
           <button type="button" className="sim-x" aria-label="Tirar o ajuste" onClick={() => mudar((c) => ({ ...c, ajustes: c.ajustes.filter((_, k) => k !== i) }))}>×</button>
         </div>
       ))}
       <button type="button" className="botao-pequeno" onClick={() => mudar((c) => ({ ...c, ajustes: [...c.ajustes, { cand: 0, alvo: 'br', pp: 2 }] }))}>+ Ajuste</button>
-      <p className="marca-sub dica-nivel">Ex.: +5 para um candidato no Nordeste soma 5 pontos à fatia dele em cada município da região (o resto se ajusta).</p>
+      <p className="marca-sub dica-nivel">{br ? 'Ex.: +5 para um candidato no Nordeste soma 5 pontos à fatia dele em cada município da região (o resto se ajusta).' : 'Ex.: +5 para um candidato numa região soma 5 pontos à fatia dele em cada área dela (o resto se ajusta).'}</p>
     </div>
   );
 }
@@ -422,25 +542,29 @@ function EditorRetiradas({ cen, mudar }: { cen: Cenario; mudar: Mudar }) {
   );
 }
 
-function Placar({ cen, apurado, final, faixas, t, erro, total }: {
+function Placar({ cen, apurado, final, faixas, t, erro, total, unidade, regra, segundoTurno, rodapeBase, refGeo }: {
   cen: Cenario; apurado: ReturnType<typeof apuradoAte> | null; final: ReturnType<typeof apuradoAte> | null; faixas: Faixas[]; t: number; erro: string | null; total: number;
+  unidade: [string, string]; regra: string; segundoTurno: boolean; rodapeBase: string; refGeo: string;
 }) {
   const val = apurado?.validos || 0;
   const linhas = apurado ? cen.cands.map((c, i) => ({ i, c, v: apurado.votos[i] ?? 0, cor: faixas[i]?.['50'] ?? NEUTRO['50'] })).sort((x, y) => y.v - x.v) : [];
   const fval = final?.validos || 0;
   const fl = final ? cen.cands.map((c, i) => ({ c, v: final.votos[i] ?? 0 })).filter((x) => x.v > 0).sort((x, y) => y.v - x.v) : [];
   const fim = t >= 1 && fl.length;
-  const turnoUnico = cen.modo === 'real' && cen.turno === 2;
-  const venceu = fim && (turnoUnico || fl.length < 3 || fl[0].v / fval > 0.5);
+  // quem vence: turno único (ou já no 2º turno) leva o mais votado; senão, as regras do país para evitar o 2º turno
+  const p1 = fim ? fl[0].v / fval : 0, p2 = fim && fl[1] ? fl[1].v / fval : 0;
+  const venceu = fim && (segundoTurno || regra === 'unico' || regra === 'lista' || fl.length < 2
+    || (regra === 'maioria' && p1 > 0.5) || (regra === 'ar' && (p1 >= 0.45 || (p1 >= 0.4 && p1 - p2 >= 0.1)))
+    || (regra === 'bo' && (p1 > 0.5 || (p1 >= 0.4 && p1 - p2 >= 0.1))) || (regra === 'cr' && p1 >= 0.4));
   return (
     <aside className="painel" aria-label="Placar da simulação">
       <header className="painel-topo">
         <h1 className="titulo">{t >= 1 ? 'Resultado da simulação' : 'Apurando…'}</h1>
-        <p className="contexto">{pct(t >= 1 ? 1 : apurado?.urnas ?? 0, 2)} das seções apuradas{apurado ? ` · ${votos(apurado.cidadesFechadas)} de ${votos(total)} municípios com tudo apurado` : ''}</p>
+        <p className="contexto">{pct(t >= 1 ? 1 : apurado?.urnas ?? 0, 2)} das urnas apuradas{apurado ? ` · ${votos(apurado.cidadesFechadas)} de ${votos(total)} ${unidade[1]} com tudo apurado` : ''}</p>
         <div className="sim-progresso" aria-hidden><i style={{ transform: `scaleX(${t >= 1 ? 1 : apurado?.urnas ?? 0})` }} /></div>
         {fim ? (
           <p className="sim-veredito">
-            {venceu ? <>Eleito: <strong>{fl[0].c.nome}</strong> ({pct(fl[0].v / fval, 2)})</> : <>2º turno: <strong>{fl[0].c.nome}</strong> × <strong>{fl[1].c.nome}</strong></>}
+            {venceu ? <>{regra === 'lista' ? 'Mais votado' : 'Eleito'}: <strong>{fl[0].c.nome}</strong> ({pct(fl[0].v / fval, 2)})</> : <>2º turno: <strong>{fl[0].c.nome}</strong> × <strong>{fl[1].c.nome}</strong></>}
           </p>
         ) : null}
       </header>
@@ -472,10 +596,9 @@ function Placar({ cen, apurado, final, faixas, t, erro, total }: {
       </ul>
       <footer className="rodape">
         <p>
-          Cenário simulado, não é resultado oficial. {cen.modo === 'real'
-            ? `Parte dos votos reais de Presidente em ${cen.ano}${cen.turno === 2 ? ' (2º turno)' : ''} em cada município (TSE); os ajustes somam pontos à fatia de cada candidato e as desistências passam os votos adiante.`
-            : 'Candidatos inventados, espalhados pelo eleitorado real de 2022 (TSE) com a variação escolhida entre os municípios.'}{' '}
-          As urnas chegam aos poucos, como numa apuração de verdade: as cidades pequenas aparecem de uma vez num momento sorteado e as grandes, com mais urnas, começam cedo e vão até o fim.
+          Cenário simulado, não é resultado oficial. {rodapeBase}; os ajustes somam pontos à fatia de cada candidato e as desistências passam os votos adiante.
+          {' '}Geografia eleitoral: cada {unidade[0]} tem uma inclinação esquerda–direita tirada de {refGeo}, e cada candidato vai melhor onde ela combina com o lado dele, mantendo o total do país.
+          {' '}As urnas chegam aos poucos, como numa apuração de verdade: as áreas pequenas aparecem de uma vez num momento sorteado e as grandes, com mais urnas, começam cedo e vão até o fim.
         </p>
       </footer>
     </aside>

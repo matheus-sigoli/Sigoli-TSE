@@ -221,7 +221,7 @@ export default function Inicio() {
           <a href="#como-ler">Como ler o mapa</a>
           <a href="#outros-anos">Outros anos</a>
           {FORMULARIO_MELHORIAS ? <a href="#melhorias">Melhorias</a> : null}
-          <Link href="/simulador">Supositório</Link>
+          <Link href="/simulador">Suposição</Link>
           <Link href="/2026/br/presidente?t=2" className="botao">Abrir o mapa</Link>
           <Idioma classe="no-topo" />
         </nav>
@@ -239,7 +239,7 @@ export default function Inicio() {
             <div className="acoes">
               <Link href="/2026/br/presidente?t=2" className="botao grande">Ver o mapa do 2º turno</Link>
               <Link href="/2026/br/governador" className="link-secundario">Governadores eleitos</Link>
-              <Link href="/simulador" className="link-secundario">Supositório eleitoral</Link>
+              <Link href="/simulador" className="link-secundario">Suposição eleitoral</Link>
             </div>
           </div>
           <figure className="abertura-mapa">
@@ -529,7 +529,7 @@ export default function Inicio() {
             abaSimples(PAIS_COLOMBIA, 'Eleições presidenciais de 1958 a 2026 por município (Registraduría: CEDAE, escrutínio mesa a mesa publicado pela MOE e, em 2026, a pré-contagem); o 2º turno de 2022 só por departamento (Wikipedia).'),
             abaSimples(PAIS_BOLIVIA, 'Eleições presidenciais de 1979 a 2025 por departamento, província, município e recinto (Órgano Electoral Plurinacional).'),
             abaSimples(PAIS_PARAGUAI, 'Presidente (1998–2023), Senado (2003–2023) e intendentes (1996–2026) por departamento e distrito, com os dados abertos do TSJE.'),
-            abaSimples(PAIS_COSTARICA, 'Eleições presidenciais de 1953 a 2018 por província (Tribunal Supremo de Elecciones, via Wikipedia).'),
+            abaSimples(PAIS_COSTARICA, 'Presidente de 1953 a 2026 e deputados de 2002 a 2026, por província, cantão e distrito desde 2002 (Tribunal Supremo de Elecciones).'),
             abaSimples(PAIS_ALEMANHA, 'Bundestag de 1949 a 2025 (2º e 1º voto) e europeias de 2009 a 2024: por estado até 1976 e por município de 1980 em diante (GERDA, com os dados da Bundeswahlleiterin).'),
           ]} />
         </section>

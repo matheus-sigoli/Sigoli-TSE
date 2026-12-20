@@ -1,3 +1,8 @@
+/**
+ * Tabela das cores de todos os partidos dos outros países (sem o Brasil), com a cor que o site usa hoje em cada um:
+ * grava o arquivo pedido (padrão cores-detalhe.json) (país, cargo, eleição, partido, candidato, cor, definida ou automática, posição).
+ * Uso: npx tsx scripts/tabela-cores.ts SAIDA.json
+ */
 import fs from 'fs';
 import path from 'path';
 import { coresSimples } from '@/lib/simples';
@@ -51,5 +56,5 @@ for (const f of fs.readdirSync(`${D}/mx/presidente`)) {
   const a = ler(`${D}/mx/presidente/${f}`);
   add('México', 'presidente', f.slice(0, -5), a.cands, coresMX(a, false), (c) => c.s || c.k);
 }
-fs.writeFileSync('/home/claude/cores/detalhe.json', JSON.stringify(rows));
+fs.writeFileSync(process.argv[2] ?? 'cores-detalhe.json', JSON.stringify(rows));
 console.log(rows.length);
