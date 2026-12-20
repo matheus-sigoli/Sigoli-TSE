@@ -28,6 +28,9 @@ export interface EleicaoSimples {
   locais?: boolean;
   /** tipo de eleição (França, ADR 0054): pasta em /data/{pais}/{cargo}/; sem ele, presidente */
   cargo?: string;
+  /** divisão própria da eleição no nível 1 (Chile até 1970: as 25 províncias de 1937–1974), com a malha em `malha` */
+  n1?: Record<string, [string, string]>;
+  nivelN1?: { rotulo: string; un: [string, string]; fem?: boolean };
 }
 /** tipos de eleição de um país com mais de um (França): rótulo no seletor e título no painel */
 export interface CargoSimples { rotulo: string; titulo: string; marca: string }
