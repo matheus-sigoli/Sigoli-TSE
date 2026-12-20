@@ -7,6 +7,7 @@
 import Link from 'next/link';
 import { usePathname, useRouter, useSearchParams } from 'next/navigation';
 import { useCallback, useId, useMemo, useRef, useState } from 'react';
+import { useCoresEscolhidas, useTrocaDeCor } from './SeletorCor';
 import Mapa from './Mapa';
 import Carregando from './Carregando';
 import SeletorPais from './SeletorPais';
@@ -86,7 +87,9 @@ export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pai
   const pontos = useMemo(() => (lv ? pontosLocais(lv) : null), [lv]);
   const { larguras, mudar: mudarLargura } = useLarguras();
   const n = a?.cands.length ?? 0;
-  const cores = useMemo(() => (a ? coresSimples(pais, a, daltonico) : []), [a, daltonico, pais]);
+  const coresEsc = useCoresEscolhidas();
+  const cores = useMemo(() => (a ? coresSimples(pais, a, daltonico) : []), [a, daltonico, pais, coresEsc.versao]); // eslint-disable-line react-hooks/exhaustive-deps
+  const troca = useTrocaDeCor(cores, daltonico, coresEsc);
 
   const malha = useMemo(() => {
     const m = malhaArq.dados;
@@ -351,6 +354,7 @@ export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pai
       </main>
 
       <PainelSimples
+        troca={troca}
         pais={pais} titulo={titulo} trilha={trilha} contexto={contexto} eleicao={eleicao} total={total} cands={a?.cands ?? []} cores={cores}
         vitorias={selecao.length ? null : vitorias} un={un} foco={foco} focoSoVitorias={focoSoVitorias}
         aoFocar={(i) => atualizar({ foco: i === null || i === foco ? null : String(i) })}
@@ -370,6 +374,7 @@ export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pai
 }
 
 function PainelSimples(p: {
+  troca: { botao: (i: number, nome: string, partido: string) => React.ReactNode; seletor: React.ReactNode };
   pais: PaisSimples; titulo: string; trilha: { rotulo: string; href?: string; acao?: () => void }[]; contexto: string | null;
   eleicao: EleicaoSimples; total: LinhaSimples | null; cands: CandidatoSimples[]; cores: Faixas[];
   vitorias: number[] | null; un: [string, string]; foco: number | null; focoSoVitorias: boolean;
@@ -480,10 +485,12 @@ function PainelSimples(p: {
                 <span className="linha-num"><span className="num linha-pct">{pct(pc, 2)}</span><span className="num linha-votos">{votos(l.v)} votos</span></span>
                 <span className="barra" aria-hidden><i style={{ background: l.cor, transform: `scaleX(${Math.min(1, pc)})` }} /></span>
               </button>
+              {p.troca.botao(l.i, l.c.n, l.c.s)}
             </li>
           );
         })}
       </ul>
+      {p.troca.seletor}
 
       <footer className="rodape">
         <p>

@@ -7,6 +7,7 @@
 import Link from 'next/link';
 import { usePathname, useRouter, useSearchParams } from 'next/navigation';
 import { useCallback, useId, useMemo, useRef, useState } from 'react';
+import { useCoresEscolhidas, useTrocaDeCor } from './SeletorCor';
 import Mapa from './Mapa';
 import SeletorPais from './SeletorPais';
 import { AcoesSelecao, FerramentasFiltro, SeletorEstados, filtrarMalha, itensBusca, resumoSoma, useModoSoma, usePreferencias, useSo, type AcaoSelecao } from './Consulta';
@@ -75,7 +76,9 @@ export default function ExploradorMexico({ ano }: { ano: number }) {
   const { larguras, mudar: mudarLargura } = useLarguras();
   const a = arq.dados;
   const n = a?.cands.length ?? 0;
-  const cores = useMemo(() => (a ? coresMX(a, daltonico) : []), [a, daltonico]);
+  const coresEsc = useCoresEscolhidas();
+  const cores = useMemo(() => (a ? coresMX(a, daltonico) : []), [a, daltonico, coresEsc.versao]); // eslint-disable-line react-hooks/exhaustive-deps
+  const troca = useTrocaDeCor(cores, daltonico, coresEsc);
 
   const secIdx = useMemo(() => {
     if (juntos.dados) {
@@ -337,6 +340,7 @@ export default function ExploradorMexico({ ano }: { ano: number }) {
       </main>
 
       <PainelMX
+        troca={troca}
         titulo={titulo} trilha={trilha} contexto={contexto} ano={ano} total={total} cands={a?.cands ?? []} cores={cores}
         vitorias={selecao.length ? null : vitorias} unidade={unidade} foco={foco} focoSoVitorias={focoSoVitorias}
         aoFocar={(i) => atualizar({ foco: i === null || i === foco ? null : String(i) })}
@@ -350,6 +354,7 @@ export default function ExploradorMexico({ ano }: { ano: number }) {
 }
 
 function PainelMX(p: {
+  troca: { botao: (i: number, nome: string, partido: string) => React.ReactNode; seletor: React.ReactNode };
   titulo: string; trilha: { rotulo: string; href?: string; acao?: () => void }[]; contexto: string | null; ano: number;
   total: LinhaMX | null; cands: CandidatoMX[]; cores: Faixas[];
   vitorias: number[] | null; unidade: [string, string]; foco: number | null; focoSoVitorias: boolean;
@@ -447,10 +452,12 @@ function PainelMX(p: {
                 <span className="linha-num"><span className="num linha-pct">{pct(pc, 2)}</span><span className="num linha-votos">{votos(l.v)} votos</span></span>
                 <span className="barra" aria-hidden><i style={{ background: l.cor, transform: `scaleX(${Math.min(1, pc)})` }} /></span>
               </button>
+              {p.troca.botao(l.i, l.nome, l.meta)}
             </li>
           );
         })}
       </ul>
+      {p.troca.seletor}
 
       <footer className="rodape">
         <p>
