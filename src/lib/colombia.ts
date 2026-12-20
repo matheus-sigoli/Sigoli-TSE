@@ -65,7 +65,7 @@ export const PAIS_COLOMBIA: PaisSimples = {
   ],
   creditoMapa: 'Malha: departamentos e municípios do DANE (COD-AB, OCHA/HDX, 2020) · Resultados: Registraduría Nacional del Estado Civil',
   notas: (x) => [
-    x.ano === 2026 ? 'Pré-contagem (preconteo) da Registraduría, com 100% das mesas (2º turno: 99,99%); no 1º turno a Registraduría informou 99,94% de coincidência com o escrutínio oficial. Nuevo Belén de Bajira (criado em 2022) ainda não está na malha e vai somado a Riosucio. Os votos no exterior (consulados) entram no total do país.'
+    x.ano === 2026 ? 'Pré-contagem (preconteo) da Registraduría, com 100% das mesas (2º turno: 99,99%); no 1º turno a Registraduría informou 99,94% de coincidência com o escrutínio oficial. Nuevo Belén de Bajira (criado em 2022) ainda não está na malha e vai somado a Riosucio.'
       : 'A fonte não traz o eleitorado de cada município, por isso não há comparecimento. Municípios criados depois da eleição aparecem em cinza.',
     x.ano <= 1970 ? 'Frente Nacional (1958–1974): liberais e conservadores se alternavam na Presidência; em 1962 os votos em Alfonso López Michelsen (MRL), liberal num ano reservado aos conservadores, foram anulados.' : '',
     x.ano === 2022 && x.turno === 2 ? 'Esta eleição está só por departamento, com as tabelas da Wikipedia em espanhol (contagem da Registraduría): o resultado por município ainda não está em dados abertos que o site consiga baixar.' : '',
