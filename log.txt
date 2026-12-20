@@ -1,0 +1,53 @@
+computovotos_febrero2026 200 6172691
+computovotos_febrero2026.zip: Zip archive data, made by v2.0 UNIX, extract using at least v2.0, last modified Aug 28 2026 10:56:38, uncompressed size 6714211, method=deflate
+computovotos_febrero_abril_2022 200 9538848
+computovotos_febrero_abril_2022.zip: Zip archive data, at least v2.0 to extract, compression method=deflate
+computovotos_febrero_abril_2018 200 8143270
+computovotos_febrero_abril_2018.zip: Zip archive data, at least v2.0 to extract, compression method=deflate
+computovotos_febrero_abril_2014 200 7465235
+computovotos_febrero_abril_2014.zip: Zip archive data, at least v2.0 to extract, compression method=deflate
+computovotos_febrero2010 200 3567669
+computovotos_febrero2010.zip: Zip archive data, made by v6.3, extract using at least v2.0, last modified Jun 14 2021 12:33:10, uncompressed size 1473668, method=deflate
+computovotos_febrero2006 200 4322193
+computovotos_febrero2006.zip: Zip archive data, made by v2.0, extract using at least v2.0, last modified Jun 28 2006 11:32:56, uncompressed size 617536, method=deflate
+computovotos_febreroabril2002 200 889081
+computovotos_febreroabril2002.zip: Zip archive data, made by v2.0 MVS, extract using at least v2.0, last modified Feb 08 2005 11:54:00, uncompressed size 3561472, method=deflate
+eleccionescifras 200 4547418
+eleccionescifras.zip: Zip archive data, made by v2.0, extract using at least v2.0, last modified Dec 02 2025 09:31:50, uncompressed size 2284194, method=deflate
+computovotos_febrero2024 200 6647666
+computovotos_febrero2024.zip: Zip archive data, made by v6.3, extract using at least v2.0, last modified Oct 09 2026 09:14:06, uncompressed size 7637902, method=deflate
+computovotos_febrero2020 200 3671548
+computovotos_febrero2020.zip: Zip archive data, made by v6.3, extract using at least v2.0, last modified Jan 19 2023 12:47:12, uncompressed size 4928824, method=deflate
+computovotos_febrero2016 200 2148712
+computovotos_febrero2016.zip: Zip archive data, made by v2.0, extract using at least v2.0, last modified Nov 25 2019 13:21:12, uncompressed size 2706005, method=deflate
+computovotos_diciembre2010 200 1110900
+computovotos_diciembre2010.zip: Zip archive data, made by v2.0, extract using at least v2.0, last modified Jun 22 2011 15:28:54, uncompressed size 1348937, method=deflate
+computovotos_diciembre2006 200 1861445
+computovotos_diciembre2006.zip: Zip archive data, made by v2.0, extract using at least v2.0, last modified Feb 25 2008 12:52:48, uncompressed size 1023488, method=deflate
+computovotos_diciembre2002 200 1823912
+computovotos_diciembre2002.zip: Zip archive data, made by v2.0 MVS, extract using at least v2.0, last modified Apr 20 2005 10:29:00, uncompressed size 1275392, method=deflate
+hdx 200
+cri_admin_boundaries.gdb.zip https://data.humdata.org/dataset/7cf2b2c2-ad83-4f65-aa69-dae9c574df13/resource/b40636ad-6db7-4836-a0c0-b35db98a0f3e/download/cri_admin_boundaries.gdb.zip
+cri_admin_boundaries.shp.zip https://data.humdata.org/dataset/7cf2b2c2-ad83-4f65-aa69-dae9c574df13/resource/ad9f3dcc-7a79-46d9-a580-09eb9f060abf/download/cri_admin_boundaries.shp.zip
+cri_admin_boundaries.geojson.zip https://data.humdata.org/dataset/7cf2b2c2-ad83-4f65-aa69-dae9c574df13/resource/2f366198-6c6a-4ce4-90ae-3d3bf50d4c00/download/cri_admin_boundaries.geojson.zip
+cri_admin_boundaries.xlsx https://data.humdata.org/dataset/7cf2b2c2-ad83-4f65-aa69-dae9c574df13/resource/5922ea8e-127f-40e7-b60f-a689c64c6ebb/download/cri_admin_boundaries.xlsx
+shp 200 42966279
+total 102484
+drwxr-xr-x  2 runner runner     4096 Dec 20 21:23 .
+drwxr-xr-x 13 runner runner     4096 Dec 20 21:22 ..
+-rw-r--r--  1 runner runner  1823912 Dec 20 21:23 computovotos_diciembre2002.zip
+-rw-r--r--  1 runner runner  1861445 Dec 20 21:23 computovotos_diciembre2006.zip
+-rw-r--r--  1 runner runner  1110900 Dec 20 21:23 computovotos_diciembre2010.zip
+-rw-r--r--  1 runner runner  4322193 Dec 20 21:23 computovotos_febrero2006.zip
+-rw-r--r--  1 runner runner  3567669 Dec 20 21:23 computovotos_febrero2010.zip
+-rw-r--r--  1 runner runner  2148712 Dec 20 21:23 computovotos_febrero2016.zip
+-rw-r--r--  1 runner runner  3671548 Dec 20 21:23 computovotos_febrero2020.zip
+-rw-r--r--  1 runner runner  6647666 Dec 20 21:23 computovotos_febrero2024.zip
+-rw-r--r--  1 runner runner  6172691 Dec 20 21:22 computovotos_febrero2026.zip
+-rw-r--r--  1 runner runner  7465235 Dec 20 21:23 computovotos_febrero_abril_2014.zip
+-rw-r--r--  1 runner runner  8143270 Dec 20 21:23 computovotos_febrero_abril_2018.zip
+-rw-r--r--  1 runner runner  9538848 Dec 20 21:23 computovotos_febrero_abril_2022.zip
+-rw-r--r--  1 runner runner   889081 Dec 20 21:23 computovotos_febreroabril2002.zip
+-rw-r--r--  1 runner runner    17873 Dec 20 21:23 cri_adm.json
+-rw-r--r--  1 runner runner 42966279 Dec 20 21:23 cri_admin_boundaries.shp.zip
+-rw-r--r--  1 runner runner  4547418 Dec 20 21:23 eleccionescifras.zip
