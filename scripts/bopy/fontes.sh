@@ -1,19 +1,20 @@
 #!/bin/bash
 # Bolívia e Paraguai: baixa as fontes para ./out (workflow bopy-fontes.yml).
 set -u; mkdir -p out
-c() { curl -sS -L -m 900 --retry 2 -o "out/$1" "$2" -w "$1 %{http_code} %{size_download}\n"; }
+c() { curl -sS -L -m 1200 --retry 2 -o "out/$1" "$2" -w "$1 %{http_code} %{size_download}\n"; }
 # malhas (COD-AB, OCHA/HDX)
-c bol-codab.zip 'http://data.humdata.org/dataset/67333305-5479-4936-a7a3-1713ec3b7398/resource/4c37f36a-9916-4ea0-acff-baab539e3a23/download/bol_adm_geobolivia_2019_shp.zip'
-curl -sS -m 60 'https://data.humdata.org/api/3/action/package_show?id=cod-ab-pry' -o out/pry-pkg.json -w "pry pkg %{http_code}\n"
-python3 -c "import json;d=json.load(open('out/pry-pkg.json'));[print(r['name'],r['url']) for r in d['result']['resources']]" 2>&1 | head
-curl -sS -m 60 'https://data.humdata.org/api/3/action/package_show?id=cod-ab-bol' -o out/bol-pkg.json -w "bol pkg %{http_code}\n"
-python3 -c "import json;d=json.load(open('out/bol-pkg.json'));[print(r['name'],r['url']) for r in d['result']['resources']]" 2>&1 | head
-# Paraguai: TSJE
+c bol_admin_boundaries.shp.zip 'https://data.humdata.org/dataset/67333305-5479-4936-a7a3-1713ec3b7398/resource/8a61feb3-f093-46f1-be7a-5fff3fdf9e1a/download/bol_admin_boundaries.shp.zip'
+c pry_admin_boundaries.shp.zip 'https://data.humdata.org/dataset/212cd82f-bcb8-445f-8b32-aa194387f6c3/resource/13dacbb2-d1d3-4bdb-8f45-18c7a191b37a/download/pry_admin_boundaries.shp.zip'
+# Paraguai: TSJE (elecciones.gov.py e datos.gov.py)
 c py-sedes-2026.xlsx 'https://elecciones.gov.py/pdf/sedes-2026.xlsx'
 c py-muni-2026-intendentes.xlsx 'https://elecciones.gov.py/resultados/resultado-muni-2026-intendentes.xlsx'
-curl -sS -m 60 'https://tsje.gov.py/datos-abiertos-1996-2023.html' -o out/tsje-datos.html -w "tsje datos %{http_code} %{size_download}\n"
-grep -oE 'href="[^"]+"' out/tsje-datos.html | grep -iE 'csv|xls|zip|datos.gov' | head -60
-curl -sS -m 120 'http://web.archive.org/cdx/search/cdx?url=datos.gov.py/sites/default/files/*&output=txt&fl=original,timestamp,length&collapse=urlkey&limit=5000' -o out/cdx-datos.txt -w "cdx %{http_code} %{size_download}\n"
-grep -iE 'result|local|mesa|padron|elecc' out/cdx-datos.txt | head -80
-curl -sS -m 60 -o /dev/null -w "datos.gov.py file %{http_code}\n" 'https://www.datos.gov.py/sites/default/files/'
-ls -la out
+D='https://www.datos.gov.py/sites/default/files'
+for f in resultados-2023-por-local.xlsx esquema-resultados-2023-por-local.xlsx resultados-2001-2021-municipales-y-generales-por-local.csv esquema-resultados-2001-2021-por-local.csv \
+         Resultados-1996-a-2023-municipales-y-generales-por-distrito.csv esquema-resultados-1996-2023-por-distrito.csv \
+         resultados-2003-2021-municipales-y-generales-por-mesa.xlsx 'Elecciones%20GeneralesPadron-hasta-2018_0.csv' \
+         08.-Padron-particip-abstenc-mesa-1996-a-2023-actualizado.csv resultados-2000-y-2011-vicepresidente-y-referendum-por-distrito.csv; do
+  n=$(echo "$f" | sed 's/%20/_/g')
+  c "py-$n" "$D/$f"
+  if ! file "out/py-$n" | grep -qiE 'text|zip|excel|microsoft|csv'; then c "py-$n" "https://web.archive.org/web/2025id_/$D/$f"; fi
+done
+file out/*; ls -la out
