@@ -527,8 +527,8 @@ export default function Inicio() {
             abaSimples(PAIS_URUGUAI, 'Eleições presidenciais de 1984 a 2024 por departamento e, desde 2014, por série eleitoral, com os dados abertos da Corte Electoral (antes de 2014, tabelas da Wikipedia).'),
             abaSimples(PAIS_FRANCA, 'Presidenciais (1965–2022), legislativas (1958–2024) e europeias (1999–2024) por departamento, por comuna (35 mil comunas, desde 1993) e por bureau de vote, com os resultados do Ministère de l\'Intérieur.'),
             abaSimples(PAIS_COLOMBIA, 'Eleições presidenciais de 1958 a 2026 por município (Registraduría: CEDAE, escrutínio mesa a mesa publicado pela MOE e, em 2026, a pré-contagem); o 2º turno de 2022 só por departamento (Wikipedia).'),
-            abaSimples(PAIS_BOLIVIA, 'Eleições presidenciais de 2005 a 2025 por departamento (Órgano Electoral Plurinacional, via Wikipedia).'),
-            abaSimples(PAIS_PARAGUAI, 'Eleição presidencial de 2023 por departamento (TSJE, via Wikipedia).'),
+            abaSimples(PAIS_BOLIVIA, 'Eleições presidenciais de 1979 a 2025 por departamento, província, município e recinto (Órgano Electoral Plurinacional).'),
+            abaSimples(PAIS_PARAGUAI, 'Presidente (1998–2023), Senado (2003–2023) e intendentes (1996–2026) por departamento e distrito, com os dados abertos do TSJE.'),
             abaSimples(PAIS_COSTARICA, 'Eleições presidenciais de 1953 a 2018 por província (Tribunal Supremo de Elecciones, via Wikipedia).'),
             abaSimples(PAIS_ALEMANHA, 'Bundestag de 1949 a 2025 (2º e 1º voto) e europeias de 2009 a 2024: por estado até 1976 e por município de 1980 em diante (GERDA, com os dados da Bundeswahlleiterin).'),
           ]} />
