@@ -25,6 +25,7 @@ import { PAIS_COLOMBIA } from '@/lib/colombia';
 import { PAIS_BOLIVIA } from '@/lib/bolivia';
 import { PAIS_PARAGUAI } from '@/lib/paraguai';
 import { PAIS_COSTARICA } from '@/lib/costarica';
+import { PAIS_ALEMANHA } from '@/lib/alemanha';
 import { cargoDe, type ArquivoSimples, type PaisSimples } from '@/lib/simples';
 import { FORMULARIO_MELHORIAS } from '@/lib/melhorias';
 
@@ -529,6 +530,7 @@ export default function Inicio() {
             abaSimples(PAIS_BOLIVIA, 'Eleições presidenciais de 2005 a 2025 por departamento (Órgano Electoral Plurinacional, via Wikipedia).'),
             abaSimples(PAIS_PARAGUAI, 'Eleição presidencial de 2023 por departamento (TSJE, via Wikipedia).'),
             abaSimples(PAIS_COSTARICA, 'Eleições presidenciais de 1953 a 2018 por província (Tribunal Supremo de Elecciones, via Wikipedia).'),
+            abaSimples(PAIS_ALEMANHA, 'Bundestag de 1949 a 2025 (2º e 1º voto) e europeias de 2009 a 2024: por estado até 1976 e por município de 1980 em diante (GERDA, com os dados da Bundeswahlleiterin).'),
           ]} />
         </section>
 

@@ -28,9 +28,10 @@ import { PAIS_COLOMBIA } from '@/lib/colombia';
 import { PAIS_BOLIVIA } from '@/lib/bolivia';
 import { PAIS_PARAGUAI } from '@/lib/paraguai';
 import { PAIS_COSTARICA } from '@/lib/costarica';
+import { PAIS_ALEMANHA } from '@/lib/alemanha';
 
 const VAZIO = { type: 'FeatureCollection' as const, features: [] };
-const PAISES = { chile: PAIS_CHILE, peru: PAIS_PERU, uruguai: PAIS_URUGUAI, franca: PAIS_FRANCA, colombia: PAIS_COLOMBIA, bolivia: PAIS_BOLIVIA, paraguai: PAIS_PARAGUAI, costarica: PAIS_COSTARICA };
+const PAISES = { chile: PAIS_CHILE, peru: PAIS_PERU, uruguai: PAIS_URUGUAI, franca: PAIS_FRANCA, colombia: PAIS_COLOMBIA, bolivia: PAIS_BOLIVIA, paraguai: PAIS_PARAGUAI, costarica: PAIS_COSTARICA, alemanha: PAIS_ALEMANHA };
 
 export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pais: PaisSimples['id']; eleicao: string }) {
   const base: PaisSimples = PAISES[idPais];
@@ -159,7 +160,7 @@ export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pai
   const un = nivel.un;
   // nome de um código de qualquer nível (2 dígitos: nível 1; os outros, pelo arquivo)
   const nomeDe = useCallback((id: string) => (id.length === 2 ? pais.n1[id]?.[0] ?? id : a?.nomes[id] ?? id), [pais, a]);
-  const nivelDeSo = so ? pais.niveis.find((x) => x.obj === ([...so][0].length === 2 ? 'n1' : [...so][0].length === 4 && pais.niveis.some((y) => y.obj === 'n2') ? 'n2' : 'n3')) : null;
+  const nivelDeSo = so ? pais.niveis.find((x) => x.obj === ([...so][0].length === 2 ? 'n1' : pais.niveis.some((y) => y.obj === 'n2') && (a?.n2?.[[...so][0]] || [...so][0].length === 4) ? 'n2' : 'n3')) : null;
   const titulo = selecao.length === 1 ? nomeArea(selecao[0])
     : selecao.length > 1 ? `${selecao.length} ${un[1]} ${nivel.fem ? 'somadas' : 'somados'}`
       : so ? (so.size === 1 ? nomeDe([...so][0]) : `${so.size} ${nivelDeSo?.un[1] ?? 'áreas'} ${nivelDeSo?.fem ? 'escolhidas' : 'escolhidos'}`)
