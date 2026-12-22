@@ -712,3 +712,20 @@ html.arrastando-coluna, html.arrastando-coluna * { cursor: col-resize !important
 .slide-foto input { font-size: 12px; color: var(--muted); }
 .slide-dica { margin: 0; color: var(--muted); font-size: 12px; }
 .slide-baixar { padding: 10px 12px; border-radius: var(--r-1); border: 0; background: var(--confirma); color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
+.slide-cand { display: flex; flex-direction: column; gap: 4px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
+.slide-cand:last-of-type { border-bottom: 0; }
+.slide-cand input[type='text'] { padding: 6px 8px; border: 1px solid var(--line); border-radius: var(--r-1); background: var(--surface-2); color: var(--text); font: inherit; }
+/* linhas e ilhas (ADR 0069) */
+.mapa-ajustes { width: 290px; display: flex; flex-direction: column; gap: 12px; padding: 12px; }
+.mapa-ajustes label, .mapa-ajustes fieldset { display: flex; flex-direction: column; gap: 6px; font-size: var(--fs-2); color: var(--text); }
+.mapa-ajustes fieldset { border: 0; padding: 0; margin: 0; }
+.mapa-ajustes fieldset:disabled { opacity: .6; }
+.mapa-ajustes legend { padding: 0; margin-bottom: 4px; }
+.ajuste-linha { display: flex; gap: 6px; align-items: center; }
+.ajuste-linha input { width: 80px; padding: 5px 7px; border: 1px solid var(--line); border-radius: var(--r-1); background: var(--surface-2); color: var(--text); font: inherit; }
+.ajuste-linha button { padding: 5px 8px; border: 1px solid var(--line); border-radius: var(--r-1); background: var(--surface-2); color: var(--text); font: inherit; cursor: pointer; }
+.ajuste-linha button:disabled { opacity: .5; cursor: default; }
+.ajuste-dica { color: var(--muted); font-size: 12px; }
+.ajuste-ilhas label { flex-direction: row; align-items: flex-start; gap: 6px; }
+.ajuste-ilhas label span { color: var(--muted); }
+.ajuste-ilhas label b { color: var(--text); font-weight: 600; }

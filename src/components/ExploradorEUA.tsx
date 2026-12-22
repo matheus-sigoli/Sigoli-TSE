@@ -4,7 +4,7 @@
  * condado ou distrito de votação. Rota /eua/{ano}; na URL: ?estado=pa (abre o estado), ?nivel=condados|distritos,
  * ?sel=ids (seleção, vírgula soma), ?foco=0|1 (Democrata/Republicano) e ?fv=1 (só onde venceu).
  */
-import GeradorSlide, { type DadosSlide } from './GeradorSlide';
+import GeradorSlide, { pastaLogo, type DadosSlide } from './GeradorSlide';
 import Link from 'next/link';
 import { usePathname, useRouter, useSearchParams } from 'next/navigation';
 import { useCallback, useId, useMemo, useRef, useState } from 'react';
@@ -254,9 +254,9 @@ export default function ExploradorEUA({ ano }: { ano: number }) {
   const [slide, setSlide] = useState<{ dados: DadosSlide; mapa: { svg: string; w: number; h: number } | null } | null>(null);
   const dadosSlide = (): DadosSlide => {
     const t = total!, base = t[0] || 1;
-    return { ano: String(ano), turno: '', local: titulo, tipo: 'Eleição presidencial', arquivo: `sigoli-eua-${ano}`,
+    return { ano: String(ano), turno: '', pais: 'us', local: titulo, tipo: 'Eleição presidencial', arquivo: `sigoli-eua-${ano}`,
       cands: a!.cands.map((c, i) => ({ c, i, v: t[i + 1] ?? 0 })).filter((x) => x.v > 0).sort((x, y) => y.v - x.v)
-        .map((x) => ({ nome: x.c.n, partido: x.c.s, pct: x.v / base, votos: x.v, cor: cores[x.i]?.['50'] ?? NEUTRO['50'] })) };
+        .map((x) => ({ nome: x.c.n, partido: x.c.s, logo: pastaLogo(x.c.s || x.c.k), pct: x.v / base, votos: x.v, cor: cores[x.i]?.['50'] ?? NEUTRO['50'] })) };
   };
   return (
     <div className="app" style={{ '--col-esq': `${larguras.esq}px`, '--col-dir': `${larguras.dir}px` } as React.CSSProperties}>

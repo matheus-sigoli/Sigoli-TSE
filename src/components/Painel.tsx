@@ -1,4 +1,5 @@
 'use client';
+import { formatarComposicao } from '@/lib/coligacao';
 import ForaDaSoma, { BotaoDesmarcar } from './ForaDaSoma';
 import Link from 'next/link';
 import { memo, useCallback, useEffect, useRef, useState } from 'react';
@@ -412,7 +413,7 @@ const Lista = memo(function Lista({ linhas, focoChave, aoFocar, mostrarSelos, se
                 {vitorias && textoVitorias(vitorias, l.chave) ? <span className="linha-meta linha-vitorias">{textoVitorias(vitorias, l.chave)}</span> : null}
                 {l.coligacao ? (
                   <span className="linha-meta linha-col" title={l.composicao}>
-                    Coligação {titulo(l.coligacao)}{l.composicao ? `: ${l.composicao}` : ''}
+                    {`Coligação ${titulo(l.coligacao)}${l.composicao ? ` (${formatarComposicao(l.composicao, l.partido, l.vices?.find((v) => v.tipo === 'v')?.partido)})` : ''}`}
                   </span>
                 ) : null}
               </span>

@@ -4,6 +4,7 @@
  * Estado na URL: caminho = /{ano}/{abr}/{cargo}; busca = ?t=2&mun=3550308&reg=350001&foco=c:1&nivel=zonas
  * Visão da cidade: `cid` é a cidade (IBGE), `nivel` = zonas|bairros|locais e `mun` a unidade selecionada.
  */
+import { formatarComposicao } from '@/lib/coligacao';
 import { useForaDaSoma, tirarCandidatosBR } from '@/lib/foraDaSoma';
 import dynamic from 'next/dynamic';
 import { SEM_ELEICAO_GOVERNADOR } from '@/lib/semEleicao';
@@ -27,7 +28,7 @@ import { ELEICOES, fonteDoAno, soEstados, temCargo, temLocais, temZonas } from '
 import Filtros from './Filtros';
 import { Alcas, useLarguras } from './Colunas';
 import Painel, { textoVitorias } from './Painel';
-import GeradorSlide, { type DadosSlide } from './GeradorSlide';
+import GeradorSlide, { pastaLogo, type DadosSlide } from './GeradorSlide';
 import Carregando from './Carregando';
 
 // O mapa (SVG, ADR 0010) só entra no navegador: depende do tamanho da janela.
@@ -543,15 +544,15 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
     return {
       ano: String(ano),
       turno: cargo.turnos.includes(2) && ano >= 1989 ? (turno === 2 ? 'Segundo turno' : 'Primeiro turno') : '',
-      local: nomeRecorte, tipo: cargo.slug === 'presidente' ? 'Eleições presidenciais' : `Eleições para ${cargo.nome.toLowerCase()}`,
+      pais: 'br', local: nomeRecorte, tipo: cargo.slug === 'presidente' ? 'Eleições presidenciais' : `Eleições para ${cargo.nome.toLowerCase()}`,
       arquivo: `sigoli-${ano}-${cargoSlug}${turno === 2 ? '-2turno' : ''}-${cid ?? abr}`,
       cands: ls.map((l) => {
         const v = l.vices?.find((x) => x.tipo === 'v');
         return {
-          nome: titulo(l.nome), partido: l.partido, pct: l.pct, votos: l.votos, cor: l.faixas['50'],
+          nome: titulo(l.nome), partido: l.partido, logo: pastaLogo(l.partido), pct: l.pct, votos: l.votos, cor: l.faixas['50'],
           vice: v ? `Vice: ${titulo(v.nome)}${v.partido ? ` (${v.partido})` : ''}` : undefined,
           vitorias: vitorias ? textoVitorias(vitorias, l.chave)?.replace(/^./, (x) => x.toUpperCase()) ?? undefined : undefined,
-          coligacao: l.coligacao ? titulo(l.coligacao) : undefined, composicao: l.composicao,
+          coligacao: l.coligacao ? titulo(l.coligacao) : undefined, composicao: l.composicao ? formatarComposicao(l.composicao, l.partido, v?.partido) : undefined,
           eleito: !mun && l.eleito, segundoTurno: !mun && l.segundoTurno,
         };
       }),
@@ -916,6 +917,7 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
             mundo={abr === 'exterior'}
             aoSelecionar={aoSelecionar}
             aoAbrir={aoAbrir}
+            ilhas={{ padrao: 'aproximar', escopo: 'br' }}
             nomeArquivo={`sigoli-${ano}-${cargoSlug}${turno === 2 ? '-2turno' : ''}-${cid ?? abr}${porEstado ? '-estados' : ''}${nivel !== 'municipios' ? `-${nivel}` : ''}${reg ? `-${reg.replace(/,/g, '-')}` : ''}`}
             descrever={descreverFeicao}
             aoExportar={resultado.dados && !resultado.dados.resumo ? exportar : undefined}
