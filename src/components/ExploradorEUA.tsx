@@ -70,7 +70,7 @@ export default function ExploradorEUA({ ano }: { ano: number }) {
   const foco = focoNum !== null && focoNum < nc ? focoNum : null;
   const coresEsc = useCoresEscolhidas();
   const cores = useMemo(() => coresUS(arq.dados?.cands ?? [{ k: 'D', n: '', s: '' }, { k: 'R', n: '', s: '' }], daltonico), [arq.dados, daltonico, coresEsc.versao]); // eslint-disable-line react-hooks/exhaustive-deps
-  const troca = useTrocaDeCor(cores, daltonico, coresEsc);
+  const troca = useTrocaDeCor(cores, daltonico, coresEsc, { nome: 'EUA', rotulos: (arq.dados?.cands ?? []).map((c) => (c.s ? `${c.n} (${c.s})` : c.n)) });
   // antes de 2008 não há distritos de votação
   const temDistritos = ano >= 2008;
   const pais = useArquivo(uf ? null : buscarMalhaPaisUS, 'us-malha');

@@ -70,7 +70,7 @@ export default function ExploradorPortugal({ eleicao }: { eleicao: EleicaoPT }) 
   const n = a?.partidos.length ?? 0;
   const coresEsc = useCoresEscolhidas();
   const cores = useMemo(() => (a ? coresPT(a, daltonico) : []), [a, daltonico, coresEsc.versao]); // eslint-disable-line react-hooks/exhaustive-deps
-  const troca = useTrocaDeCor(cores, daltonico, coresEsc);
+  const troca = useTrocaDeCor(cores, daltonico, coresEsc, { nome: 'Portugal', rotulos: a?.partidos.map((p) => p.s || p.n) ?? [] });
 
   const malhaBase = useMemo(() => {
     if (!circ) {
@@ -98,9 +98,11 @@ export default function ExploradorPortugal({ eleicao }: { eleicao: EleicaoPT }) 
   const totalDe = useCallback((id: string): TotalPT | null => {
     if (!a) return null;
     if (nivel === 'circulos') return a.circ[id] ?? null;
-    const lin = nivel === 'concelhos' ? a.conc[id] : a.freg[id];
+    const lin = nivel === 'concelhos' ? a.conc[id] : a.freg[id] ?? (a.herda?.[id] ? a.freg[a.herda[id]] : undefined);
     return lin ? totalCompacto(lin, n) : null;
   }, [a, nivel, n]);
+  /** freguesia que ainda não existia nesta eleição (pintada com o resultado da herdeira, mas sem contar duas vezes) */
+  const herdeira = useCallback((id: string) => (nivel === 'freguesias' && a && !a.freg[id] ? a.herda?.[id] ?? null : null), [a, nivel]);
   const nomeArea = useCallback((id: string) => (nivel === 'circulos' ? CIRCULOS_PT[id] ?? id : nomes.get(id) ?? id), [nivel, nomes]);
 
   const coresMapa = useMemo(() => {
@@ -116,6 +118,7 @@ export default function ExploradorPortugal({ eleicao }: { eleicao: EleicaoPT }) 
     const r = new Array<number>(n).fill(0);
     if (!malha) return r;
     for (const f of malha.municipios.features) {
+      if (herdeira(String(f.id))) continue;
       const t = totalDe(String(f.id));
       if (!t) continue;
       let max = 0, iv = -1;
@@ -123,15 +126,15 @@ export default function ExploradorPortugal({ eleicao }: { eleicao: EleicaoPT }) 
       if (iv >= 0) r[iv]++;
     }
     return r;
-  }, [malha, totalDe, n]);
+  }, [malha, totalDe, n, herdeira]);
 
   const total = useMemo<TotalPT | null>(() => {
     if (!a) return null;
     if (selecao.length) return somarPT(selecao.map(totalDe).filter((t): t is TotalPT => !!t), n);
-    if (so && malha) return somarPT(malha.municipios.features.map((f) => totalDe(String(f.id))).filter((t): t is TotalPT => !!t), n);
+    if (so && malha) return somarPT(malha.municipios.features.filter((f) => !herdeira(String(f.id))).map((f) => totalDe(String(f.id))).filter((t): t is TotalPT => !!t), n);
     if (!circ) return a.nac;
     return a.circ[circ] ?? null;
-  }, [a, selecao, totalDe, circ, n, so, malha]);
+  }, [a, selecao, totalDe, circ, n, so, malha, herdeira]);
 
   const unidade: [string, string] = nivel === 'circulos' ? ['círculo', 'círculos'] : nivel === 'concelhos' ? ['concelho', 'concelhos'] : ['freguesia', 'freguesias'];
   const titulo0 = selecao.length === 1 ? nomeArea(selecao[0])
@@ -144,15 +147,16 @@ export default function ExploradorPortugal({ eleicao }: { eleicao: EleicaoPT }) 
   if (circ) trilha.push({ rotulo: 'Portugal', href: hrefDe(eleicao, null, 'circulos') });
   if (selecao.length) trilha.push({ rotulo: circ ? CIRCULOS_PT[circ] : 'Portugal', acao: () => atualizar({ sel: null }) });
 
-  const aoSelecionar = useCallback((id: string | null, somar?: boolean) => {
-    if (!id) return atualizar({ sel: null });
+  const aoSelecionar = useCallback((id0: string | null, somar?: boolean) => {
+    if (!id0) return atualizar({ sel: null });
+    const id = herdeira(id0) ?? id0;
     if (somar || modoSoma) {
       const s = new Set(selecao);
       if (s.has(id)) s.delete(id); else s.add(id);
       return atualizar({ sel: [...s].join(',') || null });
     }
     atualizar({ sel: selecao.length === 1 && selecao[0] === id ? null : id });
-  }, [selecao, atualizar, modoSoma]);
+  }, [selecao, atualizar, modoSoma, herdeira]);
   const aoAbrir = useCallback((id: string) => {
     const c = nivel === 'circulos' ? id : circuloDe(id);
     if (c === circ) {
@@ -171,8 +175,10 @@ export default function ExploradorPortugal({ eleicao }: { eleicao: EleicaoPT }) 
     let i = foco ?? -1;
     if (i < 0) { let max = -1; t.v.forEach((x, j) => { if (x > max) { max = x; i = j; } }); }
     const p = a.partidos[i];
-    return { titulo: nome, linha: `${p ? (a.tipo === 'ar' ? p.s : p.n) : '–'}: ${pct((t.v[i] ?? 0) / t.vot, 1)}` };
-  }, [totalDe, nomeArea, a, foco]);
+    const h = herdeira(id);
+    const linha = `${p ? (a.tipo === 'ar' ? p.s : p.n) : '–'}: ${pct((t.v[i] ?? 0) / t.vot, 1)}`;
+    return { titulo: nome, linha: h ? `${linha} · ainda não existia: resultado de ${nomeArea(h)}` : linha };
+  }, [totalDe, nomeArea, a, foco, herdeira]);
 
   const carregando = arq.carregando || (circ ? distrito.carregando : pais.carregando) || !malha;
   const erro = arq.erro || pais.erro || distrito.erro;

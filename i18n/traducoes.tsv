@@ -1362,3 +1362,12 @@ Linha abaixo do nome (vice, partido)	Line below the name (running mate, party)	L
 Linha abaixo do nome	Line below the name	Línea debajo del nombre	Ligne sous le nom
 Nome no slide	Name on the slide	Nombre en la diapositiva	Nom sur la diapositive
 Foto	Photo	Foto	Photo
+{0} · ainda não existia: resultado de {1}	{0} · did not exist yet: result of {1}	{0} · aún no existía: resultado de {1}	{0} · n’existait pas encore : résultat de {1}
+Cor pelo código hexadecimal	Colour by hex code	Color por código hexadecimal	Couleur par code hexadécimal
+Escolher a cor	Pick the colour	Elegir el color	Choisir la couleur
+Código hexadecimal	Hex code	Código hexadecimal	Code hexadécimal
+Usar	Use	Usar	Utiliser
+O degradê sai da cor escolhida do mesmo jeito que os da tabela: mais clara nas faixas baixas e mais escura nas altas.	The gradient comes from the chosen colour the same way as the table’s: lighter in the low bands and darker in the high ones.	El degradado sale del color elegido igual que los de la tabla: más claro en las franjas bajas y más oscuro en las altas.	Le dégradé vient de la couleur choisie comme ceux du tableau : plus clair dans les tranches basses et plus foncé dans les hautes.
+Cor atual	Current colour	Color actual	Couleur actuelle
+Cores dos partidos ({0})	Party colours ({0})	Colores de los partidos ({0})	Couleurs des partis ({0})
+Cores dos partidos do país	Colours of the country’s parties	Colores de los partidos del país	Couleurs des partis du pays

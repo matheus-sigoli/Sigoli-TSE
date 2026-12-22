@@ -79,7 +79,7 @@ export default function ExploradorMexico({ ano }: { ano: number }) {
   const n = a?.cands.length ?? 0;
   const coresEsc = useCoresEscolhidas();
   const cores = useMemo(() => (a ? coresMX(a, daltonico) : []), [a, daltonico, coresEsc.versao]); // eslint-disable-line react-hooks/exhaustive-deps
-  const troca = useTrocaDeCor(cores, daltonico, coresEsc);
+  const troca = useTrocaDeCor(cores, daltonico, coresEsc, { nome: 'México', rotulos: a?.cands.map((c) => (c.s ? `${c.n} (${c.s})` : c.n)) ?? [] });
 
   const secIdx = useMemo(() => {
     if (juntos.dados) {

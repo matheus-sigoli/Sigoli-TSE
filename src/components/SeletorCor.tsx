@@ -5,7 +5,8 @@
  * nos outros países a chave é a do partido no país (ex.: «FR-LREM»), dada por origemDaCor.
  */
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { definirCoresEscolhidas, faixasEmLista, opcoesDeCor, origemDaCor, type Faixas, type OpcaoCor } from '@/lib/cores';
+import { definirCoresEscolhidas, faixasEmLista, gerarFaixas, opcoesDeCor, origemDaCor, type Faixas, type OpcaoCor } from '@/lib/cores';
+import anotadas from '@config/cores-anotadas.json';
 
 export const IconeCor = () => (
   <svg viewBox="0 0 16 16" width="11" height="11" aria-hidden><path d="M8 1.5a6.5 6.5 0 1 0 0 13c.9 0 1.4-.6 1.4-1.3 0-.4-.2-.7-.4-1-.2-.3-.4-.6-.4-1 0-.7.6-1.2 1.3-1.2h1.6A3 3 0 0 0 14.5 7C14.5 4 11.6 1.5 8 1.5Z" fill="currentColor" /><circle cx="4.6" cy="7.4" r="1.1" fill="var(--surface)" /><circle cx="6.8" cy="4.6" r="1.1" fill="var(--surface)" /><circle cx="10.2" cy="4.8" r="1.1" fill="var(--surface)" /></svg>
@@ -41,7 +42,7 @@ export function useCoresEscolhidas() {
 }
 
 /** botão da paleta ao lado de um candidato e o seletor aberto por ele (outros países) */
-export function useTrocaDeCor(cores: Faixas[], daltonico: boolean, c: ReturnType<typeof useCoresEscolhidas>) {
+export function useTrocaDeCor(cores: Faixas[], daltonico: boolean, c: ReturnType<typeof useCoresEscolhidas>, pais?: { nome: string; rotulos: string[] }) {
   const [aberto, setAberto] = useState<{ i: number; nome: string; partido: string } | null>(null);
   const botao = (i: number, nome: string, partido: string) => {
     if (daltonico || !origemDaCor(cores[i])) return null;
@@ -53,16 +54,37 @@ export function useTrocaDeCor(cores: Faixas[], daltonico: boolean, c: ReturnType
     );
   };
   const o = aberto ? origemDaCor(cores[aberto.i]) : undefined;
+  // as cores do país: as dos partidos desta eleição e as anotadas na tabela para o país (em vez da tabela do Brasil)
+  const doPais = pais ? coresDoPais(pais.nome, pais.rotulos, cores, aberto?.i ?? -1) : undefined;
   const seletor = aberto && o ? (
-    <SeletorCor partido={o.sigla} rotulo={aberto.partido || aberto.nome} nome={aberto.nome} ordem={o.ordem} atual={cores[aberto.i]}
+    <SeletorCor partido={o.sigla} rotulo={aberto.partido || aberto.nome} nome={aberto.nome} ordem={o.ordem} atual={cores[aberto.i]} doPais={doPais} nomePais={pais?.nome}
       escolhidas={c.escolhidas} aoEscolher={(k, f) => { c.escolher(k, f); setAberto(null); }}
       aoRestaurarTodas={() => { c.restaurar(); setAberto(null); }} aoFechar={() => setAberto(null)} />
   ) : null;
   return { botao, seletor };
 }
 
-/** Seletor de cor do partido: as faixas dele na tabela do degradê e as demais faixas da tabela. */
-export function SeletorCor({ partido, rotulo, nome, ordem, atual, escolhidas, aoEscolher, aoRestaurarTodas, aoFechar }: {
+function coresDoPais(nome: string, rotulos: string[], cores: Faixas[], atual: number): OpcaoCor[] {
+  const vistas = new Set<string>(), r: OpcaoCor[] = [];
+  const por = (rotulo: string, f: Faixas | undefined) => {
+    if (!f?.['50']) return;
+    const b = f['50'].toUpperCase();
+    if (vistas.has(b)) return;
+    vistas.add(b); r.push({ rotulo, faixas: f });
+  };
+  rotulos.forEach((rt, i) => { if (i !== atual) por(rt, cores[i]); });
+  for (const x of (anotadas as { regras: { pais: string; partido: string; cor: string }[] }).regras) if (x.pais === nome) por(x.partido, gerarFaixas(x.cor));
+  return r;
+}
+const HEX = /^#?([0-9a-f]{6}|[0-9a-f]{3})$/i;
+const normHex = (h: string) => { let x = h.trim().replace(/^#/, ''); if (x.length === 3) x = x.split('').map((c) => c + c).join(''); return `#${x.toUpperCase()}`; };
+
+/** Seletor de cor do partido: as faixas dele na tabela do degradê, as demais faixas da tabela (ou as do país) e uma cor
+ * qualquer pelo código hexadecimal, com o degradê gerado do mesmo jeito que o da tabela. */
+export function SeletorCor({ partido, rotulo, nome, ordem, atual, escolhidas, aoEscolher, aoRestaurarTodas, aoFechar, doPais, nomePais }: {
+  /** outros países: as cores dos partidos do país, no lugar da tabela do Brasil */
+  doPais?: OpcaoCor[];
+  nomePais?: string;
   partido: string;
   /** nome do partido no título (outros países: a chave interna não serve) */
   rotulo?: string;
@@ -87,6 +109,9 @@ export function SeletorCor({ partido, rotulo, nome, ordem, atual, escolhidas, ao
   }, [aoFechar]);
   const base = atual['50'].toUpperCase();
   const temEscolha = !!escolhidas[chave];
+  const [hex, setHex] = useState(base);
+  const hexOk = HEX.test(hex);
+  const personalizada = hexOk ? gerarFaixas(normHex(hex)) : null;
   const nEscolhidas = Object.keys(escolhidas).length;
   const opcao = (o: OpcaoCor) => (
     <li key={o.rotulo + o.faixas['50']}>
@@ -115,10 +140,28 @@ export function SeletorCor({ partido, rotulo, nome, ordem, atual, escolhidas, ao
             ? `Escolha uma faixa da tabela do degradê. Vale só para este candidato, o ${ordem}º mais votado do ${nomePartido} neste mapa: o mais votado do partido segue com a cor dele. Fica salvo neste navegador (e vale para o ${ordem}º do ${nomePartido} em outros mapas com mais de um candidato do partido).`
             : 'Escolha uma faixa da tabela do degradê. Vale para este partido em todos os mapas; quando ele tem mais de um candidato no mesmo mapa (Senado com duas vagas), só para o mais votado. Fica salvo neste navegador.'}
         </p>
-        <h3>Cores do partido na tabela</h3>
-        <ul className="opcoes-cor">{proprias.map(opcao)}</ul>
-        <h3>Outras cores da tabela</h3>
-        <ul className="opcoes-cor">{outras.map(opcao)}</ul>
+        <h3>Cor pelo código hexadecimal</h3>
+        <div className="cor-hex">
+          <input type="color" aria-label="Escolher a cor" value={hexOk ? normHex(hex) : base} onChange={(e) => setHex(e.target.value.toUpperCase())} />
+          <input type="text" aria-label="Código hexadecimal" value={hex} maxLength={7} spellCheck={false} onChange={(e) => setHex(e.target.value)} placeholder="#0CA3B5" />
+          <span className="degrade" aria-hidden>{personalizada ? faixasEmLista(personalizada).map((c, i) => <i key={i} style={{ background: c }} />) : null}</span>
+          <button type="button" disabled={!personalizada} onClick={() => personalizada && aoEscolher(chave, faixasEmLista(personalizada))}>Usar</button>
+        </div>
+        <p className="dica">O degradê sai da cor escolhida do mesmo jeito que os da tabela: mais clara nas faixas baixas e mais escura nas altas.</p>
+        {doPais ? (
+          <>
+            <h3>Cor atual</h3>
+            <ul className="opcoes-cor">{opcao({ rotulo: 'Atual', faixas: atual })}</ul>
+            {doPais.length ? <><h3>{nomePais ? `Cores dos partidos (${nomePais})` : 'Cores dos partidos do país'}</h3><ul className="opcoes-cor">{doPais.map(opcao)}</ul></> : null}
+          </>
+        ) : (
+          <>
+            <h3>Cores do partido na tabela</h3>
+            <ul className="opcoes-cor">{proprias.map(opcao)}</ul>
+            <h3>Outras cores da tabela</h3>
+            <ul className="opcoes-cor">{outras.map(opcao)}</ul>
+          </>
+        )}
         <div className="seletor-acoes">
           {temEscolha ? <button type="button" onClick={() => aoEscolher(chave, null)}>Voltar à cor automática</button> : null}
           {nEscolhidas > (temEscolha ? 1 : 0) ? <button type="button" onClick={aoRestaurarTodas}>Restaurar todas as cores ({nEscolhidas})</button> : null}
