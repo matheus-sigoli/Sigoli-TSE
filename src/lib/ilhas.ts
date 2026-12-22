@@ -33,11 +33,11 @@ export function ajustarIlhas(malha: Malha, fundo: GeoJSON.FeatureCollection | nu
   }));
   juntar(malha.municipios, 'm'); juntar(fundo, 'f');
   if (partes.length < 2) return nada;
-  // núcleo: a maior parte e tudo o que encosta nela, com folga de 5% do tamanho do mapa inteiro
+  // núcleo: a maior parte e tudo o que encosta nela, com folga de 8% do tamanho do mapa inteiro
   let geral: BB | null = null;
   for (const x of partes) geral = uniao(geral, x.bb);
   const tamGeral = Math.max(geral![2] - geral![0], geral![3] - geral![1]) || 1;
-  const m = tamGeral * 0.05;
+  const m = tamGeral * 0.08;
   const maior = partes.reduce((a, b) => (b.area > a.area ? b : a));
   let nucleo: BB = maior.bb;
   const dentro = new Set<Parte>([maior]);
