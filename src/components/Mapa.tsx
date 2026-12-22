@@ -52,6 +52,8 @@ interface Props {
   nomeArquivo?: string;
   /** baixar os resultados da tela numa planilha (CSV, ADR 0026) */
   aoExportar?: () => void;
+  /** ilhas distantes (ADR 0069): modo padrão deste mapa e onde guardar a escolha (Brasil: aproximar; os outros: posição real) */
+  ilhas?: { padrao: ModoIlhas; escopo: string };
   /** montar um slide 1920×1080 com o mapa da tela (ADR 0067) */
   aoSlide?: (mapa: { svg: string; w: number; h: number } | null) => void;
   /** borda entre as áreas, em px (padrão 0,5; locais do estado ou da região: 0,2, com as cidades a 1 px) */
@@ -74,7 +76,7 @@ const margens = () =>
 const reduzirMovimento = () =>
   typeof window !== 'undefined' && window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
 
-function Mapa({ chave, malha: malhaOrig, fundo: fundoOrig = null, pontos: pontosOrig = null, cores, selecionado, selecionados, destaque, mundo, semContornoFundo = false, aoSelecionar, aoAbrir, descrever, nomeArquivo = 'sigoli-mapa', aoExportar, aoSlide, tracoArea: tracoAreaPx = TRACO_MUNICIPIO }: Props) {
+function Mapa({ chave, malha: malhaOrig, fundo: fundoOrig = null, pontos: pontosOrig = null, cores, selecionado, selecionados, destaque, mundo, semContornoFundo = false, aoSelecionar, aoAbrir, descrever, nomeArquivo = 'sigoli-mapa', aoExportar, aoSlide, ilhas = { padrao: 'real', escopo: 'outros' }, tracoArea: tracoAreaPx = TRACO_MUNICIPIO }: Props) {
   const raiz = useRef<HTMLDivElement>(null);
   const svg = useRef<SVGSVGElement>(null);
   const [tam, setTam] = useState({ w: 0, h: 0 });
@@ -99,24 +101,25 @@ function Mapa({ chave, malha: malhaOrig, fundo: fundoOrig = null, pontos: pontos
   const fino = tracoAreaPx < TRACO_MUNICIPIO;
   const chaveTraco = fino ? CHAVE_TRACO_FINO : CHAVE_TRACO;
   const [tracoUsuario, setTracoUsuario] = useState<number | null>(null);
-  const [modoIlhas, setModoIlhas] = useState<ModoIlhas>('aproximar');
+  const chaveIlhas = `${CHAVE_ILHAS}-${ilhas.escopo}`;
+  const [modoIlhas, setModoIlhas] = useState<ModoIlhas>(ilhas.padrao);
   const [menuAjustes, setMenuAjustes] = useState(false);
   useEffect(() => {
     try {
       const t = parseFloat(window.localStorage.getItem(chaveTraco) ?? '');
       setTracoUsuario(Number.isFinite(t) && t >= 0 ? t : null);
-      const m = window.localStorage.getItem(CHAVE_ILHAS);
-      if (m === 'aproximar' || m === 'ocultar' || m === 'real') setModoIlhas(m);
+      const m = window.localStorage.getItem(chaveIlhas);
+      setModoIlhas(m === 'aproximar' || m === 'ocultar' || m === 'real' ? m : ilhas.padrao);
     } catch { /* sem armazenamento */ }
-  }, [chaveTraco]);
+  }, [chaveTraco, chaveIlhas, ilhas.padrao]);
   const mudarTraco = useCallback((t: number | null) => {
     setTracoUsuario(t);
     try { if (t === null) window.localStorage.removeItem(chaveTraco); else window.localStorage.setItem(chaveTraco, String(t)); } catch { /* sem armazenamento */ }
   }, [chaveTraco]);
   const mudarIlhas = useCallback((m: ModoIlhas) => {
     setModoIlhas(m);
-    try { window.localStorage.setItem(CHAVE_ILHAS, m); } catch { /* sem armazenamento */ }
-  }, []);
+    try { window.localStorage.setItem(chaveIlhas, m); } catch { /* sem armazenamento */ }
+  }, [chaveIlhas]);
   const aj = useMemo(() => (mundo ? { malha: malhaOrig, fundo: fundoOrig, pontos: pontosOrig, mudou: false } : ajustarIlhas(malhaOrig, fundoOrig, pontosOrig, modoIlhas)),
     [malhaOrig, fundoOrig, pontosOrig, modoIlhas, mundo]);
   const malha = aj.malha, fundo = aj.fundo, pontos = aj.pontos;

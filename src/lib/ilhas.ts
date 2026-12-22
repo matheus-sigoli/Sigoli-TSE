@@ -33,21 +33,24 @@ export function ajustarIlhas(malha: Malha, fundo: GeoJSON.FeatureCollection | nu
   }));
   juntar(malha.municipios, 'm'); juntar(fundo, 'f');
   if (partes.length < 2) return nada;
-  // núcleo: as maiores partes até 98% da área; depois, tudo o que encosta nele (com folga de 8% do tamanho)
-  const ord = [...partes].sort((a, b) => b.area - a.area);
-  const total = ord.reduce((s, x) => s + x.area, 0);
-  let nucleo: BB | null = null, acum = 0;
-  const dentro = new Set<Parte>();
-  for (const x of ord) { if (acum >= total * 0.98 && nucleo) break; nucleo = uniao(nucleo, x.bb); acum += x.area; dentro.add(x); }
-  if (!nucleo) return nada;
-  const tam = Math.max(nucleo[2] - nucleo[0], nucleo[3] - nucleo[1]) || 1;
-  const m = tam * 0.08;
+  // núcleo: a maior parte e tudo o que encosta nela, com folga de 5% do tamanho do mapa inteiro
+  let geral: BB | null = null;
+  for (const x of partes) geral = uniao(geral, x.bb);
+  const tamGeral = Math.max(geral![2] - geral![0], geral![3] - geral![1]) || 1;
+  const m = tamGeral * 0.05;
+  const maior = partes.reduce((a, b) => (b.area > a.area ? b : a));
+  let nucleo: BB = maior.bb;
+  const dentro = new Set<Parte>([maior]);
   for (let mudou = true; mudou;) {
     mudou = false;
-    for (const x of partes) if (!dentro.has(x) && toca(nucleo!, x.bb, m)) { dentro.add(x); nucleo = uniao(nucleo, x.bb); mudou = true; }
+    for (const x of partes) if (!dentro.has(x) && toca(nucleo, x.bb, m)) { dentro.add(x); nucleo = uniao(nucleo, x.bb); mudou = true; }
   }
+  const tam = Math.max(nucleo[2] - nucleo[0], nucleo[3] - nucleo[1]) || 1;
+  const areaNucleo = [...dentro].reduce((s, x) => s + x.area, 0);
   const longe = partes.filter((x) => !dentro.has(x));
   if (!longe.length) return nada;
+  // um pedaço grande longe do núcleo (outra metade do mapa) não é ilha
+  if (longe.reduce((s, x) => s + x.area, 0) > areaNucleo * 0.5) return nada;
   // grupos de partes distantes próximas entre si
   const grupos: { partes: Parte[]; bb: BB }[] = [];
   for (const x of longe) {
@@ -67,7 +70,7 @@ export function ajustarIlhas(malha: Malha, fundo: GeoJSON.FeatureCollection | nu
     const x0 = xDir - w; xDir = x0 - gap;
     return { bb: g.bb, dx: x0 - g.bb[0], dy: nucleo![3] + gap - g.bb[1], some: false };
   });
-  const eps = m * 0.25;
+  const eps = tam * 0.01;
   const acaoDe = (b: BB) => acoes.find((a) => b[0] >= a.bb[0] - eps && b[2] <= a.bb[2] + eps && b[1] >= a.bb[1] - eps && b[3] <= a.bb[3] + eps) ?? null;
   const mover = (r: Pos[], a: { dx: number; dy: number }) => r.map(([x, y, ...z]) => [x + a.dx, y + a.dy, ...z]);
   const ajPol = (pols: Pos[][][]) => {

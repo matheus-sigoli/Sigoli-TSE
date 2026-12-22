@@ -917,6 +917,7 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
             mundo={abr === 'exterior'}
             aoSelecionar={aoSelecionar}
             aoAbrir={aoAbrir}
+            ilhas={{ padrao: 'aproximar', escopo: 'br' }}
             nomeArquivo={`sigoli-${ano}-${cargoSlug}${turno === 2 ? '-2turno' : ''}-${cid ?? abr}${porEstado ? '-estados' : ''}${nivel !== 'municipios' ? `-${nivel}` : ''}${reg ? `-${reg.replace(/,/g, '-')}` : ''}`}
             descrever={descreverFeicao}
             aoExportar={resultado.dados && !resultado.dados.resumo ? exportar : undefined}
