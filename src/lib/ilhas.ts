@@ -39,17 +39,21 @@ export function ajustarIlhas(malha: Malha, fundo: GeoJSON.FeatureCollection | nu
   const tamGeral = Math.max(geral![2] - geral![0], geral![3] - geral![1]) || 1;
   const m = tamGeral * 0.08;
   const maior = partes.reduce((a, b) => (b.area > a.area ? b : a));
+  // continente: a maior parte e o que encosta nela quase colado (1%); depois, o que fica a até 8% dele, sem crescer de novo
+  // (Noronha fica no mapa do Brasil, mas não puxa Trindade junto)
   let nucleo: BB = maior.bb;
   const dentro = new Set<Parte>([maior]);
   for (let mudou = true; mudou;) {
     mudou = false;
-    for (const x of partes) if (!dentro.has(x) && toca(nucleo, x.bb, m)) { dentro.add(x); nucleo = uniao(nucleo, x.bb); mudou = true; }
+    for (const x of partes) if (!dentro.has(x) && toca(nucleo, x.bb, tamGeral * 0.01)) { dentro.add(x); nucleo = uniao(nucleo, x.bb); mudou = true; }
   }
+  const continente = nucleo;
+  for (const x of partes) if (!dentro.has(x) && toca(continente, x.bb, m)) { dentro.add(x); nucleo = uniao(nucleo, x.bb); }
   const tam = Math.max(nucleo[2] - nucleo[0], nucleo[3] - nucleo[1]) || 1;
   const areaNucleo = [...dentro].reduce((s, x) => s + x.area, 0);
   const longe = partes.filter((x) => !dentro.has(x));
   // divisas soltas longe do mapa (o contorno de uma ilha que não tem área nesta malha)
-  const linhaLonge = (l: Pos[]) => !toca(nucleo, bbDe(l), m);
+  const linhaLonge = (l: Pos[]) => !toca(continente, bbDe(l), m);
   const temLinhaLonge = malha.linhas.features.some((ft) => {
     const g = ft.geometry;
     const ls = !g ? [] : g.type === 'LineString' ? [g.coordinates] : g.type === 'MultiLineString' ? g.coordinates : g.type === 'Polygon' || g.type === 'MultiPolygon' ? poligonos(g).map((p) => p[0]) : [];
