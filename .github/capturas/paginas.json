@@ -1,5 +1,1 @@
-{"pe": "/2022/pe/presidente", "pe-real": {"url": "/2022/pe/presidente", "local": {"sigoli-ilhas": "real"}},
- "es-ilhas": {"url": "/2022/es/presidente", "cliques": ["[aria-label='Linhas e ilhas']"]},
- "es-slide": {"url": "/espanha/2023-07", "cliques": ["[aria-label='Baixar o mapa']", ".mapa-baixar button:has-text('Slide')"]},
- "br-slide": {"url": "/2022/br/presidente", "cliques": ["[aria-label='Baixar o mapa']", ".mapa-baixar button:has-text('Slide')"]},
- "br-col": "/2022/sp/governador"}
+{"es": "/2022/es/presidente", "es-lv": {"url": "/2022/es/presidente?nivel=locais", "cliques": ["[aria-label='Linhas e ilhas']"]}, "jp-slide": {"url": "/japao/2026", "cliques": ["[aria-label='Baixar o mapa']", ".mapa-baixar button:has-text('Slide')"]}}

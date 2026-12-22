@@ -96,7 +96,7 @@ function Mapa({ chave, malha: malhaOrig, fundo: fundoOrig = null, pontos: pontos
     return !x;
   }), []);
   // ---- espessura das linhas e ilhas distantes (ajustes do usuário, guardados no navegador)
-  const fino = tracoAreaPx < 0.3;
+  const fino = tracoAreaPx < TRACO_MUNICIPIO;
   const chaveTraco = fino ? CHAVE_TRACO_FINO : CHAVE_TRACO;
   const [tracoUsuario, setTracoUsuario] = useState<number | null>(null);
   const [modoIlhas, setModoIlhas] = useState<ModoIlhas>('aproximar');
