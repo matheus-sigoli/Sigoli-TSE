@@ -48,7 +48,14 @@ export function ajustarIlhas(malha: Malha, fundo: GeoJSON.FeatureCollection | nu
   const tam = Math.max(nucleo[2] - nucleo[0], nucleo[3] - nucleo[1]) || 1;
   const areaNucleo = [...dentro].reduce((s, x) => s + x.area, 0);
   const longe = partes.filter((x) => !dentro.has(x));
-  if (!longe.length) return nada;
+  // divisas soltas longe do mapa (o contorno de uma ilha que não tem área nesta malha)
+  const linhaLonge = (l: Pos[]) => !toca(nucleo, bbDe(l), m);
+  const temLinhaLonge = malha.linhas.features.some((ft) => {
+    const g = ft.geometry;
+    const ls = !g ? [] : g.type === 'LineString' ? [g.coordinates] : g.type === 'MultiLineString' ? g.coordinates : g.type === 'Polygon' || g.type === 'MultiPolygon' ? poligonos(g).map((p) => p[0]) : [];
+    return ls.some(linhaLonge);
+  });
+  if (!longe.length && !temLinhaLonge) return nada;
   // um pedaço grande longe do núcleo (outra metade do mapa) não é ilha
   if (longe.reduce((s, x) => s + x.area, 0) > areaNucleo * 0.5) return nada;
   // grupos de partes distantes próximas entre si
@@ -77,7 +84,7 @@ export function ajustarIlhas(malha: Malha, fundo: GeoJSON.FeatureCollection | nu
     const r: Pos[][][] = [];
     for (const pol of pols) {
       const a = pol[0]?.length ? acaoDe(bbDe(pol[0])) : null;
-      if (!a) r.push(pol); else if (!a.some) r.push(pol.map((anel) => mover(anel, a)));
+      if (!a) { if (!linhaLonge(pol[0])) r.push(pol); } else if (!a.some) r.push(pol.map((anel) => mover(anel, a)));
     }
     return r;
   };
@@ -90,7 +97,7 @@ export function ajustarIlhas(malha: Malha, fundo: GeoJSON.FeatureCollection | nu
     if (g.type === 'LineString' || g.type === 'MultiLineString') {
       const ls = g.type === 'LineString' ? [g.coordinates] : g.coordinates;
       const r: Pos[][] = [];
-      for (const l of ls) { const a = acaoDe(bbDe(l)); if (!a) r.push(l); else if (!a.some) r.push(mover(l, a)); }
+      for (const l of ls) { const a = acaoDe(bbDe(l)); if (!a) { if (!linhaLonge(l)) r.push(l); } else if (!a.some) r.push(mover(l, a)); }
       return r.length ? { type: 'MultiLineString', coordinates: r } : null;
     }
     if (g.type === 'Point') { const a = acaoDe(bbDe([g.coordinates])); return !a ? g : a.some ? null : { type: 'Point', coordinates: mover([g.coordinates], a)[0] }; }
