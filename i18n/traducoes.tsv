@@ -1343,3 +1343,22 @@ Concorrentes embaixo	Candidates at the bottom	Candidatos abajo	Candidats en bas
 Fotos (opcional, ficam só no seu navegador)	Photos (optional, they stay in your browser)	Fotos (opcional, quedan solo en tu navegador)	Photos (facultatif, elles restent dans votre navigateur)
 Sem foto, o quadro fica na cor do partido com uma silhueta. Uma foto em PNG sem fundo deixa a cor do partido aparecer atrás.	Without a photo, the frame shows the party colour with a silhouette. A PNG photo with no background lets the party colour show behind it.	Sin foto, el recuadro queda en el color del partido con una silueta. Una foto PNG sin fondo deja ver el color del partido detrás.	Sans photo, le cadre prend la couleur du parti avec une silhouette. Une photo PNG sans fond laisse apparaître la couleur du parti derrière.
 Baixar PNG (1920 × 1080)	Download PNG (1920 × 1080)	Descargar PNG (1920 × 1080)	Télécharger PNG (1920 × 1080)
+Coligação {0} ({1})	Coalition {0} ({1})	Coalición {0} ({1})	Coalition {0} ({1})
+Linhas e ilhas	Lines and islands	Líneas e islas	Lignes et îles
+Espessura das linhas e ilhas distantes	Line width and remote islands	Grosor de las líneas e islas lejanas	Épaisseur des lignes et îles éloignées
+Espessura das linhas (px)	Line width (px)	Grosor de las líneas (px)	Épaisseur des lignes (px)
+Vale para os mapas por local de votação e seção.	Applies to maps by polling place and section.	Vale para los mapas por local de votación y sección.	S’applique aux cartes par bureau de vote et section.
+Vale para os mapas por município, estado e região.	Applies to maps by municipality, state and region.	Vale para los mapas por municipio, estado y región.	S’applique aux cartes par commune, État et région.
+Ilhas distantes	Remote islands	Islas lejanas	Îles éloignées
+Ocultar	Hide	Ocultar	Masquer
+Posição real	Real position	Posición real	Position réelle
+a ilha com resultado próprio vem para perto, em cima do mapa; pedaços distantes de outra área somem	an island with its own result moves close, above the map; distant pieces of another area disappear	la isla con resultado propio se acerca, encima del mapa; los pedazos lejanos de otra área desaparecen	l’île avec son propre résultat se rapproche, au-dessus de la carte ; les morceaux éloignés d’une autre zone disparaissent
+todas as partes distantes somem	all distant parts disappear	todas las partes lejanas desaparecen	toutes les parties éloignées disparaissent
+como na malha original	as in the original map	como en la malla original	comme dans le maillage d’origine
+Este mapa não tem ilhas distantes.	This map has no remote islands.	Este mapa no tiene islas lejanas.	Cette carte n’a pas d’îles éloignées.
+Padrão ({0} px)	Default ({0} px)	Predeterminado ({0} px)	Par défaut ({0} px)
+Candidatos: nome, linha de baixo e foto (opcional, fica só no seu navegador)	Candidates: name, line below and photo (optional, stays in your browser)	Candidatos: nombre, línea de abajo y foto (opcional, queda solo en tu navegador)	Candidats : nom, ligne du dessous et photo (facultatif, reste dans votre navigateur)
+Linha abaixo do nome (vice, partido)	Line below the name (running mate, party)	Línea debajo del nombre (vice, partido)	Ligne sous le nom (colistier, parti)
+Linha abaixo do nome	Line below the name	Línea debajo del nombre	Ligne sous le nom
+Nome no slide	Name on the slide	Nombre en la diapositiva	Nom sur la diapositive
+Foto	Photo	Foto	Photo

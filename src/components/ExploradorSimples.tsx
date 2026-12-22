@@ -4,6 +4,7 @@
  * (Chile) ou departamento, província e distrito (Peru). Rota /{pais}/{eleicao}; na URL: ?onde=slug (abre a região ou
  * o departamento), ?nivel=..., ?sel=ids (seleção, vírgula soma), ?foco=i e ?fv=1 (só onde venceu).
  */
+import { liderDe } from '@/lib/lideres';
 import Link from 'next/link';
 import { usePathname, useRouter, useSearchParams } from 'next/navigation';
 import { useCallback, useId, useMemo, useRef, useState } from 'react';
@@ -28,7 +29,7 @@ import { PAIS_COLOMBIA } from '@/lib/colombia';
 import { PAIS_BOLIVIA } from '@/lib/bolivia';
 import { PAIS_PARAGUAI } from '@/lib/paraguai';
 import { PAIS_COSTARICA } from '@/lib/costarica';
-import GeradorSlide, { type DadosSlide } from './GeradorSlide';
+import GeradorSlide, { pastaLogo, type DadosSlide } from './GeradorSlide';
 import { useForaDaSoma, zerarLinha, zerarRegistros } from '@/lib/foraDaSoma';
 import ForaDaSoma, { BotaoDesmarcar } from './ForaDaSoma';
 import { PAIS_JAPAO } from '@/lib/japao';
@@ -182,9 +183,9 @@ export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pai
     return {
       ano: String(eleicao.ano),
       turno: doisTurnos ? (eleicao.turno === 2 ? 'Segundo turno' : 'Primeiro turno') : /turno único/i.test(eleicao.rotulo) ? '' : eleicao.rotulo,
-      local: titulo, tipo: cargo.titulo, arquivo: `sigoli-${pais.id}-${eleicao.slug}`,
+      pais: pais.pasta, local: titulo, tipo: cargo.titulo, arquivo: `sigoli-${pais.id}-${eleicao.slug}`,
       cands: ordem.map((x, k) => ({
-        nome: x.c.n.replace(/\s*\(.*\)\s*$/, ''), partido: x.c.s || x.c.n, pct: x.v / val, votos: x.v, cor: cores[x.i]?.['50'] ?? NEUTRO['50'],
+        ...((ld) => (ld ? { nome: ld, vice: x.c.n } : { nome: x.c.n.replace(/\s*\(.*\)\s*$/, '') }))(liderDe(pais.pasta, eleicao.slug, x.c.k)), partido: x.c.s || x.c.n, logo: pastaLogo(x.c.s || x.c.k), pct: x.v / val, votos: x.v, cor: cores[x.i]?.['50'] ?? NEUTRO['50'],
         vitorias: todo && vitorias?.[x.i] ? `Vencedor em ${votos(vitorias[x.i])} ${vitorias[x.i] === 1 ? un[0] : un[1]}` : undefined,
         eleito: todo && eleicao.turno === 2 && k === 0, segundoTurno: todo && doisTurnos && eleicao.turno === 1 && k < 2,
       })),

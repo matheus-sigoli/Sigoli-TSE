@@ -4,7 +4,8 @@
  * concelho ou freguesia. Rota /portugal/{eleicao}; na URL: ?circulo=11 (abre o distrito ou a região autónoma),
  * ?nivel=circulos|concelhos|freguesias, ?sel=ids (seleção, vírgula soma), ?foco=i e ?fv=1 (só onde venceu).
  */
-import GeradorSlide, { type DadosSlide } from './GeradorSlide';
+import { liderDe } from '@/lib/lideres';
+import GeradorSlide, { pastaLogo, type DadosSlide } from './GeradorSlide';
 import Link from 'next/link';
 import { usePathname, useRouter, useSearchParams } from 'next/navigation';
 import { useCallback, useId, useMemo, useRef, useState } from 'react';
@@ -229,10 +230,10 @@ export default function ExploradorPortugal({ eleicao }: { eleicao: EleicaoPT }) 
   const [slide, setSlide] = useState<{ dados: DadosSlide; mapa: { svg: string; w: number; h: number } | null } | null>(null);
   const dadosSlide = (): DadosSlide => {
     const t = total!, base = t.vot || 1;
-    return { ano: String(eleicao.ano), turno: eleicao.aba ? eleicao.aba.replace('ª volta', 'º turno') : '', local: titulo,
+    return { ano: String(eleicao.ano), turno: eleicao.aba ? eleicao.aba.replace('ª volta', 'º turno') : '', pais: 'pt', local: titulo,
       tipo: eleicao.tipo === 'pr' ? 'Eleições presidenciais' : 'Eleições legislativas', arquivo: `sigoli-portugal-${eleicao.slug}`,
       cands: a!.partidos.map((c, i) => ({ c, i, v: t.v[i] ?? 0 })).filter((x) => x.v > 0).sort((x, y) => y.v - x.v)
-        .map((x) => ({ nome: x.c.n, partido: x.c.s, pct: x.v / base, votos: x.v, cor: cores[x.i]?.['50'] ?? NEUTRO['50'] })) };
+        .map((x) => ({ ...((ld) => (ld ? { nome: ld, vice: x.c.n } : { nome: x.c.n }))(eleicao.tipo === 'ar' ? liderDe('pt', eleicao.ano, x.c.k) : null), partido: x.c.s, logo: pastaLogo(x.c.k || x.c.s), pct: x.v / base, votos: x.v, cor: cores[x.i]?.['50'] ?? NEUTRO['50'] })) };
   };
   return (
     <div className="app" style={{ '--col-esq': `${larguras.esq}px`, '--col-dir': `${larguras.dir}px` } as React.CSSProperties}>

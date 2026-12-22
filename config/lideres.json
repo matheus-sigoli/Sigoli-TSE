@@ -1,0 +1,579 @@
+{
+ "_sobre": "Líder (ou candidato a chefe de governo) de cada partido nas eleições legislativas, da caixa de informações da página da eleição na Wikipédia em inglês (ADR 0068). País → eleição (slug na Espanha; ano nos demais) → chave do partido no site.",
+ "es": {
+  "1977-06": {
+   "UCD": "Adolfo Suárez",
+   "PSOE": "Felipe González",
+   "IU": "Santiago Carrillo",
+   "PP": "Manuel Fraga",
+   "JUNTS": "Jordi Pujol",
+   "PNV": "Xabier Arzalluz"
+  },
+  "1979-03": {
+   "UCD": "Adolfo Suárez",
+   "PSOE": "Felipe González",
+   "IU": "Santiago Carrillo",
+   "PP": "Manuel Fraga",
+   "JUNTS": "Jordi Pujol",
+   "PNV": "Xabier Arzalluz"
+  },
+  "1982-10": {
+   "PSOE": "Felipe González",
+   "PP": "Manuel Fraga",
+   "JUNTS": "Miquel Roca",
+   "UCD": "Landelino Lavilla",
+   "PNV": "Íñigo Aguirre",
+   "IU": "Santiago Carrillo"
+  },
+  "1986-06": {
+   "PSOE": "Felipe González",
+   "PP": "Manuel Fraga",
+   "CDS": "Adolfo Suárez",
+   "JUNTS": "Miquel Roca",
+   "IU": "Gerardo Iglesias",
+   "PNV": "Iñaki Anasagasti"
+  },
+  "1989-10": {
+   "PSOE": "Felipe González",
+   "PP": "José María Aznar",
+   "JUNTS": "Miquel Roca",
+   "IU": "Julio Anguita",
+   "CDS": "Adolfo Suárez",
+   "PNV": "Iñaki Anasagasti"
+  },
+  "1993-06": {
+   "PSOE": "Felipe González",
+   "PP": "José María Aznar",
+   "IU": "Julio Anguita",
+   "JUNTS": "Miquel Roca",
+   "PNV": "Iñaki Anasagasti",
+   "CC": "Luis Mardones"
+  },
+  "1996-03": {
+   "PP": "José María Aznar",
+   "PSOE": "Felipe González",
+   "IU": "Julio Anguita",
+   "JUNTS": "Joaquim Molins",
+   "PNV": "Iñaki Anasagasti",
+   "CC": "José Carlos Mauricio"
+  },
+  "2000-03": {
+   "PP": "José María Aznar",
+   "PSOE": "Joaquín Almunia",
+   "JUNTS": "Xavier Trias",
+   "IU": "Francisco Frutos",
+   "PNV": "Iñaki Anasagasti",
+   "CC": "José Carlos Mauricio"
+  },
+  "2004-03": {
+   "PSOE": "José Luis Rodríguez Zapatero",
+   "PP": "Mariano Rajoy",
+   "JUNTS": "Josep Antoni Duran i Lleida",
+   "ERC": "Josep-Lluís Carod-Rovira",
+   "PNV": "Josu Erkoreka",
+   "IU": "Gaspar Llamazares"
+  },
+  "2008-03": {
+   "PSOE": "José Luis Rodríguez Zapatero",
+   "PP": "Mariano Rajoy",
+   "JUNTS": "Josep Antoni Duran i Lleida",
+   "PNV": "Josu Erkoreka",
+   "ERC": "Joan Ridao",
+   "IU": "Gaspar Llamazares"
+  },
+  "2011-11": {
+   "PP": "Mariano Rajoy",
+   "PSOE": "Alfredo Pérez Rubalcaba",
+   "JUNTS": "Josep Antoni Duran i Lleida",
+   "IU": "Cayo Lara",
+   "BILDU": "Iñaki Antigüedad",
+   "UPYD": "Rosa Díez"
+  },
+  "2015-12": {
+   "PP": "Mariano Rajoy",
+   "PSOE": "Pedro Sánchez",
+   "PODEMOS": "Pablo Iglesias",
+   "CS": "Albert Rivera",
+   "ERC": "Gabriel Rufián",
+   "JUNTS": "Francesc Homs"
+  },
+  "2016-06": {
+   "PP": "Mariano Rajoy",
+   "PSOE": "Pedro Sánchez",
+   "PODEMOS": "Pablo Iglesias",
+   "CS": "Albert Rivera",
+   "ERC": "Gabriel Rufián",
+   "JUNTS": "Francesc Homs"
+  },
+  "2023-07": {
+   "PP": "Alberto Núñez Feijóo",
+   "PSOE": "Pedro Sánchez",
+   "VOX": "Santiago Abascal",
+   "SUMAR": "Yolanda Díaz",
+   "ERC": "Gabriel Rufián",
+   "JUNTS": "Míriam Nogueras"
+  },
+  "2026-11": {
+   "PP": "Alberto Núñez Feijóo",
+   "PSOE": "Pedro Sánchez",
+   "VOX": "Santiago Abascal",
+   "ERC": "Gabriel Rufián",
+   "SUMAR": "Ada Colau",
+   "BILDU": "Oskar Matute"
+  },
+  "2019-04": {
+   "PSOE": "Pedro Sánchez",
+   "PP": "Pablo Casado",
+   "CS": "Albert Rivera",
+   "PODEMOS": "Pablo Iglesias",
+   "VOX": "Santiago Abascal",
+   "ERC": "{{nowrap|Oriol Junqueras}}"
+  },
+  "2019-11": {
+   "PSOE": "Pedro Sánchez",
+   "PP": "Pablo Casado",
+   "VOX": "Santiago Abascal",
+   "PODEMOS": "Pablo Iglesias",
+   "ERC": "Gabriel Rufián",
+   "CS": "Albert Rivera"
+  }
+ },
+ "uk": {
+  "2010": {
+   "Con": "David Cameron",
+   "Lab": "Gordon Brown",
+   "LD": "Nick Clegg"
+  },
+  "2015": {
+   "Con": "David Cameron",
+   "Lab": "Ed Miliband",
+   "SNP": "Nicola Sturgeon",
+   "LD": "Nick Clegg"
+  },
+  "2017": {
+   "Con": "Theresa May",
+   "Lab": "Jeremy Corbyn",
+   "SNP": "Nicola Sturgeon",
+   "LD": "Tim Farron",
+   "DUP": "Arlene Foster",
+   "SF": "Gerry Adams"
+  },
+  "2019": {
+   "Con": "Boris Johnson",
+   "Lab": "Jeremy Corbyn",
+   "SNP": "Nicola Sturgeon",
+   "LD": "Jo Swinson"
+  },
+  "2024": {
+   "Lab": "Keir Starmer",
+   "Con": "Rishi Sunak",
+   "LD": "Ed Davey"
+  }
+ },
+ "de": {
+  "1949": {
+   "CDU": "Konrad Adenauer",
+   "SPD": "Kurt Schumacher",
+   "FDP": "Franz Blücher",
+   "BP": "Joseph Baumgartner",
+   "DP": "Heinrich Hellwege",
+   "KPD": "Max Reimann"
+  },
+  "1953": {
+   "CDU": "Konrad Adenauer",
+   "SPD": "Erich Ollenhauer",
+   "FDP": "Franz Blücher",
+   "GB/BHE": "Waldemar Kraft",
+   "DP": "Heinrich Hellwege",
+   "Zentrum": "Johannes Brockmann"
+  },
+  "1957": {
+   "CDU": "Konrad Adenauer",
+   "SPD": "Erich Ollenhauer",
+   "FDP": "Reinhold Maier"
+  },
+  "1961": {
+   "CDU": "Konrad Adenauer",
+   "SPD": "Willy Brandt",
+   "FDP": "Erich Mende"
+  },
+  "1965": {
+   "CDU": "Ludwig Erhard",
+   "SPD": "Willy Brandt",
+   "FDP": "Erich Mende"
+  },
+  "1969": {
+   "CDU": "Kurt Georg Kiesinger",
+   "SPD": "Willy Brandt",
+   "FDP": "Walter Scheel"
+  },
+  "1972": {
+   "SPD": "Willy Brandt",
+   "CDU": "Rainer Barzel",
+   "FDP": "Walter Scheel"
+  },
+  "1976": {
+   "CDU": "Helmut Kohl",
+   "SPD": "Helmut Schmidt",
+   "FDP": "Hans-Dietrich Genscher"
+  },
+  "1980": {
+   "CDU": "Franz-Josef Strauss",
+   "SPD": "Helmut Schmidt",
+   "FDP": "Hans-Dietrich Genscher"
+  },
+  "1983": {
+   "CDU": "Helmut Kohl",
+   "SPD": "Hans-Jochen Vogel",
+   "FDP": "Hans-Dietrich Genscher",
+   "Grüne": "Petra Kelly"
+  },
+  "1987": {
+   "CDU": "Helmut Kohl",
+   "SPD": "Johannes Rau",
+   "FDP": "Martin Bangemann",
+   "Grüne": "Petra Kelly"
+  },
+  "1990": {
+   "CDU": "Helmut Kohl",
+   "SPD": "Oskar Lafontaine",
+   "FDP": "Otto Graf Lambsdorff",
+   "Linke": "Gregor Gysi"
+  },
+  "1994": {
+   "CDU": "Helmut Kohl",
+   "SPD": "Rudolf Scharping",
+   "Grüne": "Ludger Volmer e Marianne Birthler",
+   "FDP": "Klaus Kinkel",
+   "Linke": "Lothar Bisky"
+  },
+  "1998": {
+   "SPD": "Gerhard Schröder",
+   "CDU": "Helmut Kohl",
+   "Grüne": "Joschka Fischer",
+   "FDP": "Wolfgang Gerhardt",
+   "Linke": "Lothar Bisky"
+  },
+  "2002": {
+   "SPD": "Gerhard Schröder",
+   "CDU": "Edmund Stoiber",
+   "Grüne": "Joschka Fischer",
+   "FDP": "Guido Westerwelle",
+   "Linke": "Gabi Zimmer"
+  },
+  "2005": {
+   "CDU": "Angela Merkel",
+   "SPD": "Gerhard Schröder",
+   "FDP": "Guido Westerwelle",
+   "Linke": "Gregor Gysi e Oskar Lafontaine",
+   "Grüne": "Joschka Fischer"
+  },
+  "2009": {
+   "CDU": "Angela Merkel",
+   "SPD": "Frank-Walter Steinmeier",
+   "FDP": "Guido Westerwelle",
+   "Linke": "Gregor Gysi e Oskar Lafontaine",
+   "Grüne": "Jürgen Trittin e Renate Künast"
+  },
+  "2013": {
+   "CDU": "Angela Merkel",
+   "SPD": "Peer Steinbrück",
+   "Linke": "Gregor Gysi",
+   "Grüne": "Jürgen Trittin e Katrin Göring-Eckardt",
+   "FDP": "Rainer Brüderle",
+   "AfD": "Bernd Lucke"
+  },
+  "2017": {
+   "CDU": "Angela Merkel",
+   "SPD": "Martin Schulz",
+   "AfD": "Alexander Gauland e Alice Weidel",
+   "FDP": "Christian Lindner",
+   "Linke": "Dietmar Bartsch e Sahra Wagenknecht",
+   "Grüne": "Katrin Göring-Eckardt e Cem Özdemir"
+  },
+  "2021": {
+   "SPD": "Olaf Scholz",
+   "CDU": "Armin Laschet",
+   "Grüne": "Annalena Baerbock",
+   "FDP": "Christian Lindner",
+   "AfD": "Alice Weidel e Tino Chrupalla",
+   "Linke": "Janine Wissler e Dietmar Bartsch"
+  },
+  "2025": {
+   "CDU": "Friedrich Merz",
+   "AfD": "Alice Weidel",
+   "SPD": "Olaf Scholz",
+   "Grüne": "Robert Habeck",
+   "Linke": "Jan van Aken e Heidi Reichinnek",
+   "BSW": "Sahra Wagenknecht",
+   "FDP": "Christian Lindner"
+  }
+ },
+ "pt": {
+  "1975": {
+   "PS": "Mário Soares",
+   "PSD": "Francisco Sá Carneiro",
+   "CDU": "Álvaro Cunhal",
+   "CDS": "Diogo Freitas do Amaral",
+   "MDP": "Francisco Pereira de Moura",
+   "UDP": "João Pulido Valente"
+  },
+  "1976": {
+   "PS": "Mário Soares",
+   "PSD": "Francisco Sá Carneiro",
+   "CDS": "Diogo Freitas do Amaral",
+   "CDU": "Álvaro Cunhal",
+   "UDP": "Acácio Barreiros"
+  },
+  "1979": {
+   "AD": "Francisco Sá Carneiro",
+   "PS": "Mário Soares",
+   "CDU": "Álvaro Cunhal",
+   "UDP": "Mário Tomé"
+  },
+  "1980": {
+   "AD": "Francisco Sá Carneiro",
+   "PS": "Mário Soares",
+   "CDU": "Álvaro Cunhal",
+   "UDP": "Mário Tomé"
+  },
+  "1983": {
+   "PS": "Mário Soares",
+   "PSD": "Carlos Mota Pinto",
+   "CDU": "Álvaro Cunhal",
+   "CDS": "Francisco Lucas Pires"
+  },
+  "1985": {
+   "PSD": "Aníbal Cavaco Silva",
+   "PS": "Almeida Santos",
+   "PRD": "Hermínio Martinho",
+   "CDU": "Álvaro Cunhal",
+   "CDS": "Francisco Lucas Pires"
+  },
+  "1987": {
+   "PSD": "Aníbal Cavaco Silva",
+   "PS": "Vítor Constâncio",
+   "CDU": "Álvaro Cunhal",
+   "PRD": "Ramalho Eanes",
+   "CDS": "Adriano Moreira"
+  },
+  "1991": {
+   "PSD": "Aníbal Cavaco Silva",
+   "PS": "Jorge Sampaio",
+   "CDU": "Álvaro Cunhal",
+   "CDS": "Diogo Freitas do Amaral",
+   "PSN": "Manuel Sérgio"
+  },
+  "1995": {
+   "PS": "António Guterres",
+   "PSD": "Fernando Nogueira",
+   "CDS": "Manuel Monteiro",
+   "CDU": "Carlos Carvalhas"
+  },
+  "1999": {
+   "PS": "António Guterres",
+   "PSD": "José Durão Barroso",
+   "CDU": "Carlos Carvalhas",
+   "CDS": "Paulo Portas",
+   "BE": "Francisco Louçã"
+  },
+  "2002": {
+   "PSD": "José Durão Barroso",
+   "PS": "Ferro Rodrigues",
+   "CDS": "Paulo Portas",
+   "CDU": "Carlos Carvalhas",
+   "BE": "Francisco Louçã"
+  },
+  "2005": {
+   "PS": "José Sócrates",
+   "PSD": "Pedro Santana Lopes",
+   "CDU": "Jerónimo de Sousa",
+   "CDS": "Paulo Portas",
+   "BE": "Francisco Louçã"
+  },
+  "2009": {
+   "PS": "José Sócrates",
+   "PSD": "Manuela Ferreira Leite",
+   "CDS": "Paulo Portas",
+   "BE": "Francisco Louçã",
+   "CDU": "Jerónimo de Sousa"
+  },
+  "2011": {
+   "PSD": "Pedro Passos Coelho",
+   "PS": "José Sócrates",
+   "CDS": "Paulo Portas",
+   "CDU": "Jerónimo de Sousa",
+   "BE": "Francisco Louçã"
+  },
+  "2015": {
+   "PAF": "Pedro Passos Coelho",
+   "PS": "António Costa",
+   "BE": "Catarina Martins",
+   "CDU": "Jerónimo de Sousa",
+   "PAN": "André Silva"
+  },
+  "2019": {
+   "PS": "António Costa",
+   "PSD": "Rui Rio",
+   "BE": "Catarina Martins",
+   "CDU": "Jerónimo de Sousa",
+   "CDS": "Assunção Cristas",
+   "PAN": "André Silva",
+   "CH": "André Ventura",
+   "IL": "Carlos Guimarães Pinto",
+   "L": "Joacine Katar Moreira"
+  },
+  "2022": {
+   "PS": "António Costa",
+   "AD": "Rui Rio",
+   "CH": "André Ventura",
+   "IL": "João Cotrim de Figueiredo",
+   "CDU": "Jerónimo de Sousa",
+   "BE": "Catarina Martins",
+   "PAN": "Inês Sousa Real",
+   "L": "Rui Tavares",
+   "CDS": "Francisco Rodrigues dos Santos"
+  },
+  "2024": {
+   "AD": "Luís Montenegro",
+   "PS": "Pedro Nuno Santos",
+   "CH": "André Ventura",
+   "IL": "Rui Rocha",
+   "BE": "Mariana Mortágua",
+   "CDU": "Paulo Raimundo",
+   "L": "Rui Tavares e Teresa Mota",
+   "PAN": "Inês Sousa Real"
+  },
+  "2025": {
+   "AD": "Luís Montenegro",
+   "CH": "André Ventura",
+   "PS": "Pedro Nuno Santos",
+   "IL": "Rui Rocha",
+   "L": "Rui Tavares",
+   "CDU": "Paulo Raimundo",
+   "BE": "Mariana Mortágua",
+   "PAN": "Inês Sousa Real",
+   "JPP": "Élvio Sousa"
+  }
+ },
+ "jp": {
+  "2007": {
+   "DPJ": "Ichirō Ozawa",
+   "LDP": "Shinzō Abe",
+   "Komeito": "Akihiro Ota",
+   "JCP": "Kazuo Shii",
+   "SDP": "Mizuho Fukushima",
+   "PNP": "Tamisuke Watanuki",
+   "NPN": "Yasuo Tanaka"
+  },
+  "2009": {
+   "DPJ": "Yukio Hatoyama",
+   "LDP": "Tarō Asō",
+   "Komeito": "Akihiro Ota",
+   "JCP": "Kazuo Shii",
+   "SDP": "Mizuho Fukushima",
+   "YP": "Yoshimi Watanabe"
+  },
+  "2012": {
+   "LDP": "Shinzō Abe",
+   "DPJ": "Yoshihiko Noda",
+   "Ishin": "Shintaro Ishihara",
+   "Komeito": "Natsuo Yamaguchi",
+   "YP": "Yoshimi Watanabe",
+   "TPJ": "Yukiko Kada",
+   "JCP": "Kazuo Shii",
+   "SDP": "Mizuho Fukushima"
+  },
+  "2013": {
+   "LDP": "Shinzō Abe",
+   "DPJ": "Banri Kaieda",
+   "Komeito": "Natsuo Yamaguchi",
+   "YP": "Yoshimi Watanabe",
+   "JCP": "Kazuo Shii",
+   "Ishin": "Toru Hashimoto"
+  },
+  "2014": {
+   "LDP": "Shinzō Abe",
+   "DPJ": "Banri Kaieda",
+   "JIP": "Toru Hashimoto e Kenji Eda",
+   "Komeito": "Natsuo Yamaguchi",
+   "JCP": "Kazuo Shii",
+   "PFG": "Takeo Hiranuma"
+  },
+  "2016": {
+   "LDP": "Shinzō Abe",
+   "DP": "Katsuya Okada",
+   "Komeito": "Natsuo Yamaguchi",
+   "JCP": "Kazuo Shii",
+   "Ishin": "Ichiro Matsui e Toranosuke Katayama"
+  },
+  "2017": {
+   "LDP": "Shinzo Abe",
+   "CDP": "Yukio Edano",
+   "Kibo": "Yuriko Koike",
+   "Komeito": "Natsuo Yamaguchi",
+   "JCP": "Kazuo Shii",
+   "Ishin": "Ichirō Matsui"
+  },
+  "2019": {
+   "LDP": "Shinzō Abe",
+   "CDP": "Yukio Edano",
+   "Komeito": "Natsuo Yamaguchi",
+   "DPFP": "Yuichiro Tamaki",
+   "Ishin": "Ichiro Matsui e Toranosuke Katayama",
+   "JCP": "Kazuo Shii"
+  },
+  "2021": {
+   "LDP": "Fumio Kishida",
+   "CDP": "Yukio Edano",
+   "Ishin": "Ichirō Matsui",
+   "Komeito": "Natsuo Yamaguchi",
+   "DPFP": "Yuichiro Tamaki",
+   "JCP": "Kazuo Shii"
+  },
+  "2022": {
+   "LDP": "Fumio Kishida",
+   "CDP": "Kenta Izumi",
+   "Komeito": "Natsuo Yamaguchi",
+   "Ishin": "Ichiro Matsui",
+   "JCP": "Kazuo Shii",
+   "DPFP": "Yuichiro Tamaki",
+   "Reiwa": "Tarō Yamamoto",
+   "NHK": "Takashi Tachibana",
+   "Sanseito": "Manabu Matsuda"
+  },
+  "2024": {
+   "LDP": "Shigeru Ishiba",
+   "CDP": "Yoshihiko Noda",
+   "Ishin": "Nobuyuki Baba",
+   "DPFP": "Yuichiro Tamaki",
+   "Komeito": "Keiichi Ishii",
+   "Reiwa": "Tarō Yamamoto",
+   "JCP": "Tomoko Tamura",
+   "Sanseito": "Sohei Kamiya",
+   "CPJ": "Naoki Hyakuta e Takashi Kawamura"
+  },
+  "2025": {
+   "LDP": "Shigeru Ishiba",
+   "CDP": "Yoshihiko Noda",
+   "DPFP": "Yuichiro Tamaki",
+   "Komeito": "Tetsuo Saito",
+   "Ishin": "Hirofumi Yoshimura e Seiji Maehara",
+   "Sanseito": "Sohei Kamiya",
+   "JCP": "Tomoko Tamura",
+   "Reiwa": "Tarō Yamamoto",
+   "CPJ": "Naoki Hyakuta e Takashi Kawamura"
+  },
+  "2026": {
+   "LDP": "Sanae Takaichi",
+   "CRA": "Yoshihiko Noda e Tetsuo Saito",
+   "Ishin": "Hirofumi Yoshimura e Fumitake Fujita",
+   "DPFP": "Yuichiro Tamaki",
+   "Sanseito": "Sohei Kamiya",
+   "Mirai": "Takahiro Anno",
+   "JCP": "Tomoko Tamura",
+   "Reiwa": "Taro Yamamoto",
+   "Genzei": "Kazuhiro Haraguchi e Takashi Kawamura"
+  }
+ }
+}

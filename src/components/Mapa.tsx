@@ -10,11 +10,16 @@ import { memo, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { BORDA_MUNICIPIO, SEM_DADOS } from '@/lib/cores';
 import type { Malha } from '@/lib/dados';
 import { caixa, caminho, criarProjecao, type Caixa } from '@/lib/projecao';
+import { ajustarIlhas, type ModoIlhas } from '@/lib/ilhas';
 
 /** bordas (px na tela e no arquivo): entre municípios (e zonas, bairros, locais) e nas divisas (entre estados) */
 // contornos (regra do Matheus): 0,8 px nas divisões maiores (entre cidades, condados, estados) e 0,05 px nas menores
 // (entre locais de votação, seções, distritos de votação, freguesias, radios), passado em tracoArea (TRACO_FINO)
-const TRACO_MUNICIPIO = 0.8;
+const TRACO_MUNICIPIO = 0.1;
+/** espessura escolhida pelo usuário (px), guardada no navegador: uma para as divisões finas (locais, seções), outra para as demais */
+const CHAVE_TRACO = 'sigoli-traco', CHAVE_TRACO_FINO = 'sigoli-traco-fino';
+/** ilhas distantes (ADR 0069) */
+const CHAVE_ILHAS = 'sigoli-ilhas';
 /** preferência de esconder as divisas (linhas entre estados/regiões), guardada no navegador */
 const CHAVE_DIVISAS = 'sigoli-sem-divisas';
 const TRACO_DIVISA = 0.8;
@@ -69,7 +74,7 @@ const margens = () =>
 const reduzirMovimento = () =>
   typeof window !== 'undefined' && window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
 
-function Mapa({ chave, malha, fundo = null, pontos = null, cores, selecionado, selecionados, destaque, mundo, semContornoFundo = false, aoSelecionar, aoAbrir, descrever, nomeArquivo = 'sigoli-mapa', aoExportar, aoSlide, tracoArea: tracoAreaPx = TRACO_MUNICIPIO }: Props) {
+function Mapa({ chave, malha: malhaOrig, fundo: fundoOrig = null, pontos: pontosOrig = null, cores, selecionado, selecionados, destaque, mundo, semContornoFundo = false, aoSelecionar, aoAbrir, descrever, nomeArquivo = 'sigoli-mapa', aoExportar, aoSlide, tracoArea: tracoAreaPx = TRACO_MUNICIPIO }: Props) {
   const raiz = useRef<HTMLDivElement>(null);
   const svg = useRef<SVGSVGElement>(null);
   const [tam, setTam] = useState({ w: 0, h: 0 });
@@ -90,6 +95,32 @@ function Mapa({ chave, malha, fundo = null, pontos = null, cores, selecionado, s
     try { window.localStorage.setItem(CHAVE_DIVISAS, x ? '0' : '1'); } catch { /* sem armazenamento */ }
     return !x;
   }), []);
+  // ---- espessura das linhas e ilhas distantes (ajustes do usuário, guardados no navegador)
+  const fino = tracoAreaPx < 0.3;
+  const chaveTraco = fino ? CHAVE_TRACO_FINO : CHAVE_TRACO;
+  const [tracoUsuario, setTracoUsuario] = useState<number | null>(null);
+  const [modoIlhas, setModoIlhas] = useState<ModoIlhas>('aproximar');
+  const [menuAjustes, setMenuAjustes] = useState(false);
+  useEffect(() => {
+    try {
+      const t = parseFloat(window.localStorage.getItem(chaveTraco) ?? '');
+      setTracoUsuario(Number.isFinite(t) && t >= 0 ? t : null);
+      const m = window.localStorage.getItem(CHAVE_ILHAS);
+      if (m === 'aproximar' || m === 'ocultar' || m === 'real') setModoIlhas(m);
+    } catch { /* sem armazenamento */ }
+  }, [chaveTraco]);
+  const mudarTraco = useCallback((t: number | null) => {
+    setTracoUsuario(t);
+    try { if (t === null) window.localStorage.removeItem(chaveTraco); else window.localStorage.setItem(chaveTraco, String(t)); } catch { /* sem armazenamento */ }
+  }, [chaveTraco]);
+  const mudarIlhas = useCallback((m: ModoIlhas) => {
+    setModoIlhas(m);
+    try { window.localStorage.setItem(CHAVE_ILHAS, m); } catch { /* sem armazenamento */ }
+  }, []);
+  const aj = useMemo(() => (mundo ? { malha: malhaOrig, fundo: fundoOrig, pontos: pontosOrig, mudou: false } : ajustarIlhas(malhaOrig, fundoOrig, pontosOrig, modoIlhas)),
+    [malhaOrig, fundoOrig, pontosOrig, modoIlhas, mundo]);
+  const malha = aj.malha, fundo = aj.fundo, pontos = aj.pontos;
+  const temIlhas = useMemo(() => !mundo && ajustarIlhas(malhaOrig, fundoOrig, null, 'ocultar').mudou, [malhaOrig, fundoOrig, mundo]);
   const cb = useRef({ aoSelecionar, aoAbrir, descrever });
   cb.current = { aoSelecionar, aoAbrir, descrever };
   const ultimoClique = useRef<{ id: string | null; t: number }>({ id: null, t: 0 });
@@ -183,7 +214,7 @@ function Mapa({ chave, malha, fundo = null, pontos = null, cores, selecionado, s
     if (cr) enquadrar(cr, false, 16); else enquadrar(c, false);
     setHover(null); setDica(null);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [chave, tam.w > 0, mundo]);
+  }, [chave, tam.w > 0, mundo, modoIlhas]);
 
   // quadro mudou de tamanho (barra lateral arrastada, janela, tela cheia)
   const tamAnterior = useRef(tam);
@@ -351,6 +382,14 @@ function Mapa({ chave, malha, fundo = null, pontos = null, cores, selecionado, s
     document.addEventListener('pointerdown', fechar); document.addEventListener('keydown', fechar);
     return () => { document.removeEventListener('pointerdown', fechar); document.removeEventListener('keydown', fechar); };
   }, [menuBaixar]);
+  useEffect(() => {
+    if (!menuAjustes) return;
+    const fechar = (e: Event) => {
+      if (e instanceof KeyboardEvent ? e.key === 'Escape' : !(e.target as Element).closest?.('.mapa-ajustes, .mapa-zoom')) setMenuAjustes(false);
+    };
+    document.addEventListener('pointerdown', fechar); document.addEventListener('keydown', fechar);
+    return () => { document.removeEventListener('pointerdown', fechar); document.removeEventListener('keydown', fechar); };
+  }, [menuAjustes]);
   const montarSvg = useCallback((): { svg: string; w: number; h: number } | null => {
     const visiveis = recortar ? areas.filter((a) => destaque!.has(a.id)) : areas;
     const c = caixaDe(recortar ? destaque : null);
@@ -360,7 +399,7 @@ function Mapa({ chave, malha, fundo = null, pontos = null, cores, selecionado, s
     const larg = Math.max(w, h);
     // bordas como no site: 0,5 px entre municípios e 1 px nas divisas (estados), na largura do arquivo (1600 px)
     const px = larg / LARGURA_ARQUIVO;
-    const tracoArea = tracoAreaPx * px;
+    const tracoArea = (tracoUsuario ?? tracoAreaPx) * px;
     const esc = (t: string) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
     const partes: string[] = [];
     partes.push(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="${(c[0] - folga).toFixed(2)} ${(c[1] - folga).toFixed(2)} ${(w + 2 * folga).toFixed(2)} ${(h + 2 * folga).toFixed(2)}" width="${Math.round(LARGURA_ARQUIVO * (w + 2 * folga) / larg)}" height="${Math.round(LARGURA_ARQUIVO * (h + 2 * folga) / larg)}">`);
@@ -385,7 +424,7 @@ function Mapa({ chave, malha, fundo = null, pontos = null, cores, selecionado, s
     }
     partes.push('</svg>');
     return { svg: partes.join('\n'), w: Math.round(LARGURA_ARQUIVO * (w + 2 * folga) / larg), h: Math.round(LARGURA_ARQUIVO * (h + 2 * folga) / larg) };
-  }, [areas, linhas, circulos, cores, destaque, recortar, dRegiao, caixaDe, fundoD, semContornoFundo, nomeArquivo, tracoAreaPx, semDivisas]);
+  }, [areas, linhas, circulos, cores, destaque, recortar, dRegiao, caixaDe, fundoD, semContornoFundo, nomeArquivo, tracoAreaPx, tracoUsuario, semDivisas]);
 
   const salvar = (blob: Blob, ext: string) => {
     const url = URL.createObjectURL(blob);
@@ -420,7 +459,7 @@ function Mapa({ chave, malha, fundo = null, pontos = null, cores, selecionado, s
 
   // bordas fixas na tela (vector-effect: non-scaling-stroke): 0,8 px entre municípios e nas divisas, 0,05 px entre locais
   const z = vista.k / (kBase.current || 1);
-  const traco = tracoAreaPx;
+  const traco = tracoUsuario ?? tracoAreaPx;
   // área do círculo ∝ eleitorado; pequeno na cidade inteira, cresce com o zoom para separar os vizinhos
   const raioPx = (e: number) => Math.max(2.5, Math.min(24, 0.045 * Math.sqrt(e) * Math.min(4, Math.sqrt(z))));
 
@@ -457,7 +496,7 @@ function Mapa({ chave, malha, fundo = null, pontos = null, cores, selecionado, s
           </g>
           {linhas && !semDivisas ? <path className="mapa-linhas" d={linhas} stroke={BORDA_MUNICIPIO} strokeWidth={TRACO_DIVISA} clipPath={recortar ? 'url(#mapa-regiao)' : undefined} /> : null}
           {circulos.length ? (
-            <g className="mapa-pontos" stroke={BORDA_MUNICIPIO} strokeWidth={tracoAreaPx}>
+            <g className="mapa-pontos" stroke={BORDA_MUNICIPIO} strokeWidth={traco}>
               {circulos.filter((c) => !recortar || destaque!.has(c.id)).map((c) => (
                 <circle
                   key={c.id}
@@ -498,10 +537,33 @@ function Mapa({ chave, malha, fundo = null, pontos = null, cores, selecionado, s
             </svg>
           </button>
         ) : null}
-        <button type="button" aria-label="Baixar o mapa" title="Baixar o mapa (SVG ou PNG) ou os resultados (planilha)" aria-haspopup="menu" aria-expanded={menuBaixar} onClick={() => setMenuBaixar((v) => !v)}>
+        <button type="button" aria-label="Linhas e ilhas" title="Espessura das linhas e ilhas distantes" aria-haspopup="dialog" aria-expanded={menuAjustes} onClick={() => { setMenuBaixar(false); setMenuAjustes((v) => !v); }}>
+          <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden><path d="M2 4h12M2 8h12M2 12h12" fill="none" stroke="currentColor" strokeWidth="0.6" /><path d="M2 8h12" fill="none" stroke="currentColor" strokeWidth="2" /><circle cx="12.5" cy="12.5" r="1.6" fill="currentColor" /></svg>
+        </button>
+        <button type="button" aria-label="Baixar o mapa" title="Baixar o mapa (SVG ou PNG) ou os resultados (planilha)" aria-haspopup="menu" aria-expanded={menuBaixar} onClick={() => { setMenuAjustes(false); setMenuBaixar((v) => !v); }}>
           <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M2.5 13.5h11" fill="none" stroke="currentColor" strokeWidth="1.6" /></svg>
         </button>
       </div>
+      {menuAjustes ? (
+        <div className="mapa-baixar mapa-ajustes" role="dialog" aria-label="Linhas e ilhas">
+          <label className="ajuste-traco">
+            <strong>Espessura das linhas (px)</strong>
+            <span className="ajuste-linha">
+              <input type="number" min={0} max={3} step={fino ? 0.01 : 0.05} value={tracoUsuario ?? tracoAreaPx}
+                onChange={(e) => { const v = parseFloat(e.target.value.replace(',', '.')); if (Number.isFinite(v) && v >= 0) mudarTraco(Math.min(3, v)); }} />
+              <button type="button" onClick={() => mudarTraco(null)} disabled={tracoUsuario === null}>Padrão ({String(tracoAreaPx).replace('.', ',')} px)</button>
+            </span>
+            <span className="ajuste-dica">{fino ? 'Vale para os mapas por local de votação e seção.' : 'Vale para os mapas por município, estado e região.'}</span>
+          </label>
+          <fieldset className="ajuste-ilhas" disabled={!temIlhas && modoIlhas !== 'real'}>
+            <legend><strong>Ilhas distantes</strong></legend>
+            {([['aproximar', 'Aproximar', 'a ilha com resultado próprio vem para perto, em cima do mapa; pedaços distantes de outra área somem'], ['ocultar', 'Ocultar', 'todas as partes distantes somem'], ['real', 'Posição real', 'como na malha original']] as const).map(([v, r, d]) => (
+              <label key={v}><input type="radio" name="ilhas" checked={modoIlhas === v} onChange={() => mudarIlhas(v)} /><span><b>{r}</b> {d}</span></label>
+            ))}
+            {!temIlhas ? <span className="ajuste-dica">Este mapa não tem ilhas distantes.</span> : null}
+          </fieldset>
+        </div>
+      ) : null}
       {menuBaixar ? (
         <div className="mapa-baixar" role="menu" aria-label="Baixar o mapa">
           <button type="button" role="menuitem" onClick={() => baixar('svg')}><strong>SVG</strong><span>vetor, para editar</span></button>

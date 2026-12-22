@@ -4,7 +4,7 @@
  * ou província. Rotas: /argentina/{eleição}; na URL: ?prov={província}, ?nivel=provincias, ?dep=ids (seleção, vírgula soma),
  * ?foco=índice do candidato, ?fv=1 (só onde venceu) e, na PASO, ?ag=1 (por agrupação, com as listas internas somadas).
  */
-import GeradorSlide, { type DadosSlide } from './GeradorSlide';
+import GeradorSlide, { pastaLogo, type DadosSlide } from './GeradorSlide';
 import Link from 'next/link';
 import { usePathname, useRouter, useSearchParams } from 'next/navigation';
 import { useCallback, useEffect, useId, useMemo, useRef, useState } from 'react';
@@ -260,9 +260,9 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
   // slide 1920 × 1080 (ADR 0067)
   const [slide, setSlide] = useState<{ dados: DadosSlide; mapa: { svg: string; w: number; h: number } | null } | null>(null);
   const dadosSlide = (): DadosSlide => {
-    return { ano: el.data.slice(-4), turno: el.tipo === 'segundo' ? 'Segundo turno (balotaje)' : el.tipo === 'paso' ? 'PASO' : '', local: titulo,
+    return { ano: el.data.slice(-4), turno: el.tipo === 'segundo' ? 'Segundo turno (balotaje)' : el.tipo === 'paso' ? 'PASO' : '', pais: 'ar', local: titulo,
       tipo: 'Eleição presidencial', arquivo: `sigoli-argentina-${eleicao}`,
-      cands: linhas.filter((l) => l.cand).map((l) => ({ nome: l.cand!.n, partido: l.cand!.s, pct: l.pct, votos: l.votos, cor: l.faixas['50'] })) };
+      cands: linhas.filter((l) => l.cand).map((l) => ({ nome: l.cand!.n, partido: l.cand!.s, logo: pastaLogo(l.cand!.s || l.cand!.k), pct: l.pct, votos: l.votos, cor: l.faixas['50'] })) };
   };
   return (
     <div className="app" style={{ '--col-esq': `${larguras.esq}px`, '--col-dir': `${larguras.dir}px` } as React.CSSProperties}>

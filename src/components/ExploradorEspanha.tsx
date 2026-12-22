@@ -4,7 +4,8 @@
  * cadeiras. Rotas: /espanha/{eleição}; na URL: ?onde={comunidade ou província}, ?nivel=provincias, ?mun=ids (seleção,
  * vírgula soma), ?foco=índice do partido e ?fv=1 (só onde venceu).
  */
-import GeradorSlide, { type DadosSlide } from './GeradorSlide';
+import { liderDe } from '@/lib/lideres';
+import GeradorSlide, { pastaLogo, type DadosSlide } from './GeradorSlide';
 import Link from 'next/link';
 import { usePathname, useRouter, useSearchParams } from 'next/navigation';
 import { useCallback, useEffect, useId, useMemo, useRef, useState } from 'react';
@@ -244,8 +245,8 @@ export default function ExploradorEspanha({ eleicao }: { eleicao: string }) {
   // slide 1920 × 1080 (ADR 0067)
   const [slide, setSlide] = useState<{ dados: DadosSlide; mapa: { svg: string; w: number; h: number } | null } | null>(null);
   const dadosSlide = (): DadosSlide => {
-    return { ano: el.data.slice(-4), turno: '', local: titulo, tipo: 'Elecciones generales — Congreso', arquivo: `sigoli-espanha-${eleicao}`,
-      cands: linhas.filter((l) => l.votos > 0).sort((x, y) => y.votos - x.votos).map((l) => ({ nome: l.partido.n, partido: l.partido.s || l.partido.n, pct: l.pct, votos: l.votos, cor: l.faixas['50'] })) };
+    return { ano: el.data.slice(-4), turno: '', pais: 'es', local: titulo, tipo: 'Elecciones generales — Congreso', arquivo: `sigoli-espanha-${eleicao}`,
+      cands: linhas.filter((l) => l.votos > 0).sort((x, y) => y.votos - x.votos).map((l) => ({ ...((ld) => (ld ? { nome: ld, vice: l.partido.n } : { nome: l.partido.n }))(liderDe('es', eleicao, l.partido.k)), partido: l.partido.s || l.partido.n, logo: pastaLogo(l.partido.k || l.partido.s), pct: l.pct, votos: l.votos, cor: l.faixas['50'] })) };
   };
   return (
     <div className="app" style={{ '--col-esq': `${larguras.esq}px`, '--col-dir': `${larguras.dir}px` } as React.CSSProperties}>

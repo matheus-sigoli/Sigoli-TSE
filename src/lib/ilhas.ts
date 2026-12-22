@@ -1,0 +1,102 @@
+/** Ilhas distantes (ADR 0069): partes da malha longe do resto do mapa (Trindade em Vitória-ES, Fernando de Noronha em
+ * Pernambuco…) afastam o enquadramento e deixam o mapa pequeno. Três modos:
+ *   'aproximar' (padrão): a ilha que é uma unidade inteira (com resultado próprio, como Noronha) vem para perto, em cima
+ *               do mapa; a que é só um pedaço de outra unidade (Trindade, de Vitória) some
+ *   'ocultar': todas as partes distantes somem
+ *   'real': como na malha original */
+import type { Malha } from './dados';
+
+export type ModoIlhas = 'aproximar' | 'ocultar' | 'real';
+type BB = [number, number, number, number];
+type Pos = number[];
+interface Parte { f: number; p: number; bb: BB; area: number }
+
+const bbDe = (anel: Pos[], c?: BB): BB => {
+  const b: BB = c ? [...c] as BB : [Infinity, Infinity, -Infinity, -Infinity];
+  for (const [x, y] of anel) { if (x < b[0]) b[0] = x; if (y < b[1]) b[1] = y; if (x > b[2]) b[2] = x; if (y > b[3]) b[3] = y; }
+  return b;
+};
+const uniao = (a: BB | null, b: BB): BB => (a ? [Math.min(a[0], b[0]), Math.min(a[1], b[1]), Math.max(a[2], b[2]), Math.max(a[3], b[3])] : b);
+const toca = (a: BB, b: BB, m = 0) => a[0] - m <= b[2] && b[0] <= a[2] + m && a[1] - m <= b[3] && b[1] <= a[3] + m;
+const areaAnel = (r: Pos[]) => { let s = 0; for (let i = 0, j = r.length - 1; i < r.length; j = i++) s += (r[j][0] - r[i][0]) * (r[j][1] + r[i][1]); return Math.abs(s / 2); };
+const poligonos = (g: GeoJSON.Geometry | null): Pos[][][] => (!g ? [] : g.type === 'Polygon' ? [g.coordinates] : g.type === 'MultiPolygon' ? g.coordinates : []);
+
+export interface Ajuste { malha: Malha; fundo: GeoJSON.FeatureCollection | null; pontos: GeoJSON.FeatureCollection | null; mudou: boolean }
+
+export function ajustarIlhas(malha: Malha, fundo: GeoJSON.FeatureCollection | null, pontos: GeoJSON.FeatureCollection | null, modo: ModoIlhas): Ajuste {
+  const nada = { malha, fundo, pontos, mudou: false };
+  if (modo === 'real') return nada;
+  const feats = malha.municipios.features.length ? malha.municipios.features : fundo?.features ?? [];
+  const partes: Parte[] = [];
+  feats.forEach((ft, f) => poligonos(ft.geometry).forEach((pol, p) => { if (pol[0]?.length) partes.push({ f, p, bb: bbDe(pol[0]), area: areaAnel(pol[0]) }); }));
+  if (partes.length < 2) return nada;
+  // núcleo: as maiores partes até 98% da área; depois, tudo o que encosta nele (com folga de 8% do tamanho)
+  const ord = [...partes].sort((a, b) => b.area - a.area);
+  const total = ord.reduce((s, x) => s + x.area, 0);
+  let nucleo: BB | null = null, acum = 0;
+  const dentro = new Set<Parte>();
+  for (const x of ord) { if (acum >= total * 0.98 && nucleo) break; nucleo = uniao(nucleo, x.bb); acum += x.area; dentro.add(x); }
+  if (!nucleo) return nada;
+  const tam = Math.max(nucleo[2] - nucleo[0], nucleo[3] - nucleo[1]) || 1;
+  const m = tam * 0.08;
+  for (let mudou = true; mudou;) {
+    mudou = false;
+    for (const x of partes) if (!dentro.has(x) && toca(nucleo!, x.bb, m)) { dentro.add(x); nucleo = uniao(nucleo, x.bb); mudou = true; }
+  }
+  const longe = partes.filter((x) => !dentro.has(x));
+  if (!longe.length) return nada;
+  // grupos de partes distantes próximas entre si
+  const grupos: { partes: Parte[]; bb: BB }[] = [];
+  for (const x of longe) {
+    const g = grupos.find((g) => toca(g.bb, x.bb, m));
+    if (g) { g.partes.push(x); g.bb = uniao(g.bb, x.bb); } else grupos.push({ partes: [x], bb: x.bb });
+  }
+  const partesPorF = new Map<number, number>();
+  for (const x of partes) partesPorF.set(x.f, (partesPorF.get(x.f) ?? 0) + 1);
+  // ação de cada grupo: mover (só unidades inteiras) ou esconder; destino: em cima do mapa, da direita para a esquerda
+  const gap = tam * 0.03;
+  let xDir = nucleo[2];
+  const acoes = grupos.map((g) => {
+    const inteiras = g.partes.every((x) => g.partes.filter((y) => y.f === x.f).length === partesPorF.get(x.f));
+    if (modo === 'ocultar' || !inteiras) return { bb: g.bb, dx: 0, dy: 0, some: true };
+    const w = g.bb[2] - g.bb[0];
+    const x0 = xDir - w; xDir = x0 - gap;
+    return { bb: g.bb, dx: x0 - g.bb[0], dy: nucleo![3] + gap - g.bb[1], some: false };
+  });
+  const eps = m * 0.25;
+  const acaoDe = (b: BB) => acoes.find((a) => b[0] >= a.bb[0] - eps && b[2] <= a.bb[2] + eps && b[1] >= a.bb[1] - eps && b[3] <= a.bb[3] + eps) ?? null;
+  const mover = (r: Pos[], a: { dx: number; dy: number }) => r.map(([x, y, ...z]) => [x + a.dx, y + a.dy, ...z]);
+  const ajPol = (pols: Pos[][][]) => {
+    const r: Pos[][][] = [];
+    for (const pol of pols) {
+      const a = pol[0]?.length ? acaoDe(bbDe(pol[0])) : null;
+      if (!a) r.push(pol); else if (!a.some) r.push(pol.map((anel) => mover(anel, a)));
+    }
+    return r;
+  };
+  const ajGeo = (g: GeoJSON.Geometry | null): GeoJSON.Geometry | null => {
+    if (!g) return g;
+    if (g.type === 'Polygon' || g.type === 'MultiPolygon') {
+      const r = ajPol(poligonos(g));
+      return r.length ? { type: 'MultiPolygon', coordinates: r } : null;
+    }
+    if (g.type === 'LineString' || g.type === 'MultiLineString') {
+      const ls = g.type === 'LineString' ? [g.coordinates] : g.coordinates;
+      const r: Pos[][] = [];
+      for (const l of ls) { const a = acaoDe(bbDe(l)); if (!a) r.push(l); else if (!a.some) r.push(mover(l, a)); }
+      return r.length ? { type: 'MultiLineString', coordinates: r } : null;
+    }
+    if (g.type === 'Point') { const a = acaoDe(bbDe([g.coordinates])); return !a ? g : a.some ? null : { type: 'Point', coordinates: mover([g.coordinates], a)[0] }; }
+    return g;
+  };
+  const ajFC = (fc: GeoJSON.FeatureCollection): GeoJSON.FeatureCollection => ({
+    ...fc, features: fc.features.flatMap((ft) => { const g = ajGeo(ft.geometry); return g ? [{ ...ft, geometry: g }] : []; }),
+  });
+  const municipios = ajFC(malha.municipios);
+  let bb: BB | null = null;
+  for (const ft of [...municipios.features, ...(fundo ? ajFC(fundo).features : [])]) for (const pol of poligonos(ft.geometry)) if (pol[0]) bb = uniao(bb, bbDe(pol[0]));
+  return {
+    malha: { municipios, linhas: ajFC(malha.linhas), bbox: bb ?? malha.bbox },
+    fundo: fundo ? ajFC(fundo) : null, pontos: pontos ? ajFC(pontos) : null, mudou: true,
+  };
+}

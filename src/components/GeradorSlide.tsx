@@ -22,6 +22,8 @@ export interface CandidatoSlide {
   composicao?: string;
   eleito?: boolean;
   segundoTurno?: boolean;
+  /** pasta da logo do partido (public/logos/{país}/{pasta}/ANO.ext); sem ela, a sigla */
+  logo?: string;
 }
 export interface DadosSlide {
   ano: string;
@@ -33,6 +35,8 @@ export interface DadosSlide {
   cands: CandidatoSlide[];
   /** arquivo baixado, sem extensão */
   arquivo: string;
+  /** código do país das logos (br, es, jp…) */
+  pais?: string;
 }
 type MapaSvg = { svg: string; w: number; h: number } | null;
 
@@ -59,6 +63,9 @@ function carregarImagem(src: string): Promise<HTMLImageElement | null> {
   return new Promise((r) => { const im = new Image(); im.onload = () => r(im); im.onerror = () => r(null); im.src = src; });
 }
 
+/** nome da pasta da logo: o mesmo de scripts/logos-pastas.py */
+export const pastaLogo = (s: string) => s.replace(/[<>:"/\\|?*]/g, '-').trim().replace(/\.+$/, '');
+
 export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSlide; mapa: MapaSvg; aoFechar: () => void }) {
   const cv = useRef<HTMLCanvasElement>(null);
   const [ano, setAno] = useState(dados.ano);
@@ -71,6 +78,26 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
   const [fotos, setFotos] = useState<Record<string, HTMLImageElement>>({});
   const [imgMapa, setImgMapa] = useState<HTMLImageElement | null>(null);
   const [fontes, setFontes] = useState(false);
+  // logos dos partidos (ADR 0068): a mais recente com ano ≤ o da eleição
+  const [logos, setLogos] = useState<Record<string, HTMLImageElement>>({});
+  useEffect(() => {
+    let vivo = true;
+    if (!dados.pais) return;
+    fetch('/logos/manifest.json').then((r) => (r.ok ? r.json() : {})).catch(() => ({})).then(async (m: Record<string, Record<string, string[]>>) => {
+      const doPais = m[dados.pais!] ?? {};
+      const ano = parseInt(dados.ano, 10) || 9999;
+      const r: Record<string, HTMLImageElement> = {};
+      await Promise.all([...new Set(dados.cands.map((c) => c.logo).filter(Boolean) as string[])].map(async (k) => {
+        const arqs = (doPais[k] ?? []).filter((a) => parseInt(a, 10) <= ano);
+        const a = arqs[arqs.length - 1] ?? (doPais[k] ?? [])[0];
+        if (!a) return;
+        const im = await carregarImagem(`/logos/${dados.pais}/${encodeURIComponent(k)}/${a}`);
+        if (im) r[k] = im;
+      }));
+      if (vivo) setLogos(r);
+    });
+    return () => { vivo = false; };
+  }, [dados]);
   const fM = montserrat.style.fontFamily, fD = dmSans.style.fontFamily;
 
   useEffect(() => {
@@ -206,7 +233,7 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
       else if (cand.segundoTurno) selo(g, sx, sy, COR_2T, '2T', fM);
       else if (definitivo) selo(g, sx, sy, COR_FORA, '✕', fM);
       // partido: círculo com a sigla, embaixo da foto
-      circuloPartido(g, cx, FOTO.y + FOTO.h - 8, 68, cand.cor, cand.partido, fM);
+      circuloPartido(g, cx, FOTO.y + FOTO.h - 8, 68, cand.cor, cand.partido, fM, cand.logo ? logos[cand.logo] : undefined);
       // textos
       texto(cand.nome.toUpperCase(), cx, 818, { peso: 900, px: 58, fam: fM, al: 'center', max: 600, sombra: true });
       texto(cand.vice ?? '', cx, 852, { peso: 300, px: 25, fam: fD, al: 'center', cor: '#d6d6d6', max: 580 });
@@ -234,12 +261,12 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
       else silhueta(g, cx, PEQ.cy + r, PEQ.d * 0.8);
       g.restore();
       g.beginPath(); g.arc(cx, PEQ.cy, r - PEQ.anel / 2, 0, Math.PI * 2); g.strokeStyle = cand.cor; g.lineWidth = PEQ.anel; g.stroke();
-      circuloPartido(g, cx + r * 0.72, PEQ.cy + r * 0.72, 40, cand.cor, cand.partido, fM);
+      circuloPartido(g, cx + r * 0.72, PEQ.cy + r * 0.72, 40, cand.cor, cand.partido, fM, cand.logo ? logos[cand.logo] : undefined);
       texto(cand.nome.toUpperCase(), cx, 1010, { peso: 800, px: 20, fam: fM, al: 'center', max: PEQ.gap - 16 });
       texto(fmtPct(cand.pct), cx, 1046, { peso: 900, px: 36, fam: fM, al: 'center', max: PEQ.gap - 16 });
       texto(`${fmtVotos(cand.votos)} votos`, cx, 1066, { peso: 400, px: 13, fam: fD, al: 'center', cor: '#e0e0e0', max: PEQ.gap - 16 });
     });
-  }, [ano, turno, local, tipo, titular, comMapa, imgMapa, grandes, pequenos, fotos, definitivo, fM, fD]);
+  }, [ano, turno, local, tipo, titular, comMapa, imgMapa, grandes, pequenos, fotos, logos, definitivo, fM, fD]);
 
   useEffect(() => { if (fontes) desenhar(); }, [fontes, desenhar]);
 
@@ -313,7 +340,16 @@ function selo(g: CanvasRenderingContext2D, cx: number, cy: number, cor: string, 
   g.fillStyle = '#fff'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.font = `900 ${s.length > 1 ? 24 : 30}px ${fam}, Arial, sans-serif`;
   g.fillText(s, cx, cy + 1); g.textBaseline = 'alphabetic';
 }
-function circuloPartido(g: CanvasRenderingContext2D, cx: number, cy: number, d: number, cor: string, sigla: string, fam: string) {
+function circuloPartido(g: CanvasRenderingContext2D, cx: number, cy: number, d: number, cor: string, sigla: string, fam: string, logo?: HTMLImageElement) {
+  if (logo) {
+    // logo no círculo branco, inteira (contain), com a borda branca
+    g.save(); g.beginPath(); g.arc(cx, cy, d / 2, 0, Math.PI * 2); g.fillStyle = '#fff'; g.fill(); g.clip();
+    const s = Math.min((d * 0.86) / logo.width, (d * 0.86) / logo.height);
+    g.drawImage(logo, cx - (logo.width * s) / 2, cy - (logo.height * s) / 2, logo.width * s, logo.height * s);
+    g.restore();
+    g.beginPath(); g.arc(cx, cy, d / 2, 0, Math.PI * 2); g.lineWidth = Math.max(3, d / 16); g.strokeStyle = '#fff'; g.stroke();
+    return;
+  }
   g.beginPath(); g.arc(cx, cy, d / 2, 0, Math.PI * 2); g.fillStyle = cor; g.fill(); g.lineWidth = Math.max(3, d / 16); g.strokeStyle = '#fff'; g.stroke();
   const base = sigla.replace(/^partido\s+/i, '').trim();
   const ps = base.split(/[\s/]+/).filter((x) => x.length > 1);
