@@ -4,6 +4,7 @@
  * seção eleitoral. Rota /mexico/{ano}; na URL: ?estado=jalisco (abre o estado), ?nivel=municipios|secoes,
  * ?sel=ids (seleção, vírgula soma), ?foco=i e ?fv=1 (só onde venceu).
  */
+import GeradorSlide, { type DadosSlide } from './GeradorSlide';
 import Link from 'next/link';
 import { usePathname, useRouter, useSearchParams } from 'next/navigation';
 import { useCallback, useId, useMemo, useRef, useState } from 'react';
@@ -247,6 +248,14 @@ export default function ExploradorMexico({ ano }: { ano: number }) {
     router.push(`/mexico/${ano}?${q.toString()}`, { scroll: false });
   }, [naTela, aoSelecionar, router, ano, foco]);
 
+  // slide 1920 × 1080 (ADR 0067)
+  const [slide, setSlide] = useState<{ dados: DadosSlide; mapa: { svg: string; w: number; h: number } | null } | null>(null);
+  const dadosSlide = (): DadosSlide => {
+    const t = total!, base = t[1] || 1;
+    return { ano: String(ano), turno: '', local: titulo, tipo: 'Eleição presidencial', arquivo: `sigoli-mexico-${ano}`,
+      cands: a!.cands.map((c, i) => ({ c, i, v: t[4 + i] ?? 0 })).filter((x) => x.v > 0).sort((x, y) => y.v - x.v)
+        .map((x) => ({ nome: x.c.n, partido: x.c.s, pct: x.v / base, votos: x.v, cor: cores[x.i]?.['50'] ?? NEUTRO['50'] })) };
+  };
   return (
     <div className="app" style={{ '--col-esq': `${larguras.esq}px`, '--col-dir': `${larguras.dir}px` } as React.CSSProperties}>
       <Alcas larguras={larguras} mudar={mudarLargura} />
@@ -332,6 +341,7 @@ export default function ExploradorMexico({ ano }: { ano: number }) {
             aoAbrir={aoAbrir}
             descrever={descrever}
             nomeArquivo={`sigoli-mexico-${ano}${ee ? `-${ESTADOS_MX[ee][1]}` : ''}-${nivel}`}
+            aoSlide={total && a ? (m) => setSlide({ mapa: m, dados: dadosSlide() }) : undefined}
             tracoArea={nivel === 'secoes' ? TRACO_FINO : undefined}
           />
         ) : null}
@@ -339,6 +349,7 @@ export default function ExploradorMexico({ ano }: { ano: number }) {
         <p className="creditos-mapa">Malha: cartografia eleitoral do IFE (2006), via emagar/mxDistritos · Resultados: INE (cómputos distritais)</p>
       </main>
 
+      {slide ? <GeradorSlide dados={slide.dados} mapa={slide.mapa} aoFechar={() => setSlide(null)} /> : null}
       <PainelMX
         troca={troca}
         titulo={titulo} trilha={trilha} contexto={contexto} ano={ano} total={total} cands={a?.cands ?? []} cores={cores}

@@ -1,4 +1,5 @@
 'use client';
+import ForaDaSoma, { BotaoDesmarcar } from './ForaDaSoma';
 import Link from 'next/link';
 import { memo, useCallback, useEffect, useRef, useState } from 'react';
 import { textoSobre, type Faixas } from '@/lib/cores';
@@ -48,6 +49,10 @@ interface Props {
   coresEscolhidas: Record<string, string[]> | null;
   aoEscolherCor: (chave: string, faixas: string[] | null) => void;
   aoRestaurarCores: () => void;
+  /** candidatos desmarcados (ids, ADR 0066) */
+  fora: Set<string>;
+  aoDesmarcar: (id: string) => void;
+  aoLimparFora: () => void;
 }
 
 const POR_PAGINA = 40;
@@ -74,6 +79,10 @@ const UNIDADE: Record<Nivel, string> = { municipios: 'município', zonas: 'zona'
 
 function Painel(p: Props) {
   const { cargo, abr, turno, visao, arquivo, foco } = p;
+  // desmarcar candidatos (ADR 0066): só no majoritário, com o arquivo completo
+  const desmarcavel = !!arquivo && !arquivo.resumo && arquivo.tipo === 'maj';
+  const idDaLinha = (chave: string) => (arquivo && !arquivo.resumo && chave.startsWith('c:') ? arquivo.cands[Number(chave.slice(2))]?.id ?? null : null);
+  const foraDaLista = (chave: string) => { const id = idDaLinha(chave); return !!id && p.fora.has(id); };
   const [aba, setAba] = useState<'partidos' | 'candidatos'>(cargo.slug === 'prefeito' ? 'candidatos' : 'partidos');
   const [limite, setLimite] = useState(POR_PAGINA);
   const [seletor, setSeletor] = useState<{ partido: string; nome: string; ordem: number; atual: Faixas } | null>(null);
@@ -270,13 +279,24 @@ function Painel(p: Props) {
           <Lista
             vitorias={p.vitorias}
             semLegenda={!!(arquivo && !arquivo.resumo && arquivo.semLegenda)}
-            linhas={(prop && abaAtiva === 'partidos' ? visao.partidos : visao.candidatos).slice(0, limite)}
+            linhas={(prop && abaAtiva === 'partidos' ? visao.partidos : visao.candidatos.filter((l) => !foraDaLista(l.chave))).slice(0, limite)}
             focoChave={focoChave}
             aoFocar={p.aoFocar}
             mostrarSelos={!p.temSelecao || !!cargo.municipal}
             rotuloEleito={cargo.plebiscito ? 'Venceu no Brasil' : 'Eleito'}
             aoTrocarCor={p.coresEscolhidas ? abrirSeletor : undefined}
+            aoDesmarcar={desmarcavel ? (l) => { const id = idDaLinha(l.chave); if (id) p.aoDesmarcar(id); } : undefined}
           />
+          {desmarcavel ? (
+            <ForaDaSoma
+              itens={arquivo && !arquivo.resumo ? arquivo.cands.map((c, i) => ({ c, i })).filter(({ c }) => p.fora.has(c.id)).map(({ c, i }) => ({
+                i, nome: c.nome === c.partido ? c.partido : `${titulo(c.nome)} (${c.partido})`,
+                cor: visao.candidatos.find((l) => l.chave === `c:${i}`)?.faixas['50'] ?? '#888888',
+              })) : []}
+              aoVoltar={(i) => { const id = arquivo && !arquivo.resumo ? arquivo.cands[i]?.id : null; if (id) p.aoDesmarcar(id); }}
+              aoLimpar={p.aoLimparFora}
+            />
+          ) : null}
           {seletor && p.coresEscolhidas ? (
             <SeletorCor
               partido={seletor.partido}
@@ -344,8 +364,10 @@ const iniciais = (l: Linha) => {
   return ((p[0]?.[0] ?? '') + (p.length > 1 ? p[p.length - 1][0] : '')).toUpperCase();
 };
 
-const Lista = memo(function Lista({ linhas, focoChave, aoFocar, mostrarSelos, semLegenda, aoTrocarCor, rotuloEleito = 'Eleito', vitorias }: {
+const Lista = memo(function Lista({ linhas, focoChave, aoFocar, mostrarSelos, semLegenda, aoTrocarCor, rotuloEleito = 'Eleito', vitorias, aoDesmarcar }: {
   linhas: Linha[];
+  /** tira o candidato da soma (ADR 0066) */
+  aoDesmarcar?: (l: Linha) => void;
   vitorias?: Vitorias | null;
   rotuloEleito?: string;
   /** abre o seletor de cor do partido da linha */
@@ -407,6 +429,7 @@ const Lista = memo(function Lista({ linhas, focoChave, aoFocar, mostrarSelos, se
                 <IconeCor />
               </button>
             ) : null}
+            {aoDesmarcar && linhas.length > 1 ? <BotaoDesmarcar nome={candidato && l.nome !== l.partido ? titulo(l.nome) : l.partido} aoDesmarcar={() => aoDesmarcar(l)} /> : null}
           </li>
         );
       })}

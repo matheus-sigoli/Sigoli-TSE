@@ -4,6 +4,7 @@
  * Estado na URL: caminho = /{ano}/{abr}/{cargo}; busca = ?t=2&mun=3550308&reg=350001&foco=c:1&nivel=zonas
  * Visão da cidade: `cid` é a cidade (IBGE), `nivel` = zonas|bairros|locais e `mun` a unidade selecionada.
  */
+import { useForaDaSoma, tirarCandidatosBR } from '@/lib/foraDaSoma';
 import dynamic from 'next/dynamic';
 import { SEM_ELEICAO_GOVERNADOR } from '@/lib/semEleicao';
 import { usePathname, useRouter, useSearchParams } from 'next/navigation';
@@ -25,7 +26,8 @@ import { caixaGeo } from '@/lib/projecao';
 import { ELEICOES, fonteDoAno, soEstados, temCargo, temLocais, temZonas } from '@/lib/anos';
 import Filtros from './Filtros';
 import { Alcas, useLarguras } from './Colunas';
-import Painel from './Painel';
+import Painel, { textoVitorias } from './Painel';
+import GeradorSlide, { type DadosSlide } from './GeradorSlide';
 import Carregando from './Carregando';
 
 // O mapa (SVG, ADR 0010) só entra no navegador: depende do tamanho da janela.
@@ -227,7 +229,10 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
   // ---- dados
   // Na visão da cidade, cada nível tem seu arquivo por UF: zonas-cidade, bairros ou locais (ADRs 0009 e 0011)
   const nivelArquivo: NivelArquivo = porEstado ? 'estados' : cid ? (nivel === 'zonas' ? 'zonas-cidade' : nivel === 'locais' ? 'locais' : 'bairros') : regiaoLocais ? 'locais' : regiaoBairros ? 'bairros' : nivel === 'zonas' ? 'zonas-cidade' : 'municipios';
-  const resultado = useResultado(ano, cargoSlug, turno, abr, nivelArquivo, cargo.municipal ? cid : null);
+  const resultadoBruto = useResultado(ano, cargoSlug, turno, abr, nivelArquivo, cargo.municipal ? cid : null);
+  // candidatos desmarcados (ADR 0066, majoritário): saem da soma e do mapa; as cores seguem o arquivo do estado, intacto
+  const fds = useForaDaSoma<string>(`${ano}:${cargoSlug}:${turno}:${abr}:${cid ?? ''}`);
+  const resultado = useMemo(() => (fds.fora.size ? { ...resultadoBruto, dados: tirarCandidatosBR(resultadoBruto.dados, fds.fora) } : resultadoBruto), [resultadoBruto, fds.fora]);
   // arquivo do mapa do estado: a ordem das cores sai dele, para cada candidato ter a mesma cor em todos os níveis
   // (eleição municipal: na cidade, os candidatos são só os dela; a ordem das cores sai do arquivo da cidade)
   const resultadoEstado = useResultado(ano, cargoSlug, turno, abr, cargo.municipal && cid ? nivelArquivo : 'municipios', cargo.municipal ? cid : null);
@@ -529,6 +534,29 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
   // ---- contador de vitórias (ADR 0024): em quantas unidades do mapa cada concorrente venceu, contando como o mapa pinta
   // (quem votou junto conta com o resultado da sede). A capital (do estado; no Brasil, a do país) vem à parte. Unidade sem
   // resultado deixa o mapa parcial: o painel avisa que a contagem pode mudar.
+  // slide 1920 × 1080 (ADR 0067): o resultado do recorte, os dois primeiros em destaque
+  const [slide, setSlide] = useState<{ dados: DadosSlide; mapa: { svg: string; w: number; h: number } | null } | null>(null);
+  const dadosSlide = (): DadosSlide => {
+    const a = resultado.dados as ArquivoResultado;
+    const fora = (chave: string) => { const c = a.cands[Number(chave.slice(2))]; return !c || fds.fora.has(c.id) || !!c.anulado; };
+    const ls = visao!.candidatos.filter((l) => !fora(l.chave) && l.votos > 0);
+    return {
+      ano: String(ano),
+      turno: cargo.turnos.includes(2) && ano >= 1989 ? (turno === 2 ? 'Segundo turno' : 'Primeiro turno') : '',
+      local: nomeRecorte, tipo: cargo.slug === 'presidente' ? 'Eleições presidenciais' : `Eleições para ${cargo.nome.toLowerCase()}`,
+      arquivo: `sigoli-${ano}-${cargoSlug}${turno === 2 ? '-2turno' : ''}-${cid ?? abr}`,
+      cands: ls.map((l) => {
+        const v = l.vices?.find((x) => x.tipo === 'v');
+        return {
+          nome: titulo(l.nome), partido: l.partido, pct: l.pct, votos: l.votos, cor: l.faixas['50'],
+          vice: v ? `Vice: ${titulo(v.nome)}${v.partido ? ` (${v.partido})` : ''}` : undefined,
+          vitorias: vitorias ? textoVitorias(vitorias, l.chave)?.replace(/^./, (x) => x.toUpperCase()) ?? undefined : undefined,
+          coligacao: l.coligacao ? titulo(l.coligacao) : undefined, composicao: l.composicao,
+          eleito: !mun && l.eleito, segundoTurno: !mun && l.segundoTurno,
+        };
+      }),
+    };
+  };
   const vitorias = useMemo(() => {
     const venc = visao?.vencedores;
     if (!venc || !malha.dados || (mun && !multi) || abr === 'exterior' || resultado.dados?.resumo) return null;
@@ -891,6 +919,7 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
             nomeArquivo={`sigoli-${ano}-${cargoSlug}${turno === 2 ? '-2turno' : ''}-${cid ?? abr}${porEstado ? '-estados' : ''}${nivel !== 'municipios' ? `-${nivel}` : ''}${reg ? `-${reg.replace(/,/g, '-')}` : ''}`}
             descrever={descreverFeicao}
             aoExportar={resultado.dados && !resultado.dados.resumo ? exportar : undefined}
+            aoSlide={visao && resultado.dados && !resultado.dados.resumo && resultado.dados.tipo === 'maj' && visao.candidatos.length ? (m) => setSlide({ mapa: m, dados: dadosSlide() }) : undefined}
             tracoArea={regiaoLocais || regiaoBairros ? TRACO_FINO : undefined}
           />
         ) : null}
@@ -917,6 +946,7 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
             : ''}
         </p>
       </main>
+      {slide ? <GeradorSlide dados={slide.dados} mapa={slide.mapa} aoFechar={() => setSlide(null)} /> : null}
       <Painel
         ano={ano}
         cargo={cargo}
@@ -947,6 +977,14 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
         coresEscolhidas={daltonico ? null : coresEscolhidas}
         aoEscolherCor={escolherCor}
         aoRestaurarCores={restaurarCores}
+        fora={fds.fora}
+        aoDesmarcar={(id) => {
+          const a = resultado.dados;
+          const i = a && !a.resumo ? a.cands.findIndex((c) => c.id === id) : -1;
+          if (i >= 0 && params.get('foco') === `c:${i}`) atualizarBusca({ foco: null });
+          fds.alternar(id);
+        }}
+        aoLimparFora={fds.limpar}
       />
     </div>
   );

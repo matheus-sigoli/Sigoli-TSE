@@ -4,6 +4,7 @@
  * concelho ou freguesia. Rota /portugal/{eleicao}; na URL: ?circulo=11 (abre o distrito ou a região autónoma),
  * ?nivel=circulos|concelhos|freguesias, ?sel=ids (seleção, vírgula soma), ?foco=i e ?fv=1 (só onde venceu).
  */
+import GeradorSlide, { type DadosSlide } from './GeradorSlide';
 import Link from 'next/link';
 import { usePathname, useRouter, useSearchParams } from 'next/navigation';
 import { useCallback, useId, useMemo, useRef, useState } from 'react';
@@ -224,6 +225,15 @@ export default function ExploradorPortugal({ eleicao }: { eleicao: EleicaoPT }) 
     router.push(`/portugal/${eleicao.slug}?${q.toString()}`, { scroll: false });
   }, [naTela, aoSelecionar, router, eleicao.slug, foco]);
 
+  // slide 1920 × 1080 (ADR 0067)
+  const [slide, setSlide] = useState<{ dados: DadosSlide; mapa: { svg: string; w: number; h: number } | null } | null>(null);
+  const dadosSlide = (): DadosSlide => {
+    const t = total!, base = t.vot || 1;
+    return { ano: String(eleicao.ano), turno: eleicao.aba ? eleicao.aba.replace('ª volta', 'º turno') : '', local: titulo,
+      tipo: eleicao.tipo === 'pr' ? 'Eleições presidenciais' : 'Eleições legislativas', arquivo: `sigoli-portugal-${eleicao.slug}`,
+      cands: a!.partidos.map((c, i) => ({ c, i, v: t.v[i] ?? 0 })).filter((x) => x.v > 0).sort((x, y) => y.v - x.v)
+        .map((x) => ({ nome: x.c.n, partido: x.c.s, pct: x.v / base, votos: x.v, cor: cores[x.i]?.['50'] ?? NEUTRO['50'] })) };
+  };
   return (
     <div className="app" style={{ '--col-esq': `${larguras.esq}px`, '--col-dir': `${larguras.dir}px` } as React.CSSProperties}>
       <Alcas larguras={larguras} mudar={mudarLargura} />
@@ -300,6 +310,7 @@ export default function ExploradorPortugal({ eleicao }: { eleicao: EleicaoPT }) 
             aoAbrir={aoAbrir}
             descrever={descrever}
             nomeArquivo={`sigoli-portugal-${eleicao.slug}${circ ? `-${circ}` : ''}-${nivel}`}
+            aoSlide={total && a ? (m) => setSlide({ mapa: m, dados: dadosSlide() }) : undefined}
             tracoArea={nivel === 'freguesias' ? TRACO_FINO : undefined}
           />
         ) : null}
@@ -307,6 +318,7 @@ export default function ExploradorPortugal({ eleicao }: { eleicao: EleicaoPT }) 
         <p className="creditos-mapa">Malha: CAOP {eleicao.caop.replace('_', '.')} (Direção-Geral do Território); Madeira e Açores fora de posição · Resultados: SGMAI</p>
       </main>
 
+      {slide ? <GeradorSlide dados={slide.dados} mapa={slide.mapa} aoFechar={() => setSlide(null)} /> : null}
       <PainelPT
         troca={troca}
         titulo={titulo} trilha={trilha} contexto={contexto} eleicao={eleicao} total={total} partidos={a?.partidos ?? []} cores={cores}
