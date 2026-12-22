@@ -712,3 +712,6 @@ html.arrastando-coluna, html.arrastando-coluna * { cursor: col-resize !important
 .slide-foto input { font-size: 12px; color: var(--muted); }
 .slide-dica { margin: 0; color: var(--muted); font-size: 12px; }
 .slide-baixar { padding: 10px 12px; border-radius: var(--r-1); border: 0; background: var(--confirma); color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
+.slide-cand { display: flex; flex-direction: column; gap: 4px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
+.slide-cand:last-of-type { border-bottom: 0; }
+.slide-cand input[type='text'] { padding: 6px 8px; border: 1px solid var(--line); border-radius: var(--r-1); background: var(--surface-2); color: var(--text); font: inherit; }

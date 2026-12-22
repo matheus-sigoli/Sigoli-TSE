@@ -4,6 +4,7 @@
  * Estado na URL: caminho = /{ano}/{abr}/{cargo}; busca = ?t=2&mun=3550308&reg=350001&foco=c:1&nivel=zonas
  * Visão da cidade: `cid` é a cidade (IBGE), `nivel` = zonas|bairros|locais e `mun` a unidade selecionada.
  */
+import { formatarComposicao } from '@/lib/coligacao';
 import { useForaDaSoma, tirarCandidatosBR } from '@/lib/foraDaSoma';
 import dynamic from 'next/dynamic';
 import { SEM_ELEICAO_GOVERNADOR } from '@/lib/semEleicao';
@@ -551,7 +552,7 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
           nome: titulo(l.nome), partido: l.partido, pct: l.pct, votos: l.votos, cor: l.faixas['50'],
           vice: v ? `Vice: ${titulo(v.nome)}${v.partido ? ` (${v.partido})` : ''}` : undefined,
           vitorias: vitorias ? textoVitorias(vitorias, l.chave)?.replace(/^./, (x) => x.toUpperCase()) ?? undefined : undefined,
-          coligacao: l.coligacao ? titulo(l.coligacao) : undefined, composicao: l.composicao,
+          coligacao: l.coligacao ? titulo(l.coligacao) : undefined, composicao: l.composicao ? formatarComposicao(l.composicao, l.partido, v?.partido) : undefined,
           eleito: !mun && l.eleito, segundoTurno: !mun && l.segundoTurno,
         };
       }),
