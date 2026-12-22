@@ -9,7 +9,7 @@ import type { Malha } from './dados';
 export type ModoIlhas = 'aproximar' | 'ocultar' | 'real';
 type BB = [number, number, number, number];
 type Pos = number[];
-interface Parte { f: number; p: number; bb: BB; area: number }
+interface Parte { f: string; p: number; bb: BB; area: number }
 
 const bbDe = (anel: Pos[], c?: BB): BB => {
   const b: BB = c ? [...c] as BB : [Infinity, Infinity, -Infinity, -Infinity];
@@ -26,9 +26,12 @@ export interface Ajuste { malha: Malha; fundo: GeoJSON.FeatureCollection | null;
 export function ajustarIlhas(malha: Malha, fundo: GeoJSON.FeatureCollection | null, pontos: GeoJSON.FeatureCollection | null, modo: ModoIlhas): Ajuste {
   const nada = { malha, fundo, pontos, mudou: false };
   if (modo === 'real') return nada;
-  const feats = malha.municipios.features.length ? malha.municipios.features : fundo?.features ?? [];
+  // partes das áreas (m) e do fundo (f: contorno da cidade ou da região, que pode ter ilhas sem nenhuma área por cima)
   const partes: Parte[] = [];
-  feats.forEach((ft, f) => poligonos(ft.geometry).forEach((pol, p) => { if (pol[0]?.length) partes.push({ f, p, bb: bbDe(pol[0]), area: areaAnel(pol[0]) }); }));
+  const juntar = (fc: GeoJSON.FeatureCollection | null, t: string) => fc?.features.forEach((ft, f) => poligonos(ft.geometry).forEach((pol, p) => {
+    if (pol[0]?.length) partes.push({ f: `${t}${f}`, p, bb: bbDe(pol[0]), area: areaAnel(pol[0]) });
+  }));
+  juntar(malha.municipios, 'm'); juntar(fundo, 'f');
   if (partes.length < 2) return nada;
   // núcleo: as maiores partes até 98% da área; depois, tudo o que encosta nele (com folga de 8% do tamanho)
   const ord = [...partes].sort((a, b) => b.area - a.area);
@@ -51,13 +54,14 @@ export function ajustarIlhas(malha: Malha, fundo: GeoJSON.FeatureCollection | nu
     const g = grupos.find((g) => toca(g.bb, x.bb, m));
     if (g) { g.partes.push(x); g.bb = uniao(g.bb, x.bb); } else grupos.push({ partes: [x], bb: x.bb });
   }
-  const partesPorF = new Map<number, number>();
+  const partesPorF = new Map<string, number>();
   for (const x of partes) partesPorF.set(x.f, (partesPorF.get(x.f) ?? 0) + 1);
   // ação de cada grupo: mover (só unidades inteiras) ou esconder; destino: em cima do mapa, da direita para a esquerda
   const gap = tam * 0.03;
   let xDir = nucleo[2];
   const acoes = grupos.map((g) => {
-    const inteiras = g.partes.every((x) => g.partes.filter((y) => y.f === x.f).length === partesPorF.get(x.f));
+    // só move o grupo feito de áreas inteiras com resultado (o fundo distante, sem área por cima, some)
+    const inteiras = g.partes.some((x) => x.f[0] === 'm') && g.partes.every((x) => x.f[0] === 'f' || g.partes.filter((y) => y.f === x.f).length === partesPorF.get(x.f));
     if (modo === 'ocultar' || !inteiras) return { bb: g.bb, dx: 0, dy: 0, some: true };
     const w = g.bb[2] - g.bb[0];
     const x0 = xDir - w; xDir = x0 - gap;
