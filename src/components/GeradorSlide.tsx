@@ -83,13 +83,15 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
   useEffect(() => {
     let vivo = true;
     if (!dados.pais) return;
-    fetch('/logos/manifest.json').then((r) => (r.ok ? r.json() : {})).catch(() => ({})).then(async (m: Record<string, Record<string, string[]>>) => {
+    fetch('/logos/manifest.json').then((r) => (r.ok ? r.json() : {})).catch(() => ({})).then(async (m: Record<string, Record<string, [number, number | null, string][]>>) => {
       const doPais = m[dados.pais!] ?? {};
       const ano = parseInt(dados.ano, 10) || 9999;
       const r: Record<string, HTMLImageElement> = {};
       await Promise.all([...new Set(dados.cands.map((c) => c.logo).filter(Boolean) as string[])].map(async (k) => {
-        const arqs = (doPais[k] ?? []).filter((a) => parseInt(a, 10) <= ano);
-        const a = arqs[arqs.length - 1] ?? (doPais[k] ?? [])[0];
+        // logo do período da eleição: «1982-1992» vale de 1982 a 1992; «1980» vale de 1980 até a próxima
+        const ls = doPais[k] ?? [];
+        const ok = ls.filter(([de, ate]) => de <= ano && (ate === null || ano <= ate));
+        const a = (ok[ok.length - 1] ?? [])[2];
         if (!a) return;
         const im = await carregarImagem(`/logos/${dados.pais}/${encodeURIComponent(k)}/${a}`);
         if (im) r[k] = im;

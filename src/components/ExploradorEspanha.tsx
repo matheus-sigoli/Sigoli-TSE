@@ -92,7 +92,7 @@ export default function ExploradorEspanha({ eleicao }: { eleicao: string }) {
   const n = arq.dados?.partidos.length ?? 0;
   const coresEsc = useCoresEscolhidas();
   const cores = useMemo(() => (arq.dados ? coresES(arq.dados, daltonico) : []), [arq.dados, daltonico, coresEsc.versao]); // eslint-disable-line react-hooks/exhaustive-deps
-  const troca = useTrocaDeCor(cores, daltonico, coresEsc);
+  const troca = useTrocaDeCor(cores, daltonico, coresEsc, { nome: 'Espanha', rotulos: arq.dados?.partidos.map((p) => p.s || p.n) ?? [] });
   const foco = focoParam !== null && Number(focoParam) < n ? Number(focoParam) : null;
 
   // malha da tela

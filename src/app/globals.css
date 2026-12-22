@@ -729,3 +729,11 @@ html.arrastando-coluna, html.arrastando-coluna * { cursor: col-resize !important
 .ajuste-ilhas label { flex-direction: row; align-items: flex-start; gap: 6px; }
 .ajuste-ilhas label span { color: var(--muted); }
 .ajuste-ilhas label b { color: var(--text); font-weight: 600; }
+/* cor pelo código hexadecimal (seletor de cor) */
+.cor-hex { display: flex; align-items: center; gap: 8px; margin: 4px 0; }
+.cor-hex input[type='color'] { width: 34px; height: 30px; padding: 0; border: 1px solid var(--line); border-radius: var(--r-1); background: none; cursor: pointer; }
+.cor-hex input[type='text'] { width: 92px; padding: 6px 8px; border: 1px solid var(--line); border-radius: var(--r-1); background: var(--surface-2); color: var(--text); font: inherit; font-family: var(--mono, monospace); text-transform: uppercase; }
+.cor-hex .degrade { flex: 1; display: flex; height: 18px; border-radius: 4px; overflow: hidden; }
+.cor-hex .degrade i { flex: 1; }
+.cor-hex button { padding: 6px 10px; border: 0; border-radius: var(--r-1); background: var(--confirma); color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
+.cor-hex button:disabled { opacity: .5; cursor: default; }

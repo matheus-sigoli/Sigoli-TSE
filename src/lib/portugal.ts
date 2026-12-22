@@ -72,6 +72,8 @@ export interface ArquivoPT {
   /** [inscritos, votantes, brancos, nulos, i, votos, i, votos, ...] */
   conc: Record<string, number[]>;
   freg: Record<string, number[]>;
+  /** freguesias criadas depois desta eleição → a vizinha de onde saiu a área (ADR 0070) */
+  herda?: Record<string, string>;
 }
 
 export const buscarArquivoPT = (e: EleicaoPT) => buscar<ArquivoPT>(`/data/pt/${e.tipo}/${e.arq}.json`);

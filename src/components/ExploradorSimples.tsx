@@ -108,7 +108,7 @@ export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pai
   const n = a?.cands.length ?? 0;
   const coresEsc = useCoresEscolhidas();
   const cores = useMemo(() => (aBruto ? coresSimples(pais, aBruto, daltonico) : []), [aBruto, daltonico, pais, coresEsc.versao]); // eslint-disable-line react-hooks/exhaustive-deps
-  const troca = useTrocaDeCor(cores, daltonico, coresEsc);
+  const troca = useTrocaDeCor(cores, daltonico, coresEsc, { nome: pais.nome, rotulos: aBruto?.cands.map((c) => (c.s && c.s !== c.n ? `${c.s} (${c.n})` : c.n)) ?? [] });
 
   const malha = useMemo(() => {
     const m = malhaArq.dados;

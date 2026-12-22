@@ -483,6 +483,18 @@
    "cor": "#555555",
    "presidenteAte": 2002,
    "obs": "Mesma regra do RN (o partido se chamava FN): cinza nas presidenciais até 2002"
+  },
+  {
+   "pais": "Costa Rica",
+   "partido": "PPSO",
+   "cor": "#0CA3B5",
+   "obs": "Partido Pueblo Soberano"
+  },
+  {
+   "pais": "Costa Rica",
+   "partido": "Pueblo Soberano",
+   "cor": "#0CA3B5",
+   "obs": "PPSO"
   }
  ]
 }

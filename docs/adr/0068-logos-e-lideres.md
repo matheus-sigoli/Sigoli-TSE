@@ -11,3 +11,6 @@ Pedidos: (1) logos dos partidos no lugar dos círculos com a sigla, guardadas po
 
 ## Consequências
 - França, Costa Rica e Paraguai ficaram sem líderes: as páginas misturam a eleição presidencial e a legislativa na mesma caixa, e a leitura automática não é confiável.
+
+## Atualização — logos por período
+O Matheus vai montar a pasta dele por conta própria (sem a base gerada), com cada imagem nomeada pelo ano inicial e o final: «PMDB 1982-1992.png» vale para todas as eleições de 1982 a 1992. `scripts/logos-importar.py` aceita «PARTIDO AAAA-AAAA.ext», «AAAA-AAAA.ext» e «AAAA.ext» (de AAAA em diante) em qualquer subpasta do país; o manifesto guarda [de, até, arquivo] e o slide usa a logo cujo período contém o ano da eleição. A importação fica para quando a pasta estiver pronta.

@@ -109,7 +109,7 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
   const n = arq?.cands.length ?? 0;
   const coresEsc = useCoresEscolhidas();
   const cores = useMemo(() => (arq ? coresAR(arq, daltonico) : []), [arq, daltonico, coresEsc.versao]); // eslint-disable-line react-hooks/exhaustive-deps
-  const troca = useTrocaDeCor(cores, daltonico, coresEsc);
+  const troca = useTrocaDeCor(cores, daltonico, coresEsc, { nome: 'Argentina', rotulos: arq?.cands.map((c) => (c.s ? `${c.n} (${c.s})` : c.n)) ?? [] });
   const foco = focoParam !== null && Number(focoParam) < n ? Number(focoParam) : null;
 
   const malhaBase = useMemo(() => {
