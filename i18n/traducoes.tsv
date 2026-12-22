@@ -1323,3 +1323,23 @@ Várias regiões juntas	Several regions together	Varias regiones juntas	Plusieur
 Clique numa área para ver o resultado; shift + clique soma várias. Dois cliques abrem a prefeitura.	Click an area to see the result; shift + click adds up several. Double click opens the prefecture.	Haz clic en un área para ver el resultado; shift + clic suma varias. Doble clic abre la prefectura.	Cliquez sur une zone pour voir le résultat ; maj + clic en additionne plusieurs. Un double clic ouvre la préfecture.
 Clique numa área para ver o resultado; shift + clique soma várias. Dois cliques abrem a região.	Click an area to see the result; shift + click adds up several. Double click opens the region.	Haz clic en un área para ver el resultado; shift + clic suma varias. Doble clic abre la región.	Cliquez sur une zone pour voir le résultat ; maj + clic en additionne plusieurs. Un double clic ouvre la région.
 Clique numa área para ver o resultado; shift + clique soma várias. Nesta eleição a fonte só traz o resultado por prefeitura.	Click an area to see the result; shift + click adds up several. In this election the source only has the result by prefecture.	Haz clic en un área para ver el resultado; shift + clic suma varias. En esta elección la fuente solo trae el resultado por prefectura.	Cliquez sur une zone pour voir le résultat ; maj + clic en additionne plusieurs. Pour cette élection, la source ne donne le résultat que par préfecture.
+Fora da soma: 1 candidato	Out of the total: 1 candidate	Fuera de la suma: 1 candidato	Hors du total : 1 candidat
+Fora da soma: {0} candidatos	Out of the total: {0} candidates	Fuera de la suma: {0} candidatos	Hors du total : {0} candidats
+Marcar todos	Check all	Marcar todos	Tout cocher
+Os percentuais e o mapa contam só os candidatos marcados. Clique num nome para marcar de novo.	Percentages and the map count only the checked candidates. Click a name to check it again.	Los porcentajes y el mapa cuentan solo los candidatos marcados. Haz clic en un nombre para marcarlo de nuevo.	Les pourcentages et la carte ne comptent que les candidats cochés. Cliquez sur un nom pour le cocher à nouveau.
+Fora da soma	Out of the total	Fuera de la suma	Hors du total
+Tirar {0} da soma	Remove {0} from the total	Quitar {0} de la suma	Retirer {0} du total
+Voltar {0} para a soma	Put {0} back in the total	Volver a sumar {0}	Remettre {0} dans le total
+Slide	Slide	Diapositiva	Diapositive
+apresentação 1920 × 1080, com o mapa no meio	1920 × 1080 presentation, with the map in the middle	presentación 1920 × 1080, con el mapa en el medio	présentation 1920 × 1080, avec la carte au milieu
+Slide eleitoral	Election slide	Diapositiva electoral	Diapositive électorale
+Prévia do slide	Slide preview	Vista previa de la diapositiva	Aperçu de la diapositive
+Local	Place	Lugar	Lieu
+Titular (opcional)	Incumbent (optional)	Titular (opcional)	Sortant (facultatif)
+Ex.: Fulano (PX)	E.g.: John Doe (PX)	Ej.: Fulano (PX)	Ex. : Untel (PX)
+Foto do titular	Incumbent photo	Foto del titular	Photo du sortant
+Mapa no meio	Map in the middle	Mapa en el medio	Carte au milieu
+Concorrentes embaixo	Candidates at the bottom	Candidatos abajo	Candidats en bas
+Fotos (opcional, ficam só no seu navegador)	Photos (optional, they stay in your browser)	Fotos (opcional, quedan solo en tu navegador)	Photos (facultatif, elles restent dans votre navigateur)
+Sem foto, o quadro fica na cor do partido com uma silhueta. Uma foto em PNG sem fundo deixa a cor do partido aparecer atrás.	Without a photo, the frame shows the party colour with a silhouette. A PNG photo with no background lets the party colour show behind it.	Sin foto, el recuadro queda en el color del partido con una silueta. Una foto PNG sin fondo deja ver el color del partido detrás.	Sans photo, le cadre prend la couleur du parti avec une silhouette. Une photo PNG sans fond laisse apparaître la couleur du parti derrière.
+Baixar PNG (1920 × 1080)	Download PNG (1920 × 1080)	Descargar PNG (1920 × 1080)	Télécharger PNG (1920 × 1080)

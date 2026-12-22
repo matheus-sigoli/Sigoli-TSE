@@ -28,6 +28,9 @@ import { PAIS_COLOMBIA } from '@/lib/colombia';
 import { PAIS_BOLIVIA } from '@/lib/bolivia';
 import { PAIS_PARAGUAI } from '@/lib/paraguai';
 import { PAIS_COSTARICA } from '@/lib/costarica';
+import GeradorSlide, { type DadosSlide } from './GeradorSlide';
+import { useForaDaSoma, zerarLinha, zerarRegistros } from '@/lib/foraDaSoma';
+import ForaDaSoma, { BotaoDesmarcar } from './ForaDaSoma';
 import { PAIS_JAPAO } from '@/lib/japao';
 import { PAIS_REINOUNIDO } from '@/lib/reinounido';
 import { PAIS_ALEMANHA } from '@/lib/alemanha';
@@ -49,7 +52,13 @@ export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pai
   const ondeSlug = params.get('onde') ?? '';
   const ondeUrl = Object.entries(pais.n1).find(([, x]) => x[1] === ondeSlug)?.[0] ?? null;
   const arq = useArquivo(() => buscarArquivoSimples(pais, eleicao.slug), `${pais.id}:${eleicao.slug}`);
-  const a = arq.dados;
+  // candidatos desmarcados (ADR 0066): zerados em todas as linhas; as cores seguem o arquivo inteiro
+  const fds = useForaDaSoma(`${pais.id}:${eleicao.slug}`);
+  const aBruto = arq.dados;
+  const a = useMemo(() => (aBruto && fds.fora.size ? {
+    ...aBruto, nac: zerarLinha(aBruto.nac, fds.fora, 4), n1: zerarRegistros(aBruto.n1, fds.fora, 4), n2: zerarRegistros(aBruto.n2, fds.fora, 4),
+    n3: zerarRegistros(aBruto.n3, fds.fora, 4), ext: aBruto.ext && zerarLinha(aBruto.ext, fds.fora, 4),
+  } : aBruto), [aBruto, fds.fora]);
   // níveis que esta eleição tem (no Peru, até 2016 só há departamentos); no recorte não há o nível 1
   const temNivel = (n: NivelSimples) => n.obj === 'lv' || n.obj === 'bai' ? !!eleicao.locais && !!ondeUrl : n.obj === 'n1' || !a || Object.keys(a[n.obj] ?? {}).length > 0;
   const soN1 = !!a && !pais.niveis.slice(1).filter((n) => n.obj !== 'lv' && n.obj !== 'bai').some(temNivel);
@@ -91,12 +100,13 @@ export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pai
   const ehBairros = nivel.obj === 'bai' && !!onde;
   const distArq = useArquivo(ehBairros ? () => buscarDistritosSimples(pais, onde!) : null, `${pais.id}-bai:${ehBairros ? onde : ''}`);
   const locaisArq = useArquivo(ehLocais ? () => buscarLocaisSimples(pais, eleicao.slug, onde!) : null, `${pais.id}-lv:${ehLocais ? `${eleicao.slug}:${onde}` : ''}`);
-  const lv = ehLocais ? locaisArq.dados : null;
+  const lvBruto = ehLocais ? locaisArq.dados : null;
+  const lv = useMemo(() => (lvBruto && fds.fora.size ? { ...lvBruto, lv: zerarRegistros(lvBruto.lv, fds.fora, 4), bai: zerarRegistros(lvBruto.bai, fds.fora, 4) } : lvBruto), [lvBruto, fds.fora]);
   const pontos = useMemo(() => (lv ? pontosLocais(lv) : null), [lv]);
   const { larguras, mudar: mudarLargura } = useLarguras();
   const n = a?.cands.length ?? 0;
   const coresEsc = useCoresEscolhidas();
-  const cores = useMemo(() => (a ? coresSimples(pais, a, daltonico) : []), [a, daltonico, pais, coresEsc.versao]); // eslint-disable-line react-hooks/exhaustive-deps
+  const cores = useMemo(() => (aBruto ? coresSimples(pais, aBruto, daltonico) : []), [aBruto, daltonico, pais, coresEsc.versao]); // eslint-disable-line react-hooks/exhaustive-deps
   const troca = useTrocaDeCor(cores, daltonico, coresEsc);
 
   const malha = useMemo(() => {
@@ -163,6 +173,23 @@ export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pai
   // nome de um código de qualquer nível (2 dígitos: nível 1; os outros, pelo arquivo)
   const nomeDe = useCallback((id: string) => (id.length === 2 ? pais.n1[id]?.[0] ?? id : a?.nomes[id] ?? id), [pais, a]);
   const nivelDeSo = so ? pais.niveis.find((x) => x.obj === ([...so][0].length === 2 ? 'n1' : pais.niveis.some((y) => y.obj === 'n2') && (a?.n2?.[[...so][0]] || [...so][0].length === 4) ? 'n2' : 'n3')) : null;
+  // slide 1920 × 1080 (ADR 0067): o resultado da tela, os dois primeiros em destaque
+  const [slide, setSlide] = useState<{ dados: DadosSlide; mapa: { svg: string; w: number; h: number } | null } | null>(null);
+  const dadosSlide = (): DadosSlide => {
+    const t = total!, val = validosDe(t) || 1, todo = !onde && !selecao.length;
+    const doisTurnos = irmas.some((e) => e.turno === 2);
+    const ordem = a!.cands.map((c, i) => ({ c, i, v: t[4 + i] ?? 0 })).filter((x) => !fds.fora.has(x.i) && x.v > 0).sort((x, y) => y.v - x.v);
+    return {
+      ano: String(eleicao.ano),
+      turno: doisTurnos ? (eleicao.turno === 2 ? 'Segundo turno' : 'Primeiro turno') : /turno único/i.test(eleicao.rotulo) ? '' : eleicao.rotulo,
+      local: titulo, tipo: cargo.titulo, arquivo: `sigoli-${pais.id}-${eleicao.slug}`,
+      cands: ordem.map((x, k) => ({
+        nome: x.c.n.replace(/\s*\(.*\)\s*$/, ''), partido: x.c.s || x.c.n, pct: x.v / val, votos: x.v, cor: cores[x.i]?.['50'] ?? NEUTRO['50'],
+        vitorias: todo && vitorias?.[x.i] ? `Vencedor em ${votos(vitorias[x.i])} ${vitorias[x.i] === 1 ? un[0] : un[1]}` : undefined,
+        eleito: todo && eleicao.turno === 2 && k === 0, segundoTurno: todo && doisTurnos && eleicao.turno === 1 && k < 2,
+      })),
+    };
+  };
   const titulo = selecao.length === 1 ? nomeArea(selecao[0])
     : selecao.length > 1 ? `${selecao.length} ${un[1]} ${nivel.fem ? 'somadas' : 'somados'}`
       : so ? (so.size === 1 ? nomeDe([...so][0]) : `${so.size} ${nivelDeSo?.un[1] ?? 'áreas'} ${nivelDeSo?.fem ? 'escolhidas' : 'escolhidos'}`)
@@ -354,12 +381,14 @@ export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pai
             aoAbrir={aoAbrir}
             descrever={descrever}
             nomeArquivo={`sigoli-${pais.id}-${eleicao.slug}${onde ? `-${pais.n1[onde][1]}` : ''}-${nivel.id}`}
+            aoSlide={total && a ? (m) => setSlide({ mapa: m, dados: dadosSlide() }) : undefined}
             tracoArea={(pais.id === 'peru' && nivel.obj === 'n3') || nivel.obj === 'lv' || nivel.obj === 'bai' ? TRACO_FINO : undefined}
           />
         ) : null}
         {carregando && !erro ? <Carregando texto={`Carregando a eleição de ${eleicao.ano}…`} /> : null}
         <p className="creditos-mapa">{pais.creditoMapa}</p>
       </main>
+      {slide ? <GeradorSlide dados={slide.dados} mapa={slide.mapa} aoFechar={() => setSlide(null)} /> : null}
 
       <PainelSimples
         troca={troca}
@@ -369,7 +398,7 @@ export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pai
         aoMudarFocoSoVitorias={(v) => atualizar({ fv: v ? '1' : null })}
         ext={!onde && !selecao.length ? a?.ext ?? null : null} erro={!!erro}
         aoAbrirN1={selecao.length === 1 && nivel.obj === 'n1' && !soN1 ? () => aoAbrir(selecao[0]) : undefined}
-        acoes={acoes} resumo={resumo}
+        acoes={acoes} resumo={resumo} fora={fds.fora} aoDesmarcar={(i) => { if (foco === i) atualizar({ foco: null }); fds.alternar(i); }} aoLimparFora={fds.limpar}
         abas={cargos.map((c) => {
           const doTipo = pais.eleicoes.filter((e) => (e.cargo ?? 'presidente') === c);
           const alvo = doTipo.find((e) => e.ano === eleicao.ano && e.turno === eleicao.turno) ?? doTipo.find((e) => e.ano === eleicao.ano) ?? doTipo[0];
@@ -388,6 +417,7 @@ function PainelSimples(p: {
   vitorias: number[] | null; un: [string, string]; foco: number | null; focoSoVitorias: boolean;
   aoFocar: (i: number | null) => void; aoMudarFocoSoVitorias: (v: boolean) => void;
   ext: LinhaSimples | null; erro: boolean; aoAbrirN1?: () => void; acoes: AcaoSelecao[]; resumo: string | null;
+  fora: Set<number>; aoDesmarcar: (i: number) => void; aoLimparFora: () => void;
   /** abas de cargo e turnos no topo do painel, como no Brasil */
   abas: { rotulo: string; href: string; atual: boolean }[]; turnos: { rotulo: string; href: string; atual: boolean }[];
 }) {
@@ -413,7 +443,7 @@ function PainelSimples(p: {
   };
   const t = p.total;
   const val = t ? validosDe(t) : 0;
-  const linhas = t ? p.cands.map((c, i) => ({ i, c, v: t[4 + i] ?? 0, cor: p.cores[i]?.['50'] ?? NEUTRO['50'] })).sort((x, y) => y.v - x.v) : [];
+  const linhas = t ? p.cands.map((c, i) => ({ i, c, v: t[4 + i] ?? 0, cor: p.cores[i]?.['50'] ?? NEUTRO['50'] })).filter((l) => !p.fora.has(l.i)).sort((x, y) => y.v - x.v) : [];
   const nivel1 = p.pais.niveis[0];
   return (
     <aside ref={ref} className="painel" aria-label="Resultados" data-aberta={aberta} data-arrastando={arrastando}>
@@ -494,10 +524,12 @@ function PainelSimples(p: {
                 <span className="barra" aria-hidden><i style={{ background: l.cor, transform: `scaleX(${Math.min(1, pc)})` }} /></span>
               </button>
               {p.troca.botao(l.i, l.c.n, l.c.s)}
+              {linhas.length > 1 ? <BotaoDesmarcar nome={l.c.n} aoDesmarcar={() => p.aoDesmarcar(l.i)} /> : null}
             </li>
           );
         })}
       </ul>
+      <ForaDaSoma itens={[...p.fora].map((i) => ({ i, nome: p.cands[i]?.n ?? '', cor: p.cores[i]?.['50'] ?? NEUTRO['50'] }))} aoVoltar={p.aoDesmarcar} aoLimpar={p.aoLimparFora} />
       {p.troca.seletor}
 
       <footer className="rodape">

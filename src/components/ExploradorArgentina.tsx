@@ -4,6 +4,7 @@
  * ou província. Rotas: /argentina/{eleição}; na URL: ?prov={província}, ?nivel=provincias, ?dep=ids (seleção, vírgula soma),
  * ?foco=índice do candidato, ?fv=1 (só onde venceu) e, na PASO, ?ag=1 (por agrupação, com as listas internas somadas).
  */
+import GeradorSlide, { type DadosSlide } from './GeradorSlide';
 import Link from 'next/link';
 import { usePathname, useRouter, useSearchParams } from 'next/navigation';
 import { useCallback, useEffect, useId, useMemo, useRef, useState } from 'react';
@@ -256,6 +257,13 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
     router.push(`/argentina/${eleicao}?prov=${PROVINCIAS_AR[prov][1]}${id.length > 2 ? `&dep=${id}` : ''}${extraQ}`, { scroll: false });
   }, [naTela, aoSelecionar, router, eleicao, extraQ]);
 
+  // slide 1920 × 1080 (ADR 0067)
+  const [slide, setSlide] = useState<{ dados: DadosSlide; mapa: { svg: string; w: number; h: number } | null } | null>(null);
+  const dadosSlide = (): DadosSlide => {
+    return { ano: el.data.slice(-4), turno: el.tipo === 'segundo' ? 'Segundo turno (balotaje)' : el.tipo === 'paso' ? 'PASO' : '', local: titulo,
+      tipo: 'Eleição presidencial', arquivo: `sigoli-argentina-${eleicao}`,
+      cands: linhas.filter((l) => l.cand).map((l) => ({ nome: l.cand!.n, partido: l.cand!.s, pct: l.pct, votos: l.votos, cor: l.faixas['50'] })) };
+  };
   return (
     <div className="app" style={{ '--col-esq': `${larguras.esq}px`, '--col-dir': `${larguras.dir}px` } as React.CSSProperties}>
       <Alcas larguras={larguras} mudar={mudarLargura} />
@@ -358,6 +366,7 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
             aoAbrir={aoAbrir}
             descrever={descrever}
             nomeArquivo={`sigoli-argentina-${eleicao}${agrupar ? '-agrupacoes' : ''}${onde.tipo === 'prov' && !amba ? `-${PROVINCIAS_AR[onde.cod][1]}` : ''}${nivel !== 'departamentos' ? `-${amba ? `amba-${nivel}` : nivel}` : ''}`}
+            aoSlide={total && linhas.length ? (m) => setSlide({ mapa: m, dados: dadosSlide() }) : undefined}
             tracoArea={nivel === 'radios' || nivel === 'circuitos' ? TRACO_FINO : undefined}
           />
         ) : null}
@@ -371,6 +380,7 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
         </p>
       </main>
 
+      {slide ? <GeradorSlide dados={slide.dados} mapa={slide.mapa} aoFechar={() => setSlide(null)} /> : null}
       <PainelAR
         troca={troca}
         titulo={titulo}

@@ -672,3 +672,43 @@ html.arrastando-coluna, html.arrastando-coluna * { cursor: col-resize !important
 .sim-conta dt { color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .sim-conta dd { margin: 0; text-align: right; }
 .sim-aviso { color: var(--corrige); }
+/* candidatos desmarcados (ADR 0066): o ✓ de cada linha tira da soma; a caixa lista quem está fora */
+.desmarcar {
+  position: absolute; left: 6px; top: 6px; width: 18px; height: 18px; border-radius: 5px; z-index: 1;
+  display: grid; place-items: center; padding: 0; border: 1.5px solid var(--surface-3);
+  background: var(--surface); color: var(--text); cursor: pointer; opacity: 0; transition: opacity .15s;
+}
+.lista > li:hover .desmarcar, .desmarcar:focus-visible { opacity: 1; }
+@media (hover: none) { .desmarcar { opacity: 0.85; } }
+.fora-soma { margin: 8px 20px 16px; padding: 10px 12px; border: 1px dashed var(--line); border-radius: var(--r-2); }
+.fora-soma-tit { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin: 0; font-weight: 600; font-size: var(--fs-2); }
+.fora-soma-tit button { background: none; border: 0; color: var(--focus); cursor: pointer; font: inherit; font-weight: 500; padding: 0; text-decoration: underline; }
+.fora-soma-dica { margin: 4px 0 8px; color: var(--muted); font-size: .8125rem; }
+.fora-soma ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.fora-soma li button {
+  display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px 4px 6px; border-radius: 999px; cursor: pointer;
+  border: 1px solid var(--line); background: var(--surface-2); color: var(--muted); font: inherit; font-size: .8125rem;
+  text-decoration: line-through; text-decoration-color: var(--muted);
+}
+.fora-soma li button:hover { color: var(--text); text-decoration: none; }
+.fora-soma li i { width: 12px; height: 12px; border-radius: 50%; opacity: .6; }
+/* slide eleitoral (ADR 0067) */
+.slide-fundo { position: fixed; inset: 0; z-index: 70; background: rgb(0 0 0 / 0.6); display: grid; place-items: center; padding: 16px; }
+.slide-janela { width: min(1500px, 100%); max-height: calc(100dvh - 32px); overflow: auto; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-2); box-shadow: var(--shadow); }
+.slide-topo { display: flex; justify-content: space-between; align-items: center; padding: 12px 16px; border-bottom: 1px solid var(--line); }
+.slide-topo h2 { margin: 0; font-size: var(--fs-4); }
+.slide-fechar { background: none; border: 0; color: var(--text); font-size: 28px; line-height: 1; cursor: pointer; }
+.slide-corpo { display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: 16px; padding: 16px; }
+@media (max-width: 900px) { .slide-corpo { grid-template-columns: 1fr; } }
+.slide-previa canvas { width: 100%; height: auto; aspect-ratio: 16 / 9; display: block; border-radius: 6px; background: #111; }
+.slide-campos { display: flex; flex-direction: column; gap: 10px; font-size: var(--fs-2); }
+.slide-campos label { display: flex; flex-direction: column; gap: 4px; color: var(--muted); }
+.slide-campos input:not([type]), .slide-campos input[type='text'], .slide-campos select { padding: 7px 9px; border: 1px solid var(--line); border-radius: var(--r-1); background: var(--surface-2); color: var(--text); font: inherit; }
+.slide-campos .slide-check { flex-direction: row; align-items: center; gap: 8px; color: var(--text); }
+.slide-campos fieldset { border: 1px solid var(--line); border-radius: var(--r-1); padding: 8px 10px; display: flex; flex-direction: column; gap: 8px; }
+.slide-campos legend { color: var(--muted); padding: 0 4px; }
+.slide-foto span { display: flex; align-items: center; gap: 6px; color: var(--text); }
+.slide-foto i { width: 10px; height: 10px; border-radius: 50%; flex: none; }
+.slide-foto input { font-size: 12px; color: var(--muted); }
+.slide-dica { margin: 0; color: var(--muted); font-size: 12px; }
+.slide-baixar { padding: 10px 12px; border-radius: var(--r-1); border: 0; background: var(--confirma); color: #fff; font: inherit; font-weight: 600; cursor: pointer; }

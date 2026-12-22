@@ -4,6 +4,7 @@
  * cadeiras. Rotas: /espanha/{eleição}; na URL: ?onde={comunidade ou província}, ?nivel=provincias, ?mun=ids (seleção,
  * vírgula soma), ?foco=índice do partido e ?fv=1 (só onde venceu).
  */
+import GeradorSlide, { type DadosSlide } from './GeradorSlide';
 import Link from 'next/link';
 import { usePathname, useRouter, useSearchParams } from 'next/navigation';
 import { useCallback, useEffect, useId, useMemo, useRef, useState } from 'react';
@@ -240,6 +241,12 @@ export default function ExploradorEspanha({ eleicao }: { eleicao: string }) {
     router.push(`/espanha/${eleicao}?onde=${PROVINCIAS[prov][1]}${id.length > 2 ? `&nivel=municipios&mun=${id}` : ''}`, { scroll: false });
   }, [naTela, aoSelecionar, router, eleicao]);
 
+  // slide 1920 × 1080 (ADR 0067)
+  const [slide, setSlide] = useState<{ dados: DadosSlide; mapa: { svg: string; w: number; h: number } | null } | null>(null);
+  const dadosSlide = (): DadosSlide => {
+    return { ano: el.data.slice(-4), turno: '', local: titulo, tipo: 'Elecciones generales — Congreso', arquivo: `sigoli-espanha-${eleicao}`,
+      cands: linhas.filter((l) => l.votos > 0).sort((x, y) => y.votos - x.votos).map((l) => ({ nome: l.partido.n, partido: l.partido.s || l.partido.n, pct: l.pct, votos: l.votos, cor: l.faixas['50'] })) };
+  };
   return (
     <div className="app" style={{ '--col-esq': `${larguras.esq}px`, '--col-dir': `${larguras.dir}px` } as React.CSSProperties}>
       <Alcas larguras={larguras} mudar={mudarLargura} />
@@ -340,6 +347,7 @@ export default function ExploradorEspanha({ eleicao }: { eleicao: string }) {
             aoAbrir={aoAbrir}
             descrever={descrever}
             nomeArquivo={`sigoli-espanha-${eleicao}-congreso${onde.tipo === 'es' ? '' : `-${onde.tipo === 'prov' ? PROVINCIAS[onde.cod][1] : slugComunidade(onde.cod)}`}${nivel === 'provincias' ? '-provincias' : secoes ? `-secoes${so && so.size === 1 ? `-${[...so][0]}` : ''}` : ''}`}
+            aoSlide={total && linhas.length ? (m) => setSlide({ mapa: m, dados: dadosSlide() }) : undefined}
             tracoArea={secoes ? TRACO_FINO : undefined}
           />
         ) : null}
@@ -350,6 +358,7 @@ export default function ExploradorEspanha({ eleicao }: { eleicao: string }) {
         </p>
       </main>
 
+      {slide ? <GeradorSlide dados={slide.dados} mapa={slide.mapa} aoFechar={() => setSlide(null)} /> : null}
       <PainelES
         troca={troca}
         titulo={titulo}
