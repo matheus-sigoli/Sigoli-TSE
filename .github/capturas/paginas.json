@@ -1,6 +1,1 @@
-{"br-slide": {"url": "/2022/br/presidente", "cliques": ["[aria-label='Baixar o mapa']", ".mapa-baixar button:has-text('Slide')"]},
- "br-fora": {"url": "/2022/br/presidente", "cliques": [".lista .desmarcar"]},
- "jp-fora": {"url": "/japao/2026?nivel=municipios", "cliques": [".lista .desmarcar"]},
- "cl-slide": {"url": "/chile/2021-2v", "cliques": ["[aria-label='Baixar o mapa']", ".mapa-baixar button:has-text('Slide')"]},
- "ar-slide": {"url": "/argentina/2023", "cliques": ["[aria-label='Baixar o mapa']", ".mapa-baixar button:has-text('Slide')"]},
- "uk-slide-en": {"url": "/reinounido/2024", "local": {"sigoli:idioma": "en"}, "cliques": ["[aria-label='Download the map']", ".mapa-baixar button:has-text('Slide')"]}}
+{"br-slide": {"url": "/2022/br/presidente", "cliques": ["[aria-label='Baixar o mapa']", ".mapa-baixar button:has-text('Slide')"]}, "uk-slide": {"url": "/reinounido/2024?nivel=circunscricoes", "cliques": ["[aria-label='Baixar o mapa']", ".mapa-baixar button:has-text('Slide')"]}, "jp-fora": {"url": "/japao/2026", "cliques": [".lista .desmarcar", ".lista .desmarcar"]}}

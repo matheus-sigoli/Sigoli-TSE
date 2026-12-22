@@ -122,6 +122,23 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
       for (const p of ps) { g.font = fonte(p.peso, k, fam, p.it); g.fillText(p.s, x, y); x += g.measureText(p.s).width; }
     };
 
+    /** texto quebrado em até `n` linhas (o resto com reticências) */
+    const linhas = (s: string, cx: number, y: number, n: number, max: number, font: string, passo: number) => {
+      g.font = font; g.fillStyle = '#fff'; g.textAlign = 'center';
+      const ps = s.split(/(?<=[\/,·-])\s*|\s+/).filter(Boolean);
+      const out: string[] = [];
+      let atual = '';
+      for (const w of ps) {
+        const t = atual ? `${atual}${/[\/]$/.test(atual) ? '' : ' '}${w}` : w;
+        if (g.measureText(t).width <= max) atual = t; else { if (atual) out.push(atual); atual = w; }
+      }
+      if (atual) out.push(atual);
+      out.slice(0, n).forEach((l, k) => {
+        let t = k === n - 1 && out.length > n ? `${l}…` : l;
+        while (g.measureText(t).width > max && t.length > 2) t = `${t.slice(0, -2)}…`;
+        g.fillText(t, cx, y + k * passo);
+      });
+    };
     // ---- fundo: as cores dos dois primeiros, fortes nos lados e fracas no meio
     const c1 = grandes[0]?.cor ?? '#555555', c2 = grandes[1]?.cor ?? c1;
     g.fillStyle = '#1b1c1f'; g.fillRect(0, 0, W, H);
@@ -194,7 +211,7 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
       let y = 1027;
       if (cand.vitorias) { texto(`(${cand.vitorias})`, cx, y, { peso: 300, px: 19, fam: fD, al: 'center', cor: '#cfcfcf', max: 560 }); y += 23; }
       if (cand.coligacao) { pedacos([{ s: 'COLIGAÇÃO: ', peso: 700 }, { s: cand.coligacao, peso: 400, it: true }], cx, y, 19, fD, 560); y += 23; }
-      if (cand.composicao) texto(cand.composicao, cx, y, { peso: 700, px: 18, fam: fD, al: 'center', max: 560 });
+      if (cand.composicao) linhas(cand.composicao, cx, y, 2, 560, `700 16px ${fD}, Arial, sans-serif`, 19);
     });
 
     // ---- os pequenos, embaixo do mapa
@@ -282,7 +299,9 @@ function selo(g: CanvasRenderingContext2D, cx: number, cy: number, cor: string, 
 }
 function circuloPartido(g: CanvasRenderingContext2D, cx: number, cy: number, d: number, cor: string, sigla: string, fam: string) {
   g.beginPath(); g.arc(cx, cy, d / 2, 0, Math.PI * 2); g.fillStyle = cor; g.fill(); g.lineWidth = Math.max(3, d / 16); g.strokeStyle = '#fff'; g.stroke();
-  const s = sigla.replace(/^partido\s+/i, '').slice(0, 12);
+  const base = sigla.replace(/^partido\s+/i, '').trim();
+  const ps = base.split(/[\s/]+/).filter((x) => x.length > 1);
+  const s = base.length <= 6 ? base : ps.length > 1 ? ps.map((x) => x[0]).join('').slice(0, 4).toUpperCase() : base.slice(0, 3).toUpperCase();
   let px = d * 0.36;
   g.font = `800 ${px}px ${fam}, Arial, sans-serif`;
   while (g.measureText(s).width > d * 0.8 && px > 7) { px -= 1; g.font = `800 ${px}px ${fam}, Arial, sans-serif`; }
