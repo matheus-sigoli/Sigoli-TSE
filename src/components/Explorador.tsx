@@ -558,6 +558,7 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
     }
     return n;
   }, [visao?.cores, eleitoresMapa, juntoDe, semEleicao, malha.dados, porEstado, ano]);
+  if (typeof window !== 'undefined' && nivel === 'zonas') console.warn('cores-dbg', coresMapa?.get('3547304-199'), coresMapa?.get('3505708-199'), malha.dados?.municipios.features.filter((f) => (f.properties as { cidadeInteira?: boolean } | null)?.cidadeInteira).map((f) => `${f.id}:${f.geometry.type}:${JSON.stringify(f.geometry).length}`).join(' '));
   // ---- contador de vitórias (ADR 0024): em quantas unidades do mapa cada concorrente venceu, contando como o mapa pinta
   // (quem votou junto conta com o resultado da sede). A capital (do estado; no Brasil, a do país) vem à parte. Unidade sem
   // resultado deixa o mapa parcial: o painel avisa que a contagem pode mudar.
