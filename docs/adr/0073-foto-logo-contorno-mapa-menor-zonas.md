@@ -7,7 +7,9 @@ Barueri) ficavam sem desenho, apesar de terem resultado.
 
 ## Decisão
 - Foto: arrasta-se direto na prévia e o zoom vem da roda do mouse ou de uma barra; «Tirar fundo» usa a segmentação de pessoa
-  do MediaPipe (modelo selfie multiclasse), carregada só quando pedida, no navegador: a foto não sai do computador.
+  do MediaPipe (modelo selfie multiclasse), carregada só quando pedida, no navegador: a foto não sai do computador. A biblioteca e o WebAssembly
+  ficam no próprio site (public/mediapipe/1.5.0, licença Apache 2.0), porque a política de segurança só aceita scripts
+  do site; a política ganhou 'wasm-unsafe-eval' e o modelo vem de storage.googleapis.com (connect-src).
 - Logo: no lugar do círculo, um contorno branco que segue a parte não transparente da logo. O importador tira o fundo branco
   de fora das logos sem transparência (preenchimento a partir dos cantos) e corta as margens vazias.
 - Mapa menor: no menu «Baixar» do mapa, «Guardar como mapa menor» guarda o mapa da tela; o slide aberto depois (de outro

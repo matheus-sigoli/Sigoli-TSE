@@ -1,8 +1,9 @@
 /** Tira o fundo da foto do candidato no próprio navegador (ADR 0073): segmentação de pessoa do MediaPipe (selfie
- * multiclasse: cabelo, rosto, corpo e roupa ficam; o resto vira transparente). A biblioteca e o modelo só são baixados
- * quando a pessoa pede; a foto não sai do computador. */
+ * multiclasse: cabelo, rosto, corpo e roupa ficam; o resto vira transparente). A biblioteca (servida pelo próprio site, em
+ * public/mediapipe, por causa da política de segurança) e o modelo (do Google) só são baixados quando a pessoa pede; a foto
+ * não sai do computador. */
 const VERSAO = '1.5.0';
-const BASE = `https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@${VERSAO}`;
+const BASE = `/mediapipe/${VERSAO}`;
 const MODELO = 'https://storage.googleapis.com/mediapipe-models/image_segmenter/selfie_multiclass_256x256/float32/latest/selfie_multiclass_256x256.tflite';
 const MAX = 1600;
 
@@ -11,7 +12,7 @@ let promessa: Promise<Segmentador> | null = null;
 function segmentador(): Promise<Segmentador> {
   if (!promessa) {
     promessa = (async () => {
-      const v = await import(/* webpackIgnore: true */ `${BASE}/vision_bundle.mjs`);
+      const v = await import(/* webpackIgnore: true */ /* turbopackIgnore: true */ `${BASE}/vision_bundle.mjs`);
       const arquivos = await v.FilesetResolver.forVisionTasks(`${BASE}/wasm`);
       return v.ImageSegmenter.createFromOptions(arquivos, {
         baseOptions: { modelAssetPath: MODELO, delegate: 'CPU' }, runningMode: 'IMAGE', outputConfidenceMasks: true, outputCategoryMask: false,
