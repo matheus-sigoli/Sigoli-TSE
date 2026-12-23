@@ -13,7 +13,7 @@ export const abrirDoacao = () => window.dispatchEvent(new Event('sigoli:pix'));
 
 /** botão que reabre a janela */
 export function BotaoApoie({ className = 'apoie' }: { className?: string }) {
-  return <button type="button" className={className} onClick={abrirDoacao}><span aria-hidden="true">♥</span> Apoie o projeto (PIX)</button>;
+  return <button type="button" className={className} onClick={abrirDoacao}><span aria-hidden="true">♥</span> Apoie<span className="apoie-resto"> o projeto</span> (PIX)</button>;
 }
 
 export default function Doacao() {

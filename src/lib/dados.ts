@@ -207,7 +207,7 @@ export const useResultado = (ano: number, cargo: CargoSlug, turno: Turno, abr: s
 };
 
 /** Áreas das zonas eleitorais da UF, com as divisas dos municípios por cima. */
-function buscarMalhaZonas(ano: number, uf: string): Promise<Malha> {
+export function buscarMalhaZonas(ano: number, uf: string): Promise<Malha> {
   const k = `zonas:${ano}:${uf}`;
   let p = malhas.get(k);
   if (!p && ehComposta(uf)) {
