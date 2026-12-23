@@ -307,31 +307,44 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
     const bbox = juntas.length ? caixaGeo({ type: 'FeatureCollection', features: juntas }) : d.malha.bbox;
     return { ...malhaLocaisBruta, dados: { ...d, malha: { ...d.malha, municipios: municipiosF, bbox }, pontos: pontosF } };
   }, [malhaLocaisBruta, locaisDosBairros]);
-  // zonas do estado em anos antigos (ADR 0073): cidade com resultado por zona mas sem nenhuma zona desenhada (ex.: Santana
-  // de Parnaíba em 1994, que votava na zona de Barueri) entra com o contorno do município, com o id da zona dela
+  // zonas do estado em anos antigos (ADR 0073): as áreas das zonas seguem as divisas de hoje, então a cidade com resultado
+  // por zona mas sem nenhuma zona desenhada (ex.: Santana de Parnaíba em 1994, que votava na zona de Barueri) entra com o
+  // contorno do município do ano, e o pedaço da cidade da época que hoje é outro município (sem zona por cima) ganha o
+  // contorno da cidade do ano por baixo, pintado como a zona principal dela ("~f", votou junto)
   const malhaZonasCheia = useMemo(() => {
     const z = malhaZonas.dados, base = malhaUf.dados, r = resultadoBruto.dados?.mun as Record<string, { t?: number[] }> | undefined;
-    console.warn('zonas-cheia', !!z, !!base, r ? Object.keys(r).length : -1, z?.municipios.features.length, base?.municipios.features.length);
     if (!z || !base || !r) return z;
     const desenhadas = new Set(z.municipios.features.map((f) => String(f.id)));
-    const comZona = new Set(z.municipios.features.map((f) => String((f.properties as { ibge?: string } | null)?.ibge)));
-    const porCidade = new Map<string, string[]>();
-    for (const k of Object.keys(r)) {
-      const m = /^(\d{7})-(\d+)$/.exec(k);
-      if (!m || desenhadas.has(k) || comZona.has(m[1])) continue;
-      porCidade.set(m[1], [...(porCidade.get(m[1]) ?? []), k]);
-    }
-    console.warn('zonas-cheia porCidade', porCidade.size, [...porCidade.keys()].join(','), base.municipios.features.slice(0, 2).map((f) => String(f.id)).join(','));
-    if (!porCidade.size) return z;
+    const ibgeDe = (f: GeoJSON.Feature) => String((f.properties as { ibge?: string } | null)?.ibge);
     const votosDe = (k: string) => r[k]?.t?.[1] ?? 0;
-    const extra = base.municipios.features.filter((f) => porCidade.has(String(f.id))).map((f) => {
-      const ib = String(f.id), k = porCidade.get(ib)!.sort((a, b) => votosDe(b) - votosDe(a))[0];
+    const chavesDe = new Map<string, string[]>();
+    for (const k of Object.keys(r)) { const m = /^(\d{7})-(\d+)$/.exec(k); if (m) chavesDe.set(m[1], [...(chavesDe.get(m[1]) ?? []), k]); }
+    const principal = (ib: string) => (chavesDe.get(ib) ?? []).slice().sort((a, b) => votosDe(b) - votosDe(a))[0];
+    // área (em graus², basta para comparar) das zonas de cada cidade
+    const areaGeo = (g: GeoJSON.Geometry | null) => {
+      const pols = !g ? [] : g.type === 'Polygon' ? [g.coordinates] : g.type === 'MultiPolygon' ? g.coordinates : [];
+      let s = 0;
+      for (const pol of pols) pol.forEach((anel, i) => { let a = 0; for (let k = 0, j = anel.length - 1; k < anel.length; j = k++) a += (anel[j][0] - anel[k][0]) * (anel[j][1] + anel[k][1]); s += (i ? -1 : 1) * Math.abs(a / 2); });
+      return s;
+    };
+    const areaZonas = new Map<string, number>();
+    for (const f of z.municipios.features) areaZonas.set(ibgeDe(f), (areaZonas.get(ibgeDe(f)) ?? 0) + areaGeo(f.geometry));
+    const extra: GeoJSON.Feature[] = [], baixo: GeoJSON.Feature[] = [];
+    for (const f of base.municipios.features) {
+      const ib = String(f.id), k = principal(ib);
+      if (!k) continue;
       // sem o "z" (votou junto) da malha municipal: aqui a cidade tem o resultado da própria zona
       const { z: _junto, ...resto } = (f.properties ?? {}) as Record<string, unknown>;
       void _junto;
-      return { ...f, id: k, properties: { ...resto, id: k, ibge: ib, zona: k.split('-')[1], cidadeInteira: true } as GeoJSON.GeoJsonProperties };
-    });
-    return { ...z, municipios: { ...z.municipios, features: [...z.municipios.features, ...extra] } };
+      const az = areaZonas.get(ib) ?? 0;
+      if (!az) {
+        if (!desenhadas.has(k)) extra.push({ ...f, id: k, properties: { ...resto, id: k, ibge: ib, zona: k.split('-')[1], cidadeInteira: true } });
+      } else if (az < areaGeo(f.geometry) * 0.985) {
+        baixo.push({ ...f, id: `${ib}~f`, properties: { ...resto, id: `${ib}~f`, ibge: ib, z: k, fundoCidade: true } });
+      }
+    }
+    if (!extra.length && !baixo.length) return z;
+    return { ...z, municipios: { ...z.municipios, features: [...baixo, ...z.municipios.features, ...extra] } };
   }, [malhaZonas.dados, malhaUf.dados, resultadoBruto.dados]);
   const malha = porEstado ? { dados: malhaEstados.dados, carregando: malhaEstados.carregando }
     : malhaLocais
@@ -558,7 +571,6 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
     }
     return n;
   }, [visao?.cores, eleitoresMapa, juntoDe, semEleicao, malha.dados, porEstado, ano]);
-  if (typeof window !== 'undefined' && nivel === 'zonas') console.warn('cores-dbg', coresMapa?.get('3547304-199'), coresMapa?.get('3505708-199'), malha.dados?.municipios.features.filter((f) => (f.properties as { cidadeInteira?: boolean } | null)?.cidadeInteira).map((f) => `${f.id}:${f.geometry.type}:${JSON.stringify(f.geometry).length}`).join(' '));
   // ---- contador de vitórias (ADR 0024): em quantas unidades do mapa cada concorrente venceu, contando como o mapa pinta
   // (quem votou junto conta com o resultado da sede). A capital (do estado; no Brasil, a do país) vem à parte. Unidade sem
   // resultado deixa o mapa parcial: o painel avisa que a contagem pode mudar.
@@ -603,6 +615,7 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
     for (const id of ids) {
       if (recorteMunicipios && !recorteMunicipios.has(id)) continue;
       if (coresMapa?.get(id) === SEM_ELEICAO) continue; // sem eleição no estado: não falta nada
+      if (id.endsWith('~f')) continue; // pedaço da cidade por baixo das zonas (ADR 0073): a zona já conta
       // não são municípios (as lagoas dos Patos e Mirim, o território de Fernando de Noronha, sem voto próprio) ou ainda não
       // existiam (Boa Esperança do Norte, MT, primeira eleição em 2024)
       if (id === '4300001' || id === '4300002' || id === 'fn' || (id === '5101837' && ano < 2024)) continue;
@@ -814,6 +827,7 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
         return { titulo: nome, linha: r ? linhaVencedor(arq, [r]) : 'Sem dados' };
       }
       if (nivelArquivo !== 'municipios' && !arq.resumo) {
+        if (id.endsWith('~f')) id = juntoDe.get(id) ?? id; // pedaço da cidade da época por baixo das zonas (ADR 0073)
         let tituloDica = nomeUnidade(id);
         // na região por locais, o nome da cidade ajuda
         if (regiaoLocais) { const l = locais.dados?.porId.get(id); if (l) tituloDica += ` · ${nomeCidade(l.ibge)}`; }

@@ -13,5 +13,5 @@ Barueri) ficavam sem desenho, apesar de terem resultado.
 - Mapa menor: no menu «Baixar» do mapa, «Guardar como mapa menor» guarda o mapa da tela; o slide aberto depois (de outro
   nível, como locais de votação) mostra o mapa da tela em destaque e o guardado menor num canto escolhido, com tamanho
   ajustável.
-- Zonas: no mapa de zonas do estado, a cidade com resultado por zona mas sem nenhuma zona desenhada entra com o contorno do
+- Zonas: as áreas das zonas seguem as divisas de hoje. No mapa de zonas do estado, a cidade com resultado por zona mas sem nenhuma zona desenhada entra com o contorno do município do ano e o id da zona dela (a de mais votos); e onde as zonas não cobrem a cidade da época (um pedaço que hoje é outro município), o contorno da cidade do ano vai por baixo, pintado como a zona principal dela («votou junto», id `{ibge}~f`, fora da contagem de vitórias).
   município e o id da zona dela (a de mais votos, se houver mais de uma).
