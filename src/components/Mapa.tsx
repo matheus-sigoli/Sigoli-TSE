@@ -11,6 +11,7 @@ import { BORDA_MUNICIPIO, SEM_DADOS } from '@/lib/cores';
 import type { Malha } from '@/lib/dados';
 import { caixa, caminho, criarProjecao, type Caixa } from '@/lib/projecao';
 import { ajustarIlhas, type ModoIlhas } from '@/lib/ilhas';
+import { guardarMapaMenor } from '@/lib/mapaMenor';
 
 /** bordas (px na tela e no arquivo): entre municípios (e zonas, bairros, locais) e nas divisas (entre estados) */
 // contornos (regra do Matheus): 0,8 px nas divisões maiores (entre cidades, condados, estados) e 0,05 px nas menores
@@ -393,6 +394,8 @@ function Mapa({ chave, malha: malhaOrig, fundo: fundoOrig = null, pontos: pontos
     document.addEventListener('pointerdown', fechar); document.addEventListener('keydown', fechar);
     return () => { document.removeEventListener('pointerdown', fechar); document.removeEventListener('keydown', fechar); };
   }, [menuAjustes]);
+  const [aviso, setAvisoBruto] = useState<string | null>(null);
+  const setAviso = useCallback((t: string) => { setAvisoBruto(t); setTimeout(() => setAvisoBruto(null), 4000); }, []);
   const montarSvg = useCallback((): { svg: string; w: number; h: number } | null => {
     const visiveis = recortar ? areas.filter((a) => destaque!.has(a.id)) : areas;
     const c = caixaDe(recortar ? destaque : null);
@@ -574,12 +577,16 @@ function Mapa({ chave, malha: malhaOrig, fundo: fundoOrig = null, pontos: pontos
           {aoSlide ? (
             <button type="button" role="menuitem" onClick={() => { setMenuBaixar(false); aoSlide(montarSvg()); }}><strong>Slide</strong><span>apresentação 1920 × 1080, com o mapa no meio</span></button>
           ) : null}
+          {aoSlide ? (
+            <button type="button" role="menuitem" onClick={() => { setMenuBaixar(false); const m = montarSvg(); if (m) { guardarMapaMenor({ ...m, rotulo: nomeArquivo }); setAviso('Mapa guardado: abra o slide de outro nível que ele aparece pequeno ao lado'); } }}><strong>Guardar como mapa menor</strong><span>para o slide: o mapa grande fica com o nível que estiver na tela</span></button>
+          ) : null}
           {aoExportar ? (
             <button type="button" role="menuitem" onClick={() => { setMenuBaixar(false); aoExportar(); }}><strong>Planilha (CSV)</strong><span>resultados por unidade e candidato</span></button>
           ) : null}
         </div>
       ) : null}
 
+      {aviso ? <div className="mapa-aviso" role="status">{aviso}</div> : null}
       {dica ? (
         <div className="dica-mapa" style={{ left: dica.x, top: dica.y }} role="status">
           <strong>{dica.titulo}</strong>
