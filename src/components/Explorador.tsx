@@ -311,6 +311,7 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
   // de Parnaíba em 1994, que votava na zona de Barueri) entra com o contorno do município, com o id da zona dela
   const malhaZonasCheia = useMemo(() => {
     const z = malhaZonas.dados, base = malhaUf.dados, r = resultadoBruto.dados?.mun as Record<string, { t?: number[] }> | undefined;
+    console.warn('zonas-cheia', !!z, !!base, r ? Object.keys(r).length : -1, z?.municipios.features.length, base?.municipios.features.length);
     if (!z || !base || !r) return z;
     const desenhadas = new Set(z.municipios.features.map((f) => String(f.id)));
     const comZona = new Set(z.municipios.features.map((f) => String((f.properties as { ibge?: string } | null)?.ibge)));
@@ -320,6 +321,7 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
       if (!m || desenhadas.has(k) || comZona.has(m[1])) continue;
       porCidade.set(m[1], [...(porCidade.get(m[1]) ?? []), k]);
     }
+    console.warn('zonas-cheia porCidade', porCidade.size, [...porCidade.keys()].join(','), base.municipios.features.slice(0, 2).map((f) => String(f.id)).join(','));
     if (!porCidade.size) return z;
     const votosDe = (k: string) => r[k]?.t?.[1] ?? 0;
     const extra = base.municipios.features.filter((f) => porCidade.has(String(f.id))).map((f) => {
