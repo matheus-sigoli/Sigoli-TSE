@@ -748,3 +748,41 @@ html.arrastando-coluna, html.arrastando-coluna * { cursor: col-resize !important
 .slide-ajuste-foto button:disabled { opacity: .6; cursor: progress; }
 .slide-menor { display: flex; flex-direction: column; gap: 6px; }
 .slide-esquecer { align-self: flex-start; padding: 4px 8px; border: 1px solid var(--line); border-radius: var(--r-1); background: var(--surface-2); color: var(--text); font: inherit; font-size: 12px; cursor: pointer; }
+
+/* celular (ADR 0074): topo mais enxuto para o mapa respirar — países e idioma numa linha, região e busca de local lado a
+   lado, as opções e o apoio numa linha só, abas de cargo numa faixa rolável (a gaveta recolhida fica mais baixa) */
+@media (max-width: 700px) {
+  .app { --espiada: 154px; }
+  .filtros .seletor-pais { grid-column: span 4; order: -1; margin: 0 0 0 -12px; padding: 0 4px 0 12px; }
+  .filtros .seletor-idioma { grid-column: span 2; order: 0; justify-self: end; align-self: center; margin: 0; }
+  .filtros .seletor-idioma button { padding: 3px 5px; font-size: 10px; letter-spacing: 0; }
+  .filtros .campo-regiao, .filtros .busca-local { grid-column: span 3; }
+  .filtros:not(:has(.campo-regiao)) .busca-local, .filtros:not(:has(.busca-local)) .campo-regiao { grid-column: span 6; }
+  .filtros .soma-varios { grid-column: span 2; font-size: 12px; line-height: 1.2; gap: 6px; }
+  .filtros .apoie { grid-column: span 2; padding: 6px 6px; }
+  .filtros:not(:has(.soma-varios)) .apoie { grid-column: span 6; }
+  .apoie-resto { display: none; }
+  .abas { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; overscroll-behavior-x: contain; }
+  .abas::-webkit-scrollbar { display: none; }
+  .abas a { flex: 0 0 auto; }
+  .creditos-mapa { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: 9px; bottom: calc(var(--espiada) + 2px); }
+  .painel-topo .contexto { font-size: var(--fs-1); }
+}
+@media (max-width: 700px) and (max-height: 680px) { .app { --espiada: 140px; } }
+
+/* suposição no celular (ADR 0074): o cenário vira uma coluna que rola e recolhe; aberto, ocupa no máximo metade da tela */
+.sim-barra-celular { display: none; }
+@media (max-width: 1099px) {
+  .filtros.simulador { display: flex; flex-direction: column; flex-wrap: nowrap; align-items: stretch; gap: 12px; max-height: 50dvh; overflow-y: auto; overscroll-behavior: contain; }
+  .filtros.simulador > * { flex: none; grid-column: auto; order: 0; }
+  .filtros.simulador .bloco-marca { display: none; }
+  .filtros.simulador .campo-rotulo { position: static; width: auto; height: auto; overflow: visible; clip: auto; }
+  .filtros.simulador .campo > label { position: static; width: auto; height: auto; overflow: visible; clip: auto; }
+  .filtros.simulador .segmentado.nivel { margin-left: 0; width: 100%; }
+  .filtros.simulador .marca-sub { display: block; }
+  .sim-barra-celular { display: flex; align-items: center; gap: 8px; position: sticky; top: -10px; z-index: 2; background: var(--surface); padding: 4px 0; margin-top: -4px; }
+  .sim-barra-celular .marca { margin-right: auto; }
+  .sim-barra-celular .marca b, .sim-barra-celular .marca span { font-size: var(--fs-4); }
+  .filtros.simulador[data-recolhido='true'] { max-height: none; overflow: visible; }
+  .filtros.simulador[data-recolhido='true'] > :not(.sim-barra-celular) { display: none; }
+}

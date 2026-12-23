@@ -5,6 +5,7 @@
  * Visão da cidade: `cid` é a cidade (IBGE), `nivel` = zonas|bairros|locais e `mun` a unidade selecionada.
  */
 import { formatarComposicao } from '@/lib/coligacao';
+import { completarZonas } from '@/lib/zonasCheias';
 import { useForaDaSoma, tirarCandidatosBR } from '@/lib/foraDaSoma';
 import dynamic from 'next/dynamic';
 import { SEM_ELEICAO_GOVERNADOR } from '@/lib/semEleicao';
@@ -307,45 +308,11 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
     const bbox = juntas.length ? caixaGeo({ type: 'FeatureCollection', features: juntas }) : d.malha.bbox;
     return { ...malhaLocaisBruta, dados: { ...d, malha: { ...d.malha, municipios: municipiosF, bbox }, pontos: pontosF } };
   }, [malhaLocaisBruta, locaisDosBairros]);
-  // zonas do estado em anos antigos (ADR 0073): as áreas das zonas seguem as divisas de hoje, então a cidade com resultado
-  // por zona mas sem nenhuma zona desenhada (ex.: Santana de Parnaíba em 1994, que votava na zona de Barueri) entra com o
-  // contorno do município do ano, e o pedaço da cidade da época que hoje é outro município (sem zona por cima) ganha o
-  // contorno da cidade do ano por baixo, pintado como a zona principal dela ("~f", votou junto)
+  // zonas do estado em anos antigos (ADR 0073): cidades sem zona desenhada e pedaços da cidade da época, completados
   const malhaZonasCheia = useMemo(() => {
-    const z = malhaZonas.dados, base = malhaUf.dados, r = resultadoBruto.dados?.mun as Record<string, { t?: number[] }> | undefined;
-    if (!z || !base || !r) return z;
-    const desenhadas = new Set(z.municipios.features.map((f) => String(f.id)));
-    const ibgeDe = (f: GeoJSON.Feature) => String((f.properties as { ibge?: string } | null)?.ibge);
-    const votosDe = (k: string) => r[k]?.t?.[1] ?? 0;
-    const chavesDe = new Map<string, string[]>();
-    for (const k of Object.keys(r)) { const m = /^(\d{7})-(\d+)$/.exec(k); if (m) chavesDe.set(m[1], [...(chavesDe.get(m[1]) ?? []), k]); }
-    const principal = (ib: string) => (chavesDe.get(ib) ?? []).slice().sort((a, b) => votosDe(b) - votosDe(a))[0];
-    // área (em graus², basta para comparar) das zonas de cada cidade
-    const areaGeo = (g: GeoJSON.Geometry | null) => {
-      const pols = !g ? [] : g.type === 'Polygon' ? [g.coordinates] : g.type === 'MultiPolygon' ? g.coordinates : [];
-      let s = 0;
-      for (const pol of pols) pol.forEach((anel, i) => { let a = 0; for (let k = 0, j = anel.length - 1; k < anel.length; j = k++) a += (anel[j][0] - anel[k][0]) * (anel[j][1] + anel[k][1]); s += (i ? -1 : 1) * Math.abs(a / 2); });
-      return s;
-    };
-    const areaZonas = new Map<string, number>();
-    for (const f of z.municipios.features) areaZonas.set(ibgeDe(f), (areaZonas.get(ibgeDe(f)) ?? 0) + areaGeo(f.geometry));
-    const extra: GeoJSON.Feature[] = [], baixo: GeoJSON.Feature[] = [];
-    for (const f of base.municipios.features) {
-      const ib = String(f.id), k = principal(ib);
-      if (!k) continue;
-      // sem o "z" (votou junto) da malha municipal: aqui a cidade tem o resultado da própria zona
-      const { z: _junto, ...resto } = (f.properties ?? {}) as Record<string, unknown>;
-      void _junto;
-      const az = areaZonas.get(ib) ?? 0;
-      if (!az) {
-        if (!desenhadas.has(k)) extra.push({ ...f, id: k, properties: { ...resto, id: k, ibge: ib, zona: k.split('-')[1], cidadeInteira: true } });
-      } else if (az < areaGeo(f.geometry) * 0.985) {
-        baixo.push({ ...f, id: `${ib}~f`, properties: { ...resto, id: `${ib}~f`, ibge: ib, z: k, fundoCidade: true } });
-      }
-    }
-    if (!extra.length && !baixo.length) return z;
-    return { ...z, municipios: { ...z.municipios, features: [...baixo, ...z.municipios.features, ...extra] } };
-  }, [malhaZonas.dados, malhaUf.dados, resultadoBruto.dados]);
+    const z = malhaZonas.dados, r = resultadoBruto.dados?.mun as Record<string, { t?: number[] }> | undefined;
+    return z && r ? completarZonas(z, r) : z;
+  }, [malhaZonas.dados, resultadoBruto.dados]);
   const malha = porEstado ? { dados: malhaEstados.dados, carregando: malhaEstados.carregando }
     : malhaLocais
       ? { dados: malhaLocais.dados?.malha ?? null, carregando: malhaLocais.carregando || (regiaoNivel && !cidadesRegiao) }

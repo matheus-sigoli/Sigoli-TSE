@@ -39,8 +39,12 @@ export interface Cenario {
   ruido: number; semente: number;
   /** comparecimento (do zero) e brancos + nulos, em % */
   comparecimento: number; invalidos: number;
-  /** do zero: onde é a eleição — 'br' (o país inteiro, Presidente) ou a sigla de um estado (Governador); só no Brasil */
+  /** Brasil: onde é a eleição — 'br' (o país inteiro) ou a sigla de um estado; sem cargo, um estado no modo do zero é
+   *  Governador (links antigos) */
   ambito?: string;
+  /** Brasil: o cargo (sem = Presidente, ou Governador no modo do zero com um estado) e o detalhe do mapa (ADR 0074) */
+  cargo?: 'presidente' | 'governador' | 'senador';
+  nivel?: 'municipios' | 'zonas';
   /** país (id do site; sem = Brasil) e, fora do Brasil, a eleição real de partida (slug da base do país) */
   pais?: string; eleicao?: string;
   /** força da geografia eleitoral (0 a 1); sem = 0,5 */
@@ -55,7 +59,7 @@ export const GRANDES_REGIOES: Record<string, { nome: string; d: string }> = {
   N: { nome: 'Norte', d: '1' }, NE: { nome: 'Nordeste', d: '2' }, SE: { nome: 'Sudeste', d: '3' }, S: { nome: 'Sul', d: '4' }, CO: { nome: 'Centro-Oeste', d: '5' },
 };
 
-/** unidade apurada: município (IBGE), o exterior ("zz...") ou a área de outro país, com o eleitorado, os votos de partida,
+/** unidade apurada: município (IBGE), zona eleitoral ("{ibge}-{zona}"), o exterior ("zz...") ou a área de outro país, com o eleitorado, os votos de partida,
  *  a região (estado, província…) e a inclinação (fatia da direita menos a do país, −0,5 a +0,5) */
 export interface UnidadeSim { id: string; uf: string; eleitorado: number; comparecimento: number; validos: number; votos: number[]; incl?: number }
 
@@ -72,7 +76,7 @@ export function sorteio(semente: number) {
 }
 
 const alvoVale = (alvo: string, u: UnidadeSim) =>
-  alvo === 'br' || alvo === u.uf || (GRANDES_REGIOES[alvo] && /^\d{7}$/.test(u.id) && u.id[0] === GRANDES_REGIOES[alvo].d);
+  alvo === 'br' || alvo === u.uf || (GRANDES_REGIOES[alvo] && /^\d{7}/.test(u.id) && u.id[0] === GRANDES_REGIOES[alvo].d);
 
 /** fatias (0..1, soma 1) de cada candidato numa unidade, já com os ajustes e as retiradas */
 export function fatias(c: Cenario, u: UnidadeSim, ruidoU: number[] | null, cal?: number[], bruto = false): number[] {
@@ -197,3 +201,33 @@ export function textoParaCenario(s: string): Cenario | null {
 }
 
 export const UFS_SIGLA = Object.values(CODIGO_UF).sort();
+
+/** Brasil: cargo, estado e detalhe do cenário (ADR 0074) */
+export function escopoBR(c: Cenario) {
+  const cargo = c.cargo ?? (c.modo === 'zero' && c.ambito && c.ambito !== 'br' ? 'governador' : 'presidente');
+  const ambito = cargo === 'presidente' ? (c.ambito && c.ambito !== 'br' ? c.ambito : 'br') : c.ambito && c.ambito !== 'br' ? c.ambito : 'sp';
+  const nivel: 'municipios' | 'zonas' = ambito !== 'br' && c.nivel === 'zonas' ? 'zonas' : 'municipios';
+  return { cargo, ambito, nivel };
+}
+
+/**
+ * Inclinação de cada zona (a mesma regra da geografia eleitoral dos municípios): a fatia da direita na zona menos a do país,
+ * no 2º turno de Presidente de 2022. A fatia do país sai dos próprios municípios do estado (fatia do município − inclinação
+ * dele), para a zona e o município falarem a mesma língua.
+ */
+export function inclinacaoZonas(z2t: { cands: { partido: string }[]; mun: Record<string, { t: number[]; c: number[] }> }, inclMun: Record<string, number>) {
+  const d = z2t.cands.findIndex((c) => c.partido === 'PL');
+  const r: Record<string, number> = {};
+  if (d < 0) return r;
+  const porMun = new Map<string, [number, number]>();
+  for (const [k, v] of Object.entries(z2t.mun)) {
+    const ib = k.slice(0, 7), a = porMun.get(ib) ?? [0, 0];
+    a[0] += v.c[d] ?? 0; a[1] += v.t[3] ?? 0;
+    porMun.set(ib, a);
+  }
+  let num = 0, den = 0;
+  for (const [ib, [dir, val]] of porMun) if (val && inclMun[ib] !== undefined) { num += (dir / val - inclMun[ib]) * val; den += val; }
+  const pais = den ? num / den : 0.5;
+  for (const [k, v] of Object.entries(z2t.mun)) if (v.t[3]) r[k] = Math.max(-0.5, Math.min(0.5, (v.c[d] ?? 0) / v.t[3] - pais));
+  return r;
+}
