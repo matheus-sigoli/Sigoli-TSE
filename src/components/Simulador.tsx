@@ -10,6 +10,7 @@ import dynamic from 'next/dynamic';
 import { useCallback, useEffect, useId, useMemo, useRef, useState } from 'react';
 import { Alcas, useLarguras } from './Colunas';
 import Carregando from './Carregando';
+import type { DadosSlide } from './GeradorSlide';
 import { atribuirCores, corDaFaixa, gerarFaixas, NEUTRO, SEM_DADOS, TRACO_FINO, textoSobre, type Faixas } from '@/lib/cores';
 import { toGeoJSON, type Topology } from '@/lib/topojson';
 import { buscar, buscarMalha, buscarMalhaZonas, urlResultado, useArquivo, type Malha } from '@/lib/dados';
@@ -25,6 +26,23 @@ import {
 } from '@/lib/simulador';
 
 const Mapa = dynamic(() => import('./Mapa'), { ssr: false, loading: () => <div className="mapa-canvas" /> });
+const GeradorSlide = dynamic(() => import('./GeradorSlide'), { ssr: false });
+
+/** partido escolhível para um candidato: sigla, rótulo na lista, cor e lado (ADR 0075) */
+interface ItemLegenda { sigla: string; rotulo: string; cor?: string; lado?: number }
+/** código do país das logos (public/logos) de cada país da suposição */
+const LOGOS_PAIS: Record<string, string> = {
+  brasil: 'br', espanha: 'es', argentina: 'ar', eua: 'us', portugal: 'pt', mexico: 'mx', chile: 'cl', peru: 'pe', uruguai: 'uy', franca: 'fr',
+  colombia: 'co', bolivia: 'bo', paraguai: 'py', costarica: 'cr', alemanha: 'de', japao: 'jp', reinounido: 'uk',
+};
+/** pasta da logo (a mesma regra do GeradorSlide) */
+const pastaLogo = (s: string) => s.replace(/[<>:"/\\|?*]/g, '-').trim().replace(/\.+$/, '');
+/** quem vence: turno único (ou já no 2º turno) leva o mais votado; senão, as regras do país para evitar o 2º turno */
+function decidir(regra: string, segundoTurno: boolean, p1: number, p2: number, n: number) {
+  return segundoTurno || regra === 'unico' || regra === 'lista' || n < 2
+    || (regra === 'maioria' && p1 > 0.5) || (regra === 'ar' && (p1 >= 0.45 || (p1 >= 0.4 && p1 - p2 >= 0.1)))
+    || (regra === 'bo' && (p1 > 0.5 || (p1 >= 0.4 && p1 - p2 >= 0.1))) || (regra === 'cr' && p1 >= 0.4);
+}
 
 type CargoSim = 'presidente' | 'governador' | 'senador';
 const CARGOS_SIM: [CargoSim, string][] = [['presidente', 'Presidente'], ['governador', 'Governador'], ['senador', 'Senador']];
@@ -183,6 +201,15 @@ export default function Simulador() {
   useEffect(() => { setRodando(false); setT(1); }, [cen]);
   const apurado = useMemo(() => (proj ? apuradoAte(proj, t, n) : null), [proj, t, n]);
   const final = useMemo(() => (proj ? apuradoAte(proj, 1, n) : null), [proj, n]);
+  // partidos da lista de cada candidato: no Brasil a paleta do site; fora, os partidos (a legenda) das eleições do país
+  const legendas = useArquivo(br ? null : () => buscar<Record<string, { s: string; r: string; cor?: string; lado?: number }[]>>('/data/suposicao/legendas.json'), 'sim-legendas');
+  const legenda = useMemo<ItemLegenda[]>(() => {
+    if (br) return PARTIDOS.map((p, k) => ({ sigla: p.sigla, rotulo: `${p.numero} · ${p.nome}${k >= ATUAIS ? ' (extinto)' : ''}`, cor: p.cor, lado: ladoBR(p.sigla) }));
+    // os partidos do país no site (scripts/suposicao/legendas.py: a tabela de cores e logos e a base da suposição)
+    return (legendas.dados?.[pais] ?? []).map((x) => ({ sigla: x.s, rotulo: x.r, cor: x.cor, lado: x.lado }));
+  }, [br, legendas.dados, pais]);
+  // slide 1920 × 1080 (ADR 0066, 0075): o resultado da suposição, como nos mapas
+  const [slide, setSlide] = useState<{ dados: DadosSlide; mapa: { svg: string; w: number; h: number } | null } | null>(null);
 
   // ---- cores
   const faixas: Faixas[] = useMemo(() => {
@@ -239,6 +266,31 @@ export default function Simulador() {
   const { larguras, mudar: mudarLargura } = useLarguras();
   const [recolhido, setRecolhido] = useState(false);
   const ids = { modo: useId(), ano: useId(), vel: useId(), pais: useId() };
+  const regraSim = br ? (cargo === 'senador' ? 'unico' : 'maioria') : b?.regra ?? 'maioria';
+  const segundoSim = br ? cen.modo === 'real' && cen.turno === 2 : cen.modo === 'real' && /-2[tv]$/.test(eleicaoPais?.slug ?? '');
+  const vagasSim = br && cargo === 'senador' && cen.modo === 'real' ? a?.vagas ?? 1 : 1;
+  // o slide mostra o resultado final da suposição (toda a apuração), com quem vence ou vai ao 2º turno
+  const dadosSlide = (): DadosSlide => {
+    const f = final!, val = f.validos || 1;
+    const ordem = cen.cands.map((c, i) => ({ c, i, v: f.votos[i] ?? 0 })).filter((x) => x.v > 0).sort((x, y) => y.v - x.v);
+    const p1 = ordem[0] ? ordem[0].v / val : 0, p2 = ordem[1] ? ordem[1].v / val : 0;
+    const vence = decidir(regraSim, segundoSim, p1, p2, ordem.length);
+    const anoTxt = cen.modo === 'real' ? (br ? String(cen.ano) : (eleicaoPais?.rotulo.match(/\d{4}/)?.[0] ?? '')) : '';
+    const tipo = br ? { presidente: 'Eleições presidenciais', governador: 'Eleições para governador', senador: 'Eleições para o Senado' }[cargo] : 'Eleições';
+    return {
+      ano: anoTxt || String(new Date().getFullYear()),
+      turno: br && cargo === 'senador' ? 'Turno único' : segundoSim ? 'Segundo turno' : 'Primeiro turno',
+      local: br ? (ambito === 'br' ? 'Brasil' : nomeAbrangencia(ambito)) : b?.nome ?? '',
+      tipo: `${tipo} · suposição`,
+      pais: LOGOS_PAIS[pais] ?? 'br',
+      arquivo: `sigoli-suposicao-${pais}`,
+      cands: ordem.map((x, k) => ({
+        nome: x.c.nome, partido: x.c.partido || x.c.nome, logo: x.c.partido ? pastaLogo(x.c.partido) : undefined,
+        pct: x.v / val, votos: x.v, cor: faixas[x.i]?.['50'] ?? NEUTRO['50'],
+        eleito: vence && k < vagasSim, segundoTurno: !vence && k < 2,
+      })),
+    };
+  };
   const carregando = br ? arq.carregando || malha.carregando || z2t.carregando : base.carregando || malha.carregando;
   const ondeTxt = ambito === 'br' ? '' : ` (${nomeAbrangencia(ambito)})`;
   const erroArq = br
@@ -303,10 +355,10 @@ export default function Simulador() {
                 {(b?.eleicoes ?? []).map((x) => <option key={x.slug} value={x.slug}>{x.rotulo}</option>)}
               </select>
             )}
-            <EditorIncluidos cen={cen} mudar={mudar} regioes={regioes} br={br} />
+            <EditorIncluidos cen={cen} mudar={mudar} regioes={regioes} br={br} legenda={legenda} />
           </div>
         ) : (
-          <EditorCandidatos cen={cen} mudar={mudar} unidades={unidades} br={br} eleitoradoDe={br ? '2022' : b?.eleitoradoDe ?? ''} temEleitorado={br || !!b?.temEleitorado} />
+          <EditorCandidatos cen={cen} mudar={mudar} unidades={unidades} br={br} eleitoradoDe={br ? '2022' : b?.eleitoradoDe ?? ''} temEleitorado={br || !!b?.temEleitorado} legenda={legenda} />
         )}
 
         <EditorGeografia cen={cen} mudar={mudar} refGeo={refGeo} />
@@ -335,15 +387,16 @@ export default function Simulador() {
             chave={br ? `sim:${ambito}:${anoMalha}:${zonas ? 'z' : 'm'}` : `sim:${pais}`} malha={malha.dados} cores={coresMapa}
             selecionado={null} destaque={null} mundo={false} aoSelecionar={() => {}} descrever={descrever}
             nomeArquivo={`sigoli-suposicao-${pais}-${cen.modo}`} tracoArea={unidades.length > 4000 ? TRACO_FINO : undefined}
+            aoSlide={final ? (m) => setSlide({ mapa: m, dados: dadosSlide() }) : undefined}
           />
         ) : null}
         {carregando ? <Carregando texto="Carregando a eleição de partida…" /> : null}
         <p className="creditos-mapa">{`Suposição: não é resultado oficial · Base: ${baseTexto} · Geografia: ${refGeo}`}</p>
       </main>
 
+      {slide ? <GeradorSlide dados={slide.dados} mapa={slide.mapa} aoFechar={() => setSlide(null)} /> : null}
       <Placar cen={cen} apurado={apurado} final={final} faixas={faixas} t={t} erro={erroArq} total={unidades.length}
-        unidade={unidadeRot} regra={br ? (cargo === 'senador' ? 'unico' : 'maioria') : b?.regra ?? 'maioria'} segundoTurno={br ? cen.modo === 'real' && cen.turno === 2 : cen.modo === 'real' && /-2[tv]$/.test(eleicaoPais?.slug ?? '')}
-        vagas={br && cargo === 'senador' && cen.modo === 'real' ? a?.vagas ?? 1 : 1}
+        unidade={unidadeRot} regra={regraSim} segundoTurno={segundoSim} vagas={vagasSim}
         rodapeBase={cen.modo === 'real'
           ? (br ? `Parte dos votos reais de ${nomeCargo(cargo)} em ${cen.ano}${cen.turno === 2 ? ' (2º turno)' : ''}${ondeTxt} em cada ${unidadeRot[0]} (TSE)` : `Parte dos votos reais de ${b?.nome ?? ''} (${eleicaoPais?.rotulo ?? ''}) em cada ${unidadeRot[0]}`)
           : `Candidatos inventados, espalhados pelo eleitorado real (${br ? `2022, TSE${ondeTxt}` : b?.eleitoradoDe ?? ''}) com a geografia eleitoral e a variação escolhida entre ${unidadeRot[1]}`}
@@ -395,9 +448,11 @@ let politicos: Promise<[string, string, string][]> | null = null;
 const buscarPoliticos = () => (politicos ??= buscar<[string, string, string][]>('/data/politicos.json').catch(() => []));
 
 /** eleição real: candidatos incluídos à mão (políticos reais ou próprios), com o % no país e, se quiser, por estado */
-function EditorIncluidos({ cen, mudar, regioes, br }: { cen: Cenario; mudar: Mudar; regioes: [string, string][]; br: boolean }) {
+function EditorIncluidos({ cen, mudar, regioes, br, legenda }: { cen: Cenario; mudar: Mudar; regioes: [string, string][]; br: boolean; legenda: ItemLegenda[] }) {
   const [lista, setLista] = useState<[string, string, string][]>([]);
   const idLista = useId();
+  const idPart = useId();
+  const doPartido = (v: string) => { const p = legenda.find((x) => x.sigla.toUpperCase() === v.trim().toUpperCase()); return p ? { ...(p.cor ? { cor: p.cor } : {}), ...(p.lado !== undefined ? { lado: p.lado } : {}) } : br ? { lado: ladoBR(v) } : {}; };
   useEffect(() => { if (br) buscarPoliticos().then(setLista); else setLista([]); }, [br]);
   const porNome = useMemo(() => new Map(lista.map((p) => [p[0].toUpperCase(), p])), [lista]);
   const idx = cen.cands.map((c, i) => [c, i] as const).filter(([c]) => c.incluido);
@@ -411,13 +466,14 @@ function EditorIncluidos({ cen, mudar, regioes, br }: { cen: Cenario; mudar: Mud
     <div style={{ marginTop: 10 }}>
       <span className="campo-rotulo">Incluir candidatos</span>
       <datalist id={idLista}>{lista.map((p) => <option key={p[0]} value={p[0]}>{`${p[1]} · ${p[2]}`}</option>)}</datalist>
+      <datalist id={idPart}>{legenda.map((p) => <option key={p.sigla} value={p.sigla}>{p.rotulo}</option>)}</datalist>
       {idx.map(([c, i]) => (
         <div key={i} className="sim-incluido">
           <div className="sim-linha">
             <input type="color" value={c.cor ?? '#888888'} aria-label={`Cor de ${c.nome}`} onChange={(e) => set(i, (x) => ({ ...x, cor: e.target.value }))} />
             <input className="sim-texto" list={idLista} value={c.nome} aria-label="Nome (político real ou próprio)" placeholder="Nome"
-              onChange={(e) => { const v = e.target.value; const p = porNome.get(v.toUpperCase()); set(i, (x) => ({ ...x, nome: v, ...(p && !x.partido ? { partido: p[1], lado: ladoBR(p[1]) } : {}) })); }} />
-            <input className="sim-texto sim-curto" value={c.partido} aria-label="Partido" placeholder="Partido" onChange={(e) => set(i, (x) => ({ ...x, partido: e.target.value, ...(br ? { lado: ladoBR(e.target.value) } : {}) }))} />
+              onChange={(e) => { const v = e.target.value; const p = porNome.get(v.toUpperCase()); set(i, (x) => ({ ...x, nome: v, ...(p && !x.partido ? { partido: p[1], ...doPartido(p[1]) } : {}) })); }} />
+            <input className="sim-texto sim-curto" list={idPart} value={c.partido} aria-label="Partido (escolha da lista ou digite)" placeholder="Partido" onChange={(e) => set(i, (x) => ({ ...x, partido: e.target.value, ...doPartido(e.target.value) }))} />
             <SeletorLado valor={c.lado ?? 0} aoMudar={(v) => set(i, (x) => ({ ...x, lado: v }))} />
             <input className="sim-num" type="number" min={0} max={95} step={0.5} value={c.incluido!.pct} aria-label="% no país"
               onChange={(e) => set(i, (x) => ({ ...x, incluido: { ...x.incluido!, pct: Number(e.target.value) } }))} />
@@ -449,13 +505,13 @@ function EditorIncluidos({ cen, mudar, regioes, br }: { cen: Cenario; mudar: Mud
   );
 }
 
-function EditorCandidatos({ cen, mudar, unidades, br, eleitoradoDe, temEleitorado }: { cen: Cenario; mudar: Mudar; unidades: UnidadeSim[]; br: boolean; eleitoradoDe: string; temEleitorado: boolean }) {
+function EditorCandidatos({ cen, mudar, unidades, br, eleitoradoDe, temEleitorado, legenda }: { cen: Cenario; mudar: Mudar; unidades: UnidadeSim[]; br: boolean; eleitoradoDe: string; temEleitorado: boolean; legenda: ItemLegenda[] }) {
   const setLado = (i: number, v: number) => mudar((c) => ({ ...c, cands: c.cands.map((x, k) => (k === i ? { ...x, lado: v } : x)) }));
   const setCand = (i: number, campo: 'nome' | 'partido' | 'cor', v: string) => mudar((c) => ({ ...c, cands: c.cands.map((x, k) => (k === i ? { ...x, [campo]: v } : x)) }));
-  // partido pré-definido: sigla e cor da paleta do site (o número aparece na lista)
+  // partido da lista: no Brasil, sigla e cor da paleta do site (o número aparece na lista); fora, os partidos do país
   const escolherPartido = (i: number, sigla: string) => {
-    const p = PARTIDOS.find((x) => x.sigla === sigla);
-    mudar((c) => ({ ...c, cands: c.cands.map((x, k) => (k === i ? { ...x, partido: sigla, ...(p ? { cor: p.cor } : {}), ...(br ? { lado: ladoBR(sigla) } : {}) } : x)) }));
+    const p = legenda.find((x) => x.sigla.toUpperCase() === sigla.trim().toUpperCase());
+    mudar((c) => ({ ...c, cands: c.cands.map((x, k) => (k === i ? { ...x, partido: sigla, ...(p?.cor ? { cor: p.cor } : {}), ...(p?.lado !== undefined ? { lado: p.lado } : br ? { lado: ladoBR(sigla) } : {}) } : x)) }));
   };
   const idLista = useId();
   const soma = cen.base.reduce((x, y) => x + Math.max(0, y), 0);
@@ -465,15 +521,15 @@ function EditorCandidatos({ cen, mudar, unidades, br, eleitoradoDe, temEleitorad
   return (
     <div className="campo">
       <span className="campo-rotulo">Candidatos e % dos votos válidos</span>
-      <datalist id={idLista}>{PARTIDOS.map((p, k) => <option key={p.sigla} value={p.sigla}>{`${p.numero} · ${p.nome}${k >= ATUAIS ? ' (extinto)' : ''}`}</option>)}</datalist>
+      <datalist id={idLista}>{legenda.map((p) => <option key={p.sigla} value={p.sigla}>{p.rotulo}</option>)}</datalist>
       <div className="sim-tabela">
         {cen.cands.map((c, i) => {
-          const p = PARTIDOS.find((x) => x.sigla === c.partido);
+          const p = legenda.find((x) => x.sigla === c.partido);
           return (
             <div key={i} className="sim-linha">
               <input type="color" value={c.cor ?? '#888888'} aria-label={`Cor de ${c.nome}`} onChange={(e) => setCand(i, 'cor', e.target.value)} />
               <input className="sim-texto" value={c.nome} aria-label="Nome" onChange={(e) => setCand(i, 'nome', e.target.value)} />
-              <input className="sim-texto sim-curto" list={br ? idLista : undefined} value={c.partido} aria-label={br ? 'Partido (escolha da lista ou digite)' : 'Partido'} title={p ? `${p.numero} · ${p.nome}` : 'Partido próprio'}
+              <input className="sim-texto sim-curto" list={idLista} value={c.partido} aria-label="Partido (escolha da lista ou digite)" title={p ? p.rotulo : 'Partido próprio'}
                 onChange={(e) => escolherPartido(i, e.target.value)} />
               <SeletorLado valor={c.lado ?? 0} aoMudar={(v) => setLado(i, v)} />
               <input className="sim-num" type="number" min={0} max={100} step={0.5} value={cen.base[i] ?? 0} aria-label="% dos votos válidos"
@@ -619,9 +675,7 @@ function Placar({ cen, apurado, final, faixas, t, erro, total, unidade, regra, s
   const fim = t >= 1 && fl.length;
   // quem vence: turno único (ou já no 2º turno) leva o mais votado; senão, as regras do país para evitar o 2º turno
   const p1 = fim ? fl[0].v / fval : 0, p2 = fim && fl[1] ? fl[1].v / fval : 0;
-  const venceu = fim && (segundoTurno || regra === 'unico' || regra === 'lista' || fl.length < 2
-    || (regra === 'maioria' && p1 > 0.5) || (regra === 'ar' && (p1 >= 0.45 || (p1 >= 0.4 && p1 - p2 >= 0.1)))
-    || (regra === 'bo' && (p1 > 0.5 || (p1 >= 0.4 && p1 - p2 >= 0.1))) || (regra === 'cr' && p1 >= 0.4));
+  const venceu = fim && decidir(regra, segundoTurno, p1, p2, fl.length);
   return (
     <aside className="painel" aria-label="Placar da simulação">
       <header className="painel-topo">

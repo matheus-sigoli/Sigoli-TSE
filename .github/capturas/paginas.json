@@ -1,1 +1,1 @@
-{"cel-ro": {"url": "/2026/ro/governador?nivel=locais", "largura": 393, "altura": 760}, "sim-zonas": "/simulador"}
+{"sim-slide": {"url": "/simulador", "cliques": ["button:has-text('Resultado final')", "[aria-label='Baixar o mapa']", ".mapa-baixar button:has-text('Slide')"]}}
