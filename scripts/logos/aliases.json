@@ -1,0 +1,779 @@
+{
+ "Argentina": {
+  "UCR": [
+   "UCR",
+   "Unión Cívica Radical",
+   "UCRP",
+   "UCR del Pueblo",
+   "UCR + CFI"
+  ],
+  "PJ": [
+   "Partido Justicialista",
+   "Partido Peronista",
+   "FREJULI",
+   "FREJULI y FIP",
+   "PJ y aliados",
+   "Concertación Justicialista",
+   "Frejupo y aliados"
+  ],
+  "FPV": [
+   "Frente para la Victoria"
+  ],
+  "Frente de Todos": [
+   "Frente de Todos"
+  ],
+  "Unión por la Patria": [
+   "Unión por la Patria"
+  ],
+  "Cambiemos": [
+   "Cambiemos"
+  ],
+  "Juntos por el Cambio": [
+   "Juntos por el Cambio"
+  ],
+  "La Libertad Avanza": [
+   "La Libertad Avanza"
+  ],
+  "Hacemos": [
+   "Hacemos por Nuestro País"
+  ],
+  "FREPASO": [
+   "FREPASO"
+  ],
+  "Alianza": [
+   "Alianza"
+  ],
+  "PS": [
+   "Partido Socialista"
+  ],
+  "PDP": [
+   "Partido Demócrata Progresista"
+  ],
+  "UCRI": [
+   "UCRI",
+   "UCR Intransigente"
+  ],
+  "Coalición Cívica": [
+   "Coalición Cívica"
+  ],
+  "Recrear": [
+   "Mov. Federal Recrear"
+  ],
+  "FAP": [
+   "Frente Amplio Progresista"
+  ],
+  "UNA": [
+   "UNA",
+   "Unidos por una Nueva Alternativa"
+  ],
+  "Consenso Federal": [
+   "Consenso Federal"
+  ]
+ },
+ "Bolivia": {
+  "MNR": [
+   "MNR",
+   "MNR-A",
+   "MNR-MBL",
+   "MNR-MRTKL"
+  ],
+  "ADN": [
+   "ADN",
+   "ADN-PDC-NFR"
+  ],
+  "MIR": [
+   "MIR",
+   "MIR-FRI",
+   "MIR-NM-FRI"
+  ],
+  "MAS-IPSP": [
+   "MAS-IPSP"
+  ],
+  "CONDEPA": [
+   "CONDEPA"
+  ],
+  "UCS": [
+   "UCS",
+   "UCS-FSB"
+  ],
+  "NFR": [
+   "NFR"
+  ],
+  "PODEMOS": [
+   "PODEMOS"
+  ],
+  "UN": [
+   "UN",
+   "UN-CP"
+  ],
+  "Comunidad Ciudadana": [
+   "Comunidad Ciudadana"
+  ],
+  "Creemos": [
+   "Creemos"
+  ],
+  "PDC": [
+   "PDC"
+  ],
+  "MIP": [
+   "MIP"
+  ],
+  "MBL": [
+   "MBL"
+  ]
+ },
+ "Chile": {
+  "DC": [
+   "DC",
+   "Partido Demócrata Cristiano",
+   "Concertación (DC)",
+   "Nuevo Pacto Social (DC)"
+  ],
+  "PS": [
+   "Concertación / Nueva Mayoría (PS)"
+  ],
+  "PPD": [
+   "Concertación (PPD)"
+  ],
+  "UDI": [
+   "Alianza (UDI)",
+   "Alianza / Chile Vamos (UDI)"
+  ],
+  "RN": [
+   "Alianza / Chile Vamos (RN)"
+  ],
+  "PC": [
+   "Juntos Podemos Más (PC)",
+   "MIDA (PC)",
+   "Unidad por Chile (PC)"
+  ],
+  "Republicano": [
+   "Republicano"
+  ],
+  "PDG": [
+   "PDG"
+  ],
+  "PR": [
+   "Partido Radical",
+   "Alianza Democrática (PR)",
+   "Frente Popular (PR)",
+   "Partido Radical (Frente Democrático)"
+  ],
+  "CS": [
+   "Apruebo Dignidad (CS)"
+  ],
+  "Frente Amplio": [
+   "Frente Amplio"
+  ],
+  "PRO": [
+   "Independiente / PRO"
+  ],
+  "PNL": [
+   "Partido Nacional Libertario"
+  ],
+  "Conservador": [
+   "Partido Conservador"
+  ],
+  "Liberal": [
+   "Partido Liberal"
+  ],
+  "Humanista": [
+   "Humanista"
+  ],
+  "Unidad Popular": [
+   "Unidad Popular"
+  ]
+ },
+ "Colombia": {
+  "Liberal": [
+   "Liberal"
+  ],
+  "Conservador": [
+   "Conservador"
+  ],
+  "Centro Democrático": [
+   "Centro Democrático"
+  ],
+  "Cambio Radical": [
+   "Cambio Radical"
+  ],
+  "La U": [
+   "La U"
+  ],
+  "Polo": [
+   "Polo"
+  ],
+  "Verde": [
+   "Verde"
+  ],
+  "Pacto Histórico": [
+   "Pacto Histórico"
+  ],
+  "Colombia Humana": [
+   "Colombia Humana"
+  ],
+  "ANAPO": [
+   "ANAPO"
+  ],
+  "AD M-19": [
+   "AD M-19"
+  ],
+  "UP": [
+   "UP"
+  ],
+  "Nuevo Liberalismo": [
+   "Nuevo Liberalismo"
+  ]
+ },
+ "Costa Rica": {
+  "PLN": [
+   "PLN"
+  ],
+  "PUSC": [
+   "PUSC"
+  ],
+  "PAC": [
+   "PAC"
+  ],
+  "Frente Amplio": [
+   "Frente Amplio"
+  ],
+  "ML": [
+   "ML"
+  ],
+  "Restauración Nacional": [
+   "Restauración Nacional"
+  ],
+  "Nueva República": [
+   "Nueva República",
+   "PNR"
+  ],
+  "PLP": [
+   "PLP",
+   "Liberal Progresista"
+  ],
+  "PPSD": [
+   "PPSD",
+   "Progreso Social Democrático"
+  ],
+  "Pueblo Soberano": [
+   "PPSO",
+   "Pueblo Soberano"
+  ]
+ },
+ "Alemanha": {
+  "CDU": [
+   "Christlich Demokratische Union"
+  ],
+  "CSU": [
+   "Christlich-Soziale Union in Bayern"
+  ],
+  "SPD": [
+   "Sozialdemokratische Partei Deutschlands"
+  ],
+  "FDP": [
+   "Freie Demokratische Partei"
+  ],
+  "Grüne": [
+   "Bündnis 90/Die Grünen"
+  ],
+  "Linke": [
+   "Die Linke",
+   "Die Linke (até 2005: PDS)"
+  ],
+  "AfD": [
+   "Alternative für Deutschland"
+  ],
+  "BSW": [
+   "Bündnis Sahra Wagenknecht"
+  ],
+  "KPD": [
+   "Kommunistische Partei Deutschlands"
+  ],
+  "NPD": [
+   "Nationaldemokratische Partei Deutschlands"
+  ],
+  "Bayernpartei": [
+   "Bayernpartei"
+  ]
+ },
+ "Espanha": {
+  "UCD": [
+   "UCD"
+  ],
+  "CDS": [
+   "CDS"
+  ],
+  "Cs": [
+   "CS"
+  ],
+  "PCE": [
+   "IU"
+  ],
+  "IU": [
+   "IU"
+  ],
+  "Podemos": [
+   "PODEMOS"
+  ],
+  "Sumar": [
+   "SUMAR"
+  ],
+  "UPyD": [
+   "UPYD"
+  ],
+  "PSP": [
+   "PSP"
+  ],
+  "CiU": [
+   "JUNTS"
+  ],
+  "ERC": [
+   "ERC"
+  ],
+  "CC": [
+   "CC"
+  ],
+  "Compromís": [
+   "COMPROMIS"
+  ],
+  "CUP": [
+   "CUP"
+  ],
+  "AA": [
+   "ADELANTE"
+  ],
+  "EAJ-PNV": [
+   "PNV"
+  ],
+  "EH BILDU": [
+   "BILDU"
+  ],
+  "FA": [
+   "SUMAR"
+  ],
+  "JUNTS": [
+   "JUNTS"
+  ],
+  "VOX": [
+   "VOX"
+  ]
+ },
+ "Franca": {
+  "PS": [
+   "PS",
+   "SOC",
+   "LSOC"
+  ],
+  "PCF": [
+   "PCF",
+   "COM",
+   "LCOP",
+   "PC"
+  ],
+  "RPR": [
+   "RPR"
+  ],
+  "UDF": [
+   "UDF",
+   "UDFD",
+   "LUDF"
+  ],
+  "UMP": [
+   "UMP",
+   "LUMP"
+  ],
+  "LR": [
+   "LR",
+   "LLR"
+  ],
+  "RN": [
+   "FN",
+   "LFN",
+   "RN",
+   "LRN",
+   "FRN"
+  ],
+  "Renaissance": [
+   "LREM",
+   "REM",
+   "EM",
+   "RENAISSANCE",
+   "ENS",
+   "LENS"
+  ],
+  "LFI": [
+   "LFI",
+   "FI",
+   "LA FRANCE INSOUMISE"
+  ],
+  "EELV": [
+   "EELV",
+   "VEC",
+   "LVEC",
+   "EUROPE ÉCOLOGIE"
+  ],
+  "MoDem": [
+   "MoDem",
+   "MDM"
+  ],
+  "SFIO": [
+   "SFIO"
+  ],
+  "UNR": [
+   "UNR",
+   "UNR-UDT"
+  ],
+  "UDR": [
+   "UDR"
+  ],
+  "MRP": [
+   "MRP"
+  ],
+  "CNI": [
+   "CNI"
+  ],
+  "Reconquête": [
+   "REC",
+   "LREC"
+  ],
+  "NUPES": [
+   "NUP"
+  ],
+  "NFP": [
+   "UG"
+  ],
+  "LO": [
+   "LO"
+  ],
+  "LCR": [
+   "LCR"
+  ],
+  "DLF": [
+   "DLF"
+  ],
+  "MPF": [
+   "MPF"
+  ],
+  "CPNT": [
+   "CPNT"
+  ]
+ },
+ "Japao": {
+  "LDP": [
+   "LDP"
+  ],
+  "DPJ": [
+   "DPJ"
+  ],
+  "DP": [
+   "DP"
+  ],
+  "CDP": [
+   "CDP"
+  ],
+  "DPFP": [
+   "DPFP"
+  ],
+  "Komeito": [
+   "Komeitō"
+  ],
+  "JCP": [
+   "JCP"
+  ],
+  "SDP": [
+   "SDP"
+  ],
+  "Ishin": [
+   "Ishin"
+  ],
+  "Ishin no To": [
+   "Ishin no Tō"
+  ],
+  "Minna": [
+   "Minna"
+  ],
+  "Mirai no To": [
+   "Mirai no Tō"
+  ],
+  "Kibo": [
+   "Kibō"
+  ],
+  "Reiwa": [
+   "Reiwa"
+  ],
+  "Sanseito": [
+   "Sanseitō"
+  ],
+  "Hoshuto": [
+   "Hoshutō"
+  ],
+  "Team Mirai": [
+   "Team Mirai"
+  ]
+ },
+ "Mexico": {
+  "PRI": [
+   "PRI",
+   "Partido Revolucionario Institucional",
+   "PRI + PARM + PPS"
+  ],
+  "PAN": [
+   "PAN",
+   "Partido Acción Nacional"
+  ],
+  "PRD": [
+   "PRD"
+  ],
+  "Movimiento Ciudadano": [
+   "Movimiento Ciudadano"
+  ],
+  "Juntos Haremos Historia": [
+   "Juntos Haremos Historia (MORENA-PT-PES)"
+  ],
+  "Sigamos Haciendo Historia": [
+   "Sigamos Haciendo Historia (MORENA-PT-PVEM)"
+  ],
+  "Fuerza y Corazón por México": [
+   "Fuerza y Corazón por México (PAN-PRI-PRD)"
+  ],
+  "Todos por México": [
+   "Todos por México (PRI-PVEM-NA)"
+  ],
+  "Por México al Frente": [
+   "Por México al Frente (PAN-PRD-MC)"
+  ],
+  "FDN": [
+   "FDN"
+  ]
+ },
+ "Peru": {
+  "Acción Popular": [
+   "Accion Popular"
+  ],
+  "APRA": [
+   "Partido Aprista Peruano"
+  ],
+  "Fuerza Popular": [
+   "Fuerza Popular",
+   "Fuerza 2011"
+  ],
+  "Perú Libre": [
+   "Partido Politico Nacional Peru Libre"
+  ],
+  "Renovación Popular": [
+   "Renovacion Popular",
+   "Renovación Popular"
+  ],
+  "Perú Posible": [
+   "Peru Posible",
+   "Perú Posible"
+  ],
+  "PPK": [
+   "Peruanos Por el Kambio"
+  ],
+  "UPP": [
+   "Union Por el Peru"
+  ],
+  "APP": [
+   "Alianza Para el Progreso"
+  ],
+  "PPC": [
+   "Partido Popular Cristiano"
+  ],
+  "Cambio 90": [
+   "Cambio 90",
+   "Cambio 90 - Nueva Mayoria"
+  ],
+  "Gana Perú": [
+   "Gana Peru"
+  ],
+  "Juntos por el Perú": [
+   "Juntos Por el Peru",
+   "Juntos Por el Perú"
+  ],
+  "Frente Amplio": [
+   "el Frente Amplio Por Justicia, Vida y Libertad"
+  ],
+  "Podemos Perú": [
+   "Podemos Peru"
+  ],
+  "Avanza País": [
+   "Avanza Pais - Partido de Integracion Social"
+  ],
+  "Unidad Nacional": [
+   "Unidad Nacional",
+   "Alianza Electoral Unidad Nacional"
+  ],
+  "Solidaridad Nacional": [
+   "Alianza Solidaridad Nacional"
+  ],
+  "Izquierda Unida": [
+   "Izquierda Unida",
+   "Alianza Electoral Izquierda Unida"
+  ]
+ },
+ "Portugal": {
+  "PS": [
+   "PS"
+  ],
+  "PSD": [
+   "PSD"
+  ],
+  "AD 1979": [
+   "AD"
+  ],
+  "AD 2024": [
+   "AD"
+  ],
+  "PàF": [
+   "PAF"
+  ],
+  "CDS": [
+   "CDS"
+  ],
+  "CDU": [
+   "CDU"
+  ],
+  "PCP": [
+   "CDU"
+  ],
+  "BE": [
+   "BE"
+  ],
+  "Chega": [
+   "CH"
+  ],
+  "IL": [
+   "IL"
+  ],
+  "Livre": [
+   "L"
+  ],
+  "PRD": [
+   "PRD"
+  ],
+  "MDP": [
+   "MDP"
+  ]
+ },
+ "Paraguai": {
+  "ANR": [
+   "ANR (Colorado)"
+  ],
+  "PLRA": [
+   "PLRA"
+  ],
+  "PEN": [
+   "PEN"
+  ],
+  "UNACE": [
+   "UNACE"
+  ],
+  "PPQ": [
+   "PPQ"
+  ],
+  "FG": [
+   "FG"
+  ],
+  "Cruzada Nacional": [
+   "Cruzada Nacional"
+  ],
+  "PDP": [
+   "PDP"
+  ]
+ },
+ "Reino Unido": {
+  "Conservative": [
+   "Conservative"
+  ],
+  "Labour": [
+   "Labour"
+  ],
+  "Lib Dem": [
+   "Lib Dem"
+  ],
+  "Reform UK": [
+   "Reform UK"
+  ],
+  "Brexit Party": [
+   "Brexit Party"
+  ],
+  "Green": [
+   "Green"
+  ],
+  "SNP": [
+   "SNP"
+  ],
+  "UKIP": [
+   "UKIP"
+  ],
+  "Plaid Cymru": [
+   "Plaid Cymru"
+  ],
+  "DUP": [
+   "DUP"
+  ],
+  "Sinn Féin": [
+   "Sinn Féin"
+  ]
+ },
+ "Uruguai": {
+  "Frente Amplio": [
+   "Frente Amplio",
+   "Partido Frente Amplio",
+   "frenteamplio",
+   "Encuentro Progresista-Frente Amplio"
+  ],
+  "Partido Colorado": [
+   "Partido Colorado",
+   "colorado"
+  ],
+  "Partido Nacional": [
+   "Partido Nacional",
+   "nacional"
+  ],
+  "Cabildo Abierto": [
+   "Partido Cabildo Abierto"
+  ],
+  "Nuevo Espacio": [
+   "nuevoespacio"
+  ]
+ },
+ "Brasil": {
+  "UNIÃO BRASIL": [
+   "UNIÃO"
+  ],
+  "PODEMOS": [
+   "PODEMOS",
+   "PODE"
+  ],
+  "PATRIOTA": [
+   "PATRIOTA",
+   "PATRI"
+  ],
+  "SOLIDARIEDADE": [
+   "SOLIDARIEDADE",
+   "SD"
+  ],
+  "PCdoB": [
+   "PCdoB",
+   "PC do B",
+   "PC DO B",
+   "PCDOB"
+  ],
+  "PTdoB": [
+   "PTdoB",
+   "PT do B",
+   "PT DO B"
+  ]
+ },
+ "EUA": {
+  "Democratic": [
+   "Partido Democrata"
+  ],
+  "Republican": [
+   "Partido Republicano"
+  ]
+ }
+}

@@ -22,7 +22,7 @@ export interface CandidatoSlide {
   composicao?: string;
   eleito?: boolean;
   segundoTurno?: boolean;
-  /** pasta da logo do partido (public/logos/{país}/{pasta}/ANO.ext); sem ela, a sigla */
+  /** chave da logo do partido em public/logos/manifest.json (ADR 0072); sem ela, a sigla */
   logo?: string;
 }
 export interface DadosSlide {
@@ -78,7 +78,7 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
   const [fotos, setFotos] = useState<Record<string, HTMLImageElement>>({});
   const [imgMapa, setImgMapa] = useState<HTMLImageElement | null>(null);
   const [fontes, setFontes] = useState(false);
-  // logos dos partidos (ADR 0068): a mais recente com ano ≤ o da eleição
+  // logos dos partidos (ADR 0068, 0072)
   const [logos, setLogos] = useState<Record<string, HTMLImageElement>>({});
   useEffect(() => {
     let vivo = true;
@@ -87,13 +87,22 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
       const doPais = m[dados.pais!] ?? {};
       const ano = parseInt(dados.ano, 10) || 9999;
       const r: Record<string, HTMLImageElement> = {};
-      await Promise.all([...new Set(dados.cands.map((c) => c.logo).filter(Boolean) as string[])].map(async (k) => {
-        // logo do período da eleição: «1982-1992» vale de 1982 a 1992; «1980» vale de 1980 até a próxima
-        const ls = doPais[k] ?? [];
+      // logo do período da eleição: «1982-1992» vale de 1982 a 1992; sem anos vale sempre; se cair num buraco entre
+      // períodos (eleição de 1988 e logos de 1982-1986 e 1990-1992), vale a mais próxima até 2 anos de distância
+      const escolher = (ls: [number, number | null, string][]) => {
         const ok = ls.filter(([de, ate]) => de <= ano && (ate === null || ano <= ate));
-        const a = (ok[ok.length - 1] ?? [])[2];
+        if (ok.length) return ok[ok.length - 1][2];
+        const dist = (de: number, ate: number | null) => (ano < de ? de - ano : ate !== null && ano > ate ? ano - ate : 0);
+        const perto = ls.map((e) => [dist(e[0], e[1]), e] as const).filter(([d]) => d <= 2).sort((x, y) => x[0] - y[0])[0];
+        return perto?.[1][2];
+      };
+      await Promise.all(dados.cands.map(async (c) => {
+        const k = c.logo;
+        if (!k || r[k]) return;
+        const ls = doPais[k] ?? doPais[pastaLogo(c.partido ?? '')] ?? [];
+        const a = escolher(ls);
         if (!a) return;
-        const im = await carregarImagem(`/logos/${dados.pais}/${encodeURIComponent(k)}/${a}`);
+        const im = await carregarImagem(`/logos/${dados.pais}/${encodeURIComponent(a)}`);
         if (im) r[k] = im;
       }));
       if (vivo) setLogos(r);
