@@ -19,14 +19,24 @@ def ano(q):
     v = (q or [{}])[0].get('datavalue', {}).get('value', {}).get('time')
     return int(v[1:5]) if v else None
 saida = 'out/Logos'; aliases = {}; log = []
-for linha in open(os.path.join(os.path.dirname(__file__), 'lista.txt'), encoding='utf-8'):
+LISTA = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(__file__), 'lista.txt')
+def baixar_arq(arq, lang):
+    q = urllib.parse.quote(arq.replace(' ', '_'))
+    for base in (f'https://{lang}.wikipedia.org', 'https://commons.wikimedia.org', 'https://en.wikipedia.org'):
+        for suf in ('?width=600', ''):
+            try: return get(f'{base}/wiki/Special:FilePath/{q}{suf}', binario=True)
+            except Exception as e: err = e
+    raise err
+for linha in open(LISTA, encoding='utf-8'):
     linha = linha.strip()
     if not linha or linha.startswith('#'): continue
     pais, nome, artigo, chaves, *per = [x.strip() for x in linha.split('|')]
     per = per[0] if per else ''
     aliases.setdefault(pais, {})[nome] = chaves.split(';')
     try:
-        q = api('https://en.wikipedia.org/w/api.php', action='query', prop='pageprops|revisions', rvprop='content', rvslots='main', titles=artigo, redirects=1)
+        lang = 'en'
+        if re.match(r'^[a-z]{2}:', artigo): lang, artigo = artigo[:2], artigo[3:]
+        q = api(f'https://{lang}.wikipedia.org/w/api.php', action='query', prop='pageprops|revisions', rvprop='content', rvslots='main', titles=artigo, redirects=1)
         pg = list(q['query']['pages'].values())[0]
         if 'missing' in pg: log.append(f'{pais}|{nome}: artigo não existe ({artigo})'); continue
         qid = pg.get('pageprops', {}).get('wikibase_item')
@@ -41,6 +51,9 @@ for linha in open(os.path.join(os.path.dirname(__file__), 'lista.txt'), encoding
         if not logos:
             t = pg['revisions'][0]['slots']['main']['*']; cp = campos(t)
             f = (cp.get('logo') or '').strip()
+            if not f:
+                m = re.search(r'\|\s*(?:logo|logotipo|imagen|image|ロゴ|画像)\s*=\s*([^|\n}]+)', t)
+                f = m.group(1).strip() if m else ''
             f = re.sub(r'^(File|Image|Ficheiro|Archivo):', '', f).split('|')[0].strip()
             if f: logos.append((f, None, None, True))
         if not logos: log.append(f'{pais}|{nome}: sem logo ({artigo})'); continue
@@ -55,9 +68,9 @@ for linha in open(os.path.join(os.path.dirname(__file__), 'lista.txt'), encoding
         logos.sort(key=lambda l: l[1] or 0)
         varias = len(logos) > 1
         for arq, de, ate in logos:
-            b, ct = get('https://en.wikipedia.org/wiki/Special:FilePath/' + urllib.parse.quote(arq.replace(' ', '_')) + '?width=600', binario=True)
+            b, ct = baixar_arq(arq, lang)
             ext = 'png' if 'png' in ct else 'jpg' if 'jpeg' in ct else 'svg' if 'svg' in ct else 'webp' if 'webp' in ct else 'gif' if 'gif' in ct else 'png'
-            p = f"({de or ''}-{ate or 'ATUAL'})" if (de or ate) else ''
+            p = (f"({de}-{ate or 'ATUAL'})" if de else f"(até {ate})") if (de or ate) else ''
             if per and not varias: p = f'({per.replace("-2099", "-ATUAL")})'
             nomearq = f"{nome} {p}".strip() + '.' + ext
             pasta = os.path.join(saida, pais, nome) if varias else os.path.join(saida, pais)
