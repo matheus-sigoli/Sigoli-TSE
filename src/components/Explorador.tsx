@@ -324,7 +324,10 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
     const votosDe = (k: string) => r[k]?.t?.[1] ?? 0;
     const extra = base.municipios.features.filter((f) => porCidade.has(String(f.id))).map((f) => {
       const ib = String(f.id), k = porCidade.get(ib)!.sort((a, b) => votosDe(b) - votosDe(a))[0];
-      return { ...f, id: k, properties: { ...(f.properties ?? {}), id: k, ibge: ib, zona: k.split('-')[1], cidadeInteira: true } as GeoJSON.GeoJsonProperties };
+      // sem o "z" (votou junto) da malha municipal: aqui a cidade tem o resultado da própria zona
+      const { z: _junto, ...resto } = (f.properties ?? {}) as Record<string, unknown>;
+      void _junto;
+      return { ...f, id: k, properties: { ...resto, id: k, ibge: ib, zona: k.split('-')[1], cidadeInteira: true } as GeoJSON.GeoJsonProperties };
     });
     return { ...z, municipios: { ...z.municipios, features: [...z.municipios.features, ...extra] } };
   }, [malhaZonas.dados, malhaUf.dados, resultadoBruto.dados]);
