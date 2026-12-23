@@ -10,7 +10,7 @@ O nome do arquivo (sem anos) vira a chave do site por scripts/logos/aliases.json
 a chave é o próprio nome. As imagens são reduzidas a 256 px e gravadas em WebP.
 Uso: python3 scripts/logos-importar.py CAMINHO_DA_PASTA_Logos"""
 import os, sys, json, re, shutil, unicodedata
-from PIL import Image
+from PIL import Image, ImageDraw
 
 COD = {'Brasil': 'br', 'Argentina': 'ar', 'Bolivia': 'bo', 'Chile': 'cl', 'Colombia': 'co', 'Costa Rica': 'cr', 'Alemanha': 'de',
        'Espanha': 'es', 'Franca': 'fr', 'Japao': 'jp', 'Mexico': 'mx', 'Peru': 'pe', 'Portugal': 'pt', 'Paraguai': 'py',
@@ -27,6 +27,20 @@ ALIAS = json.load(open(os.path.join(os.path.dirname(__file__), 'logos', 'aliases
 def slug(s):
     s = unicodedata.normalize('NFKD', s).encode('ascii', 'ignore').decode()
     return re.sub(r'[^A-Za-z0-9]+', '-', s).strip('-') or 'x'
+
+def limpar(im):
+    """Fundo branco em volta (logo sem transparência) vira transparente, por preenchimento a partir dos cantos, e as
+    margens vazias saem: assim o contorno branco do slide segue o formato da logo (ADR 0073)."""
+    im = im.convert('RGBA')
+    im.thumbnail((512, 512), Image.LANCZOS)
+    w, h = im.size; px = im.load()
+    if im.getchannel('A').getextrema()[0] == 255:
+        cantos = [(0, 0), (w - 1, 0), (0, h - 1), (w - 1, h - 1)]
+        if all(min(px[c][:3]) >= 235 for c in cantos):
+            for c in cantos:
+                if px[c][3]: ImageDraw.floodfill(im, c, (255, 255, 255, 0), thresh=40)
+    bb = im.getchannel('A').point(lambda v: 255 if v > 8 else 0).getbbox()
+    return im.crop(bb) if bb else im
 
 def ler(nome, era):
     base = os.path.splitext(nome)[0].strip()
@@ -45,7 +59,7 @@ def ler(nome, era):
     return base, de or 0, ate
 
 if os.path.isdir(DEST): shutil.rmtree(DEST)
-man = {}; usados = set()
+man = {}; usados = set(); origem = {}
 for pais in sorted(os.listdir(ORIG)):
     if pais not in COD: continue
     cod = COD[pais]
@@ -61,11 +75,11 @@ for pais in sorted(os.listdir(ORIG)):
             arq = f'{slug(nome)}-{de or 0}-{ate or "x"}.webp'
             while (cod, arq) in usados: arq = arq.replace('.webp', '_.webp')
             usados.add((cod, arq))
-            im = Image.open(os.path.join(raiz, a))
-            im = im.convert('RGBA') if im.mode in ('P', 'LA', 'RGBA', 'PA') or 'transparency' in im.info else im.convert('RGB')
+            origem[f'{cod}/{arq}'] = os.path.relpath(os.path.join(raiz, a), ORIG)
+            im = limpar(Image.open(os.path.join(raiz, a)))
             im.thumbnail((256, 256), Image.LANCZOS)
             os.makedirs(os.path.join(DEST, cod), exist_ok=True)
-            im.save(os.path.join(DEST, cod, arq), 'WEBP', quality=88, method=6)
+            im.save(os.path.join(DEST, cod, arq), 'WEBP', quality=88, method=4)
             for k in chaves:
                 k = re.sub(r'[<>:"/\\|?*]', '-', k).strip().rstrip('.')
                 man.setdefault(cod, {}).setdefault(k, []).append([de, ate, arq])
@@ -73,4 +87,5 @@ for pais in sorted(os.listdir(ORIG)):
 for p in man.values():
     for k in p: p[k].sort(key=lambda e: (not (e[0] == 0 and e[1] is None), e[0]))
 json.dump(man, open(os.path.join(DEST, 'manifest.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
+if os.environ.get('LOGOS_ORIGEM'): json.dump(origem, open(os.environ['LOGOS_ORIGEM'], 'w'), ensure_ascii=False)
 print({k: len(v) for k, v in man.items()}, sum(len(x) for v in man.values() for x in v.values()), 'entradas')

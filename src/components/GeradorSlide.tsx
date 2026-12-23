@@ -4,6 +4,8 @@
  * um quadro na cor do partido. As fotos não saem do site: quem monta o slide escolhe a imagem no próprio computador. */
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Montserrat, DM_Sans } from 'next/font/google';
+import { mapaMenor, ouvirMapaMenor, guardarMapaMenor } from '@/lib/mapaMenor';
+import { tirarFundo } from '@/lib/tirarFundo';
 
 const montserrat = Montserrat({ subsets: ['latin'], weight: ['400', '700', '800', '900'], display: 'swap' });
 const dmSans = DM_Sans({ subsets: ['latin'], weight: ['300', '400', '700'], style: ['normal', 'italic'], display: 'swap' });
@@ -39,6 +41,20 @@ export interface DadosSlide {
   pais?: string;
 }
 type MapaSvg = { svg: string; w: number; h: number } | null;
+/** foto escolhida no computador: arrastar (dx, dy em fração do quadro), zoom e fundo tirado (ADR 0073) */
+type Imagem = HTMLImageElement | HTMLCanvasElement;
+interface Foto { orig: HTMLImageElement; semFundo: HTMLCanvasElement | null; usarSemFundo: boolean; z: number; dx: number; dy: number; tirando?: boolean; erro?: boolean }
+const imagemDa = (f: Foto): Imagem => (f.usarSemFundo && f.semFundo ? f.semFundo : f.orig);
+const larg = (im: Imagem) => (im instanceof HTMLImageElement ? im.naturalWidth : im.width);
+const alt = (im: Imagem) => (im instanceof HTMLImageElement ? im.naturalHeight : im.height);
+/** foto no quadro: cobre o quadro, presa embaixo; o zoom cresce a partir da base e o arrasto desloca */
+function fotoNoQuadro(g: CanvasRenderingContext2D, f: Foto, x: number, y: number, w: number, h: number, centro = false) {
+  const im = imagemDa(f), iw = larg(im), ih = alt(im);
+  const s = Math.max(w / iw, h / ih) * f.z, dw = iw * s, dh = ih * s;
+  const px = x + (w - dw) / 2 + f.dx * w, py = (centro ? y + (h - dh) / 2 : y + h - dh) + f.dy * h;
+  g.drawImage(im, px, py, dw, dh);
+}
+type Canto = 'dir-baixo' | 'esq-baixo' | 'dir-cima' | 'esq-cima';
 
 const W = 1920, H = 1080;
 const FOTO = { w: 470, h: 556, y: 188, r: 30 };
@@ -75,8 +91,20 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
   const [titular, setTitular] = useState('');
   const [comMapa, setComMapa] = useState(!!mapa);
   const [nPeq, setNPeq] = useState(Math.min(3, Math.max(0, dados.cands.length - 2)));
-  const [fotos, setFotos] = useState<Record<string, HTMLImageElement>>({});
+  const [fotos, setFotos] = useState<Record<string, Foto>>({});
   const [imgMapa, setImgMapa] = useState<HTMLImageElement | null>(null);
+  // mapa menor (guardado no menu do mapa): fica pequeno no canto da área do mapa
+  const [menor, setMenor] = useState(mapaMenor());
+  useEffect(() => ouvirMapaMenor(() => setMenor(mapaMenor())), []);
+  const [comMenor, setComMenor] = useState(true);
+  const [canto, setCanto] = useState<Canto>('dir-baixo');
+  const [tamMenor, setTamMenor] = useState(34);
+  const [imgMenor, setImgMenor] = useState<HTMLImageElement | null>(null);
+  useEffect(() => {
+    if (!menor) { setImgMenor(null); return; }
+    const url = URL.createObjectURL(new Blob([menor.svg], { type: 'image/svg+xml' }));
+    carregarImagem(url).then((im) => { setImgMenor(im); URL.revokeObjectURL(url); });
+  }, [menor]);
   const [fontes, setFontes] = useState(false);
   // logos dos partidos (ADR 0068, 0072)
   const [logos, setLogos] = useState<Record<string, HTMLImageElement>>({});
@@ -210,7 +238,7 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
       const ft = fotos.titular, d = 92, x = 20, y = 20;
       g.save(); g.beginPath(); g.arc(x + d / 2, y + d / 2, d / 2, 0, Math.PI * 2); g.clip();
       g.fillStyle = '#d9d9d9'; g.fillRect(x, y, d, d);
-      if (ft) { const s = Math.max(d / ft.width, d / ft.height); g.drawImage(ft, x + (d - ft.width * s) / 2, y, ft.width * s, ft.height * s); }
+      if (ft) fotoNoQuadro(g, ft, x, y, d, d, true);
       g.restore();
       texto('Titular', x + d + 14, 58, { peso: 400, px: 21, fam: fD, cor: '#eaeaea' });
       texto(titular.toUpperCase(), x + d + 14, 90, { peso: 800, px: 27, fam: fM, max: 420 });
@@ -219,11 +247,23 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
     // ---- mapa no meio
     if (comMapa && imgMapa) {
       const area = { x: 590, y: 140, w: W - 1180, h: (pequenos.length ? 690 : 900) };
-      const s = Math.min(area.w / imgMapa.width, area.h / imgMapa.height);
+      const pq = comMenor && imgMenor ? tamMenor / 100 : 0;
+      // com o mapa menor, o grande fica com o resto da largura, do lado oposto ao canto escolhido
+      const dir = canto.startsWith('dir'), cima = canto.endsWith('cima');
+      const grande = pq ? { x: dir ? area.x : area.x + area.w * pq * 0.55, y: area.y, w: area.w * (1 - pq * 0.55), h: area.h } : area;
+      const s = Math.min(grande.w / imgMapa.width, grande.h / imgMapa.height);
       const dw = imgMapa.width * s, dh = imgMapa.height * s;
       g.save(); g.shadowColor = 'rgba(0,0,0,.35)'; g.shadowBlur = 24;
-      g.drawImage(imgMapa, area.x + (area.w - dw) / 2, area.y + (area.h - dh) / 2, dw, dh);
+      g.drawImage(imgMapa, grande.x + (grande.w - dw) / 2, grande.y + (grande.h - dh) / 2, dw, dh);
       g.restore();
+      if (pq && imgMenor) {
+        const mw = area.w * pq, mh = area.h * pq * 1.1;
+        const s2 = Math.min(mw / imgMenor.width, mh / imgMenor.height), w2 = imgMenor.width * s2, h2 = imgMenor.height * s2;
+        const x2 = dir ? area.x + area.w - w2 : area.x, y2 = cima ? area.y : area.y + area.h - h2;
+        g.save(); g.shadowColor = 'rgba(0,0,0,.4)'; g.shadowBlur = 16;
+        g.drawImage(imgMenor, x2, y2, w2, h2);
+        g.restore();
+      }
     }
 
     // ---- os dois primeiros
@@ -234,7 +274,7 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
       q.addColorStop(0, cand.cor); q.addColorStop(1, escurecer(cand.cor, 0.45));
       g.save(); g.beginPath(); g.roundRect(x, FOTO.y, FOTO.w, FOTO.h, FOTO.r); g.fillStyle = q; g.shadowColor = 'rgba(0,0,0,.35)'; g.shadowBlur = 30; g.fill(); g.restore();
       g.save(); g.beginPath(); g.roundRect(x, FOTO.y, FOTO.w, FOTO.h, FOTO.r); g.clip();
-      if (ft) { const s = Math.max(FOTO.w / ft.width, FOTO.h / ft.height); g.drawImage(ft, x + (FOTO.w - ft.width * s) / 2, FOTO.y + FOTO.h - ft.height * s, ft.width * s, ft.height * s); }
+      if (ft) fotoNoQuadro(g, ft, x, FOTO.y, FOTO.w, FOTO.h);
       else silhueta(g, cx, FOTO.y + FOTO.h, FOTO.w * 0.78);
       g.restore();
       // selo: eleito, 2º turno ou fora
@@ -268,7 +308,7 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
       const k = i + 2, cx = W / 2 + (i - (pequenos.length - 1) / 2) * PEQ.gap, ft = fotos[`c${k}`];
       const r = PEQ.d / 2;
       g.save(); g.beginPath(); g.arc(cx, PEQ.cy, r, 0, Math.PI * 2); g.fillStyle = cand.cor; g.fill(); g.clip();
-      if (ft) { const s = Math.max(PEQ.d / ft.width, PEQ.d / ft.height); g.drawImage(ft, cx - ft.width * s / 2, PEQ.cy + r - ft.height * s, ft.width * s, ft.height * s); }
+      if (ft) fotoNoQuadro(g, ft, cx - r, PEQ.cy - r, PEQ.d, PEQ.d);
       else silhueta(g, cx, PEQ.cy + r, PEQ.d * 0.8);
       g.restore();
       g.beginPath(); g.arc(cx, PEQ.cy, r - PEQ.anel / 2, 0, Math.PI * 2); g.strokeStyle = cand.cor; g.lineWidth = PEQ.anel; g.stroke();
@@ -277,7 +317,7 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
       texto(fmtPct(cand.pct), cx, 1046, { peso: 900, px: 36, fam: fM, al: 'center', max: PEQ.gap - 16 });
       texto(`${fmtVotos(cand.votos)} votos`, cx, 1066, { peso: 400, px: 13, fam: fD, al: 'center', cor: '#e0e0e0', max: PEQ.gap - 16 });
     });
-  }, [ano, turno, local, tipo, titular, comMapa, imgMapa, grandes, pequenos, fotos, logos, definitivo, fM, fD]);
+  }, [ano, turno, local, tipo, titular, comMapa, imgMapa, comMenor, imgMenor, canto, tamMenor, grandes, pequenos, fotos, logos, definitivo, fM, fD]);
 
   useEffect(() => { if (fontes) desenhar(); }, [fontes, desenhar]);
 
@@ -285,8 +325,63 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
     const f = e.target.files?.[0];
     if (!f) return;
     const url = URL.createObjectURL(f);
-    carregarImagem(url).then((im) => { if (im) setFotos((x) => ({ ...x, [k]: im })); });
+    carregarImagem(url).then((im) => { if (im) setFotos((x) => ({ ...x, [k]: { orig: im, semFundo: null, usarSemFundo: false, z: 1, dx: 0, dy: 0 } })); });
   };
+  const mudarFoto = (k: string, m: Partial<Foto>) => setFotos((x) => (x[k] ? { ...x, [k]: { ...x[k], ...m } } : x));
+  const alternarFundo = async (k: string) => {
+    const f = fotos[k];
+    if (!f) return;
+    if (f.semFundo) { mudarFoto(k, { usarSemFundo: !f.usarSemFundo }); return; }
+    mudarFoto(k, { tirando: true, erro: false });
+    try { const c = await tirarFundo(f.orig); mudarFoto(k, { semFundo: c, usarSemFundo: true, tirando: false }); }
+    catch { mudarFoto(k, { tirando: false, erro: true }); }
+  };
+
+  // arrastar a foto direto na prévia e girar a roda para o zoom
+  const regioes = useCallback(() => {
+    const r: { k: string; x: number; y: number; w: number; h: number }[] = [];
+    if (titular.trim()) r.push({ k: 'titular', x: 20, y: 20, w: 92, h: 92 });
+    grandes.forEach((_, i) => r.push({ k: `c${i}`, x: COL[i] - FOTO.w / 2, y: FOTO.y, w: FOTO.w, h: FOTO.h }));
+    pequenos.forEach((_, i) => { const cx = W / 2 + (i - (pequenos.length - 1) / 2) * PEQ.gap; r.push({ k: `c${i + 2}`, x: cx - PEQ.d / 2, y: PEQ.cy - PEQ.d / 2, w: PEQ.d, h: PEQ.d }); });
+    return r;
+  }, [titular, grandes, pequenos]);
+  const ponto = (e: { clientX: number; clientY: number }) => {
+    const b = cv.current!.getBoundingClientRect();
+    return { x: ((e.clientX - b.left) * W) / b.width, y: ((e.clientY - b.top) * H) / b.height };
+  };
+  const achar = (p: { x: number; y: number }) => regioes().find((q) => fotos[q.k] && p.x >= q.x && p.x <= q.x + q.w && p.y >= q.y && p.y <= q.y + q.h);
+  const arrasto = useRef<{ k: string; x: number; y: number; w: number; h: number; dx: number; dy: number; id: number } | null>(null);
+  const [sobre, setSobre] = useState(false);
+  const [arrastando, setArrastando] = useState(false);
+  const aoApertar = (e: React.PointerEvent<HTMLCanvasElement>) => {
+    const p = ponto(e), q = achar(p);
+    if (!q) return;
+    const f = fotos[q.k];
+    arrasto.current = { k: q.k, x: p.x, y: p.y, w: q.w, h: q.h, dx: f.dx, dy: f.dy, id: e.pointerId };
+    e.currentTarget.setPointerCapture(e.pointerId);
+    setArrastando(true);
+  };
+  const aoMover = (e: React.PointerEvent<HTMLCanvasElement>) => {
+    const p = ponto(e), a = arrasto.current;
+    if (!a) { setSobre(!!achar(p)); return; }
+    mudarFoto(a.k, { dx: a.dx + (p.x - a.x) / a.w, dy: a.dy + (p.y - a.y) / a.h });
+  };
+  const aoSoltar = () => { arrasto.current = null; setArrastando(false); };
+  const fotosRef = useRef(fotos); fotosRef.current = fotos;
+  const acharRef = useRef(achar); acharRef.current = achar;
+  useEffect(() => {
+    const c = cv.current;
+    if (!c) return;
+    const roda = (e: WheelEvent) => {
+      const q = acharRef.current(ponto(e));
+      if (!q) return;
+      e.preventDefault();
+      const f = fotosRef.current[q.k];
+      setFotos((x) => ({ ...x, [q.k]: { ...f, z: Math.min(6, Math.max(0.3, f.z * Math.exp(-e.deltaY * 0.0015))) } }));
+    };
+    c.addEventListener('wheel', roda, { passive: false });
+    return () => c.removeEventListener('wheel', roda);
+  }, []);
   const baixar = () => cv.current?.toBlob((b) => {
     if (!b) return;
     const url = URL.createObjectURL(b);
@@ -305,7 +400,8 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
           <button type="button" className="slide-fechar" onClick={aoFechar} aria-label="Fechar">×</button>
         </header>
         <div className="slide-corpo">
-          <div className="slide-previa"><canvas ref={cv} width={W} height={H} aria-label="Prévia do slide" /></div>
+          <div className="slide-previa"><canvas ref={cv} width={W} height={H} aria-label="Prévia do slide: arraste uma foto para encaixar e use a roda do mouse para o zoom"
+            className={arrastando ? 'arrastando' : sobre ? 'arrastavel' : undefined} onPointerDown={aoApertar} onPointerMove={aoMover} onPointerUp={aoSoltar} onPointerCancel={aoSoltar} onPointerLeave={() => { if (!arrasto.current) setSobre(false); }} /></div>
           <div className="slide-campos">
             <label>Ano<input value={ano} onChange={(e) => setAno(e.target.value)} /></label>
             <label>Turno<input value={turno} onChange={(e) => setTurno(e.target.value)} /></label>
@@ -313,7 +409,24 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
             <label>Eleição<input value={tipo} onChange={(e) => setTipo(e.target.value)} /></label>
             <label>Titular (opcional)<input value={titular} onChange={(e) => setTitular(e.target.value)} placeholder="Ex.: Fulano (PX)" /></label>
             {titular.trim() ? <label className="slide-foto">Foto do titular<input type="file" accept="image/*" onChange={escolherFoto('titular')} /></label> : null}
+            {titular.trim() && fotos.titular ? <AjusteFoto f={fotos.titular} mudar={(m) => mudarFoto('titular', m)} fundo={() => alternarFundo('titular')} /> : null}
             <label className="slide-check"><input type="checkbox" checked={comMapa} disabled={!mapa} onChange={(e) => setComMapa(e.target.checked)} /> Mapa no meio</label>
+            <fieldset className="slide-menor">
+              <legend>Mapa menor ao lado</legend>
+              {menor ? (
+                <>
+                  <label className="slide-check"><input type="checkbox" checked={comMenor} onChange={(e) => setComMenor(e.target.checked)} /> Mostrar o mapa guardado</label>
+                  <label>Canto
+                    <select value={canto} onChange={(e) => setCanto(e.target.value as Canto)}>
+                      <option value="dir-baixo">Embaixo, à direita</option><option value="esq-baixo">Embaixo, à esquerda</option>
+                      <option value="dir-cima">Em cima, à direita</option><option value="esq-cima">Em cima, à esquerda</option>
+                    </select>
+                  </label>
+                  <label>Tamanho ({tamMenor}%)<input type="range" min={20} max={50} value={tamMenor} onChange={(e) => setTamMenor(Number(e.target.value))} /></label>
+                  <button type="button" className="slide-esquecer" onClick={() => guardarMapaMenor(null)}>Esquecer o mapa guardado</button>
+                </>
+              ) : <p className="slide-dica">Para pôr um mapa mais simples ao lado (por exemplo, os estados), abra esse nível, use «Baixar → Guardar como mapa menor», volte ao nível detalhado e abra o slide de novo.</p>}
+            </fieldset>
             <label>Concorrentes embaixo
               <select value={nPeq} onChange={(e) => setNPeq(Number(e.target.value))}>
                 {[0, 1, 2, 3].filter((n) => n <= Math.max(0, cands.length - 2)).map((n) => <option key={n} value={n}>{n}</option>)}
@@ -327,14 +440,27 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
                     <input type="text" aria-label="Nome no slide" value={c.nome} onChange={(e) => setEdit((x) => ({ ...x, [i]: { ...x[i], nome: e.target.value } }))} /></label>
                   {i < 2 ? <input type="text" aria-label="Linha abaixo do nome" placeholder="Linha abaixo do nome (vice, partido)" value={c.vice ?? ''} onChange={(e) => setEdit((x) => ({ ...x, [i]: { ...x[i], vice: e.target.value } }))} /> : null}
                   <input type="file" accept="image/*" aria-label="Foto" onChange={escolherFoto(`c${i}`)} />
+                  {fotos[`c${i}`] ? <AjusteFoto f={fotos[`c${i}`]} mudar={(m) => mudarFoto(`c${i}`, m)} fundo={() => alternarFundo(`c${i}`)} /> : null}
                 </div>
               ))}
-              <p className="slide-dica">Sem foto, o quadro fica na cor do partido com uma silhueta. Uma foto em PNG sem fundo deixa a cor do partido aparecer atrás.</p>
+              <p className="slide-dica">Sem foto, o quadro fica na cor do partido com uma silhueta. Com foto, arraste-a na prévia para encaixar, use a roda do mouse (ou a barra) para o zoom e «Tirar fundo» para a cor do partido aparecer atrás. O fundo é tirado no seu navegador; a foto não sai do computador.</p>
             </fieldset>
             <button type="button" className="slide-baixar" onClick={baixar}>Baixar PNG (1920 × 1080)</button>
           </div>
         </div>
       </div>
+    </div>
+  );
+}
+
+function AjusteFoto({ f, mudar, fundo }: { f: Foto; mudar: (m: Partial<Foto>) => void; fundo: () => void }) {
+  return (
+    <div className="slide-ajuste-foto">
+      <span>Zoom</span>
+      <input type="range" min={0.3} max={4} step={0.01} value={f.z} aria-label="Zoom da foto" onChange={(e) => mudar({ z: Number(e.target.value) })} />
+      <button type="button" onClick={fundo} disabled={f.tirando}>{f.tirando ? 'Tirando o fundo…' : f.usarSemFundo ? 'Fundo original' : 'Tirar fundo'}</button>
+      <button type="button" onClick={() => mudar({ z: 1, dx: 0, dy: 0 })}>Centralizar</button>
+      {f.erro ? <span>Não deu para tirar o fundo agora (sem internet para baixar o modelo?).</span> : null}
     </div>
   );
 }
@@ -353,12 +479,13 @@ function selo(g: CanvasRenderingContext2D, cx: number, cy: number, cor: string, 
 }
 function circuloPartido(g: CanvasRenderingContext2D, cx: number, cy: number, d: number, cor: string, sigla: string, fam: string, logo?: HTMLImageElement) {
   if (logo) {
-    // logo no círculo branco, inteira (contain), com a borda branca
-    g.save(); g.beginPath(); g.arc(cx, cy, d / 2, 0, Math.PI * 2); g.fillStyle = '#fff'; g.fill(); g.clip();
-    const s = Math.min((d * 0.86) / logo.width, (d * 0.86) / logo.height);
-    g.drawImage(logo, cx - (logo.width * s) / 2, cy - (logo.height * s) / 2, logo.width * s, logo.height * s);
+    // logo com contorno branco que segue o formato dela (ADR 0073): redonda só se a logo for redonda
+    const lw0 = logo.naturalWidth || logo.width, lh0 = logo.naturalHeight || logo.height;
+    const s = Math.min((d * 1.7) / lw0, d / lh0), lw = lw0 * s, lh = lh0 * s;
+    const spr = contornoLogo(logo, lw, lh, Math.max(3, d / 14));
+    g.save(); g.shadowColor = 'rgba(0,0,0,.4)'; g.shadowBlur = d / 5; g.shadowOffsetY = d / 30;
+    g.drawImage(spr, cx - spr.width / 2, cy - spr.height / 2);
     g.restore();
-    g.beginPath(); g.arc(cx, cy, d / 2, 0, Math.PI * 2); g.lineWidth = Math.max(3, d / 16); g.strokeStyle = '#fff'; g.stroke();
     return;
   }
   g.beginPath(); g.arc(cx, cy, d / 2, 0, Math.PI * 2); g.fillStyle = cor; g.fill(); g.lineWidth = Math.max(3, d / 16); g.strokeStyle = '#fff'; g.stroke();
@@ -370,4 +497,29 @@ function circuloPartido(g: CanvasRenderingContext2D, cx: number, cy: number, d: 
   while (g.measureText(s).width > d * 0.8 && px > 7) { px -= 1; g.font = `800 ${px}px ${fam}, Arial, sans-serif`; }
   g.fillStyle = luz(cor) > 0.7 ? '#111' : '#fff'; g.textAlign = 'center'; g.textBaseline = 'middle';
   g.fillText(s, cx, cy + 1); g.textBaseline = 'alphabetic';
+}
+
+/** a logo com um contorno branco de `b` px em volta da parte não transparente (cache por tamanho) */
+const contornos = new WeakMap<HTMLImageElement, Map<string, HTMLCanvasElement>>();
+function contornoLogo(logo: HTMLImageElement, lw: number, lh: number, b: number): HTMLCanvasElement {
+  const chave = `${Math.round(lw)}x${Math.round(lh)}x${Math.round(b)}`;
+  const m = contornos.get(logo) ?? new Map<string, HTMLCanvasElement>();
+  contornos.set(logo, m);
+  const ja = m.get(chave);
+  if (ja) return ja;
+  const c = document.createElement('canvas');
+  c.width = Math.ceil(lw + 2 * b + 2); c.height = Math.ceil(lh + 2 * b + 2);
+  const g = c.getContext('2d')!;
+  const x0 = (c.width - lw) / 2, y0 = (c.height - lh) / 2;
+  // silhueta engordada: a logo desenhada em volta, em vários ângulos e raios, depois pintada de branco
+  for (const r of [b, b * 0.66, b * 0.33]) for (let k = 0; k < 32; k++) {
+    const t = (k / 32) * Math.PI * 2;
+    g.drawImage(logo, x0 + Math.cos(t) * r, y0 + Math.sin(t) * r, lw, lh);
+  }
+  g.globalCompositeOperation = 'source-in';
+  g.fillStyle = '#fff'; g.fillRect(0, 0, c.width, c.height);
+  g.globalCompositeOperation = 'source-over';
+  g.drawImage(logo, x0, y0, lw, lh);
+  m.set(chave, c);
+  return c;
 }

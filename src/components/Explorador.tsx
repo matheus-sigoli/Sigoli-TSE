@@ -307,10 +307,31 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
     const bbox = juntas.length ? caixaGeo({ type: 'FeatureCollection', features: juntas }) : d.malha.bbox;
     return { ...malhaLocaisBruta, dados: { ...d, malha: { ...d.malha, municipios: municipiosF, bbox }, pontos: pontosF } };
   }, [malhaLocaisBruta, locaisDosBairros]);
+  // zonas do estado em anos antigos (ADR 0073): cidade com resultado por zona mas sem nenhuma zona desenhada (ex.: Santana
+  // de Parnaíba em 1994, que votava na zona de Barueri) entra com o contorno do município, com o id da zona dela
+  const malhaZonasCheia = useMemo(() => {
+    const z = malhaZonas.dados, base = malhaUf.dados, r = resultadoBruto.dados?.mun as Record<string, { t?: number[] }> | undefined;
+    if (!z || !base || !r) return z;
+    const desenhadas = new Set(z.municipios.features.map((f) => String(f.id)));
+    const comZona = new Set(z.municipios.features.map((f) => String((f.properties as { ibge?: string } | null)?.ibge)));
+    const porCidade = new Map<string, string[]>();
+    for (const k of Object.keys(r)) {
+      const m = /^(\d{7})-(\d+)$/.exec(k);
+      if (!m || desenhadas.has(k) || comZona.has(m[1])) continue;
+      porCidade.set(m[1], [...(porCidade.get(m[1]) ?? []), k]);
+    }
+    if (!porCidade.size) return z;
+    const votosDe = (k: string) => r[k]?.t?.[1] ?? 0;
+    const extra = base.municipios.features.filter((f) => porCidade.has(String(f.id))).map((f) => {
+      const ib = String(f.id), k = porCidade.get(ib)!.sort((a, b) => votosDe(b) - votosDe(a))[0];
+      return { ...f, id: k, properties: { ...(f.properties ?? {}), id: k, ibge: ib, zona: k.split('-')[1], cidadeInteira: true } as GeoJSON.GeoJsonProperties };
+    });
+    return { ...z, municipios: { ...z.municipios, features: [...z.municipios.features, ...extra] } };
+  }, [malhaZonas.dados, malhaUf.dados, resultadoBruto.dados]);
   const malha = porEstado ? { dados: malhaEstados.dados, carregando: malhaEstados.carregando }
     : malhaLocais
       ? { dados: malhaLocais.dados?.malha ?? null, carregando: malhaLocais.carregando || (regiaoNivel && !cidadesRegiao) }
-      : !cid && nivel === 'zonas' && abr !== 'br' && abr !== 'exterior' ? { dados: malhaZonas.dados, carregando: malhaZonas.carregando }
+      : !cid && nivel === 'zonas' && abr !== 'br' && abr !== 'exterior' ? { dados: malhaZonasCheia, carregando: malhaZonas.carregando }
       : { dados: malhaEstado, carregando: malhaUf.carregando };
 
   const municipios = useMunicipios(ano);

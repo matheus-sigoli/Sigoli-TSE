@@ -737,3 +737,14 @@ html.arrastando-coluna, html.arrastando-coluna * { cursor: col-resize !important
 .cor-hex .degrade i { flex: 1; }
 .cor-hex button { padding: 6px 10px; border: 0; border-radius: var(--r-1); background: var(--confirma); color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
 .cor-hex button:disabled { opacity: .5; cursor: default; }
+
+/* aviso curto no mapa ("mapa guardado") e editor da foto no slide (ADR 0073) */
+.mapa-aviso { position: absolute; left: 50%; bottom: 16px; transform: translateX(-50%); z-index: 6; padding: 8px 12px; border-radius: var(--r-1); background: var(--text); color: var(--surface); font-size: var(--fs-1); box-shadow: var(--shadow); max-width: 90%; text-align: center; }
+.slide-previa canvas.arrastavel { cursor: grab; touch-action: none; }
+.slide-previa canvas.arrastando { cursor: grabbing; touch-action: none; }
+.slide-ajuste-foto { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; font-size: 12px; color: var(--muted); }
+.slide-ajuste-foto input[type='range'] { flex: 1 1 90px; min-width: 70px; }
+.slide-ajuste-foto button { padding: 4px 8px; border: 1px solid var(--line); border-radius: var(--r-1); background: var(--surface-2); color: var(--text); font: inherit; cursor: pointer; }
+.slide-ajuste-foto button:disabled { opacity: .6; cursor: progress; }
+.slide-menor { display: flex; flex-direction: column; gap: 6px; }
+.slide-esquecer { align-self: flex-start; padding: 4px 8px; border: 1px solid var(--line); border-radius: var(--r-1); background: var(--surface-2); color: var(--text); font: inherit; font-size: 12px; cursor: pointer; }
