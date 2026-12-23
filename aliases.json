@@ -1,0 +1,100 @@
+{
+ "Argentina": {
+  "PDP": [
+   "Partido Demócrata Progresista"
+  ],
+  "FAP": [
+   "Frente Amplio Progresista"
+  ]
+ },
+ "Bolivia": {
+  "NFR": [
+   "NFR"
+  ],
+  "Comunidad Ciudadana": [
+   "Comunidad Ciudadana"
+  ]
+ },
+ "Chile": {
+  "Frente Amplio": [
+   "Frente Amplio"
+  ]
+ },
+ "Colombia": {
+  "ANAPO": [
+   "ANAPO"
+  ],
+  "AD M-19": [
+   "AD M-19"
+  ],
+  "Nuevo Liberalismo": [
+   "Nuevo Liberalismo"
+  ]
+ },
+ "Costa Rica": {
+  "ML": [
+   "ML"
+  ],
+  "Restauración Nacional": [
+   "Restauración Nacional"
+  ],
+  "Nueva República": [
+   "Nueva República",
+   "PNR"
+  ],
+  "PLP": [
+   "PLP",
+   "Liberal Progresista"
+  ]
+ },
+ "Espanha": {
+  "PSP": [
+   "PSP"
+  ]
+ },
+ "Franca": {
+  "RPR": [
+   "RPR"
+  ],
+  "NFP": [
+   "UG"
+  ],
+  "MPF": [
+   "MPF"
+  ]
+ },
+ "Japao": {
+  "Minna": [
+   "Minna"
+  ]
+ },
+ "Peru": {
+  "Frente Amplio": [
+   "el Frente Amplio Por Justicia, Vida y Libertad"
+  ],
+  "Podemos Perú": [
+   "Podemos Peru"
+  ],
+  "Avanza País": [
+   "Avanza Pais - Partido de Integracion Social"
+  ]
+ },
+ "Portugal": {
+  "PRD": [
+   "PRD"
+  ]
+ },
+ "Paraguai": {
+  "PEN": [
+   "PEN"
+  ]
+ },
+ "Reino Unido": {
+  "Lib Dem": [
+   "Lib Dem"
+  ],
+  "DUP": [
+   "DUP"
+  ]
+ }
+}
