@@ -1,0 +1,24 @@
+# Logos: fontes (scripts/logos/fontes.sh) → ramo logos-fontes.
+name: Fontes Logos
+on:
+  workflow_dispatch:
+  push:
+    branches-ignore: [main]
+    paths: [scripts/logos/fontes.sh, .github/workflows/logos-fontes.yml]
+jobs:
+  baixar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash scripts/logos/fontes.sh 2>&1 | tee log.txt; mkdir -p out; cp log.txt out/
+      - name: Gravar no ramo logos-fontes
+        run: |
+          cd out
+          git init -q && git checkout -q -b logos-fontes
+          git -c user.name="Matheus Sigoli" -c user.email="224589668+matheus-sigoli@users.noreply.github.com" add -A
+          find . -size +95M -not -path './.git/*' -exec git rm -q --cached {} \;
+          git -c user.name="Matheus Sigoli" -c user.email="224589668+matheus-sigoli@users.noreply.github.com" commit -qm "Fontes Logos"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" logos-fontes
