@@ -1,0 +1,32 @@
+# Colômbia: baixa do CEDAE (espelho da Datasketch) os resultados de Senado, Câmara, governador, prefeito, assembleia e
+# concelho e grava no ramo co-cedae-fontes (comprimidos), para montar os mapas fora do Actions (ADR 0078).
+name: Fontes Colômbia (CEDAE, outros cargos)
+on:
+  workflow_dispatch:
+  push:
+    branches: [co-cedae-cargos]
+    paths: [scripts/paises/co-cedae-cargos.txt, .github/workflows/co-cedae-cargos.yml]
+jobs:
+  baixar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p out
+          while read -r p; do
+            f=out/$(echo "$p" | tr '/' '-' | tr 'A-Z' 'a-z')
+            curl -sS -L -m 600 --retry 3 -o "$f" "https://s3.amazonaws.com/cedae.dskt.ch/resultados/$p" && echo "OK $p $(wc -c < "$f")" || echo "FALHOU $p"
+            gzip -9 -f "$f"
+          done < scripts/paises/co-cedae-cargos.txt
+          ls -la out
+      - name: Gravar no ramo co-cedae-fontes
+        run: |
+          cd out
+          git init -q && git checkout -q -b co-cedae-fontes
+          git -c user.name="Matheus Sigoli" -c user.email="224589668+matheus-sigoli@users.noreply.github.com" add -A
+          find . -size +95M -not -path './.git/*' -exec git rm -q --cached {} \;
+          git -c user.name="Matheus Sigoli" -c user.email="224589668+matheus-sigoli@users.noreply.github.com" commit -qm "Fontes Colômbia (CEDAE, outros cargos)"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" co-cedae-fontes
