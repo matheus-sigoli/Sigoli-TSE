@@ -163,6 +163,8 @@ def main():
                 print('erro ao baixar', arq, e)
         time.sleep(0.3)
     os.makedirs(AUTO, exist_ok=True)
+    from dedup import deduplicar  # logos iguais viram um arquivo só (ADR 0081)
+    deduplicar(LOGOS, manif)
     json.dump(manif, open(MANIF, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     json.dump(reg, open(REGISTRO, 'w', encoding='utf-8'), ensure_ascii=False, indent=1, sort_keys=True)
     print(novos, 'logos novas em', AUTO)
