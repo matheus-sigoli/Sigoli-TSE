@@ -58,7 +58,9 @@ export interface PaisSimples {
   semBrancos?: boolean;
 }
 
-export interface CandidatoSimples { k: string; n: string; s: string; cor?: string }
+export interface CandidatoSimples { k: string; n: string; s: string; cor?: string;
+  /** soma de vários («Outros», Colômbia, ADR 0078): aparece no painel, mas nunca conta como vencedor de uma área */
+  ag?: 1 }
 /** [inscritos (0: sem dado), votos emitidos, brancos, nulos, votos de cada candidato...] */
 export type LinhaSimples = number[];
 export interface ArquivoSimples {
@@ -130,9 +132,14 @@ export const somarSimples = (ls: LinhaSimples[], n: number): LinhaSimples => {
   for (const l of ls) l.forEach((x, i) => { r[i] += x || 0; });
   return r;
 };
+/** candidatos que são soma de vários, no arquivo aberto agora (o explorador marca ao abrir; ADR 0078) */
+let agregados = new Set<number>();
+export const marcarAgregados = (a: ArquivoSimples | null | undefined) => {
+  agregados = new Set((a?.cands ?? []).flatMap((c, i) => (c.ag ? [i] : [])));
+};
 export const vencedorSimples = (l: LinhaSimples) => {
   let max = 0, iv = -1;
-  for (let i = 4; i < l.length; i++) if (l[i] > max) { max = l[i]; iv = i - 4; }
+  for (let i = 4; i < l.length; i++) if (l[i] > max && !agregados.has(i - 4)) { max = l[i]; iv = i - 4; }
   return iv;
 };
 
