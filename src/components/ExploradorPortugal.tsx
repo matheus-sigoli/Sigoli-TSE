@@ -238,8 +238,9 @@ export default function ExploradorPortugal({ eleicao }: { eleicao: EleicaoPT }) 
     const t = total!, base = t.vot || 1;
     return { ano: String(eleicao.ano), turno: eleicao.aba ? eleicao.aba.replace('ª volta', 'º turno') : '', pais: 'pt', local: titulo,
       tipo: eleicao.tipo === 'pr' ? 'Eleições presidenciais' : 'Eleições legislativas', arquivo: `sigoli-portugal-${eleicao.slug}`,
+      legislativo: eleicao.tipo === 'ar', data: eleicao.data,
       cands: a!.partidos.map((c, i) => ({ c, i, v: t.v[i] ?? 0 })).filter((x) => x.v > 0).sort((x, y) => y.v - x.v)
-        .map((x) => ({ ...((ld) => (ld ? { nome: ld, vice: x.c.n } : { nome: x.c.n }))(eleicao.tipo === 'ar' ? liderDe('pt', eleicao.ano, x.c.k) : null), partido: x.c.s, logo: pastaLogo(x.c.k || x.c.s), pct: x.v / base, votos: x.v, cor: cores[x.i]?.['50'] ?? NEUTRO['50'] })) };
+        .map((x) => ({ ...((ld) => (ld ? { nome: ld, vice: x.c.n } : { nome: x.c.n }))(eleicao.tipo === 'ar' ? liderDe('pt', eleicao.ano, x.c.k) : null), partido: x.c.s, logo: pastaLogo(x.c.k || x.c.s), pct: x.v / base, votos: x.v, cor: cores[x.i]?.['50'] ?? NEUTRO['50'], ...(t.m?.[x.i] ? { cadeiras: t.m[x.i] } : {}) })) };
   };
   return (
     <div className="app" style={{ '--col-esq': `${larguras.esq}px`, '--col-dir': `${larguras.dir}px` } as React.CSSProperties}>

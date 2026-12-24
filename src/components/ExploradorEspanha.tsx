@@ -246,7 +246,8 @@ export default function ExploradorEspanha({ eleicao }: { eleicao: string }) {
   const [slide, setSlide] = useState<{ dados: DadosSlide; mapa: { svg: string; w: number; h: number } | null } | null>(null);
   const dadosSlide = (): DadosSlide => {
     return { ano: el.data.slice(-4), turno: '', pais: 'es', local: titulo, tipo: 'Elecciones generales — Congreso', arquivo: `sigoli-espanha-${eleicao}`,
-      cands: linhas.filter((l) => l.votos > 0).sort((x, y) => y.votos - x.votos).map((l) => ({ ...((ld) => (ld ? { nome: ld, vice: l.partido.n } : { nome: l.partido.n }))(liderDe('es', eleicao, l.partido.k)), partido: l.partido.s || l.partido.n, logo: pastaLogo(l.partido.k || l.partido.s), pct: l.pct, votos: l.votos, cor: l.faixas['50'] })) };
+      legislativo: linhas.some((l) => (l.cadeiras ?? 0) > 0), data: el.data,
+      cands: linhas.filter((l) => l.votos > 0).sort((x, y) => y.votos - x.votos).map((l) => ({ ...((ld) => (ld ? { nome: ld, vice: l.partido.n } : { nome: l.partido.n }))(liderDe('es', eleicao, l.partido.k)), partido: l.partido.s || l.partido.n, logo: pastaLogo(l.partido.k || l.partido.s), pct: l.pct, votos: l.votos, cor: l.faixas['50'], ...(l.cadeiras ? { cadeiras: l.cadeiras } : {}) })) };
   };
   return (
     <div className="app" style={{ '--col-esq': `${larguras.esq}px`, '--col-dir': `${larguras.dir}px` } as React.CSSProperties}>
