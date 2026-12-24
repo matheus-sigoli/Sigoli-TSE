@@ -698,10 +698,22 @@ html.arrastando-coluna, html.arrastando-coluna * { cursor: col-resize !important
 .slide-topo { display: flex; justify-content: space-between; align-items: center; padding: 12px 16px; border-bottom: 1px solid var(--line); }
 .slide-topo h2 { margin: 0; font-size: var(--fs-4); }
 .slide-fechar { background: none; border: 0; color: var(--text); font-size: 28px; line-height: 1; cursor: pointer; }
-.slide-corpo { display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: 16px; padding: 16px; }
-@media (max-width: 900px) { .slide-corpo { grid-template-columns: 1fr; } }
-.slide-previa canvas { width: 100%; height: auto; aspect-ratio: 16 / 9; display: block; border-radius: 6px; background: #111; }
-.slide-campos { display: flex; flex-direction: column; gap: 10px; font-size: var(--fs-2); }
+.slide-corpo { display: flex; flex-direction: column; gap: 12px; padding: 16px; }
+/* os campos ficam embaixo da prévia (ADR 0077); a prévia não passa de ~60% da altura, para os campos aparecerem logo abaixo */
+.slide-dica-previa { margin-top: -6px; text-align: center; }
+.slide-previa canvas { width: min(100%, calc(60dvh * 16 / 9)); margin-inline: auto; height: auto; aspect-ratio: 16 / 9; display: block; border-radius: 6px; background: #111; }
+.slide-campos { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; align-items: start; font-size: var(--fs-2); }
+.slide-campos .slide-geral { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; align-items: end; }
+.slide-campos .slide-geral > legend { grid-column: 1 / -1; }
+.slide-campos .slide-menor { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; align-items: end; }
+.slide-campos .slide-menor > legend, .slide-campos .slide-menor > .slide-dica { grid-column: 1 / -1; }
+.slide-campos .slide-cands { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 10px; }
+.slide-campos .slide-cands > legend { grid-column: 1 / -1; }
+.slide-campos .slide-cands > .slide-dica { grid-column: 1 / -1; }
+.slide-campos .slide-baixar { grid-column: 1 / -1; justify-self: end; min-width: 240px; }
+.slide-geral > div { display: flex; flex-direction: column; gap: 6px; }
+.slide-campos .realce { outline: 2px solid var(--accent, #2563eb); outline-offset: 2px; border-radius: var(--r-1); transition: outline-color .3s; }
+@media (max-width: 700px) { .slide-campos .slide-baixar { justify-self: stretch; } }
 .slide-campos label { display: flex; flex-direction: column; gap: 4px; color: var(--muted); }
 .slide-campos input:not([type]), .slide-campos input[type='text'], .slide-campos select { padding: 7px 9px; border: 1px solid var(--line); border-radius: var(--r-1); background: var(--surface-2); color: var(--text); font: inherit; }
 .slide-campos .slide-check { flex-direction: row; align-items: center; gap: 8px; color: var(--text); }
@@ -712,8 +724,7 @@ html.arrastando-coluna, html.arrastando-coluna * { cursor: col-resize !important
 .slide-foto input { font-size: 12px; color: var(--muted); }
 .slide-dica { margin: 0; color: var(--muted); font-size: 12px; }
 .slide-baixar { padding: 10px 12px; border-radius: var(--r-1); border: 0; background: var(--confirma); color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
-.slide-cand { display: flex; flex-direction: column; gap: 4px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
-.slide-cand:last-of-type { border-bottom: 0; }
+.slide-cand { display: flex; flex-direction: column; gap: 4px; padding: 8px; border: 1px solid var(--line); border-radius: var(--r-1); background: var(--surface-2); }
 .slide-cand input[type='text'] { padding: 6px 8px; border: 1px solid var(--line); border-radius: var(--r-1); background: var(--surface-2); color: var(--text); font: inherit; }
 /* linhas e ilhas (ADR 0069) */
 .mapa-ajustes { width: 290px; display: flex; flex-direction: column; gap: 12px; padding: 12px; }
@@ -740,6 +751,7 @@ html.arrastando-coluna, html.arrastando-coluna * { cursor: col-resize !important
 
 /* aviso curto no mapa ("mapa guardado") e editor da foto no slide (ADR 0073) */
 .mapa-aviso { position: absolute; left: 50%; bottom: 16px; transform: translateX(-50%); z-index: 6; padding: 8px 12px; border-radius: var(--r-1); background: var(--text); color: var(--surface); font-size: var(--fs-1); box-shadow: var(--shadow); max-width: 90%; text-align: center; }
+.slide-previa canvas.com-foto { touch-action: none; }
 .slide-previa canvas.arrastavel { cursor: grab; touch-action: none; }
 .slide-previa canvas.arrastando { cursor: grabbing; touch-action: none; }
 .slide-ajuste-foto { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; font-size: 12px; color: var(--muted); }
@@ -786,3 +798,4 @@ html.arrastando-coluna, html.arrastando-coluna * { cursor: col-resize !important
   .filtros.simulador[data-recolhido='true'] { max-height: none; overflow: visible; }
   .filtros.simulador[data-recolhido='true'] > :not(.sim-barra-celular) { display: none; }
 }
+.slide-geral > div:empty { display: none; }
