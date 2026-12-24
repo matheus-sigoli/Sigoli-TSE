@@ -50,10 +50,25 @@ const imagemDa = (f: Foto): Imagem => (f.usarSemFundo && f.semFundo ? f.semFundo
 const larg = (im: Imagem) => (im instanceof HTMLImageElement ? im.naturalWidth : im.width);
 const alt = (im: Imagem) => (im instanceof HTMLImageElement ? im.naturalHeight : im.height);
 /** foto no quadro: cobre o quadro, presa embaixo; o zoom cresce a partir da base e o arrasto desloca */
+/** zoom mínimo: com o fundo original a foto sempre cobre o quadro; sem fundo pode ficar menor (aparece a cor do partido) */
+const zMin = (f: Foto) => (f.usarSemFundo && f.semFundo ? 0.3 : 1);
+/** o deslocamento preso ao limite (ADR 0077): a foto maior que o quadro não deixa borda vazia; a menor não sai dele */
+function limitar(f: Foto, w: number, h: number, centro = false): { z: number; dx: number; dy: number } {
+  const im = imagemDa(f), iw = larg(im), ih = alt(im);
+  const z = Math.max(zMin(f), f.z);
+  const s = Math.max(w / iw, h / ih) * z, dw = iw * s, dh = ih * s;
+  // a posição base (dx = dy = 0) e o intervalo permitido, em fração do quadro
+  const bx = (w - dw) / 2, by = centro ? (h - dh) / 2 : h - dh;
+  const [x0, x1] = dw >= w ? [w - dw, 0] : [0, w - dw];
+  const [y0, y1] = dh >= h ? [h - dh, 0] : [0, h - dh];
+  const preso = (v: number, a: number, b: number) => Math.min(Math.max(v, a), b);
+  return { z, dx: (preso(bx + f.dx * w, x0, x1) - bx) / w, dy: (preso(by + f.dy * h, y0, y1) - by) / h };
+}
 function fotoNoQuadro(g: CanvasRenderingContext2D, f: Foto, x: number, y: number, w: number, h: number, centro = false) {
   const im = imagemDa(f), iw = larg(im), ih = alt(im);
-  const s = Math.max(w / iw, h / ih) * f.z, dw = iw * s, dh = ih * s;
-  const px = x + (w - dw) / 2 + f.dx * w, py = (centro ? y + (h - dh) / 2 : y + h - dh) + f.dy * h;
+  const l = limitar(f, w, h, centro);
+  const s = Math.max(w / iw, h / ih) * l.z, dw = iw * s, dh = ih * s;
+  const px = x + (w - dw) / 2 + l.dx * w, py = (centro ? y + (h - dh) / 2 : y + h - dh) + l.dy * h;
   g.drawImage(im, px, py, dw, dh);
 }
 type Canto = 'dir-baixo' | 'esq-baixo' | 'dir-cima' | 'esq-cima';
@@ -358,23 +373,55 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
     return { x: ((e.clientX - b.left) * W) / b.width, y: ((e.clientY - b.top) * H) / b.height };
   };
   const achar = (p: { x: number; y: number }) => regioes().find((q) => fotos[q.k] && p.x >= q.x && p.x <= q.x + q.w && p.y >= q.y && p.y <= q.y + q.h);
-  const arrasto = useRef<{ k: string; x: number; y: number; w: number; h: number; dx: number; dy: number; id: number } | null>(null);
+  const arrasto = useRef<{ k: string; x: number; y: number; w: number; h: number; dx: number; dy: number; id: number; centro: boolean } | null>(null);
+  const toque = useRef<{ x: number; y: number } | null>(null);
+  // clicar (sem arrastar) num candidato, no título ou no titular leva aos campos dele (ADR 0077)
+  const campos = useRef<Record<string, HTMLElement | null>>({});
+  const [realce, setRealce] = useState<string | null>(null);
+  const alvoDoClique = (p: { x: number; y: number }): string => {
+    if (titular.trim() && p.x <= 130 && p.y <= 130) return 'titular';
+    for (let i = 0; i < grandes.length; i++) if (Math.abs(p.x - COL[i]) <= 300 && p.y >= FOTO.y - 20) return `c${i}`;
+    for (let i = 0; i < pequenos.length; i++) {
+      const cx = W / 2 + (i - (pequenos.length - 1) / 2) * PEQ.gap;
+      if (Math.abs(p.x - cx) <= PEQ.gap / 2 && p.y >= PEQ.cy - PEQ.d / 2 - 10) return `c${i + 2}`;
+    }
+    return 'geral';
+  };
+  const irPara = (k: string) => {
+    const el = campos.current[k];
+    if (!el) return;
+    el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    el.querySelector<HTMLInputElement>('input[type="text"], input:not([type])')?.focus({ preventScroll: true });
+    setRealce(k);
+    window.setTimeout(() => setRealce((x) => (x === k ? null : x)), 1600);
+  };
   const [sobre, setSobre] = useState(false);
   const [arrastando, setArrastando] = useState(false);
   const aoApertar = (e: React.PointerEvent<HTMLCanvasElement>) => {
     const p = ponto(e), q = achar(p);
+    toque.current = { x: e.clientX, y: e.clientY };
     if (!q) return;
-    const f = fotos[q.k];
-    arrasto.current = { k: q.k, x: p.x, y: p.y, w: q.w, h: q.h, dx: f.dx, dy: f.dy, id: e.pointerId };
+    const centro = q.k === 'titular';
+    const l = limitar(fotos[q.k], q.w, q.h, centro);
+    arrasto.current = { k: q.k, x: p.x, y: p.y, w: q.w, h: q.h, dx: l.dx, dy: l.dy, id: e.pointerId, centro };
     e.currentTarget.setPointerCapture(e.pointerId);
     setArrastando(true);
   };
   const aoMover = (e: React.PointerEvent<HTMLCanvasElement>) => {
     const p = ponto(e), a = arrasto.current;
     if (!a) { setSobre(!!achar(p)); return; }
-    mudarFoto(a.k, { dx: a.dx + (p.x - a.x) / a.w, dy: a.dy + (p.y - a.y) / a.h });
+    const f = fotos[a.k];
+    if (!f) return;
+    // guarda já o valor preso, para que voltar o arrasto responda na hora
+    const l = limitar({ ...f, dx: a.dx + (p.x - a.x) / a.w, dy: a.dy + (p.y - a.y) / a.h }, a.w, a.h, a.centro);
+    mudarFoto(a.k, { dx: l.dx, dy: l.dy });
   };
-  const aoSoltar = () => { arrasto.current = null; setArrastando(false); };
+  const aoSoltar = (e?: React.PointerEvent<HTMLCanvasElement>) => {
+    const t = toque.current;
+    toque.current = null;
+    arrasto.current = null; setArrastando(false);
+    if (e && e.type === 'pointerup' && t && Math.hypot(e.clientX - t.x, e.clientY - t.y) < 6) irPara(alvoDoClique(ponto(e)));
+  };
   const fotosRef = useRef(fotos); fotosRef.current = fotos;
   const acharRef = useRef(achar); acharRef.current = achar;
   useEffect(() => {
@@ -385,7 +432,9 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
       if (!q) return;
       e.preventDefault();
       const f = fotosRef.current[q.k];
-      setFotos((x) => ({ ...x, [q.k]: { ...f, z: Math.min(6, Math.max(0.3, f.z * Math.exp(-e.deltaY * 0.0015))) } }));
+      const z = Math.min(6, Math.max(zMin(f), f.z * Math.exp(-e.deltaY * 0.0015)));
+      const l = limitar({ ...f, z }, q.w, q.h, q.k === 'titular');
+      setFotos((x) => ({ ...x, [q.k]: { ...f, z, dx: l.dx, dy: l.dy } }));
     };
     c.addEventListener('wheel', roda, { passive: false });
     return () => c.removeEventListener('wheel', roda);
@@ -408,17 +457,28 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
           <button type="button" className="slide-fechar" onClick={aoFechar} aria-label="Fechar">×</button>
         </header>
         <div className="slide-corpo">
-          <div className="slide-previa"><canvas ref={cv} width={W} height={H} aria-label="Prévia do slide: arraste uma foto para encaixar e use a roda do mouse para o zoom"
-            className={arrastando ? 'arrastando' : sobre ? 'arrastavel' : undefined} onPointerDown={aoApertar} onPointerMove={aoMover} onPointerUp={aoSoltar} onPointerCancel={aoSoltar} onPointerLeave={() => { if (!arrasto.current) setSobre(false); }} /></div>
+          <div className="slide-previa"><canvas ref={cv} width={W} height={H} aria-label="Prévia do slide: arraste uma foto para encaixar, use a roda do mouse para o zoom e clique num candidato para editar os dados dele"
+            className={[arrastando ? 'arrastando' : sobre ? 'arrastavel' : '', Object.keys(fotos).length ? 'com-foto' : ''].join(' ').trim() || undefined} onPointerDown={aoApertar} onPointerMove={aoMover} onPointerUp={aoSoltar} onPointerCancel={aoSoltar} onPointerLeave={() => { if (!arrasto.current) setSobre(false); }} /></div>
+          <p className="slide-dica slide-dica-previa">Clique num candidato na prévia para editar os dados dele; arraste a foto para encaixar.</p>
           <div className="slide-campos">
+            <fieldset className={`slide-geral${realce === 'geral' ? ' realce' : ''}`} ref={(el) => { campos.current.geral = el; }}>
+            <legend>Slide</legend>
             <label>Ano<input value={ano} onChange={(e) => setAno(e.target.value)} /></label>
             <label>Turno<input value={turno} onChange={(e) => setTurno(e.target.value)} /></label>
             <label>Local<input value={local} onChange={(e) => setLocal(e.target.value)} /></label>
             <label>Eleição<input value={tipo} onChange={(e) => setTipo(e.target.value)} /></label>
             <label>Titular (opcional)<input value={titular} onChange={(e) => setTitular(e.target.value)} placeholder="Ex.: Fulano (PX)" /></label>
+            <div ref={(el) => { campos.current.titular = el; }} className={realce === 'titular' ? 'realce' : undefined}>
             {titular.trim() ? <label className="slide-foto">Foto do titular<input type="file" accept="image/*" onChange={escolherFoto('titular')} /></label> : null}
             {titular.trim() && fotos.titular ? <AjusteFoto f={fotos.titular} mudar={(m) => mudarFoto('titular', m)} fundo={() => alternarFundo('titular')} /> : null}
+            </div>
             <label className="slide-check"><input type="checkbox" checked={comMapa} disabled={!mapa} onChange={(e) => setComMapa(e.target.checked)} /> Mapa no meio</label>
+            <label>Concorrentes embaixo
+              <select value={nPeq} onChange={(e) => setNPeq(Number(e.target.value))}>
+                {[0, 1, 2, 3].filter((n) => n <= Math.max(0, cands.length - 2)).map((n) => <option key={n} value={n}>{n}</option>)}
+              </select>
+            </label>
+            </fieldset>
             <fieldset className="slide-menor">
               <legend>Mapa menor ao lado</legend>
               {menor ? (
@@ -435,15 +495,10 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
                 </>
               ) : <p className="slide-dica">Para pôr um mapa mais simples ao lado (por exemplo, os estados), abra esse nível, use «Baixar → Guardar como mapa menor», volte ao nível detalhado e abra o slide de novo.</p>}
             </fieldset>
-            <label>Concorrentes embaixo
-              <select value={nPeq} onChange={(e) => setNPeq(Number(e.target.value))}>
-                {[0, 1, 2, 3].filter((n) => n <= Math.max(0, cands.length - 2)).map((n) => <option key={n} value={n}>{n}</option>)}
-              </select>
-            </label>
-            <fieldset>
+            <fieldset className="slide-cands">
               <legend>Candidatos: nome, linha de baixo e foto (opcional, fica só no seu navegador)</legend>
               {comFoto.map((c, i) => (
-                <div key={i} className="slide-cand">
+                <div key={i} className={`slide-cand${realce === `c${i}` ? ' realce' : ''}`} ref={(el) => { campos.current[`c${i}`] = el; }}>
                   <label className="slide-foto"><span><i style={{ background: c.cor }} />{dados.cands[i].nome}</span>
                     <input type="text" aria-label="Nome no slide" value={c.nome} onChange={(e) => setEdit((x) => ({ ...x, [i]: { ...x[i], nome: e.target.value } }))} /></label>
                   {i < 2 ? <input type="text" aria-label="Linha abaixo do nome" placeholder="Linha abaixo do nome (vice, partido)" value={c.vice ?? ''} onChange={(e) => setEdit((x) => ({ ...x, [i]: { ...x[i], vice: e.target.value } }))} /> : null}
@@ -465,7 +520,7 @@ function AjusteFoto({ f, mudar, fundo }: { f: Foto; mudar: (m: Partial<Foto>) =>
   return (
     <div className="slide-ajuste-foto">
       <span>Zoom</span>
-      <input type="range" min={0.3} max={4} step={0.01} value={f.z} aria-label="Zoom da foto" onChange={(e) => mudar({ z: Number(e.target.value) })} />
+      <input type="range" min={zMin(f)} max={4} step={0.01} value={f.z} aria-label="Zoom da foto" onChange={(e) => mudar({ z: Number(e.target.value) })} />
       <button type="button" onClick={fundo} disabled={f.tirando}>{f.tirando ? 'Tirando o fundo…' : f.usarSemFundo ? 'Fundo original' : 'Tirar fundo'}</button>
       <button type="button" onClick={() => mudar({ z: 1, dx: 0, dy: 0 })}>Centralizar</button>
       {f.erro ? <span>Não deu para tirar o fundo agora (sem internet para baixar o modelo?).</span> : null}
