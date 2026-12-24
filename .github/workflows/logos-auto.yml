@@ -1,4 +1,4 @@
-# Logos automáticas (ADR 0078): filiação dos candidatos pela Wikipédia e logos que faltam pela Wikidata.
+# Logos automáticas (ADR 0079): filiação dos candidatos pela Wikipédia e logos que faltam pela Wikidata.
 # Roda à mão (Actions → Logos automáticas → Run workflow), toda segunda-feira e quando o TSV da filiação muda.
 name: Logos automáticas
 on:

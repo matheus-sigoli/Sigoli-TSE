@@ -1,4 +1,4 @@
-# 0078 — Mapa arrastável no slide, filiação dos candidatos e logos automáticas
+# 0079 — Mapa arrastável no slide, filiação dos candidatos e logos automáticas
 
 ## Contexto
 No slide, o mapa do meio ficava sempre no mesmo lugar e, em países compridos (França, Chile), encostava no nome dos

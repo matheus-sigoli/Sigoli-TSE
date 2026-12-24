@@ -1,4 +1,4 @@
-"""Marca, no dados.json da tabela «Cores e logos dos partidos» (artefato), a filiação de cada candidato (ADR 0078):
+"""Marca, no dados.json da tabela «Cores e logos dos partidos» (artefato), a filiação de cada candidato (ADR 0079):
 as linhas cujo candidato já usa a logo do partido deixam de aparecer como «sem logo».
 Uso: python scripts/logos/tabela-filiacao.py dados.json [saída.json]"""
 import json, os, re, sys

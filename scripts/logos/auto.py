@@ -1,4 +1,4 @@
-"""Logos que faltam, baixadas sozinhas (ADR 0078).
+"""Logos que faltam, baixadas sozinhas (ADR 0079).
 
 Para cada partido da filiação (scripts/logos/filiacao-wiki.tsv) que ainda não tem logo para o ano da eleição, procura a
 logo na Wikidata (propriedade P154, com os períodos de uso) e, sem ela, na caixa de informações do artigo; grava:

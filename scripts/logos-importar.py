@@ -60,7 +60,7 @@ def ler(nome, era):
 
 if os.path.isdir(DEST): shutil.rmtree(DEST)
 man = {}; usados = set(); origem = {}; daPasta = set()
-# logos-auto (ADR 0078): as baixadas sozinhas da Wikipédia entram depois e só quando a pasta do Matheus não tem o partido
+# logos-auto (ADR 0079): as baixadas sozinhas da Wikipédia entram depois e só quando a pasta do Matheus não tem o partido
 AUTO = os.path.join(os.path.dirname(__file__), '..', 'logos-auto')
 for ORIG, auto in [(ORIG, False)] + ([(AUTO, True)] if os.path.isdir(AUTO) else []):
   for pais in sorted(os.listdir(ORIG)):

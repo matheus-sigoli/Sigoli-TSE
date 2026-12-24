@@ -1,4 +1,4 @@
-"""Filiação dos candidatos (ADR 0078): para os candidatos cuja chave no site é o nome da pessoa (presidenciais de Portugal,
+"""Filiação dos candidatos (ADR 0079): para os candidatos cuja chave no site é o nome da pessoa (presidenciais de Portugal,
 Colômbia, Chile…), o partido pelo qual concorreram, para o slide usar a logo do partido.
 
 Duas etapas:

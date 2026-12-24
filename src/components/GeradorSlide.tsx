@@ -143,7 +143,7 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
       const doPais = m[dados.pais!] ?? {};
       const ano = parseInt(dados.ano, 10) || 9999;
       const r: Record<string, HTMLImageElement> = {};
-      // filiação do candidato na eleição (ADR 0078): quando a chave é o nome da pessoa, vale a logo do partido dela
+      // filiação do candidato na eleição (ADR 0079): quando a chave é o nome da pessoa, vale a logo do partido dela
       const filDoAno = fil[dados.pais!]?.[String(ano)] ?? {};
       const filiacao = (c: CandidatoSlide) => filDoAno[normalizarChave(c.logo ?? '')] ?? filDoAno[normalizarChave(c.nome)] ?? filDoAno[normalizarChave(c.partido ?? '')];
       const siglas: Record<string, string> = {};
