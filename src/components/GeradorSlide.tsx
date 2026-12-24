@@ -43,6 +43,8 @@ export interface DadosSlide {
   pais?: string;
 }
 type MapaSvg = { svg: string; w: number; h: number } | null;
+/** public/logos/filiacao.json: {país: {ano: {NOME DO CANDIDATO: {k: chave da logo no manifesto, s: sigla}}}} */
+type Filiacoes = Record<string, Record<string, Record<string, { k?: string; s?: string }>>>;
 /** foto escolhida no computador: arrastar (dx, dy em fração do quadro), zoom e fundo tirado (ADR 0073) */
 type Imagem = HTMLImageElement | HTMLCanvasElement;
 interface Foto { orig: HTMLImageElement; semFundo: HTMLCanvasElement | null; usarSemFundo: boolean; z: number; dx: number; dy: number; tirando?: boolean; erro?: boolean }
@@ -110,6 +112,9 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
   const [tipo, setTipo] = useState(dados.tipo);
   const [titular, setTitular] = useState('');
   const [comMapa, setComMapa] = useState(!!mapa);
+  // posição do mapa grande: arrastar na prévia (dx, dy em px do slide) e roda do mouse para o tamanho
+  const [posMapa, setPosMapa] = useState({ dx: 0, dy: 0, z: 1 });
+  const rectMapa = useRef<{ x: number; y: number; w: number; h: number } | null>(null);
   const [nPeq, setNPeq] = useState(Math.min(3, Math.max(0, dados.cands.length - 2)));
   const [fotos, setFotos] = useState<Record<string, Foto>>({});
   const [imgMapa, setImgMapa] = useState<HTMLImageElement | null>(null);
@@ -128,13 +133,20 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
   const [fontes, setFontes] = useState(false);
   // logos dos partidos (ADR 0068, 0072)
   const [logos, setLogos] = useState<Record<string, HTMLImageElement>>({});
+  // sigla do partido pela filiação, para o círculo quando falta a logo
+  const [siglasFil, setSiglasFil] = useState<Record<string, string>>({});
   useEffect(() => {
     let vivo = true;
     if (!dados.pais) return;
-    fetch('/logos/manifest.json').then((r) => (r.ok ? r.json() : {})).catch(() => ({})).then(async (m: Record<string, Record<string, [number, number | null, string][]>>) => {
+    const json = (u: string) => fetch(u).then((r) => (r.ok ? r.json() : {})).catch(() => ({}));
+    Promise.all([json('/logos/manifest.json'), json('/logos/filiacao.json')]).then(async ([m, fil]: [Record<string, Record<string, [number, number | null, string][]>>, Filiacoes]) => {
       const doPais = m[dados.pais!] ?? {};
       const ano = parseInt(dados.ano, 10) || 9999;
       const r: Record<string, HTMLImageElement> = {};
+      // filiação do candidato na eleição (ADR 0078): quando a chave é o nome da pessoa, vale a logo do partido dela
+      const filDoAno = fil[dados.pais!]?.[String(ano)] ?? {};
+      const filiacao = (c: CandidatoSlide) => filDoAno[normalizarChave(c.logo ?? '')] ?? filDoAno[normalizarChave(c.nome)] ?? filDoAno[normalizarChave(c.partido ?? '')];
+      const siglas: Record<string, string> = {};
       // logo do período da eleição: «1982-1992» vale de 1982 a 1992; sem anos vale sempre; se cair num buraco entre
       // períodos (eleição de 1988 e logos de 1982-1986 e 1990-1992), vale a mais próxima até 2 anos de distância
       const escolher = (ls: [number, number | null, string][]) => {
@@ -150,13 +162,16 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
         // a logo da coligação, se houver, vale no lugar da do partido; as chaves também valem em maiúsculas (normalizadas)
         const achar = (x?: string) => (x ? doPais[x] ?? doPais[normalizarChave(x)] : undefined);
         const doCol = achar(c.logoCol);
-        const ls = (doCol && escolher(doCol) ? doCol : undefined) ?? achar(c.logo) ?? achar(pastaLogo(c.partido ?? '')) ?? [];
+        const ls0 = (doCol && escolher(doCol) ? doCol : undefined) ?? achar(c.logo) ?? achar(pastaLogo(c.partido ?? ''));
+        const f = filiacao(c);
+        if (f?.s) siglas[k] = f.s;
+        const ls = (ls0 && escolher(ls0) ? ls0 : undefined) ?? achar(f?.k) ?? [];
         const a = escolher(ls);
         if (!a) return;
         const im = await carregarImagem(`/logos/${dados.pais}/${encodeURIComponent(a)}`);
         if (im) r[k] = im;
       }));
-      if (vivo) setLogos(r);
+      if (vivo) { setLogos(r); setSiglasFil(siglas); }
     });
     return () => { vivo = false; };
   }, [dados]);
@@ -268,16 +283,19 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
     }
 
     // ---- mapa no meio
+    rectMapa.current = null;
     if (comMapa && imgMapa) {
       const area = { x: 590, y: 140, w: W - 1180, h: (pequenos.length ? 690 : 900) };
       const pq = comMenor && imgMenor ? tamMenor / 100 : 0;
       // com o mapa menor, o grande fica com o resto da largura, do lado oposto ao canto escolhido
       const dir = canto.startsWith('dir'), cima = canto.endsWith('cima');
       const grande = pq ? { x: dir ? area.x : area.x + area.w * pq * 0.55, y: area.y, w: area.w * (1 - pq * 0.55), h: area.h } : area;
-      const s = Math.min(grande.w / imgMapa.width, grande.h / imgMapa.height);
+      const s = Math.min(grande.w / imgMapa.width, grande.h / imgMapa.height) * posMapa.z;
       const dw = imgMapa.width * s, dh = imgMapa.height * s;
+      const mx = grande.x + (grande.w - dw) / 2 + posMapa.dx, my = grande.y + (grande.h - dh) / 2 + posMapa.dy;
+      rectMapa.current = { x: mx, y: my, w: dw, h: dh };
       g.save(); g.shadowColor = 'rgba(0,0,0,.35)'; g.shadowBlur = 24;
-      g.drawImage(imgMapa, grande.x + (grande.w - dw) / 2, grande.y + (grande.h - dh) / 2, dw, dh);
+      g.drawImage(imgMapa, mx, my, dw, dh);
       g.restore();
       if (pq && imgMenor) {
         const mw = area.w * pq, mh = area.h * pq * 1.1;
@@ -307,7 +325,7 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
       else if (cand.segundoTurno) selo(g, sx, sy, COR_2T, '2T', fM);
       else if (definitivo) selo(g, sx, sy, COR_FORA, '✕', fM);
       // partido: círculo com a sigla, embaixo da foto
-      circuloPartido(g, cx, FOTO.y + FOTO.h - 8, 68, cand.cor, cand.partido, fM, chaveLogo(cand) ? logos[chaveLogo(cand)!] : undefined);
+      circuloPartido(g, cx, FOTO.y + FOTO.h - 8, 68, cand.cor, (chaveLogo(cand) && siglasFil[chaveLogo(cand)!]) || cand.partido, fM, chaveLogo(cand) ? logos[chaveLogo(cand)!] : undefined);
       // textos
       texto(cand.nome.toUpperCase(), cx, 818, { peso: 900, px: 58, fam: fM, al: 'center', max: 600, sombra: true });
       texto(cand.vice ?? '', cx, 852, { peso: 300, px: 25, fam: fD, al: 'center', cor: '#d6d6d6', max: 580 });
@@ -335,12 +353,12 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
       else silhueta(g, cx, PEQ.cy + r, PEQ.d * 0.8);
       g.restore();
       g.beginPath(); g.arc(cx, PEQ.cy, r - PEQ.anel / 2, 0, Math.PI * 2); g.strokeStyle = cand.cor; g.lineWidth = PEQ.anel; g.stroke();
-      circuloPartido(g, cx + r * 0.72, PEQ.cy + r * 0.72, 40, cand.cor, cand.partido, fM, chaveLogo(cand) ? logos[chaveLogo(cand)!] : undefined);
+      circuloPartido(g, cx + r * 0.72, PEQ.cy + r * 0.72, 40, cand.cor, (chaveLogo(cand) && siglasFil[chaveLogo(cand)!]) || cand.partido, fM, chaveLogo(cand) ? logos[chaveLogo(cand)!] : undefined);
       texto(cand.nome.toUpperCase(), cx, 1010, { peso: 800, px: 20, fam: fM, al: 'center', max: PEQ.gap - 16 });
       texto(fmtPct(cand.pct), cx, 1046, { peso: 900, px: 36, fam: fM, al: 'center', max: PEQ.gap - 16 });
       texto(`${fmtVotos(cand.votos)} votos`, cx, 1066, { peso: 400, px: 13, fam: fD, al: 'center', cor: '#e0e0e0', max: PEQ.gap - 16 });
     });
-  }, [ano, turno, local, tipo, titular, comMapa, imgMapa, comMenor, imgMenor, canto, tamMenor, grandes, pequenos, fotos, logos, definitivo, fM, fD]);
+  }, [ano, turno, local, tipo, titular, comMapa, imgMapa, posMapa, comMenor, imgMenor, canto, tamMenor, grandes, pequenos, fotos, logos, siglasFil, definitivo, fM, fD]);
 
   useEffect(() => { if (fontes) desenhar(); }, [fontes, desenhar]);
 
@@ -374,6 +392,9 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
   };
   const achar = (p: { x: number; y: number }) => regioes().find((q) => fotos[q.k] && p.x >= q.x && p.x <= q.x + q.w && p.y >= q.y && p.y <= q.y + q.h);
   const arrasto = useRef<{ k: string; x: number; y: number; w: number; h: number; dx: number; dy: number; id: number; centro: boolean } | null>(null);
+  const dentroDoMapa = (p: { x: number; y: number }) => { const r = rectMapa.current; return !!r && p.x >= r.x && p.x <= r.x + r.w && p.y >= r.y && p.y <= r.y + r.h; };
+  // limite do arrasto do mapa: ele pode subir ou descer até metade da altura e ir um pouco para os lados
+  const prenderMapa = (m: { dx: number; dy: number; z: number }) => ({ z: m.z, dx: Math.max(-260, Math.min(260, m.dx)), dy: Math.max(-H / 2, Math.min(H / 2, m.dy)) });
   const toque = useRef<{ x: number; y: number } | null>(null);
   // clicar (sem arrastar) num candidato, no título ou no titular leva aos campos dele (ADR 0077)
   const campos = useRef<Record<string, HTMLElement | null>>({});
@@ -400,6 +421,12 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
   const aoApertar = (e: React.PointerEvent<HTMLCanvasElement>) => {
     const p = ponto(e), q = achar(p);
     toque.current = { x: e.clientX, y: e.clientY };
+    if (!q && dentroDoMapa(p)) {
+      arrasto.current = { k: 'mapa', x: p.x, y: p.y, w: 1, h: 1, dx: posMapa.dx, dy: posMapa.dy, id: e.pointerId, centro: false };
+      e.currentTarget.setPointerCapture(e.pointerId);
+      setArrastando(true);
+      return;
+    }
     if (!q) return;
     const centro = q.k === 'titular';
     const l = limitar(fotos[q.k], q.w, q.h, centro);
@@ -409,7 +436,8 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
   };
   const aoMover = (e: React.PointerEvent<HTMLCanvasElement>) => {
     const p = ponto(e), a = arrasto.current;
-    if (!a) { setSobre(!!achar(p)); return; }
+    if (!a) { setSobre(!!achar(p) || dentroDoMapa(p)); return; }
+    if (a.k === 'mapa') { setPosMapa((m) => prenderMapa({ ...m, dx: a.dx + (p.x - a.x), dy: a.dy + (p.y - a.y) })); return; }
     const f = fotos[a.k];
     if (!f) return;
     // guarda já o valor preso, para que voltar o arrasto responda na hora
@@ -419,16 +447,23 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
   const aoSoltar = (e?: React.PointerEvent<HTMLCanvasElement>) => {
     const t = toque.current;
     toque.current = null;
+    const eraMapa = arrasto.current?.k === 'mapa';
     arrasto.current = null; setArrastando(false);
-    if (e && e.type === 'pointerup' && t && Math.hypot(e.clientX - t.x, e.clientY - t.y) < 6) irPara(alvoDoClique(ponto(e)));
+    if (e && e.type === 'pointerup' && t && Math.hypot(e.clientX - t.x, e.clientY - t.y) < 6 && !eraMapa) irPara(alvoDoClique(ponto(e)));
   };
   const fotosRef = useRef(fotos); fotosRef.current = fotos;
   const acharRef = useRef(achar); acharRef.current = achar;
+  const dentroRef = useRef(dentroDoMapa); dentroRef.current = dentroDoMapa;
   useEffect(() => {
     const c = cv.current;
     if (!c) return;
     const roda = (e: WheelEvent) => {
-      const q = acharRef.current(ponto(e));
+      const p = ponto(e), q = acharRef.current(p);
+      if (!q && dentroRef.current(p)) {
+        e.preventDefault();
+        setPosMapa((m) => ({ ...m, z: Math.min(1.8, Math.max(0.4, m.z * Math.exp(-e.deltaY * 0.0012))) }));
+        return;
+      }
       if (!q) return;
       e.preventDefault();
       const f = fotosRef.current[q.k];
@@ -459,7 +494,7 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
         <div className="slide-corpo">
           <div className="slide-previa"><canvas ref={cv} width={W} height={H} aria-label="Prévia do slide: arraste uma foto para encaixar, use a roda do mouse para o zoom e clique num candidato para editar os dados dele"
             className={[arrastando ? 'arrastando' : sobre ? 'arrastavel' : '', Object.keys(fotos).length ? 'com-foto' : ''].join(' ').trim() || undefined} onPointerDown={aoApertar} onPointerMove={aoMover} onPointerUp={aoSoltar} onPointerCancel={aoSoltar} onPointerLeave={() => { if (!arrasto.current) setSobre(false); }} /></div>
-          <p className="slide-dica slide-dica-previa">Clique num candidato na prévia para editar os dados dele; arraste a foto para encaixar.</p>
+          <p className="slide-dica slide-dica-previa">Clique num candidato na prévia para editar os dados dele; arraste a foto para encaixar. Arraste o mapa para subir ou descer e use a roda do mouse sobre ele para o tamanho.</p>
           <div className="slide-campos">
             <fieldset className={`slide-geral${realce === 'geral' ? ' realce' : ''}`} ref={(el) => { campos.current.geral = el; }}>
             <legend>Slide</legend>
@@ -473,6 +508,13 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
             {titular.trim() && fotos.titular ? <AjusteFoto f={fotos.titular} mudar={(m) => mudarFoto('titular', m)} fundo={() => alternarFundo('titular')} /> : null}
             </div>
             <label className="slide-check"><input type="checkbox" checked={comMapa} disabled={!mapa} onChange={(e) => setComMapa(e.target.checked)} /> Mapa no meio</label>
+            {comMapa && mapa ? (
+              <div className="slide-mapa-pos">
+                <label>Mapa para cima ou para baixo<input type="range" min={-H / 2} max={H / 2} step={2} value={-posMapa.dy} onChange={(e) => setPosMapa((m) => prenderMapa({ ...m, dy: -Number(e.target.value) }))} /></label>
+                <label>Tamanho do mapa ({Math.round(posMapa.z * 100)}%)<input type="range" min={40} max={180} value={Math.round(posMapa.z * 100)} onChange={(e) => setPosMapa((m) => ({ ...m, z: Number(e.target.value) / 100 }))} /></label>
+                <button type="button" className="slide-esquecer" onClick={() => setPosMapa({ dx: 0, dy: 0, z: 1 })}>Mapa no lugar de antes</button>
+              </div>
+            ) : null}
             <label>Concorrentes embaixo
               <select value={nPeq} onChange={(e) => setNPeq(Number(e.target.value))}>
                 {[0, 1, 2, 3].filter((n) => n <= Math.max(0, cands.length - 2)).map((n) => <option key={n} value={n}>{n}</option>)}
