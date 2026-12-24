@@ -58,11 +58,21 @@ def ler(nome, era):
         if ate is None and not m: ate = era[1]
     return base, de or 0, ate
 
+# as logos automáticas (scripts/logos/auto.py, ADR 0079) ficam como estão no manifesto atual: guarda-as antes de limpar
+import tempfile
+VELHO = json.load(open(os.path.join(DEST, 'manifest.json'))) if os.path.exists(os.path.join(DEST, 'manifest.json')) else {}
+GUARDA = tempfile.mkdtemp()
+for cod in VELHO:
+    if os.path.isdir(os.path.join(DEST, cod)):
+        for a in os.listdir(os.path.join(DEST, cod)):
+            if a.startswith('auto-'):
+                os.makedirs(os.path.join(GUARDA, cod), exist_ok=True)
+                shutil.copy2(os.path.join(DEST, cod, a), os.path.join(GUARDA, cod, a))
 if os.path.isdir(DEST): shutil.rmtree(DEST)
 man = {}; usados = set(); origem = {}; daPasta = set()
 # logos-auto (ADR 0079): as baixadas sozinhas da Wikipédia entram depois e só quando a pasta do Matheus não tem o partido
 AUTO = os.path.join(os.path.dirname(__file__), '..', 'logos-auto')
-for ORIG, auto in [(ORIG, False)] + ([(AUTO, True)] if os.path.isdir(AUTO) else []):
+for ORIG, auto in [(ORIG, False)]:
   for pais in sorted(os.listdir(ORIG)):
     if pais not in COD: continue
     cod = COD[pais]
@@ -77,7 +87,9 @@ for ORIG, auto in [(ORIG, False)] + ([(AUTO, True)] if os.path.isdir(AUTO) else 
               pasta = os.path.basename(raiz)
               if (pasta, nome) in PASTA_ANOS: de, ate = PASTA_ANOS[(pasta, nome)]
               chaves = ALIAS.get(pais, {}).get(nome) or [nome]
-              arq = f'{slug(nome)}-{de or 0}-{ate or "x"}.webp'
+              # as da pasta logos-auto com o mesmo nome que scripts/logos/auto.py dá
+              arq = (f'auto-{re.sub(r"[^A-Za-z0-9]+", "-", nome).strip("-")}-{de or 0}-{ate or "x"}.webp' if auto
+                     else f'{slug(nome)}-{de or 0}-{ate or "x"}.webp')
               while (cod, arq) in usados: arq = arq.replace('.webp', '_.webp')
               usados.add((cod, arq))
               origem[f'{cod}/{arq}'] = os.path.relpath(os.path.join(raiz, a), ORIG)
@@ -91,6 +103,22 @@ for ORIG, auto in [(ORIG, False)] + ([(AUTO, True)] if os.path.isdir(AUTO) else 
                   # também em maiúsculas com os espaços juntados (ex.: coligações do TSE, ADR 0076)
                   for kk in dict.fromkeys([k, re.sub(r'\s+', ' ', k.upper()).strip()]):
                       man.setdefault(cod, {}).setdefault(kk, []).append([de, ate, arq, mt])
+# de volta as automáticas, para as chaves que a pasta do Matheus não tem (a dele sempre ganha)
+for cod, chaves in VELHO.items():
+    for k, ls in chaves.items():
+        autos = [e for e in ls if e[2].startswith('auto-') and os.path.exists(os.path.join(GUARDA, cod, e[2]))]
+        if not autos or k in man.get(cod, {}):
+            continue
+        for e in autos:
+            if not os.path.exists(os.path.join(DEST, cod, e[2])):
+                os.makedirs(os.path.join(DEST, cod), exist_ok=True)
+                shutil.copy2(os.path.join(GUARDA, cod, e[2]), os.path.join(DEST, cod, e[2]))
+            man.setdefault(cod, {})[k] = [list(e[:3]) + [0] for e in autos]
+shutil.rmtree(GUARDA)
+# arquivos iguais (ADR 0081): a coligação com a mesma imagem do partido aponta para o arquivo dele, sem cópia
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), 'logos'))
+from dedup import deduplicar  # noqa: E402
+deduplicar(DEST, man, origem)
 # sem anos primeiro: uma logo de período (mais específica) ganha dela no slide
 for p in man.values():
     # sem anos primeiro; no mesmo período, o arquivo mais novo por último (é o que o slide usa)
