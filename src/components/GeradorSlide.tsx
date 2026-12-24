@@ -1,6 +1,6 @@
 'use client';
 /** Slide eleitoral 1920 × 1080 (ADR 0067): os dois primeiros em destaque nos lados, o mapa da tela no meio e até três
- * concorrentes embaixo. Fundo em degradê com as cores dos dois primeiros (fortes nos lados, fracas no meio); atrás da foto,
+ * concorrentes embaixo; no modelo legislativo (ADR 0082), os partidos com as cadeiras à esquerda e o mapa à direita. Fundo em degradê com as cores dos dois primeiros (fortes nos lados, fracas no meio); atrás da foto,
  * um quadro na cor do partido. As fotos não saem do site: quem monta o slide escolhe a imagem no próprio computador. */
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Montserrat, DM_Sans } from 'next/font/google';
@@ -28,6 +28,8 @@ export interface CandidatoSlide {
   logo?: string;
   /** chave da logo da coligação (vale no lugar da do partido quando existe, ADR 0076) */
   logoCol?: string;
+  /** cadeiras conquistadas (modelo legislativo, ADR 0082) */
+  cadeiras?: number;
 }
 export interface DadosSlide {
   ano: string;
@@ -41,6 +43,10 @@ export interface DadosSlide {
   arquivo: string;
   /** código do país das logos (br, es, jp…) */
   pais?: string;
+  /** eleição legislativa: o slide abre no modelo das cadeiras (ADR 0082) */
+  legislativo?: boolean;
+  /** data da eleição («28/05/2023»), o subtítulo do modelo legislativo */
+  data?: string;
 }
 type MapaSvg = { svg: string; w: number; h: number } | null;
 /** public/logos/filiacao.json: {país: {ano: {NOME DO CANDIDATO: {k: chave da logo no manifesto, s: sigla}}}} */
@@ -107,7 +113,18 @@ const chaveLogo = (c: { logo?: string; logoCol?: string }) => (c.logo || c.logoC
 export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSlide; mapa: MapaSvg; aoFechar: () => void }) {
   const cv = useRef<HTMLCanvasElement>(null);
   const [ano, setAno] = useState(dados.ano);
-  const [turno, setTurno] = useState(dados.turno);
+  // modelo do slide (ADR 0082): presidencial (dois em destaque) ou legislativo (cadeiras por partido)
+  const [modo, setModo] = useState<'presidencial' | 'legislativo'>(dados.legislativo || dados.cands.some((c) => (c.cadeiras ?? 0) > 0) ? 'legislativo' : 'presidencial');
+  const leg = modo === 'legislativo';
+  const [turno, setTurno] = useState(dados.turno || (leg && dados.data ? dados.data : ''));
+  // imagem de fundo, desfocada (padrão 30%), atrás da marca d'água; e a bandeira/brasão do canto (legislativo)
+  const [fundoImg, setFundoImg] = useState<HTMLImageElement | null>(null);
+  const [desfoque, setDesfoque] = useState(30);
+  const [bandeira, setBandeira] = useState<HTMLImageElement | null>(null);
+  const [nLeg, setNLeg] = useState(Math.min(5, Math.max(1, dados.cands.length)));
+  const [governo, setGoverno] = useState<Record<number, boolean>>({ 0: true });
+  const [maioriaEd, setMaioriaEd] = useState('');
+  const [nomeCad, setNomeCad] = useState(dados.pais === 'es' ? 'ESCAÑOS' : 'ASSENTOS');
   const [local, setLocal] = useState(dados.local);
   const [tipo, setTipo] = useState(dados.tipo);
   const [titular, setTitular] = useState('');
@@ -195,8 +212,20 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
   }, [aoFechar]);
 
   // nome e linha de baixo (vice, partido) editáveis por candidato
-  const [edit, setEdit] = useState<Record<number, { nome?: string; vice?: string }>>({});
-  const cands = useMemo(() => dados.cands.map((c, i) => ({ ...c, nome: edit[i]?.nome ?? c.nome, vice: edit[i]?.vice ?? c.vice })), [dados.cands, edit]);
+  const [edit, setEdit] = useState<Record<number, { nome?: string; vice?: string; partidos?: string; cadeiras?: number }>>({});
+  const cands = useMemo(() => dados.cands.map((c, i) => ({ ...c, nome: edit[i]?.nome ?? c.nome, vice: edit[i]?.vice ?? c.vice,
+    composicao: edit[i]?.partidos ?? c.composicao, cadeiras: edit[i]?.cadeiras ?? c.cadeiras })), [dados.cands, edit]);
+  // legislativo: os partidos pela ordem das cadeiras (depois, dos votos); os índices são os de `cands` (fotos e campos)
+  const ordemLeg = useMemo(() => cands.map((_, i) => i).sort((a, b) => (cands[b].cadeiras ?? 0) - (cands[a].cadeiras ?? 0) || cands[b].votos - cands[a].votos), [cands]);
+  const totalCad = cands.reduce((t, c) => t + (c.cadeiras ?? 0), 0);
+  const maioria = Number(maioriaEd) > 0 ? Number(maioriaEd) : Math.floor(totalCad / 2) + 1;
+  /** as linhas do modelo legislativo: as duas primeiras maiores */
+  const linhasLeg = useMemo(() => {
+    const r: { i: number; x: number; y: number; h: number; grande: boolean }[] = [];
+    let y = 152;
+    ordemLeg.slice(0, nLeg).forEach((i, k) => { const grande = k < 2, h = grande ? 166 : 130; r.push({ i, x: 43, y, h, grande }); y += h + 18; });
+    return r;
+  }, [ordemLeg, nLeg]);
   const grandes = cands.slice(0, 2);
   const pequenos = cands.slice(2, 2 + nPeq);
   const definitivo = cands.some((c) => c.eleito || c.segundoTurno);
@@ -246,9 +275,83 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
         g.fillText(t, cx, y + k * passo);
       });
     };
-    // ---- fundo: as cores dos dois primeiros, fortes nos lados e fracas no meio
+    /** modelo legislativo (ADR 0082): partidos com líder, % e cadeiras à esquerda, mapa à direita, governo × oposição embaixo */
+    const desenharLegislativo = (tx: typeof texto, fnt: typeof fonte) => {
+      const cad = (i: number) => cands[i].cadeiras ?? 0;
+      for (const L of linhasLeg) {
+        const cand = cands[L.i], s = L.grande ? 1 : 0.8, pw = L.h, bw = L.grande ? 520 : 410, bx = L.x + pw;
+        // foto (ou silhueta) num quadro na cor do partido
+        g.save(); g.beginPath(); g.rect(L.x, L.y, pw, L.h); g.clip();
+        g.fillStyle = escurecer(cand.cor, 0.2); g.fillRect(L.x, L.y, pw, L.h);
+        const ft = fotos[`c${L.i}`];
+        if (ft) fotoNoQuadro(g, ft, L.x, L.y, pw, L.h); else silhueta(g, L.x + pw / 2, L.y + L.h, pw * 0.8);
+        g.restore();
+        // faixa na cor do partido
+        const fg = g.createLinearGradient(bx, 0, bx + bw, 0);
+        fg.addColorStop(0, cand.cor); fg.addColorStop(1, escurecer(cand.cor, 0.22));
+        g.fillStyle = fg; g.fillRect(bx, L.y, bw, L.h);
+        const tc = luz(cand.cor) > 0.72 ? '#111' : '#fff', tc2 = luz(cand.cor) > 0.72 ? '#222' : '#f1f1f1';
+        const logo = chaveLogo(cand) ? logos[chaveLogo(cand)!] : undefined, sigla = (chaveLogo(cand) && siglasFil[chaveLogo(cand)!]) || cand.partido;
+        circuloPartido(g, bx + bw - 42 * s, L.y + 40 * s, 58 * s, cand.cor, sigla, fM, logo);
+        tx(cand.nome.toUpperCase(), bx + 10, L.y + 42 * s, { peso: 900, px: 40 * s, fam: fM, cor: tc, max: bw - 100 * s });
+        tx(cand.vice ?? '', bx + 10, L.y + 66 * s, { peso: 300, px: 21 * s, fam: fD, cor: tc2, max: bw - 100 * s });
+        tx(cand.composicao || (cand.vice ? cand.partido : ''), bx + 10, L.y + 86 * s, { peso: 300, px: 15 * s, fam: fD, cor: tc2, max: bw - 20 });
+        tx(fmtPct(cand.pct), bx + 10, L.y + L.h - 26 * s, { peso: 900, px: 64 * s, fam: fM, cor: tc, max: bw - 20, sombra: tc === '#fff' });
+        tx(`${fmtVotos(cand.votos)} votos`, bx + 10, L.y + L.h - 9 * s, { peso: 400, px: 13 * s, fam: fD, cor: tc2, max: bw - 20 });
+        // cadeiras: o número em destaque, numa caixa ao lado
+        const sw = L.grande ? 112 : 88, sh = L.grande ? 76 : 60, sx = bx + bw, sy = L.y + (L.h - sh) / 2;
+        g.fillStyle = escurecer(cand.cor, 0.38); g.fillRect(sx, sy, sw, sh);
+        tx(String(cad(L.i)), sx + sw / 2, sy + sh * 0.66, { peso: 900, px: L.grande ? 54 : 42, fam: fM, al: 'center', max: sw - 8 });
+        tx(nomeCad.toUpperCase(), sx + sw / 2, sy + sh - 7, { peso: 400, px: L.grande ? 13 : 11, fam: fD, al: 'center', max: sw - 6 });
+      }
+      if (totalCad <= 0) return;
+      // ---- governo × oposição: a barra das cadeiras, governo da esquerda e oposição da direita, e a linha da maioria
+      const by = 1010, bh = 20;
+      g.fillStyle = 'rgba(255,255,255,0.12)'; g.fillRect(0, by, W, bh);
+      const gov = ordemLeg.filter((i) => governo[i] && cad(i) > 0), op = ordemLeg.filter((i) => !governo[i] && cad(i) > 0);
+      let x = 0;
+      for (const i of gov) { const w = (cad(i) / totalCad) * W; g.fillStyle = cands[i].cor; g.fillRect(x, by, w, bh); x += w; }
+      let xr = W;
+      for (const i of op) { const w = (cad(i) / totalCad) * W; xr -= w; g.fillStyle = cands[i].cor; g.fillRect(xr, by, w, bh); }
+      g.save(); g.letterSpacing = '9px'; g.shadowColor = 'rgba(0,0,0,.6)'; g.shadowBlur = 4;
+      g.font = fnt(800, 15, fM); g.fillStyle = '#fff'; g.textAlign = 'left'; g.fillText('GOVERNO', 4, by + 16);
+      g.textAlign = 'right'; g.fillText('OPOSIÇÃO', W - 4, by + 16);
+      g.restore(); g.letterSpacing = '0px';
+      const mx = Math.min(W - 3, Math.max(3, (maioria / totalCad) * W));
+      g.fillStyle = '#fff'; g.fillRect(mx - 2, by - 8, 4, bh + 12);
+      // textos com pedaços de pesos e cores diferentes, alinhados à esquerda, ao centro ou à direita
+      const corrida = (ps: { s: string; peso: number; fam: string; cor?: string }[], x0: number, y0: number, px: number, al: 'left' | 'center' | 'right') => {
+        const larguras = ps.map((p) => { g.font = fnt(p.peso, px, p.fam); return g.measureText(p.s).width; });
+        const tot = larguras.reduce((a, b) => a + b, 0);
+        let xx = al === 'left' ? x0 : al === 'right' ? x0 - tot : x0 - tot / 2;
+        g.textAlign = 'left';
+        ps.forEach((p, k) => { g.font = fnt(p.peso, px, p.fam); g.fillStyle = p.cor ?? '#fff'; g.fillText(p.s, xx, y0); xx += larguras[k]; });
+      };
+      const claro = (cor: string) => (luz(cor) < 0.35 ? '#ffffff' : cor);
+      const corGov = gov.length ? claro(cands[gov[0]].cor) : '#fff', corOp = op.length ? claro(cands[op[0]].cor) : '#fff';
+      const govCad = gov.reduce((t, i) => t + cad(i), 0), opCad = totalCad - govCad;
+      corrida([{ s: 'Maioria: ', peso: 400, fam: fD }, { s: `${maioria} ${nomeCad.toUpperCase()}`, peso: 800, fam: fM }], Math.min(W - 200, Math.max(200, mx)), by - 16, 24, 'center');
+      corrida([{ s: `${govCad} `, peso: 800, fam: fM }, { s: `${nomeCad.toUpperCase()}  `, peso: 400, fam: fD }, { s: 'GOVERNO', peso: 900, fam: fM, cor: corGov }], 12, 1066, 22, 'left');
+      corrida([{ s: 'OPOSIÇÃO  ', peso: 900, fam: fM, cor: corOp }, { s: `${nomeCad.toUpperCase()} `, peso: 400, fam: fD }, { s: `${opCad}`, peso: 800, fam: fM }], W - 12, 1066, 22, 'right');
+    };
+    // ---- fundo: as cores dos dois primeiros, fortes nos lados e fracas no meio (legislativo: cinza escuro)
     const c1 = grandes[0]?.cor ?? '#555555', c2 = grandes[1]?.cor ?? c1;
-    g.fillStyle = '#1b1c1f'; g.fillRect(0, 0, W, H);
+    g.fillStyle = leg ? '#2a2b2e' : '#1b1c1f'; g.fillRect(0, 0, W, H);
+    // imagem de fundo (ADR 0082): cobre o slide, desfocada (desfoque% de 40 px), sob as cores e a marca d'água
+    if (fundoImg) {
+      const iw = fundoImg.naturalWidth, ih = fundoImg.naturalHeight, b = (desfoque / 100) * 40;
+      const sc = Math.max(W / iw, H / ih), dw = iw * sc + b * 4, dh = ih * sc + b * 4;
+      g.save(); if (b > 0) g.filter = `blur(${b}px)`;
+      g.drawImage(fundoImg, (W - dw) / 2, (H - dh) / 2, dw, dh);
+      g.restore();
+      g.fillStyle = 'rgba(0,0,0,0.35)'; g.fillRect(0, 0, W, H);
+    }
+    g.save(); if (fundoImg) g.globalAlpha = 0.6;
+    if (leg) {
+      const lv = g.createLinearGradient(0, 0, 0, H);
+      lv.addColorStop(0, 'rgba(0,0,0,0.25)'); lv.addColorStop(0.5, 'rgba(0,0,0,0)'); lv.addColorStop(1, 'rgba(0,0,0,0.35)');
+      g.fillStyle = lv; g.fillRect(0, 0, W, H);
+    } else {
     const h = g.createLinearGradient(0, 0, W, 0);
     h.addColorStop(0, escurecer(c1, 0.3)); h.addColorStop(0.28, escurecer(c1, 0.5, 0.6));
     h.addColorStop(0.5, 'rgba(38,38,42,0.25)');
@@ -260,6 +363,8 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
     const rad = g.createRadialGradient(W / 2, H * 0.45, 80, W / 2, H * 0.45, 760);
     rad.addColorStop(0, 'rgba(255,255,255,0.07)'); rad.addColorStop(1, 'rgba(255,255,255,0)');
     g.fillStyle = rad; g.fillRect(0, 0, W, H);
+    }
+    g.restore();
 
     // ---- marca d'água: «SIGOLI» desfocado, no fundo, logo abaixo do ano
     g.save(); g.filter = 'blur(7px)'; g.globalAlpha = 0.09; g.fillStyle = '#ffffff'; g.textAlign = 'center';
@@ -270,8 +375,18 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
     // ---- topo
     texto(ano, W / 2, 84, { peso: 900, px: 96, fam: fM, al: 'center', max: 560, sombra: true });
     texto(turno, W / 2, 116, { peso: 300, px: 30, fam: fD, al: 'center', cor: '#e4e4e4', max: 560 });
-    texto(local.toUpperCase(), W - 30, 74, { peso: 900, px: 48, fam: fM, al: 'right', max: 600, sombra: true });
-    texto(tipo, W - 30, 104, { peso: 400, px: 24, fam: fD, al: 'right', cor: '#eaeaea', max: 600 });
+    // bandeira ou brasão no canto direito (legislativo), com o local ao lado
+    let xLocal = W - 30;
+    if (leg && bandeira) {
+      const bw = 122, bh = 84, bx = W - 26 - bw, by = 26;
+      g.save(); g.beginPath(); g.roundRect(bx, by, bw, bh, 12); g.clip();
+      const sc = Math.max(bw / bandeira.naturalWidth, bh / bandeira.naturalHeight), dw = bandeira.naturalWidth * sc, dh = bandeira.naturalHeight * sc;
+      g.drawImage(bandeira, bx + (bw - dw) / 2, by + (bh - dh) / 2, dw, dh);
+      g.restore();
+      xLocal = bx - 16;
+    }
+    texto(local.toUpperCase(), xLocal, 74, { peso: 900, px: 48, fam: fM, al: 'right', max: 600, sombra: true });
+    texto(tipo, xLocal, 104, { peso: 400, px: 24, fam: fD, al: 'right', cor: '#eaeaea', max: 600 });
     if (titular.trim()) {
       const ft = fotos.titular, d = 92, x = 20, y = 20;
       g.save(); g.beginPath(); g.arc(x + d / 2, y + d / 2, d / 2, 0, Math.PI * 2); g.clip();
@@ -285,7 +400,7 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
     // ---- mapa no meio
     rectMapa.current = null;
     if (comMapa && imgMapa) {
-      const area = { x: 590, y: 140, w: W - 1180, h: (pequenos.length ? 690 : 900) };
+      const area = leg ? { x: 880, y: 140, w: 1010, h: 830 } : { x: 590, y: 140, w: W - 1180, h: (pequenos.length ? 690 : 900) };
       const pq = comMenor && imgMenor ? tamMenor / 100 : 0;
       // com o mapa menor, o grande fica com o resto da largura, do lado oposto ao canto escolhido
       const dir = canto.startsWith('dir'), cima = canto.endsWith('cima');
@@ -306,6 +421,8 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
         g.restore();
       }
     }
+
+    if (leg) { desenharLegislativo(texto, fonte); return; }
 
     // ---- os dois primeiros
     grandes.forEach((cand, i) => {
@@ -358,7 +475,8 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
       texto(fmtPct(cand.pct), cx, 1046, { peso: 900, px: 36, fam: fM, al: 'center', max: PEQ.gap - 16 });
       texto(`${fmtVotos(cand.votos)} votos`, cx, 1066, { peso: 400, px: 13, fam: fD, al: 'center', cor: '#e0e0e0', max: PEQ.gap - 16 });
     });
-  }, [ano, turno, local, tipo, titular, comMapa, imgMapa, posMapa, comMenor, imgMenor, canto, tamMenor, grandes, pequenos, fotos, logos, siglasFil, definitivo, fM, fD]);
+  }, [ano, turno, local, tipo, titular, comMapa, imgMapa, posMapa, comMenor, imgMenor, canto, tamMenor, grandes, pequenos, fotos, logos, siglasFil, definitivo, fM, fD,
+    leg, fundoImg, desfoque, bandeira, linhasLeg, cands, ordemLeg, governo, totalCad, maioria, nomeCad]);
 
   useEffect(() => { if (fontes) desenhar(); }, [fontes, desenhar]);
 
@@ -367,6 +485,11 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
     if (!f) return;
     const url = URL.createObjectURL(f);
     carregarImagem(url).then((im) => { if (im) setFotos((x) => ({ ...x, [k]: { orig: im, semFundo: null, usarSemFundo: false, z: 1, dx: 0, dy: 0 } })); });
+  };
+  const escolherImagem = (definir: (im: HTMLImageElement | null) => void) => (e: React.ChangeEvent<HTMLInputElement>) => {
+    const f = e.target.files?.[0];
+    if (!f) return;
+    carregarImagem(URL.createObjectURL(f)).then(definir);
   };
   const mudarFoto = (k: string, m: Partial<Foto>) => setFotos((x) => (x[k] ? { ...x, [k]: { ...x[k], ...m } } : x));
   const alternarFundo = async (k: string) => {
@@ -382,10 +505,11 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
   const regioes = useCallback(() => {
     const r: { k: string; x: number; y: number; w: number; h: number }[] = [];
     if (titular.trim()) r.push({ k: 'titular', x: 20, y: 20, w: 92, h: 92 });
+    if (leg) { for (const L of linhasLeg) r.push({ k: `c${L.i}`, x: L.x, y: L.y, w: L.h, h: L.h }); return r; }
     grandes.forEach((_, i) => r.push({ k: `c${i}`, x: COL[i] - FOTO.w / 2, y: FOTO.y, w: FOTO.w, h: FOTO.h }));
     pequenos.forEach((_, i) => { const cx = W / 2 + (i - (pequenos.length - 1) / 2) * PEQ.gap; r.push({ k: `c${i + 2}`, x: cx - PEQ.d / 2, y: PEQ.cy - PEQ.d / 2, w: PEQ.d, h: PEQ.d }); });
     return r;
-  }, [titular, grandes, pequenos]);
+  }, [titular, grandes, pequenos, leg, linhasLeg]);
   const ponto = (e: { clientX: number; clientY: number }) => {
     const b = cv.current!.getBoundingClientRect();
     return { x: ((e.clientX - b.left) * W) / b.width, y: ((e.clientY - b.top) * H) / b.height };
@@ -401,6 +525,10 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
   const [realce, setRealce] = useState<string | null>(null);
   const alvoDoClique = (p: { x: number; y: number }): string => {
     if (titular.trim() && p.x <= 130 && p.y <= 130) return 'titular';
+    if (leg) {
+      for (const L of linhasLeg) if (p.x <= 880 && p.y >= L.y && p.y <= L.y + L.h) return `c${L.i}`;
+      return p.y >= 980 ? 'governo' : 'geral';
+    }
     for (let i = 0; i < grandes.length; i++) if (Math.abs(p.x - COL[i]) <= 300 && p.y >= FOTO.y - 20) return `c${i}`;
     for (let i = 0; i < pequenos.length; i++) {
       const cx = W / 2 + (i - (pequenos.length - 1) / 2) * PEQ.gap;
@@ -498,8 +626,14 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
           <div className="slide-campos">
             <fieldset className={`slide-geral${realce === 'geral' ? ' realce' : ''}`} ref={(el) => { campos.current.geral = el; }}>
             <legend>Slide</legend>
+            <label>Modelo
+              <select value={modo} onChange={(e) => setModo(e.target.value as 'presidencial' | 'legislativo')}>
+                <option value="presidencial">Majoritário: dois em destaque</option>
+                <option value="legislativo">Legislativo: cadeiras por partido</option>
+              </select>
+            </label>
             <label>Ano<input value={ano} onChange={(e) => setAno(e.target.value)} /></label>
-            <label>Turno<input value={turno} onChange={(e) => setTurno(e.target.value)} /></label>
+            <label>{leg ? 'Data ou subtítulo' : 'Turno'}<input value={turno} onChange={(e) => setTurno(e.target.value)} /></label>
             <label>Local<input value={local} onChange={(e) => setLocal(e.target.value)} /></label>
             <label>Eleição<input value={tipo} onChange={(e) => setTipo(e.target.value)} /></label>
             <label>Titular (opcional)<input value={titular} onChange={(e) => setTitular(e.target.value)} placeholder="Ex.: Fulano (PX)" /></label>
@@ -515,12 +649,43 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
                 <button type="button" className="slide-esquecer" onClick={() => setPosMapa({ dx: 0, dy: 0, z: 1 })}>Mapa no lugar de antes</button>
               </div>
             ) : null}
-            <label>Concorrentes embaixo
-              <select value={nPeq} onChange={(e) => setNPeq(Number(e.target.value))}>
-                {[0, 1, 2, 3].filter((n) => n <= Math.max(0, cands.length - 2)).map((n) => <option key={n} value={n}>{n}</option>)}
-              </select>
-            </label>
+            {leg ? (
+              <>
+                <label>Partidos na lista
+                  <select value={nLeg} onChange={(e) => setNLeg(Number(e.target.value))}>
+                    {[1, 2, 3, 4, 5].filter((n) => n <= cands.length).map((n) => <option key={n} value={n}>{n}</option>)}
+                  </select>
+                </label>
+                <label>Nome das cadeiras<input value={nomeCad} onChange={(e) => setNomeCad(e.target.value)} placeholder="ASSENTOS, ESCAÑOS, CADEIRAS…" /></label>
+                <label>Maioria ({totalCad} no total)<input type="number" min={1} value={maioriaEd || (totalCad ? String(maioria) : '')} onChange={(e) => setMaioriaEd(e.target.value)} /></label>
+                <label className="slide-foto">Bandeira ou brasão (canto direito)<input type="file" accept="image/*" onChange={escolherImagem(setBandeira)} /></label>
+                {bandeira ? <button type="button" className="slide-esquecer" onClick={() => setBandeira(null)}>Tirar a bandeira</button> : null}
+              </>
+            ) : (
+              <label>Concorrentes embaixo
+                <select value={nPeq} onChange={(e) => setNPeq(Number(e.target.value))}>
+                  {[0, 1, 2, 3].filter((n) => n <= Math.max(0, cands.length - 2)).map((n) => <option key={n} value={n}>{n}</option>)}
+                </select>
+              </label>
+            )}
+            <label className="slide-foto">Imagem de fundo (opcional)<input type="file" accept="image/*" onChange={escolherImagem(setFundoImg)} /></label>
+            {fundoImg ? (
+              <div className="slide-mapa-pos">
+                <label>Desfoque do fundo ({desfoque}%)<input type="range" min={0} max={100} value={desfoque} onChange={(e) => setDesfoque(Number(e.target.value))} /></label>
+                <button type="button" className="slide-esquecer" onClick={() => setFundoImg(null)}>Tirar a imagem de fundo</button>
+              </div>
+            ) : null}
             </fieldset>
+            {leg ? (
+              <fieldset className={`slide-menor${realce === 'governo' ? ' realce' : ''}`} ref={(el) => { campos.current.governo = el; }}>
+                <legend>Governo e oposição (barra de baixo)</legend>
+                {ordemLeg.filter((i) => (cands[i].cadeiras ?? 0) > 0 || i < 8).slice(0, 16).map((i) => (
+                  <label key={i} className="slide-check"><input type="checkbox" checked={!!governo[i]} onChange={(e) => setGoverno((x) => ({ ...x, [i]: e.target.checked }))} />
+                    <i style={{ display: 'inline-block', width: 10, height: 10, borderRadius: 2, background: cands[i].cor, margin: '0 6px 0 2px' }} />{cands[i].partido} ({cands[i].cadeiras ?? 0}) no governo</label>
+                ))}
+                <p className="slide-dica">Marcados: governo, da esquerda; os outros: oposição, da direita.</p>
+              </fieldset>
+            ) : null}
             <fieldset className="slide-menor">
               <legend>Mapa menor ao lado</legend>
               {menor ? (
@@ -538,16 +703,18 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
               ) : <p className="slide-dica">Para pôr um mapa mais simples ao lado (por exemplo, os estados), abra esse nível, use «Baixar → Guardar como mapa menor», volte ao nível detalhado e abra o slide de novo.</p>}
             </fieldset>
             <fieldset className="slide-cands">
-              <legend>Candidatos: nome, linha de baixo e foto (opcional, fica só no seu navegador)</legend>
-              {comFoto.map((c, i) => (
+              <legend>{leg ? 'Partidos: líder, coligação, cadeiras e foto (opcional, fica só no seu navegador)' : 'Candidatos: nome, linha de baixo e foto (opcional, fica só no seu navegador)'}</legend>
+              {(leg ? linhasLeg.map((L) => L.i) : comFoto.map((_, i) => i)).map((i) => { const c = cands[i]; return (
                 <div key={i} className={`slide-cand${realce === `c${i}` ? ' realce' : ''}`} ref={(el) => { campos.current[`c${i}`] = el; }}>
                   <label className="slide-foto"><span><i style={{ background: c.cor }} />{dados.cands[i].nome}</span>
-                    <input type="text" aria-label="Nome no slide" value={c.nome} onChange={(e) => setEdit((x) => ({ ...x, [i]: { ...x[i], nome: e.target.value } }))} /></label>
-                  {i < 2 ? <input type="text" aria-label="Linha abaixo do nome" placeholder="Linha abaixo do nome (vice, partido)" value={c.vice ?? ''} onChange={(e) => setEdit((x) => ({ ...x, [i]: { ...x[i], vice: e.target.value } }))} /> : null}
+                    <input type="text" aria-label={leg ? 'Líder no slide' : 'Nome no slide'} value={c.nome} onChange={(e) => setEdit((x) => ({ ...x, [i]: { ...x[i], nome: e.target.value } }))} /></label>
+                  {i < 2 || leg ? <input type="text" aria-label="Linha abaixo do nome" placeholder={leg ? 'Partido ou coligação' : 'Linha abaixo do nome (vice, partido)'} value={c.vice ?? ''} onChange={(e) => setEdit((x) => ({ ...x, [i]: { ...x[i], vice: e.target.value } }))} /> : null}
+                  {leg ? <input type="text" aria-label="Partidos da coligação" placeholder="Partidos da coligação (opcional)" value={c.composicao ?? ''} onChange={(e) => setEdit((x) => ({ ...x, [i]: { ...x[i], partidos: e.target.value } }))} /> : null}
+                  {leg ? <label>Cadeiras<input type="number" min={0} value={c.cadeiras ?? 0} onChange={(e) => setEdit((x) => ({ ...x, [i]: { ...x[i], cadeiras: Math.max(0, Number(e.target.value) || 0) } }))} /></label> : null}
                   <input type="file" accept="image/*" aria-label="Foto" onChange={escolherFoto(`c${i}`)} />
                   {fotos[`c${i}`] ? <AjusteFoto f={fotos[`c${i}`]} mudar={(m) => mudarFoto(`c${i}`, m)} fundo={() => alternarFundo(`c${i}`)} /> : null}
                 </div>
-              ))}
+              ); })}
               <p className="slide-dica">Sem foto, o quadro fica na cor do partido com uma silhueta. Com foto, arraste-a na prévia para encaixar, use a roda do mouse (ou a barra) para o zoom e «Tirar fundo» para a cor do partido aparecer atrás. O fundo é tirado no seu navegador; a foto não sai do computador.</p>
             </fieldset>
             <button type="button" className="slide-baixar" onClick={baixar}>Baixar PNG (1920 × 1080)</button>
