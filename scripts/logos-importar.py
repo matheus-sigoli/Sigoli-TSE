@@ -18,7 +18,7 @@ COD = {'Brasil': 'br', 'Argentina': 'ar', 'Bolivia': 'bo', 'Chile': 'cl', 'Colom
 COD.update({'Bolívia': 'bo', 'Colômbia': 'co', 'França': 'fr', 'Japão': 'jp', 'México': 'mx', 'Estados Unidos': 'us'})
 ERAS = {'Republica Populista': (1945, 1965), 'República Populista': (1945, 1965), 'Republica Nova': (1966, None), 'República Nova': (1966, None)}
 # siglas repetidas na mesma era: o número da pasta diz qual partido é
-PASTA_ANOS = {('41. PSD', 'PSD'): (1987, 2003), ('55. PSD', 'PSD'): (2011, None),
+PASTA_ANOS = {('41. PSD', 'PSD'): (1987, 2003), ('PSD41', 'PSD41'): (1987, 2003), ('55. PSD', 'PSD'): (2011, None),
               ('26. PMB', 'PMB'): (1985, 1998), ('35. PMB e DEMOCRATA', 'PMB'): (2015, 2024)}
 PER = re.compile(r'\s*\((?:(?P<ate1>até|ate)\s*(?P<a1>\d{4})|(?P<de>\d{4})(?:\s*(?:-|–|a)\s*(?P<ate>\d{4}|atual))?)\)\s*$', re.I)
 ORIG = sys.argv[1]; DEST = 'public/logos'
@@ -80,12 +80,18 @@ for pais in sorted(os.listdir(ORIG)):
             im.thumbnail((256, 256), Image.LANCZOS)
             os.makedirs(os.path.join(DEST, cod), exist_ok=True)
             im.save(os.path.join(DEST, cod, arq), 'WEBP', quality=88, method=4)
+            mt = os.path.getmtime(os.path.join(raiz, a))
             for k in chaves:
                 k = re.sub(r'[<>:"/\\|?*]', '-', k).strip().rstrip('.')
-                man.setdefault(cod, {}).setdefault(k, []).append([de, ate, arq])
+                # também em maiúsculas com os espaços juntados (ex.: coligações do TSE, ADR 0076)
+                for kk in dict.fromkeys([k, re.sub(r'\s+', ' ', k.upper()).strip()]):
+                    man.setdefault(cod, {}).setdefault(kk, []).append([de, ate, arq, mt])
 # sem anos primeiro: uma logo de período (mais específica) ganha dela no slide
 for p in man.values():
-    for k in p: p[k].sort(key=lambda e: (not (e[0] == 0 and e[1] is None), e[0]))
+    # sem anos primeiro; no mesmo período, o arquivo mais novo por último (é o que o slide usa)
+    for k in p:
+        p[k].sort(key=lambda e: (not (e[0] == 0 and e[1] is None), e[0], e[3]))
+        p[k] = [e[:3] for e in p[k]]
 json.dump(man, open(os.path.join(DEST, 'manifest.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
 if os.environ.get('LOGOS_ORIGEM'): json.dump(origem, open(os.environ['LOGOS_ORIGEM'], 'w'), ensure_ascii=False)
 print({k: len(v) for k, v in man.items()}, sum(len(x) for v in man.values() for x in v.values()), 'entradas')
