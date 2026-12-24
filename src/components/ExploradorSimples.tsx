@@ -18,7 +18,7 @@ import { NEUTRO, textoSobre, type Faixas, TRACO_FINO } from '@/lib/cores';
 import { useArquivo } from '@/lib/dados';
 import { pct, votos } from '@/lib/formato';
 import {
-  buscarArquivoSimples, buscarDistritosSimples, cargoDe, buscarLocaisSimples, buscarMalhaSimples, corDaAreaSimples, pontosLocais, coresSimples, somarSimples, validosDe, vencedorSimples,
+  buscarArquivoSimples, buscarDistritosSimples, cargoDe, marcarAgregados, buscarLocaisSimples, buscarMalhaSimples, corDaAreaSimples, pontosLocais, coresSimples, somarSimples, validosDe, vencedorSimples,
   type CandidatoSimples, type EleicaoSimples, type LinhaSimples, type NivelSimples, type PaisSimples,
 } from '@/lib/simples';
 import { PAIS_CHILE } from '@/lib/chile';
@@ -56,6 +56,7 @@ export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pai
   // candidatos desmarcados (ADR 0066): zerados em todas as linhas; as cores seguem o arquivo inteiro
   const fds = useForaDaSoma(`${pais.id}:${eleicao.slug}`);
   const aBruto = arq.dados;
+  marcarAgregados(aBruto);
   const a = useMemo(() => (aBruto && fds.fora.size ? {
     ...aBruto, nac: zerarLinha(aBruto.nac, fds.fora, 4), n1: zerarRegistros(aBruto.n1, fds.fora, 4), n2: zerarRegistros(aBruto.n2, fds.fora, 4),
     n3: zerarRegistros(aBruto.n3, fds.fora, 4), ext: aBruto.ext && zerarLinha(aBruto.ext, fds.fora, 4),
