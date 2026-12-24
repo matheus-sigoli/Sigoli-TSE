@@ -26,6 +26,8 @@ export interface CandidatoSlide {
   segundoTurno?: boolean;
   /** chave da logo do partido em public/logos/manifest.json (ADR 0072); sem ela, a sigla */
   logo?: string;
+  /** chave da logo da coligação (vale no lugar da do partido quando existe, ADR 0076) */
+  logoCol?: string;
 }
 export interface DadosSlide {
   ano: string;
@@ -81,6 +83,9 @@ function carregarImagem(src: string): Promise<HTMLImageElement | null> {
 
 /** nome da pasta da logo: o mesmo de scripts/logos-pastas.py */
 export const pastaLogo = (s: string) => s.replace(/[<>:"/\\|?*]/g, '-').trim().replace(/\.+$/, '');
+/** a mesma chave em maiúsculas e com os espaços juntados («Coligação  Lula Presidente» = «COLIGAÇÃO LULA PRESIDENTE») */
+export const normalizarChave = (s: string) => pastaLogo(s).toUpperCase().replace(/\s+/g, ' ').trim();
+const chaveLogo = (c: { logo?: string; logoCol?: string }) => (c.logo || c.logoCol ? `${c.logo ?? ''}|${c.logoCol ?? ''}` : undefined);
 
 export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSlide; mapa: MapaSvg; aoFechar: () => void }) {
   const cv = useRef<HTMLCanvasElement>(null);
@@ -125,9 +130,12 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
         return perto?.[1][2];
       };
       await Promise.all(dados.cands.map(async (c) => {
-        const k = c.logo;
+        const k = chaveLogo(c);
         if (!k || r[k]) return;
-        const ls = doPais[k] ?? doPais[pastaLogo(c.partido ?? '')] ?? [];
+        // a logo da coligação, se houver, vale no lugar da do partido; as chaves também valem em maiúsculas (normalizadas)
+        const achar = (x?: string) => (x ? doPais[x] ?? doPais[normalizarChave(x)] : undefined);
+        const doCol = achar(c.logoCol);
+        const ls = (doCol && escolher(doCol) ? doCol : undefined) ?? achar(c.logo) ?? achar(pastaLogo(c.partido ?? '')) ?? [];
         const a = escolher(ls);
         if (!a) return;
         const im = await carregarImagem(`/logos/${dados.pais}/${encodeURIComponent(a)}`);
@@ -284,7 +292,7 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
       else if (cand.segundoTurno) selo(g, sx, sy, COR_2T, '2T', fM);
       else if (definitivo) selo(g, sx, sy, COR_FORA, '✕', fM);
       // partido: círculo com a sigla, embaixo da foto
-      circuloPartido(g, cx, FOTO.y + FOTO.h - 8, 68, cand.cor, cand.partido, fM, cand.logo ? logos[cand.logo] : undefined);
+      circuloPartido(g, cx, FOTO.y + FOTO.h - 8, 68, cand.cor, cand.partido, fM, chaveLogo(cand) ? logos[chaveLogo(cand)!] : undefined);
       // textos
       texto(cand.nome.toUpperCase(), cx, 818, { peso: 900, px: 58, fam: fM, al: 'center', max: 600, sombra: true });
       texto(cand.vice ?? '', cx, 852, { peso: 300, px: 25, fam: fD, al: 'center', cor: '#d6d6d6', max: 580 });
@@ -312,7 +320,7 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
       else silhueta(g, cx, PEQ.cy + r, PEQ.d * 0.8);
       g.restore();
       g.beginPath(); g.arc(cx, PEQ.cy, r - PEQ.anel / 2, 0, Math.PI * 2); g.strokeStyle = cand.cor; g.lineWidth = PEQ.anel; g.stroke();
-      circuloPartido(g, cx + r * 0.72, PEQ.cy + r * 0.72, 40, cand.cor, cand.partido, fM, cand.logo ? logos[cand.logo] : undefined);
+      circuloPartido(g, cx + r * 0.72, PEQ.cy + r * 0.72, 40, cand.cor, cand.partido, fM, chaveLogo(cand) ? logos[chaveLogo(cand)!] : undefined);
       texto(cand.nome.toUpperCase(), cx, 1010, { peso: 800, px: 20, fam: fM, al: 'center', max: PEQ.gap - 16 });
       texto(fmtPct(cand.pct), cx, 1046, { peso: 900, px: 36, fam: fM, al: 'center', max: PEQ.gap - 16 });
       texto(`${fmtVotos(cand.votos)} votos`, cx, 1066, { peso: 400, px: 13, fam: fD, al: 'center', cor: '#e0e0e0', max: PEQ.gap - 16 });

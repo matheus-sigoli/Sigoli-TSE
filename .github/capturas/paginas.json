@@ -1,1 +1,1 @@
-{"sim-slide": {"url": "/simulador", "cliques": ["button:has-text('Resultado final')", "[aria-label='Baixar o mapa']", ".mapa-baixar button:has-text('Slide')"]}}
+{"br-2002-col": {"url": "/2002/br/presidente", "cliques": ["[aria-label='Baixar o mapa']", ".mapa-baixar button:has-text('Slide')"]}, "ar-1946": {"url": "/argentina/1946", "cliques": ["[aria-label='Baixar o mapa']", ".mapa-baixar button:has-text('Slide')"]}, "br-1989-col": {"url": "/1989/br/presidente", "cliques": ["[aria-label='Baixar o mapa']", ".mapa-baixar button:has-text('Slide')"]}}
