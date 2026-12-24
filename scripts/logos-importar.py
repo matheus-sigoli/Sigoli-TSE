@@ -62,6 +62,16 @@ def ler(nome, era):
 import tempfile
 VELHO = json.load(open(os.path.join(DEST, 'manifest.json'))) if os.path.exists(os.path.join(DEST, 'manifest.json')) else {}
 GUARDA = tempfile.mkdtemp()
+# chaves que vieram das automáticas (registro do auto.py), mesmo que hoje apontem para um arquivo da pasta
+AUTO_CHAVES = {}
+for cod, chaves in VELHO.items():
+    for k, ls in chaves.items():
+        if any(e[2].startswith('auto-') for e in ls):
+            AUTO_CHAVES.setdefault(cod, set()).add(k)
+AUTO_KEYS_FILE = os.path.join(os.path.dirname(__file__), 'logos', 'chaves-auto.json')
+if os.path.exists(AUTO_KEYS_FILE):
+    for cod, ks in json.load(open(AUTO_KEYS_FILE)).items():
+        AUTO_CHAVES.setdefault(cod, set()).update(ks)
 for cod in VELHO:
     if os.path.isdir(os.path.join(DEST, cod)):
         for a in os.listdir(os.path.join(DEST, cod)):
@@ -106,8 +116,11 @@ for ORIG, auto in [(ORIG, False)]:
 # de volta as automáticas, para as chaves que a pasta do Matheus não tem (a dele sempre ganha)
 for cod, chaves in VELHO.items():
     for k, ls in chaves.items():
-        autos = [e for e in ls if e[2].startswith('auto-') and os.path.exists(os.path.join(GUARDA, cod, e[2]))]
-        if not autos or k in man.get(cod, {}):
+        # entradas das automáticas: arquivo «auto-» guardado ou, depois de uma junção de iguais (ADR 0081), um arquivo da pasta
+        if k in man.get(cod, {}) or not any(e[2].startswith('auto-') for e in ls) and k not in AUTO_CHAVES.get(cod, ()):
+            continue
+        autos = [e for e in ls if os.path.exists(os.path.join(GUARDA, cod, e[2])) or os.path.exists(os.path.join(DEST, cod, e[2]))]
+        if len(autos) < len(ls):
             continue
         for e in autos:
             if not os.path.exists(os.path.join(DEST, cod, e[2])):
@@ -115,6 +128,8 @@ for cod, chaves in VELHO.items():
                 shutil.copy2(os.path.join(GUARDA, cod, e[2]), os.path.join(DEST, cod, e[2]))
             man.setdefault(cod, {})[k] = [list(e[:3]) + [0] for e in autos]
 shutil.rmtree(GUARDA)
+# guarda as chaves das automáticas, para a próxima importação saber que vieram de lá mesmo depois da junção de iguais
+json.dump({c: sorted(ks) for c, ks in AUTO_CHAVES.items()}, open(AUTO_KEYS_FILE, 'w'), ensure_ascii=False, indent=0)
 # arquivos iguais (ADR 0081): a coligação com a mesma imagem do partido aponta para o arquivo dele, sem cópia
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), 'logos'))
 from dedup import deduplicar  # noqa: E402
