@@ -59,33 +59,38 @@ def ler(nome, era):
     return base, de or 0, ate
 
 if os.path.isdir(DEST): shutil.rmtree(DEST)
-man = {}; usados = set(); origem = {}
-for pais in sorted(os.listdir(ORIG)):
+man = {}; usados = set(); origem = {}; daPasta = set()
+# logos-auto (ADR 0079): as baixadas sozinhas da Wikipédia entram depois e só quando a pasta do Matheus não tem o partido
+AUTO = os.path.join(os.path.dirname(__file__), '..', 'logos-auto')
+for ORIG, auto in [(ORIG, False)] + ([(AUTO, True)] if os.path.isdir(AUTO) else []):
+  for pais in sorted(os.listdir(ORIG)):
     if pais not in COD: continue
     cod = COD[pais]
     for raiz, _, arqs in os.walk(os.path.join(ORIG, pais)):
-        rel = os.path.relpath(raiz, os.path.join(ORIG, pais)).split(os.sep)
-        era = next((ERAS[p] for p in rel if p in ERAS), None)
-        for a in sorted(arqs):
-            if not re.search(r'\.(png|webp|jpe?g|gif)$', a, re.I): continue
-            nome, de, ate = ler(a, era)
-            pasta = os.path.basename(raiz)
-            if (pasta, nome) in PASTA_ANOS: de, ate = PASTA_ANOS[(pasta, nome)]
-            chaves = ALIAS.get(pais, {}).get(nome) or [nome]
-            arq = f'{slug(nome)}-{de or 0}-{ate or "x"}.webp'
-            while (cod, arq) in usados: arq = arq.replace('.webp', '_.webp')
-            usados.add((cod, arq))
-            origem[f'{cod}/{arq}'] = os.path.relpath(os.path.join(raiz, a), ORIG)
-            im = limpar(Image.open(os.path.join(raiz, a)))
-            im.thumbnail((256, 256), Image.LANCZOS)
-            os.makedirs(os.path.join(DEST, cod), exist_ok=True)
-            im.save(os.path.join(DEST, cod, arq), 'WEBP', quality=88, method=4)
-            mt = os.path.getmtime(os.path.join(raiz, a))
-            for k in chaves:
-                k = re.sub(r'[<>:"/\\|?*]', '-', k).strip().rstrip('.')
-                # também em maiúsculas com os espaços juntados (ex.: coligações do TSE, ADR 0076)
-                for kk in dict.fromkeys([k, re.sub(r'\s+', ' ', k.upper()).strip()]):
-                    man.setdefault(cod, {}).setdefault(kk, []).append([de, ate, arq, mt])
+          rel = os.path.relpath(raiz, os.path.join(ORIG, pais)).split(os.sep)
+          era = next((ERAS[p] for p in rel if p in ERAS), None)
+          for a in sorted(arqs):
+              if not re.search(r'\.(png|webp|jpe?g|gif)$', a, re.I): continue
+              nome, de, ate = ler(a, era)
+              if auto and (cod, nome) in daPasta: continue
+              if not auto: daPasta.add((cod, nome))
+              pasta = os.path.basename(raiz)
+              if (pasta, nome) in PASTA_ANOS: de, ate = PASTA_ANOS[(pasta, nome)]
+              chaves = ALIAS.get(pais, {}).get(nome) or [nome]
+              arq = f'{slug(nome)}-{de or 0}-{ate or "x"}.webp'
+              while (cod, arq) in usados: arq = arq.replace('.webp', '_.webp')
+              usados.add((cod, arq))
+              origem[f'{cod}/{arq}'] = os.path.relpath(os.path.join(raiz, a), ORIG)
+              im = limpar(Image.open(os.path.join(raiz, a)))
+              im.thumbnail((256, 256), Image.LANCZOS)
+              os.makedirs(os.path.join(DEST, cod), exist_ok=True)
+              im.save(os.path.join(DEST, cod, arq), 'WEBP', quality=88, method=4)
+              mt = os.path.getmtime(os.path.join(raiz, a))
+              for k in chaves:
+                  k = re.sub(r'[<>:"/\\|?*]', '-', k).strip().rstrip('.')
+                  # também em maiúsculas com os espaços juntados (ex.: coligações do TSE, ADR 0076)
+                  for kk in dict.fromkeys([k, re.sub(r'\s+', ' ', k.upper()).strip()]):
+                      man.setdefault(cod, {}).setdefault(kk, []).append([de, ate, arq, mt])
 # sem anos primeiro: uma logo de período (mais específica) ganha dela no slide
 for p in man.values():
     # sem anos primeiro; no mesmo período, o arquivo mais novo por último (é o que o slide usa)

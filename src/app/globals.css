@@ -760,6 +760,8 @@ html.arrastando-coluna, html.arrastando-coluna * { cursor: col-resize !important
 .slide-ajuste-foto button:disabled { opacity: .6; cursor: progress; }
 .slide-menor { display: flex; flex-direction: column; gap: 6px; }
 .slide-esquecer { align-self: flex-start; padding: 4px 8px; border: 1px solid var(--line); border-radius: var(--r-1); background: var(--surface-2); color: var(--text); font: inherit; font-size: 12px; cursor: pointer; }
+.slide-geral > .slide-mapa-pos { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; align-items: end; }
+.slide-mapa-pos label { display: grid; gap: 4px; }
 
 /* celular (ADR 0074): topo mais enxuto para o mapa respirar — países e idioma numa linha, região e busca de local lado a
    lado, as opções e o apoio numa linha só, abas de cargo numa faixa rolável (a gaveta recolhida fica mais baixa) */

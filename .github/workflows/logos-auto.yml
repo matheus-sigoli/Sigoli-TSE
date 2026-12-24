@@ -1,0 +1,39 @@
+# Logos automáticas (ADR 0079): filiação dos candidatos pela Wikipédia e logos que faltam pela Wikidata.
+# Roda à mão (Actions → Logos automáticas → Run workflow), toda segunda-feira e quando o TSV da filiação muda.
+name: Logos automáticas
+on:
+  workflow_dispatch:
+    inputs:
+      buscar:
+        description: 'Buscar de novo a filiação na Wikipédia (as linhas «manual» ficam)'
+        type: boolean
+        default: false
+  schedule:
+    - cron: '17 6 * * 1'
+  push:
+    branches: [main]
+    paths: [scripts/logos/filiacao-wiki.tsv, scripts/logos/lista.txt, scripts/logos/lista2.txt]
+concurrency: logos-auto
+jobs:
+  logos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pillow
+      - name: Filiação dos candidatos
+        if: ${{ github.event_name == 'schedule' || inputs.buscar }}
+        run: python scripts/logos/filiacao.py buscar
+      - name: Logos que faltam
+        run: python scripts/logos/auto.py
+      - name: Gravar
+        run: |
+          git add -A logos-auto public/logos scripts/logos/filiacao-wiki.tsv
+          if git diff --cached --quiet; then echo "nada novo"; exit 0; fi
+          git -c user.name="Matheus Sigoli" -c user.email="224589668+matheus-sigoli@users.noreply.github.com" commit -qm "Logos automáticas: filiação e logos que faltavam"
+          git push -q

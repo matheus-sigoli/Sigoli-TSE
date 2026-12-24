@@ -17,3 +17,4 @@ data/malhas-historicas/*/*.geojson.gz
 data/malhas-historicas/_saida/
 dist-dados/
 dist-municipal/
+__pycache__/
