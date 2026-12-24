@@ -1,5 +1,5 @@
 # Colômbia: baixa do CEDAE (espelho da Datasketch) os resultados de Senado, Câmara, governador, prefeito, assembleia e
-# concelho e grava no ramo co-cedae-fontes (comprimidos), para montar os mapas fora do Actions (ADR 0078).
+# concejo (vereadores) e grava no ramo co-cedae-fontes (comprimidos), para montar os mapas fora do Actions (ADR 0078).
 name: Fontes Colômbia (CEDAE, outros cargos)
 on:
   workflow_dispatch:
