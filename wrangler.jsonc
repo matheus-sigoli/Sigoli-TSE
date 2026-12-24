@@ -1,6 +1,8 @@
 // Site na Cloudflare (Workers, só arquivos estáticos): o build da Cloudflare roda "npm run build:cloudflare", que gera
 // out/ sem as pastas data/ e geo/ (resultados e malhas ficam no Worker sigoli-tse-dados, wrangler.dados.jsonc, porque o limite é de
 // 20 mil arquivos por Worker). Sem código de Worker: as requisições de arquivos estáticos não contam no plano.
+// Também saem os __next._full.txt (um por página, ~3.900): o navegador usa o <rota>.txt e os segmentos (_tree, __PAGE__),
+// nunca o _full; sem tirar, o site passou de 20 mil arquivos em 24/12/2026 (ADR 0080).
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "sigoli-tse",
