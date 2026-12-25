@@ -25,6 +25,7 @@ import { PAIS_COLOMBIA } from '@/lib/colombia';
 import { PAIS_BOLIVIA } from '@/lib/bolivia';
 import { PAIS_PARAGUAI } from '@/lib/paraguai';
 import { PAIS_COSTARICA } from '@/lib/costarica';
+import { PAIS_RUSSIA } from '@/lib/russia';
 import { PAIS_ALEMANHA } from '@/lib/alemanha';
 import { PAIS_JAPAO } from '@/lib/japao';
 import { PAIS_REINOUNIDO } from '@/lib/reinounido';
@@ -534,6 +535,7 @@ export default function Inicio() {
             abaSimples(PAIS_COSTARICA, 'Presidente de 1953 a 2026 e deputados de 2002 a 2026, por província, cantão e distrito desde 2002 (Tribunal Supremo de Elecciones).'),
             abaSimples(PAIS_ALEMANHA, 'Bundestag de 1949 a 2025 (2º e 1º voto) e europeias de 2009 a 2024: por estado até 1976 e por município de 1980 em diante (GERDA, com os dados da Bundeswahlleiterin).'),
             abaSimples(PAIS_JAPAO, 'Câmara dos Representantes (2009–2026, voto proporcional e distritos) e Câmara dos Conselheiros (2007–2025) por prefeitura e, em 2024 e 2026, por município, com as tabelas do Ministério do Interior (総務省).'),
+            abaSimples(PAIS_RUSSIA, 'Presidente (1996–2024), Duma (2003–2026) e governadores (2019–2023) por região e, desde 2000, por distrito municipal e seção eleitoral, com os protocolos da CIK raspados por Shpilkin e Shukshin e as coordenadas da SAGE.'),
             abaSimples(PAIS_REINOUNIDO, 'Eleições gerais para a Câmara dos Comuns de 2010 a 2024 por circunscrição, e a estimativa de 2019 nas circunscrições de 2024, com os resultados da Câmara dos Comuns.'),
           ]} />
         </section>
