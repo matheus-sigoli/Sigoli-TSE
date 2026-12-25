@@ -23,6 +23,105 @@
     }
    }
   },
+  "am": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "comp": "UDN / PTB / PCB",
+       "nome": "Leopoldo Neves",
+       "partido": "UDN",
+       "pct": "61,76%",
+       "votos": 14578
+      },
+      {
+       "nome": "Rui Araújo",
+       "partido": "PSD",
+       "pct": "38,24%",
+       "votos": 9025
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Amazonas em 1947"
+    }
+   }
+  },
+  "ba": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Nome não disponível",
+       "comp": "UDN / PSD / PRP",
+       "nome": "Otávio Mangabeira",
+       "partido": "UDN",
+       "pct": "69,50%",
+       "votos": 211121
+      },
+      {
+       "nome": "Medeiros Neto",
+       "partido": "PTB",
+       "pct": "30,50%",
+       "votos": 92629
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Bahia em 1947"
+    }
+   }
+  },
+  "ce": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "nome": "Faustino Albuquerque",
+       "partido": "UDN",
+       "pct": "54,23%",
+       "vice": "Menezes Pimentel",
+       "vicePartido": "PSD",
+       "votos": 147911
+      },
+      {
+       "nome": "Onofre Gomes",
+       "partido": "PSD",
+       "pct": "45,77%",
+       "votos": 124852
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Ceará em 1947"
+    }
+   }
+  },
+  "es": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Nome não disponível",
+       "comp": "PSD / UDN",
+       "nome": "Carlos Lindenberg",
+       "partido": "PSD",
+       "pct": "64,86%",
+       "votos": 59008
+      },
+      {
+       "nome": "Atílio Vivacqua",
+       "partido": "PR",
+       "pct": "35,14%",
+       "votos": 31968
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Espírito Santo em 1947"
+    }
+   }
+  },
   "go": {
    "governador": {
     "1": {
@@ -45,6 +144,43 @@
      ],
      "nulos": null,
      "pagina": "Eleições estaduais em Goiás em 1947"
+    }
+   }
+  },
+  "ma": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "comp": "PPB / PRP",
+       "nome": "Sebastião Archer",
+       "partido": "PPB",
+       "pct": "48,18%",
+       "votos": 36532
+      },
+      {
+       "comp": "PR / PCB",
+       "nome": "Lino Machado",
+       "partido": "PR",
+       "pct": "30,57%",
+       "votos": 23181
+      },
+      {
+       "nome": "Genésio Rego",
+       "partido": "PSD",
+       "pct": "17,74%",
+       "votos": 13448
+      },
+      {
+       "nome": "Públio de Melo",
+       "partido": "UDN",
+       "pct": "3,51%",
+       "votos": 2659
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Maranhão em 1947"
     }
    }
   },
@@ -96,6 +232,89 @@
     }
    }
   },
+  "pa": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "nome": "Moura Carvalho",
+       "partido": "PSD",
+       "pct": "57,80%",
+       "votos": 68302
+      },
+      {
+       "nome": "Zacarias Assunção",
+       "partido": "PSP",
+       "pct": "39,29%",
+       "votos": 46427
+      },
+      {
+       "nome": "Prisco dos Santos",
+       "partido": "UDN",
+       "pct": "2,91%",
+       "votos": 3441
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Pará em 1947"
+    }
+   }
+  },
+  "pb": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "nome": "Osvaldo Trigueiro",
+       "partido": "UDN",
+       "pct": "53,54%",
+       "vice": "José Targino",
+       "vicePartido": "UDN",
+       "votos": 80368
+      },
+      {
+       "nome": "Alcides Carneiro",
+       "partido": "PSD",
+       "pct": "46,43%",
+       "vice": "Ovídio Duarte",
+       "vicePartido": "PSD",
+       "votos": 69683
+      },
+      {
+       "nome": "José Vandregiselo Araújo Dias",
+       "partido": "PCB",
+       "pct": "0,03%",
+       "votos": 47
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Paraíba em 1947"
+    }
+   },
+   "vice-governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "nome": "José Targino",
+       "partido": "UDN",
+       "pct": "59,92%",
+       "votos": 83623
+      },
+      {
+       "nome": "Ovídio Duarte",
+       "partido": "PSD",
+       "pct": "40,08%",
+       "votos": 55927
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Paraíba em 1947"
+    }
+   }
+  },
   "pe": {
    "governador": {
     "1": {
@@ -130,6 +349,142 @@
      ],
      "nulos": null,
      "pagina": "Eleições estaduais em Pernambuco em 1947"
+    }
+   }
+  },
+  "pi": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "nome": "José da Rocha Furtado",
+       "partido": "UDN",
+       "pct": "52,09%",
+       "votos": 55650
+      },
+      {
+       "nome": "Gaioso e Almendra",
+       "partido": "PSD",
+       "pct": "47,91%",
+       "votos": 51183
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Piauí em 1947"
+    }
+   }
+  },
+  "pr": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Aliança Liberal",
+       "comp": "PSD / UDN / PTB / PRP / PCB",
+       "nome": "Moisés Lupion",
+       "partido": "PSD",
+       "pct": "66,47%",
+       "votos": 91059
+      },
+      {
+       "nome": "Bento Munhoz da Rocha",
+       "partido": "PR",
+       "pct": "33,53%",
+       "votos": 45941
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Paraná em 1947"
+    }
+   }
+  },
+  "rj": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Nome não disponível",
+       "comp": "PSD / PTB / UDN",
+       "nome": "Edmundo Macedo Soares",
+       "partido": "PSD",
+       "pct": "95,90%",
+       "votos": 250350
+      },
+      {
+       "nome": "Artur Lontra Costa",
+       "partido": "PSB",
+       "pct": "3,51%",
+       "votos": 9163
+      },
+      {
+       "nome": "João de Macedo Pereira",
+       "partido": "PSP",
+       "pct": "0,59%",
+       "votos": 1548
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Rio de Janeiro em 1947"
+    }
+   }
+  },
+  "rn": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "nome": "José Augusto Varela",
+       "partido": "PSD",
+       "pct": "50,90%",
+       "votos": 57296
+      },
+      {
+       "col": "Oposições Coligadas",
+       "comp": "UDN / PSP",
+       "nome": "Floriano Cavalcanti",
+       "partido": "UDN",
+       "pct": "49,10%",
+       "votos": 55275
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Rio Grande do Norte em 1947"
+    }
+   }
+  },
+  "rs": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "comp": "PSD / PRP / PCB",
+       "nome": "Walter Jobim",
+       "partido": "PSD",
+       "pct": "42,17%",
+       "votos": 229129
+      },
+      {
+       "comp": "PTB / PSB",
+       "nome": "Alberto Pasqualini",
+       "partido": "PTB",
+       "pct": "38,49%",
+       "votos": 209164
+      },
+      {
+       "comp": "PL / UDN / PDC",
+       "nome": "Décio Costa",
+       "partido": "PL",
+       "pct": "19,34%",
+       "votos": 105062
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Rio Grande do Sul em 1947"
     }
    }
   },
@@ -222,6 +577,117 @@
     }
    }
   },
+  "am": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Aliança Frente Libertadora",
+       "comp": "PSD / PDC",
+       "nome": "Álvaro Maia",
+       "partido": "PSD",
+       "pct": "65,91%",
+       "votos": 29950
+      },
+      {
+       "col": "Coligação Trabalhista Udeno-Popular",
+       "comp": "UDN / PRP",
+       "nome": "Severiano Nunes",
+       "partido": "UDN",
+       "pct": "33,99%",
+       "votos": 15442
+      },
+      {
+       "nome": "José Mendes Cavaleiro",
+       "partido": "PRT",
+       "pct": "0,10%",
+       "votos": 46
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Amazonas em 1950"
+    }
+   }
+  },
+  "ba": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Coligação baiana",
+       "comp": "PSD / PTB / PRP / PL",
+       "nome": "Régis Pacheco",
+       "partido": "PSD",
+       "pct": "54,88%",
+       "votos": 321168
+      },
+      {
+       "col": "Aliança Democrática",
+       "comp": "UDN / PR / PSB / PSP / PDC",
+       "nome": "Juracy Magalhães",
+       "partido": "UDN",
+       "pct": "45,12%",
+       "votos": 264084
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Bahia em 1950"
+    }
+   }
+  },
+  "ce": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "comp": "PSD / PSP / PR",
+       "nome": "Raul Barbosa",
+       "partido": "PSD",
+       "pct": "54,80%",
+       "votos": 249132
+      },
+      {
+       "nome": "Edgar de Arruda",
+       "partido": "UDN",
+       "pct": "45,20%",
+       "votos": 205453
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Ceará em 1950"
+    }
+   }
+  },
+  "es": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Nome não disponível",
+       "comp": "PSD / PTB",
+       "nome": "Jones dos Santos Neves",
+       "partido": "PSD",
+       "pct": "58,81%",
+       "votos": 71266
+      },
+      {
+       "col": "Nome não disponível",
+       "comp": "PR / UDN / PDC / PST / PRP",
+       "nome": "Afonso Schwab",
+       "partido": "PR",
+       "pct": "41,19%",
+       "votos": 49913
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Espírito Santo em 1950"
+    }
+   }
+  },
   "go": {
    "governador": {
     "1": {
@@ -244,6 +710,31 @@
      ],
      "nulos": null,
      "pagina": "Eleições estaduais em Goiás em 1950"
+    }
+   }
+  },
+  "ma": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "nome": "Eugênio Barros",
+       "partido": "PST",
+       "pct": "52,45%",
+       "votos": 74743
+      },
+      {
+       "col": "Oposições Coligadas",
+       "comp": "PSD / PR / UDN / PSP / PTB / PL",
+       "nome": "Saturnino Bello",
+       "partido": "PSD",
+       "pct": "47,55%",
+       "votos": 67753
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Maranhão em 1950"
     }
    }
   },
@@ -295,6 +786,56 @@
     }
    }
   },
+  "pa": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Coligação Democrática Paraense",
+       "comp": "PSP / UDN / PST / PL",
+       "nome": "Zacarias Assunção",
+       "partido": "PSP",
+       "pct": "50,15%",
+       "votos": 94794
+      },
+      {
+       "nome": "Magalhães Barata",
+       "partido": "PSD",
+       "pct": "49,85%",
+       "votos": 94212
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Pará em 1950"
+    }
+   }
+  },
+  "pb": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Coligação Democrática Paraibana",
+       "comp": "PL / PSD",
+       "nome": "José Américo de Almeida",
+       "partido": "PL",
+       "pct": "56,96%",
+       "votos": 147093
+      },
+      {
+       "nome": "Argemiro de Figueiredo",
+       "partido": "UDN",
+       "pct": "43,04%",
+       "votos": 111152
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Paraíba em 1950"
+    }
+   }
+  },
   "pe": {
    "governador": {
     "1": {
@@ -315,6 +856,153 @@
      ],
      "nulos": null,
      "pagina": "Eleições estaduais em Pernambuco em 1950"
+    }
+   }
+  },
+  "pi": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "nome": "Pedro Freitas",
+       "partido": "PSD",
+       "pct": "47,18%",
+       "votos": 74768
+      },
+      {
+       "nome": "Eurípedes Aguiar",
+       "partido": "UDN",
+       "pct": "46,34%",
+       "votos": 73429
+      },
+      {
+       "comp": "PSP / PTB / POT",
+       "nome": "Agenor Almeida",
+       "partido": "PSP",
+       "pct": "6,48%",
+       "votos": 10272
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Piauí em 1950"
+    }
+   }
+  },
+  "pr": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": ">UDN, PTB, PSP, PR, PST, PL, PRT, PRP",
+       "nome": "Bento Munhoz da Rocha",
+       "partido": "PR",
+       "pct": "67,11%",
+       "votos": 172638
+      },
+      {
+       "nome": "Ângelo Ferrario Lopes",
+       "partido": "PSD",
+       "pct": "32,81%",
+       "votos": 84413
+      },
+      {
+       "nome": "Carlos Osório",
+       "partido": "PSB",
+       "pct": "0,08%",
+       "votos": 210
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Paraná em 1950"
+    }
+   }
+  },
+  "rj": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Nome não disponível",
+       "comp": "PSD / PST / PTB / PR / PTN / PRT",
+       "nome": "Amaral Peixoto",
+       "partido": "PSD",
+       "pct": "70,17%",
+       "votos": 286292
+      },
+      {
+       "nome": "Prado Kelly",
+       "partido": "UDN",
+       "pct": "29,83%",
+       "votos": 121689
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Rio de Janeiro em 1950"
+    }
+   }
+  },
+  "rn": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Aliança Democrática",
+       "comp": "PR / PSD / PSP",
+       "nome": "Dix-Sept Rosado",
+       "partido": "PR",
+       "pct": "59,77%",
+       "votos": 101690
+      },
+      {
+       "col": "União Popular",
+       "comp": "UDN / PST",
+       "nome": "Manoel Varela de Albuquerque",
+       "partido": "UDN",
+       "pct": "40,23%",
+       "votos": 68448
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Rio Grande do Norte em 1950"
+    }
+   }
+  },
+  "rs": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "nome": "Ernesto Dornelles",
+       "partido": "PTB",
+       "pct": "47,43%",
+       "votos": 329884
+      },
+      {
+       "nome": "Cylon Rosa",
+       "partido": "PSD",
+       "pct": "40,83%",
+       "votos": 283942
+      },
+      {
+       "nome": "Edgar Schneider",
+       "partido": "PL",
+       "pct": "11,62%",
+       "votos": 80798
+      },
+      {
+       "nome": "Mendonça Lima",
+       "partido": "PSB",
+       "pct": "0,12%",
+       "votos": 858
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Rio Grande do Sul em 1950"
     }
    }
   },
@@ -409,6 +1097,115 @@
   }
  },
  "1954": {
+  "am": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "nome": "Plínio Coelho",
+       "partido": "PTB",
+       "pct": "51,77%",
+       "votos": 31750
+      },
+      {
+       "col": "Pela Democracia Cristã",
+       "comp": "PSD / UDN / PDC / PTN",
+       "nome": "Rui Araújo",
+       "partido": "PSD",
+       "pct": "39,59%",
+       "votos": 24278
+      },
+      {
+       "nome": "José Francisco da Gama e Silva",
+       "partido": "PSP",
+       "pct": "8,64%",
+       "votos": 5298
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Amazonas em 1954"
+    }
+   }
+  },
+  "ba": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "comp": "PTB / UDN / PST",
+       "nome": "Antônio Balbino",
+       "partido": "PTB",
+       "pct": "54,30%",
+       "votos": 354197
+      },
+      {
+       "comp": "PSD / PDC / PSB",
+       "nome": "Pedro Calmon",
+       "partido": "PSD",
+       "pct": "45,70%",
+       "votos": 298140
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Bahia em 1954"
+    }
+   }
+  },
+  "ce": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Oposições Coligadas",
+       "comp": "UDN / PTB / PR",
+       "nome": "Paulo Sarasate",
+       "partido": "UDN",
+       "pct": "50,82%",
+       "votos": 266168
+      },
+      {
+       "comp": "PSD / PSP",
+       "nome": "Armando Falcão",
+       "partido": "PSD",
+       "pct": "49,18%",
+       "votos": 257567
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Ceará em 1954"
+    }
+   }
+  },
+  "es": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Coligação Democrática",
+       "comp": "PTB / PR / PRP",
+       "nome": "Francisco Aguiar",
+       "partido": "PTB",
+       "pct": "55,18%",
+       "votos": 95389
+      },
+      {
+       "col": "Aliança Interpartidária",
+       "comp": "PSP / UDN",
+       "nome": "Eurico Sales",
+       "partido": "PSP",
+       "pct": "44,82%",
+       "votos": 77467
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Espírito Santo em 1954"
+    }
+   }
+  },
   "go": {
    "governador": {
     "1": {
@@ -454,6 +1251,114 @@
      ],
      "nulos": null,
      "pagina": "Eleições estaduais em Pernambuco em 1954"
+    }
+   }
+  },
+  "pi": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Coligação Democrática Trabalhista",
+       "comp": "PSD / PTB",
+       "nome": "Gaioso e Almendra",
+       "partido": "PSD",
+       "pct": "57,19%",
+       "votos": 101689
+      },
+      {
+       "col": "Aliança Democrática Progressista",
+       "comp": "UDN / PSP / PL",
+       "nome": "Lustosa Sobrinho",
+       "partido": "UDN",
+       "pct": "42,81%",
+       "votos": 76119
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Piauí em 1954"
+    }
+   }
+  },
+  "rj": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "comp": "PSD / PTB / PTN / PR",
+       "nome": "Miguel Couto Filho",
+       "partido": "PSD",
+       "pct": "47,91%",
+       "votos": 248562
+      },
+      {
+       "col": "Aliança Popular Fluminense",
+       "comp": "UDN / PDC / PRP",
+       "nome": "Pereira Pinto",
+       "partido": "UDN",
+       "pct": "35,26%",
+       "votos": 182952
+      },
+      {
+       "nome": "Brígido Tinoco",
+       "partido": "PSB",
+       "pct": "14,36%",
+       "votos": 74522
+      },
+      {
+       "nome": "Daruiz Roses Paranhos de Oliveira",
+       "partido": "PSP",
+       "pct": "2,47%",
+       "votos": 12791
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Rio de Janeiro em 1954"
+    }
+   }
+  },
+  "rs": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Frente Democrática",
+       "comp": "PSD / UDN / PL",
+       "nome": "Ildo Meneghetti",
+       "partido": "PSD",
+       "pct": "47,08%",
+       "votos": 386821
+      },
+      {
+       "nome": "Alberto Pasqualini",
+       "partido": "PTB",
+       "pct": "43,35%",
+       "votos": 356183
+      },
+      {
+       "nome": "Wolfram Metzler",
+       "partido": "PRP",
+       "pct": "8,66%",
+       "votos": 71110
+      },
+      {
+       "nome": "Brochado da Rocha",
+       "partido": "PSP",
+       "pct": "0,90%",
+       "votos": 7396
+      },
+      {
+       "nome": "João Pereira de Sampaio",
+       "partido": "PSB",
+       "pct": "0,01%",
+       "votos": 73
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Rio Grande do Sul em 1954"
     }
    }
   },
@@ -551,6 +1456,31 @@
     }
    }
   },
+  "ma": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "comp": "PSD / PTB",
+       "nome": "Matos Carvalho",
+       "partido": "PSD",
+       "pct": "54,63%",
+       "votos": 83701
+      },
+      {
+       "comp": "PTN / UDN / PR / PSP",
+       "nome": "Cunha Machado",
+       "partido": "PTN",
+       "pct": "45,37%",
+       "votos": 69502
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Maranhão em 1955"
+    }
+   }
+  },
   "mg": {
    "governador": {
     "1": {
@@ -634,6 +1564,126 @@
     }
    }
   },
+  "pa": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "comp": "PSD / PTB",
+       "nome": "Magalhães Barata",
+       "partido": "PSD",
+       "pct": "50,45%",
+       "votos": 97307
+      },
+      {
+       "col": "Coligação Democrática Paraense",
+       "comp": "UDN / PSP",
+       "nome": "Epílogo de Campos",
+       "partido": "UDN",
+       "pct": "49,55%",
+       "votos": 95564
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Pará em 1955"
+    }
+   }
+  },
+  "pb": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "comp": "UDN / PSD / PL / PSB",
+       "nome": "Flávio Coutinho",
+       "partido": "UDN",
+       "pct": "90,35%",
+       "votos": 180228
+      },
+      {
+       "nome": "Renato Bastos",
+       "partido": "PST",
+       "pct": "9,65%",
+       "votos": 19251
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Paraíba em 1955"
+    }
+   }
+  },
+  "pr": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "PSD, PDC, PTN",
+       "comp": "nome indisponível",
+       "nome": "Moisés Lupion",
+       "partido": "PSD",
+       "pct": "41,23%",
+       "votos": 185108
+      },
+      {
+       "col": "PTB, PR",
+       "comp": "nome indisponível",
+       "nome": "Mário Batista de Barros",
+       "partido": "PTB",
+       "pct": "33,67%",
+       "votos": 151152
+      },
+      {
+       "nome": "Othon Mader",
+       "partido": "UDN",
+       "pct": "14,74%",
+       "votos": 66207
+      },
+      {
+       "nome": "Luís Tourinho",
+       "partido": "PSP",
+       "pct": "10,27%",
+       "votos": 46082
+      },
+      {
+       "nome": "Carlos Osório",
+       "partido": "PSB",
+       "pct": "0,09%",
+       "votos": 417
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Paraná em 1955"
+    }
+   }
+  },
+  "rn": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Frente Popular Democrática",
+       "comp": "UDN / PDC / PSP",
+       "nome": "Dinarte Mariz",
+       "partido": "UDN",
+       "pct": "54,71%",
+       "votos": 80921
+      },
+      {
+       "nome": "Jocelyn Vilar",
+       "partido": "PSD",
+       "pct": "45,29%",
+       "votos": 66999
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Rio Grande do Norte em 1955"
+    }
+   }
+  },
   "sc": {
    "governador": {
     "1": {
@@ -688,6 +1738,132 @@
   }
  },
  "1958": {
+  "am": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Cruzadas das Execuções Trabalhistas",
+       "comp": "PTB / PST / PSB",
+       "nome": "Gilberto Mestrinho",
+       "partido": "PTB",
+       "pct": "50,10%",
+       "votos": 37241
+      },
+      {
+       "col": "Frente Democrática Popular",
+       "comp": "PSP / PSD / UDN / PDC / PRP",
+       "nome": "Paulo Nery",
+       "partido": "PSP",
+       "pct": "48,77%",
+       "votos": 36252
+      },
+      {
+       "nome": "Márcio de Menezes",
+       "partido": "PL",
+       "pct": "1,13%",
+       "votos": 841
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Amazonas em 1958"
+    }
+   }
+  },
+  "ba": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "nome": "Juracy Magalhães",
+       "partido": "UDN",
+       "pct": "48,71%",
+       "votos": 360746
+      },
+      {
+       "comp": "PSD / PR / PTB / PTN / PRP",
+       "nome": "José de Freitas",
+       "partido": "PSD",
+       "pct": "35,77%",
+       "votos": 264874
+      },
+      {
+       "comp": "PDC / PSP",
+       "nome": "Vieira de Melo",
+       "partido": "PDC",
+       "pct": "15,52%",
+       "votos": 114962
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Bahia em 1958"
+    }
+   }
+  },
+  "ce": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "comp": "PTB / PSD / PRP",
+       "nome": "Parsifal Barroso",
+       "partido": "PTB",
+       "pct": "52,96%",
+       "vice": "Wilson Gonçalves",
+       "vicePartido": "PTB",
+       "votos": 279449
+      },
+      {
+       "comp": "UDN / PSP / PR / PRT",
+       "nome": "Virgílio Távora",
+       "partido": "UDN",
+       "pct": "47,04%",
+       "vice": "Acrísio Moreira da Rocha",
+       "vicePartido": "PR",
+       "votos": 248241
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Ceará em 1958"
+    }
+   }
+  },
+  "es": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Nome não disponível",
+       "comp": "PSD / PSP",
+       "nome": "Carlos Lindenberg",
+       "partido": "PSD",
+       "pct": "47,32%",
+       "votos": 97624
+      },
+      {
+       "col": "Aliança Democrática",
+       "comp": "UDN / PRP",
+       "nome": "Eurico Resende",
+       "partido": "UDN",
+       "pct": "26,47%",
+       "votos": 54619
+      },
+      {
+       "nome": "Floriano Rubim",
+       "partido": "PTB",
+       "pct": "26,21%",
+       "votos": 54088
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Espírito Santo em 1958"
+    }
+   }
+  },
   "go": {
    "governador": {
     "1": {
@@ -735,6 +1911,84 @@
      ],
      "nulos": null,
      "pagina": "Eleições estaduais em Pernambuco em 1958"
+    }
+   }
+  },
+  "pi": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Oposições Coligadas",
+       "comp": "PTB / UDN",
+       "nome": "Chagas Rodrigues",
+       "partido": "PTB",
+       "pct": "55,13%",
+       "votos": 101525
+      },
+      {
+       "col": "Coligação Democrática Piauiense",
+       "comp": "PSD / PSP / PR / PRP",
+       "nome": "José Gaioso Freitas",
+       "partido": "PSD",
+       "pct": "44,87%",
+       "votos": 82647
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Piauí em 1958"
+    }
+   }
+  },
+  "rj": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "comp": "PTB / PDC / UDN / PSB",
+       "nome": "Roberto Silveira",
+       "partido": "PTB",
+       "pct": "56,63%",
+       "votos": 376949
+      },
+      {
+       "comp": "PSD / PRP / PST",
+       "nome": "Getúlio de Moura",
+       "partido": "PSD",
+       "pct": "43,37%",
+       "votos": 288692
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Rio de Janeiro em 1958"
+    }
+   }
+  },
+  "rs": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "comp": "PTB / PRP",
+       "nome": "Leonel Brizola",
+       "partido": "PTB",
+       "pct": "57,22%",
+       "votos": 670003
+      },
+      {
+       "col": "Frente Democrática",
+       "comp": "PSD / UDN / PL",
+       "nome": "Peracchi Barcelos",
+       "partido": "PSD",
+       "pct": "42,78%",
+       "votos": 500944
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Rio Grande do Sul em 1958"
     }
    }
   },
@@ -873,6 +2127,44 @@
     }
    }
   },
+  "gb": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "comp": "UDN / PR / PL / PDC / PTN",
+       "nome": "Carlos Lacerda",
+       "partido": "UDN",
+       "pct": "37,00%",
+       "votos": 357153
+      },
+      {
+       "comp": "PTB / PSB",
+       "nome": "Sérgio Magalhães",
+       "partido": "PTB",
+       "pct": "34,59%",
+       "votos": 333901
+      },
+      {
+       "comp": "PST / PSP",
+       "nome": "Tenório Cavalcanti",
+       "partido": "PST",
+       "pct": "23,10%",
+       "votos": 222942
+      },
+      {
+       "nome": "Ângelo Mendes de Moraes",
+       "partido": "PSD",
+       "pct": "5,31%",
+       "votos": 51195
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Guanabara em 1960"
+    }
+   }
+  },
   "go": {
    "governador": {
     "1": {
@@ -895,6 +2187,31 @@
      ],
      "nulos": null,
      "pagina": "Eleições estaduais em Goiás em 1960"
+    }
+   }
+  },
+  "ma": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "comp": "PSD / UDN / PTB / PL",
+       "nome": "Newton Bello",
+       "partido": "PSD",
+       "pct": "63,01%",
+       "votos": 143414
+      },
+      {
+       "comp": "PTN / UDN / PR / PSP",
+       "nome": "Clodomir Millet",
+       "partido": "PSP",
+       "pct": "36,99%",
+       "votos": 84186
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Maranhão em 1960"
     }
    }
   },
@@ -959,6 +2276,117 @@
     }
    }
   },
+  "pa": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "comp": "PSD / PTB / PDC",
+       "nome": "Aurélio do Carmo",
+       "partido": "PSD",
+       "pct": "54,56%",
+       "votos": 118129
+      },
+      {
+       "col": "Coligação Democrática Paraense",
+       "comp": "PSP / PL / PTN / PR / PSB",
+       "nome": "Aldebaro Klautau",
+       "partido": "PSP",
+       "pct": "25,05%",
+       "votos": 54235
+      },
+      {
+       "nome": "Zacarias Assunção",
+       "partido": "UDN",
+       "pct": "20,39%",
+       "votos": 44152
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Pará em 1960"
+    }
+   }
+  },
+  "pb": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "comp": "PDC / UDN / PTB / PL / PSB",
+       "nome": "Pedro Gondim",
+       "partido": "PDC",
+       "pct": "54,56%",
+       "votos": 148961
+      },
+      {
+       "nome": "Janduhy Carneiro",
+       "partido": "PSD",
+       "pct": "45,44%",
+       "votos": 124041
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Paraíba em 1960"
+    }
+   }
+  },
+  "pr": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "comp": "PDC / PL",
+       "nome": "Ney Braga",
+       "partido": "PDC",
+       "pct": "37,69%",
+       "votos": 253552
+      },
+      {
+       "nome": "Nelson Maculan",
+       "partido": "PTB",
+       "pct": "33,53%",
+       "votos": 225589
+      },
+      {
+       "nome": "Plínio Costa",
+       "partido": "PSD",
+       "pct": "28,78%",
+       "votos": 193613
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Paraná em 1960"
+    }
+   }
+  },
+  "rn": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "nome": "Aluízio Alves",
+       "partido": "PSD",
+       "pct": "55,22%",
+       "votos": 121076
+      },
+      {
+       "col": "Nome não disponível",
+       "comp": "UDN / PR / PST",
+       "nome": "Djalma Marinho",
+       "partido": "UDN",
+       "pct": "44,78%",
+       "votos": 98195
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Rio Grande do Norte em 1960"
+    }
+   }
+  },
   "sc": {
    "governador": {
     "1": {
@@ -1001,6 +2429,144 @@
   }
  },
  "1962": {
+  "ac": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "nome": "José Augusto de Araújo",
+       "partido": "PTB",
+       "pct": "52,68%",
+       "votos": 7184
+      },
+      {
+       "nome": "José Guiomard",
+       "partido": "PSD",
+       "pct": "47,32%",
+       "votos": 6453
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Acre em 1962"
+    }
+   }
+  },
+  "am": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "comp": "PTB / PDC / PL / PST",
+       "nome": "Plínio Coelho",
+       "partido": "PTB",
+       "pct": "56,10%",
+       "votos": 54800
+      },
+      {
+       "comp": "PSP / PSD / UDN",
+       "nome": "Paulo Nery",
+       "partido": "PSP",
+       "pct": "43,90%",
+       "votos": 42878
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Amazonas em 1962"
+    }
+   }
+  },
+  "ba": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "PL, PR, UDN, PTB",
+       "comp": "nome indisponível",
+       "nome": "Lomanto Júnior",
+       "partido": "PL",
+       "pct": "50,92%",
+       "votos": 396051
+      },
+      {
+       "col": "PSD, PCB, PST, PTN, PSP",
+       "comp": "nome indisponível",
+       "nome": "Waldir Pires",
+       "partido": "PSD",
+       "pct": "46,60%",
+       "votos": 362428
+      },
+      {
+       "nome": "Aristóteles Góes",
+       "partido": "MTR",
+       "pct": "2,48%",
+       "votos": 19300
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Bahia em 1962"
+    }
+   }
+  },
+  "ce": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "União pelo Ceará",
+       "comp": "UDN / PSD / PTN",
+       "nome": "Virgílio Távora",
+       "partido": "UDN",
+       "pct": "69,33%",
+       "vice": "Figueiredo Correia",
+       "vicePartido": "PSD",
+       "votos": 371466
+      },
+      {
+       "comp": "PTB / PDC",
+       "nome": "Adail Cavalcanti",
+       "partido": "PTB",
+       "pct": "30,67%",
+       "vice": "Fausto Cabral",
+       "vicePartido": "PTB",
+       "votos": 164295
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Ceará em 1962"
+    }
+   }
+  },
+  "es": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Nome não disponível",
+       "comp": "PTB / PDC / UDN / PSP / PRP",
+       "nome": "Francisco Aguiar",
+       "partido": "PTB",
+       "pct": "52,02%",
+       "votos": 114586
+      },
+      {
+       "col": "Nome não disponível",
+       "comp": "PSD / PTN / PRT",
+       "nome": "Jones dos Santos Neves",
+       "partido": "PSD",
+       "pct": "47,98%",
+       "votos": 105673
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Espírito Santo em 1962"
+    }
+   }
+  },
   "pe": {
    "governador": {
     "1": {
@@ -1028,6 +2594,108 @@
      ],
      "nulos": null,
      "pagina": "Eleições estaduais em Pernambuco em 1962"
+    }
+   }
+  },
+  "pi": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Oposições Coligadas",
+       "comp": "UDN / PSD / PDC / PSP / PST / PRT",
+       "nome": "Petrônio Portela",
+       "partido": "UDN",
+       "pct": "60,69%",
+       "votos": 112285
+      },
+      {
+       "nome": "Constantino Pereira",
+       "partido": "PTB",
+       "pct": "39,31%",
+       "votos": 72742
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Piauí em 1962"
+    }
+   }
+  },
+  "rj": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "comp": "PTB / PDC",
+       "nome": "Badger da Silveira",
+       "partido": "PTB",
+       "pct": "33,50%",
+       "votos": 260841
+      },
+      {
+       "comp": "PST / PTN",
+       "nome": "Tenório Cavalcanti",
+       "partido": "PST",
+       "pct": "28,87%",
+       "votos": 224734
+      },
+      {
+       "comp": "PSD / PRT / PRP",
+       "nome": "Paulo Fernandes",
+       "partido": "PSD",
+       "pct": "19,27%",
+       "votos": 150041
+      },
+      {
+       "comp": "PSP / UDN / MTR",
+       "nome": "Miguel Couto Filho",
+       "partido": "PSP",
+       "pct": "13,98%",
+       "votos": 108822
+      },
+      {
+       "comp": "PSB / PL",
+       "nome": "Edmundo de Macedo Soares",
+       "partido": "PSB",
+       "pct": "4,38%",
+       "votos": 34135
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Rio de Janeiro em 1962"
+    }
+   }
+  },
+  "rs": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Ação Democrática Popular",
+       "comp": "PSD / UDN / PL / PDC / PRP",
+       "nome": "Ildo Meneghetti",
+       "partido": "PSD",
+       "pct": "39,47%",
+       "votos": 502356
+      },
+      {
+       "nome": "Egídio Michaelsen",
+       "partido": "PTB",
+       "pct": "37,72%",
+       "votos": 480131
+      },
+      {
+       "nome": "Fernando Ferrari",
+       "partido": "MTR",
+       "pct": "22,81%",
+       "votos": 290384
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Rio Grande do Sul em 1962"
     }
    }
   },
@@ -1150,6 +2818,59 @@
     }
    }
   },
+  "gb": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "comp": "PSD / PTB",
+       "nome": "Negrão de Lima",
+       "partido": "PSD",
+       "pct": "52,68%",
+       "vice": "Rubens Berardo",
+       "vicePartido": "PTB",
+       "votos": 582026
+      },
+      {
+       "nome": "Flexa Ribeiro",
+       "partido": "UDN",
+       "pct": "40,04%",
+       "vice": "Danilo da Cunha Nunes",
+       "vicePartido": "UDN",
+       "votos": 442363
+      },
+      {
+       "nome": "Amaral Netto",
+       "partido": "PL",
+       "pct": "3,66%",
+       "vice": "Paulo Duque",
+       "vicePartido": "PL",
+       "votos": 40403
+      },
+      {
+       "comp": "PSB / PDC",
+       "nome": "Aurélio Viana",
+       "partido": "PSB",
+       "pct": "2,34%",
+       "vice": "Joaquim Arnaldo de Albuquerque -",
+       "vicePartido": "",
+       "votos": 25841
+      },
+      {
+       "nome": "Hélio Santos Damasceno",
+       "partido": "PTN",
+       "pct": "1,28%",
+       "vice": "Charley Fayal Lyra",
+       "vicePartido": "PTN",
+       "votos": 14140
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Guanabara em 1965"
+    }
+   }
+  },
   "go": {
    "governador": {
     "1": {
@@ -1175,6 +2896,45 @@
      ],
      "nulos": null,
      "pagina": "Eleições estaduais em Goiás em 1965"
+    }
+   }
+  },
+  "ma": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Oposições Coligadas",
+       "comp": "UDN / PSP / PTN",
+       "nome": "José Sarney",
+       "partido": "UDN",
+       "pct": "53,63%",
+       "vice": "Antônio Dino",
+       "vicePartido": "PSP",
+       "votos": 121062
+      },
+      {
+       "comp": "PDC / PL",
+       "nome": "Costa Rodrigues",
+       "partido": "PDC",
+       "pct": "30,37%",
+       "vice": "Antenor Bogéa",
+       "vicePartido": "PDC",
+       "votos": 68560
+      },
+      {
+       "comp": "PTB / PSD",
+       "nome": "Renato Archer",
+       "partido": "PTB",
+       "pct": "15,99%",
+       "vice": "Pedro Braga",
+       "vicePartido": "PTB",
+       "votos": 36103
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Maranhão em 1965"
     }
    }
   },
@@ -1241,6 +3001,121 @@
     }
    }
   },
+  "pa": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "comp": "UDN / PTB / PTN / PDC / PR",
+       "nome": "Alacid Nunes",
+       "partido": "UDN",
+       "pct": "70,89%",
+       "vice": "Renato Franco",
+       "vicePartido": "PTB",
+       "votos": 163527
+      },
+      {
+       "comp": "PSD / PRT",
+       "nome": "Zacarias Assunção",
+       "partido": "PSD",
+       "pct": "29,11%",
+       "vice": "Hélio Gueiros",
+       "vicePartido": "PSD",
+       "votos": 67166
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Pará em 1965"
+    }
+   }
+  },
+  "pb": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "comp": "UDN / PDC",
+       "nome": "João Agripino",
+       "partido": "UDN",
+       "pct": "50,44%",
+       "vice": "Severino Cabral",
+       "vicePartido": "PDC",
+       "votos": 168712
+      },
+      {
+       "comp": "PSD / PTB / PSB",
+       "nome": "Rui Carneiro",
+       "partido": "PSD",
+       "pct": "49,56%",
+       "vice": "Argemiro de Figueiredo",
+       "vicePartido": "PTB",
+       "votos": 165785
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Paraíba em 1965"
+    }
+   }
+  },
+  "pr": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "comp": "PTN / PDC / UDN / PRT",
+       "nome": "Paulo Pimentel",
+       "partido": "PTN",
+       "pct": "53,05%",
+       "vice": "Plínio Costa",
+       "vicePartido": "PTN",
+       "votos": 518971
+      },
+      {
+       "comp": "PR / PTB / PSD / PRP / PSP / PST",
+       "nome": "Bento Munhoz da Rocha",
+       "partido": "PR",
+       "pct": "46,95%",
+       "vice": "Rafael Rezende",
+       "vicePartido": "PTB",
+       "votos": 459282
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Paraná em 1965"
+    }
+   }
+  },
+  "rn": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "comp": "PSD / PTB",
+       "nome": "Walfredo Gurgel",
+       "partido": "PSD",
+       "pct": "54,94%",
+       "vice": "Clóvis Motta",
+       "vicePartido": "PTB",
+       "votos": 151349
+      },
+      {
+       "nome": "Dinarte Mariz",
+       "partido": "UDN",
+       "pct": "45,06%",
+       "vice": "Tarcísio Maia",
+       "vicePartido": "UDN",
+       "votos": 124119
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Rio Grande do Norte em 1965"
+    }
+   }
+  },
   "sc": {
    "governador": {
     "1": {
@@ -1272,6 +3147,43 @@
   }
  },
  "1986": {
+  "ac": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "nome": "Flaviano Melo",
+       "partido": "PMDB",
+       "pct": "61,38%",
+       "vice": "Edison Cadaxo",
+       "vicePartido": "PMDB",
+       "votos": 68117
+      },
+      {
+       "col": "Coligação Progressista do Acre",
+       "comp": "PDT / PDS / PFL",
+       "nome": "Mário Maia",
+       "partido": "PDT",
+       "pct": "36,31%",
+       "vice": "Railda Pereira",
+       "vicePartido": "PDS",
+       "votos": 40303
+      },
+      {
+       "nome": "Hélio Pimenta",
+       "partido": "PT",
+       "pct": "2,31%",
+       "vice": "Antônio Manoel Rodrigues",
+       "vicePartido": "PT",
+       "votos": 2567
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Acre em 1986"
+    }
+   }
+  },
   "al": {
    "governador": {
     "1": {
@@ -1310,6 +3222,197 @@
      ],
      "nulos": null,
      "pagina": "Eleições estaduais em Alagoas em 1986"
+    }
+   }
+  },
+  "am": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Aliança Democrática",
+       "comp": "PMDB / PFL / PTB / PL / PCB / PMB / PH",
+       "nome": "Amazonino Mendes",
+       "partido": "PMDB",
+       "pct": "54,28%",
+       "vice": "Vivaldo Frota",
+       "vicePartido": "PFL",
+       "votos": 270875
+      },
+      {
+       "col": "Muda Amazonas",
+       "comp": "PSB / PDT / PDC / PCdoB / PTR / PPB",
+       "nome": "Arthur Virgílio Neto",
+       "partido": "PSB",
+       "pct": "42,03%",
+       "vice": "Serafim Corrêa",
+       "vicePartido": "PDT",
+       "votos": 209716
+      },
+      {
+       "nome": "Marcus Barros",
+       "partido": "PT",
+       "pct": "3,19%",
+       "vice": "Mário Serrão",
+       "vicePartido": "PT",
+       "votos": 15942
+      },
+      {
+       "nome": "Djalma Passos",
+       "partido": "PDS",
+       "pct": "0,50%",
+       "vice": "Domingos Ramos de Lima",
+       "vicePartido": "PDS",
+       "votos": 2494
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Amazonas em 1986"
+    }
+   }
+  },
+  "ba": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "A Bahia Vai Mudar",
+       "comp": "PMDB / PDT / PSC / PCB / PCdoB",
+       "nome": "Waldir Pires",
+       "partido": "PMDB",
+       "pct": "66,95%",
+       "vice": "Nilo Coelho",
+       "vicePartido": "PMDB",
+       "votos": 2675108
+      },
+      {
+       "col": "Aliança Democrática Progressista",
+       "comp": "PFL / PDS / PTB / PDC",
+       "nome": "Josaphat Marinho",
+       "partido": "PFL",
+       "pct": "30,50%",
+       "vice": "José Penedo",
+       "vicePartido": "PFL",
+       "votos": 1218520
+      },
+      {
+       "nome": "Delma Gama",
+       "partido": "PMB",
+       "pct": "1,40%",
+       "vice": "Edivaldo de Oliveira",
+       "vicePartido": "PMB",
+       "votos": 55895
+      },
+      {
+       "nome": "Agostinho Barbosa Rocha",
+       "partido": "PH",
+       "pct": "1,15%",
+       "vice": "Francisco Carneiro Nogueira",
+       "vicePartido": "PH",
+       "votos": 45933
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Bahia em 1986"
+    }
+   }
+  },
+  "ce": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Movimento Pró-Mudanças",
+       "comp": "PMDB / PDC / PCB / PCdoB",
+       "nome": "Tasso Jereissati",
+       "partido": "PMDB",
+       "pct": "61,46%",
+       "vice": "Castelo de Castro",
+       "vicePartido": "PMDB",
+       "votos": 1407693
+      },
+      {
+       "col": "Coligação Democrática",
+       "comp": "PFL / PDS / PTB",
+       "nome": "Adauto Bezerra",
+       "partido": "PFL",
+       "pct": "35,25%",
+       "vice": "Aquiles Mota",
+       "vicePartido": "PDS",
+       "votos": 807315
+      },
+      {
+       "comp": "PT / PSB",
+       "nome": "Haroldo Coelho",
+       "partido": "PT",
+       "pct": "2,97%",
+       "vice": "Walton Miranda Leitão",
+       "vicePartido": "PSB",
+       "votos": 68044
+      },
+      {
+       "col": "União Liberal-Cristã",
+       "comp": "PSC / PL",
+       "nome": "Francisco Quintela",
+       "partido": "PSC",
+       "pct": "0,32%",
+       "vice": "Hugo Martins Lessa",
+       "vicePartido": "PSC",
+       "votos": 7304
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Ceará em 1986"
+    }
+   }
+  },
+  "es": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Coligação do PMDB",
+       "comp": "PMDB / PDC / PCB / PSC / PMN / PCdoB",
+       "nome": "Max Mauro",
+       "partido": "PMDB",
+       "pct": "54,94%",
+       "vice": "Carlos Alberto Cunha",
+       "vicePartido": "PMDB",
+       "votos": 532713
+      },
+      {
+       "nome": "Elcio Alvares",
+       "partido": "PFL",
+       "pct": "34,52%",
+       "vice": "Edson Machado Costa",
+       "vicePartido": "PFL",
+       "votos": 334678
+      },
+      {
+       "col": "",
+       "comp": "PT / PSB",
+       "nome": "Arlindo Villaschi Filho",
+       "partido": "PT",
+       "pct": "10,03%",
+       "vice": "Maria das Graças Andreatta",
+       "vicePartido": "PT",
+       "votos": 97279
+      },
+      {
+       "nome": "Rubens Gomes",
+       "partido": "PDT",
+       "pct": "0,51%",
+       "vice": "Helvécio Amoedo Vieira Lopes",
+       "vicePartido": "PDT",
+       "votos": 4957
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Espírito Santo em 1986"
     }
    }
   },
@@ -1365,6 +3468,45 @@
      ],
      "nulos": null,
      "pagina": "Eleições estaduais em Goiás em 1986"
+    }
+   }
+  },
+  "ma": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Aliança Democrática",
+       "comp": "PMDB / PFL / PTB / PCB / PCdoB",
+       "nome": "Epitácio Cafeteira",
+       "partido": "PMDB",
+       "pct": "81,03%",
+       "vice": "João Alberto Souza",
+       "vicePartido": "PFL",
+       "votos": 1040384
+      },
+      {
+       "col": "Oposições Coligadas",
+       "comp": "PDS / PL / PMB",
+       "nome": "João Castelo",
+       "partido": "PDS",
+       "pct": "16,52%",
+       "vice": "Ildon Marques",
+       "vicePartido": "PDS",
+       "votos": 212133
+      },
+      {
+       "nome": "Delta Martins",
+       "partido": "PT",
+       "pct": "2,45%",
+       "vice": "Sebastião Rodrigues de Souza",
+       "vicePartido": "PT",
+       "votos": 31504
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Maranhão em 1986"
     }
    }
   },
@@ -1519,6 +3661,90 @@
     }
    }
   },
+  "pa": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Movimento Democrático Paraense",
+       "comp": "PMDB / PDS / PTB / PCB / PCdoB",
+       "nome": "Hélio Gueiros",
+       "partido": "PMDB",
+       "pct": "64,86%",
+       "vice": "Hermínio Calvinho",
+       "vicePartido": "PMDB",
+       "votos": 707536
+      },
+      {
+       "nome": "Carlos Levy",
+       "partido": "PMB",
+       "pct": "17,05%",
+       "vice": "Francisca Edna de Melo Cabral",
+       "vicePartido": "PMB",
+       "votos": 186053
+      },
+      {
+       "nome": "João Menezes",
+       "partido": "PFL",
+       "pct": "12,81%",
+       "vice": "Anders Trindade",
+       "vicePartido": "PFL",
+       "votos": 139724
+      },
+      {
+       "nome": "Mário Nazareno Souza",
+       "partido": "PT",
+       "pct": "5,28%",
+       "vice": "José Dias Moreira",
+       "vicePartido": "PT",
+       "votos": 57576
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Pará em 1986"
+    }
+   }
+  },
+  "pb": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Coligação Democrática Popular",
+       "comp": "PMDB / PSB / PCB / PCdoB",
+       "nome": "Tarcísio Burity",
+       "partido": "PMDB",
+       "pct": "61,27%",
+       "vice": "Raimundo Asfora",
+       "vicePartido": "PMDB",
+       "votos": 755625
+      },
+      {
+       "col": "Aliança Trabalhista Liberal",
+       "comp": "PFL / PTB / PDS / PDC / PMB",
+       "nome": "Marcondes Gadelha",
+       "partido": "PFL",
+       "pct": "37,26%",
+       "vice": "Marcus Odilon",
+       "vicePartido": "PTB",
+       "votos": 459589
+      },
+      {
+       "nome": "Carlos Alberto Dantas Bezerra",
+       "partido": "PT",
+       "pct": "1,47%",
+       "vice": "Severino Guilherme da Silva",
+       "vicePartido": "PT",
+       "votos": 18097
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Paraíba em 1986"
+    }
+   }
+  },
   "pe": {
    "governador": {
     "1": {
@@ -1547,6 +3773,228 @@
      ],
      "nulos": null,
      "pagina": "Eleições estaduais em Pernambuco em 1986"
+    }
+   }
+  },
+  "pi": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Oposições Coligadas",
+       "comp": "PMDB / PDS / PCB / PCdoB",
+       "nome": "Alberto Silva",
+       "partido": "PMDB",
+       "pct": "49,55%",
+       "vice": "Lucídio Portela",
+       "vicePartido": "PDS",
+       "votos": 440218
+      },
+      {
+       "col": "Coligação Liberal-Trabalhista",
+       "comp": "PFL / PDT",
+       "nome": "Freitas Neto",
+       "partido": "PFL",
+       "pct": "47,89%",
+       "vice": "Deoclécio Dantas",
+       "vicePartido": "PDT",
+       "votos": 425490
+      },
+      {
+       "nome": "Nazareno Fonteles",
+       "partido": "PT",
+       "pct": "2,56%",
+       "vice": "José Pereira da Silva",
+       "vicePartido": "PT",
+       "votos": 22791
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Piauí em 1986"
+    }
+   }
+  },
+  "pr": {
+   "governador": {
+    "1": {
+     "brancos": 35245,
+     "cands": [
+      {
+       "col": "Frente Democrática do Paraná",
+       "comp": "PMDB / PND",
+       "nome": "Álvaro Dias",
+       "partido": "PMDB",
+       "pct": "70,69%",
+       "vice": "Ary Queiroz",
+       "vicePartido": "PMDB",
+       "votos": 2347795
+      },
+      {
+       "col": "Frente Popular das Oposições",
+       "comp": "PMB / PDT / PFL / PJ",
+       "nome": "Alencar Furtado",
+       "partido": "PMB",
+       "pct": "24,01%",
+       "vice": "Jaime Lerner",
+       "vicePartido": "PDT",
+       "votos": 797292
+      },
+      {
+       "nome": "Emanuel José Appel",
+       "partido": "PT",
+       "pct": "1,54%",
+       "vice": "Maria Lúcia da Silveira",
+       "vicePartido": "PT",
+       "votos": 51187
+      },
+      {
+       "nome": "Alberto Garcez",
+       "partido": "PSC",
+       "pct": "1,49%",
+       "vice": "Sérgio Pereira Jr.",
+       "vicePartido": "PSC",
+       "votos": 49545
+      },
+      {
+       "nome": "Carlos Alberto Pereira",
+       "partido": "PDC",
+       "pct": "0,65%",
+       "vice": "Pedro Júlio Gipsecki",
+       "vicePartido": "PDC",
+       "votos": 21460
+      },
+      {
+       "nome": "Teolino Paixão",
+       "partido": "PMC",
+       "pct": "0,56%",
+       "vice": "Maria do Carmo Brandalise",
+       "vicePartido": "PMC",
+       "votos": 18570
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Paraná em 1986"
+    }
+   }
+  },
+  "rj": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Aliança Popular Democrática",
+       "comp": "PMDB / PFL / PTB / PL / PSC / PDC / PMN / PCB / PCdoB / PTR / PH / PMC",
+       "nome": "Moreira Franco",
+       "partido": "PMDB",
+       "pct": "49,35%",
+       "vice": "Francisco Amaral",
+       "vicePartido": "PMDB",
+       "votos": 3049776
+      },
+      {
+       "col": "Pacto Democrático Trabalhista",
+       "comp": "PDT / PMB / PJ / PCN",
+       "nome": "Darcy Ribeiro",
+       "partido": "PDT",
+       "pct": "35,88%",
+       "vice": "Cibilis Viana",
+       "vicePartido": "PDT",
+       "votos": 2217177
+      },
+      {
+       "nome": "Fernando Gabeira",
+       "partido": "PT",
+       "pct": "8,57%",
+       "vice": "Aguinaldo Bezerra dos Santos",
+       "vicePartido": "PT",
+       "votos": 529603
+      },
+      {
+       "col": "Frente Comunitária",
+       "comp": "PASART / PS / PRP",
+       "nome": "Aarão Steinbruch",
+       "partido": "PASART",
+       "pct": "3,58%",
+       "vice": "Washington Machado",
+       "vicePartido": "PASART",
+       "votos": 221289
+      },
+      {
+       "nome": "Agnaldo Timóteo",
+       "partido": "PDS",
+       "pct": "1,77%",
+       "vice": "Eduardo Galil",
+       "vicePartido": "PDS",
+       "votos": 109488
+      },
+      {
+       "nome": "Sinval Palmeira",
+       "partido": "PSB",
+       "pct": "0,64%",
+       "vice": "Carlos Campuzzano",
+       "vicePartido": "PSB",
+       "votos": 39617
+      },
+      {
+       "nome": "Wagner Cavalcanti",
+       "partido": "PND",
+       "pct": "0,21%",
+       "vice": "Ronaldo Mourão",
+       "vicePartido": "PND",
+       "votos": 12769
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Rio de Janeiro em 1986"
+    }
+   }
+  },
+  "rn": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Aliança Democrática",
+       "comp": "PMDB / PCB / PCdoB",
+       "nome": "Geraldo Melo",
+       "partido": "PMDB",
+       "pct": "50,11%",
+       "vice": "Garibaldi Alves",
+       "vicePartido": "PMDB",
+       "votos": 464559
+      },
+      {
+       "col": "Aliança Popular",
+       "comp": "PDS / PFL / PTB",
+       "nome": "João Faustino",
+       "partido": "PFL",
+       "pct": "48,60%",
+       "vice": "Antônio Florêncio",
+       "vicePartido": "PDS",
+       "votos": 450488
+      },
+      {
+       "nome": "Aldo Tinoco",
+       "partido": "PDT",
+       "pct": "0,72%",
+       "vice": "Geraldo Magela",
+       "vicePartido": "PDT",
+       "votos": 6700
+      },
+      {
+       "nome": "Sebastião Carneiro",
+       "partido": "PT",
+       "pct": "0,57%",
+       "vice": "Raimundo Francisco de Lima",
+       "vicePartido": "PT",
+       "votos": 5293
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Rio Grande do Norte em 1986"
     }
    }
   },
@@ -1616,6 +4064,59 @@
      ],
      "nulos": null,
      "pagina": "Eleições estaduais em Rondônia em 1986"
+    }
+   }
+  },
+  "rs": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "nome": "Pedro Simon",
+       "partido": "PMDB",
+       "pct": "48,01%",
+       "vice": "Sinval Guazzelli",
+       "vicePartido": "PMDB",
+       "votos": 2009381
+      },
+      {
+       "col": "Aliança Popular pelo Rio Grande",
+       "comp": "PDT / PDS",
+       "nome": "Aldo Pinto",
+       "partido": "PDT",
+       "pct": "27,25%",
+       "vice": "Silverius Kist",
+       "vicePartido": "PDS",
+       "votos": 1140228
+      },
+      {
+       "nome": "Carlos Chiarelli",
+       "partido": "PFL",
+       "pct": "12,53%",
+       "vice": "Luís Fernando Cirne Lima",
+       "vicePartido": "PFL",
+       "votos": 524339
+      },
+      {
+       "nome": "Clóvis Ilgenfritz",
+       "partido": "PT",
+       "pct": "6,13%",
+       "vice": "João Verle",
+       "vicePartido": "PT",
+       "votos": 256767
+      },
+      {
+       "nome": "Fulvio Petracco",
+       "partido": "PSB",
+       "pct": "6,08%",
+       "vice": "Elaine Matos",
+       "vicePartido": "PSB",
+       "votos": 254599
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Rio Grande do Sul em 1986"
     }
    }
   },
@@ -1713,6 +4214,86 @@
   }
  },
  "1990": {
+  "ac": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "nome": "Edmundo Pinto",
+       "partido": "PDS",
+       "pct": "28,64%",
+       "vice": "Romildo Magalhães",
+       "vicePartido": "PDS",
+       "votos": 35228
+      },
+      {
+       "col": "Frente Popular do Acre",
+       "comp": "PT / PDT / PCB / PCdoB",
+       "nome": "Jorge Viana",
+       "partido": "PT",
+       "pct": "28,34%",
+       "vice": "José Alberto",
+       "vicePartido": "PCdoB",
+       "votos": 34868
+      },
+      {
+       "nome": "Osmir Lima",
+       "partido": "PMDB",
+       "pct": "22,15%",
+       "vice": "Regina Lino",
+       "vicePartido": "PMDB",
+       "votos": 27252
+      },
+      {
+       "col": "Renovação Democrática do Acre",
+       "comp": "PL / PTB / PFL / PRN / PDC / PTR",
+       "nome": "Rubem Branquinho",
+       "partido": "PL",
+       "pct": "19,24%",
+       "vice": "George Teixeira Pinheiro -",
+       "vicePartido": "",
+       "votos": 23669
+      },
+      {
+       "nome": "Ressini Jarude",
+       "partido": "PSDB",
+       "pct": "1,63%",
+       "vice": "- -",
+       "vicePartido": "",
+       "votos": 2006
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Acre em 1990"
+    },
+    "2": {
+     "brancos": null,
+     "cands": [
+      {
+       "nome": "Edmundo Pinto",
+       "partido": "PDS",
+       "pct": "54,61%",
+       "vice": "Romildo Magalhães",
+       "vicePartido": "PDS",
+       "votos": 71876
+      },
+      {
+       "col": "Frente Popular do Acre",
+       "comp": "PT / PDT / PCB / PCdoB",
+       "nome": "Jorge Viana",
+       "partido": "PT",
+       "pct": "45,39%",
+       "vice": "José Alberto",
+       "vicePartido": "PCdoB",
+       "votos": 59741
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Acre em 1990"
+    }
+   }
+  },
   "al": {
    "governador": {
     "1": {
@@ -1789,6 +4370,347 @@
     }
    }
   },
+  "am": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Aliança Democrática do Amazonas",
+       "comp": "PMDB / PFL / PDC / PL / PTR / PCN / PSD",
+       "nome": "Gilberto Mestrinho",
+       "partido": "PMDB",
+       "pct": "57,57%",
+       "vice": "Francisco Garcia",
+       "vicePartido": "PFL",
+       "votos": 332085
+      },
+      {
+       "col": "Frente de Oposição Popular",
+       "comp": "PSDB / PSB / PT / PDT / PCB / PCdoB",
+       "nome": "Wilson Alecrim",
+       "partido": "PSDB",
+       "pct": "35,19%",
+       "vice": "Alcebíades Cavalcanti",
+       "vicePartido": "PSB",
+       "votos": 202976
+      },
+      {
+       "col": "Frente Ampla Para Libertação do Amazonas",
+       "comp": "PMN / PRONA / PRP / PDS / PSC / PST",
+       "nome": "Mário Frota",
+       "partido": "PMN",
+       "pct": "5,99%",
+       "vice": "Djalma Castelo Branco",
+       "vicePartido": "PMN",
+       "votos": 34529
+      },
+      {
+       "nome": "Deusamir Pereira",
+       "partido": "PRN",
+       "pct": "1,25%",
+       "vice": "Simão Percher",
+       "vicePartido": "PRN",
+       "votos": 7281
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Amazonas em 1990"
+    }
+   }
+  },
+  "ap": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Frente Liberal de Reconstrução",
+       "comp": "PFL / PRN / PL / PSC / PSD / PST",
+       "nome": "Aníbal Barcelos",
+       "partido": "PFL",
+       "pct": "41,31%",
+       "vice": "Ronaldo Borges",
+       "vicePartido": "PRN",
+       "votos": 36954
+      },
+      {
+       "col": "Frente Ampla de Libertação do Amapá",
+       "comp": "PT / PSB / PSDB / PCB / PCdoB",
+       "nome": "Gilson Rocha",
+       "partido": "PT",
+       "pct": "30,29%",
+       "vice": "Manoel Antônio Dias",
+       "vicePartido": "PSDB",
+       "votos": 27092
+      },
+      {
+       "nome": "Papaléo Paes",
+       "partido": "PRONA",
+       "pct": "18,76%",
+       "vice": "Edmundo Evelim Coelho",
+       "vicePartido": "PRONA",
+       "votos": 16780
+      },
+      {
+       "col": "Amapá Esperança",
+       "comp": "PTB / PDS / PMN / PRP / PTdoB",
+       "nome": "Abelardo da Silva Vaz",
+       "partido": "PTB",
+       "pct": "4,20%",
+       "vice": "Lindoval Fonseca Peres",
+       "vicePartido": "PDS",
+       "votos": 3760
+      },
+      {
+       "nome": "Guairacá Carvão Nunes",
+       "partido": "PDC",
+       "pct": "2,34%",
+       "vice": "José Bonfim Salgado",
+       "vicePartido": "PDC",
+       "votos": 2094
+      },
+      {
+       "nome": "Antônio Cabral de Castro",
+       "partido": "PDT",
+       "pct": "1,70%",
+       "vice": "-",
+       "vicePartido": "PDT",
+       "votos": 1524
+      },
+      {
+       "nome": "Bernardo Rodrigues de Souza",
+       "partido": "PMDB",
+       "pct": "1,40%",
+       "vice": "José André Silva",
+       "vicePartido": "PMDB",
+       "votos": 1253
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Amapá em 1990"
+    },
+    "2": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Frente Liberal de Reconstrução",
+       "comp": "PFL / PRN / PL / PSC / PSD / PST / PTB / PDS / PMN",
+       "nome": "Aníbal Barcelos",
+       "partido": "PFL",
+       "pct": "67,02%",
+       "vice": "Ronaldo Borges",
+       "vicePartido": "PRN",
+       "votos": 59289
+      },
+      {
+       "col": "Frente Ampla de Libertação do Amapá",
+       "comp": "PT / PSB / PSDB / PCB / PCdoB / PMDB / PRP / PDC",
+       "nome": "Gilson Rocha",
+       "partido": "PT",
+       "pct": "32,98%",
+       "vice": "Manoel Antônio Dias",
+       "vicePartido": "PSDB",
+       "votos": 29178
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Amapá em 1990"
+    }
+   }
+  },
+  "ba": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Vamos Salvar a Bahia",
+       "comp": "PFL / PDS / PTB / PL / PDC / PST",
+       "nome": "Antônio Carlos Magalhães",
+       "partido": "PFL",
+       "pct": "50,71%",
+       "vice": "Paulo Souto",
+       "vicePartido": "PFL",
+       "votos": 1642726
+      },
+      {
+       "col": "Pela Honra da Bahia",
+       "comp": "PMDB / PSDB",
+       "nome": "Roberto Santos",
+       "partido": "PMDB",
+       "pct": "32,10%",
+       "vice": "Fernando Pires Daltro",
+       "vicePartido": "PMDB",
+       "votos": 1039875
+      },
+      {
+       "col": "Frente Bahia Popular",
+       "comp": "PCdoB / PSB / PDT / PCB",
+       "nome": "Lídice da Mata",
+       "partido": "PCdoB",
+       "pct": "9,54%",
+       "vice": "Salete Silva",
+       "vicePartido": "PSB",
+       "votos": 308998
+      },
+      {
+       "col": "Nova Bahia",
+       "comp": "PRN / PSC / PSD / PTR / PTdoB",
+       "nome": "Luiz Pedro Irujo",
+       "partido": "PRN",
+       "pct": "3,50%",
+       "vice": "Antônio Olímpio Rhem da Silva",
+       "vicePartido": "PRN",
+       "votos": 113313
+      },
+      {
+       "nome": "Sérgio Gabrielli",
+       "partido": "PT",
+       "pct": "3,47%",
+       "vice": "Uderban Santos",
+       "vicePartido": "PT",
+       "votos": 112233
+      },
+      {
+       "nome": "Antônio Mendes Filho",
+       "partido": "PMN",
+       "pct": "0,68%",
+       "vice": "Hermínio Pereira Rocha",
+       "vicePartido": "PMN",
+       "votos": 22127
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Bahia em 1990"
+    }
+   }
+  },
+  "ce": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Coligação Geração Ceará Melhor",
+       "comp": "PSDB / PDT / PDC",
+       "nome": "Ciro Gomes",
+       "partido": "PSDB",
+       "pct": "54,32%",
+       "vice": "Lúcio Alcântara",
+       "vicePartido": "PDT",
+       "votos": 1279492
+      },
+      {
+       "col": "Compromisso Ceará Verdade",
+       "comp": "PFL / PDS / PMDB / PSD / PTR / PTdoB",
+       "nome": "Paulo Lustosa",
+       "partido": "PFL",
+       "pct": "36,98%",
+       "vice": "Luiza Távora",
+       "vicePartido": "PDS",
+       "votos": 871047
+      },
+      {
+       "col": "Frente Ceará Popular",
+       "comp": "PT / PCB / PSB / PCdoB",
+       "nome": "João Alfredo",
+       "partido": "PT",
+       "pct": "7,87%",
+       "vice": "Vasco Damasceno Weyne",
+       "vicePartido": "PCB",
+       "votos": 185482
+      },
+      {
+       "nome": "José Ribamar Aguiar Júnior",
+       "partido": "PRN",
+       "pct": "0,83%",
+       "vice": "Roberto Prado Júnior",
+       "vicePartido": "PRN",
+       "votos": 19508
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Ceará em 1990"
+    }
+   }
+  },
+  "es": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Frente Democrática Capixaba",
+       "comp": "PDT / PSDB / PTB / PSB / PCdoB",
+       "nome": "Albuíno Azeredo",
+       "partido": "PDT",
+       "pct": "43,78%",
+       "vice": "Adelson Salvador",
+       "vicePartido": "PDT",
+       "votos": 356694
+      },
+      {
+       "col": "Frente Progressista Liberal",
+       "comp": "PST / PFL / PSC / PMN / PRP",
+       "nome": "José Ignácio Ferreira",
+       "partido": "PST",
+       "pct": "35,74%",
+       "vice": "Pedro Ceolin",
+       "vicePartido": "PFL",
+       "votos": 291196
+      },
+      {
+       "col": "Frente Popular Capixaba",
+       "comp": "PT / PCB",
+       "nome": "Rogério Medeiros",
+       "partido": "PT",
+       "pct": "15,68%",
+       "vice": "Lourival Monteiro",
+       "vicePartido": "PT",
+       "votos": 127749
+      },
+      {
+       "nome": "João Calmon",
+       "partido": "PMDB",
+       "pct": "4,80%",
+       "vice": "Paulo Galvão",
+       "vicePartido": "PMDB",
+       "votos": 39053
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Espírito Santo em 1990"
+    },
+    "2": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Frente Democrática Capixaba",
+       "comp": "PDT / PSDB / PTB / PSB / PCdoB",
+       "nome": "Albuíno Azeredo",
+       "partido": "PDT",
+       "pct": "66,46%",
+       "vice": "Adelson Salvador",
+       "vicePartido": "PDT",
+       "votos": 584269
+      },
+      {
+       "col": "Frente Progressista Liberal",
+       "comp": "PST / PFL / PSC / PMN / PRP",
+       "nome": "José Ignácio Ferreira",
+       "partido": "PST",
+       "pct": "33,54%",
+       "vice": "Pedro Ceolin",
+       "vicePartido": "PFL",
+       "votos": 294872
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Espírito Santo em 1990"
+    }
+   }
+  },
   "go": {
    "governador": {
     "1": {
@@ -1836,6 +4758,74 @@
      ],
      "nulos": null,
      "pagina": "Eleições estaduais em Goiás em 1990"
+    }
+   }
+  },
+  "ma": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Maranhão Livre",
+       "comp": "PRN / PMDB / PDC / PSDB / PDS / PL / PSD",
+       "nome": "João Castelo",
+       "partido": "PRN",
+       "pct": "45,75%",
+       "vice": "Ney Bello",
+       "vicePartido": "PMDB",
+       "votos": 595392
+      },
+      {
+       "col": "Maranhão do Povo",
+       "comp": "PFL / PTB / PSC",
+       "nome": "Edison Lobão",
+       "partido": "PFL",
+       "pct": "35,31%",
+       "vice": "Ribamar Fiquene",
+       "vicePartido": "PFL",
+       "votos": 459542
+      },
+      {
+       "col": "Frente Popular do Maranhão",
+       "comp": "PSB / PT / PDT / PCB / PCdoB",
+       "nome": "Conceição Andrade",
+       "partido": "PSB",
+       "pct": "18,94%",
+       "vice": "Neudson Claudino",
+       "vicePartido": "PT",
+       "votos": 246468
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Maranhão em 1990"
+    },
+    "2": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Maranhão do Povo",
+       "comp": "PFL / PTB / PSC",
+       "nome": "Edison Lobão",
+       "partido": "PFL",
+       "pct": "53,92%",
+       "vice": "Ribamar Fiquene",
+       "vicePartido": "PFL",
+       "votos": 695727
+      },
+      {
+       "col": "Maranhão Livre",
+       "comp": "PRN / PMDB / PDC / PSDB / PDS / PL / PSD",
+       "nome": "João Castelo",
+       "partido": "PRN",
+       "pct": "46,08%",
+       "vice": "Ney Bello",
+       "vicePartido": "PMDB",
+       "votos": 594620
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Maranhão em 1990"
     }
    }
   },
@@ -2043,6 +5033,170 @@
     }
    }
   },
+  "pa": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Frente de Trabalho",
+       "comp": "PMDB / PST / PTR / PDC",
+       "nome": "Jader Barbalho",
+       "partido": "PMDB",
+       "pct": "43,64%",
+       "vice": "Carlos Santos",
+       "vicePartido": "PST",
+       "votos": 617475
+      },
+      {
+       "col": "Coligação do Povo",
+       "comp": "PTB / PFL / PDS / PL / PRN",
+       "nome": "Sahid Xerfan",
+       "partido": "PTB",
+       "pct": "38,73%",
+       "vice": "Luiz Rebelo Neto",
+       "vicePartido": "PRN",
+       "votos": 547982
+      },
+      {
+       "col": "Frente Popular Novo Pará",
+       "comp": "PSDB / PT / PSB / PDT / PCB / PCdoB",
+       "nome": "Almir Gabriel",
+       "partido": "PSDB",
+       "pct": "16,28%",
+       "vice": "Rubens Meireles",
+       "vicePartido": "PT",
+       "votos": 230242
+      },
+      {
+       "col": "Frente da Recuperação do Pará",
+       "comp": "PSC / PMN",
+       "nome": "Carlos Levy",
+       "partido": "PSC",
+       "pct": "1,35%",
+       "vice": "José Raul de Souza Nova",
+       "vicePartido": "PMN",
+       "votos": 19111
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Pará em 1990"
+    },
+    "2": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Frente de Trabalho",
+       "comp": "PMDB / PST / PTR / PDC",
+       "nome": "Jader Barbalho",
+       "partido": "PMDB",
+       "pct": "50,26%",
+       "vice": "Carlos Santos",
+       "vicePartido": "PST",
+       "votos": 708703
+      },
+      {
+       "col": "Coligação do Povo",
+       "comp": "PTB / PFL / PDS / PL / PRN",
+       "nome": "Sahid Xerfan",
+       "partido": "PTB",
+       "pct": "49,74%",
+       "vice": "Luiz Rebelo Neto",
+       "vicePartido": "PRN",
+       "votos": 701403
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Pará em 1990"
+    }
+   }
+  },
+  "pb": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Coligação Democrática Progressista",
+       "comp": "PDT / PFL / PTB / PL / PSC / PTR",
+       "nome": "Wilson Braga",
+       "partido": "PDT",
+       "pct": "43,37%",
+       "vice": "Enivaldo Ribeiro",
+       "vicePartido": "PFL",
+       "votos": 498763
+      },
+      {
+       "col": "Movimento de Oposição Popular",
+       "comp": "PMDB / PSDB / PST / PSD / PMN / PTdoB",
+       "nome": "Ronaldo Cunha Lima",
+       "partido": "PMDB",
+       "pct": "40,22%",
+       "vice": "Cícero Lucena",
+       "vicePartido": "PMDB",
+       "votos": 462562
+      },
+      {
+       "col": "Aliança Democrática Paraibana",
+       "comp": "PDS / PRN",
+       "nome": "João Agripino Maia",
+       "partido": "PDS",
+       "pct": "11,96%",
+       "vice": "João Rafael de Aguiar",
+       "vicePartido": "PRN",
+       "votos": 137487
+      },
+      {
+       "col": "Frente Paraíba Popular",
+       "comp": "PT / PCB / PSB / PCdoB",
+       "nome": "Genival Veloso de França",
+       "partido": "PT",
+       "pct": "3,89%",
+       "vice": "Emília Correia de Lima",
+       "vicePartido": "PCB",
+       "votos": 44719
+      },
+      {
+       "nome": "Juracy Palhano",
+       "partido": "PDC",
+       "pct": "0,56%",
+       "vice": "João Ariosvaldo Pereira da Silva",
+       "vicePartido": "PDC",
+       "votos": 6494
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Paraíba em 1990"
+    },
+    "2": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Movimento de Oposição Popular",
+       "comp": "PMDB / PSDB / PST / PSD / PMN / PTdoB",
+       "nome": "Ronaldo Cunha Lima",
+       "partido": "PMDB",
+       "pct": "55,19%",
+       "vice": "Cícero Lucena",
+       "vicePartido": "PMDB",
+       "votos": 704375
+      },
+      {
+       "col": "Coligação Democrática Progressista",
+       "comp": "PDT / PFL / PTB / PL / PSC / PTR",
+       "nome": "Wilson Braga",
+       "partido": "PDT",
+       "pct": "44,81%",
+       "vice": "Enivaldo Ribeiro",
+       "vicePartido": "PFL",
+       "votos": 571802
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Paraíba em 1990"
+    }
+   }
+  },
   "pe": {
    "governador": {
     "1": {
@@ -2097,6 +5251,301 @@
      ],
      "nulos": null,
      "pagina": "Eleições estaduais em Pernambuco em 1990"
+    }
+   }
+  },
+  "pi": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Frente de Recuperação do Piauí",
+       "comp": "PFL / PDS / PTB / PSC",
+       "nome": "Freitas Neto",
+       "partido": "PFL",
+       "pct": "49,95%",
+       "vice": "Guilherme Melo",
+       "vicePartido": "PDS",
+       "votos": 466497
+      },
+      {
+       "col": "Movimento de Integração do Piauí",
+       "comp": "PSDB / PMDB / PRN / PL / PDC / PTR",
+       "nome": "Wall Ferraz",
+       "partido": "PSDB",
+       "pct": "43,79%",
+       "vice": "Paulo Lages",
+       "vicePartido": "PMDB",
+       "votos": 408910
+      },
+      {
+       "col": "Frente Piauí Popular",
+       "comp": "PT / PCdoB / PDT / PSB",
+       "nome": "Antônio Neto",
+       "partido": "PT",
+       "pct": "5,73%",
+       "vice": "Luís Carlos Rodrigues Cruz",
+       "vicePartido": "PCdoB",
+       "votos": 53485
+      },
+      {
+       "nome": "Francisco Macedo",
+       "partido": "PMN",
+       "pct": "0,53%",
+       "vice": "Pedro Queiroz",
+       "vicePartido": "PMN",
+       "votos": 4935
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Piauí em 1990"
+    },
+    "2": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Frente de Recuperação do Piauí",
+       "comp": "PFL / PDS / PTB / PSC",
+       "nome": "Freitas Neto",
+       "partido": "PFL",
+       "pct": "55,06%",
+       "vice": "Guilherme Melo",
+       "vicePartido": "PDS",
+       "votos": 572243
+      },
+      {
+       "col": "Movimento de Integração do Piauí",
+       "comp": "PSDB / PMDB / PRN / PL / PDC / PTR",
+       "nome": "Wall Ferraz",
+       "partido": "PSDB",
+       "pct": "44,94%",
+       "vice": "Paulo Lages",
+       "vicePartido": "PMDB",
+       "votos": 467015
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Piauí em 1990"
+    }
+   }
+  },
+  "pr": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Novo Paraná",
+       "comp": "PRN / PFL / PDC / PSC",
+       "nome": "José Carlos Martinez",
+       "partido": "PRN",
+       "pct": "36,00%",
+       "vice": "Augusto de Oliveira Carneiro",
+       "vicePartido": "PFL",
+       "votos": 1129191
+      },
+      {
+       "col": "Movimento Democrático Trabalhista",
+       "comp": "PMDB / PMN / PTdoB",
+       "nome": "Roberto Requião",
+       "partido": "PMDB",
+       "pct": "34,24%",
+       "vice": "Mário Pereira",
+       "vicePartido": "PMDB",
+       "votos": 1073926
+      },
+      {
+       "col": "Frente Paraná Democrático",
+       "comp": "PSDB / PCB / PCdoB",
+       "nome": "José Richa",
+       "partido": "PSDB",
+       "pct": "21,61%",
+       "vice": "Euclides Scalco",
+       "vicePartido": "PSDB",
+       "votos": 677714
+      },
+      {
+       "col": "Frente Brasil Popular",
+       "comp": "PT / PSB",
+       "nome": "Henrique Pizzolato",
+       "partido": "PT",
+       "pct": "6,13%",
+       "vice": "Cláudio Antônio Ribeiro",
+       "vicePartido": "PSB",
+       "votos": 192264
+      },
+      {
+       "nome": "Jussara Toledo",
+       "partido": "PST",
+       "pct": "1,22%",
+       "vice": "Marciano Rubel",
+       "vicePartido": "PST",
+       "votos": 37998
+      },
+      {
+       "nome": "Tasso Gouveia",
+       "partido": "PSD",
+       "pct": "0,80%",
+       "vice": "Celso César Cima",
+       "vicePartido": "PSD",
+       "votos": 25810
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Paraná em 1990"
+    },
+    "2": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Movimento Democrático Trabalhista",
+       "comp": "PMDB / PMN / PTdoB",
+       "nome": "Roberto Requião",
+       "partido": "PMDB",
+       "pct": "55,77%",
+       "vice": "Mário Pereira",
+       "vicePartido": "PMDB",
+       "votos": 1877282
+      },
+      {
+       "col": "Novo Paraná",
+       "comp": "PRN / PFL / PDC / PSC",
+       "nome": "José Carlos Martinez",
+       "partido": "PRN",
+       "pct": "44,23%",
+       "vice": "Augusto de Oliveira Carneiro",
+       "vicePartido": "PFL",
+       "votos": 1489172
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Paraná em 1990"
+    }
+   }
+  },
+  "rj": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Povo Unido",
+       "comp": "PDT / PCdoB / PCB",
+       "nome": "Leonel Brizola",
+       "partido": "PDT",
+       "pct": "60,88%",
+       "vice": "Nilo Batista",
+       "vicePartido": "PDT",
+       "votos": 3521206
+      },
+      {
+       "col": "Frente Popular",
+       "comp": "PT / PSB",
+       "nome": "Jorge Bittar",
+       "partido": "PT",
+       "pct": "17,98%",
+       "vice": "Antônio Houaiss",
+       "vicePartido": "PT",
+       "votos": 1040227
+      },
+      {
+       "col": "Aliança Progressista",
+       "comp": "PMDB / PFL / PTB / PRN / PDS / PDC",
+       "nome": "Nelson Carneiro",
+       "partido": "PMDB",
+       "pct": "13,53%",
+       "vice": "Rockfeller de Lima",
+       "vicePartido": "PFL",
+       "votos": 782325
+      },
+      {
+       "nome": "Ronaldo Cezar Coelho",
+       "partido": "PSDB",
+       "pct": "7,61%",
+       "vice": "Carlos Lessa",
+       "vicePartido": "PSDB",
+       "votos": 440377
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Rio de Janeiro em 1990"
+    }
+   }
+  },
+  "rn": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Vontade do Povo",
+       "comp": "PFL / PL / PDS / PDC / PRN / PSDB",
+       "nome": "José Agripino Maia",
+       "partido": "PFL",
+       "pct": "48,11%",
+       "vice": "Vivaldo Costa",
+       "vicePartido": "PL",
+       "votos": 454528
+      },
+      {
+       "col": "Unidade Popular",
+       "comp": "PDT / PMDB / PTB / PCB / PST / PSC",
+       "nome": "Lavoisier Maia",
+       "partido": "PDT",
+       "pct": "39,40%",
+       "vice": "Arnóbio Abreu",
+       "vicePartido": "PMDB",
+       "votos": 372301
+      },
+      {
+       "col": "Frente Popular Potiguar",
+       "comp": "PT / PSB / PCdoB",
+       "nome": "Salomão Gurgel",
+       "partido": "PT",
+       "pct": "10,97%",
+       "vice": "Jacira Galvão Gondim Safieh",
+       "vicePartido": "PT",
+       "votos": 103616
+      },
+      {
+       "nome": "Ana Catarina Alves",
+       "partido": "PTR",
+       "pct": "1,52%",
+       "vice": "Francisco Gomes de Paiva",
+       "vicePartido": "PTR",
+       "votos": 14343
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Rio Grande do Norte em 1990"
+    },
+    "2": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Vontade do Povo",
+       "comp": "PFL / PL / PDS / PDC / PRN / PSDB",
+       "nome": "José Agripino Maia",
+       "partido": "PFL",
+       "pct": "52,09%",
+       "vice": "Vivaldo Costa",
+       "vicePartido": "PL",
+       "votos": 525229
+      },
+      {
+       "col": "Unidade Popular",
+       "comp": "PDT / PMDB / PTB / PCB / PST / PSC",
+       "nome": "Lavoisier Maia",
+       "partido": "PDT",
+       "pct": "47,91%",
+       "vice": "Arnóbio Abreu",
+       "vicePartido": "PMDB",
+       "votos": 483067
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Rio Grande do Norte em 1990"
     }
    }
   },
@@ -2280,6 +5729,82 @@
      ],
      "nulos": null,
      "pagina": "Eleições estaduais em Roraima em 1990"
+    }
+   }
+  },
+  "rs": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Frente Progressista Gaúcha",
+       "comp": "PDT / PSDB / PCdoB",
+       "nome": "Alceu Collares",
+       "partido": "PDT",
+       "pct": "36,06%",
+       "vice": "João Gilberto Coelho",
+       "vicePartido": "PSDB",
+       "votos": 1464181
+      },
+      {
+       "col": "União por um novo Rio Grande",
+       "comp": "PDS / PFL / PL / PRN",
+       "nome": "Nelson Marchezan",
+       "partido": "PDS",
+       "pct": "33,25%",
+       "vice": "Maria do Carmo Bueno",
+       "vicePartido": "PDS",
+       "votos": 1349903
+      },
+      {
+       "nome": "José Fogaça",
+       "partido": "PMDB",
+       "pct": "20,53%",
+       "vice": "José Ernesto Pasquotto",
+       "vicePartido": "PMDB",
+       "votos": 833530
+      },
+      {
+       "col": "Frente Popular",
+       "comp": "PT / PSB / PCB",
+       "nome": "Tarso Genro",
+       "partido": "PT",
+       "pct": "10,16%",
+       "vice": "Sebastião Pinheiro",
+       "vicePartido": "PSB",
+       "votos": 412551
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Rio Grande do Sul em 1990"
+    },
+    "2": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Frente Progressista Gaúcha",
+       "comp": "PDT / PSDB / PCdoB",
+       "nome": "Alceu Collares",
+       "partido": "PDT",
+       "pct": "61,17%",
+       "vice": "João Gilberto Coelho",
+       "vicePartido": "PSDB",
+       "votos": 2319400
+      },
+      {
+       "col": "União por um novo Rio Grande",
+       "comp": "PDS / PFL / PL / PRN",
+       "nome": "Nelson Marchezan",
+       "partido": "PDS",
+       "pct": "38,83%",
+       "vice": "Maria do Carmo Bueno",
+       "vicePartido": "PDS",
+       "votos": 1472356
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Rio Grande do Sul em 1990"
     }
    }
   },
@@ -2493,6 +6018,80 @@
      ],
      "nulos": null,
      "pagina": "Eleições estaduais em São Paulo em 1990"
+    }
+   }
+  },
+  "to": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Movimento de Salvação do Tocantins",
+       "comp": "PMDB / PDT / PSDB / PRN / PCdoB",
+       "nome": "Moisés Avelino",
+       "partido": "PMDB",
+       "pct": "49,12%",
+       "vice": "Paulo Sidney",
+       "vicePartido": "PMDB",
+       "votos": 155652
+      },
+      {
+       "col": "União do Tocantins",
+       "comp": "PDC / PFL / PL / PSC / PST / PTR / PMN",
+       "nome": "Moisés Abrão",
+       "partido": "PDC",
+       "pct": "37,33%",
+       "vice": "José Guilherme Frazão Pereira",
+       "vicePartido": "PST",
+       "votos": 118286
+      },
+      {
+       "nome": "Ary Valadão",
+       "partido": "PDS",
+       "pct": "10,51%",
+       "vice": "Emerson Fonseca",
+       "vicePartido": "PDS",
+       "votos": 33306
+      },
+      {
+       "nome": "Célio Moura",
+       "partido": "PT",
+       "pct": "3,04%",
+       "vice": "Rogério Evangelista dos Santos",
+       "vicePartido": "PT",
+       "votos": 9627
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Tocantins em 1990"
+    },
+    "2": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Movimento de Salvação do Tocantins",
+       "comp": "PMDB / PDT / PSDB / PRN / PCdoB",
+       "nome": "Moisés Avelino",
+       "partido": "PMDB",
+       "pct": "55,94%",
+       "vice": "Paulo Sidney",
+       "vicePartido": "PMDB",
+       "votos": 175166
+      },
+      {
+       "col": "União do Tocantins",
+       "comp": "PDC / PFL / PL / PSC / PST / PTR / PMN",
+       "nome": "Moisés Abrão",
+       "partido": "PDC",
+       "pct": "44,06%",
+       "vice": "José Guilherme Frazão Pereira",
+       "vicePartido": "PST",
+       "votos": 137983
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Tocantins em 1990"
     }
    }
   }

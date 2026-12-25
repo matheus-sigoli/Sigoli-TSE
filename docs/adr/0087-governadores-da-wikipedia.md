@@ -18,6 +18,6 @@ resultado, preencher o que faltar.
   oficial-governador.py --completar.
 
 ## Limites
-- Só os estados com página «em {Estado}» foram baixados (AL, GO, MG, MS, MT, PE, RO, RR, SC, SE e SP). Os de «no/na»
-  (Bahia, Ceará, Paraná, Rio de Janeiro...) ficaram para um segundo download (`wiki-paginas.txt` com esses títulos).
+- Primeiro vieram os estados com página «em {Estado}» (AL, GO, MG, MS, MT, PE, RO, RR, SC, SE e SP); num segundo download,
+  os de «no/na» (Bahia, Ceará, Paraná, Rio de Janeiro...). Sem página: Distrito Federal em 1990.
 - A Wikipedia não traz brancos, nulos nem eleitorado nessas tabelas: o total é o dos votos válidos.

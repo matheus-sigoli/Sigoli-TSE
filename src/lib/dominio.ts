@@ -53,8 +53,8 @@ export const cargoPorSlug = (s: string) => CARGOS.find((c) => c.slug === s);
 /** UFs que tiveram 2º turno para governador, por ano (2026: config 6260 do TSE; 2022: resultado oficial). */
 export const UFS_2T_GOVERNADOR: Record<number, string[]> = {
   2026: ['ac', 'am', 'df', 'es', 'rn', 'to'],
-  // 1990: os estados com o 2º turno no site (acervo; RO e RR só o total, da Wikipedia)
-  1990: ['ac', 'al', 'ap', 'es', 'ma', 'mg', 'pa', 'pb', 'pi', 'rn', 'ro', 'rr', 'rs', 'sp'],
+  // 1990: os estados com 2º turno (acervo; PR, RO, RR e TO só o total, da Wikipedia)
+  1990: ['ac', 'al', 'ap', 'es', 'ma', 'mg', 'pa', 'pb', 'pi', 'pr', 'rn', 'ro', 'rr', 'rs', 'sp', 'to'],
   2022: ['al', 'am', 'ba', 'es', 'ms', 'pb', 'pe', 'ro', 'rs', 'sc', 'se', 'sp'],
   2018: ['am', 'ap', 'df', 'mg', 'ms', 'pa', 'rj', 'rn', 'ro', 'rr', 'rs', 'sc', 'se', 'sp'],
   2014: ['ac', 'am', 'ap', 'ce', 'df', 'go', 'ms', 'pa', 'pb', 'rj', 'rn', 'ro', 'rr', 'rs'],
