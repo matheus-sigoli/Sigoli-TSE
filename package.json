@@ -2,7 +2,7 @@
   "name": "sigoli-tse",
   "version": "0.1.0",
   "private": true,
-  "description": "Sigoli.TSE — resultados das Eleições 2026 por município, com dados oficiais do TSE.",
+  "description": "Sigoli.TSE — resultados eleitorais em mapas: o Brasil de 1835 a 2026, por município, zona e local de votação, e outros países.",
   "type": "module",
   "engines": {
     "node": "22.x"
