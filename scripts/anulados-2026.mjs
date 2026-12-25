@@ -65,7 +65,10 @@ const naVotacao = new Set();
 await lerCsvDoZip(zipCand, porUf, (f, c) => { naVotacao.add(f[c.SQ_CANDIDATO]); });
 const VICE = { 4: 3, 2: 1 }; // vice-governador → governador, vice-presidente → presidente
 const vices = new Map();
+let colunas = false;
 await lerCsvDoZip(zipCons, porUf, (f, c) => {
+  if (!colunas) { colunas = true; console.log(`colunas do cadastro: ${Object.keys(c).join(' ')}`); }
+  if (String(f[c.SG_UF]) === 'RJ' && num(f[c.CD_CARGO]) === 3) console.log(`cadastro RJ governador: ${Object.keys(c).map((k) => `${k}=${f[c[k]]}`).filter((x) => /NM_URNA|SITUA|URNA|DT_ELEI|SQ_CAND|TURNO/.test(x)).join(' ')}`);
   if (!ordinaria(f[c.DT_ELEICAO])) return;
   const cd = num(f[c.CD_CARGO]);
   if (VICE[cd]) { vices.set(`${f[c.SG_UE]}|${VICE[cd]}|${num(f[c.NR_CANDIDATO])}`, { tipo: 'v', nome: texto(f[c.NM_URNA_CANDIDATO]) || texto(f[c.NM_CANDIDATO]), partido: texto(f[c.SG_PARTIDO]) }); return; }
