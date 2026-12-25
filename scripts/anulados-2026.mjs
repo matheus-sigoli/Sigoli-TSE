@@ -32,12 +32,7 @@ const idsDe = (p) => {
   return ids.get(p);
 };
 const novos = new Map(); // `${arquivo}|${id}` → candidato
-const diag = new Map(); // governador do RJ, para conferir (nome | destinação | situação → votos)
 await lerCsvDoZip(zipCand, porUf, (f, c) => {
-  if (String(f[c.SG_UF]) === 'RJ' && num(f[c.CD_CARGO]) === 3) {
-    const k = `${f[c.DT_ELEICAO]} t${f[c.NR_TURNO]} ${texto(f[c.NM_URNA_CANDIDATO])} | ${texto(f[c.NM_TIPO_DESTINACAO_VOTOS])} | ${texto(f[c.DS_SITUACAO_CANDIDATURA])} | ${texto(f[c.DS_SIT_TOT_TURNO])}`;
-    diag.set(k, (diag.get(k) ?? 0) + Math.max(num(f[c.QT_VOTOS_NOMINAIS]), num(f[c.QT_VOTOS_NOMINAIS_VALIDOS])));
-  }
   if (!ordinaria(f[c.DT_ELEICAO])) return;
   const slug = SLUG[num(f[c.CD_CARGO])];
   if (!slug) return;
@@ -60,8 +55,40 @@ await lerCsvDoZip(zipCand, porUf, (f, c) => {
   const m = novos.get(k).mun;
   m.set(ib, (m.get(ib) ?? 0) + v);
 });
-for (const [k, v] of diag) console.log(`RJ governador: ${k} → ${v}`);
 const soma = (k) => [...k.mun.values()].reduce((a, b) => a + b, 0);
+
+// 1b) quem estava na urna (cadastro de candidatos) e sumiu da votação por candidato: a retotalização tira do arquivo quem
+// teve os votos anulados (ex.: Anthony Garotinho, RJ 2026). Entra com 0 votos e é contado na votação por seção (passo 2).
+const zipCons = join(CACHE, `consulta_cand_${ANO}.zip`);
+if (BAIXAR) await baixar(`${CDN}/consulta_cand/consulta_cand_${ANO}.zip`, zipCons);
+const naVotacao = new Set();
+await lerCsvDoZip(zipCand, porUf, (f, c) => { naVotacao.add(f[c.SQ_CANDIDATO]); });
+const VICE = { 4: 3, 2: 1 }; // vice-governador → governador, vice-presidente → presidente
+const vices = new Map();
+await lerCsvDoZip(zipCons, porUf, (f, c) => {
+  if (!ordinaria(f[c.DT_ELEICAO])) return;
+  const cd = num(f[c.CD_CARGO]);
+  if (VICE[cd]) { vices.set(`${f[c.SG_UE]}|${VICE[cd]}|${num(f[c.NR_CANDIDATO])}`, { tipo: 'v', nome: texto(f[c.NM_URNA_CANDIDATO]) || texto(f[c.NM_CANDIDATO]), partido: texto(f[c.SG_PARTIDO]) }); return; }
+  const slug = SLUG[cd];
+  if (!slug || !/^S/i.test(texto(f[c.ST_CANDIDATO_INSERIDO_URNA])) || naVotacao.has(f[c.SQ_CANDIDATO])) return;
+  const uf = String(f[c.SG_UF]).toLowerCase();
+  if (uf === 'zz' || uf === 'vt') return;
+  for (const turno of [1, 2]) {
+    if (turno === 2 && num(f[c.NR_TURNO]) !== 2) continue;
+    const p = arquivo(slug, turno, slug === 'presidente' ? 'br' : uf);
+    const ja = idsDe(p);
+    if (!ja || ja.has(f[c.SQ_CANDIDATO])) continue;
+    const k = `${p}|${f[c.SQ_CANDIDATO]}`;
+    if (novos.has(k)) continue;
+    novos.set(k, {
+      p, slug, turno, uf, id: f[c.SQ_CANDIDATO], n: String(num(f[c.NR_CANDIDATO])), ue: f[c.SG_UE], cd,
+      nome: texto(f[c.NM_URNA_CANDIDATO]) || texto(f[c.NM_CANDIDATO]), partido: texto(f[c.SG_PARTIDO]),
+      situacao: texto(f[c.DS_DETALHE_SITUACAO_CAND]) || texto(f[c.DS_SITUACAO_CANDIDATURA]),
+      anulado: `Anulado (${(texto(f[c.DS_DETALHE_SITUACAO_CAND]) || texto(f[c.DS_SITUACAO_CANDIDATURA])).toLowerCase()})`, mun: new Map(),
+    });
+    console.log(`na urna e fora da votação: ${p} ${num(f[c.NR_CANDIDATO])} ${texto(f[c.NM_URNA_CANDIDATO])} (${texto(f[c.SG_PARTIDO])}), ${texto(f[c.DS_DETALHE_SITUACAO_CAND])}`);
+  }
+});
 
 // 2) quem veio com 0 votos: conta na votação por seção, pelo número na urna
 const semVotos = [...novos.values()].filter((k) => soma(k) === 0 && k.slug !== 'presidente');
@@ -87,7 +114,8 @@ for (const [p, ks] of porArquivo) {
   const prop = d.tipo === 'prop';
   for (const k of ks.sort((a, b) => soma(b) - soma(a))) {
     const i = d.cands.length;
-    d.cands.push({ id: k.id, n: k.n, nome: k.nome, partido: k.partido, eleito: false, situacao: k.situacao, anulado: k.anulado });
+    const vice = k.cd ? vices.get(`${k.ue}|${k.cd}|${k.n}`) : undefined;
+    d.cands.push({ id: k.id, n: k.n, nome: k.nome, partido: k.partido, eleito: false, situacao: k.situacao, ...(vice ? { vices: [vice] } : {}), anulado: k.anulado });
     d.total.c.push(soma(k));
     for (const [chave, reg] of Object.entries(d.mun)) {
       const v = k.mun.get(chave) ?? 0;
