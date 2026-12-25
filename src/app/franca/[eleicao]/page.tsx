@@ -19,9 +19,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   if (!e) return {};
   return {
     title: `${cargoDe(PAIS_FRANCA, e).titulo} ${e.ano}${e.turno === 2 ? ' (2º turno)' : ''} — França (${e.data})`,
-    description: e.cargo === 'legislativas' ? `Resultado das eleições legislativas da França de ${e.data} por departamento, comuna e bureau de vote.`
-      : e.cargo === 'europeias' ? `Resultado das eleições europeias na França de ${e.data} por departamento, comuna e bureau de vote.`
-        : `Resultado da eleição presidencial da França de ${e.data} por departamento e comuna.`,
+    description: `Resultado da eleição presidencial da França de ${e.data} por departamento e comuna.`,
     alternates: { canonical: `/franca/${e.slug}` },
   };
 }

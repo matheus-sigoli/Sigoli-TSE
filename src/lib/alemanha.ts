@@ -1,5 +1,5 @@
 /**
- * Alemanha: Bundestag (2º e 1º voto, 1949–2025) e Parlamento Europeu (2009–2024) por Land, Kreis e município (ADR 0059).
+ * Alemanha: Bundestag (2º voto, 1949–2025) por Land, Kreis e município (ADR 0059; 1º voto e europeias retirados, ADR 0084).
  * Fonte: GERDA (German Election Database), com os arquivos oficiais da Bundeswahlleiterin.
  */
 import type { EleicaoSimples, PaisSimples } from './simples';
@@ -12,20 +12,14 @@ const DATAS: Record<number, string> = {
 };
 const ANOS = Object.keys(DATAS).map(Number).sort((a, b) => b - a);
 const zw = (ano: number): EleicaoSimples => ({ slug: String(ano), ano, data: DATAS[ano], turno: 1, rotulo: ano === 1949 ? 'Voto único' : '2º voto (lista)', cargo: 'zweitstimme' });
-const er = (ano: number): EleicaoSimples => ({ slug: `erst-${ano}`, ano, data: DATAS[ano], turno: 1, rotulo: '1º voto (distrito)', cargo: 'erststimme' });
-const eu = (ano: number, data: string): EleicaoSimples => ({ slug: `eur-${ano}`, ano, data, turno: 1, rotulo: 'Turno único', cargo: 'europeias' });
 
 export const PAIS_ALEMANHA: PaisSimples = {
   id: 'alemanha', pasta: 'de', nome: 'Alemanha', bandeira: '🇩🇪',
   eleicoes: [
     ...ANOS.map(zw),
-    ...ANOS.filter((a) => a > 1949).map(er),
-    eu(2024, '09/06/2024'), eu(2019, '26/05/2019'), eu(2014, '25/05/2014'), eu(2009, '07/06/2009'),
   ],
   cargos: {
     zweitstimme: { rotulo: 'Bundestag — 2º voto', titulo: 'Bundestag (2º voto, lista partidária)', marca: 'Bundestag' },
-    erststimme: { rotulo: 'Bundestag — 1º voto', titulo: 'Bundestag (1º voto, candidatos de distrito somados por partido)', marca: 'Bundestag (1º voto)' },
-    europeias: { rotulo: 'Europeias', titulo: 'Parlamento Europeu', marca: 'Europeias' },
   },
   padrao: '2025',
   semBrancos: true,
@@ -51,12 +45,11 @@ export const PAIS_ALEMANHA: PaisSimples = {
   ],
   creditoMapa: 'Malha: municípios, Kreise e Länder do VG250 de 2021 (© BKG, dl-de/by-2-0) · Resultados: GERDA / Bundeswahlleiterin',
   notas: (x) => [
-    x.cargo === 'erststimme' ? 'O 1º voto elege o deputado de cada distrito (Wahlkreis): aqui os votos dos candidatos estão somados pelo partido de cada um.' : '',
-    x.ano <= 1976 || (x.cargo === 'erststimme' && x.ano === 1987)
+    x.ano <= 1976
       ? 'Por estado: resultados por Wahlkreis da Bundeswahlleiterin somados por Land (não há malha dos distritos da época).'
         + (x.ano === 1949 ? ' Em 1949 havia um voto só, e Baden, Württemberg-Baden e Württemberg-Hohenzollern (o atual Baden-Württemberg) aparecem somados.' : '')
         + (x.ano < 1957 ? ' O Sarre só votou a partir de 1957.' : '')
       : 'Por município, com os limites de 2021: municípios que depois se juntaram aparecem somados; os poucos que se dividiram foram repartidos pela população (GERDA). Partidos com menos de 0,3% no país e menos de 5% em todos os estados estão em «Outros».',
-    x.ano < 1990 && x.cargo !== 'europeias' ? 'Até 1987 só votava a Alemanha Ocidental; Berlim Ocidental mandava deputados escolhidos pelo seu parlamento, sem eleição direta.' : '',
+    x.ano < 1990 ? 'Até 1987 só votava a Alemanha Ocidental; Berlim Ocidental mandava deputados escolhidos pelo seu parlamento, sem eleição direta.' : '',
   ].filter(Boolean).join(' '),
 };
