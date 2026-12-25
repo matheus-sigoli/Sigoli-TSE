@@ -22,6 +22,7 @@ export const PAISES = [
   { id: 'bolivia', rotulo: 'Bolívia', bandeira: '🇧🇴', href: '/bolivia' },
   { id: 'paraguai', rotulo: 'Paraguai', bandeira: '🇵🇾', href: '/paraguai' },
   { id: 'costarica', rotulo: 'Costa Rica', bandeira: '🇨🇷', href: '/costarica' },
+  { id: 'russia', rotulo: 'Rússia', bandeira: '🇷🇺', href: '/russia' },
   { id: 'alemanha', rotulo: 'Alemanha', bandeira: '🇩🇪', href: '/alemanha' },
   { id: 'japao', rotulo: 'Japão', bandeira: '🇯🇵', href: '/japao' },
   { id: 'reinounido', rotulo: 'Reino Unido', bandeira: '🇬🇧', href: '/reinounido' },
