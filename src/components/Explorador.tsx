@@ -7,6 +7,8 @@
 import { formatarComposicao } from '@/lib/coligacao';
 import { completarZonas } from '@/lib/zonasCheias';
 import { useForaDaSoma, tirarCandidatosBR } from '@/lib/foraDaSoma';
+import { unirVazios } from '@/lib/unirVazios';
+import { contarImpugnados, temImpugnados } from '@/lib/contarImpugnados';
 import dynamic from 'next/dynamic';
 import { SEM_ELEICAO_GOVERNADOR } from '@/lib/semEleicao';
 import { usePathname, useRouter, useSearchParams } from 'next/navigation';
@@ -83,6 +85,10 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
   const foco = lerFoco(params.get('foco'));
   // ?cor=eleitores: o mapa pintado pela quantidade de eleitores (mais escuro = mais eleitores), não pelo vencedor
   const mapaEleitores = params.get('cor') === 'eleitores';
+  // bairros sem local de votação juntos do vizinho com resultado (?unir=1, ADR 0089)
+  const unirBairros = params.get('unir') === '1';
+  // candidatos impugnados com os votos contados nos válidos (?impugnados=1, ADR 0088)
+  const contarImp = params.get('impugnados') === '1';
   const focoSoVitorias = params.get('fv') === '1';
   // visão da cidade (duplo clique num município): ?cid={ibge}&nivel=zonas|bairros|locais
   // o DF é um município só (Brasília): abre direto na visão da cidade, com as zonas do DF.svg (ADR 0013)
@@ -234,7 +240,10 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
   const resultadoBruto = useResultado(ano, cargoSlug, turno, abr, nivelArquivo, cargo.municipal ? cid : null);
   // candidatos desmarcados (ADR 0066, majoritário): saem da soma e do mapa; as cores seguem o arquivo do estado, intacto
   const fds = useForaDaSoma<string>(`${ano}:${cargoSlug}:${turno}:${abr}:${cid ?? ''}`);
-  const resultado = useMemo(() => (fds.fora.size ? { ...resultadoBruto, dados: tirarCandidatosBR(resultadoBruto.dados, fds.fora) } : resultadoBruto), [resultadoBruto, fds.fora]);
+  const resultado = useMemo(() => {
+    const dados = contarImp ? contarImpugnados(resultadoBruto.dados) : resultadoBruto.dados;
+    return fds.fora.size ? { ...resultadoBruto, dados: tirarCandidatosBR(dados, fds.fora) } : dados === resultadoBruto.dados ? resultadoBruto : { ...resultadoBruto, dados };
+  }, [resultadoBruto, fds.fora, contarImp]);
   // arquivo do mapa do estado: a ordem das cores sai dele, para cada candidato ter a mesma cor em todos os níveis
   // (eleição municipal: na cidade, os candidatos são só os dela; a ordem das cores sai do arquivo da cidade)
   const resultadoEstado = useResultado(ano, cargoSlug, turno, abr, cargo.municipal && cid ? nivelArquivo : 'municipios', cargo.municipal ? cid : null);
@@ -483,8 +492,12 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
     for (const f of malha.dados?.municipios.features ?? []) if (f.properties?.z) m.set(String(f.id), String(f.properties.z));
     // e os do cargo (scripts/juntos.py): votou junto neste cargo, mas tem resultado próprio em outro do ano
     if (!porEstado) for (const [i, z] of Object.entries(juntosArquivo ?? {})) if (!m.has(i)) m.set(i, z);
+    // bairros sem local de votação: com o vizinho de maior divisa que tem resultado (?unir=1)
+    if (unirBairros && nivel === 'bairros' && malha.dados && visao?.cores?.size) {
+      for (const [i, z] of unirVazios(malha.dados.municipios.features, new Set(visao.cores.keys()))) if (!m.has(i)) m.set(i, z);
+    }
     return m;
-  }, [malha.dados, juntosArquivo, porEstado]);
+  }, [malha.dados, juntosArquivo, porEstado, unirBairros, nivel, visao?.cores]);
   const juntosCom = useMemo(() => {
     const m = new Map<string, string[]>();
     for (const [i, z] of juntoDe) m.set(z, [...(m.get(z) ?? []), i]);
@@ -905,6 +918,10 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
         aoEscolherExterior={(id) => aoSelecionar(id)}
         modoSoma={modoSoma}
         mapaEleitores={mapaEleitores}
+        unirBairros={unirBairros}
+        contarImpugnados={contarImp}
+        aoAlternarImpugnados={contarImp || temImpugnados(resultadoBruto.dados) ? () => atualizarBusca({ impugnados: contarImp ? null : '1' }) : undefined}
+        aoAlternarUnir={nivel === 'bairros' && (cid || regiaoBairros) ? () => atualizarBusca({ unir: unirBairros ? null : '1' }) : undefined}
         aoAlternarEleitores={resultado.dados && !resultado.dados.resumo ? () => atualizarBusca({ cor: mapaEleitores ? null : 'eleitores', foco: null }) : undefined}
         aoAlternarSoma={abr !== 'br' ? () => setModoSoma((x) => !x) : undefined}
         aoFecharCidade={cidadeUnica ? undefined : () => atualizarBusca({ cid: null, nivel: null, mun: cid, bai: null, foco: null })}

@@ -118,6 +118,8 @@ export interface Candidato {
   vices?: { tipo: string; nome: string; partido: string }[];
   /** destinação do voto quando NÃO é válido (ex.: "Anulado sub judice"): votos não contam */
   anulado?: string;
+  /** impugnado com os votos contados a pedido do usuário (ADR 0088): a destinação original do voto */
+  impugnado?: string;
   /** coligação (nome) e composição, quando houver */
   col?: string;
   comp?: string;

@@ -1,0 +1,28 @@
+# Candidatos impugnados de 2026 (ADR 0088): baixa dos dados abertos do TSE a votação por candidato (e, para quem veio
+# com 0 votos, a votação por seção da UF) e devolve aos arquivos de public/data/2026 quem teve os votos anulados.
+# O resultado vai para o ramo anulados-2026-dados, para revisar e juntar ao main por PR.
+name: Impugnados 2026
+on:
+  workflow_dispatch:
+  push:
+    branches: [anulados-2026]
+    paths: [scripts/anulados-2026.mjs, .github/workflows/anulados-2026.yml]
+jobs:
+  anulados:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-audit --no-fund
+      - run: node --max-old-space-size=6000 scripts/anulados-2026.mjs --baixar | tee anulados.log
+      - name: Gravar no ramo anulados-2026-dados
+        run: |
+          git checkout -q -b anulados-2026-dados
+          git add public/data/2026 anulados.log
+          git -c user.name="Matheus Sigoli" -c user.email="224589668+matheus-sigoli@users.noreply.github.com" commit -qm "Impugnados 2026 (dados abertos do TSE)" || echo "nada mudou"
+          git push -q -f origin anulados-2026-dados
