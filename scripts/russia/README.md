@@ -7,3 +7,5 @@
    `python3 pre2000.py` (1996, tabelas da Wikipedia em inglês, do ramo `wiki-fontes`).
 4. Malha: um JSON {n1, n3} com as geometrias (longitudes do leste da Tchukotka somadas a 360) e
    `node scripts/paises/malha-simples.mjs prep.json public/geo/ru 0.02 0.002`.
+5. Por fim, `python3 scripts/locais-juntar.py ru` (na raiz do projeto): um arquivo de locais por região, com todos os anos
+   (ADR 0086).

@@ -12,6 +12,8 @@ candidats_results.parquet, por bureau. Grava:
   código existe nos contornos do REU (Etalab), nas eleições em que isso cobre a maior parte dos votantes;
 - /tmp/fr-bv.json: quais eleições têm bureaux e quanto se casou.
 Uso: python3 scripts/franca/eleicoes.py GENERAL.parquet CANDIDATOS.parquet IDS_CONTORNOS.txt
+Depois: python3 scripts/locais-juntar.py fr (um arquivo de locais por departamento, com todas as eleições e a malha dos
+bureaux, ADR 0086) e python3 scripts/franca/malhas-juntar.py (malhas iguais em anos diferentes num arquivo só).
 """
 import collections, json, os, re, sys
 import pandas as pd

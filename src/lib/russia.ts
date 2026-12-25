@@ -5,7 +5,7 @@ const p = (ano: number, data: string, turno: 1 | 2 = 1, locais = false): Eleicao
   ({ slug: turno === 2 ? `${ano}-2t` : String(ano), ano, data, turno, rotulo: turno === 2 ? '2º turno' : '1º turno', cargo: 'presidente', ...(locais ? { locais: true } : {}) });
 
 export const PAIS_RUSSIA: PaisSimples = {
-  id: 'russia', pasta: 'ru', nome: 'Rússia', bandeira: '🇷🇺',
+  id: 'russia', pasta: 'ru', nome: 'Rússia', bandeira: '🇷🇺', locaisJuntos: true,
   eleicoes: [
     p(2024, '17/03/2024', 1, true), p(2018, '18/03/2018', 1, true), p(2012, '04/03/2012', 1, true), p(2008, '02/03/2008'), p(2004, '14/03/2004'),
     p(2000, '26/03/2000'), p(1996, '16/06/1996'), p(1996, '03/07/1996', 2),
