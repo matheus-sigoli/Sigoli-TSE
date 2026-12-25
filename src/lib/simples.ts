@@ -42,6 +42,10 @@ export interface PaisSimples {
   nome: string;
   bandeira: string;
   eleicoes: EleicaoSimples[];
+  /** locais de votação num arquivo só por n1, com todas as eleições (ADR 0086) */
+  locaisJuntos?: boolean;
+  /** pasta da malha de fato: anos com as mesmas unidades usam um arquivo só (ADR 0086) */
+  malhaDe?: (malha: string, onde: string) => string;
   padrao: string;
   niveis: NivelSimples[];
   /** nome do nível 1 no seletor "Onde" e na URL (?onde=slug) */
@@ -91,8 +95,18 @@ export interface ArquivoLocais {
 }
 /** malha dos distritos/bairros de um n1 (objeto n3 da topologia) */
 export const buscarDistritosSimples = (p: PaisSimples, n1: string): Promise<GeoJSON.FeatureCollection> =>
-  topoDe(`/geo/${p.pasta}/distritos/${n1}.json`).then((t) => toGeoJSON(t, 'n3'));
-export const buscarLocaisSimples = (p: PaisSimples, e: string, n1: string) => buscar<ArquivoLocais>(`/data/${p.pasta}/locais/${e}/${n1}.json`);
+  (p.locaisJuntos
+    // com os locais juntos, a malha dos distritos vem no mesmo arquivo, em «_malha» (ADR 0086)
+    ? buscar<{ _malha?: Topology }>(`/data/${p.pasta}/locais/${n1}.json`).then((m) => m._malha ?? topoDe(`/geo/${p.pasta}/distritos/${n1}.json`))
+    : topoDe(`/geo/${p.pasta}/distritos/${n1}.json`)).then((t) => toGeoJSON(t, 'n3'));
+/** locais de uma eleição num n1; com `locaisJuntos` (ADR 0086) um arquivo por n1 traz todas as eleições ({slug: locais}) */
+export const buscarLocaisSimples = (p: PaisSimples, e: string, n1: string): Promise<ArquivoLocais> =>
+  p.locaisJuntos
+    ? buscar<Record<string, ArquivoLocais>>(`/data/${p.pasta}/locais/${n1}.json`).then((m) => {
+      if (!m[e]) throw new Error(`sem locais de ${e} em ${n1}`);
+      return m[e];
+    })
+    : buscar<ArquivoLocais>(`/data/${p.pasta}/locais/${e}/${n1}.json`);
 /** pontos dos locais (GeoJSON), com o eleitorado para o tamanho do círculo */
 export const pontosLocais = (l: ArquivoLocais): GeoJSON.FeatureCollection => ({
   type: 'FeatureCollection',
@@ -119,7 +133,7 @@ const topoDe = (arq: string) => {
 };
 export interface MalhaSimples { n1: GeoJSON.FeatureCollection; n2?: GeoJSON.FeatureCollection; n3: GeoJSON.FeatureCollection; bbox: [number, number, number, number] }
 export const buscarMalhaSimples = (p: PaisSimples, onde: string | null, malha?: string): Promise<MalhaSimples> =>
-  topoDe(`/geo/${p.pasta}/${malha ? `${malha}/` : ''}${onde ?? 'pais'}.json`).then((t) => ({
+  topoDe(`/geo/${p.pasta}/${malha ? `${p.malhaDe ? p.malhaDe(malha, onde ?? 'pais') : malha}/` : ''}${onde ?? 'pais'}.json`).then((t) => ({
     n1: t.objects.n1 ? toGeoJSON(t, 'n1') : { type: 'FeatureCollection', features: [] },
     n2: t.objects.n2 ? toGeoJSON(t, 'n2') : undefined,
     n3: toGeoJSON(t, 'n3'),

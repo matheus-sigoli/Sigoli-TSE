@@ -4,6 +4,10 @@
  */
 import type { EleicaoSimples, PaisSimples } from './simples';
 import BUREAUX_FR from './franca-bureaux.json';
+import MALHAS_FR from './franca-malhas.json';
+
+/** anos com as mesmas comunas leem a malha de um ano só (ADR 0086) */
+const MALHAS = MALHAS_FR as Record<string, Record<string, string>>;
 
 // malha de comunas de cada eleição: a do ano com malha própria mais próximo antes dela
 const MALHA = (ano: number) => String([2022, 2017, 2012, 2007, 2002].find((m) => m <= ano) ?? 2002); // antes de 2002: a de 2002
@@ -15,7 +19,8 @@ const e = (ano: number, data: string, turno: 1 | 2 = 1): EleicaoSimples => {
 };
 
 export const PAIS_FRANCA: PaisSimples = {
-  id: 'franca', pasta: 'fr', nome: 'França', bandeira: '🇫🇷',
+  id: 'franca', pasta: 'fr', nome: 'França', bandeira: '🇫🇷', locaisJuntos: true,
+  malhaDe: (malha, onde) => MALHAS[onde]?.[malha] ?? malha,
   eleicoes: [
     e(2022, '10/04/2022'), e(2022, '24/04/2022', 2), e(2017, '23/04/2017'), e(2017, '07/05/2017', 2),
     e(2012, '22/04/2012'), e(2012, '06/05/2012', 2), e(2007, '22/04/2007'), e(2007, '06/05/2007', 2),
