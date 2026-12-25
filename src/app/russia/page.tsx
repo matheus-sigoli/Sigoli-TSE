@@ -5,7 +5,7 @@ import { PAIS_RUSSIA } from '@/lib/russia';
 
 export const metadata: Metadata = {
   title: 'Rússia — eleições por região, município e seção',
-  description: 'Eleições presidenciais, da Duma e de governadores da Rússia, de 1996 a 2026, em mapas por região, distrito municipal e seção eleitoral.',
+  description: 'Eleições presidenciais da Rússia, de 1996 a 2024, em mapas por região, distrito municipal e seção eleitoral.',
   alternates: { canonical: `/russia/${PAIS_RUSSIA.padrao}` },
 };
 

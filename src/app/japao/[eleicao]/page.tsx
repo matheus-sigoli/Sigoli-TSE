@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   if (!e) return {};
   return {
     title: `${PAIS_JAPAO.cargos?.[e.cargo ?? '']?.titulo ?? ''} ${e.ano} — Japão (${e.data})`,
-    description: `Resultado da eleição do Japão de ${e.data} por prefeitura${e.ano >= 2024 && !e.slug.startsWith('cons') ? ' e município' : ''}.`,
+    description: `Resultado da eleição do Japão de ${e.data} por prefeitura${e.ano >= 2024 ? ' e município' : ''}.`,
     alternates: { canonical: `/japao/${e.slug}` },
   };
 }

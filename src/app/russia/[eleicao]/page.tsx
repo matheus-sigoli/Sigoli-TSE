@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const e = PAIS_RUSSIA.eleicoes.find((x) => x.slug === eleicao);
   if (!e) return {};
   return {
-    title: `${e.cargo === 'duma' ? 'Duma' : e.cargo === 'governador' ? 'Governadores' : 'Presidente'} ${e.ano}${e.turno === 2 ? ' (2º turno)' : ''} — Rússia (${e.data})`,
+    title: `Presidente ${e.ano}${e.turno === 2 ? ' (2º turno)' : ''} — Rússia (${e.data})`,
     description: `Resultado da eleição de ${e.data} na Rússia por região, distrito municipal e seção eleitoral.`,
     alternates: { canonical: `/russia/${e.slug}` },
   };

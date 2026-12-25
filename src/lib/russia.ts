@@ -1,25 +1,17 @@
-/** Rússia (ADR 0083): presidente 1996–2024 e Duma 2003–2026 por súdito federal, distrito municipal e seção eleitoral;
- * governadores 2019–2023 por distrito. */
+/** Rússia (ADR 0083): presidente 1996–2024 por súdito federal, distrito municipal e seção eleitoral. */
 import type { EleicaoSimples, PaisSimples } from './simples';
 
 const p = (ano: number, data: string, turno: 1 | 2 = 1, locais = false): EleicaoSimples =>
   ({ slug: turno === 2 ? `${ano}-2t` : String(ano), ano, data, turno, rotulo: turno === 2 ? '2º turno' : '1º turno', cargo: 'presidente', ...(locais ? { locais: true } : {}) });
-const d = (ano: number, data: string, locais = false): EleicaoSimples =>
-  ({ slug: `duma-${ano}`, ano, data, turno: 1, rotulo: 'Turno único', cargo: 'duma', ...(locais ? { locais: true } : {}) });
-const g = (ano: number, data: string): EleicaoSimples => ({ slug: `gov-${ano}`, ano, data, turno: 1, rotulo: 'Turno único', cargo: 'governador' });
 
 export const PAIS_RUSSIA: PaisSimples = {
   id: 'russia', pasta: 'ru', nome: 'Rússia', bandeira: '🇷🇺',
   eleicoes: [
     p(2024, '17/03/2024', 1, true), p(2018, '18/03/2018', 1, true), p(2012, '04/03/2012', 1, true), p(2008, '02/03/2008'), p(2004, '14/03/2004'),
     p(2000, '26/03/2000'), p(1996, '16/06/1996'), p(1996, '03/07/1996', 2),
-    d(2026, '20/09/2026', true), d(2021, '19/09/2021', true), d(2016, '18/09/2016', true), d(2011, '04/12/2011'), d(2007, '02/12/2007'), d(2003, '07/12/2003'),
-    g(2023, '10/09/2023'), g(2022, '11/09/2022'), g(2020, '13/09/2020'), g(2019, '08/09/2019'),
   ],
   cargos: {
     presidente: { rotulo: 'Presidente', titulo: 'Presidente', marca: 'Presidente' },
-    duma: { rotulo: 'Duma', titulo: 'Duma de Estado (votos por partido, lista nacional)', marca: 'Duma' },
-    governador: { rotulo: 'Governador', titulo: 'Governador (votos por partido do candidato)', marca: 'Governador' },
   },
   padrao: '2024',
   niveis: [
@@ -113,7 +105,7 @@ export const PAIS_RUSSIA: PaisSimples = {
     UD: ["Udmúrtia", 'udmurtia'],
   },
   baseTexto: 'Percentuais sobre os votos válidos; o voto «contra todos» (até 2004) conta como branco.',
-  fonte: 'Fontes: protocolos das seções eleitorais da CIK (Comissão Eleitoral Central da Rússia), raspados por Serguei Shpilkin e Ivan Shukshin (dkobak/elections, 2000–2026); coordenadas das seções e governadores: SAGE (Dasanaike, «The Small-Area Global Elections (SAGE) Dataset», Scientific Data, 2026); 1996: tabelas por súdito federal da Wikipedia em inglês.',
+  fonte: 'Fontes: protocolos das seções eleitorais da CIK (Comissão Eleitoral Central da Rússia), raspados por Serguei Shpilkin e Ivan Shukshin (dkobak/elections, 2000–2026); coordenadas das seções: SAGE (Dasanaike, «The Small-Area Global Elections (SAGE) Dataset», Scientific Data, 2026); 1996: tabelas por súdito federal da Wikipedia em inglês.',
   links: [
     ['CIK da Rússia', 'http://www.cikrf.ru/'],
     ['dkobak/elections (dados por seção)', 'https://github.com/dkobak/elections'],
@@ -128,7 +120,6 @@ export const PAIS_RUSSIA: PaisSimples = {
     x.locais ? 'Seções (escolha uma região): os pontos são os das seções na SAGE; desde 2013 o número da seção é único na região, e onde a eleição não tem ponto vale o da mesma seção na eleição mais próxima.' : (x.ano >= 2000 && x.ano < 2012 ? 'Sem mapa de seções: antes de 2012 as seções não têm coordenadas.' : ''),
     x.ano >= 2016 ? 'Crimeia e Sebastopol (anexados da Ucrânia em 2014) entram no total do país, como no resultado oficial, mas ficam fora do mapa.' : '',
     x.ano >= 2024 ? 'Os quatro territórios ucranianos anexados em 2022 (Donetsk, Luhansk, Zaporíjia e Kherson) não têm dados por seção e ficam de fora. O voto eletrônico remoto também não entra.' : '',
-    x.cargo === 'governador' ? 'Só as regiões que elegeram governador naquele ano (SAGE). A SAGE não traz os votos nulos: o comparecimento é o dos válidos.' : '',
     x.ano === 2000 ? 'Em 2000 faltam as seções da Chechênia, da Iacútia e de algumas outras comissões (quase 3 milhões de eleitores), como nos dados de Shpilkin.' : '',
   ].filter(Boolean).join(' '),
 };

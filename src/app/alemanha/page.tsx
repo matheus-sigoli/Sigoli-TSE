@@ -4,8 +4,8 @@ import ExploradorSimples from '@/components/ExploradorSimples';
 import { PAIS_ALEMANHA } from '@/lib/alemanha';
 
 export const metadata: Metadata = {
-  title: 'Alemanha — Bundestag e Parlamento Europeu por estado, distrito e município',
-  description: 'Eleições do Bundestag (1949 a 2025, 2º e 1º voto) e europeias (2009 a 2024) na Alemanha em mapas por estado, Kreis e município.',
+  title: 'Alemanha — Bundestag por estado, distrito e município',
+  description: 'Eleições do Bundestag (1949 a 2025, 2º voto) na Alemanha em mapas por estado, Kreis e município.',
   alternates: { canonical: `/alemanha/${PAIS_ALEMANHA.padrao}` },
 };
 
