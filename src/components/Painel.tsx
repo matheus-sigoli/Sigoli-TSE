@@ -403,6 +403,7 @@ const Lista = memo(function Lista({ linhas, focoChave, aoFocar, mostrarSelos, se
                   {mostrarSelos && l.eleito ? <span className="selo eleito">{rotuloEleito}</span> : null}
                   {mostrarSelos && !l.eleito && l.segundoTurno ? <span className="selo segundo">2º turno</span> : null}
                   {l.anulado ? <span className="selo anulado" title={`Destinação do voto no TSE: ${l.anulado}`}>Votos anulados</span> : null}
+                  {l.impugnado ? <span className="selo anulado" title={`Destinação do voto no TSE: ${l.impugnado}. Aqui os votos estão contados nos válidos, só para comparação.`}>Impugnado, votos contados</span> : null}
                 </span>
                 <span className="linha-meta">
                   {l.cidade ? `${titulo(l.cidade)} · ` : ''}{candidato ? (l.numero ? `${l.partido} / ${l.numero}` : l.nome === l.partido ? '' : l.partido) : l.federacao ? `${l.federacao} / ${l.numero}` : semLegenda ? `Nominais / ${l.numero}` : `Nominais + legenda / ${l.numero}`}

@@ -85,8 +85,8 @@ await lerCsvDoZip(zipCons, porUf, (f, c) => {
     novos.set(k, {
       p, slug, turno, uf, id: f[c.SQ_CANDIDATO], n: String(num(f[c.NR_CANDIDATO])), ue: f[c.SG_UE], cd,
       nome: texto(f[c.NM_URNA_CANDIDATO]) || texto(f[c.NM_CANDIDATO]), partido: texto(f[c.SG_PARTIDO]),
-      situacao: 'Candidatura indeferida',
-      anulado: 'Anulado (candidatura indeferida; votos tirados na retotalização)', mun: new Map(),
+      situacao: 'Fora da totalização final',
+      anulado: 'Anulado (fora da totalização final do TSE: candidatura indeferida ou renúncia)', mun: new Map(),
     });
     console.log(`na urna e fora da votação: ${p} ${num(f[c.NR_CANDIDATO])} ${texto(f[c.NM_URNA_CANDIDATO])} (${texto(f[c.SG_PARTIDO])})`);
   }

@@ -59,6 +59,9 @@ interface Props {
   /** bairros sem local de votação juntos do vizinho com resultado (ADR 0089) */
   unirBairros?: boolean;
   aoAlternarUnir?: () => void;
+  /** candidatos impugnados com os votos contados (ADR 0088) */
+  contarImpugnados?: boolean;
+  aoAlternarImpugnados?: () => void;
   /** Brasil: mapa por município ou por estado (fixo: o ano só tem resultado por estado) */
   detalheEstado?: { ativo: boolean; fixo: boolean; aoMudar: (porEstado: boolean) => void } | null;
 }
@@ -301,6 +304,13 @@ function Filtros(p: Props) {
         <label className="campo soma-varios">
           <input type="checkbox" checked={!!p.mapaEleitores} onChange={p.aoAlternarEleitores} />
           <span>Mapa por eleitores <small>mais escuro onde há mais eleitores (pelo eleitorado de cada {p.cidade ? 'zona, bairro ou local' : 'município ou local'})</small></span>
+        </label>
+      ) : null}
+
+      {p.aoAlternarImpugnados ? (
+        <label className="campo soma-varios">
+          <input type="checkbox" checked={!!p.contarImpugnados} onChange={p.aoAlternarImpugnados} />
+          <span>Contar os candidatos impugnados <small>os votos anulados de candidaturas indeferidas entram nos válidos, só para comparação (o resultado oficial não os conta)</small></span>
         </label>
       ) : null}
 

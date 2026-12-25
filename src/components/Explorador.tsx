@@ -8,6 +8,7 @@ import { formatarComposicao } from '@/lib/coligacao';
 import { completarZonas } from '@/lib/zonasCheias';
 import { useForaDaSoma, tirarCandidatosBR } from '@/lib/foraDaSoma';
 import { unirVazios } from '@/lib/unirVazios';
+import { contarImpugnados, temImpugnados } from '@/lib/contarImpugnados';
 import dynamic from 'next/dynamic';
 import { SEM_ELEICAO_GOVERNADOR } from '@/lib/semEleicao';
 import { usePathname, useRouter, useSearchParams } from 'next/navigation';
@@ -86,6 +87,8 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
   const mapaEleitores = params.get('cor') === 'eleitores';
   // bairros sem local de votação juntos do vizinho com resultado (?unir=1, ADR 0089)
   const unirBairros = params.get('unir') === '1';
+  // candidatos impugnados com os votos contados nos válidos (?impugnados=1, ADR 0088)
+  const contarImp = params.get('impugnados') === '1';
   const focoSoVitorias = params.get('fv') === '1';
   // visão da cidade (duplo clique num município): ?cid={ibge}&nivel=zonas|bairros|locais
   // o DF é um município só (Brasília): abre direto na visão da cidade, com as zonas do DF.svg (ADR 0013)
@@ -237,7 +240,10 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
   const resultadoBruto = useResultado(ano, cargoSlug, turno, abr, nivelArquivo, cargo.municipal ? cid : null);
   // candidatos desmarcados (ADR 0066, majoritário): saem da soma e do mapa; as cores seguem o arquivo do estado, intacto
   const fds = useForaDaSoma<string>(`${ano}:${cargoSlug}:${turno}:${abr}:${cid ?? ''}`);
-  const resultado = useMemo(() => (fds.fora.size ? { ...resultadoBruto, dados: tirarCandidatosBR(resultadoBruto.dados, fds.fora) } : resultadoBruto), [resultadoBruto, fds.fora]);
+  const resultado = useMemo(() => {
+    const dados = contarImp ? contarImpugnados(resultadoBruto.dados) : resultadoBruto.dados;
+    return fds.fora.size ? { ...resultadoBruto, dados: tirarCandidatosBR(dados, fds.fora) } : dados === resultadoBruto.dados ? resultadoBruto : { ...resultadoBruto, dados };
+  }, [resultadoBruto, fds.fora, contarImp]);
   // arquivo do mapa do estado: a ordem das cores sai dele, para cada candidato ter a mesma cor em todos os níveis
   // (eleição municipal: na cidade, os candidatos são só os dela; a ordem das cores sai do arquivo da cidade)
   const resultadoEstado = useResultado(ano, cargoSlug, turno, abr, cargo.municipal && cid ? nivelArquivo : 'municipios', cargo.municipal ? cid : null);
@@ -913,6 +919,8 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
         modoSoma={modoSoma}
         mapaEleitores={mapaEleitores}
         unirBairros={unirBairros}
+        contarImpugnados={contarImp}
+        aoAlternarImpugnados={contarImp || temImpugnados(resultadoBruto.dados) ? () => atualizarBusca({ impugnados: contarImp ? null : '1' }) : undefined}
         aoAlternarUnir={nivel === 'bairros' && (cid || regiaoBairros) ? () => atualizarBusca({ unir: unirBairros ? null : '1' }) : undefined}
         aoAlternarEleitores={resultado.dados && !resultado.dados.resumo ? () => atualizarBusca({ cor: mapaEleitores ? null : 'eleitores', foco: null }) : undefined}
         aoAlternarSoma={abr !== 'br' ? () => setModoSoma((x) => !x) : undefined}
