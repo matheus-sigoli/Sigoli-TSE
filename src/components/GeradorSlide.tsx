@@ -47,7 +47,11 @@ export interface DadosSlide {
   legislativo?: boolean;
   /** data da eleição («28/05/2023»), o subtítulo do modelo legislativo */
   data?: string;
+  /** slide da suposição: alerta de que não é resultado real, com o link do site (ADR 0085) */
+  suposicao?: boolean;
 }
+/** endereço do site, no alerta dos slides da suposição */
+export const SITE = 'https://sigoli-tse.dev-matheussigoli.workers.dev';
 type MapaSvg = { svg: string; w: number; h: number } | null;
 /** public/logos/filiacao.json: {país: {ano: {NOME DO CANDIDATO: {k: chave da logo no manifesto, s: sigla}}}} */
 type Filiacoes = Record<string, Record<string, Record<string, { k?: string; s?: string }>>>;
@@ -292,10 +296,10 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
         g.fillStyle = fg; g.fillRect(bx, L.y, bw, L.h);
         const tc = luz(cand.cor) > 0.72 ? '#111' : '#fff', tc2 = luz(cand.cor) > 0.72 ? '#222' : '#f1f1f1';
         const logo = chaveLogo(cand) ? logos[chaveLogo(cand)!] : undefined, sigla = (chaveLogo(cand) && siglasFil[chaveLogo(cand)!]) || cand.partido;
-        circuloPartido(g, bx + bw - 42 * s, L.y + 40 * s, 58 * s, cand.cor, sigla, fM, logo);
-        tx(cand.nome.toUpperCase(), bx + 10, L.y + 42 * s, { peso: 900, px: 40 * s, fam: fM, cor: tc, max: bw - 100 * s });
-        tx(cand.vice ?? '', bx + 10, L.y + 66 * s, { peso: 300, px: 21 * s, fam: fD, cor: tc2, max: bw - 100 * s });
-        tx(cand.composicao || (cand.vice ? cand.partido : ''), bx + 10, L.y + 86 * s, { peso: 300, px: 15 * s, fam: fD, cor: tc2, max: bw - 20 });
+        circuloPartido(g, bx + bw - 40 * s, L.y + L.h - 38 * s, 58 * s, cand.cor, sigla, fM, logo);
+        tx(cand.nome.toUpperCase(), bx + 10, L.y + 42 * s, { peso: 900, px: 40 * s, fam: fM, cor: tc, max: bw - 20 });
+        tx(cand.vice ?? '', bx + 10, L.y + 66 * s, { peso: 300, px: 21 * s, fam: fD, cor: tc2, max: bw - 20 });
+        tx(cand.composicao || (cand.vice ? cand.partido : ''), bx + 10, L.y + 86 * s, { peso: 300, px: 15 * s, fam: fD, cor: tc2, max: bw - 90 * s });
         tx(fmtPct(cand.pct), bx + 10, L.y + L.h - 26 * s, { peso: 900, px: 64 * s, fam: fM, cor: tc, max: bw - 20, sombra: tc === '#fff' });
         tx(`${fmtVotos(cand.votos)} votos`, bx + 10, L.y + L.h - 9 * s, { peso: 400, px: 13 * s, fam: fD, cor: tc2, max: bw - 20 });
         // cadeiras: o número em destaque, numa caixa ao lado
@@ -371,6 +375,18 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
     g.font = fonte(900, 250, fM); g.letterSpacing = '24px';
     g.fillText('SIGOLI', W / 2 + 12, 400);
     g.restore(); g.letterSpacing = '0px';
+    // ---- suposição: o alerta no pé do slide (ADR 0085)
+    if (dados.suposicao) {
+      const site = SITE.replace('https://', '').toUpperCase();
+      if (leg) {
+        g.save(); g.fillStyle = 'rgba(0,0,0,0.55)'; g.fillRect(0, H - 40, W, 40); g.restore();
+        texto(`SUPOSIÇÃO FEITA COM INTELIGÊNCIA ARTIFICIAL, NÃO É RESULTADO REAL · RESULTADOS REAIS EM ${site}`, W / 2, H - 14, { peso: 700, px: 19, fam: fD, al: 'center', cor: '#ffd54f', max: W - 40 });
+      } else {
+        // no majoritário o pé do meio é dos candidatos menores: o alerta vai no canto de baixo, à esquerda
+        texto('SUPOSIÇÃO FEITA COM INTELIGÊNCIA ARTIFICIAL, NÃO É RESULTADO REAL', 24, H - 40, { peso: 700, px: 16, fam: fD, cor: '#ffd54f', max: 500, sombra: true });
+        texto(`RESULTADOS REAIS EM ${site}`, 24, H - 16, { peso: 700, px: 16, fam: fD, cor: '#ffd54f', max: 500, sombra: true });
+      }
+    }
 
     // ---- topo
     texto(ano, W / 2, 84, { peso: 900, px: 96, fam: fM, al: 'center', max: 560, sombra: true });
@@ -476,7 +492,7 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
       texto(`${fmtVotos(cand.votos)} votos`, cx, 1066, { peso: 400, px: 13, fam: fD, al: 'center', cor: '#e0e0e0', max: PEQ.gap - 16 });
     });
   }, [ano, turno, local, tipo, titular, comMapa, imgMapa, posMapa, comMenor, imgMenor, canto, tamMenor, grandes, pequenos, fotos, logos, siglasFil, definitivo, fM, fD,
-    leg, fundoImg, desfoque, bandeira, linhasLeg, cands, ordemLeg, governo, totalCad, maioria, nomeCad]);
+    leg, fundoImg, desfoque, bandeira, linhasLeg, cands, ordemLeg, governo, totalCad, maioria, nomeCad, dados.suposicao]);
 
   useEffect(() => { if (fontes) desenhar(); }, [fontes, desenhar]);
 
@@ -619,6 +635,11 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
           <h2>Slide eleitoral</h2>
           <button type="button" className="slide-fechar" onClick={aoFechar} aria-label="Fechar">×</button>
         </header>
+        {dados.suposicao ? (
+          <p className="slide-alerta" role="note">
+            <strong>Atenção:</strong> esta suposição é feita com inteligência artificial e não é resultado real. Para ter os resultados reais, é só abrir o site: <a href={SITE} target="_blank" rel="noopener noreferrer">{SITE.replace('https://', '')}</a>
+          </p>
+        ) : null}
         <div className="slide-corpo">
           <div className="slide-previa"><canvas ref={cv} width={W} height={H} aria-label="Prévia do slide: arraste uma foto para encaixar, use a roda do mouse para o zoom e clique num candidato para editar os dados dele"
             className={[arrastando ? 'arrastando' : sobre ? 'arrastavel' : '', Object.keys(fotos).length ? 'com-foto' : ''].join(' ').trim() || undefined} onPointerDown={aoApertar} onPointerMove={aoMover} onPointerUp={aoSoltar} onPointerCancel={aoSoltar} onPointerLeave={() => { if (!arrasto.current) setSobre(false); }} /></div>

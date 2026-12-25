@@ -210,6 +210,7 @@ export default function Simulador() {
   }, [br, legendas.dados, pais]);
   // slide 1920 × 1080 (ADR 0066, 0075): o resultado da suposição, como nos mapas
   const [slide, setSlide] = useState<{ dados: DadosSlide; mapa: { svg: string; w: number; h: number } | null } | null>(null);
+  const [pedidoSlide, setPedidoSlide] = useState(0);
 
   // ---- cores
   const faixas: Faixas[] = useMemo(() => {
@@ -282,6 +283,7 @@ export default function Simulador() {
       turno: br && cargo === 'senador' ? 'Turno único' : segundoSim ? 'Segundo turno' : 'Primeiro turno',
       local: br ? (ambito === 'br' ? 'Brasil' : nomeAbrangencia(ambito)) : b?.nome ?? '',
       tipo: `${tipo} · suposição`,
+      suposicao: true,
       pais: LOGOS_PAIS[pais] ?? 'br',
       arquivo: `sigoli-suposicao-${pais}`,
       cands: ordem.map((x, k) => ({
@@ -377,6 +379,7 @@ export default function Simulador() {
           </div>
         </div>
         <div className="campo">
+          <button type="button" className="botao-pequeno" onClick={() => { setRodando(false); setT(1); setPedidoSlide((n) => n + 1); }} disabled={!final || !malha.dados}>Gerar slide do resultado</button>
           <button type="button" className="botao-pequeno" onClick={compartilhar}>{copiado ? 'Link copiado' : 'Copiar o link deste cenário'}</button>
         </div>
       </aside>
@@ -387,7 +390,7 @@ export default function Simulador() {
             chave={br ? `sim:${ambito}:${anoMalha}:${zonas ? 'z' : 'm'}` : `sim:${pais}`} malha={malha.dados} cores={coresMapa}
             selecionado={null} destaque={null} mundo={false} aoSelecionar={() => {}} descrever={descrever}
             nomeArquivo={`sigoli-suposicao-${pais}-${cen.modo}`} tracoArea={unidades.length > 4000 ? TRACO_FINO : undefined}
-            aoSlide={final ? (m) => setSlide({ mapa: m, dados: dadosSlide() }) : undefined}
+            aoSlide={final ? (m) => setSlide({ mapa: m, dados: dadosSlide() }) : undefined} pedidoSlide={pedidoSlide}
           />
         ) : null}
         {carregando ? <Carregando texto="Carregando a eleição de partida…" /> : null}

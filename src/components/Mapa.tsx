@@ -57,6 +57,8 @@ interface Props {
   ilhas?: { padrao: ModoIlhas; escopo: string };
   /** montar um slide 1920×1080 com o mapa da tela (ADR 0067) */
   aoSlide?: (mapa: { svg: string; w: number; h: number } | null) => void;
+  /** pedido de slide de fora do mapa (botão da suposição): cada valor novo, maior que zero, chama aoSlide */
+  pedidoSlide?: number;
   /** borda entre as áreas, em px (padrão 0,5; locais do estado ou da região: 0,2, com as cidades a 1 px) */
   tracoArea?: number;
 }
@@ -77,7 +79,7 @@ const margens = () =>
 const reduzirMovimento = () =>
   typeof window !== 'undefined' && window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
 
-function Mapa({ chave, malha: malhaOrig, fundo: fundoOrig = null, pontos: pontosOrig = null, cores, selecionado, selecionados, destaque, mundo, semContornoFundo = false, aoSelecionar, aoAbrir, descrever, nomeArquivo = 'sigoli-mapa', aoExportar, aoSlide, ilhas = { padrao: 'real', escopo: 'outros' }, tracoArea: tracoAreaPx = TRACO_MUNICIPIO }: Props) {
+function Mapa({ chave, malha: malhaOrig, fundo: fundoOrig = null, pontos: pontosOrig = null, cores, selecionado, selecionados, destaque, mundo, semContornoFundo = false, aoSelecionar, aoAbrir, descrever, nomeArquivo = 'sigoli-mapa', aoExportar, aoSlide, pedidoSlide = 0, ilhas = { padrao: 'real', escopo: 'outros' }, tracoArea: tracoAreaPx = TRACO_MUNICIPIO }: Props) {
   const raiz = useRef<HTMLDivElement>(null);
   const svg = useRef<SVGSVGElement>(null);
   const [tam, setTam] = useState({ w: 0, h: 0 });
@@ -217,7 +219,6 @@ function Mapa({ chave, malha: malhaOrig, fundo: fundoOrig = null, pontos: pontos
     const cr = destaque ? caixaDe(destaque) : null;
     if (cr) enquadrar(cr, false, 16); else enquadrar(c, false);
     setHover(null); setDica(null);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [chave, tam.w > 0, mundo, modoIlhas]);
 
   // quadro mudou de tamanho (barra lateral arrastada, janela, tela cheia)
@@ -238,7 +239,6 @@ function Mapa({ chave, malha: malhaOrig, fundo: fundoOrig = null, pontos: pontos
       const v = vistaRef.current;
       setVista({ ...v, x: v.x + (tam.w - a.w) / 2, y: v.y + (tam.h - a.h) / 2 });
     }
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [tam.w, tam.h]);
 
   // região destacada: enquadra nela (ou volta ao todo)
@@ -247,7 +247,6 @@ function Mapa({ chave, malha: malhaOrig, fundo: fundoOrig = null, pontos: pontos
     if (primeiraRegiao.current) { primeiraRegiao.current = false; if (!destaque) return; }
     if (destaque) enquadrar(caixaDe(destaque), true, 16);
     else if (!mundo) enquadrar(caixaDe(null), true);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [destaque]);
 
   const zoomEm = useCallback((px: number, py: number, fator: number, animar = false) => {
@@ -431,6 +430,10 @@ function Mapa({ chave, malha: malhaOrig, fundo: fundoOrig = null, pontos: pontos
     partes.push('</svg>');
     return { svg: partes.join('\n'), w: Math.round(LARGURA_ARQUIVO * (w + 2 * folga) / larg), h: Math.round(LARGURA_ARQUIVO * (h + 2 * folga) / larg) };
   }, [areas, linhas, circulos, cores, destaque, recortar, dRegiao, caixaDe, fundoD, semContornoFundo, nomeArquivo, tracoAreaPx, tracoUsuario, semDivisas]);
+  useEffect(() => {
+    if (pedidoSlide > 0 && aoSlide) aoSlide(montarSvg());
+    // só quando chega um pedido novo
+  }, [pedidoSlide]);
 
   const salvar = (blob: Blob, ext: string) => {
     const url = URL.createObjectURL(blob);
