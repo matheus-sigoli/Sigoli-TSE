@@ -7,6 +7,7 @@
 import { formatarComposicao } from '@/lib/coligacao';
 import { completarZonas } from '@/lib/zonasCheias';
 import { useForaDaSoma, tirarCandidatosBR } from '@/lib/foraDaSoma';
+import { unirVazios } from '@/lib/unirVazios';
 import dynamic from 'next/dynamic';
 import { SEM_ELEICAO_GOVERNADOR } from '@/lib/semEleicao';
 import { usePathname, useRouter, useSearchParams } from 'next/navigation';
@@ -83,6 +84,8 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
   const foco = lerFoco(params.get('foco'));
   // ?cor=eleitores: o mapa pintado pela quantidade de eleitores (mais escuro = mais eleitores), não pelo vencedor
   const mapaEleitores = params.get('cor') === 'eleitores';
+  // bairros sem local de votação juntos do vizinho com resultado (?unir=1, ADR 0089)
+  const unirBairros = params.get('unir') === '1';
   const focoSoVitorias = params.get('fv') === '1';
   // visão da cidade (duplo clique num município): ?cid={ibge}&nivel=zonas|bairros|locais
   // o DF é um município só (Brasília): abre direto na visão da cidade, com as zonas do DF.svg (ADR 0013)
@@ -483,8 +486,12 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
     for (const f of malha.dados?.municipios.features ?? []) if (f.properties?.z) m.set(String(f.id), String(f.properties.z));
     // e os do cargo (scripts/juntos.py): votou junto neste cargo, mas tem resultado próprio em outro do ano
     if (!porEstado) for (const [i, z] of Object.entries(juntosArquivo ?? {})) if (!m.has(i)) m.set(i, z);
+    // bairros sem local de votação: com o vizinho de maior divisa que tem resultado (?unir=1)
+    if (unirBairros && nivel === 'bairros' && malha.dados && visao?.cores?.size) {
+      for (const [i, z] of unirVazios(malha.dados.municipios.features, new Set(visao.cores.keys()))) if (!m.has(i)) m.set(i, z);
+    }
     return m;
-  }, [malha.dados, juntosArquivo, porEstado]);
+  }, [malha.dados, juntosArquivo, porEstado, unirBairros, nivel, visao?.cores]);
   const juntosCom = useMemo(() => {
     const m = new Map<string, string[]>();
     for (const [i, z] of juntoDe) m.set(z, [...(m.get(z) ?? []), i]);
@@ -905,6 +912,8 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
         aoEscolherExterior={(id) => aoSelecionar(id)}
         modoSoma={modoSoma}
         mapaEleitores={mapaEleitores}
+        unirBairros={unirBairros}
+        aoAlternarUnir={nivel === 'bairros' && (cid || regiaoBairros) ? () => atualizarBusca({ unir: unirBairros ? null : '1' }) : undefined}
         aoAlternarEleitores={resultado.dados && !resultado.dados.resumo ? () => atualizarBusca({ cor: mapaEleitores ? null : 'eleitores', foco: null }) : undefined}
         aoAlternarSoma={abr !== 'br' ? () => setModoSoma((x) => !x) : undefined}
         aoFecharCidade={cidadeUnica ? undefined : () => atualizarBusca({ cid: null, nivel: null, mun: cid, bai: null, foco: null })}

@@ -32,7 +32,12 @@ const idsDe = (p) => {
   return ids.get(p);
 };
 const novos = new Map(); // `${arquivo}|${id}` → candidato
+const diag = new Map(); // governador do RJ, para conferir (nome | destinação | situação → votos)
 await lerCsvDoZip(zipCand, porUf, (f, c) => {
+  if (String(f[c.SG_UF]) === 'RJ' && num(f[c.CD_CARGO]) === 3) {
+    const k = `${f[c.DT_ELEICAO]} t${f[c.NR_TURNO]} ${texto(f[c.NM_URNA_CANDIDATO])} | ${texto(f[c.NM_TIPO_DESTINACAO_VOTOS])} | ${texto(f[c.DS_SITUACAO_CANDIDATURA])} | ${texto(f[c.DS_SIT_TOT_TURNO])}`;
+    diag.set(k, (diag.get(k) ?? 0) + Math.max(num(f[c.QT_VOTOS_NOMINAIS]), num(f[c.QT_VOTOS_NOMINAIS_VALIDOS])));
+  }
   if (!ordinaria(f[c.DT_ELEICAO])) return;
   const slug = SLUG[num(f[c.CD_CARGO])];
   if (!slug) return;
@@ -55,6 +60,7 @@ await lerCsvDoZip(zipCand, porUf, (f, c) => {
   const m = novos.get(k).mun;
   m.set(ib, (m.get(ib) ?? 0) + v);
 });
+for (const [k, v] of diag) console.log(`RJ governador: ${k} → ${v}`);
 const soma = (k) => [...k.mun.values()].reduce((a, b) => a + b, 0);
 
 // 2) quem veio com 0 votos: conta na votação por seção, pelo número na urna

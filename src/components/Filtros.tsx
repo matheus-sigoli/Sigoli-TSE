@@ -56,6 +56,9 @@ interface Props {
   /** mapa pintado pela quantidade de eleitores (mais escuro = mais eleitores) */
   mapaEleitores?: boolean;
   aoAlternarEleitores?: () => void;
+  /** bairros sem local de votação juntos do vizinho com resultado (ADR 0089) */
+  unirBairros?: boolean;
+  aoAlternarUnir?: () => void;
   /** Brasil: mapa por município ou por estado (fixo: o ano só tem resultado por estado) */
   detalheEstado?: { ativo: boolean; fixo: boolean; aoMudar: (porEstado: boolean) => void } | null;
 }
@@ -298,6 +301,13 @@ function Filtros(p: Props) {
         <label className="campo soma-varios">
           <input type="checkbox" checked={!!p.mapaEleitores} onChange={p.aoAlternarEleitores} />
           <span>Mapa por eleitores <small>mais escuro onde há mais eleitores (pelo eleitorado de cada {p.cidade ? 'zona, bairro ou local' : 'município ou local'})</small></span>
+        </label>
+      ) : null}
+
+      {p.aoAlternarUnir ? (
+        <label className="campo soma-varios">
+          <input type="checkbox" checked={!!p.unirBairros} onChange={p.aoAlternarUnir} />
+          <span>Unir bairros sem local de votação <small>cada bairro sem local junta-se ao vizinho com resultado com quem divide a maior divisa (em vez de ficar cinza)</small></span>
         </label>
       ) : null}
 
