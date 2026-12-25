@@ -57,7 +57,7 @@ type MapaSvg = { svg: string; w: number; h: number } | null;
 type Filiacoes = Record<string, Record<string, Record<string, { k?: string; s?: string }>>>;
 /** foto escolhida no computador: arrastar (dx, dy em fração do quadro), zoom e fundo tirado (ADR 0073) */
 type Imagem = HTMLImageElement | HTMLCanvasElement;
-interface Foto { orig: HTMLImageElement; semFundo: HTMLCanvasElement | null; usarSemFundo: boolean; z: number; dx: number; dy: number; tirando?: boolean; erro?: boolean }
+interface Foto { orig: HTMLImageElement; semFundo: HTMLCanvasElement | null; usarSemFundo: boolean; z: number; dx: number; dy: number; tirando?: boolean; erro?: boolean; /** veio da pasta de fotos (ADR 0092): o arquivo */ auto?: string }
 const imagemDa = (f: Foto): Imagem => (f.usarSemFundo && f.semFundo ? f.semFundo : f.orig);
 const larg = (im: Imagem) => (im instanceof HTMLImageElement ? im.naturalWidth : im.width);
 const alt = (im: Imagem) => (im instanceof HTMLImageElement ? im.naturalHeight : im.height);
@@ -114,6 +114,8 @@ export const pastaLogo = (s: string) => s.replace(/[<>:"/\\|?*]/g, '-').trim().r
 export const normalizarChave = (s: string) => pastaLogo(s).toUpperCase().replace(/\s+/g, ' ').trim();
 const chaveLogo = (c: { logo?: string; logoCol?: string }) => (c.logo || c.logoCol ? `${c.logo ?? ''}|${c.logoCol ?? ''}` : undefined);
 
+import { type ArquivoFoto, type Pasta, abrirSeletor, acharFoto, daLista, daPasta, guardarPasta, licenca, pastaGuardada, temSeletorDePasta } from '@/lib/pastaFotos';
+
 export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSlide; mapa: MapaSvg; aoFechar: () => void }) {
   const cv = useRef<HTMLCanvasElement>(null);
   const [ano, setAno] = useState(dados.ano);
@@ -138,6 +140,17 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
   const rectMapa = useRef<{ x: number; y: number; w: number; h: number } | null>(null);
   const [nPeq, setNPeq] = useState(Math.min(3, Math.max(0, dados.cands.length - 2)));
   const [fotos, setFotos] = useState<Record<string, Foto>>({});
+  // pasta de fotos (ADR 0092): «Nome Ano.png» de uma pasta do computador (ex.: a do Google Drive sincronizada)
+  const [pastaFotos, setPastaFotos] = useState<{ nome: string; lista: ArquivoFoto[] } | null>(null);
+  const [pastaParada, setPastaParada] = useState<Pasta | null>(null); // lembrada, esperando a licença do navegador
+  useEffect(() => {
+    let vivo = true;
+    pastaGuardada().then(async (p) => {
+      if (!p || !vivo) return;
+      if (await licenca(p, false)) { const lista = await daPasta(p); if (vivo) setPastaFotos({ nome: p.name, lista }); } else if (vivo) setPastaParada(p);
+    });
+    return () => { vivo = false; };
+  }, []);
   const [imgMapa, setImgMapa] = useState<HTMLImageElement | null>(null);
   // mapa menor (guardado no menu do mapa): fica pequeno no canto da área do mapa
   const [menor, setMenor] = useState(mapaMenor());
@@ -628,6 +641,36 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
   }, 'image/png');
 
   const comFoto = useMemo(() => cands.slice(0, 2 + nPeq), [cands, nPeq]);
+  // pasta de fotos: cada candidato sem foto escolhida à mão recebe a do arquivo «Nome Ano» (ADR 0092)
+  const indicesFoto = leg ? linhasLeg.map((L) => L.i) : comFoto.map((_, i) => i);
+  const chaveFotos = indicesFoto.map((i) => `${i}:${cands[i]?.nome}`).join('|');
+  useEffect(() => {
+    if (!pastaFotos) return;
+    let vivo = true;
+    for (const i of indicesFoto) {
+      const k = `c${i}`, atual = fotosRef.current[k];
+      if (atual && !atual.auto) continue; // escolhida à mão: fica
+      const f = acharFoto(pastaFotos.lista, [cands[i]?.nome ?? '', dados.cands[i]?.nome ?? ''], Number(ano) || Number(dados.ano) || 0);
+      if (!f || atual?.auto === f.arquivo) continue;
+      f.abrir().then((arq) => carregarImagem(URL.createObjectURL(arq))).then((im) => {
+        if (vivo && im) setFotos((x) => (x[k] && !x[k].auto ? x : { ...x, [k]: { orig: im, semFundo: null, usarSemFundo: false, z: 1, dx: 0, dy: 0, auto: f.arquivo } }));
+      });
+    }
+    return () => { vivo = false; };
+  }, [pastaFotos, chaveFotos, ano]);
+  const escolherPasta = async () => {
+    if (temSeletorDePasta()) {
+      const p = await abrirSeletor();
+      if (!p) return;
+      await guardarPasta(p); setPastaParada(null);
+      setPastaFotos({ nome: p.name, lista: await daPasta(p) });
+    } else inputPasta.current?.click();
+  };
+  const reabrirPasta = async () => {
+    if (pastaParada && (await licenca(pastaParada, true))) { setPastaFotos({ nome: pastaParada.name, lista: await daPasta(pastaParada) }); setPastaParada(null); }
+  };
+  const inputPasta = useRef<HTMLInputElement>(null);
+  const casadas = indicesFoto.filter((i) => fotos[`c${i}`]?.auto).map((i) => `${cands[i].nome}: ${fotos[`c${i}`].auto}`);
   return (
     <div className="slide-fundo" onPointerDown={(e) => { if (e.target === e.currentTarget) aoFechar(); }}>
       <div className="slide-janela" role="dialog" aria-modal="true" aria-label="Slide eleitoral">
@@ -725,6 +768,16 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
             </fieldset>
             <fieldset className="slide-cands">
               <legend>{leg ? 'Partidos: líder, coligação, cadeiras e foto (opcional, fica só no seu navegador)' : 'Candidatos: nome, linha de baixo e foto (opcional, fica só no seu navegador)'}</legend>
+              <div className="slide-pasta">
+                <button type="button" onClick={escolherPasta}>{pastaFotos ? 'Trocar a pasta de fotos' : 'Usar uma pasta de fotos'}</button>
+                {pastaParada && !pastaFotos ? <button type="button" onClick={reabrirPasta}>Abrir de novo «{pastaParada.name}»</button> : null}
+                <input ref={inputPasta} type="file" multiple hidden {...{ webkitdirectory: '', directory: '' }} onChange={(e) => { const fs = e.target.files; if (fs?.length) setPastaFotos({ nome: fs[0].webkitRelativePath.split('/')[0] || 'pasta', lista: daLista(fs) }); }} />
+                <p className="slide-dica">
+                  {pastaFotos
+                    ? <>Pasta «{pastaFotos.nome}»: {pastaFotos.lista.length} fotos. {casadas.length ? <>Achadas: {casadas.join('; ')}.</> : 'Nenhuma casou com os candidatos deste slide.'}</>
+                    : <>Uma pasta do computador (pode ser a do Google Drive sincronizada) com uma foto por candidato e eleição, com o nome «Nome Ano», por exemplo «Lula 2022.png» ou «Lula 1989.jpg». O slide põe sozinho a foto do ano da eleição (ou a mais recente antes dele). As fotos não saem do computador.</>}
+                </p>
+              </div>
               {(leg ? linhasLeg.map((L) => L.i) : comFoto.map((_, i) => i)).map((i) => { const c = cands[i]; return (
                 <div key={i} className={`slide-cand${realce === `c${i}` ? ' realce' : ''}`} ref={(el) => { campos.current[`c${i}`] = el; }}>
                   <label className="slide-foto"><span><i style={{ background: c.cor }} />{dados.cands[i].nome}</span>
