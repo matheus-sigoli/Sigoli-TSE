@@ -65,15 +65,14 @@ const naVotacao = new Set();
 await lerCsvDoZip(zipCand, porUf, (f, c) => { naVotacao.add(f[c.SQ_CANDIDATO]); });
 const VICE = { 4: 3, 2: 1 }; // vice-governador → governador, vice-presidente → presidente
 const vices = new Map();
-let colunas = false;
 await lerCsvDoZip(zipCons, porUf, (f, c) => {
-  if (!colunas) { colunas = true; console.log(`colunas do cadastro: ${Object.keys(c).join(' ')}`); }
-  if (String(f[c.SG_UF]) === 'RJ' && num(f[c.CD_CARGO]) === 3) console.log(`cadastro RJ governador: ${Object.keys(c).map((k) => `${k}=${f[c[k]]}`).filter((x) => /NM_URNA|SITUA|URNA|DT_ELEI|SQ_CAND|TURNO/.test(x)).join(' ')}`);
   if (!ordinaria(f[c.DT_ELEICAO])) return;
   const cd = num(f[c.CD_CARGO]);
   if (VICE[cd]) { vices.set(`${f[c.SG_UE]}|${VICE[cd]}|${num(f[c.NR_CANDIDATO])}`, { tipo: 'v', nome: texto(f[c.NM_URNA_CANDIDATO]) || texto(f[c.NM_CANDIDATO]), partido: texto(f[c.SG_PARTIDO]) }); return; }
   const slug = SLUG[cd];
-  if (!slug || !/^S/i.test(texto(f[c.ST_CANDIDATO_INSERIDO_URNA])) || naVotacao.has(f[c.SQ_CANDIDATO])) return;
+  // na urna: a coluna ST_CANDIDATO_INSERIDO_URNA (quando o arquivo a traz) ou uma situação de totalização no turno
+  const naUrna = /^S/i.test(texto(f[c.ST_CANDIDATO_INSERIDO_URNA])) || !!texto(f[c.DS_SIT_TOT_TURNO]);
+  if (!slug || !naUrna || naVotacao.has(f[c.SQ_CANDIDATO])) return;
   const uf = String(f[c.SG_UF]).toLowerCase();
   if (uf === 'zz' || uf === 'vt') return;
   for (const turno of [1, 2]) {
@@ -86,10 +85,10 @@ await lerCsvDoZip(zipCons, porUf, (f, c) => {
     novos.set(k, {
       p, slug, turno, uf, id: f[c.SQ_CANDIDATO], n: String(num(f[c.NR_CANDIDATO])), ue: f[c.SG_UE], cd,
       nome: texto(f[c.NM_URNA_CANDIDATO]) || texto(f[c.NM_CANDIDATO]), partido: texto(f[c.SG_PARTIDO]),
-      situacao: texto(f[c.DS_DETALHE_SITUACAO_CAND]) || texto(f[c.DS_SITUACAO_CANDIDATURA]),
-      anulado: `Anulado (${(texto(f[c.DS_DETALHE_SITUACAO_CAND]) || texto(f[c.DS_SITUACAO_CANDIDATURA])).toLowerCase()})`, mun: new Map(),
+      situacao: 'Candidatura indeferida',
+      anulado: 'Anulado (candidatura indeferida; votos tirados na retotalização)', mun: new Map(),
     });
-    console.log(`na urna e fora da votação: ${p} ${num(f[c.NR_CANDIDATO])} ${texto(f[c.NM_URNA_CANDIDATO])} (${texto(f[c.SG_PARTIDO])}), ${texto(f[c.DS_DETALHE_SITUACAO_CAND])}`);
+    console.log(`na urna e fora da votação: ${p} ${num(f[c.NR_CANDIDATO])} ${texto(f[c.NM_URNA_CANDIDATO])} (${texto(f[c.SG_PARTIDO])})`);
   }
 });
 
