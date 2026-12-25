@@ -1,0 +1,82 @@
+/** Pasta de fotos dos candidatos (ADR 0092): o usuário aponta uma pasta do computador (por exemplo, a do Google Drive
+ * sincronizada pelo «Google Drive para computador») com arquivos «{Nome do candidato} {ano}.png» — «Lula 2022.png»,
+ * «Lula 1989.jpg» — e o slide põe sozinho a foto de cada candidato, a do ano da eleição (ou a mais próxima antes dele).
+ * As fotos não saem do computador: o site só lê a pasta no navegador. No Chrome/Edge a pasta fica lembrada (o
+ * navegador pede licença de novo a cada visita); nos outros, escolhe-se a pasta a cada vez. */
+
+export interface ArquivoFoto { arquivo: string; tokens: string[]; ano: number | null; abrir: () => Promise<File> }
+
+const EXT = /\.(png|jpe?g|webp|avif|gif|bmp)$/i;
+export const normalizar = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toUpperCase().replace(/[^A-Z0-9]+/g, ' ').trim();
+
+function ler(arquivo: string, abrir: () => Promise<File>): ArquivoFoto | null {
+  if (!EXT.test(arquivo)) return null;
+  const base = normalizar(arquivo.replace(EXT, ''));
+  const m = base.match(/\b(1[89]\d\d|20\d\d)\b(?!.*\b(1[89]\d\d|20\d\d)\b)/);
+  const ano = m ? Number(m[1]) : null;
+  const tokens = (m ? base.replace(m[0], ' ') : base).split(' ').filter((t) => t && !/^\d+$/.test(t));
+  return tokens.length ? { arquivo, tokens, ano, abrir } : null;
+}
+
+/** lista da pasta escolhida pelo <input webkitdirectory> */
+export const daLista = (files: FileList | File[]) => [...files].map((f) => ler(f.name, async () => f)).filter((x): x is ArquivoFoto => !!x);
+
+type Pasta = FileSystemDirectoryHandle & { values(): AsyncIterable<FileSystemHandle>; queryPermission?(o: object): Promise<string>; requestPermission?(o: object): Promise<string> };
+/** lista da pasta aberta pelo seletor do Chrome/Edge (com as subpastas: «Lula/Lula 2022.png») */
+export async function daPasta(p: Pasta, fundo = 0): Promise<ArquivoFoto[]> {
+  const out: ArquivoFoto[] = [];
+  for await (const h of p.values()) {
+    if (h.kind === 'file') { const f = h as FileSystemFileHandle; const x = ler(f.name, () => f.getFile()); if (x) out.push(x); }
+    else if (fundo < 3) out.push(...(await daPasta(h as Pasta, fundo + 1)));
+  }
+  return out;
+}
+
+/** a foto do candidato: o nome do arquivo tem de caber no nome dele (ou o contrário: «LULA» em «LUIZ INÁCIO LULA DA
+ * SILVA»); entre as do mesmo nome, a do ano da eleição, senão a mais recente antes dele, senão a mais próxima depois. */
+export function acharFoto(lista: ArquivoFoto[], nomes: string[], ano: number): ArquivoFoto | null {
+  const cands = nomes.map((n) => normalizar(n).split(' ').filter(Boolean)).filter((t) => t.length);
+  let melhor: { f: ArquivoFoto; p: number } | null = null;
+  for (const f of lista) {
+    let casa = 0;
+    for (const t of cands) {
+      const dentro = f.tokens.every((x) => t.includes(x)), contem = t.every((x) => f.tokens.includes(x));
+      if (dentro && contem) casa = Math.max(casa, 3); else if (dentro || contem) casa = Math.max(casa, 2);
+    }
+    if (!casa) continue;
+    const dist = f.ano === null ? 500 : f.ano === ano ? 0 : f.ano < ano ? ano - f.ano : 1000 + f.ano - ano;
+    const p = casa * 10000 - dist;
+    if (!melhor || p > melhor.p) melhor = { f, p };
+  }
+  return melhor?.f ?? null;
+}
+
+// a pasta escolhida no Chrome/Edge fica guardada no IndexedDB (só o «atalho»; as fotos continuam no computador)
+const BANCO = 'sigoli-fotos', LOJA = 'pasta';
+function banco(): Promise<IDBDatabase> {
+  return new Promise((ok, erro) => {
+    const r = indexedDB.open(BANCO, 1);
+    r.onupgradeneeded = () => r.result.createObjectStore(LOJA);
+    r.onsuccess = () => ok(r.result);
+    r.onerror = () => erro(r.error);
+  });
+}
+export async function guardarPasta(p: FileSystemDirectoryHandle | null) {
+  try { const db = await banco(); const tx = db.transaction(LOJA, 'readwrite'); if (p) tx.objectStore(LOJA).put(p, 'fotos'); else tx.objectStore(LOJA).delete('fotos'); } catch { /* sem IndexedDB: escolhe de novo */ }
+}
+export async function pastaGuardada(): Promise<Pasta | null> {
+  try {
+    const db = await banco();
+    return await new Promise((ok) => { const r = db.transaction(LOJA).objectStore(LOJA).get('fotos'); r.onsuccess = () => ok((r.result as Pasta) ?? null); r.onerror = () => ok(null); });
+  } catch { return null; }
+}
+export const temSeletorDePasta = () => typeof window !== 'undefined' && 'showDirectoryPicker' in window;
+export async function abrirSeletor(): Promise<Pasta | null> {
+  try { return await (window as unknown as { showDirectoryPicker(o: object): Promise<Pasta> }).showDirectoryPicker({ id: 'sigoli-fotos', mode: 'read' }); } catch { return null; }
+}
+export async function licenca(p: Pasta, pedir: boolean): Promise<boolean> {
+  const o = { mode: 'read' };
+  if ((await p.queryPermission?.(o)) === 'granted') return true;
+  return pedir ? (await p.requestPermission?.(o)) === 'granted' : false;
+}
+export type { Pasta };
