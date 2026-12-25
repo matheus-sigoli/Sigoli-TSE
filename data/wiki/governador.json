@@ -1,0 +1,2500 @@
+{
+ "1947": {
+  "al": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "nome": "Silvestre Péricles",
+       "partido": "PSD",
+       "pct": "59,71%",
+       "votos": 33900
+      },
+      {
+       "nome": "Rui Palmeira",
+       "partido": "UDN",
+       "pct": "40,29%",
+       "votos": 22876
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Alagoas em 1947"
+    }
+   }
+  },
+  "go": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "nome": "Coimbra Bueno",
+       "partido": "UDN",
+       "pct": "51,15%",
+       "vice": "Hosaná Guimarães",
+       "vicePartido": "UDN",
+       "votos": 40792
+      },
+      {
+       "nome": "José Ludovico de Almeida",
+       "partido": "PSD",
+       "pct": "48,85%",
+       "votos": 38953
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Goiás em 1947"
+    }
+   }
+  },
+  "mg": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Coligação Democrática",
+       "comp": "UDN / PR / PDC / PTN / PRD",
+       "nome": "Milton Campos",
+       "partido": "UDN",
+       "pct": "53,54%",
+       "votos": 448073
+      },
+      {
+       "nome": "Bias Fortes",
+       "partido": "PSD",
+       "pct": "46,46%",
+       "votos": 388207
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Minas Gerais em 1947"
+    }
+   }
+  },
+  "mt": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "nome": "Arnaldo Figueiredo",
+       "partido": "PSD",
+       "pct": "52,20%",
+       "votos": 21421
+      },
+      {
+       "nome": "Dolor de Andrade",
+       "partido": "UDN",
+       "pct": "47,80%",
+       "votos": 19618
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Mato Grosso em 1947"
+    }
+   }
+  },
+  "pe": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "nome": "Barbosa Lima Sobrinho",
+       "partido": "PSD",
+       "pct": "37,82%",
+       "votos": 91985
+      },
+      {
+       "col": "Coligação Pernambucana",
+       "comp": "UDN / PDC / PL",
+       "nome": "Neto Campelo",
+       "partido": "UDN",
+       "pct": "37,58%",
+       "votos": 91410
+      },
+      {
+       "nome": "Pelópidas da Silveira",
+       "partido": "ED",
+       "pct": "23,91%",
+       "votos": 58155
+      },
+      {
+       "nome": "Eurico de Sousa Leão",
+       "partido": "PR",
+       "pct": "0,69%",
+       "votos": 1685
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Pernambuco em 1947"
+    }
+   }
+  },
+  "sc": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "comp": "PSD / PTB",
+       "nome": "Aderbal Ramos da Silva",
+       "partido": "PSD",
+       "pct": "53,31%",
+       "votos": 95740
+      },
+      {
+       "nome": "Irineu Bornhausen",
+       "partido": "UDN",
+       "pct": "45,28%",
+       "votos": 81313
+      },
+      {
+       "nome": "Carlos Sada",
+       "partido": "PRP",
+       "pct": "1,41%",
+       "votos": 2538
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Santa Catarina em 1947"
+    }
+   }
+  },
+  "se": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Nome não disponível",
+       "comp": "PSD / PTB / PRP / PR / PL",
+       "nome": "José Rollemberg Leite",
+       "partido": "PSD",
+       "pct": "60,44%",
+       "votos": 40847
+      },
+      {
+       "col": "Nome não disponível",
+       "comp": "UDN / PCB",
+       "nome": "Luís Garcia",
+       "partido": "UDN",
+       "pct": "38,16%",
+       "votos": 25793
+      },
+      {
+       "nome": "Orlando Dantas",
+       "partido": "PSB",
+       "pct": "1,40%",
+       "votos": 948
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Sergipe em 1947"
+    }
+   }
+  }
+ },
+ "1950": {
+  "al": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "comp": "UDN / PSD",
+       "nome": "Arnon de Melo",
+       "partido": "UDN",
+       "pct": "61,05%",
+       "votos": 56962
+      },
+      {
+       "nome": "Luís Campos Teixeira",
+       "partido": "PST",
+       "pct": "38,95%",
+       "votos": 36338
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Alagoas em 1950"
+    }
+   }
+  },
+  "go": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "comp": "PSD / PTB",
+       "nome": "Pedro Ludovico Teixeira",
+       "partido": "PSD",
+       "pct": "59,97%",
+       "votos": 84553
+      },
+      {
+       "comp": "UDN / PSP / PR / PTN / PRP",
+       "nome": "Altamiro Pacheco",
+       "partido": "UDN",
+       "pct": "40,03%",
+       "votos": 56432
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Goiás em 1950"
+    }
+   }
+  },
+  "mg": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "comp": "PSD / PR",
+       "nome": "Juscelino Kubitschek",
+       "partido": "PSD",
+       "pct": "56,78%",
+       "votos": 714664
+      },
+      {
+       "comp": "UDN / PDC",
+       "nome": "Gabriel Passos",
+       "partido": "UDN",
+       "pct": "43,22%",
+       "votos": 544086
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Minas Gerais em 1950"
+    }
+   }
+  },
+  "mt": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "nome": "Fernando Correia da Costa",
+       "partido": "UDN",
+       "pct": "52,16%",
+       "votos": 42313
+      },
+      {
+       "nome": "Filinto Müller",
+       "partido": "PSD",
+       "pct": "47,84%",
+       "votos": 38805
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Mato Grosso em 1950"
+    }
+   }
+  },
+  "pe": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "nome": "Agamenon Magalhães",
+       "partido": "PSD",
+       "pct": "51,21%",
+       "votos": 198586
+      },
+      {
+       "nome": "João Cleofas",
+       "partido": "UDN",
+       "pct": "48,79%",
+       "votos": 189185
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Pernambuco em 1950"
+    }
+   }
+  },
+  "sc": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "nome": "Irineu Bornhausen",
+       "partido": "UDN",
+       "pct": "55,14%",
+       "votos": 147074
+      },
+      {
+       "nome": "Udo Deeke",
+       "partido": "PSD",
+       "pct": "44,86%",
+       "votos": 119667
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Santa Catarina em 1950"
+    }
+   }
+  },
+  "se": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "comp": "PSD / PR / PRP / PL",
+       "nome": "Arnaldo Garcez",
+       "partido": "PSD",
+       "pct": "38,64%",
+       "votos": 36374
+      },
+      {
+       "col": "Coligação Democrática Sergipana",
+       "comp": "UDN / PST",
+       "nome": "Leandro Maciel",
+       "partido": "UDN",
+       "pct": "38,61%",
+       "votos": 36343
+      },
+      {
+       "col": "Aliança Popular",
+       "comp": "PTB / PSB / PSP",
+       "nome": "Francisco Macedo",
+       "partido": "PTB",
+       "pct": "22,75%",
+       "votos": 21421
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Sergipe em 1950"
+    }
+   }
+  },
+  "sp": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Pró-Getúlio Vargas",
+       "comp": "PSP / PTB",
+       "nome": "Lucas Nogueira Garcez",
+       "partido": "PSP",
+       "pct": "47,11%",
+       "votos": 672863
+      },
+      {
+       "nome": "Hugo Borghi",
+       "partido": "PRT",
+       "pct": "28,34%",
+       "votos": 404736
+      },
+      {
+       "comp": "UDN / PSD / PR / PSB",
+       "nome": "Prestes Maia",
+       "partido": "UDN",
+       "pct": "24,55%<c/enter>",
+       "votos": 350732
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em São Paulo em 1950"
+    }
+   }
+  }
+ },
+ "1954": {
+  "go": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "nome": "José Ludovico de Almeida",
+       "partido": "PSD",
+       "pct": "50,35%",
+       "votos": 107485
+      },
+      {
+       "col": "Aliança Democrática",
+       "comp": "UDN / PSP",
+       "nome": "Galeno Paranhos",
+       "partido": "UDN",
+       "pct": "49,65%",
+       "votos": 105980
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Goiás em 1954"
+    }
+   }
+  },
+  "pe": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "nome": "Cordeiro de Farias",
+       "partido": "PSD",
+       "pct": "53,91%",
+       "votos": 239315
+      },
+      {
+       "nome": "João Cleofas",
+       "partido": "UDN",
+       "pct": "46,09%",
+       "votos": 204616
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Pernambuco em 1954"
+    }
+   }
+  },
+  "se": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "comp": "UDN / PSP / PST / PTN",
+       "nome": "Leandro Maciel",
+       "partido": "UDN",
+       "pct": "44,04%",
+       "votos": 52884
+      },
+      {
+       "col": "Aliança Social Democrática",
+       "comp": "PSD / PR / PSB",
+       "nome": "Edelzio Melo",
+       "partido": "PSD",
+       "pct": "42,91%",
+       "votos": 51522
+      },
+      {
+       "nome": "Francisco Macedo",
+       "partido": "PTB",
+       "pct": "13,05%",
+       "votos": 15677
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Sergipe em 1954"
+    }
+   }
+  },
+  "sp": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "comp": "PTN / PSB",
+       "nome": "Jânio Quadros",
+       "partido": "PTN",
+       "pct": "35,22%",
+       "votos": 660264
+      },
+      {
+       "nome": "Ademar de Barros",
+       "partido": "PSP",
+       "pct": "34,25%",
+       "votos": 641960
+      },
+      {
+       "comp": "UDN / PSD / PR / PDC / PST / PRT",
+       "nome": "Prestes Maia",
+       "partido": "UDN",
+       "pct": "26,27%",
+       "votos": 492518
+      },
+      {
+       "nome": "Wladimir de Toledo Piza",
+       "partido": "PTB",
+       "pct": "4,26%",
+       "votos": 79783
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em São Paulo em 1954"
+    }
+   }
+  }
+ },
+ "1955": {
+  "al": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "nome": "Muniz Falcão",
+       "partido": "PSP",
+       "pct": "51,66%",
+       "votos": 53085
+      },
+      {
+       "nome": "Afrânio Lages",
+       "partido": "UDN",
+       "pct": "48,34%",
+       "votos": 49669
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Alagoas em 1955"
+    }
+   }
+  },
+  "mg": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "comp": "PSD / PR",
+       "nome": "Bias Fortes",
+       "partido": "PSD",
+       "pct": "68,71%",
+       "votos": 850064
+      },
+      {
+       "nome": "Olavo Bilac Pinto",
+       "partido": "UDN",
+       "pct": "30,25%",
+       "votos": 374283
+      },
+      {
+       "nome": "Gentil Nascimento",
+       "partido": "PTB",
+       "pct": "1,04%",
+       "votos": 12802
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Minas Gerais em 1955"
+    }
+   },
+   "vice-governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "comp": "PSD / PR",
+       "nome": "Artur Bernardes Filho",
+       "partido": "PR",
+       "pct": "52,75%",
+       "votos": 644031
+      },
+      {
+       "nome": "Osvaldo Pieruccetti",
+       "partido": "UDN",
+       "pct": "27,38%",
+       "votos": 334301
+      },
+      {
+       "nome": "José Raimundo",
+       "partido": "PTB",
+       "pct": "19,87%",
+       "votos": 242659
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Minas Gerais em 1955"
+    }
+   }
+  },
+  "mt": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "comp": "PSD / PTB",
+       "nome": "João Ponce de Arruda",
+       "partido": "PSD",
+       "pct": "51,46%",
+       "votos": 51314
+      },
+      {
+       "comp": "UDN / PSP",
+       "nome": "Saldanha Derzi",
+       "partido": "UDN",
+       "pct": "48,54%",
+       "votos": 48408
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Mato Grosso em 1955"
+    }
+   }
+  },
+  "sc": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Frente Democrática",
+       "comp": "PRP / UDN / PDC / PSP",
+       "nome": "Jorge Lacerda",
+       "partido": "PRP",
+       "pct": "50,45%",
+       "votos": 172548
+      },
+      {
+       "col": "Aliança Social Trabalhista",
+       "comp": "PSD / PTB",
+       "nome": "Francisco Gallotti",
+       "partido": "PSD",
+       "pct": "49,55%",
+       "votos": 169412
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Santa Catarina em 1955"
+    }
+   },
+   "vice-governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Frente Democrática",
+       "comp": "PRP / UDN / PDC / PSP",
+       "nome": "Heriberto Hülse",
+       "partido": "UDN",
+       "pct": "50,08%",
+       "votos": 171072
+      },
+      {
+       "col": "Aliança Social Trabalhista",
+       "comp": "PSD / PTB",
+       "nome": "José de Miranda Ramos",
+       "partido": "PTB",
+       "pct": "49,92%",
+       "votos": 170520
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Santa Catarina em 1955"
+    }
+   }
+  }
+ },
+ "1958": {
+  "go": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "comp": "PSD / PSP",
+       "nome": "José Feliciano Ferreira",
+       "partido": "PSD",
+       "pct": "56,86%",
+       "votos": 151565
+      },
+      {
+       "comp": "UDN / PSB",
+       "nome": "Cunha Bastos",
+       "partido": "UDN",
+       "pct": "43,14%",
+       "votos": 114994
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Goiás em 1958"
+    }
+   }
+  },
+  "pe": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Oposições Unidas de Pernambuco",
+       "comp": "UDN / PSB / PTB / PSP / PTN",
+       "nome": "Cid Sampaio",
+       "partido": "UDN",
+       "pct": "59,37%",
+       "votos": 309631
+      },
+      {
+       "nome": "Jarbas Maranhão",
+       "partido": "PSD",
+       "pct": "40,63%",
+       "votos": 211876
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Pernambuco em 1958"
+    }
+   }
+  },
+  "se": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "comp": "UDN / PST",
+       "nome": "Luís Garcia",
+       "partido": "UDN",
+       "pct": "50,22%",
+       "votos": 56837
+      },
+      {
+       "col": "Aliança Social Democrática",
+       "comp": "PSD / PR / PST",
+       "nome": "José Rollemberg Leite",
+       "partido": "PSD",
+       "pct": "46,42%",
+       "votos": 52530
+      },
+      {
+       "nome": "Francisco Macedo",
+       "partido": "PTB",
+       "pct": "3,36%",
+       "votos": 3803
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Sergipe em 1958"
+    }
+   }
+  },
+  "sp": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "comp": "PDC / UDN / PTN / PR / PSB",
+       "nome": "Carvalho Pinto",
+       "partido": "PDC",
+       "pct": "50,70%",
+       "votos": 1312017
+      },
+      {
+       "comp": "PSP / PTB",
+       "nome": "Ademar de Barros",
+       "partido": "PSP",
+       "pct": "42,71%",
+       "votos": 1105161
+      },
+      {
+       "nome": "Auro de Moura Andrade",
+       "partido": "PST",
+       "pct": "6,59%",
+       "votos": 170627
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em São Paulo em 1958"
+    }
+   },
+   "vice-governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "comp": "PTN / PTB",
+       "nome": "Porfírio da Paz",
+       "partido": "PTB",
+       "pct": "37,61%",
+       "votos": 880045
+      },
+      {
+       "nome": "Cid Franco",
+       "partido": "PSB",
+       "pct": "26,48%",
+       "votos": 619703
+      },
+      {
+       "nome": "Queiroz Filho",
+       "partido": "PDC",
+       "pct": "19,07%",
+       "votos": 446340
+      },
+      {
+       "nome": "Pedro Geraldo Costa",
+       "partido": "PST",
+       "pct": "16,84%",
+       "votos": 394199
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em São Paulo em 1958"
+    }
+   }
+  }
+ },
+ "1960": {
+  "al": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "nome": "Luís Cavalcanti",
+       "partido": "UDN",
+       "pct": "33,81%",
+       "votos": 38915
+      },
+      {
+       "nome": "Abraão Moura",
+       "partido": "PSP",
+       "pct": "32,34%",
+       "votos": 37213
+      },
+      {
+       "nome": "Silvestre Péricles",
+       "partido": "PDC",
+       "pct": "26,95%",
+       "votos": 31020
+      },
+      {
+       "comp": "PTB / PSD",
+       "nome": "Ary Pitombo",
+       "partido": "PTB",
+       "pct": "6,90%",
+       "votos": 7938
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Alagoas em 1960"
+    }
+   }
+  },
+  "go": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "comp": "PSD / PTB",
+       "nome": "Mauro Borges",
+       "partido": "PSD",
+       "pct": "55,04%",
+       "votos": 160365
+      },
+      {
+       "comp": "PSP / UDN",
+       "nome": "José Ludovico de Almeida",
+       "partido": "PSP",
+       "pct": "44,96%",
+       "votos": 130988
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Goiás em 1960"
+    }
+   }
+  },
+  "mg": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "comp": "UDN / PRT / PL",
+       "nome": "Magalhães Pinto",
+       "partido": "UDN",
+       "pct": "50,68%",
+       "votos": 760427
+      },
+      {
+       "comp": "PSD / PR / PTB / PSB",
+       "nome": "Tancredo Neves",
+       "partido": "PSD",
+       "pct": "45,35%",
+       "votos": 680539
+      },
+      {
+       "comp": "PSP / PDC / PST",
+       "nome": "José Ribeiro Pena",
+       "partido": "PSP",
+       "pct": "3,97%",
+       "votos": 59611
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Minas Gerais em 1960"
+    }
+   }
+  },
+  "mt": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "nome": "Fernando Correia da Costa",
+       "partido": "UDN",
+       "pct": "46,23%",
+       "votos": 66206
+      },
+      {
+       "nome": "Filinto Müller",
+       "partido": "PSD",
+       "pct": "38,48%",
+       "votos": 55105
+      },
+      {
+       "nome": "Wilson Fadul",
+       "partido": "PTB",
+       "pct": "15,29%",
+       "votos": 21904
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Mato Grosso em 1960"
+    }
+   }
+  },
+  "sc": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "comp": "PSD / PTB / PDC",
+       "nome": "Celso Ramos",
+       "partido": "PSD",
+       "pct": "51,98%",
+       "votos": 261752
+      },
+      {
+       "col": "UDN, PSP [ nota 3 ]",
+       "nome": "Irineu Bornhausen",
+       "partido": "UDN",
+       "pct": "48,02%",
+       "votos": 241724
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Santa Catarina em 1960"
+    }
+   },
+   "vice-governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "nome": "Avulso -",
+       "partido": "",
+       "pct": "3,51%",
+       "votos": 16105
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Santa Catarina em 1960"
+    }
+   }
+  }
+ },
+ "1962": {
+  "pe": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "nome": "Miguel Arraes",
+       "partido": "PST",
+       "pct": "47,92%",
+       "votos": 264499
+      },
+      {
+       "comp": "PR / UDN",
+       "nome": "João Cleofas",
+       "partido": "PR",
+       "pct": "45,50%",
+       "votos": 251146
+      },
+      {
+       "nome": "Armando Monteiro Filho",
+       "partido": "PRT",
+       "pct": "6,58%",
+       "votos": 36340
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Pernambuco em 1962"
+    }
+   }
+  },
+  "se": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "comp": "PSD / PRT",
+       "nome": "Seixas Dória",
+       "partido": "PSD",
+       "pct": "53,44%",
+       "votos": 67514
+      },
+      {
+       "comp": "UDN / PTB",
+       "nome": "Leandro Maciel",
+       "partido": "UDN",
+       "pct": "46,56%",
+       "votos": 58825
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Sergipe em 1962"
+    }
+   }
+  },
+  "sp": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "comp": "PSP / PSD",
+       "nome": "Ademar de Barros",
+       "partido": "PSP",
+       "pct": "39,87%",
+       "votos": 1249414
+      },
+      {
+       "comp": "PTN / MTR",
+       "nome": "Jânio Quadros",
+       "partido": "PTN",
+       "pct": "35,93%",
+       "votos": 1125941
+      },
+      {
+       "comp": "UDN / PR / PDC / PTB / PRP",
+       "nome": "José Bonifácio",
+       "partido": "UDN",
+       "pct": "23,06%",
+       "votos": 722823
+      },
+      {
+       "nome": "Cid Franco",
+       "partido": "PSB",
+       "pct": "1,14%",
+       "votos": 35653
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em São Paulo em 1962"
+    }
+   }
+  }
+ },
+ "1965": {
+  "al": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "comp": "PSP / PTB / PRT",
+       "nome": "Muniz Falcão",
+       "partido": "PSP",
+       "pct": "43,90%",
+       "vice": "Cleto Luz",
+       "vicePartido": "PTB",
+       "votos": 59338
+      },
+      {
+       "comp": "UDN / PSD / PL",
+       "nome": "Rui Palmeira",
+       "partido": "UDN",
+       "pct": "32,33%",
+       "vice": "Francisco Oiticica",
+       "vicePartido": "UDN",
+       "votos": 43707
+      },
+      {
+       "comp": "PDC / PTN / PRP",
+       "nome": "Arnon de Melo",
+       "partido": "PDC",
+       "pct": "20,27%",
+       "vice": "Oséas Paes",
+       "vicePartido": "PTN",
+       "votos": 27398
+      },
+      {
+       "nome": "Geraldo Sampaio",
+       "partido": "MTR",
+       "pct": "2,42%",
+       "vice": "Edmar Araújo",
+       "vicePartido": "MTR",
+       "votos": 3267
+      },
+      {
+       "nome": "João Lins",
+       "partido": "PST",
+       "pct": "1,08%",
+       "vice": "Samuel Lins",
+       "vicePartido": "PST",
+       "votos": 1460
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Alagoas em 1965"
+    }
+   }
+  },
+  "go": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "comp": "UDN / PTB / PDC",
+       "nome": "Otávio Lage",
+       "partido": "UDN",
+       "pct": "50,58%",
+       "vice": "Osires Teixeira",
+       "vicePartido": "PTB",
+       "votos": 180962
+      },
+      {
+       "nome": "José Peixoto da Silveira",
+       "partido": "PSD",
+       "pct": "49,42%",
+       "vice": "Armando Storni",
+       "vicePartido": "PSD",
+       "votos": 176809
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Goiás em 1965"
+    }
+   }
+  },
+  "mg": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "nome": "Israel Pinheiro",
+       "partido": "PSD",
+       "pct": "53,21%",
+       "vice": "Pio Canedo",
+       "vicePartido": "PSD",
+       "votos": 937555
+      },
+      {
+       "comp": "UDN / PR",
+       "nome": "Roberto Resende",
+       "partido": "UDN",
+       "pct": "45,03%",
+       "vice": "Lúcio de Souza Cruz",
+       "vicePartido": "PR",
+       "votos": 793409
+      },
+      {
+       "nome": "Pedro Gomes de Oliveira",
+       "partido": "MTR",
+       "pct": "1,76%",
+       "vice": "Lincoln Continentino",
+       "vicePartido": "MTR",
+       "votos": 30966
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Minas Gerais em 1965"
+    }
+   }
+  },
+  "mt": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "nome": "Pedro Pedrossian",
+       "partido": "PSD",
+       "pct": "55,65%",
+       "vice": "Lenine Póvoas",
+       "vicePartido": "PSD",
+       "votos": 109905
+      },
+      {
+       "nome": "Lúdio Coelho",
+       "partido": "UDN",
+       "pct": "44,35%",
+       "vice": "Hermes Alcântara",
+       "vicePartido": "UDN",
+       "votos": 87588
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Mato Grosso em 1965"
+    }
+   }
+  },
+  "sc": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Aliança Social Trabalhista",
+       "comp": "PSD / PTB",
+       "nome": "Ivo Silveira",
+       "partido": "PSD",
+       "pct": "51,85%",
+       "vice": "Francisco Dall'Igna",
+       "vicePartido": "PTB",
+       "votos": 328480
+      },
+      {
+       "nome": "Antônio Carlos Konder Reis",
+       "partido": "UDN",
+       "pct": "48,15%",
+       "vice": "Laerte Vieira",
+       "vicePartido": "UDN",
+       "votos": 305090
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Santa Catarina em 1965"
+    }
+   }
+  }
+ },
+ "1986": {
+  "al": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Mudança e Renovação",
+       "comp": "PMDB / PCdoB / PJ / PTB / PSC",
+       "nome": "Fernando Collor",
+       "partido": "PMDB",
+       "pct": "52,83%",
+       "vice": "Moacir Andrade",
+       "vicePartido": "PMDB",
+       "votos": 400246
+      },
+      {
+       "col": "Aliança Liberal Cristã",
+       "comp": "PFL / PDS / PDC",
+       "nome": "Guilherme Palmeira",
+       "partido": "PFL",
+       "pct": "43,20%",
+       "vice": "Nelson Costa",
+       "vicePartido": "PDS",
+       "votos": 327232
+      },
+      {
+       "col": "Frente Popular",
+       "comp": "PSB / PDT / PT / PCB / PL",
+       "nome": "Ronaldo Lessa",
+       "partido": "PSB",
+       "pct": "3,97%",
+       "vice": "Paulo Onofre de Araújo",
+       "vicePartido": "PDT",
+       "votos": 30073
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Alagoas em 1986"
+    }
+   }
+  },
+  "go": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "",
+       "comp": "PMDB / PL / PSC / PN",
+       "nome": "Henrique Santillo",
+       "partido": "PMDB",
+       "pct": "57,23%",
+       "vice": "Joaquim Roriz",
+       "vicePartido": "PMDB",
+       "votos": 993494
+      },
+      {
+       "col": "Movimento Democrático Goiano",
+       "comp": "PDC / PFL / PTB",
+       "nome": "Mauro Borges",
+       "partido": "PDC",
+       "pct": "34,13%",
+       "vice": "Joaquim Quinta",
+       "vicePartido": "PDC",
+       "votos": 592776
+      },
+      {
+       "nome": "Darci Accorsi",
+       "partido": "PT",
+       "pct": "7,80%",
+       "vice": "Mindé Badauy de Menezes",
+       "vicePartido": "PT",
+       "votos": 135485
+      },
+      {
+       "nome": "Paulo Arruda Vilar",
+       "partido": "PCB",
+       "pct": "0,56%",
+       "vice": "Sérgio Soares",
+       "vicePartido": "PCB",
+       "votos": 9601
+      },
+      {
+       "nome": "Eval Soares dos Santos",
+       "partido": "PH",
+       "pct": "0,28%",
+       "vice": "Maria José de Lima Benetti",
+       "vicePartido": "PH",
+       "votos": 4894
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Goiás em 1986"
+    }
+   }
+  },
+  "mg": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "nome": "Newton Cardoso",
+       "partido": "PMDB",
+       "pct": "47,12%",
+       "vice": "Júnia Marise",
+       "vicePartido": "PMDB",
+       "votos": 2869635
+      },
+      {
+       "col": "Movimento Democrático Progressista",
+       "comp": "PL / PFL",
+       "nome": "Itamar Franco",
+       "partido": "PL",
+       "pct": "42,21%",
+       "vice": "Aécio Cunha",
+       "vicePartido": "PFL",
+       "votos": 2570439
+      },
+      {
+       "col": "Movimento Popular Mineiro",
+       "comp": "PDS / PDC / PDI",
+       "nome": "Murilo Badaró",
+       "partido": "PDS",
+       "pct": "6,20%",
+       "vice": "Gerardo Renault",
+       "vicePartido": "PDS",
+       "votos": 377752
+      },
+      {
+       "col": "",
+       "comp": "PT / PH",
+       "nome": "Fernando Viana Cabral",
+       "partido": "PT",
+       "pct": "3,49%",
+       "vice": "Sátiro da Rocha",
+       "vicePartido": "PT",
+       "votos": 212508
+      },
+      {
+       "nome": "Onaldo Janotti",
+       "partido": "PS",
+       "pct": "0,57%",
+       "vice": "Regina Duarte",
+       "vicePartido": "PS",
+       "votos": 34412
+      },
+      {
+       "nome": "Vítor Nosseis",
+       "partido": "PSC",
+       "pct": "0,41%",
+       "vice": "Eliana Salomon",
+       "vicePartido": "PSC",
+       "votos": 25064
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Minas Gerais em 1986"
+    }
+   }
+  },
+  "ms": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Aliança Democrática",
+       "comp": "PMDB / PFL / PDT / PCB",
+       "nome": "Marcelo Miranda",
+       "partido": "PMDB",
+       "pct": "61,39%",
+       "vice": "George Takimoto",
+       "vicePartido": "PFL",
+       "votos": 412974
+      },
+      {
+       "col": "Oposição Popular",
+       "comp": "PTB / PDS",
+       "nome": "Lúdio Coelho",
+       "partido": "PTB",
+       "pct": "36,13%",
+       "vice": "Manfredo Corrêa",
+       "vicePartido": "PDS",
+       "votos": 243026
+      },
+      {
+       "nome": "Luiz Landes",
+       "partido": "PT",
+       "pct": "2,48%",
+       "vice": "Eva Maria Granha de Carvalho",
+       "vicePartido": "PT",
+       "votos": 16664
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Mato Grosso do Sul em 1986"
+    }
+   }
+  },
+  "mt": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Movimento Democrático Brasileiro",
+       "comp": "PMDB / PSC / PSB / PCdoB",
+       "nome": "Carlos Bezerra",
+       "partido": "PMDB",
+       "pct": "65,73%",
+       "vice": "Edison Oliveira",
+       "vicePartido": "PMDB",
+       "votos": 394786
+      },
+      {
+       "col": "Aliança Democrática Municipalista",
+       "comp": "PDS / PFL / PTB / PL / PMB",
+       "nome": "Frederico Campos",
+       "partido": "PDS",
+       "pct": "29,62%",
+       "vice": "José Salvador de Arruda Santos",
+       "vicePartido": "PDS",
+       "votos": 177933
+      },
+      {
+       "nome": "Gilson de Barros",
+       "partido": "PDT",
+       "pct": "2,61%",
+       "vice": "Antonino Aparecido Gonçalves",
+       "vicePartido": "PDT",
+       "votos": 15653
+      },
+      {
+       "nome": "Vicente Machado de Ávila",
+       "partido": "PT",
+       "pct": "2,04%",
+       "vice": "Maria José Arantes Villalva",
+       "vicePartido": "PT",
+       "votos": 12251
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Mato Grosso em 1986"
+    }
+   }
+  },
+  "pe": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Frente Popular de Pernambuco",
+       "comp": "PMDB / PMB / PCB / PCdoB / PH / PND",
+       "nome": "Miguel Arraes",
+       "partido": "PMDB",
+       "pct": "60,91%",
+       "vice": "Carlos Wilson",
+       "vicePartido": "PMDB",
+       "votos": 1587726
+      },
+      {
+       "col": "Frente Democrática",
+       "comp": "PFL / PTB / PDS / PSC / PDC",
+       "nome": "José Múcio Monteiro",
+       "partido": "PFL",
+       "pct": "39,09%",
+       "vice": "José Muniz Ramos",
+       "vicePartido": "PFL",
+       "votos": 1018800
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Pernambuco em 1986"
+    }
+   }
+  },
+  "ro": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "nome": "Jerônimo Santana",
+       "partido": "PMDB",
+       "pct": "48,27%",
+       "vice": "Orestes Muniz",
+       "vicePartido": "PMDB",
+       "votos": 153334
+      },
+      {
+       "nome": "Jacob Atallah",
+       "partido": "PDT",
+       "pct": "21,75%",
+       "vice": "Renato Coutinho dos Santos",
+       "vicePartido": "PDT",
+       "votos": 69090
+      },
+      {
+       "col": "Aliança Progressista",
+       "comp": "PFL / PDS / PDC",
+       "nome": "Odacir Soares",
+       "partido": "PFL",
+       "pct": "18,09%",
+       "vice": "José Bianco",
+       "vicePartido": "PFL",
+       "votos": 57448
+      },
+      {
+       "nome": "Manuel Izu",
+       "partido": "PT",
+       "pct": "5,60%",
+       "vice": "Pedro Pereira da Silva",
+       "vicePartido": "PT",
+       "votos": 17777
+      },
+      {
+       "nome": "Zuca Marcolino",
+       "partido": "PSB",
+       "pct": "4,25%",
+       "vice": "Reginaldo Vieira de Vasconcelos",
+       "vicePartido": "PSB",
+       "votos": 13488
+      },
+      {
+       "nome": "Flávio Donin",
+       "partido": "PTB",
+       "pct": "1,05%",
+       "vice": "Paulo Saldanha Sobrinho",
+       "vicePartido": "PTB",
+       "votos": 3351
+      },
+      {
+       "nome": "José Alves da Silva",
+       "partido": "PH",
+       "pct": "0,99%",
+       "vice": "Francisca Gomes Lima",
+       "vicePartido": "PH",
+       "votos": 3140
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Rondônia em 1986"
+    }
+   }
+  },
+  "sc": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "nome": "Pedro Ivo Campos",
+       "partido": "PMDB",
+       "pct": "49,28%",
+       "vice": "Casildo Maldaner",
+       "vicePartido": "PMDB",
+       "votos": 886414
+      },
+      {
+       "col": "",
+       "comp": "PFL / PTB / PDC",
+       "nome": "Vilson Kleinübing",
+       "partido": "PFL",
+       "pct": "30,66%",
+       "vice": "Fernando Marcondes de Mattos",
+       "vicePartido": "PFL",
+       "votos": 551423
+      },
+      {
+       "nome": "Amilcar Gazaniga",
+       "partido": "PDS",
+       "pct": "16,60%",
+       "vice": "Cairu Hack",
+       "vicePartido": "PDS",
+       "votos": 298702
+      },
+      {
+       "nome": "Raul Guenther",
+       "partido": "PT",
+       "pct": "2,79%",
+       "vice": "Francisco Álvaro Veríssimo",
+       "vicePartido": "PT",
+       "votos": 50139
+      },
+      {
+       "nome": "Acácio Bernardes",
+       "partido": "PDT",
+       "pct": "0,67%",
+       "vice": "Pedro Esaú Conti",
+       "vicePartido": "PDT",
+       "votos": 12005
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Santa Catarina em 1986"
+    }
+   }
+  },
+  "se": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Aliança Democrática",
+       "comp": "PFL / PSB / PL / PCB / PCdoB",
+       "nome": "Antônio Carlos Valadares",
+       "partido": "PFL",
+       "pct": "53,00%",
+       "vice": "Benedito de Figueiredo",
+       "vicePartido": "PSB",
+       "votos": 292339
+      },
+      {
+       "col": "Coligação Peemedebista",
+       "comp": "PMDB / PDS / PDT / PTB / PJ",
+       "nome": "José Carlos Teixeira",
+       "partido": "PMDB",
+       "pct": "43,55%",
+       "vice": "Passos Porto",
+       "vicePartido": "PMDB",
+       "votos": 240221
+      },
+      {
+       "nome": "Tânia Magno da Silva",
+       "partido": "PT",
+       "pct": "3,45%",
+       "vice": "Antônio Bernardo Silva de Lima",
+       "vicePartido": "PT",
+       "votos": 18997
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Sergipe em 1986"
+    }
+   }
+  }
+ },
+ "1990": {
+  "al": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "União por Alagoas",
+       "comp": "PSC / PMDB / PFL / PSDB / PDT / PTB / PMN / PTdoB",
+       "nome": "Geraldo Bulhões",
+       "partido": "PSC",
+       "pct": "49,76%",
+       "vice": "Francisco de Melo",
+       "vicePartido": "PMDB",
+       "votos": 338598
+      },
+      {
+       "col": "Alagoas: a hora é agora",
+       "comp": "PRN / PDC / PL / PTR / PST / PRP",
+       "nome": "Renan Calheiros",
+       "partido": "PRN",
+       "pct": "44,65%",
+       "vice": "Severino Leão",
+       "vicePartido": "PRN",
+       "votos": 303886
+      },
+      {
+       "col": "Frente Popular",
+       "comp": "PT / PCdoB / PSB / PCB",
+       "nome": "Antônio Cerveira de Moura",
+       "partido": "PT",
+       "pct": "3,39%",
+       "vice": "Ênio Lins de Oliveira",
+       "vicePartido": "PCdoB",
+       "votos": 23089
+      },
+      {
+       "nome": "Antônio Grilo Batista de Oliveira",
+       "partido": "PSD",
+       "pct": "2,20%",
+       "vice": "Petrúcio Ferreira Lopes",
+       "vicePartido": "PSD",
+       "votos": 14941
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Alagoas em 1990"
+    },
+    "2": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "União por Alagoas",
+       "comp": "PSC / PMDB / PFL / PSDB / PDT / PTB / PMN / PTdoB",
+       "nome": "Geraldo Bulhões",
+       "partido": "PSC",
+       "pct": "65,97%",
+       "vice": "Francisco de Melo",
+       "vicePartido": "PMDB",
+       "votos": 424480
+      },
+      {
+       "col": "Alagoas: a hora é agora",
+       "comp": "PRN / PDC / PL / PTR / PST / PRP",
+       "nome": "Renan Calheiros",
+       "partido": "PRN",
+       "pct": "34,03%",
+       "vice": "Severino Leão",
+       "vicePartido": "PRN",
+       "votos": 218945
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Alagoas em 1990"
+    }
+   }
+  },
+  "go": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Mutirão e Progresso",
+       "comp": "PMDB / PL / PCB / PTR",
+       "nome": "Iris Rezende",
+       "partido": "PMDB",
+       "pct": "56,39%",
+       "vice": "Maguito Vilela",
+       "vicePartido": "PMDB",
+       "votos": 889927
+      },
+      {
+       "col": "Coligação Acorda Goiás",
+       "comp": "PDC / PDS / PFL / PTB / PRN / PRP / PSC / PSD / PST / PTdoB",
+       "nome": "Paulo Roberto Cunha",
+       "partido": "PDC",
+       "pct": "34,03%",
+       "vice": "Jales Fontoura",
+       "vicePartido": "PDC",
+       "votos": 537111
+      },
+      {
+       "comp": "PT / PSB",
+       "nome": "Valdi Camarcio",
+       "partido": "PT",
+       "pct": "5,63%",
+       "vice": "Raimunda Montelo Gomes",
+       "vicePartido": "PT",
+       "votos": 88836
+      },
+      {
+       "col": "Coligação Popular",
+       "comp": "PDT / PSDB / PCdoB / PMN / PSL",
+       "nome": "Iram Saraiva",
+       "partido": "PDT",
+       "pct": "3,95%",
+       "vice": "Elias Rassi Neto",
+       "vicePartido": "PDT",
+       "votos": 62372
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Goiás em 1990"
+    }
+   }
+  },
+  "mg": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Movimento Unidade Mineira",
+       "comp": "PRS / PTB / PL",
+       "nome": "Hélio Garcia",
+       "partido": "PRS",
+       "pct": "39,98%",
+       "vice": "Arlindo Porto",
+       "vicePartido": "PTB",
+       "votos": 2192016
+      },
+      {
+       "col": "Movimento de Reconstrução de Minas",
+       "comp": "PRN / PSC",
+       "nome": "Hélio Costa",
+       "partido": "PRN",
+       "pct": "17,55%",
+       "vice": "José Aparecido",
+       "vicePartido": "PRN",
+       "votos": 962499
+      },
+      {
+       "col": "PSDB-PDT",
+       "comp": "PSDB / PDT",
+       "nome": "Pimenta da Veiga",
+       "partido": "PSDB",
+       "pct": "15,67%",
+       "vice": "Dorothea Werneck",
+       "vicePartido": "PSDB",
+       "votos": 858881
+      },
+      {
+       "col": "Frente Minas Popular",
+       "comp": "PT / PCdoB / PSB / PCB",
+       "nome": "Virgílio Guimarães",
+       "partido": "PT",
+       "pct": "11,49%",
+       "vice": "Roberto Assis Ferreira",
+       "vicePartido": "PCdoB",
+       "votos": 630044
+      },
+      {
+       "col": "Participação, Renovação e Trabalho",
+       "comp": "PMDB / PDS / PDC / PTR",
+       "nome": "Ronan Tito",
+       "partido": "PMDB",
+       "pct": "8,70%",
+       "vice": "Luís Gambogi",
+       "vicePartido": "PMDB",
+       "votos": 476970
+      },
+      {
+       "col": "PFL",
+       "comp": "Sem Coligação",
+       "nome": "Oscar Correia Júnior",
+       "partido": "PFL",
+       "pct": "5,98%",
+       "vice": "Jésus Trindade",
+       "vicePartido": "PFL",
+       "votos": 327876
+      },
+      {
+       "nome": "Luiz Manoel da Costa Filho",
+       "partido": "PST",
+       "pct": "0,63%",
+       "vice": "Iram Barroso Ramos",
+       "vicePartido": "PST",
+       "votos": 34554
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Minas Gerais em 1990"
+    },
+    "2": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Movimento Unidade Mineira",
+       "comp": "PRS / PTB / PL",
+       "nome": "Hélio Garcia",
+       "partido": "PRS",
+       "pct": "51,28%",
+       "vice": "Arlindo Porto",
+       "vicePartido": "PTB",
+       "votos": 3164094
+      },
+      {
+       "col": "Movimento de Reconstrução de Minas",
+       "comp": "PRN / PSC",
+       "nome": "Hélio Costa",
+       "partido": "PRN",
+       "pct": "48,72%",
+       "vice": "José Aparecido",
+       "vicePartido": "PRN",
+       "votos": 3006361
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Minas Gerais em 1990"
+    }
+   }
+  },
+  "ms": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Frente das Oposições",
+       "comp": "PTB / PST / PDS / PRN / PDC / PL / PSD",
+       "nome": "Pedro Pedrossian",
+       "partido": "PTB",
+       "pct": "59,39%",
+       "vice": "Ary Rigo",
+       "vicePartido": "PST",
+       "votos": 417589
+      },
+      {
+       "col": "Movimento Popular de Renovação",
+       "comp": "PDT / PMDB / PFL / PSDB / PTR / PMN",
+       "nome": "Gandi Jamil",
+       "partido": "PDT",
+       "pct": "30,90%",
+       "vice": "Celina Jallad",
+       "vicePartido": "PMDB",
+       "votos": 217289
+      },
+      {
+       "col": "Frente Mato Grosso do Sul Popular",
+       "comp": "PT / PSB / PCB / PCdoB",
+       "nome": "Manoel Camargo Ferreira Bronze",
+       "partido": "PT",
+       "pct": "9,71%",
+       "vice": "Irene Margarida Lajos Kemp",
+       "vicePartido": "PT",
+       "votos": 68304
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Mato Grosso do Sul em 1990"
+    }
+   }
+  },
+  "mt": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "União por Mato Grosso",
+       "comp": "PFL / PTB / PDS / PL / PTR",
+       "nome": "Jayme Campos",
+       "partido": "PFL",
+       "pct": "66,85%",
+       "vice": "Osvaldo Sobrinho",
+       "vicePartido": "PTB",
+       "votos": 401005
+      },
+      {
+       "col": "Movimento Democrático Brasileiro",
+       "comp": "PMDB / PMN / PST",
+       "nome": "Agripino Bonilha",
+       "partido": "PMDB",
+       "pct": "13,85%",
+       "vice": "Nilson José Boschirolli",
+       "vicePartido": "PMDB",
+       "votos": 83053
+      },
+      {
+       "col": "Frente Popular de Mato Grosso",
+       "comp": "PT / PDT / PSB / PCB / PCdoB",
+       "nome": "Luiz Scaloppe",
+       "partido": "PT",
+       "pct": "12,62%",
+       "vice": "Gelindo Zulmiro Ferri",
+       "vicePartido": "PDT",
+       "votos": 75685
+      },
+      {
+       "nome": "Luiz Antônio Vitório Soares",
+       "partido": "PSDB",
+       "pct": "5,44%",
+       "vice": "Danilo Berndt",
+       "vicePartido": "PSDB",
+       "votos": 32615
+      },
+      {
+       "nome": "Mafalda Santello Pedra",
+       "partido": "PSD",
+       "pct": "1,24%",
+       "vice": "Catarina Zeitounlian",
+       "vicePartido": "PSD",
+       "votos": 7455
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Mato Grosso em 1990"
+    }
+   }
+  },
+  "pe": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Frente das Oposições de Pernambuco",
+       "comp": "PFL / PRN / PDS / PSD / PTR / PST / PSC / PDC",
+       "nome": "Joaquim Francisco",
+       "partido": "PFL",
+       "pct": "50,95%",
+       "vice": "Roberto Fontes",
+       "vicePartido": "PRN",
+       "votos": 1238326
+      },
+      {
+       "col": "Frente Popular de Pernambuco",
+       "comp": "PMDB / PDT / PSDB / PSB / PCB / PCdoB / PMN / PS",
+       "nome": "Jarbas Vasconcelos",
+       "partido": "PMDB",
+       "pct": "44,78%",
+       "vice": "Paulo de Souza Coelho",
+       "vicePartido": "PMDB",
+       "votos": 1088365
+      },
+      {
+       "nome": "Paulo Rubem Santiago",
+       "partido": "PT",
+       "pct": "2,65%",
+       "vice": "Vicente da Costa Coelho",
+       "vicePartido": "PT",
+       "votos": 64241
+      },
+      {
+       "col": "Força Trabalhista Liberal de Pernambuco",
+       "comp": "PTB / PL",
+       "nome": "José Batista de Souza",
+       "partido": "PTB",
+       "pct": "1,11%",
+       "vice": "José Pedro Cavalcanti",
+       "vicePartido": "PL",
+       "votos": 26991
+      },
+      {
+       "nome": "Alexandre José Ferreira dos Santos",
+       "partido": "PSL",
+       "pct": "0,51%",
+       "vice": "José Cursino de Melo",
+       "vicePartido": "PSL",
+       "votos": 12403
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Pernambuco em 1990"
+    }
+   }
+  },
+  "ro": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "A Vontade do Povo",
+       "comp": "PTB / PDS / PDT / PST",
+       "nome": "Olavo Pires",
+       "partido": "PTB",
+       "pct": "24,48%",
+       "vice": "Fernando Torres",
+       "vicePartido": "PDS",
+       "votos": 79456
+      },
+      {
+       "nome": "Valdir Raupp",
+       "partido": "PRN",
+       "pct": "24,31%",
+       "vice": "Leônidas Rachid",
+       "vicePartido": "PRN",
+       "votos": 78893
+      },
+      {
+       "col": "Reconstrução de Rondônia",
+       "comp": "PTR / PSC / PRP",
+       "nome": "Osvaldo Piana",
+       "partido": "PTR",
+       "pct": "22,24%",
+       "vice": "Assis Canuto",
+       "vicePartido": "PTR",
+       "votos": 72155
+      },
+      {
+       "comp": "PSDB / PFL",
+       "nome": "José Guedes",
+       "partido": "PSDB",
+       "pct": "13,63%",
+       "vice": "Geraldo Tenuta",
+       "vicePartido": "PSDB",
+       "votos": 44245
+      },
+      {
+       "col": "Frente Popular Progressista",
+       "comp": "PT / PCdoB",
+       "nome": "Inácio Lemke",
+       "partido": "PT",
+       "pct": "8,91%",
+       "vice": "Otávio Joel de Araújo",
+       "vicePartido": "PT",
+       "votos": 28917
+      },
+      {
+       "col": "Compromisso com Rondônia",
+       "comp": "PMN / PMDB / PDC / PL / PSB",
+       "nome": "Orestes Muniz",
+       "partido": "PMN",
+       "pct": "6,43%",
+       "vice": "Luiz Antônio Carreira",
+       "vicePartido": "PMDB",
+       "votos": 20869
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Rondônia em 1990"
+    },
+    "2": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Reconstrução de Rondônia",
+       "comp": "PTR / PSC / PRP",
+       "nome": "Osvaldo Piana",
+       "partido": "PTR",
+       "pct": "55,54%",
+       "vice": "Assis Canuto",
+       "vicePartido": "PTR",
+       "votos": 181605
+      },
+      {
+       "nome": "Valdir Raupp",
+       "partido": "PRN",
+       "pct": "44,46%",
+       "vice": "Leônidas Rachid",
+       "vicePartido": "PRN",
+       "votos": 145354
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Rondônia em 1990"
+    }
+   }
+  },
+  "rr": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Frente Popular Nova Estrela",
+       "comp": "PTB / PDC / PSD",
+       "nome": "Ottomar Pinto",
+       "partido": "PTB",
+       "pct": "43,21%",
+       "vice": "Airton Dias",
+       "vicePartido": "PTB",
+       "votos": 27143
+      },
+      {
+       "nome": "Romero Jucá",
+       "partido": "PDS",
+       "pct": "35,65%",
+       "vice": "Zara Botelho",
+       "vicePartido": "PDS",
+       "votos": 22394
+      },
+      {
+       "col": "Movimento Roraima Livre",
+       "comp": "PSDB / PDT / PSB / PCdoB / PST",
+       "nome": "Getúlio Cruz",
+       "partido": "PSDB",
+       "pct": "13,38%",
+       "vice": "Carlos Freire",
+       "vicePartido": "PSDB",
+       "votos": 8407
+      },
+      {
+       "nome": "Neudo Campos",
+       "partido": "PRN",
+       "pct": "4,81%",
+       "vice": "Geraldo Andrade",
+       "vicePartido": "PRN",
+       "votos": 3025
+      },
+      {
+       "nome": "Robert Dagon",
+       "partido": "PT",
+       "pct": "1,90%",
+       "vice": "Elvira Fonseca",
+       "vicePartido": "PT",
+       "votos": 1195
+      },
+      {
+       "col": "Novo Roraima",
+       "comp": "PSC / PTR",
+       "nome": "Belgerrac Batista",
+       "partido": "PSC",
+       "pct": "1,05%",
+       "vice": "Dinéia Lopes Silva",
+       "vicePartido": "PTR",
+       "votos": 659
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Roraima em 1990"
+    },
+    "2": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Frente Popular Nova Estrela",
+       "comp": "PTB / PDC",
+       "nome": "Ottomar Pinto",
+       "partido": "PTB",
+       "pct": "52,86%",
+       "vice": "Airton Dias",
+       "vicePartido": "PTB",
+       "votos": 32506
+      },
+      {
+       "nome": "Romero Jucá",
+       "partido": "PDS",
+       "pct": "47,14%",
+       "vice": "Zara Botelho",
+       "vicePartido": "PDS",
+       "votos": 28993
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Roraima em 1990"
+    }
+   }
+  },
+  "sc": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "União por Santa Catarina",
+       "comp": "PFL / PDS / PDC / PTB / PL / PSC",
+       "nome": "Vilson Kleinübing",
+       "partido": "PFL",
+       "pct": "50,42%",
+       "vice": "Konder Reis",
+       "vicePartido": "PDS",
+       "votos": 932877
+      },
+      {
+       "nome": "Paulo Afonso Vieira",
+       "partido": "PMDB",
+       "pct": "30,07%",
+       "vice": "Ivo Vanderlinde",
+       "vicePartido": "PMDB",
+       "votos": 556357
+      },
+      {
+       "col": "Frente Popular",
+       "comp": "PDT / PT / PCB / PCdoB",
+       "nome": "Nelson Wedekin",
+       "partido": "PDT",
+       "pct": "11,13%",
+       "vice": "Eurides Mescolotto",
+       "vicePartido": "PT",
+       "votos": 205931
+      },
+      {
+       "nome": "Dirceu Carneiro",
+       "partido": "PSDB",
+       "pct": "4,16%",
+       "vice": "Luiz dal Farra",
+       "vicePartido": "PSDB",
+       "votos": 76984
+      },
+      {
+       "nome": "Américo Faria",
+       "partido": "PRN",
+       "pct": "3,37%",
+       "vice": "Oneide Olsen",
+       "vicePartido": "PRN",
+       "votos": 62362
+      },
+      {
+       "nome": "Nilton Mateus",
+       "partido": "PMN",
+       "pct": "0,85%",
+       "vice": "Maximino Luiz Hertz",
+       "vicePartido": "PMN",
+       "votos": 15807
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Santa Catarina em 1990"
+    }
+   }
+  },
+  "se": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "União por Sergipe",
+       "comp": "PFL / PMDB / PRN / PDS / PSDB / PL / PDC / PCN / PST",
+       "nome": "João Alves Filho",
+       "partido": "PFL",
+       "pct": "73,74%",
+       "vice": "José Carlos Teixeira",
+       "vicePartido": "PMDB",
+       "votos": 364819
+      },
+      {
+       "col": "Frente Sergipe Popular",
+       "comp": "PT / PSB / PCB / PCdoB / PDT / PMN / PV",
+       "nome": "José Eduardo Dutra",
+       "partido": "PT",
+       "pct": "25,07%",
+       "vice": "Baraque Fagundes",
+       "vicePartido": "PT",
+       "votos": 124050
+      },
+      {
+       "nome": "Gilberto Selles",
+       "partido": "PTR",
+       "pct": "1,19%",
+       "vice": "Eliane Gonçalves",
+       "vicePartido": "PTR",
+       "votos": 5897
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em Sergipe em 1990"
+    }
+   }
+  },
+  "sp": {
+   "governador": {
+    "1": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "União por São Paulo",
+       "comp": "PDS / PTB / PDC / PRN",
+       "nome": "Paulo Maluf",
+       "partido": "PDS",
+       "pct": "43,50%",
+       "vice": "José Egreja",
+       "vicePartido": "PTB",
+       "votos": 5872473
+      },
+      {
+       "col": "Novo Tempo",
+       "comp": "PMDB / PFL / PL",
+       "nome": "Luiz Antônio Fleury Filho",
+       "partido": "PMDB",
+       "pct": "28,17%",
+       "vice": "Aloysio Nunes",
+       "vicePartido": "PMDB",
+       "votos": 3803159
+      },
+      {
+       "nome": "Mário Covas",
+       "partido": "PSDB",
+       "pct": "15,19%",
+       "vice": "Zulaiê Cobra",
+       "vicePartido": "PSDB",
+       "votos": 2050665
+      },
+      {
+       "col": "União Democrática Popular",
+       "comp": "PT / PSB / PCB / PCdoB",
+       "nome": "Plínio de Arruda Sampaio",
+       "partido": "PT",
+       "pct": "12,12%",
+       "vice": "João Herrmann",
+       "vicePartido": "PSB",
+       "votos": 1636119
+      },
+      {
+       "col": "Renovação Democrata",
+       "comp": "PRP / PCN / PD",
+       "nome": "Ademar de Barros Filho",
+       "partido": "PRP",
+       "pct": "0,47%",
+       "vice": "Faustino Jarruche",
+       "vicePartido": "PRP",
+       "votos": 63117
+      },
+      {
+       "nome": "Sônia Ishikawa",
+       "partido": "PLH",
+       "pct": "0,34%",
+       "vice": "Antônio Lopes",
+       "vicePartido": "PLH",
+       "votos": 45916
+      },
+      {
+       "nome": "Miguel Mendonça",
+       "partido": "PST",
+       "pct": "0,21%",
+       "vice": "Flávio Augusto Schröder",
+       "vicePartido": "PST",
+       "votos": 27573
+      },
+      {
+       "col": "Avanço Popular",
+       "comp": "PDT / PMN",
+       "nome": "Almino Affonso",
+       "partido": "PDT",
+       "vice": "Júlio César Caligiuri",
+       "vicePartido": "PDT",
+       "votos": 6
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em São Paulo em 1990"
+    },
+    "2": {
+     "brancos": null,
+     "cands": [
+      {
+       "col": "Novo Tempo",
+       "comp": "PMDB / PFL / PL",
+       "nome": "Luiz Antônio Fleury Filho",
+       "partido": "PMDB",
+       "pct": "51,77%",
+       "vice": "Aloysio Nunes",
+       "vicePartido": "PMDB",
+       "votos": 7368730
+      },
+      {
+       "col": "União por São Paulo",
+       "comp": "PDS / PTB / PDC / PRN",
+       "nome": "Paulo Maluf",
+       "partido": "PDS",
+       "pct": "48,23%",
+       "vice": "José Egreja",
+       "vicePartido": "PTB",
+       "votos": 6865157
+      }
+     ],
+     "nulos": null,
+     "pagina": "Eleições estaduais em São Paulo em 1990"
+    }
+   }
+  }
+ }
+}

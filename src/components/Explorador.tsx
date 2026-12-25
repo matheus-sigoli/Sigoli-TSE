@@ -521,7 +521,9 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
     return { cores, limites, min: ord[0], max: ord[ord.length - 1] };
   }, [mapaEleitores, resultado.dados, gruposAreas, recorteMunicipios, nivel, malha.dados]);
   const coresMapa = useMemo(() => {
-    const c = eleitoresMapa?.cores ?? visao?.cores ?? null;
+    let c = eleitoresMapa?.cores ?? visao?.cores ?? null;
+    const corEstado = visao?.corEstado;
+    if (c && corEstado && !c.size) c = new Map<string, string>((malha.dados?.municipios.features ?? []).map((f) => [String(f.id), corEstado]));
     if (!c || (!juntoDe.size && !semEleicao)) return c;
     const n = new Map(c);
     for (const [i, z] of juntoDe) { const cor = c.get(z); if (cor) n.set(i, cor); }
@@ -537,7 +539,7 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
       }
     }
     return n;
-  }, [visao?.cores, eleitoresMapa, juntoDe, semEleicao, malha.dados, porEstado, ano]);
+  }, [visao, eleitoresMapa, juntoDe, semEleicao, malha.dados, porEstado, ano]);
   // ---- contador de vitórias (ADR 0024): em quantas unidades do mapa cada concorrente venceu, contando como o mapa pinta
   // (quem votou junto conta com o resultado da sede). A capital (do estado; no Brasil, a do país) vem à parte. Unidade sem
   // resultado deixa o mapa parcial: o painel avisa que a contagem pode mudar.

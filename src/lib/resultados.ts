@@ -64,6 +64,8 @@ export interface Visao {
   cores: Map<string, string>;
   /** faixas usadas na legenda */
   legenda: { rotulo: string; faixas: Faixas }[];
+  /** estado só com o total (sem municípios): a cor do vencedor para o estado inteiro (ADR 0087) */
+  corEstado?: string;
   eleitosPorUf?: ArquivoResumo['eleitos'];
   partidosResumo?: string[];
   /** eleição municipal (Brasil): prefeitos ou vereadores eleitos por partido */
@@ -264,6 +266,8 @@ function visaoCompleta(
     cores,
     legenda: lideres.map((l) => ({ rotulo: prop || l.nome === l.partido ? l.partido : `${l.nome} (${l.partido})`, faixas: l.faixas })),
     vencedores,
+    // estado só com o total (sem municípios; ex.: Wikipedia, ADR 0087): o mapa pinta o estado inteiro com o vencedor
+    corEstado: recorte.abr !== 'br' && !Object.keys(arq.mun).length && arq.total.c?.some((x) => x > 0) ? corDe(arq.total) : undefined,
   };
 }
 

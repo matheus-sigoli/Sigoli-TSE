@@ -188,12 +188,14 @@ function Painel(p: Props) {
         <p className="subtitulo">
           {cargo.nome}{p.ano >= 1989 ? `, ${turno}º turno` : ''}
           {arquivo && !arquivo.resumo && arquivo.fonte ? `. ${(arquivo as { soEstados?: boolean }).soEstados ? 'Por estado' : /zona eleitoral/.test(arquivo.fonte) ? 'Por zona eleitoral (os municípios de cada zona aparecem juntos)' : 'Por município'}: ${(arquivo as { soEstados?: boolean }).soEstados ? arquivo.fonte.replace(/ \(votos por estado\)$/, '') : arquivo.fonte.split(',')[0]}`
+            : arquivo && !arquivo.resumo && arquivo.oficial && !arquivo.oficial.municipios ? '. Votos válidos, só o total do estado'
             : p.ano < 1989 || p.ano === 1990 ? `. ${arquivo && !arquivo.resumo && !arquivo.semTotais && arquivo.total.t[1] ? 'Por' : 'Votos válidos, por'} município: acervo Sigoli.TSE` : p.ano === 1989 ? '. Totalização final, por município: Geografia do Voto' : p.ano !== 2026 ? '. Totalização final do TSE' : arquivo && !arquivo.resumo && arquivo.atualizado ? `. Dados do TSE de ${arquivo.atualizado.split(' ')[0]}` : ''}
         </p>
         {arquivo && !arquivo.resumo && arquivo.oficial && (!cargo.federal || p.abr === 'br') ? (
           <p className="subtitulo">
-            Total do {cargo.federal ? 'Brasil' : 'estado'}: resultado final oficial{arquivo.oficial.fonte ? ` (${arquivo.oficial.fonte.split(',')[0]})` : ''}. O mapa
-            tem {arquivo.oficial.municipios} {/zona eleitoral/.test(arquivo.fonte ?? '') ? 'municípios com resultado (por zona eleitoral)' : 'municípios com resultado por município'}.
+            Total do {cargo.federal ? 'Brasil' : 'estado'}: resultado final oficial{arquivo.oficial.fonte ? ` (${arquivo.oficial.fonte.split(',')[0]})` : ''}.{' '}
+            {arquivo.oficial.municipios ? <>O mapa tem {arquivo.oficial.municipios} {/zona eleitoral/.test(arquivo.fonte ?? '') ? 'municípios com resultado (por zona eleitoral)' : 'municípios com resultado por município'}.</>
+              : 'Ainda não há o resultado por município: o mapa pinta o estado inteiro com o vencedor.'}
           </p>
         ) : null}
         {p.nota ? <p className="subtitulo nota-municipio">{p.nota}</p> : null}
