@@ -299,7 +299,7 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
         const cand = cands[L.i], s = L.grande ? 1 : 0.8, pw = L.h, bw = L.grande ? 520 : 410, bx = L.x + pw;
         // foto (ou silhueta) num quadro na cor do partido
         g.save(); g.beginPath(); g.rect(L.x, L.y, pw, L.h); g.clip();
-        g.fillStyle = escurecer(cand.cor, 0.2); g.fillRect(L.x, L.y, pw, L.h);
+        g.fillStyle = cand.cor; g.fillRect(L.x, L.y, pw, L.h);
         const ft = fotos[`c${L.i}`];
         if (ft) fotoNoQuadro(g, ft, L.x, L.y, pw, L.h); else silhueta(g, L.x + pw / 2, L.y + L.h, pw * 0.8);
         g.restore();
@@ -457,9 +457,8 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
     grandes.forEach((cand, i) => {
       const cx = COL[i], x = cx - FOTO.w / 2, ft = fotos[`c${i}`];
       // quadro na cor do partido, atrás da foto
-      const q = g.createLinearGradient(0, FOTO.y, 0, FOTO.y + FOTO.h);
-      q.addColorStop(0, cand.cor); q.addColorStop(1, escurecer(cand.cor, 0.45));
-      g.save(); g.beginPath(); g.roundRect(x, FOTO.y, FOTO.w, FOTO.h, FOTO.r); g.fillStyle = q; g.shadowColor = 'rgba(0,0,0,.35)'; g.shadowBlur = 30; g.fill(); g.restore();
+      // cor lisa: a sombra fica por conta da própria foto
+      g.save(); g.beginPath(); g.roundRect(x, FOTO.y, FOTO.w, FOTO.h, FOTO.r); g.fillStyle = cand.cor; g.shadowColor = 'rgba(0,0,0,.35)'; g.shadowBlur = 30; g.fill(); g.restore();
       g.save(); g.beginPath(); g.roundRect(x, FOTO.y, FOTO.w, FOTO.h, FOTO.r); g.clip();
       if (ft) fotoNoQuadro(g, ft, x, FOTO.y, FOTO.w, FOTO.h);
       else silhueta(g, cx, FOTO.y + FOTO.h, FOTO.w * 0.78);
