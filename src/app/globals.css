@@ -697,6 +697,8 @@ html.arrastando-coluna, html.arrastando-coluna * { cursor: col-resize !important
 .slide-janela { width: min(1500px, 100%); max-height: calc(100dvh - 32px); overflow: auto; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-2); box-shadow: var(--shadow); }
 .slide-topo { display: flex; justify-content: space-between; align-items: center; padding: 12px 16px; border-bottom: 1px solid var(--line); }
 .slide-topo h2 { margin: 0; font-size: var(--fs-4); }
+.slide-alerta { margin: 0; padding: 10px 16px; background: #fff4d6; color: #5b4300; border-bottom: 1px solid #f0d48a; font-size: var(--fs-2); line-height: 1.5; }
+.slide-alerta a { color: #5b4300; font-weight: 700; text-decoration: underline; }
 .slide-fechar { background: none; border: 0; color: var(--text); font-size: 28px; line-height: 1; cursor: pointer; }
 .slide-corpo { display: flex; flex-direction: column; gap: 12px; padding: 16px; }
 /* os campos ficam embaixo da prévia (ADR 0077); a prévia não passa de ~60% da altura, para os campos aparecerem logo abaixo */
