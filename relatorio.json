@@ -1,0 +1,47 @@
+[
+  {
+    "nome": "br-2002-col",
+    "url": "/2002/br/presidente",
+    "ms": 4646,
+    "erros": [
+      "404 http://localhost:3000/logos/filiacao.json",
+      "error: Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "painel": "Presidente\nGovernador\nSenador\nDep. Federal\nDep. Estadual\nBrasil\n\nPresidente, 1º turno. Totalização final do TSE\n\n1º turno\n2º turno\nComparecimento\n82,3%\nAbstenção\n17,7%\nBrancos\n3,0%\nNulos\n7,4%\n\nClique num nome para ver onde ele teve mais votos.\n\n13\nLula (PT)2º turno\nPT / 13\nVice: José Alencar (PL)\nVencedor em 3.590 municípios + Brasília\nColigação Coligação Lula Presidente (PT, PL, PCdoB, PMN, PCB)\n46,44%\n39.455.233 votos\n45\nJosé Serra (PSDB)2º turno\nPSDB / 45\nVice: Rita Camata (PMDB)\nVencedor em 1.512 municípios\nColigação Coligação Grande Aliança (PSDB, PMDB)\n23,20%\n19.705.445 votos\n40\nGarotinho (PSB)\nPSB / 40\nVice: José Antonio (PSB)\nVencedor em 181 municípios\nColigação Coligação Frente Brasil Esperança (PSB, PGT, PTC)\n17,87%\n15.180.097 votos\n23\nCiro (PPS)\nPPS / 23\nVice: Paulinho (PTB)\nVencedor em 276 municípios\nColigação Coligação Frente Trabalhista (PPS, PTB, PDT)\n11,97%\n10.170.882 votos\n16\nZé Maria (PSTU)\nPSTU / 16\nVice: Dayse Oliveira Gomes (PSTU)\n0,47%\n402.236 votos\n29\nRui Costa Pimenta (PCO)\nPCO / 29\nVice: Pepe (PCO)\n0,05%\n38.619 votos\nFonte: TSE, dados abertos 2002. Malha municipal: IBGE 2025. Percentuais de candidatos sobre votos válidos.",
+    "filtros": "Sigoli\n.TSE\n\nEleições 2002, município por município\n\nPT\nEN\nES\nFR\n🇧🇷 Brasil\n🇪🇸 Espanha\n🇦🇷 Argentina\n🇺🇸 EUA\n🇵🇹 Portugal\n🇲🇽 México\n🇨🇱 Chile\n🇵🇪 Peru\n🇺🇾 Uruguai\n🇫🇷 França\n🇨🇴 Colômbia\n🇧🇴 Bolívia\n🇵🇾 Paraguai\n🇨🇷 Costa Rica\n🇩🇪 Alemanha\n🇯🇵 Japão\n🇬🇧 Reino Unido\nEleição\n2002\nNova República\n▾\nOnde\nBrasil\nAcre\nAlagoas\nAmapá\nAmazonas\nBahia\nCeará\nDistrito Federal\nEspírito Santo\nGoiás\nMaranhão\nMato Grosso\nMato Grosso do Sul\nMinas Gerais\nPará\nParaíba\nParaná\nPernambuco\nPiauí\nRio de Janeiro\nRio Grande do Norte\nRio Grande do Sul\nRondônia\nRoraima\nSanta Catarina\nSão Paulo\nSergipe\nTocantins\nExterior\nVários estados juntos\nVer por\nMunicípios\nEstados\n\nEm Estados, o mapa mostra o resultado de cada estado inteiro.\n\nRegiões do país\nNorte\nNordeste\nCentro-Oeste\nSudeste\nSul\n\nEscolha uma o",
+    "creditos": "Malha: IBGE 2025 · Resultados: TSE",
+    "faltam": [],
+    "areas": 5569,
+    "circulos": 1
+  },
+  {
+    "nome": "ar-1946",
+    "url": "/argentina/1946",
+    "ms": 4114,
+    "erros": [
+      "404 http://localhost:3000/logos/filiacao.json",
+      "error: Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "painel": "Presidente\nArgentina\n\nPresidente, 24/02/1946. Percentuais sobre os votos positivos (sem brancos e nulos), como na Argentina.\n\nComparecimento\n81,2%\nAbstenção\n18,8%\n\nClique num candidato para ver onde ele teve mais votos.\n\nJDP\nJuan Domingo Perón\nLaborismo y UCR-JR\nVencedor em 215 departamentos\n53,71%\n1.485.468 votos\nJPT\nJosé P. Tamborini\nUnión Democrática\nVencedor em 126 departamentos\n43,65%\n1.207.178 votos\nPDN\nPartido Demócrata Nacional\nConservadores\n1,57%\n43.499 votos\nUB\nUCR Bloquista\nSan Juan\nVencedor em 3 departamentos\n0,49%\n13.469 votos\nUSE\nUCR de Santiago del Estero\nUnificada\n0,45%\n12.362 votos\nUL\nUCR Lencinista\nMendoza\n0,14%\n3.869 votos\n…\nOutros partidos\nPartidos sem candidatura nacional própria nesta tabela\n0,00%\n49 votos\n\nFonte: 257arg, de Juan Cruz Rodríguez Paolini (dados CC BY 4.0) · Cantón (1968) · deptos. de 1947. Total nacional: tabela oficial dos candidatos; o resto, soma das províncias. Os departamentos seguem a divisão da época; onde a divisão atual não bate, o mapa junta os departamentos de hoje.",
+    "filtros": "Sigoli\n.TSE\n\nArgentina · Presidente, departamento por departamento\n\nPT\nEN\nES\nFR\n🇧🇷 Brasil\n🇪🇸 Espanha\n🇦🇷 Argentina\n🇺🇸 EUA\n🇵🇹 Portugal\n🇲🇽 México\n🇨🇱 Chile\n🇵🇪 Peru\n🇺🇾 Uruguai\n🇫🇷 França\n🇨🇴 Colômbia\n🇧🇴 Bolívia\n🇵🇾 Paraguai\n🇨🇷 Costa Rica\n🇩🇪 Alemanha\n🇯🇵 Japão\n🇬🇧 Reino Unido\nEleição\n1946\n1916–1973\n▾\nOnde\nArgentina\nBuenos Aires\nCatamarca\nChaco\nChubut\nCidade de Buenos Aires\nCórdoba\nCorrientes\nEntre Ríos\nFormosa\nJujuy\nLa Pampa\nLa Rioja\nMendoza\nMisiones\nNeuquén\nRío Negro\nSalta\nSan Juan\nSan Luis\nSanta Cruz\nSanta Fe\nSantiago del Estero\nTierra del Fuego\nTucumán\nVer por\nDepartamentos\nProvíncias\n\nClique num departamento para ver o resultado dele; shift + clique soma vários. Dois cliques abrem a província.\n\nVencedor no departamento\nJuan Domingo Perón\nJosé P. Tamborini\nUCR Blo",
+    "creditos": "Malha: IGN (via geoBoundaries) e departamentos históricos de Rodríguez e De Grande (CEUR-CONICET) · Resultados: 257arg",
+    "faltam": [],
+    "areas": 458,
+    "circulos": 1
+  },
+  {
+    "nome": "br-1989-col",
+    "url": "/1989/br/presidente",
+    "ms": 4292,
+    "erros": [
+      "404 http://localhost:3000/logos/filiacao.json",
+      "error: Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "painel": "Presidente\nBrasil\n\nPresidente, 1º turno. Totalização final, por município: Geografia do Voto\n\n1º turno\n2º turno\nComparecimento\n88,1%\nAbstenção\n11,9%\nBrancos\n1,6%\nNulos\n4,8%\n\nClique num nome para ver onde ele teve mais votos.\n\n20\nCollor (PRN)2º turno\nPRN / 20\nVice: Itamar Augusto Cautiero Franco (PRN)\nVencedor em 3.334 municípios\nColigação Brasil Novo (PRN, PTR, PSC, PST)\n30,48%\n20.611.030 votos\n13\nLula (PT)2º turno\nPT / 13\nVice: José Paulo Bisol (PSB)\nVencedor em 295 municípios + Brasília\nColigação Frente Brasil Popular (PT, PSB, PCdoB)\n17,19%\n11.622.321 votos\n12\nBrizola (PDT)\nPDT / 12\nVice: Fernando Soares Lyra (PDT)\nVencedor em 579 municípios\n16,51%\n11.167.665 votos\n45\nMario Covas (PSDB)\nPSDB / 45\nVice: Almir José de Oliveira Gabriel (PSDB)\nVencedor em 41 municípios\n11,52%\n7.790.381 votos\n11\nMaluf (PDS)\nPDS / 11\nVice: Bonifácio José Tamm de Andrada (PDS)\nVencedor em 130 municípios\n8,85%\n5.986.585 votos\n22\nAfif (PL)\nPL / 22\nVice: Aluísio Pimenta (PL)\nVencedor em 5 municípios\nColigação Aliança Liberal Cristã (PL, PDC)\n4,84%\n3.272.520 votos\n15\nUlysses Guimaraes (PMDB)\nPMDB / 15\nVice: Francisco Waldir Pires de Souza (PMDB)\nVencedor em 98 municípios\n4,74%\n3.204.996 votos\n23\nRoberto Fr",
+    "filtros": "Sigoli\n.TSE\n\nEleições 1989, município por município\n\nPT\nEN\nES\nFR\n🇧🇷 Brasil\n🇪🇸 Espanha\n🇦🇷 Argentina\n🇺🇸 EUA\n🇵🇹 Portugal\n🇲🇽 México\n🇨🇱 Chile\n🇵🇪 Peru\n🇺🇾 Uruguai\n🇫🇷 França\n🇨🇴 Colômbia\n🇧🇴 Bolívia\n🇵🇾 Paraguai\n🇨🇷 Costa Rica\n🇩🇪 Alemanha\n🇯🇵 Japão\n🇬🇧 Reino Unido\nEleição\n1989\nNova República\n▾\nOnde\nBrasil\nAcre\nAlagoas\nAmapá\nAmazonas\nBahia\nCeará\nDistrito Federal\nEspírito Santo\nGoiás\nMaranhão\nMato Grosso\nMato Grosso do Sul\nMinas Gerais\nPará\nParaíba\nParaná\nPernambuco\nPiauí\nRio de Janeiro\nRio Grande do Norte\nRio Grande do Sul\nRondônia\nRoraima\nSanta Catarina\nSão Paulo\nSergipe\nTocantins\nExterior\nVários estados juntos\nVer por\nMunicípios\nEstados\n\nEm Estados, o mapa mostra o resultado de cada estado inteiro.\n\nRegiões do país\nNorte\nNordeste\nCentro-Oeste\nSudeste\nSul\n\nEscolha uma o",
+    "creditos": "Malha: IBGE 2025 · Resultados: Geografia do Voto (IpeaData com correções), conferido com o TSE por UF",
+    "faltam": [],
+    "areas": 4494,
+    "circulos": 1
+  }
+]
