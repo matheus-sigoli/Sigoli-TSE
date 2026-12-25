@@ -243,6 +243,7 @@ export default function Inicio() {
               <Link href="/2026/br/presidente?t=2" className="botao grande">Ver o mapa do 2º turno</Link>
               <Link href="/2026/br/governador" className="link-secundario">Governadores eleitos</Link>
               <Link href="/simulador" className="link-secundario">Suposição eleitoral</Link>
+              <Link href="/colegio" className="link-secundario">Eleições indiretas (1964–1985)</Link>
             </div>
           </div>
           <figure className="abertura-mapa">

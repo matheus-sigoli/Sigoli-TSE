@@ -184,13 +184,24 @@ const faltam = new Map(); // uf → Set(`${turno}|${tse}`)
 const tseDe = new Map(mun2026.filter((m) => m.uf !== 'zz').map((m) => [m.ibge, m.tse]));
 for (const g of grupos.values()) {
   if (g.slug !== 'prefeito') continue;
-  for (const [ibge, m] of g.mun) if (m.t[3] > 0 && ![...m.c.values()].some((v) => v > 0)) {
+  // sem votos de candidatos no munzona, ou com votos que faltam (comparecimento > válidos + brancos + nulos): a
+  // retotalização tirou do munzona quem teve os votos anulados (ex.: Piracicaba 2020, 2º turno, ADR 0090)
+  for (const [ibge, m] of g.mun) if (m.t[3] > 0 && (![...m.c.values()].some((v) => v > 0) || m.t[1] - m.t[3] - m.t[4] - m.t[5] > 0)) {
     if (!faltam.has(g.uf)) faltam.set(g.uf, new Set());
     faltam.get(g.uf).add(`${g.turno}|${tseDe.get(ibge)}`);
   }
 }
 for (const [uf, alvo] of faltam) {
   console.warn(`Prefeito sem votos de candidatos no munzona (${uf}): ${[...alvo].join(', ')} — completando pelo voto por seção`);
+  // a cidade é recontada inteira pelo voto por seção: tira o que veio do munzona (votos dos candidatos e dos partidos)
+  for (const chave of alvo) {
+    const [turno, tse] = chave.split('|');
+    const g = grupos.get(`prefeito/${turno}/${uf}`), m = g?.mun.get(ibgeDe.get(tse));
+    if (!m) continue;
+    for (const [id, v] of m.c) { const k = g.cands.get(id); if (k) k.votos -= v; }
+    for (const [sg, v] of m.p) { const p = g.partidos.get(sg); if (p) p.votos -= v; }
+    m.c.clear(); m.p.clear();
+  }
   const arqSecao = join(CACHE, `votacao_secao_${ANO}_${uf.toUpperCase()}.zip`);
   await baixar(`${CDN}/votacao_secao/votacao_secao_${ANO}_${uf.toUpperCase()}.zip`, arqSecao);
   await lerCsvDoZip(arqSecao, porUf, (f, c) => {
