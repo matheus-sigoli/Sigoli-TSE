@@ -1,0 +1,669 @@
+{{Ficha de elección
+|encurso=no
+|país=Bolivia
+|fecha_elección=Domingo 30 de junio de 2002
+|nombre_elección=Elecciones generales de 2002
+|endisputa = <small>[[Presidente de Bolivia|Presidente]] y [[Vicepresidente de Bolivia|Vicepresidente de la República]]<br/>'''27 escaños del [[Senado de Bolivia|Senado]]'''<br/>14 escaños necesarios para la mayoría absoluta<br/>'''130 escaños de la [[Cámara de Diputados de Bolivia|Cámara de Diputados]]'''<br/>66 escaños necesarios para la mayoría absoluta</small>
+|ancho=53
+|elección_anterior=Elecciones generales de Bolivia de 1997
+|fecha_anterior=1997
+|tamaño_bandera=50px
+|siguiente_elección=Elecciones generales de Bolivia de 2005
+|siguiente_fecha=2005
+|tipo=[[Presidente de Bolivia|Presidencial]] y [[Asamblea Legislativa Plurinacional de Bolivia|Legislativa]]
+{{desplegable|1=*27 escaños del [[Senado de Bolivia|Senado]] elegidos mediante [[escrutinio mayoritario plurinominal]] en circunscripciones de múltiples miembros
+* 68 escaños de la [[Cámara de Diputados de Bolivia|Cámara de Diputados]] elegidos mediante [[escrutinio mayoritario uninominal]] en circunscripciones de un solo miembro.
+* 62 escaños de la [[Cámara de Diputados de Bolivia|Cámara de Diputados]] elegidos mediante [[escrutinio mayoritario plurinominal]] en circunscripciones de múltiples miembros}}
+|período = 6 de agosto de 2002 al<br/> 6 de agosto de 2007
+|habitantes  = '''[[Anexo:Censos de población por país|8 436 646]]''' 
+|registrados = 4164909
+|votantes    = 2994065
+|participación     = 71.89
+|participación_ant = 71.36 
+|válidos     = 2778808
+|blancos     = 130685
+|nulos       = 84572
+
+|imagen1=File:Gonzálo Sánchez de Lozada-Agencia BrasilAntonio Cruz.jpg
+|imagen2=File:Evo Morales 2006 (cropped2).jpg
+|imagen3=File:Manfred Reyes Villa en 2009.png
+|imagen4=Archivo:Jaime Paz Zamora.jpg
+|imagen5=Archivo:Felipe Quispe en noviembre de 2019.png
+|imagen6=Archivo:Jhonny Fernández.jpg
+|color1=#F19CBB
+|color2=#143A83
+|color3=#8C479B
+|color4=#FF7F00
+|color5=#F13E42
+|color6=#0080FF
+|candidato1=[[Gonzalo Sánchez de Lozada]]
+|candidato2=[[Evo Morales]]
+|candidato3=[[Manfred Reyes Villa]]
+|candidato4=[[Jaime Paz Zamora]]
+|candidato5=[[Felipe Quispe]]
+|candidato6=[[Jhonny Fernández]]
+|partido1=[[Movimiento Nacionalista Revolucionario|MNR]]/[[Movimiento Bolivia Libre|MBL]]
+|partido2=[[Movimiento al Socialismo (Bolivia)|MAS-IPSP]]
+|partido3=[[Nueva Fuerza Republicana|NFR]]
+|partido4=[[Movimiento de Izquierda Revolucionaria (Bolivia)|MIR-NM]]/[[Frente Revolucionario de Izquierda|FRI]]
+|partido5=[[Movimiento Indígena Pachakuti|MIP]]
+|partido6=[[Unidad Cívica Solidaridad|UCS]]/[[Falange Socialista Boliviana|FSB]]
+|votos1=624126
+|votos2=581884
+|votos3=581163
+|votos4=453375
+|votos5=169239
+|votos6=153210
+|porcentaje1=22.46
+|porcentaje2=20.94
+|porcentaje3=20.91
+|porcentaje4=16.32
+|porcentaje5=6.09
+|porcentaje6=5.51
+
+|senadores1=11
+|senadores2=8
+|senadores3=2
+|senadores4=5
+|senadores5=0
+|senadores6=0
+|senadores1_ant=4
+|senadores2_ant=
+|senadores3_ant=
+|senadores4_ant=7
+|senadores5_ant=
+|senadores6_ant=2
+|diputados1=36
+|diputados2=27
+|diputados3=25
+|diputados4=26
+|diputados5=6
+|diputados6=5
+|diputados1_ant=26
+|diputados2_ant=
+|diputados3_ant=
+|diputados4_ant=23
+|diputados5_ant=
+|diputados6_ant=21
+
+|subdivisión_tipo1 = Votos en Congreso Pleno
+|gobernaciones1 = 84
+|gobernaciones2 = 43
+|subdivisión_tipo2 = Compañero/a&nbsp;de&nbsp;fórmula
+|alcaldías1 = {{small|[[Carlos Mesa]]}}
+|alcaldías2 = {{small|Antonio Peredo}}
+|alcaldías3 = {{small|[[Ivo Kuljis]]}}
+|alcaldías4 = {{small|[[Carlos Saavedra Bruno|Carlos&nbsp;Saavedra]]}}
+|alcaldías5 = {{small|[[Esther Balboa Bustamante]]}}
+|alcaldías6 = {{small|Marlene&nbsp;Fernández}}
+
+|mapa_título= Resultados a nivel departamental y municipal
+|mapa_tamaño=290px
+|leyenda_mapa1=<center>{{Switcher 
+|[[File:Mapa Electoral de Bolivia por Departamentos 2002.png|290px]]
+| Resultados por departamentos
+| [[File:Elecciones presidenciales de Bolivia de 2002 - Resultados.png|300px]]
+| Resultados por municipios</center>}}
+
+|diagrama2_título = Distribución de escaños en la [[Cámara de Diputados de Bolivia|Cámara de Diputados]]
+|diagrama2 =Archivo:Cámara de Diputados de Bolivia elecciones 2002.svg
+|diagrama2_tamaño = 275px
+|leyenda1_2 = {{leyenda|#0047AB|texto2=27|[[Movimiento al Socialismo (Bolivia)|MAS-IPSP]]}}{{leyenda|#C70000|texto2=1|[[Partido Socialista-1|PS]]}}{{leyenda|#FF8C00|texto2=26|[[Movimiento de Izquierda Revolucionaria (Bolivia)|MIR-NM]]/[[Frente Revolucionario de Izquierda|FRI]]}}{{leyenda|#D2691E|texto2=6|[[Movimiento Indígena Pachakuti|MIP]]}}
+|leyenda2_2 = {{leyenda|pink|texto2=36|color2=black|[[Movimiento Nacionalista Revolucionario|MNR]]/[[Movimiento Bolivia Libre|MBL]]}}{{leyenda|#1E90FF|texto2=5|[[Unidad Cívica Solidaridad|UCS]]}}{{leyenda|#9400D3|texto2=25|[[Nueva Fuerza Republicana|NFR]]}}{{leyenda|#FF0000|texto2=4|[[Acción Democrática Nacionalista|ADN]]}}
+|diagrama_título = Distribución de escaños en el [[Senado de Bolivia|Senado]]
+|diagrama = Archivo:Senado de Bolivia elecciones 2002.svg
+|diagrama_tamaño = 275px
+|leyenda1 = {{leyenda|#0047AB|texto2=8|[[Movimiento al Socialismo (Bolivia)|MAS-IPSP]]}}{{leyenda|#FF8C00|texto2=5|[[Movimiento de Izquierda Revolucionaria (Bolivia)|MIR-NM]]/[[Frente Revolucionario de Izquierda|FRI]]}}
+|leyenda2 = {{leyenda|pink|texto2=11|color2=black|[[Movimiento Nacionalista Revolucionario|MNR]]/[[Movimiento Bolivia Libre|MBL]]}}{{leyenda|#9400D3|texto2=2|[[Nueva Fuerza Republicana|NFR]]}}{{leyenda|#FF0000|texto2=1|[[Acción Democrática Nacionalista|ADN]]}}
+|cargo= [[File:Coat of arms of Bolivia.svg|50px]]<br/>[[Presidente de Bolivia|Presidente de la República de Bolivia]]
+|predecesor=[[Jorge Quiroga Ramírez|Jorge Quiroga]]
+|partido_predecesor= [[Archivo:ADN Logo.png|15px|link=Acción Democrática Nacionalista]]
+|sucesor=[[Gonzalo Sánchez de Lozada]]
+|partido_sucesor= [[File:MNR 2002.jpg|30px|link=Movimiento Nacionalista Revolucionario]] 
+}}
+
+Las '''elecciones generales [[Bolivia|bolivianas]] de 2002''' se realizaron el domingo 30 de junio de 2002.<ref>{{Cita libro|título=Elections in the Americas : a data handbook|url=https://www.worldcat.org/oclc/58051010|fechaacceso=9 de julio de 2020|isbn=0-19-925358-7|oclc=58051010|apellidos=Nohlen, Dieter.}}</ref> Como ningún candidato obtuvo más de la mitad de los votos, el Congreso Nacional eligió entre los candidatos con mayor votación. [[Gonzalo Sánchez de Lozada]] fue reelegido presidente, recibiendo 84 votos en el Congreso contra 43 votos de [[Evo Morales]].<ref>{{Cita web|url=http://archive.ipu.org/parline-e/reports/arc/2037_02.htm|título=BOLIVIA: parliamentary elections Cámara de Diputados, 2002|fechaacceso=9 de julio de 2020|sitioweb=archive.ipu.org}}</ref> Esta fue la última vez que el [[Movimiento al Socialismo (Bolivia)|MAS-IPSP]] perdió unas elecciones presidenciales hasta las elecciones celebradas en [[Elecciones generales de Bolivia de 2025|2025]].
+
+Aquellos comicios expresaron el escaso apego de la población hacia los partidos políticos. No solamente hubo cambios en la orientación de los electores en relación con los procesos electorales anteriores sino que las encuestas que se ejecutaron durante la campaña mostraron cambios en las preferencias de los electores en los meses previos a la elección. Estas elecciones generales se realizaron con el Código Electoral consolidado en 1999.<ref name=":0">{{Cita web|url=https://www.lexivox.org/norms/BO-L-1779.html|título=Bolivia: Ley de Reforma y Complementacion al Régimen Electoral, 19 de marzo de 1997|fechaacceso=9 de julio de 2020|sitioweb=www.lexivox.org}}</ref>
+
+== Antecedentes ==
+{{VT|Guerra del agua (Bolivia)}}
+Aunque Bolivia ha tenido una larga historia de inestabilidad política desde [[Guerra de la Independencia de Bolivia|su independencia]] en 1825, las elecciones de 2002 marcaron la quinta elección democrática consecutiva en la historia de Bolivia.<ref name=":02">{{Cita publicación|título=The 2002 presidential and parliamentary elections in Bolivia Department of Political Science|url=https://archive.org/details/sim_electoral-studies_2004-03_23_1/page/172|apellidos=Matthew M. Singer|nombre=Kevin M. Morrison|fecha=2004|publicación=Electoral Studies|volumen=23|número=1|páginas=172–182|doi=10.1016/j.electstud.2003.09.004}}</ref> El período ininterrumpido más reciente de la democracia comenzó en 1982, cuando Bolivia desarrolló un sistema político unitario, con nueve departamentos, divididos en 22 provincias y 314 municipios.<ref name=":1">{{Cita publicación|título=From Exclusion to Inclusion: Bolivias 2002 Elections|apellidos=Van Cott|nombre=Donna Lee|publicación=Journal of Latin American Studies|volumen=35|número=4|páginas=751–775|doi=10.1017/S0022216X03006977|año=2003}}</ref> En ese momento, se desarrolló un sistema multipartidista en torno a tres partidos principales: el [[Movimiento Nacionalista Revolucionario|MNR]] y la [[Acción Democrática Nacionalista|ADN]] de centroderecha, y el [[Movimiento de Izquierda Revolucionaria (Bolivia)|MIR]] de centroizquierda. En 1989, surgieron dos partidos populistas para competir con los tres partidos establecidos: el [[Conciencia de Patria]] (de izquierda) y la [[Unidad Cívica Solidaridad|Unión Cívica Solidaridad]] (de centro). Si bien el eje principal de la competencia se mantuvo en los tres partidos establecidos, los partidos populistas se combinaron para capturar un tercio del voto popular en 1997.<ref name=":02" />
+
+En abril de 2000, estallaron importantes conflictos por la privatización de la infraestructura hídrica en [[Cochabamba]] dieron lugar a violentas protestas, las cuales fueron llamadas como la [[Guerra del agua (Bolivia)|Guerra del agua]]. Al mismo tiempo, el gobierno de [[Hugo Banzer]] tomó medidas para erradicar las plantaciones de coca. Estos dos acontecimientos contribuyeron en gran medida al aumento del apoyo al entonces diputado [[Evo Morales]] y al descontento generalizado con el gobierno de Banzer. El descontento general de las poblaciones rurales de Bolivia aumentó hasta tal punto que las grandes protestas indígenas en La Paz, la semana previa a las elecciones, presionaron por una asamblea constituyente que representara mejor a los grupos sociales rurales e indígenas en la constitución.<ref name=":03">{{Cita publicación|título=The 2002 presidential and parliamentary elections in Bolivia Department of Political Science|url=https://archive.org/details/sim_electoral-studies_2004-03_23_1/page/172|apellidos=Matthew M. Singer|nombre=Kevin M. Morrison|fecha=March 2004|publicación=Electoral Studies|volumen=23|número=1|páginas=172–182|doi=10.1016/j.electstud.2003.09.004}}</ref> Debido a la amenaza que estas marchas representaban para la estabilidad de las elecciones, el gobierno acordó celebrar una sesión extraordinaria para considerar reformas constitucionales después de las elecciones.<ref>Harding, James (4 de diciembre de 2002). "REPORT ON THE ELECTORAL OBSERVATION MISSION GENERAL ELECTIONS IN BOLIVIA - 2002" (PDF). Organization of American States. </ref>
+
+Tras la muerte de sus respectivos líderes, [[Conciencia de Patria|Condepa]] y [[Unidad Cívica Solidaridad|UCS]] perdieron significativamente parte del poder y el apoyo popular. Para las elecciones de 2002, surgieron otros dos partidos populistas: [[Nueva Fuerza Republicana]] (NFR) del exalcalde de Cochabamba [[Manfred Reyes Villa]] y el [[Movimiento al Socialismo (Bolivia)|Movimiento al Socialismo]] (MAS) del diputado Evo Morales. La elección giró en torno a estos dos candidatos "outsider" y al candidato consolidado del MNR, el expresidente [[Gonzalo Sánchez de Lozada]], un destacado político formado en Estados Unidos que había ejercido la presidencia entre 1993 y 1997.<ref name=":04">{{Cita publicación|título=The 2002 presidential and parliamentary elections in Bolivia Department of Political Science|url=https://archive.org/details/sim_electoral-studies_2004-03_23_1/page/172|apellidos=Matthew M. Singer|nombre=Kevin M. Morrison|fecha=2004|publicación=Electoral Studies|volumen=23|número=1|páginas=172–182|doi=10.1016/j.electstud.2003.09.004}}</ref>
+
+== Candidatos ==
+En total, 11 partidos se presentaron para las elecciones, incluidos algunos partidos nuevos y no tradicionales.
+
+=== Movimiento Nacionalista Revolucionario - Nueva Alianza ===
+El MNR Nueva Alianza (una alianza entre el [[Movimiento Nacionalista Revolucionario]] y el [[Movimiento Bolivia Libre]]) nominó al expresidente [[Gonzalo Sánchez de Lozada]] como su candidato para la presidencia. Siendo uno de los partidos que tradicionalmente había ostentado el poder desde el inicio de la democracia, mantenía estrechos vínculos con la élite empresarial del país y había tomado medidas drásticas contra la producción de coca en la década de 1990, con la esperanza de mejorar las relaciones con Estados Unidos.<ref>{{Cita libro|título=CHAPTER FIVE|url=https://doi.org/10.2307/j.ctt1d9nqdd.16|editorial=UNP - Nebraska|fechaacceso=2025-10-10|páginas=155–159}}</ref>
+
+{| class="wikitable" style="font-size:90%; text-align:center;" width="25%"
+|-
+! colspan="2"; style="font-size:135%; background:#F19CBB;" width="50%" |[[Archivo:Movimiento Nacionalista Revolucionario.svg|centro|sinmarco|100x100px|link=Movimiento Nacionalista Revolucionario]]
+|-
+! style="font-size:120%; background:#F19CBB;" width="50%" |[[Movimiento Nacionalista Revolucionario|{{color|white|MNR}}]]
+! style="font-size:120%; background:#424242;" width="50%" |[[Independiente|{{color|white|Ind.}}]]
+|-
+! style="font-size:120%; background:#FFFFFF;" width="50%" |[[{{color|#13377F|[[Gonzalo Sánchez de Lozada]]}}]]
+! style="font-size:120%; background:#FFFFFF;" width="50%" |{{color|#13377F|[[Carlos Mesa]]}}
+|- style="color:#000; font-size:100%;"
+| bgcolor="#232529" |'''''{{color|white|para presidente}}'''''
+| bgcolor="#232529" |'''''{{color|white|para vicepresidente}}'''''
+|-
+|{{Recortar imagen|Imagen=Gonzálo Sánchez de Lozada-Agencia BrasilAntonio Cruz.jpg|bSize=100|cWidth=100|cHeight=100|oTop=0|oLeft=0|Location=center}}
+|{{Recortar imagen|Imagen=Carlosmesa.jpg|bSize=100|cWidth=100|cHeight=100|oTop=0|oLeft=0|Location=center}}
+|-
+|[[Anexo:Presidentes de Bolivia|Ex presidente de la República]] <br/>(1993-1997)
+|[[Historiador]], [[Redacción|redactor]] y [[periodista]]
+|-
+| colspan="2" |Lema de campaña:<br>{{grande|'''{{color|#F19CBB|¡Sí, se puede!}}'''}}
+|-
+| colspan="2" bgcolor="F19CBB" |
+|}
+
+=== Movimiento al Socialismo ===
+El [[Movimiento al Socialismo (Bolivia)|Movimiento al Socialismo]] (MAS) fue un partido populista emergente, liderado por el excocalero y líder sindical [[Evo Morales]]. Saltó a la fama durante la campaña al prometer restaurar la producción de coca y defender los derechos indígenas, que no habían tenido mucho poder en las décadas previas a las elecciones (antes de 2002, los partidos indígenas nunca obtuvieron más del 5% de los votos).<ref>{{Cita publicación|título=From Exclusion to Inclusion: Bolivia's 2002 Elections|apellidos=Van Cott|nombre=Donna Lee|fecha=2003-01-01|publicación=Journal of Latin American Studies|volumen=35|número=4|páginas=751–775|doi=10.1017/s0022216x03006977}}</ref> La campaña de Morales recibió un impulso cuando, poco antes de las elecciones, el embajador estadounidense pidió a los bolivianos que votaran por cualquiera menos por Morales, lo que enfureció a los votantes, quienes sintieron que Estados Unidos intentaba interferir en sus elecciones.<ref name=":3">{{Cita web|url=http://www.clarin.com/ediciones-anteriores/polemica-bolivia-embajador-eeuu_0_HkuZiNlAYe.html|título=Polémica en Bolivia con el embajador de EE.UU.|fechaacceso=2017-04-02|autor=Clarin.com|sitioweb=www.clarin.com|idioma=es}}</ref> El partido finalmente superó las expectativas, quedando en segundo lugar y posicionando a Morales como el líder de la oposición a Sánchez de Lozada.
+
+{| class="wikitable" style="font-size:90%; text-align:center;" width="25%"
+|-
+! colspan="2"; style="font-size:135%; background:#13377F;" width="50%" |[[Archivo:Movimiento al Socialismo.png|centro|sinmarco|100x100px|link=Movimiento al Socialismo (Bolivia)]]
+|-
+! style="font-size:120%; background:#13377F;" width="50%" |[[Movimiento al Socialismo (Bolivia)|{{color|white|MAS-IPSP}}]]
+! style="font-size:120%; background:#13377F;" width="50%" |[[Movimiento al Socialismo (Bolivia)|{{color|white|MAS-IPSP}}]]
+|-
+! style="font-size:120%; background:#FFFFFF;" width="50%" |[[{{color|#13377F|[[Evo Morales]]}}]]
+! style="font-size:120%; background:#FFFFFF;" width="50%" |{{color|#13377F|[[Antonio Peredo Leigue]]}}
+|- style="color:#000; font-size:100%;"
+| bgcolor="#232529" |'''''{{color|white|para presidente}}'''''
+| bgcolor="#232529" |'''''{{color|white|para vicepresidente}}'''''
+|-
+|{{Recortar imagen|Imagen=Evo Morales 2006 (cropped2).jpg|bSize=100|cWidth=100|cHeight=100|oTop=0|oLeft=0|Location=center}}
+|{{Recortar imagen|Imagen=Silver - replace this image male.svg|bSize=100|cWidth=100|cHeight=100|oTop=10|oLeft=0|Location=center}}
+|-
+|[[Cámara de Diputados de Bolivia|Diputado de Bolivia]] <br/>(1997-2002)
+|Director del seminario Aquí<br>Catedrático de Comunicación Social de la [[Universidad Mayor de San Andrés]]
+|-
+| colspan="2" |Lema de campaña:<br>{{grande|'''{{color|#13377F|¡Somos Pueblo, Somos Más!}}'''}}
+|-
+| colspan="2" bgcolor="13377F" |
+|}
+
+=== Nueva Fuerza Republicana ===
+La [[Nueva Fuerza Republicana]] (NFR) fue el otro partido político tradicional que se presentó a las elecciones, nominando al exalcalde de Cochabamba, [[Manfred Reyes Villa]].<ref>{{Cita libro|título=The Crisis of Democratic Representation in the Andes|url=https://books.google.com/books?id=zT6JjM51CksC&dq=%22New+Republican+Force%22+populist&pg=PA164|editorial=Stanford University Press|fecha=2006|fechaacceso=2025-10-10|isbn=978-0-8047-6791-0|idioma=en|nombre=Scott|apellidos=Mainwaring}}</ref> Reyes Villa quedó en un estrecho tercer lugar, con unos 700 votos menos que Morales, y formó una coalición de gobierno con Sánchez de Lozada. Posteriormente, Sánchez de Lozada se vio obligado a dimitir cuando Reyes Villa le retiró su apoyo.<ref>{{Cita noticia|título=Bolivian president resigns amid chaos|url=https://www.theguardian.com/world/2003/oct/18/bolivia|periódico=The Guardian|fecha=2003-10-18|fechaacceso=2025-10-10|issn=0261-3077|idioma=en-GB}}</ref>
+
+=== Movimiento de Izquierda Revolucionaria - Nueva Mayoría / Frente Revolucionario de Izquierda ===
+El MIR-FRI (una alianza entre los partidos de izquierda [[Movimiento de Izquierda Revolucionaria (Bolivia)|Movimiento de Izquierda Revolucionaria - Nueva Mayoría]] y [[Frente Revolucionario de Izquierda]]) nominó al expresidente [[Jaime Paz Zamora]]. La presidencia de Zamora fue relativamente exitosa, pero sus acciones lo expusieron a ataques similares a los dirigidos contra Sánchez de Lozada: acusaciones de perjudicar a los cocaleros y de no hacer lo suficiente por los pobres.<ref>{{Cita web|url=https://www.cidob.org/biografias_lideres_politicos/america_del_sur/bolivia/jaime_paz_zamora|título=CIDOB - CIDOB|fechaacceso=2017-04-03|sitioweb=CIDOB}}</ref>
+
+== División electoral ==
+Se mantuvo la asignación de 3 senadores a cada departamento, tal como en las elecciones anteriores desde 1979. Para el caso de los diputados, en esta elección se mantuvo el sistema mixto de elección que debutó en la [[Elecciones generales de Bolivia de 1997|elección anterior]], con candidaturas plurinominales y uninominales, quedando de la siguiente manera:<ref name="atlas">{{cita web |url=http://tse.oep.org.bo/images/Publicaciones/ESTADISTICAS_Y_PARTICIPACION_ELECTORAL/Atlas_Electoral_tomoI_S1.pdf |título=Atlas Electoral de Bolivia, Tomo 1 |fechaacceso=27 de diciembre de 2015 }}</ref>
+
+{|class=wikitable
+!rowspan=2 | Departamento
+!rowspan=2 | Senadores
+!colspan=2 | Diputados
+|-
+!Uninominal
+!Plurinominal
+|-
+|Chuquisaca
+|align=right|3
+|align=right|6
+|align=right|5
+|-
+|La Paz
+|align=right|3
+|align=right|16
+|align=right|15
+|-
+|Cochabamba
+|align=right|3
+|align=right|9
+|align=right|9
+|-
+|Oruro
+|align=right|3
+|align=right|5
+|align=right|5
+|-
+|Potosí
+|align=right|3
+|align=right|8
+|align=right|7
+|-
+|Tarija
+|align=right|3
+|align=right|5
+|align=right|4
+|-
+|Santa Cruz
+|align=right|3
+|align=right|11
+|align=right|11
+|-
+|Beni
+|align=right|3
+|align=right|5
+|align=right|4
+|-
+|Pando
+|align=right|3
+|align=right|3
+|align=right|2
+|-
+|rowspan=2| '''Total'''
+|rowspan=2 align=right|'''27'''
+|align=right| '''68'''
+|align=right| '''62'''
+|-
+|align=center colspan=2|'''130'''
+|}
+
+== Campaña ==
+En las elecciones de 2002, un total de 11 partidos compitieron por la presidencia. Por primera vez, tres partidos consolidados (MNR, MIR y UCS) formaron una [[coalición electoral|coalición]] para competir con el creciente dominio de los partidos populistas. Esto demostró un cambio significativo en el entorno electoral, ya que el eje de la competencia pasó de la competencia interna de la élite a la competencia entre los partidos tradicionales y los partidos externos.<ref name=":05">{{Cita publicación|título=The 2002 presidential and parliamentary elections in Bolivia Department of Political Science|url=https://archive.org/details/sim_electoral-studies_2004-03_23_1/page/172|apellidos=Matthew M. Singer|nombre=Kevin M. Morrison|fecha=2004|publicación=Electoral Studies|volumen=23|número=1|páginas=172–182|doi=10.1016/j.electstud.2003.09.004}}</ref>
+
+El fuerte auge nacionalista y populista durante la elección fue en parte una reacción contra las reformas proglobalización y neoliberales promulgadas por Sánchez de Lozada durante su primer gobierno, así como contra su origen y educación estadounidenses. Se le percibía como excesivamente comprensivo con los intereses estadounidenses y extranjeros, percepción que se reforzó cuando el embajador estadounidense pidió a los bolivianos que no votaran por Evo Morales poco antes de las elecciones.<ref name=":32">{{Cita web|url=http://www.clarin.com/ediciones-anteriores/polemica-bolivia-embajador-eeuu_0_HkuZiNlAYe.html|título=Polémica en Bolivia con el embajador de EE.UU.|fechaacceso=2017-04-02|autor=Clarin.com|sitioweb=www.clarin.com|idioma=es}}</ref>
+
+A lo largo de este período ininterrumpido de democracia, iniciado en 1982, los partidos líderes y los partidos marginales se han mantenido prácticamente iguales. En estas elecciones, se produjo un cambio repentino en los candidatos principales. En esta contienda, uno de los partidos más grandes, Acción Democrática Nacionalista (ADN), obtuvo menos del 4% de los votos, mientras que los líderes de los partidos marginales, Evo Morales y Felipe Quispe, pasaron al segundo y quinto lugar respectivamente.<ref name=":42">{{Cita publicación|url=https://sas-space.sas.ac.uk/3405/1/B38_-_Crisis_in_Bolivia_The_Elections_of_2002_and_their_Aftermath.pdf|título=Crisis in Bolivia: Elections in 2002 and their Aftermath|apellidos=Assies|nombre=Willem|publicación=University of London Institute of Latin American Studies Research Papers|volumen=56|páginas=4–22|año=2003}}</ref>
+
+El período posterior al gobierno militar en Bolivia, cuando los ciudadanos volvieron a tomar las riendas del gobierno, se mostró una gran inestabilidad en el ámbito político. La mayoría de los politólogos creen que la situación política de Bolivia en 1993 era caótica, pero avanzaba hacia una democracia más unificada. Las campañas electorales de 2002, así como los propios resultados electorales, muestran un panorama diferente. La estratificación e inestabilidad del sistema de partidos se ha vuelto aún más tensa que antes y ha constituido una de las campañas electorales más volátiles en la historia de Bolivia desde la independencia.<ref name=":4">{{Cita publicación|url=https://sas-space.sas.ac.uk/3405/1/B38_-_Crisis_in_Bolivia_The_Elections_of_2002_and_their_Aftermath.pdf|título=Crisis in Bolivia: Elections in 2002 and their Aftermath|apellidos=Assies|nombre=Willem|publicación=University of London Institute of Latin American Studies Research Papers|volumen=56|páginas=4–22|año=2003}}</ref>
+
+La producción de coca también jugó un papel importante en las elecciones. Sánchez de Lozada había tomado medidas enérgicas contra la producción ilegal de coca durante su primer gobierno, lo cual mejoró las relaciones de Bolivia con Estados Unidos, pero perjudicó a muchos agricultores pobres e indígenas, quienes dependían de la coca para su sustento económico. Evo Morales, quien provenía de la población indígena y representó a los cocaleros en su juventud, prometió restaurar la industria cocalera y rechazar la influencia estadounidense, lo que provocó la denuncia de su candidatura por parte del embajador estadounidense, como se mencionó anteriormente.<ref>{{Cita web|url=http://www.oas.org/sap/docs/permanent_council/2003/cp_doc_3685_03_eng.pdf|título=REPORT ON THE ELECTORAL OBSERVATION MISSION GENERAL ELECTIONS IN BOLIVIA - 2002|fechaacceso=2017-04-02|autor=Harding|nombre=James|fecha=2002-12-04|sitioweb=Organization of American States}}</ref> Sin embargo, se atribuyó a la amenaza un aumento significativo del apoyo que Morales recibió en las elecciones.<ref>{{Cita web|url=http://www.time.com/time/world/article/0,8599,1840469,00.html|título=Bolivia to Expel US Ambassador - TIME|fechaacceso=2025-10-10|sitioweb=www.time.com|urlarchivo=https://web.archive.org/web/20080913235614/http://www.time.com/time/world/article/0,8599,1840469,00.html|fechaarchivo=2008-09-13}}</ref><ref name="rocha2002">{{Cita noticia|apellidos=Goodman|nombre=Joshua|url=https://apnews.com/article/fbi-cuba-bolivia-former-ambassador-arrested-af9d80a4f268099364dff249dd74b3ec|título=Former US ambassador arrested in Florida, accused of serving as an agent of Cuba, AP source says|editorial=[[Associated Press]]|fecha=2023-12-03|fechaacceso=2023-12-03}}</ref>
+
+== Resultados ==
+
+Por primera vez desde [[Elecciones generales de Bolivia de 1980|1980]] un partido de izquierda lograba una votación importante. En la práctica, entre 1985 y 2002 la división entre izquierda y derecha careció de sentido en los análisis electorales en Bolivia, ya que los partidos más importantes suscribían los mismos principios económicos y políticos y los que llegaban al gobierno se limitaban a “administrar el modelo” o a profundizarlo con reformas en la gestión pública, privatización, descentralización o multiculturalismo. El hecho de que un partido con un discurso y un programa distinto lograran una representación notable en el Congreso fue el inicio del fin de la democracia pactada. Siendo segundo y teniendo el derecho de optar por la presidencia, el [[Movimiento al Socialismo (Bolivia)|Movimiento al Socialismo]] (MAS) decidió no hacer acuerdos postelectorales. Ello redujo las posibilidades de pacto a tres partidos, uno de los cuales –[[Nueva Fuerza Republicana]] (NFR)- había sufrido serios ataques por parte del [[Movimiento Nacionalista Revolucionario]] (MNR) en la campaña electoral. Con esa reducción de incentivos para participar en un pacto se formó una coalición muy frágil (MNR y MIR) que si bien tenía la mayoría absoluta en el conjunto del Congreso, no la tenía en la Cámara de diputados (alcanzaba solamente un 47%).<ref>{{Cita web|url=https://atlaselectoral.oep.org.bo/#/sub_proceso/58/1/1/graficos|título=Atlas Electoral v2|fechaacceso=9 de julio de 2020|sitioweb=atlaselectoral.oep.org.bo}}</ref>
+
+=== Presidente ===
+{| class="wikitable style=text-align:right"
+|-
+! colspan="2" | Candidato 
+!Compañero/a de formula
+! Partido
+! Votos
+! %
+|-
+| bgcolor="#F19cbb" |
+|[[Gonzalo Sánchez de Lozada]]
+| [[Carlos Mesa]] 
+|[[Movimiento Nacionalista Revolucionario|Movimiento Nacionalista Revolucionario - Nueva Alianza]]
+| align="left" | 624,126
+| {{Barra de porcentaje|22.46|hex=F19CBB}}
+|-
+| bgcolor="#0047AB" |
+|[[Evo Morales]]
+|Antonio Peredo Leigue
+|[[Movimiento al Socialismo (Bolivia)|Movimiento al Socialismo]]
+| align="left" | 581,884
+| {{Barra de porcentaje|20.94|hex=0047AB}}
+|-
+| bgcolor="#8C497A" |
+|[[Manfred Reyes Villa]]
+|[[Ivo Kuljis]]
+|[[Nueva Fuerza Republicana]]
+| align="left" | 581,163
+|{{Barra de porcentaje|20.91|hex=8c479a}}
+|-
+| bgcolor="#FF7F00" |
+|[[Jaime Paz Zamora]]
+|[[Carlos Saavedra Bruno|Carlos Saavedra]] 
+|[[Movimiento de Izquierda Revolucionaria (Bolivia)|Movimiento de Izquierda Revolucionaria]] - [[Frente Revolucionario de Izquierda]]
+| align="left" | 453,375
+|{{Barra de porcentaje|16.32|hex=FF7F00}}
+|-
+| bgcolor="#F13E42" |
+|[[Felipe Quispe]]
+|[[Esther Balboa Bustamante]]
+|[[Movimiento Indígena Pachakuti]]
+| align="left" | 169,239
+|{{Barra de porcentaje|6.09|hex=F13E42}}
+|-
+| bgcolor="#0080FF" |
+|[[Jhonny Fernández]]
+|Marlene Fernández
+|[[Unidad Cívica Solidaridad]] - [[Falange Socialista Boliviana]]
+| align="left" | 153,210
+|{{Barra de porcentaje|5.51|hex=00A9EC}}
+|-
+| bgcolor="red" |
+|[[Ronald MacLean Abaroa]]
+|[[Tito Hoz de Vila]]
+|[[Acción Democrática Nacionalista]]
+| align="left" | 94,386
+|{{Barra de porcentaje|3.40|hex=a91521}}
+|-
+| bgcolor="E9FF33" |
+|Alberto Costa Obregón
+|Ximena Prudencio 
+| Partido Libertad y Justicia
+| align="left" | 75,522
+| {{Barra de porcentaje|2.72|hex=E9FE33}}
+|-
+| bgcolor="#DC143B" |
+|Rolando Morales
+|Ernesto Ayoroa Argandoña
+|[[Partido Socialista-1|Partido Socialista]]
+| align="left" | 18,162
+| {{Barra de porcentaje|0.65|hex=red}}
+|-
+| bgcolor="yellow" |
+|René Blattmann
+|Carlos Alarcón
+| Movimiento Ciudadano para el Cambio
+| align="left" | 17,405
+|  {{Barra de porcentaje|0.63}}
+|-
+| bgcolor="#B8860B" |
+|Nicolás Valdivia
+|Esperanza Huanca
+|[[Conciencia de Patria]]
+| align="left" | 10&nbsp;336
+| {{Barra de porcentaje|0.37}}
+|-
+|-
+| colspan="4" |'''Total'''
+| align="right" |'''2,778,808'''
+| align="right" |'''100,00'''
+|-
+| colspan="4" |Votos válidos
+| align="right" |2,778,808
+| align="right" |92.81
+|-
+| colspan="4" | Votos nulos
+| align="right" | 84,572
+| align="right" | 2,82
+|-
+| colspan="4" | Votos en blanco
+| align="right" | 130,685
+| align="right" | 4,36
+|-
+| colspan="4" |'''Total de votos'''
+| align="right" |'''2,994,065'''
+| align="right" |'''100.00'''
+|-
+| colspan="4" | Participación
+| align="right" | 4,155,055
+| align="right" | 72.06
+|-
+| colspan="6" align="left" |Fuente: [https://web.archive.org/web/20120615050322/http://falcon.arts.cornell.edu/kmm368/2002_Bolivian_election.pdf The 2002 presidential and parliamentary elections in Bolivia].
+|}
+
+=== Cámara de Diputados ===
+{| class="wikitable"
+| colspan="10" align="center" |[[File:Cámara de Diputados de Bolivia elecciones 2002.svg|300x300px]]
+|- align="center"
+! colspan="2" rowspan="2" |Partido
+! colspan="3" |Plurinominal
+! colspan="3" |Uninominal
+! rowspan="2" |Total
+! rowspan="2" |+/-
+|-
+!Votos
+!%
+!Escaños
+!Votos
+!%
+!Escaños
+|-
+| bgcolor="F19CBB" |
+|[[Movimiento Nacionalista Revolucionario|Movimiento Nacionalista Revolucionario Nueva Alianza (MNR)]][[Movimiento Bolivia Libre|/MBL)]]
+| align="right" |624.126
+|{{porcentaje|22.46|hex=F19CBB}}
+|{{Ficha de partido político/escaños|12|62|hex=#F19CBB}}
+| align="right" |611.027
+|{{porcentaje|23.91|hex=F19CBB}}
+|{{Ficha de partido político/escaños|24|68|hex=#F19CBB}}
+|{{Ficha de partido político/escaños|36|130|hex=#F19CBB}}
+|{{Creciente}}5
+|-
+| bgcolor="#0047AB" |
+|[[Movimiento al Socialismo (Bolivia)|Movimiento al Socialismo]] (MAS-IPSP)
+| align="right" |581.884
+|{{porcentaje|20.94|hex=0047AB}}
+|{{Ficha de partido político/escaños|13|62|hex=#0047AB}}
+| align="right" |373.454
+|{{porcentaje|14.62|hex=0047AB}}
+|{{Ficha de partido político/escaños|14|68|hex=#0047AB}}
+|{{Ficha de partido político/escaños|27|130|hex=#0047AB}}
+|
+|-
+| bgcolor="#8C479A" |
+|[[Nueva Fuerza Republicana]] (NFR)
+| align="right" |581.163
+|{{porcentaje|20.91|hex=8C479A}}
+|{{Ficha de partido político/escaños|20|62|hex=#8C479A}}
+| align="right" |395.559
+|{{porcentaje|15.48|hex=8C479A}}
+|{{Ficha de partido político/escaños|5|68|hex=#8C479A}}
+|{{Ficha de partido político/escaños|25|130|hex=#8C479A}}
+|
+|-
+| bgcolor="#FF7F00" |
+|[[Movimiento de Izquierda Revolucionaria (Bolivia)|Movimiento de Izquierda Revolucionaria]] - [[Frente Revolucionario de Izquierda]] (MIR-NM/FRI)
+| align="right" |453.375
+|{{porcentaje|16.32|hex=FF7F00}}
+|{{Ficha de partido político/escaños|11|62|hex=#FF7F00}}
+| align="right" |478.614
+|{{porcentaje|17.34|hex=ff9000}}
+|{{Ficha de partido político/escaños|15|68|hex=#FF7F00}}
+|{{Ficha de partido político/escaños|26|130|hex=#FF7F00}}
+|{{Creciente}}3
+|-
+| bgcolor="#F13E42" |
+|[[Movimiento Indígena Pachakuti]] (MIP)
+| align="right" |169.239
+|{{porcentaje|6.09|hex=#F13E42}}
+|{{Ficha de partido político/escaños|1|62|hex=#F13E42}}
+| align="right" |134.177
+|{{porcentaje|5.25|hex=D2691E}}
+|{{Ficha de partido político/escaños|5|68|hex=#F13E42}}
+|{{Ficha de partido político/escaños|6|130|hex=#F13E42}}
+|
+|-
+| bgcolor="#00A9EC" |
+|[[Unidad Cívica Solidaridad]] (UCS)
+| align="right" |153.210
+|{{porcentaje|5.51|hex=00A9EC}}
+|{{Ficha de partido político/escaños|5|62|hex=#00A9EC}}
+| align="right" |200.487
+|{{porcentaje|7.85|hex=00A9EC}}
+|{{Ficha de partido político/escaños|0|68|hex=#00A9EC}}
+|{{Ficha de partido político/escaños|5|130|hex=#00A9EC}}
+|{{Decreciente}}16
+|-
+| bgcolor="red" |
+|[[Acción Democrática Nacionalista]] (ADN)
+| align="right" |94.386
+|{{porcentaje|3.40|hex=ff0000}}
+|{{Ficha de partido político/escaños|0|62|hex=#ff0000}}
+| align="right" |190.618
+|{{porcentaje|7.46|hex=ff0000}}
+|{{Ficha de partido político/escaños|4|68|hex=#ff0000}}
+|{{Ficha de partido político/escaños|4|130|hex=#ff0000}}
+|{{Decreciente}}28
+|-
+| bgcolor="#c3c3c3" |
+|Otros partidos
+| align="right" |121.425
+|{{porcentaje|4.37|hex=c3c3c3}}
+|{{Ficha de partido político/escaños|0|62|hex=#c3c3c3}}
+| align="right" |171.084
+|{{porcentaje|8.09|hex=c3c3c3}}
+|{{Ficha de partido político/escaños|1|68|hex=#c3c3c3}}
+|{{Ficha de partido político/escaños|1|130|hex=#c3c3c3}}
+|{{Creciente}}1
+|-
+| colspan="10" |
+|-
+| colspan="2" |'''Votos válidos'''
+|'''2.778.808'''
+|{{porcentaje|92.82|hex=808080}}
+| rowspan="3" |
+|'''2.555.020'''
+|{{porcentaje|85.48|hex=808080}}
+| rowspan="3" |
+| rowspan="3" |
+| rowspan="3" |
+|-
+| colspan="2" |Votos en blanco
+| align="right" |130.685
+|{{porcentaje|4.36|hex=808080}}
+| align="right" |359.380
+|{{porcentaje|12.06|hex=808080}}
+|-
+| colspan="2" |Votos nulos
+| align="right" |84.572
+|{{porcentaje|2.82|hex=808080}}
+| align="right" |73.417
+|{{porcentaje|2.46|hex=808080}}
+|-
+| colspan="2" |'''Total de votos emitidos'''
+|'''2.994.065'''
+|{{porcentaje|100.00|hex=808080}}
+| align="center" |'''62'''
+|'''2.987.817'''
+|{{porcentaje|100.00|hex=808080}}
+| align="center" |'''68'''
+| align="center" |'''130'''
+| align="center" |{{Estable}}
+|-
+| colspan="2" |Votantes registrados/participación
+|4.155.055
+|{{porcentaje|72.06|hex=808080}}
+| align="center" |{{Creciente}}0.70
+|4.155.055
+|{{porcentaje|71.91|hex=808080}}
+| colspan="2" align="center" |{{Creciente}}0.70
+|
+|-
+| colspan="10" |Fuente: [https://www.oep.org.bo/ Órgano Electoral Plurinacional]
+|}
+
+=== Senado ===
+{| class="wikitable"
+| colspan="6" align="center" |[[Archivo:Senado de Bolivia elecciones 2002.svg|300x300px]]
+|-
+! colspan="2" |Partido
+!Votos
+!%
+!Escaños
+!+/-
+|-
+| bgcolor="F19CBB" |
+|[[Movimiento Nacionalista Revolucionario|Movimiento Nacionalista Revolucionario Nueva Alianza]] (MNR[[Movimiento Bolivia Libre|/MBL)]]
+| align="right" |624.126
+|{{porcentaje|22.46|hex=F19CBB}}
+|{{Ficha de partido político/escaños|11|27|hex=#F19CBB}}
+|{{Creciente}}6
+|-
+| bgcolor="#0047AB" |
+|[[Movimiento al Socialismo (Bolivia)|Movimiento al Socialismo]] (MAS-IPSP)
+| align="right" |581.884
+|{{porcentaje|20.94|hex=0047AB}}
+|{{Ficha de partido político/escaños|8|27|hex=#0047AB}}
+|
+|-
+| bgcolor="#8C479A" |
+|[[Nueva Fuerza Republicana]] (NFR)
+| align="right" |581.163
+|{{porcentaje|20.91|hex=8C479A}}
+|{{Ficha de partido político/escaños|2|27|hex=#8C479A}}
+| -
+|-
+| bgcolor="#FF7F00" |
+|[[Movimiento de Izquierda Revolucionaria (Bolivia)|Movimiento de Izquierda Revolucionaria]] / [[Frente Revolucionario de Izquierda]] (MIR-NM/FRI)
+| align="right" |453.375
+|{{porcentaje|16.32|hex=FF7F00}}
+|{{Ficha de partido político/escaños|5|27|hex=#FF7F00}}
+|{{Decreciente}}1
+|-
+| bgcolor="#F13E42" |
+|[[Movimiento Indígena Pachakuti]] (MIP)
+| align="right" |169.239
+|{{porcentaje|6.09|hex=#F13E42}}
+|{{Ficha de partido político/escaños|0|27|hex=#F13E42}}
+|
+|-
+| bgcolor="#00A9EC" |
+|[[Unidad Cívica Solidaridad]] (UCS)
+| align="right" |153.210
+|{{porcentaje|5.51|hex=00A9EC}}
+|{{Ficha de partido político/escaños|0|27|hex=#00A9EC}}
+|{{Decreciente}}2
+|-
+| bgcolor="red" |
+|[[Acción Democrática Nacionalista]] (ADN)
+| align="right" |94.386
+|{{porcentaje|3.40|hex=ff0000}}
+|{{Ficha de partido político/escaños|1|62|hex=#ff0000}}
+| -
+|-
+| bgcolor="#c3c3c3" |
+|Otros partidos
+| align="right" |121.425
+|{{porcentaje|4.37|hex=c3c3c3}}
+|{{Ficha de partido político/escaños|0|27|hex=#c3c3c3}}
+|{{Decreciente}}3
+|-
+| colspan="6" |
+|-
+| colspan="2" |'''Votos válidos'''
+|'''2.778.808'''
+|{{porcentaje|92.82|hex=808080}}
+| rowspan="3" |
+| rowspan="3" |
+|-
+| colspan="2" |Votos en blanco
+| align="right" |130.685
+|{{porcentaje|4.36|hex=808080}}
+|-
+| colspan="2" |Votos nulos
+| align="right" |84.572
+|{{porcentaje|2.82|hex=808080}}
+|-
+| colspan="2" |'''Total de votos emitidos'''
+|'''2.994.065'''
+|{{porcentaje|100.00|hex=808080}}
+| align="center" |'''62'''
+| align="center" |{{Estable}}
+|-
+| colspan="2" |Votantes registrados/participación
+|4.155.055
+|{{porcentaje|72.06|hex=808080}}
+| align="center" |{{Creciente}}0.70
+|
+|-
+| colspan="6" |Fuente: [https://www.oep.org.bo/ Órgano Electoral Plurinacional]
+|}
+
+=== Votación del Congreso ===
+Los miembros de [[Nueva Fuerza Republicana]] (NFR) votaron simbólicamente por [[Manfred Reyes Villa]] como candidato, por lo que sus votos fueron declarados nulos en la votación del Congreso Pleno, realizada el 4 de agosto.<ref>{{cita web |url=http://news.bbc.co.uk/hi/spanish/latin_america/newsid_2172000/2172092.stm |título=Bolivia: Sánchez de Lozada, presidente |obra=BBC Mundo |fecha=5 de agosto de 2002 |fechaacceso=12 de abril de 2018}}</ref><ref>{{cita web |url=https://elpais.com/diario/2002/08/05/internacional/1028498414_850215.html |título=El Congreso confirma a Sánchez de Lozada como nuevo jefe de Estado de Bolivia |obra=El País |fecha=5 de agosto de 2002 |fechaacceso=2 de noviembre de 2018}}</ref>
+
+{| class=wikitable style=text-align:right
+!colspan=2| Candidato
+!Partido
+!Votos
+!%
+|-
+|bgcolor=pink| ||align=left|[[Gonzalo Sánchez de Lozada]]||align=left| [[Movimiento Nacionalista Revolucionario|Movimiento Nacionalista Revolucionario Nueva Alianza]]||84||{{Barra de porcentaje|66.14|hex=F19CBB}}
+|-
+|bgcolor=#0047AB| ||align=left|[[Evo Morales]]||align=left|[[Movimiento al Socialismo (Bolivia)|Movimiento al Socialismo]] ||43||{{Barra de porcentaje|27.44|hex=0047AB}}
+|-
+|align=left colspan=3|Votos en blanco y nulos||28||18,06
+|-
+|align=left colspan=3|'''Total'''||'''155'''||'''100'''
+|-
+|align=left colspan=3|Votantes registrados / Participación||157||98,73
+|-
+|align=left colspan=5|Fuente: Cooperativa.<ref>{{cita web |url=https://www.cooperativa.cl/noticias/mundo/gonzalo-sanchez-de-lozada-fue-proclamado-presidente-de-bolivia/2002-08-04/162900.html |título=Gonzalo Sánchez de Lozada fue proclamado presidente de Bolivia |obra=Cooperativa.cl |fecha=4 de agosto de 2002 |fechaacceso=12 de abril de 2018}}</ref>
+|}
+
+== Referencias ==
+{{listaref|2}}
+
+{{Control de autoridades}}
+[[Categoría:Elecciones generales de Bolivia|2002]]
+[[Categoría:Elecciones en América en 2002|Bolivia]]
+[[Categoría:Bolivia en 2002]]

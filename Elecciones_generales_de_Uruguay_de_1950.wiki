@@ -1,0 +1,733 @@
+{{Ficha de elección
+| compacto=si
+| ancho = 44
+| nombre_elección = Elecciones generales de Uruguay de 1950
+| país =Uruguay
+| tipo = [[Presidente de Uruguay|Presidencial]]
+| encurso = no
+| elección_anterior = Elecciones generales de Uruguay de 1946
+| fecha_anterior = 1946
+| siguiente_elección = Elecciones generales de Uruguay de 1954
+| siguiente_fecha = 1954
+| fecha_elección = Domingo 26 de noviembre de 1950
+| registrados = 1168206
+| participación = 70.52
+| participación_ant = 
+
+|partido1            = [[Partido Colorado (Uruguay)|Partido Colorado]]
+|candidato1          = [[Andrés Martínez Trueba]]
+|imagen1             = Archivo:Andrés Martínez Trueba.jpg
+|color1              = {{Color político|Partido Colorado (Uruguay)}}
+|votos1_ant          = 
+|votos1              = 433454
+|diputados1          = 53
+|diputados1_ant      = 47
+|senadores1          = 17
+|senadores1_ant      = 15
+|porcentaje1         = 52.61
+
+|partido2            = [[Partido Nacional (Uruguay)|Partido Nacional]]
+|candidato2          = [[Luis Alberto de Herrera]]
+|imagen2             = File:Luis Alberto de Herrera (cropped).jpg
+|color2              = {{Color político|Partido Nacional (Uruguay)}}
+|votos2_ant          = 
+|votos2              = 254834
+|diputados2          = 31
+|diputados2_ant      = 31
+|senadores2          = 10
+|senadores2_ant      = 10
+|porcentaje2         = 30.93
+
+<!--     Partido Nacional Independiente        -->
+| ancho3 = 35
+| imagen3 = File:Asdrúbal Delgado (cropped).jpg
+| género3 = hombre
+| candidato3 = [[Asdrúbal Delgado]]
+| color3 =  darkblue
+| partido3 = [[Partido Nacional Independiente (Uruguay)|Partido Nacional Independiente]]
+| votos3 = 62701
+| porcentaje3 = 7.61
+| senadores3  = 2
+| senadores3_ant  = 3
+| diputados3   = 7
+| diputados3_ant  = 9
+
+<!--      Unión Cívica   -->
+| ancho4 = 35
+| imagen4 =
+| género4  = hombre
+| candidato4 = [[Juan Vicente Chiarino]]
+| color4 =  #0000FF
+| partido4 = [[Unión Cívica (Uruguay)|Unión Cívica]]
+| votos4 = 36100
+| porcentaje4 = 4.40
+| senadores4  = 1
+| senadores4_ant  = 1
+| diputados4   = 4
+| diputados4_ant  = 5
+
+|partido5            = [[Partido Comunista (Uruguay)|Partido Comunista]]
+|candidato5          = [[Eugenio Gómez]]
+|imagen5             = File:Eugenio Gómez.jpg
+|color5              = #8B0000
+|votos5_ant          = 
+|votos5              = 19026
+|diputados5          = 2
+|diputados5_ant      = 5
+|senadores5          = 0
+|senadores5_ant      = 1
+|porcentaje5         = 2.31
+
+|partido6            = [[Partido Socialista (Uruguay)|Partido Socialista]]
+|candidato6          = [[Emilio Frugoni]]
+|imagen6             =
+|color6              = #4AA256
+|votos6_ant          = 
+|votos6              = 17401
+|diputados6          = 2
+|diputados6_ant      = 2
+|senadores6          = 0
+|senadores6_ant      = 0
+|porcentaje6         = 2.11
+
+|mapa               = File:Resultados de las elecciones presidenciales de Uruguay de 1950 por departamento.svg
+|mapa_tamaño        = 300px
+|mapa_título        = Resultados por departamento
+|leyenda_mapa1      = {{leyenda|{{Color político|Partido Colorado (Uruguay)}}|[[Partido Colorado (Uruguay)|Partido Colorado]]|texto2=18}}
+|leyenda_mapa2      = {{leyenda|{{Color político|Partido Nacional (Uruguay)}}|[[Partido Nacional (Uruguay)|Partido Nacional]]|texto2=&nbsp;1&nbsp;|color2=white}}
+
+|diagrama_título    = Composición del Senado
+|diagrama           = Archivo:Elecciones generales de Uruguay de 1950 (Senado).svg
+|diagrama_tamaño    = 300px
+|leyenda1          = {{leyenda|{{Color político|Partido Colorado (Uruguay)}}|[[Partido Colorado (Uruguay)|Partido Colorado]]|texto2=17}} {{leyenda|{{Color político|Unión Cívica (Uruguay)}}|[[Unión Cívica (Uruguay)|Unión Cívica]]|texto2=&nbsp;1&nbsp;|color2=white}}
+|leyenda2          = {{leyenda|{{Color político|Partido Nacional (Uruguay)}}|[[Partido Nacional (Uruguay)|Partido Nacional]]|texto2=10|color2=white}} {{leyenda|{{Color político|Partido Nacional Independiente (Uruguay)}}|[[Partido Nacional Independiente (Uruguay)|Partido Nacional Independiente]]|texto2=&nbsp;2&nbsp;|color2=white}}
+
+|diagrama2_título     = Composición de la Cámara de Representantes
+|diagrama2            = Archivo:Elecciones generales de Uruguay de 1950 (Representantes).svg
+|diagrama2_tamaño     = 300px
+|leyenda1_2          = {{leyenda|#8B0000|[[Partido Comunista del Uruguay|Partido Comunista]]|texto2=&nbsp;2&nbsp;}} {{leyenda|#4AA256|[[Partido Socialista del Uruguay|Partido Socialista]]|texto2=&nbsp;2&nbsp;}} {{leyenda|{{Color político|Partido Colorado (Uruguay)}}|[[Partido Colorado (Uruguay)|Partido Colorado]]|texto2=53}}
+|leyenda2_2          =  {{leyenda|{{Color político|Unión Cívica (Uruguay)}}|[[Unión Cívica (Uruguay)|Unión Cívica]]|texto2=&nbsp;4&nbsp;|color2=white}} {{leyenda|{{Color político|Partido Nacional (Uruguay)}}|[[Partido Nacional (Uruguay)|Partido Nacional]]|texto2=31|color2=white}} {{leyenda|{{Color político|Partido Nacional Independiente (Uruguay)}}|[[Partido Nacional Independiente (Uruguay)|Partido Nacional Independiente]]|texto2=&nbsp;7&nbsp;|color2=white}}
+
+| cargo = [[Archivo:Coat of arms of Uruguay.svg|35px]] [[Presidente de Uruguay]]
+| predecesor = [[Luis Batlle Berres]] 
+| partido_predecesor = [[Partido Colorado (Uruguay)|Partido Colorado]] [[Archivo:Flag of Colorado Party (Uruguay).svg|20px]]
+| sucesor = [[Andrés Martínez Trueba]]
+| partido_sucesor = [[Partido Colorado (Uruguay)|Partido Colorado]] [[Archivo:Flag of Colorado Party (Uruguay).svg|20px]]
+}}
+Las '''elecciones generales de 1950''' en [[Uruguay]] fueron llevadas a cabo el domingo 26 de noviembre de ese año, y tuvieron el propósito de elegir el gobierno nacional (Presidente y Vicepresidente), todos los miembros del [[Asamblea General de Uruguay|Poder Legislativo]] (senadores y diputados) y las integraciones de las Juntas Departamentales y las Juntas Electorales.<ref name=fabregat>{{cita libro|apellido=Fabregat|nombre=Julio Tomás|título=Elecciones uruguayas|fechaacceso=31 de diciembre de 2009|año=1951|editor=Corte Electoral|páginas=99}}</ref>
+
+Este acto eleccionario se realizó de acuerdo a lo establecido en la [[Constitución de Uruguay de 1942|Constitución de 1942]], y contó asimismo con una propuesta [[plebiscito|plebiscitaria]] de reforma constitucional, que finalmente no logró los votos necesarios para ser aprobada.<ref name="fabregat" />
+
+== Particularidades ==
+[[Archivo:Propaganda para las elecciones nacionales y departamentales - 08574FMHGE.tif|izquierda|miniaturadeimagen]]
+De 1.168.206 ciudadanos habilitados para votar, 823.829 se expidieron para elegir alguna de las 14 fórmulas presidenciales que los distintos partidos políticos ofrecieron a la ciudadanía. En esta ocasión los partidos políticos que presentaron fórmulas presidenciales fueron el [[Partido Colorado (Uruguay)|Partido Colorado]], el [[Partido Nacional (Uruguay)|Partido Nacional]], el [[Partido Nacional Independiente (Uruguay)|Partido Nacional Independiente]], la [[Unión Cívica del Uruguay]], el [[Partido Comunista del Uruguay|Partido Comunista]], el [[Partido Socialista del Uruguay|Partido Socialista]], el [[Partido Demócrata (Uruguay)|Partido Demócrata]], [[La Concordancia Laborista]], el [[Partido Liberal (antiguo partido de Uruguay)|Partido Liberal]], el [[Partido por la defensa de los derechos ciudadanos]] y el [[Partido del Pueblo]].<ref name=fabregat/>
+[[Archivo:Propaganda para las elecciones nacionales y departamentales - 08570FMHGE.tif|izquierda|miniaturadeimagen]]
+Catorce fórmulas presidenciales, un récord hasta entonces en las elecciones nacionales: hubo tres en el Partido Colorado, dos en el Partido Nacional y nueve por los restantes lemas. Cinco de estas no alcanzaron los 500 votos e incluso una, del Partido del Pueblo, apenas obtuvo cuatro sufragios.
+
+Entre los colorados, comparecieron Andrés Martínez Trueba - Alfeo Brum por el [[Lista 15|quincismo]]; César Mayo Gutiérrez - Lorenzo Batlle Pacheco por la [[lista 14]] y Eduardo Blanco Acevedo - Cyro Giambruno por los sectores no batllistas.
+
+En el Partido Nacional, Luis Alberto de Herrera - Martín Echegoyen por la mayoría que seguía fiel al viejo caudillo, Salvador Estradé - Emeterio Arrospide por los grupos no herreristas. El Partido Nacional Independiente llevó la fórmula Asdrúbal Delgado - Alberto Roldán.
+
+=== Importancia de la radio ===
+[[Archivo:Propaganda para las elecciones nacionales y departamentales - 08571FMHGE.tif|izquierda|miniaturadeimagen]]
+Si bien desde la década de los años 20 se comenzó a utilizar la [[radiodifusión]] con fines [[Proselitismo|proselitistas]], los años 50 representaron una edad dorada para el medio tras la popularización de los receptores de radio entre todos los sectores de la sociedad después de la bonanza experimentada en el país durante la década de 1940.
+[[Archivo:Propaganda para las elecciones nacionales y departamentales - 08572FMHGE.tif|izquierda|miniaturadeimagen]]
+A partir de esta elección se hicieron comunes los [[Jingle|jingles]] de los diferentes candidatos en las campañas, como avisos o como cortinas para las emisiones partidarias. De la misma forma, ganaron espacio los eslóganes, como mensajes fáciles de transmitir y de recordar.
+
+Luis Batlle Berres utilizaba su [[radio Ariel]] para dirigirse al público y, como ejemplo, Luis Alberto de Herrera promovió su candidatura con jingles como: “Oh, señor Colón/oh que papelón, el que hará el batllismo/en esta elección”. 
+
+También el experiodista [[Benito Nardone]] utilizó su programa en radio Rural para llegar a los [[Sector agropecuario|productores agropecuarios]] y edificar una popularidad que lo llevaría a dar el salto a la política en 1958.<ref>{{Cita web|url=https://www.elpais.com.uy/informacion/politica/martinez-trueba-presidente-con-una-reforma-en-la-manga|título=Martínez Trueba, presidente con una reforma en la manga|fechaacceso=2023-07-30|apellido=https://www.elpais.com.uy/autor/luis-prats|fecha=2019-07-19|sitioweb=EL PAIS|idioma=en}}</ref>
+
+== Resultados ==
+Si bien la fórmula con más adeptos fue la integrada por [[Luis Alberto de Herrera]] y [[Martín Echegoyen]], la [[ley de lemas]] le otorgó nuevamente la victoria al [[Partido Colorado (Uruguay)|Partido Colorado]] en las figuras de [[Andrés Martínez Trueba]] y [[Alfeo Brum]]. Asumieron la presidencia y vicepresidencia respectivamente, el 1º de marzo de 1951. Cabe destacar que poco después se votó una reforma constitucional, que instauró el ejecutivo colegiado, sin embargo, Martínez Trueba continuó al frente de este. 
+
+En estas elecciones también quedó definida la integración de la [[Anexo:XXXVI Legislatura de la Cámara de Senadores de Uruguay (1951-1955)|Cámara de Senadores]] y la [[Anexo:XXXVI Legislatura de la Cámara de Representantes de Uruguay (1951-1955)|Cámara de Representantes]]. En la primera, el Partido Colorado obtuvo la [[mayoría absoluta]] con 17 integrantes, el Partido Nacional logró 10 miembros, el Partido Nacional Independiente 2 y la Unión Cívica del Uruguay 1. Dentro de la Cámara de Diputados, el Partido Colorado logró 53 bancas, el Partido Nacional 31, el Partido Nacional Independiente 7, la Unión Cívica del Uruguay 4 y los Partidos Comunista y Socialista, 2 bancas cada uno.<ref name=fabregat/>
+
+=== Fórmula ganadora ===
+{| class="wikitable" style="font-size:90%; text-align:center;" width="25%"
+|-
+| colspan="2" bgcolor=	{{Color político|Partido Colorado (Uruguay)}}" |
+|-
+| colspan="2" |[[Archivo:Partidocolorado.png|centro|290x290px|link=Partido Colorado (Uruguay)]]
+|-
+! style="font-size:120%; background:{{Color político|Partido Colorado (Uruguay)}}";" width="50%" |[[Andrés Martínez Trueba|{{color|white|Andrés Martínez Trueba}}]]
+! style="font-size:120%; background:{{Color político|Partido Colorado (Uruguay)}}";" width="50%" |[[Alfeo Brum|{{color|white|Alfeo Brum}}]]
+|- style="color:#FFFFFF; font-size:100%;"
+| bgcolor=FFFFFF|{{color|{{Color político|Partido Colorado (Uruguay)}}|'''''Candidato a Presidente'''''}}
+| bgcolor=FFFFFF|{{color|{{Color político|Partido Colorado (Uruguay)}}|'''''Candidato a Vicepresidente'''''}}
+|-
+| 
+|[[Archivo:Alfeo Brum (cropped).jpg|centro|180x180px]]
+|-
+|}
+
+=== Resultados electorales por candidaturas ===
+{| border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse; font-size: 95%"
+|- bgcolor="#ececec"
+! Partido político !! Candidato presidencial !! Votos <br />al candidato !! Porcentaje <br />en el total !! Votos al partido !! Porcentaje !! Senadores !! Diputados 
+|-
+|rowspan="4" style="background:lightblue"|[[Archivo:Flag of Colorado Party (Uruguay).svg|30px]] '''[[Partido Colorado (Uruguay)|Partido Colorado]]''' || style="background:lightblue" | '''[[Andrés Martínez Trueba]] - [[Alfeo Brum]]''' || style="background:lightblue" | '''161.262''' ||style="background:lightblue" | '''19,58%''' ||rowspan="4" style="background:lightblue" | '''433.454''' || rowspan="4" style="background:lightblue" | '''52,61%''' ||rowspan="4" style="background:lightblue"| <small>{{Ficha de partido político/escaños|17|30|hex={{Color político|Partido Colorado (Uruguay)}}}}</small> ||rowspan="4" style="background:lightblue"|<small>{{Ficha de partido político/escaños|53|99|hex={{Color político|Partido Colorado (Uruguay)}}}}</small> 
+|-
+|[[César Mayo Gutiérrez]] - [[Lorenzo Batlle Pacheco]] || 150.930|| 18,32%
+|-
+|[[Eduardo Blanco Acevedo]] - [[Cyro Giambruno]] || 120.949 || 14,68%
+|-
+|''Votos al lema''|| ''313''||''0,04%''
+|-
+|rowspan="3"|[[Archivo:Flag of the National Party (Uruguay).svg |30px]] [[Partido Nacional (Uruguay)|Partido Nacional]] || [[Luis Alberto de Herrera]] - [[Martín Echegoyen]] || 253.077 || 30,72%|| rowspan="3"|254.834 ||rowspan="3"|30,93%||rowspan="3"| <small>{{Ficha de partido político/escaños|10|30|hex={{Color político|Partido Nacional (Uruguay)}}}}</small> ||rowspan="3"| <small>{{Ficha de partido político/escaños|31|99|hex={{Color político|Partido Nacional (Uruguay)}}}}</small>
+|-
+|[[Salvador Estradé]] - [[Emeterio Arrospide]] || 1.421  || 0,17%
+|-
+|''Votos al lema''|| ''336''||''0,04%''
+|-
+| [[Archivo:Flag of None.svg|border|30px]] [[Partido Nacional Independiente (Uruguay)|Partido Nacional Independiente]] || colspan="3"| [[Asdrúbal Delgado]] - Alberto Roldán || 62.701 || 7,61% ||<small>{{Ficha de partido político/escaños|2|30|hex=darkblue}}</small> || <small>{{Ficha de partido político/escaños|7|99|hex=darkblue}}</small>
+|-
+|[[Archivo:Flag of None.svg|border|30px]] [[Unión Cívica del Uruguay]] || colspan="3"| [[Juan Vicente Chiarino]] - Julio García Otero || 36.100 || 4,40% || <small>{{Ficha de partido político/escaños|1|30|hex=#0000FF}}</small> || <small>{{Ficha de partido político/escaños|4|99|hex=#0000FF}}</small>
+|-
+|[[Archivo:Flag of None.svg|border|30px]] [[Partido Comunista del Uruguay]] || colspan="3"| [[Eugenio Gómez]] - Emilio Costa || 19.026 || 2,31% || <small>{{Ficha de partido político/escaños|0|30|hex=#8B0000}}</small> ||<small>{{Ficha de partido político/escaños|2|99|hex=#8B0000}}</small>
+|-
+|[[Archivo:Flag of None.svg|border|30px]] [[Partido Socialista del Uruguay]] ||colspan="3"| [[Emilio Frugoni]] - Ulises Riestra || 17.401 || 2,11% || <small>{{Ficha de partido político/escaños|0|30|hex=#4AA256}}</small> ||<small>{{Ficha de partido político/escaños|2|99|hex=#4AA256}}</small>
+|-
+|[[Archivo:Flag of None.svg|border|30px]] Partido Demócrata || colspan="3"| Elbio Rivero - José Percovich || 242 || 0,03%|| <small>{{Ficha de partido político/escaños|0|30|hex=#0000FF}}</small> ||<small>{{Ficha de partido político/escaños|0|99|hex=#0000FF}}</small>
+|-
+|[[Archivo:Flag of None.svg|border|30px]] La Concordancia Laborista || colspan="3"| Domingo Tortorelli - Anatolia Manrupe || 38 || 0,01% || <small>{{Ficha de partido político/escaños|0|30|hex=#0000FF}}</small> ||<small>{{Ficha de partido político/escaños|0|99|hex=#0000FF}}</small>
+|-
+|[[Archivo:Flag of None.svg|border|30px]] Partido Liberal|| colspan="3"| Luis Strazzarino - Francisco Reboredo || 23 || 0,00%|| <small>{{Ficha de partido político/escaños|0|30|hex=#0000FF}}</small> ||<small>{{Ficha de partido político/escaños|0|99|hex=#0000FF}}</small>
+|-
+|[[Archivo:Flag of None.svg|border|30px]] Partido por la defensa de los derechos ciudadanos|| colspan="3"| Ramón Rodríguez Socas - José dall'Orso || 6 || 0,00%|| <small>{{Ficha de partido político/escaños|0|30|hex=#0000FF}}</small> ||<small>{{Ficha de partido político/escaños|0|99|hex=#0000FF}}</small>
+|-
+|[[Archivo:Flag of None.svg|border|30px]] Partido del Pueblo|| colspan="3"| Froilan Aguilar - José Victorio Puig || 4 || 0,00%|| <small>{{Ficha de partido político/escaños|0|30|hex=#0000FF}}</small> ||<small>{{Ficha de partido político/escaños|0|99|hex=#0000FF}}</small>
+|-
+|colspan="4"|'''Total de votos validos'''||colspan="5"|'''823.829'''
+|}
+
+== Elecciones municipales ==
+[[Imagen:Resultados municipales de las elecciones generales de 1950 en Uruguay.svg|thumb|right|250px|Resultados finales de las elecciones departamentales de 1950:
+{{leyenda|{{Color político|Partido Colorado (Uruguay)}}|Partido Colorado|texto2=12}}
+{{leyenda|{{Color político|Partido Nacional (Uruguay)}}|Partido Nacional|texto2=7|color2=black}}]]
+
+Simultáneamente se eligieron 19 gobiernos departamentales. Estuvo vigente el sistema por el cual se podían presentar lemas departamentales para elegir candidatos según conveniencia local (a diferencia de otras elecciones, en las cuales sólo se podían postular candidatos por lemas nacionales).<ref>[https://web.archive.org/web/20090410062659/http://www.factum.edu.uy/document/constit/guiaref.html#partlem Partidos, lemas y ciclo electoral]</ref> Esta legislación habilitó a miembros del Partido Nacional y del Partido Nacional Independiente a presentar un candidato común a nivel municipal en varios departamentos, con lemas como "Unión Blanca por la Reconquista de Paysandú", "Unión Blanca de Treinta y Tres" o "Partido Concentración Blanca de San José". No obstante esta situación, el partido colorado obtuvo la mayoría de las intendencias del país, alcanzando la victoria en 12 de un total de 19, y logrando una total hegemonía al norte del [[Río Negro (Uruguay)|Río Negro]], así como en la [[Montevideo|capital del país]].
+
+=== Artigas ===
+
+El intendente electo [[Aníbal F. Damasco]] del Partido Colorado, renunció al ser convocado, proclamándose en su lugar a su primer suplente, [[Hortacilio Brum]].<ref name=fabregat/>
+{| border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse; font-size: 95%"
+|- bgcolor="#ececec"
+! Partido político !! Candidato !! Votos al candidato !! Votos al partido
+|-
+| rowspan="4" style="background:lightblue" | '''Partido Colorado''' || [[Anacleto Cornelius]] || 3.723 || rowspan="4" style="background:lightblue" | '''10.735'''
+|-
+| [[Simón Zunín Padilla]] || 513
+|-
+| style="background:lightblue" | '''[[Aníbal F. Damasco]]''' || style="background:lightblue" | '''6.489'''
+|-
+| Votos al lema || 10
+|-
+| rowspan="2" | Partido Nacional || [[José Luis Ugartamendía]] || 2.122 || rowspan="2" | 3.937
+|-
+| [[Gregorio Lima]] || 1.815
+|-
+| Partido Nacional Independiente || [[Manuel Jesús González]] || 695 || 695
+|-
+| Unión Cívica del Uruguay || [[Manuel M. Queiruga]] || 753 || 753
+|-
+| Partido Comunista || [[Casimiro Soto]] || 49 || 49
+|-
+| Partido Socialista || [[Manuel Xavier]] || 34 || 34
+|}
+
+=== Canelones ===
+
+{| border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse; font-size: 95%"
+|- bgcolor="#ececec"
+! Partido político !! Candidato !! Votos al candidato !! Votos al partido
+|-
+| rowspan="3" style="background:lightblue" | '''Partido Colorado''' ||style="background:lightblue"| '''[[Rivera Berreta]]''' ||style="background:lightblue"| '''19.912''' || rowspan="3" style="background:lightblue" | '''35.175
+|-
+| [[Abel Theoduloz]] || 15.246
+|-
+| Votos al lema || 17
+|-
+| rowspan="4" | Unión Vecinal<br>(Partido Nacional) || José Torres García || 23.037 || rowspan="4" | 29.558
+|-
+| [[Saturnino A. Ríos]] || 6.211
+|-
+| [[Gualberto Torres]] || 306
+|-
+| Votos al lema || 4
+|-
+| Partido Nacional Independiente || [[Juan J. Percovich]] || 1.715 || 1.715
+|-
+| Unión Cívica del Uruguay || [[Juan B. Irulegui]] || 1.629 || 1.629
+|-
+| Partido Comunista || [[José Viñoles]] || 466 || 466
+|-
+| Partido Socialista || [[Vivian Trías]] || 203 || 203
+|}
+
+=== Cerro Largo ===
+
+{| border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse; font-size: 95%"
+|- bgcolor="#ececec"
+! Partido político !! Candidato !! Votos al candidato !! Votos al partido
+|-
+| rowspan="3" | Partido Colorado || [[Leonel Arambillete]] || 5.169 || rowspan="3" | 9.667
+|-
+| [[Rincón Artigas]] || 4.497
+|-
+| Votos al lema || 1
+|-
+| rowspan="4" style="background:lightblue" | '''Partido General Aparicio Saravia'''<br>(Partido Nacional) || style="background:lightblue"| '''[[Saviniano Pérez]]''' ||style="background:lightblue" | '''10.025''' || rowspan="4" style="background:lightblue" | '''13.440'''
+|-
+| [[Rufino Pérez]] || 722
+|-
+| [[Ulises Collazo]] || 2.691
+|-
+| Votos al lema || 2
+|-
+| rowspan="2" | Partido Nacional Independiente || [[Ricardo D. Risso]] || 249 || rowspan="2" | 569
+|-
+| [[Nicomedess Galarraga]] || 320
+|-
+| Unión Cívica del Uruguay || [[Jaime L. Castro Maziotta]] || 384 || 384
+|-
+| Partido Comunista || [[Urbana Artigas]] || 99 || 99
+|-
+| Partido Socialista || [[Simón López Aspiroz]] || 156 || 156
+|}
+
+=== Colonia ===
+
+{| border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse; font-size: 95%"
+|- bgcolor="#ececec"
+! Partido político !! Candidato !! Votos al candidato !! Votos al partido
+|-
+| rowspan="4" style="background:lightblue" | '''Partido Colorado''' || style="background:lightblue" | '''[[Vicente I. García]]''' || style="background:lightblue" | '''8.516''' || rowspan="4" style="background:lightblue" | '''21.272'''
+|-
+| [[Lelio T. Benedetti]] || 7.581
+|-
+| [[Guillermo Newton]] || 5.167
+|-
+| Votos al lema || 4
+|-
+| Partido Blanco || [[Eugenio R. Pineda]] || 15.080 || 15.080
+|-
+| Partido Nacional Independiente || [[Angel G. Fortunato]] || 3.176 || 3.176
+|-
+| Unión Cívica del Uruguay || [[Juan Ángel Muchada]] || 1.341 || 1.341
+|-
+| Partido Comunista || [[José María Zinola]] || 286 || 286
+|-
+| Partido Socialista || [[Norberto Faedo]] || 415 || 415
+|}
+
+=== Durazno ===
+
+{| border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse; font-size: 95%"
+|- bgcolor="#ececec"
+! Partido político !! Candidato !! Votos al candidato !! Votos al partido
+|-
+| rowspan="3" | Partido Colorado || [[Agustín F. Faraunt]] || 1.308 || rowspan="3" | 9.354
+|-
+| [[Ramiro Pucurull]] || 8.037
+|-
+| Votos al lema || 9
+|-
+| rowspan="3" style="background:lightblue" | '''Partido Nacional''' || style="background:lightblue" | '''[[Silvestre O. Landoni]]''' || style="background:lightblue" | '''5.398''' || rowspan="3" style="background:lightblue" | '''9.500'''
+|-
+| [[Juan Gregorio González]] || 4.098
+|-
+| Votos al lema || 4
+|-
+| Partido Nacional Independiente || [[Eduardo J. Pastor]] || 3.902 || 3.902
+|-
+| Unión Cívica del Uruguay || [[Bautista Díaz González]] || 429 || 429
+|-
+| Partido Comunista || [[Roberto Francisco Aguirre]] || 98 || 98
+|-
+| Partido Socialista || [[Francisco Lombardi (político)|Francisco Lombardi]] || 87 || 87
+|}
+
+=== Flores ===
+
+{| border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse; font-size: 95%"
+|- bgcolor="#ececec"
+! Partido político !! Candidato !! Votos al candidato !! Votos al partido
+|-
+| rowspan="5" | Partido Colorado || [[Cayetano González]] || 102 || rowspan="5" | 4.398 
+|-
+| [[Pastor S. Ortiz]] || 1.714
+|-
+| [[Ricardo Medero Houget]] || 2.060
+|-
+| [[Federico Debellis]] || 521
+|-
+| Votos al lema || 1
+|-
+| style="background:lightblue" | Partido Nacional || style="background:lightblue" | '''[[Alfredo Puig Spangenberg]]''' || style="background:lightblue" | '''5.250''' || style="background:lightblue" | '''5.250'''
+|-
+| Partido Nacional Independiente || [[Roberto Irazábal]] || 1.518 || 1.518
+|-
+| Unión Cívica del Uruguay || [[Arturo Irazábal]] || 489 || 489
+|-
+| Partido Comunista || [[Alcira Legaspi]] || 36 || 36
+|-
+| Partido Socialista || [[José Alberto Castro (político)|José Alberto Castro]] || 45 || 45
+|}
+
+=== Florida ===
+
+{| border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse; font-size: 95%"
+|- bgcolor="#ececec"
+! Partido político !! Candidato !! Votos al candidato !! Votos al partido
+|-
+| rowspan="3" | Partido Colorado || [[Juan Tomás y Campá]] || 2.976 || rowspan="3" | 12.754
+|-
+| [[Manuel B. Pereira]] || 9.775
+|-
+| Votos al lema || 3
+|-
+| rowspan="3" style="background:lightblue" | '''Partido Nacional''' || style="background:lightblue" | '''[[Alberto Gallinal Heber]]''' || style="background:lightblue" | '''7.466''' || rowspan="3" style="background:lightblue" | '''14.637'''
+|-
+|| [[Antonio M. Fernández]] || 7.155
+|-
+| Votos al lema || 16
+|-
+| rowspan="2" | Partido Nacional Independiente || [[Ariosto Balles]] || 333 || rowspan="2" | 1.371
+|-
+| [[Víctor Gonzáles y Gonzáles]] || 1.038
+|-
+| Unión Cívica del Uruguay || [[Tomás Carreto]] || 440 || 440
+|-
+| Partido Comunista || [[Pedro Sanglar]] || 147 || 147
+|-
+| Partido Socialista || [[Juan M. Irureta]] || 69 || 69
+|}
+
+=== Lavalleja ===
+
+{| border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse; font-size: 95%"
+|- bgcolor="#ececec"
+! Partido político !! Candidato !! Votos al candidato !! Votos al partido
+|-
+| rowspan="3" | Partido Colorado || [[Joaquín J. Rodríguez Pérez]] || 3.751 || rowspan="3" | 12.973
+|-
+| [[Juan A. Maldonado]] || 9.211
+|-
+| Votos al lema || 11
+|-
+| style="background:lightblue" | '''Partido Blanco'''<br>(Partido Nacional) || style="background:lightblue" | '''[[Pedro Zabalza Arrospide]]''' || style="background:lightblue" | '''14.056''' || style="background:lightblue" | '''14.056'''
+|-
+| Unión Cívica del Uruguay || [[Carlos J. Freire]] || 562 || 562
+|-
+| Partido Comunista || [[Felipe Marichal]] || 197 || 197
+|-
+| Partido Socialista || [[Zelmar Riccetto]] || 90 || 90
+|}
+
+=== Maldonado ===
+
+{| border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse; font-size: 95%"
+|- bgcolor="#ececec"
+! Partido político !! Candidato !! Votos al candidato !! Votos al partido
+|-
+| rowspan="3" style="background:lightblue" | '''Partido Colorado''' ||style="background:lightblue"| '''[[Ernesto F. Paravís]]''' ||style="background:lightblue"| '''9.188''' || rowspan="3" style="background:lightblue" | '''14.069'''
+|-
+| [[Armando Pérez Luaces]] || 4.859
+|-
+| Votos al lema || 22
+|-
+| rowspan="3" | Partido Nacional || [[Oscar Olmos Magallanes]] || 497 || rowspan="3" | 4.842
+|-
+| [[Victoriano R. Suárez]] || 4.340
+|-
+| Votos al lema || 5
+|-
+| rowspan="2" | Partido Nacional Independiente || [[Ramón Díaz (político)|Ramón Díaz]] || 1.549 || rowspan="2" | 1.870
+|-
+| [[Alejandro Requena Muñoz]] || 321
+|-
+| Unión Cívica del Uruguay || [[Francisco L. Ribeiro]] || 580 || 580
+|-
+| Partido Demócrata || [[Edmundo Homero Parga]] || 288 || 288
+|-
+| Partido Comunista || [[José Pedro Medina]] || 152 || 152
+|-
+| Partido Socialista || [[Cirilo Larrosa]] || 92 || 92
+|}
+
+=== Montevideo ===
+
+{| border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse; font-size: 95%"
+|- bgcolor="#ececec"
+! Partido político !! Candidato !! Votos al candidato !! Votos al partido
+|-
+| rowspan="3" style="background:lightblue"| '''Partido Colorado''' ||style="background:lightblue"| '''[[Germán Barbato]]''' ||style="background:lightblue"| '''136.862''' || rowspan="3" style="background:lightblue"| '''170.445'''
+|-
+| Facundo Machado || 33.560
+|-
+| Votos al lema || 23
+|-
+| rowspan="3" | Unión Vecinal<br>(Partido Nacional) || [[Fernández Crespo]] || 83.134 || rowspan="3" | 107.009
+|-
+| [[Ramón Viña]] || 25.854
+|-
+| Votos al lema || 21
+|-
+| rowspan="5" | Partido Nacional Independiente || [[J. Domingo Cruz]] || 996 || rowspan="5" | 8.279
+|-
+| [[Gonzalo García Otero]] || 1.704
+|-
+| [[Cayetano Carcavallo]] || 4.713
+|-
+| [[Conrado H. Hughes]] || 864
+|-
+| Votos al lema || 2
+|-
+| Unión Cívica del Uruguay || [[Rafael Ruano]] || 14.119 || 14.119 
+|-
+| Partido Comunista || [[Rodney Arismendi]] || 13.835 || 13.835 
+|-
+| Partido Socialista || [[Líber Troitiño]] || 9.286 || 9.286 
+|-
+| La Concordia Laborista || [[Domingo Tortorelli]] || 43 || 43
+|}
+
+=== Paysandú ===
+
+{| border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse; font-size: 95%"
+|- bgcolor="#ececec"
+! Partido político !! Candidato !! Votos al candidato !! Votos al partido
+|-
+| style="background:lightblue"| '''Partido Colorado''' || style="background:lightblue"| '''[[José Acquistapace]]''' || style="background:lightblue"| '''13.902''' || style="background:lightblue"| '''13.902'''
+|-
+| Unión Blanca por la Reconquista de Paysandú<br>(Partido Nacional) || [[Manuel Martínez Haedo]] || 12.278 || 12.278
+|-
+| Unión Cívica del Uruguay || [[Miguel Saralegui]] || 1.070 || 1.070
+|-
+| Partido Comunista || [[Elbio Camarota]] || 270 || 270
+|}
+
+=== Río Negro ===
+
+{| border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse; font-size: 95%"
+|- bgcolor="#ececec"
+! Partido político !! Candidato !! Votos al candidato !! Votos al partido
+|-
+| rowspan="3" style="background:lightblue" | '''Partido Colorado''' || style="background:lightblue" | '''[[Gerardo J. Gasaniga]]''' || style="background:lightblue" | '''4.472''' || rowspan="3" style="background:lightblue" | '''5.477'''
+|-
+| [[Ronald G. Ricketts]] || 1.003
+|-
+| Votos al lema || 2
+|-
+| rowspan="3" | Partido "Autonomía Departamental"<br>(Partido Nacional) || [[Gregorio Bergereau]] || 2.621 || rowspan="3" | 2.926
+|-
+| [[Alfonso Bartaburu]] || 1.303
+|-
+| Votos al lema || 2
+|-
+| Partido Nacional Independiente || [[Vicente Irigoyen]] || 1.673 || 1.673
+|-
+| Unión Cívica del Uruguay || [[Justo Leal Roldan]] || 247 || 247
+|-
+| Partido Comunista || [[Eledoro Nobelasco]] || 308 || 308
+|-
+| Partido Socialista || [[Oscar Sainz]] || 212 || 212
+|}
+
+=== Rivera ===
+
+Si bien [[Bernardo Ferreira Ávila]] del Partido Colorado fue elegido como Intendente, renunció al ser convocado, proclamándose en su lugar a su primer suplente, [[Orlando V. Gil]].<ref name=fabregat/>
+{| border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse; font-size: 95%"
+|- bgcolor="#ececec"
+! Partido político !! Candidato !! Votos al candidato !! Votos al partido
+|-
+| rowspan="2" style="background:lightblue" | '''Partido Colorado''' || [[Maximiliano Luz]] || 7.838 || rowspan="2" style="background:lightblue" | '''15.762'''
+|-
+| style="background:lightblue" | '''[[Bernardo Ferreira Avila]]''' || style="background:lightblue" |'''7.924'''
+|-
+| Partido Por el Progreso de Rivera<br>(Partido Nacional) || [[Ramón Esperón]] || 10.772 || 10.772
+|-
+| Unión Cívica del Uruguay || [[Raúl Berruti Pellegrino]] || 365 || 365
+|-
+| Partido Comunista || [[Euclides Díaz]] || 248 || 248
+|}
+
+=== Rocha ===
+
+Si bien [[Víctor Galcerán Fonseca]] del Partido Colorado fue elegido como Intendente, renunció al ser convocado, proclamándose en su lugar a su primer suplente, el Dr. [[Mario Sobrero]].<ref name=fabregat/>
+{| border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse; font-size: 95%"
+|- bgcolor="#ececec"
+! Partido político !! Candidato !! Votos al candidato !! Votos al partido
+|-
+| rowspan="3" style="background:lightblue" | '''Partido Colorado''' || [[Medardo Alfredo Silvera]] || 5.585 || rowspan="3" style="background:lightblue" | '''14.312'''
+|-
+|style="background:lightblue"| '''[[Víctor Galcerán Fonseca]]''' ||style="background:lightblue"| '''8.718'''
+|-
+| Votos al lema || 9
+|-
+| rowspan="3" | Partido Nacional || [[Héctor Fernández Graña]] || 4.331 || rowspan="3" | 6.592
+|-
+| [[Juan María Machado]] || 2.254
+|-
+| Votos al lema || 7
+|-
+| Partido Nacional Independiente || [[Nilo Mendoza Amaral]] || 5.029 || 5.029
+|-
+| Unión Cívica del Uruguay || [[José R. Luna]] || 383 || 383
+|-
+| Partido Comunista || [[Julián Prieto Pezzuto]] || 176 || 176
+|}
+
+=== Salto ===
+
+{| border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse; font-size: 95%"
+|- bgcolor="#ececec"
+! Partido político !! Candidato !! Votos al candidato !! Votos al partido
+|-
+| rowspan="4" style="background:lightblue"| '''Partido Colorado''' ||style="background:lightblue"| '''[[Armando I. Barbieri]]''' ||style="background:lightblue"| '''9.164''' || rowspan="4" style="background:lightblue"| '''17.286'''
+|-
+| [[Raúl Cazabán]] || 6.794
+|-
+| [[Juan F. Trindade]] || 1.321
+|-
+| Votos al lema || 7
+|-
+| Partido Nacional || [[José Antonio Varela]] || 7.988 || 7.988
+|-
+| rowspan="3" | Partido Nacional Independiente || [[Luis Basso]] || 1.355 || rowspan="3" | 1.852
+|-
+| [[José G. da Silva]] || 496
+|-
+| Votos al lema || 1
+|-
+| Unión Cívica del Uruguay || [[Orestes Invevrnizzi]] || 1.137 || 1.137
+|-
+| Partido Socialista || [[Aurelio V. Geronazzo]] || 486 || 486
+|}
+
+=== San José ===
+
+{| border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse; font-size: 95%"
+|- bgcolor="#ececec"
+! Partido político !! Candidato !! Votos al candidato !! Votos al partido
+|-
+| rowspan="4" | Partido Colorado || [[Humberto Franco Maglia]] || 4.281 || rowspan="4" | 11.897
+|-
+| [[Juan Francisco Pieri]] || 3.138
+|-
+| [[Julio Álvaro Agorio]] || 4.475
+|-
+| Votos al lema || 3
+|-
+| rowspan="3" style="background:lightblue" | '''Partido Concentración Blanca de San José'''<br>(Partido Nacional) || style="background:lightblue" | '''[[Neri T. Arriaga]]''' || style="background:lightblue" | '''8.035''' || rowspan="3" style="background:lightblue" | '''15.494'''
+|-
+| [[Ricardo F. Figares]] || 7.454
+|-
+| Votos al lema || 5
+|-
+| Unión Cívica del Uruguay || [[Luis Eduardo Arnábal Márquez]] || 868 || 868
+|-
+| Partido Comunista || [[Ernesto Vera]] || 189 || 189
+|}
+
+=== Soriano ===
+
+{| border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse; font-size: 95%"
+|- bgcolor="#ececec"
+! Partido político !! Candidato !! Votos al candidato !! Votos al partido
+|-
+| rowspan="4" style="background:lightblue" | '''Partido Colorado''' || Jesús M. Vizcaíno || 2.459 || rowspan="4" style="background:lightblue" | '''14.381'''
+|-
+| style="background:lightblue" | '''[[Zoilo Chelle]]''' || style="background:lightblue" | '''8.659'''
+|-
+| [[Raúl Vázquez Ledesma]] || 3.262
+|-
+| Votos al lema || 1
+|-
+| Partido Unión Departamental<br>(Partido Nacional) || [[Pedro G. Besozzi]] || 10.877 || 10.877
+|-
+| Partido Nacional Independiente || [[Salvador J. Vivas]] || 3.992 || 3.992
+|-
+| Unión Cívica del Uruguay || [[Germán Bonino Bidart]] || 757 || 757
+|-
+| Partido Comunista || [[Francisco Andreolo]] || 352 || 352
+|-
+| Partido Socialista || [[Carlos H. Barboza]] || 241 || 241
+|}
+
+=== Tacuarembó ===
+
+{| border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse; font-size: 95%"
+|- bgcolor="#ececec"
+! Partido político !! Candidato !! Votos al candidato !! Votos al partido
+|-
+| rowspan="3" style="background:lightblue" | '''Partido Colorado''' || [[Elbio T. Rivas]] || 6.142 || rowspan="3" style="background:lightblue" | '''14.662'''
+|-
+| style="background:lightblue" | '''[[Raúl Saturnino Goyenola]]''' || style="background:lightblue" | '''8.508'''
+|-
+| Votos al lema || 12
+|-
+| rowspan="4" | Partido Nacional || [[Toribio Olaso]] || 4.546 || rowspan="4" | 9.322
+|-
+| [[José P. Bruno]] || 4.502
+|-
+| [[Manuel E. Duarte Olivera]] || 271
+|-
+| Votos al lema || 3
+|-
+| Partido Nacional Independiente || [[Sergio C. Arbiza]] || 2.181 || 2.181
+|-
+| Unión Cívica del Uruguay || [[Luis Santos Dini]] || 602 || 602
+|-
+| Partido Comunista || [[Factor Barreto]] || 229 || 229
+|-
+| Partido Socialista || [[Orestes Cavalheiro]] || 79 || 79
+|}
+
+=== Treinta y Tres ===
+
+{| border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse; font-size: 95%"
+|- bgcolor="#ececec"
+! Partido político !! Candidato !! Votos al candidato !! Votos al partido
+|-
+| rowspan="3" | Partido Colorado || [[Longino Guasque]] || 3.860 || rowspan="3" | 9.053
+|-
+| [[Mario Goyenola]] || 5.183
+|-
+| Votos al lema || 10
+|-
+| rowspan="4" style="background:lightblue" | '''Unión Blanca de Treinta y Tres'''<br>(Partido Nacional) ||style="background:lightblue" | '''[[Valentín Cossio]]''' || style="background:lightblue" | '''4.830''' || rowspan="4" style="background:lightblue" | '''9.620'''
+|-
+| [[Pedro Méndez Vallony]] || 616
+|-
+| [[Ortelio Méndez Techera]] || 4.173
+|-
+| Votos al lema || 1
+|-
+| Unión Cívica del Uruguay || [[Juan Francisco López]] || 72 || 72
+|-
+| Partido Comunista || [[Ismael Almenar]] || 81 || 81
+|}
+
+== Plebiscito ==
+
+Conjuntamente con estas elecciones, la ciudadanía tuvo que expedirse respecto a un plebiscito de reforma constitucional. De acuerdo a la legislación electoral vigente en ese momento, para que se aprobara eran necesarios los votos afirmativos del 35% de los ciudadanos habilitados. De un total de 1.168.206 personas este porcentaje representaba 408.872, mientras que el plebiscito terminó alcanzando apenas los 2.128 votos, por lo cual se consideró rechazado.<ref name=fabregat/>
+
+== Curiosidades ==
+
+La famosa frase ''"Como el Uruguay no hay"'' fue acuñada en estas elecciones por militantes [[batllista]]s, en medio de la euforia por un país que no cesaba de crecer, con un bienestar que le merecía el nombre de "[[Suiza de América]]", y que también había conseguido la [[Copa Mundial de Fútbol de 1950|Copa Mundial de Fútbol]] por segunda vez.<ref>[https://web.archive.org/web/20070610222335/http://www.inap.uchile.cl/cienciapolitica/rev-politica/42/d-uruguay.pdf La democracia en Uruguay: una partidocracia de consenso]</ref>
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+{{commonscat|1950 Uruguayan presidential election}}
+* [https://web.archive.org/web/20131227132822/http://www.fcs.edu.uy/categoria.php?CatId=83 Banco de datos de política de la Facultad de Ciencias Sociales - Universidad de la República]
+* {{Enlace roto|1=[http://www.corteelectoral.gub.uy:85/Web34y49hojasvot.nsf/Principal?OpenView&Start=1&Count=30&Collapse=13&BaseTarget=_top#13 Colección de hojas de votación de 1950.] |2=http://www.corteelectoral.gub.uy:85/Web34y49hojasvot.nsf/Principal?OpenView&Start=1&Count=30&Collapse=13&BaseTarget=_top |bot=InternetArchiveBot }}
+* [http://www.wfu.edu/politics/conference/pub/Chapter%2013%20Buquet%20Chasquetti.pdf Selección de candidatos presidenciales en Uruguay (en inglés; ver tablas al final)]
+
+{{Control de autoridades}}
+[[Categoría:Elecciones en 1950|Uruguay]]
+[[Categoría:Elecciones de Uruguay de 1950]]
+[[Categoría:Uruguay en 1950]]

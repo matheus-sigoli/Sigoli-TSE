@@ -1,0 +1,446 @@
+{{referencias adicionales|t=20200707}}
+{{Ficha de elección
+|encurso=no
+|país=Bolivia
+|fecha_elección= Domingo 6 de junio de 1993
+|nombre_elección=Elecciones generales de 1993
+|endisputa = <small>[[Presidente de Bolivia|Presidente]] y [[Vicepresidente de Bolivia|Vicepresidente de la República]]<br/>'''27 escaños del [[Senado de Bolivia|Senado]]'''<br/>14 escaños necesarios para la mayoría absoluta<br/>'''130 escaños de la [[Cámara de Diputados de Bolivia|Cámara de Diputados]]'''<br/>66 escaños necesarios para la mayoría absoluta</small>
+|fondo=
+|ancho=53
+|ancho1=60
+|ancho2=60
+|período = 6 de agosto de 1993 al <br/>6 de agosto de 1997
+|elección_anterior=Elecciones generales de Bolivia de 1989
+|fecha_anterior=1989
+|siguiente_elección=Elecciones generales de Bolivia de 1997
+|siguiente_fecha=1997
+|tipo=[[Presidente de Bolivia|Presidencial]] y [[Asamblea Legislativa Plurinacional de Bolivia|Legislativa]]
+|escaños_para_elecciones=
+<!--Demografía electoral-->
+|habitantes  = '''[[Anexo:Censos de población por país|6 626 740]]''' 
+|registrados = 2399197
+|votantes    = 1731309
+|participación       = 72.16
+|participación_ref   = 
+|participación_ant   = 73.66 
+|válidos     = 1647710
+|blancos     = 37071
+|nulos       = 46528
+|campaña=
+|imagen1=Archivo:Gonzalo Sánchez de Lozada.png
+|imagen2=File:Hugo Banzer - 2 (cropped).jpg
+|imagen3=Archivo:Carlos Palenque - CROPPED.jpg
+|imagen4=Archivo:Unidad civica solidaridad ucs.jpg
+|imagen5=Archivo:MBL Logo - Movimiento Bolivia Libre.jpg
+|color1=#FFA5CA
+|color2=#D81515
+|color3=#B8860B
+|color4=#00A8EC
+|color5=#BDB76B
+|candidato1=[[Gonzalo Sánchez de Lozada]]
+|candidato2=[[Hugo Banzer]]
+|candidato3=[[Carlos Palenque]]
+|candidato4=[[Max Fernández]]
+|candidato5=Antonio Araníbar
+|género1=hombre
+|género2=hombre
+|género3=hombre
+|género4=hombre
+|género5=hombre
+|partido1=[[Movimiento Nacionalista Revolucionario|MNR]]
+|coalición1= MNR-MRTKL
+|partido1_coalición1= [[Movimiento Nacionalista Revolucionario]]
+|partido2_coalición1= [[Movimiento Revolucionario Túpac Katari de Liberación]]
+|partido2=[[Acción Democrática Nacionalista|ADN]]
+|coalición2=[[Acuerdo Patriótico]]
+|partido1_coalición2= [[Acción Democrática Nacionalista]]
+|partido2_coalición2= [[Partido Demócrata Cristiano (Bolivia)|Partido Demócrata Cristiano]]
+|partido3_coalición2= [[Frente Revolucionario de Izquierda]]
+|partido4_coalición2= [[Movimiento de Izquierda Revolucionaria (Bolivia)|Movimiento de Izquierda Revolucionaria]]
+|partido3=[[Conciencia de Patria|CONDEPA]]
+|partido4=[[Unidad Cívica Solidaridad|UCS]]
+|partido5=[[Movimiento Bolivia Libre|MBL]]
+|votos1=585937
+|votos2=346685
+|votos3=235427
+|votos4=226819
+|votos5=88.260
+|subdivisión_tipo1   = Votos en Congreso Pleno
+|gobernaciones1 = 97
+|porcentaje1=35.56
+|porcentaje2=21.05
+|porcentaje3=14.29
+|porcentaje4=13.77
+|porcentaje5=5.36
+
+|senadores1=17
+|senadores2=8
+|senadores3=1
+|senadores4=1
+|senadores5=0
+|diputados1=52
+|diputados2=35
+|diputados3=13
+|diputados4=20
+|diputados5=7
+|senadores1_ant=9
+|senadores2_ant=16
+|senadores3_ant=2
+|senadores4_ant=1
+|diputados1_ant=40
+|diputados2_ant=71
+|diputados3_ant=9
+|diputados4_ant=15
+
+|mapa_título= Resultados a nivel departamental y municipal
+|mapa_tamaño=290px
+|leyenda_mapa1=<center>{{Switcher 
+|[[Archivo:Mapa Electoral de Bolivia por Departamentos 1993.png|290px]]
+| Resultados por departamentos
+| [[Archivo:Elecciones presidenciales de Bolivia de 1993 - Resultados.png|300px]]
+| Resultados por municipios</center>}}
+
+|diagrama2_título = Distribución de escaños en la [[Cámara de Diputados de Bolivia|Cámara de Diputados]]
+|diagrama2 =Archivo:Cámara de Diputados de Bolivia elecciones 1993.svg
+|diagrama2_tamaño = 275px
+|leyenda1_2 = {{leyenda|#BDB76B|texto2=7|[[Movimiento Bolivia Libre|MBL]]}}{{leyenda|#B8860B|texto2=13|[[Conciencia de Patria|CONDEPA]]}}{{leyenda|#808080|texto2=3|Otros partidos}}
+|leyenda2_2 = {{leyenda|#FFA5CA|color2=black|texto2=52|[[Movimiento Nacionalista Revolucionario|MNR]]-[[Movimiento Revolucionario Túpac Katari de Liberación|MRTKL]]}}{{leyenda|#00A8EC|texto2=20|[[Unidad Cívica Solidaridad|UCS]]}}{{leyenda|#D81515|texto2=35|[[Acuerdo Patriótico|AP]]}}
+|diagrama_título = Distribución de escaños en el [[Senado de Bolivia|Senado]]
+|diagrama = Archivo:Senado de Bolivia elecciones 1993.svg
+|diagrama_tamaño = 275px
+|leyenda1 = {{leyenda|#B8860B|texto2=1|[[Conciencia de Patria|CONDEPA]]}}{{leyenda|#FFA5CA|color2=black|texto2=17|[[Movimiento Nacionalista Revolucionario|MNR]]-[[Movimiento Revolucionario Túpac Katari de Liberación|MRTKL]]}}
+|leyenda2 = {{leyenda|#00A8EC|texto2=1|[[Unidad Cívica Solidaridad|UCS]]}}{{leyenda|#D81515|texto2=8|[[Acuerdo Patriótico|AP]]}}
+|cargo= [[Archivo:Coat of arms of Bolivia.svg|50px]]<br/>[[Presidente de Bolivia|Presidente de la República de Bolivia]]
+|predecesor=[[Jaime Paz Zamora]]
+|partido_predecesor= [[File:ADN PDC Convergencia Participativa (Logo remasterizado por mí).jpg|15px]][[Archivo:MIR Nueva Mayoría.jpg|20px]] [[Acuerdo Patriótico]]
+|sucesor=[[Gonzalo Sánchez de Lozada]]
+|partido_sucesor= [[Movimiento Nacionalista Revolucionario|MNR-MRTKL]] [[File:MNR MOVIMIENTO NACIONALISTA REVOLUCIONARIO- Logo WITHOUT COPYRIGHT.jpg|14px]][[Archivo:MRTKL LOGO.jpg|16px]]
+}}
+Las '''elecciones presidenciales [[Bolivia|bolivianas]] de 1993''' se realizaron el domingo 6 de junio de 1993. Como ningún candidato obtuvo más de la mitad de los votos, correspondió al Congreso Nacional elegir al presidente entre los candidatos más votados. [[Gonzalo Sánchez de Lozada]] fue elegido presidente.
+
+== Sistema electoral<ref>{{Cita web|url=https://atlaselectoral.oep.org.bo/#/sub_proceso/56/1/1/graficos|título=Atlas Electoral v2|fechaacceso=6 de julio de 2020|sitioweb=atlaselectoral.oep.org.bo}}</ref> ==
+La Ley N.º 1246 de 5 de julio de 1991 estableció que cuatro de los vocales de la Corte Electoral serían designados por dos tercios de los miembros del Congreso y el quinto por el presidente de la república. La misma ley instituyó la [[Órgano Electoral Plurinacional|Corte Nacional Electoral]] como el máximo organismo electoral.
+
+Mediante la adopción del principio de preclusión (Art. 171), se definió que ninguna etapa del proceso electoral se repetiría. Desde entonces, el conteo en las mesas electorales es definitivo, y es imposible realizar posteriormente el recuento de votos o la anulación de actas.
+
+=== Fórmula electoral ===
+Algunos elementos del sistema vigente permanecieron sin cambios. Las circunscripciones eran las mismas de los períodos anteriores. El Artículo 132 de la Ley N.º 1246 de 5 de julio de 1991 establecía 13 diputados para Chuquisaca, 28 para La Paz, 18 para Cochabamba, 17 para Santa Cruz, 19 para Potosí, 10 para Oruro, 9 para Tarija, 9 para el Beni y 7 para Pando.
+
+La asignación de diputaciones se hizo de la siguiente manera:
+
+# Los votos obtenidos por cada partido, frente, alianza o coalición, se dividirán entre la serie de divisores impares en forma correlativa, continua y obligada (1, 3, 5, 7, 9, etc.) según sea necesario en cada Departamento.
+# Los cocientes resultantes de estas operaciones, dispuestos en estricto orden descendente (de mayor a menor), servirán para la adjudicación de las diputaciones correspondientes por cada Departamento según lo dispuesto en el Artículo 132 (Art. 133).
+
+=== Forma de voto ===
+En 1993 se llevaron a cabo las últimas elecciones generales de un solo voto para la elección de presidente, vicepresidente, senadores y diputados. Las circunscripciones uninominales serían trazadas posteriormente.
+
+== Candidatos ==
+Se presentaron 14 frentes, alianzas y partidos. La conformación de los binomios expresó ya, a diferencia de las elecciones anteriores, la escasa distancia ideológica del sistema de partidos: el [[Acuerdo Patriótico]] (formado por el [[Movimiento de Izquierda Revolucionaria (Bolivia)|Movimiento de Izquierda Revolucionaria]] (MIR) y la [[Acción Democrática Nacionalista]] (ADN)) presentó al ex dictador [[Hugo Banzer]] como candidato a la presidencia y al exguerrillero Óscar Zamora como candidato a la vicepresidencia. El partido «neopopulista» [[Conciencia de Patria]](CONDEPA), de base social [[Aimaras|aimara]], presentó como candidato vicepresidencial al empresario cruceño de origen croata [[Ivo Kuljis]]. El [[Movimiento Nacionalista Revolucionario]] (MNR) presentó al neoliberal, [[Gonzalo Sánchez de Lozada]], con un dirigente e intelectual aimara, [[Víctor Hugo Cárdenas]].
+
+== División electoral ==
+Para esta elección se mantuvo la regla presente desde las [[Elecciones generales de Bolivia de 1979|elecciones de 1979]], en las que cada departamento elegiría tres senadores. Con respecto a la Cámara de Diputados, la distribución de escaños se mantuvo con respecto a las [[Elecciones generales de Bolivia de 1980|elecciones de 1980]], quedando de la siguiente manera:<ref name="atlas">{{cita web |url=http://tse.oep.org.bo/images/Publicaciones/ESTADISTICAS_Y_PARTICIPACION_ELECTORAL/Atlas_Electoral_tomoI_S1.pdf |título=Atlas Electoral de Bolivia, Tomo 1 |fechaacceso=27 de diciembre de 2015 }}</ref>
+
+{|class=wikitable
+!Departamento
+!Senadores
+!Diputados
+|-
+|La Paz
+| rowspan="9" align="right" |3
+| align="right" |28
+|-
+|Potosí
+| align="right" |19
+|-
+|Cochabamba
+|align=right|18
+|-
+|Santa Cruz
+| align="right" |17
+|-
+|Chuquisaca
+| align="right" |13
+|-
+|Oruro
+| align="right" |10
+|-
+|Tarija
+| rowspan="2" align="right" |9
+|-
+|Beni
+|-
+|Pando
+|align=right|7
+|-
+|'''Total'''
+|align=right|'''27'''
+|align=right|'''130'''
+|}
+
+== Resultados ==
+El MNR, en su alianza con el MRTKL, obtuvo el primer lugar, con casi un 36% de votos y una presencia muy fuerte en el parlamento (42% de los diputados, 63% de los senadores y 44% del conjunto del parlamento). El MNR obtuvo primeras mayorías en ocho de los nueve departamentos. A pesar de su amplia victoria, la alianza tuvo que conformar una nueva coalición en el Congreso, con el MBL y UCS, juntando a 79 de los 130 diputados y a 18 de los 27 senadores.
+
+{| class="wikitable" style="font-size: 100%"
+|-
+| colspan="7" align="center" |[[Archivo:Cámara de Diputados de Bolivia elecciones 1993.svg|250px]] [[Archivo:Senado de Bolivia elecciones 1993.svg|250px]]
+|-
+! colspan="2" | Candidatos
+! Partido/''Alianza''
+! Votos
+! %
+! Diputados
+! Senadores
+|-
+| bgcolor="pink" |
+|'''{{nowrap|[[Gonzalo Sánchez de Lozada]]}}''' <br/> [[Víctor Hugo Cárdenas]]
+|{{nowrap|[[Movimiento Nacionalista Revolucionario]]-<br>[[Movimiento Revolucionario Túpac Katari de Liberación]]}}
+| align="right" | 585&nbsp;890
+| align="right" | 35,56
+| align="right" | 52
+| align="right" | 17
+|-
+| bgcolor="#d81515" |
+|'''[[Hugo Banzer|Hugo Banzer Suárez]]'''<br/>[[Óscar Zamora|Óscar Zamora Medinaceli]]
+| [[Acuerdo Patriótico]]<br>([[Acción Democrática Nacionalista|ADN]]-[[Movimiento de Izquierda Revolucionaria (Bolivia)|MIR]]-[[Partido Demócrata Cristiano (Bolivia)|PDC]]-[[Frente Revolucionario de Izquierda|FRI]])
+| align="right" | 346&nbsp;811
+| align="right" | 21,05
+| align="right" | 35
+| align="right" | 8
+|-
+| bgcolor="#B8860B" |
+|'''[[Carlos Palenque|Carlos&nbsp;Palenque&nbsp;Avilés]]''' <br /> [[Ivo Kuljis|Ivo Kuljis Füchtner]]
+|[[Conciencia de Patria]]
+| align="right" | 235&nbsp;427
+| align="right" | 14,29
+| align="right" | 13
+| align="right" | 1
+|-
+| bgcolor="#0080FF" |
+|'''[[Max Fernández|Max Fernández Rojas]]''' <br /> Edgar Talavera Solíz
+|[[Unidad Cívica Solidaridad]]
+| align="right" | 226&nbsp;819
+| align="right" | 13,77
+| align="right" | 20
+| align="right" | 1
+|-
+| bgcolor="#BDB76B" |
+|'''Antonio Araníbar Quiroga'''<br/>Miguel&nbsp;Urioste&nbsp;Fernández
+|[[Movimiento Bolivia Libre]]
+| align="right" | 88&nbsp;260
+| align="right" | 5,36
+| align="right" | 7
+| align="right" | 
+|-
+| bgcolor="green" |
+|'''Casiano Ancalle Choque'''<br/>Roberto Pacheco García
+| Alianza Renovadora Boliviana
+| align="right" | 30&nbsp;864
+| align="right" | 1,87
+| align="right" | 1
+| align="right" | 
+|-
+| bgcolor="red" |
+|'''Jerjes Justiniano Talavera'''<br/>[[Pablo Ramos|Pablo Ramos Sánchez]]
+| [[Partido Socialista (Bolivia,  1971)|Alternativa del Socialismo Democrático]]
+| align="right" | 30&nbsp;286
+| align="right" | 1,84
+| align="right" | 1
+| align="right" | 
+|-
+| bgcolor="#9C0EE3" |
+|'''[[Carlos Serrate Reich]]'''<br/>Ramiro Víctor Paz Cerruto
+|[[Vanguardia Revolucionaria 9 de Abril]]
+| align="right" | 21&nbsp;100
+| align="right" | 1,28
+| align="right" | 
+| align="right" | 
+|-
+| bgcolor="#0047AB" |
+|'''José Mario Serrate Paz'''<br/>José Gamarra Zorrilla
+|[[Falange Socialista Boliviana]]
+| align="right" | 20&nbsp;947
+| align="right" | 1,27
+| align="right" | 
+| align="right" | 
+|-
+| bgcolor="darkred" |
+|'''[[Félix Cárdenas Aguilar]]'''<br/>Ramiro&nbsp;Barrenechea&nbsp;Zambrana
+| Eje Pachakuti
+| align="right" | 18&nbsp;123
+| align="right" | 1,10
+| align="right" | 1
+| align="right" | 
+|-
+| bgcolor="gold" |
+|'''Ramiro Velasco Romero'''<br/>Lidia Flores Escobar
+| ''Izquierda Unida''
+| align="right" | 16&nbsp;137
+| align="right" | 0,98
+| align="right" | 
+| align="right" | 
+|-
+| bgcolor="white" |
+|'''[[Fernando Untoja|Fernando Untoja Choque]]'''<br/>Tomás Ticuasi Eritaruqui
+| Movimiento Katarista Nacional
+| align="right" | 12&nbsp;681
+| align="right" | 0,77
+| align="right" | 
+| align="right" | 
+|-
+| bgcolor="green" |
+|'''Óscar Bonifáz Gutiérrez'''<br/>[[Enriqueta Ulloa|Nelly Enriqueta Ulloa Mealla]]
+| Organización&nbsp;Social&nbsp;de&nbsp;Independientes
+| align="right" | 8096
+| align="right" | 0,49
+| align="right" | 
+| align="right" | 
+|-
+| bgcolor="darkgreen" |
+|'''Carlos Valverde Barbery'''<br/>José&nbsp;Roberto&nbsp;Caballero&nbsp;Oropeza
+| Movimiento Federalista Democrático
+| align="right" | 6269
+| align="right" | 0,38
+| align="right" | 
+| align="right" | 
+|-
+| colspan="3" |'''Votos válidos'''
+| align="right" |'''1&nbsp;647&nbsp;710'''
+| align="right" |'''68,68'''
+| align="right" | 
+| align="right" | 
+|-
+| colspan="3" | Votos en blanco
+| align="right" | 37&nbsp;071
+| align="right" | 2,14
+| align="right" | 
+| align="right" | 
+|-
+| colspan="3" | Votos nulos
+| align="right" | 46&nbsp;528
+| align="right" | 2,69
+| align="right" | 
+| align="right" | 
+|-
+| colspan="3" |'''Total de votos emitidos'''
+| align="right" |'''1&nbsp;731&nbsp;309'''
+| align="right" |'''72,16'''
+| align="right" |'''130'''
+| align="right" |'''27'''
+|-
+| colspan="3" |'''Inscritos'''
+| align="right" |'''2&nbsp;399&nbsp;197'''
+| align="right" |'''100,00'''
+| align="right" | 
+| align="right" | 
+|-
+| colspan="3" | Abstención
+| align="right" | 667&nbsp;888
+| align="right" | 27,84
+| align="right" | 
+| align="right" | 
+|-
+| colspan="8" align="left" |Fuente: Nohlen.<ref>[[Dieter Nohlen|Nohlen, D]] (2005) ''Elections in the Americas: A data handbook, Volume II'', p133 ISBN 978-0-19-928358-3</ref>
+|}
+
+===Resultados por departamento===
+{| class="wikitable sortable" style="text-align:right"
+!Departamento
+![[Acción Democrática Nacionalista|ADN]]-[[Movimiento de Izquierda Revolucionaria (Bolivia)|MIR]]-[[Partido Demócrata Cristiano (Bolivia)|PDC]]-[[Frente Revolucionario de Izquierda|FRI]]
+![[Movimiento Nacionalista Revolucionario|MNR]]-[[Movimiento Revolucionario Túpac Katari de Liberación|MRTKL]]
+![[Unión Cívica Solidaridad|UCS]]
+![[Conciencia de Patria|CONDEPA]]
+!Otros
+|-
+| align="left" |[[Departamento del Beni|Beni]]
+|36.93%
+|41.40%
+|11.52%
+|1.25%
+|8.89%
+|-
+| align="left" |[[Departamento de Chuquisaca|Chuquisaca]]
+|26.23%
+|31.95%
+|12.67%
+|2.52%
+|26.62%
+|-
+| align="left" |[[Departamento de Cochabamba|Cochabamba]]
+|21.05%
+|40.45%
+|18.75%
+|3.73%
+|16.02%
+|-
+| align="left" |[[Departamento de La Paz (Bolivia)|La Paz]]
+|13.85%
+|31.33%
+|10.52%
+|30.58%
+|13.72%
+|-
+| align="left" |[[Departamento de Oruro|Oruro]]
+|18.24%
+|33.27%
+|20.31%
+|11.71%
+|16.47%
+|-
+| align="left" |[[Departamento de Pando|Pando]]
+|50.72%
+|33.09%
+|6.96%
+|0.43%
+|8.80%
+|-
+| align="left" |[[Departamento de Potosí|Potosí]]
+|22.58%
+|30.65%
+|19.48%
+|6.29%
+|21.00%
+|-
+| align="left" |[[Departamento de Santa Cruz (Bolivia)|Santa Cruz]]
+|26.98%
+|40.52%
+|13.01%
+|4.35%
+|15.15%
+|-
+| align="left" |[[Departamento de Tarija|Tarija]]
+|30.29%
+|42.34%
+|13.79%
+|1.76%
+|11.82%
+|- class="sortbottom"
+| colspan="6" align="left" |Fuente: [http://www.electiondataarchive.org Constituency-Level Election Archive]
+|}
+
+=== Votación del Congreso ===
+Gonzalo Sánchez de Lozada fue el único candidato en la elección llevada a cabo en el Congreso, y fue apoyado por su propia coalición entre el [[Movimiento Nacionalista Revolucionario]] y el [[Movimiento Revolucionario Túpac Katari de Liberación]], así como la [[Unidad Cívica Solidaridad]] y el [[Movimiento Bolivia Libre]]. Todos los demás partidos se abstuvieron en la votación realizada el 5 de agosto de 1993.<ref>Walter Q Morales (2003) ''A brief history of Bolivia'' New York: Facts On File, p205</ref><ref>{{cita web |url=https://elpais.com/diario/1993/08/06/internacional/744588012_850215.html |título=Sánchez de Lozada, presidente de Bolivia |obra=El País |fecha=6 de agosto de 1993 |fechaacceso=2 de noviembre de 2018}}</ref>
+
+{| class=wikitable style=text-align:right
+!colspan=2| Candidato
+!Partido
+!Votos
+!%
+|-
+|bgcolor=pink| ||align=left|[[Gonzalo Sánchez de Lozada]]||align=left|[[Movimiento Nacionalista Revolucionario|MNR]]–[[Movimiento Revolucionario Túpac Katari de Liberación|MRTKL]]-[[Unidad Cívica Solidaridad|UCS]]-[[Movimiento Bolivia Libre|MBL]]||97||100
+|-
+|align=left colspan=3|Votos en blanco y nulos||0||–
+|-
+|align=left colspan=3|'''Total'''||'''97'''||'''100'''
+|-
+|align=left colspan=3|Votantes registrados / Participación||157||61.8
+|-
+|align=left colspan=5|Fuente: Morales.
+|}
+
+== Referencias ==
+{{listaref}}
+
+{{Control de autoridades}}
+[[Categoría:Elecciones generales de Bolivia|1993]]
+[[Categoría:Elecciones en América en 1993|Bolivia]]
+[[Categoría:Bolivia en 1993]]

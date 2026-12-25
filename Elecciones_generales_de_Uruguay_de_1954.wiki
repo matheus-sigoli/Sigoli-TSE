@@ -1,0 +1,382 @@
+{{Ficha de elección
+| compacto=si
+| ancho = 44
+| nombre_elección = Elecciones generales de Uruguay de 1954
+| país =Uruguay
+| tipo = [[Consejo Nacional de Gobierno]]
+| encurso = no
+| elección_anterior = Elecciones generales de Uruguay de 1950
+| fecha_anterior = 1950
+| siguiente_elección = Elecciones generales de Uruguay de 1958
+| siguiente_fecha = 1958
+| fecha_elección = Domingo 28 de noviembre de 1954
+| registrados = 1295502
+| participación = 67.86
+| participación_ant = 70.52
+| válidos = 879242
+
+<!--       Partido Colorado            -->
+| ancho1 = 35
+| género1 = 
+| imagen1 = File:Flag of Colorado Party (Uruguay).svg
+| candidato1 = [[Batllismo|Batllismo (Lista 15)]]
+| color1 = {{Color político|Partido Colorado (Uruguay)}}
+| partido1 = [[Partido Colorado (Uruguay)|Partido Colorado]]
+| votos1 = 444429
+| porcentaje1 = 50.55
+| senadores1   = 17 
+| diputados1   = 51
+|diputados1_ant   = 53
+|senadores1_ant   = 17
+
+<!--           Partido Nacional      -->
+| ancho2 = 35
+| género2 = 
+| imagen2 = File:Flag of the National Party (Uruguay).svg
+| candidato2 = [[Herrerismo]]
+| color2 = {{Color político|Partido Nacional (Uruguay)}}
+| partido2 = [[Partido Nacional (Uruguay)|Partido Nacional]]
+| votos2 = 309818
+| porcentaje2 = 35.24
+| senadores2   = 11
+| diputados2    = 35
+|diputados2_ant   = 31
+|senadores2_ant   = 10
+
+<!--      Unión Cívica       -->
+| ancho3 = 35
+| imagen3 = File:Unión Cívica (Uruguay)(logo).jpg
+| género3 =
+| candidato3 = 
+| color3 =  #0000FF
+| partido3 = [[Unión Cívica (Uruguay)|Unión Cívica]]
+| votos3 = 44255
+| porcentaje3 = 5.03
+| senadores3  = 1
+| diputados3   = 5
+|diputados3_ant    = 4
+|senadores3_ant    = 1
+
+<!--      Partido Nacional Independiente   -->
+| ancho4 = 35
+| imagen4 = File:Flag of the National Party (Uruguay) (1897-1904).svg
+| género4  =
+| candidato4 = 
+| color4 =  darkblue
+| partido4 = [[Partido Nacional Independiente (Uruguay)|Partido Nacional Independiente]]
+| votos4 = 32341
+| porcentaje4 = 3.68
+| senadores4  = 1
+| diputados4   = 3
+|diputados4_ant      = 7
+|senadores4_ant      = 2
+
+<!--      Partido Socialista   -->
+| ancho5 = 35
+| imagen5 = Archivo:600px solid HEX-007500.svg|border|30px
+| candidato5 =
+| color5 =  #4AA256
+| partido5 = [[Partido Socialista del Uruguay|Partido Socialista]]
+| votos5 = 28704
+| porcentaje5 = 3.26
+| senadores5  = 1
+| diputados5   = 3
+|diputados5_ant      = 2
+|senadores5_ant      = 0
+
+<!--     Partido Comunista   -->
+| ancho6 = 35
+| imagen6 = File:Hammer&SickleFlag02.svg
+| género6  =
+| candidato6 = 
+| color6 =  #8B0000
+| partido6 = [[Partido Comunista (Uruguay)|Partido Comunista]]
+| votos6 = 19541
+| porcentaje6 = 2.22
+| senadores6  = 0
+| diputados6   = 2
+|diputados6_ant   = 2
+|senadores6_ant   = 0
+
+|mapa               = File:Resultados de las elecciones al Consejo Nacional de Gobierno de Uruguay de 1954 por departamento.svg
+|mapa_tamaño        = 300px
+|mapa_título        = Resultados por departamento
+|leyenda_mapa1      = {{leyenda|{{Color político|Partido Colorado (Uruguay)}}|[[Partido Colorado (Uruguay)|Partido Colorado]]|texto2=15}}
+|leyenda_mapa2      = {{leyenda|{{Color político|Partido Nacional (Uruguay)}}|[[Partido Nacional (Uruguay)|Partido Nacional]]|texto2=&nbsp;4&nbsp;|color2=white}}
+
+|diagrama_título    = Composición del Senado
+|diagrama           = Archivo:Elecciones generales de Uruguay de 1954 (Senado).svg
+|diagrama_tamaño    = 300px
+|leyenda1          = {{leyenda|#4AA256|[[Partido Socialista del Uruguay|Partido Socialista]]|texto2=&nbsp;1&nbsp;}} {{leyenda|{{Color político|Partido Colorado (Uruguay)}}|[[Partido Colorado (Uruguay)|Partido Colorado]]|texto2=17}}
+|leyenda2          =  {{leyenda|{{Color político|Unión Cívica (Uruguay)}}|[[Unión Cívica (Uruguay)|Unión Cívica]]|texto2=&nbsp;1&nbsp;|color2=white}} {{leyenda|{{Color político|Partido Nacional (Uruguay)}}|[[Partido Nacional (Uruguay)|Partido Nacional]]|texto2=11|color2=white}} {{leyenda|{{Color político|Partido Nacional Independiente (Uruguay)}}|[[Partido Nacional Independiente (Uruguay)|Partido Nacional Independiente]]|texto2=&nbsp;1&nbsp;|color2=white}}
+
+|diagrama2_título     = Composición de la Cámara de Representantes
+|diagrama2            = Archivo:Elecciones generales de Uruguay de 1954 (Representantes).svg
+|diagrama2_tamaño     = 300px
+|leyenda1_2          = {{leyenda|#8B0000|[[Partido Comunista del Uruguay|Partido Comunista]]|texto2=&nbsp;2&nbsp;}} {{leyenda|#4AA256|[[Partido Socialista del Uruguay|Partido Socialista]]|texto2=&nbsp;3&nbsp;}} {{leyenda|{{Color político|Partido Colorado (Uruguay)}}|[[Partido Colorado (Uruguay)|Partido Colorado]]|texto2=51}}
+|leyenda2_2          =  {{leyenda|{{Color político|Unión Cívica (Uruguay)}}|[[Unión Cívica (Uruguay)|Unión Cívica]]|texto2=&nbsp;5&nbsp;|color2=white}} {{leyenda|{{Color político|Partido Nacional (Uruguay)}}|[[Partido Nacional (Uruguay)|Partido Nacional]]|texto2=35|color2=white}} {{leyenda|{{Color político|Partido Nacional Independiente (Uruguay)}}|[[Partido Nacional Independiente (Uruguay)|Partido Nacional Independiente]]|texto2=&nbsp;3&nbsp;|color2=white}}
+
+| cargo = [[Archivo:Coat of arms of Uruguay.svg|35px]] [[Consejo Nacional de Gobierno]]
+| predecesor =[[Consejo Nacional de Gobierno 1952-1955]]
+| partido_predecesor = [[Partido Colorado (Uruguay)|Partido Colorado]] [[Archivo:Flag of Colorado Party (Uruguay).svg|20px]]
+| sucesor = [[Consejo Nacional de Gobierno 1955-1959]]
+| partido_sucesor = [[Partido Colorado (Uruguay)|Partido Colorado]] [[Archivo:Flag of Colorado Party (Uruguay).svg|20px]]
+}}
+Las '''elecciones de 1954''' llevadas a cabo en [[Uruguay]] el domingo 28 de noviembre de ese año, tenían como propósito la elección del gobierno nacional, y de todos los miembros del [[Asamblea General de Uruguay|Poder Legislativo]].
+
+== Generalidades ==
+De acuerdo con la [[Constitución de Uruguay de 1952|Constitución de 1952]], se eligieron los miembros del [[Consejo Nacional de Gobierno]], ejecutivo colegiado de 9 integrantes.
+
+Nuevamente hubo un triunfo electoral del [[Partido Colorado (Uruguay)|Partido Colorado]]; el mismo obtuvo 6 bancas en este [[Consejo Nacional de Gobierno 1955-1959|Consejo Nacional de Gobierno]] para la [[Lista 15]]: [[Luis Batlle Berres]], [[Alberto Fermín Zubiría]], [[Arturo Lezama]], [[Carlos L. Fischer]], [[Justino Zavala Muniz]] y [[Zoilo Chelle]]. Las otras 3 bancas fueron para el [[Partido Nacional (Uruguay)|Partido Nacional]]: [[Luis Alberto de Herrera]], [[Ramón Viña]] y [[Daniel Fernández Crespo]]. Los cuatro primeros presidieron sucesivamente este Consejo Nacional de Gobierno.
+
+Junto a la elección del Poder Ejecutivo colegiado, se votaron los cargos de los 31 [[senado]]res y 99 [[diputado]]s.
+
+== Postulantes ==
+En esta elección rigió el entonces usual sistema de [[Ley de lemas|doble voto simultáneo]], por el cual cada partido podía presentar múltiples listas simultáneas de candidatos al Consejo Nacional de Gobierno. Los comparecientes fueron:<ref>[https://web.archive.org/web/20090628185934/http://www.corteelectoral.gub.uy/gxpfiles/elecciones/elecciones_nacionales_1954.htm Corte Electoral, elecciones de 1954]</ref><ref>
+{{Cita web |url=http://www.corteelectoral.gub.uy:85/Web34y49hojasvot.nsf/Principal?OpenView&Start=1&Count=30&Expand=14&BaseTarget=_top#14 |título=Hojas de votación de 1954 |fechaacceso=3 de junio de 2009 |urlarchivo=https://web.archive.org/web/20120204141530/http://www.corteelectoral.gub.uy:85/Web34y49hojasvot.nsf/Principal?OpenView&Start=1&Count=30&Expand=14&BaseTarget=_top#14 |fechaarchivo=4 de febrero de 2012 }}
+</ref>
+
+{| class="wikitable"
+|- style="background:#efefef;"
+! Colspan=2|Partido !!Listas encabezadas por:!! Lista
+|-
+|rowspan=3 bgcolor={{Color político|Partido Colorado (Uruguay)}}|
+|rowspan=3| [[Partido Colorado (Uruguay)|Partido Colorado]] 
+|'''[[Luis Batlle Berres]], [[Alberto Fermín Zubiría]], [[Arturo Lezama]], [[Carlos Fischer]], [[Justino Zavala Muniz]], [[Zoilo Chelle]]''' 
+| [[Batllismo]] ([[Lista 15]]) (ganadora)
+|-
+|[[Orestes Lanza]], [[Eduardo Acevedo Álvarez]], [[Giordano Bruno Eccher]], [[Daniel Castellanos]], [[Álvaro Correa Moreno]], [[Federico García Capurro]]
+|[[Lista 14]]
+|-
+|[[César Charlone (político)|César Charlone]], Roberto Barreira, Manuel Troncoso, Carlos Vilaró Rubio, Arsenio Bargo, Juan Rodríguez López 
+|[[Unión Colorada y Batllista]]
+|-
+|rowspan=3 bgcolor={{Color político|Partido Nacional (Uruguay)}}|
+|rowspan=3| [[Partido Nacional (Uruguay)|Partido Nacional]] 
+|[[Luis Alberto de Herrera]], [[Ramón Viña]], [[Francisco Gilmet]], [[Ángel María Cusano]], [[Aparicio Méndez]], [[Pedro Besozzi]]
+|[[Herrerismo]]
+|-
+|[[Daniel Fernández Crespo]], [[Eduardo Víctor Haedo]], [[Salvador Ferrer Serra]], [[Gervasio de Posadas Belgrano]], [[José Antonio Varela]], [[Luis Puig]] 
+|[[Movimiento Popular Nacionalista]]
+|-
+|[[Pantaleón Astiazarán]], [[Alberto Gallinal Heber]], [[Gilberto García Selgas]], [[Saturno Irureta Goyena]], [[José Pedro Urioste]], [[Basilio Antúnez Muñoz]] 
+|[[Reconstrucción Blanca]]
+|-
+|bgcolor=darkblue|
+| [[Partido Nacional Independiente (Uruguay)|Partido Nacional Independiente]] 
+|[[Arturo Lussich]], Alberto Roldán, [[Juan Andrés Ramírez Chain|Juan Andrés Ramírez]], [[Eduardo Bottinelli]], Ángel Aiçaguer, José Pedro Aramendía
+|-
+|bgcolor=#0000FF|
+| [[Unión Cívica del Uruguay]] 
+|[[Dardo Regules]], [[Julio García Otero]], Luis Zaffaroni, [[Eduardo Cayota]], José Miranda, [[Ignacio Zorrilla de San Martín]]
+|-
+|bgcolor=#4AA256|
+|[[Partido Socialista del Uruguay]] 
+|[[Emilio Frugoni]], [[Roberto Ibáñez]], [[Líber Troitiño]], [[Adolfo Montiel Ballesteros]], [[Pablo Purriel]], [[Constancio Castells]]
+|-
+|bgcolor=#8B0000|
+|[[Partido Comunista del Uruguay]] 
+|[[Eugenio Gómez]], [[Julia Arévalo de Roche]], [[Juan Francisco Pazos (médico)|Juan Francisco Pazos]]
+|-
+|bgcolor=gray|
+|Partido Frente Anticolegialista del Pueblo 
+|[[Pedro Zarralde Morlán]]
+|}
+
+== Resultados ==
+{| border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse; font-size: 95%"
+|- bgcolor="#ececec"
+! Partido político !! Sublema !! Votos <br />al sublema !! Porcentaje <br />en el total !! [[Consejo Nacional de Gobierno|Consejo Nacional<br> de Gobierno]] !! Votos al partido !! Porcentaje !! Senadores !! Diputados
+|-
+|rowspan="4" style="background:lightblue"|[[Archivo:Flag of Colorado Party (Uruguay).svg|30px]] [[Partido Colorado (Uruguay)|Partido Colorado]]||style="background:lightblue"| '''[[Lista 15]]''' || style="background:lightblue" | '''254.648 ''' || style="background:lightblue" | '''28,96%''' ||style="background:lightblue"| <small>{{Ficha de partido político/escaños|6|9|hex={{Color político|Partido Colorado (Uruguay)}}}}</small>||rowspan="4" style="background:lightblue" | '''444.429''' || rowspan="4" style="background:lightblue" | '''50,55%''' ||rowspan="4" style="background:lightblue" |  <small>{{Ficha de partido político/escaños|17|31|hex={{Color político|Partido Colorado (Uruguay)}}}}</small>|| rowspan="4" style="background:lightblue" |  <small>{{Ficha de partido político/escaños|51|99|hex={{Color político|Partido Colorado (Uruguay)}}}}</small>
+|-
+|[[Lista 14]] || 180.164 || 20,49% || <small>{{Ficha de partido político/escaños|0|9|hex={{Color político|Partido Colorado (Uruguay)}}}}</small>
+|-
+|[[Unión Colorada y Batllista]] || 9.292 || 1,06% || <small>{{Ficha de partido político/escaños|0|9|hex={{Color político|Partido Colorado (Uruguay)}}}}</small>
+|-
+|''Comp. al lema''|| ''325'' ||colspan="2"| ''0,04%''  
+|-
+|rowspan="4"|[[Archivo:Flag of the National Party (Uruguay).svg |30px]] '''[[Partido Nacional (Uruguay)|Partido Nacional]]''' || [[Herrerismo]] || 160.738 || 18,28% || <small>{{Ficha de partido político/escaños|2|9|hex={{Color político|Partido Nacional (Uruguay)}}}}</small>|| rowspan="4"| 309.818 || rowspan="4"| 35,24% ||rowspan="4"| <small>{{Ficha de partido político/escaños|11|31|hex={{Color político|Partido Nacional (Uruguay)}}}}</small>|| rowspan="4"|  <small>{{Ficha de partido político/escaños|35|99|hex={{Color político|Partido Nacional (Uruguay)}}}}</small>
+|-
+|[[Movimiento Popular Nacionalista]] || 112.124 || 12,75% || <small>{{Ficha de partido político/escaños|1|9|hex={{Color político|Partido Nacional (Uruguay)}}}}</small> 
+|-
+|[[Reconstrucción Blanca]] || 36.818 || 4,19% || <small>{{Ficha de partido político/escaños|0|9|hex={{Color político|Partido Nacional (Uruguay)}}}}</small> 
+|-
+|''Comp. al lema''|| ''138'' ||colspan="2"| ''0,02%''   
+|-
+|colspan="4"| [[Archivo:Flag of None.svg|border|30px]] [[Unión Cívica del Uruguay]] || <small>{{Ficha de partido político/escaños|0|9|hex=#0000FF}}</small> || 44.255 || 5,03% || <small>{{Ficha de partido político/escaños|1|31|hex=#0000FF}}</small> ||  <small>{{Ficha de partido político/escaños|5|99|hex=#0000FF}}</small>
+|-
+|colspan="4"| [[Archivo:Flag of None.svg|border|30px]] [[Partido Nacional Independiente (Uruguay)|Partido Nacional Independiente]] || <small>{{Ficha de partido político/escaños|0|9|hex=darkblue}}</small> || 32.341 || 3,68% || <small>{{Ficha de partido político/escaños|1|31|hex=darkblue}}</small> ||  <small>{{Ficha de partido político/escaños|3|99|hex=darkblue}}</small>
+|-
+|colspan="4"| [[Archivo:Flag of None.svg|border|30px]] [[Partido Socialista del Uruguay]] || <small>{{Ficha de partido político/escaños|0|9|hex=#4AA256}}</small> || 28.704 || 3,26% || <small>{{Ficha de partido político/escaños|1|31|hex=#4AA256}}</small> ||  <small>{{Ficha de partido político/escaños|3|99|hex=#4AA256}}</small>
+|-
+|colspan="4"| [[Archivo:Flag of None.svg|border|30px]] [[Partido Comunista de Uruguay]] || <small>{{Ficha de partido político/escaños|0|9|hex=#8B0000}}</small> || 19.541 || 2,22% || <small>{{Ficha de partido político/escaños|0|31|hex=#8B0000}}</small> ||  <small>{{Ficha de partido político/escaños|2|99|hex=#8B0000}}</small>
+|-
+|colspan="4"| [[Archivo:Flag of None.svg|border|30px]] 	Frente Anticolegialista del Pueblo || <small>{{Ficha de partido político/escaños|0|9|hex=#f62725}}</small> || 89 || 0,01% || <small>{{Ficha de partido político/escaños|0|31|hex=#2ee600}}</small> ||  <small>{{Ficha de partido político/escaños|0|99|hex=#2ee600}}</small>
+|-
+|colspan="4"| [[Archivo:Flag of None.svg|border|30px]] Partido Obrero  || <small>{{Ficha de partido político/escaños|0|9|hex=#f62725}}</small> || 65 || 0,01% || <small>{{Ficha de partido político/escaños|0|31|hex=#2ee600}}</small> ||  <small>{{Ficha de partido político/escaños|0|99|hex=#2ee600}}</small>
+|-
+|colspan="4"|'''Total de votos validos'''||colspan="5"|'''879.242'''
+|-
+|colspan="4"|'''Total de electores habilitados'''||colspan="5"|'''1.295.502'''
+|}
+
+== Elecciones municipales ==
+[[File:Resultados de las elecciones al Consejo Nacional de Gobierno de Uruguay de 1954 por departamento.svg|thumb|right|250px|Resultados finales de las elecciones departamentales de 1958:
+{{leyenda|{{Color político|Partido Colorado (Uruguay)}}|Partido Colorado|texto2=15}}
+{{leyenda|{{Color político|Partido Nacional (Uruguay)}}|Partido Nacional|texto2=4|color2=black}}]]
+Simultáneamente, se realizaron las elecciones de 19 Concejos Departamentales (gobiernos municipales colegiados) y de las respectivas Juntas Departamentales. Fueron elegidos 7 representantes de Montevideo y 5 de cada uno de los departamentos restantes. Hubo mayoría blanca (Partido Nacional) en Treinta y Tres, Cerro Largo, Flores y Durazno, y en los demás departamentos mayoría colorada (Partido Colorado).<ref>[https://web.archive.org/web/20081209022831/http://www.corteelectoral.gub.uy/gxpfiles/elecciones/elecciones_departamentales_1954.htm Resultados de las elecciones departamentales de 1954]</ref>
+
+{| class="wikitable sortable" style="text-align:center; font-size:90%"
+|-
+!width="100" style="background-color:#CCCCCC"|Departamento
+!width="500" style="background-color:#CCCCCC"|Integrantes del Consejo electo
+!width="100" style="background-color:#CCCCCC"|Partido
+|-
+|align="center" rowspan=2|[[Departamento de Artigas|Artigas]]
+|align="center"|Por la mayoría: Walter J. Otheix, Amado Ipar y Venancio L. Riani
+|align="center"|[[Partido Colorado (Uruguay)|Partido Colorado]]
+|-
+|align="center"|Por la minoría: Gregorio Medina Suárez y Santiago Belzarena
+|align="center"|[[Partido Nacional (Uruguay)|Partido Nacional]]
+|-
+|align="center" rowspan=2|[[Departamento de Canelones|Canelones]]
+|align="center"|Por la mayoría: Rivera Berreta, Florencio Core y Abraham Apud
+|align="center"|[[Partido Colorado (Uruguay)|Partido Colorado]]
+|-
+|align="center"|Por la minoría: José Torres García y Domingo Gallo
+|align="center"|[[Partido Nacional (Uruguay)|Partido Nacional]]
+|-
+|align="center" rowspan=2|[[Departamento de Cerro Largo|Cerro Largo]]
+|align="center"|Por la mayoría: Rufino Pérez, José Abraham Lamas y Saviniano Pérez
+|align="center"|[[Partido Nacional (Uruguay)|Partido Nacional]]
+|-
+|align="center"|Por la minoría: Juan Carlos Martino y Julio C. Costa Lemes
+|align="center"|[[Partido Colorado (Uruguay)|Partido Colorado]]
+|-
+|align="center" rowspan=2|[[Departamento de Colonia|Colonia]]
+|align="center"|Por la mayoría: Héctor Curuchet, Carlos Dalmás y Guillermo Newton
+|align="center"|[[Partido Colorado (Uruguay)|Partido Colorado]]
+|-
+|align="center"|Por la minoría: Isabelino Arocena y Erico Texeira Nunes
+|align="center"|[[Partido Nacional (Uruguay)|Partido Nacional]]
+|-
+|align="center" rowspan=2|[[Departamento de Durazno|Durazno]]
+|align="center"|Por la mayoría: Athaualpa Rodríguez, Juan J. Apolo y Juan G. González
+|align="center"|[[Partido Nacional (Uruguay)|Partido Nacional]]
+|-
+|align="center"|Por la minoría: Tomás Parallada y Pedro Antonaccio
+|align="center"|[[Partido Colorado (Uruguay)|Partido Colorado]]
+|-
+|align="center" rowspan=2|[[Departamento de Flores|Flores]]
+|align="center"|Por la mayoría: Ciro Ciompi, Angel F. Ferrari y Alfredo J. Puig Spangenberg
+|align="center"|[[Partido Nacional (Uruguay)|Partido Nacional]]
+|-
+|align="center"|Por la minoría: Francisco Yelpo y Severino C. Trotta
+|align="center"|[[Partido Colorado (Uruguay)|Partido Colorado]]
+|-
+|align="center" rowspan=2|[[Departamento de Florida|Florida]]
+|align="center"|Por la mayoría: Alfredo de Castro, Amadeo Rodríguez y Julián Peluffo Fortunatto
+|align="center"|[[Partido Colorado (Uruguay)|Partido Colorado]]
+|-
+|align="center"|Por la minoría: Faustino Harrison y Antonio M. Fernández
+|align="center"|[[Partido Nacional (Uruguay)|Partido Nacional]]
+|-
+|align="center" rowspan=2|[[Departamento de Lavalleja|Lavalleja]]
+|align="center"|Por la mayoría: Sarandí Martorell, Armando D. Torterolo y Luis A. Carresse
+|align="center"|[[Partido Colorado (Uruguay)|Partido Colorado]]
+|-
+|align="center"|Por la minoría: Belitardo Pintos Wells y Gregorio Santos
+|align="center"|[[Partido Nacional (Uruguay)|Partido Nacional]]
+|-
+|align="center" rowspan=2|[[Departamento de Maldonado|Maldonado]]
+|align="center"|Por la mayoría: Martin S. Marzano, Ricardo E. Costa y Armando Pérez Luaces
+|align="center"|[[Partido Colorado (Uruguay)|Partido Colorado]]
+|-
+|align="center"|Por la minoría: Victoriano R. Suárez y Francisco Salazar
+|align="center"|[[Partido Nacional (Uruguay)|Partido Nacional]]
+|-
+|align="center" rowspan=2|[[Departamento de Montevideo|Montevideo]]
+|align="center"|Por la mayoría: José Acquistapace, Alba R. de Previtali, Edmundo Sisto y  Juan C. Pravia
+|align="center"|[[Partido Colorado (Uruguay)|Partido Colorado]]
+|-
+|align="center"|Por la minoría: Juan E. Pivel Devoto, Julio Hugalde y Luis M. Guarnaschelli
+|align="center"|[[Partido Nacional (Uruguay)|Partido Nacional]]
+|-
+|align="center" rowspan=2|[[Departamento de Paysandú|Paysandú]]
+|align="center"|Por la mayoría: Jorge A. Castiglioni, Américo Raffaglio y  Lucas Sierra Porro
+|align="center"|[[Partido Colorado (Uruguay)|Partido Colorado]]
+|-
+|align="center"|Por la minoría: Aníbal Mojoli y Silvio T. Michelini
+|align="center"|[[Partido Nacional (Uruguay)|Partido Nacional]]
+|-
+|align="center" rowspan=2|[[Departamento de Río Negro|Río Negro]]
+|align="center"|Por la mayoría: Raúl A. Silva, Ricardo Hodges y Humberto Frangella
+|align="center"|[[Partido Colorado (Uruguay)|Partido Colorado]]
+|-
+|align="center"|Por la minoría: Pedro Irigoyen Olachea y Roque Donato
+|align="center"|[[Partido Nacional (Uruguay)|Partido Nacional]]
+|-
+|align="center" rowspan=2|[[Departamento de Rivera|Rivera]]
+|align="center"|Por la mayoría: Guido Machado Brum, Cipriano González y Bernardo Ferreira Ávila
+|align="center"|[[Partido Colorado (Uruguay)|Partido Colorado]]
+|-
+|align="center"|Por la minoría: Arturo Grau Rossell y Claudio Barboza
+|align="center"|[[Partido Nacional (Uruguay)|Partido Nacional]]
+|-
+|align="center" rowspan=2|[[Departamento de Rocha|Rocha]]
+|align="center"|Por la mayoría: Victor Galcerán Fonseca, Roberto Bertolini e Alcides Cambre
+|align="center"|[[Partido Colorado (Uruguay)|Partido Colorado]]
+|-
+|align="center"|Por la minoría: Héctor Fernández Graña y Antonio Arboleya
+|align="center"|[[Partido Nacional (Uruguay)|Partido Nacional]]
+|-
+|align="center" rowspan=2|[[Departamento de Salto|Salto]]
+|align="center"|Por la mayoría: Juan H. Paiva, [[Ramón J. Vinci]] y Nelson S. Migliaro
+|align="center"|[[Partido Colorado (Uruguay)|Partido Colorado]]
+|-
+|align="center"|Por la minoría: Fernando Lucas Gafree y José A. Varela
+|align="center"|[[Partido Nacional (Uruguay)|Partido Nacional]]
+|-
+|align="center" rowspan=2|[[Departamento de San José|San José]]
+|align="center"|Por la mayoría: Francisco S. Donato, Ricardo Roquero y Fernando Etchemendy
+|align="center"|[[Partido Colorado (Uruguay)|Partido Colorado]]
+|-
+|align="center"|Por la minoría: Luis I. Ordeig y Rogelio Camy Arguinarena
+|align="center"|[[Partido Nacional (Uruguay)|Partido Nacional]]
+|-
+|align="center" rowspan=2|[[Departamento de Soriano|Soriano]]
+|align="center"|Por la mayoría: Pedro J. Echezarreta, Fernando Visetti y Alcides Cendoya
+|align="center"|[[Partido Colorado (Uruguay)|Partido Colorado]]
+|-
+|align="center"|Por la minoría: Roque O. Gil y Julio E. Correa
+|align="center"|[[Partido Nacional (Uruguay)|Partido Nacional]]
+|-
+|align="center" rowspan=2|[[Departamento de Tacuarembó|Tacuarembó]]
+|align="center"|Por la mayoría: Orestes C. Vidal, Tomás V. Puntigliano y Baudilio Núñez Mendaro
+|align="center"|[[Partido Colorado (Uruguay)|Partido Colorado]]
+|-
+|align="center"|Por la minoría: Pedro M. Chiesa y Aristóteles Macedo
+|align="center"|[[Partido Nacional (Uruguay)|Partido Nacional]]
+|-
+|align="center" rowspan=2|[[Departamento de Treinta y Tres|Treinta y Tres]]
+|align="center"|Por la mayoría: Ortelio Méndez Techera, Antonio Magallanes y Genaro García
+|align="center"|[[Partido Nacional (Uruguay)|Partido Nacional]]
+|-
+|align="center"|Por la minoría: Raúl Fassio Campos y Virgilio de León
+|align="center"|[[Partido Colorado (Uruguay)|Partido Colorado]]
+|-
+|}
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+{{commonscat|1954 Uruguayan general election}}
+* [https://web.archive.org/web/20131227132822/http://www.fcs.edu.uy/categoria.php?CatId=83 Banco de datos de política de la Facultad de Ciencias Sociales - Universidad de la República]
+* [https://www.wfu.edu/politics/conference/pub/Chapter%2013%20Buquet%20Chasquetti.pdf Selección de candidatos presidenciales en Uruguay (en inglés; ver tablas al final)]
+
+{{Control de autoridades}}
+[[Categoría:Elecciones de Uruguay de 1954]]
+[[Categoría:Elecciones en 1954|Uruguay]]
+[[Categoría:Uruguay en 1954]]

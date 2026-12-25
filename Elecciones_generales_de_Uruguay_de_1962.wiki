@@ -1,0 +1,412 @@
+{{Ficha de elección
+| compacto=si
+| ancho = 50
+| nombre_elección = Elecciones generales de Uruguay de 1962
+| país =Uruguay
+| tipo = [[Consejo Nacional de Gobierno]]
+| encurso = no
+| elección_anterior = Elecciones generales de Uruguay de 1958
+| fecha_anterior = 1958
+| siguiente_elección = Elecciones generales de Uruguay de 1966
+| siguiente_fecha = 1966
+| fecha_elección = Domingo 25 de noviembre de 1962
+| registrados = 1528239
+| participación = 76.62
+| participación_ant = 71.00
+| válidos = 1171020
+
+<!--            Partido Nacional       -->
+| ancho1 = 35
+| imagen1 = File:Flag of the National Party (Uruguay).svg
+| candidato1 = [[Unión Blanca Democrática]]
+| color1 = {{Color político|Partido Nacional (Uruguay)}}
+| partido1 = [[Partido Nacional (Uruguay)|Partido Nacional]]
+| votos1 = 545029
+| porcentaje1 = 46.54
+| senadores1   = 15
+| diputados1    = 48
+| senadores1_ant  = 17
+| diputados1_ant  = 51
+
+<!--       Partido Colorado            -->
+| ancho2 = 35
+| imagen2 = File:Flag of Colorado Party (Uruguay).svg
+| candidato2 = [[Batllismo|Batllismo (Lista 15)]]
+| color2 = {{Color político|Partido Colorado (Uruguay)}}
+| partido2 = [[Partido Colorado (Uruguay)|Partido Colorado]]
+| votos2 = 521231
+| porcentaje2 = 44.51
+| senadores2   = 14
+| diputados2   = 43
+| senadores2_ant  = 12
+| diputados2_ant  = 38
+
+<!--      Frente Izquierda de Liberación        -->
+| ancho3 = 35
+| imagen3 = Archivo:600px solid Black.svg
+| género3 = 
+| candidato3 =
+| color3 =  Black
+| partido3 = [[Frente Izquierda de Liberación (Uruguay)|Frente Izquierda de Liberación (FIDEL)]]
+| votos3 = 40886
+| porcentaje3 = 3.49
+| senadores3  = 1
+| diputados3   = 3
+| senadores3_ant  = 0
+| diputados3_ant  = 0
+
+<!--      Partido Demócrata Cristiano   -->
+| ancho4 = 35
+| imagen4 = File:Emblema PDC.gif
+| género4  = 
+| candidato4 =
+| color4 =  #FF4500
+| partido4 = [[Partido Demócrata Cristiano (Uruguay)|Partido Demócrata Cristiano]]
+| votos4 = 35703
+| porcentaje4 = 3.05
+| senadores4  = 1
+| diputados4   = 3
+| senadores4_ant  = 0
+| diputados4_ant  = 0
+
+<!--      Partido Unión Popular   -->
+| ancho5 = 35
+| imagen5 =
+| género5  = 
+| candidato5 =
+| color5 =  #f686c1
+| partido5 = [[Unión Popular (Uruguay)|Unión Popular]]
+| votos5 = 27041
+| porcentaje5 = 2.31
+| senadores5  = 0
+| diputados5   = 2
+| senadores5_ant  = 0
+| diputados5_ant  = 0
+
+|mapa               = File:Resultados de las elecciones al Consejo Nacional de Gobierno de Uruguay de 1962 por departamento.svg
+|mapa_tamaño        = 300px
+|mapa_título        = Resultados por departamento
+|leyenda_mapa1      = {{leyenda|{{Color político|Partido Colorado (Uruguay)}}|[[Partido Colorado (Uruguay)|Partido Colorado]]|texto2=&nbsp;5&nbsp;}}
+|leyenda_mapa2      = {{leyenda|{{Color político|Partido Nacional (Uruguay)}}|[[Partido Nacional (Uruguay)|Partido Nacional]]|texto2=14|color2=white}}
+
+|diagrama_título    = Composición del Senado
+|diagrama           = Archivo:Elecciones generales de Uruguay de 1962 (Senado) (Corregido).svg
+|diagrama_tamaño    = 300px
+|leyenda1          = {{leyenda|#000000|[[Partido Comunista de Uruguay|Frente Izquierda de Liberación]]|texto2=&nbsp;1&nbsp;}} {{leyenda|#FF4500|[[Partido Demócrata Cristiano (Uruguay)|Partido Demócrata Cristiano]]|texto2=&nbsp;1&nbsp;}}
+|leyenda2          = {{leyenda|{{Color político|Partido Colorado (Uruguay)}}|[[Partido Colorado (Uruguay)|Partido Colorado]]|texto2=14}} {{leyenda|{{Color político|Partido Nacional (Uruguay)}}|[[Partido Nacional (Uruguay)|Partido Nacional]]|texto2=15|color2=white}}
+
+|diagrama2_título     = Composición de la Cámara de Representantes
+|diagrama2            = Archivo:Elecciones generales de Uruguay de 1962 (Representantes) (Corregido).svg
+|diagrama2_tamaño     = 300px
+|leyenda1_2          = {{leyenda|#000000|[[Partido Comunista de Uruguay|Frente Izquierda de Liberación]]|texto2=&nbsp;3&nbsp;}} {{leyenda|#A020F0|[[Unión Popular (Uruguay)|Unión Popular]]|texto2=&nbsp;2&nbsp;}} {{leyenda|#FF4500|[[Partido Demócrata Cristiano (Uruguay)|Partido Demócrata Cristiano]]|texto2=&nbsp;3&nbsp;}}
+|leyenda2_2          = {{leyenda|{{Color político|Partido Colorado (Uruguay)}}|[[Partido Colorado (Uruguay)|Partido Colorado]]|texto2=43}} {{leyenda|{{Color político|Partido Nacional (Uruguay)}}|[[Partido Nacional (Uruguay)|Partido Nacional]]|texto2=48|color2=white}}
+
+| cargo = [[Archivo:Coat of arms of Uruguay.svg|35px]] [[Consejo Nacional de Gobierno]]
+| predecesor = [[Consejo Nacional de Gobierno 1959-1963]]
+| partido_predecesor = [[Partido Nacional (Uruguay)|Partido Nacional]] [[Archivo:Flag of the National Party (Uruguay).svg|20px]]
+| sucesor =[[Consejo Nacional de Gobierno 1963-1967]]
+| partido_sucesor = [[Partido Nacional (Uruguay)|Partido Nacional]] [[Archivo:Flag of the National Party (Uruguay).svg|20px]]
+|partido1_coalición5=[[Partido Socialista del Uruguay]]|partido2_coalición5=Lista 41 de [[Enrique Erro]]|partido3_coalición5=Otros independientes|partido1_coalición3=[[Partido Comunista del Uruguay]]|partido2_coalición3=[[Movimiento Popular Unitario]]|partido3_coalición3=Sectores batllistas|partido4_coalición3=Otros}}
+Las '''elecciones de 1962''' llevadas a cabo en [[Uruguay]] el domingo 25 de noviembre de ese año, tenían como propósito la elección del gobierno nacional, y de todos los miembros del [[Asamblea General de Uruguay|Poder Legislativo]].
+
+== Generalidades ==
+De acuerdo con la [[Constitución de Uruguay de 1952|Constitución de 1952]], se eligieron los miembros del [[Consejo Nacional de Gobierno 1963-1967|Consejo Nacional de Gobierno]], ejecutivo colegiado de 9 integrantes.
+
+El [[Partido Nacional (Uruguay)|Partido Nacional]] permaneció en el poder, obteniendo 6 bancas en el Consejo Nacional de Gobierno; las otras 3 fueron para el [[Partido Colorado (Uruguay)|Partido Colorado]].
+
+Junto a la elección del Poder Ejecutivo colegiado, se votaron los cargos de los 31 [[senado]]res y 99 [[diputado]]s. El Partido Nacional obtuvo 15 senadores y 48 diputados; el Partido Colorado, 14 senadores y 43 diputados; el Partido Demócrata Cristiano, 1 senador y 3 diputados; el Partido Comunista del Uruguay, también 1 senador y 3 diputados; y la Unión Popular, 2 diputados.
+
+== Postulantes ==
+En esta elección rigió el entonces usual sistema de [[doble voto simultáneo]], por el cual cada partido podía presentar múltiples listas simultáneas de candidatos al Consejo Nacional de Gobierno. Los comparecientes fueron:<ref>{{cita web
+|url=http://www.elpais.com.uy/05/05/11/predit_152194.asp
+|título=Diario EL PAIS - Montevideo - Uruguay <!--Generado por Muro Bot. Puedes ayudar a rellenar esta plantilla-->
+|fechaacceso=2009
+}}</ref><ref>{{cita web
+|url=http://200.40.120.164/05/07/06/predit_161728.asp
+|título=Diario EL PAIS - Montevideo - Uruguay <!--Generado por Muro Bot. Puedes ayudar a rellenar esta plantilla-->
+|fechaacceso=2009
+}}</ref>
+
+{| class="wikitable"
+|- style="background:#efefef;"
+! Colspan=2|Partido !!Candidatos !! Sublema
+|-
+|rowspan=4 bgcolor={{Color político|Partido Nacional (Uruguay)}}|
+|rowspan=4 | [[Partido Nacional (Uruguay)|Partido Nacional]]
+||[[Daniel Fernández Crespo]], [[Luis Giannattasio]], [[Washington Beltrán Mullin]], [[Alberto Héber Usher]], [[Carlos María Penadés]] y [[Washington Guadalupe]] (éste renuncia, asumiendo [[Héctor Lorenzo y Losada]]). 
+| [[Unión Blanca Democrática]]
+|-
+| [[Alberto Arocena]], [[Juan José Gari]], [[Francisco Gilmet]], [[Nicolás Storace Arrosa]], [[Mauro Saravia]] y [[Carlos V. Puig]]
+| "Dr. Luis Alberto de Herrera. Por la Reforma...", representando la alianza del [[Herrerismo]]-[[Liga Federal de Acción Ruralista|Ruralismo]]
+|-
+|[[Pantaleón Astiazarán (político)|Pantaleón Astiazarán]], [[Carlos A. Clulow]], [[Valentín Aznárez]], [[Carlos María Berro]], [[Nicolás Durán y Veiga]] y [[Armando Ibarlucea]]
+|-
+|[[Antonio Fadol]], [[Néstor Delgado]], [[Duilio D. Grandiroli]].
+|-
+|rowspan=3 bgcolor={{Color político|Partido Colorado (Uruguay)}}|
+|rowspan=3| [[Partido Colorado (Uruguay)|Partido Colorado]] 
+|[[Luis Batlle Berres]] y [[Amílcar Vasconcellos]] (electos), sus demás candidatos fueron [[Alberto Abdala]], [[José Acquistapace]], [[Julio Lacarte Muró]], [[Enrique Rodríguez Fabregat]].
+| "[[Batllismo]]", representando a la [[Lista 15]].
+|-
+|[[Óscar Diego Gestido|Óscar Gestido]] (electo), siendo los demás candidatos [[Augusto Legnani]], [[Carlos Manini Ríos]], [[Tabaré Berreta]], [[Esteban Rostagnol Bein]], [[Carlos Viana Aranguren]].
+| "[[Unión Colorada y Batllista]]" 
+|-
+| [[Zelmar Michelini]]; el joven dirigente, hasta hace poco leal a Luis Batlle, había tenido serias desavenencias con éste acerca de las causas de la [[Elecciones generales de Uruguay de 1958|derrota colorada en 1958]], por lo cual presentó su propia agrupación política. También estaba integrada por [[Renán Rodríguez]], [[Esteban Campal]], [[Delfos Roche]], [[Luis I. Garibaldi]], [[Ceibal Artigas]]. 
+|"Por el gobierno del Pueblo", [[Lista 99]]
+|-
+|bgcolor=black|
+|[[Partido Comunista de Uruguay|Frente Izquierda de Liberación]] (FIDEL)
+|Bajo esta denominación compareció el [[Partido Comunista de Uruguay]]; con una lista encabezada por: [[Luis E. Gil Salguero]], [[Enrique Pastorino]], [[Bernabé Michelena]].
+|-
+|bgcolor=#FF4500|
+| [[Partido Demócrata Cristiano (Uruguay)|Partido Demócrata Cristiano del Uruguay]] 
+|Esta novel formación reunió en su seno a los dirigentes [[Unión Cívica (Uruguay)|cívicos]]. Lista encabezada por: [[Juan Vicente Chiarino]], [[Rodolfo Mezzera Álvarez]], [[Horacio Terra Arocena]], [[Eduardo Mac Coll]], [[Julio C. García Otero]], [[Miguel Saralegui]].
+|-
+|bgcolor=#A020F0|
+| [[Unión Popular (Uruguay)|Unión Popular]] 
+|Este partido, fundado por acuerdo del exministro del Partido Nacional [[Enrique Erro]] y el [[Partido Socialista del Uruguay]]. Pero la votación resultó un fracaso, reuniendo apenas 27.041 votos. Encabezaron la lista: [[Enrique Erro]], [[Guillermo Bernhard]], [[Leopoldo C. Agorio]], [[Omar Castro Bianchino]], [[Héctor Amilivia]], [[Juan A. Toledo]].
+|-
+|bgcolor=#E60026|
+| [[Partido Obrero Revolucionario (Uruguay)|Partido Obrero Revolucionario]] 
+| Encabezado por [[Zulma Nogara]]
+|-
+|bgcolor=orange|
+|Partido Movimiento Progresista 
+|Encabezado por [[Omar Díaz]]
+|-
+|bgcolor=yellow|
+| Partido de los Trabajadores 
+| Encabezado por [[Eugenio Gómez]]
+|-
+|bgcolor=pink|
+| Partido Laborista 
+| Encabezado por [[José L. Boix]]
+|-
+|bgcolor=blue|
+| Partido Federal 
+| Encabezado por [[Manuel Sanjurjo]]
+|-
+|bgcolor=silver|
+|Partido por el Departamento de Solís 
+|Encabezado por [[Julio V. Bonjour]]
+|-
+|bgcolor=crimson|
+|[[Movimiento Revolucionario Oriental]] 
+|Encabezado por [[Carlos H. Frade]]
+|}
+
+== Resultados ==
+{| border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse; font-size: 95%"
+|- bgcolor="#ececec"
+! Partido político !! Sublema !! Votos <br />al sublema !! Porcentaje <br />en el total !! [[Consejo Nacional de Gobierno|Consejo Nacional<br> de Gobierno]] !! Votos al partido !! Porcentaje !! Senadores !! Diputados
+|-
+|rowspan="5" style="background:lightblue"|[[Archivo:Flag of the National Party (Uruguay).svg |30px]] '''[[Partido Nacional (Uruguay)|Partido Nacional]]''' ||style="background:lightblue"| '''[[Unión Blanca Democrática]]''' || style="background:lightblue" | '''316.533 ''' || style="background:lightblue" | '''27,03%''' ||style="background:lightblue"| <small>{{Ficha de partido político/escaños|6|9|hex=#80BFFF}}</small>||rowspan="5" style="background:lightblue" | '''545.029''' || rowspan="5" style="background:lightblue" | '''46,54%''' ||rowspan="5" style="background:lightblue" |  <small>{{Ficha de partido político/escaños|15|31|hex={{Color político|Partido Nacional (Uruguay)}}}}</small>|| rowspan="5" style="background:lightblue" |  <small>{{Ficha de partido político/escaños|48|99|hex={{Color político|Partido Nacional (Uruguay)}}}}</small>
+|-
+|[[Herrerismo]]-[[Liga Federal de Acción Ruralista|Ruralismo]] || 227.205 || 19,40% || <small>{{Ficha de partido político/escaños|0|9|hex={{Color político|Partido Nacional (Uruguay)}}}}</small>
+|-
+|[[Pantaleón Astiazarán (político)|Pantaleón Astiazarán]] || 907 || 0,08% || <small>{{Ficha de partido político/escaños|0|9|hex={{Color político|Partido Nacional (Uruguay)}}}}</small>
+|-
+|Antonio Fadol || 27 || 0,00% || <small>{{Ficha de partido político/escaños|0|9|hex={{Color político|Partido Nacional (Uruguay)}}}}</small>
+|-
+|''Adj. al lema''|| ''357'' ||colspan="2"| ''0,03%''  
+|-
+|rowspan="4"| [[Archivo:Flag of Colorado Party (Uruguay).svg|30px]] [[Partido Colorado (Uruguay)|Partido Colorado]] || [[Lista 15]] || 277.259 || 23,68% || <small>{{Ficha de partido político/escaños|2|9|hex={{Color político|Partido Colorado (Uruguay)}}}}</small>|| rowspan="4"| 521.231 || rowspan="4"| 44,51% ||rowspan="4"| <small>{{Ficha de partido político/escaños|14|31|hex={{Color político|Partido Colorado (Uruguay)}}}}</small>|| rowspan="4"|  <small>{{Ficha de partido político/escaños|43|99|hex={{Color político|Partido Colorado (Uruguay)}}}}</small>
+|-
+|[[Unión Colorada y Batllista]] || 167.085 || 14,27% || <small>{{Ficha de partido político/escaños|1|9|hex={{Color político|Partido Colorado (Uruguay)}}}}</small> 
+|-
+|[[Lista 99|Por el Gobierno del Pueblo]] || 76.510 || 6,53% || <small>{{Ficha de partido político/escaños|0|9|hex={{Color político|Partido Colorado (Uruguay)}}}}</small> 
+|-
+|''Adj. al lema''|| ''377'' ||colspan="2"| ''0,03%''  
+|-
+|colspan="4"| [[Archivo:Flag of None.svg|border|30px]] [[Partido Comunista de Uruguay|Frente Izquierda de Liberación]]<ref group=n>Bajo esta denominación compareció el [[Partido Comunista de Uruguay]].</ref> ||<small>{{Ficha de partido político/escaños|0|9|hex=#f62725}}</small> || 40.886 || 3,49% || <small>{{Ficha de partido político/escaños|1|31|hex=#000000}}</small>||  <small>{{Ficha de partido político/escaños|3|99|hex=#000000}}</small>
+|-
+|colspan="4"| [[Archivo:Flag of None.svg|border|30px]] [[Partido Demócrata Cristiano (Uruguay)|Partido Demócrata Cristiano]] || <small>{{Ficha de partido político/escaños|0|9|hex=#FF8C00}}</small> || 35.703 || 3,05% || <small>{{Ficha de partido político/escaños|1|31|hex=#FF8C00}}</small> ||  <small>{{Ficha de partido político/escaños|3|99|hex=#FF8C00}}</small>
+|-
+|colspan="4"| [[Archivo:Flag of None.svg|border|30px]] [[Unión Popular (Uruguay)|Unión Popular]]<ref group=n>Este partido, fundado por acuerdo del ex ministro del Partido Nacional [[Enrique Erro]] y el [[Partido Socialista del Uruguay]].</ref> || <small>{{Ficha de partido político/escaños|0|9|hex=#A020F0}}</small> || 27.041 || 2,31% || <small>{{Ficha de partido político/escaños|0|31|hex=#2ee600}}</small> ||  <small>{{Ficha de partido político/escaños|2|99|hex=#A020F0}}</small>
+|-
+|colspan="4"| [[Archivo:Flag of None.svg|border|30px]] Movimiento Progresista || <small>{{Ficha de partido político/escaños|0|9|hex=#f62725}}</small> || 650 || 0,06% || <small>{{Ficha de partido político/escaños|0|31|hex=#2ee600}}</small> ||  <small>{{Ficha de partido político/escaños|0|99|hex=#2ee600}}</small>
+|-
+|colspan="4"| [[Archivo:POR.png|border|30px]] [[Partido Obrero Revolucionario (Uruguay)|Partido Obrero Revolucionario]] || <small>{{Ficha de partido político/escaños|0|9|hex=#f62725}}</small> || 213 || 0,02% || <small>{{Ficha de partido político/escaños|0|31|hex=#2ee600}}</small> ||  <small>{{Ficha de partido político/escaños|0|99|hex=#2ee600}}</small>
+|-
+|colspan="4"| [[Archivo:Flag of None.svg|border|30px]] Partido por el Departamento de Solís || <small>{{Ficha de partido político/escaños|0|9|hex=#f62725}}</small> || 167 || 0,01% || <small>{{Ficha de partido político/escaños|0|31|hex=#2ee600}}</small> ||  <small>{{Ficha de partido político/escaños|0|99|hex=#2ee600}}</small>
+|-
+|colspan="4"| [[Archivo:Flag of None.svg|border|30px]] Partido Federal || <small>{{Ficha de partido político/escaños|0|9|hex=#f62725}}</small> || 63 || 0,01% || <small>{{Ficha de partido político/escaños|0|31|hex=#2ee600}}</small> ||  <small>{{Ficha de partido político/escaños|0|99|hex=#2ee600}}</small>
+|-
+|colspan="4"| [[Archivo:Flag of None.svg|border|30px]] Partido de los Trabajadores || <small>{{Ficha de partido político/escaños|0|9|hex=#f62725}}</small> || 22 || 0,00% || <small>{{Ficha de partido político/escaños|0|31|hex=#2ee600}}</small> ||  <small>{{Ficha de partido político/escaños|0|99|hex=#2ee600}}</small>
+|-
+|colspan="4"| [[Archivo:Flag of None.svg|border|30px]] Partido Laborista || <small>{{Ficha de partido político/escaños|0|9|hex=#f62725}}</small> || 13 || 0,00% || <small>{{Ficha de partido político/escaños|0|31|hex=#2ee600}}</small> ||  <small>{{Ficha de partido político/escaños|0|99|hex=#2ee600}}</small>
+|-
+|colspan="4"| [[Archivo:Orientalmov.jpg|border|30px]] [[Movimiento Revolucionario Oriental]] || <small>{{Ficha de partido político/escaños|0|9|hex=#f62725}}</small> || 2 || 0,00% || <small>{{Ficha de partido político/escaños|0|31|hex=#2ee600}}</small> ||  <small>{{Ficha de partido político/escaños|0|99|hex=#2ee600}}</small>
+|-
+|colspan="4"|'''Total de votos validos'''||colspan="5"|'''1.171.020'''
+|-
+|colspan="4"|'''Total de electores habilitados'''||colspan="5"|'''1.528.239'''
+|}
+
+=== Notas ===
+<references group="n"/>
+
+*[https://web.archive.org/web/20180226193029/http://www.corteelectoral.gub.uy/gxportal/gxpfiles/elecciones/eleccion%20Nacional%201962.htm Corte Electoral]
+
+== Elecciones municipales ==
+[[File:Resultados de las elecciones al Consejo Nacional de Gobierno de Uruguay de 1962 por departamento.svg|thumb|right|250px|Resultados finales de las elecciones departamentales de 1962:
+{{leyenda|{{Color político|Partido Nacional (Uruguay)}}|Partido Nacional|texto2=14|color2=black}}
+{{leyenda|{{Color político|Partido Colorado (Uruguay)}}|Partido Colorado|texto2=5}}]]
+Simultáneamente, se realizaron las elecciones de 19 Concejos Departamentales (gobiernos municipales colegiados) y de las respectivas Juntas Departamentales. En Montevideo son 7 miembros e todos los demás Departamentos son 5 miembros. Es de destacar que en Artigas, Salto, Paysandú, Maldonado y Montevideo hubo mayoría colorada (Partido Colorado), en todos los demás departamentos se eligieron Concejos Departamentales con mayoría blanca (Partido Nacional).<ref>[https://web.archive.org/web/20130420113925/http://www.corteelectoral.gub.uy/gxpfiles/elecciones/Elecc_Departamental_1962.htm Resultados de las elecciones departamentales de 1962]</ref>
+
+{| class="wikitable sortable" style="text-align:center; font-size:90%"
+|-
+!width="100" style="background-color:#CCCCCC"|Departamento
+!width="500" style="background-color:#CCCCCC"|Integrantes del Consejo electo
+!width="100" style="background-color:#CCCCCC"|Partido
+|-
+|align="center" rowspan=2|[[Departamento de Artigas|Artigas]]
+|align="center"|Por la mayoría: [[Atilio Ferrandís]], Mauro García da Rosa y Juan Carlos Castro
+|align="center"|[[Partido Colorado (Uruguay)|Partido Colorado]]
+|-
+|align="center"|Por la minoría: Jacinto Méndez y Antonio J. Larraydi
+|align="center"|[[Partido Nacional (Uruguay)|Partido Nacional]]
+|-
+|align="center" rowspan=2|[[Departamento de Canelones|Canelones]]
+|align="center"|Por la mayoría: [[Guillermo Perdomo]], Saturnino A. Ríos y [[José Bove Arteaga]]
+|align="center"|[[Partido Nacional (Uruguay)|Partido Nacional]]
+|-
+|align="center"|Por la minoría: Alcides Cervieri y [[Óscar Lenzi]]
+|align="center"|[[Partido Colorado (Uruguay)|Partido Colorado]]
+|-
+|align="center" rowspan=2|[[Departamento de Cerro Largo|Cerro Largo]]*
+|align="center"|Por la mayoría: [[Juan José Burgos]], Asildo Antúnez y Modesto Burgos Morales
+|align="center"|[[Partido Nacional (Uruguay)|Partido Nacional]]
+|-
+|align="center"|Por la minoría: Blas Nery Taroco y Horacio B. Urrutia
+|align="center"|[[Partido Colorado (Uruguay)|Partido Colorado]]
+|-
+|align="center" rowspan=2|[[Departamento de Colonia|Colonia]]
+|align="center"|Por la mayoría: [[Carminillo Mederos]], Juan Carlos Álvarez y Raúl A. Bianchi
+|align="center"|[[Partido Nacional (Uruguay)|Partido Nacional]]
+|-
+|align="center"|Por la minoría: [[Horacio Bianchi]] y Camilo F. Grassi
+|align="center"|[[Partido Colorado (Uruguay)|Partido Colorado]]
+|-
+|align="center" rowspan=2|[[Departamento de Durazno|Durazno]]
+|align="center"|Por la mayoría: Silvestre Octavio Landoni, Eduardo J. Pastor y Héctor A. Gelós
+|align="center"|[[Partido Nacional (Uruguay)|Partido Nacional]]
+|-
+|align="center"|Por la minoría: Ramón Aguirre y [[Víctor Cortazzo]]
+|align="center"|[[Partido Colorado (Uruguay)|Partido Colorado]]
+|-
+|align="center" rowspan=2|[[Departamento de Flores|Flores]]
+|align="center"|Por la mayoría: José A. Saldún, Victor Elizalde y [[Benito Medero]]
+|align="center"|[[Partido Nacional (Uruguay)|Partido Nacional]]
+|-
+|align="center"|Por la minoría: Tulio W. Díaz Etulain y Óscar E. Piquinela
+|align="center"|[[Partido Colorado (Uruguay)|Partido Colorado]]
+|-
+|align="center" rowspan=2|[[Departamento de Florida|Florida]]
+|align="center"|Por la mayoría: José V. Mendizábal, Enrique García y Cartaul Aloy
+|align="center"|[[Partido Nacional (Uruguay)|Partido Nacional]]
+|-
+|align="center"|Por la minoría: Wilson Monti Grané y Juan M. Besil
+|align="center"|[[Partido Colorado (Uruguay)|Partido Colorado]]
+|-
+|align="center" rowspan=2|[[Departamento de Lavalleja|Lavalleja]]
+|align="center"|Por la mayoría: [[Juan Miguel Salaberry]], Eduardo H. Díaz y Juan L. Otegui
+|align="center"|[[Partido Nacional (Uruguay)|Partido Nacional]]
+|-
+|align="center"|Por la minoría: Julio Fornaro y Dorelio G. Fernández
+|align="center"|[[Partido Colorado (Uruguay)|Partido Colorado]]
+|-
+|align="center" rowspan=2|[[Departamento de Maldonado|Maldonado]]
+|align="center"|Por la mayoría: Pedro Tamón, Celia R. de Alcántara y [[Gilberto Acosta Arteta]]
+|align="center"|[[Partido Colorado (Uruguay)|Partido Colorado]]
+|-
+|align="center"|Por la minoría: Arturo Collazo y Hugo Pérez Miraglia
+|align="center"|[[Partido Nacional (Uruguay)|Partido Nacional]]
+|-
+|align="center" rowspan=2|[[Departamento de Montevideo|Montevideo]]
+|align="center"|Por la mayoría: [[Ledo Arroyo Torres]], [[Fermín Sorhueta]], [[Ponciano S. Torrado]] y [[Elías Croci]]
+|align="center"|[[Partido Colorado (Uruguay)|Partido Colorado]]
+|-
+|align="center"|Por la minoría: [[Daniel Hugo Martins]], [[Santos Giorello Abelenda]] y Jorge Freire Bazzino
+|align="center"|[[Partido Nacional (Uruguay)|Partido Nacional]]
+|-
+|align="center" rowspan=2|[[Departamento de Paysandú|Paysandú]]
+|align="center"|Por la mayoría: [[Oscar Garrasino]], José E. López Laphitz y Ruben Lanfranconi
+|align="center"|[[Partido Colorado (Uruguay)|Partido Colorado]]
+|-
+|align="center"|Por la minoría: Luis Chalela Silva y Arturo Michelini
+|align="center"|[[Partido Nacional (Uruguay)|Partido Nacional]]
+|-
+|align="center" rowspan=2|[[Departamento de Río Negro|Río Negro]]
+|align="center"|Por la mayoría: Cecilio L. Alzaibar, Carlos M. Ojeda y Ricardo Maidana
+|align="center"|[[Partido Nacional (Uruguay)|Partido Nacional]]
+|-
+|align="center"|Por la minoría: [[Guillermo Ruggia|Guillermo L. Ruggia]] y José A. Santín
+|align="center"|[[Partido Colorado (Uruguay)|Partido Colorado]]
+|-
+|align="center" rowspan=2|[[Departamento de Rivera|Rivera]]
+|align="center"|Por la mayoría: Carmelo A. Sosa, Zenón A. García y Gumersindo V. Vega
+|align="center"|[[Partido Nacional (Uruguay)|Partido Nacional]]
+|-
+|align="center"|Por la minoría: Altivo Estéves y Walter Bravo Gómez
+|align="center"|[[Partido Colorado (Uruguay)|Partido Colorado]]
+|-
+|align="center" rowspan=2|[[Departamento de Rocha|Rocha]]
+|align="center"|Por la mayoría: Mario Alberto Amaral, Analio Amonte e Isidro González Viera
+|align="center"|[[Partido Nacional (Uruguay)|Partido Nacional]]
+|-
+|align="center"|Por la minoría: [[Milton de los Santos]] y [[Washington García Rijo]]
+|align="center"|[[Partido Colorado (Uruguay)|Partido Colorado]]
+|-
+|align="center" rowspan=2|[[Departamento de Salto|Salto]]
+|align="center"|Por la mayoría: Armando Inocencio Barbieri, [[Ramón J. Vinci]] y Rutilo de Paula
+|align="center"|[[Partido Colorado (Uruguay)|Partido Colorado]]
+|-
+|align="center"|Por la minoría: Juan Carlos Rocca y Juan Etcheverry
+|align="center"|[[Partido Nacional (Uruguay)|Partido Nacional]]
+|-
+|align="center" rowspan=2|[[Departamento de San José|San José]]
+|align="center"|Por la mayoría: Luis Ignacio Ordeig, Juan Ángel Menéndez y Ruben Aníbal Bacigalupe
+|align="center"|[[Partido Nacional (Uruguay)|Partido Nacional]]
+|-
+|align="center"|Por la minoría: Julio Callorda y Raúl Martiné
+|align="center"|[[Partido Colorado (Uruguay)|Partido Colorado]]
+|-
+|align="center" rowspan=2|[[Departamento de Soriano|Soriano]]
+|align="center"|Por la mayoría: Alejandro E. Zefferino, Francisco M. Capano y Julio E. Correa
+|align="center"|[[Partido Nacional (Uruguay)|Partido Nacional]]
+|-
+|align="center"|Por la minoría: Miguel Ángel Mazzeo y Oscar Martínez Arana
+|align="center"|[[Partido Colorado (Uruguay)|Partido Colorado]]
+|-
+|align="center" rowspan=2|[[Departamento de Tacuarembó|Tacuarembó]]
+|align="center"|Por la mayoría: Washington Puentes Chiesa, José Silveira Lazarazú y Antonio Chiesa
+|align="center"|[[Partido Nacional (Uruguay)|Partido Nacional]]
+|-
+|align="center"|Por la minoría: José Benelli y Elbio T. Rivas
+|align="center"|[[Partido Colorado (Uruguay)|Partido Colorado]]
+|-
+|align="center" rowspan=2|[[Departamento de Treinta y Tres|Treinta y Tres]]
+|align="center"|Por la mayoría: Valentín Cossio, Juan A. Macedo y Darmí Caetano
+|align="center"|[[Partido Nacional (Uruguay)|Partido Nacional]]
+|-
+|align="center"|Por la minoría: Mario Lucas Goyenola y Oscar Piedra
+|align="center"|[[Partido Colorado (Uruguay)|Partido Colorado]]
+|-
+|}
+
+* Es interesante destacar, que en esta elección se pone en práctica la elección directa de la Junta Local Autónoma Electiva de Río Branco.<ref>[https://web.archive.org/web/20091125084102/http://www.factum.edu.uy/estpol/anapol/2000/anp00017.html Elecciones municipales]</ref>
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+{{commonscat|1962 Uruguayan general elections}}
+* [https://web.archive.org/web/20081211073858/http://www.corteelectoral.gub.uy/gxpfiles/elecciones/eleccion%20Nacional%201962.htm Corte Electoral: resultados de las elecciones de 1962]
+* [https://web.archive.org/web/20131227132822/http://www.fcs.edu.uy/categoria.php?CatId=83 Banco de datos de política de la Facultad de Ciencias Sociales - Universidad de la República]
+* [http://www.wfu.edu/politics/conference/pub/Chapter%2013%20Buquet%20Chasquetti.pdf Selección de candidatos presidenciales en Uruguay (en inglés; ver tablas al final)]
+
+{{Control de autoridades}}
+[[Categoría:Elecciones de Uruguay de 1962]]
+[[Categoría:Elecciones en 1962|Uruguay]]
+[[Categoría:Uruguay en 1962]]

@@ -1,0 +1,1798 @@
+{{Ficha de elección
+|país                = Bolivia
+|ancho               = 53
+|nombre_elección     = Elecciones generales de 2020
+|fecha_elección      = Domingo 18 de octubre de 2020
+|endisputa = <small>[[Presidente de Bolivia|Presidente]] y [[Vicepresidente de Bolivia|Vicepresidente del Estado]]<br/>'''36 escaños del [[Senado de Bolivia|Senado]]'''<br/>19 escaños necesarios para la mayoría absoluta<br/>'''130 escaños de la [[Cámara de Diputados de Bolivia|Cámara de Diputados]]'''<br/>66 escaños necesarios para la mayoría absoluta</small>
+|endisputa2          = 
+|período             = {{nowrap|8 de noviembre de 2020 al <br/> 8 de noviembre de 2025}}
+|elección_anterior   = Elecciones generales de Bolivia de 2019
+|fecha_anterior      = 2019
+|siguiente_elección  = Elecciones generales de Bolivia de 2025
+|siguiente_fecha     = 2025
+|tipo=[[Presidente de Bolivia|Presidencial]] y [[Asamblea Legislativa Plurinacional de Bolivia|Legislativa]]
+
+{{desplegable|1=*[[Presidente de Bolivia|Presidente]] y [[Vicepresidente de Bolivia|vicepresidente]] del [[Estado Plurinacional de Bolivia]] elegidos mediante [[escrutinio mayoritario uninominal]] en circunscripción nacional única con asientos en el exterior.
+* 36 escaños de la [[Cámara de Senadores de Bolivia|Cámara de Senadores]] elegidos mediante [[escrutinio mayoritario plurinominal]] en circunscripciones de múltiples miembros.
+* 63 escaños de la [[Cámara de Diputados de Bolivia|Cámara de Diputados]] elegidos mediante [[escrutinio mayoritario uninominal]] en circunscripciones de un solo miembro.
+* 60 escaños de la [[Cámara de Diputados de Bolivia|Cámara de Diputados]] elegidos mediante [[escrutinio mayoritario plurinominal]] en circunscripciones de múltiples miembros.
+* 7 escaños de la [[Cámara de Diputados de Bolivia|Cámara de Diputados]] elegidos mediante [[escrutinio mayoritario uninominal]] en distrito especial en circunscripciones de un solo miembro.
+* 9 escaños ante [[Organización internacional|Organismos Parlamentarios Supraestatales]] elegidos mediante [[escrutinio mayoritario uninominal]]  en circunscripciones de un solo miembro.}}
+
+|campaña             = {{nowrap|6 de septiembre de 2020 al <br/>15 de octubre de 2020<ref>{{cita nota de prensa|título=El domingo arranca la campaña electoral en las calles|url=https://www.paginasiete.bo/nacional/2020/9/4/el-domingo-arranca-la-campana-electoral-en-las-calles-266876.html|fecha=4 de septiembre de 2020|fechaacceso=4 de septiembre de 2020|editorial=paginasiete.bo}}</ref>}}
+|debate              = '''1er :''' 3 de octubre de 2020<ref>{{Cita web|url=https://www.paginasiete.bo/nacional/2020/10/2/la-fam-confirma-que-los-siete-candidatos-participaran-del-debate-de-este-sabado-270216.html|título=La FAM confirma que los siete candidatos participarán del debate de este sábado|fechaacceso=2020-10-03|sitioweb=www.paginasiete.bo|idioma=español}}</ref><br>'''2do :''' 4 de octubre de 2020<ref>{{Cita web|url=https://eldeber.com.bo/pais/anuncian-gran-debate-presidencial-para-el-4-de-octubre_199225|título=Anuncian Gran Debate presidencial para el 4 de octubre {{!}} EL DEBER|fechaacceso=6 de septiembre de 2020|sitioweb=eldeber.com.bo|idioma=es}}</ref>
+
+<!--Demografía electoral-->
+|habitantes          = '''[[Anexo:Censos de población por país|10 895 032]]'''<ref>{{Cita web|url=https://jubileobolivia.com/publicaciones/Afiches/cuantos-habitantes-tendra-bolivia-el-ano-2020#:~:text=Para%20el%202020,%20Bolivia%20tendr%C3%A1%2011.633.371%20habitantes.|título=Fundación Jubileo|fechaacceso=2020-11-13|apellido=Jubileo|nombre=Diseñado en Fundación|sitioweb=jubileobolivia.com|idioma=es-ES}}</ref>
+|registrados         = 7 332 925<ref>{{Cita web|url=https://www.unitel.tv/noticias/tse-presento-el-padron-7-332-925-votantes-estan-habilitados-para-votar-el-18-de-octubre/|título=TSE presentó el padrón: 7.332.925 votantes están habilitados para votar el 18 de octubre {{!}} Unitel|fechaacceso=16 de septiembre de 2020|sitioweb=www.unitel.tv|idioma=es}}</ref>
+|votantes            = 6484008
+|participación       = 88.42
+|participación_ant   = 88.31
+|válidos             = 6159211
+|blancos             = 91419
+|nulos               = 233378
+|subdivisión_tipo1   = Compañero/a&nbsp;de&nbsp;fórmula
+
+<!--Partidos y candidatos-->
+
+<!--Luis Arce-->
+|imagen1             = Archivo:Luis Arce (23588020275) (cropped).jpg
+|color1              = #143A83
+|candidato1          = [[Luis Arce]]
+|gobernaciones1      = {{small|[[David&nbsp;Choquehuanca]]}}
+|partido1            = [[Movimiento al Socialismo (Bolivia)|MAS-IPSP]]
+|votos1              = 3394052
+|votos1_ant          = 2889359
+|porcentaje1         = 55.11
+|senadores1           = 21
+|senadores1_ant      = 21
+|diputados1          = 75
+|diputados1_ant      = 67
+
+<!--Carlos Mesa-->
+|imagen2             = File:Carlos Mesa.jpg|Carlos Mesa
+|color2              = #f26524
+|candidato2          = [[Carlos Mesa]]
+|gobernaciones2      = {{small|[[Gustavo Pedraza]]}}
+|partido2            = [[Frente Revolucionario de Izquierda|FRI]]
+|coalición2          = [[Comunidad Ciudadana]]
+|partido1_coalición2 = [[Frente Revolucionario de Izquierda]]
+|partido2_coalición2 = Chuquisaca Somos Todos
+|partido3_coalición2 = Agrupación Ciudadana Jesús Lara
+|partido4_coalición2 = [[Primero la Gente (Bolivia)|Primero la Gente]]
+|partido5_coalición2 = Construyendo Futuro
+|votos2              = 1775953
+|votos2_ant          = 2240920 
+|porcentaje2         = 28.83
+|senadores2          = 11
+|senadores2_ant      = 14
+|diputados2          = 39
+|diputados2_ant      = 50
+
+<!--Luis Fernando Camacho-->
+|imagen3             = File:Luis Fernando Camacho.jpg
+|color3              = #d02d69
+|candidato3          = [[Luis Fernando Camacho]]
+|gobernaciones3      = {{small|[[Marco&nbsp;Antonio&nbsp;Pumari]]}}
+|partido3            = [[Candidato independiente|Ind.]]
+|coalición3          = [[Creemos]]
+|partido1_coalición3 = [[Unidad Cívica Solidaridad]]
+|partido2_coalición3 = [[Partido Demócrata Cristiano (Bolivia)|Partido Demócrata Cristiano]]
+|partido3_coalición3 = Seguridad, Orden y Libertad
+|partido4_coalición3 = Libertad y Democracia Renovadora
+|partido5_coalición3 = Movimiento de Organización Popular
+|partido6_coalición3 = Fuerza Kochala
+|partido7_coalición3 = Columna de Integración
+|votos3              = 862186
+|votos3_ant          =
+|porcentaje3         = 14.00
+|senadores3          = 4
+|senadores3_ant      =
+|diputados3          = 16
+|diputados3_ant      =
+
+<!--Chi Hyun Chung-->
+|partido4=[[Frente Para la Victoria (Bolivia)|FPV]]
+|candidato4=[[Chi Hyun Chung]]
+|gobernaciones4      ={{small|Salvador Pinto}}
+|color4=#05654a
+|porcentaje4=1.55
+|votos4=95 255|diputados4=0
+|senadores4=0
+|imagen4=File:Chi Hyun Ching (cropped).png
+
+<!--Feliciano Mamani-->
+|candidato5=[[Feliciano Mamani]]
+|gobernaciones5      = {{small|[[Ruth Nina]]}}
+|partido5=[[Partido de Acción Nacional Boliviano|PAN-BOL]]
+|imagen5=File:Feliciano Mamani en octubre de 2020.jpg
+|color5=#eb1515
+|votos5=31 765
+|porcentaje5=0.52
+|senadores5=0
+|diputados5=0
+
+<!--Mapas, diagramas e información adicional-->
+|mapa_título= Resultados a nivel departamental y municipal
+|mapa_tamaño=290px
+|leyenda_mapa1=<center>{{Switcher 
+|[[File:Mapa Electoral de Bolivia por Departamentos 2020.png|290px]]
+| Resultados por departamentos
+| [[File:Elecciones presidenciales de Bolivia de 2020 - Resultados.png|300px]]
+| Resultados por municipios</center>}}
+
+|diagrama2_título = Distribución de escaños en la [[Cámara de Diputados de Bolivia|Cámara de Diputados]]
+|diagrama2=File:Cámara de Diputados de Bolivia elecciones 2020.svg
+|diagrama2_tamaño = 250px
+|leyenda1_2 = {{leyenda|#143a82|texto2=75|[[Movimiento al Socialismo (Bolivia)|MAS-IPSP]]}}
+|leyenda2_2 = {{leyenda|#f26524|texto2=39|[[Comunidad Ciudadana|CC]]}}{{leyenda|#d02d69|texto2=16|[[Creemos|CREEMOS]]}}
+|diagrama_título = Distribución de escaños en la [[Cámara de Senadores de Bolivia|Cámara de Senadores]]
+|diagrama = File:Cámara de Senadores de Bolivia elecciones 2020.svg
+|diagrama_tamaño = 250px
+|leyenda1 = {{leyenda|#143a82|texto2=21|[[Movimiento al Socialismo (Bolivia)|MAS-IPSP]]}}
+|leyenda2 = {{leyenda|#f26524|texto2=11|[[Comunidad Ciudadana|CC]]}}{{leyenda|#d02d69|texto2=4|[[Creemos|CREEMOS]]}}
+|cargo               = [[Archivo:Escudo de Bolivia.svg|50px]]<br>[[Presidente de Bolivia|Presidente del Estado Plurinacional de Bolivia]]
+|predecesor          = [[Jeanine Áñez]]
+|partido_predecesor  = [[Archivo:Unidad Demócrata - Symbol.png|20px|link=Unidad Demócrata]]
+|sucesor             = [[Luis Arce]]
+|partido_sucesor     = [[Archivo:Movement for Socialism.png|20px|link=Movimiento al Socialismo (Bolivia)]]
+|sitio_web           = [https://www.oep.org.bo/wp-content/uploads/2020/10/Separata_Resultados_EG_2020.pdf Separata Resultados Oficiales TSE]}}
+{{campaña Crisis en Bolivia de 2019}}
+
+Las '''elecciones generales de [[Bolivia]] de 2020''' se realizaron el 18 de octubre,<ref>{{cite web|url=https://elpais.com/internacional/2020-07-23/el-tribunal-electoral-de-bolivia-aplaza-las-elecciones-presidenciales-hasta-el-18-de-octubre.html|title=El Tribunal Electoral de Bolivia aplaza elecciones presidenciales|accessdate=23 de julio de 2020|date=23 de julio de 2020|website=Elpais}}</ref> para elegir al [[Presidente de Bolivia|presidente]], [[Vicepresidente de Bolivia|vicepresidente]], [[Senado de Bolivia|senadores]] y [[Cámara de Diputados de Bolivia|diputados]] de [[Bolivia]]. Fueron anunciadas por el expresidente [[Evo Morales]] el 10 de noviembre de 2019<ref>[https://www.clarin.com/mundo/medio-denuncias-fraude-evo-morales-decidio-llamar-nuevas-elecciones-bolivia_0_cun_WYm_.html Crisis en Bolivia: Evo Morales llama a elecciones y la oposición reclama que se vaya.] Publicado el 10 de noviembre de 2019. Consultado el 17 de noviembre de 2019.</ref> horas antes de su renuncia.<ref>{{cite web|url=https://www.paginasiete.bo/nacional/2019/11/20/el-mas-reconoce-la-sucesion-por-renuncia-abandono-de-funciones-de-evo-alvaro-238006.html|title=El MAS reconoce la sucesión por renuncia y abandono de funciones de Evo y Álvaro|accessdate=20 de noviembre de 2019|date=20 de noviembre de 2019|website=Página Siete|fechaarchivo=21 de noviembre de 2019|urlarchivo=https://web.archive.org/web/20191121085912/https://www.paginasiete.bo/nacional/2019/11/20/el-mas-reconoce-la-sucesion-por-renuncia-abandono-de-funciones-de-evo-alvaro-238006.html|deadurl=yes}}</ref> Las elecciones estaban previstas para celebrarse el 3 de mayo en principio, pero la [[Pandemia de enfermedad por coronavirus de 2020 en Bolivia|pandemia de COVID-19 en Bolivia]] obligó a aplazar hasta la fecha actual.<ref>{{cite web|url=https://www.dw.com/es/bolivia-elecciones-ser%C3%A1n-en-septiembre-con-medidas-contra-el-coronavirus/a-53663151|title=Bolivia: elecciones serán en septiembre con medidas contra el coronavirus|accessdate=4 de junio de 2020|date=3 de junio de 2020|website=DW}}</ref>
+
+El anuncio de nuevas elecciones por el expresidente Morales, fue ratificado por la presidenta interina [[Jeanine Áñez]] el 20 de noviembre de 2019 mediante un proyecto de ley, tanto para llamar a elecciones como para renovar por completo el [[Órgano Electoral Plurinacional#Tribunal Supremo Electoral|Tribunal Supremo Electoral]] (TSE).<ref>{{Cita web|url=https://www.lostiempos.com/actualidad/pais/20191120/anez-envia-proyecto-ley-llamar-elecciones-tener-vocales-15-dias|título=Áñez envía proyecto de ley para llamar a elecciones y tener vocales en 15 días|fechaacceso=4 de enero de 2020|fecha=20 de noviembre de 2019|sitioweb=Los Tiempos}}</ref> 
+
+La fecha inicialmente prevista para estas elecciones era el domingo 3 de mayo de 2020.<ref>{{Cita web|url=https://www.elvocero.com/el-mundo/para-mayo-las-nuevas-elecciones-en-bolivia/article_88a7220a-2e8e-11ea-b53f-6f0155fdf6ce.html|título=Para mayo las nuevas elecciones en Bolivia|fechaacceso=4 de enero de 2020|apellido=AP|sitioweb=El Vocero de Puerto Rico|idioma=ES}}</ref> El TSE aplazó por 14 días el calendario electoral, creando una fecha provisional de las elecciones el domingo 17 de mayo como medida para salvaguardar la salud de la población por dicha pandemia.<ref name="paginasiete_consenso">{{Cita web|url=https://www.paginasiete.bo/sociedad/2020/3/22/tse-pide-consenso-ley-para-definir-una-nueva-fecha-para-las-elecciones-250437.html|título=TSE pide consenso y ley para definir una nueva fecha para las elecciones - Diario Página Siete|fechaacceso=22 de marzo de 2020|sitioweb=www.paginasiete.bo|idioma=es|urlarchivo=https://web.archive.org/web/20200322160227/https://www.paginasiete.bo/sociedad/2020/3/22/tse-pide-consenso-ley-para-definir-una-nueva-fecha-para-las-elecciones-250437.html|fechaarchivo=22 de marzo de 2020|deadurl=yes}}</ref> Posteriormente, el TSE postergó la fecha para el 6 de septiembre en un acuerdo entre los partidos participantes,<ref>{{Cita web |url=https://www.eluniversal.com.mx/mundo/acuerdan-elecciones-generales-el-6-de-septiembre-en-bolivia-ante-covid-19|título=Acuerdan elecciones generales el 6 de septiembre en Bolivia ante el covid-19|idioma=es|fecha=2 de junio de 2020|sitioweb=Universal}}</ref><ref>{{Cita web |url=https://www.excelsior.com.mx/global/bolivia-fija-fecha-para-elecciones-presidenciales-seran-en-septiembre/1385771|título=Bolivia fija fecha para elecciones presidenciales; serán en septiembre|idioma=es|fecha=2 de junio de 2020|sitioweb=Excelsior}}</ref> y un último aplazamiento fijó las elecciones para el 18 de octubre.<ref>{{Cita web |url=https://www.biobiochile.cl/noticias/internacional/america-latina/2020/07/23/bolivia-aplaza-octubre-elecciones-presidenciales-raiz-la-pandemia.shtml|título=Bolivia vuelve a aplazar sus elecciones presidenciales a raíz de la pandemia|idioma=es|fecha=23 de julio de 2020|sitioweb=biobiochile}}</ref>
+
+Como presidente de Bolivia resultó elegido en primera vuelta [[Luis Arce]], del [[Movimiento al Socialismo (Bolivia)|Movimiento al Socialismo]] (MAS), quien obtuvo 55,11 % de los votos.<ref>{{cita web|url=https://elmundo.com.bo/2020/10/20/posesionaran-en-noviembre-a-las-nuevas-autoridades-electas/|obra=El Mundo|ubicación=Santa Cruz, Bolivia|título=Mesa reconoce triunfo de Arce y asegura serán un frente opositor|fecha=20 de octubre de 2020}}</ref> De igual manera, el [[Movimiento al Socialismo (Bolivia)|Movimiento al Socialismo]] reafirmo su victoria, logrando el 54,73 % de los votos en la cámara de senadores y diputados plurinominales y el 53,72 % de los votos para diputados uninominales.<ref>https://www.oep.org.bo/wp-content/uploads/2020/10/Separata_Resultados_EG_2020.pdf</ref><ref>{{Cita web|url=https://www.opinion.com.bo/articulo/pais/tse-imprimira-63-tipos-papeletas-voto-comicios-18-octubre/20200911203519786519.html|título=TSE imprimirá 63 tipos de papeletas de voto para los comicios del 18 de octubre|fechaacceso=2021-04-04|apellido=Bolivia|nombre=Opinión|sitioweb=Opinión Bolivia|idioma=es}}</ref>
+
+== Contexto ==
+{{AP|Elecciones generales de Bolivia de 2019}}
+Las protestas en Bolivia iniciadas a mediados de octubre de 2019 tuvieron entre sus demandas la realización de nuevas elecciones ante los [[Elecciones generales de Bolivia de 2019|resultados de las celebradas en el mismo octubre del mismo año]]. El 25 de octubre, el opositor y excandidato a la presidencia [[Carlos Mesa]], al no estar conforme con los resultados, afirmó que no reconocía las elecciones de 2019, aunque posteriormente solicitó una segunda vuelta electoral<ref>[https://www.razon.com.mx/mundo/carlos-mesa-evo-morales-triunfo-electoral-oea-bolivia-destacadas/ Opositor Mesa no reconoce triunfo electoral de Evo Morales.]  Publicado el 25 de noviembre de 2019. Consultado el 17 de noviembre de 2019.</ref> después de que la [[Organización de Estados Americanos]] alegara la existencia de indicios de [[fraude electoral]] en las [[elecciones generales de Bolivia de 2019]]<ref>{{Cita web|url=https://www.aljazeera.com/news/2019/11/bolivian-military-asks-morales-resign-ensure-stability-191110200759194.html|título=Bolivia's beleaguered President Morales announces resignation|fechaacceso=11 de noviembre de 2019|sitioweb=www.aljazeera.com|idioma=en}}</ref> y tras un [[Protestas en Bolivia de 2019|mes de protestas]] protagonizados por algunos sectores del país.<ref name="cnn_renuncia">[https://cnnespanol.cnn.com/2019/11/10/evo-morales-renuncia-en-medio-de-acusaciones-de-fraude-electoral-y-una-crisis-en-bolivia/ Evo Morales renuncia en medio de acusaciones de fraude electoral y crisis política en Bolivia.] Publicado el 16 de noviembre de 2019. Consultado el 17 de noviembre de 2019.</ref>
+
+Paralelamente un sector de la población, fuerzas políticas opositoras y del propio Estado, como las fuerzas armadas y la policía nacional "sugirieron" a Morales dimitir de su cargo para pacificar el país.<ref>[https://mundo.sputniknews.com/politica/201911101089266619-las-fuerzas-armadas-de-bolivia-piden-la-renuncia-de-evo-morales-video/ Las Fuerzas Armadas y la Policía de Bolivia piden la renuncia de Evo Morales.] Publicado el 10 de noviembre de 2019. Consultado el 17 de noviembre de 2019.</ref> Ese mismo día en horas posteriores Morales presenta su renuncia acusando de que se prepara un [[golpe de Estado]] en su contra.<ref name="dos">[https://elcomercio.pe/mundo/latinoamerica/evo-morales-renuncia-a-la-presidencia-de-bolivia-la-renuncia-del-exmandatario-desata-noche-de-violencia-y-saqueos-noticia/ Bolivia vivió una noche de saqueos, incendios y violencia por la renuncia de Evo Morales.] Publicado el 11 de noviembre de 2019. Consultado el 17 de noviembre de 2019.</ref> 
+
+El 10 de noviembre Evo Morales llama a realizar nuevas elecciones, pero sin renunciar a su gestión:
+{{cita|Convocar a nuevas elecciones nacionales que mediante el voto permita al pueblo boliviano a elegir democráticamente a sus nuevas autoridades incorporando a nuevos actores políticos [...] Yo tengo un rol constitucional, termino mi gestión el 21 de enero del próximo año, quienes insinúan (la renuncia) están con golpe de estado.<ref>[https://www.voanoticias.com/a/evo-morales-llama-a-nuevas-elecciones-en-bolivia-pero-dice-que-no-renunciara/5160034.html Evo Morales llama a elecciones, pero dice que no renunciará.] Publicado el 10 de noviembre de 2019. Consultado el 17 de noviembre de 2019.</ref>}}
+
+Dicha acción fue apoyada por el [[Grupo de Puebla]], un foro que aglutina a personalidades de izquierda.<ref>[https://mundo.sputniknews.com/america-latina/201911101089266546-grupo-de-puebla-apoya-la-decision-del-presidente-boliviano-de-convocar-elecciones/ Grupo de Puebla apoya la decisión del presidente boliviano de convocar elecciones.] Publicado el 10 de noviembre de 2019. Consultado el 17 de noviembre de 2019.</ref> 
+
+El 11 de noviembre, [[Luis Fernando Camacho]], dirigente del [[Comité Cívico de Santa Cruz]], se sumó a los pedidos de nuevas elecciones antes de que el «Congreso pudiera hacer algo», en referencia a la mayoría oficialista del [[Movimiento al Socialismo (Bolivia)|Movimiento al Socialismo]] en la [[Asamblea Legislativa Plurinacional de Bolivia|Asamblea Legislativa Plurinacional]].<ref>[https://actualidad.rt.com/actualidad/333237-camacho-dos-dias-paro-gobierno-transitorio El opositor Camacho pide dos días más de paro en Bolivia para asegurar un Gobierno transitorio.] Publicado el 11 de noviembre de 2019. Consultado el 17 de noviembre de 2019.</ref>
+
+El gobierno interino de [[Jeanine Áñez]] aseguró la realización de las nuevas elecciones, pero sin acordar la fecha exacta. Añez mencionó que no es definitivo el plazo del 22 de enero de 2020 porque no reconoce la recomposición del parlamento dominado por el Movimiento al Socialismo<ref>[https://mundo.sputniknews.com/america-latina/201911151089325863-partido-de-evo-morales-completa-retoma-de-control-de-parlamento-de-bolivia/ Partido de Evo Morales completa retoma de control de parlamento de Bolivia.] Publicado el 15 de noviembre de 2019. Consultado el 16 de noviembre de 2019.</ref> y asegura que intentaría impugnar su renovación.<ref name="uno"/> El gobierno interino también anunció que ni Evo Morales, ni [[Álvaro García Linera]], podrán postular para una reelección en 2020, por romper las reglas de no hacer comentarios relacionados con la situación presidencial según los postulados del asilo político:
+
+{{cita|Decirle al MAS (Movimiento al Socialismo) que tienen todo el derecho a participar en las elecciones y que vayan buscando candidato. Evo y Álvaro no están habilitados para un cuarto mandato.<ref>[https://www.infobae.com/america/america-latina/2019/11/14/jeanine-anez-afirmo-que-evo-morales-no-podra-presentarse-a-las-nuevas-elecciones-en-bolivia-vayan-buscando-candidato/ Jeanine Áñez afirmó que Evo Morales no podrá presentarse a las nuevas elecciones en Bolivia: “Vayan buscando candidato”.] Publicado el 14 de noviembre de 2019. Consultado el 17 de noviembre de 2019.</ref>}}
+
+Posteriormente el 21 de noviembre, el MAS anunciaría en una entrevista con el canal de televisión local Unitel, en la que el legislador del partido (quien funge como vicepresidente de la Cámara de Diputados de Bolivia), Henry Cabrera menciona:
+
+{{cita|El Movimiento al Socialismo tendrá otro candidato a presidente.<ref>[https://www.voanoticias.com/a/evo-morales-no-sera-el-candidato-de-su-partido-en-proximas-elecciones-de-bolivia/5175856.html Evo Morales no será el candidato de su partido en próximas elecciones de Bolivia] Publicado el 21 de noviembre de 2019. Consultado el 21 de noviembre de 2019.</ref>}}
+
+Según la [[Organización de los Estados Americanos|Organización de Estados Americanos]] (OEA), en las elecciones de 2019 existieron irregularidades y se tenían que llevar a cabo nuevas elecciones con un nuevo órgano electoral,<ref name="dos"/> a este pedido se sumaron [[Estados Unidos]], [[Colombia]] y [[Perú]].<ref>[https://www.voanoticias.com/a/oea-boliva-renuncia-morales-/5162303.html 15 países piden ante la OEA nuevas elecciones en Bolivia.] Publicado el 12 de noviembre de 2019. Consultado el 17 de noviembre de 2019.</ref>
+
+== Preparativos ==
+=== 2019 ===
+*'''15 de noviembre:''' la [[Organización de los Estados Americanos|OEA]] acordó con el gobierno interino enviar una misión de observación.<ref>[https://www.infobae.com/america/america-latina/2019/11/16/la-oea-acordo-con-el-gobierno-de-jeanine-anez-enviar-una-mision-para-las-nuevas-elecciones-en-bolivia/ La OEA acordó con el Gobierno de Jeanine Áñez enviar una misión para las nuevas elecciones en Bolivia.] Publicado el 15 de noviembre de 2019. Consultado el 17 de noviembre de 2019.</ref> Ante el llamado a elecciones realizado por la presidenta [[Jeanine Áñez]], el expresidente [[Evo Morales]] dijo que respetará la constitución y en caso de volver a Bolivia, expresó que «no tiene ningún problema, en no participar en las nuevas elecciones».<ref>[https://www.infobae.com/america/america-latina/2019/11/15/evo-morales-acepta-respetar-la-constitucion-si-vuelve-a-bolivia-no-tengo-ningun-problema-en-no-participar-en-las-nuevas-elecciones/ Evo Morales: “No tengo ningún problema en no participar en las nuevas elecciones”.] Publicado el 15 de noviembre de 2019. Consultado el 17 de noviembre de 2019.</ref>
+
+*'''16 de noviembre:''' el entonces [[Ministerio de la Presidencia (Bolivia)|ministro de la presidencia]], [[Jerjes Justiniano Atalá]], estimó que las nuevas elecciones generales en el país se celebrarán a mediados de marzo, después de que se haya establecido un plazo para la elección de las personas que conformarán el Tribunal Supremo Electoral (TSE).<ref name="cnn_renuncia" />
+
+*'''17 de noviembre:''' la [[Asamblea Legislativa Plurinacional de Bolivia|Asamblea Legislativa Plurinacional]], expresó que el martes 19 del mismo año iniciarían debates sobre la convocatoria del gobierno interino.<ref>[https://mundo.sputniknews.com/america-latina/201911171089343924-parlamento-boliviano-debatira-convocatoria-a-elecciones/ Parlamento boliviano debatirá convocatoria a nuevas elecciones.] Publicado el 17 de noviembre de 2019. Consultado el 17 de noviembre de 2019.</ref>
+
+*'''18 de noviembre:''' El gobierno de [[Jeanine Áñez]] anunció que tenía dentro de sus opciones convocar a nuevas elecciones por [[Decreto|decreto supremo]] si no hubiese tenido apoyo por parte de la Asamblea Legislativa Plurinacional.<ref name="tres" /> Si en caso se llega a esta decisión, sería la segunda vez que se proclama a elecciones desde el presidente [[Eduardo Rodríguez Veltzé]] (2005-2006).<ref name="tres">[https://www.razon.com.mx/mundo/evalua-gobierno-de-anez-convocar-a-elecciones-en-bolivia-por-decreto-supremo/ Evalúa gobierno de Áñez convocar a elecciones en Bolivia por Decreto Supremo.] Publicado el 18 de noviembre de 2019. Consultado el 19 de noviembre de 2019.</ref> 
+
+*'''29 de noviembre:''' el [[Gobierno de Jeanine Añez|gobierno]] de [[Jeanine Áñez]] aseguró que las elecciones se realizarán,<ref name="uno"/> pero sin una fecha definida, así mismo anunciaron que en dichos comicios,<ref name="uno">[https://mundo.sputniknews.com/america-latina/201911151089333821-jeanine-anez-demora-definicion-de-calendario-de-nuevas-elecciones-en-bolivia/ Jeanine Áñez demora definición de calendario de nuevas elecciones en Bolivia.] Publicado el 15 de noviembre de 2019. Consultado el 17 de noviembre de 2019.</ref> no podrá participar el expresidente Morales.<ref>[https://www.infobae.com/america/america-latina/2019/11/30/el-gobierno-de-bolivia-estima-que-las-nuevas-elecciones-tendran-lugar-a-mediados-de-marzo/ El Gobierno de Bolivia estima que las nuevas elecciones tendrán lugar a mediados de marzo] Publicado el 29 de noviembre de 2019. Consultado el 30 noviembre de 2019.</ref>
+
+*'''5 de diciembre:''' la presidenta [[Jeanine Áñez]], afirmó que no será candidata, así como tampoco hará política por algún candidato presidencial.<ref>[https://rpp.pe/mundo/latinoamerica/bolivia-jeanine-anez-no-postulara-a-la-presidencia-segun-el-gobierno-interino-noticia-1233337 Jeanine Áñez no postulará a la Presidencia de Bolivia, según el Gobierno interino.] Publicado el 5 de diciembre de 2019. Consultado el 8 de diciembre de 2019.</ref>
+
+*'''29 de diciembre:''' el TSE prevé el mes de junio, como la posible fecha para las elecciones presidenciales, debido el poco tiempo para realizar el calendario electoral así como la falta de infraestructura de varios órganos departamentales que limitan su organización.<ref>[https://www.notimerica.com/politica/noticia-bolivia-tse-baraja-junio-fecha-elecciones-restauracion-democratica-bolivia-20191229133753.html El TSE baraja junio como fecha para las elecciones de la restauración democrática en Bolivia] Publicado el 29 de diciembre de 2019. Consultado el 29 de diciembre de 2019.</ref>
+
+=== 2020 ===
+*'''3 de enero:''' el TSE fijó la fecha de las elecciones para el domingo 3 de mayo.<ref>{{Cita web |url=https://www.infobae.com/america/america-latina/2020/01/03/el-tribunal-electoral-de-bolivia-fijo-para-el-domingo-3-de-mayo-las-elecciones-generales/ |título=El Tribunal Electoral de Bolivia fijó para el domingo 3 de mayo las elecciones generales |fechaacceso=25 de enero de 2020|fecha=3 de enero de 2020 |sitioweb=Infobae}}</ref>
+
+*'''3 de febrero:''' el TSE cierra las inscripciones de los candidatos para las elecciones generales. Se consolidan 8 candidaturas a la presidencia.<ref>{{Cita web |url=https://www.comunicacion.gob.bo/?q=20200203/28747|título=Hoy vence el plazo para inscribir a candidatos a presidente, vicepresidente y asambleístas|fecha=3 de febrero de 2020 |sitioweb=Ministerio de Comunicación (Bolivia)}}</ref>
+
+*'''21 de marzo:''' debido a la [[Pandemia de enfermedad por coronavirus de 2019-2020|pandemia del Covid-19]] y con el anuncio de casos confirmados en Bolivia, el TSE decidió postergar las elecciones generales por 14 días en el calendario electoral, luego de la determinación de cuarentena total, por parte de la presidenta [[Jeanine Añez]].<ref>{{Cita web|url=https://correodelsur.com/politica/20200322_tse-posterga-elecciones-de-mayo-indefinidamente.html|título=TSE posterga elecciones de mayo indefinidamente|fechaacceso=22 de marzo de 2020|sitioweb=Correo del Sur|idioma=es}}</ref>
+
+== Sistema electoral ==
+El presidente es elegido por circunscripción nacional. En el caso de que ningún candidato presidencial alcance más del 50% de los votos válidamente emitidos; o un mínimo del 40%, con una diferencia del 10% frente a la segunda candidatura más votada se realizará una [[segunda vuelta electoral]].
+
+Para el Senado se elegirán 4 escaños por cada circunscripción departamental, sumando 36 en total. Se emplea el sistema proporcional.<ref>{{cita web |url=https://www.oep.org.bo/wp-content/uploads/2017/01/Ley_026.pdf |título=LEY DEL RÉGIMEN ELECTORAL |sitioweb=oep.org.bo |fechaacceso=1 de mayo de 2018 |urlarchivo=https://web.archive.org/web/20190705175005/https://www.oep.org.bo/wp-content/uploads/2017/01/Ley_026.pdf |fechaarchivo=5 de julio de 2019 }}</ref>
+
+Para la Cámara de Diputados se elegirán en 9 circunscripciones departamentales distribuidas en escaños uninominales, plurinominales y especiales. En cada departamento se asignan escaños plurinominales a través del sistema proporcional.
+
+En cada circunscripción uninominal se elegirá por simple mayoría de sufragio, en caso de empate se realizará una segunda ronda. En los escaños especiales será por simple mayoría de votos válidos con segunda ronda en caso de empate.
+
+También serán elegidos en circunscripciones departamentales 9 representantes titulares del Estado Plurinacional de Bolivia ante organismos parlamentarios supraestatales, uno por cada departamento. 
+
+{| class="wikitable" style="margin:auto;"
+|-
+|+ Composición de la Cámara de Diputados<ref name="oep_ley421">{{cita web |url=https://www.oep.org.bo/wp-content/uploads/2017/01/Ley_421.pdf |título=LEY N.º 421 LEY DE 7 DE OCTUBRE DE 2013 |sitioweb=oep.org.bo|fechaacceso=1 de mayo de 2018}}</ref><ref name="erbol_elegiremos">{{Cita web|url=https://erbol.com.bo/el-%C3%A1nfora-1/el-18-de-octubre-elegiremos-177-autoridades-de-los-%C3%B3rganos-ejecutivo-y-legislativo|título=El 18 de octubre elegiremos a 177 autoridades de los órganos Ejecutivo y Legislativo|fechaacceso=13 de septiembre de 2020|fecha=2 de septiembre de 2020|sitioweb=Erbol|idioma=es}}</ref>
+! rowspan=2| Circunscripción !! colspan=4|Diputados !! rowspan=2| Composición
+|-
+|-
+! Uninominales !! Plurinominales !! Especial !! Total
+|-
+| {{BOL|L}}
+| align=center| 14
+| align=center| 14
+| align=center| 1
+| align=center| '''29'''
+| rowspan=10| [[Archivo:Composición de la Cámara de Diputados de Bolivia por departamentos.svg|250px]]
+|-
+| {{BOL|S}}
+| align=center| 14
+| align=center| 13
+| align=center| 1
+| align=center| '''28'''
+|-
+| {{BOL|C}}
+| align=center| 9
+| align=center| 9
+| align=center| 1
+| align=center| '''19'''
+|-
+| {{BOL|P}}
+| align=center| 7
+| align=center| 6
+| align=center| 0
+| align=center| '''13'''
+|-
+| {{BOL|H}}
+| align=center| 5
+| align=center| 5
+| align=center| 0
+| align=center| '''10'''
+|-
+| {{BOL|O}}
+| align=center| 4
+| align=center| 4
+| align=center| 1
+| align=center| '''9'''
+|-
+| {{BOL|T}}
+| align=center| 4
+| align=center| 4
+| align=center| 1
+| align=center| '''9'''
+|-
+| {{BOL|B}}
+| align=center| 4
+| align=center| 3
+| align=center| 1
+| align=center| '''8'''
+|-
+| {{BOL|N}}
+| align=center| 2
+| align=center| 2
+| align=center| 1
+| align=center| '''5'''
+|-
+!Total !! 63 !! 60 !! 7 !! 130
+|}
+
+{| class="wikitable" style="margin:auto;"
+|-
+|+ Composición de la Cámara de Senadores<ref name="oep_ley421" /><ref name="erbol_elegiremos" />
+! Circunscripción !! Senadores !! Composición
+|-
+|-
+| {{BOL|L}}
+| align=center| '''4'''
+| rowspan=10| [[Archivo:Composición de la Cámara de Senadores de Bolivia por departamentos.svg|250px]]
+|-
+| {{BOL|S}}
+| align=center| '''4'''
+|-
+| {{BOL|C}}
+| align=center| '''4'''
+|-
+| {{BOL|P}}
+| align=center| '''4'''
+|-
+| {{BOL|H}}
+| align=center| '''4'''
+|-
+| {{BOL|O}}
+| align=center| '''4'''
+|-
+| {{BOL|T}}
+| align=center| '''4'''
+|-
+| {{BOL|B}}
+| align=center| '''4'''
+|-
+| {{BOL|N}}
+| align=center| '''4'''
+|-
+!Total !! 36
+|}
+
+== Organización y cronograma electoral ==
+
+{| class="wikitable" style="margin:auto;"
+|+ '''Calendario electoral para las elecciones generales del 18 de octubre de 2020'''<ref>{{Cita web|url=https://www.lostiempos.com/actualidad/pais/20200106/conoce-fechas-importantes-del-proceso-electoral-2020|título=Conoce las fechas importantes del proceso electoral 2020|fechaacceso=25 de enero de 2020|fecha=6 de enero de 2020|sitioweb=Los Tiempos|idioma=es}}</ref><ref>{{Cita web|url=https://www.paginasiete.bo/nacional/2020/1/6/tse-publica-calendario-electoral-con-mas-de-100-actividades-tome-nota-de-las-siguientes-fechas-242626.html|título=TSE publica calendario electoral con más de 100 actividades; tome nota de las siguientes fechas - Diario Página Siete|fechaacceso=25 de enero de 2020|sitioweb=www.paginasiete.bo|idioma=es}}</ref><ref>{{Cita web|url=https://erbol.com.bo/nacional/conozca-las-fechas-clave-de-las-elecciones-2020-tse-public%C3%B3-calendario|título=Conozca las fechas clave de las Elecciones 2020; TSE publicó Calendario|fechaacceso=25 de enero de 2020|fecha=6 de enero de 2020|sitioweb=Erbol|idioma=es}}</ref><ref name="paginasiete_consenso" />
+!width="160"| Fecha
+!Evento
+|-
+| 18 de enero 
+| Inicio de empadronamiento biometrico de nuevos ciudadanos electores
+|-
+| 24 de enero
+| Presentación de alianzas políticas
+|-
+| 26 de enero
+| Cierre de empadronamiento biometrico de nuevos ciudadanos electores
+|-
+| 3 de febrero
+| Inscripción de candidatos y presentación de partidos políticos
+|-
+| 3 de febrero
+| Inicio de campaña electoral
+|-
+| 19 de febrero
+| Sorteo de franjas en la papeleta electoral
+|-
+| 18 de septiembre{{refn|group="nota"|Inicialmente el 3 de abril, pero movido por la cuarentena total determinada por el gobierno nacional ante la pandemia del covid-19}}
+| Sorteo de jurados electorales
+|-
+| 15 de octubre{{refn|group="nota"|Inicialmente el 29 de abril, pero movido por la cuarentena total determinada por el gobierno nacional ante la pandemia del covid-19}}
+| Cierre de campaña electoral
+|- bgcolor=gold
+| '''18 de octubre{{refn|group="nota"|name="mayo3"|Inicialmente el 3 de mayo, pero movido por la cuarentena total determinada por el gobierno nacional ante la pandemia del covid-19}}'''
+| '''Elecciones generales de Bolivia de 2020'''
+|-
+| 18 de octubre{{refn|group="nota"|name="mayo3"|Inicialmente el 3 de mayo, pero movido por la cuarentena total determinada por el gobierno nacional ante la pandemia del covid-19}}
+| Difusión de resultados
+|-
+| 18 al 23 de octubre{{refn|group="nota"|name="nota"|Inicialmente del 3 de mayo al 8 de mayo, pero movido por la cuarentena total determinada por el gobierno nacional ante la pandemia del covid-19}}
+| Publicación de resultados oficiales
+|-
+| 27 al 28 octubre{{refn|group="nota"|Inicialmente del 29 de mayo al 12 de junio pero movido por la cuarentena total determinada por el gobierno nacional ante la pandemia del covid-19}}
+| Entrega de credenciales a autoridades electas
+|-
+| 4 de noviembre
+| Posesión de los [[Senado de Bolivia|senadores]] y [[Cámara de Diputados de Bolivia|diputados]] del [[Bolivia|Estado Plurinacional de Bolivia]]
+|-
+| 8 de noviembre
+| Posesión del [[Presidente de Bolivia|presidente]] y del [[Vicepresidente de Bolivia|vicepresidente]] del [[Bolivia|Estado Plurinacional de Bolivia]]
+|-
+| colspan="2"| {{listaref|group="nota"}}
+|}
+
+== Partidos y alianzas habilitadas ==
+
+{| class="wikitable"
+|-
+! width="600 px"colspan="2" |Partido
+! width="200 px"colspan="2" |Alianza
+! width="300 px|Candidato(a) presidencial (partido)
+|-
+| bgcolor="#00a7eb" |
+| [[Unidad Cívica Solidaridad]]
+| {{Celda|d02d69|rowspan=6}}
+| rowspan="6" | '''[[Creemos]]'''
+| rowspan="7" style="text-align:center;" |  {{Recortar imagen|Imagen=Luis Fernando Camacho 2019.png|bSize=100|cWidth=100|cHeight=100|oTop=0|oLeft=0|Location=center}}[[Luis Fernando Camacho]] ([[Candidato independiente|Ind.]])
+|-
+| bgcolor="#016167" |
+| [[Partido Demócrata Cristiano (Bolivia)|Partido Demócrata Cristiano ]]
+|-
+| bgcolor="#e46113" |
+| Seguridad, Orden y Libertad
+|-
+| bgcolor="#d90c04" |
+| Libertad y Democracia Renovadora
+|-
+| bgcolor="#368a2d" |
+| Movimiento de Organización Popular
+|-
+| bgcolor="#483d8b" |
+| Fuerza Kochala
+|-
+| bgcolor="#a52a20" |
+| Columna de Integración
+| colspan="2" ! |<small>Apoyo político a Luis Fernando Camacho</small>
+|-
+| bgcolor="#143a82" |
+| colspan="3" |'''[[Movimiento al Socialismo (Bolivia)|Movimiento al Socialismo - Instrumento Político por la Soberanía de los Pueblos]]'''
+| rowspan="2" style="text-align:center;" |{{Recortar imagen|Imagen=Luis Arce (23588020275) (cropped).jpg|bSize=100|cWidth=100|cHeight=100|oTop=0|oLeft=0|Location=center}} [[Luis Arce]] ([[Movimiento al Socialismo (Bolivia)|MAS-IPSP]])
+|-
+|
+|[[Pacto de Unidad]]
+| colspan="2" |<small>Apoyo político al MAS-IPSP</small>
+|-
+| bgcolor="#05654a" |
+| colspan="3" | '''[[Frente Para la Victoria (Bolivia)|Frente Para la Victoria]]'''
+| rowspan="1" style="text-align:center;" |{{Recortar imagen|Imagen=Chi_Hyun_Ching_(cropped).png|bSize=100|cWidth=100|cHeight=100|oTop=0|oLeft=0|Location=center}} [[Chi Hyun Chung]] ([[Candidato independiente|Ind.]])
+|-
+| bgcolor="#d70109" |
+| colspan="3" | '''[[Partido de Acción Nacional Boliviano]]'''
+| rowspan="1" style="text-align:center;" |{{Recortar imagen|Imagen=Feliciano Mamani en octubre de 2020.jpg|bSize=100|cWidth=100|cHeight=100|oTop=0|oLeft=0|Location=center}} [[Feliciano Mamani]] (PAN-BOL)
+|-
+| bgcolor="#0400be" |
+| [[Frente Revolucionario de Izquierda]]
+| {{Celda|ef6424|rowspan=5}}
+| rowspan="5" | '''[[Comunidad Ciudadana]]'''
+| rowspan="9" style="text-align:center;" |{{Recortar imagen|Imagen=Carlos Mesa.jpg|bSize=100|cWidth=100|cHeight=100|oTop=0|oLeft=0|Location=center}} [[Carlos Mesa]] ([[Frente Revolucionario de Izquierda|FRI]])
+|-
+| bgcolor="#ed8602" |
+| Chuquisaca Somos Todos
+|-
+| bgcolor="#facc68" |
+| Agrupación Ciudadana Jesús Lara
+|-
+| bgcolor="#ee7d03" |
+| [[Primero la Gente (Bolivia)|Primero la Gente]]
+|-
+| bgcolor="#ed9307" |
+| Construyendo Futuro
+|-
+| bgcolor="#fdd601" |
+| [[Frente de Unidad Nacional]]
+| colspan="2" rowspan="4" ! |<small>Apoyo político a Carlos Mesa</small>
+|-
+| bgcolor="#fde102" |
+| Soberanía y Libertad para Bolivia
+|-
+| bgcolor="#43b43c" |
+| [[Movimiento Demócrata Social]]
+|-
+| bgcolor="#fc8101" |
+| Bolivia Somos Todos
+|-
+| bgcolor="#a91621" |
+| [[Acción Democrática Nacionalista]]
+| colspan="2" |<small>Participó sin candidato</small>
+|
+|-
+| bgcolor="#eb83ae" |
+| [[Movimiento Nacionalista Revolucionario]]
+| colspan="2" rowspan="12" ! |<small>No participa</small><ref>{{Cita web|url=https://www.paginasiete.bo/nacional/2020/2/3/patzi-declina-su-candidatura-245487.html|título=Patzi declina su candidatura|fechaacceso=2 de septiembre de 2020|sitioweb=www.paginasiete.bo|idioma=español}}</ref><ref>{{Cita web|url=https://www.lostiempos.com/actualidad/pais/20200901/mario-cossio-rompe-alianza-creemos-pide-evitar-dispersion-del-voto|título=Mario Cossío rompe alianza con Creemos y pide evitar la dispersión del voto|fechaacceso=2 de septiembre de 2020|fecha=1 de septiembre de 2020|sitioweb=Los Tiempos|idioma=es}}</ref>
+| rowspan="12" style="text-align:center;" |<small>Sin candidato</small>
+|-
+| bgcolor="#faec09" |
+| [[Movimiento por la Soberanía]]
+|-
+| bgcolor="#7d1c51" |
+| Vamos Cochabamba
+|-
+| bgcolor="#0e8543" |
+| Unidos para Renovar
+|-
+| bgcolor="#0299AE" |
+| Alianza Solidaria Popular
+|-
+| bgcolor="#046628" |
+| [[Movimiento tercer sistema|Movimiento Tercer Sistema]]
+|-
+| bgcolor="#c51d20" |
+| Camino Democrático para el Cambio
+|-
+| bgcolor="#026701" |
+| Nacionalidades Autónomas por el Cambio y el Empoderamiento Revolucionario
+|-
+| bgcolor="#f49e37" |
+| Participación Popular
+|-
+| bgcolor="#f67b05" |
+| Tarija Para Todos
+|-
+| bgcolor="#ff7f00" |
+| Unidos por la Llajta
+|-
+|}
+
+== Precandidatos ==
+Los siguientes ciudadanos han hecho oficial su intención de aspirar a la presidencia de Bolivia en estas elecciones:
+
+{| class="wikitable"
+|-
+! rowspan="2" width="200px" |'''Partido o coalición'''
+! width="200px" |[[Acción Democrática Nacionalista]]<ref>{{Cita web|url=https://www.lostiempos.com/actualidad/pais/20201015/salvador-romero-votos-franjas-juntos-adn-libre21-seran-nulos|título=Salvador Romero: Los votos en las franjas de Juntos, ADN y Libre21 serán nulos|fechaacceso=2020-10-15|fecha=2020-10-15|sitioweb=Los Tiempos|idioma=es}}</ref>
+! width="200px" |[[Comunidad Ciudadana]]<ref name="france24_mesa">{{Cita web|url=https://www.france24.com/es/20191203-carlos-mesa-se-postula-como-candidato-a-los-pr%C3%B3ximos-comicios-de-bolivia|título=Carlos Mesa se postula como candidato a los próximos comicios de Bolivia|fechaacceso=23 de diciembre de 2019|fecha=3 de diciembre de 2019|sitioweb=France 24}}</ref>
+! width="200px" |[[Movimiento Nacionalista Revolucionario]]<ref>{{Cita web|url=https://www.paginasiete.bo/nacional/2019/12/1/luis-fernando-camacho-firma-un-acuerdo-preliminar-con-el-mnr-239122.html|título=Luis Fernando Camacho firma un acuerdo preliminar con el MNR|fechaacceso=2021-07-27|sitioweb=www.paginasiete.bo|idioma=español}}</ref>
+! width="200px" |[[Frente Para la Victoria (Bolivia)|Frente Para la Victoria]]<ref>{{Cita web|url=https://www.lostiempos.com/actualidad/pais/20200108/israel-rodriguez-ratifica-su-candidatura-presidencia-fpv|título=Israel Rodríguez ratifica su candidatura a la presidencia por FPV|fechaacceso=6 de febrero de 2020|fecha=8 de enero de 2020|sitioweb=Los Tiempos|idioma=es}}</ref>
+! width="200px" |[[Juntos (Bolivia)|Juntos]]<ref>{{Cita web|url=https://www.atb.com.bo/pol%C3%ADtica/jeanine-%C3%A1%C3%B1ez-confirma-candidatura-presidencial-por-la-alianza-juntos-para-las-elecciones-generales|título=Jeanine Áñez confirma candidatura presidencial por la alianza "Juntos" para las elecciones generales|fechaacceso=25 de enero de 2020|apellido=Noticias|nombre=ATB Digital-|sitioweb=ATB Digital|idioma=es-ES|fechaarchivo=25 de enero de 2020|urlarchivo=https://web.archive.org/web/20200125023913/https://www.atb.com.bo/pol%C3%ADtica/jeanine-%C3%A1%C3%B1ez-confirma-candidatura-presidencial-por-la-alianza-juntos-para-las-elecciones-generales|deadurl=yes}}</ref><ref>{{Cita web|url=https://eldeber.com.bo/usted-elige/jeanine-anez-baja-su-candidatura-para-intentar-evitar-una-victoria-del-mas_200897|título=Jeanine Áñez baja su candidatura para intentar evitar una victoria del MAS {{!}} EL DEBER|fechaacceso=17 de septiembre de 2020|sitioweb=eldeber.com.bo|idioma=es}}</ref><ref>{{Cita web|url=https://www.lostiempos.com/actualidad/pais/20200921/murillo-confirma-disolucion-alianza-juntos|título=Murillo confirma disolución de la Alianza Juntos|fechaacceso=21 de septiembre de 2020|fecha=21 de septiembre de 2020|sitioweb=Los Tiempos|idioma=es}}</ref>
+! width="200px" |[[Libre 21|Libre21]]<ref>{{Cita web|url=https://correodelsur.com/politica/20200124_tuto-quiroga-va-de-candidato-bajo-la-sigla-libre21.html|título=“Tuto” Quiroga va de candidato bajo la sigla Libre21|fechaacceso=25 de enero de 2020|sitioweb=Correo del Sur|idioma=es}}</ref><ref>{{Cita web|url=https://eju.tv/2020/10/alianza-de-tuto-solicito-retiro-formal-de-la-contienda-electoral-y-baya-sigue-en-carrera/|título=Alianza de Tuto solicitó retiro formal de la contienda electoral y Bayá sigue en carrera|fechaacceso=2020-10-13|apellido=Alejandra Hinojosa|sitioweb=eju.tv|idioma=es}}</ref>
+! width="200px" |[[Movimiento al Socialismo (Bolivia)|Movimiento al Socialismo]]<ref name="infobae_anuncio">{{Cita web|url=https://www.infobae.com/america/america-latina/2020/01/19/evo-morales-anuncio-que-luis-arce-sera-el-candidato-a-presidente-del-mas-en-las-nuevas-elecciones-de-bolivia/|título=Evo Morales anunció que Luis Arce será el candidato a presidente del MAS en las nuevas elecciones de Bolivia|fechaacceso=19 de enero de 2020|sitioweb=Infobae|idioma=es}}</ref>
+! width="200px" |[[Movimiento tercer sistema|Movimiento Tercer Sistema]]<ref>{{cita nota de prensa|título= Félix Patzi anuncia que será candidato a la presidencia en las próximas elecciones de 2020|url= https://www.lostiempos.com/actualidad/pais/20191228/patzi-anuncia-que-sera-candidato-presidencia-proximas-elecciones|fecha=28 de diciembre de 2019 |fechaacceso= 28 de diciembre  de 2019|editorial= lostiempos.com}}</ref>
+! width="200px" |[[Partido de Acción Nacional Boliviano]]<ref>{{Cita web|url=https://eldeber.com.bo/164032_ruth-nina-se-suma-a-la-lista-de-candidatos-para-las-elecciones-de-mayo|título=Ruth Nina se suma a la lista de candidatos para las elecciones de mayo {{!}} EL DEBER|fechaacceso=27 de enero de 2020|sitioweb=eldeber.com.bo|idioma=es}}</ref>
+! width="200px" |[[Partido Demócrata Cristiano (Bolivia)|Partido Demócrata Cristiano]]<ref>{{Cita web|url=https://www.paginasiete.bo/nacional/2019/11/27/mesa-chi-confirman-candidaturas-camacho-pumari-llaman-la-unidad-238637.html|título=Mesa y Chi confirman candidaturas; Camacho y Pumari llaman a la unidad - Diario Página Siete|fechaacceso=6 de febrero de 2020|sitioweb=www.paginasiete.bo|idioma=es}}</ref>
+|-
+! style="background:#a91621|
+! style="background:#ef6424|
+! style="background:#eb83ae|
+! style="background:#05654a|
+! style="background:#81c422|
+! style="background:#099837|
+! style="background:#143a82|
+! style="background:#046628|
+! style="background:#d70109|
+! style="background:#016167|
+|-
+| rowspan="2" align="center" |'''Candidatos'''
+| align="center" |[[Archivo:Maria de la Cruz Baya.webp|centro|125x125px|alt=]] 
+| align="center" |[[Archivo:Carlos Mesa.jpg|centro|125x125px|alt=]]
+| align="center" |[[Archivo:Luis Fernando Camacho 2019.png|centro|125x125px|alt=]]
+| align="center" |[[Archivo:Israel Franklin Rodriguez FPV.png|centro|116x116px]]
+| align="center  |[[Archivo:Jeanine Áñez Chávez.jpg|centro|125x125px|alt=]]
+| align="center" |[[Archivo:Jorge Quiroga 2020.jpg|alt=|centro|sinmarco|129x129px]]
+| align="center" |[[Archivo:Luis Arce (23588020275) (cropped).jpg|alt=|centro|sinmarco|125x125px]]
+| align="center" |[[Archivo:Felix patzi.jpg|centro|125x125px|alt=]]
+| align="center" |[[Archivo:Ruth Nina en 2019.png|centro|125x125px]]
+| align="center" | [[Archivo:Chi Hyun Ching (cropped).png|centro|103x103px]]
+|-
+| align="center" |[[María de la Cruz Bayá]]
+| align="center" |[[Carlos Mesa]]
+| align="center" |[[Luis Fernando Camacho]]
+| align="center" |Israel Franklin Rodríguez
+| align="center" |[[Jeanine Áñez]]
+| align="center" |[[Jorge Quiroga Ramírez|Jorge Quiroga]] 
+| align="center" |[[Luis Arce]]
+| align="center" |[[Félix Patzi]]
+| align="center" |[[Ruth Nina]]
+| align="center" |[[Chi Hyun Chung]]
+|-
+|}
+
+== Candidatos oficiales ==
+Las siguientes alianzas y/o partidos oficializaron su participación y contaron con sus candidatos a la presidencia y vicepresidencia de Bolivia en estas elecciones.<ref>{{Cita web|url=https://eldeber.com.bo/167136_papeleta-de-votacion-asi-quedan-las-ubicaciones-para-las-elecciones-del-3-de-mayo|título=Papeleta de votación: así quedan las ubicaciones para las elecciones del 3 de mayo|fechaacceso=19 de febrero de 2020|fecha=19 de febrero de 2020|sitioweb=eldeber.com.bo}}</ref><ref>{{cita web|url=https://www.oep.org.bo/wp-content/uploads/2020/02/Ubicacion_Franjas_Papeleta_Sufragio_EG_2020.pdf|título=Ubicación de las Franjas de Candidatas/os en la Papeleta de Sufragio|fechaacceso=20 de febrero de 2020|autor=Órgano Electoral Plurinacional de Bolivia|fecha=19 de febrero de 2020|urlarchivo=https://web.archive.org/web/20200220215052/https://www.oep.org.bo/wp-content/uploads/2020/02/Ubicacion_Franjas_Papeleta_Sufragio_EG_2020.pdf|fechaarchivo=20 de febrero de 2020}}</ref><ref>{{Cita web|url=https://www.lostiempos.com/actualidad/pais/20200917/anez-renuncia-su-candidatura-presidencia|título=Áñez renuncia a su candidatura a la Presidencia|fechaacceso=17 de septiembre de 2020|fecha=17 de septiembre de 2020|sitioweb=Los Tiempos|idioma=es}}</ref> Por otro lado las alianzas: [[Juntos (Bolivia)|Juntos]] (de [[Jeanine Áñez]]) y [[Libre 21]] (de [[Jorge Quiroga Ramírez|Jorge Quiroga]]) figuraron en la papeleta electoral, pero retiraron su participación en estos comicios; mientras que el partido [[Acción Democrática Nacionalista|ADN]] participó solo con candidatos para la [[Asamblea Legislativa Plurinacional de Bolivia|Asamblea Legislativa]], tras la declinación de la candidatura presidencial de [[María de la Cruz Bayá]].<ref>{{Cita web|url=https://elpotosi.net/local/20200325_ted-aprobo-ubicacion-de-candidatos-en-papeleta-electoral.html|título=TED aprobó ubicación de candidatos en papeleta electoral|fechaacceso=2025-04-10|sitioweb=El Potosí|idioma=es}}</ref>
+
+=== Movimiento al Socialismo ===
+{| class="wikitable" style="font-size:90%; text-align:center;" width="25%"
+| colspan="2"; bgcolor="#0047AB" |
+|-
+! colspan="2"; style="font-size:135%; background:#FFFFFF;" |[[Archivo:Movement for Socialism.png|centro|sinmarco|118x118px]]
+|-
+! style="font-size:120%; background:#13377F;" width="50%" |[[Luis Arce|{{color|white|Luis Arce}}]]
+! style="font-size:120%; background:#13377F" width="50%" |[[David Choquehuanca|{{color|white|David Choquehuanca}}]]
+|- style="color:#000000; font-size:100%;"
+| bgcolor="#232529" |'''''{{color|white|para presidente}}'''''
+| bgcolor="#232529" |'''''{{color|white|para vicepresidente}}'''''
+|-
+|{{Recortar imagen|Imagen=Luis Arce (23588020275) (cropped).jpg|bSize=100|cWidth=100|cHeight=100|oTop=3|oLeft=0|Location=center}}
+|{{Recortar imagen|Imagen=David Choquehuanca 2014.jpg|bSize=100|cWidth=100|cHeight=100|oTop=0|oLeft=0|Location=center}}
+|-
+|[[Ministerio de Economía y Finanzas Públicas (Bolivia)|Ministro de Economía y Finanzas Públicas]]<small> (2006-2017, 2019)
+|[[Ministerio de Relaciones Exteriores (Bolivia)|Canciller de Bolivia]]<small> (2006-2017)<big><br>[[Alianza Bolivariana para los Pueblos de Nuestra América-Tratado de Comercio de los Pueblos|Secretario general de la Alianza Bolivariana para los Pueblos de Nuestra América]]<small> (2017-2019)
+|-
+| colspan="2" |Lema de campaña:
+''Lucho y David: Un Solo Corazón''
+|-
+| colspan="2"; bgcolor="#0047AB" |
+|}
+
+=== Comunidad Ciudadana ===
+{| class="wikitable" style="font-size:90%; text-align:center;" width="25%"
+| colspan="2" bgcolor="#F26519" |
+|-
+| colspan="2" style="font-size:135%; background:#FFFFFF;" |[[Archivo:Logo CC.png|vínculo=Comunidad_Ciudadana|centro|sinmarco|118x118px]]
+|-
+! style="font-size:120%; background:#FF0000;" width="50%" |[[Frente Revolucionario de Izquierda|{{color|white|FRI}}]]
+! style="font-size:120%; background:#F26519;" width="50%" |[[Candidato independiente|{{color|#FFFFFF|Independiente}}]]
+|-
+! style="width:160px; font-size:120%; background:#FF0000;" |[[Carlos Mesa|{{color|white|Carlos Mesa}}]]
+! style="width:160px; font-size:120%; background:#F28518;" |[[Gustavo Pedraza|{{color|white|Gustavo Pedraza}}]]
+|- style="color:#000; font-size:100%"
+| bgcolor="002E9A" |'''''{{color|white|para presidente}}'''''
+| bgcolor=#056825 |'''''{{color|white|para vicepresidente}}'''''
+|- style="vertical-align: top;"
+|{{Recortar imagen|Imagen=Carlos_Mesa,_ex-President_of_Bolivia_(cropped_2).jpg|bSize=100|cWidth=120|cHeight=100|oTop=0|oLeft=0|Location=center}}
+|{{Recortar imagen|Imagen=Gustavo_Pedraza_en_2019.png|bSize=90|cWidth=120|cHeight=100|oTop=0|oLeft=0|Location=center}}
+|-
+|[[Anexo:Presidentes de Bolivia|Expresidente de Bolivia]]<br>(2003-2005)
+|Ministro de Desarrollo Sostenible y Planificación<br>(2004-2005)
+|-
+| colspan="2" |Representando a la alianza política Comunidad Ciudadana:
+* [[Frente Revolucionario de Izquierda|Frente Revolucionario de Izquierda (FRI)]]
+* [[Luis Revilla|Soberanía y Libertad para Bolivia (SOL.bo)]]
+* Chuquisaca Somos Todos (CST)
+* [[Primero la Gente (Bolivia)|Primero la Gente (PG)]]
+*  Agrupación Ciudadana Jesús Lara (JESUCA).
+|-
+| colspan="2" |Lema de campaña:
+''Primero la Gente''
+|-
+| colspan="2" bgcolor="#F26519" |
+|}
+
+=== Creemos ===
+{| class="wikitable" style="font-size:90%; text-align:center;" width="25%"
+| colspan="2"; bgcolor="#D02D69" |
+|-
+! colspan="2"; style="font-size:135%; background:#FFFFFF;" |[[Archivo:Creemos-political-party logotype.png|vínculo=Creemos|centro|sinmarco|118x118px]]
+|-
+! colspan="2"; style="font-size:120%; background:#FFFFFF;" width="50%" |[[Candidato independiente|{{color|#D02D69|Independientes}}]]
+|-
+! style="width:160px; font-size:120%; background:#D02D69;" |[[Luis Fernando Camacho|{{color|white|Luis Fernando Camacho}}]]
+! style="width:160px; font-size:120%; background:#D02D69;" |[[Marco Antonio Pumari|{{color|white|Marco Antonio Pumari}}]]
+|- style="color:#000; font-size:100%"
+| bgcolor="#FFFFFF" |'''''{{color|#D02D69|para presidente}}'''''
+| bgcolor="#FFFFFF" |'''''{{color|#D02D69|para vicepresidente}}'''''
+|- style="vertical-align: top;"
+|{{Recortar imagen|Imagen=Luis Fernando Camacho 2019.png|bSize=95|cWidth=100|cHeight=100|oTop=0|oLeft=0|Location=center}}
+|{{Recortar imagen|Imagen=Pumari.jpg|bSize=140|cWidth=120|cHeight=100|oTop=0|oLeft=0|Location=center}}
+|-
+|[[Comité Cívico Pro-Santa Cruz|Presidente del Comité Cívico Pro-Santa Cruz]]<br>(2019)
+|Líder cívico-[[Movimiento sindical|sindical]] y político boliviano
+|-
+| colspan="2" |Representando a la alianza política Creemos:
+* [[Unidad Cívica Solidaridad]] 
+* [[Partido Demócrata Cristiano (Bolivia)|Partido Demócrata Cristiano]] 
+* Seguridad, Orden y Libertad (SOL)
+* Libertad y Democracia Renovadora (LDR)
+* Movimiento de Organización Popular (MOP)
+* Fuerza Kochala
+|-
+| colspan="2" |Lema de campaña:
+''Creo en Vos''
+|-
+| colspan="2"; bgcolor="#D02D69" |
+|}
+
+=== Frente para la Victoria ===
+{| class="wikitable" style="font-size:90%; text-align:center;" width="25%"
+| colspan="2" bgcolor="#05654a" |
+|-
+! colspan="2" style="font-size:135%; background:#FFFFFF;" |'''{{Fontcolor|	#00662f|white|&nbsp;FPV&nbsp;}}''' 
+|-
+! colspan="2"; style="font-size:120%; background:#FFFFFF;" width="50%" |[[Candidato independiente|{{color|#05654a|Independientes}}]]
+|-
+! style="width:160px; font-size:120%; background:#05654a;" |[[Chi Hyung Chun|{{color|white|Chi Hyun Chung}}]]
+! style="width:160px; font-size:120%; background:#05654a;" |[[Salvador Pinto Pumari|{{color|white|Salvador Pinto}}]]
+|- style="color:#000; font-size:100%"
+| bgcolor="#FFFF00" |'''''{{color|black|para presidente}}'''''
+| bgcolor="#FFFF00" |'''''{{color|black|para vicepresidente}}'''''
+|- style="vertical-align: top;"
+|{{Recortar imagen|Imagen=Chi_Hyun_Ching_(cropped).png|bSize=100|cWidth=100|cHeight=100|oTop=3|oLeft=0|Location=center}}
+|{{Recortar imagen|Imagen=Silver - replace this image male.svg|bSize=100|cWidth=120|cHeight=100|oTop=0|oLeft=0|Location=center}}
+|-
+|Médico, empresario y pastor evangélico
+|Economista 
+|-
+| colspan="2" |Lema de campaña:
+''Chi Puede''
+|-
+| colspan="2" bgcolor="#05654a" |
+|}
+
+=== PAN-BOL ===
+{| class="wikitable" style="font-size:90%; text-align:center;" width="25%"
+|-
+! colspan="2"; style="font-size:135%; background:#eb1515;" | [[Archivo:PAN-BOL logo.jpg|vínculo=Partido de Acción Nacional Boliviano|centro|sinmarco|118x118px]]
+|-
+! style="font-size:120%; background:#eb1515;" width="50%" |[[Feliciano Mamani|{{color|white|Feliciano Mamani}}]]
+! style="font-size:120%; background:#eb1515" width="50%" |[[Ruth Nina|{{color|white|Ruth Nina}}]]
+|- style="color:#000000; font-size:100%;"
+| bgcolor="#eb1515" |'''''{{color|white|para presidente}}'''''
+| bgcolor="#eb1515" |'''''{{color|white|para vicepresidente}}'''''
+|-
+|{{Recortar imagen|Imagen=Feliciano Mamani en octubre de 2020.jpg|bSize=100|cWidth=100|cHeight=100|oTop=3|oLeft=0|Location=center}}
+|{{Recortar imagen|Imagen=Ruth Nina en 2019.png|bSize=100|cWidth=100|cHeight=100|oTop=0|oLeft=0|Location=center}}
+|-
+|Minero, dirigente sindical y político
+|Abogada, política y comerciante
+|-
+| colspan="2" |Lema de campaña:
+''Pan para Bolivia - Bolivia con Vida Plena''
+|-
+| colspan="2"; bgcolor="#eb1515" |
+|}
+
+=== Acción Democrática Nacionalista ===
+{| class="wikitable" width="25%" style="font-size:90%; text-align:center;"
+| colspan="2" bgcolor="#d81515" |
+|-
+! colspan="2" width="50%" style="font-size:135%; background:#ffffff;" |[[Archivo:ADN Logo.png|centro|sinmarco|105x105px]]
+|-
+! width="50%" style="font-size:120%; background:#ffffff;" |{{color|#424242|Sin candidato}}
+! width="200px%" style="font-size:120%; background:#ffffff;" |{{color|#424242|Sin candidato}}
+|- style="color:#000; font-size:100%;"
+| bgcolor="#232022" |'''''{{color|white|para presidente}}'''''
+| bgcolor="#232022" |'''''{{color|white|para vicepresidente}}'''''
+|-
+|{{Recortar imagen|Imagen=Silver - replace this image male.svg|bSize=100|cWidth=100|cHeight=100|oTop=0|oLeft=0|Location=center}}
+|{{Recortar imagen|Imagen=Silver - replace this image male.svg|bSize=100|cWidth=100|cHeight=100|oTop=0|oLeft=0|Location=center}}
+|-
+| colspan="2" |Solo presentaron candidatos para la [[Asamblea Legislativa Plurinacional de Bolivia|Asamblea Legislativa Plurinacional]].
+|-
+| colspan="2" |Lema de campaña:
+''-''
+|-
+| colspan="2" bgcolor="#d81515" |
+|}
+
+== Debates presidenciales ==
+=== Primer debate ===
+El 3 de octubre de 2020 se llevó a cabo por primera vez el ''"Debate Presidencial 2020"'', el cual fue organizado por la Federación de Asociaciones Municipales de Bolivia (FAM-Bolivia) y la Confederación Universitaria Boliviana (CUB), en donde los 7 candidatos a la [[Presidencia de Bolivia]] tuvieron la oportunidad de  demostrar sus planes de gobierno y sus propuestas ante toda la población boliviana. Cabe recordar que dicho debate fue histórico en el país, ya que después de 18 años  (desde 2002) que no se realizaba un debate presidencial en [[Bolivia]] y en donde se encontraron frente a frente y por primera vez los 7 candidatos a la [[Presidencia de Bolivia]] que asistieron ([[Luis Arce Catacora]], [[Carlos Mesa Gisbert]], [[Luis Fernando Camacho]], [[Chi Hyun Chung]], [[Jorge Quiroga|Jorge Tuto Quiroga]], [[María de la Cruz Bayá]] y [[Feliciano Mamani]]). El primer debate fue conducido por la [[periodista]] [[Departamento de Cochabamba|cochabambina]] [[Ninozka Crespo Molina]].<ref>{{cita nota de prensa|título=La FAM confirma que todos los candidatos asistirán al debate presidencial de esta noche|url=https://correodelsur.com/politica/20201003_la-fam-confirma-que-todos-candidatos-asistiran-al-debate-presidencial-de-esta-noche.html|fecha=3 de octubre de 2020|fechaacceso=4 de octubre de 2020|editorial=correodelsur.com}}</ref><ref>{{cita nota de prensa|título=Por primera vez en 18 años los candidatos en Bolivia se reunieron en un debate de cara a las elecciones presidenciales|url=https://www.infobae.com/america/america-latina/2020/10/04/por-primera-vez-en-18-anos-los-candidatos-en-bolivia-se-reunieron-en-un-debate-de-cara-a-las-elecciones-presidenciales/|fecha=4 de octubre de 2020|fechaacceso=4 de octubre de 2020|editorial=infobae.com}}</ref>
+
+=== Segundo debate ===
+El 4 de octubre de 2020 se llevó a cabo el segundo ''"Debate Presidencial 2020"'' en la ciudad de [[La Paz]] y el cual fue organizado por la Asociación Nacional de Periodistas de Bolivia (ANPB), la Confederación de Empresarios Privados de Bolivia (CEPB), la [[Universidad Mayor de San Andrés]] (UMSA) y la Fundación Jubileo además de otros 80 medios de comunicación entre televisivos, radiales y prensa escrita. Al igual que en el anterior debate, los candidatos a la Presidencia de Bolivia también tuvieron la oportunidad de presentar sus planes de gobierno y sus propuestas ante toda la población boliviana. El debate fue conducido por la periodista [[Departamento de Cochabamba|cochabambina]] [[Myriam Claros|Myriam Claros Pardo]] y por el periodista [[Departamento de Santa Cruz (Bolivia)|cruceño]] Tuffi Aré Vasquéz. No todos los candidatos estuvieron presentes, ya que [[Luis Arce Catacora]] y [[Luis Fernando Camacho]] decidieron no asistir a este segundo debate.
+{| class="wikitable" style="text-align:center; font-size:95%; width:100%"
+! rowspan="3" |Medio de comunicación y fecha
+! rowspan="3" |Lugar
+! rowspan="3" |Moderador/es
+! colspan="7" |<small>{{Fontcolor|black|#90FF90|&nbsp;P&nbsp;}} Presente  {{Fontcolor|black|#FF9090|&nbsp;A&nbsp;}} Ausente  {{Fontcolor|black|#CCCCCC|&nbsp;NI&nbsp;}} No invitado</small>
+|-
+!Arce
+!Mesa
+!Camacho
+!Chi
+!Quiroga
+!Bayá
+!Mamani
+|-
+| bgcolor="#143a82" |
+| bgcolor="#ef6424" |
+| bgcolor="#d02d69" |
+| bgcolor="#05654a" |
+| bgcolor="#099837" |
+| bgcolor="#a91521" |
+| bgcolor="#d70109" |
+|-
+|{{Renglóndoble|Federación de Asociaciones Municipales de Bolivia-Confederación Universitaria Boliviana|3 de octubre de 2020}}
+|[[La Paz]]
+|[[Ninozka Crespo]]
+| bgcolor="#90FF90" |'''P'''
+| bgcolor="#90FF90" |'''P'''
+| bgcolor="#90FF90" |'''P'''
+| bgcolor="#90FF90" |'''P'''
+| bgcolor="#90FF90" |'''P'''
+| bgcolor="#90FF90" |'''P'''
+| bgcolor="#90FF90" |'''P'''
+|-
+|{{Renglóndoble|Asociación Nacional de Periodistas de Bolivia|4 de octubre de 2020}}
+|[[La Paz]]
+|[[Myriam Claros]]<br>Tuffi Aré Vasquéz
+| bgcolor="#FF9090" |'''A'''
+| bgcolor="#90FF90" |'''P'''
+| bgcolor="#FF9090" |'''A'''
+| bgcolor="#90FF90" |'''P'''
+| bgcolor="#90FF90" |'''P'''
+| bgcolor="#90FF90" |'''P'''
+| bgcolor="#90FF90" |'''P'''
+|-
+|}
+
+== Encuestas de opinión ==
+{{AP|Anexo:Encuestas de intención de voto para las elecciones generales de Bolivia de 2020|l1=Encuestas de intención de voto para las elecciones generales de Bolivia de 2020}}
+=== Intención de voto en primera vuelta ===
+{{Gráfico
+|width = 1000
+|height = 600
+|xAxisTitle = Fechas
+|yAxisTitle = Partidos
+|legend = Partidos
+|type = line
+|interpolate=monotone
+|yAxisMin = .0
+|yAxisMax = .5
+|yAxisFormat = %
+|showSymbols = 1.5
+|xGrid = 1
+|yGrid = 1
+|x=2019 Nov, 2019 Dic, 2020 Ene 2, 2020 Ene 26, 2020 Feb 16, 2020 Feb 23, 2020 Mar 2, 2020 Mar 4, 2020 Mar 15, 2020 Jun 30, 2020 Jul 20, 2020 Jul 22, 2020 Ago 18, 2020 Sep 6, 2020 Sep 15, 2020 Sep 16, 2020 Sep 21, 2020 Sep 30, 2020 Oct 2, 2020 Oct 8, 2020 Oct 9, 2020 Oct 10, 2020 Oct 11
+|y1= .16, .23, .21, .26, .32, .27, .29, .33, .33, .41, .26, .24, .23, .26, .25, .29, .29, .31, .36, .34, .34, .27, .32
+|y2= .14, .21, .14, .17, .17, .19, .15, .17, .18, .27, .26, .20, .23, .17, .22, .19, .20, .25, .28, .28, .27, .27, .25
+|y3= .0, .0, .16, .12, .17, .18, .14, .21, .17, .13, .14, .16, .12, .10, .08, .08, .08,
+|y4= .16, .13, .09, .17, .10, .12, .14, .07, .07, .09, .09, .05, .06, .07, .08, .10, .10, .13, .12, .14, .14, .14, .11
+|y5= .10, .09, .08, .06, .05, .05, .09, .06, .04, .05, .04, .03, .02, .03, .02, .03, .03, .03, .02, .03, .02, .03, .02
+|y6= .0, .02, .02, .03, .02, .02, .08, .05, .02, .04, .02, .03, .03, .03, .02, .02, .02, .01, .02, .02, .01, .02, .01
+|y7= .0, .0, .0, .02, .01, .02, .01, .02, .0, .0, .0, .0, .01, .01, .0, .0, .01, .01, .0, .0, .0, .0, .0, .0
+|y8= .0, .0, .0, .0, .01, .0, .0, .0, .0, .0, .0, .0, .0, .01, .0, .01, .01, .0, .0, .0, .0, .01, .0, .0, .0
+|y1Title = MAS-IPSP
+|y2Title = COMUNIDAD CIUDADANA
+|y3Title = JUNTOS
+|y4Title = CREEMOS
+|y5Title = FPV
+|y6Title = LIBRE21
+|y7Title = PAN-BOL
+|y8Title = ADN
+|colors = #143a82,#ef6424,#81c422,#d02d69,#05654a,#099837,#d70109,#a91621
+}}
+
+== Resultados preliminares ==
+Los resultados preliminares no oficiales publicados por dos empresas de estudio y muestra sin valor legal son los siguientes:
+
+{| class="wikitable"
+|- align="center"
+! rowspan="3"colspan="2" |Candidato(a)
+! colspan="4" | Resultados no oficiales a boca de urna
+|-
+! colspan="2" | Ciesmori<ref>{{Cita web|url=https://www.paginasiete.bo/nacional/2020/10/19/el-mas-gana-en-primera-vuelta-segun-ciesmori-272027.html|título=El MAS gana en primera vuelta, según Ciesmori|fechaacceso=2020-10-19|sitioweb=www.paginasiete.bo|idioma=español|urlarchivo=https://web.archive.org/web/20201021123853/https://www.paginasiete.bo/nacional/2020/10/19/el-mas-gana-en-primera-vuelta-segun-ciesmori-272027.html|fechaarchivo=2020-10-21|deadurl=yes}}</ref>
+! colspan="2" | Fundación Jubileo<ref>{{Cita web|url=https://correodelsur.com/politica/20201018_encuesta-tu-voto-cuenta-arce-alcanzo-un-53-de-respaldo.html|título=Encuesta Tu Voto Cuenta: Arce alcanzó un 53% de respaldo|fechaacceso=2020-10-19|sitioweb=Correo del Sur|idioma=es}}</ref>
+|-
+! % !! Resultado
+! % !! Resultado
+|-
+|- align=left
+|bgcolor=143a82|
+||[[Luis Arce]]
+|{{Porcentaje|52,40||143a82}}
+| '''Ganador'''
+|{{Porcentaje|53,00||143a82}}
+| '''Ganador'''
+|-
+|- align=left
+|bgcolor=ef6424|
+|[[Carlos Mesa]]
+|{{Porcentaje|31,50||ef6424}}
+|
+|{{Porcentaje|30,80||ef6424}}
+|
+|-
+|- align=left
+|bgcolor=d02d69|
+|[[Luis Fernando Camacho]]
+|{{Porcentaje|14,10||d02d69}}
+|
+|{{Porcentaje|14,10||d02d69}}
+|
+|-
+|- align=left
+|bgcolor=05654a|
+|[[Chi Hyun Chung]]
+|{{Porcentaje|1,60||05654a}}
+|
+|{{Porcentaje|1,60||05654a}}
+|
+|-
+|- align=left
+|bgcolor=d70109|
+|[[Feliciano Mamani]]
+|{{Porcentaje|0,40||d70109}}
+|
+|{{Porcentaje|0,50||d70109}}
+|
+|-
+|-style="background:#efefef;"
+|colspan=2|Porcentaje escrutado
+| align=center colspan="2"|{{Porcentaje|95,00||00FF00}}
+| align=center colspan="2"|{{Porcentaje|100,00||00FF00}}
+|-
+|-style="background:#efefef;"
+|colspan=2|Actualizado a las
+| align=center colspan="2"|<small>00:05 19/10/2020</small>
+| align=center colspan="2"|<small>01:00 19/10/2020</small>
+|}
+
+== Resultados oficiales ==
+<!--SE RESPETARÁ LA UBICACIÓN EN LA PAPELETA Y NO SERÁ NECESARIO MOVER POR ORDEN DE RESULTADOS-->
+
+Los resultados oficiales publicados por el Órgano Electoral Plurinacional son los siguientesː<ref>{{Cita web|url=https://www.oep.org.bo/wp-content/uploads/2020/10/Separata_Resultados_EG_2020.pdf|título=Separata de resultados oficiales TSE Bolivia}}</ref>
+
+{| class="wikitable style=text-align:right"
+! colspan="3" |Candidatos
+! rowspan="2" |Partido
+! rowspan="2" |Votos
+! rowspan="2" |%
+|-
+! colspan="2" | Presidente/a 
+!Vicepresidente/a
+|-
+|bgcolor=143a82|
+| [[Luis Arce]]
+|[[David Choquehuanca]]
+| align="left"|[[Movimiento al Socialismo (Bolivia)|Movimiento al Socialismo]]
+| align=right|3&nbsp;394&nbsp;052
+|{{Porcentaje|55,11||143a82}}
+|-
+|-
+|bgcolor=ef6424| 
+||[[Carlos Mesa]]
+|[[Gustavo Pedraza]]
+| align="left"|[[Comunidad Ciudadana]]
+| align=right|1&nbsp;775&nbsp;953
+|{{Porcentaje|28,83||ef6424}}
+|-
+|- 
+|bgcolor=d02d69|
+||[[Luis Fernando Camacho]]
+|[[Marco Antonio Pumari]]
+| align="left"|[[Creemos]]
+| align=right|862&nbsp;186
+|{{Porcentaje|14,00||d02d69}}
+|-
+|- 
+|bgcolor=05654a|
+|[[Chi Hyun Chung]]
+|Salvador Pinto Marín
+| align="left"|[[Frente Para la Victoria (Bolivia)|Frente Para la Victoria]]
+| align=right|95&nbsp;255
+|{{Porcentaje|1,55||05654a}}
+|-
+|-
+|bgcolor=d70109|
+|[[Feliciano Mamani]]
+|[[Ruth Nina]]
+| align="left"| [[Partido de Acción Nacional Boliviano]]
+| align=right|31&nbsp;765
+|{{Porcentaje|0,52||d70109}}
+|-
+|-style="background:#efefef;"
+|colspan=4|'''Votos válidos'''
+|align=right|'''6&nbsp;159&nbsp;211'''
+|{{Porcentaje|94,99||D0D0D0}}
+|-style="background:#efefef;"
+|colspan=4|Votos nulos 
+|align=right|233&nbsp;378
+|{{Porcentaje|3,60||D0D0D0}}
+|-style="background:#efefef;"
+|colspan=4|Votos en blanco 
+|align=right|91&nbsp;419
+|{{Porcentaje|1,41||D0D0D0}}
+|-style="background:#efefef;"
+|colspan=4|'''Total votos emitidos'''
+|align=right|'''6&nbsp;484&nbsp;008'''
+|'''{{Porcentaje|100||D0D0D0}}'''
+|-style="background:#efefef;"
+|colspan=4|'''Total de inscritos habilitados'''
+|colspan=2 align="center"|'''7 332 926 ciudadanos'''
+|-style="background:#efefef;"
+|colspan=4|Participación electoral 
+|align=right|6&nbsp;484&nbsp;008
+|{{Porcentaje|88,42||D0D0D0}}
+|-style="background:#efefef;"
+|colspan=4|Abstención electoral 
+|align=right|848 918
+|{{Porcentaje|11,58||D0D0D0}}
+|-
+| colspan="8"| [https://www.oep.org.bo/wp-content/uploads/2020/10/Separata_Resultados_EG_2020.pdf Resultados Oficiales]
+|}
+
+=== Resultados por departamento ===
+{| class="wikitable sortable" style="text-align: center; font-size: 90%;"
+! rowspan=3 | Departamento
+! colspan="2" |[[Luis Arce|Arce]]
+! colspan="2" |[[Carlos Mesa|Mesa]]
+! colspan="2" |[[Luis Fernando Camacho|Camacho]]
+! colspan="2" |[[Chi Hyun Chung|Chi]]
+! colspan="2" |[[Feliciano Mamani|Mamani]]
+! rowspan=3 |En blanco
+! rowspan=3 |Nulos
+! rowspan=3 |Participación
+! rowspan=3 |Electores
+|-
+! colspan="2" style="background:#143A83" |
+! colspan="2" style="background:#FE8127" |
+! colspan="2" style="background:#d02d69" |
+! colspan="2" style="background:#05654A" |
+! colspan="2" style="background:#EB1515" |
+|-
+! style="text-align:left" |[[Departamento del Beni|Beni]]
+|71.957
+|34.72%
+| align="right" style="background:#ef6424" |{{color|white|'''81.182'''}}
+| align="right" style="background:#ef6424" |{{color|white|'''39.17%'''}}
+|49.128
+|23.70%
+|4.031
+|1.94%
+|963
+|0.46%
+|5.702
+|18.116
+|231.079
+|270.213
+|-
+! style="text-align:left" |[[Departamento de Chuquisaca|Chuquisaca]]
+| align="right" style="background:#143a82" |{{color|white|'''148.452'''}}
+| align="right" style="background:#143a82" |{{color|white|'''49.06%'''}}
+|139.176
+|45.99%
+|6.791
+|2.24%
+|6.178
+|2.24%
+|1.996
+|0.66%
+|6.809
+|12.421
+|321.823
+|368.623
+|-
+! style="text-align:left" |[[Departamento de Cochabamba|Cochabamba]]
+| align="right" style="background:#143a82" |{{color|white|'''773.386'''}}
+| align="right" style="background:#143a82" |{{color|white|'''65.90%'''}}
+|371.826
+|31.68%
+|13.356
+|1.14%
+|11.867
+|1.01%
+|3.216
+|0.27%
+|10.816
+|30.079
+|1.214.546
+|1.340.548
+|-
+! style="text-align:left" |[[Departamento de La Paz (Bolivia)|La Paz]]
+| align="right" style="background:#143a82" |{{color|white|'''1.162.949'''}}
+| align="right" style="background:#143a82" |{{color|white|'''68.36%'''}}
+|486.139
+|28.58%
+|12.319
+|0.72%
+|28.763
+|1.69%
+|11.032
+|0.65%
+|21.609
+|49.832
+|1.772.643
+|1.923.305
+|-
+! style="text-align:left" |[[Departamento de Oruro|Oruro]]
+| align="right" style="background:#143a82" |{{color|white|'''186.452'''}}
+| align="right" style="background:#143a82" |{{color|white|'''62.94%'''}}
+|97.812
+|33.02%
+|2.746
+|0.93%
+|6.301
+|2.13%
+|2.940
+|0.99%
+|4.475
+|9.258
+|309.984
+|339.950
+|-
+! style="text-align:left" |[[Departamento de Pando|Pando]]
+| align="right" style="background:#143a82" |{{color|white|'''25.883'''}}
+| align="right" style="background:#143a82" |{{color|white|'''45.80%'''}}
+|14.635
+|25.89%
+|14.817
+|26.22%
+|1.025
+|1.81%
+|157
+|0.28%
+|1.102
+|2.160
+|59.779
+|72.136
+|-
+! style="text-align:left" |[[Departamento de Potosí|Potosí]]
+| align="right" style="background:#143a82" |{{color|white|'''211.571'''}}
+| align="right" style="background:#143a82" |{{color|white|'''57.61%'''}}
+|131.635
+|35.85%
+|10.248
+|2.79%
+|9.408
+|2.56%
+|4.364
+|1.19%
+|12.932
+|18.753
+|398.911
+|453.287
+|-
+! style="text-align:left" |[[Departamento de Santa Cruz (Bolivia)|Santa Cruz]]
+|576.567
+|36.21%
+|275.868
+|17.32%
+| align="right" style="background:#d02d69" |{{color|white|'''717.742'''}}
+| align="right" style="background:#d02d69" |{{color|white|'''45.07%'''}}
+|18.037
+|1.13%
+|4.137
+|0.26%
+|19.980
+|70.754
+|1.683.085
+|1.886.387
+|-
+! style="text-align:left" |[[Departamento de Tarija|Tarija]]
+|124.586
+|41.62%
+| align="right" style="background:#ef6424" |{{color|white|'''150.405'''}}
+| align="right" style="background:#ef6424" |{{color|white|'''50.24%'''}}
+|16.023
+|5.35%
+|6.994
+|2.34%
+|1.342
+|0.45%
+|6.871
+|15.388
+|321.609
+|376.846
+|- style="background:#efefef;"
+! colspan="15" | Fuente: [[Órgano Electoral Plurinacional|OEP]]<ref name=oep2020>{{cita web|título=Resultados Elecciones Nacionales 2020|url=https://computo2020.oep.org.bo/|editorial=Órgano Electoral Plurinacional|fecha=2020|fechaacceso=31 de agosto de 2025}}</ref>
+|}
+
+=== Resultados del exterior ===
+<!--SE RESPETARÁ LA UBICACIÓN EN LA PAPELETA Y NO SERÁ NECESARIO MOVER POR ORDEN DE RESULTADOS-->
+{| class="wikitable sortable" style="font-size:90%;"
+! rowspan="2" | País
+! [[Luis Arce|Arce]]
+! [[Carlos Mesa|Mesa]]
+! [[Luis Fernando Camacho|Camacho]]
+! [[Chi Hyun Chung|Chi]]
+! [[Feliciano Mamani|Mamani]]
+! rowspan="2" | Habilitados
+! rowspan="2" | Total válidos
+! rowspan="2" | Blancos
+! rowspan="2" | Nulos
+! rowspan="2" | Total votos
+! rowspan="2" | Mapa
+|-
+! data-sort-type="number" style="background:#143a82|
+! data-sort-type="number" style="background:#ef6424|
+! data-sort-type="number" style="background:#d02d69|
+! data-sort-type="number" style="background:#05654a|
+! data-sort-type="number" style="background:#d70109|
+|-
+|{{bandera2|Alemania}}
+|align=right|23,56%
+|align=right style="background:#ef6424|{{color|white|'''74,14%'''}}
+|align=right|1,72%
+|align=right|0,00%
+|align=right|0,57%
+|align=right|268
+|align=right|174
+| align="right" |0
+| align="right" |1
+|align=right|175
+|rowspan="32" align="center" | [[Archivo:Elecciones Bolivia 2020 exterior.svg|500px]]
+|-
+|{{bandera2|Argentina}}
+|align=right style="background:#143a82|{{color|white|'''88,14%'''}}
+|align=right|6,56%
+|align=right|2,15%
+|align=right|1,68%
+|align=right|1,46%
+|align=right|142&nbsp;568
+|align=right|84 522
+| align="right" |671
+| align="right" |3 253
+|align=right|88 446
+|-
+|{{bandera2|Austria}}
+|align=right|29,63%
+|align=right style="background:#ef6424|{{color|white|'''66,67%'''}}
+|align=right|3,70%
+|align=right|0,00%
+|align=right|0,00%
+|align=right|90
+|align=right|54
+| align="right" |0
+| align="right" |0
+|align=right|54
+|-
+|{{bandera2|Bélgica}}
+|align=right|20,78%
+|align=right style="background:#ef6424|{{color|white|'''64,29%'''}}
+|align=right|12,34%
+|align=right|1,95%
+|align=right|0,65%
+|align=right|226
+|align=right|154
+| align="right" |0
+| align="right" |4
+|align=right|158
+|-
+|{{bandera2|Brasil}}
+|align=right style="background:#143a82|{{color|white|'''86,29%'''}}
+|align=right|7,66%
+|align=right|3,33%
+|align=right|2,24%
+|align=right|0,47%
+|align=right|41 682
+|align=right|26 989
+| align="right" |113
+| align="right" |898
+|align=right|28 000
+|-
+|{{Bandera2|Canadá}}
+|align=right|26,24%
+|align=right style="background:#ef6424|{{color|white|'''60,38%'''}}
+|align=right|11,32%
+|align=right|1,89%
+|align=right|0,00%
+|align=right|101
+|align=right|53
+| align="right" |2
+| align="right" |2
+|align=right|57
+|-
+|{{bandera2|Chile}}
+|align=right style="background:#143a82|{{color|white|'''36,75%'''}}
+|align=right|30,82%
+|align=right|30,41%
+|align=right|1,73%
+|align=right|0,29%
+|align=right|32&nbsp;017
+|align=right|1 736
+| align="right" |4
+| align="right" |84
+|align=right|1 824
+|-
+|{{bandera2|China}}
+|align=right|13,33%
+|align=right style="background:#ef6424|{{color|white|'''88,67%'''}}
+|align=right|0,00%
+|align=right|0,00%
+|align=right|0,00%
+|align=right|42
+|align=right|15
+| align="right" |0
+| align="right" |2
+|align=right|17
+|-
+|{{bandera2|Colombia}}
+|align=right|15,15%
+|align=right style="background:#ef6424|{{color|white|'''76,77%'''}}
+|align=right|7,07%
+|align=right|1,01%
+|align=right|0,00%
+|align=right|362
+|align=right|99
+| align="right" |0
+| align="right" |3
+|align=right|102
+|-
+|{{bandera2|Corea del Sur}}
+|align=right|14,29%
+|align=right style="background:#ef6424|{{color|white|'''78,57%'''}}
+|align=right|7,14%
+|align=right|0,00%
+|align=right|0,00%
+|align=right|22
+|align=right|14
+| align="right" |0
+| align="right" |1
+|align=right|15
+|-
+|{{bandera2|Costa Rica}}
+|align=right|8,43%
+|align=right style="background:#ef6424|{{color|white|'''72,29%'''}}
+|align=right|19,28%
+|align=right|0,00%
+|align=right|0,00%
+|align=right|156
+|align=right|83
+| align="right" |1
+| align="right" |0
+|align=right|84
+|-
+|{{bandera2|Cuba}}
+|align=right style="background:#143a82|{{color|white|'''85,31%'''}}
+|align=right|8,47%
+|align=right|2,82%
+|align=right|3,39%
+|align=right|0,00%
+|align=right|344
+|align=right|177
+| align="right" |1
+| align="right" |4
+|align=right|182
+|-
+|{{bandera2|Ecuador}}
+|align=right|36,21%
+|align=right style="background:#ef6424|{{color|white|'''51,72%'''}}
+|align=right|10,34%
+|align=right|0,86%
+|align=right|0,86%
+|align=right|207
+|align=right|116
+| align="right" |0
+| align="right" |3
+|align=right|119
+|-
+|{{bandera2|Egipto}}
+|align=right|42,86%
+|align=right style="background:#ef6424|{{color|white|'''57,14%'''}}
+|align=right|0,00%
+|align=right|0,00%
+|align=right|0,00%
+|align=right|
+|align=right|7
+|align=right|0
+| align="right" |0
+| align="right" |7
+|-
+|{{bandera2|España}}
+|align=right|31,97%
+|align=right|31,01%
+|align=right style="background:#d02d69|{{color|white|'''34,95%'''}}
+|align=right|1,46%
+|align=right|0,61%
+|align=right|60 239
+|align=right|33 758
+| align="right" |224
+| align="right" |1 844
+|align=right|35 826
+|-
+|{{nowrap|{{bandera2|Estados Unidos}}}}
+|align=right|16,43%
+|align=right style="background:#ef6424|{{color|white|'''60,23%'''}}
+|align=right|22,94%
+|align=right|0,19%
+|align=right|0,21%
+|align=right|11 156
+|align=right|7 266
+| align="right" |16
+| align="right" |161
+|align=right|7 443
+|-
+|{{bandera2|Francia}}
+|align=right|20,80%
+|align=right style="background:#ef6424|{{color|white|'''51,80%'''}}
+|align=right|26,60%
+|align=right|0,40%
+|align=right|0,40%
+|align=right|693
+|align=right|500
+| align="right" |4
+| align="right" |15
+|align=right|519
+|-
+|{{bandera2|India}}
+|align=right style="background:#143a82|{{color|white|'''75,00%'''}}
+|align=right|25,00%
+|align=right|0,00%
+|align=right|0,00%
+|align=right|0,00%
+|align=right|8
+|align=right|4
+| align="right" |2
+| align="right" |0
+|align=right|6
+|-
+|{{bandera2|Italia}}
+|align=right|16,97%
+|align=right style="background:#ef6424|{{color|white|'''55,17%'''}}
+|align=right|26,19%
+|align=right|1,27%
+|align=right|0,40%
+|align=right|5&nbsp;859
+|align=right|3788
+| align="right" |76
+| align="right" |224
+|align=right|4088
+|-
+|{{bandera2|Japón}}
+|align=right|8,47%
+|align=right style="background:#ef6424|{{color|white|'''50,85%'''}}
+|align=right|37,29%
+|align=right|3,39%
+|align=right|0,00%
+|align=right|196
+|align=right|59
+| align="right" |0
+| align="right" |0
+|align=right|59
+|-
+|{{bandera2|México}}
+|align=right|10,85%
+|align=right style="background:#ef6424|{{color|white|'''84,43%'''}}
+|align=right|4,72%
+|align=right|0,00%
+|align=right|0,00%
+|align=right|321
+|align=right|212
+| align="right" |0
+| align="right" |3
+|align=right|215
+|-
+|{{bandera2|Países Bajos}}
+|align=right|14,29%
+|align=right style="background:#ef6424|{{color|white|'''58,33%'''}}
+|align=right|26,19%
+|align=right|0,00%
+|align=right|1,19%
+|align=right|125
+|align=right|84
+| align="right" |0
+| align="right" |2
+|align=right|86
+|-
+|{{bandera2|Paraguay}}
+|align=right|37,35%
+|align=right style="background:#ef6424|{{color|white|'''39,76%'''}}
+|align=right|21,69%
+|align=right|0,00%
+|align=right|0,00%
+|align=right|420
+|align=right|249
+| align="right" |2
+| align="right" |9
+|align=right|260
+|-
+|{{bandera2|Perú}}
+|align=right|32,05%
+|align=right style="background:#ef6424|{{color|white|'''54,58%'''}}
+|align=right|11,54%
+|align=right|1,28%
+|align=right|0,55%
+|align=right|1 038
+|align=right|546
+| align="right" |5
+| align="right" |41
+|align=right|592
+|-
+|{{bandera2|Reino Unido}}
+|align=right|21,20%
+|align=right|35,47%
+|align=right style="background:#d02d69|{{color|white|'''42,30%'''}}
+|align=right|0,83%
+|align=right|0,21%
+|align=right|1&nbsp;415
+|align=right|967
+| align="right" |2
+| align="right" |27
+|align=right|996
+|-
+|{{bandera2|Rusia}}
+|align=right|28,36%
+|align=right style="background:#ef6424|{{color|white|'''53,73%'''}}
+|align=right|17,91%
+|align=right|0,00%
+|align=right|0,00%
+|align=right|151
+|align=right|67
+| align="right" |0
+| align="right" |1
+|align=right|68
+|-
+|{{bandera2|Suecia}}
+|align=right|38,32%
+|align=right style="background:#ef6424|{{color|white|'''45,79%'''}}
+|align=right|14,95%
+|align=right|0,93%
+|align=right|0,00%
+|align=right|438
+|align=right|214
+| align="right" |0
+| align="right" |7
+|align=right|221
+|-
+|{{bandera2|Suiza}}
+|align=right|14,74%
+|align=right|25,69%
+|align=right style="background:#d02d69|{{color|white|'''58,94%'''}}
+|align=right|0,00%
+|align=right|0,00%
+|align=right|1&nbsp;151
+|align=right|794
+| align="right" |0
+| align="right" |24
+|align=right|818
+|-
+|{{bandera2|Uruguay}}
+|align=right|32,41%
+|align=right style="background:#ef6424|{{color|white|'''52,78%'''}}
+|align=right|12,96%
+|align=right|0,00%
+|align=right|0,00%
+|align=right|182
+|align=right|108
+| align="right" |0
+| align="right" |4
+|align=right|112
+|- align=left style="background:#efefef;"
+|'''Total'''
+|align=right|'''68,95%'''
+|align=right|'''16,75%'''
+|align=right|'''11,68%'''
+|align=right|'''1,63%'''
+|align=right|'''0,99%'''
+|align=right|'''301&nbsp;631'''
+|align=right|'''162&nbsp;809'''
+| align="right" |'''1&nbsp;123'''
+| align="right" |'''6&nbsp;617'''
+|align=right|'''170&nbsp;549'''
+|-
+| colspan="11"| [https://www.oep.org.bo/wp-content/uploads/2020/10/Separata_Resultados_EG_2020.pdf Resultados Oficiales]
+|}
+
+=== Cámara de Diputados ===
+<!--SE RESPETARA LA UBICACIÓN EN LA PAPELETA Y NO SERÁ NECESARIO MOVER POR ORDEN DE RESULTADOS-->
+
+{| style="width:100%; text-align:center"
+|+ '''↓'''
+
+|- style="color:white"
+| style="background:#B0E0E6; width:58.34%" | '''OFICIALISMO'''
+| style="background:#FFA07A; width:41.66%" | '''OPOSICIÓN'''
+|}
+
+{| style="width:100%; text-align:center"
+|- style="color:white"
+
+| style="background:#143a82; width:58.34%" | '''75'''
+| style="background:#ef6424; width:29.36%" | '''39'''
+| style="background:#d02d69; width:12.31%" | '''16'''
+
+|-
+| style="color:#143a82" | '''MAS-IPSP'''
+| style="color:#ef6424" | '''CC'''
+| style="color:#d02d69" | '''CREEMOS'''
+|}
+
+{| class="wikitable"
+| colspan="8" align="center" |[[Archivo:Cámara de Diputados de Bolivia elecciones 2020.svg|300x300px]][[ File:Composición de la Cámara de Diputados de Bolivia por departamentos 2020.svg|300x300px]]
+|- align="center"
+! colspan="2" rowspan="2" |Partido
+! colspan="2" |Plurinominales y estatales
+! colspan="2" |Uninominales
+! colspan="2" rowspan="2" |Escaños obtenidos
+|- align="center"
+!Votos
+!%
+!Votos
+!%
+|-
+|-
+|- align=left
+|bgcolor=143a82|
+| align="left"|[[Movimiento al Socialismo (Bolivia)|Movimiento al Socialismo]]
+| align=right|3&nbsp;281&nbsp;803
+|{{Porcentaje|54,73||143a82}}
+| align=right|2&nbsp;947&nbsp;912
+|{{Porcentaje|53,72||143a82}}
+| {{ficha de partido político/escaños|75|130|hex=#143a82}}
+|-
+|- align=left
+|bgcolor=ef6424|
+|align="left"|[[Comunidad Ciudadana]]
+| align=right|1 748 678
+|{{Porcentaje|29,16||ef6424}}
+| align=right|1 454 517
+|{{Porcentaje|26,51||ef6424}}
+| {{ficha de partido político/escaños|39|130|hex=#ef6424}}
+|-
+|- align=left
+| bgcolor=d02d69|
+| align="left"|[[Creemos]]
+| align=right|843 170
+|{{Porcentaje|14,06||d02d69}}
+| align=right|944 106
+|{{Porcentaje|17,20||d02d69}}
+| {{ficha de partido político/escaños|16|130|hex=#d02d69}}
+
+|-
+|- align=left
+|bgcolor=05654a|
+| align="left"|[[Frente Para la Victoria (Bolivia)|Frente para la Victoria]]
+| align=right|92 604
+|{{Porcentaje|1,54||05654a}}
+| align=right|74 889
+|{{Porcentaje|1,36||05654a}}
+| {{ficha de partido político/escaños|0|130|hex=#05654a}}
+|-
+|- align=left
+|bgcolor=d70109|
+| align="left"| [[Partido de Acción Nacional Boliviano]]
+| align=right|30 147
+|{{Porcentaje|0,50||d70109}}
+| align=right|60 157
+|{{Porcentaje|1,10||d70109}}
+| {{ficha de partido político/escaños|0|130|hex=#d70109}}
+|- align="left"
+|
+| align="left" |[[Acción Democrática Nacionalista]]{{Refn|Participaron de las elecciones con candidatos para la Asamblea Legislativa|group=nota}}
+| align="right" |
+|
+| align="right" |
+|
+|{{ficha de partido político/escaños|0|130|hex=#A7D3F3}}
+|-
+|- align=left
+|bgcolor=A7D3F3|
+| align="left"| PIOC{{refn|group="nota"|Partidos de Pueblos Indígenas Originarios Campesinos}}
+| colspan=2 align="center"|{{abreviatura|n/a|No aplica}}
+| align=right|5 871
+|{{Porcentaje|0,11||A7D3F3}}
+| {{ficha de partido político/escaños|0|130|hex=#A7D3F3}}
+|-
+|-style="background:#efefef;"
+|colspan=2|Votos válidos
+|align=right|5&nbsp;996&nbsp;402
+|{{Porcentaje|94,98||D0D0D0}}
+|align=right|5&nbsp;487&nbsp;452
+|{{Porcentaje|86,93||D0D0D0}}
+|
+|-style="background:#efefef;"
+|colspan=2|Votos nulos
+|align=right|226 761
+|{{Porcentaje|3,59||D0D0D0}}
+|align=right|273 726
+|{{Porcentaje|4,34||D0D0D0}}
+|
+|-style="background:#efefef;"
+|colspan=2|Votos en blanco
+|align=right|90 296
+|{{Porcentaje|1,43||D0D0D0}}
+|align=right|551 640
+|{{Porcentaje|8,74||D0D0D0}}
+|
+|-style="background:#efefef;"
+|colspan=2|'''Total de inscritos'''
+|colspan=5 align="center"|'''7 031 295'''
+|-style="background:#efefef;"
+|colspan=2|Participación
+|align=right|6&nbsp;313&nbsp;459
+|{{Porcentaje|89,79||D0D0D0}}
+|align=right|6&nbsp;312&nbsp;818
+|{{Porcentaje|89,78||D0D0D0}}
+|
+|-style="background:#efefef;"
+|colspan=2|Abstención
+|align=right|717 836
+|{{Porcentaje|10,21||D0D0D0}}
+|align=right|718 477
+|{{Porcentaje|10,22||D0D0D0}}
+|
+|-
+|-
+| colspan="7"| {{listaref|group="nota"}}
+|-
+| colspan="7"| [https://www.oep.org.bo/wp-content/uploads/2020/10/Separata_Resultados_EG_2020.pdf Resultados Oficiales]
+|}
+
+=== Cámara de Senadores ===
+
+{| style="width:100%; text-align:center"
+|+ '''↓'''
+
+|- style="color:white"
+| style="background:#B0E0E6; width:58.34%" | '''OFICIALISMO'''
+| style="background:#FFA07A; width:41.66%" | '''OPOSICIÓN'''
+|}
+
+{| style="width:100%; text-align:center"
+|- style="color:white"
+
+| style="background:#143a82; width:58.34%" | '''21'''
+| style="background:#ef6424; width:30.55%" | '''11'''
+| style="background:#d02d69; width:11.11%" | '''4'''
+
+|-
+| style="color:#143a82" | '''MAS-IPSP'''
+| style="color:#ef6424" | '''CC'''
+| style="color:#d02d69" | '''CREEMOS'''
+|}
+
+{| class="wikitable"
+| colspan="8" align="center" |[[Archivo:Cámara de Senadores de Bolivia elecciones 2020.svg|300x300px]][[Archivo:Composición de la Cámara de Senadores de Bolivia por departamentos 2020.svg |300x300px]]
+|- align="center"
+! colspan=2|Partido !! Votos !! % !! Escaños obtenidos 
+|-
+|- align=left
+|bgcolor=143a82|
+|[[Movimiento al Socialismo (Bolivia)|Movimiento al Socialismo]]
+| align=right|3&nbsp;281&nbsp;803
+|{{Porcentaje|54,73||143a82}}
+| {{ficha de partido político/escaños|21|36|hex=#143a82}}
+|-
+|- align=left
+|bgcolor=ef6424|
+|[[Comunidad Ciudadana]]
+| align=right|1 748 678
+|{{Porcentaje|29,16||ef6424}}
+| {{ficha de partido político/escaños|11|36|hex=#ef6424}}
+|-
+|- align=left
+|bgcolor=d02d69|
+|[[Creemos]]
+| align=right|843 170
+|{{Porcentaje|14,06||d02d69}}
+| {{ficha de partido político/escaños|4|36|hex=#d02d69}}
+|-
+|- align=left
+|bgcolor=05654a|
+|[[Frente Para la Victoria (Bolivia)|Frente para la Victoria]]
+| align=right|92 604
+|{{Porcentaje|1,54||05654a}}
+| {{ficha de partido político/escaños|0|36|hex=#05654a}}
+|-
+|- align=left
+|bgcolor=d70109|
+| [[Partido de Acción Nacional Boliviano]]
+| align=right|30 147
+|{{Porcentaje|0,50||d70109}}
+| {{ficha de partido político/escaños|0|36|hex=#d70109}}
+|-
+|-style="background:#efefef;"
+|colspan=2|Votos válidos
+|align=right|5&nbsp;996&nbsp;402
+|{{Porcentaje|94,98||D0D0D0}}
+|
+|-style="background:#efefef;"
+|colspan=2|Votos nulos
+|align=right|226 761
+|{{Porcentaje|3,59||D0D0D0}}
+|
+|-style="background:#efefef;"
+|colspan=2|Votos en blanco
+|align=right|90 296
+|{{Porcentaje|1,43||D0D0D0}}
+|
+|-style="background:#efefef;"
+|colspan=2|'''Total de inscritos'''
+|colspan=3 align="center"|'''7 031 295'''
+|-style="background:#efefef;"
+|colspan=2|Participación
+|align=right|6&nbsp;313&nbsp;459
+|{{Porcentaje|89,79||D0D0D0}}
+|
+|-style="background:#efefef;"
+|colspan=2|Abstención
+|align=right|717 836
+|{{Porcentaje|10,21||D0D0D0}}
+|
+|-
+| colspan="5"| [https://www.oep.org.bo/wp-content/uploads/2020/10/Separata_Resultados_EG_2020.pdf Resultados Oficiales]
+|}
+
+== Reacciones ==
+=== Nacionales ===
+*La [[Presidente de Bolivia|presidenta]] interina transitoria [[Jeanine Áñez Chávez]] fue la primera mandataria en felicitar al candidato Luis Arce y reconocer su victoria, a la vez, Añez pidió también a Arce y a Choquehuanca que gobiernen pensando en Bolivia y en la Democracia.<ref>{{cita nota de prensa|título=Jeanine Áñez felicitó a Luis Arce: “Les pido gobernar pensando en Bolivia y en la democracia”|url=https://www.infobae.com/america/america-latina/2020/10/19/jeanine-anez-felicito-a-luis-arce-por-el-resultado-de-las-elecciones-presidenciales-en-bolivia/|fecha=19 de octubre de 2020|fechaacceso=21 de octubre de 2020|editorial=infobae.com}}</ref>
+
+*El candidato presidencial [[Carlos Mesa Gisbert]] reconoció su propia derrota, señalando que los resultados habían dado un ''"contundente triunfo"'' al candidato [[masista]] Luis Arce. Días después, Mesa también felicitó al presidente electo Luis Arce y al vicepresidente electo David Choquehuanca deseándoles una exitosa [[gestión]] en beneficio de Bolivia.<ref>{{cita nota de prensa|título=Carlos Mesa reconoce “contundente” triunfo de Luis Arce en elecciones presidenciales de Bolivia|url=https://www.latercera.com/mundo/noticia/carlos-mesa-reconoce-contundente-triunfo-de-luis-arce-en-elecciones-de-bolivia/NSM3VL5VYNBG7KCDYYCUNMPUOY/|fecha=19 de octubre de 2020|fechaacceso=21 de octubre de 2020|editorial=latercera.com}}</ref><ref>{{cita nota de prensa|título=Tras conclusión de cómputo, Mesa felicita y desea éxitos a Arce y Choquehuanca|url=https://www.paginasiete.bo/nacional/2020/10/23/tras-conclusion-de-computo-mesa-felicita-desea-exitos-arce-choquehuanca-272572.html|fecha=23 de octubre de 2020|fechaacceso=24 de octubre de 2020|editorial=paginasiete.bo}}</ref><ref>{{cita nota de prensa|título=Mesa felicita y desea éxitos a los electos mandatarios Arce y Choquehuanca|url=https://www.la-razon.com/nacional/2020/10/23/mesa-felicita-y-desea-exitos-a-los-electos-mandatarios-arce-y-choquehuanca/|fecha=23 de octubre de 2020|fechaacceso=24 de octubre de 2020|editorial=la-razon.com}}</ref>
+
+*El candidato presidencial [[Jorge Quiroga Ramirez|Jorge "Tuto" Quiroga]] (quien retiró su candidatura unos días antes de las elecciones), también felicitó a Luis Arce y a David Choquehuanca y expresó que más allá de sus grandes diferencias políticas con el MAS-IPSP, aun así, les desea éxitos ante el enorme desafío económico del país.<ref>{{cita nota de prensa|título=Tuto Quiroga felicita a Lucho y David y desea éxito ante el desafío económico|url=https://erbol.com.bo/nacional/tuto-quiroga-felicita-lucho-y-david-y-desea-%C3%A9xito-ante-el-desaf%C3%ADo-econ%C3%B3mico|fecha=19 de octubre de 2020|fechaacceso=21 de octubre de 2020|editorial=erbol.com.bo}}</ref>
+
+*El candidato presidencial [[Luis Fernando Camacho]] nunca felicitó a Luis Arce, pero reconoció los resultados electorales finales que daban como ganador al binomio Luis Arce y David Choquehuanca.<ref>{{cita nota de prensa|título=Camacho reconoce los resultados: “Nuestros parlamentarios electos no negociarán su voto”|url=https://www.lostiempos.com/actualidad/pais/20201023/camacho-reconoce-resultados-nuestros-parlamentarios-electos-no-negociaran|fecha=23 de octubre de 2020|fechaacceso=24 de octubre de 2020|editorial=}}</ref>
+
+=== Internacionales ===
+==== Sudamérica ====
+* '''{{bandera2|Argentina}}''': El [[presidente de Argentina]] [[Alberto Fernández]] felicitó al presidente electo Luis Arce y reconoció su victoria, calificándola como «un acto de justicia frente a la agresión que sufrió el pueblo boliviano en las [[Elecciones generales de Bolivia de 2019|elecciones de 2019]]». Así mismo, la [[Vicepresidente de Argentina|vicepresidenta de Argentina]] [[Cristina Fernández de Kirchner]] felicitó a Luis Arce y David Choquehuanca y señaló «que junto a Evo Morales, construyeron en Bolivia un gran triunfo popular». A su vez, el [[canciller argentino]] [[Felipe Solá]] celebró también la victoria de Luis Arce y expreso que la «Argentina no reconoció nunca a los golpistas transformados en [[gobierno de facto]]»&nbsp;{{Sic}}.<ref>{{cita nota de prensa|título=Alberto Fernández felicita a Arce por el resultado de los comicios bolivianos|url=https://www.efe.com/efe/america/politica/alberto-fernandez-felicita-a-arce-por-el-resultado-de-los-comicios-bolivianos/20000035-4371727|fecha=19 de octubre de 2020|fechaacceso=21 de octubre de 2020|editorial=efe.com}}</ref><ref>{{cita nota de prensa|título=Fernández felicita a Arce por el resultado en las elecciones bolivianas|url=https://www.larepublica.ec/blog/2020/10/19/fernandez-felicita-a-arce-por-el-resultado-en-las-elecciones-bolivianas/|fecha=19 de octubre de 2020|fechaacceso=22 de octubre de 2020|editorial=larepublica.ec}}</ref><ref>{{cita nota de prensa|título=Con duras críticas a Áñez, el gobierno argentino celebró el triunfo de Arce|url=https://www.lanacion.com.ar/politica/el-gobierno-confirma-reconocera-al-nuevo-presidente-nid2484000|fecha=19 de octubre de 2020|fechaacceso=22 de octubre de 2020|editorial=lanacion.com.ar}}</ref>
+* '''{{bandera2|Brasil}}''': El [[presidente de Brasil]] [[Jair Bolsonaro]], a través del [[Ministerio de Relaciones Exteriores (Brasil)|Ministerio de Relaciones Exteriores]] encabezado por [[Ernesto Araújo]], reconocieron y felicitaron el triunfo de Luis Arce y David Choquehuanca y destacaron que las elecciones bolivianas se hayan llevado «en un clima de tranquilidad y armonía del pueblo, lo cual contribuyó al éxito de los comicios electorales» además destacaron también la «actuación independendiente del [[Órgano Electoral Plurinacional|Tribunal Supremo Electoral Boliviano]]». Así mismo, señalaron que «Brasil expresa su plena disposición de trabajar con las nuevas autoridades bolivianas para buscar la implementación de iniciativas de interés común en el ámbito de los lazos de amistad, vecindad y de cooperación que unen a Brasil y Bolivia y sus respectivos pueblos»&nbsp;{{Sic}}.<ref>{{cita nota de prensa|título=Brasil felicita a Arce por su victoria y propone estrechar la cooperación bilateral|url=https://www.infobae.com/america/agencias/2020/10/24/brasil-felicita-a-arce-por-su-victoria-y-propone-estrechar-la-cooperacion-bilateral/|fecha=24 de octubre de 2020|fechaacceso=24 de octubre de 2020|editorial=infobae.com}}</ref><ref>{{cita nota de prensa|título=El Gobierno brasileño felicita a Arce por su triunfo en las presidenciales|url=https://www.telam.com.ar/notas/202010/528168-luis-arce-bolsonaro-brasil-bolivia.html|fechaarchivo=2022-07-02|urlarchivo=https://web.archive.org/web/20220702105859/https://www.telam.com.ar/notas/202010/528168-luis-arce-bolsonaro-brasil-bolivia.html|fecha=24 de octubre de 2020|fechaacceso=24 de octubre de 2020|editorial=telam.com.ar}}</ref><ref>{{cita nota de prensa|título=Brasil felicita a Arce y propone estrechar cooperación bilateral|url=https://www.lostiempos.com/actualidad/mundo/20201024/brasil-felicita-arce-propone-estrechar-cooperacion-bilateral|fecha=24 de octubre de 2020|fechaacceso=24 de octubre de 2020|editorial=lostiempos.com}}</ref>
+* '''{{bandera2|Chile}}''': El [[presidente de Chile]] [[Sebastián Piñera]] felicitó y reconoció el triunfo del candidato socialista Luis Arce señalando que «Chile trabajará con voluntad para avanzar hacia una nueva etapa en la [[relación bilateral]] con Bolivia»&nbsp;{{Sic}}.<ref>{{cita nota de prensa|título=Piñera felicita a Luis Arce tras triunfo en elección presidencial: “Trabajaremos con voluntad para avanzar hacia una nueva etapa en nuestra relación bilateral”|url=https://www.latercera.com/politica/noticia/pinera-felicita-a-luis-arce-triunfo-en-eleccion-presidencial-trabajaremos-con-voluntad-para-avanzar-hacia-una-nueva-etapa-en-nuestra-relacion-bilateral/IJI7D5CYM5DFFGENPHF6WT7XTI/|fecha=19 de octubre de 2020|fechaacceso=21 de octubre de 2020|editorial=latercera.com}}</ref><ref>{{cita nota de prensa|título=Presidente de Chile felicita a Arce y busca fortalecer la relación bilateral|url=https://m.eldeber.com.bo/amp/pais/presidente-de-chile-felicita-a-arce-y-busca-fortalecer-la-relacion-bilateral_205332|fecha=20 de octubre de 2020|fechaacceso=21 de octubre de 2020|editorial=eldeber.com.bo}}</ref>
+* '''{{bandera2|Ecuador}}''': El [[presidente de Ecuador]] [[Lenín Moreno]] felicitó al presidente electo Luis Arce y al vicepresidente electo David Choquehuanca, señalando que «el pueblo boliviano, en ejercicio democrático, eligió a su presidente y que la confianza obtenida en las urnas sirva para encaminar el crecimiento económico y desarrollo de Bolivia»&nbsp;{{Sic}}.<ref>{{cita nota de prensa|título=Lenín Moreno felicita triunfo de Luis Arce en las elecciones de Bolivia|url=https://www.elcomercio.com/actualidad/moreno-triunfo-luis-arce-bolivia.html.|fecha=20 de octubre de 2020|fechaacceso=21 de octubre de 2020|editorial=elcomercio.com}}</ref><ref>{{cita nota de prensa|título=Lenín Moreno felicita a Luis Arce por ganar la presidencia de Bolivia|url=https://www.expreso.ec/actualidad/lenin-moreno-felicita-luis-arce-ganar-presidencia-bolivia-92135.html|fecha=20 de octubre de 2020|fechaacceso=21 de octubre de 2020|editorial=expreso.ec}}</ref><ref>{{cita nota de prensa|título=Lenín Moreno felicita al candidato boliviano Luis Arce|url=https://www.ecuavisa.com/articulo/noticias/politica/655711-lenin-moreno-felicita-al-candidato-boliviano-luis-arce|fecha=20 de octubre de 2020|fechaacceso=21 de octubre de 2020|editorial=ecuavisa.com}}</ref>
+*'''{{bandera2|Paraguay}}''': El [[presidente de Paraguay]] [[Mario Abdo Benítez]] felicitó por su triunfo al presidente electo Luis Arce y señaló que «Paraguay seguirá impulsando la sólida relación bilateral con Bolivia»&nbsp;{{Sic}}.<ref>{{cita nota de prensa|título=Mario Abdo felicita al presidente electo de Bolivia|url=https://www.ultimahora.com/mario-abdo-felicita-al-presidente-electo-bolivia-n2910042.html|fecha=19 de octubre de 2020|fechaacceso=21 de octubre de 2020|editorial=ultimahora.com}}</ref><ref>{{cita nota de prensa|título=Presidente paraguayo felicita a Luis Arce como presidente electo de Bolivia|url=https://www.lavanguardia.com/politica/20201019/484183988453/presidente-paraguayo-felicita-a-luis-arce-como-presidente-electo-de-bolivia.html|fecha=19 de octubre de 2020|fechaacceso=21 de octubre de 2020|editorial=lavanguardia.com}}</ref>
+*'''{{bandera2|Perú}}''': El [[presidente del Perú]] [[Martín Vizcarra]] felicitó al presidente electo Luis Arce por su triunfo en las elecciones y le deseo éxitos en su gestión expresando que «El Perú tiene la voluntad de continuar fortaleciendo las históricas relaciones bilaterales de hermandad con Bolivia por el bienestar de ambos pueblos.»&nbsp;{{Sic}}.<ref>{{cita nota de prensa|título=Martín Vizcarra felicita en nombre del Perú a Luis Arce por ganar elecciones en Bolivia|url=https://larepublica.pe/mundo/2020/10/19/martin-vizcarra-felicita-en-nombre-del-peru-a-luis-arce-por-ganar-elecciones-en-bolivia-video/|fecha=19 de octubre de 2020|fechaacceso=21 de octubre de 2020|editorial=larepublica.pe}}</ref><ref>{{cita nota de prensa|título=Martín Vizcarra: "Felicito a Luis Arce por su elección como presidente de Bolivia y le deseo éxitos en su gestión"|url=https://rpp.pe/politica/gobierno/martin-vizcarra-felicito-a-luis-arce-por-su-eleccion-como-presidente-de-bolivia-y-le-deseo-exitos-en-su-gestion-noticia-1299383|fecha=19 de octubre de 2020|fechaacceso=21 de octubre de 2020|editorial=rpp.pe}}</ref>
+*'''{{bandera2|Uruguay}}''': El [[presidente de Uruguay]] [[Luis Lacalle Pou]] brindó sus felicitaciones al presidente electo Luis Arce y la [[Ministerio de Relaciones Exteriores de Uruguay|cancillería uruguaya]] saludó al pueblo boliviano y a las instituciones bolivianas, calificando a las elecciones «como una jornada cívica, pacífica y democrática, además de seguir profundizando las históricas relaciones bilaterales de amistad entre Uruguay y Bolivia»&nbsp;{{Sic}}.<ref>{{cita nota de prensa|título=Lacalle Pou saludó a Luis Arce: "Felicitaciones al presidente electo de Bolivia"|url=https://www.elpais.com.uy/informacion/politica/lacalle-pou-luis-arce-felicitaciones-presidente-electo-bolivia.html|fecha=19 de octubre de 2020|fechaacceso=21 de octubre de 2020|editorial=elpais.com.uy}}</ref><ref>{{cita nota de prensa|título=Lacalle Pou felicita a Luis Arce tras ganar las elecciones en Bolivia|url=https://www.infobae.com/america/agencias/2020/10/20/lacalle-pou-felicita-a-luis-arce-tras-ganar-las-elecciones-en-bolivia/|fecha=19 de octubre de 2020|fechaacceso=21 de octubre de 2020|editorial=infobae.com}}</ref>
+* '''{{bandera2|Venezuela}}''': el [[presidente de Venezuela]] [[Nicolás Maduro Moros]] felicitó al presidente electo Luis Arce y al vicepresidente electo David Choquehuanca y declaró que «El pueblo boliviano unido y consciente derrotó con votos el [[Golpe de Estado]] que le dieron a [[Evo Morales Ayma]]». A su vez, el presidente de la [[Asamblea Nacional Constituyente de Venezuela de 2017|Asamblea Nacional Constituyente de Venezuela]] [[Diosdado Cabello]] felicitó a Arce y afirmó que «se siente una brisa bolivariana "dando vueltas" por la región» y señaló también a la vez que «los [[venezolano]]s "sienten un profundo amor" hacia los bolivianos». Así mismo, el canciller venezolano [[Jorge Arreaza]] felicitó también a Luis Arce y declaró que «con votos y paz, el pueblo boliviano retomó el poder político del que fue desplazado por la fuerza hace un año atrás en 2019»&nbsp;{{Sic}}.<ref>{{cita nota de prensa|título=Nicolás Maduro felicita a Luis Arce por su triunfo en las elecciones de Bolivia|url=https://larepublica.pe/mundo/2020/10/19/nicolas-maduro-felicita-a-luis-arce-por-su-triunfo-en-las-elecciones-en-bolivia/|fecha=19 de octubre de 2020|fechaacceso=21 de octubre de 2020|editorial=larepublica.pe}}</ref><ref>{{cita nota de prensa|título=Lo que dice Diosdado Cabello sobre victoria de Luis Arce en Bolivia|url=https://www.caraotadigital.net/nacionales/lo-que-dice-diosdado-cabello-sobre-victoria-de-luis-arce-en-bolivia|fecha=20 de octubre de 2020|fechaacceso=22 de octubre de 2020|editorial=caraotadigital.net|fechaarchivo=26 de octubre de 2020|urlarchivo=https://web.archive.org/web/20201026044443/https://www.caraotadigital.net/nacionales/lo-que-dice-diosdado-cabello-sobre-victoria-de-luis-arce-en-bolivia|deadurl=yes}}</ref>
+
+==== Centroamérica y el Caribe ====
+
+* '''{{bandera2|Cuba}}''': El [[presidente de Cuba]] [[Miguel Díaz-Canel]] felicitó al [[Movimiento al Socialismo (Bolivia)|Movimiento al Socialismo]] (MAS-IPSP) por la victoria de su candidato Luis Arce y señaló que «El MAS ha recuperado en las urnas el poder que le fue usurpado por la oligarquía en complicidad con [[Estados Unidos]] y la [[Organización de Estados Americanos]] (OEA)»&nbsp;{{Sic}}.<ref>{{cita nota de prensa|título=Díaz-Canel felicita a Arce y el MAS por la victoria electoral en Bolivia|url=http://www.cubadebate.cu/noticias/2020/10/19/diaz-canel-felicita-a-arce-y-el-mas-por-la-victoria-electoral-en-bolivia/|fecha=19 de octubre de 2020|fechaacceso=21 de octubre de 2020|editorial=cubadebate.cu}}</ref>
+* '''{{bandera2|Honduras}}''': El [[presidente de Honduras]] [[Juan Orlando Hernández]] envió  sus felicitaciones a Luis Arce a través de la [[Secretaría de Relaciones Exteriores (Honduras)|Secretaría de Relaciones Exteriores de Honduras]], en donde destacó que en las elecciones bolivianas «se vio reflejado la “voluntad democrática del pueblo” al elegir a Luis Alberto Arce Catacora como su presidente» y su a vez el canciller Lisandro Rosales Banegas expresó «el compromiso del gobierno hondureño, de continuar fortaleciendo los lazos de amistad entre Bolivia y Honduras que por muchos años han unido a ambos pueblos.»&nbsp;{{Sic}}.<ref>{{cita nota de prensa|título=Gobierno de Honduras felicita a Luis Arce y reitera seguir fortaleciendo la amistad con Bolivia|url=http://www.radioamerica.hn/gobierno-de-honduras-felicita-luis-arce-y-reitera-seguir-fortaleciendo-la-amistad-con-bolivia/|fecha=20 de octubre de 2020|fechaacceso=21 de octubre de 2020|editorial=radioamerica.hn}}</ref><ref>{{cita nota de prensa|título=Gobierno de Juan Orlando Hernández felicita al izquierdista Luis Arce por su victoria en Bolivia|url=https://www.hondusatv.com/gobierno-de-joh-felicita-al-izquierdista-luis-arce-por-su-victoria-en-bolivia/|fecha=19 de octubre de 2020|fechaacceso=21 de octubre de 2020|editorial=hondusatv.com}}</ref>
+* '''{{bandera2|Nicaragua}}''': El [[presidente de Nicaragua]] [[Daniel Ortega]] y su esposa la [[Vicepresidente de Nicaragua|vicepresidenta de Nicaragua]] [[Rosario Murillo]] felicitaron al presidente electo Luis Arce, además de «expresar y compartir la alegría del pueblo boliviano, que ha visto triunfar sus sueños y anhelos de paz, democracia, en dignidad, libertad y fraternidad»&nbsp;{{Sic}}.<ref>{{cita nota de prensa|título=Daniel y Rosario felicitan a Luis Arce por su triunfo electoral en Bolivia|url=https://radiolaprimerisima.com/noticias-generales/destacado/daniel-felicita-a-luis-arce-por-su-triunfo-en-bolivia/|fecha=19 de octubre de 2020|fechaacceso=21 de octubre de 2020|editorial=radiolaprimerisima.com|fechaarchivo=26 de enero de 2022|urlarchivo=https://web.archive.org/web/20220126150040/https://radiolaprimerisima.com/noticias-generales/destacado/daniel-felicita-a-luis-arce-por-su-triunfo-en-bolivia/|deadurl=yes}}</ref><ref>{{cita nota de prensa|título=Gobierno de Nicaragua felicita con alegría al Presidente Electo Luis Arce de Bolivia|url=https://www.el19digital.com/articulos/ver/titulo:108483-gobierno-de-nicaragua-felicita-con-alegria-al-presidente-electo-luis-arce-de-bolivia|fecha=19 de octubre de 2020|fechaacceso=21 de octubre de 2020|editorial=el19digital.com}}</ref>
+*'''{{bandera2|Panamá}}''': El [[presidente de Panamá]] [[Laurentino Cortizo]] extendió sus felicitaciones al presidente electo Luis Arce y al vicepresidente electo David Choquehuanca, enviando un saludo al pueblo boliviano y a la vez calificando a las elecciones bolivianas como una «celebración democrática»&nbsp;{{Sic}}.<ref>{{cita nota de prensa|título=Cortizo felicita a Luis Arce tras ganar las elecciones en Bolivia|url=https://www.laestrella.com.pa/nacional/politica/201020/cortizo-felicita-presidente-electo-bolivia-luis-acre|fecha=20 de octubre de 2020|fechaacceso=21 de octubre de 2020|editorial=laestrella.com.pa}}</ref><ref>{{cita nota de prensa|título=Nito Cortizo felicita a Luis Arce, presidente electo de Bolivia|url=https://www.midiario.com/mundo/nito-cortizo-felicita-a-luis-arce-presidente-electo-de-bolivia/|fecha=20 de octubre de 2020|fechaacceso=21 de octubre de 2020|editorial=midiario.com}}</ref>
+* '''{{bandera2|República Dominicana}}''': El [[presidente de República Dominicana]] [[Luis Abinader|Luis Abinader Corona]] envió sus felicitaciones a Luis Arce a través del [[Canciller de la República Dominicana|canciller dominicano]] [[Roberto Álvarez Gil]], el cual declaró que el «gobierno dominicano felicita al presidente electo de Bolivia Luis Arce, del Movimiento al Socialismo (MAS), por su contundente triunfo en elecciones bolivianas» de la misma forma señaló que «El pueblo boliviano se expresó a través de elecciones libres, justas y transparentes; ahora toca la reconciliación nacional»&nbsp;{{Sic}}.<ref>{{cita nota de prensa|título=Canciller de Dominicana felicita a Luis Arce por victoria electoral|url=https://www.prensa-latina.cu/index.php?o=rn&id=405422&SEO=canciller-de-dominicana-felicita-a-luis-arce-por-victoria-electoral|fecha=21 de octubre de 2020|fechaacceso=22 de octubre de 2020|editorial=prensa-latina.cu}}</ref><ref>{{cita nota de prensa|título=Gobierno dominicano felicita a Luis Arce, virtual ganador en las elecciones de Bolivia|url=https://listindiario.com/la-republica/2020/10/21/640340/gobierno-dominicano-felicita-a-luis-arce-virtual-ganador-en-las-elecciones-de-bolivia|fecha=21 de octubre de 2020|fechaacceso=22 de octubre de 2020|editorial=listindiario.com}}</ref>
+
+==== Norteamérica ====
+*'''{{bandera2|Estados Unidos}}''': El gobierno del [[presidente de Estados Unidos]] [[Donald Trump]] a través del [[Secretario de Estado de los Estados Unidos|secretario de Estado]] [[Mike Pompeo]] felicitó y reconoció el triunfo legítimo del presidente electo Luis Arce y del vicepresidente electo David Choquehuanca, enviándoles saludos a ambos y señalando que «Estados Unidos ha respaldado consistentemente el derecho del pueblo boliviano a elegir libremente a su gobierno en elecciones creibles», así también Pompeo declaró que «el [[Gobierno de los Estados Unidos]] espera y esta dispuesto a trabajar con el nuevo gobierno boliviano por la paz y la prosperidad del Hemisferio»&nbsp;{{Sic}}.<ref>{{cita nota de prensa|título=Pompeo felicita a presidente electo de Bolivia Luis Arce|url=https://www.voanoticias.com/estadosunidos/pompeo-felicita-presidente-electo-de-bolivia-en-conferencia-de-prensa|fecha=21 de octubre de 2020|fechaacceso=21 de octubre de 2020|editorial=voanoticias.com}}</ref><ref>{{cita nota de prensa|título=Pompeo felicita a Arce por su victoria en proceso "Creible" en Bolivia.|url=https://www.t13.cl/noticia/mundo/pompeo-felicita-arce-su-victoria-proceso-creible-bolivia|fecha=21 de octubre de 2020|fechaacceso=21 de octubre de 2020|editorial=t13.cl}}</ref><ref>{{cita nota de prensa|título=Estados Unidos reconoce la victoria del izquierdista Luis Arce en Bolivia|url=https://www.clarin.com/agencias/ap-eeuu-reconoce-victoria-izquierdista-luis-arce-bolivia_0_vNiNFL6ih.html|fecha=21 de octubre de 2020|fechaacceso=21 de octubre de 2020|editorial=clarin.com}}</ref><ref>{{cita nota de prensa|título=Estados Unidos felicita a Arce por su victoria en Bolivia y expresa su disposición a trabajar con el nuevo Gobierno|url=https://www.notimerica.com/politica/noticia-bolivia-eeuu-felicita-arce-victoria-bolivia-expresa-disposicion-trabajar-nuevo-gobierno-20201021191411.html|fecha=21 de octubre de 2020|fechaacceso=21 de octubre de 2020|editorial=notimerica.com}}</ref> Así mismo, el [[subsecretario de Estado para Asuntos del Hemisferio Occidental]] ([[Latinoamérica]]) [[Michael Kozak]] también felicitó a Luis Arce y prometió trabajar con el nuevo presidente tanto el ámbito [[económico]] como también en los ámbitos de [[derechos humanos]] y [[libertad de prensa]].<ref>{{cita nota de prensa|título=Estados Unidos felicita a Arce y promete trabajar con él en la economía y los derechos humanos|url=https://www.efe.com/efe/america/politica/ee-uu-felicita-a-arce-y-promete-trabajar-con-el-en-la-economia-los-derechos-humanos/20000035-4372025|fecha=19 de octubre de 2020|fechaacceso=21 de octubre de 2020|editorial=efe.com}}</ref>
+* '''{{bandera2|México}}''': El [[presidente de México]] [[Andrés Manuel López Obrador]] felicitó el triunfo del presidente electo Luis Arce y declaró que «México celebra que un grave conflicto se haya resuelto por la vía pacífica y democrática», así mismo envió también sus saludos a todo el pueblo boliviano, a las organizaciones sociales e indígenas, así como también a [[Evo Morales Ayma]] y al [[Movimiento al Socialismo (Bolivia)|Movimiento al Socialismo]] (MAS-IPSP). A su vez el [[Secretaría de Relaciones Exteriores (México)|secretario de Relaciones Exteriores]] [[Marcelo Ebrard]] extendió también sus felicitaciones a Luis Arce y señaló que «pueblo boliviano dio una contundente lección en defensa de su autodeterminación y su democracia perdurará en nuestro continente.»&nbsp;{{Sic}}.<ref>{{cita nota de prensa|título=AMLO felicita a Luis Arce, candidato del MAS, por triunfo en elección presidencial de Bolivia|url=https://www.eluniversal.com.mx/nacion/amlo-felicita-luis-arce-candidato-de-mas-por-triunfo-en-eleccion-presidencial-de-bolivia|fecha=19 de octubre de 2020|fechaacceso=22 de octubre de 2020|editorial=eluniversal.com.mx}}</ref><ref>{{cita nota de prensa|título=AMLO felicita a Luis Arce por triunfo en elecciones de Bolivia|url=https://www.milenio.com/politica/amlo-felicita-luis-arce-triunfo-elecciones-bolivia|fecha=19 de octubre de 2020|fechaacceso=22 de octubre de 2020|editorial=milenio.com}}</ref>
+
+==== Europa ====
+* '''{{bandera2|Alemania}}''': La [[canciller de Alemania]] [[Angela Merkel]] felicitó y reconoció el triunfo del candidato masista Luis Arce y señaló que «Alemania ofrecerá un "apoyo activo" a Bolivia, para que pueda superar las profundas consecuencias económicas y sociales, producto de la pandemia mundial del Coronavirus». Así mismo, Merkel también recordó que «Alemania y Bolivia cuidan desde hace muchos años sus relaciones bilaterales de amistad» y a la vez expresó que su país «desea mantener la cooperación con Bolivia, especialmente en las áreas de desarrollo económico, en la protección de los derechos humanos, en el reforzamiento de la democracia boliviana y en la protección contra el cambio climático»&nbsp;{{Sic}}.<ref>{{cita nota de prensa|título=Merkel ofrece “apoyo activo” a Arce para superar consecuencias de la pandemia|url=https://forbescentroamerica.com/2020/11/10/merkel-ofrece-apoyo-activo-a-arce-para-superar-consecuencias-de-la-pandemia/|fecha=10 de noviembre de 2020|fechaacceso=19 de febrero de 2021|editorial=forbescentroamerica.com}}</ref><ref>{{cita nota de prensa|título=Canciller Alemana Angela Merkel ofrece "apoyo activo" a Luis Arce para superar consecuencias de la pandemia|url=http://carga.prensainternacional.mrecic.gov.ar/merkel-ofrece-apoyo-activo-arce-para-superar-consecuencias-de-la-pandemia|fecha=10 de noviembre de 2020|fechaacceso=19 de febrero de 2021|editorial=prensainternacional.mrecic.gov.ar|fechaarchivo=22 de enero de 2022|urlarchivo=https://web.archive.org/web/20220122125749/http://carga.prensainternacional.mrecic.gov.ar/merkel-ofrece-apoyo-activo-arce-para-superar-consecuencias-de-la-pandemia|deadurl=yes}}</ref>
+* '''{{bandera2|España}}''': El [[presidente del Gobierno de España]] [[Pedro Sánchez]] felicitó al presidente electo Luis Arce y reconoció su firme victoria electoral, afirmando que «el pueblo boliviano ha apostado claramente por un proyecto [[socialista]] y por recuperar la normalidad democrática». Sánchez también declaró que tanto Arce como el [[Movimiento al Socialismo (Bolivia)|Movimiento al Socialismo]] (MAS-IPSP) de Evo Morales Ayma «pueden trabajar por el futuro de estabilidad y prosperidad que tanto desea Bolivia». Así mismo, el [[Anexo:Vicepresidente segundo del Gobierno de España|vicepresidente segundo del Gobierno Español]] [[Pablo Iglesias Turrión]] celebró también el triunfo de Luis Arce y expresó que «la nueva victoria histórica del Movimiento al Socialismo es una lección ciudadana al [[golpismo]]»&nbsp;{{Sic}}.<ref>{{cita nota de prensa|título=Pedro Sánchez felicita a Arce por su victoria en Bolivia y destaca la apuesta por la recuperación de la normalidad democrática|url=https://www.europapress.es/nacional/noticia-sanchez-felicita-arce-victoria-bolivia-destaca-apuesta-recuperacion-normalidad-democratica-20201021193922.html|fecha=21 de octubre de 2020|fechaacceso=22 de octubre de 2020|editorial=europapress.es}}</ref><ref>{{cita nota de prensa|título=Podemos: Éxito de Arce es “lección ciudadana al golpismo” en Bolivia|url=https://www.hispantv.com/noticias/espana/479799/bolivia-elecciones-arce-morales|fecha=19 de octubre de 2020|fechaacceso=21 de octubre de 2020|editorial=hispantv.com}}</ref><ref>{{cita nota de prensa|título=El Gobierno español felicita a Arce por su victoria en Bolivia y saluda el tono conciliatorio de los distintos actores|url=https://www.europapress.es/nacional/noticia-gobierno-espanol-felicita-arce-victoria-bolivia-saluda-tono-conciliatorio-distintos-actores-20201021133621.html|fecha=21 de octubre de 2020|fechaacceso=21 de octubre de 2020|editorial=europapress.es}}</ref>
+* '''{{bandera2|Francia}}''': el [[presidente de Francia]] [[Emmanuel Macron]] envió a nombre del pueblo francés sus «más calurosas felicitaciones al presidente electo Luis Arce Catacora deseándole muchos éxitos en sus futuras responsabilidades como primer mandatario del Estado Plurinacional de Bolivia». Así mismo, Macron expresó que «Francia desea continuar acompañando la modernización de Bolivia a través de los proyectos de la Agencia Francesa de Desarrollo (AFD) así como también en las áreas de transporte y defensa nacional»&nbsp;{{Sic}}.<ref>{{cita nota de prensa|título=Macron felicita a presidente electo de Bolivia, Luis Arce|url=https://www.infobae.com/america/agencias/2020/11/04/macron-felicita-a-presidente-electo-de-bolivia-luis-arce/|fecha=4 de noviembre de 2020|fechaacceso=19 de febrero de 2021|editorial=infobae.com}}</ref><ref>{{cita nota de prensa|título=Macron felicita a Arce y reafirma interés de fortalecer la cooperación entre Bolivia y Francia|url=https://www.la-razon.com/nacional/2020/11/04/macron-felicita-a-arce-y-reafirma-interes-de-fortalecer-la-cooperacion-entre-bolivia-y-francia/|fecha=4 de noviembre de 2020|fechaacceso=19 de febrero de 2021|editorial=la-razon.com}}</ref><ref>{{cita nota de prensa|título=El presidente Macron felicita a Luis Arce por su victoria en las elecciones|url=https://www.paginasiete.bo/nacional/2020/11/4/el-presidente-macron-felicita-luis-arce-por-su-victoria-en-las-elecciones-273829.html|fecha=4 de noviembre de 2020|fechaacceso=19 de febrero de 2021|editorial=paginasiete.bo}}</ref><ref>{{cita nota de prensa|título=Macron felicita a presidente electo de Bolivia, Luis Arce|url=https://eldeber.com.bo/mundo/macron-felicita-a-presidente-electo-de-bolivia-luis-arce_207384|fecha=4 de noviembre de 2020|fechaacceso=19 de febrero de 2021|editorial=eldeber.com.bo}}</ref><ref>{{cita nota de prensa|título=El presidente de Francia felicitó a Luis Arce por victoria en las elecciones|url=https://exitonoticias.com.bo/index.php/2020/11/04/el-presidente-de-francia-felicito-a-arce-por-su-victoria-en-las-elecciones/|fecha=4 de noviembre de 2020|fechaacceso=19 de febrero de 2021|editorial=exitonoticias.com.bo}}</ref>
+*'''{{bandera2|Reino Unido}}''': El [[primer ministro del Reino Unido]] [[Boris Johnson]] a través del embajador británico en Bolivia Jeff Glekin, hizo llegar sus felicitaciones a Luis Arce por su victoria en los comicios y señaló que «El Reino Unido está comprometido a fortalecer su relación bilateral con Bolivia y esperando trabajar con el nuevo presidente electo en importantes cuestiones internacionales, como el comercio entre ambos países, el [[cambio climático]] y la [[salud global]].»&nbsp;{{Sic}}.<ref>{{cita nota de prensa|título=EE. UU. y Reino Unido felicitan a Luis Arce y expresan su deseo de trabajar con el nuevo gobierno|url=https://www.qamasa.com/2020/10/20/eeuu-y-reino-unido-felicitan-a-luis-arce-y-expresan-su-deseo-de-trabajar-con-el-nuevo-gobierno/|fecha=20 de octubre de 2020|fechaacceso=23 de octubre de 2020|editorial=qamasa.com|fechaarchivo=27 de octubre de 2020|urlarchivo=https://web.archive.org/web/20201027021922/https://www.qamasa.com/2020/10/20/eeuu-y-reino-unido-felicitan-a-luis-arce-y-expresan-su-deseo-de-trabajar-con-el-nuevo-gobierno/|deadurl=yes}}</ref><ref>{{cita nota de prensa|título=EE. UU. y Reino Unido felicitan a Luis Arce y expresan su deseo de trabajar en diversas áreas|url=https://red-pais.com/en/34/politica/6939/EEUU-y-Reino-Unido-felicitan-a-Luis-Arce-y-expresan-su-deseo-de-trabajar-en-diversas-%C3%A1reas.htm|fecha=19 de octubre de 2020|fechaacceso=23 de octubre de 2020|editorial=red-pais.com}}</ref>
+*'''{{bandera2|Rusia}}''': El [[presidente de Rusia]] [[Vladímir Putin]] felicitó al presidente electo Luis Arce Catacora y le «prometió retomar el desarrollo y la cooperación bilateral constructiva entre ambos países». A su vez la portavoz del [[Ministerio de Asuntos Exteriores (Rusia)|Ministerio de Asuntos Exteriores Ruso]] [[María Zajárova]] felicito también al futuro presidente de Bolivia, calificando las «elecciones bolivianas como pacíficas y democráticas». Así mismo, Zajárova también señaló que «Rusia esta dispuesta a estrechar el diálogo político y la cooperación comercial y económica con Bolivia, así como también las inversiones mutuamente beneficiosas en los ámbitos de combustibles y energía, ciencia y tecnología, agricultura, educación, cultura, cuestiones humanitarias, así como en otras esferas que representen el interés mutuo entre ambos pueblos de Rusia y Bolivia»&nbsp;{{Sic}}.<ref>{{cita nota de prensa|título=Vladimir Putin felicita a Luis Arce y promete retomar “cooperación constructiva” con Bolivia|url=https://www.latercera.com/mundo/noticia/putin-felicita-a-luis-arce-y-promete-retomar-cooperacion-constructiva-con-bolivia/FUFEV4VQBNDR5NXQZBLGXIZC6E/|fecha=22 de octubre de 2020|fechaacceso=22 de octubre de 2020|editorial=latercera.com}}</ref><ref>{{cita nota de prensa|título=Rusia saluda a Arce por su victoria; desea estrechar el diálogo político y la cooperación|url=https://eldeber.com.bo/pais/rusia-saluda-a-arce-por-su-victoria-desea-estrechar-el-dialogo-politico-y-la-cooperacion_205705|fecha=22 de octubre de 2020|fechaacceso=22 de octubre de 2020|editorial=eldeber.com.bo}}</ref>
+
+==== Asia ====
+* '''{{bandera2|China}}''': El [[presidente de la República Popular China]] [[Xi Jinping]] a través del vocero del Ministerio de Relaciones Exteriores chino Zhao Lijian, extendió sus más sinceras felicitaciones al presidente electo Luis Arce Catacora y expresó que «China mantiene buenas relaciones de cooperación con Bolivia desde hace mucho tiempo. Esperamos y creemos que las relaciones bilaterales entre ambos países logren mayores avances en el futuro para beneficio de ambos pueblos»&nbsp;{{Sic}}.<ref>{{cita nota de prensa|título=China Felicita a Bolivia por sus ‘exitosas’ elecciones y a Arce, por su victoria|url=https://www.la-razon.com/nacional/2020/10/23/china-felicita-a-bolivia-por-sus-exitosas-elecciones-y-a-arce-por-su-victoria/|fecha=23 de octubre de 2020|fechaacceso=23 de octubre de 2020|editorial=la-razon.com}}</ref><ref>{{cita nota de prensa|título=China Felicita a Bolivia por sus ‘exitosas’ elecciones y a Arce, por su victoria|url=http://fmpopularyacuiba.com/2020/10/23/china-felicita-a-bolivia-por-sus-exitosas-elecciones-y-a-arce-por-su-victoria/|fecha=23 de octubre de 2020|fechaacceso=23 de octubre de 2020|editorial=fmpopularyacuiba.com}}</ref>
+* '''{{bandera2|Irán}}''': El [[Presidente de Irán|presidente de la República Islámica de Irán]] [[Hasán Rohaní]] a través del vocero del ministerio de relaciones exteriores iraní Saeed Khatibzadeh, hizo llegar sus felicitaciones a Luis Arce y al pueblo boliviano, señalando que las elecciones bolivianas se realizaron en «un ambiente tranquilo y con una notable [[participación electoral]]». A la vez mencionó también que «Irán ve un buen augurio en la restauración de la democracia en Bolivia y el poder de los verdaderos representantes del pueblo boliviano después de un año de tensiones, además de expresar el pleno apoyo al gobierno electo y la disposición para reactivar la cooperación y fortalecer los lazos de amistad entre ambos pueblos de Irán y Bolivia»&nbsp;{{Sic}}.<ref>{{cita nota de prensa|título=Irán felicita a Bolivia por la pacífica celebración de las elecciones|url=https://es.irna.ir/news/84081374/Ir%C3%A1n-felicita-a-Bolivia-por-la-pac%C3%ADfica-celebraci%C3%B3n-de-las-elecciones|fecha=20 de octubre de 2020|fechaacceso=24 de octubre de 2020|editorial=es.irna.ir}}</ref><ref>{{cita nota de prensa|título=Irán promete apoyo al nuevo gobierno de Bolivia|url=https://nuevoperiodico.com/iran-promete-apoyo-al-nuevo-gobierno-de-bolivia/|fecha=20 de octubre de 2020|fechaacceso=24 de octubre de 2020|editorial=nuevoperiodico.com|fechaarchivo=27 de octubre de 2020|urlarchivo=https://web.archive.org/web/20201027070150/https://nuevoperiodico.com/iran-promete-apoyo-al-nuevo-gobierno-de-bolivia/|deadurl=yes}}</ref><ref>{{cita nota de prensa|título=Canciller iraní felicita “contundente triunfo” del MAS en Bolivia|url=https://www.hispantv.com/noticias/diplomacia/479863/iran-victoria-mas-arce-bolivia|fecha=20 de octubre de 2020|fechaacceso=23 de octubre de 2020|editorial=hispantv.com}}</ref>
+
+==== Organismos internacionales ====
+
+* '''{{bandera2|United Nations}} (ONU)''': El [[secretario general]] de la [[Organización de las Naciones Unidas]] (ONU) [[Antonio Guterres]] envió sus felicitaciones a Luis Arce Catacora y al pueblo boliviano «por la jornada electoral del 18 de octubre, celebrada en un entorno pacífico y con una alta participación ciudadana»&nbsp;{{Sic}}.<ref>{{cita nota de prensa|título=El Secretario General felicita a Bolivia por celebrar unas elecciones pacíficas y con alta participación ciudadana|url=https://news.un.org/es/story/2020/10/1482632|fecha=19 de octubre de 2020|fechaacceso=22 de octubre de 2020|editorial=news.un.org}}</ref>
+* '''{{bandera2|Unión Europea}} (UE)''': El [[alto representante de la Unión para Asuntos Exteriores y Política de Seguridad]] de la [[Unión Europea]] [[Josep Borell]] reconoció los resultados de las elecciones y felicitó al pueblo boliviano, señalando que «La Unión Europea está al lado de Bolivia en estos momentos tan importantes y apoyará en la medida necesaria el nuevo comienzo democrático del país»&nbsp;{{Sic}}.<ref>{{cita nota de prensa|título=La Unión Europea felicita a Bolivia y pide esperar los resultados oficiales de las elecciones|url=https://eldeber.com.bo/usted-elige/la-union-europea-felicita-a-bolivia-y-pide-esperar-los-resultados-oficiales-de-las-elecciones_205226|fecha=19 de octubre de 2020|fechaacceso=22 de octubre de 2020|editorial=eldeber.com.bo}}</ref><ref>{{cita nota de prensa|título=La UE aplaude la «participativa» jornada electoral en Bolivia y pide esperar los resultados en «calma»|url=https://www.elpais.cr/2020/10/18/la-ue-aplaude-la-participativa-jornada-electoral-en-bolivia-y-pide-esperar-los-resultados-en-calma/|fecha=18 de octubre de 2020|fechaacceso=22 de octubre de 2020|editorial=elpais.cr}}</ref>
+* '''{{bandera2|Organización de los Estados Americanos}} (OEA)''': El secretario general de la OEA [[Luis Almagro]] reconoció el triunfo electoral del presidente electo Luis Arce y del vicepresidente electo David Choquehuanca, deseándoles éxito en sus labores futuras. Almagro también anunció que él estaba seguro «que desde la democracia, los bolivianos sabrán forjar un futuro brillante para su país»&nbsp;{{Sic}}.<ref>{{cita nota de prensa|título=Luis Almagro, secretario de la OEA, felicita a Luis Arce por su triunfo en elecciones de Bolivia|url=https://www.eleconomista.com.mx/internacionales/Secretario-general-de-la-OEA-felicita-a-Luis-Almagro-por-su-triunfo-en-elecciones-de-Bolivia-20201019-0032.html|fecha=19 de octubre de 2020|fechaacceso=22 de octubre de 2020|editorial=eleconomista.com.mx}}</ref><ref>{{cita nota de prensa|título=Luis Almagro felicitó a Luis Arce por los resultados en Bolivia: “Desde la democracia sabrán forjar un futuro brillante”|url=https://www.infobae.com/america/america-latina/2020/10/19/luis-almagro-felicito-a-luis-arce-por-los-resultados-en-bolivia-desde-la-democracia-sabran-forjar-un-futuro-brillante/|fecha=10 de octubre de 2020|fechaacceso=22 de octubre de 2020|editorial=infobae.com}}</ref>
+
+== Véase también ==
+* [[Investidura presidencial de Luis Arce]]
+* [[Protestas en Bolivia de 2019]]
+* [[Elecciones subnacionales de Bolivia de 2021]]
+
+== Referencias ==
+{{listaref|3}}
+
+{{control de autoridades}}
+
+[[Categoría:Elecciones generales de Bolivia|2020]]
+[[Categoría:Bolivia en 2020]]
+[[Categoría:Protestas en Bolivia de 2019]]
+[[Categoría:Elecciones en América en 2020]]
+[[Categoría:Elecciones pospuestas por la pandemia de COVID-19]]
