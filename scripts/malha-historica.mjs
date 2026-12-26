@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 /**
- * Sigoli.TSE — malha histórica (IBGE BR1950 … BR1985, preparada por scripts/malha-historica.py) → TopoJSON do ano.
+ * Sigoli.TSE — malha histórica (IBGE BR1950 … BR1985, preparada por scripts/malha-historica.py; do acervo 1872, 1940, 1955
+ * e 1991, por scripts/extrair/malha-municipal-acervo.py e scripts/malha-1955.py) → TopoJSON do ano.
  * Mesmo processo de scripts/malha.mjs (topologia, simplificação determinística), mas a entrada é
  * data/malhas-historicas/{BRxxxx}/{uf}.geojson.gz e a saída vai para public/geo/{ano}/ de cada eleição que usa
  * aquela malha (data/malhas-historicas/anos.json), com malhas.json listando todos os arquivos (o site troca todos).
@@ -78,8 +79,17 @@ function idsComDado(ano) {
     for (const turno of readdirSync(join(base, cargo))) {
       const dir = join(base, cargo, turno);
       if (!statSync(dir).isDirectory()) continue;
-      for (const f of readdirSync(dir)) {
-        if (!/^[a-z]{2}\.json$/.test(f) || f === 'br.json' || f === 'zz.json') continue; // (não o estados.json)
+      const arqs = readdirSync(dir).filter((f) => /^[a-z]{2}\.json$/.test(f) && f !== 'zz.json');
+      // cargo só com o arquivo do Brasil (Presidente 1989): os municípios dele, cada um na sua UF
+      if (arqs.length === 1 && arqs[0] === 'br.json') {
+        const d = JSON.parse(readFileSync(join(dir, 'br.json'), 'utf8'));
+        if (d.soEstados) continue;
+        const ufDe = new Map(JSON.parse(readFileSync(join(base, 'municipios.json'), 'utf8')).map((m) => [m.ibge, m.uf]));
+        for (const k of Object.keys(d.mun ?? {})) if (ufDe.has(k)) (r[ufDe.get(k)] ??= new Set()).add(k);
+        continue;
+      }
+      for (const f of arqs) {
+        if (f === 'br.json') continue; // (não o estados.json)
         const d = JSON.parse(readFileSync(join(dir, f), 'utf8'));
         const s = (r[f.slice(0, 2)] ??= new Set());
         for (const k of Object.keys(d.mun ?? {})) s.add(k);
@@ -142,7 +152,7 @@ const PADRAO = ANOS[ANO];
 const DADOS = idsComDado(ANO);
 const manterAntigo = {}; // UF em que nenhuma malha do IBGE tem todos os municípios com dado: fica a malha anterior
 const ufs = [];
-const nomesUf = Object.keys(TODAS[PADRAO]).filter((uf) => !(Number(ANO) < 1979 && uf === 'ms'));
+const nomesUf = Object.keys(TODAS[PADRAO]).filter((uf) => !(Number(ANO) < 1979 && uf === 'ms') && !(Number(ANO) < 1988 && uf === 'to'));
 for (const uf of nomesUf) {
   const lerUf = (m) => [...(TODAS[m][uf] ?? []), ...(Number(ANO) < 1979 && uf === 'mt' ? TODAS[m].ms ?? [] : []),
     ...(Number(ANO) < 1988 && uf === 'go' ? TODAS[m].to ?? [] : [])];
@@ -152,7 +162,8 @@ for (const uf of nomesUf) {
     let melhor = null;
     for (const m of Object.keys(TODAS)) {
       // as malhas do acervo de antes de 1950 (1872, 1940) só valem para o ano delas (anos.json), nunca como alternativa
-      if (m !== PADRAO && Number(m.slice(2)) < 1950) continue;
+      // nem as do acervo posteriores à eleição (1991 vale para 1988–1990, não para 1986)
+      if (m !== PADRAO && (Number(m.slice(2)) < 1950 || (m !== 'BR2025' && Number(m.slice(2)) > Math.max(Number(ANO), 1985)))) continue;
       const fs = lerUf(m);
       if (!fs.length) continue;
       const ids = new Set(fs.map((f) => f.id));
@@ -170,7 +181,11 @@ for (const uf of nomesUf) {
     const arqGrupo = `data/malhas-historicas/agrupar/${ANO}-${uf}.csv`;
     const grupo = new Map(existsSync(arqGrupo) ? readFileSync(arqGrupo, 'utf8').trim().split('\n').slice(1).map((l) => l.split(';')) : []);
     const porVizinho = grupo.get('*') === 'vizinho';
-    const existia = new Set(anterior && !porVizinho ? lerUf(anterior).map((f) => f.id) : []);
+    // malha posterior à eleição (a de 1991 em 1988–1990): existia todo município dela menos os criados depois da eleição
+    // (genealogia de scripts/lib/fusoes.mjs), que voltam para a origem
+    const posterior = Number(PADRAO.slice(2)) > Number(ANO) && escolha === PADRAO;
+    const novos = new Set(fusoesDoAno(Number(ANO)).map((f) => f.novo));
+    const existia = new Set(posterior ? feats.map((f) => f.id).filter((k) => !novos.has(k)) : anterior && !porVizinho ? lerUf(anterior).map((f) => f.id) : []);
     const dest = destinos(feats, new Set([...comDado, ...feats.filter((f) => existia.has(f.id) && !grupo.has(f.id)).map((f) => f.id)]), ANO);
     // (quem tem resultado próprio em algum cargo do ano nunca é juntado)
     for (const f of feats) if (grupo.has(f.id) && !comDado.has(f.id) && comDado.has(grupo.get(f.id))) dest.set(f.id, grupo.get(f.id));
@@ -178,7 +193,7 @@ for (const uf of nomesUf) {
     // município que já existia na eleição e votou junto com outro (mesma zona, ou o vizinho): fica com o próprio
     // polígono e ganha "z" = de quem é o resultado (o site pinta e seleciona os dois juntos); só o criado depois da
     // eleição é fundido na origem
-    const naEpoca = new Set(anterior ? lerUf(anterior).map((f) => f.id) : []);
+    const naEpoca = posterior ? existia : new Set(anterior ? lerUf(anterior).map((f) => f.id) : []);
     let juntos = 0, comZona = 0;
     feats = feats.map((f) => {
       const d = dest.get(f.id) ?? f.id;
