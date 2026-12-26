@@ -36,7 +36,9 @@ const FRANCA = /^\/(data|geo)\/fr\//;
 const RUSSIA = /^\/(data|geo)\/ru\//;
 /** 1998 (ADR 0094): com os locais de votação, uns 850 arquivos, no Worker de 2008 */
 const ANO1998 = /^\/(data|geo)\/1998\//;
-const urlDe = (url: string) => (FRANCA.test(url) ? baseMunicipal('/data/2000/') + url : RUSSIA.test(url) ? baseMunicipal('/data/2004/') + url : ANO1998.test(url) ? baseMunicipal('/data/2008/') + url : MUNICIPAL.test(url) ? baseMunicipal(url) + url : url.startsWith('/data/') || url.startsWith('/geo/') ? BASE_DADOS + url : url);
+/** República Velha, 1889–1930 (ADR 0098): uns mil arquivos, no Worker de 2012 */
+const REPUBLICA_VELHA = /^\/(data|geo)\/(18(89|9\d)|19([0-2]\d|30))\//;
+const urlDe = (url: string) => (FRANCA.test(url) ? baseMunicipal('/data/2000/') + url : RUSSIA.test(url) ? baseMunicipal('/data/2004/') + url : ANO1998.test(url) ? baseMunicipal('/data/2008/') + url : REPUBLICA_VELHA.test(url) ? baseMunicipal('/data/2012/') + url : MUNICIPAL.test(url) ? baseMunicipal(url) + url : url.startsWith('/data/') || url.startsWith('/geo/') ? BASE_DADOS + url : url);
 
 export function buscar<T>(url: string): Promise<T> {
   let p = cache.get(url) as Promise<T> | undefined;
