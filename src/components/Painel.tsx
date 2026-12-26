@@ -7,6 +7,7 @@ import { textoSobre, type Faixas } from '@/lib/cores';
 import { IconeCor, SeletorCor } from './SeletorCor';
 import { preCarregar, urlResultadoNivel, type Local, type Nivel } from '@/lib/dados';
 import { temCargo } from '@/lib/anos';
+import { normalizarChave, pastaLogo, useLogos } from '@/lib/logos';
 import { CARGOS, UFS, type Arquivo, type Cargo, type CargoSlug, type Turno } from '@/lib/dominio';
 import { pct, titulo, votos } from '@/lib/formato';
 import { bancada, type Foco, type Linha, type Visao } from '@/lib/resultados';
@@ -279,7 +280,8 @@ function Painel(p: Props) {
               ainda sem resultado. A contagem de vitórias pode mudar com mais informações.
             </p>
           ) : null}
-          <Lista
+          <ListaComLogos
+            ano={p.ano}
             vitorias={p.vitorias}
             semLegenda={!!(arquivo && !arquivo.resumo && arquivo.semLegenda)}
             linhas={(prop && abaAtiva === 'partidos' ? visao.partidos : visao.candidatos.filter((l) => !foraDaLista(l.chave))).slice(0, limite)}
@@ -367,7 +369,16 @@ const iniciais = (l: Linha) => {
   return ((p[0]?.[0] ?? '') + (p.length > 1 ? p[p.length - 1][0] : '')).toUpperCase();
 };
 
-const Lista = memo(function Lista({ linhas, focoChave, aoFocar, mostrarSelos, semLegenda, aoTrocarCor, rotuloEleito = 'Eleito', vitorias, aoDesmarcar }: {
+/** a lista com a logo do partido no lugar do círculo com o número (ADR 0096) */
+function ListaComLogos({ ano, ...props }: { ano: number } & React.ComponentProps<typeof Lista>) {
+  const itens = props.linhas.map((l) => ({ nome: l.nome, partido: l.partido, logo: pastaLogo(l.partido), logoCol: l.coligacao ? normalizarChave(l.coligacao) : undefined }));
+  const urls = useLogos('br', ano, itens, `${ano}|${props.linhas.map((l) => `${l.nome}/${l.partido}/${l.coligacao ?? ''}`).join(';')}`);
+  const logos: Record<string, string> = {};
+  props.linhas.forEach((l, i) => { if (urls[i]) logos[l.chave] = urls[i]!; });
+  return <Lista {...props} logos={logos} />;
+}
+
+const Lista = memo(function Lista({ logos, linhas, focoChave, aoFocar, mostrarSelos, semLegenda, aoTrocarCor, rotuloEleito = 'Eleito', vitorias, aoDesmarcar }: {
   linhas: Linha[];
   /** tira o candidato da soma (ADR 0066) */
   aoDesmarcar?: (l: Linha) => void;
@@ -380,6 +391,8 @@ const Lista = memo(function Lista({ linhas, focoChave, aoFocar, mostrarSelos, se
   focoChave: string | null;
   aoFocar: (chave: string | null) => void;
   mostrarSelos: boolean;
+  /** chave da linha → URL da logo do partido */
+  logos?: Record<string, string>;
 }) {
   return (
     <ul className="lista">
@@ -389,14 +402,21 @@ const Lista = memo(function Lista({ linhas, focoChave, aoFocar, mostrarSelos, se
         return (
           <li key={l.chave}>
             <button className="linha" aria-pressed={focoChave === l.chave} onClick={() => aoFocar(l.chave)}>
-              <span
-                className="avatar num"
-                data-digitos={Math.min(5, (l.numero || iniciais(l)).length)}
-                style={{ '--cor': cor, color: textoSobre(cor) } as React.CSSProperties}
-                aria-label={l.numero ? `número ${l.numero}` : undefined}
-              >
-                {l.numero || iniciais(l)}
-              </span>
+              {logos?.[l.chave] ? (
+                <span className="avatar avatar-logo" style={{ '--cor': cor } as React.CSSProperties} title={l.numero ? `${l.partido} · número ${l.numero}` : l.partido}>
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={logos[l.chave]} alt={l.partido} loading="lazy" />
+                </span>
+              ) : (
+                <span
+                  className="avatar num"
+                  data-digitos={Math.min(5, (l.numero || iniciais(l)).length)}
+                  style={{ '--cor': cor, color: textoSobre(cor) } as React.CSSProperties}
+                  aria-label={l.numero ? `número ${l.numero}` : undefined}
+                >
+                  {l.numero || iniciais(l)}
+                </span>
+              )}
               <span className="linha-info">
                 <span className="linha-nome">
                   {candidato && l.nome !== l.partido ? `${titulo(l.nome)} (${l.partido})` : l.partido}
