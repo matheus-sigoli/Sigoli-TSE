@@ -1,0 +1,1321 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+senador;1;2100055;_PFL27400;Alexandre Alves Costa;PFL;7859;S
+senador;1;2100055;_PFL27401;Edison Lobão;PFL;7072;S
+senador;1;2100055;_PFL27402;Carlos Magno Duque Bacelar;PFL;1830;
+senador;1;2100055;_PFL27403;João Américo de Souza;PFL;5241;
+senador;1;2100055;_PDS26500;José Ramalho Burnett da Silva;PDS;1060;
+senador;1;2100055;_PDT26800;José Guimarães Neiva Moreira;PDT;2058;
+senador;1;2100055;_PT26700;PT (sem nome, 1º);PT;663;
+senador;1;2100055;_PT26701;PT (sem nome, 2º);PT;539;
+senador;1;2100055;_PDT26801;PDT (sem nome, 1º);PDT;142;
+senador;1;2100055;_PDT26802;PDT (sem nome, 2º);PDT;168;
+senador;1;2100105;_PFL27400;Alexandre Alves Costa;PFL;214;S
+senador;1;2100105;_PFL27401;Edison Lobão;PFL;70;S
+senador;1;2100105;_PFL27402;Carlos Magno Duque Bacelar;PFL;493;
+senador;1;2100105;_PFL27403;João Américo de Souza;PFL;101;
+senador;1;2100105;_PDS26500;José Ramalho Burnett da Silva;PDS;17;
+senador;1;2100105;_PDT26800;José Guimarães Neiva Moreira;PDT;21;
+senador;1;2100105;_PT26700;PT (sem nome, 1º);PT;36;
+senador;1;2100105;_PT26701;PT (sem nome, 2º);PT;9;
+senador;1;2100105;_PDT26801;PDT (sem nome, 1º);PDT;4;
+senador;1;2100105;_PDT26802;PDT (sem nome, 2º);PDT;1;
+senador;1;2100204;_PFL27400;Alexandre Alves Costa;PFL;1933;S
+senador;1;2100204;_PFL27401;Edison Lobão;PFL;1536;S
+senador;1;2100204;_PFL27402;Carlos Magno Duque Bacelar;PFL;645;
+senador;1;2100204;_PFL27403;João Américo de Souza;PFL;621;
+senador;1;2100204;_PDS26500;José Ramalho Burnett da Silva;PDS;321;
+senador;1;2100204;_PDT26800;José Guimarães Neiva Moreira;PDT;282;
+senador;1;2100204;_PT26700;PT (sem nome, 1º);PT;508;
+senador;1;2100204;_PT26701;PT (sem nome, 2º);PT;360;
+senador;1;2100204;_PDT26801;PDT (sem nome, 1º);PDT;31;
+senador;1;2100204;_PDT26802;PDT (sem nome, 2º);PDT;46;
+senador;1;2100303;_PFL27400;Alexandre Alves Costa;PFL;1997;S
+senador;1;2100303;_PFL27401;Edison Lobão;PFL;2292;S
+senador;1;2100303;_PFL27402;Carlos Magno Duque Bacelar;PFL;969;
+senador;1;2100303;_PFL27403;João Américo de Souza;PFL;166;
+senador;1;2100303;_PDS26500;José Ramalho Burnett da Silva;PDS;681;
+senador;1;2100303;_PDT26800;José Guimarães Neiva Moreira;PDT;68;
+senador;1;2100303;_PT26700;PT (sem nome, 1º);PT;171;
+senador;1;2100303;_PT26701;PT (sem nome, 2º);PT;115;
+senador;1;2100303;_PDT26801;PDT (sem nome, 1º);PDT;362;
+senador;1;2100303;_PDT26802;PDT (sem nome, 2º);PDT;42;
+senador;1;2100402;_PFL27400;Alexandre Alves Costa;PFL;2001;S
+senador;1;2100402;_PFL27401;Edison Lobão;PFL;784;S
+senador;1;2100402;_PFL27402;Carlos Magno Duque Bacelar;PFL;1451;
+senador;1;2100402;_PFL27403;João Américo de Souza;PFL;1321;
+senador;1;2100402;_PDS26500;José Ramalho Burnett da Silva;PDS;1206;
+senador;1;2100402;_PDT26800;José Guimarães Neiva Moreira;PDT;299;
+senador;1;2100402;_PT26700;PT (sem nome, 1º);PT;372;
+senador;1;2100402;_PT26701;PT (sem nome, 2º);PT;85;
+senador;1;2100402;_PDT26801;PDT (sem nome, 1º);PDT;14;
+senador;1;2100402;_PDT26802;PDT (sem nome, 2º);PDT;11;
+senador;1;2100501;_PFL27400;Alexandre Alves Costa;PFL;1340;S
+senador;1;2100501;_PFL27401;Edison Lobão;PFL;619;S
+senador;1;2100501;_PFL27402;Carlos Magno Duque Bacelar;PFL;832;
+senador;1;2100501;_PFL27403;João Américo de Souza;PFL;247;
+senador;1;2100501;_PDS26500;José Ramalho Burnett da Silva;PDS;96;
+senador;1;2100501;_PDT26800;José Guimarães Neiva Moreira;PDT;48;
+senador;1;2100501;_PT26700;PT (sem nome, 1º);PT;78;
+senador;1;2100501;_PT26701;PT (sem nome, 2º);PT;33;
+senador;1;2100501;_PDT26801;PDT (sem nome, 1º);PDT;7;
+senador;1;2100501;_PDT26802;PDT (sem nome, 2º);PDT;30;
+senador;1;2100600;_PFL27400;Alexandre Alves Costa;PFL;2573;S
+senador;1;2100600;_PFL27401;Edison Lobão;PFL;2920;S
+senador;1;2100600;_PFL27402;Carlos Magno Duque Bacelar;PFL;150;
+senador;1;2100600;_PFL27403;João Américo de Souza;PFL;359;
+senador;1;2100600;_PDS26500;José Ramalho Burnett da Silva;PDS;195;
+senador;1;2100600;_PDT26800;José Guimarães Neiva Moreira;PDT;37;
+senador;1;2100600;_PT26700;PT (sem nome, 1º);PT;144;
+senador;1;2100600;_PT26701;PT (sem nome, 2º);PT;105;
+senador;1;2100600;_PDT26801;PDT (sem nome, 1º);PDT;9;
+senador;1;2100600;_PDT26802;PDT (sem nome, 2º);PDT;9;
+senador;1;2100709;_PFL27400;Alexandre Alves Costa;PFL;1804;S
+senador;1;2100709;_PFL27401;Edison Lobão;PFL;1917;S
+senador;1;2100709;_PFL27402;Carlos Magno Duque Bacelar;PFL;724;
+senador;1;2100709;_PFL27403;João Américo de Souza;PFL;935;
+senador;1;2100709;_PDS26500;José Ramalho Burnett da Silva;PDS;651;
+senador;1;2100709;_PDT26800;José Guimarães Neiva Moreira;PDT;1021;
+senador;1;2100709;_PT26700;PT (sem nome, 1º);PT;160;
+senador;1;2100709;_PT26701;PT (sem nome, 2º);PT;101;
+senador;1;2100709;_PDT26801;PDT (sem nome, 1º);PDT;42;
+senador;1;2100709;_PDT26802;PDT (sem nome, 2º);PDT;43;
+senador;1;2100808;_PFL27400;Alexandre Alves Costa;PFL;628;S
+senador;1;2100808;_PFL27401;Edison Lobão;PFL;257;S
+senador;1;2100808;_PFL27402;Carlos Magno Duque Bacelar;PFL;292;
+senador;1;2100808;_PFL27403;João Américo de Souza;PFL;832;
+senador;1;2100808;_PDS26500;José Ramalho Burnett da Silva;PDS;1745;
+senador;1;2100808;_PDT26800;José Guimarães Neiva Moreira;PDT;318;
+senador;1;2100808;_PT26700;PT (sem nome, 1º);PT;88;
+senador;1;2100808;_PT26701;PT (sem nome, 2º);PT;55;
+senador;1;2100808;_PDT26801;PDT (sem nome, 1º);PDT;16;
+senador;1;2100808;_PDT26802;PDT (sem nome, 2º);PDT;10;
+senador;1;2100907;_PFL27400;Alexandre Alves Costa;PFL;2563;S
+senador;1;2100907;_PFL27401;Edison Lobão;PFL;4062;S
+senador;1;2100907;_PFL27402;Carlos Magno Duque Bacelar;PFL;2046;
+senador;1;2100907;_PFL27403;João Américo de Souza;PFL;1210;
+senador;1;2100907;_PDS26500;José Ramalho Burnett da Silva;PDS;1221;
+senador;1;2100907;_PDT26800;José Guimarães Neiva Moreira;PDT;361;
+senador;1;2100907;_PT26700;PT (sem nome, 1º);PT;389;
+senador;1;2100907;_PT26701;PT (sem nome, 2º);PT;185;
+senador;1;2100907;_PDT26801;PDT (sem nome, 1º);PDT;36;
+senador;1;2100907;_PDT26802;PDT (sem nome, 2º);PDT;67;
+senador;1;2101004;_PFL27400;Alexandre Alves Costa;PFL;2028;S
+senador;1;2101004;_PFL27401;Edison Lobão;PFL;1894;S
+senador;1;2101004;_PFL27402;Carlos Magno Duque Bacelar;PFL;726;
+senador;1;2101004;_PFL27403;João Américo de Souza;PFL;1679;
+senador;1;2101004;_PDS26500;José Ramalho Burnett da Silva;PDS;1610;
+senador;1;2101004;_PDT26800;José Guimarães Neiva Moreira;PDT;2350;
+senador;1;2101004;_PT26700;PT (sem nome, 1º);PT;417;
+senador;1;2101004;_PT26701;PT (sem nome, 2º);PT;191;
+senador;1;2101004;_PDT26801;PDT (sem nome, 1º);PDT;64;
+senador;1;2101004;_PDT26802;PDT (sem nome, 2º);PDT;72;
+senador;1;2101103;_PFL27400;Alexandre Alves Costa;PFL;795;S
+senador;1;2101103;_PFL27401;Edison Lobão;PFL;661;S
+senador;1;2101103;_PFL27402;Carlos Magno Duque Bacelar;PFL;239;
+senador;1;2101103;_PFL27403;João Américo de Souza;PFL;661;
+senador;1;2101103;_PDS26500;José Ramalho Burnett da Silva;PDS;291;
+senador;1;2101103;_PDT26800;José Guimarães Neiva Moreira;PDT;290;
+senador;1;2101103;_PT26700;PT (sem nome, 1º);PT;83;
+senador;1;2101103;_PT26701;PT (sem nome, 2º);PT;37;
+senador;1;2101103;_PDT26801;PDT (sem nome, 1º);PDT;13;
+senador;1;2101103;_PDT26802;PDT (sem nome, 2º);PDT;31;
+senador;1;2101202;_PFL27400;Alexandre Alves Costa;PFL;12703;S
+senador;1;2101202;_PFL27401;Edison Lobão;PFL;10368;S
+senador;1;2101202;_PFL27402;Carlos Magno Duque Bacelar;PFL;4360;
+senador;1;2101202;_PFL27403;João Américo de Souza;PFL;6638;
+senador;1;2101202;_PDS26500;José Ramalho Burnett da Silva;PDS;2619;
+senador;1;2101202;_PDT26800;José Guimarães Neiva Moreira;PDT;4583;
+senador;1;2101202;_PT26700;PT (sem nome, 1º);PT;1734;
+senador;1;2101202;_PT26701;PT (sem nome, 2º);PT;468;
+senador;1;2101202;_PDT26801;PDT (sem nome, 1º);PDT;176;
+senador;1;2101202;_PDT26802;PDT (sem nome, 2º);PDT;177;
+senador;1;2101301;_PFL27400;Alexandre Alves Costa;PFL;1755;S
+senador;1;2101301;_PFL27401;Edison Lobão;PFL;301;S
+senador;1;2101301;_PFL27402;Carlos Magno Duque Bacelar;PFL;1699;
+senador;1;2101301;_PFL27403;João Américo de Souza;PFL;468;
+senador;1;2101301;_PDS26500;José Ramalho Burnett da Silva;PDS;663;
+senador;1;2101301;_PDT26800;José Guimarães Neiva Moreira;PDT;435;
+senador;1;2101301;_PT26700;PT (sem nome, 1º);PT;237;
+senador;1;2101301;_PT26701;PT (sem nome, 2º);PT;65;
+senador;1;2101301;_PDT26801;PDT (sem nome, 1º);PDT;20;
+senador;1;2101301;_PDT26802;PDT (sem nome, 2º);PDT;18;
+senador;1;2101400;_PFL27400;Alexandre Alves Costa;PFL;4643;S
+senador;1;2101400;_PFL27401;Edison Lobão;PFL;2388;S
+senador;1;2101400;_PFL27402;Carlos Magno Duque Bacelar;PFL;3104;
+senador;1;2101400;_PFL27403;João Américo de Souza;PFL;1552;
+senador;1;2101400;_PDS26500;José Ramalho Burnett da Silva;PDS;1261;
+senador;1;2101400;_PDT26800;José Guimarães Neiva Moreira;PDT;1043;
+senador;1;2101400;_PT26700;PT (sem nome, 1º);PT;684;
+senador;1;2101400;_PT26701;PT (sem nome, 2º);PT;562;
+senador;1;2101400;_PDT26801;PDT (sem nome, 1º);PDT;82;
+senador;1;2101400;_PDT26802;PDT (sem nome, 2º);PDT;76;
+senador;1;2101509;_PFL27400;Alexandre Alves Costa;PFL;440;S
+senador;1;2101509;_PFL27401;Edison Lobão;PFL;479;S
+senador;1;2101509;_PFL27402;Carlos Magno Duque Bacelar;PFL;1771;
+senador;1;2101509;_PFL27403;João Américo de Souza;PFL;628;
+senador;1;2101509;_PDS26500;José Ramalho Burnett da Silva;PDS;2097;
+senador;1;2101509;_PDT26800;José Guimarães Neiva Moreira;PDT;431;
+senador;1;2101509;_PT26700;PT (sem nome, 1º);PT;164;
+senador;1;2101509;_PT26701;PT (sem nome, 2º);PT;146;
+senador;1;2101509;_PDT26801;PDT (sem nome, 1º);PDT;23;
+senador;1;2101509;_PDT26802;PDT (sem nome, 2º);PDT;30;
+senador;1;2101608;_PFL27400;Alexandre Alves Costa;PFL;13315;S
+senador;1;2101608;_PFL27401;Edison Lobão;PFL;12905;S
+senador;1;2101608;_PFL27402;Carlos Magno Duque Bacelar;PFL;4209;
+senador;1;2101608;_PFL27403;João Américo de Souza;PFL;659;
+senador;1;2101608;_PDS26500;José Ramalho Burnett da Silva;PDS;1590;
+senador;1;2101608;_PDT26800;José Guimarães Neiva Moreira;PDT;377;
+senador;1;2101608;_PT26700;PT (sem nome, 1º);PT;641;
+senador;1;2101608;_PT26701;PT (sem nome, 2º);PT;255;
+senador;1;2101608;_PDT26801;PDT (sem nome, 1º);PDT;41;
+senador;1;2101608;_PDT26802;PDT (sem nome, 2º);PDT;39;
+senador;1;2101707;_PFL27400;Alexandre Alves Costa;PFL;1682;S
+senador;1;2101707;_PFL27401;Edison Lobão;PFL;2586;S
+senador;1;2101707;_PFL27402;Carlos Magno Duque Bacelar;PFL;528;
+senador;1;2101707;_PFL27403;João Américo de Souza;PFL;366;
+senador;1;2101707;_PDS26500;José Ramalho Burnett da Silva;PDS;631;
+senador;1;2101707;_PDT26800;José Guimarães Neiva Moreira;PDT;2080;
+senador;1;2101707;_PT26700;PT (sem nome, 1º);PT;252;
+senador;1;2101707;_PT26701;PT (sem nome, 2º);PT;142;
+senador;1;2101707;_PDT26801;PDT (sem nome, 1º);PDT;78;
+senador;1;2101707;_PDT26802;PDT (sem nome, 2º);PDT;71;
+senador;1;2101806;_PFL27400;Alexandre Alves Costa;PFL;1677;S
+senador;1;2101806;_PFL27401;Edison Lobão;PFL;371;S
+senador;1;2101806;_PFL27402;Carlos Magno Duque Bacelar;PFL;1477;
+senador;1;2101806;_PFL27403;João Américo de Souza;PFL;345;
+senador;1;2101806;_PDS26500;José Ramalho Burnett da Silva;PDS;96;
+senador;1;2101806;_PDT26800;José Guimarães Neiva Moreira;PDT;80;
+senador;1;2101806;_PT26700;PT (sem nome, 1º);PT;100;
+senador;1;2101806;_PT26701;PT (sem nome, 2º);PT;50;
+senador;1;2101806;_PDT26801;PDT (sem nome, 1º);PDT;12;
+senador;1;2101806;_PDT26802;PDT (sem nome, 2º);PDT;8;
+senador;1;2101905;_PFL27400;Alexandre Alves Costa;PFL;2468;S
+senador;1;2101905;_PFL27401;Edison Lobão;PFL;820;S
+senador;1;2101905;_PFL27402;Carlos Magno Duque Bacelar;PFL;2288;
+senador;1;2101905;_PFL27403;João Américo de Souza;PFL;1003;
+senador;1;2101905;_PDS26500;José Ramalho Burnett da Silva;PDS;493;
+senador;1;2101905;_PDT26800;José Guimarães Neiva Moreira;PDT;1861;
+senador;1;2101905;_PT26700;PT (sem nome, 1º);PT;518;
+senador;1;2101905;_PT26701;PT (sem nome, 2º);PT;130;
+senador;1;2101905;_PDT26801;PDT (sem nome, 1º);PDT;65;
+senador;1;2101905;_PDT26802;PDT (sem nome, 2º);PDT;47;
+senador;1;2102002;_PFL27400;Alexandre Alves Costa;PFL;3587;S
+senador;1;2102002;_PFL27401;Edison Lobão;PFL;1353;S
+senador;1;2102002;_PFL27402;Carlos Magno Duque Bacelar;PFL;1645;
+senador;1;2102002;_PFL27403;João Américo de Souza;PFL;3011;
+senador;1;2102002;_PDS26500;José Ramalho Burnett da Silva;PDS;909;
+senador;1;2102002;_PDT26800;José Guimarães Neiva Moreira;PDT;299;
+senador;1;2102002;_PT26700;PT (sem nome, 1º);PT;782;
+senador;1;2102002;_PT26701;PT (sem nome, 2º);PT;389;
+senador;1;2102002;_PDT26801;PDT (sem nome, 1º);PDT;41;
+senador;1;2102002;_PDT26802;PDT (sem nome, 2º);PDT;87;
+senador;1;2102101;_PFL27400;Alexandre Alves Costa;PFL;3038;S
+senador;1;2102101;_PFL27401;Edison Lobão;PFL;834;S
+senador;1;2102101;_PFL27402;Carlos Magno Duque Bacelar;PFL;2239;
+senador;1;2102101;_PFL27403;João Américo de Souza;PFL;757;
+senador;1;2102101;_PDS26500;José Ramalho Burnett da Silva;PDS;1757;
+senador;1;2102101;_PDT26800;José Guimarães Neiva Moreira;PDT;317;
+senador;1;2102101;_PT26700;PT (sem nome, 1º);PT;248;
+senador;1;2102101;_PT26701;PT (sem nome, 2º);PT;172;
+senador;1;2102101;_PDT26801;PDT (sem nome, 1º);PDT;38;
+senador;1;2102101;_PDT26802;PDT (sem nome, 2º);PDT;37;
+senador;1;2102200;_PFL27400;Alexandre Alves Costa;PFL;909;S
+senador;1;2102200;_PFL27401;Edison Lobão;PFL;360;S
+senador;1;2102200;_PFL27402;Carlos Magno Duque Bacelar;PFL;533;
+senador;1;2102200;_PFL27403;João Américo de Souza;PFL;1736;
+senador;1;2102200;_PDS26500;José Ramalho Burnett da Silva;PDS;1182;
+senador;1;2102200;_PDT26800;José Guimarães Neiva Moreira;PDT;609;
+senador;1;2102200;_PT26700;PT (sem nome, 1º);PT;141;
+senador;1;2102200;_PT26701;PT (sem nome, 2º);PT;243;
+senador;1;2102200;_PDT26801;PDT (sem nome, 1º);PDT;48;
+senador;1;2102200;_PDT26802;PDT (sem nome, 2º);PDT;46;
+senador;1;2102309;_PFL27400;Alexandre Alves Costa;PFL;3544;S
+senador;1;2102309;_PFL27401;Edison Lobão;PFL;4448;S
+senador;1;2102309;_PFL27402;Carlos Magno Duque Bacelar;PFL;449;
+senador;1;2102309;_PFL27403;João Américo de Souza;PFL;140;
+senador;1;2102309;_PDS26500;José Ramalho Burnett da Silva;PDS;495;
+senador;1;2102309;_PDT26800;José Guimarães Neiva Moreira;PDT;102;
+senador;1;2102309;_PT26700;PT (sem nome, 1º);PT;167;
+senador;1;2102309;_PT26701;PT (sem nome, 2º);PT;120;
+senador;1;2102309;_PDT26801;PDT (sem nome, 1º);PDT;22;
+senador;1;2102309;_PDT26802;PDT (sem nome, 2º);PDT;20;
+senador;1;2102408;_PFL27400;Alexandre Alves Costa;PFL;1729;S
+senador;1;2102408;_PFL27401;Edison Lobão;PFL;1282;S
+senador;1;2102408;_PFL27402;Carlos Magno Duque Bacelar;PFL;271;
+senador;1;2102408;_PFL27403;João Américo de Souza;PFL;751;
+senador;1;2102408;_PDS26500;José Ramalho Burnett da Silva;PDS;558;
+senador;1;2102408;_PDT26800;José Guimarães Neiva Moreira;PDT;188;
+senador;1;2102408;_PT26700;PT (sem nome, 1º);PT;115;
+senador;1;2102408;_PT26701;PT (sem nome, 2º);PT;49;
+senador;1;2102408;_PDT26801;PDT (sem nome, 1º);PDT;7;
+senador;1;2102408;_PDT26802;PDT (sem nome, 2º);PDT;10;
+senador;1;2102507;_PFL27400;Alexandre Alves Costa;PFL;1504;S
+senador;1;2102507;_PFL27401;Edison Lobão;PFL;649;S
+senador;1;2102507;_PFL27402;Carlos Magno Duque Bacelar;PFL;145;
+senador;1;2102507;_PFL27403;João Américo de Souza;PFL;1538;
+senador;1;2102507;_PDS26500;José Ramalho Burnett da Silva;PDS;591;
+senador;1;2102507;_PDT26800;José Guimarães Neiva Moreira;PDT;235;
+senador;1;2102507;_PT26700;PT (sem nome, 1º);PT;129;
+senador;1;2102507;_PT26701;PT (sem nome, 2º);PT;69;
+senador;1;2102507;_PDT26801;PDT (sem nome, 1º);PDT;7;
+senador;1;2102507;_PDT26802;PDT (sem nome, 2º);PDT;21;
+senador;1;2102606;_PFL27400;Alexandre Alves Costa;PFL;2617;S
+senador;1;2102606;_PFL27401;Edison Lobão;PFL;1557;S
+senador;1;2102606;_PFL27402;Carlos Magno Duque Bacelar;PFL;408;
+senador;1;2102606;_PFL27403;João Américo de Souza;PFL;2112;
+senador;1;2102606;_PDS26500;José Ramalho Burnett da Silva;PDS;725;
+senador;1;2102606;_PDT26800;José Guimarães Neiva Moreira;PDT;968;
+senador;1;2102606;_PT26700;PT (sem nome, 1º);PT;753;
+senador;1;2102606;_PT26701;PT (sem nome, 2º);PT;156;
+senador;1;2102606;_PDT26801;PDT (sem nome, 1º);PDT;31;
+senador;1;2102606;_PDT26802;PDT (sem nome, 2º);PDT;46;
+senador;1;2102705;_PFL27400;Alexandre Alves Costa;PFL;2762;S
+senador;1;2102705;_PFL27401;Edison Lobão;PFL;1761;S
+senador;1;2102705;_PFL27402;Carlos Magno Duque Bacelar;PFL;1803;
+senador;1;2102705;_PFL27403;João Américo de Souza;PFL;330;
+senador;1;2102705;_PDS26500;José Ramalho Burnett da Silva;PDS;371;
+senador;1;2102705;_PDT26800;José Guimarães Neiva Moreira;PDT;453;
+senador;1;2102705;_PT26700;PT (sem nome, 1º);PT;428;
+senador;1;2102705;_PT26701;PT (sem nome, 2º);PT;91;
+senador;1;2102705;_PDT26801;PDT (sem nome, 1º);PDT;28;
+senador;1;2102705;_PDT26802;PDT (sem nome, 2º);PDT;27;
+senador;1;2102804;_PFL27400;Alexandre Alves Costa;PFL;3271;S
+senador;1;2102804;_PFL27401;Edison Lobão;PFL;1689;S
+senador;1;2102804;_PFL27402;Carlos Magno Duque Bacelar;PFL;1532;
+senador;1;2102804;_PFL27403;João Américo de Souza;PFL;2339;
+senador;1;2102804;_PDS26500;José Ramalho Burnett da Silva;PDS;875;
+senador;1;2102804;_PDT26800;José Guimarães Neiva Moreira;PDT;800;
+senador;1;2102804;_PT26700;PT (sem nome, 1º);PT;276;
+senador;1;2102804;_PT26701;PT (sem nome, 2º);PT;141;
+senador;1;2102804;_PDT26801;PDT (sem nome, 1º);PDT;40;
+senador;1;2102804;_PDT26802;PDT (sem nome, 2º);PDT;45;
+senador;1;2102903;_PFL27400;Alexandre Alves Costa;PFL;3969;S
+senador;1;2102903;_PFL27401;Edison Lobão;PFL;1741;S
+senador;1;2102903;_PFL27402;Carlos Magno Duque Bacelar;PFL;2336;
+senador;1;2102903;_PFL27403;João Américo de Souza;PFL;1013;
+senador;1;2102903;_PDS26500;José Ramalho Burnett da Silva;PDS;1103;
+senador;1;2102903;_PDT26800;José Guimarães Neiva Moreira;PDT;326;
+senador;1;2102903;_PT26700;PT (sem nome, 1º);PT;492;
+senador;1;2102903;_PT26701;PT (sem nome, 2º);PT;140;
+senador;1;2102903;_PDT26801;PDT (sem nome, 1º);PDT;39;
+senador;1;2102903;_PDT26802;PDT (sem nome, 2º);PDT;40;
+senador;1;2103000;_PFL27400;Alexandre Alves Costa;PFL;9216;S
+senador;1;2103000;_PFL27401;Edison Lobão;PFL;8415;S
+senador;1;2103000;_PFL27402;Carlos Magno Duque Bacelar;PFL;13359;
+senador;1;2103000;_PFL27403;João Américo de Souza;PFL;2602;
+senador;1;2103000;_PDS26500;José Ramalho Burnett da Silva;PDS;4802;
+senador;1;2103000;_PDT26800;José Guimarães Neiva Moreira;PDT;1233;
+senador;1;2103000;_PT26700;PT (sem nome, 1º);PT;2000;
+senador;1;2103000;_PT26701;PT (sem nome, 2º);PT;1486;
+senador;1;2103000;_PDT26801;PDT (sem nome, 1º);PDT;8887;
+senador;1;2103000;_PDT26802;PDT (sem nome, 2º);PDT;502;
+senador;1;2103109;_PFL27400;Alexandre Alves Costa;PFL;1538;S
+senador;1;2103109;_PFL27401;Edison Lobão;PFL;1259;S
+senador;1;2103109;_PFL27402;Carlos Magno Duque Bacelar;PFL;641;
+senador;1;2103109;_PFL27403;João Américo de Souza;PFL;504;
+senador;1;2103109;_PDS26500;José Ramalho Burnett da Silva;PDS;564;
+senador;1;2103109;_PDT26800;José Guimarães Neiva Moreira;PDT;359;
+senador;1;2103109;_PT26700;PT (sem nome, 1º);PT;120;
+senador;1;2103109;_PT26701;PT (sem nome, 2º);PT;57;
+senador;1;2103109;_PDT26801;PDT (sem nome, 1º);PDT;15;
+senador;1;2103109;_PDT26802;PDT (sem nome, 2º);PDT;60;
+senador;1;2103208;_PFL27400;Alexandre Alves Costa;PFL;6132;S
+senador;1;2103208;_PFL27401;Edison Lobão;PFL;3401;S
+senador;1;2103208;_PFL27402;Carlos Magno Duque Bacelar;PFL;2462;
+senador;1;2103208;_PFL27403;João Américo de Souza;PFL;1128;
+senador;1;2103208;_PDS26500;José Ramalho Burnett da Silva;PDS;2411;
+senador;1;2103208;_PDT26800;José Guimarães Neiva Moreira;PDT;1545;
+senador;1;2103208;_PT26700;PT (sem nome, 1º);PT;347;
+senador;1;2103208;_PT26701;PT (sem nome, 2º);PT;244;
+senador;1;2103208;_PDT26801;PDT (sem nome, 1º);PDT;56;
+senador;1;2103208;_PDT26802;PDT (sem nome, 2º);PDT;59;
+senador;1;2103307;_PFL27400;Alexandre Alves Costa;PFL;12214;S
+senador;1;2103307;_PFL27401;Edison Lobão;PFL;9346;S
+senador;1;2103307;_PFL27402;Carlos Magno Duque Bacelar;PFL;4733;
+senador;1;2103307;_PFL27403;João Américo de Souza;PFL;4786;
+senador;1;2103307;_PDS26500;José Ramalho Burnett da Silva;PDS;5390;
+senador;1;2103307;_PDT26800;José Guimarães Neiva Moreira;PDT;702;
+senador;1;2103307;_PT26700;PT (sem nome, 1º);PT;1015;
+senador;1;2103307;_PT26701;PT (sem nome, 2º);PT;467;
+senador;1;2103307;_PDT26801;PDT (sem nome, 1º);PDT;156;
+senador;1;2103307;_PDT26802;PDT (sem nome, 2º);PDT;116;
+senador;1;2103406;_PFL27400;Alexandre Alves Costa;PFL;3099;S
+senador;1;2103406;_PFL27401;Edison Lobão;PFL;724;S
+senador;1;2103406;_PFL27402;Carlos Magno Duque Bacelar;PFL;4641;
+senador;1;2103406;_PFL27403;João Américo de Souza;PFL;1449;
+senador;1;2103406;_PDS26500;José Ramalho Burnett da Silva;PDS;512;
+senador;1;2103406;_PDT26800;José Guimarães Neiva Moreira;PDT;692;
+senador;1;2103406;_PT26700;PT (sem nome, 1º);PT;353;
+senador;1;2103406;_PT26701;PT (sem nome, 2º);PT;274;
+senador;1;2103406;_PDT26801;PDT (sem nome, 1º);PDT;191;
+senador;1;2103406;_PDT26802;PDT (sem nome, 2º);PDT;66;
+senador;1;2103505;_PFL27400;Alexandre Alves Costa;PFL;3277;S
+senador;1;2103505;_PFL27401;Edison Lobão;PFL;5003;S
+senador;1;2103505;_PFL27402;Carlos Magno Duque Bacelar;PFL;735;
+senador;1;2103505;_PFL27403;João Américo de Souza;PFL;592;
+senador;1;2103505;_PDS26500;José Ramalho Burnett da Silva;PDS;3099;
+senador;1;2103505;_PDT26800;José Guimarães Neiva Moreira;PDT;177;
+senador;1;2103505;_PT26700;PT (sem nome, 1º);PT;295;
+senador;1;2103505;_PT26701;PT (sem nome, 2º);PT;191;
+senador;1;2103505;_PDT26801;PDT (sem nome, 1º);PDT;49;
+senador;1;2103505;_PDT26802;PDT (sem nome, 2º);PDT;73;
+senador;1;2103604;_PFL27400;Alexandre Alves Costa;PFL;6793;S
+senador;1;2103604;_PFL27401;Edison Lobão;PFL;2940;S
+senador;1;2103604;_PFL27402;Carlos Magno Duque Bacelar;PFL;4248;
+senador;1;2103604;_PFL27403;João Américo de Souza;PFL;4697;
+senador;1;2103604;_PDS26500;José Ramalho Burnett da Silva;PDS;1862;
+senador;1;2103604;_PDT26800;José Guimarães Neiva Moreira;PDT;2409;
+senador;1;2103604;_PT26700;PT (sem nome, 1º);PT;1154;
+senador;1;2103604;_PT26701;PT (sem nome, 2º);PT;443;
+senador;1;2103604;_PDT26801;PDT (sem nome, 1º);PDT;117;
+senador;1;2103604;_PDT26802;PDT (sem nome, 2º);PDT;127;
+senador;1;2103703;_PFL27400;Alexandre Alves Costa;PFL;3811;S
+senador;1;2103703;_PFL27401;Edison Lobão;PFL;1248;S
+senador;1;2103703;_PFL27402;Carlos Magno Duque Bacelar;PFL;3679;
+senador;1;2103703;_PFL27403;João Américo de Souza;PFL;873;
+senador;1;2103703;_PDS26500;José Ramalho Burnett da Silva;PDS;927;
+senador;1;2103703;_PDT26800;José Guimarães Neiva Moreira;PDT;764;
+senador;1;2103703;_PT26700;PT (sem nome, 1º);PT;468;
+senador;1;2103703;_PT26701;PT (sem nome, 2º);PT;123;
+senador;1;2103703;_PDT26801;PDT (sem nome, 1º);PDT;30;
+senador;1;2103703;_PDT26802;PDT (sem nome, 2º);PDT;41;
+senador;1;2103802;_PFL27400;Alexandre Alves Costa;PFL;3653;S
+senador;1;2103802;_PFL27401;Edison Lobão;PFL;3295;S
+senador;1;2103802;_PFL27402;Carlos Magno Duque Bacelar;PFL;2063;
+senador;1;2103802;_PFL27403;João Américo de Souza;PFL;243;
+senador;1;2103802;_PDS26500;José Ramalho Burnett da Silva;PDS;793;
+senador;1;2103802;_PDT26800;José Guimarães Neiva Moreira;PDT;318;
+senador;1;2103802;_PT26700;PT (sem nome, 1º);PT;248;
+senador;1;2103802;_PT26701;PT (sem nome, 2º);PT;98;
+senador;1;2103802;_PDT26801;PDT (sem nome, 1º);PDT;16;
+senador;1;2103802;_PDT26802;PDT (sem nome, 2º);PDT;14;
+senador;1;2103901;_PFL27400;Alexandre Alves Costa;PFL;917;S
+senador;1;2103901;_PFL27401;Edison Lobão;PFL;447;S
+senador;1;2103901;_PFL27402;Carlos Magno Duque Bacelar;PFL;882;
+senador;1;2103901;_PFL27403;João Américo de Souza;PFL;440;
+senador;1;2103901;_PDS26500;José Ramalho Burnett da Silva;PDS;253;
+senador;1;2103901;_PDT26800;José Guimarães Neiva Moreira;PDT;93;
+senador;1;2103901;_PT26700;PT (sem nome, 1º);PT;188;
+senador;1;2103901;_PT26701;PT (sem nome, 2º);PT;769;
+senador;1;2103901;_PDT26801;PDT (sem nome, 1º);PDT;33;
+senador;1;2103901;_PDT26802;PDT (sem nome, 2º);PDT;18;
+senador;1;2104008;_PFL27400;Alexandre Alves Costa;PFL;2570;S
+senador;1;2104008;_PFL27401;Edison Lobão;PFL;800;S
+senador;1;2104008;_PFL27402;Carlos Magno Duque Bacelar;PFL;2099;
+senador;1;2104008;_PFL27403;João Américo de Souza;PFL;1732;
+senador;1;2104008;_PDS26500;José Ramalho Burnett da Silva;PDS;430;
+senador;1;2104008;_PDT26800;José Guimarães Neiva Moreira;PDT;1673;
+senador;1;2104008;_PT26700;PT (sem nome, 1º);PT;1210;
+senador;1;2104008;_PT26701;PT (sem nome, 2º);PT;178;
+senador;1;2104008;_PDT26801;PDT (sem nome, 1º);PDT;57;
+senador;1;2104008;_PDT26802;PDT (sem nome, 2º);PDT;41;
+senador;1;2104057;_PFL27400;Alexandre Alves Costa;PFL;1767;S
+senador;1;2104057;_PFL27401;Edison Lobão;PFL;704;S
+senador;1;2104057;_PFL27402;Carlos Magno Duque Bacelar;PFL;867;
+senador;1;2104057;_PFL27403;João Américo de Souza;PFL;2072;
+senador;1;2104057;_PDS26500;José Ramalho Burnett da Silva;PDS;1204;
+senador;1;2104057;_PDT26800;José Guimarães Neiva Moreira;PDT;207;
+senador;1;2104057;_PT26700;PT (sem nome, 1º);PT;193;
+senador;1;2104057;_PT26701;PT (sem nome, 2º);PT;106;
+senador;1;2104057;_PDT26801;PDT (sem nome, 1º);PDT;22;
+senador;1;2104057;_PDT26802;PDT (sem nome, 2º);PDT;32;
+senador;1;2104107;_PFL27400;Alexandre Alves Costa;PFL;1613;S
+senador;1;2104107;_PFL27401;Edison Lobão;PFL;1640;S
+senador;1;2104107;_PFL27402;Carlos Magno Duque Bacelar;PFL;528;
+senador;1;2104107;_PFL27403;João Américo de Souza;PFL;348;
+senador;1;2104107;_PDS26500;José Ramalho Burnett da Silva;PDS;370;
+senador;1;2104107;_PDT26800;José Guimarães Neiva Moreira;PDT;171;
+senador;1;2104107;_PT26700;PT (sem nome, 1º);PT;365;
+senador;1;2104107;_PT26701;PT (sem nome, 2º);PT;290;
+senador;1;2104107;_PDT26801;PDT (sem nome, 1º);PDT;6;
+senador;1;2104107;_PDT26802;PDT (sem nome, 2º);PDT;16;
+senador;1;2104206;_PFL27400;Alexandre Alves Costa;PFL;2585;S
+senador;1;2104206;_PFL27401;Edison Lobão;PFL;3070;S
+senador;1;2104206;_PFL27402;Carlos Magno Duque Bacelar;PFL;570;
+senador;1;2104206;_PFL27403;João Américo de Souza;PFL;137;
+senador;1;2104206;_PDS26500;José Ramalho Burnett da Silva;PDS;657;
+senador;1;2104206;_PDT26800;José Guimarães Neiva Moreira;PDT;176;
+senador;1;2104206;_PT26700;PT (sem nome, 1º);PT;122;
+senador;1;2104206;_PT26701;PT (sem nome, 2º);PT;82;
+senador;1;2104206;_PDT26801;PDT (sem nome, 1º);PDT;13;
+senador;1;2104206;_PDT26802;PDT (sem nome, 2º);PDT;12;
+senador;1;2104305;_PFL27400;Alexandre Alves Costa;PFL;1418;S
+senador;1;2104305;_PFL27401;Edison Lobão;PFL;385;S
+senador;1;2104305;_PFL27402;Carlos Magno Duque Bacelar;PFL;1096;
+senador;1;2104305;_PFL27403;João Américo de Souza;PFL;978;
+senador;1;2104305;_PDS26500;José Ramalho Burnett da Silva;PDS;222;
+senador;1;2104305;_PDT26800;José Guimarães Neiva Moreira;PDT;656;
+senador;1;2104305;_PT26700;PT (sem nome, 1º);PT;513;
+senador;1;2104305;_PT26701;PT (sem nome, 2º);PT;76;
+senador;1;2104305;_PDT26801;PDT (sem nome, 1º);PDT;29;
+senador;1;2104305;_PDT26802;PDT (sem nome, 2º);PDT;24;
+senador;1;2104404;_PFL27400;Alexandre Alves Costa;PFL;2176;S
+senador;1;2104404;_PFL27401;Edison Lobão;PFL;732;S
+senador;1;2104404;_PFL27402;Carlos Magno Duque Bacelar;PFL;1605;
+senador;1;2104404;_PFL27403;João Américo de Souza;PFL;565;
+senador;1;2104404;_PDS26500;José Ramalho Burnett da Silva;PDS;1723;
+senador;1;2104404;_PDT26800;José Guimarães Neiva Moreira;PDT;56;
+senador;1;2104404;_PT26700;PT (sem nome, 1º);PT;270;
+senador;1;2104404;_PT26701;PT (sem nome, 2º);PT;189;
+senador;1;2104404;_PDT26801;PDT (sem nome, 1º);PDT;25;
+senador;1;2104404;_PDT26802;PDT (sem nome, 2º);PDT;32;
+senador;1;2104503;_PFL27400;Alexandre Alves Costa;PFL;1360;S
+senador;1;2104503;_PFL27401;Edison Lobão;PFL;739;S
+senador;1;2104503;_PFL27402;Carlos Magno Duque Bacelar;PFL;1261;
+senador;1;2104503;_PFL27403;João Américo de Souza;PFL;422;
+senador;1;2104503;_PDS26500;José Ramalho Burnett da Silva;PDS;879;
+senador;1;2104503;_PDT26800;José Guimarães Neiva Moreira;PDT;178;
+senador;1;2104503;_PT26700;PT (sem nome, 1º);PT;120;
+senador;1;2104503;_PT26701;PT (sem nome, 2º);PT;80;
+senador;1;2104503;_PDT26801;PDT (sem nome, 1º);PDT;20;
+senador;1;2104503;_PDT26802;PDT (sem nome, 2º);PDT;21;
+senador;1;2104602;_PFL27400;Alexandre Alves Costa;PFL;2489;S
+senador;1;2104602;_PFL27401;Edison Lobão;PFL;1301;S
+senador;1;2104602;_PFL27402;Carlos Magno Duque Bacelar;PFL;2406;
+senador;1;2104602;_PFL27403;João Américo de Souza;PFL;543;
+senador;1;2104602;_PDS26500;José Ramalho Burnett da Silva;PDS;741;
+senador;1;2104602;_PDT26800;José Guimarães Neiva Moreira;PDT;112;
+senador;1;2104602;_PT26700;PT (sem nome, 1º);PT;453;
+senador;1;2104602;_PT26701;PT (sem nome, 2º);PT;303;
+senador;1;2104602;_PDT26801;PDT (sem nome, 1º);PDT;96;
+senador;1;2104602;_PDT26802;PDT (sem nome, 2º);PDT;28;
+senador;1;2104701;_PFL27400;Alexandre Alves Costa;PFL;1215;S
+senador;1;2104701;_PFL27401;Edison Lobão;PFL;1330;S
+senador;1;2104701;_PFL27402;Carlos Magno Duque Bacelar;PFL;717;
+senador;1;2104701;_PFL27403;João Américo de Souza;PFL;83;
+senador;1;2104701;_PDS26500;José Ramalho Burnett da Silva;PDS;752;
+senador;1;2104701;_PDT26800;José Guimarães Neiva Moreira;PDT;20;
+senador;1;2104701;_PT26700;PT (sem nome, 1º);PT;71;
+senador;1;2104701;_PT26701;PT (sem nome, 2º);PT;49;
+senador;1;2104701;_PDT26801;PDT (sem nome, 1º);PDT;7;
+senador;1;2104701;_PDT26802;PDT (sem nome, 2º);PDT;15;
+senador;1;2104800;_PFL27400;Alexandre Alves Costa;PFL;6442;S
+senador;1;2104800;_PFL27401;Edison Lobão;PFL;7127;S
+senador;1;2104800;_PFL27402;Carlos Magno Duque Bacelar;PFL;3028;
+senador;1;2104800;_PFL27403;João Américo de Souza;PFL;834;
+senador;1;2104800;_PDS26500;José Ramalho Burnett da Silva;PDS;1368;
+senador;1;2104800;_PDT26800;José Guimarães Neiva Moreira;PDT;2109;
+senador;1;2104800;_PT26700;PT (sem nome, 1º);PT;1742;
+senador;1;2104800;_PT26701;PT (sem nome, 2º);PT;299;
+senador;1;2104800;_PDT26801;PDT (sem nome, 1º);PDT;68;
+senador;1;2104800;_PDT26802;PDT (sem nome, 2º);PDT;50;
+senador;1;2104909;_PFL27400;Alexandre Alves Costa;PFL;1252;S
+senador;1;2104909;_PFL27401;Edison Lobão;PFL;798;S
+senador;1;2104909;_PFL27402;Carlos Magno Duque Bacelar;PFL;221;
+senador;1;2104909;_PFL27403;João Américo de Souza;PFL;286;
+senador;1;2104909;_PDS26500;José Ramalho Burnett da Silva;PDS;951;
+senador;1;2104909;_PDT26800;José Guimarães Neiva Moreira;PDT;634;
+senador;1;2104909;_PT26700;PT (sem nome, 1º);PT;81;
+senador;1;2104909;_PT26701;PT (sem nome, 2º);PT;70;
+senador;1;2104909;_PDT26801;PDT (sem nome, 1º);PDT;23;
+senador;1;2104909;_PDT26802;PDT (sem nome, 2º);PDT;36;
+senador;1;2105005;_PFL27400;Alexandre Alves Costa;PFL;594;S
+senador;1;2105005;_PFL27401;Edison Lobão;PFL;795;S
+senador;1;2105005;_PFL27402;Carlos Magno Duque Bacelar;PFL;1874;
+senador;1;2105005;_PFL27403;João Américo de Souza;PFL;523;
+senador;1;2105005;_PDS26500;José Ramalho Burnett da Silva;PDS;532;
+senador;1;2105005;_PDT26800;José Guimarães Neiva Moreira;PDT;2078;
+senador;1;2105005;_PT26700;PT (sem nome, 1º);PT;234;
+senador;1;2105005;_PT26701;PT (sem nome, 2º);PT;112;
+senador;1;2105005;_PDT26801;PDT (sem nome, 1º);PDT;52;
+senador;1;2105005;_PDT26802;PDT (sem nome, 2º);PDT;42;
+senador;1;2105104;_PFL27400;Alexandre Alves Costa;PFL;1623;S
+senador;1;2105104;_PFL27401;Edison Lobão;PFL;1586;S
+senador;1;2105104;_PFL27402;Carlos Magno Duque Bacelar;PFL;326;
+senador;1;2105104;_PFL27403;João Américo de Souza;PFL;830;
+senador;1;2105104;_PDS26500;José Ramalho Burnett da Silva;PDS;663;
+senador;1;2105104;_PDT26800;José Guimarães Neiva Moreira;PDT;858;
+senador;1;2105104;_PT26700;PT (sem nome, 1º);PT;165;
+senador;1;2105104;_PT26701;PT (sem nome, 2º);PT;77;
+senador;1;2105104;_PDT26801;PDT (sem nome, 1º);PDT;31;
+senador;1;2105104;_PDT26802;PDT (sem nome, 2º);PDT;59;
+senador;1;2105203;_PFL27400;Alexandre Alves Costa;PFL;3677;S
+senador;1;2105203;_PFL27401;Edison Lobão;PFL;1780;S
+senador;1;2105203;_PFL27402;Carlos Magno Duque Bacelar;PFL;2839;
+senador;1;2105203;_PFL27403;João Américo de Souza;PFL;391;
+senador;1;2105203;_PDS26500;José Ramalho Burnett da Silva;PDS;122;
+senador;1;2105203;_PDT26800;José Guimarães Neiva Moreira;PDT;110;
+senador;1;2105203;_PT26700;PT (sem nome, 1º);PT;145;
+senador;1;2105203;_PT26701;PT (sem nome, 2º);PT;35;
+senador;1;2105203;_PDT26801;PDT (sem nome, 1º);PDT;10;
+senador;1;2105203;_PDT26802;PDT (sem nome, 2º);PDT;12;
+senador;1;2105302;_PFL27400;Alexandre Alves Costa;PFL;33310;S
+senador;1;2105302;_PFL27401;Edison Lobão;PFL;35399;S
+senador;1;2105302;_PFL27402;Carlos Magno Duque Bacelar;PFL;6582;
+senador;1;2105302;_PFL27403;João Américo de Souza;PFL;14734;
+senador;1;2105302;_PDS26500;José Ramalho Burnett da Silva;PDS;6637;
+senador;1;2105302;_PDT26800;José Guimarães Neiva Moreira;PDT;4065;
+senador;1;2105302;_PT26700;PT (sem nome, 1º);PT;2237;
+senador;1;2105302;_PT26701;PT (sem nome, 2º);PT;1896;
+senador;1;2105302;_PDT26801;PDT (sem nome, 1º);PDT;321;
+senador;1;2105302;_PDT26802;PDT (sem nome, 2º);PDT;449;
+senador;1;2105401;_PFL27400;Alexandre Alves Costa;PFL;4957;S
+senador;1;2105401;_PFL27401;Edison Lobão;PFL;4251;S
+senador;1;2105401;_PFL27402;Carlos Magno Duque Bacelar;PFL;2583;
+senador;1;2105401;_PFL27403;João Américo de Souza;PFL;2241;
+senador;1;2105401;_PDS26500;José Ramalho Burnett da Silva;PDS;2045;
+senador;1;2105401;_PDT26800;José Guimarães Neiva Moreira;PDT;2577;
+senador;1;2105401;_PT26700;PT (sem nome, 1º);PT;1321;
+senador;1;2105401;_PT26701;PT (sem nome, 2º);PT;359;
+senador;1;2105401;_PDT26801;PDT (sem nome, 1º);PDT;119;
+senador;1;2105401;_PDT26802;PDT (sem nome, 2º);PDT;100;
+senador;1;2105500;_PFL27400;Alexandre Alves Costa;PFL;5755;S
+senador;1;2105500;_PFL27401;Edison Lobão;PFL;6069;S
+senador;1;2105500;_PFL27402;Carlos Magno Duque Bacelar;PFL;820;
+senador;1;2105500;_PFL27403;João Américo de Souza;PFL;3785;
+senador;1;2105500;_PDS26500;José Ramalho Burnett da Silva;PDS;1474;
+senador;1;2105500;_PDT26800;José Guimarães Neiva Moreira;PDT;748;
+senador;1;2105500;_PT26700;PT (sem nome, 1º);PT;806;
+senador;1;2105500;_PT26701;PT (sem nome, 2º);PT;620;
+senador;1;2105500;_PDT26801;PDT (sem nome, 1º);PDT;75;
+senador;1;2105500;_PDT26802;PDT (sem nome, 2º);PDT;84;
+senador;1;2105609;_PFL27400;Alexandre Alves Costa;PFL;1428;S
+senador;1;2105609;_PFL27401;Edison Lobão;PFL;928;S
+senador;1;2105609;_PFL27402;Carlos Magno Duque Bacelar;PFL;739;
+senador;1;2105609;_PFL27403;João Américo de Souza;PFL;1230;
+senador;1;2105609;_PDS26500;José Ramalho Burnett da Silva;PDS;166;
+senador;1;2105609;_PDT26800;José Guimarães Neiva Moreira;PDT;90;
+senador;1;2105609;_PT26700;PT (sem nome, 1º);PT;203;
+senador;1;2105609;_PT26701;PT (sem nome, 2º);PT;49;
+senador;1;2105609;_PDT26801;PDT (sem nome, 1º);PDT;7;
+senador;1;2105609;_PDT26802;PDT (sem nome, 2º);PDT;13;
+senador;1;2105708;_PFL27400;Alexandre Alves Costa;PFL;4427;S
+senador;1;2105708;_PFL27401;Edison Lobão;PFL;2412;S
+senador;1;2105708;_PFL27402;Carlos Magno Duque Bacelar;PFL;1528;
+senador;1;2105708;_PFL27403;João Américo de Souza;PFL;4011;
+senador;1;2105708;_PDS26500;José Ramalho Burnett da Silva;PDS;946;
+senador;1;2105708;_PDT26800;José Guimarães Neiva Moreira;PDT;3485;
+senador;1;2105708;_PT26700;PT (sem nome, 1º);PT;1879;
+senador;1;2105708;_PT26701;PT (sem nome, 2º);PT;300;
+senador;1;2105708;_PDT26801;PDT (sem nome, 1º);PDT;100;
+senador;1;2105708;_PDT26802;PDT (sem nome, 2º);PDT;53;
+senador;1;2105807;_PFL27400;Alexandre Alves Costa;PFL;1279;S
+senador;1;2105807;_PFL27401;Edison Lobão;PFL;514;S
+senador;1;2105807;_PFL27402;Carlos Magno Duque Bacelar;PFL;1105;
+senador;1;2105807;_PFL27403;João Américo de Souza;PFL;893;
+senador;1;2105807;_PDS26500;José Ramalho Burnett da Silva;PDS;1161;
+senador;1;2105807;_PDT26800;José Guimarães Neiva Moreira;PDT;821;
+senador;1;2105807;_PT26700;PT (sem nome, 1º);PT;666;
+senador;1;2105807;_PT26701;PT (sem nome, 2º);PT;89;
+senador;1;2105807;_PDT26801;PDT (sem nome, 1º);PDT;39;
+senador;1;2105807;_PDT26802;PDT (sem nome, 2º);PDT;37;
+senador;1;2105906;_PFL27400;Alexandre Alves Costa;PFL;1104;S
+senador;1;2105906;_PFL27401;Edison Lobão;PFL;667;S
+senador;1;2105906;_PFL27402;Carlos Magno Duque Bacelar;PFL;924;
+senador;1;2105906;_PFL27403;João Américo de Souza;PFL;432;
+senador;1;2105906;_PDS26500;José Ramalho Burnett da Silva;PDS;135;
+senador;1;2105906;_PDT26800;José Guimarães Neiva Moreira;PDT;841;
+senador;1;2105906;_PT26700;PT (sem nome, 1º);PT;249;
+senador;1;2105906;_PT26701;PT (sem nome, 2º);PT;118;
+senador;1;2105906;_PDT26801;PDT (sem nome, 1º);PDT;95;
+senador;1;2105906;_PDT26802;PDT (sem nome, 2º);PDT;35;
+senador;1;2106003;_PFL27400;Alexandre Alves Costa;PFL;1917;S
+senador;1;2106003;_PFL27401;Edison Lobão;PFL;1948;S
+senador;1;2106003;_PFL27402;Carlos Magno Duque Bacelar;PFL;942;
+senador;1;2106003;_PFL27403;João Américo de Souza;PFL;487;
+senador;1;2106003;_PDS26500;José Ramalho Burnett da Silva;PDS;724;
+senador;1;2106003;_PDT26800;José Guimarães Neiva Moreira;PDT;249;
+senador;1;2106003;_PT26700;PT (sem nome, 1º);PT;188;
+senador;1;2106003;_PT26701;PT (sem nome, 2º);PT;92;
+senador;1;2106003;_PDT26801;PDT (sem nome, 1º);PDT;18;
+senador;1;2106003;_PDT26802;PDT (sem nome, 2º);PDT;23;
+senador;1;2106102;_PFL27400;Alexandre Alves Costa;PFL;1160;S
+senador;1;2106102;_PFL27401;Edison Lobão;PFL;240;S
+senador;1;2106102;_PFL27402;Carlos Magno Duque Bacelar;PFL;1119;
+senador;1;2106102;_PFL27403;João Américo de Souza;PFL;151;
+senador;1;2106102;_PDS26500;José Ramalho Burnett da Silva;PDS;932;
+senador;1;2106102;_PDT26800;José Guimarães Neiva Moreira;PDT;54;
+senador;1;2106102;_PT26700;PT (sem nome, 1º);PT;160;
+senador;1;2106102;_PT26701;PT (sem nome, 2º);PT;93;
+senador;1;2106102;_PDT26801;PDT (sem nome, 1º);PDT;4;
+senador;1;2106102;_PDT26802;PDT (sem nome, 2º);PDT;6;
+senador;1;2106201;_PFL27400;Alexandre Alves Costa;PFL;1126;S
+senador;1;2106201;_PFL27401;Edison Lobão;PFL;324;S
+senador;1;2106201;_PFL27402;Carlos Magno Duque Bacelar;PFL;1021;
+senador;1;2106201;_PFL27403;João Américo de Souza;PFL;191;
+senador;1;2106201;_PDS26500;José Ramalho Burnett da Silva;PDS;482;
+senador;1;2106201;_PDT26800;José Guimarães Neiva Moreira;PDT;318;
+senador;1;2106201;_PT26700;PT (sem nome, 1º);PT;328;
+senador;1;2106201;_PT26701;PT (sem nome, 2º);PT;55;
+senador;1;2106201;_PDT26801;PDT (sem nome, 1º);PDT;21;
+senador;1;2106201;_PDT26802;PDT (sem nome, 2º);PDT;17;
+senador;1;2106300;_PFL27400;Alexandre Alves Costa;PFL;2040;S
+senador;1;2106300;_PFL27401;Edison Lobão;PFL;209;S
+senador;1;2106300;_PFL27402;Carlos Magno Duque Bacelar;PFL;1497;
+senador;1;2106300;_PFL27403;João Américo de Souza;PFL;627;
+senador;1;2106300;_PDS26500;José Ramalho Burnett da Silva;PDS;533;
+senador;1;2106300;_PDT26800;José Guimarães Neiva Moreira;PDT;34;
+senador;1;2106300;_PT26700;PT (sem nome, 1º);PT;134;
+senador;1;2106300;_PT26701;PT (sem nome, 2º);PT;32;
+senador;1;2106300;_PDT26801;PDT (sem nome, 1º);PDT;7;
+senador;1;2106300;_PDT26802;PDT (sem nome, 2º);PDT;8;
+senador;1;2106409;_PFL27400;Alexandre Alves Costa;PFL;1298;S
+senador;1;2106409;_PFL27401;Edison Lobão;PFL;240;S
+senador;1;2106409;_PFL27402;Carlos Magno Duque Bacelar;PFL;1109;
+senador;1;2106409;_PFL27403;João Américo de Souza;PFL;172;
+senador;1;2106409;_PDS26500;José Ramalho Burnett da Silva;PDS;950;
+senador;1;2106409;_PDT26800;José Guimarães Neiva Moreira;PDT;303;
+senador;1;2106409;_PT26700;PT (sem nome, 1º);PT;70;
+senador;1;2106409;_PT26701;PT (sem nome, 2º);PT;79;
+senador;1;2106409;_PDT26801;PDT (sem nome, 1º);PDT;9;
+senador;1;2106409;_PDT26802;PDT (sem nome, 2º);PDT;9;
+senador;1;2106508;_PFL27400;Alexandre Alves Costa;PFL;2310;S
+senador;1;2106508;_PFL27401;Edison Lobão;PFL;1369;S
+senador;1;2106508;_PFL27402;Carlos Magno Duque Bacelar;PFL;1383;
+senador;1;2106508;_PFL27403;João Américo de Souza;PFL;696;
+senador;1;2106508;_PDS26500;José Ramalho Burnett da Silva;PDS;531;
+senador;1;2106508;_PDT26800;José Guimarães Neiva Moreira;PDT;464;
+senador;1;2106508;_PT26700;PT (sem nome, 1º);PT;229;
+senador;1;2106508;_PT26701;PT (sem nome, 2º);PT;69;
+senador;1;2106508;_PDT26801;PDT (sem nome, 1º);PDT;34;
+senador;1;2106508;_PDT26802;PDT (sem nome, 2º);PDT;31;
+senador;1;2106607;_PFL27400;Alexandre Alves Costa;PFL;3232;S
+senador;1;2106607;_PFL27401;Edison Lobão;PFL;964;S
+senador;1;2106607;_PFL27402;Carlos Magno Duque Bacelar;PFL;3164;
+senador;1;2106607;_PFL27403;João Américo de Souza;PFL;206;
+senador;1;2106607;_PDS26500;José Ramalho Burnett da Silva;PDS;360;
+senador;1;2106607;_PDT26800;José Guimarães Neiva Moreira;PDT;364;
+senador;1;2106607;_PT26700;PT (sem nome, 1º);PT;242;
+senador;1;2106607;_PT26701;PT (sem nome, 2º);PT;126;
+senador;1;2106607;_PDT26801;PDT (sem nome, 1º);PDT;105;
+senador;1;2106607;_PDT26802;PDT (sem nome, 2º);PDT;25;
+senador;1;2106706;_PFL27400;Alexandre Alves Costa;PFL;1205;S
+senador;1;2106706;_PFL27401;Edison Lobão;PFL;2459;S
+senador;1;2106706;_PFL27402;Carlos Magno Duque Bacelar;PFL;435;
+senador;1;2106706;_PFL27403;João Américo de Souza;PFL;91;
+senador;1;2106706;_PDS26500;José Ramalho Burnett da Silva;PDS;593;
+senador;1;2106706;_PDT26800;José Guimarães Neiva Moreira;PDT;102;
+senador;1;2106706;_PT26700;PT (sem nome, 1º);PT;69;
+senador;1;2106706;_PT26701;PT (sem nome, 2º);PT;60;
+senador;1;2106706;_PDT26801;PDT (sem nome, 1º);PDT;9;
+senador;1;2106706;_PDT26802;PDT (sem nome, 2º);PDT;18;
+senador;1;2106805;_PFL27400;Alexandre Alves Costa;PFL;1469;S
+senador;1;2106805;_PFL27401;Edison Lobão;PFL;691;S
+senador;1;2106805;_PFL27402;Carlos Magno Duque Bacelar;PFL;1143;
+senador;1;2106805;_PFL27403;João Américo de Souza;PFL;613;
+senador;1;2106805;_PDS26500;José Ramalho Burnett da Silva;PDS;435;
+senador;1;2106805;_PDT26800;José Guimarães Neiva Moreira;PDT;456;
+senador;1;2106805;_PT26700;PT (sem nome, 1º);PT;171;
+senador;1;2106805;_PT26701;PT (sem nome, 2º);PT;57;
+senador;1;2106805;_PDT26801;PDT (sem nome, 1º);PDT;22;
+senador;1;2106805;_PDT26802;PDT (sem nome, 2º);PDT;47;
+senador;1;2106904;_PFL27400;Alexandre Alves Costa;PFL;5916;S
+senador;1;2106904;_PFL27401;Edison Lobão;PFL;4245;S
+senador;1;2106904;_PFL27402;Carlos Magno Duque Bacelar;PFL;2042;
+senador;1;2106904;_PFL27403;João Américo de Souza;PFL;6500;
+senador;1;2106904;_PDS26500;José Ramalho Burnett da Silva;PDS;2231;
+senador;1;2106904;_PDT26800;José Guimarães Neiva Moreira;PDT;2111;
+senador;1;2106904;_PT26700;PT (sem nome, 1º);PT;1048;
+senador;1;2106904;_PT26701;PT (sem nome, 2º);PT;372;
+senador;1;2106904;_PDT26801;PDT (sem nome, 1º);PDT;111;
+senador;1;2106904;_PDT26802;PDT (sem nome, 2º);PDT;117;
+senador;1;2107001;_PFL27400;Alexandre Alves Costa;PFL;1977;S
+senador;1;2107001;_PFL27401;Edison Lobão;PFL;1599;S
+senador;1;2107001;_PFL27402;Carlos Magno Duque Bacelar;PFL;267;
+senador;1;2107001;_PFL27403;João Américo de Souza;PFL;2221;
+senador;1;2107001;_PDS26500;José Ramalho Burnett da Silva;PDS;433;
+senador;1;2107001;_PDT26800;José Guimarães Neiva Moreira;PDT;195;
+senador;1;2107001;_PT26700;PT (sem nome, 1º);PT;179;
+senador;1;2107001;_PT26701;PT (sem nome, 2º);PT;84;
+senador;1;2107001;_PDT26801;PDT (sem nome, 1º);PDT;16;
+senador;1;2107001;_PDT26802;PDT (sem nome, 2º);PDT;14;
+senador;1;2107100;_PFL27400;Alexandre Alves Costa;PFL;1232;S
+senador;1;2107100;_PFL27401;Edison Lobão;PFL;570;S
+senador;1;2107100;_PFL27402;Carlos Magno Duque Bacelar;PFL;990;
+senador;1;2107100;_PFL27403;João Américo de Souza;PFL;586;
+senador;1;2107100;_PDS26500;José Ramalho Burnett da Silva;PDS;623;
+senador;1;2107100;_PDT26800;José Guimarães Neiva Moreira;PDT;1033;
+senador;1;2107100;_PT26700;PT (sem nome, 1º);PT;646;
+senador;1;2107100;_PT26701;PT (sem nome, 2º);PT;94;
+senador;1;2107100;_PDT26801;PDT (sem nome, 1º);PDT;28;
+senador;1;2107100;_PDT26802;PDT (sem nome, 2º);PDT;17;
+senador;1;2107209;_PFL27400;Alexandre Alves Costa;PFL;583;S
+senador;1;2107209;_PFL27401;Edison Lobão;PFL;502;S
+senador;1;2107209;_PFL27402;Carlos Magno Duque Bacelar;PFL;639;
+senador;1;2107209;_PFL27403;João Américo de Souza;PFL;243;
+senador;1;2107209;_PDS26500;José Ramalho Burnett da Silva;PDS;126;
+senador;1;2107209;_PDT26800;José Guimarães Neiva Moreira;PDT;329;
+senador;1;2107209;_PT26700;PT (sem nome, 1º);PT;138;
+senador;1;2107209;_PT26701;PT (sem nome, 2º);PT;63;
+senador;1;2107209;_PDT26801;PDT (sem nome, 1º);PDT;18;
+senador;1;2107209;_PDT26802;PDT (sem nome, 2º);PDT;15;
+senador;1;2107308;_PFL27400;Alexandre Alves Costa;PFL;1142;S
+senador;1;2107308;_PFL27401;Edison Lobão;PFL;208;S
+senador;1;2107308;_PFL27402;Carlos Magno Duque Bacelar;PFL;817;
+senador;1;2107308;_PFL27403;João Américo de Souza;PFL;63;
+senador;1;2107308;_PDS26500;José Ramalho Burnett da Silva;PDS;105;
+senador;1;2107308;_PDT26800;José Guimarães Neiva Moreira;PDT;298;
+senador;1;2107308;_PT26700;PT (sem nome, 1º);PT;69;
+senador;1;2107308;_PT26701;PT (sem nome, 2º);PT;32;
+senador;1;2107308;_PDT26801;PDT (sem nome, 1º);PDT;6;
+senador;1;2107308;_PDT26802;PDT (sem nome, 2º);PDT;6;
+senador;1;2107407;_PFL27400;Alexandre Alves Costa;PFL;2509;S
+senador;1;2107407;_PFL27401;Edison Lobão;PFL;1970;S
+senador;1;2107407;_PFL27402;Carlos Magno Duque Bacelar;PFL;2176;
+senador;1;2107407;_PFL27403;João Américo de Souza;PFL;787;
+senador;1;2107407;_PDS26500;José Ramalho Burnett da Silva;PDS;317;
+senador;1;2107407;_PDT26800;José Guimarães Neiva Moreira;PDT;657;
+senador;1;2107407;_PT26700;PT (sem nome, 1º);PT;414;
+senador;1;2107407;_PT26701;PT (sem nome, 2º);PT;117;
+senador;1;2107407;_PDT26801;PDT (sem nome, 1º);PDT;52;
+senador;1;2107407;_PDT26802;PDT (sem nome, 2º);PDT;24;
+senador;1;2107506;_PFL27400;Alexandre Alves Costa;PFL;1546;S
+senador;1;2107506;_PFL27401;Edison Lobão;PFL;635;S
+senador;1;2107506;_PFL27402;Carlos Magno Duque Bacelar;PFL;990;
+senador;1;2107506;_PFL27403;João Américo de Souza;PFL;1105;
+senador;1;2107506;_PDS26500;José Ramalho Burnett da Silva;PDS;554;
+senador;1;2107506;_PDT26800;José Guimarães Neiva Moreira;PDT;421;
+senador;1;2107506;_PT26700;PT (sem nome, 1º);PT;97;
+senador;1;2107506;_PT26701;PT (sem nome, 2º);PT;70;
+senador;1;2107506;_PDT26801;PDT (sem nome, 1º);PDT;21;
+senador;1;2107506;_PDT26802;PDT (sem nome, 2º);PDT;58;
+senador;1;2107605;_PFL27400;Alexandre Alves Costa;PFL;1044;S
+senador;1;2107605;_PFL27401;Edison Lobão;PFL;381;S
+senador;1;2107605;_PFL27402;Carlos Magno Duque Bacelar;PFL;576;
+senador;1;2107605;_PFL27403;João Américo de Souza;PFL;928;
+senador;1;2107605;_PDS26500;José Ramalho Burnett da Silva;PDS;782;
+senador;1;2107605;_PDT26800;José Guimarães Neiva Moreira;PDT;163;
+senador;1;2107605;_PT26700;PT (sem nome, 1º);PT;136;
+senador;1;2107605;_PT26701;PT (sem nome, 2º);PT;74;
+senador;1;2107605;_PDT26801;PDT (sem nome, 1º);PDT;23;
+senador;1;2107605;_PDT26802;PDT (sem nome, 2º);PDT;52;
+senador;1;2107704;_PFL27400;Alexandre Alves Costa;PFL;3357;S
+senador;1;2107704;_PFL27401;Edison Lobão;PFL;3511;S
+senador;1;2107704;_PFL27402;Carlos Magno Duque Bacelar;PFL;785;
+senador;1;2107704;_PFL27403;João Américo de Souza;PFL;286;
+senador;1;2107704;_PDS26500;José Ramalho Burnett da Silva;PDS;370;
+senador;1;2107704;_PDT26800;José Guimarães Neiva Moreira;PDT;68;
+senador;1;2107704;_PT26700;PT (sem nome, 1º);PT;202;
+senador;1;2107704;_PT26701;PT (sem nome, 2º);PT;118;
+senador;1;2107704;_PDT26801;PDT (sem nome, 1º);PDT;6;
+senador;1;2107704;_PDT26802;PDT (sem nome, 2º);PDT;7;
+senador;1;2107803;_PFL27400;Alexandre Alves Costa;PFL;3675;S
+senador;1;2107803;_PFL27401;Edison Lobão;PFL;1982;S
+senador;1;2107803;_PFL27402;Carlos Magno Duque Bacelar;PFL;2791;
+senador;1;2107803;_PFL27403;João Américo de Souza;PFL;217;
+senador;1;2107803;_PDS26500;José Ramalho Burnett da Silva;PDS;918;
+senador;1;2107803;_PDT26800;José Guimarães Neiva Moreira;PDT;418;
+senador;1;2107803;_PT26700;PT (sem nome, 1º);PT;377;
+senador;1;2107803;_PT26701;PT (sem nome, 2º);PT;227;
+senador;1;2107803;_PDT26801;PDT (sem nome, 1º);PDT;85;
+senador;1;2107803;_PDT26802;PDT (sem nome, 2º);PDT;43;
+senador;1;2107902;_PFL27400;Alexandre Alves Costa;PFL;3576;S
+senador;1;2107902;_PFL27401;Edison Lobão;PFL;1929;S
+senador;1;2107902;_PFL27402;Carlos Magno Duque Bacelar;PFL;2865;
+senador;1;2107902;_PFL27403;João Américo de Souza;PFL;276;
+senador;1;2107902;_PDS26500;José Ramalho Burnett da Silva;PDS;595;
+senador;1;2107902;_PDT26800;José Guimarães Neiva Moreira;PDT;75;
+senador;1;2107902;_PT26700;PT (sem nome, 1º);PT;248;
+senador;1;2107902;_PT26701;PT (sem nome, 2º);PT;76;
+senador;1;2107902;_PDT26801;PDT (sem nome, 1º);PDT;11;
+senador;1;2107902;_PDT26802;PDT (sem nome, 2º);PDT;19;
+senador;1;2108009;_PFL27400;Alexandre Alves Costa;PFL;1716;S
+senador;1;2108009;_PFL27401;Edison Lobão;PFL;547;S
+senador;1;2108009;_PFL27402;Carlos Magno Duque Bacelar;PFL;1491;
+senador;1;2108009;_PFL27403;João Américo de Souza;PFL;476;
+senador;1;2108009;_PDS26500;José Ramalho Burnett da Silva;PDS;1347;
+senador;1;2108009;_PDT26800;José Guimarães Neiva Moreira;PDT;67;
+senador;1;2108009;_PT26700;PT (sem nome, 1º);PT;138;
+senador;1;2108009;_PT26701;PT (sem nome, 2º);PT;79;
+senador;1;2108009;_PDT26801;PDT (sem nome, 1º);PDT;12;
+senador;1;2108009;_PDT26802;PDT (sem nome, 2º);PDT;15;
+senador;1;2108108;_PFL27400;Alexandre Alves Costa;PFL;3897;S
+senador;1;2108108;_PFL27401;Edison Lobão;PFL;3983;S
+senador;1;2108108;_PFL27402;Carlos Magno Duque Bacelar;PFL;166;
+senador;1;2108108;_PFL27403;João Américo de Souza;PFL;1164;
+senador;1;2108108;_PDS26500;José Ramalho Burnett da Silva;PDS;446;
+senador;1;2108108;_PDT26800;José Guimarães Neiva Moreira;PDT;928;
+senador;1;2108108;_PT26700;PT (sem nome, 1º);PT;647;
+senador;1;2108108;_PT26701;PT (sem nome, 2º);PT;124;
+senador;1;2108108;_PDT26801;PDT (sem nome, 1º);PDT;29;
+senador;1;2108108;_PDT26802;PDT (sem nome, 2º);PDT;20;
+senador;1;2108207;_PFL27400;Alexandre Alves Costa;PFL;8038;S
+senador;1;2108207;_PFL27401;Edison Lobão;PFL;5566;S
+senador;1;2108207;_PFL27402;Carlos Magno Duque Bacelar;PFL;3332;
+senador;1;2108207;_PFL27403;João Américo de Souza;PFL;4455;
+senador;1;2108207;_PDS26500;José Ramalho Burnett da Silva;PDS;1316;
+senador;1;2108207;_PDT26800;José Guimarães Neiva Moreira;PDT;1778;
+senador;1;2108207;_PT26700;PT (sem nome, 1º);PT;736;
+senador;1;2108207;_PT26701;PT (sem nome, 2º);PT;359;
+senador;1;2108207;_PDT26801;PDT (sem nome, 1º);PDT;106;
+senador;1;2108207;_PDT26802;PDT (sem nome, 2º);PDT;77;
+senador;1;2108306;_PFL27400;Alexandre Alves Costa;PFL;2347;S
+senador;1;2108306;_PFL27401;Edison Lobão;PFL;761;S
+senador;1;2108306;_PFL27402;Carlos Magno Duque Bacelar;PFL;1376;
+senador;1;2108306;_PFL27403;João Américo de Souza;PFL;2949;
+senador;1;2108306;_PDS26500;José Ramalho Burnett da Silva;PDS;391;
+senador;1;2108306;_PDT26800;José Guimarães Neiva Moreira;PDT;344;
+senador;1;2108306;_PT26700;PT (sem nome, 1º);PT;313;
+senador;1;2108306;_PT26701;PT (sem nome, 2º);PT;113;
+senador;1;2108306;_PDT26801;PDT (sem nome, 1º);PDT;38;
+senador;1;2108306;_PDT26802;PDT (sem nome, 2º);PDT;65;
+senador;1;2108405;_PFL27400;Alexandre Alves Costa;PFL;1037;S
+senador;1;2108405;_PFL27401;Edison Lobão;PFL;472;S
+senador;1;2108405;_PFL27402;Carlos Magno Duque Bacelar;PFL;847;
+senador;1;2108405;_PFL27403;João Américo de Souza;PFL;734;
+senador;1;2108405;_PDS26500;José Ramalho Burnett da Silva;PDS;325;
+senador;1;2108405;_PDT26800;José Guimarães Neiva Moreira;PDT;371;
+senador;1;2108405;_PT26700;PT (sem nome, 1º);PT;178;
+senador;1;2108405;_PT26701;PT (sem nome, 2º);PT;36;
+senador;1;2108405;_PDT26801;PDT (sem nome, 1º);PDT;10;
+senador;1;2108405;_PDT26802;PDT (sem nome, 2º);PDT;21;
+senador;1;2108504;_PFL27400;Alexandre Alves Costa;PFL;3831;S
+senador;1;2108504;_PFL27401;Edison Lobão;PFL;1834;S
+senador;1;2108504;_PFL27402;Carlos Magno Duque Bacelar;PFL;2119;
+senador;1;2108504;_PFL27403;João Américo de Souza;PFL;2147;
+senador;1;2108504;_PDS26500;José Ramalho Burnett da Silva;PDS;1119;
+senador;1;2108504;_PDT26800;José Guimarães Neiva Moreira;PDT;426;
+senador;1;2108504;_PT26700;PT (sem nome, 1º);PT;324;
+senador;1;2108504;_PT26701;PT (sem nome, 2º);PT;142;
+senador;1;2108504;_PDT26801;PDT (sem nome, 1º);PDT;41;
+senador;1;2108504;_PDT26802;PDT (sem nome, 2º);PDT;39;
+senador;1;2108603;_PFL27400;Alexandre Alves Costa;PFL;5881;S
+senador;1;2108603;_PFL27401;Edison Lobão;PFL;1141;S
+senador;1;2108603;_PFL27402;Carlos Magno Duque Bacelar;PFL;3674;
+senador;1;2108603;_PFL27403;João Américo de Souza;PFL;6987;
+senador;1;2108603;_PDS26500;José Ramalho Burnett da Silva;PDS;1588;
+senador;1;2108603;_PDT26800;José Guimarães Neiva Moreira;PDT;1997;
+senador;1;2108603;_PT26700;PT (sem nome, 1º);PT;645;
+senador;1;2108603;_PT26701;PT (sem nome, 2º);PT;405;
+senador;1;2108603;_PDT26801;PDT (sem nome, 1º);PDT;79;
+senador;1;2108603;_PDT26802;PDT (sem nome, 2º);PDT;102;
+senador;1;2108702;_PFL27400;Alexandre Alves Costa;PFL;2732;S
+senador;1;2108702;_PFL27401;Edison Lobão;PFL;917;S
+senador;1;2108702;_PFL27402;Carlos Magno Duque Bacelar;PFL;991;
+senador;1;2108702;_PFL27403;João Américo de Souza;PFL;2505;
+senador;1;2108702;_PDS26500;José Ramalho Burnett da Silva;PDS;250;
+senador;1;2108702;_PDT26800;José Guimarães Neiva Moreira;PDT;1348;
+senador;1;2108702;_PT26700;PT (sem nome, 1º);PT;616;
+senador;1;2108702;_PT26701;PT (sem nome, 2º);PT;262;
+senador;1;2108702;_PDT26801;PDT (sem nome, 1º);PDT;59;
+senador;1;2108702;_PDT26802;PDT (sem nome, 2º);PDT;36;
+senador;1;2108801;_PFL27400;Alexandre Alves Costa;PFL;1623;S
+senador;1;2108801;_PFL27401;Edison Lobão;PFL;342;S
+senador;1;2108801;_PFL27402;Carlos Magno Duque Bacelar;PFL;1640;
+senador;1;2108801;_PFL27403;João Américo de Souza;PFL;327;
+senador;1;2108801;_PDS26500;José Ramalho Burnett da Silva;PDS;742;
+senador;1;2108801;_PDT26800;José Guimarães Neiva Moreira;PDT;269;
+senador;1;2108801;_PT26700;PT (sem nome, 1º);PT;218;
+senador;1;2108801;_PT26701;PT (sem nome, 2º);PT;53;
+senador;1;2108801;_PDT26801;PDT (sem nome, 1º);PDT;10;
+senador;1;2108801;_PDT26802;PDT (sem nome, 2º);PDT;11;
+senador;1;2108900;_PFL27400;Alexandre Alves Costa;PFL;3288;S
+senador;1;2108900;_PFL27401;Edison Lobão;PFL;3557;S
+senador;1;2108900;_PFL27402;Carlos Magno Duque Bacelar;PFL;186;
+senador;1;2108900;_PFL27403;João Américo de Souza;PFL;1709;
+senador;1;2108900;_PDS26500;José Ramalho Burnett da Silva;PDS;444;
+senador;1;2108900;_PDT26800;José Guimarães Neiva Moreira;PDT;413;
+senador;1;2108900;_PT26700;PT (sem nome, 1º);PT;252;
+senador;1;2108900;_PT26701;PT (sem nome, 2º);PT;102;
+senador;1;2108900;_PDT26801;PDT (sem nome, 1º);PDT;30;
+senador;1;2108900;_PDT26802;PDT (sem nome, 2º);PDT;28;
+senador;1;2109007;_PFL27400;Alexandre Alves Costa;PFL;2712;S
+senador;1;2109007;_PFL27401;Edison Lobão;PFL;3037;S
+senador;1;2109007;_PFL27402;Carlos Magno Duque Bacelar;PFL;239;
+senador;1;2109007;_PFL27403;João Américo de Souza;PFL;4086;
+senador;1;2109007;_PDS26500;José Ramalho Burnett da Silva;PDS;732;
+senador;1;2109007;_PDT26800;José Guimarães Neiva Moreira;PDT;548;
+senador;1;2109007;_PT26700;PT (sem nome, 1º);PT;199;
+senador;1;2109007;_PT26701;PT (sem nome, 2º);PT;121;
+senador;1;2109007;_PDT26801;PDT (sem nome, 1º);PDT;30;
+senador;1;2109007;_PDT26802;PDT (sem nome, 2º);PDT;43;
+senador;1;2109106;_PFL27400;Alexandre Alves Costa;PFL;6160;S
+senador;1;2109106;_PFL27401;Edison Lobão;PFL;4787;S
+senador;1;2109106;_PFL27402;Carlos Magno Duque Bacelar;PFL;4205;
+senador;1;2109106;_PFL27403;João Américo de Souza;PFL;819;
+senador;1;2109106;_PDS26500;José Ramalho Burnett da Silva;PDS;2558;
+senador;1;2109106;_PDT26800;José Guimarães Neiva Moreira;PDT;393;
+senador;1;2109106;_PT26700;PT (sem nome, 1º);PT;572;
+senador;1;2109106;_PT26701;PT (sem nome, 2º);PT;247;
+senador;1;2109106;_PDT26801;PDT (sem nome, 1º);PDT;49;
+senador;1;2109106;_PDT26802;PDT (sem nome, 2º);PDT;97;
+senador;1;2109205;_PFL27400;Alexandre Alves Costa;PFL;643;S
+senador;1;2109205;_PFL27401;Edison Lobão;PFL;383;S
+senador;1;2109205;_PFL27402;Carlos Magno Duque Bacelar;PFL;319;
+senador;1;2109205;_PFL27403;João Américo de Souza;PFL;424;
+senador;1;2109205;_PDS26500;José Ramalho Burnett da Silva;PDS;246;
+senador;1;2109205;_PDT26800;José Guimarães Neiva Moreira;PDT;345;
+senador;1;2109205;_PT26700;PT (sem nome, 1º);PT;320;
+senador;1;2109205;_PT26701;PT (sem nome, 2º);PT;46;
+senador;1;2109205;_PDT26801;PDT (sem nome, 1º);PDT;16;
+senador;1;2109205;_PDT26802;PDT (sem nome, 2º);PDT;14;
+senador;1;2109304;_PFL27400;Alexandre Alves Costa;PFL;818;S
+senador;1;2109304;_PFL27401;Edison Lobão;PFL;721;S
+senador;1;2109304;_PFL27402;Carlos Magno Duque Bacelar;PFL;791;
+senador;1;2109304;_PFL27403;João Américo de Souza;PFL;439;
+senador;1;2109304;_PDS26500;José Ramalho Burnett da Silva;PDS;661;
+senador;1;2109304;_PDT26800;José Guimarães Neiva Moreira;PDT;808;
+senador;1;2109304;_PT26700;PT (sem nome, 1º);PT;207;
+senador;1;2109304;_PT26701;PT (sem nome, 2º);PT;81;
+senador;1;2109304;_PDT26801;PDT (sem nome, 1º);PDT;18;
+senador;1;2109304;_PDT26802;PDT (sem nome, 2º);PDT;19;
+senador;1;2109403;_PFL27400;Alexandre Alves Costa;PFL;1737;S
+senador;1;2109403;_PFL27401;Edison Lobão;PFL;376;S
+senador;1;2109403;_PFL27402;Carlos Magno Duque Bacelar;PFL;1511;
+senador;1;2109403;_PFL27403;João Américo de Souza;PFL;475;
+senador;1;2109403;_PDS26500;José Ramalho Burnett da Silva;PDS;1801;
+senador;1;2109403;_PDT26800;José Guimarães Neiva Moreira;PDT;339;
+senador;1;2109403;_PT26700;PT (sem nome, 1º);PT;196;
+senador;1;2109403;_PT26701;PT (sem nome, 2º);PT;65;
+senador;1;2109403;_PDT26801;PDT (sem nome, 1º);PDT;23;
+senador;1;2109403;_PDT26802;PDT (sem nome, 2º);PDT;26;
+senador;1;2109502;_PFL27400;Alexandre Alves Costa;PFL;1540;S
+senador;1;2109502;_PFL27401;Edison Lobão;PFL;1803;S
+senador;1;2109502;_PFL27402;Carlos Magno Duque Bacelar;PFL;432;
+senador;1;2109502;_PFL27403;João Américo de Souza;PFL;424;
+senador;1;2109502;_PDS26500;José Ramalho Burnett da Silva;PDS;988;
+senador;1;2109502;_PDT26800;José Guimarães Neiva Moreira;PDT;468;
+senador;1;2109502;_PT26700;PT (sem nome, 1º);PT;1143;
+senador;1;2109502;_PT26701;PT (sem nome, 2º);PT;1038;
+senador;1;2109502;_PDT26801;PDT (sem nome, 1º);PDT;41;
+senador;1;2109502;_PDT26802;PDT (sem nome, 2º);PDT;37;
+senador;1;2109601;_PFL27400;Alexandre Alves Costa;PFL;3332;S
+senador;1;2109601;_PFL27401;Edison Lobão;PFL;2006;S
+senador;1;2109601;_PFL27402;Carlos Magno Duque Bacelar;PFL;3347;
+senador;1;2109601;_PFL27403;João Américo de Souza;PFL;1741;
+senador;1;2109601;_PDS26500;José Ramalho Burnett da Silva;PDS;1766;
+senador;1;2109601;_PDT26800;José Guimarães Neiva Moreira;PDT;2029;
+senador;1;2109601;_PT26700;PT (sem nome, 1º);PT;316;
+senador;1;2109601;_PT26701;PT (sem nome, 2º);PT;196;
+senador;1;2109601;_PDT26801;PDT (sem nome, 1º);PDT;127;
+senador;1;2109601;_PDT26802;PDT (sem nome, 2º);PDT;127;
+senador;1;2109700;_PFL27400;Alexandre Alves Costa;PFL;1177;S
+senador;1;2109700;_PFL27401;Edison Lobão;PFL;233;S
+senador;1;2109700;_PFL27402;Carlos Magno Duque Bacelar;PFL;1150;
+senador;1;2109700;_PFL27403;João Américo de Souza;PFL;166;
+senador;1;2109700;_PDS26500;José Ramalho Burnett da Silva;PDS;208;
+senador;1;2109700;_PDT26800;José Guimarães Neiva Moreira;PDT;5;
+senador;1;2109700;_PT26700;PT (sem nome, 1º);PT;85;
+senador;1;2109700;_PT26701;PT (sem nome, 2º);PT;41;
+senador;1;2109700;_PDT26801;PDT (sem nome, 1º);PDT;3;
+senador;1;2109700;_PDT26802;PDT (sem nome, 2º);PDT;2;
+senador;1;2109809;_PFL27400;Alexandre Alves Costa;PFL;2602;S
+senador;1;2109809;_PFL27401;Edison Lobão;PFL;461;S
+senador;1;2109809;_PFL27402;Carlos Magno Duque Bacelar;PFL;3111;
+senador;1;2109809;_PFL27403;João Américo de Souza;PFL;1658;
+senador;1;2109809;_PDS26500;José Ramalho Burnett da Silva;PDS;515;
+senador;1;2109809;_PDT26800;José Guimarães Neiva Moreira;PDT;1460;
+senador;1;2109809;_PT26700;PT (sem nome, 1º);PT;461;
+senador;1;2109809;_PT26701;PT (sem nome, 2º);PT;147;
+senador;1;2109809;_PDT26801;PDT (sem nome, 1º);PDT;75;
+senador;1;2109809;_PDT26802;PDT (sem nome, 2º);PDT;83;
+senador;1;2109908;_PFL27400;Alexandre Alves Costa;PFL;11666;S
+senador;1;2109908;_PFL27401;Edison Lobão;PFL;7805;S
+senador;1;2109908;_PFL27402;Carlos Magno Duque Bacelar;PFL;2704;
+senador;1;2109908;_PFL27403;João Américo de Souza;PFL;6286;
+senador;1;2109908;_PDS26500;José Ramalho Burnett da Silva;PDS;2050;
+senador;1;2109908;_PDT26800;José Guimarães Neiva Moreira;PDT;1910;
+senador;1;2109908;_PT26700;PT (sem nome, 1º);PT;864;
+senador;1;2109908;_PT26701;PT (sem nome, 2º);PT;361;
+senador;1;2109908;_PDT26801;PDT (sem nome, 1º);PDT;69;
+senador;1;2109908;_PDT26802;PDT (sem nome, 2º);PDT;121;
+senador;1;2110005;_PFL27400;Alexandre Alves Costa;PFL;7550;S
+senador;1;2110005;_PFL27401;Edison Lobão;PFL;4650;S
+senador;1;2110005;_PFL27402;Carlos Magno Duque Bacelar;PFL;5047;
+senador;1;2110005;_PFL27403;João Américo de Souza;PFL;4334;
+senador;1;2110005;_PDS26500;José Ramalho Burnett da Silva;PDS;2343;
+senador;1;2110005;_PDT26800;José Guimarães Neiva Moreira;PDT;2215;
+senador;1;2110005;_PT26700;PT (sem nome, 1º);PT;1376;
+senador;1;2110005;_PT26701;PT (sem nome, 2º);PT;761;
+senador;1;2110005;_PDT26801;PDT (sem nome, 1º);PDT;150;
+senador;1;2110005;_PDT26802;PDT (sem nome, 2º);PDT;269;
+senador;1;2110104;_PFL27400;Alexandre Alves Costa;PFL;442;S
+senador;1;2110104;_PFL27401;Edison Lobão;PFL;238;S
+senador;1;2110104;_PFL27402;Carlos Magno Duque Bacelar;PFL;1240;
+senador;1;2110104;_PFL27403;João Américo de Souza;PFL;2137;
+senador;1;2110104;_PDS26500;José Ramalho Burnett da Silva;PDS;456;
+senador;1;2110104;_PDT26800;José Guimarães Neiva Moreira;PDT;65;
+senador;1;2110104;_PT26700;PT (sem nome, 1º);PT;89;
+senador;1;2110104;_PT26701;PT (sem nome, 2º);PT;41;
+senador;1;2110104;_PDT26801;PDT (sem nome, 1º);PDT;7;
+senador;1;2110104;_PDT26802;PDT (sem nome, 2º);PDT;23;
+senador;1;2110203;_PFL27400;Alexandre Alves Costa;PFL;2130;S
+senador;1;2110203;_PFL27401;Edison Lobão;PFL;1069;S
+senador;1;2110203;_PFL27402;Carlos Magno Duque Bacelar;PFL;1696;
+senador;1;2110203;_PFL27403;João Américo de Souza;PFL;739;
+senador;1;2110203;_PDS26500;José Ramalho Burnett da Silva;PDS;765;
+senador;1;2110203;_PDT26800;José Guimarães Neiva Moreira;PDT;799;
+senador;1;2110203;_PT26700;PT (sem nome, 1º);PT;468;
+senador;1;2110203;_PT26701;PT (sem nome, 2º);PT;130;
+senador;1;2110203;_PDT26801;PDT (sem nome, 1º);PDT;152;
+senador;1;2110203;_PDT26802;PDT (sem nome, 2º);PDT;87;
+senador;1;2110302;_PFL27400;Alexandre Alves Costa;PFL;3169;S
+senador;1;2110302;_PFL27401;Edison Lobão;PFL;2575;S
+senador;1;2110302;_PFL27402;Carlos Magno Duque Bacelar;PFL;824;
+senador;1;2110302;_PFL27403;João Américo de Souza;PFL;789;
+senador;1;2110302;_PDS26500;José Ramalho Burnett da Silva;PDS;883;
+senador;1;2110302;_PDT26800;José Guimarães Neiva Moreira;PDT;400;
+senador;1;2110302;_PT26700;PT (sem nome, 1º);PT;287;
+senador;1;2110302;_PT26701;PT (sem nome, 2º);PT;108;
+senador;1;2110302;_PDT26801;PDT (sem nome, 1º);PDT;28;
+senador;1;2110302;_PDT26802;PDT (sem nome, 2º);PDT;32;
+senador;1;2110401;_PFL27400;Alexandre Alves Costa;PFL;1787;S
+senador;1;2110401;_PFL27401;Edison Lobão;PFL;279;S
+senador;1;2110401;_PFL27402;Carlos Magno Duque Bacelar;PFL;1515;
+senador;1;2110401;_PFL27403;João Américo de Souza;PFL;650;
+senador;1;2110401;_PDS26500;José Ramalho Burnett da Silva;PDS;325;
+senador;1;2110401;_PDT26800;José Guimarães Neiva Moreira;PDT;261;
+senador;1;2110401;_PT26700;PT (sem nome, 1º);PT;147;
+senador;1;2110401;_PT26701;PT (sem nome, 2º);PT;67;
+senador;1;2110401;_PDT26801;PDT (sem nome, 1º);PDT;18;
+senador;1;2110401;_PDT26802;PDT (sem nome, 2º);PDT;16;
+senador;1;2110500;_PFL27400;Alexandre Alves Costa;PFL;4312;S
+senador;1;2110500;_PFL27401;Edison Lobão;PFL;1188;S
+senador;1;2110500;_PFL27402;Carlos Magno Duque Bacelar;PFL;3804;
+senador;1;2110500;_PFL27403;João Américo de Souza;PFL;849;
+senador;1;2110500;_PDS26500;José Ramalho Burnett da Silva;PDS;899;
+senador;1;2110500;_PDT26800;José Guimarães Neiva Moreira;PDT;226;
+senador;1;2110500;_PT26700;PT (sem nome, 1º);PT;205;
+senador;1;2110500;_PT26701;PT (sem nome, 2º);PT;94;
+senador;1;2110500;_PDT26801;PDT (sem nome, 1º);PDT;26;
+senador;1;2110500;_PDT26802;PDT (sem nome, 2º);PDT;39;
+senador;1;2110609;_PFL27400;Alexandre Alves Costa;PFL;3472;S
+senador;1;2110609;_PFL27401;Edison Lobão;PFL;532;S
+senador;1;2110609;_PFL27402;Carlos Magno Duque Bacelar;PFL;3884;
+senador;1;2110609;_PFL27403;João Américo de Souza;PFL;230;
+senador;1;2110609;_PDS26500;José Ramalho Burnett da Silva;PDS;363;
+senador;1;2110609;_PDT26800;José Guimarães Neiva Moreira;PDT;328;
+senador;1;2110609;_PT26700;PT (sem nome, 1º);PT;147;
+senador;1;2110609;_PT26701;PT (sem nome, 2º);PT;86;
+senador;1;2110609;_PDT26801;PDT (sem nome, 1º);PDT;16;
+senador;1;2110609;_PDT26802;PDT (sem nome, 2º);PDT;28;
+senador;1;2110708;_PFL27400;Alexandre Alves Costa;PFL;4335;S
+senador;1;2110708;_PFL27401;Edison Lobão;PFL;2018;S
+senador;1;2110708;_PFL27402;Carlos Magno Duque Bacelar;PFL;2095;
+senador;1;2110708;_PFL27403;João Américo de Souza;PFL;2188;
+senador;1;2110708;_PDS26500;José Ramalho Burnett da Silva;PDS;1181;
+senador;1;2110708;_PDT26800;José Guimarães Neiva Moreira;PDT;194;
+senador;1;2110708;_PT26700;PT (sem nome, 1º);PT;584;
+senador;1;2110708;_PT26701;PT (sem nome, 2º);PT;224;
+senador;1;2110708;_PDT26801;PDT (sem nome, 1º);PDT;34;
+senador;1;2110708;_PDT26802;PDT (sem nome, 2º);PDT;29;
+senador;1;2110807;_PFL27400;Alexandre Alves Costa;PFL;844;S
+senador;1;2110807;_PFL27401;Edison Lobão;PFL;705;S
+senador;1;2110807;_PFL27402;Carlos Magno Duque Bacelar;PFL;293;
+senador;1;2110807;_PFL27403;João Américo de Souza;PFL;58;
+senador;1;2110807;_PDS26500;José Ramalho Burnett da Silva;PDS;720;
+senador;1;2110807;_PDT26800;José Guimarães Neiva Moreira;PDT;17;
+senador;1;2110807;_PT26700;PT (sem nome, 1º);PT;45;
+senador;1;2110807;_PT26701;PT (sem nome, 2º);PT;40;
+senador;1;2110807;_PDT26801;PDT (sem nome, 1º);PDT;4;
+senador;1;2110807;_PDT26802;PDT (sem nome, 2º);PDT;7;
+senador;1;2110906;_PFL27400;Alexandre Alves Costa;PFL;1460;S
+senador;1;2110906;_PFL27401;Edison Lobão;PFL;407;S
+senador;1;2110906;_PFL27402;Carlos Magno Duque Bacelar;PFL;1570;
+senador;1;2110906;_PFL27403;João Américo de Souza;PFL;397;
+senador;1;2110906;_PDS26500;José Ramalho Burnett da Silva;PDS;836;
+senador;1;2110906;_PDT26800;José Guimarães Neiva Moreira;PDT;234;
+senador;1;2110906;_PT26700;PT (sem nome, 1º);PT;145;
+senador;1;2110906;_PT26701;PT (sem nome, 2º);PT;71;
+senador;1;2110906;_PDT26801;PDT (sem nome, 1º);PDT;24;
+senador;1;2110906;_PDT26802;PDT (sem nome, 2º);PDT;30;
+senador;1;2111003;_PFL27400;Alexandre Alves Costa;PFL;2304;S
+senador;1;2111003;_PFL27401;Edison Lobão;PFL;2340;S
+senador;1;2111003;_PFL27402;Carlos Magno Duque Bacelar;PFL;873;
+senador;1;2111003;_PFL27403;João Américo de Souza;PFL;435;
+senador;1;2111003;_PDS26500;José Ramalho Burnett da Silva;PDS;607;
+senador;1;2111003;_PDT26800;José Guimarães Neiva Moreira;PDT;397;
+senador;1;2111003;_PT26700;PT (sem nome, 1º);PT;262;
+senador;1;2111003;_PT26701;PT (sem nome, 2º);PT;192;
+senador;1;2111003;_PDT26801;PDT (sem nome, 1º);PDT;25;
+senador;1;2111003;_PDT26802;PDT (sem nome, 2º);PDT;179;
+senador;1;2111102;_PFL27400;Alexandre Alves Costa;PFL;3704;S
+senador;1;2111102;_PFL27401;Edison Lobão;PFL;2009;S
+senador;1;2111102;_PFL27402;Carlos Magno Duque Bacelar;PFL;2374;
+senador;1;2111102;_PFL27403;João Américo de Souza;PFL;760;
+senador;1;2111102;_PDS26500;José Ramalho Burnett da Silva;PDS;2445;
+senador;1;2111102;_PDT26800;José Guimarães Neiva Moreira;PDT;120;
+senador;1;2111102;_PT26700;PT (sem nome, 1º);PT;212;
+senador;1;2111102;_PT26701;PT (sem nome, 2º);PT;106;
+senador;1;2111102;_PDT26801;PDT (sem nome, 1º);PDT;37;
+senador;1;2111102;_PDT26802;PDT (sem nome, 2º);PDT;31;
+senador;1;2111201;_PFL27400;Alexandre Alves Costa;PFL;2804;S
+senador;1;2111201;_PFL27401;Edison Lobão;PFL;1291;S
+senador;1;2111201;_PFL27402;Carlos Magno Duque Bacelar;PFL;1278;
+senador;1;2111201;_PFL27403;João Américo de Souza;PFL;1988;
+senador;1;2111201;_PDS26500;José Ramalho Burnett da Silva;PDS;658;
+senador;1;2111201;_PDT26800;José Guimarães Neiva Moreira;PDT;841;
+senador;1;2111201;_PT26700;PT (sem nome, 1º);PT;141;
+senador;1;2111201;_PT26701;PT (sem nome, 2º);PT;90;
+senador;1;2111201;_PDT26801;PDT (sem nome, 1º);PDT;33;
+senador;1;2111201;_PDT26802;PDT (sem nome, 2º);PDT;48;
+senador;1;2111300;_PFL27400;Alexandre Alves Costa;PFL;66881;S
+senador;1;2111300;_PFL27401;Edison Lobão;PFL;65330;S
+senador;1;2111300;_PFL27402;Carlos Magno Duque Bacelar;PFL;66899;
+senador;1;2111300;_PFL27403;João Américo de Souza;PFL;34659;
+senador;1;2111300;_PDS26500;José Ramalho Burnett da Silva;PDS;42425;
+senador;1;2111300;_PDT26800;José Guimarães Neiva Moreira;PDT;58844;
+senador;1;2111300;_PT26700;PT (sem nome, 1º);PT;6486;
+senador;1;2111300;_PT26701;PT (sem nome, 2º);PT;6707;
+senador;1;2111300;_PDT26801;PDT (sem nome, 1º);PDT;2441;
+senador;1;2111300;_PDT26802;PDT (sem nome, 2º);PDT;4287;
+senador;1;2111409;_PFL27400;Alexandre Alves Costa;PFL;2306;S
+senador;1;2111409;_PFL27401;Edison Lobão;PFL;2122;S
+senador;1;2111409;_PFL27402;Carlos Magno Duque Bacelar;PFL;314;
+senador;1;2111409;_PFL27403;João Américo de Souza;PFL;1114;
+senador;1;2111409;_PDS26500;José Ramalho Burnett da Silva;PDS;435;
+senador;1;2111409;_PDT26800;José Guimarães Neiva Moreira;PDT;1912;
+senador;1;2111409;_PT26700;PT (sem nome, 1º);PT;1596;
+senador;1;2111409;_PT26701;PT (sem nome, 2º);PT;145;
+senador;1;2111409;_PDT26801;PDT (sem nome, 1º);PDT;44;
+senador;1;2111409;_PDT26802;PDT (sem nome, 2º);PDT;141;
+senador;1;2111508;_PFL27400;Alexandre Alves Costa;PFL;3659;S
+senador;1;2111508;_PFL27401;Edison Lobão;PFL;1512;S
+senador;1;2111508;_PFL27402;Carlos Magno Duque Bacelar;PFL;2039;
+senador;1;2111508;_PFL27403;João Américo de Souza;PFL;2844;
+senador;1;2111508;_PDS26500;José Ramalho Burnett da Silva;PDS;563;
+senador;1;2111508;_PDT26800;José Guimarães Neiva Moreira;PDT;1342;
+senador;1;2111508;_PT26700;PT (sem nome, 1º);PT;749;
+senador;1;2111508;_PT26701;PT (sem nome, 2º);PT;183;
+senador;1;2111508;_PDT26801;PDT (sem nome, 1º);PDT;71;
+senador;1;2111508;_PDT26802;PDT (sem nome, 2º);PDT;47;
+senador;1;2111607;_PFL27400;Alexandre Alves Costa;PFL;1353;S
+senador;1;2111607;_PFL27401;Edison Lobão;PFL;1279;S
+senador;1;2111607;_PFL27402;Carlos Magno Duque Bacelar;PFL;1024;
+senador;1;2111607;_PFL27403;João Américo de Souza;PFL;584;
+senador;1;2111607;_PDS26500;José Ramalho Burnett da Silva;PDS;1080;
+senador;1;2111607;_PDT26800;José Guimarães Neiva Moreira;PDT;79;
+senador;1;2111607;_PT26700;PT (sem nome, 1º);PT;547;
+senador;1;2111607;_PT26701;PT (sem nome, 2º);PT;492;
+senador;1;2111607;_PDT26801;PDT (sem nome, 1º);PDT;24;
+senador;1;2111607;_PDT26802;PDT (sem nome, 2º);PDT;12;
+senador;1;2111706;_PFL27400;Alexandre Alves Costa;PFL;1527;S
+senador;1;2111706;_PFL27401;Edison Lobão;PFL;1292;S
+senador;1;2111706;_PFL27402;Carlos Magno Duque Bacelar;PFL;568;
+senador;1;2111706;_PFL27403;João Américo de Souza;PFL;877;
+senador;1;2111706;_PDS26500;José Ramalho Burnett da Silva;PDS;273;
+senador;1;2111706;_PDT26800;José Guimarães Neiva Moreira;PDT;545;
+senador;1;2111706;_PT26700;PT (sem nome, 1º);PT;204;
+senador;1;2111706;_PT26701;PT (sem nome, 2º);PT;72;
+senador;1;2111706;_PDT26801;PDT (sem nome, 1º);PDT;21;
+senador;1;2111706;_PDT26802;PDT (sem nome, 2º);PDT;38;
+senador;1;2111805;_PFL27400;Alexandre Alves Costa;PFL;1615;S
+senador;1;2111805;_PFL27401;Edison Lobão;PFL;1793;S
+senador;1;2111805;_PFL27402;Carlos Magno Duque Bacelar;PFL;95;
+senador;1;2111805;_PFL27403;João Américo de Souza;PFL;843;
+senador;1;2111805;_PDS26500;José Ramalho Burnett da Silva;PDS;466;
+senador;1;2111805;_PDT26800;José Guimarães Neiva Moreira;PDT;88;
+senador;1;2111805;_PT26700;PT (sem nome, 1º);PT;109;
+senador;1;2111805;_PT26701;PT (sem nome, 2º);PT;67;
+senador;1;2111805;_PDT26801;PDT (sem nome, 1º);PDT;19;
+senador;1;2111805;_PDT26802;PDT (sem nome, 2º);PDT;10;
+senador;1;2111904;_PFL27400;Alexandre Alves Costa;PFL;827;S
+senador;1;2111904;_PFL27401;Edison Lobão;PFL;1806;S
+senador;1;2111904;_PFL27402;Carlos Magno Duque Bacelar;PFL;463;
+senador;1;2111904;_PFL27403;João Américo de Souza;PFL;435;
+senador;1;2111904;_PDS26500;José Ramalho Burnett da Silva;PDS;201;
+senador;1;2111904;_PDT26800;José Guimarães Neiva Moreira;PDT;633;
+senador;1;2111904;_PT26700;PT (sem nome, 1º);PT;79;
+senador;1;2111904;_PT26701;PT (sem nome, 2º);PT;46;
+senador;1;2111904;_PDT26801;PDT (sem nome, 1º);PDT;23;
+senador;1;2111904;_PDT26802;PDT (sem nome, 2º);PDT;13;
+senador;1;2112001;_PFL27400;Alexandre Alves Costa;PFL;787;S
+senador;1;2112001;_PFL27401;Edison Lobão;PFL;286;S
+senador;1;2112001;_PFL27402;Carlos Magno Duque Bacelar;PFL;71;
+senador;1;2112001;_PFL27403;João Américo de Souza;PFL;804;
+senador;1;2112001;_PDS26500;José Ramalho Burnett da Silva;PDS;278;
+senador;1;2112001;_PDT26800;José Guimarães Neiva Moreira;PDT;23;
+senador;1;2112001;_PT26700;PT (sem nome, 1º);PT;170;
+senador;1;2112001;_PT26701;PT (sem nome, 2º);PT;102;
+senador;1;2112001;_PDT26801;PDT (sem nome, 1º);PDT;7;
+senador;1;2112001;_PDT26802;PDT (sem nome, 2º);PDT;9;
+senador;1;2112100;_PFL27400;Alexandre Alves Costa;PFL;2677;S
+senador;1;2112100;_PFL27401;Edison Lobão;PFL;605;S
+senador;1;2112100;_PFL27402;Carlos Magno Duque Bacelar;PFL;1765;
+senador;1;2112100;_PFL27403;João Américo de Souza;PFL;1167;
+senador;1;2112100;_PDS26500;José Ramalho Burnett da Silva;PDS;361;
+senador;1;2112100;_PDT26800;José Guimarães Neiva Moreira;PDT;87;
+senador;1;2112100;_PT26700;PT (sem nome, 1º);PT;232;
+senador;1;2112100;_PT26701;PT (sem nome, 2º);PT;63;
+senador;1;2112100;_PDT26801;PDT (sem nome, 1º);PDT;10;
+senador;1;2112100;_PDT26802;PDT (sem nome, 2º);PDT;10;
+senador;1;2112209;_PFL27400;Alexandre Alves Costa;PFL;9476;S
+senador;1;2112209;_PFL27401;Edison Lobão;PFL;11711;S
+senador;1;2112209;_PFL27402;Carlos Magno Duque Bacelar;PFL;6866;
+senador;1;2112209;_PFL27403;João Américo de Souza;PFL;1458;
+senador;1;2112209;_PDS26500;José Ramalho Burnett da Silva;PDS;3232;
+senador;1;2112209;_PDT26800;José Guimarães Neiva Moreira;PDT;6187;
+senador;1;2112209;_PT26700;PT (sem nome, 1º);PT;886;
+senador;1;2112209;_PT26701;PT (sem nome, 2º);PT;839;
+senador;1;2112209;_PDT26801;PDT (sem nome, 1º);PDT;555;
+senador;1;2112209;_PDT26802;PDT (sem nome, 2º);PDT;308;
+senador;1;2112308;_PFL27400;Alexandre Alves Costa;PFL;4164;S
+senador;1;2112308;_PFL27401;Edison Lobão;PFL;3936;S
+senador;1;2112308;_PFL27402;Carlos Magno Duque Bacelar;PFL;2865;
+senador;1;2112308;_PFL27403;João Américo de Souza;PFL;489;
+senador;1;2112308;_PDS26500;José Ramalho Burnett da Silva;PDS;2107;
+senador;1;2112308;_PDT26800;José Guimarães Neiva Moreira;PDT;275;
+senador;1;2112308;_PT26700;PT (sem nome, 1º);PT;440;
+senador;1;2112308;_PT26701;PT (sem nome, 2º);PT;182;
+senador;1;2112308;_PDT26801;PDT (sem nome, 1º);PDT;34;
+senador;1;2112308;_PDT26802;PDT (sem nome, 2º);PDT;36;
+senador;1;2112407;_PFL27400;Alexandre Alves Costa;PFL;4408;S
+senador;1;2112407;_PFL27401;Edison Lobão;PFL;2157;S
+senador;1;2112407;_PFL27402;Carlos Magno Duque Bacelar;PFL;2657;
+senador;1;2112407;_PFL27403;João Américo de Souza;PFL;2715;
+senador;1;2112407;_PDS26500;José Ramalho Burnett da Silva;PDS;970;
+senador;1;2112407;_PDT26800;José Guimarães Neiva Moreira;PDT;4013;
+senador;1;2112407;_PT26700;PT (sem nome, 1º);PT;3248;
+senador;1;2112407;_PT26701;PT (sem nome, 2º);PT;448;
+senador;1;2112407;_PDT26801;PDT (sem nome, 1º);PDT;136;
+senador;1;2112407;_PDT26802;PDT (sem nome, 2º);PDT;83;
+senador;1;2112506;_PFL27400;Alexandre Alves Costa;PFL;3120;S
+senador;1;2112506;_PFL27401;Edison Lobão;PFL;3129;S
+senador;1;2112506;_PFL27402;Carlos Magno Duque Bacelar;PFL;281;
+senador;1;2112506;_PFL27403;João Américo de Souza;PFL;588;
+senador;1;2112506;_PDS26500;José Ramalho Burnett da Silva;PDS;1231;
+senador;1;2112506;_PDT26800;José Guimarães Neiva Moreira;PDT;149;
+senador;1;2112506;_PT26700;PT (sem nome, 1º);PT;244;
+senador;1;2112506;_PT26701;PT (sem nome, 2º);PT;134;
+senador;1;2112506;_PDT26801;PDT (sem nome, 1º);PDT;31;
+senador;1;2112506;_PDT26802;PDT (sem nome, 2º);PDT;57;
+senador;1;2112605;_PFL27400;Alexandre Alves Costa;PFL;2852;S
+senador;1;2112605;_PFL27401;Edison Lobão;PFL;533;S
+senador;1;2112605;_PFL27402;Carlos Magno Duque Bacelar;PFL;2426;
+senador;1;2112605;_PFL27403;João Américo de Souza;PFL;670;
+senador;1;2112605;_PDS26500;José Ramalho Burnett da Silva;PDS;353;
+senador;1;2112605;_PDT26800;José Guimarães Neiva Moreira;PDT;800;
+senador;1;2112605;_PT26700;PT (sem nome, 1º);PT;250;
+senador;1;2112605;_PT26701;PT (sem nome, 2º);PT;98;
+senador;1;2112605;_PDT26801;PDT (sem nome, 1º);PDT;38;
+senador;1;2112605;_PDT26802;PDT (sem nome, 2º);PDT;20;
+senador;1;2112704;_PFL27400;Alexandre Alves Costa;PFL;3020;S
+senador;1;2112704;_PFL27401;Edison Lobão;PFL;1637;S
+senador;1;2112704;_PFL27402;Carlos Magno Duque Bacelar;PFL;2025;
+senador;1;2112704;_PFL27403;João Américo de Souza;PFL;905;
+senador;1;2112704;_PDS26500;José Ramalho Burnett da Silva;PDS;720;
+senador;1;2112704;_PDT26800;José Guimarães Neiva Moreira;PDT;478;
+senador;1;2112704;_PT26700;PT (sem nome, 1º);PT;687;
+senador;1;2112704;_PT26701;PT (sem nome, 2º);PT;477;
+senador;1;2112704;_PDT26801;PDT (sem nome, 1º);PDT;33;
+senador;1;2112704;_PDT26802;PDT (sem nome, 2º);PDT;39;
+senador;1;2112803;_PFL27400;Alexandre Alves Costa;PFL;4187;S
+senador;1;2112803;_PFL27401;Edison Lobão;PFL;1718;S
+senador;1;2112803;_PFL27402;Carlos Magno Duque Bacelar;PFL;3650;
+senador;1;2112803;_PFL27403;João Américo de Souza;PFL;2194;
+senador;1;2112803;_PDS26500;José Ramalho Burnett da Silva;PDS;1628;
+senador;1;2112803;_PDT26800;José Guimarães Neiva Moreira;PDT;1086;
+senador;1;2112803;_PT26700;PT (sem nome, 1º);PT;602;
+senador;1;2112803;_PT26701;PT (sem nome, 2º);PT;292;
+senador;1;2112803;_PDT26801;PDT (sem nome, 1º);PDT;64;
+senador;1;2112803;_PDT26802;PDT (sem nome, 2º);PDT;78;
+senador;1;2112902;_PFL27400;Alexandre Alves Costa;PFL;3543;S
+senador;1;2112902;_PFL27401;Edison Lobão;PFL;3072;S
+senador;1;2112902;_PFL27402;Carlos Magno Duque Bacelar;PFL;1204;
+senador;1;2112902;_PFL27403;João Américo de Souza;PFL;2604;
+senador;1;2112902;_PDS26500;José Ramalho Burnett da Silva;PDS;1537;
+senador;1;2112902;_PDT26800;José Guimarães Neiva Moreira;PDT;2094;
+senador;1;2112902;_PT26700;PT (sem nome, 1º);PT;921;
+senador;1;2112902;_PT26701;PT (sem nome, 2º);PT;250;
+senador;1;2112902;_PDT26801;PDT (sem nome, 1º);PDT;75;
+senador;1;2112902;_PDT26802;PDT (sem nome, 2º);PDT;122;
+senador;1;2113009;_PFL27400;Alexandre Alves Costa;PFL;4031;S
+senador;1;2113009;_PFL27401;Edison Lobão;PFL;3337;S
+senador;1;2113009;_PFL27402;Carlos Magno Duque Bacelar;PFL;732;
+senador;1;2113009;_PFL27403;João Américo de Souza;PFL;3216;
+senador;1;2113009;_PDS26500;José Ramalho Burnett da Silva;PDS;1302;
+senador;1;2113009;_PDT26800;José Guimarães Neiva Moreira;PDT;619;
+senador;1;2113009;_PT26700;PT (sem nome, 1º);PT;636;
+senador;1;2113009;_PT26701;PT (sem nome, 2º);PT;137;
+senador;1;2113009;_PDT26801;PDT (sem nome, 1º);PDT;33;
+senador;1;2113009;_PDT26802;PDT (sem nome, 2º);PDT;27;

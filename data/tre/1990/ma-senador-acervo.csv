@@ -1,0 +1,545 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+senador;1;2100055;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;4906;S
+senador;1;2100055;_PSC;João Bosco Barros Rego;PSC;7386;
+senador;1;2100055;_PDT;PDT;PDT;1230;
+senador;1;2100055;#comparecimento;;;24287;
+senador;1;2100105;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;656;S
+senador;1;2100105;_PSC;João Bosco Barros Rego;PSC;296;
+senador;1;2100105;_PDT;PDT;PDT;92;
+senador;1;2100105;#comparecimento;;;2277;
+senador;1;2100204;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;1252;S
+senador;1;2100204;_PSC;João Bosco Barros Rego;PSC;1430;
+senador;1;2100204;_PDT;PDT;PDT;744;
+senador;1;2100204;#comparecimento;;;6087;
+senador;1;2100303;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;2366;S
+senador;1;2100303;_PSC;João Bosco Barros Rego;PSC;816;
+senador;1;2100303;_PDT;PDT;PDT;235;
+senador;1;2100303;#comparecimento;;;6023;
+senador;1;2100402;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;1448;S
+senador;1;2100402;_PSC;João Bosco Barros Rego;PSC;2069;
+senador;1;2100402;_PDT;PDT;PDT;455;
+senador;1;2100402;#comparecimento;;;5284;
+senador;1;2100501;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;1708;S
+senador;1;2100501;_PSC;João Bosco Barros Rego;PSC;99;
+senador;1;2100501;_PDT;PDT;PDT;147;
+senador;1;2100501;#comparecimento;;;3004;
+senador;1;2100600;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;1600;S
+senador;1;2100600;_PSC;João Bosco Barros Rego;PSC;2561;
+senador;1;2100600;_PDT;PDT;PDT;429;
+senador;1;2100600;#comparecimento;;;6286;
+senador;1;2100709;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;2239;S
+senador;1;2100709;_PSC;João Bosco Barros Rego;PSC;1293;
+senador;1;2100709;_PDT;PDT;PDT;1137;
+senador;1;2100709;#comparecimento;;;7509;
+senador;1;2100808;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;2356;S
+senador;1;2100808;_PSC;João Bosco Barros Rego;PSC;509;
+senador;1;2100808;_PDT;PDT;PDT;295;
+senador;1;2100808;#comparecimento;;;4878;
+senador;1;2100907;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;5171;S
+senador;1;2100907;_PSC;João Bosco Barros Rego;PSC;4199;
+senador;1;2100907;_PDT;PDT;PDT;409;
+senador;1;2100907;#comparecimento;;;13899;
+senador;1;2100956;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;2289;S
+senador;1;2100956;_PSC;João Bosco Barros Rego;PSC;353;
+senador;1;2100956;_PDT;PDT;PDT;886;
+senador;1;2100956;#comparecimento;;;5665;
+senador;1;2101004;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;3587;S
+senador;1;2101004;_PSC;João Bosco Barros Rego;PSC;1238;
+senador;1;2101004;_PDT;PDT;PDT;1015;
+senador;1;2101004;#comparecimento;;;9392;
+senador;1;2101103;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;1781;S
+senador;1;2101103;_PSC;João Bosco Barros Rego;PSC;483;
+senador;1;2101103;_PDT;PDT;PDT;149;
+senador;1;2101103;#comparecimento;;;3491;
+senador;1;2101202;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;9621;S
+senador;1;2101202;_PSC;João Bosco Barros Rego;PSC;10720;
+senador;1;2101202;_PDT;PDT;PDT;2760;
+senador;1;2101202;#comparecimento;;;34312;
+senador;1;2101301;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;2658;S
+senador;1;2101301;_PSC;João Bosco Barros Rego;PSC;533;
+senador;1;2101301;_PDT;PDT;PDT;174;
+senador;1;2101301;#comparecimento;;;4932;
+senador;1;2101400;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;4945;S
+senador;1;2101400;_PSC;João Bosco Barros Rego;PSC;2203;
+senador;1;2101400;_PDT;PDT;PDT;1012;
+senador;1;2101400;#comparecimento;;;14673;
+senador;1;2101509;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;2677;S
+senador;1;2101509;_PSC;João Bosco Barros Rego;PSC;259;
+senador;1;2101509;_PDT;PDT;PDT;134;
+senador;1;2101509;#comparecimento;;;4619;
+senador;1;2101608;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;11528;S
+senador;1;2101608;_PSC;João Bosco Barros Rego;PSC;9186;
+senador;1;2101608;_PDT;PDT;PDT;668;
+senador;1;2101608;#comparecimento;;;28217;
+senador;1;2101707;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;2160;S
+senador;1;2101707;_PSC;João Bosco Barros Rego;PSC;3026;
+senador;1;2101707;_PDT;PDT;PDT;2351;
+senador;1;2101707;#comparecimento;;;11548;
+senador;1;2101806;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;1962;S
+senador;1;2101806;_PSC;João Bosco Barros Rego;PSC;378;
+senador;1;2101806;_PDT;PDT;PDT;71;
+senador;1;2101806;#comparecimento;;;3014;
+senador;1;2101905;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;2187;S
+senador;1;2101905;_PSC;João Bosco Barros Rego;PSC;1393;
+senador;1;2101905;_PDT;PDT;PDT;1297;
+senador;1;2101905;#comparecimento;;;7930;
+senador;1;2102002;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;3810;S
+senador;1;2102002;_PSC;João Bosco Barros Rego;PSC;2232;
+senador;1;2102002;_PDT;PDT;PDT;1109;
+senador;1;2102002;#comparecimento;;;11592;
+senador;1;2102101;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;5042;S
+senador;1;2102101;_PSC;João Bosco Barros Rego;PSC;2309;
+senador;1;2102101;_PDT;PDT;PDT;276;
+senador;1;2102101;#comparecimento;;;10464;
+senador;1;2102200;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;2201;S
+senador;1;2102200;_PSC;João Bosco Barros Rego;PSC;1045;
+senador;1;2102200;_PDT;PDT;PDT;359;
+senador;1;2102200;#comparecimento;;;5615;
+senador;1;2102309;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;2071;S
+senador;1;2102309;_PSC;João Bosco Barros Rego;PSC;2053;
+senador;1;2102309;_PDT;PDT;PDT;172;
+senador;1;2102309;#comparecimento;;;5847;
+senador;1;2102408;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;1318;S
+senador;1;2102408;_PSC;João Bosco Barros Rego;PSC;1300;
+senador;1;2102408;_PDT;PDT;PDT;297;
+senador;1;2102408;#comparecimento;;;4524;
+senador;1;2102507;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;1565;S
+senador;1;2102507;_PSC;João Bosco Barros Rego;PSC;1634;
+senador;1;2102507;_PDT;PDT;PDT;455;
+senador;1;2102507;#comparecimento;;;5124;
+senador;1;2102606;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;3180;S
+senador;1;2102606;_PSC;João Bosco Barros Rego;PSC;1788;
+senador;1;2102606;_PDT;PDT;PDT;811;
+senador;1;2102606;#comparecimento;;;8366;
+senador;1;2102705;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;1632;S
+senador;1;2102705;_PSC;João Bosco Barros Rego;PSC;1249;
+senador;1;2102705;_PDT;PDT;PDT;427;
+senador;1;2102705;#comparecimento;;;5291;
+senador;1;2102804;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;4005;S
+senador;1;2102804;_PSC;João Bosco Barros Rego;PSC;1080;
+senador;1;2102804;_PDT;PDT;PDT;481;
+senador;1;2102804;#comparecimento;;;9055;
+senador;1;2102903;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;2871;S
+senador;1;2102903;_PSC;João Bosco Barros Rego;PSC;2490;
+senador;1;2102903;_PDT;PDT;PDT;502;
+senador;1;2102903;#comparecimento;;;9427;
+senador;1;2103000;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;19498;S
+senador;1;2103000;_PSC;João Bosco Barros Rego;PSC;5090;
+senador;1;2103000;_PDT;PDT;PDT;2811;
+senador;1;2103000;#comparecimento;;;41192;
+senador;1;2103109;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;1293;S
+senador;1;2103109;_PSC;João Bosco Barros Rego;PSC;1048;
+senador;1;2103109;_PDT;PDT;PDT;206;
+senador;1;2103109;#comparecimento;;;4172;
+senador;1;2103208;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;3799;S
+senador;1;2103208;_PSC;João Bosco Barros Rego;PSC;4521;
+senador;1;2103208;_PDT;PDT;PDT;1883;
+senador;1;2103208;#comparecimento;;;16345;
+senador;1;2103307;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;14314;S
+senador;1;2103307;_PSC;João Bosco Barros Rego;PSC;3456;
+senador;1;2103307;_PDT;PDT;PDT;989;
+senador;1;2103307;#comparecimento;;;30805;
+senador;1;2103406;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;4381;S
+senador;1;2103406;_PSC;João Bosco Barros Rego;PSC;3924;
+senador;1;2103406;_PDT;PDT;PDT;437;
+senador;1;2103406;#comparecimento;;;13765;
+senador;1;2103505;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;5665;S
+senador;1;2103505;_PSC;João Bosco Barros Rego;PSC;1178;
+senador;1;2103505;_PDT;PDT;PDT;405;
+senador;1;2103505;#comparecimento;;;9685;
+senador;1;2103604;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;7063;S
+senador;1;2103604;_PSC;João Bosco Barros Rego;PSC;3772;
+senador;1;2103604;_PDT;PDT;PDT;1731;
+senador;1;2103604;#comparecimento;;;21954;
+senador;1;2103703;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;5085;S
+senador;1;2103703;_PSC;João Bosco Barros Rego;PSC;1483;
+senador;1;2103703;_PDT;PDT;PDT;490;
+senador;1;2103703;#comparecimento;;;11371;
+senador;1;2103802;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;3054;S
+senador;1;2103802;_PSC;João Bosco Barros Rego;PSC;2085;
+senador;1;2103802;_PDT;PDT;PDT;292;
+senador;1;2103802;#comparecimento;;;7976;
+senador;1;2103901;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;1195;S
+senador;1;2103901;_PSC;João Bosco Barros Rego;PSC;709;
+senador;1;2103901;_PDT;PDT;PDT;177;
+senador;1;2103901;#comparecimento;;;3017;
+senador;1;2104008;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;1966;S
+senador;1;2104008;_PSC;João Bosco Barros Rego;PSC;3993;
+senador;1;2104008;_PDT;PDT;PDT;1224;
+senador;1;2104008;#comparecimento;;;10269;
+senador;1;2104057;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;2537;S
+senador;1;2104057;_PSC;João Bosco Barros Rego;PSC;1177;
+senador;1;2104057;_PDT;PDT;PDT;295;
+senador;1;2104057;#comparecimento;;;7142;
+senador;1;2104107;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;2367;S
+senador;1;2104107;_PSC;João Bosco Barros Rego;PSC;329;
+senador;1;2104107;_PDT;PDT;PDT;300;
+senador;1;2104107;#comparecimento;;;4395;
+senador;1;2104206;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;3000;S
+senador;1;2104206;_PSC;João Bosco Barros Rego;PSC;1519;
+senador;1;2104206;_PDT;PDT;PDT;174;
+senador;1;2104206;#comparecimento;;;6000;
+senador;1;2104305;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;2199;S
+senador;1;2104305;_PSC;João Bosco Barros Rego;PSC;1048;
+senador;1;2104305;_PDT;PDT;PDT;667;
+senador;1;2104305;#comparecimento;;;6364;
+senador;1;2104404;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;3045;S
+senador;1;2104404;_PSC;João Bosco Barros Rego;PSC;1754;
+senador;1;2104404;_PDT;PDT;PDT;229;
+senador;1;2104404;#comparecimento;;;6570;
+senador;1;2104503;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;1670;S
+senador;1;2104503;_PSC;João Bosco Barros Rego;PSC;945;
+senador;1;2104503;_PDT;PDT;PDT;93;
+senador;1;2104503;#comparecimento;;;3938;
+senador;1;2104602;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;3678;S
+senador;1;2104602;_PSC;João Bosco Barros Rego;PSC;1672;
+senador;1;2104602;_PDT;PDT;PDT;403;
+senador;1;2104602;#comparecimento;;;8233;
+senador;1;2104701;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;1746;S
+senador;1;2104701;_PSC;João Bosco Barros Rego;PSC;932;
+senador;1;2104701;_PDT;PDT;PDT;60;
+senador;1;2104701;#comparecimento;;;3156;
+senador;1;2104800;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;7050;S
+senador;1;2104800;_PSC;João Bosco Barros Rego;PSC;3561;
+senador;1;2104800;_PDT;PDT;PDT;647;
+senador;1;2104800;#comparecimento;;;16617;
+senador;1;2104909;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;1962;S
+senador;1;2104909;_PSC;João Bosco Barros Rego;PSC;529;
+senador;1;2104909;_PDT;PDT;PDT;624;
+senador;1;2104909;#comparecimento;;;4476;
+senador;1;2105005;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;2369;S
+senador;1;2105005;_PSC;João Bosco Barros Rego;PSC;1243;
+senador;1;2105005;_PDT;PDT;PDT;377;
+senador;1;2105005;#comparecimento;;;5985;
+senador;1;2105104;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;3260;S
+senador;1;2105104;_PSC;João Bosco Barros Rego;PSC;1477;
+senador;1;2105104;_PDT;PDT;PDT;553;
+senador;1;2105104;#comparecimento;;;7611;
+senador;1;2105203;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;2159;S
+senador;1;2105203;_PSC;João Bosco Barros Rego;PSC;5407;
+senador;1;2105203;_PDT;PDT;PDT;330;
+senador;1;2105203;#comparecimento;;;9180;
+senador;1;2105302;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;18573;S
+senador;1;2105302;_PSC;João Bosco Barros Rego;PSC;25842;
+senador;1;2105302;_PDT;PDT;PDT;8714;
+senador;1;2105302;#comparecimento;;;88078;
+senador;1;2105401;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;4886;S
+senador;1;2105401;_PSC;João Bosco Barros Rego;PSC;1988;
+senador;1;2105401;_PDT;PDT;PDT;1377;
+senador;1;2105401;#comparecimento;;;13545;
+senador;1;2105500;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;5181;S
+senador;1;2105500;_PSC;João Bosco Barros Rego;PSC;5152;
+senador;1;2105500;_PDT;PDT;PDT;1452;
+senador;1;2105500;#comparecimento;;;17457;
+senador;1;2105609;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;1799;S
+senador;1;2105609;_PSC;João Bosco Barros Rego;PSC;1946;
+senador;1;2105609;_PDT;PDT;PDT;176;
+senador;1;2105609;#comparecimento;;;5300;
+senador;1;2105708;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;5822;S
+senador;1;2105708;_PSC;João Bosco Barros Rego;PSC;3831;
+senador;1;2105708;_PDT;PDT;PDT;1496;
+senador;1;2105708;#comparecimento;;;15963;
+senador;1;2105807;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;2204;S
+senador;1;2105807;_PSC;João Bosco Barros Rego;PSC;861;
+senador;1;2105807;_PDT;PDT;PDT;947;
+senador;1;2105807;#comparecimento;;;5973;
+senador;1;2105906;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;631;S
+senador;1;2105906;_PSC;João Bosco Barros Rego;PSC;1296;
+senador;1;2105906;_PDT;PDT;PDT;825;
+senador;1;2105906;#comparecimento;;;4593;
+senador;1;2106003;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;2401;S
+senador;1;2106003;_PSC;João Bosco Barros Rego;PSC;1225;
+senador;1;2106003;_PDT;PDT;PDT;487;
+senador;1;2106003;#comparecimento;;;6518;
+senador;1;2106102;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;917;S
+senador;1;2106102;_PSC;João Bosco Barros Rego;PSC;1104;
+senador;1;2106102;_PDT;PDT;PDT;330;
+senador;1;2106102;#comparecimento;;;3299;
+senador;1;2106201;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;1520;S
+senador;1;2106201;_PSC;João Bosco Barros Rego;PSC;1004;
+senador;1;2106201;_PDT;PDT;PDT;385;
+senador;1;2106201;#comparecimento;;;3988;
+senador;1;2106300;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;1658;S
+senador;1;2106300;_PSC;João Bosco Barros Rego;PSC;1973;
+senador;1;2106300;_PDT;PDT;PDT;131;
+senador;1;2106300;#comparecimento;;;4675;
+senador;1;2106409;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;1425;S
+senador;1;2106409;_PSC;João Bosco Barros Rego;PSC;1550;
+senador;1;2106409;_PDT;PDT;PDT;285;
+senador;1;2106409;#comparecimento;;;4512;
+senador;1;2106508;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;2524;S
+senador;1;2106508;_PSC;João Bosco Barros Rego;PSC;1308;
+senador;1;2106508;_PDT;PDT;PDT;545;
+senador;1;2106508;#comparecimento;;;7189;
+senador;1;2106607;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;1554;S
+senador;1;2106607;_PSC;João Bosco Barros Rego;PSC;2685;
+senador;1;2106607;_PDT;PDT;PDT;254;
+senador;1;2106607;#comparecimento;;;6704;
+senador;1;2106706;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;1310;S
+senador;1;2106706;_PSC;João Bosco Barros Rego;PSC;2011;
+senador;1;2106706;_PDT;PDT;PDT;195;
+senador;1;2106706;#comparecimento;;;4925;
+senador;1;2106755;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;1670;S
+senador;1;2106755;_PSC;João Bosco Barros Rego;PSC;959;
+senador;1;2106755;_PDT;PDT;PDT;659;
+senador;1;2106755;#comparecimento;;;4895;
+senador;1;2106805;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;1569;S
+senador;1;2106805;_PSC;João Bosco Barros Rego;PSC;680;
+senador;1;2106805;_PDT;PDT;PDT;469;
+senador;1;2106805;#comparecimento;;;4926;
+senador;1;2106904;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;1719;S
+senador;1;2106904;_PSC;João Bosco Barros Rego;PSC;1847;
+senador;1;2106904;_PDT;PDT;PDT;485;
+senador;1;2106904;#comparecimento;;;5873;
+senador;1;2107001;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;1228;S
+senador;1;2107001;_PSC;João Bosco Barros Rego;PSC;1845;
+senador;1;2107001;_PDT;PDT;PDT;639;
+senador;1;2107001;#comparecimento;;;6590;
+senador;1;2107100;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;1543;S
+senador;1;2107100;_PSC;João Bosco Barros Rego;PSC;1456;
+senador;1;2107100;_PDT;PDT;PDT;979;
+senador;1;2107100;#comparecimento;;;5893;
+senador;1;2107209;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;950;S
+senador;1;2107209;_PSC;João Bosco Barros Rego;PSC;596;
+senador;1;2107209;_PDT;PDT;PDT;286;
+senador;1;2107209;#comparecimento;;;2525;
+senador;1;2107308;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;1289;S
+senador;1;2107308;_PSC;João Bosco Barros Rego;PSC;405;
+senador;1;2107308;_PDT;PDT;PDT;51;
+senador;1;2107308;#comparecimento;;;2260;
+senador;1;2107407;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;2507;S
+senador;1;2107407;_PSC;João Bosco Barros Rego;PSC;1870;
+senador;1;2107407;_PDT;PDT;PDT;594;
+senador;1;2107407;#comparecimento;;;7603;
+senador;1;2107506;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;7106;S
+senador;1;2107506;_PSC;João Bosco Barros Rego;PSC;1571;
+senador;1;2107506;_PDT;PDT;PDT;501;
+senador;1;2107506;#comparecimento;;;12860;
+senador;1;2107605;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;1867;S
+senador;1;2107605;_PSC;João Bosco Barros Rego;PSC;1111;
+senador;1;2107605;_PDT;PDT;PDT;263;
+senador;1;2107605;#comparecimento;;;5041;
+senador;1;2107704;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;3222;S
+senador;1;2107704;_PSC;João Bosco Barros Rego;PSC;1557;
+senador;1;2107704;_PDT;PDT;PDT;199;
+senador;1;2107704;#comparecimento;;;6832;
+senador;1;2107803;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;2426;S
+senador;1;2107803;_PSC;João Bosco Barros Rego;PSC;2542;
+senador;1;2107803;_PDT;PDT;PDT;484;
+senador;1;2107803;#comparecimento;;;9057;
+senador;1;2107902;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;3279;S
+senador;1;2107902;_PSC;João Bosco Barros Rego;PSC;2209;
+senador;1;2107902;_PDT;PDT;PDT;143;
+senador;1;2107902;#comparecimento;;;7665;
+senador;1;2108009;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;2311;S
+senador;1;2108009;_PSC;João Bosco Barros Rego;PSC;1713;
+senador;1;2108009;_PDT;PDT;PDT;149;
+senador;1;2108009;#comparecimento;;;5360;
+senador;1;2108108;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;3021;S
+senador;1;2108108;_PSC;João Bosco Barros Rego;PSC;2501;
+senador;1;2108108;_PDT;PDT;PDT;582;
+senador;1;2108108;#comparecimento;;;9091;
+senador;1;2108207;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;7785;S
+senador;1;2108207;_PSC;João Bosco Barros Rego;PSC;4272;
+senador;1;2108207;_PDT;PDT;PDT;1942;
+senador;1;2108207;#comparecimento;;;20206;
+senador;1;2108306;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;2526;S
+senador;1;2108306;_PSC;João Bosco Barros Rego;PSC;2195;
+senador;1;2108306;_PDT;PDT;PDT;365;
+senador;1;2108306;#comparecimento;;;8488;
+senador;1;2108405;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;1867;S
+senador;1;2108405;_PSC;João Bosco Barros Rego;PSC;761;
+senador;1;2108405;_PDT;PDT;PDT;370;
+senador;1;2108405;#comparecimento;;;4456;
+senador;1;2108504;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;4083;S
+senador;1;2108504;_PSC;João Bosco Barros Rego;PSC;2915;
+senador;1;2108504;_PDT;PDT;PDT;587;
+senador;1;2108504;#comparecimento;;;11238;
+senador;1;2108603;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;8461;S
+senador;1;2108603;_PSC;João Bosco Barros Rego;PSC;3460;
+senador;1;2108603;_PDT;PDT;PDT;1878;
+senador;1;2108603;#comparecimento;;;22293;
+senador;1;2108702;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;4230;S
+senador;1;2108702;_PSC;João Bosco Barros Rego;PSC;665;
+senador;1;2108702;_PDT;PDT;PDT;795;
+senador;1;2108702;#comparecimento;;;8934;
+senador;1;2108801;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;3601;S
+senador;1;2108801;_PSC;João Bosco Barros Rego;PSC;327;
+senador;1;2108801;_PDT;PDT;PDT;289;
+senador;1;2108801;#comparecimento;;;5761;
+senador;1;2108900;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;2147;S
+senador;1;2108900;_PSC;João Bosco Barros Rego;PSC;2746;
+senador;1;2108900;_PDT;PDT;PDT;485;
+senador;1;2108900;#comparecimento;;;7534;
+senador;1;2109007;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;4365;S
+senador;1;2109007;_PSC;João Bosco Barros Rego;PSC;1927;
+senador;1;2109007;_PDT;PDT;PDT;844;
+senador;1;2109007;#comparecimento;;;11952;
+senador;1;2109106;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;8016;S
+senador;1;2109106;_PSC;João Bosco Barros Rego;PSC;3826;
+senador;1;2109106;_PDT;PDT;PDT;766;
+senador;1;2109106;#comparecimento;;;17039;
+senador;1;2109205;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;1418;S
+senador;1;2109205;_PSC;João Bosco Barros Rego;PSC;285;
+senador;1;2109205;_PDT;PDT;PDT;293;
+senador;1;2109205;#comparecimento;;;2896;
+senador;1;2109304;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;774;S
+senador;1;2109304;_PSC;João Bosco Barros Rego;PSC;399;
+senador;1;2109304;_PDT;PDT;PDT;426;
+senador;1;2109304;#comparecimento;;;3434;
+senador;1;2109403;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;2931;S
+senador;1;2109403;_PSC;João Bosco Barros Rego;PSC;934;
+senador;1;2109403;_PDT;PDT;PDT;479;
+senador;1;2109403;#comparecimento;;;6251;
+senador;1;2109502;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;2639;S
+senador;1;2109502;_PSC;João Bosco Barros Rego;PSC;685;
+senador;1;2109502;_PDT;PDT;PDT;1675;
+senador;1;2109502;#comparecimento;;;7576;
+senador;1;2109601;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;8311;S
+senador;1;2109601;_PSC;João Bosco Barros Rego;PSC;1182;
+senador;1;2109601;_PDT;PDT;PDT;727;
+senador;1;2109601;#comparecimento;;;15247;
+senador;1;2109700;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;1419;S
+senador;1;2109700;_PSC;João Bosco Barros Rego;PSC;165;
+senador;1;2109700;_PDT;PDT;PDT;62;
+senador;1;2109700;#comparecimento;;;2179;
+senador;1;2109809;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;2695;S
+senador;1;2109809;_PSC;João Bosco Barros Rego;PSC;3194;
+senador;1;2109809;_PDT;PDT;PDT;688;
+senador;1;2109809;#comparecimento;;;9935;
+senador;1;2109908;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;9028;S
+senador;1;2109908;_PSC;João Bosco Barros Rego;PSC;4940;
+senador;1;2109908;_PDT;PDT;PDT;2056;
+senador;1;2109908;#comparecimento;;;25067;
+senador;1;2110005;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;10772;S
+senador;1;2110005;_PSC;João Bosco Barros Rego;PSC;6335;
+senador;1;2110005;_PDT;PDT;PDT;1869;
+senador;1;2110005;#comparecimento;;;29623;
+senador;1;2110039;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;2482;S
+senador;1;2110039;_PSC;João Bosco Barros Rego;PSC;3428;
+senador;1;2110039;_PDT;PDT;PDT;1679;
+senador;1;2110039;#comparecimento;;;11646;
+senador;1;2110104;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;3368;S
+senador;1;2110104;_PSC;João Bosco Barros Rego;PSC;2243;
+senador;1;2110104;_PDT;PDT;PDT;224;
+senador;1;2110104;#comparecimento;;;7733;
+senador;1;2110203;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;3307;S
+senador;1;2110203;_PSC;João Bosco Barros Rego;PSC;499;
+senador;1;2110203;_PDT;PDT;PDT;1117;
+senador;1;2110203;#comparecimento;;;7615;
+senador;1;2110302;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;2150;S
+senador;1;2110302;_PSC;João Bosco Barros Rego;PSC;2176;
+senador;1;2110302;_PDT;PDT;PDT;245;
+senador;1;2110302;#comparecimento;;;6684;
+senador;1;2110401;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;1703;S
+senador;1;2110401;_PSC;João Bosco Barros Rego;PSC;610;
+senador;1;2110401;_PDT;PDT;PDT;236;
+senador;1;2110401;#comparecimento;;;4098;
+senador;1;2110500;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;4552;S
+senador;1;2110500;_PSC;João Bosco Barros Rego;PSC;1582;
+senador;1;2110500;_PDT;PDT;PDT;817;
+senador;1;2110500;#comparecimento;;;9635;
+senador;1;2110609;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;5788;S
+senador;1;2110609;_PSC;João Bosco Barros Rego;PSC;203;
+senador;1;2110609;_PDT;PDT;PDT;301;
+senador;1;2110609;#comparecimento;;;7841;
+senador;1;2110708;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;6506;S
+senador;1;2110708;_PSC;João Bosco Barros Rego;PSC;3510;
+senador;1;2110708;_PDT;PDT;PDT;322;
+senador;1;2110708;#comparecimento;;;12458;
+senador;1;2110807;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;1144;S
+senador;1;2110807;_PSC;João Bosco Barros Rego;PSC;288;
+senador;1;2110807;_PDT;PDT;PDT;45;
+senador;1;2110807;#comparecimento;;;2394;
+senador;1;2110906;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;1841;S
+senador;1;2110906;_PSC;João Bosco Barros Rego;PSC;1594;
+senador;1;2110906;_PDT;PDT;PDT;138;
+senador;1;2110906;#comparecimento;;;4577;
+senador;1;2111003;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;3629;S
+senador;1;2111003;_PSC;João Bosco Barros Rego;PSC;1300;
+senador;1;2111003;_PDT;PDT;PDT;818;
+senador;1;2111003;#comparecimento;;;8055;
+senador;1;2111102;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;4236;S
+senador;1;2111102;_PSC;João Bosco Barros Rego;PSC;1834;
+senador;1;2111102;_PDT;PDT;PDT;294;
+senador;1;2111102;#comparecimento;;;9512;
+senador;1;2111201;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;9615;S
+senador;1;2111201;_PSC;João Bosco Barros Rego;PSC;2097;
+senador;1;2111201;_PDT;PDT;PDT;752;
+senador;1;2111201;#comparecimento;;;17826;
+senador;1;2111300;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;161004;S
+senador;1;2111300;_PSC;João Bosco Barros Rego;PSC;21658;
+senador;1;2111300;_PDT;PDT;PDT;20593;
+senador;1;2111300;#comparecimento;;;272949;
+senador;1;2111409;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;1309;S
+senador;1;2111409;_PSC;João Bosco Barros Rego;PSC;2148;
+senador;1;2111409;_PDT;PDT;PDT;2032;
+senador;1;2111409;#comparecimento;;;8023;
+senador;1;2111508;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;3537;S
+senador;1;2111508;_PSC;João Bosco Barros Rego;PSC;1995;
+senador;1;2111508;_PDT;PDT;PDT;1317;
+senador;1;2111508;#comparecimento;;;11070;
+senador;1;2111607;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;2120;S
+senador;1;2111607;_PSC;João Bosco Barros Rego;PSC;503;
+senador;1;2111607;_PDT;PDT;PDT;317;
+senador;1;2111607;#comparecimento;;;4843;
+senador;1;2111706;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;2039;S
+senador;1;2111706;_PSC;João Bosco Barros Rego;PSC;1638;
+senador;1;2111706;_PDT;PDT;PDT;371;
+senador;1;2111706;#comparecimento;;;5872;
+senador;1;2111805;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;1586;S
+senador;1;2111805;_PSC;João Bosco Barros Rego;PSC;1388;
+senador;1;2111805;_PDT;PDT;PDT;165;
+senador;1;2111805;#comparecimento;;;4565;
+senador;1;2111904;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;1198;S
+senador;1;2111904;_PSC;João Bosco Barros Rego;PSC;733;
+senador;1;2111904;_PDT;PDT;PDT;87;
+senador;1;2111904;#comparecimento;;;2902;
+senador;1;2112001;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;925;S
+senador;1;2112001;_PSC;João Bosco Barros Rego;PSC;52;
+senador;1;2112001;_PDT;PDT;PDT;89;
+senador;1;2112001;#comparecimento;;;1594;
+senador;1;2112100;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;2206;S
+senador;1;2112100;_PSC;João Bosco Barros Rego;PSC;938;
+senador;1;2112100;_PDT;PDT;PDT;375;
+senador;1;2112100;#comparecimento;;;6015;
+senador;1;2112209;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;12624;S
+senador;1;2112209;_PSC;João Bosco Barros Rego;PSC;8184;
+senador;1;2112209;_PDT;PDT;PDT;3144;
+senador;1;2112209;#comparecimento;;;36605;
+senador;1;2112308;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;5955;S
+senador;1;2112308;_PSC;João Bosco Barros Rego;PSC;3094;
+senador;1;2112308;_PDT;PDT;PDT;429;
+senador;1;2112308;#comparecimento;;;13379;
+senador;1;2112407;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;2080;S
+senador;1;2112407;_PSC;João Bosco Barros Rego;PSC;1701;
+senador;1;2112407;_PDT;PDT;PDT;1378;
+senador;1;2112407;#comparecimento;;;8242;
+senador;1;2112506;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;4061;S
+senador;1;2112506;_PSC;João Bosco Barros Rego;PSC;2762;
+senador;1;2112506;_PDT;PDT;PDT;518;
+senador;1;2112506;#comparecimento;;;11735;
+senador;1;2112605;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;2508;S
+senador;1;2112605;_PSC;João Bosco Barros Rego;PSC;2283;
+senador;1;2112605;_PDT;PDT;PDT;423;
+senador;1;2112605;#comparecimento;;;7050;
+senador;1;2112704;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;3873;S
+senador;1;2112704;_PSC;João Bosco Barros Rego;PSC;1853;
+senador;1;2112704;_PDT;PDT;PDT;809;
+senador;1;2112704;#comparecimento;;;9459;
+senador;1;2112803;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;4898;S
+senador;1;2112803;_PSC;João Bosco Barros Rego;PSC;3593;
+senador;1;2112803;_PDT;PDT;PDT;1182;
+senador;1;2112803;#comparecimento;;;14305;
+senador;1;2112902;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;5045;S
+senador;1;2112902;_PSC;João Bosco Barros Rego;PSC;2198;
+senador;1;2112902;_PDT;PDT;PDT;2216;
+senador;1;2112902;#comparecimento;;;15362;
+senador;1;2113009;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;5007;S
+senador;1;2113009;_PSC;João Bosco Barros Rego;PSC;2091;
+senador;1;2113009;_PDT;PDT;PDT;857;
+senador;1;2113009;#comparecimento;;;11484;
+senador;1;2114007;_PDC;Epitácio Cafeteira Afonso Pereira;PDC;5333;S
+senador;1;2114007;_PSC;João Bosco Barros Rego;PSC;2767;
+senador;1;2114007;_PDT;PDT;PDT;2809;
+senador;1;2114007;#comparecimento;;;17898;
