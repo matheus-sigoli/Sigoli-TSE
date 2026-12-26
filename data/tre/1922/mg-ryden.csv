@@ -1,0 +1,650 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+governador;1;3136702;_RAULSOARESMOURA;Raul Soares Moura;PRM;2082;S
+governador;1;3136702;_FRANCISCOSALLES;Francisco Salles;PRM-D;207;
+vice-governador;1;3136702;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;2059;S
+vice-governador;1;3136702;_AMERICOLOPES;Américo Lopes;PRM-D;223;
+governador;1;3155900;_RAULSOARESMOURA;Raul Soares Moura;PRM;892;S
+governador;1;3155900;_FRANCISCOSALLES;Francisco Salles;PRM-D;115;
+vice-governador;1;3155900;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;893;S
+vice-governador;1;3155900;_AMERICOLOPES;Américo Lopes;PRM-D;112;
+governador;1;3155405;_RAULSOARESMOURA;Raul Soares Moura;PRM;620;S
+governador;1;3155405;_FRANCISCOSALLES;Francisco Salles;PRM-D;107;
+vice-governador;1;3155405;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;507;S
+vice-governador;1;3155405;_AMERICOLOPES;Américo Lopes;PRM-D;106;
+governador;1;3162906;_RAULSOARESMOURA;Raul Soares Moura;PRM;1154;S
+governador;1;3162906;_FRANCISCOSALLES;Francisco Salles;PRM-D;469;
+vice-governador;1;3162906;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;1149;S
+vice-governador;1;3162906;_AMERICOLOPES;Américo Lopes;PRM-D;471;
+governador;1;3169901;_RAULSOARESMOURA;Raul Soares Moura;PRM;3085;S
+vice-governador;1;3169901;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;3079;S
+vice-governador;1;3169901;_AMERICOLOPES;Américo Lopes;PRM-D;3;
+vice-governador;1;3169901;_OUTROS;Outros;Outros;1;
+governador;1;3172004;_RAULSOARESMOURA;Raul Soares Moura;PRM;2076;S
+governador;1;3172004;_FRANCISCOSALLES;Francisco Salles;PRM-D;4;
+vice-governador;1;3172004;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;2075;S
+vice-governador;1;3172004;_AMERICOLOPES;Américo Lopes;PRM-D;4;
+governador;1;3115300;_RAULSOARESMOURA;Raul Soares Moura;PRM;2214;S
+governador;1;3115300;_FRANCISCOSALLES;Francisco Salles;PRM-D;59;
+vice-governador;1;3115300;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;2204;S
+vice-governador;1;3115300;_AMERICOLOPES;Américo Lopes;PRM-D;69;
+governador;1;3139805;_RAULSOARESMOURA;Raul Soares Moura;PRM;1042;S
+governador;1;3139805;_FRANCISCOSALLES;Francisco Salles;PRM-D;144;
+vice-governador;1;3139805;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;1041;S
+vice-governador;1;3139805;_AMERICOLOPES;Américo Lopes;PRM-D;144;
+vice-governador;1;3139805;_OUTROS;Outros;Outros;1;
+governador;1;3128501;_RAULSOARESMOURA;Raul Soares Moura;PRM;962;S
+governador;1;3128501;_FRANCISCOSALLES;Francisco Salles;PRM-D;36;
+vice-governador;1;3128501;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;962;S
+vice-governador;1;3128501;_AMERICOLOPES;Américo Lopes;PRM-D;36;
+governador;1;3162500;_RAULSOARESMOURA;Raul Soares Moura;PRM;1104;S
+governador;1;3162500;_FRANCISCOSALLES;Francisco Salles;PRM-D;1632;
+vice-governador;1;3162500;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;1096;S
+vice-governador;1;3162500;_AMERICOLOPES;Américo Lopes;PRM-D;1634;
+governador;1;3145604;_RAULSOARESMOURA;Raul Soares Moura;PRM;1766;S
+governador;1;3145604;_FRANCISCOSALLES;Francisco Salles;PRM-D;612;
+vice-governador;1;3145604;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;1773;S
+vice-governador;1;3145604;_AMERICOLOPES;Américo Lopes;PRM-D;613;
+governador;1;3147709;_RAULSOARESMOURA;Raul Soares Moura;PRM;141;S
+governador;1;3147709;_FRANCISCOSALLES;Francisco Salles;PRM-D;73;
+vice-governador;1;3147709;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;141;S
+vice-governador;1;3147709;_AMERICOLOPES;Américo Lopes;PRM-D;68;
+governador;1;3116605;_RAULSOARESMOURA;Raul Soares Moura;PRM;374;S
+governador;1;3116605;_FRANCISCOSALLES;Francisco Salles;PRM-D;5;
+vice-governador;1;3116605;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;373;S
+vice-governador;1;3116605;_AMERICOLOPES;Américo Lopes;PRM-D;5;
+governador;1;3108008;_RAULSOARESMOURA;Raul Soares Moura;PRM;1009;S
+governador;1;3108008;_FRANCISCOSALLES;Francisco Salles;PRM-D;74;
+vice-governador;1;3108008;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;1012;S
+vice-governador;1;3108008;_AMERICOLOPES;Américo Lopes;PRM-D;79;
+governador;1;3138203;_RAULSOARESMOURA;Raul Soares Moura;PRM;1137;S
+governador;1;3138203;_FRANCISCOSALLES;Francisco Salles;PRM-D;998;
+vice-governador;1;3138203;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;1139;S
+vice-governador;1;3138203;_AMERICOLOPES;Américo Lopes;PRM-D;997;
+vice-governador;1;3138203;_OUTROS;Outros;Outros;1;
+governador;1;3144607;_RAULSOARESMOURA;Raul Soares Moura;PRM;963;S
+governador;1;3144607;_FRANCISCOSALLES;Francisco Salles;PRM-D;7;
+vice-governador;1;3144607;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;963;S
+governador;1;3149903;_RAULSOARESMOURA;Raul Soares Moura;PRM;313;S
+governador;1;3149903;_FRANCISCOSALLES;Francisco Salles;PRM-D;86;
+vice-governador;1;3149903;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;312;S
+vice-governador;1;3149903;_AMERICOLOPES;Américo Lopes;PRM-D;86;
+governador;1;3111200;_RAULSOARESMOURA;Raul Soares Moura;PRM;864;S
+governador;1;3111200;_FRANCISCOSALLES;Francisco Salles;PRM-D;253;
+vice-governador;1;3111200;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;867;S
+vice-governador;1;3111200;_AMERICOLOPES;Américo Lopes;PRM-D;249;
+governador;1;3160405;_RAULSOARESMOURA;Raul Soares Moura;PRM;1117;S
+vice-governador;1;3160405;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;1118;S
+governador;1;3133501;_RAULSOARESMOURA;Raul Soares Moura;PRM;1541;S
+governador;1;3133501;_FRANCISCOSALLES;Francisco Salles;PRM-D;36;
+vice-governador;1;3133501;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;1528;S
+vice-governador;1;3133501;_AMERICOLOPES;Américo Lopes;PRM-D;47;
+governador;1;3126109;_RAULSOARESMOURA;Raul Soares Moura;PRM;783;S
+governador;1;3126109;_FRANCISCOSALLES;Francisco Salles;PRM-D;12;
+governador;1;3126109;_OUTROS;Outros;Outros;1;
+vice-governador;1;3126109;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;751;S
+vice-governador;1;3126109;_AMERICOLOPES;Américo Lopes;PRM-D;122;
+governador;1;3122306;_RAULSOARESMOURA;Raul Soares Moura;PRM;442;S
+governador;1;3122306;_FRANCISCOSALLES;Francisco Salles;PRM-D;12;
+vice-governador;1;3122306;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;442;S
+vice-governador;1;3122306;_AMERICOLOPES;Américo Lopes;PRM-D;12;
+governador;1;3107406;_RAULSOARESMOURA;Raul Soares Moura;PRM;735;S
+vice-governador;1;3107406;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;785;S
+governador;1;3151404;_RAULSOARESMOURA;Raul Soares Moura;PRM;1136;S
+governador;1;3151404;_FRANCISCOSALLES;Francisco Salles;PRM-D;11;
+vice-governador;1;3151404;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;1139;S
+vice-governador;1;3151404;_AMERICOLOPES;Américo Lopes;PRM-D;13;
+governador;1;3149606;_RAULSOARESMOURA;Raul Soares Moura;PRM;454;S
+governador;1;3149606;_FRANCISCOSALLES;Francisco Salles;PRM-D;1;
+vice-governador;1;3149606;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;457;S
+governador;1;3147105;_RAULSOARESMOURA;Raul Soares Moura;PRM;1371;S
+governador;1;3147105;_FRANCISCOSALLES;Francisco Salles;PRM-D;5;
+vice-governador;1;3147105;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;1370;S
+vice-governador;1;3147105;_AMERICOLOPES;Américo Lopes;PRM-D;5;
+vice-governador;1;3147105;_OUTROS;Outros;Outros;1;
+governador;1;3133808;_RAULSOARESMOURA;Raul Soares Moura;PRM;855;S
+governador;1;3133808;_FRANCISCOSALLES;Francisco Salles;PRM-D;67;
+vice-governador;1;3133808;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;863;S
+vice-governador;1;3133808;_AMERICOLOPES;Américo Lopes;PRM-D;62;
+governador;1;3102803;_RAULSOARESMOURA;Raul Soares Moura;PRM;1912;S
+governador;1;3102803;_FRANCISCOSALLES;Francisco Salles;PRM-D;14;
+vice-governador;1;3102803;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;1915;S
+vice-governador;1;3102803;_AMERICOLOPES;Américo Lopes;PRM-D;14;
+governador;1;3106200;_RAULSOARESMOURA;Raul Soares Moura;PRM;2651;S
+governador;1;3106200;_FRANCISCOSALLES;Francisco Salles;PRM-D;352;
+governador;1;3106200;_OUTROS;Outros;Outros;6;
+vice-governador;1;3106200;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;2604;S
+vice-governador;1;3106200;_AMERICOLOPES;Américo Lopes;PRM-D;399;
+vice-governador;1;3106200;_OUTROS;Outros;Outros;3;
+governador;1;3110004;_RAULSOARESMOURA;Raul Soares Moura;PRM;623;S
+governador;1;3110004;_FRANCISCOSALLES;Francisco Salles;PRM-D;138;
+vice-governador;1;3110004;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;624;S
+vice-governador;1;3110004;_AMERICOLOPES;Américo Lopes;PRM-D;138;
+governador;1;3199902;_RAULSOARESMOURA;Raul Soares Moura;PRM;392;S
+governador;1;3199902;_FRANCISCOSALLES;Francisco Salles;PRM-D;60;
+vice-governador;1;3199902;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;394;S
+vice-governador;1;3199902;_AMERICOLOPES;Américo Lopes;PRM-D;60;
+governador;1;3124104;_RAULSOARESMOURA;Raul Soares Moura;PRM;1061;S
+governador;1;3124104;_FRANCISCOSALLES;Francisco Salles;PRM-D;71;
+vice-governador;1;3124104;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;1061;S
+vice-governador;1;3124104;_AMERICOLOPES;Américo Lopes;PRM-D;71;
+governador;1;3156700;_RAULSOARESMOURA;Raul Soares Moura;PRM;351;S
+governador;1;3156700;_FRANCISCOSALLES;Francisco Salles;PRM-D;47;
+vice-governador;1;3156700;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;353;S
+vice-governador;1;3156700;_AMERICOLOPES;Américo Lopes;PRM-D;41;
+governador;1;3157807;_RAULSOARESMOURA;Raul Soares Moura;PRM;2125;S
+governador;1;3157807;_FRANCISCOSALLES;Francisco Salles;PRM-D;252;
+vice-governador;1;3157807;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;2152;S
+vice-governador;1;3157807;_AMERICOLOPES;Américo Lopes;PRM-D;247;
+governador;1;3144805;_RAULSOARESMOURA;Raul Soares Moura;PRM;712;S
+governador;1;3144805;_FRANCISCOSALLES;Francisco Salles;PRM-D;39;
+vice-governador;1;3144805;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;712;S
+vice-governador;1;3144805;_AMERICOLOPES;Américo Lopes;PRM-D;39;
+governador;1;3167202;_RAULSOARESMOURA;Raul Soares Moura;PRM;1013;S
+governador;1;3167202;_FRANCISCOSALLES;Francisco Salles;PRM-D;135;
+governador;1;3167202;_OUTROS;Outros;Outros;1;
+vice-governador;1;3167202;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;1009;S
+vice-governador;1;3167202;_AMERICOLOPES;Américo Lopes;PRM-D;140;
+governador;1;3147402;_RAULSOARESMOURA;Raul Soares Moura;PRM;165;S
+governador;1;3147402;_FRANCISCOSALLES;Francisco Salles;PRM-D;27;
+governador;1;3147402;_OUTROS;Outros;Outros;3;
+vice-governador;1;3147402;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;168;S
+vice-governador;1;3147402;_AMERICOLOPES;Américo Lopes;PRM-D;27;
+vice-governador;1;3147402;_OUTROS;Outros;Outros;1;
+governador;1;3120904;_RAULSOARESMOURA;Raul Soares Moura;PRM;935;S
+governador;1;3120904;_FRANCISCOSALLES;Francisco Salles;PRM-D;196;
+vice-governador;1;3120904;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;935;S
+vice-governador;1;3120904;_AMERICOLOPES;Américo Lopes;PRM-D;206;
+governador;1;3151206;_RAULSOARESMOURA;Raul Soares Moura;PRM;1248;S
+governador;1;3151206;_FRANCISCOSALLES;Francisco Salles;PRM-D;1;
+vice-governador;1;3151206;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;1248;S
+vice-governador;1;3151206;_AMERICOLOPES;Américo Lopes;PRM-D;1;
+governador;1;3157203;_RAULSOARESMOURA;Raul Soares Moura;PRM;1303;S
+governador;1;3157203;_FRANCISCOSALLES;Francisco Salles;PRM-D;48;
+vice-governador;1;3157203;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;1269;S
+vice-governador;1;3157203;_AMERICOLOPES;Américo Lopes;PRM-D;81;
+governador;1;3155702;_RAULSOARESMOURA;Raul Soares Moura;PRM;316;S
+governador;1;3155702;_FRANCISCOSALLES;Francisco Salles;PRM-D;7;
+vice-governador;1;3155702;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;316;S
+vice-governador;1;3155702;_AMERICOLOPES;Américo Lopes;PRM-D;7;
+governador;1;3131703;_RAULSOARESMOURA;Raul Soares Moura;PRM;758;S
+governador;1;3131703;_FRANCISCOSALLES;Francisco Salles;PRM-D;9;
+vice-governador;1;3131703;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;751;S
+vice-governador;1;3131703;_AMERICOLOPES;Américo Lopes;PRM-D;15;
+governador;1;3103009;_RAULSOARESMOURA;Raul Soares Moura;PRM;192;S
+vice-governador;1;3103009;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;192;S
+governador;1;3117504;_RAULSOARESMOURA;Raul Soares Moura;PRM;2409;S
+governador;1;3117504;_FRANCISCOSALLES;Francisco Salles;PRM-D;4;
+vice-governador;1;3117504;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;2409;S
+vice-governador;1;3117504;_AMERICOLOPES;Américo Lopes;PRM-D;4;
+governador;1;3125903;_RAULSOARESMOURA;Raul Soares Moura;PRM;1557;S
+governador;1;3125903;_FRANCISCOSALLES;Francisco Salles;PRM-D;65;
+vice-governador;1;3125903;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;1557;S
+vice-governador;1;3125903;_AMERICOLOPES;Américo Lopes;PRM-D;65;
+governador;1;3108107;_RAULSOARESMOURA;Raul Soares Moura;PRM;1529;S
+governador;1;3108107;_FRANCISCOSALLES;Francisco Salles;PRM-D;47;
+vice-governador;1;3108107;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;1530;S
+vice-governador;1;3108107;_AMERICOLOPES;Américo Lopes;PRM-D;46;
+governador;1;3152501;_RAULSOARESMOURA;Raul Soares Moura;PRM;925;S
+governador;1;3152501;_FRANCISCOSALLES;Francisco Salles;PRM-D;29;
+vice-governador;1;3152501;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;919;S
+vice-governador;1;3152501;_AMERICOLOPES;Américo Lopes;PRM-D;34;
+governador;1;3159605;_RAULSOARESMOURA;Raul Soares Moura;PRM;796;S
+governador;1;3159605;_FRANCISCOSALLES;Francisco Salles;PRM-D;157;
+vice-governador;1;3159605;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;777;S
+vice-governador;1;3159605;_AMERICOLOPES;Américo Lopes;PRM-D;176;
+governador;1;3132404;_RAULSOARESMOURA;Raul Soares Moura;PRM;1020;S
+governador;1;3132404;_OUTROS;Outros;Outros;1;
+vice-governador;1;3132404;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;1021;S
+governador;1;3108909;_RAULSOARESMOURA;Raul Soares Moura;PRM;371;S
+vice-governador;1;3108909;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;371;S
+governador;1;3120508;_RAULSOARESMOURA;Raul Soares Moura;PRM;526;S
+governador;1;3120508;_FRANCISCOSALLES;Francisco Salles;PRM-D;28;
+vice-governador;1;3120508;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;416;S
+vice-governador;1;3120508;_AMERICOLOPES;Américo Lopes;PRM-D;138;
+governador;1;3147303;_RAULSOARESMOURA;Raul Soares Moura;PRM;777;S
+vice-governador;1;3147303;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;777;S
+governador;1;3139904;_RAULSOARESMOURA;Raul Soares Moura;PRM;99;S
+governador;1;3139904;_FRANCISCOSALLES;Francisco Salles;PRM-D;1;
+vice-governador;1;3139904;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;98;S
+vice-governador;1;3139904;_AMERICOLOPES;Américo Lopes;PRM-D;1;
+governador;1;3146008;_RAULSOARESMOURA;Raul Soares Moura;PRM;1525;S
+governador;1;3146008;_FRANCISCOSALLES;Francisco Salles;PRM-D;4;
+governador;1;3146008;_OUTROS;Outros;Outros;1;
+vice-governador;1;3146008;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;1626;S
+vice-governador;1;3146008;_AMERICOLOPES;Américo Lopes;PRM-D;1;
+governador;1;3134905;_RAULSOARESMOURA;Raul Soares Moura;PRM;569;S
+governador;1;3134905;_FRANCISCOSALLES;Francisco Salles;PRM-D;9;
+vice-governador;1;3134905;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;569;S
+vice-governador;1;3134905;_AMERICOLOPES;Américo Lopes;PRM-D;9;
+governador;1;3110301;_RAULSOARESMOURA;Raul Soares Moura;PRM;846;S
+vice-governador;1;3110301;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;753;S
+governador;1;3102605;_RAULSOARESMOURA;Raul Soares Moura;PRM;435;S
+governador;1;3102605;_FRANCISCOSALLES;Francisco Salles;PRM-D;97;
+vice-governador;1;3102605;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;435;S
+vice-governador;1;3102605;_AMERICOLOPES;Américo Lopes;PRM-D;93;
+governador;1;3151800;_RAULSOARESMOURA;Raul Soares Moura;PRM;437;S
+governador;1;3151800;_FRANCISCOSALLES;Francisco Salles;PRM-D;129;
+vice-governador;1;3151800;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;441;S
+vice-governador;1;3151800;_AMERICOLOPES;Américo Lopes;PRM-D;129;
+governador;1;3111002;_RAULSOARESMOURA;Raul Soares Moura;PRM;68;S
+governador;1;3111002;_FRANCISCOSALLES;Francisco Salles;PRM-D;353;
+vice-governador;1;3111002;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;71;S
+vice-governador;1;3111002;_AMERICOLOPES;Américo Lopes;PRM-D;347;
+governador;1;3109501;_RAULSOARESMOURA;Raul Soares Moura;PRM;632;S
+governador;1;3109501;_OUTROS;Outros;Outros;1;
+vice-governador;1;3109501;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;632;S
+vice-governador;1;3109501;_OUTROS;Outros;Outros;1;
+governador;1;3110608;_RAULSOARESMOURA;Raul Soares Moura;PRM;774;S
+governador;1;3110608;_FRANCISCOSALLES;Francisco Salles;PRM-D;5;
+vice-governador;1;3110608;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;774;S
+vice-governador;1;3110608;_AMERICOLOPES;Américo Lopes;PRM-D;5;
+governador;1;3125101;_RAULSOARESMOURA;Raul Soares Moura;PRM;303;S
+vice-governador;1;3125101;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;303;S
+governador;1;3110509;_RAULSOARESMOURA;Raul Soares Moura;PRM;657;S
+governador;1;3110509;_FRANCISCOSALLES;Francisco Salles;PRM-D;2;
+vice-governador;1;3110509;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;656;S
+vice-governador;1;3110509;_AMERICOLOPES;Américo Lopes;PRM-D;3;
+governador;1;3108404;_RAULSOARESMOURA;Raul Soares Moura;PRM;374;S
+vice-governador;1;3108404;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;374;S
+governador;1;3167400;_RAULSOARESMOURA;Raul Soares Moura;PRM;250;S
+vice-governador;1;3167400;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;250;S
+governador;1;3149101;_RAULSOARESMOURA;Raul Soares Moura;PRM;568;S
+vice-governador;1;3149101;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;568;S
+governador;1;3144102;_RAULSOARESMOURA;Raul Soares Moura;PRM;1568;S
+governador;1;3144102;_FRANCISCOSALLES;Francisco Salles;PRM-D;152;
+governador;1;3144102;_OUTROS;Outros;Outros;1;
+vice-governador;1;3144102;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;1551;S
+vice-governador;1;3144102;_AMERICOLOPES;Américo Lopes;PRM-D;172;
+governador;1;3128709;_RAULSOARESMOURA;Raul Soares Moura;PRM;527;S
+governador;1;3128709;_FRANCISCOSALLES;Francisco Salles;PRM-D;4;
+vice-governador;1;3128709;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;527;S
+vice-governador;1;3128709;_AMERICOLOPES;Américo Lopes;PRM-D;4;
+governador;1;3128303;_RAULSOARESMOURA;Raul Soares Moura;PRM;1537;S
+governador;1;3128303;_FRANCISCOSALLES;Francisco Salles;PRM-D;12;
+vice-governador;1;3128303;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;1537;S
+vice-governador;1;3128303;_AMERICOLOPES;Américo Lopes;PRM-D;12;
+governador;1;3134806;_RAULSOARESMOURA;Raul Soares Moura;PRM;673;S
+vice-governador;1;3134806;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;673;S
+governador;1;3104106;_RAULSOARESMOURA;Raul Soares Moura;PRM;428;S
+vice-governador;1;3104106;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;428;S
+governador;1;3143203;_RAULSOARESMOURA;Raul Soares Moura;PRM;1537;S
+governador;1;3143203;_FRANCISCOSALLES;Francisco Salles;PRM-D;13;
+vice-governador;1;3143203;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;1537;S
+vice-governador;1;3143203;_AMERICOLOPES;Américo Lopes;PRM-D;13;
+governador;1;3164704;_RAULSOARESMOURA;Raul Soares Moura;PRM;935;S
+governador;1;3164704;_FRANCISCOSALLES;Francisco Salles;PRM-D;12;
+vice-governador;1;3164704;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;935;S
+vice-governador;1;3164704;_AMERICOLOPES;Américo Lopes;PRM-D;121;
+vice-governador;1;3164704;_OUTROS;Outros;Outros;1;
+governador;1;3115102;_RAULSOARESMOURA;Raul Soares Moura;PRM;737;S
+governador;1;3115102;_FRANCISCOSALLES;Francisco Salles;PRM-D;6;
+vice-governador;1;3115102;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;736;S
+vice-governador;1;3115102;_AMERICOLOPES;Américo Lopes;PRM-D;1;
+governador;1;3145109;_RAULSOARESMOURA;Raul Soares Moura;PRM;539;S
+vice-governador;1;3145109;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;539;S
+governador;1;3147907;_RAULSOARESMOURA;Raul Soares Moura;PRM;323;S
+governador;1;3147907;_FRANCISCOSALLES;Francisco Salles;PRM-D;79;
+vice-governador;1;3147907;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;322;S
+vice-governador;1;3147907;_AMERICOLOPES;Américo Lopes;PRM-D;80;
+governador;1;3151503;_RAULSOARESMOURA;Raul Soares Moura;PRM;787;S
+governador;1;3151503;_FRANCISCOSALLES;Francisco Salles;PRM-D;19;
+vice-governador;1;3151503;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;737;S
+vice-governador;1;3151503;_AMERICOLOPES;Américo Lopes;PRM-D;18;
+vice-governador;1;3151503;_OUTROS;Outros;Outros;1;
+governador;1;3105103;_RAULSOARESMOURA;Raul Soares Moura;PRM;917;S
+governador;1;3105103;_FRANCISCOSALLES;Francisco Salles;PRM-D;4;
+vice-governador;1;3105103;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;917;S
+vice-governador;1;3105103;_AMERICOLOPES;Américo Lopes;PRM-D;4;
+governador;1;3123205;_RAULSOARESMOURA;Raul Soares Moura;PRM;986;S
+governador;1;3123205;_FRANCISCOSALLES;Francisco Salles;PRM-D;8;
+vice-governador;1;3123205;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;989;S
+vice-governador;1;3123205;_AMERICOLOPES;Américo Lopes;PRM-D;5;
+governador;1;3100203;_RAULSOARESMOURA;Raul Soares Moura;PRM;2016;S
+governador;1;3100203;_FRANCISCOSALLES;Francisco Salles;PRM-D;1;
+vice-governador;1;3100203;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;2013;S
+vice-governador;1;3100203;_AMERICOLOPES;Américo Lopes;PRM-D;1;
+governador;1;3114303;_RAULSOARESMOURA;Raul Soares Moura;PRM;1523;S
+vice-governador;1;3114303;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;1523;S
+governador;1;3162104;_RAULSOARESMOURA;Raul Soares Moura;PRM;1142;S
+vice-governador;1;3162104;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;1144;S
+governador;1;3148004;_RAULSOARESMOURA;Raul Soares Moura;PRM;1981;S
+governador;1;3148004;_FRANCISCOSALLES;Francisco Salles;PRM-D;41;
+governador;1;3148004;_OUTROS;Outros;Outros;1;
+vice-governador;1;3148004;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;1993;S
+vice-governador;1;3148004;_AMERICOLOPES;Américo Lopes;PRM-D;33;
+governador;1;3110905;_RAULSOARESMOURA;Raul Soares Moura;PRM;170;S
+governador;1;3110905;_FRANCISCOSALLES;Francisco Salles;PRM-D;17;
+vice-governador;1;3110905;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;173;S
+vice-governador;1;3110905;_AMERICOLOPES;Américo Lopes;PRM-D;5;
+governador;1;3110707;_RAULSOARESMOURA;Raul Soares Moura;PRM;128;S
+vice-governador;1;3110707;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;128;S
+governador;1;3137809;_RAULSOARESMOURA;Raul Soares Moura;PRM;378;S
+governador;1;3137809;_FRANCISCOSALLES;Francisco Salles;PRM-D;238;
+vice-governador;1;3137809;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;378;S
+vice-governador;1;3137809;_AMERICOLOPES;Américo Lopes;PRM-D;238;
+governador;1;3101607;_RAULSOARESMOURA;Raul Soares Moura;PRM;687;S
+vice-governador;1;3101607;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;687;S
+governador;1;3104304;_RAULSOARESMOURA;Raul Soares Moura;PRM;366;S
+governador;1;3104304;_FRANCISCOSALLES;Francisco Salles;PRM-D;1;
+vice-governador;1;3104304;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;366;S
+vice-governador;1;3104304;_AMERICOLOPES;Américo Lopes;PRM-D;1;
+governador;1;3169406;_RAULSOARESMOURA;Raul Soares Moura;PRM;624;S
+governador;1;3169406;_FRANCISCOSALLES;Francisco Salles;PRM-D;24;
+vice-governador;1;3169406;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;628;S
+vice-governador;1;3169406;_AMERICOLOPES;Américo Lopes;PRM-D;24;
+vice-governador;1;3169406;_OUTROS;Outros;Outros;1;
+governador;1;3111606;_RAULSOARESMOURA;Raul Soares Moura;PRM;438;S
+governador;1;3111606;_FRANCISCOSALLES;Francisco Salles;PRM-D;17;
+vice-governador;1;3111606;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;438;S
+vice-governador;1;3111606;_AMERICOLOPES;Américo Lopes;PRM-D;17;
+governador;1;3162005;_RAULSOARESMOURA;Raul Soares Moura;PRM;1872;S
+vice-governador;1;3162005;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;1872;S
+governador;1;3139003;_RAULSOARESMOURA;Raul Soares Moura;PRM;1127;S
+governador;1;3139003;_FRANCISCOSALLES;Francisco Salles;PRM-D;84;
+governador;1;3139003;_OUTROS;Outros;Outros;4;
+vice-governador;1;3139003;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;1127;S
+vice-governador;1;3139003;_AMERICOLOPES;Américo Lopes;PRM-D;85;
+governador;1;3147204;_RAULSOARESMOURA;Raul Soares Moura;PRM;294;S
+vice-governador;1;3147204;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;292;S
+governador;1;3107109;_RAULSOARESMOURA;Raul Soares Moura;PRM;815;S
+governador;1;3107109;_FRANCISCOSALLES;Francisco Salles;PRM-D;39;
+vice-governador;1;3107109;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;811;S
+vice-governador;1;3107109;_AMERICOLOPES;Américo Lopes;PRM-D;43;
+governador;1;3169307;_RAULSOARESMOURA;Raul Soares Moura;PRM;701;S
+governador;1;3169307;_FRANCISCOSALLES;Francisco Salles;PRM-D;23;
+vice-governador;1;3169307;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;701;S
+vice-governador;1;3169307;_AMERICOLOPES;Américo Lopes;PRM-D;23;
+governador;1;3170701;_RAULSOARESMOURA;Raul Soares Moura;PRM;1336;S
+governador;1;3170701;_FRANCISCOSALLES;Francisco Salles;PRM-D;230;
+vice-governador;1;3170701;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;1335;S
+vice-governador;1;3170701;_AMERICOLOPES;Américo Lopes;PRM-D;233;
+governador;1;3101201;_RAULSOARESMOURA;Raul Soares Moura;PRM;528;S
+governador;1;3101201;_FRANCISCOSALLES;Francisco Salles;PRM-D;565;
+vice-governador;1;3101201;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;525;S
+vice-governador;1;3101201;_AMERICOLOPES;Américo Lopes;PRM-D;568;
+governador;1;3117702;_RAULSOARESMOURA;Raul Soares Moura;PRM;103;S
+governador;1;3117702;_FRANCISCOSALLES;Francisco Salles;PRM-D;49;
+vice-governador;1;3117702;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;104;S
+vice-governador;1;3117702;_AMERICOLOPES;Américo Lopes;PRM-D;48;
+governador;1;3104908;_RAULSOARESMOURA;Raul Soares Moura;PRM;429;S
+governador;1;3104908;_FRANCISCOSALLES;Francisco Salles;PRM-D;136;
+vice-governador;1;3104908;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;428;S
+vice-governador;1;3104908;_AMERICOLOPES;Américo Lopes;PRM-D;138;
+governador;1;3115508;_RAULSOARESMOURA;Raul Soares Moura;PRM;398;S
+governador;1;3115508;_FRANCISCOSALLES;Francisco Salles;PRM-D;104;
+vice-governador;1;3115508;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;409;S
+vice-governador;1;3115508;_AMERICOLOPES;Américo Lopes;PRM-D;107;
+governador;1;3152600;_RAULSOARESMOURA;Raul Soares Moura;PRM;585;S
+governador;1;3152600;_FRANCISCOSALLES;Francisco Salles;PRM-D;1;
+vice-governador;1;3152600;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;584;S
+vice-governador;1;3152600;_AMERICOLOPES;Américo Lopes;PRM-D;1;
+governador;1;3147600;_RAULSOARESMOURA;Raul Soares Moura;PRM;382;S
+governador;1;3147600;_FRANCISCOSALLES;Francisco Salles;PRM-D;26;
+vice-governador;1;3147600;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;382;S
+vice-governador;1;3147600;_AMERICOLOPES;Américo Lopes;PRM-D;26;
+governador;1;3114105;_RAULSOARESMOURA;Raul Soares Moura;PRM;415;S
+governador;1;3114105;_FRANCISCOSALLES;Francisco Salles;PRM-D;118;
+vice-governador;1;3114105;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;411;S
+vice-governador;1;3114105;_AMERICOLOPES;Américo Lopes;PRM-D;122;
+governador;1;3171709;_RAULSOARESMOURA;Raul Soares Moura;PRM;268;S
+governador;1;3171709;_FRANCISCOSALLES;Francisco Salles;PRM-D;26;
+vice-governador;1;3171709;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;208;S
+vice-governador;1;3171709;_AMERICOLOPES;Américo Lopes;PRM-D;26;
+governador;1;3114402;_RAULSOARESMOURA;Raul Soares Moura;PRM;376;S
+governador;1;3114402;_FRANCISCOSALLES;Francisco Salles;PRM-D;178;
+vice-governador;1;3114402;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;376;S
+vice-governador;1;3114402;_AMERICOLOPES;Américo Lopes;PRM-D;178;
+governador;1;3146107;_RAULSOARESMOURA;Raul Soares Moura;PRM;1672;S
+governador;1;3146107;_FRANCISCOSALLES;Francisco Salles;PRM-D;290;
+governador;1;3146107;_OUTROS;Outros;Outros;1;
+vice-governador;1;3146107;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;1638;S
+vice-governador;1;3146107;_AMERICOLOPES;Américo Lopes;PRM-D;216;
+vice-governador;1;3146107;_OUTROS;Outros;Outros;1;
+governador;1;3140001;_RAULSOARESMOURA;Raul Soares Moura;PRM;1250;S
+governador;1;3140001;_FRANCISCOSALLES;Francisco Salles;PRM-D;21;
+vice-governador;1;3140001;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;1322;S
+vice-governador;1;3140001;_AMERICOLOPES;Américo Lopes;PRM-D;66;
+governador;1;3152105;_RAULSOARESMOURA;Raul Soares Moura;PRM;2380;S
+governador;1;3152105;_FRANCISCOSALLES;Francisco Salles;PRM-D;185;
+governador;1;3152105;_OUTROS;Outros;Outros;1;
+vice-governador;1;3152105;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;2332;S
+vice-governador;1;3152105;_AMERICOLOPES;Américo Lopes;PRM-D;208;
+vice-governador;1;3152105;_OUTROS;Outros;Outros;46;
+governador;1;3154903;_RAULSOARESMOURA;Raul Soares Moura;PRM;1541;S
+vice-governador;1;3154903;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;1541;S
+governador;1;3100302;_RAULSOARESMOURA;Raul Soares Moura;PRM;1210;S
+governador;1;3100302;_FRANCISCOSALLES;Francisco Salles;PRM-D;1;
+vice-governador;1;3100302;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;1210;S
+vice-governador;1;3100302;_AMERICOLOPES;Américo Lopes;PRM-D;1;
+governador;1;3139409;_RAULSOARESMOURA;Raul Soares Moura;PRM;2452;S
+governador;1;3139409;_FRANCISCOSALLES;Francisco Salles;PRM-D;34;
+governador;1;3139409;_OUTROS;Outros;Outros;1;
+vice-governador;1;3139409;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;2450;S
+vice-governador;1;3139409;_AMERICOLOPES;Américo Lopes;PRM-D;34;
+vice-governador;1;3139409;_OUTROS;Outros;Outros;2;
+governador;1;3113404;_RAULSOARESMOURA;Raul Soares Moura;PRM;3765;S
+vice-governador;1;3113404;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;3764;S
+vice-governador;1;3113404;_AMERICOLOPES;Américo Lopes;PRM-D;1;
+governador;1;3150802;_RAULSOARESMOURA;Raul Soares Moura;PRM;1363;S
+governador;1;3150802;_FRANCISCOSALLES;Francisco Salles;PRM-D;228;
+vice-governador;1;3150802;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;1379;S
+vice-governador;1;3150802;_AMERICOLOPES;Américo Lopes;PRM-D;243;
+governador;1;3102308;_RAULSOARESMOURA;Raul Soares Moura;PRM;748;S
+governador;1;3102308;_FRANCISCOSALLES;Francisco Salles;PRM-D;4;
+vice-governador;1;3102308;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;739;S
+vice-governador;1;3102308;_AMERICOLOPES;Américo Lopes;PRM-D;13;
+governador;1;3161007;_RAULSOARESMOURA;Raul Soares Moura;PRM;2153;S
+vice-governador;1;3161007;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;2153;S
+governador;1;3101102;_RAULSOARESMOURA;Raul Soares Moura;PRM;588;S
+vice-governador;1;3101102;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;680;S
+vice-governador;1;3101102;_OUTROS;Outros;Outros;1;
+governador;1;3144003;_RAULSOARESMOURA;Raul Soares Moura;PRM;622;S
+vice-governador;1;3144003;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;622;S
+governador;1;3170107;_RAULSOARESMOURA;Raul Soares Moura;PRM;2565;S
+governador;1;3170107;_FRANCISCOSALLES;Francisco Salles;PRM-D;110;
+vice-governador;1;3170107;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;2567;S
+vice-governador;1;3170107;_AMERICOLOPES;Américo Lopes;PRM-D;108;
+governador;1;3142809;_RAULSOARESMOURA;Raul Soares Moura;PRM;1004;S
+vice-governador;1;3142809;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;973;S
+vice-governador;1;3142809;_OUTROS;Outros;Outros;31;
+governador;1;3170206;_RAULSOARESMOURA;Raul Soares Moura;PRM;692;S
+governador;1;3170206;_FRANCISCOSALLES;Francisco Salles;PRM-D;82;
+vice-governador;1;3170206;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;691;S
+vice-governador;1;3170206;_AMERICOLOPES;Américo Lopes;PRM-D;82;
+governador;1;3152808;_RAULSOARESMOURA;Raul Soares Moura;PRM;409;S
+governador;1;3152808;_FRANCISCOSALLES;Francisco Salles;PRM-D;15;
+vice-governador;1;3152808;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;404;S
+vice-governador;1;3152808;_AMERICOLOPES;Américo Lopes;PRM-D;15;
+governador;1;3134202;_RAULSOARESMOURA;Raul Soares Moura;PRM;439;S
+governador;1;3134202;_FRANCISCOSALLES;Francisco Salles;PRM-D;1;
+vice-governador;1;3134202;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;439;S
+vice-governador;1;3134202;_AMERICOLOPES;Américo Lopes;PRM-D;1;
+governador;1;3127107;_RAULSOARESMOURA;Raul Soares Moura;PRM;433;S
+vice-governador;1;3127107;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;433;S
+governador;1;3156908;_RAULSOARESMOURA;Raul Soares Moura;PRM;496;S
+governador;1;3156908;_FRANCISCOSALLES;Francisco Salles;PRM-D;39;
+vice-governador;1;3156908;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;495;S
+vice-governador;1;3156908;_AMERICOLOPES;Américo Lopes;PRM-D;38;
+governador;1;3118205;_RAULSOARESMOURA;Raul Soares Moura;PRM;541;S
+vice-governador;1;3118205;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;541;S
+governador;1;3103504;_RAULSOARESMOURA;Raul Soares Moura;PRM;1922;S
+governador;1;3103504;_FRANCISCOSALLES;Francisco Salles;PRM-D;321;
+vice-governador;1;3103504;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;1920;S
+vice-governador;1;3103504;_AMERICOLOPES;Américo Lopes;PRM-D;323;
+governador;1;3104007;_RAULSOARESMOURA;Raul Soares Moura;PRM;1318;S
+governador;1;3104007;_FRANCISCOSALLES;Francisco Salles;PRM-D;36;
+vice-governador;1;3104007;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;1318;S
+vice-governador;1;3104007;_AMERICOLOPES;Américo Lopes;PRM-D;36;
+governador;1;3148103;_RAULSOARESMOURA;Raul Soares Moura;PRM;977;S
+governador;1;3148103;_FRANCISCOSALLES;Francisco Salles;PRM-D;6;
+vice-governador;1;3148103;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;975;S
+vice-governador;1;3148103;_AMERICOLOPES;Américo Lopes;PRM-D;8;
+governador;1;3169604;_RAULSOARESMOURA;Raul Soares Moura;PRM;535;S
+governador;1;3169604;_FRANCISCOSALLES;Francisco Salles;PRM-D;17;
+vice-governador;1;3169604;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;535;S
+vice-governador;1;3169604;_AMERICOLOPES;Américo Lopes;PRM-D;17;
+governador;1;3143104;_RAULSOARESMOURA;Raul Soares Moura;PRM;863;S
+vice-governador;1;3143104;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;863;S
+governador;1;3124807;_RAULSOARESMOURA;Raul Soares Moura;PRM;981;S
+vice-governador;1;3124807;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;981;S
+governador;1;3147006;_RAULSOARESMOURA;Raul Soares Moura;PRM;1247;S
+governador;1;3147006;_FRANCISCOSALLES;Francisco Salles;PRM-D;27;
+vice-governador;1;3147006;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;1247;S
+vice-governador;1;3147006;_AMERICOLOPES;Américo Lopes;PRM-D;27;
+governador;1;3136306;_RAULSOARESMOURA;Raul Soares Moura;PRM;173;S
+governador;1;3136306;_FRANCISCOSALLES;Francisco Salles;PRM-D;2;
+vice-governador;1;3136306;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;173;S
+vice-governador;1;3136306;_AMERICOLOPES;Américo Lopes;PRM-D;2;
+governador;1;3138401;_RAULSOARESMOURA;Raul Soares Moura;PRM;1915;S
+governador;1;3138401;_FRANCISCOSALLES;Francisco Salles;PRM-D;72;
+vice-governador;1;3138401;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;1927;S
+vice-governador;1;3138401;_AMERICOLOPES;Américo Lopes;PRM-D;60;
+vice-governador;1;3138401;_OUTROS;Outros;Outros;1;
+governador;1;3113305;_RAULSOARESMOURA;Raul Soares Moura;PRM;1631;S
+governador;1;3113305;_FRANCISCOSALLES;Francisco Salles;PRM-D;118;
+governador;1;3113305;_OUTROS;Outros;Outros;1;
+vice-governador;1;3113305;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;1600;S
+vice-governador;1;3113305;_AMERICOLOPES;Américo Lopes;PRM-D;142;
+governador;1;3171303;_RAULSOARESMOURA;Raul Soares Moura;PRM;2005;S
+governador;1;3171303;_FRANCISCOSALLES;Francisco Salles;PRM-D;1;
+vice-governador;1;3171303;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;2004;S
+vice-governador;1;3171303;_AMERICOLOPES;Américo Lopes;PRM-D;1;
+governador;1;3124906;_RAULSOARESMOURA;Raul Soares Moura;PRM;413;S
+governador;1;3124906;_FRANCISCOSALLES;Francisco Salles;PRM-D;5;
+vice-governador;1;3124906;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;414;S
+vice-governador;1;3124906;_AMERICOLOPES;Américo Lopes;PRM-D;5;
+governador;1;3146701;_RAULSOARESMOURA;Raul Soares Moura;PRM;712;S
+governador;1;3146701;_FRANCISCOSALLES;Francisco Salles;PRM-D;31;
+vice-governador;1;3146701;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;710;S
+vice-governador;1;3146701;_AMERICOLOPES;Américo Lopes;PRM-D;32;
+governador;1;3101508;_RAULSOARESMOURA;Raul Soares Moura;PRM;1071;S
+governador;1;3101508;_FRANCISCOSALLES;Francisco Salles;PRM-D;118;
+vice-governador;1;3101508;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;1008;S
+vice-governador;1;3101508;_AMERICOLOPES;Américo Lopes;PRM-D;117;
+governador;1;3143906;_RAULSOARESMOURA;Raul Soares Moura;PRM;2858;S
+governador;1;3143906;_FRANCISCOSALLES;Francisco Salles;PRM-D;2;
+vice-governador;1;3143906;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;2858;S
+vice-governador;1;3143906;_AMERICOLOPES;Américo Lopes;PRM-D;2;
+governador;1;3105608;_RAULSOARESMOURA;Raul Soares Moura;PRM;3069;S
+governador;1;3105608;_FRANCISCOSALLES;Francisco Salles;PRM-D;100;
+vice-governador;1;3105608;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;3068;S
+vice-governador;1;3105608;_AMERICOLOPES;Américo Lopes;PRM-D;100;
+vice-governador;1;3105608;_OUTROS;Outros;Outros;5;
+governador;1;3160702;_RAULSOARESMOURA;Raul Soares Moura;PRM;1052;S
+governador;1;3160702;_FRANCISCOSALLES;Francisco Salles;PRM-D;110;
+governador;1;3160702;_OUTROS;Outros;Outros;1;
+vice-governador;1;3160702;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;1055;S
+vice-governador;1;3160702;_AMERICOLOPES;Américo Lopes;PRM-D;114;
+vice-governador;1;3160702;_OUTROS;Outros;Outros;1;
+governador;1;3155801;_RAULSOARESMOURA;Raul Soares Moura;PRM;1573;S
+governador;1;3155801;_FRANCISCOSALLES;Francisco Salles;PRM-D;176;
+vice-governador;1;3155801;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;1573;S
+vice-governador;1;3155801;_AMERICOLOPES;Américo Lopes;PRM-D;176;
+governador;1;3141603;_RAULSOARESMOURA;Raul Soares Moura;PRM;987;S
+vice-governador;1;3141603;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;987;S
+governador;1;3128402;_RAULSOARESMOURA;Raul Soares Moura;PRM;436;S
+governador;1;3128402;_FRANCISCOSALLES;Francisco Salles;PRM-D;57;
+vice-governador;1;3128402;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;435;S
+vice-governador;1;3128402;_AMERICOLOPES;Américo Lopes;PRM-D;57;
+governador;1;3102100;_RAULSOARESMOURA;Raul Soares Moura;PRM;397;S
+vice-governador;1;3102100;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;397;S
+governador;1;3155207;_RAULSOARESMOURA;Raul Soares Moura;PRM;173;S
+governador;1;3155207;_FRANCISCOSALLES;Francisco Salles;PRM-D;31;
+vice-governador;1;3155207;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;173;S
+vice-governador;1;3155207;_AMERICOLOPES;Américo Lopes;PRM-D;31;
+governador;1;3118304;_RAULSOARESMOURA;Raul Soares Moura;PRM;2354;S
+governador;1;3118304;_FRANCISCOSALLES;Francisco Salles;PRM-D;331;
+vice-governador;1;3118304;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;2349;S
+vice-governador;1;3118304;_AMERICOLOPES;Américo Lopes;PRM-D;327;
+vice-governador;1;3118304;_OUTROS;Outros;Outros;1;
+governador;1;3123908;_RAULSOARESMOURA;Raul Soares Moura;PRM;643;S
+governador;1;3123908;_FRANCISCOSALLES;Francisco Salles;PRM-D;88;
+governador;1;3123908;_OUTROS;Outros;Outros;2;
+vice-governador;1;3123908;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;638;S
+vice-governador;1;3123908;_AMERICOLOPES;Américo Lopes;PRM-D;97;
+vice-governador;1;3123908;_OUTROS;Outros;Outros;1;
+governador;1;3137403;_RAULSOARESMOURA;Raul Soares Moura;PRM;529;S
+vice-governador;1;3137403;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;529;S
+governador;1;3152709;_RAULSOARESMOURA;Raul Soares Moura;PRM;772;S
+governador;1;3152709;_FRANCISCOSALLES;Francisco Salles;PRM-D;44;
+vice-governador;1;3152709;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;772;S
+vice-governador;1;3152709;_AMERICOLOPES;Américo Lopes;PRM-D;44;
+governador;1;3154200;_RAULSOARESMOURA;Raul Soares Moura;PRM;400;S
+vice-governador;1;3154200;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;400;S
+governador;1;3168804;_RAULSOARESMOURA;Raul Soares Moura;PRM;317;S
+governador;1;3168804;_FRANCISCOSALLES;Francisco Salles;PRM-D;33;
+vice-governador;1;3168804;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;317;S
+vice-governador;1;3168804;_AMERICOLOPES;Américo Lopes;PRM-D;32;
+governador;1;3138609;_RAULSOARESMOURA;Raul Soares Moura;PRM;1123;S
+governador;1;3138609;_FRANCISCOSALLES;Francisco Salles;PRM-D;15;
+vice-governador;1;3138609;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;1123;S
+vice-governador;1;3138609;_AMERICOLOPES;Américo Lopes;PRM-D;14;
+governador;1;3121605;_RAULSOARESMOURA;Raul Soares Moura;PRM;1766;S
+governador;1;3121605;_FRANCISCOSALLES;Francisco Salles;PRM-D;192;
+vice-governador;1;3121605;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;1730;S
+vice-governador;1;3121605;_AMERICOLOPES;Américo Lopes;PRM-D;206;
+governador;1;3135209;_RAULSOARESMOURA;Raul Soares Moura;PRM;1279;S
+governador;1;3135209;_FRANCISCOSALLES;Francisco Salles;PRM-D;656;
+vice-governador;1;3135209;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;1270;S
+vice-governador;1;3135209;_AMERICOLOPES;Américo Lopes;PRM-D;656;
+governador;1;3161106;_RAULSOARESMOURA;Raul Soares Moura;PRM;502;S
+governador;1;3161106;_FRANCISCOSALLES;Francisco Salles;PRM-D;11;
+vice-governador;1;3161106;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;501;S
+vice-governador;1;3161106;_AMERICOLOPES;Américo Lopes;PRM-D;12;
+governador;1;3108602;_RAULSOARESMOURA;Raul Soares Moura;PRM;549;S
+governador;1;3108602;_FRANCISCOSALLES;Francisco Salles;PRM-D;115;
+vice-governador;1;3108602;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;549;S
+vice-governador;1;3108602;_AMERICOLOPES;Américo Lopes;PRM-D;115;
+governador;1;3118809;_RAULSOARESMOURA;Raul Soares Moura;PRM;135;S
+vice-governador;1;3118809;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;135;S
+governador;1;3107307;_RAULSOARESMOURA;Raul Soares Moura;PRM;609;S
+vice-governador;1;3107307;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;609;S
+governador;1;3143302;_RAULSOARESMOURA;Raul Soares Moura;PRM;1704;S
+vice-governador;1;3143302;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;1704;S
+governador;1;3167103;_RAULSOARESMOURA;Raul Soares Moura;PRM;1614;S
+governador;1;3167103;_FRANCISCOSALLES;Francisco Salles;PRM-D;30;
+vice-governador;1;3167103;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;1614;S
+vice-governador;1;3167103;_AMERICOLOPES;Américo Lopes;PRM-D;30;
+governador;1;3148608;_RAULSOARESMOURA;Raul Soares Moura;PRM;1239;S
+vice-governador;1;3148608;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;1249;S
+governador;1;3162807;_RAULSOARESMOURA;Raul Soares Moura;PRM;321;S
+governador;1;3162807;_FRANCISCOSALLES;Francisco Salles;PRM-D;11;
+vice-governador;1;3162807;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;239;S
+vice-governador;1;3162807;_AMERICOLOPES;Américo Lopes;PRM-D;11;
+governador;1;3103405;_RAULSOARESMOURA;Raul Soares Moura;PRM;891;S
+governador;1;3103405;_FRANCISCOSALLES;Francisco Salles;PRM-D;12;
+vice-governador;1;3103405;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;887;S
+vice-governador;1;3103405;_AMERICOLOPES;Américo Lopes;PRM-D;11;
+vice-governador;1;3103405;_OUTROS;Outros;Outros;5;
+governador;1;3135803;_RAULSOARESMOURA;Raul Soares Moura;PRM;761;S
+governador;1;3135803;_FRANCISCOSALLES;Francisco Salles;PRM-D;2;
+governador;1;3135803;_OUTROS;Outros;Outros;7;
+vice-governador;1;3135803;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;764;S
+vice-governador;1;3135803;_AMERICOLOPES;Américo Lopes;PRM-D;2;
+vice-governador;1;3135803;_OUTROS;Outros;Outros;4;
+governador;1;3157005;_RAULSOARESMOURA;Raul Soares Moura;PRM;1125;S
+vice-governador;1;3157005;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;1125;S
+governador;1;3148707;_RAULSOARESMOURA;Raul Soares Moura;PRM;705;S
+vice-governador;1;3148707;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;704;S
+vice-governador;1;3148707;_AMERICOLOPES;Américo Lopes;PRM-D;1;
+governador;1;3155603;_RAULSOARESMOURA;Raul Soares Moura;PRM;351;S
+vice-governador;1;3155603;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;351;S
+governador;1;3127800;_RAULSOARESMOURA;Raul Soares Moura;PRM;1582;S
+governador;1;3127800;_FRANCISCOSALLES;Francisco Salles;PRM-D;1;
+vice-governador;1;3127800;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;1582;S
+vice-governador;1;3127800;_AMERICOLOPES;Américo Lopes;PRM-D;1;
+governador;1;3142908;_RAULSOARESMOURA;Raul Soares Moura;PRM;1408;S
+vice-governador;1;3142908;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;1408;S
+governador;1;3168606;_RAULSOARESMOURA;Raul Soares Moura;PRM;1454;S
+governador;1;3168606;_FRANCISCOSALLES;Francisco Salles;PRM-D;139;
+vice-governador;1;3168606;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;1451;S
+vice-governador;1;3168606;_AMERICOLOPES;Américo Lopes;PRM-D;130;
+governador;1;3141801;_RAULSOARESMOURA;Raul Soares Moura;PRM;933;S
+governador;1;3141801;_FRANCISCOSALLES;Francisco Salles;PRM-D;104;
+vice-governador;1;3141801;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;933;S
+vice-governador;1;3141801;_AMERICOLOPES;Américo Lopes;PRM-D;104;
+governador;1;3132503;_RAULSOARESMOURA;Raul Soares Moura;PRM;1514;S
+vice-governador;1;3132503;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;1514;S
+governador;1;3112307;_RAULSOARESMOURA;Raul Soares Moura;PRM;210;S
+vice-governador;1;3112307;_OLEGARIODIASMACIEL;Olegario Dias Maciel;PRM;206;S
+vice-governador;1;3112307;_AMERICOLOPES;Américo Lopes;PRM-D;4;

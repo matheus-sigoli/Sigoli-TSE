@@ -1,0 +1,537 @@
+{
+"1892/governador": [
+"al",
+"am",
+"ba",
+"pr",
+"rj",
+"rs",
+"sp"
+],
+"1892/vice-governador": [
+"al",
+"am",
+"pr",
+"rj"
+],
+"1894/governador": [
+"mg",
+"rj",
+"sc",
+"se"
+],
+"1894/vice-governador": [
+"mg",
+"rj",
+"sc"
+],
+"1895/governador": [
+"go",
+"pe",
+"pr",
+"rn"
+],
+"1895/vice-governador": [
+"pe",
+"pr"
+],
+"1896/governador": [
+"am",
+"ba",
+"ce",
+"es",
+"pa",
+"pb",
+"se",
+"sp"
+],
+"1896/vice-governador": [
+"am",
+"ce",
+"es",
+"pa",
+"pb",
+"se",
+"sp"
+],
+"1897/governador": [
+"ma",
+"rj",
+"rs"
+],
+"1897/vice-governador": [
+"rj"
+],
+"1898/governador": [
+"ma",
+"mg",
+"sc",
+"sp"
+],
+"1898/vice-governador": [
+"mg",
+"sc"
+],
+"1899/governador": [
+"mt",
+"pe",
+"pr",
+"se"
+],
+"1899/senador": [
+"al",
+"am",
+"ba",
+"ce",
+"df",
+"es",
+"go",
+"ma",
+"mg",
+"mt",
+"pa",
+"pb",
+"pe",
+"pi",
+"pr",
+"rj",
+"rn",
+"rs",
+"sc",
+"se",
+"sp"
+],
+"1899/vice-governador": [
+"mt",
+"pe",
+"pr",
+"se"
+],
+"1900/governador": [
+"am",
+"ba",
+"ce",
+"es",
+"pa",
+"pi",
+"rj",
+"sp"
+],
+"1900/vice-governador": [
+"am",
+"ce",
+"es",
+"pa",
+"pi",
+"rj",
+"sp"
+],
+"1901/governador": [
+"go",
+"ma"
+],
+"1901/vice-governador": [
+"go",
+"ma"
+],
+"1902/governador": [
+"mg",
+"rs",
+"sc",
+"se",
+"sp"
+],
+"1902/presidente": [
+"pe"
+],
+"1902/senador": [
+"rj"
+],
+"1902/vice-governador": [
+"mg",
+"sc",
+"se"
+],
+"1902/vice-presidente": [
+"pe"
+],
+"1903/governador": [
+"pe",
+"pr",
+"rj",
+"rn"
+],
+"1903/vice-governador": [
+"pe",
+"pr",
+"rj",
+"rn"
+],
+"1904/governador": [
+"am",
+"ba",
+"es",
+"pa",
+"pi",
+"sp"
+],
+"1904/vice-governador": [
+"am",
+"es",
+"pi",
+"sp"
+],
+"1905/governador": [
+"go",
+"se"
+],
+"1905/vice-governador": [
+"go",
+"se"
+],
+"1906/governador": [
+"al",
+"mg",
+"rj",
+"rn",
+"sc"
+],
+"1906/senador": [
+"al"
+],
+"1906/vice-governador": [
+"al",
+"mg",
+"rj",
+"sc"
+],
+"1907/governador": [
+"pe",
+"rn",
+"rs"
+],
+"1908/governador": [
+"am",
+"ba",
+"ce",
+"es",
+"pa",
+"pi",
+"pr",
+"se",
+"sp"
+],
+"1908/vice-governador": [
+"am",
+"ce",
+"es",
+"pi",
+"pr",
+"sp"
+],
+"1909/governador": [
+"al",
+"go",
+"ma",
+"mg",
+"pi"
+],
+"1909/vice-governador": [
+"ma"
+],
+"1910/governador": [
+"mg",
+"rj",
+"sc"
+],
+"1910/vice-governador": [
+"mg",
+"rj",
+"sc"
+],
+"1911/governador": [
+"mt",
+"pe",
+"pr",
+"se"
+],
+"1911/vice-governador": [
+"mt",
+"pr",
+"se"
+],
+"1912/governador": [
+"al",
+"am",
+"ba",
+"ce",
+"es",
+"pa",
+"pb",
+"pi",
+"rs",
+"sp"
+],
+"1912/senador": [
+"al",
+"am",
+"ba",
+"ce",
+"df",
+"es",
+"go",
+"ma",
+"mg",
+"mt",
+"pa",
+"pb",
+"pe",
+"pi",
+"pr",
+"rj",
+"rn",
+"rs",
+"sc",
+"se",
+"sp"
+],
+"1912/vice-governador": [
+"al",
+"am",
+"es",
+"pb",
+"pi",
+"sp"
+],
+"1913/governador": [
+"go",
+"ma",
+"rn"
+],
+"1914/governador": [
+"ce",
+"ma",
+"mg",
+"rj",
+"sc",
+"se"
+],
+"1914/vice-governador": [
+"mg",
+"rj",
+"sc"
+],
+"1915/governador": [
+"al",
+"mt",
+"pe",
+"pr"
+],
+"1915/senador": [
+"al",
+"am",
+"ba",
+"ce",
+"df",
+"es",
+"go",
+"ma",
+"mg",
+"mt",
+"pa",
+"pb",
+"pe",
+"pi",
+"pr",
+"rj",
+"rn",
+"rs",
+"sc",
+"se",
+"sp"
+],
+"1915/vice-governador": [
+"al",
+"mt"
+],
+"1916/governador": [
+"am",
+"ce",
+"es",
+"pa",
+"pb",
+"pi",
+"sp"
+],
+"1916/vice-governador": [
+"ce",
+"es",
+"pb",
+"pi",
+"sp"
+],
+"1917/governador": [
+"go",
+"ma",
+"rs"
+],
+"1917/vice-governador": [
+"go",
+"ma"
+],
+"1918/governador": [
+"al",
+"mg",
+"rj",
+"sc",
+"se"
+],
+"1918/vice-governador": [
+"al",
+"mg",
+"rj",
+"sc"
+],
+"1919/governador": [
+"pe",
+"pr",
+"rn"
+],
+"1919/vice-governador": [
+"pr",
+"rn"
+],
+"1920/governador": [
+"am",
+"ba",
+"ce",
+"es",
+"pa",
+"pb",
+"pi",
+"sp"
+],
+"1920/vice-governador": [
+"es",
+"pb",
+"pi",
+"sp"
+],
+"1921/governador": [
+"al"
+],
+"1921/vice-governador": [
+"al"
+],
+"1922/governador": [
+"mg",
+"pe",
+"rs",
+"se"
+],
+"1922/vice-governador": [
+"mg"
+],
+"1923/governador": [
+"ba",
+"pr",
+"rj",
+"rn"
+],
+"1923/vice-governador": [
+"pr",
+"rj"
+],
+"1924/governador": [
+"al",
+"ce",
+"es",
+"mg",
+"pa",
+"sp"
+],
+"1924/senador": [
+"al",
+"am",
+"ba",
+"es",
+"go",
+"ma",
+"mg",
+"mt",
+"pa",
+"pb",
+"pe",
+"pr",
+"rj",
+"rn",
+"rs",
+"sc",
+"se",
+"sp"
+],
+"1924/vice-governador": [
+"al",
+"es",
+"sp"
+],
+"1925/governador": [
+"am"
+],
+"1926/governador": [
+"mg",
+"pe",
+"sc",
+"se"
+],
+"1926/vice-governador": [
+"mg",
+"sc"
+],
+"1927/governador": [
+"ba",
+"pr",
+"rj",
+"rn",
+"rs",
+"se",
+"sp"
+],
+"1927/vice-governador": [
+"pr",
+"rj",
+"rn",
+"rs",
+"sp"
+],
+"1928/governador": [
+"al",
+"ce",
+"es",
+"pa",
+"pb",
+"pi"
+],
+"1928/vice-governador": [
+"al",
+"es",
+"pb"
+],
+"1929/governador": [
+"am",
+"go"
+],
+"1929/vice-governador": [
+"go"
+],
+"1930/governador": [
+"ba",
+"mg",
+"pe",
+"sc",
+"se"
+],
+"1930/vice-governador": [
+"mg"
+]
+}

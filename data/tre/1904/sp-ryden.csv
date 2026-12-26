@@ -1,0 +1,341 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+governador;1;3501905;_JORGETIBIRICA;Jorge Tibiriça;PRP;487;S
+governador;1;3501905;_OUTROS;Outros;Outros;1;
+vice-governador;1;3501905;_JOAOBATISTAMELO;João Batista Melo;PRP;495;S
+vice-governador;1;3501905;_OUTROS;Outros;Outros;1;
+governador;1;3537107;_JORGETIBIRICA;Jorge Tibiriça;PRP;87;S
+vice-governador;1;3537107;_JOAOBATISTAMELO;João Batista Melo;PRP;87;S
+governador;1;3502705;_JORGETIBIRICA;Jorge Tibiriça;PRP;312;S
+vice-governador;1;3502705;_JOAOBATISTAMELO;João Batista Melo;PRP;312;S
+governador;1;3503208;_JORGETIBIRICA;Jorge Tibiriça;PRP;194;S
+vice-governador;1;3503208;_JOAOBATISTAMELO;João Batista Melo;PRP;194;S
+governador;1;3529302;_JORGETIBIRICA;Jorge Tibiriça;PRP;104;S
+vice-governador;1;3529302;_JOAOBATISTAMELO;João Batista Melo;PRP;104;S
+governador;1;3503307;_JORGETIBIRICA;Jorge Tibiriça;PRP;209;S
+vice-governador;1;3503307;_JOAOBATISTAMELO;João Batista Melo;PRP;209;S
+governador;1;3526704;_JORGETIBIRICA;Jorge Tibiriça;PRP;93;S
+vice-governador;1;3526704;_JOAOBATISTAMELO;João Batista Melo;PRP;93;S
+governador;1;3503505;_JORGETIBIRICA;Jorge Tibiriça;PRP;326;S
+vice-governador;1;3503505;_JOAOBATISTAMELO;João Batista Melo;PRP;326;S
+governador;1;3504107;_JORGETIBIRICA;Jorge Tibiriça;PRP;336;S
+vice-governador;1;3504107;_JOAOBATISTAMELO;João Batista Melo;PRP;336;S
+governador;1;3532405;_JORGETIBIRICA;Jorge Tibiriça;PRP;147;S
+vice-governador;1;3532405;_JOAOBATISTAMELO;João Batista Melo;PRP;147;S
+governador;1;3504503;_JORGETIBIRICA;Jorge Tibiriça;PRP;552;S
+vice-governador;1;3504503;_JOAOBATISTAMELO;João Batista Melo;PRP;552;S
+governador;1;3500550;_JORGETIBIRICA;Jorge Tibiriça;PRP;65;S
+vice-governador;1;3500550;_JOAOBATISTAMELO;João Batista Melo;PRP;65;S
+governador;1;3523503;_JORGETIBIRICA;Jorge Tibiriça;PRP;51;S
+vice-governador;1;3523503;_JOAOBATISTAMELO;João Batista Melo;PRP;51;S
+governador;1;3504909;_JORGETIBIRICA;Jorge Tibiriça;PRP;338;S
+governador;1;3504909;_OUTROS;Outros;Outros;1;
+vice-governador;1;3504909;_JOAOBATISTAMELO;João Batista Melo;PRP;338;S
+vice-governador;1;3504909;_OUTROS;Outros;Outros;1;
+governador;1;3505203;_JORGETIBIRICA;Jorge Tibiriça;PRP;126;S
+vice-governador;1;3505203;_JOAOBATISTAMELO;João Batista Melo;PRP;126;S
+governador;1;3505500;_JORGETIBIRICA;Jorge Tibiriça;PRP;539;S
+vice-governador;1;3505500;_JOAOBATISTAMELO;João Batista Melo;PRP;539;S
+governador;1;3505906;_JORGETIBIRICA;Jorge Tibiriça;PRP;807;S
+vice-governador;1;3505906;_JOAOBATISTAMELO;João Batista Melo;PRP;807;S
+governador;1;3525102;_JORGETIBIRICA;Jorge Tibiriça;PRP;268;S
+vice-governador;1;3525102;_JOAOBATISTAMELO;João Batista Melo;PRP;268;S
+governador;1;3506102;_JORGETIBIRICA;Jorge Tibiriça;PRP;395;S
+vice-governador;1;3506102;_JOAOBATISTAMELO;João Batista Melo;PRP;395;S
+governador;1;3539509;_JORGETIBIRICA;Jorge Tibiriça;PRP;354;S
+vice-governador;1;3539509;_JOAOBATISTAMELO;João Batista Melo;PRP;354;S
+governador;1;3513702;_JORGETIBIRICA;Jorge Tibiriça;PRP;70;S
+vice-governador;1;3513702;_JOAOBATISTAMELO;João Batista Melo;PRP;69;S
+vice-governador;1;3513702;_OUTROS;Outros;Outros;1;
+governador;1;3508603;_JORGETIBIRICA;Jorge Tibiriça;PRP;329;S
+vice-governador;1;3508603;_JOAOBATISTAMELO;João Batista Melo;PRP;329;S
+governador;1;3513405;_JORGETIBIRICA;Jorge Tibiriça;PRP;734;S
+vice-governador;1;3513405;_JOAOBATISTAMELO;João Batista Melo;PRP;734;S
+governador;1;3507506;_JORGETIBIRICA;Jorge Tibiriça;PRP;477;S
+vice-governador;1;3507506;_JOAOBATISTAMELO;João Batista Melo;PRP;477;S
+governador;1;3507605;_JORGETIBIRICA;Jorge Tibiriça;PRP;386;S
+vice-governador;1;3507605;_JOAOBATISTAMELO;João Batista Melo;PRP;386;S
+governador;1;3507902;_JORGETIBIRICA;Jorge Tibiriça;PRP;212;S
+vice-governador;1;3507902;_JOAOBATISTAMELO;João Batista Melo;PRP;212;S
+governador;1;3508504;_JORGETIBIRICA;Jorge Tibiriça;PRP;421;S
+vice-governador;1;3508504;_JOAOBATISTAMELO;João Batista Melo;PRP;421;S
+governador;1;3508702;_JORGETIBIRICA;Jorge Tibiriça;PRP;289;S
+vice-governador;1;3508702;_JOAOBATISTAMELO;João Batista Melo;PRP;289;S
+governador;1;3509403;_JORGETIBIRICA;Jorge Tibiriça;PRP;264;S
+vice-governador;1;3509403;_JOAOBATISTAMELO;João Batista Melo;PRP;264;S
+governador;1;3509502;_JORGETIBIRICA;Jorge Tibiriça;PRP;758;S
+governador;1;3509502;_OUTROS;Outros;Outros;1;
+vice-governador;1;3509502;_JOAOBATISTAMELO;João Batista Melo;PRP;758;S
+vice-governador;1;3509502;_OUTROS;Outros;Outros;1;
+governador;1;3514700;_JORGETIBIRICA;Jorge Tibiriça;PRP;614;S
+vice-governador;1;3514700;_JOAOBATISTAMELO;João Batista Melo;PRP;614;S
+governador;1;3509908;_JORGETIBIRICA;Jorge Tibiriça;PRP;151;S
+vice-governador;1;3509908;_JOAOBATISTAMELO;João Batista Melo;PRP;152;S
+governador;1;3510203;_JORGETIBIRICA;Jorge Tibiriça;PRP;376;S
+vice-governador;1;3510203;_JOAOBATISTAMELO;João Batista Melo;PRP;376;S
+governador;1;3550308;_JORGETIBIRICA;Jorge Tibiriça;PRP;2785;S
+vice-governador;1;3550308;_JOAOBATISTAMELO;João Batista Melo;PRP;2782;S
+governador;1;3518800;_JORGETIBIRICA;Jorge Tibiriça;PRP;53;S
+vice-governador;1;3518800;_JOAOBATISTAMELO;João Batista Melo;PRP;53;S
+governador;1;3513009;_JORGETIBIRICA;Jorge Tibiriça;PRP;335;S
+vice-governador;1;3513009;_JOAOBATISTAMELO;João Batista Melo;PRP;335;S
+governador;1;3522208;_JORGETIBIRICA;Jorge Tibiriça;PRP;66;S
+vice-governador;1;3522208;_JOAOBATISTAMELO;João Batista Melo;PRP;66;S
+governador;1;3528502;_JORGETIBIRICA;Jorge Tibiriça;PRP;105;S
+vice-governador;1;3528502;_JOAOBATISTAMELO;João Batista Melo;PRP;105;S
+governador;1;3547304;_JORGETIBIRICA;Jorge Tibiriça;PRP;155;S
+vice-governador;1;3547304;_JOAOBATISTAMELO;João Batista Melo;PRP;155;S
+governador;1;3599905;_JORGETIBIRICA;Jorge Tibiriça;PRP;197;S
+vice-governador;1;3599905;_JOAOBATISTAMELO;João Batista Melo;PRP;195;S
+governador;1;3599918;_JORGETIBIRICA;Jorge Tibiriça;PRP;279;S
+vice-governador;1;3599918;_JOAOBATISTAMELO;João Batista Melo;PRP;279;S
+governador;1;3510401;_JORGETIBIRICA;Jorge Tibiriça;PRP;355;S
+vice-governador;1;3510401;_JOAOBATISTAMELO;João Batista Melo;PRP;354;S
+governador;1;3531803;_JORGETIBIRICA;Jorge Tibiriça;PRP;68;S
+vice-governador;1;3531803;_JOAOBATISTAMELO;João Batista Melo;PRP;68;S
+governador;1;3510807;_JORGETIBIRICA;Jorge Tibiriça;PRP;278;S
+vice-governador;1;3510807;_JOAOBATISTAMELO;João Batista Melo;PRP;286;S
+governador;1;3553302;_JORGETIBIRICA;Jorge Tibiriça;PRP;87;S
+vice-governador;1;3553302;_JOAOBATISTAMELO;João Batista Melo;PRP;87;S
+governador;1;3513603;_JORGETIBIRICA;Jorge Tibiriça;PRP;700;S
+vice-governador;1;3513603;_JOAOBATISTAMELO;João Batista Melo;PRP;700;S
+governador;1;3514106;_JORGETIBIRICA;Jorge Tibiriça;PRP;179;S
+vice-governador;1;3514106;_JOAOBATISTAMELO;João Batista Melo;PRP;179;S
+governador;1;3529807;_JORGETIBIRICA;Jorge Tibiriça;PRP;78;S
+vice-governador;1;3529807;_JOAOBATISTAMELO;João Batista Melo;PRP;78;S
+governador;1;3515186;_JORGETIBIRICA;Jorge Tibiriça;PRP;533;S
+vice-governador;1;3515186;_JOAOBATISTAMELO;João Batista Melo;PRP;533;S
+governador;1;3522406;_JORGETIBIRICA;Jorge Tibiriça;PRP;356;S
+vice-governador;1;3522406;_JOAOBATISTAMELO;João Batista Melo;PRP;356;S
+governador;1;3599911;_JORGETIBIRICA;Jorge Tibiriça;PRP;197;S
+vice-governador;1;3599911;_JOAOBATISTAMELO;João Batista Melo;PRP;197;S
+governador;1;3521705;_JORGETIBIRICA;Jorge Tibiriça;PRP;153;S
+vice-governador;1;3521705;_JOAOBATISTAMELO;João Batista Melo;PRP;153;S
+governador;1;3599914;_JORGETIBIRICA;Jorge Tibiriça;PRP;118;S
+vice-governador;1;3599914;_JOAOBATISTAMELO;João Batista Melo;PRP;118;S
+governador;1;3521804;_JORGETIBIRICA;Jorge Tibiriça;PRP;166;S
+vice-governador;1;3521804;_JOAOBATISTAMELO;João Batista Melo;PRP;166;S
+governador;1;3516200;_JORGETIBIRICA;Jorge Tibiriça;PRP;642;S
+vice-governador;1;3516200;_JOAOBATISTAMELO;João Batista Melo;PRP;642;S
+governador;1;3518404;_JORGETIBIRICA;Jorge Tibiriça;PRP;841;S
+vice-governador;1;3518404;_JOAOBATISTAMELO;João Batista Melo;PRP;841;S
+governador;1;3519600;_JORGETIBIRICA;Jorge Tibiriça;PRP;190;S
+vice-governador;1;3519600;_JOAOBATISTAMELO;João Batista Melo;PRP;190;S
+governador;1;3522703;_JORGETIBIRICA;Jorge Tibiriça;PRP;239;S
+governador;1;3522703;_CINCINATOBRAGA;Cincinato Braga;PRDSP;31;
+vice-governador;1;3522703;_JOAOBATISTAMELO;João Batista Melo;PRP;270;S
+governador;1;3520301;_JORGETIBIRICA;Jorge Tibiriça;PRP;906;S
+vice-governador;1;3520301;_JOAOBATISTAMELO;João Batista Melo;PRP;1006;S
+governador;1;3522307;_JORGETIBIRICA;Jorge Tibiriça;PRP;407;S
+vice-governador;1;3522307;_JOAOBATISTAMELO;João Batista Melo;PRP;413;S
+governador;1;3502200;_JORGETIBIRICA;Jorge Tibiriça;PRP;151;S
+vice-governador;1;3502200;_JOAOBATISTAMELO;João Batista Melo;PRP;151;S
+governador;1;3550209;_JORGETIBIRICA;Jorge Tibiriça;PRP;63;S
+vice-governador;1;3550209;_JOAOBATISTAMELO;João Batista Melo;PRP;63;S
+governador;1;3522604;_JORGETIBIRICA;Jorge Tibiriça;PRP;371;S
+vice-governador;1;3522604;_JOAOBATISTAMELO;João Batista Melo;PRP;371;S
+governador;1;3522802;_JORGETIBIRICA;Jorge Tibiriça;PRP;553;S
+vice-governador;1;3522802;_JOAOBATISTAMELO;João Batista Melo;PRP;553;S
+governador;1;3523404;_JORGETIBIRICA;Jorge Tibiriça;PRP;503;S
+vice-governador;1;3523404;_JOAOBATISTAMELO;João Batista Melo;PRP;503;S
+governador;1;3523909;_JORGETIBIRICA;Jorge Tibiriça;PRP;550;S
+vice-governador;1;3523909;_JOAOBATISTAMELO;João Batista Melo;PRP;543;S
+vice-governador;1;3523909;_OUTROS;Outros;Outros;2;
+governador;1;3508405;_JORGETIBIRICA;Jorge Tibiriça;PRP;176;S
+vice-governador;1;3508405;_JOAOBATISTAMELO;João Batista Melo;PRP;176;S
+governador;1;3520509;_JORGETIBIRICA;Jorge Tibiriça;PRP;64;S
+vice-governador;1;3520509;_JOAOBATISTAMELO;João Batista Melo;PRP;64;S
+governador;1;3545209;_JORGETIBIRICA;Jorge Tibiriça;PRP;103;S
+vice-governador;1;3545209;_JOAOBATISTAMELO;João Batista Melo;PRP;103;S
+governador;1;3524105;_JORGETIBIRICA;Jorge Tibiriça;PRP;212;S
+vice-governador;1;3524105;_JOAOBATISTAMELO;João Batista Melo;PRP;212;S
+governador;1;3524303;_JORGETIBIRICA;Jorge Tibiriça;PRP;797;S
+vice-governador;1;3524303;_JOAOBATISTAMELO;João Batista Melo;PRP;797;S
+governador;1;3531308;_JORGETIBIRICA;Jorge Tibiriça;PRP;265;S
+vice-governador;1;3531308;_JOAOBATISTAMELO;João Batista Melo;PRP;265;S
+governador;1;3553708;_JORGETIBIRICA;Jorge Tibiriça;PRP;118;S
+vice-governador;1;3553708;_JOAOBATISTAMELO;João Batista Melo;PRP;118;S
+governador;1;3549805;_JORGETIBIRICA;Jorge Tibiriça;PRP;127;S
+vice-governador;1;3549805;_JOAOBATISTAMELO;João Batista Melo;PRP;127;S
+governador;1;3524402;_JORGETIBIRICA;Jorge Tibiriça;PRP;310;S
+vice-governador;1;3524402;_JOAOBATISTAMELO;João Batista Melo;PRP;310;S
+governador;1;3525300;_JORGETIBIRICA;Jorge Tibiriça;PRP;0;S
+vice-governador;1;3525300;_JOAOBATISTAMELO;João Batista Melo;PRP;0;S
+governador;1;3536703;_JORGETIBIRICA;Jorge Tibiriça;PRP;120;S
+vice-governador;1;3536703;_JOAOBATISTAMELO;João Batista Melo;PRP;120;S
+governador;1;3506805;_JORGETIBIRICA;Jorge Tibiriça;PRP;152;S
+vice-governador;1;3506805;_JOAOBATISTAMELO;João Batista Melo;PRP;152;S
+governador;1;3524907;_JORGETIBIRICA;Jorge Tibiriça;PRP;105;S
+vice-governador;1;3524907;_JOAOBATISTAMELO;João Batista Melo;PRP;105;S
+governador;1;3525904;_JORGETIBIRICA;Jorge Tibiriça;PRP;363;S
+vice-governador;1;3525904;_JOAOBATISTAMELO;João Batista Melo;PRP;363;S
+governador;1;3526902;_JORGETIBIRICA;Jorge Tibiriça;PRP;336;S
+vice-governador;1;3526902;_JOAOBATISTAMELO;João Batista Melo;PRP;336;S
+governador;1;3527207;_JORGETIBIRICA;Jorge Tibiriça;PRP;425;S
+vice-governador;1;3527207;_JOAOBATISTAMELO;João Batista Melo;PRP;425;S
+governador;1;3538501;_JORGETIBIRICA;Jorge Tibiriça;PRP;62;S
+vice-governador;1;3538501;_JOAOBATISTAMELO;João Batista Melo;PRP;62;S
+governador;1;3530508;_JORGETIBIRICA;Jorge Tibiriça;PRP;619;S
+vice-governador;1;3530508;_JOAOBATISTAMELO;João Batista Melo;PRP;619;S
+governador;1;3530607;_JORGETIBIRICA;Jorge Tibiriça;PRP;312;S
+vice-governador;1;3530607;_JOAOBATISTAMELO;João Batista Melo;PRP;312;S
+governador;1;3518305;_JORGETIBIRICA;Jorge Tibiriça;PRP;102;S
+vice-governador;1;3518305;_JOAOBATISTAMELO;João Batista Melo;PRP;102;S
+governador;1;3530805;_JORGETIBIRICA;Jorge Tibiriça;PRP;643;S
+vice-governador;1;3530805;_JOAOBATISTAMELO;João Batista Melo;PRP;643;S
+governador;1;3530706;_JORGETIBIRICA;Jorge Tibiriça;PRP;120;S
+vice-governador;1;3530706;_JOAOBATISTAMELO;João Batista Melo;PRP;120;S
+governador;1;3599917;_JORGETIBIRICA;Jorge Tibiriça;PRP;231;S
+vice-governador;1;3599917;_JOAOBATISTAMELO;João Batista Melo;PRP;231;S
+governador;1;3535606;_JORGETIBIRICA;Jorge Tibiriça;PRP;425;S
+vice-governador;1;3535606;_JOAOBATISTAMELO;João Batista Melo;PRP;425;S
+governador;1;3536307;_JORGETIBIRICA;Jorge Tibiriça;PRP;295;S
+vice-governador;1;3536307;_JOAOBATISTAMELO;João Batista Melo;PRP;295;S
+governador;1;3537800;_JORGETIBIRICA;Jorge Tibiriça;PRP;227;S
+vice-governador;1;3537800;_JOAOBATISTAMELO;João Batista Melo;PRP;227;S
+governador;1;3538006;_JORGETIBIRICA;Jorge Tibiriça;PRP;199;S
+vice-governador;1;3538006;_JOAOBATISTAMELO;João Batista Melo;PRP;199;S
+governador;1;3538709;_JORGETIBIRICA;Jorge Tibiriça;PRP;166;S
+vice-governador;1;3538709;_JOAOBATISTAMELO;João Batista Melo;PRP;165;S
+governador;1;3544004;_JORGETIBIRICA;Jorge Tibiriça;PRP;109;S
+vice-governador;1;3544004;_JOAOBATISTAMELO;João Batista Melo;PRP;110;S
+governador;1;3545803;_JORGETIBIRICA;Jorge Tibiriça;PRP;109;S
+vice-governador;1;3545803;_JOAOBATISTAMELO;João Batista Melo;PRP;109;S
+governador;1;3538808;_JORGETIBIRICA;Jorge Tibiriça;PRP;481;S
+vice-governador;1;3538808;_JOAOBATISTAMELO;João Batista Melo;PRP;481;S
+governador;1;3515400;_JORGETIBIRICA;Jorge Tibiriça;PRP;272;S
+vice-governador;1;3515400;_JOAOBATISTAMELO;João Batista Melo;PRP;272;S
+governador;1;3539301;_JORGETIBIRICA;Jorge Tibiriça;PRP;533;S
+vice-governador;1;3539301;_JOAOBATISTAMELO;João Batista Melo;PRP;533;S
+governador;1;3540705;_JORGETIBIRICA;Jorge Tibiriça;PRP;154;S
+vice-governador;1;3540705;_JOAOBATISTAMELO;João Batista Melo;PRP;154;S
+governador;1;3599916;_JORGETIBIRICA;Jorge Tibiriça;PRP;80;S
+vice-governador;1;3599916;_JOAOBATISTAMELO;João Batista Melo;PRP;80;S
+governador;1;3540606;_JORGETIBIRICA;Jorge Tibiriça;PRP;156;S
+vice-governador;1;3540606;_JOAOBATISTAMELO;João Batista Melo;PRP;156;S
+governador;1;3541901;_JORGETIBIRICA;Jorge Tibiriça;PRP;458;S
+vice-governador;1;3541901;_JOAOBATISTAMELO;João Batista Melo;PRP;458;S
+governador;1;3542909;_JORGETIBIRICA;Jorge Tibiriça;PRP;169;S
+vice-governador;1;3542909;_JOAOBATISTAMELO;João Batista Melo;PRP;169;S
+governador;1;3514304;_JORGETIBIRICA;Jorge Tibiriça;PRP;107;S
+vice-governador;1;3514304;_JOAOBATISTAMELO;João Batista Melo;PRP;107;S
+governador;1;3506706;_JORGETIBIRICA;Jorge Tibiriça;PRP;99;S
+vice-governador;1;3506706;_JOAOBATISTAMELO;João Batista Melo;PRP;99;S
+governador;1;3543402;_JORGETIBIRICA;Jorge Tibiriça;PRP;986;S
+vice-governador;1;3543402;_JOAOBATISTAMELO;João Batista Melo;PRP;986;S
+governador;1;3513108;_JORGETIBIRICA;Jorge Tibiriça;PRP;203;S
+vice-governador;1;3513108;_JOAOBATISTAMELO;João Batista Melo;PRP;203;S
+governador;1;3551702;_JORGETIBIRICA;Jorge Tibiriça;PRP;220;S
+vice-governador;1;3551702;_JOAOBATISTAMELO;João Batista Melo;PRP;220;S
+governador;1;3543907;_JORGETIBIRICA;Jorge Tibiriça;PRP;596;S
+vice-governador;1;3543907;_JOAOBATISTAMELO;João Batista Melo;PRP;596;S
+governador;1;3502002;_JORGETIBIRICA;Jorge Tibiriça;PRP;63;S
+vice-governador;1;3502002;_JOAOBATISTAMELO;João Batista Melo;PRP;63;S
+governador;1;3546009;_JORGETIBIRICA;Jorge Tibiriça;PRP;304;S
+vice-governador;1;3546009;_JOAOBATISTAMELO;João Batista Melo;PRP;304;S
+governador;1;3545001;_JORGETIBIRICA;Jorge Tibiriça;PRP;145;S
+vice-governador;1;3545001;_JOAOBATISTAMELO;João Batista Melo;PRP;145;S
+governador;1;3546306;_JORGETIBIRICA;Jorge Tibiriça;PRP;218;S
+vice-governador;1;3546306;_JOAOBATISTAMELO;João Batista Melo;PRP;218;S
+governador;1;3546405;_JORGETIBIRICA;Jorge Tibiriça;PRP;178;S
+vice-governador;1;3546405;_JOAOBATISTAMELO;João Batista Melo;PRP;178;S
+governador;1;3599907;_JORGETIBIRICA;Jorge Tibiriça;PRP;248;S
+vice-governador;1;3599907;_JOAOBATISTAMELO;João Batista Melo;PRP;247;S
+governador;1;3546801;_JORGETIBIRICA;Jorge Tibiriça;PRP;179;S
+vice-governador;1;3546801;_JOAOBATISTAMELO;João Batista Melo;PRP;179;S
+governador;1;3520103;_JORGETIBIRICA;Jorge Tibiriça;PRP;616;S
+vice-governador;1;3520103;_JOAOBATISTAMELO;João Batista Melo;PRP;606;S
+governador;1;3547502;_JORGETIBIRICA;Jorge Tibiriça;PRP;376;S
+vice-governador;1;3547502;_JOAOBATISTAMELO;João Batista Melo;PRP;376;S
+governador;1;3538600;_JORGETIBIRICA;Jorge Tibiriça;PRP;151;S
+vice-governador;1;3538600;_JOAOBATISTAMELO;João Batista Melo;PRP;151;S
+governador;1;3525508;_JORGETIBIRICA;Jorge Tibiriça;PRP;131;S
+vice-governador;1;3525508;_JOAOBATISTAMELO;João Batista Melo;PRP;131;S
+governador;1;3548500;_JORGETIBIRICA;Jorge Tibiriça;PRP;573;S
+vice-governador;1;3548500;_JOAOBATISTAMELO;João Batista Melo;PRP;573;S
+governador;1;3522109;_JORGETIBIRICA;Jorge Tibiriça;PRP;84;S
+vice-governador;1;3522109;_JOAOBATISTAMELO;João Batista Melo;PRP;84;S
+governador;1;3551009;_JORGETIBIRICA;Jorge Tibiriça;PRP;93;S
+vice-governador;1;3551009;_JOAOBATISTAMELO;João Batista Melo;PRP;93;S
+governador;1;3548609;_JORGETIBIRICA;Jorge Tibiriça;PRP;381;S
+vice-governador;1;3548609;_JOAOBATISTAMELO;João Batista Melo;PRP;381;S
+governador;1;3548906;_JORGETIBIRICA;Jorge Tibiriça;PRP;453;S
+vice-governador;1;3548906;_JOAOBATISTAMELO;João Batista Melo;PRP;453;S
+governador;1;3549102;_JORGETIBIRICA;Jorge Tibiriça;PRP;434;S
+governador;1;3549102;_OUTROS;Outros;Outros;1;
+vice-governador;1;3549102;_JOAOBATISTAMELO;João Batista Melo;PRP;434;S
+vice-governador;1;3549102;_OUTROS;Outros;Outros;3;
+governador;1;3549607;_JORGETIBIRICA;Jorge Tibiriça;PRP;200;S
+vice-governador;1;3549607;_JOAOBATISTAMELO;João Batista Melo;PRP;200;S
+governador;1;3549904;_JORGETIBIRICA;Jorge Tibiriça;PRP;481;S
+vice-governador;1;3549904;_JOAOBATISTAMELO;João Batista Melo;PRP;481;S
+governador;1;3599910;_JORGETIBIRICA;Jorge Tibiriça;PRP;153;S
+vice-governador;1;3599910;_JOAOBATISTAMELO;João Batista Melo;PRP;153;S
+governador;1;3549706;_JORGETIBIRICA;Jorge Tibiriça;PRP;582;S
+vice-governador;1;3549706;_JOAOBATISTAMELO;João Batista Melo;PRP;582;S
+governador;1;3550001;_JORGETIBIRICA;Jorge Tibiriça;PRP;395;S
+vice-governador;1;3550001;_JOAOBATISTAMELO;João Batista Melo;PRP;395;S
+governador;1;3599909;_JORGETIBIRICA;Jorge Tibiriça;PRP;123;S
+vice-governador;1;3599909;_JOAOBATISTAMELO;João Batista Melo;PRP;123;S
+governador;1;3532306;_JORGETIBIRICA;Jorge Tibiriça;PRP;168;S
+vice-governador;1;3532306;_JOAOBATISTAMELO;João Batista Melo;PRP;168;S
+governador;1;3550100;_JORGETIBIRICA;Jorge Tibiriça;PRP;413;S
+vice-governador;1;3550100;_JOAOBATISTAMELO;João Batista Melo;PRP;413;S
+governador;1;3500709;_JORGETIBIRICA;Jorge Tibiriça;PRP;315;S
+governador;1;3500709;_OUTROS;Outros;Outros;2;
+vice-governador;1;3500709;_JOAOBATISTAMELO;João Batista Melo;PRP;315;S
+governador;1;3506003;_JORGETIBIRICA;Jorge Tibiriça;PRP;25;S
+vice-governador;1;3506003;_JOAOBATISTAMELO;João Batista Melo;PRP;4;S
+vice-governador;1;3506003;_VIRGILIORODRIGUESALVES;Virgilio Rodrigues Alves;PRP;21;
+governador;1;3526803;_JORGETIBIRICA;Jorge Tibiriça;PRP;429;S
+vice-governador;1;3526803;_JOAOBATISTAMELO;João Batista Melo;PRP;404;S
+vice-governador;1;3526803;_VIRGILIORODRIGUESALVES;Virgilio Rodrigues Alves;PRP;25;
+governador;1;3550506;_JORGETIBIRICA;Jorge Tibiriça;PRP;298;S
+vice-governador;1;3550506;_JOAOBATISTAMELO;João Batista Melo;PRP;298;S
+governador;1;3550407;_JORGETIBIRICA;Jorge Tibiriça;PRP;146;S
+vice-governador;1;3550407;_JOAOBATISTAMELO;João Batista Melo;PRP;146;S
+governador;1;3550605;_JORGETIBIRICA;Jorge Tibiriça;PRP;98;S
+vice-governador;1;3550605;_JOAOBATISTAMELO;João Batista Melo;PRP;98;S
+governador;1;3599906;_JORGETIBIRICA;Jorge Tibiriça;PRP;38;S
+vice-governador;1;3599906;_JOAOBATISTAMELO;João Batista Melo;PRP;38;S
+governador;1;3550704;_JORGETIBIRICA;Jorge Tibiriça;PRP;234;S
+vice-governador;1;3550704;_JOAOBATISTAMELO;João Batista Melo;PRP;234;S
+governador;1;3510500;_JORGETIBIRICA;Jorge Tibiriça;PRP;42;S
+vice-governador;1;3510500;_JOAOBATISTAMELO;João Batista Melo;PRP;42;S
+governador;1;3550902;_JORGETIBIRICA;Jorge Tibiriça;PRP;447;S
+vice-governador;1;3550902;_JOAOBATISTAMELO;João Batista Melo;PRP;447;S
+governador;1;3551108;_JORGETIBIRICA;Jorge Tibiriça;PRP;0;S
+vice-governador;1;3551108;_JOAOBATISTAMELO;João Batista Melo;PRP;0;S
+governador;1;3537909;_JORGETIBIRICA;Jorge Tibiriça;PRP;181;S
+vice-governador;1;3537909;_JOAOBATISTAMELO;João Batista Melo;PRP;181;S
+governador;1;3551603;_JORGETIBIRICA;Jorge Tibiriça;PRP;345;S
+vice-governador;1;3551603;_JOAOBATISTAMELO;João Batista Melo;PRP;345;S
+governador;1;3552007;_JORGETIBIRICA;Jorge Tibiriça;PRP;334;S
+vice-governador;1;3552007;_JOAOBATISTAMELO;João Batista Melo;PRP;334;S
+governador;1;3552106;_JORGETIBIRICA;Jorge Tibiriça;PRP;213;S
+vice-governador;1;3552106;_JOAOBATISTAMELO;João Batista Melo;PRP;213;S
+governador;1;3552205;_JORGETIBIRICA;Jorge Tibiriça;PRP;292;S
+vice-governador;1;3552205;_JOAOBATISTAMELO;João Batista Melo;PRP;292;S
+governador;1;3554003;_JORGETIBIRICA;Jorge Tibiriça;PRP;483;S
+vice-governador;1;3554003;_JOAOBATISTAMELO;João Batista Melo;PRP;483;S
+governador;1;3518503;_JORGETIBIRICA;Jorge Tibiriça;PRP;199;S
+vice-governador;1;3518503;_JOAOBATISTAMELO;João Batista Melo;PRP;199;S
+governador;1;3506904;_JORGETIBIRICA;Jorge Tibiriça;PRP;200;S
+vice-governador;1;3506904;_JOAOBATISTAMELO;João Batista Melo;PRP;200;S
+governador;1;3554102;_JORGETIBIRICA;Jorge Tibiriça;PRP;675;S
+vice-governador;1;3554102;_JOAOBATISTAMELO;João Batista Melo;PRP;675;S
+governador;1;3542305;_JORGETIBIRICA;Jorge Tibiriça;PRP;312;S
+vice-governador;1;3542305;_JOAOBATISTAMELO;João Batista Melo;PRP;312;S
+governador;1;3554805;_JORGETIBIRICA;Jorge Tibiriça;PRP;111;S
+vice-governador;1;3554805;_JOAOBATISTAMELO;João Batista Melo;PRP;111;S
+governador;1;3554508;_JORGETIBIRICA;Jorge Tibiriça;PRP;427;S
+vice-governador;1;3554508;_JOAOBATISTAMELO;João Batista Melo;PRP;427;S
+governador;1;3555406;_JORGETIBIRICA;Jorge Tibiriça;PRP;214;S
+vice-governador;1;3555406;_JOAOBATISTAMELO;João Batista Melo;PRP;214;S
+governador;1;3519709;_JORGETIBIRICA;Jorge Tibiriça;PRP;209;S
+vice-governador;1;3519709;_JOAOBATISTAMELO;João Batista Melo;PRP;209;S
+governador;1;3520400;_JORGETIBIRICA;Jorge Tibiriça;PRP;214;S
+vice-governador;1;3520400;_JOAOBATISTAMELO;João Batista Melo;PRP;214;S
+governador;1;3514809;_JORGETIBIRICA;Jorge Tibiriça;PRP;383;S
+vice-governador;1;3514809;_JOAOBATISTAMELO;João Batista Melo;PRP;383;S
+governador;1;3521200;_JORGETIBIRICA;Jorge Tibiriça;PRP;130;S
+vice-governador;1;3521200;_JOAOBATISTAMELO;João Batista Melo;PRP;130;S

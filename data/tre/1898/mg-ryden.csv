@@ -1,0 +1,221 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+governador;1;3146107;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;4073;S
+governador;1;3146107;_OUTROS;Outros;Outros;10;
+vice-governador;1;3146107;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;4121;S
+vice-governador;1;3146107;_OUTROS;Outros;Outros;12;
+governador;1;3160702;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;230;S
+vice-governador;1;3160702;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;229;S
+vice-governador;1;3160702;_OUTROS;Outros;Outros;1;
+governador;1;3138609;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;291;S
+governador;1;3138609;_OUTROS;Outros;Outros;1;
+vice-governador;1;3138609;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;292;S
+governador;1;3152709;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;1333;S
+vice-governador;1;3152709;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;1333;S
+governador;1;3162500;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;1454;S
+governador;1;3162500;_OUTROS;Outros;Outros;1;
+vice-governador;1;3162500;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;1445;S
+vice-governador;1;3162500;_OUTROS;Outros;Outros;12;
+vice-governador;1;3162500;#nulos;;;4;
+governador;1;3118304;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;1084;S
+governador;1;3118304;_OUTROS;Outros;Outros;1;
+vice-governador;1;3118304;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;1082;S
+vice-governador;1;3118304;_OUTROS;Outros;Outros;1;
+governador;1;3140001;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;1734;S
+governador;1;3140001;_OUTROS;Outros;Outros;3;
+vice-governador;1;3140001;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;1731;S
+vice-governador;1;3140001;_OUTROS;Outros;Outros;2;
+governador;1;3102308;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;1121;S
+vice-governador;1;3102308;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;1121;S
+governador;1;3150802;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;718;S
+governador;1;3150802;_OUTROS;Outros;Outros;1;
+vice-governador;1;3150802;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;719;S
+governador;1;3152105;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;893;S
+governador;1;3152105;_OUTROS;Outros;Outros;3;
+vice-governador;1;3152105;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;892;S
+vice-governador;1;3152105;_OUTROS;Outros;Outros;3;
+governador;1;3139409;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;1710;S
+vice-governador;1;3139409;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;1709;S
+vice-governador;1;3139409;#nulos;;;1;
+governador;1;3100302;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;430;S
+vice-governador;1;3100302;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;430;S
+governador;1;3105608;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;755;S
+governador;1;3105608;_OUTROS;Outros;Outros;1;
+governador;1;3105608;#nulos;;;2;
+vice-governador;1;3105608;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;755;S
+vice-governador;1;3105608;_OUTROS;Outros;Outros;1;
+vice-governador;1;3105608;#nulos;;;1;
+governador;1;3102100;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;943;S
+vice-governador;1;3102100;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;943;S
+governador;1;3113404;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;1799;S
+vice-governador;1;3113404;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;1790;S
+governador;1;3102803;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;724;S
+governador;1;3102803;#nulos;;;51;
+vice-governador;1;3102803;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;724;S
+vice-governador;1;3102803;_OUTROS;Outros;Outros;1;
+vice-governador;1;3102803;#nulos;;;50;
+governador;1;3123908;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;349;S
+vice-governador;1;3123908;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;351;S
+governador;1;3168804;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;182;S
+governador;1;3168804;_OUTROS;Outros;Outros;3;
+vice-governador;1;3168804;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;177;S
+vice-governador;1;3168804;_OUTROS;Outros;Outros;8;
+governador;1;3152600;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;672;S
+governador;1;3152600;_OUTROS;Outros;Outros;9;
+vice-governador;1;3152600;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;578;S
+vice-governador;1;3152600;_OUTROS;Outros;Outros;10;
+governador;1;3147303;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;3847;S
+vice-governador;1;3147303;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;3802;S
+vice-governador;1;3147303;_OUTROS;Outros;Outros;45;
+governador;1;3110905;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;461;S
+governador;1;3110905;_OUTROS;Outros;Outros;2;
+vice-governador;1;3110905;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;462;S
+vice-governador;1;3110905;_OUTROS;Outros;Outros;1;
+governador;1;3110301;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;416;S
+governador;1;3110301;_OUTROS;Outros;Outros;1;
+vice-governador;1;3110301;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;417;S
+governador;1;3138203;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;1145;S
+vice-governador;1;3138203;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;1135;S
+vice-governador;1;3138203;_OUTROS;Outros;Outros;9;
+vice-governador;1;3138203;#nulos;;;1;
+governador;1;3151800;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;178;S
+governador;1;3151800;_OUTROS;Outros;Outros;5;
+vice-governador;1;3151800;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;179;S
+vice-governador;1;3151800;_OUTROS;Outros;Outros;4;
+governador;1;3114402;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;313;S
+governador;1;3114402;#nulos;;;4;
+vice-governador;1;3114402;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;312;S
+vice-governador;1;3114402;_OUTROS;Outros;Outros;1;
+vice-governador;1;3114402;#nulos;;;4;
+governador;1;3104908;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;388;S
+governador;1;3104908;_OUTROS;Outros;Outros;30;
+vice-governador;1;3104908;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;383;S
+vice-governador;1;3104908;_OUTROS;Outros;Outros;35;
+governador;1;3101201;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;474;S
+vice-governador;1;3101201;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;474;S
+governador;1;3120508;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;1308;S
+vice-governador;1;3120508;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;1308;S
+governador;1;3132404;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;1129;S
+vice-governador;1;3132404;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;1829;S
+governador;1;3146008;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;1893;S
+vice-governador;1;3146008;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;1893;S
+governador;1;3110509;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;1952;S
+vice-governador;1;3110509;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;1952;S
+governador;1;3147600;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;383;S
+vice-governador;1;3147600;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;383;S
+governador;1;3110608;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;974;S
+vice-governador;1;3110608;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;974;S
+governador;1;3159605;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;1011;S
+vice-governador;1;3159605;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;1011;S
+governador;1;3162005;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;1453;S
+vice-governador;1;3162005;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;1453;S
+governador;1;3169307;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;523;S
+vice-governador;1;3169307;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;523;S
+governador;1;3169406;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;1051;S
+vice-governador;1;3169406;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;1051;S
+governador;1;3170701;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;1387;S
+vice-governador;1;3170701;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;1387;S
+governador;1;3109501;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;1122;S
+vice-governador;1;3109501;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;1122;S
+governador;1;3107109;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;484;S
+vice-governador;1;3107109;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;484;S
+governador;1;3149101;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;275;S
+vice-governador;1;3149101;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;275;S
+governador;1;3152501;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;488;S
+vice-governador;1;3152501;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;488;S
+governador;1;3156700;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;881;S
+governador;1;3156700;_OUTROS;Outros;Outros;12;
+vice-governador;1;3156700;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;890;S
+vice-governador;1;3156700;_OUTROS;Outros;Outros;3;
+governador;1;3144805;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;85;S
+vice-governador;1;3144805;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;83;S
+governador;1;3157807;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;554;S
+vice-governador;1;3157807;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;554;S
+governador;1;3108107;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;666;S
+governador;1;3108107;_OUTROS;Outros;Outros;33;
+governador;1;3108107;#nulos;;;2;
+vice-governador;1;3108107;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;668;S
+vice-governador;1;3108107;_OUTROS;Outros;Outros;36;
+governador;1;3167202;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;170;S
+vice-governador;1;3167202;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;170;S
+governador;1;3147105;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;866;S
+vice-governador;1;3147105;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;866;S
+governador;1;3120904;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;1678;S
+vice-governador;1;3120904;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;1678;S
+governador;1;3151404;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;926;S
+vice-governador;1;3151404;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;926;S
+governador;1;3100203;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;1017;S
+vice-governador;1;3100203;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;1017;S
+governador;1;3123205;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;869;S
+governador;1;3123205;_OUTROS;Outros;Outros;1;
+vice-governador;1;3123205;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;870;S
+governador;1;3131000;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;642;S
+vice-governador;1;3131000;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;642;S
+governador;1;3114303;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;176;S
+governador;1;3114303;#nulos;;;1;
+vice-governador;1;3114303;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;176;S
+vice-governador;1;3114303;#nulos;;;1;
+governador;1;3148004;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;386;S
+vice-governador;1;3148004;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;306;S
+vice-governador;1;3148004;_OUTROS;Outros;Outros;80;
+governador;1;3157203;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;386;S
+governador;1;3157203;_OUTROS;Outros;Outros;3;
+vice-governador;1;3157203;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;373;S
+governador;1;3131703;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;610;S
+vice-governador;1;3131703;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;323;S
+vice-governador;1;3131703;_OUTROS;Outros;Outros;1;
+governador;1;3161007;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;406;S
+vice-governador;1;3161007;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;406;S
+governador;1;3125903;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;241;S
+governador;1;3125903;_OUTROS;Outros;Outros;1;
+vice-governador;1;3125903;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;242;S
+governador;1;3117504;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;751;S
+governador;1;3117504;_OUTROS;Outros;Outros;5;
+vice-governador;1;3117504;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;760;S
+governador;1;3167103;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;837;S
+governador;1;3167103;#nulos;;;1;
+vice-governador;1;3167103;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;788;S
+vice-governador;1;3167103;_OUTROS;Outros;Outros;3;
+governador;1;3128006;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;1031;S
+vice-governador;1;3128006;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;1032;S
+governador;1;3110004;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;13;S
+vice-governador;1;3110004;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;13;S
+governador;1;3121605;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;2344;S
+governador;1;3121605;_OUTROS;Outros;Outros;5;
+vice-governador;1;3121605;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;2344;S
+vice-governador;1;3121605;_OUTROS;Outros;Outros;1;
+vice-governador;1;3121605;#nulos;;;10;
+governador;1;3141801;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;3688;S
+vice-governador;1;3141801;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;3658;S
+vice-governador;1;3141801;_OUTROS;Outros;Outros;30;
+governador;1;3132503;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;180;S
+vice-governador;1;3132503;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;180;S
+governador;1;3107307;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;475;S
+vice-governador;1;3107307;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;475;S
+governador;1;3143302;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;756;S
+governador;1;3143302;_OUTROS;Outros;Outros;1;
+vice-governador;1;3143302;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;755;S
+vice-governador;1;3143302;_OUTROS;Outros;Outros;2;
+governador;1;3148608;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;1584;S
+governador;1;3148608;_OUTROS;Outros;Outros;1;
+vice-governador;1;3148608;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;1584;S
+vice-governador;1;3148608;_OUTROS;Outros;Outros;1;
+governador;1;3168606;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;1630;S
+governador;1;3168606;_OUTROS;Outros;Outros;27;
+vice-governador;1;3168606;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;1649;S
+vice-governador;1;3168606;_OUTROS;Outros;Outros;28;
+governador;1;3103405;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;4461;S
+governador;1;3103405;_OUTROS;Outros;Outros;12;
+vice-governador;1;3103405;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;8532;S
+vice-governador;1;3103405;_OUTROS;Outros;Outros;120;
+governador;1;3142908;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;2330;S
+governador;1;3142908;_OUTROS;Outros;Outros;16;
+governador;1;3157005;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;1842;S
+governador;1;3127800;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;3960;S
+vice-governador;1;3127800;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;3887;S
+vice-governador;1;3127800;_OUTROS;Outros;Outros;101;
+governador;1;3135209;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;1071;S
+vice-governador;1;3135209;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;1071;S
+governador;1;3161106;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;979;S
+vice-governador;1;3161106;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;979;S
+governador;1;3155603;_FRANCISCOSILVIANOBRANDAO;Francisco Silviano Brandão;PRM;241;S
+vice-governador;1;3155603;_JOAQUIMCOSTASENA;Joaquim Costa Sena;PRM;241;S

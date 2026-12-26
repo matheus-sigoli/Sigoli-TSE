@@ -1,0 +1,377 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+governador;1;3500709;_ALTINOARANTES;Altino Arantes;PRP;1281;S
+vice-governador;1;3500709;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;1281;S
+governador;1;3526803;_ALTINOARANTES;Altino Arantes;PRP;827;S
+vice-governador;1;3526803;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;827;S
+governador;1;3539400;_ALTINOARANTES;Altino Arantes;PRP;306;S
+vice-governador;1;3539400;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;306;S
+governador;1;3501905;_ALTINOARANTES;Altino Arantes;PRP;625;S
+governador;1;3501905;_OUTROS;Outros;Outros;1;
+vice-governador;1;3501905;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;625;S
+vice-governador;1;3501905;_OUTROS;Outros;Outros;1;
+governador;1;3537107;_ALTINOARANTES;Altino Arantes;PRP;291;S
+vice-governador;1;3537107;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;291;S
+governador;1;3502705;_ALTINOARANTES;Altino Arantes;PRP;816;S
+vice-governador;1;3502705;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;816;S
+governador;1;3542800;_ALTINOARANTES;Altino Arantes;PRP;317;S
+vice-governador;1;3542800;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;317;S
+governador;1;3503208;_ALTINOARANTES;Altino Arantes;PRP;728;S
+vice-governador;1;3503208;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;728;S
+governador;1;3529302;_ALTINOARANTES;Altino Arantes;PRP;654;S
+vice-governador;1;3529302;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;654;S
+governador;1;3503307;_ALTINOARANTES;Altino Arantes;PRP;688;S
+vice-governador;1;3503307;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;688;S
+governador;1;3526704;_ALTINOARANTES;Altino Arantes;PRP;518;S
+vice-governador;1;3526704;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;515;S
+governador;1;3503505;_ALTINOARANTES;Altino Arantes;PRP;316;S
+vice-governador;1;3503505;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;316;S
+governador;1;3504107;_ALTINOARANTES;Altino Arantes;PRP;716;S
+governador;1;3504107;_OUTROS;Outros;Outros;1;
+vice-governador;1;3504107;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;717;S
+governador;1;3532405;_ALTINOARANTES;Altino Arantes;PRP;363;S
+vice-governador;1;3532405;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;363;S
+governador;1;3504503;_ALTINOARANTES;Altino Arantes;PRP;1171;S
+vice-governador;1;3504503;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;1171;S
+governador;1;3599911;_ALTINOARANTES;Altino Arantes;PRP;282;S
+vice-governador;1;3599911;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;282;S
+governador;1;3504909;_ALTINOARANTES;Altino Arantes;PRP;625;S
+vice-governador;1;3504909;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;625;S
+governador;1;3505203;_ALTINOARANTES;Altino Arantes;PRP;638;S
+vice-governador;1;3505203;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;638;S
+governador;1;3505500;_ALTINOARANTES;Altino Arantes;PRP;2089;S
+vice-governador;1;3505500;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;2089;S
+governador;1;3505906;_ALTINOARANTES;Altino Arantes;PRP;1574;S
+governador;1;3505906;_OUTROS;Outros;Outros;1;
+vice-governador;1;3505906;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;1574;S
+governador;1;3507803;_ALTINOARANTES;Altino Arantes;PRP;426;S
+vice-governador;1;3507803;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;426;S
+governador;1;3525102;_ALTINOARANTES;Altino Arantes;PRP;751;S
+vice-governador;1;3525102;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;751;S
+governador;1;3506003;_ALTINOARANTES;Altino Arantes;PRP;1049;S
+vice-governador;1;3506003;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;1049;S
+governador;1;3537305;_ALTINOARANTES;Altino Arantes;PRP;299;S
+vice-governador;1;3537305;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;299;S
+governador;1;3538907;_ALTINOARANTES;Altino Arantes;PRP;358;S
+vice-governador;1;3538907;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;358;S
+governador;1;3506102;_ALTINOARANTES;Altino Arantes;PRP;878;S
+vice-governador;1;3506102;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;878;S
+governador;1;3531506;_ALTINOARANTES;Altino Arantes;PRP;403;S
+vice-governador;1;3531506;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;403;S
+governador;1;3507506;_ALTINOARANTES;Altino Arantes;PRP;464;S
+vice-governador;1;3507506;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;464;S
+governador;1;3502309;_ALTINOARANTES;Altino Arantes;PRP;162;S
+vice-governador;1;3502309;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;162;S
+governador;1;3523503;_ALTINOARANTES;Altino Arantes;PRP;494;S
+vice-governador;1;3523503;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;494;S
+governador;1;3507605;_ALTINOARANTES;Altino Arantes;PRP;601;S
+vice-governador;1;3507605;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;601;S
+governador;1;3507902;_ALTINOARANTES;Altino Arantes;PRP;451;S
+vice-governador;1;3507902;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;451;S
+governador;1;3508504;_ALTINOARANTES;Altino Arantes;PRP;515;S
+vice-governador;1;3508504;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;515;S
+governador;1;3599910;_ALTINOARANTES;Altino Arantes;PRP;201;S
+vice-governador;1;3599910;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;201;S
+governador;1;3508603;_ALTINOARANTES;Altino Arantes;PRP;645;S
+vice-governador;1;3508603;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;645;S
+governador;1;3508702;_ALTINOARANTES;Altino Arantes;PRP;825;S
+vice-governador;1;3508702;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;314;S
+vice-governador;1;3508702;_CARLOSDECAMPOS;Carlos de Campos;PRP;501;
+governador;1;3509403;_ALTINOARANTES;Altino Arantes;PRP;1081;S
+vice-governador;1;3509403;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;1081;S
+governador;1;3547908;_ALTINOARANTES;Altino Arantes;PRP;449;S
+vice-governador;1;3547908;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;449;S
+governador;1;3509502;_ALTINOARANTES;Altino Arantes;PRP;912;S
+governador;1;3509502;_OUTROS;Outros;Outros;2;
+vice-governador;1;3509502;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;914;S
+vice-governador;1;3509502;_OUTROS;Outros;Outros;3;
+governador;1;3514700;_ALTINOARANTES;Altino Arantes;PRP;250;S
+vice-governador;1;3514700;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;247;S
+governador;1;3599913;_ALTINOARANTES;Altino Arantes;PRP;455;S
+vice-governador;1;3599913;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;455;S
+governador;1;3599903;_ALTINOARANTES;Altino Arantes;PRP;514;S
+vice-governador;1;3599903;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;514;S
+governador;1;3509908;_ALTINOARANTES;Altino Arantes;PRP;625;S
+vice-governador;1;3509908;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;625;S
+governador;1;3510203;_ALTINOARANTES;Altino Arantes;PRP;817;S
+vice-governador;1;3510203;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;817;S
+governador;1;3550308;_ALTINOARANTES;Altino Arantes;PRP;7382;S
+governador;1;3550308;_OUTROS;Outros;Outros;9;
+vice-governador;1;3550308;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;7381;S
+vice-governador;1;3550308;_OUTROS;Outros;Outros;7;
+governador;1;3513009;_ALTINOARANTES;Altino Arantes;PRP;329;S
+vice-governador;1;3513009;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;329;S
+governador;1;3518800;_ALTINOARANTES;Altino Arantes;PRP;129;S
+vice-governador;1;3518800;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;129;S
+governador;1;3522208;_ALTINOARANTES;Altino Arantes;PRP;166;S
+vice-governador;1;3522208;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;166;S
+governador;1;3528502;_ALTINOARANTES;Altino Arantes;PRP;207;S
+vice-governador;1;3528502;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;207;S
+governador;1;3547304;_ALTINOARANTES;Altino Arantes;PRP;244;S
+vice-governador;1;3547304;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;244;S
+governador;1;3599905;_ALTINOARANTES;Altino Arantes;PRP;474;S
+vice-governador;1;3599905;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;474;S
+governador;1;3599918;_ALTINOARANTES;Altino Arantes;PRP;1111;S
+vice-governador;1;3599918;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;1111;S
+governador;1;3510401;_ALTINOARANTES;Altino Arantes;PRP;387;S
+vice-governador;1;3510401;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;387;S
+governador;1;3531803;_ALTINOARANTES;Altino Arantes;PRP;296;S
+vice-governador;1;3531803;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;296;S
+governador;1;3510807;_ALTINOARANTES;Altino Arantes;PRP;663;S
+vice-governador;1;3510807;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;663;S
+governador;1;3553302;_ALTINOARANTES;Altino Arantes;PRP;283;S
+vice-governador;1;3553302;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;283;S
+governador;1;3513603;_ALTINOARANTES;Altino Arantes;PRP;816;S
+vice-governador;1;3513603;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;816;S
+governador;1;3513702;_ALTINOARANTES;Altino Arantes;PRP;524;S
+vice-governador;1;3513702;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;520;S
+governador;1;3514106;_ALTINOARANTES;Altino Arantes;PRP;869;S
+vice-governador;1;3514106;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;869;S
+governador;1;3529807;_ALTINOARANTES;Altino Arantes;PRP;188;S
+vice-governador;1;3529807;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;188;S
+governador;1;3515186;_ALTINOARANTES;Altino Arantes;PRP;464;S
+vice-governador;1;3515186;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;464;S
+governador;1;3522406;_ALTINOARANTES;Altino Arantes;PRP;1345;S
+vice-governador;1;3522406;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;1345;S
+governador;1;3521705;_ALTINOARANTES;Altino Arantes;PRP;362;S
+vice-governador;1;3521705;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;362;S
+governador;1;3523206;_ALTINOARANTES;Altino Arantes;PRP;846;S
+vice-governador;1;3523206;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;846;S
+governador;1;3599914;_ALTINOARANTES;Altino Arantes;PRP;313;S
+vice-governador;1;3599914;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;313;S
+governador;1;3521804;_ALTINOARANTES;Altino Arantes;PRP;429;S
+vice-governador;1;3521804;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;429;S
+governador;1;3516200;_ALTINOARANTES;Altino Arantes;PRP;2516;S
+vice-governador;1;3516200;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;2516;S
+governador;1;3518404;_ALTINOARANTES;Altino Arantes;PRP;1214;S
+vice-governador;1;3518404;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;1214;S
+governador;1;3520103;_ALTINOARANTES;Altino Arantes;PRP;1486;S
+vice-governador;1;3520103;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;1486;S
+governador;1;3520301;_ALTINOARANTES;Altino Arantes;PRP;1145;S
+vice-governador;1;3520301;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;1145;S
+governador;1;3502200;_ALTINOARANTES;Altino Arantes;PRP;332;S
+vice-governador;1;3502200;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;332;S
+governador;1;3550209;_ALTINOARANTES;Altino Arantes;PRP;244;S
+vice-governador;1;3550209;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;244;S
+governador;1;3522604;_ALTINOARANTES;Altino Arantes;PRP;683;S
+vice-governador;1;3522604;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;683;S
+governador;1;3522703;_ALTINOARANTES;Altino Arantes;PRP;1167;S
+vice-governador;1;3522703;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;1267;S
+governador;1;3519600;_ALTINOARANTES;Altino Arantes;PRP;540;S
+vice-governador;1;3519600;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;539;S
+governador;1;3522802;_ALTINOARANTES;Altino Arantes;PRP;650;S
+vice-governador;1;3522802;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;650;S
+governador;1;3523404;_ALTINOARANTES;Altino Arantes;PRP;735;S
+vice-governador;1;3523404;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;735;S
+governador;1;3524105;_ALTINOARANTES;Altino Arantes;PRP;515;S
+vice-governador;1;3524105;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;515;S
+governador;1;3524303;_ALTINOARANTES;Altino Arantes;PRP;2496;S
+governador;1;3524303;_OUTROS;Outros;Outros;38;
+vice-governador;1;3524303;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;2458;S
+vice-governador;1;3524303;_OUTROS;Outros;Outros;74;
+governador;1;3531308;_ALTINOARANTES;Altino Arantes;PRP;638;S
+vice-governador;1;3531308;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;638;S
+governador;1;3524402;_ALTINOARANTES;Altino Arantes;PRP;585;S
+vice-governador;1;3524402;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;585;S
+governador;1;3525300;_ALTINOARANTES;Altino Arantes;PRP;580;S
+governador;1;3525300;_OUTROS;Outros;Outros;1;
+vice-governador;1;3525300;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;582;S
+governador;1;3505302;_ALTINOARANTES;Altino Arantes;PRP;166;S
+vice-governador;1;3505302;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;166;S
+governador;1;3522901;_ALTINOARANTES;Altino Arantes;PRP;92;S
+vice-governador;1;3522901;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;92;S
+governador;1;3536703;_ALTINOARANTES;Altino Arantes;PRP;277;S
+vice-governador;1;3536703;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;277;S
+governador;1;3506805;_ALTINOARANTES;Altino Arantes;PRP;348;S
+vice-governador;1;3506805;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;348;S
+vice-governador;1;3506805;_OUTROS;Outros;Outros;1;
+governador;1;3524907;_ALTINOARANTES;Altino Arantes;PRP;261;S
+vice-governador;1;3524907;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;261;S
+governador;1;3525904;_ALTINOARANTES;Altino Arantes;PRP;656;S
+vice-governador;1;3525904;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;655;S
+governador;1;3526902;_ALTINOARANTES;Altino Arantes;PRP;574;S
+vice-governador;1;3526902;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;574;S
+governador;1;3527207;_ALTINOARANTES;Altino Arantes;PRP;603;S
+vice-governador;1;3527207;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;603;S
+governador;1;3538501;_ALTINOARANTES;Altino Arantes;PRP;61;S
+vice-governador;1;3538501;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;61;S
+governador;1;3530508;_ALTINOARANTES;Altino Arantes;PRP;810;S
+vice-governador;1;3530508;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;810;S
+governador;1;3530607;_ALTINOARANTES;Altino Arantes;PRP;731;S
+vice-governador;1;3530607;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;721;S
+governador;1;3518305;_ALTINOARANTES;Altino Arantes;PRP;335;S
+vice-governador;1;3518305;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;335;S
+governador;1;3530805;_ALTINOARANTES;Altino Arantes;PRP;857;S
+vice-governador;1;3530805;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;857;S
+governador;1;3530706;_ALTINOARANTES;Altino Arantes;PRP;403;S
+vice-governador;1;3530706;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;408;S
+governador;1;3534302;_ALTINOARANTES;Altino Arantes;PRP;1295;S
+governador;1;3534302;_OUTROS;Outros;Outros;10;
+vice-governador;1;3534302;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;1295;S
+vice-governador;1;3534302;_OUTROS;Outros;Outros;10;
+governador;1;3546306;_ALTINOARANTES;Altino Arantes;PRP;461;S
+vice-governador;1;3546306;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;461;S
+governador;1;3535606;_ALTINOARANTES;Altino Arantes;PRP;430;S
+vice-governador;1;3535606;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;430;S
+governador;1;3532306;_ALTINOARANTES;Altino Arantes;PRP;167;S
+vice-governador;1;3532306;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;167;S
+governador;1;3536307;_ALTINOARANTES;Altino Arantes;PRP;607;S
+vice-governador;1;3536307;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;607;S
+governador;1;3537800;_ALTINOARANTES;Altino Arantes;PRP;555;S
+vice-governador;1;3537800;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;555;S
+governador;1;3538006;_ALTINOARANTES;Altino Arantes;PRP;412;S
+vice-governador;1;3538006;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;412;S
+governador;1;3538600;_ALTINOARANTES;Altino Arantes;PRP;547;S
+vice-governador;1;3538600;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;547;S
+governador;1;3525508;_ALTINOARANTES;Altino Arantes;PRP;455;S
+vice-governador;1;3525508;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;455;S
+governador;1;3538709;_ALTINOARANTES;Altino Arantes;PRP;1117;S
+vice-governador;1;3538709;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;1117;S
+governador;1;3538808;_ALTINOARANTES;Altino Arantes;PRP;1278;S
+vice-governador;1;3538808;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;1278;S
+governador;1;3515400;_ALTINOARANTES;Altino Arantes;PRP;665;S
+vice-governador;1;3515400;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;665;S
+governador;1;3539301;_ALTINOARANTES;Altino Arantes;PRP;764;S
+vice-governador;1;3539301;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;764;S
+governador;1;3540705;_ALTINOARANTES;Altino Arantes;PRP;516;S
+vice-governador;1;3540705;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;516;S
+governador;1;3599916;_ALTINOARANTES;Altino Arantes;PRP;78;S
+vice-governador;1;3599916;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;78;S
+governador;1;3539509;_ALTINOARANTES;Altino Arantes;PRP;776;S
+vice-governador;1;3539509;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;776;S
+governador;1;3556800;_ALTINOARANTES;Altino Arantes;PRP;220;S
+vice-governador;1;3556800;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;220;S
+governador;1;3540606;_ALTINOARANTES;Altino Arantes;PRP;684;S
+vice-governador;1;3540606;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;684;S
+governador;1;3541901;_ALTINOARANTES;Altino Arantes;PRP;350;S
+vice-governador;1;3541901;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;350;S
+governador;1;3526605;_ALTINOARANTES;Altino Arantes;PRP;305;S
+vice-governador;1;3526605;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;305;S
+governador;1;3542909;_ALTINOARANTES;Altino Arantes;PRP;404;S
+vice-governador;1;3542909;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;404;S
+governador;1;3506706;_ALTINOARANTES;Altino Arantes;PRP;637;S
+vice-governador;1;3506706;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;637;S
+governador;1;3514304;_ALTINOARANTES;Altino Arantes;PRP;236;S
+vice-governador;1;3514304;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;236;S
+governador;1;3543402;_ALTINOARANTES;Altino Arantes;PRP;2533;S
+governador;1;3543402;_OUTROS;Outros;Outros;2;
+vice-governador;1;3543402;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;2527;S
+vice-governador;1;3543402;_OUTROS;Outros;Outros;8;
+governador;1;3513108;_ALTINOARANTES;Altino Arantes;PRP;782;S
+vice-governador;1;3513108;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;782;S
+governador;1;3543907;_ALTINOARANTES;Altino Arantes;PRP;519;S
+vice-governador;1;3543907;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;519;S
+governador;1;3549805;_ALTINOARANTES;Altino Arantes;PRP;1114;S
+vice-governador;1;3549805;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;1114;S
+governador;1;3546009;_ALTINOARANTES;Altino Arantes;PRP;360;S
+vice-governador;1;3546009;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;360;S
+governador;1;3545001;_ALTINOARANTES;Altino Arantes;PRP;325;S
+vice-governador;1;3545001;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;325;S
+governador;1;3546405;_ALTINOARANTES;Altino Arantes;PRP;1315;S
+vice-governador;1;3546405;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;1315;S
+governador;1;3520905;_ALTINOARANTES;Altino Arantes;PRP;578;S
+vice-governador;1;3520905;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;578;S
+governador;1;3599907;_ALTINOARANTES;Altino Arantes;PRP;497;S
+vice-governador;1;3599907;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;497;S
+governador;1;3545407;_ALTINOARANTES;Altino Arantes;PRP;446;S
+vice-governador;1;3545407;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;446;S
+governador;1;3550506;_ALTINOARANTES;Altino Arantes;PRP;319;S
+vice-governador;1;3550506;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;319;S
+governador;1;3546801;_ALTINOARANTES;Altino Arantes;PRP;267;S
+vice-governador;1;3546801;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;267;S
+governador;1;3599908;_ALTINOARANTES;Altino Arantes;PRP;182;S
+vice-governador;1;3599908;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;182;S
+governador;1;3547502;_ALTINOARANTES;Altino Arantes;PRP;530;S
+vice-governador;1;3547502;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;530;S
+governador;1;3548500;_ALTINOARANTES;Altino Arantes;PRP;1929;S
+vice-governador;1;3548500;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;1931;S
+governador;1;3522109;_ALTINOARANTES;Altino Arantes;PRP;116;S
+vice-governador;1;3522109;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;116;S
+governador;1;3548609;_ALTINOARANTES;Altino Arantes;PRP;442;S
+vice-governador;1;3548609;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;442;S
+governador;1;3548906;_ALTINOARANTES;Altino Arantes;PRP;1240;S
+vice-governador;1;3548906;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;1240;S
+governador;1;3549102;_ALTINOARANTES;Altino Arantes;PRP;1063;S
+governador;1;3549102;_OUTROS;Outros;Outros;1;
+vice-governador;1;3549102;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;1062;S
+vice-governador;1;3549102;_OUTROS;Outros;Outros;2;
+governador;1;3549607;_ALTINOARANTES;Altino Arantes;PRP;313;S
+vice-governador;1;3549607;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;313;S
+governador;1;3549706;_ALTINOARANTES;Altino Arantes;PRP;1332;S
+governador;1;3549706;_OUTROS;Outros;Outros;48;
+vice-governador;1;3549706;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;848;S
+vice-governador;1;3549706;_CARLOSDECAMPOS;Carlos de Campos;PRP;501;
+vice-governador;1;3549706;_OUTROS;Outros;Outros;2;
+governador;1;3549904;_ALTINOARANTES;Altino Arantes;PRP;731;S
+vice-governador;1;3549904;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;731;S
+governador;1;3550001;_ALTINOARANTES;Altino Arantes;PRP;615;S
+vice-governador;1;3550001;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;615;S
+governador;1;3599909;_ALTINOARANTES;Altino Arantes;PRP;230;S
+vice-governador;1;3599909;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;230;S
+governador;1;3550100;_ALTINOARANTES;Altino Arantes;PRP;405;S
+vice-governador;1;3550100;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;405;S
+governador;1;3550407;_ALTINOARANTES;Altino Arantes;PRP;311;S
+vice-governador;1;3550407;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;311;S
+governador;1;3550605;_ALTINOARANTES;Altino Arantes;PRP;452;S
+vice-governador;1;3550605;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;452;S
+governador;1;3599906;_ALTINOARANTES;Altino Arantes;PRP;318;S
+vice-governador;1;3599906;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;318;S
+governador;1;3550704;_ALTINOARANTES;Altino Arantes;PRP;524;S
+vice-governador;1;3550704;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;524;S
+governador;1;3510500;_ALTINOARANTES;Altino Arantes;PRP;145;S
+vice-governador;1;3510500;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;145;S
+governador;1;3550902;_ALTINOARANTES;Altino Arantes;PRP;2084;S
+vice-governador;1;3550902;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;2084;S
+governador;1;3547601;_ALTINOARANTES;Altino Arantes;PRP;332;S
+vice-governador;1;3547601;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;332;S
+governador;1;3551108;_ALTINOARANTES;Altino Arantes;PRP;346;S
+vice-governador;1;3551108;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;346;S
+governador;1;3537909;_ALTINOARANTES;Altino Arantes;PRP;428;S
+vice-governador;1;3537909;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;428;S
+governador;1;3551603;_ALTINOARANTES;Altino Arantes;PRP;571;S
+vice-governador;1;3551603;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;571;S
+governador;1;3551702;_ALTINOARANTES;Altino Arantes;PRP;1789;S
+governador;1;3551702;_OUTROS;Outros;Outros;1;
+vice-governador;1;3551702;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;1791;S
+governador;1;3552007;_ALTINOARANTES;Altino Arantes;PRP;407;S
+vice-governador;1;3552007;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;407;S
+governador;1;3552106;_ALTINOARANTES;Altino Arantes;PRP;762;S
+vice-governador;1;3552106;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;762;S
+governador;1;3552205;_ALTINOARANTES;Altino Arantes;PRP;714;S
+vice-governador;1;3552205;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;714;S
+governador;1;3502903;_ALTINOARANTES;Altino Arantes;PRP;121;S
+vice-governador;1;3502903;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;121;S
+governador;1;3553708;_ALTINOARANTES;Altino Arantes;PRP;590;S
+vice-governador;1;3553708;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;590;S
+governador;1;3545605;_ALTINOARANTES;Altino Arantes;PRP;93;S
+vice-governador;1;3545605;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;93;S
+governador;1;3554003;_ALTINOARANTES;Altino Arantes;PRP;1086;S
+vice-governador;1;3554003;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;1086;S
+governador;1;3518503;_ALTINOARANTES;Altino Arantes;PRP;403;S
+vice-governador;1;3518503;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;403;S
+governador;1;3537503;_ALTINOARANTES;Altino Arantes;PRP;186;S
+vice-governador;1;3537503;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;187;S
+governador;1;3506904;_ALTINOARANTES;Altino Arantes;PRP;273;S
+vice-governador;1;3506904;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;273;S
+governador;1;3554102;_ALTINOARANTES;Altino Arantes;PRP;975;S
+vice-governador;1;3554102;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;975;S
+governador;1;3542305;_ALTINOARANTES;Altino Arantes;PRP;217;S
+vice-governador;1;3542305;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;217;S
+governador;1;3554805;_ALTINOARANTES;Altino Arantes;PRP;208;S
+vice-governador;1;3554805;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;208;S
+governador;1;3554508;_ALTINOARANTES;Altino Arantes;PRP;658;S
+vice-governador;1;3554508;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;651;S
+governador;1;3555406;_ALTINOARANTES;Altino Arantes;PRP;415;S
+vice-governador;1;3555406;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;415;S
+governador;1;3519709;_ALTINOARANTES;Altino Arantes;PRP;261;S
+vice-governador;1;3519709;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;261;S
+governador;1;3520400;_ALTINOARANTES;Altino Arantes;PRP;469;S
+vice-governador;1;3520400;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;469;S
+governador;1;3514809;_ALTINOARANTES;Altino Arantes;PRP;590;S
+vice-governador;1;3514809;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;590;S
+governador;1;3521200;_ALTINOARANTES;Altino Arantes;PRP;235;S
+governador;1;3521200;_OUTROS;Outros;Outros;5;
+vice-governador;1;3521200;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;240;S
+governador;1;3523909;_ALTINOARANTES;Altino Arantes;PRP;1196;S
+vice-governador;1;3523909;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;1196;S
+governador;1;3545209;_ALTINOARANTES;Altino Arantes;PRP;215;S
+vice-governador;1;3545209;_ANTONIOCANDIDORODRIGUES;Antônio Candido Rodrigues;PRP;215;S

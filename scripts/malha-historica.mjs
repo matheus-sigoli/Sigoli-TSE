@@ -46,8 +46,10 @@ const ANOS_RODAR = args.ano ? [args.ano] : Object.keys(ANOS);
 // todas as malhas do IBGE, lidas uma vez: {BRxxxx: {uf: [{id, n, rings}]}}
 const TODAS = {};
 for (const m of [...new Set(Object.values(ANOS))]) {
-  TODAS[m] = {};
   const dir = `data/malhas-historicas/${m}`;
+  // malha que não está na máquina (os .geojson.gz ficam fora do Git): só faz falta aos anos que a usam
+  if (!existsSync(dir) || !readdirSync(dir).some((f) => f.endsWith('.geojson.gz'))) continue;
+  TODAS[m] = {};
   for (const arq of readdirSync(dir).filter((f) => f.endsWith('.geojson.gz')).sort()) {
     const fc = JSON.parse(gunzipSync(readFileSync(join(dir, arq))).toString('utf8'));
     TODAS[m][arq.slice(0, 2)] = fc.features.map((f) => ({
@@ -164,6 +166,8 @@ for (const uf of nomesUf) {
       // as malhas do acervo de antes de 1950 (1872, 1940) só valem para o ano delas (anos.json), nunca como alternativa
       // nem as do acervo posteriores à eleição (1991 vale para 1988–1990, não para 1986)
       if (m !== PADRAO && (Number(m.slice(2)) < 1950 || (m !== 'BR2025' && Number(m.slice(2)) > Math.max(Number(ANO), 1985)))) continue;
+      // República Velha (ADR 0098): só a malha da época (o que não estava nela já foi somado no polígono da época, dobrar-malha.py)
+      if (m !== PADRAO && Number(ANO) >= 1889 && Number(ANO) <= 1930) continue;
       const fs = lerUf(m);
       if (!fs.length) continue;
       const ids = new Set(fs.map((f) => f.id));
@@ -322,7 +326,12 @@ for (const [uf, txt] of Object.entries(manterAntigo)) writeFileSync(join(OUT_DIR
 const destino = `public/geo/${ANO}`;
 rmSync(destino, { recursive: true, force: true });
 cpSync(OUT_DIR, destino, { recursive: true });
-const lista = [...ufs.map((u) => `uf/${u.uf}.json`), 'br.json'];
+// República Velha (ADR 0098): só as UFs com resultado por município ganham a malha da UF (as outras só têm o total do
+// estado e nem página de UF); o br.json leva todas
+const soComDado = Number(ANO) >= 1889 && Number(ANO) <= 1930;
+const ufsSaida = ufs.filter((u) => !soComDado || DADOS[u.uf]?.size);
+for (const u of ufs) if (!ufsSaida.includes(u)) rmSync(join(destino, 'uf', `${u.uf}.json`), { force: true });
+const lista = [...ufsSaida.map((u) => `uf/${u.uf}.json`), 'br.json'];
 writeFileSync(join(destino, 'malhas.json'), JSON.stringify(lista));
 process.stdout.write(`${destino}: ${lista.length} arquivos\n`);
 }

@@ -1,0 +1,336 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+governador;1;3300209;_OLIVEIRABOTELHO;Oliveira Botelho;PRF-D;519;S
+governador;1;3300209;_EDWIGESDEQUEIROZ;Edwiges de Queiroz;PRF;54;
+vice-governador;1;3300209;_OLIVEIRAGUIMARAES;Oliveira Guimarães;PRF-D;519;S
+vice-governador;1;3300209;_RIBEIROVELHODEAVELLAR;Ribeiro Velho de Avellar;PRF-D;519;S
+vice-governador;1;3300209;_LOPESMARTINS;Lopes Martins;PRF-D;519;S
+vice-governador;1;3300209;_BERNADINOTORRES;Bernadino Torres;PRF;54;
+vice-governador;1;3300209;_LUIZDECARVALHO;Luiz de Carvalho;PRF;54;
+vice-governador;1;3300209;_VIRGILIOFORTES;Virgilio Fortes;PRF;54;
+governador;1;3301306;_OLIVEIRABOTELHO;Oliveira Botelho;PRF-D;649;S
+governador;1;3301306;_EDWIGESDEQUEIROZ;Edwiges de Queiroz;PRF;71;
+vice-governador;1;3301306;_OLIVEIRAGUIMARAES;Oliveira Guimarães;PRF-D;649;S
+vice-governador;1;3301306;_RIBEIROVELHODEAVELLAR;Ribeiro Velho de Avellar;PRF-D;649;S
+vice-governador;1;3301306;_LOPESMARTINS;Lopes Martins;PRF-D;649;S
+vice-governador;1;3301306;_BERNADINOTORRES;Bernadino Torres;PRF;71;
+vice-governador;1;3301306;_LUIZDECARVALHO;Luiz de Carvalho;PRF;71;
+vice-governador;1;3301306;_VIRGILIOFORTES;Virgilio Fortes;PRF;71;
+governador;1;3300704;_OLIVEIRABOTELHO;Oliveira Botelho;PRF-D;559;S
+vice-governador;1;3300704;_OLIVEIRAGUIMARAES;Oliveira Guimarães;PRF-D;559;S
+vice-governador;1;3300704;_RIBEIROVELHODEAVELLAR;Ribeiro Velho de Avellar;PRF-D;559;S
+vice-governador;1;3300704;_LOPESMARTINS;Lopes Martins;PRF-D;559;S
+governador;1;3305604;_OLIVEIRABOTELHO;Oliveira Botelho;PRF-D;181;S
+governador;1;3305604;_EDWIGESDEQUEIROZ;Edwiges de Queiroz;PRF;368;
+vice-governador;1;3305604;_OLIVEIRAGUIMARAES;Oliveira Guimarães;PRF-D;185;S
+vice-governador;1;3305604;_RIBEIROVELHODEAVELLAR;Ribeiro Velho de Avellar;PRF-D;185;S
+vice-governador;1;3305604;_LOPESMARTINS;Lopes Martins;PRF-D;185;S
+vice-governador;1;3305604;_BERNADINOTORRES;Bernadino Torres;PRF;364;
+vice-governador;1;3305604;_LUIZDECARVALHO;Luiz de Carvalho;PRF;364;
+vice-governador;1;3305604;_VIRGILIOFORTES;Virgilio Fortes;PRF;364;
+governador;1;3301900;_OLIVEIRABOTELHO;Oliveira Botelho;PRF-D;605;S
+governador;1;3301900;_EDWIGESDEQUEIROZ;Edwiges de Queiroz;PRF;103;
+vice-governador;1;3301900;_OLIVEIRAGUIMARAES;Oliveira Guimarães;PRF-D;605;S
+vice-governador;1;3301900;_RIBEIROVELHODEAVELLAR;Ribeiro Velho de Avellar;PRF-D;605;S
+vice-governador;1;3301900;_LOPESMARTINS;Lopes Martins;PRF-D;605;S
+vice-governador;1;3301900;_BERNADINOTORRES;Bernadino Torres;PRF;103;
+vice-governador;1;3301900;_LUIZDECARVALHO;Luiz de Carvalho;PRF;103;
+vice-governador;1;3301900;_VIRGILIOFORTES;Virgilio Fortes;PRF;103;
+governador;1;3302502;_OLIVEIRABOTELHO;Oliveira Botelho;PRF-D;791;S
+governador;1;3302502;_EDWIGESDEQUEIROZ;Edwiges de Queiroz;PRF;8;
+vice-governador;1;3302502;_OLIVEIRAGUIMARAES;Oliveira Guimarães;PRF-D;791;S
+vice-governador;1;3302502;_RIBEIROVELHODEAVELLAR;Ribeiro Velho de Avellar;PRF-D;791;S
+vice-governador;1;3302502;_LOPESMARTINS;Lopes Martins;PRF-D;791;S
+vice-governador;1;3302502;_BERNADINOTORRES;Bernadino Torres;PRF;8;
+vice-governador;1;3302502;_LUIZDECARVALHO;Luiz de Carvalho;PRF;8;
+vice-governador;1;3302502;_VIRGILIOFORTES;Virgilio Fortes;PRF;8;
+governador;1;3302700;_OLIVEIRABOTELHO;Oliveira Botelho;PRF-D;884;S
+governador;1;3302700;_EDWIGESDEQUEIROZ;Edwiges de Queiroz;PRF;34;
+vice-governador;1;3302700;_OLIVEIRAGUIMARAES;Oliveira Guimarães;PRF-D;884;S
+vice-governador;1;3302700;_RIBEIROVELHODEAVELLAR;Ribeiro Velho de Avellar;PRF-D;884;S
+vice-governador;1;3302700;_LOPESMARTINS;Lopes Martins;PRF-D;884;S
+vice-governador;1;3302700;_BERNADINOTORRES;Bernadino Torres;PRF;34;
+vice-governador;1;3302700;_LUIZDECARVALHO;Luiz de Carvalho;PRF;34;
+vice-governador;1;3302700;_VIRGILIOFORTES;Virgilio Fortes;PRF;34;
+governador;1;3303302;_OLIVEIRABOTELHO;Oliveira Botelho;PRF-D;1022;S
+governador;1;3303302;_EDWIGESDEQUEIROZ;Edwiges de Queiroz;PRF;134;
+vice-governador;1;3303302;_OLIVEIRAGUIMARAES;Oliveira Guimarães;PRF-D;1029;S
+vice-governador;1;3303302;_RIBEIROVELHODEAVELLAR;Ribeiro Velho de Avellar;PRF-D;918;S
+vice-governador;1;3303302;_LOPESMARTINS;Lopes Martins;PRF-D;1029;S
+vice-governador;1;3303302;_BERNADINOTORRES;Bernadino Torres;PRF;127;
+vice-governador;1;3303302;_LUIZDECARVALHO;Luiz de Carvalho;PRF;262;
+vice-governador;1;3303302;_VIRGILIOFORTES;Virgilio Fortes;PRF;134;
+governador;1;3304300;_OLIVEIRABOTELHO;Oliveira Botelho;PRF-D;749;S
+governador;1;3304300;_EDWIGESDEQUEIROZ;Edwiges de Queiroz;PRF;144;
+vice-governador;1;3304300;_OLIVEIRAGUIMARAES;Oliveira Guimarães;PRF-D;748;S
+vice-governador;1;3304300;_RIBEIROVELHODEAVELLAR;Ribeiro Velho de Avellar;PRF-D;748;S
+vice-governador;1;3304300;_LOPESMARTINS;Lopes Martins;PRF-D;748;S
+vice-governador;1;3304300;_BERNADINOTORRES;Bernadino Torres;PRF;142;
+vice-governador;1;3304300;_LUIZDECARVALHO;Luiz de Carvalho;PRF;142;
+vice-governador;1;3304300;_VIRGILIOFORTES;Virgilio Fortes;PRF;142;
+governador;1;3304904;_OLIVEIRABOTELHO;Oliveira Botelho;PRF-D;897;S
+governador;1;3304904;_EDWIGESDEQUEIROZ;Edwiges de Queiroz;PRF;8;
+vice-governador;1;3304904;_OLIVEIRAGUIMARAES;Oliveira Guimarães;PRF-D;897;S
+vice-governador;1;3304904;_RIBEIROVELHODEAVELLAR;Ribeiro Velho de Avellar;PRF-D;897;S
+vice-governador;1;3304904;_LOPESMARTINS;Lopes Martins;PRF-D;897;S
+governador;1;3305208;_OLIVEIRABOTELHO;Oliveira Botelho;PRF-D;401;S
+governador;1;3305208;_EDWIGESDEQUEIROZ;Edwiges de Queiroz;PRF;64;
+vice-governador;1;3305208;_OLIVEIRAGUIMARAES;Oliveira Guimarães;PRF-D;401;S
+vice-governador;1;3305208;_RIBEIROVELHODEAVELLAR;Ribeiro Velho de Avellar;PRF-D;401;S
+vice-governador;1;3305208;_LOPESMARTINS;Lopes Martins;PRF-D;401;S
+vice-governador;1;3305208;_BERNADINOTORRES;Bernadino Torres;PRF;64;
+vice-governador;1;3305208;_LUIZDECARVALHO;Luiz de Carvalho;PRF;64;
+vice-governador;1;3305208;_VIRGILIOFORTES;Virgilio Fortes;PRF;64;
+governador;1;3301009;_OLIVEIRABOTELHO;Oliveira Botelho;PRF-D;2075;S
+governador;1;3301009;_EDWIGESDEQUEIROZ;Edwiges de Queiroz;PRF;838;
+vice-governador;1;3301009;_OLIVEIRAGUIMARAES;Oliveira Guimarães;PRF-D;2158;S
+vice-governador;1;3301009;_RIBEIROVELHODEAVELLAR;Ribeiro Velho de Avellar;PRF-D;1988;S
+vice-governador;1;3301009;_LOPESMARTINS;Lopes Martins;PRF-D;1974;S
+vice-governador;1;3301009;_BERNADINOTORRES;Bernadino Torres;PRF;800;
+vice-governador;1;3301009;_LUIZDECARVALHO;Luiz de Carvalho;PRF;770;
+vice-governador;1;3301009;_VIRGILIOFORTES;Virgilio Fortes;PRF;803;
+governador;1;3302205;_OLIVEIRABOTELHO;Oliveira Botelho;PRF-D;1568;S
+governador;1;3302205;_EDWIGESDEQUEIROZ;Edwiges de Queiroz;PRF;224;
+vice-governador;1;3302205;_OLIVEIRAGUIMARAES;Oliveira Guimarães;PRF-D;1581;S
+vice-governador;1;3302205;_RIBEIROVELHODEAVELLAR;Ribeiro Velho de Avellar;PRF-D;1555;S
+vice-governador;1;3302205;_LOPESMARTINS;Lopes Martins;PRF-D;1543;S
+vice-governador;1;3302205;_BERNADINOTORRES;Bernadino Torres;PRF;237;
+vice-governador;1;3302205;_LUIZDECARVALHO;Luiz de Carvalho;PRF;237;
+vice-governador;1;3302205;_VIRGILIOFORTES;Virgilio Fortes;PRF;258;
+governador;1;3302403;_OLIVEIRABOTELHO;Oliveira Botelho;PRF-D;1855;S
+governador;1;3302403;_EDWIGESDEQUEIROZ;Edwiges de Queiroz;PRF;283;
+vice-governador;1;3302403;_OLIVEIRAGUIMARAES;Oliveira Guimarães;PRF-D;1866;S
+vice-governador;1;3302403;_RIBEIROVELHODEAVELLAR;Ribeiro Velho de Avellar;PRF-D;1872;S
+vice-governador;1;3302403;_LOPESMARTINS;Lopes Martins;PRF-D;1849;S
+vice-governador;1;3302403;_BERNADINOTORRES;Bernadino Torres;PRF;290;
+vice-governador;1;3302403;_LUIZDECARVALHO;Luiz de Carvalho;PRF;288;
+vice-governador;1;3302403;_VIRGILIOFORTES;Virgilio Fortes;PRF;297;
+governador;1;3305000;_OLIVEIRABOTELHO;Oliveira Botelho;PRF-D;595;S
+governador;1;3305000;_EDWIGESDEQUEIROZ;Edwiges de Queiroz;PRF;431;
+vice-governador;1;3305000;_OLIVEIRAGUIMARAES;Oliveira Guimarães;PRF-D;585;S
+vice-governador;1;3305000;_RIBEIROVELHODEAVELLAR;Ribeiro Velho de Avellar;PRF-D;581;S
+vice-governador;1;3305000;_LOPESMARTINS;Lopes Martins;PRF-D;590;S
+vice-governador;1;3305000;_BERNADINOTORRES;Bernadino Torres;PRF;433;
+vice-governador;1;3305000;_LUIZDECARVALHO;Luiz de Carvalho;PRF;430;
+vice-governador;1;3305000;_VIRGILIOFORTES;Virgilio Fortes;PRF;427;
+governador;1;3304607;_OLIVEIRABOTELHO;Oliveira Botelho;PRF-D;869;S
+governador;1;3304607;_EDWIGESDEQUEIROZ;Edwiges de Queiroz;PRF;82;
+vice-governador;1;3304607;_OLIVEIRAGUIMARAES;Oliveira Guimarães;PRF-D;859;S
+vice-governador;1;3304607;_RIBEIROVELHODEAVELLAR;Ribeiro Velho de Avellar;PRF-D;857;S
+vice-governador;1;3304607;_LOPESMARTINS;Lopes Martins;PRF-D;808;S
+vice-governador;1;3304607;_BERNADINOTORRES;Bernadino Torres;PRF;86;
+vice-governador;1;3304607;_LUIZDECARVALHO;Luiz de Carvalho;PRF;83;
+vice-governador;1;3304607;_VIRGILIOFORTES;Virgilio Fortes;PRF;131;
+governador;1;3300506;_OLIVEIRABOTELHO;Oliveira Botelho;PRF-D;299;S
+governador;1;3300506;_EDWIGESDEQUEIROZ;Edwiges de Queiroz;PRF;269;
+vice-governador;1;3300506;_OLIVEIRAGUIMARAES;Oliveira Guimarães;PRF-D;157;S
+vice-governador;1;3300506;_RIBEIROVELHODEAVELLAR;Ribeiro Velho de Avellar;PRF-D;297;S
+vice-governador;1;3300506;_LOPESMARTINS;Lopes Martins;PRF-D;297;S
+vice-governador;1;3300506;_BERNADINOTORRES;Bernadino Torres;PRF;269;
+vice-governador;1;3300506;_LUIZDECARVALHO;Luiz de Carvalho;PRF;269;
+vice-governador;1;3300506;_VIRGILIOFORTES;Virgilio Fortes;PRF;269;
+governador;1;3301108;_OLIVEIRABOTELHO;Oliveira Botelho;PRF-D;365;S
+governador;1;3301108;_EDWIGESDEQUEIROZ;Edwiges de Queiroz;PRF;470;
+vice-governador;1;3301108;_OLIVEIRAGUIMARAES;Oliveira Guimarães;PRF-D;360;S
+vice-governador;1;3301108;_RIBEIROVELHODEAVELLAR;Ribeiro Velho de Avellar;PRF-D;349;S
+vice-governador;1;3301108;_LOPESMARTINS;Lopes Martins;PRF-D;448;S
+vice-governador;1;3301108;_BERNADINOTORRES;Bernadino Torres;PRF;446;
+vice-governador;1;3301108;_LUIZDECARVALHO;Luiz de Carvalho;PRF;445;
+vice-governador;1;3301108;_VIRGILIOFORTES;Virgilio Fortes;PRF;449;
+governador;1;3301603;_OLIVEIRABOTELHO;Oliveira Botelho;PRF-D;173;S
+governador;1;3301603;_EDWIGESDEQUEIROZ;Edwiges de Queiroz;PRF;179;
+vice-governador;1;3301603;_OLIVEIRAGUIMARAES;Oliveira Guimarães;PRF-D;173;S
+vice-governador;1;3301603;_RIBEIROVELHODEAVELLAR;Ribeiro Velho de Avellar;PRF-D;173;S
+vice-governador;1;3301603;_LOPESMARTINS;Lopes Martins;PRF-D;173;S
+vice-governador;1;3301603;_BERNADINOTORRES;Bernadino Torres;PRF;179;
+vice-governador;1;3301603;_LUIZDECARVALHO;Luiz de Carvalho;PRF;179;
+vice-governador;1;3301603;_VIRGILIOFORTES;Virgilio Fortes;PRF;179;
+governador;1;3302106;_OLIVEIRABOTELHO;Oliveira Botelho;PRF-D;1484;S
+governador;1;3302106;_EDWIGESDEQUEIROZ;Edwiges de Queiroz;PRF;70;
+vice-governador;1;3302106;_OLIVEIRAGUIMARAES;Oliveira Guimarães;PRF-D;1484;S
+vice-governador;1;3302106;_RIBEIROVELHODEAVELLAR;Ribeiro Velho de Avellar;PRF-D;1484;S
+vice-governador;1;3302106;_LOPESMARTINS;Lopes Martins;PRF-D;1484;S
+vice-governador;1;3302106;_BERNADINOTORRES;Bernadino Torres;PRF;66;
+vice-governador;1;3302106;_LUIZDECARVALHO;Luiz de Carvalho;PRF;66;
+vice-governador;1;3302106;_VIRGILIOFORTES;Virgilio Fortes;PRF;66;
+governador;1;3300902;_OLIVEIRABOTELHO;Oliveira Botelho;PRF-D;1564;S
+governador;1;3300902;_EDWIGESDEQUEIROZ;Edwiges de Queiroz;PRF;20;
+vice-governador;1;3300902;_OLIVEIRAGUIMARAES;Oliveira Guimarães;PRF-D;1564;S
+vice-governador;1;3300902;_RIBEIROVELHODEAVELLAR;Ribeiro Velho de Avellar;PRF-D;1564;S
+vice-governador;1;3300902;_LOPESMARTINS;Lopes Martins;PRF-D;1564;S
+vice-governador;1;3300902;_BERNADINOTORRES;Bernadino Torres;PRF;19;
+vice-governador;1;3300902;_LUIZDECARVALHO;Luiz de Carvalho;PRF;19;
+vice-governador;1;3300902;_VIRGILIOFORTES;Virgilio Fortes;PRF;19;
+governador;1;3303401;_OLIVEIRABOTELHO;Oliveira Botelho;PRF-D;302;S
+governador;1;3303401;_EDWIGESDEQUEIROZ;Edwiges de Queiroz;PRF;1;
+vice-governador;1;3303401;_OLIVEIRAGUIMARAES;Oliveira Guimarães;PRF-D;302;S
+vice-governador;1;3303401;_RIBEIROVELHODEAVELLAR;Ribeiro Velho de Avellar;PRF-D;302;S
+vice-governador;1;3303401;_LOPESMARTINS;Lopes Martins;PRF-D;302;S
+governador;1;3304706;_OLIVEIRABOTELHO;Oliveira Botelho;PRF-D;1031;S
+governador;1;3304706;_EDWIGESDEQUEIROZ;Edwiges de Queiroz;PRF;56;
+vice-governador;1;3304706;_OLIVEIRAGUIMARAES;Oliveira Guimarães;PRF-D;1031;S
+vice-governador;1;3304706;_RIBEIROVELHODEAVELLAR;Ribeiro Velho de Avellar;PRF-D;1031;S
+vice-governador;1;3304706;_LOPESMARTINS;Lopes Martins;PRF-D;1031;S
+vice-governador;1;3304706;_BERNADINOTORRES;Bernadino Torres;PRF;46;
+vice-governador;1;3304706;_LUIZDECARVALHO;Luiz de Carvalho;PRF;46;
+vice-governador;1;3304706;_VIRGILIOFORTES;Virgilio Fortes;PRF;46;
+governador;1;3305901;_OLIVEIRABOTELHO;Oliveira Botelho;PRF-D;1093;S
+governador;1;3305901;_EDWIGESDEQUEIROZ;Edwiges de Queiroz;PRF;78;
+vice-governador;1;3305901;_OLIVEIRAGUIMARAES;Oliveira Guimarães;PRF-D;1093;S
+vice-governador;1;3305901;_RIBEIROVELHODEAVELLAR;Ribeiro Velho de Avellar;PRF-D;1093;S
+vice-governador;1;3305901;_LOPESMARTINS;Lopes Martins;PRF-D;1093;S
+vice-governador;1;3305901;_BERNADINOTORRES;Bernadino Torres;PRF;77;
+vice-governador;1;3305901;_LUIZDECARVALHO;Luiz de Carvalho;PRF;77;
+vice-governador;1;3305901;_VIRGILIOFORTES;Virgilio Fortes;PRF;75;
+governador;1;3304805;_OLIVEIRABOTELHO;Oliveira Botelho;PRF-D;1366;S
+vice-governador;1;3304805;_OLIVEIRAGUIMARAES;Oliveira Guimarães;PRF-D;1366;S
+vice-governador;1;3304805;_RIBEIROVELHODEAVELLAR;Ribeiro Velho de Avellar;PRF-D;1366;S
+vice-governador;1;3304805;_LOPESMARTINS;Lopes Martins;PRF-D;1366;S
+governador;1;3305307;_OLIVEIRABOTELHO;Oliveira Botelho;PRF-D;1025;S
+governador;1;3305307;_EDWIGESDEQUEIROZ;Edwiges de Queiroz;PRF;219;
+vice-governador;1;3305307;_OLIVEIRAGUIMARAES;Oliveira Guimarães;PRF-D;1025;S
+vice-governador;1;3305307;_RIBEIROVELHODEAVELLAR;Ribeiro Velho de Avellar;PRF-D;1025;S
+vice-governador;1;3305307;_LOPESMARTINS;Lopes Martins;PRF-D;1025;S
+vice-governador;1;3305307;_BERNADINOTORRES;Bernadino Torres;PRF;219;
+vice-governador;1;3305307;_LUIZDECARVALHO;Luiz de Carvalho;PRF;219;
+vice-governador;1;3305307;_VIRGILIOFORTES;Virgilio Fortes;PRF;219;
+governador;1;3301207;_OLIVEIRABOTELHO;Oliveira Botelho;PRF-D;426;S
+governador;1;3301207;_EDWIGESDEQUEIROZ;Edwiges de Queiroz;PRF;18;
+vice-governador;1;3301207;_OLIVEIRAGUIMARAES;Oliveira Guimarães;PRF-D;426;S
+vice-governador;1;3301207;_RIBEIROVELHODEAVELLAR;Ribeiro Velho de Avellar;PRF-D;426;S
+vice-governador;1;3301207;_LOPESMARTINS;Lopes Martins;PRF-D;426;S
+vice-governador;1;3301207;_BERNADINOTORRES;Bernadino Torres;PRF;18;
+vice-governador;1;3301207;_LUIZDECARVALHO;Luiz de Carvalho;PRF;18;
+vice-governador;1;3301207;_VIRGILIOFORTES;Virgilio Fortes;PRF;18;
+governador;1;3302007;_OLIVEIRABOTELHO;Oliveira Botelho;PRF-D;262;S
+governador;1;3302007;_EDWIGESDEQUEIROZ;Edwiges de Queiroz;PRF;393;
+vice-governador;1;3302007;_OLIVEIRAGUIMARAES;Oliveira Guimarães;PRF-D;218;S
+vice-governador;1;3302007;_RIBEIROVELHODEAVELLAR;Ribeiro Velho de Avellar;PRF-D;308;S
+vice-governador;1;3302007;_LOPESMARTINS;Lopes Martins;PRF-D;207;S
+vice-governador;1;3302007;_BERNADINOTORRES;Bernadino Torres;PRF;537;
+vice-governador;1;3302007;_LUIZDECARVALHO;Luiz de Carvalho;PRF;375;
+vice-governador;1;3302007;_VIRGILIOFORTES;Virgilio Fortes;PRF;320;
+governador;1;3303500;_OLIVEIRABOTELHO;Oliveira Botelho;PRF-D;832;S
+vice-governador;1;3303500;_OLIVEIRAGUIMARAES;Oliveira Guimarães;PRF-D;832;S
+vice-governador;1;3303500;_RIBEIROVELHODEAVELLAR;Ribeiro Velho de Avellar;PRF-D;832;S
+vice-governador;1;3303500;_LOPESMARTINS;Lopes Martins;PRF-D;832;S
+governador;1;3303708;_OLIVEIRABOTELHO;Oliveira Botelho;PRF-D;684;S
+governador;1;3303708;_EDWIGESDEQUEIROZ;Edwiges de Queiroz;PRF;16;
+vice-governador;1;3303708;_OLIVEIRAGUIMARAES;Oliveira Guimarães;PRF-D;684;S
+vice-governador;1;3303708;_RIBEIROVELHODEAVELLAR;Ribeiro Velho de Avellar;PRF-D;684;S
+vice-governador;1;3303708;_LOPESMARTINS;Lopes Martins;PRF-D;681;S
+vice-governador;1;3303708;_BERNADINOTORRES;Bernadino Torres;PRF;19;
+vice-governador;1;3303708;_LUIZDECARVALHO;Luiz de Carvalho;PRF;16;
+vice-governador;1;3303708;_VIRGILIOFORTES;Virgilio Fortes;PRF;16;
+governador;1;3303906;_OLIVEIRABOTELHO;Oliveira Botelho;PRF-D;1233;S
+governador;1;3303906;_EDWIGESDEQUEIROZ;Edwiges de Queiroz;PRF;428;
+vice-governador;1;3303906;_OLIVEIRAGUIMARAES;Oliveira Guimarães;PRF-D;1190;S
+vice-governador;1;3303906;_RIBEIROVELHODEAVELLAR;Ribeiro Velho de Avellar;PRF-D;1212;S
+vice-governador;1;3303906;_LOPESMARTINS;Lopes Martins;PRF-D;1184;S
+vice-governador;1;3303906;_BERNADINOTORRES;Bernadino Torres;PRF;421;
+vice-governador;1;3303906;_LUIZDECARVALHO;Luiz de Carvalho;PRF;429;
+vice-governador;1;3303906;_VIRGILIOFORTES;Virgilio Fortes;PRF;422;
+governador;1;3304003;_OLIVEIRABOTELHO;Oliveira Botelho;PRF-D;452;S
+governador;1;3304003;_EDWIGESDEQUEIROZ;Edwiges de Queiroz;PRF;46;
+vice-governador;1;3304003;_OLIVEIRAGUIMARAES;Oliveira Guimarães;PRF-D;452;S
+vice-governador;1;3304003;_RIBEIROVELHODEAVELLAR;Ribeiro Velho de Avellar;PRF-D;452;S
+vice-governador;1;3304003;_LOPESMARTINS;Lopes Martins;PRF-D;452;S
+vice-governador;1;3304003;_BERNADINOTORRES;Bernadino Torres;PRF;46;
+vice-governador;1;3304003;_LUIZDECARVALHO;Luiz de Carvalho;PRF;46;
+vice-governador;1;3304003;_VIRGILIOFORTES;Virgilio Fortes;PRF;46;
+governador;1;3305406;_OLIVEIRABOTELHO;Oliveira Botelho;PRF-D;586;S
+vice-governador;1;3305406;_OLIVEIRAGUIMARAES;Oliveira Guimarães;PRF-D;586;S
+vice-governador;1;3305406;_RIBEIROVELHODEAVELLAR;Ribeiro Velho de Avellar;PRF-D;586;S
+vice-governador;1;3305406;_LOPESMARTINS;Lopes Martins;PRF-D;586;S
+governador;1;3305703;_OLIVEIRABOTELHO;Oliveira Botelho;PRF-D;382;S
+vice-governador;1;3305703;_OLIVEIRAGUIMARAES;Oliveira Guimarães;PRF-D;382;S
+vice-governador;1;3305703;_RIBEIROVELHODEAVELLAR;Ribeiro Velho de Avellar;PRF-D;382;S
+vice-governador;1;3305703;_LOPESMARTINS;Lopes Martins;PRF-D;382;S
+governador;1;3305802;_OLIVEIRABOTELHO;Oliveira Botelho;PRF-D;306;S
+governador;1;3305802;_EDWIGESDEQUEIROZ;Edwiges de Queiroz;PRF;10;
+vice-governador;1;3305802;_OLIVEIRAGUIMARAES;Oliveira Guimarães;PRF-D;306;S
+vice-governador;1;3305802;_RIBEIROVELHODEAVELLAR;Ribeiro Velho de Avellar;PRF-D;306;S
+vice-governador;1;3305802;_LOPESMARTINS;Lopes Martins;PRF-D;306;S
+vice-governador;1;3305802;_BERNADINOTORRES;Bernadino Torres;PRF;10;
+vice-governador;1;3305802;_LUIZDECARVALHO;Luiz de Carvalho;PRF;10;
+vice-governador;1;3305802;_VIRGILIOFORTES;Virgilio Fortes;PRF;10;
+governador;1;3306206;_OLIVEIRABOTELHO;Oliveira Botelho;PRF-D;1042;S
+governador;1;3306206;_EDWIGESDEQUEIROZ;Edwiges de Queiroz;PRF;68;
+vice-governador;1;3306206;_OLIVEIRAGUIMARAES;Oliveira Guimarães;PRF-D;1042;S
+vice-governador;1;3306206;_RIBEIROVELHODEAVELLAR;Ribeiro Velho de Avellar;PRF-D;1066;S
+vice-governador;1;3306206;_LOPESMARTINS;Lopes Martins;PRF-D;1041;S
+vice-governador;1;3306206;_BERNADINOTORRES;Bernadino Torres;PRF;70;
+vice-governador;1;3306206;_LUIZDECARVALHO;Luiz de Carvalho;PRF;69;
+vice-governador;1;3306206;_VIRGILIOFORTES;Virgilio Fortes;PRF;45;
+governador;1;3300100;_OLIVEIRABOTELHO;Oliveira Botelho;PRF-D;392;S
+vice-governador;1;3300100;_OLIVEIRAGUIMARAES;Oliveira Guimarães;PRF-D;391;S
+vice-governador;1;3300100;_RIBEIROVELHODEAVELLAR;Ribeiro Velho de Avellar;PRF-D;391;S
+vice-governador;1;3300100;_LOPESMARTINS;Lopes Martins;PRF-D;391;S
+governador;1;3300407;_OLIVEIRABOTELHO;Oliveira Botelho;PRF-D;870;S
+governador;1;3300407;_EDWIGESDEQUEIROZ;Edwiges de Queiroz;PRF;23;
+vice-governador;1;3300407;_OLIVEIRAGUIMARAES;Oliveira Guimarães;PRF-D;870;S
+vice-governador;1;3300407;_RIBEIROVELHODEAVELLAR;Ribeiro Velho de Avellar;PRF-D;870;S
+vice-governador;1;3300407;_LOPESMARTINS;Lopes Martins;PRF-D;870;S
+vice-governador;1;3300407;_BERNADINOTORRES;Bernadino Torres;PRF;20;
+vice-governador;1;3300407;_LUIZDECARVALHO;Luiz de Carvalho;PRF;20;
+vice-governador;1;3300407;_VIRGILIOFORTES;Virgilio Fortes;PRF;20;
+governador;1;3300308;_OLIVEIRABOTELHO;Oliveira Botelho;PRF-D;752;S
+governador;1;3300308;_EDWIGESDEQUEIROZ;Edwiges de Queiroz;PRF;240;
+vice-governador;1;3300308;_OLIVEIRAGUIMARAES;Oliveira Guimarães;PRF-D;753;S
+vice-governador;1;3300308;_RIBEIROVELHODEAVELLAR;Ribeiro Velho de Avellar;PRF-D;755;S
+vice-governador;1;3300308;_LOPESMARTINS;Lopes Martins;PRF-D;752;S
+vice-governador;1;3300308;_BERNADINOTORRES;Bernadino Torres;PRF;240;
+vice-governador;1;3300308;_LUIZDECARVALHO;Luiz de Carvalho;PRF;240;
+vice-governador;1;3300308;_VIRGILIOFORTES;Virgilio Fortes;PRF;239;
+governador;1;3302601;_OLIVEIRABOTELHO;Oliveira Botelho;PRF-D;133;S
+governador;1;3302601;_EDWIGESDEQUEIROZ;Edwiges de Queiroz;PRF;48;
+vice-governador;1;3302601;_OLIVEIRAGUIMARAES;Oliveira Guimarães;PRF-D;133;S
+vice-governador;1;3302601;_RIBEIROVELHODEAVELLAR;Ribeiro Velho de Avellar;PRF-D;133;S
+vice-governador;1;3302601;_LOPESMARTINS;Lopes Martins;PRF-D;133;S
+vice-governador;1;3302601;_BERNADINOTORRES;Bernadino Torres;PRF;48;
+vice-governador;1;3302601;_LUIZDECARVALHO;Luiz de Carvalho;PRF;48;
+vice-governador;1;3302601;_VIRGILIOFORTES;Virgilio Fortes;PRF;48;
+governador;1;3303807;_OLIVEIRABOTELHO;Oliveira Botelho;PRF-D;201;S
+governador;1;3303807;_EDWIGESDEQUEIROZ;Edwiges de Queiroz;PRF;309;
+vice-governador;1;3303807;_OLIVEIRAGUIMARAES;Oliveira Guimarães;PRF-D;201;S
+vice-governador;1;3303807;_RIBEIROVELHODEAVELLAR;Ribeiro Velho de Avellar;PRF-D;201;S
+vice-governador;1;3303807;_LOPESMARTINS;Lopes Martins;PRF-D;201;S
+vice-governador;1;3303807;_BERNADINOTORRES;Bernadino Torres;PRF;309;
+vice-governador;1;3303807;_LUIZDECARVALHO;Luiz de Carvalho;PRF;309;
+vice-governador;1;3303807;_VIRGILIOFORTES;Virgilio Fortes;PRF;309;
+governador;1;3304201;_OLIVEIRABOTELHO;Oliveira Botelho;PRF-D;746;S
+governador;1;3304201;_EDWIGESDEQUEIROZ;Edwiges de Queiroz;PRF;248;
+vice-governador;1;3304201;_OLIVEIRAGUIMARAES;Oliveira Guimarães;PRF-D;744;S
+vice-governador;1;3304201;_RIBEIROVELHODEAVELLAR;Ribeiro Velho de Avellar;PRF-D;746;S
+vice-governador;1;3304201;_LOPESMARTINS;Lopes Martins;PRF-D;744;S
+vice-governador;1;3304201;_BERNADINOTORRES;Bernadino Torres;PRF;251;
+vice-governador;1;3304201;_LUIZDECARVALHO;Luiz de Carvalho;PRF;251;
+vice-governador;1;3304201;_VIRGILIOFORTES;Virgilio Fortes;PRF;251;
+governador;1;3304409;_OLIVEIRABOTELHO;Oliveira Botelho;PRF-D;206;S
+governador;1;3304409;_EDWIGESDEQUEIROZ;Edwiges de Queiroz;PRF;195;
+vice-governador;1;3304409;_OLIVEIRAGUIMARAES;Oliveira Guimarães;PRF-D;206;S
+vice-governador;1;3304409;_RIBEIROVELHODEAVELLAR;Ribeiro Velho de Avellar;PRF-D;206;S
+vice-governador;1;3304409;_LOPESMARTINS;Lopes Martins;PRF-D;206;S
+vice-governador;1;3304409;_BERNADINOTORRES;Bernadino Torres;PRF;195;
+vice-governador;1;3304409;_LUIZDECARVALHO;Luiz de Carvalho;PRF;195;
+vice-governador;1;3304409;_VIRGILIOFORTES;Virgilio Fortes;PRF;195;
+governador;1;3399902;_OLIVEIRABOTELHO;Oliveira Botelho;PRF-D;219;S
+governador;1;3399902;_EDWIGESDEQUEIROZ;Edwiges de Queiroz;PRF;2;
+vice-governador;1;3399902;_OLIVEIRAGUIMARAES;Oliveira Guimarães;PRF-D;219;S
+vice-governador;1;3399902;_RIBEIROVELHODEAVELLAR;Ribeiro Velho de Avellar;PRF-D;219;S
+vice-governador;1;3399902;_LOPESMARTINS;Lopes Martins;PRF-D;219;S
+governador;1;3304508;_OLIVEIRABOTELHO;Oliveira Botelho;PRF-D;92;S
+governador;1;3304508;_EDWIGESDEQUEIROZ;Edwiges de Queiroz;PRF;150;
+vice-governador;1;3304508;_OLIVEIRAGUIMARAES;Oliveira Guimarães;PRF-D;94;S
+vice-governador;1;3304508;_RIBEIROVELHODEAVELLAR;Ribeiro Velho de Avellar;PRF-D;95;S
+vice-governador;1;3304508;_LOPESMARTINS;Lopes Martins;PRF-D;91;S
+vice-governador;1;3304508;_BERNADINOTORRES;Bernadino Torres;PRF;151;
+vice-governador;1;3304508;_LUIZDECARVALHO;Luiz de Carvalho;PRF;147;
+vice-governador;1;3304508;_VIRGILIOFORTES;Virgilio Fortes;PRF;148;
+governador;1;3306107;_OLIVEIRABOTELHO;Oliveira Botelho;PRF-D;467;S
+governador;1;3306107;_EDWIGESDEQUEIROZ;Edwiges de Queiroz;PRF;244;
+vice-governador;1;3306107;_OLIVEIRAGUIMARAES;Oliveira Guimarães;PRF-D;458;S
+vice-governador;1;3306107;_RIBEIROVELHODEAVELLAR;Ribeiro Velho de Avellar;PRF-D;458;S
+vice-governador;1;3306107;_LOPESMARTINS;Lopes Martins;PRF-D;458;S
+vice-governador;1;3306107;_BERNADINOTORRES;Bernadino Torres;PRF;251;
+vice-governador;1;3306107;_LUIZDECARVALHO;Luiz de Carvalho;PRF;251;
+vice-governador;1;3306107;_VIRGILIOFORTES;Virgilio Fortes;PRF;251;

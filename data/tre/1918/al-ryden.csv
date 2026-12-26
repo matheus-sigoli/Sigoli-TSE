@@ -1,0 +1,139 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+governador;1;2704302;_JOSEFERNANDESBARROSLIMA;José Fernandes Barros Lima;PD-AL;1528;S
+governador;1;2704302;_MALGABINOBEZOURO;Mal. Gabino Bezouro;PRC-AL;1079;
+vice-governador;1;2704302;_JOSEPAULINODEALBUQUERQUE;José Paulino de Albuquerque;PD-AL;1512;S
+vice-governador;1;2704302;_ANTONIODEMELOMACHADO;Antônio de Melo Machado;PRC-AL;1092;
+governador;1;2704708;_JOSEFERNANDESBARROSLIMA;José Fernandes Barros Lima;PD-AL;174;S
+governador;1;2704708;_MALGABINOBEZOURO;Mal. Gabino Bezouro;PRC-AL;72;
+vice-governador;1;2704708;_JOSEPAULINODEALBUQUERQUE;José Paulino de Albuquerque;PD-AL;173;S
+vice-governador;1;2704708;_ANTONIODEMELOMACHADO;Antônio de Melo Machado;PRC-AL;71;
+governador;1;2700409;_JOSEFERNANDESBARROSLIMA;José Fernandes Barros Lima;PD-AL;212;S
+governador;1;2700409;_MALGABINOBEZOURO;Mal. Gabino Bezouro;PRC-AL;484;
+vice-governador;1;2700409;_JOSEPAULINODEALBUQUERQUE;José Paulino de Albuquerque;PD-AL;212;S
+vice-governador;1;2700409;_ANTONIODEMELOMACHADO;Antônio de Melo Machado;PRC-AL;484;
+governador;1;2700201;_JOSEFERNANDESBARROSLIMA;José Fernandes Barros Lima;PD-AL;234;S
+governador;1;2700201;_MALGABINOBEZOURO;Mal. Gabino Bezouro;PRC-AL;257;
+vice-governador;1;2700201;_JOSEPAULINODEALBUQUERQUE;José Paulino de Albuquerque;PD-AL;234;S
+vice-governador;1;2700201;_ANTONIODEMELOMACHADO;Antônio de Melo Machado;PRC-AL;257;
+governador;1;2700102;_JOSEFERNANDESBARROSLIMA;José Fernandes Barros Lima;PD-AL;107;S
+governador;1;2700102;_MALGABINOBEZOURO;Mal. Gabino Bezouro;PRC-AL;89;
+vice-governador;1;2700102;_JOSEPAULINODEALBUQUERQUE;José Paulino de Albuquerque;PD-AL;107;S
+vice-governador;1;2700102;_ANTONIODEMELOMACHADO;Antônio de Melo Machado;PRC-AL;89;
+governador;1;2799903;_JOSEFERNANDESBARROSLIMA;José Fernandes Barros Lima;PD-AL;134;S
+governador;1;2799903;_MALGABINOBEZOURO;Mal. Gabino Bezouro;PRC-AL;41;
+vice-governador;1;2799903;_JOSEPAULINODEALBUQUERQUE;José Paulino de Albuquerque;PD-AL;134;S
+vice-governador;1;2799903;_ANTONIODEMELOMACHADO;Antônio de Melo Machado;PRC-AL;41;
+governador;1;2706505;_JOSEFERNANDESBARROSLIMA;José Fernandes Barros Lima;PD-AL;153;S
+governador;1;2706505;_MALGABINOBEZOURO;Mal. Gabino Bezouro;PRC-AL;193;
+vice-governador;1;2706505;_JOSEPAULINODEALBUQUERQUE;José Paulino de Albuquerque;PD-AL;153;S
+vice-governador;1;2706505;_ANTONIODEMELOMACHADO;Antônio de Melo Machado;PRC-AL;193;
+governador;1;2702306;_JOSEFERNANDESBARROSLIMA;José Fernandes Barros Lima;PD-AL;300;S
+governador;1;2702306;_MALGABINOBEZOURO;Mal. Gabino Bezouro;PRC-AL;181;
+vice-governador;1;2702306;_JOSEPAULINODEALBUQUERQUE;José Paulino de Albuquerque;PD-AL;300;S
+vice-governador;1;2702306;_ANTONIODEMELOMACHADO;Antônio de Melo Machado;PRC-AL;181;
+governador;1;2799902;_JOSEFERNANDESBARROSLIMA;José Fernandes Barros Lima;PD-AL;162;S
+governador;1;2799902;_MALGABINOBEZOURO;Mal. Gabino Bezouro;PRC-AL;2;
+vice-governador;1;2799902;_JOSEPAULINODEALBUQUERQUE;José Paulino de Albuquerque;PD-AL;162;S
+vice-governador;1;2799902;_ANTONIODEMELOMACHADO;Antônio de Melo Machado;PRC-AL;2;
+governador;1;2702108;_JOSEFERNANDESBARROSLIMA;José Fernandes Barros Lima;PD-AL;151;S
+governador;1;2702108;_MALGABINOBEZOURO;Mal. Gabino Bezouro;PRC-AL;85;
+vice-governador;1;2702108;_JOSEPAULINODEALBUQUERQUE;José Paulino de Albuquerque;PD-AL;151;S
+vice-governador;1;2702108;_ANTONIODEMELOMACHADO;Antônio de Melo Machado;PRC-AL;85;
+governador;1;2704203;_JOSEFERNANDESBARROSLIMA;José Fernandes Barros Lima;PD-AL;159;S
+governador;1;2704203;_MALGABINOBEZOURO;Mal. Gabino Bezouro;PRC-AL;291;
+vice-governador;1;2704203;_JOSEPAULINODEALBUQUERQUE;José Paulino de Albuquerque;PD-AL;159;S
+vice-governador;1;2704203;_ANTONIODEMELOMACHADO;Antônio de Melo Machado;PRC-AL;291;
+governador;1;2704500;_JOSEFERNANDESBARROSLIMA;José Fernandes Barros Lima;PD-AL;50;S
+governador;1;2704500;_MALGABINOBEZOURO;Mal. Gabino Bezouro;PRC-AL;45;
+vice-governador;1;2704500;_JOSEPAULINODEALBUQUERQUE;José Paulino de Albuquerque;PD-AL;20;S
+vice-governador;1;2704500;_ANTONIODEMELOMACHADO;Antônio de Melo Machado;PRC-AL;75;
+governador;1;2705507;_JOSEFERNANDESBARROSLIMA;José Fernandes Barros Lima;PD-AL;377;S
+governador;1;2705507;_MALGABINOBEZOURO;Mal. Gabino Bezouro;PRC-AL;350;
+vice-governador;1;2705507;_JOSEPAULINODEALBUQUERQUE;José Paulino de Albuquerque;PD-AL;375;S
+vice-governador;1;2705507;_ANTONIODEMELOMACHADO;Antônio de Melo Machado;PRC-AL;351;
+governador;1;2706307;_JOSEFERNANDESBARROSLIMA;José Fernandes Barros Lima;PD-AL;108;S
+governador;1;2706307;_MALGABINOBEZOURO;Mal. Gabino Bezouro;PRC-AL;291;
+vice-governador;1;2706307;_JOSEPAULINODEALBUQUERQUE;José Paulino de Albuquerque;PD-AL;108;S
+vice-governador;1;2706307;_ANTONIODEMELOMACHADO;Antônio de Melo Machado;PRC-AL;291;
+governador;1;2706406;_JOSEFERNANDESBARROSLIMA;José Fernandes Barros Lima;PD-AL;172;S
+governador;1;2706406;_MALGABINOBEZOURO;Mal. Gabino Bezouro;PRC-AL;179;
+vice-governador;1;2706406;_JOSEPAULINODEALBUQUERQUE;José Paulino de Albuquerque;PD-AL;172;S
+vice-governador;1;2706406;_ANTONIODEMELOMACHADO;Antônio de Melo Machado;PRC-AL;179;
+governador;1;2701704;_JOSEFERNANDESBARROSLIMA;José Fernandes Barros Lima;PD-AL;113;S
+governador;1;2701704;_MALGABINOBEZOURO;Mal. Gabino Bezouro;PRC-AL;35;
+vice-governador;1;2701704;_JOSEPAULINODEALBUQUERQUE;José Paulino de Albuquerque;PD-AL;113;S
+vice-governador;1;2701704;_ANTONIODEMELOMACHADO;Antônio de Melo Machado;PRC-AL;35;
+governador;1;2705002;_JOSEFERNANDESBARROSLIMA;José Fernandes Barros Lima;PD-AL;313;S
+governador;1;2705002;_MALGABINOBEZOURO;Mal. Gabino Bezouro;PRC-AL;196;
+vice-governador;1;2705002;_JOSEPAULINODEALBUQUERQUE;José Paulino de Albuquerque;PD-AL;313;S
+vice-governador;1;2705002;_ANTONIODEMELOMACHADO;Antônio de Melo Machado;PRC-AL;196;
+governador;1;2706703;_JOSEFERNANDESBARROSLIMA;José Fernandes Barros Lima;PD-AL;283;S
+governador;1;2706703;_MALGABINOBEZOURO;Mal. Gabino Bezouro;PRC-AL;84;
+vice-governador;1;2706703;_JOSEPAULINODEALBUQUERQUE;José Paulino de Albuquerque;PD-AL;283;S
+vice-governador;1;2706703;_ANTONIODEMELOMACHADO;Antônio de Melo Machado;PRC-AL;84;
+governador;1;2706802;_JOSEFERNANDESBARROSLIMA;José Fernandes Barros Lima;PD-AL;87;S
+governador;1;2706802;_MALGABINOBEZOURO;Mal. Gabino Bezouro;PRC-AL;79;
+vice-governador;1;2706802;_JOSEPAULINODEALBUQUERQUE;José Paulino de Albuquerque;PD-AL;87;S
+vice-governador;1;2706802;_ANTONIODEMELOMACHADO;Antônio de Melo Machado;PRC-AL;79;
+governador;1;2706901;_JOSEFERNANDESBARROSLIMA;José Fernandes Barros Lima;PD-AL;58;S
+governador;1;2706901;_MALGABINOBEZOURO;Mal. Gabino Bezouro;PRC-AL;44;
+vice-governador;1;2706901;_JOSEPAULINODEALBUQUERQUE;José Paulino de Albuquerque;PD-AL;58;S
+vice-governador;1;2706901;_ANTONIODEMELOMACHADO;Antônio de Melo Machado;PRC-AL;44;
+governador;1;2707107;_JOSEFERNANDESBARROSLIMA;José Fernandes Barros Lima;PD-AL;147;S
+vice-governador;1;2707107;_JOSEPAULINODEALBUQUERQUE;José Paulino de Albuquerque;PD-AL;147;S
+governador;1;2707305;_JOSEFERNANDESBARROSLIMA;José Fernandes Barros Lima;PD-AL;136;S
+governador;1;2707305;_MALGABINOBEZOURO;Mal. Gabino Bezouro;PRC-AL;31;
+vice-governador;1;2707305;_JOSEPAULINODEALBUQUERQUE;José Paulino de Albuquerque;PD-AL;136;S
+vice-governador;1;2707305;_ANTONIODEMELOMACHADO;Antônio de Melo Machado;PRC-AL;31;
+governador;1;2707503;_JOSEFERNANDESBARROSLIMA;José Fernandes Barros Lima;PD-AL;157;S
+governador;1;2707503;_MALGABINOBEZOURO;Mal. Gabino Bezouro;PRC-AL;46;
+vice-governador;1;2707503;_JOSEPAULINODEALBUQUERQUE;José Paulino de Albuquerque;PD-AL;157;S
+vice-governador;1;2707503;_ANTONIODEMELOMACHADO;Antônio de Melo Machado;PRC-AL;46;
+governador;1;2707404;_JOSEFERNANDESBARROSLIMA;José Fernandes Barros Lima;PD-AL;115;S
+governador;1;2707404;_MALGABINOBEZOURO;Mal. Gabino Bezouro;PRC-AL;58;
+vice-governador;1;2707404;_JOSEPAULINODEALBUQUERQUE;José Paulino de Albuquerque;PD-AL;115;S
+vice-governador;1;2707404;_ANTONIODEMELOMACHADO;Antônio de Melo Machado;PRC-AL;58;
+governador;1;2707701;_JOSEFERNANDESBARROSLIMA;José Fernandes Barros Lima;PD-AL;339;S
+governador;1;2707701;_MALGABINOBEZOURO;Mal. Gabino Bezouro;PRC-AL;171;
+vice-governador;1;2707701;_JOSEPAULINODEALBUQUERQUE;José Paulino de Albuquerque;PD-AL;360;S
+vice-governador;1;2707701;_ANTONIODEMELOMACHADO;Antônio de Melo Machado;PRC-AL;151;
+governador;1;2708006;_JOSEFERNANDESBARROSLIMA;José Fernandes Barros Lima;PD-AL;320;S
+governador;1;2708006;_MALGABINOBEZOURO;Mal. Gabino Bezouro;PRC-AL;319;
+vice-governador;1;2708006;_JOSEPAULINODEALBUQUERQUE;José Paulino de Albuquerque;PD-AL;320;S
+vice-governador;1;2708006;_ANTONIODEMELOMACHADO;Antônio de Melo Machado;PRC-AL;319;
+governador;1;2799904;_JOSEFERNANDESBARROSLIMA;José Fernandes Barros Lima;PD-AL;94;S
+governador;1;2799904;_MALGABINOBEZOURO;Mal. Gabino Bezouro;PRC-AL;129;
+vice-governador;1;2799904;_JOSEPAULINODEALBUQUERQUE;José Paulino de Albuquerque;PD-AL;94;S
+vice-governador;1;2799904;_ANTONIODEMELOMACHADO;Antônio de Melo Machado;PRC-AL;129;
+governador;1;2708303;_JOSEFERNANDESBARROSLIMA;José Fernandes Barros Lima;PD-AL;332;S
+governador;1;2708303;_MALGABINOBEZOURO;Mal. Gabino Bezouro;PRC-AL;179;
+vice-governador;1;2708303;_JOSEPAULINODEALBUQUERQUE;José Paulino de Albuquerque;PD-AL;358;S
+vice-governador;1;2708303;_ANTONIODEMELOMACHADO;Antônio de Melo Machado;PRC-AL;161;
+governador;1;2708501;_JOSEFERNANDESBARROSLIMA;José Fernandes Barros Lima;PD-AL;223;S
+governador;1;2708501;_MALGABINOBEZOURO;Mal. Gabino Bezouro;PRC-AL;92;
+vice-governador;1;2708501;_JOSEPAULINODEALBUQUERQUE;José Paulino de Albuquerque;PD-AL;223;S
+vice-governador;1;2708501;_ANTONIODEMELOMACHADO;Antônio de Melo Machado;PRC-AL;92;
+governador;1;2708600;_JOSEFERNANDESBARROSLIMA;José Fernandes Barros Lima;PD-AL;329;S
+governador;1;2708600;_MALGABINOBEZOURO;Mal. Gabino Bezouro;PRC-AL;380;
+vice-governador;1;2708600;_JOSEPAULINODEALBUQUERQUE;José Paulino de Albuquerque;PD-AL;323;S
+vice-governador;1;2708600;_ANTONIODEMELOMACHADO;Antônio de Melo Machado;PRC-AL;386;
+governador;1;2709202;_JOSEFERNANDESBARROSLIMA;José Fernandes Barros Lima;PD-AL;99;S
+governador;1;2709202;_MALGABINOBEZOURO;Mal. Gabino Bezouro;PRC-AL;66;
+vice-governador;1;2709202;_JOSEPAULINODEALBUQUERQUE;José Paulino de Albuquerque;PD-AL;99;S
+vice-governador;1;2709202;_ANTONIODEMELOMACHADO;Antônio de Melo Machado;PRC-AL;66;
+governador;1;2703205;_JOSEFERNANDESBARROSLIMA;José Fernandes Barros Lima;PD-AL;113;S
+governador;1;2703205;_MALGABINOBEZOURO;Mal. Gabino Bezouro;PRC-AL;147;
+vice-governador;1;2703205;_JOSEPAULINODEALBUQUERQUE;José Paulino de Albuquerque;PD-AL;113;S
+vice-governador;1;2703205;_ANTONIODEMELOMACHADO;Antônio de Melo Machado;PRC-AL;147;
+governador;1;2709301;_JOSEFERNANDESBARROSLIMA;José Fernandes Barros Lima;PD-AL;419;S
+governador;1;2709301;_MALGABINOBEZOURO;Mal. Gabino Bezouro;PRC-AL;280;
+vice-governador;1;2709301;_JOSEPAULINODEALBUQUERQUE;José Paulino de Albuquerque;PD-AL;419;S
+vice-governador;1;2709301;_ANTONIODEMELOMACHADO;Antônio de Melo Machado;PRC-AL;280;
+governador;1;2709400;_JOSEFERNANDESBARROSLIMA;José Fernandes Barros Lima;PD-AL;498;S
+governador;1;2709400;_MALGABINOBEZOURO;Mal. Gabino Bezouro;PRC-AL;300;
+vice-governador;1;2709400;_JOSEPAULINODEALBUQUERQUE;José Paulino de Albuquerque;PD-AL;497;S
+vice-governador;1;2709400;_ANTONIODEMELOMACHADO;Antônio de Melo Machado;PRC-AL;301;
+governador;1;2707602;_JOSEFERNANDESBARROSLIMA;José Fernandes Barros Lima;PD-AL;121;S
+governador;1;2707602;_MALGABINOBEZOURO;Mal. Gabino Bezouro;PRC-AL;467;
+vice-governador;1;2707602;_JOSEPAULINODEALBUQUERQUE;José Paulino de Albuquerque;PD-AL;121;S
+vice-governador;1;2707602;_ANTONIODEMELOMACHADO;Antônio de Melo Machado;PRC-AL;467;

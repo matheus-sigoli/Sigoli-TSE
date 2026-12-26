@@ -1,0 +1,109 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+governador;1;2209203;_MIGUELROSA;Miguel Rosa;PRC;345;S
+vice-governador;1;2209203;_RAYMUNDOBORGES;Raymundo Borges;PRC;345;S
+governador;1;2299916;_MIGUELROSA;Miguel Rosa;PRC;274;S
+vice-governador;1;2299916;_RAYMUNDOBORGES;Raymundo Borges;PRC;274;S
+governador;1;2202901;_MIGUELROSA;Miguel Rosa;PRC;120;S
+governador;1;2202901;_CORIOLANODECARVALHO;Coriolano de Carvalho;CP;200;
+vice-governador;1;2202901;_RAYMUNDOBORGES;Raymundo Borges;PRC;120;S
+vice-governador;1;2202901;_RIBEIROGONCALVES;Ribeiro Gonçalves;CP;200;
+governador;1;2201903;_MIGUELROSA;Miguel Rosa;PRC;360;S
+governador;1;2201903;_ODYLOCOSTA;Odylo Costa;Odylo Costa;7;
+vice-governador;1;2201903;_RAYMUNDOBORGES;Raymundo Borges;PRC;360;S
+vice-governador;1;2201903;_RIBEIROGONCALVES;Ribeiro Gonçalves;CP;7;
+governador;1;2299915;_MIGUELROSA;Miguel Rosa;PRC;217;S
+vice-governador;1;2299915;_RAYMUNDOBORGES;Raymundo Borges;PRC;217;S
+governador;1;2208007;_MIGUELROSA;Miguel Rosa;PRC;835;S
+vice-governador;1;2208007;_RAYMUNDOBORGES;Raymundo Borges;PRC;835;S
+governador;1;2211100;_MIGUELROSA;Miguel Rosa;PRC;468;S
+vice-governador;1;2211100;_RAYMUNDOBORGES;Raymundo Borges;PRC;468;S
+governador;1;2299914;_MIGUELROSA;Miguel Rosa;PRC;238;S
+governador;1;2299914;_CORIOLANODECARVALHO;Coriolano de Carvalho;CP;108;
+vice-governador;1;2299914;_RAYMUNDOBORGES;Raymundo Borges;PRC;238;S
+vice-governador;1;2299914;_RIBEIROGONCALVES;Ribeiro Gonçalves;CP;108;
+governador;1;2202208;_MIGUELROSA;Miguel Rosa;PRC;431;S
+vice-governador;1;2202208;_RAYMUNDOBORGES;Raymundo Borges;PRC;431;S
+governador;1;2299913;_MIGUELROSA;Miguel Rosa;PRC;438;S
+governador;1;2299913;_CORIOLANODECARVALHO;Coriolano de Carvalho;CP;102;
+vice-governador;1;2299913;_RAYMUNDOBORGES;Raymundo Borges;PRC;398;S
+vice-governador;1;2299913;_RIBEIROGONCALVES;Ribeiro Gonçalves;CP;142;
+governador;1;2201200;_MIGUELROSA;Miguel Rosa;PRC;304;S
+vice-governador;1;2201200;_RAYMUNDOBORGES;Raymundo Borges;PRC;274;S
+vice-governador;1;2201200;_RIBEIROGONCALVES;Ribeiro Gonçalves;CP;30;
+governador;1;2299904;_MIGUELROSA;Miguel Rosa;PRC;346;S
+vice-governador;1;2299904;_RAYMUNDOBORGES;Raymundo Borges;PRC;346;S
+governador;1;2299910;_MIGUELROSA;Miguel Rosa;PRC;154;S
+vice-governador;1;2299910;_RAYMUNDOBORGES;Raymundo Borges;PRC;154;S
+governador;1;2299908;_MIGUELROSA;Miguel Rosa;PRC;320;S
+governador;1;2299908;_CORIOLANODECARVALHO;Coriolano de Carvalho;CP;200;
+vice-governador;1;2299908;_RAYMUNDOBORGES;Raymundo Borges;PRC;520;S
+governador;1;2299909;_MIGUELROSA;Miguel Rosa;PRC;351;S
+governador;1;2299909;_ODYLOCOSTA;Odylo Costa;Odylo Costa;24;
+vice-governador;1;2299909;_RAYMUNDOBORGES;Raymundo Borges;PRC;351;S
+vice-governador;1;2299909;_RIBEIROGONCALVES;Ribeiro Gonçalves;CP;24;
+governador;1;2210607;_MIGUELROSA;Miguel Rosa;PRC;909;S
+governador;1;2210607;_CORIOLANODECARVALHO;Coriolano de Carvalho;CP;221;
+vice-governador;1;2210607;_RAYMUNDOBORGES;Raymundo Borges;PRC;981;S
+vice-governador;1;2210607;_RIBEIROGONCALVES;Ribeiro Gonçalves;CP;149;
+governador;1;2207900;_MIGUELROSA;Miguel Rosa;PRC;556;S
+vice-governador;1;2207900;_RAYMUNDOBORGES;Raymundo Borges;PRC;556;S
+governador;1;2211308;_MIGUELROSA;Miguel Rosa;PRC;520;S
+vice-governador;1;2211308;_RAYMUNDOBORGES;Raymundo Borges;PRC;520;S
+governador;1;2203909;_MIGUELROSA;Miguel Rosa;PRC;475;S
+vice-governador;1;2203909;_RAYMUNDOBORGES;Raymundo Borges;PRC;474;S
+vice-governador;1;2203909;_OUTROS;Outros;Outros;1;
+governador;1;2299903;_MIGUELROSA;Miguel Rosa;PRC;438;S
+vice-governador;1;2299903;_RAYMUNDOBORGES;Raymundo Borges;PRC;438;S
+governador;1;2211001;_MIGUELROSA;Miguel Rosa;PRC;683;S
+governador;1;2211001;_CORIOLANODECARVALHO;Coriolano de Carvalho;CP;626;
+governador;1;2211001;_OUTROS;Outros;Outros;2;
+vice-governador;1;2211001;_RAYMUNDOBORGES;Raymundo Borges;PRC;683;S
+vice-governador;1;2211001;_RIBEIROGONCALVES;Ribeiro Gonçalves;CP;626;
+vice-governador;1;2211001;_OUTROS;Outros;Outros;2;
+governador;1;2299905;_MIGUELROSA;Miguel Rosa;PRC;233;S
+vice-governador;1;2299905;_RAYMUNDOBORGES;Raymundo Borges;PRC;233;S
+governador;1;2208403;_MIGUELROSA;Miguel Rosa;PRC;322;S
+governador;1;2208403;_CORIOLANODECARVALHO;Coriolano de Carvalho;CP;6;
+vice-governador;1;2208403;_RAYMUNDOBORGES;Raymundo Borges;PRC;322;S
+vice-governador;1;2208403;_RIBEIROGONCALVES;Ribeiro Gonçalves;CP;6;
+governador;1;2211209;_MIGUELROSA;Miguel Rosa;PRC;153;S
+governador;1;2211209;_CORIOLANODECARVALHO;Coriolano de Carvalho;CP;41;
+vice-governador;1;2211209;_RAYMUNDOBORGES;Raymundo Borges;PRC;153;S
+vice-governador;1;2211209;_RIBEIROGONCALVES;Ribeiro Gonçalves;CP;41;
+governador;1;2208304;_MIGUELROSA;Miguel Rosa;PRC;403;S
+governador;1;2208304;_CORIOLANODECARVALHO;Coriolano de Carvalho;CP;39;
+vice-governador;1;2208304;_RAYMUNDOBORGES;Raymundo Borges;PRC;403;S
+vice-governador;1;2208304;_RIBEIROGONCALVES;Ribeiro Gonçalves;CP;39;
+governador;1;2205201;_MIGUELROSA;Miguel Rosa;PRC;428;S
+governador;1;2205201;_CORIOLANODECARVALHO;Coriolano de Carvalho;CP;6;
+vice-governador;1;2205201;_RAYMUNDOBORGES;Raymundo Borges;PRC;428;S
+vice-governador;1;2205201;_RIBEIROGONCALVES;Ribeiro Gonçalves;CP;6;
+governador;1;2207702;_MIGUELROSA;Miguel Rosa;PRC;1012;S
+governador;1;2207702;_OUTROS;Outros;Outros;108;
+vice-governador;1;2207702;_RAYMUNDOBORGES;Raymundo Borges;PRC;1012;S
+vice-governador;1;2207702;_RIBEIROGONCALVES;Ribeiro Gonçalves;CP;108;
+governador;1;2205508;_MIGUELROSA;Miguel Rosa;PRC;167;S
+governador;1;2205508;_CORIOLANODECARVALHO;Coriolano de Carvalho;CP;20;
+vice-governador;1;2205508;_RAYMUNDOBORGES;Raymundo Borges;PRC;167;S
+vice-governador;1;2205508;_RIBEIROGONCALVES;Ribeiro Gonçalves;CP;20;
+governador;1;2299912;_MIGUELROSA;Miguel Rosa;PRC;372;S
+governador;1;2299912;_CORIOLANODECARVALHO;Coriolano de Carvalho;CP;70;
+vice-governador;1;2299912;_RAYMUNDOBORGES;Raymundo Borges;PRC;372;S
+vice-governador;1;2299912;_RIBEIROGONCALVES;Ribeiro Gonçalves;CP;70;
+governador;1;2207009;_MIGUELROSA;Miguel Rosa;PRC;672;S
+vice-governador;1;2207009;_RAYMUNDOBORGES;Raymundo Borges;PRC;672;S
+governador;1;2210003;_MIGUELROSA;Miguel Rosa;PRC;1032;S
+vice-governador;1;2210003;_RAYMUNDOBORGES;Raymundo Borges;PRC;1032;S
+governador;1;2205805;_MIGUELROSA;Miguel Rosa;PRC;416;S
+governador;1;2205805;_ODYLOCOSTA;Odylo Costa;Odylo Costa;25;
+vice-governador;1;2205805;_RAYMUNDOBORGES;Raymundo Borges;PRC;416;S
+vice-governador;1;2205805;_RIBEIROGONCALVES;Ribeiro Gonçalves;CP;25;
+governador;1;2205300;_MIGUELROSA;Miguel Rosa;PRC;347;S
+governador;1;2205300;_ODYLOCOSTA;Odylo Costa;Odylo Costa;19;
+vice-governador;1;2205300;_RAYMUNDOBORGES;Raymundo Borges;PRC;366;S
+governador;1;2299911;_MIGUELROSA;Miguel Rosa;PRC;351;S
+vice-governador;1;2299911;_RAYMUNDOBORGES;Raymundo Borges;PRC;351;S
+governador;1;2202604;_MIGUELROSA;Miguel Rosa;PRC;247;S
+governador;1;2202604;_CORIOLANODECARVALHO;Coriolano de Carvalho;CP;206;
+vice-governador;1;2202604;_RAYMUNDOBORGES;Raymundo Borges;PRC;247;S
+vice-governador;1;2202604;_RIBEIROGONCALVES;Ribeiro Gonçalves;CP;206;

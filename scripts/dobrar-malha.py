@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Sigoli.TSE — resultado por município de hoje → município da época, para os anos cuja malha é de depois da eleição
-(1835 usa a malha de 1872 e 1947 a de 1940, do acervo, scripts/extrair/malha-municipal-acervo.py; em 1960, municípios instalados logo depois da eleição). Planilhas do acervo às vezes dão o voto já repartido pelos municípios de hoje
+(1835 usa a malha de 1872, a República Velha as de 1900, 1911 e 1920 e 1947 a de 1940, do acervo, scripts/extrair/malha-municipal-acervo.py; em 1960, municípios instalados logo depois da eleição). Planilhas do acervo às vezes dão o voto já repartido pelos municípios de hoje
 (ex.: Osasco em 1947, que era distrito de São Paulo); aqui cada município que não está na malha do ano soma no
 polígono da malha que contém o seu ponto interior (pela malha do IBGE de 1985). Rodar depois de tre.py/oficial.py e
 antes de resumo-br.mjs/pintam.mjs. Uso: python3 scripts/dobrar-malha.py [--ano 1947]
@@ -9,6 +9,8 @@ antes de resumo-br.mjs/pintam.mjs. Uso: python3 scripts/dobrar-malha.py [--ano 1
 import argparse, collections, glob, gzip, json, os, re
 DISTRITO = re.compile(r'§distrito(?::([^§]*)§)?')  # marca de scripts/extrair/sp-1947.py: §distrito:Nome da época§
 MALHA = {1835: 'BR1872', 1947: 'BR1940', 1960: 'BR1960'}
+# República Velha (ADR 0098): as malhas do acervo de 1900, 1911 e 1920 (data/malhas-historicas/anos.json)
+MALHA.update({a: m for a, m in json.load(open('data/malhas-historicas/anos.json')).items() for a in [int(a)] if 1889 <= a <= 1930})
 a = argparse.ArgumentParser(); a.add_argument('--ano', type=int); a = a.parse_args()
 H = 'data/malhas-historicas'
 CODIGO_UF = {'11': 'ro', '12': 'ac', '13': 'am', '14': 'rr', '15': 'pa', '16': 'ap', '17': 'to', '21': 'ma', '22': 'pi', '23': 'ce',
@@ -38,7 +40,30 @@ def ponto(rings):  # ponto interior: meio do maior trecho horizontal na latitude
     seg = max(((xs[i + 1] - xs[i], (xs[i] + xs[i + 1]) / 2) for i in range(0, len(xs) - 1, 2)), default=(0, xs[0] if xs else 0))
     return seg[1], y
 
+def feats_2025(uf):
+    """polígonos de hoje (public/geo/uf/{uf}.json, TopoJSON): quando a malha do IBGE de 1985 não está na máquina"""
+    p = f'public/geo/uf/{uf}.json'
+    if not os.path.exists(p): return []
+    t = json.load(open(p, encoding='utf8')); tr = t.get('transform')
+    arcos = []
+    for a in t['arcs']:
+        x = y = 0; pts = []
+        for dx, dy in a:
+            if tr: x += dx; y += dy; pts.append([x * tr['scale'][0] + tr['translate'][0], y * tr['scale'][1] + tr['translate'][1]])
+            else: pts.append([dx, dy])
+        arcos.append(pts)
+    anel = lambda r: [p for k, i in enumerate(r) for p in (arcos[i] if i >= 0 else arcos[~i][::-1])[(1 if k else 0):]]
+    out = []
+    for g in t['objects']['municipios']['geometries']:
+        if g.get('type') not in ('Polygon', 'MultiPolygon'): continue
+        pols = [g['arcs']] if g['type'] == 'Polygon' else g['arcs']
+        out.append({'id': str(g['id']), 'geometry': {'type': 'MultiPolygon', 'coordinates': [[anel(r) for r in pol] for pol in pols]}})
+    return out
+
+
 def feats(m, uf):  # MT tinha o MS e GO tinha o TO
+    if m == 'BR1985' and not os.path.isdir(f'{H}/BR1985/') or (m == 'BR1985' and not glob.glob(f'{H}/BR1985/*.geojson.gz')):
+        return [f for u in [uf] + {'mt': ['ms'], 'go': ['to']}.get(uf, []) for f in feats_2025(u)]
     out = []
     for u in [uf] + {'mt': ['ms'], 'go': ['to']}.get(uf, []):
         p = f'{H}/{m}/{u}.geojson.gz'
