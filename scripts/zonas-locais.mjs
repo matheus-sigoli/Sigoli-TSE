@@ -176,7 +176,8 @@ const SEM_CADASTRO = ANO < 2010;
 const zipLocais = SEM_CADASTRO ? join(CACHE, `detalhe_votacao_secao_${ANO}.zip`) : join(CACHE, `eleitorado_local_votacao_${ANO}.zip`);
 // 2000: o detalhe por seção não traz NR_LOCAL_VOTACAO; a seção vai para o local em que a mesma seção (município,
 // zona e número) votou em 2004 (ADR 0052). Seção que não existia em 2004 fica num local sem ponto da sua zona
-const LOCAL_DE = ANO === 2000 ? 2004 : null;
+// 1998: idem, com a mesma seção em 2002 (eleição geral seguinte com local; ADR 0094)
+const LOCAL_DE = ANO === 2000 ? 2004 : ANO === 1998 ? 2002 : null;
 const zipVotos = (UF) => join(CACHE, `votacao_secao_${ANO}_${UF}.zip`);
 if (argv.includes('--baixar')) {
   await baixar(SEM_CADASTRO ? `${CDN}/detalhe_votacao_secao/detalhe_votacao_secao_${ANO}.zip` : `${CDN}/eleitorado_locais_votacao/eleitorado_local_votacao_${ANO}.zip`, zipLocais);
@@ -454,7 +455,8 @@ const localEmprestado = new Map();
 if (LOCAL_DE) {
   await lerCsvDoZip(join(CACHE, `detalhe_votacao_secao_${LOCAL_DE}.zip`), (n) => /_[A-Z]{2}\.csv$/i.test(n) && !/_(ZZ|VT)\.csv$/i.test(n), (f, c) => {
     const cargo = num(f[c.CD_CARGO]);
-    if (!new RegExp(`^\\d{2}/10/${LOCAL_DE}$`).test(String(f[c.DT_ELEICAO]).trim()) || (cargo !== 11 && cargo !== 13) || num(f[c.NR_TURNO]) !== 1) return;
+    const deMunicipal = LOCAL_DE % 4 === 0;
+    if (!new RegExp(`^\\d{2}/10/${LOCAL_DE}$`).test(String(f[c.DT_ELEICAO]).trim()) || (deMunicipal ? cargo !== 11 && cargo !== 13 : cargo !== 1 && cargo !== 3) || num(f[c.NR_TURNO]) !== 1) return;
     localEmprestado.set(`${pad5(f[c.CD_MUNICIPIO])}-${num(f[c.NR_ZONA])}-${num(f[c.NR_SECAO])}`, num(f[c.NR_LOCAL_VOTACAO]));
   });
   console.log(`seções de ${LOCAL_DE} com local: ${localEmprestado.size}`);
