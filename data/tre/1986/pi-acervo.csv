@@ -1,0 +1,697 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+governador;1;2202000;_FREITASNETO;FREITAS NETO;PFL;6453;
+governador;1;2202000;_NAZARENO;NAZARENO FONTELES;PT;217;
+governador;1;2202000;_ALBERTOSILVA;ALBERTO SILVA;PMDB;5551;S
+governador;1;2202000;#brancos;;;2191;
+governador;1;2202000;#nulos;;;702;
+governador;1;2202000;#comparecimento;;;15114;
+governador;1;2203701;_FREITASNETO;FREITAS NETO;PFL;5279;
+governador;1;2203701;_NAZARENO;NAZARENO FONTELES;PT;1793;
+governador;1;2203701;_ALBERTOSILVA;ALBERTO SILVA;PMDB;4011;S
+governador;1;2203701;#brancos;;;1421;
+governador;1;2203701;#nulos;;;597;
+governador;1;2203701;#comparecimento;;;13101;
+governador;1;2205409;_FREITASNETO;FREITAS NETO;PFL;2117;
+governador;1;2205409;_NAZARENO;NAZARENO FONTELES;PT;48;
+governador;1;2205409;_ALBERTOSILVA;ALBERTO SILVA;PMDB;1617;S
+governador;1;2205409;#brancos;;;580;
+governador;1;2205409;#nulos;;;242;
+governador;1;2205409;#comparecimento;;;4604;
+governador;1;2205706;_FREITASNETO;FREITAS NETO;PFL;2720;
+governador;1;2205706;_NAZARENO;NAZARENO FONTELES;PT;127;
+governador;1;2205706;_ALBERTOSILVA;ALBERTO SILVA;PMDB;6298;S
+governador;1;2205706;#brancos;;;1774;
+governador;1;2205706;#nulos;;;498;
+governador;1;2205706;#comparecimento;;;11417;
+governador;1;2205805;_FREITASNETO;FREITAS NETO;PFL;6765;
+governador;1;2205805;_NAZARENO;NAZARENO FONTELES;PT;170;
+governador;1;2205805;_ALBERTOSILVA;ALBERTO SILVA;PMDB;4581;S
+governador;1;2205805;#brancos;;;1522;
+governador;1;2205805;#nulos;;;366;
+governador;1;2205805;#comparecimento;;;13404;
+governador;1;2206100;_FREITASNETO;FREITAS NETO;PFL;4115;
+governador;1;2206100;_NAZARENO;NAZARENO FONTELES;PT;158;
+governador;1;2206100;_ALBERTOSILVA;ALBERTO SILVA;PMDB;1260;S
+governador;1;2206100;#brancos;;;894;
+governador;1;2206100;#nulos;;;278;
+governador;1;2206100;#comparecimento;;;6705;
+governador;1;2206803;_FREITASNETO;FREITAS NETO;PFL;1221;
+governador;1;2206803;_NAZARENO;NAZARENO FONTELES;PT;434;
+governador;1;2206803;_ALBERTOSILVA;ALBERTO SILVA;PMDB;1063;S
+governador;1;2206803;#brancos;;;259;
+governador;1;2206803;#nulos;;;204;
+governador;1;2206803;#comparecimento;;;3181;
+governador;1;2207702;_FREITASNETO;FREITAS NETO;PFL;12964;
+governador;1;2207702;_NAZARENO;NAZARENO FONTELES;PT;1107;
+governador;1;2207702;_ALBERTOSILVA;ALBERTO SILVA;PMDB;22891;S
+governador;1;2207702;#brancos;;;4045;
+governador;1;2207702;#nulos;;;1509;
+governador;1;2207702;#comparecimento;;;42516;
+governador;1;2208502;_FREITASNETO;FREITAS NETO;PFL;2201;
+governador;1;2208502;_NAZARENO;NAZARENO FONTELES;PT;316;
+governador;1;2208502;_ALBERTOSILVA;ALBERTO SILVA;PMDB;2045;S
+governador;1;2208502;#brancos;;;601;
+governador;1;2208502;#nulos;;;373;
+governador;1;2208502;#comparecimento;;;5536;
+governador;1;2200103;_FREITASNETO;FREITAS NETO;PFL;1292;
+governador;1;2200103;_NAZARENO;NAZARENO FONTELES;PT;39;
+governador;1;2200103;_ALBERTOSILVA;ALBERTO SILVA;PMDB;821;S
+governador;1;2200103;#brancos;;;295;
+governador;1;2200103;#nulos;;;97;
+governador;1;2200103;#comparecimento;;;2544;
+governador;1;2200202;_FREITASNETO;FREITAS NETO;PFL;2792;
+governador;1;2200202;_NAZARENO;NAZARENO FONTELES;PT;118;
+governador;1;2200202;_ALBERTOSILVA;ALBERTO SILVA;PMDB;2622;S
+governador;1;2200202;#brancos;;;324;
+governador;1;2200202;#nulos;;;211;
+governador;1;2200202;#comparecimento;;;6067;
+governador;1;2200509;_FREITASNETO;FREITAS NETO;PFL;3870;
+governador;1;2200509;_NAZARENO;NAZARENO FONTELES;PT;180;
+governador;1;2200509;_ALBERTOSILVA;ALBERTO SILVA;PMDB;2590;S
+governador;1;2200509;#brancos;;;773;
+governador;1;2200509;#nulos;;;326;
+governador;1;2200509;#comparecimento;;;7739;
+governador;1;2200608;_FREITASNETO;FREITAS NETO;PFL;2007;
+governador;1;2200608;_NAZARENO;NAZARENO FONTELES;PT;32;
+governador;1;2200608;_ALBERTOSILVA;ALBERTO SILVA;PMDB;1542;S
+governador;1;2200608;#brancos;;;144;
+governador;1;2200608;#nulos;;;99;
+governador;1;2200608;#comparecimento;;;3824;
+governador;1;2201002;_FREITASNETO;FREITAS NETO;PFL;1516;
+governador;1;2201002;_NAZARENO;NAZARENO FONTELES;PT;11;
+governador;1;2201002;_ALBERTOSILVA;ALBERTO SILVA;PMDB;471;S
+governador;1;2201002;#brancos;;;237;
+governador;1;2201002;#nulos;;;142;
+governador;1;2201002;#comparecimento;;;2377;
+governador;1;2201408;_FREITASNETO;FREITAS NETO;PFL;2507;
+governador;1;2201408;_NAZARENO;NAZARENO FONTELES;PT;43;
+governador;1;2201408;_ALBERTOSILVA;ALBERTO SILVA;PMDB;1362;S
+governador;1;2201408;#brancos;;;356;
+governador;1;2201408;#nulos;;;204;
+governador;1;2201408;#comparecimento;;;4472;
+governador;1;2204105;_FREITASNETO;FREITAS NETO;PFL;1341;
+governador;1;2204105;_NAZARENO;NAZARENO FONTELES;PT;11;
+governador;1;2204105;_ALBERTOSILVA;ALBERTO SILVA;PMDB;715;S
+governador;1;2204105;#brancos;;;238;
+governador;1;2204105;#nulos;;;56;
+governador;1;2204105;#comparecimento;;;2361;
+governador;1;2204600;_FREITASNETO;FREITAS NETO;PFL;1077;
+governador;1;2204600;_NAZARENO;NAZARENO FONTELES;PT;9;
+governador;1;2204600;_ALBERTOSILVA;ALBERTO SILVA;PMDB;812;S
+governador;1;2204600;#brancos;;;101;
+governador;1;2204600;#nulos;;;62;
+governador;1;2204600;#comparecimento;;;2061;
+governador;1;2206308;_FREITASNETO;FREITAS NETO;PFL;218;
+governador;1;2206308;_NAZARENO;NAZARENO FONTELES;PT;14;
+governador;1;2206308;_ALBERTOSILVA;ALBERTO SILVA;PMDB;518;S
+governador;1;2206308;#brancos;;;83;
+governador;1;2206308;#nulos;;;21;
+governador;1;2206308;#comparecimento;;;854;
+governador;1;2207504;_FREITASNETO;FREITAS NETO;PFL;3070;
+governador;1;2207504;_NAZARENO;NAZARENO FONTELES;PT;51;
+governador;1;2207504;_ALBERTOSILVA;ALBERTO SILVA;PMDB;2847;S
+governador;1;2207504;#brancos;;;600;
+governador;1;2207504;#nulos;;;223;
+governador;1;2207504;#comparecimento;;;6791;
+governador;1;2208809;_FREITASNETO;FREITAS NETO;PFL;5760;
+governador;1;2208809;_NAZARENO;NAZARENO FONTELES;PT;93;
+governador;1;2208809;_ALBERTOSILVA;ALBERTO SILVA;PMDB;2813;S
+governador;1;2208809;#brancos;;;604;
+governador;1;2208809;#nulos;;;294;
+governador;1;2208809;#comparecimento;;;9564;
+governador;1;2209807;_FREITASNETO;FREITAS NETO;PFL;1398;
+governador;1;2209807;_NAZARENO;NAZARENO FONTELES;PT;11;
+governador;1;2209807;_ALBERTOSILVA;ALBERTO SILVA;PMDB;929;S
+governador;1;2209807;#brancos;;;70;
+governador;1;2209807;#nulos;;;46;
+governador;1;2209807;#comparecimento;;;2454;
+governador;1;2210508;_FREITASNETO;FREITAS NETO;PFL;3478;
+governador;1;2210508;_NAZARENO;NAZARENO FONTELES;PT;70;
+governador;1;2210508;_ALBERTOSILVA;ALBERTO SILVA;PMDB;1806;S
+governador;1;2210508;#brancos;;;341;
+governador;1;2210508;#nulos;;;192;
+governador;1;2210508;#comparecimento;;;5887;
+governador;1;2200400;_FREITASNETO;FREITAS NETO;PFL;6289;
+governador;1;2200400;_NAZARENO;NAZARENO FONTELES;PT;1089;
+governador;1;2200400;_ALBERTOSILVA;ALBERTO SILVA;PMDB;8167;S
+governador;1;2200400;#brancos;;;2416;
+governador;1;2200400;#nulos;;;768;
+governador;1;2200400;#comparecimento;;;18729;
+governador;1;2201606;_FREITASNETO;FREITAS NETO;PFL;2940;
+governador;1;2201606;_NAZARENO;NAZARENO FONTELES;PT;65;
+governador;1;2201606;_ALBERTOSILVA;ALBERTO SILVA;PMDB;1788;S
+governador;1;2201606;#brancos;;;745;
+governador;1;2201606;#nulos;;;225;
+governador;1;2201606;#comparecimento;;;5763;
+governador;1;2203305;_FREITASNETO;FREITAS NETO;PFL;2050;
+governador;1;2203305;_NAZARENO;NAZARENO FONTELES;PT;86;
+governador;1;2203305;_ALBERTOSILVA;ALBERTO SILVA;PMDB;2616;S
+governador;1;2203305;#brancos;;;637;
+governador;1;2203305;#nulos;;;212;
+governador;1;2203305;#comparecimento;;;5601;
+governador;1;2205508;_FREITASNETO;FREITAS NETO;PFL;5532;
+governador;1;2205508;_NAZARENO;NAZARENO FONTELES;PT;86;
+governador;1;2205508;_ALBERTOSILVA;ALBERTO SILVA;PMDB;5173;S
+governador;1;2205508;#brancos;;;1196;
+governador;1;2205508;#nulos;;;470;
+governador;1;2205508;#comparecimento;;;12457;
+governador;1;2206209;_FREITASNETO;FREITAS NETO;PFL;5108;
+governador;1;2206209;_NAZARENO;NAZARENO FONTELES;PT;206;
+governador;1;2206209;_ALBERTOSILVA;ALBERTO SILVA;PMDB;4143;S
+governador;1;2206209;#brancos;;;1159;
+governador;1;2206209;#nulos;;;522;
+governador;1;2206209;#comparecimento;;;11138;
+governador;1;2206407;_FREITASNETO;FREITAS NETO;PFL;1982;
+governador;1;2206407;_NAZARENO;NAZARENO FONTELES;PT;45;
+governador;1;2206407;_ALBERTOSILVA;ALBERTO SILVA;PMDB;2510;S
+governador;1;2206407;#brancos;;;437;
+governador;1;2206407;#nulos;;;147;
+governador;1;2206407;#comparecimento;;;5121;
+governador;1;2211001;_FREITASNETO;FREITAS NETO;PFL;62051;
+governador;1;2211001;_NAZARENO;NAZARENO FONTELES;PT;6242;
+governador;1;2211001;_ALBERTOSILVA;ALBERTO SILVA;PMDB;110063;S
+governador;1;2211001;#brancos;;;13604;
+governador;1;2211001;#nulos;;;6809;
+governador;1;2211001;#comparecimento;;;198769;
+governador;1;2211100;_FREITASNETO;FREITAS NETO;PFL;6830;
+governador;1;2211100;_NAZARENO;NAZARENO FONTELES;PT;459;
+governador;1;2211100;_ALBERTOSILVA;ALBERTO SILVA;PMDB;6825;S
+governador;1;2211100;#brancos;;;2298;
+governador;1;2211100;#nulos;;;716;
+governador;1;2211100;#comparecimento;;;17128;
+governador;1;2200301;_FREITASNETO;FREITAS NETO;PFL;4109;
+governador;1;2200301;_NAZARENO;NAZARENO FONTELES;PT;123;
+governador;1;2200301;_ALBERTOSILVA;ALBERTO SILVA;PMDB;3197;S
+governador;1;2200301;#brancos;;;824;
+governador;1;2200301;#nulos;;;243;
+governador;1;2200301;#comparecimento;;;8496;
+governador;1;2201200;_FREITASNETO;FREITAS NETO;PFL;5206;
+governador;1;2201200;_NAZARENO;NAZARENO FONTELES;PT;1259;
+governador;1;2201200;_ALBERTOSILVA;ALBERTO SILVA;PMDB;9375;S
+governador;1;2201200;#brancos;;;2349;
+governador;1;2201200;#nulos;;;748;
+governador;1;2201200;#comparecimento;;;18937;
+governador;1;2201507;_FREITASNETO;FREITAS NETO;PFL;3035;
+governador;1;2201507;_NAZARENO;NAZARENO FONTELES;PT;160;
+governador;1;2201507;_ALBERTOSILVA;ALBERTO SILVA;PMDB;4250;S
+governador;1;2201507;#brancos;;;982;
+governador;1;2201507;#nulos;;;368;
+governador;1;2201507;#comparecimento;;;8795;
+governador;1;2202208;_FREITASNETO;FREITAS NETO;PFL;13869;
+governador;1;2202208;_NAZARENO;NAZARENO FONTELES;PT;1718;
+governador;1;2202208;_ALBERTOSILVA;ALBERTO SILVA;PMDB;9798;S
+governador;1;2202208;#brancos;;;3245;
+governador;1;2202208;#nulos;;;1556;
+governador;1;2202208;#comparecimento;;;30186;
+governador;1;2202406;_FREITASNETO;FREITAS NETO;PFL;2305;
+governador;1;2202406;_NAZARENO;NAZARENO FONTELES;PT;121;
+governador;1;2202406;_ALBERTOSILVA;ALBERTO SILVA;PMDB;1410;S
+governador;1;2202406;#brancos;;;577;
+governador;1;2202406;#nulos;;;199;
+governador;1;2202406;#comparecimento;;;4612;
+governador;1;2202604;_FREITASNETO;FREITAS NETO;PFL;6052;
+governador;1;2202604;_NAZARENO;NAZARENO FONTELES;PT;144;
+governador;1;2202604;_ALBERTOSILVA;ALBERTO SILVA;PMDB;4155;S
+governador;1;2202604;#brancos;;;1374;
+governador;1;2202604;#nulos;;;456;
+governador;1;2202604;#comparecimento;;;12181;
+governador;1;2202703;_FREITASNETO;FREITAS NETO;PFL;3721;
+governador;1;2202703;_NAZARENO;NAZARENO FONTELES;PT;128;
+governador;1;2202703;_ALBERTOSILVA;ALBERTO SILVA;PMDB;5144;S
+governador;1;2202703;#brancos;;;1249;
+governador;1;2202703;#nulos;;;429;
+governador;1;2202703;#comparecimento;;;10671;
+governador;1;2203420;_FREITASNETO;FREITAS NETO;PFL;1174;
+governador;1;2203420;_NAZARENO;NAZARENO FONTELES;PT;30;
+governador;1;2203420;_ALBERTOSILVA;ALBERTO SILVA;PMDB;531;S
+governador;1;2203420;#brancos;;;188;
+governador;1;2203420;#nulos;;;83;
+governador;1;2203420;#comparecimento;;;2006;
+governador;1;2207900;_FREITASNETO;FREITAS NETO;PFL;10917;
+governador;1;2207900;_NAZARENO;NAZARENO FONTELES;PT;197;
+governador;1;2207900;_ALBERTOSILVA;ALBERTO SILVA;PMDB;3127;S
+governador;1;2207900;#brancos;;;1635;
+governador;1;2207900;#nulos;;;816;
+governador;1;2207900;#comparecimento;;;16692;
+governador;1;2208304;_FREITASNETO;FREITAS NETO;PFL;4997;
+governador;1;2208304;_NAZARENO;NAZARENO FONTELES;PT;74;
+governador;1;2208304;_ALBERTOSILVA;ALBERTO SILVA;PMDB;8041;S
+governador;1;2208304;#brancos;;;1042;
+governador;1;2208304;#nulos;;;333;
+governador;1;2208304;#comparecimento;;;14487;
+governador;1;2208403;_FREITASNETO;FREITAS NETO;PFL;9903;
+governador;1;2208403;_NAZARENO;NAZARENO FONTELES;PT;495;
+governador;1;2208403;_ALBERTOSILVA;ALBERTO SILVA;PMDB;12566;S
+governador;1;2208403;#brancos;;;2474;
+governador;1;2208403;#nulos;;;864;
+governador;1;2208403;#comparecimento;;;26302;
+governador;1;2209906;_FREITASNETO;FREITAS NETO;PFL;1826;
+governador;1;2209906;_NAZARENO;NAZARENO FONTELES;PT;17;
+governador;1;2209906;_ALBERTOSILVA;ALBERTO SILVA;PMDB;1029;S
+governador;1;2209906;#brancos;;;314;
+governador;1;2209906;#nulos;;;90;
+governador;1;2209906;#comparecimento;;;3276;
+governador;1;2210409;_FREITASNETO;FREITAS NETO;PFL;4143;
+governador;1;2210409;_NAZARENO;NAZARENO FONTELES;PT;41;
+governador;1;2210409;_ALBERTOSILVA;ALBERTO SILVA;PMDB;3904;S
+governador;1;2210409;#brancos;;;959;
+governador;1;2210409;#nulos;;;509;
+governador;1;2210409;#comparecimento;;;9556;
+governador;1;2200251;_FREITASNETO;FREITAS NETO;PFL;910;
+governador;1;2200251;_NAZARENO;NAZARENO FONTELES;PT;42;
+governador;1;2200251;_ALBERTOSILVA;ALBERTO SILVA;PMDB;1507;S
+governador;1;2200251;#brancos;;;481;
+governador;1;2200251;#nulos;;;63;
+governador;1;2200251;#comparecimento;;;3003;
+governador;1;2201804;_FREITASNETO;FREITAS NETO;PFL;1416;
+governador;1;2201804;_NAZARENO;NAZARENO FONTELES;PT;44;
+governador;1;2201804;_ALBERTOSILVA;ALBERTO SILVA;PMDB;1321;S
+governador;1;2201804;#brancos;;;196;
+governador;1;2201804;#nulos;;;88;
+governador;1;2201804;#comparecimento;;;3065;
+governador;1;2203404;_FREITASNETO;FREITAS NETO;PFL;927;
+governador;1;2203404;_NAZARENO;NAZARENO FONTELES;PT;46;
+governador;1;2203404;_ALBERTOSILVA;ALBERTO SILVA;PMDB;1637;S
+governador;1;2203404;#brancos;;;322;
+governador;1;2203404;#nulos;;;115;
+governador;1;2203404;#comparecimento;;;3047;
+governador;1;2204204;_FREITASNETO;FREITAS NETO;PFL;1556;
+governador;1;2204204;_NAZARENO;NAZARENO FONTELES;PT;170;
+governador;1;2204204;_ALBERTOSILVA;ALBERTO SILVA;PMDB;1127;S
+governador;1;2204204;#brancos;;;172;
+governador;1;2204204;#nulos;;;81;
+governador;1;2204204;#comparecimento;;;3106;
+governador;1;2204303;_FREITASNETO;FREITAS NETO;PFL;3351;
+governador;1;2204303;_NAZARENO;NAZARENO FONTELES;PT;39;
+governador;1;2204303;_ALBERTOSILVA;ALBERTO SILVA;PMDB;3808;S
+governador;1;2204303;#brancos;;;623;
+governador;1;2204303;#nulos;;;271;
+governador;1;2204303;#comparecimento;;;8092;
+governador;1;2204808;_FREITASNETO;FREITAS NETO;PFL;2303;
+governador;1;2204808;_NAZARENO;NAZARENO FONTELES;PT;28;
+governador;1;2204808;_ALBERTOSILVA;ALBERTO SILVA;PMDB;445;S
+governador;1;2204808;#brancos;;;457;
+governador;1;2204808;#nulos;;;121;
+governador;1;2204808;#comparecimento;;;3354;
+governador;1;2205003;_FREITASNETO;FREITAS NETO;PFL;4304;
+governador;1;2205003;_NAZARENO;NAZARENO FONTELES;PT;267;
+governador;1;2205003;_ALBERTOSILVA;ALBERTO SILVA;PMDB;1158;S
+governador;1;2205003;#brancos;;;1117;
+governador;1;2205003;#nulos;;;458;
+governador;1;2205003;#comparecimento;;;7304;
+governador;1;2205201;_FREITASNETO;FREITAS NETO;PFL;4779;
+governador;1;2205201;_NAZARENO;NAZARENO FONTELES;PT;90;
+governador;1;2205201;_ALBERTOSILVA;ALBERTO SILVA;PMDB;4513;S
+governador;1;2205201;#brancos;;;1752;
+governador;1;2205201;#nulos;;;611;
+governador;1;2205201;#comparecimento;;;11745;
+governador;1;2206506;_FREITASNETO;FREITAS NETO;PFL;1673;
+governador;1;2206506;_NAZARENO;NAZARENO FONTELES;PT;36;
+governador;1;2206506;_ALBERTOSILVA;ALBERTO SILVA;PMDB;1658;S
+governador;1;2206506;#brancos;;;270;
+governador;1;2206506;#nulos;;;175;
+governador;1;2206506;#comparecimento;;;3812;
+governador;1;2207009;_FREITASNETO;FREITAS NETO;PFL;7293;
+governador;1;2207009;_NAZARENO;NAZARENO FONTELES;PT;187;
+governador;1;2207009;_ALBERTOSILVA;ALBERTO SILVA;PMDB;10091;S
+governador;1;2207009;#brancos;;;2409;
+governador;1;2207009;#nulos;;;678;
+governador;1;2207009;#comparecimento;;;20658;
+governador;1;2207207;_FREITASNETO;FREITAS NETO;PFL;4126;
+governador;1;2207207;_NAZARENO;NAZARENO FONTELES;PT;89;
+governador;1;2207207;_ALBERTOSILVA;ALBERTO SILVA;PMDB;2957;S
+governador;1;2207207;#brancos;;;879;
+governador;1;2207207;#nulos;;;407;
+governador;1;2207207;#comparecimento;;;8458;
+governador;1;2208007;_FREITASNETO;FREITAS NETO;PFL;14182;
+governador;1;2208007;_NAZARENO;NAZARENO FONTELES;PT;594;
+governador;1;2208007;_ALBERTOSILVA;ALBERTO SILVA;PMDB;13948;S
+governador;1;2208007;#brancos;;;4211;
+governador;1;2208007;#nulos;;;1759;
+governador;1;2208007;#comparecimento;;;34694;
+governador;1;2208205;_FREITASNETO;FREITAS NETO;PFL;851;
+governador;1;2208205;_NAZARENO;NAZARENO FONTELES;PT;153;
+governador;1;2208205;_ALBERTOSILVA;ALBERTO SILVA;PMDB;4413;S
+governador;1;2208205;#brancos;;;462;
+governador;1;2208205;#nulos;;;122;
+governador;1;2208205;#comparecimento;;;6001;
+governador;1;2209104;_FREITASNETO;FREITAS NETO;PFL;2071;
+governador;1;2209104;_NAZARENO;NAZARENO FONTELES;PT;26;
+governador;1;2209104;_ALBERTOSILVA;ALBERTO SILVA;PMDB;1639;S
+governador;1;2209104;#brancos;;;445;
+governador;1;2209104;#nulos;;;156;
+governador;1;2209104;#comparecimento;;;4337;
+governador;1;2209401;_FREITASNETO;FREITAS NETO;PFL;1619;
+governador;1;2209401;_NAZARENO;NAZARENO FONTELES;PT;15;
+governador;1;2209401;_ALBERTOSILVA;ALBERTO SILVA;PMDB;530;S
+governador;1;2209401;#brancos;;;108;
+governador;1;2209401;#nulos;;;57;
+governador;1;2209401;#comparecimento;;;2329;
+governador;1;2209500;_FREITASNETO;FREITAS NETO;PFL;1842;
+governador;1;2209500;_NAZARENO;NAZARENO FONTELES;PT;13;
+governador;1;2209500;_ALBERTOSILVA;ALBERTO SILVA;PMDB;202;S
+governador;1;2209500;#brancos;;;294;
+governador;1;2209500;#nulos;;;121;
+governador;1;2209500;#comparecimento;;;2472;
+governador;1;2210201;_FREITASNETO;FREITAS NETO;PFL;1110;
+governador;1;2210201;_NAZARENO;NAZARENO FONTELES;PT;24;
+governador;1;2210201;_ALBERTOSILVA;ALBERTO SILVA;PMDB;1522;S
+governador;1;2210201;#brancos;;;295;
+governador;1;2210201;#nulos;;;97;
+governador;1;2210201;#comparecimento;;;3048;
+governador;1;2210300;_FREITASNETO;FREITAS NETO;PFL;2066;
+governador;1;2210300;_NAZARENO;NAZARENO FONTELES;PT;34;
+governador;1;2210300;_ALBERTOSILVA;ALBERTO SILVA;PMDB;1882;S
+governador;1;2210300;#brancos;;;287;
+governador;1;2210300;#nulos;;;132;
+governador;1;2210300;#comparecimento;;;4401;
+governador;1;2210706;_FREITASNETO;FREITAS NETO;PFL;4927;
+governador;1;2210706;_NAZARENO;NAZARENO FONTELES;PT;264;
+governador;1;2210706;_ALBERTOSILVA;ALBERTO SILVA;PMDB;2278;S
+governador;1;2210706;#brancos;;;1353;
+governador;1;2210706;#nulos;;;317;
+governador;1;2210706;#comparecimento;;;9139;
+governador;1;2200806;_FREITASNETO;FREITAS NETO;PFL;1277;
+governador;1;2200806;_NAZARENO;NAZARENO FONTELES;PT;6;
+governador;1;2200806;_ALBERTOSILVA;ALBERTO SILVA;PMDB;523;S
+governador;1;2200806;#brancos;;;153;
+governador;1;2200806;#nulos;;;37;
+governador;1;2200806;#comparecimento;;;1996;
+governador;1;2201705;_FREITASNETO;FREITAS NETO;PFL;2505;
+governador;1;2201705;_NAZARENO;NAZARENO FONTELES;PT;11;
+governador;1;2201705;_ALBERTOSILVA;ALBERTO SILVA;PMDB;798;S
+governador;1;2201705;#brancos;;;222;
+governador;1;2201705;#nulos;;;111;
+governador;1;2201705;#comparecimento;;;3647;
+governador;1;2203602;_FREITASNETO;FREITAS NETO;PFL;1508;
+governador;1;2203602;_NAZARENO;NAZARENO FONTELES;PT;14;
+governador;1;2203602;_ALBERTOSILVA;ALBERTO SILVA;PMDB;1336;S
+governador;1;2203602;#brancos;;;186;
+governador;1;2203602;#nulos;;;99;
+governador;1;2203602;#comparecimento;;;3143;
+governador;1;2203800;_FREITASNETO;FREITAS NETO;PFL;1024;
+governador;1;2203800;_NAZARENO;NAZARENO FONTELES;PT;6;
+governador;1;2203800;_ALBERTOSILVA;ALBERTO SILVA;PMDB;779;S
+governador;1;2203800;#brancos;;;131;
+governador;1;2203800;#nulos;;;46;
+governador;1;2203800;#comparecimento;;;1986;
+governador;1;2203909;_FREITASNETO;FREITAS NETO;PFL;6113;
+governador;1;2203909;_NAZARENO;NAZARENO FONTELES;PT;371;
+governador;1;2203909;_ALBERTOSILVA;ALBERTO SILVA;PMDB;9902;S
+governador;1;2203909;#brancos;;;1453;
+governador;1;2203909;#nulos;;;576;
+governador;1;2203909;#comparecimento;;;18415;
+governador;1;2204501;_FREITASNETO;FREITAS NETO;PFL;1731;
+governador;1;2204501;_NAZARENO;NAZARENO FONTELES;PT;45;
+governador;1;2204501;_ALBERTOSILVA;ALBERTO SILVA;PMDB;1776;S
+governador;1;2204501;#brancos;;;283;
+governador;1;2204501;#nulos;;;110;
+governador;1;2204501;#comparecimento;;;3945;
+governador;1;2205102;_FREITASNETO;FREITAS NETO;PFL;2457;
+governador;1;2205102;_NAZARENO;NAZARENO FONTELES;PT;34;
+governador;1;2205102;_ALBERTOSILVA;ALBERTO SILVA;PMDB;2127;S
+governador;1;2205102;#brancos;;;348;
+governador;1;2205102;#nulos;;;125;
+governador;1;2205102;#comparecimento;;;5091;
+governador;1;2205300;_FREITASNETO;FREITAS NETO;PFL;1653;
+governador;1;2205300;_NAZARENO;NAZARENO FONTELES;PT;21;
+governador;1;2205300;_ALBERTOSILVA;ALBERTO SILVA;PMDB;1388;S
+governador;1;2205300;#brancos;;;285;
+governador;1;2205300;#nulos;;;147;
+governador;1;2205300;#comparecimento;;;3494;
+governador;1;2205607;_FREITASNETO;FREITAS NETO;PFL;1886;
+governador;1;2205607;_NAZARENO;NAZARENO FONTELES;PT;6;
+governador;1;2205607;_ALBERTOSILVA;ALBERTO SILVA;PMDB;607;S
+governador;1;2205607;#brancos;;;90;
+governador;1;2205607;#nulos;;;41;
+governador;1;2205607;#comparecimento;;;2630;
+governador;1;2205904;_FREITASNETO;FREITAS NETO;PFL;1427;
+governador;1;2205904;_NAZARENO;NAZARENO FONTELES;PT;6;
+governador;1;2205904;_ALBERTOSILVA;ALBERTO SILVA;PMDB;719;S
+governador;1;2205904;#brancos;;;157;
+governador;1;2205904;#nulos;;;80;
+governador;1;2205904;#comparecimento;;;2389;
+governador;1;2206001;_FREITASNETO;FREITAS NETO;PFL;1632;
+governador;1;2206001;_NAZARENO;NAZARENO FONTELES;PT;8;
+governador;1;2206001;_ALBERTOSILVA;ALBERTO SILVA;PMDB;449;S
+governador;1;2206001;#brancos;;;132;
+governador;1;2206001;#nulos;;;58;
+governador;1;2206001;#comparecimento;;;2279;
+governador;1;2206704;_FREITASNETO;FREITAS NETO;PFL;2345;
+governador;1;2206704;_NAZARENO;NAZARENO FONTELES;PT;17;
+governador;1;2206704;_ALBERTOSILVA;ALBERTO SILVA;PMDB;500;S
+governador;1;2206704;#brancos;;;426;
+governador;1;2206704;#nulos;;;90;
+governador;1;2206704;#comparecimento;;;3378;
+governador;1;2209005;_FREITASNETO;FREITAS NETO;PFL;2034;
+governador;1;2209005;_NAZARENO;NAZARENO FONTELES;PT;14;
+governador;1;2209005;_ALBERTOSILVA;ALBERTO SILVA;PMDB;1493;S
+governador;1;2209005;#brancos;;;326;
+governador;1;2209005;#nulos;;;135;
+governador;1;2209005;#comparecimento;;;4002;
+governador;1;2209708;_FREITASNETO;FREITAS NETO;PFL;1904;
+governador;1;2209708;_NAZARENO;NAZARENO FONTELES;PT;13;
+governador;1;2209708;_ALBERTOSILVA;ALBERTO SILVA;PMDB;810;S
+governador;1;2209708;#brancos;;;267;
+governador;1;2209708;#nulos;;;87;
+governador;1;2209708;#comparecimento;;;3081;
+governador;1;2210102;_FREITASNETO;FREITAS NETO;PFL;1435;
+governador;1;2210102;_NAZARENO;NAZARENO FONTELES;PT;12;
+governador;1;2210102;_ALBERTOSILVA;ALBERTO SILVA;PMDB;549;S
+governador;1;2210102;#brancos;;;216;
+governador;1;2210102;#nulos;;;100;
+governador;1;2210102;#comparecimento;;;2312;
+governador;1;2200905;_FREITASNETO;FREITAS NETO;PFL;2229;
+governador;1;2200905;_NAZARENO;NAZARENO FONTELES;PT;31;
+governador;1;2200905;_ALBERTOSILVA;ALBERTO SILVA;PMDB;1385;S
+governador;1;2200905;#brancos;;;471;
+governador;1;2200905;#nulos;;;263;
+governador;1;2200905;#comparecimento;;;4379;
+governador;1;2203503;_FREITASNETO;FREITAS NETO;PFL;4879;
+governador;1;2203503;_NAZARENO;NAZARENO FONTELES;PT;43;
+governador;1;2203503;_ALBERTOSILVA;ALBERTO SILVA;PMDB;2126;S
+governador;1;2203503;#brancos;;;740;
+governador;1;2203503;#nulos;;;314;
+governador;1;2203503;#comparecimento;;;8102;
+governador;1;2204006;_FREITASNETO;FREITAS NETO;PFL;1579;
+governador;1;2204006;_NAZARENO;NAZARENO FONTELES;PT;16;
+governador;1;2204006;_ALBERTOSILVA;ALBERTO SILVA;PMDB;1184;S
+governador;1;2204006;#brancos;;;237;
+governador;1;2204006;#nulos;;;88;
+governador;1;2204006;#comparecimento;;;3104;
+governador;1;2204709;_FREITASNETO;FREITAS NETO;PFL;2814;
+governador;1;2204709;_NAZARENO;NAZARENO FONTELES;PT;36;
+governador;1;2204709;_ALBERTOSILVA;ALBERTO SILVA;PMDB;2354;S
+governador;1;2204709;#brancos;;;491;
+governador;1;2204709;#nulos;;;281;
+governador;1;2204709;#comparecimento;;;5976;
+governador;1;2206902;_FREITASNETO;FREITAS NETO;PFL;2243;
+governador;1;2206902;_NAZARENO;NAZARENO FONTELES;PT;77;
+governador;1;2206902;_ALBERTOSILVA;ALBERTO SILVA;PMDB;365;S
+governador;1;2206902;#brancos;;;504;
+governador;1;2206902;#nulos;;;321;
+governador;1;2206902;#comparecimento;;;3510;
+governador;1;2208106;_FREITASNETO;FREITAS NETO;PFL;2371;
+governador;1;2208106;_NAZARENO;NAZARENO FONTELES;PT;183;
+governador;1;2208106;_ALBERTOSILVA;ALBERTO SILVA;PMDB;1312;S
+governador;1;2208106;#brancos;;;304;
+governador;1;2208106;#nulos;;;146;
+governador;1;2208106;#comparecimento;;;4316;
+governador;1;2208601;_FREITASNETO;FREITAS NETO;PFL;1318;
+governador;1;2208601;_NAZARENO;NAZARENO FONTELES;PT;9;
+governador;1;2208601;_ALBERTOSILVA;ALBERTO SILVA;PMDB;139;S
+governador;1;2208601;#brancos;;;85;
+governador;1;2208601;#nulos;;;27;
+governador;1;2208601;#comparecimento;;;1578;
+governador;1;2209609;_FREITASNETO;FREITAS NETO;PFL;2459;
+governador;1;2209609;_NAZARENO;NAZARENO FONTELES;PT;25;
+governador;1;2209609;_ALBERTOSILVA;ALBERTO SILVA;PMDB;721;S
+governador;1;2209609;#brancos;;;317;
+governador;1;2209609;#nulos;;;81;
+governador;1;2209609;#comparecimento;;;3603;
+governador;1;2211308;_FREITASNETO;FREITAS NETO;PFL;4883;
+governador;1;2211308;_NAZARENO;NAZARENO FONTELES;PT;140;
+governador;1;2211308;_ALBERTOSILVA;ALBERTO SILVA;PMDB;2967;S
+governador;1;2211308;#brancos;;;740;
+governador;1;2211308;#nulos;;;850;
+governador;1;2211308;#comparecimento;;;9580;
+governador;1;2211407;_FREITASNETO;FREITAS NETO;PFL;2513;
+governador;1;2211407;_NAZARENO;NAZARENO FONTELES;PT;33;
+governador;1;2211407;_ALBERTOSILVA;ALBERTO SILVA;PMDB;555;S
+governador;1;2211407;#brancos;;;344;
+governador;1;2211407;#nulos;;;146;
+governador;1;2211407;#comparecimento;;;3591;
+governador;1;2208908;_FREITASNETO;FREITAS NETO;PFL;2103;
+governador;1;2208908;_NAZARENO;NAZARENO FONTELES;PT;12;
+governador;1;2208908;_ALBERTOSILVA;ALBERTO SILVA;PMDB;2017;S
+governador;1;2208908;#brancos;;;595;
+governador;1;2208908;#nulos;;;115;
+governador;1;2208908;#comparecimento;;;4842;
+governador;1;2209203;_FREITASNETO;FREITAS NETO;PFL;900;
+governador;1;2209203;_NAZARENO;NAZARENO FONTELES;PT;13;
+governador;1;2209203;_ALBERTOSILVA;ALBERTO SILVA;PMDB;1084;S
+governador;1;2209203;#brancos;;;257;
+governador;1;2209203;#nulos;;;69;
+governador;1;2209203;#comparecimento;;;2323;
+governador;1;2211209;_FREITASNETO;FREITAS NETO;PFL;3105;
+governador;1;2211209;_NAZARENO;NAZARENO FONTELES;PT;28;
+governador;1;2211209;_ALBERTOSILVA;ALBERTO SILVA;PMDB;2579;S
+governador;1;2211209;#brancos;;;530;
+governador;1;2211209;#nulos;;;147;
+governador;1;2211209;#comparecimento;;;6389;
+governador;1;2201101;_FREITASNETO;FREITAS NETO;PFL;1381;
+governador;1;2201101;_NAZARENO;NAZARENO FONTELES;PT;59;
+governador;1;2201101;_ALBERTOSILVA;ALBERTO SILVA;PMDB;2464;S
+governador;1;2201101;#brancos;;;622;
+governador;1;2201101;#nulos;;;169;
+governador;1;2201101;#comparecimento;;;4695;
+governador;1;2201309;_FREITASNETO;FREITAS NETO;PFL;643;
+governador;1;2201309;_NAZARENO;NAZARENO FONTELES;PT;5;
+governador;1;2201309;_ALBERTOSILVA;ALBERTO SILVA;PMDB;574;S
+governador;1;2201309;#brancos;;;157;
+governador;1;2201309;#nulos;;;250;
+governador;1;2201309;#comparecimento;;;1629;
+governador;1;2202901;_FREITASNETO;FREITAS NETO;PFL;4046;
+governador;1;2202901;_NAZARENO;NAZARENO FONTELES;PT;54;
+governador;1;2202901;_ALBERTOSILVA;ALBERTO SILVA;PMDB;4465;S
+governador;1;2202901;#brancos;;;1135;
+governador;1;2202901;#nulos;;;394;
+governador;1;2202901;#comparecimento;;;10094;
+governador;1;2203008;_FREITASNETO;FREITAS NETO;PFL;1196;
+governador;1;2203008;_NAZARENO;NAZARENO FONTELES;PT;5;
+governador;1;2203008;_ALBERTOSILVA;ALBERTO SILVA;PMDB;789;S
+governador;1;2203008;#brancos;;;187;
+governador;1;2203008;#nulos;;;85;
+governador;1;2203008;#comparecimento;;;2262;
+governador;1;2203206;_FREITASNETO;FREITAS NETO;PFL;1668;
+governador;1;2203206;_NAZARENO;NAZARENO FONTELES;PT;21;
+governador;1;2203206;_ALBERTOSILVA;ALBERTO SILVA;PMDB;2700;S
+governador;1;2203206;#brancos;;;419;
+governador;1;2203206;#nulos;;;127;
+governador;1;2203206;#comparecimento;;;4935;
+governador;1;2204402;_FREITASNETO;FREITAS NETO;PFL;1079;
+governador;1;2204402;_NAZARENO;NAZARENO FONTELES;PT;40;
+governador;1;2204402;_ALBERTOSILVA;ALBERTO SILVA;PMDB;1840;S
+governador;1;2204402;#brancos;;;377;
+governador;1;2204402;#nulos;;;168;
+governador;1;2204402;#comparecimento;;;3504;
+governador;1;2206605;_FREITASNETO;FREITAS NETO;PFL;2461;
+governador;1;2206605;_NAZARENO;NAZARENO FONTELES;PT;31;
+governador;1;2206605;_ALBERTOSILVA;ALBERTO SILVA;PMDB;929;S
+governador;1;2206605;#brancos;;;368;
+governador;1;2206605;#nulos;;;136;
+governador;1;2206605;#comparecimento;;;3925;
+governador;1;2207603;_FREITASNETO;FREITAS NETO;PFL;2068;
+governador;1;2207603;_NAZARENO;NAZARENO FONTELES;PT;29;
+governador;1;2207603;_ALBERTOSILVA;ALBERTO SILVA;PMDB;1383;S
+governador;1;2207603;#brancos;;;610;
+governador;1;2207603;#nulos;;;173;
+governador;1;2207603;#comparecimento;;;4263;
+governador;1;2200707;_FREITASNETO;FREITAS NETO;PFL;1634;
+governador;1;2200707;_NAZARENO;NAZARENO FONTELES;PT;36;
+governador;1;2200707;_ALBERTOSILVA;ALBERTO SILVA;PMDB;1957;S
+governador;1;2200707;#brancos;;;329;
+governador;1;2200707;#nulos;;;136;
+governador;1;2200707;#comparecimento;;;4092;
+governador;1;2202109;_FREITASNETO;FREITAS NETO;PFL;1648;
+governador;1;2202109;_NAZARENO;NAZARENO FONTELES;PT;6;
+governador;1;2202109;_ALBERTOSILVA;ALBERTO SILVA;PMDB;602;S
+governador;1;2202109;#brancos;;;221;
+governador;1;2202109;#nulos;;;97;
+governador;1;2202109;#comparecimento;;;2574;
+governador;1;2202307;_FREITASNETO;FREITAS NETO;PFL;4848;
+governador;1;2202307;_NAZARENO;NAZARENO FONTELES;PT;43;
+governador;1;2202307;_ALBERTOSILVA;ALBERTO SILVA;PMDB;5469;S
+governador;1;2202307;#brancos;;;758;
+governador;1;2202307;#nulos;;;339;
+governador;1;2202307;#comparecimento;;;11457;
+governador;1;2202505;_FREITASNETO;FREITAS NETO;PFL;1626;
+governador;1;2202505;_NAZARENO;NAZARENO FONTELES;PT;35;
+governador;1;2202505;_ALBERTOSILVA;ALBERTO SILVA;PMDB;1943;S
+governador;1;2202505;#brancos;;;318;
+governador;1;2202505;#nulos;;;132;
+governador;1;2202505;#comparecimento;;;4054;
+governador;1;2202802;_FREITASNETO;FREITAS NETO;PFL;1809;
+governador;1;2202802;_NAZARENO;NAZARENO FONTELES;PT;35;
+governador;1;2202802;_ALBERTOSILVA;ALBERTO SILVA;PMDB;1367;S
+governador;1;2202802;#brancos;;;398;
+governador;1;2202802;#nulos;;;128;
+governador;1;2202802;#comparecimento;;;3737;
+governador;1;2203354;_FREITASNETO;FREITAS NETO;PFL;2209;
+governador;1;2203354;_NAZARENO;NAZARENO FONTELES;PT;18;
+governador;1;2203354;_ALBERTOSILVA;ALBERTO SILVA;PMDB;1971;S
+governador;1;2203354;#brancos;;;458;
+governador;1;2203354;#nulos;;;106;
+governador;1;2203354;#comparecimento;;;4762;
+governador;1;2204907;_FREITASNETO;FREITAS NETO;PFL;1696;
+governador;1;2204907;_NAZARENO;NAZARENO FONTELES;PT;36;
+governador;1;2204907;_ALBERTOSILVA;ALBERTO SILVA;PMDB;1025;S
+governador;1;2204907;#brancos;;;386;
+governador;1;2204907;#nulos;;;129;
+governador;1;2204907;#comparecimento;;;3272;
+governador;1;2207306;_FREITASNETO;FREITAS NETO;PFL;1531;
+governador;1;2207306;_NAZARENO;NAZARENO FONTELES;PT;4;
+governador;1;2207306;_ALBERTOSILVA;ALBERTO SILVA;PMDB;378;S
+governador;1;2207306;#brancos;;;209;
+governador;1;2207306;#nulos;;;78;
+governador;1;2207306;#comparecimento;;;2200;
+governador;1;2207801;_FREITASNETO;FREITAS NETO;PFL;4534;
+governador;1;2207801;_NAZARENO;NAZARENO FONTELES;PT;617;
+governador;1;2207801;_ALBERTOSILVA;ALBERTO SILVA;PMDB;6468;S
+governador;1;2207801;#brancos;;;2497;
+governador;1;2207801;#nulos;;;814;
+governador;1;2207801;#comparecimento;;;14930;
+governador;1;2210003;_FREITASNETO;FREITAS NETO;PFL;3925;
+governador;1;2210003;_NAZARENO;NAZARENO FONTELES;PT;141;
+governador;1;2210003;_ALBERTOSILVA;ALBERTO SILVA;PMDB;9059;S
+governador;1;2210003;#brancos;;;1974;
+governador;1;2210003;#nulos;;;457;
+governador;1;2210003;#comparecimento;;;15556;
+governador;1;2210607;_FREITASNETO;FREITAS NETO;PFL;8903;
+governador;1;2210607;_NAZARENO;NAZARENO FONTELES;PT;196;
+governador;1;2210607;_ALBERTOSILVA;ALBERTO SILVA;PMDB;8856;S
+governador;1;2210607;#brancos;;;2043;
+governador;1;2210607;#nulos;;;540;
+governador;1;2210607;#comparecimento;;;20538;
+governador;1;2210805;_FREITASNETO;FREITAS NETO;PFL;2488;
+governador;1;2210805;_NAZARENO;NAZARENO FONTELES;PT;36;
+governador;1;2210805;_ALBERTOSILVA;ALBERTO SILVA;PMDB;2836;S
+governador;1;2210805;#brancos;;;508;
+governador;1;2210805;#nulos;;;204;
+governador;1;2210805;#comparecimento;;;6072;
+governador;1;2210904;_FREITASNETO;FREITAS NETO;PFL;1441;
+governador;1;2210904;_NAZARENO;NAZARENO FONTELES;PT;9;
+governador;1;2210904;_ALBERTOSILVA;ALBERTO SILVA;PMDB;428;S
+governador;1;2210904;#brancos;;;206;
+governador;1;2210904;#nulos;;;67;
+governador;1;2210904;#comparecimento;;;2151;
+governador;1;2201903;_FREITASNETO;FREITAS NETO;PFL;2939;
+governador;1;2201903;_NAZARENO;NAZARENO FONTELES;PT;53;
+governador;1;2201903;_ALBERTOSILVA;ALBERTO SILVA;PMDB;3198;S
+governador;1;2201903;#brancos;;;963;
+governador;1;2201903;#nulos;;;322;
+governador;1;2201903;#comparecimento;;;7475;
+governador;1;2203107;_FREITASNETO;FREITAS NETO;PFL;1797;
+governador;1;2203107;_NAZARENO;NAZARENO FONTELES;PT;31;
+governador;1;2203107;_ALBERTOSILVA;ALBERTO SILVA;PMDB;1863;S
+governador;1;2203107;#brancos;;;386;
+governador;1;2203107;#nulos;;;185;
+governador;1;2203107;#comparecimento;;;4262;
+governador;1;2207405;_FREITASNETO;FREITAS NETO;PFL;1029;
+governador;1;2207405;_NAZARENO;NAZARENO FONTELES;PT;9;
+governador;1;2207405;_ALBERTOSILVA;ALBERTO SILVA;PMDB;617;S
+governador;1;2207405;#brancos;;;154;
+governador;1;2207405;#nulos;;;85;
+governador;1;2207405;#comparecimento;;;1894;
+governador;1;2208700;_FREITASNETO;FREITAS NETO;PFL;1948;
+governador;1;2208700;_NAZARENO;NAZARENO FONTELES;PT;9;
+governador;1;2208700;_ALBERTOSILVA;ALBERTO SILVA;PMDB;446;S
+governador;1;2208700;#brancos;;;283;
+governador;1;2208700;#nulos;;;95;
+governador;1;2208700;#comparecimento;;;2781;
+governador;1;2209302;_FREITASNETO;FREITAS NETO;PFL;1110;
+governador;1;2209302;_NAZARENO;NAZARENO FONTELES;PT;5;
+governador;1;2209302;_ALBERTOSILVA;ALBERTO SILVA;PMDB;434;S
+governador;1;2209302;#brancos;;;191;
+governador;1;2209302;#nulos;;;66;
+governador;1;2209302;#comparecimento;;;1806;
