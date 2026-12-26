@@ -153,4 +153,4 @@ for cargo, txt, cands in (('governador', GOV, CG), ('senador', SEN, CS)):
         for (n, nm, p), x in zip(cands, v): linhas.append((cargo, 1, ib, n, nm, p, x))
         linhas += [(cargo, 1, ib, '#brancos', '', '', v[5]), (cargo, 1, ib, '#nulos', '', '', v[6]), (cargo, 1, ib, '#comparecimento', '', '', v[7])]
 gravar('data/tre/1982/rj-acervo.csv', linhas, {('governador', '_BRIZOLA'), ('senador', '_PDT')},
-       'Acervo de Ryden — TRE-RJ, votos apurados por zona eleitoral (capital) e por município, eleições de 15/11/1982 (resposta ao pedido de informação 28349; Senador por partido)')
+       'Acervo Sigoli.TSE — TRE-RJ, votos apurados por zona eleitoral (capital) e por município, eleições de 15/11/1982 (resposta ao pedido de informação 28349; Senador por partido)')

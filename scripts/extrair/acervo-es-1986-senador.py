@@ -80,5 +80,5 @@ for l in DADOS.strip().splitlines():
     linhas += [('senador', 1, ib, '#brancos', '', '', v[4]), ('senador', 1, ib, '#nulos', '', '', v[5]),
                ('senador', 1, ib, '#comparecimento', '', '', v[6] // 2), ('senador', 1, ib, '#eleitorado', '', '', v[7])]
 gravar('data/tre/1986/es-acervo.csv', linhas, {('senador', '_COLIGPMDB')},
-       'Acervo de Ryden — TRE-ES, «Resultado oficial – Eleições 1986», Senado Federal por município (votos por partido/coligação; '
+       'Acervo Sigoli.TSE — TRE-ES, «Resultado oficial – Eleições 1986», Senado Federal por município (votos por partido/coligação; '
        'eleitos Gerson Camata e João Calmon, da Coligação do PMDB)')
