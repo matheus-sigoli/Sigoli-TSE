@@ -149,10 +149,10 @@ function Filtros(p: Props) {
     const l = gruposRegiao.filter((r) => atual.has(r.s)).map((r) => r.s);
     p.aoMudarRegiao(l.length && l.length < gruposRegiao.length ? l.join(',') : null);
   };
-  const comRegiao = !!(p.regiaoSelecionada || p.cidadesEscolhidas) && !p.cidade && temLocais(p.ano) && !p.cargo.municipal;
+  const comRegiao = !!(p.regiaoSelecionada || p.cidadesEscolhidas) && !p.cidade && temLocais(p.ano, p.cargo.slug) && !p.cargo.municipal;
   // eleição municipal: no estado só municípios; zonas, bairros e locais na visão da cidade
   // estado (com ou sem região): Municípios | Zonas | Locais nos anos com locais de votação (ADR 0025)
-  const niveis = p.cidade ? NIVEIS_CIDADE.filter((x) => x.n === 'zonas' || temLocais(p.ano)) : p.cargo.municipal ? [] : temLocais(p.ano) ? (comRegiao ? NIVEIS_REGIAO_BAIRROS : NIVEIS_REGIAO) : NIVEIS_ESTADO;
+  const niveis = p.cidade ? NIVEIS_CIDADE.filter((x) => x.n === 'zonas' || temLocais(p.ano, p.cargo.slug)) : p.cargo.municipal ? [] : temLocais(p.ano, p.cargo.slug) ? (comRegiao ? NIVEIS_REGIAO_BAIRROS : NIVEIS_REGIAO) : NIVEIS_ESTADO;
 
   return (
     <aside className="filtros" aria-label="Filtros">
@@ -231,7 +231,7 @@ function Filtros(p: Props) {
               : p.nivel === 'zonas' ? 'Cada zona conta numa cidade só: a cidade com uma zona aparece inteira; a com várias, dividida por zona. Escolha uma região (ex.: a metropolitana) para ver só a dela.'
               : comRegiao ? `Em Bairros e Locais, ${p.cidadesEscolhidas ? 'as cidades escolhidas aparecem' : 'a região inteira aparece'} por bairro ou local de votação. Dois cliques num município abrem só ele.`
               : p.cargo.municipal ? `Cada município tem a cor do partido ${p.cargo.slug === 'prefeito' ? 'do candidato a prefeito mais votado' : 'mais votado para vereador'}. Dois cliques abrem a cidade, com zonas, bairros e locais de votação.`
-              : `Dois cliques num município abrem as zonas, os bairros e os locais de votação dele.${temLocais(p.ano) ? ' Somando duas ou mais cidades, o painel oferece vê-las juntas por bairros ou por locais.' : ''}`}
+              : `Dois cliques num município abrem as zonas, os bairros e os locais de votação dele.${temLocais(p.ano, p.cargo.slug) ? ' Somando duas ou mais cidades, o painel oferece vê-las juntas por bairros ou por locais.' : ''}`}
             {' '}Shift + clique soma várias áreas.
           </p>
         </div>

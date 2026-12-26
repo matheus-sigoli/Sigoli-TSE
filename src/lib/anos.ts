@@ -11,8 +11,10 @@ export interface Eleicao {
   disponivel: boolean;
   /** destino do card quando disponível */
   rota?: string;
-  /** sem locais de votação no TSE (1998): a cidade só tem a visão por zonas */
+  /** sem locais de votação no TSE: a cidade só tem a visão por zonas */
   semLocais?: boolean;
+  /** cargos sem locais num ano que tem locais (1998: o arquivo nacional de Presidente por seção não é utilizável) */
+  semLocaisCargos?: string[];
   /** sem Presidente por município nos dados abertos do TSE (1998) */
   semPresidente?: boolean;
   /** sem zona eleitoral nos dados do TSE (1994: NR_ZONA = -3): só a visão por municípios */
@@ -87,7 +89,7 @@ export const ELEICOES: Eleicao[] = [
   },
   {
     ano: 1998, titulo: 'Eleições Gerais 1998', datas: '4 e 25 de outubro',
-    cargos: 'Presidente, Governador, Senador, Deputados', disponivel: true, rota: '/1998/br/presidente', semLocais: true,
+    cargos: 'Presidente, Governador, Senador, Deputados (Governador, Senador e Deputados também por bairro e local de votação: seção de 1998 no local em que votou em 2002; Presidente só até a zona eleitoral)', disponivel: true, rota: '/1998/br/presidente', semLocaisCargos: ['presidente'],
   },
   {
     ano: 1994, titulo: 'Eleições Gerais 1994', datas: '3 de outubro e 15 de novembro',
@@ -308,7 +310,7 @@ export const ELEICOES: Eleicao[] = [
 export const anoMunicipal = (ano: number) => !!ELEICOES.find((e) => e.ano === ano)?.soCargos?.includes('prefeito');
 
 /** o ano tem locais de votação (visão Locais na cidade) */
-export const temLocais = (ano: number) => !ELEICOES.find((e) => e.ano === ano)?.semLocais;
+export const temLocais = (ano: number, cargo?: string) => { const e = ELEICOES.find((x) => x.ano === ano); return !e?.semLocais && !(cargo && e?.semLocaisCargos?.includes(cargo)); };
 
 /** o ano tem as zonas eleitorais (visão Zonas e a visão da cidade) */
 export const temZonas = (ano: number, cargo?: string, abr?: string) => {
