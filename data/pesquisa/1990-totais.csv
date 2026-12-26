@@ -1,0 +1,4 @@
+cargo;turno;uf;candidato;partido;votos;eleito;fonte
+senador;1;al;GUILHERME GRACINDO SOARES PALMEIRA;PFL;334279;S;"Resultado Eleições 1990 — Alagoas" (relatório JasperReports, "Fonte: Repositório de dados do TSE"), cópia local data/tre/fontes/al/1990.pdf, p. 1
+senador;1;al;FRANCISCO CARLOS ROCHA DE MELO;;163588;;"Resultado Eleições 1990 — Alagoas" (relatório JasperReports, "Fonte: Repositório de dados do TSE"), cópia local data/tre/fontes/al/1990.pdf, p. 1 (partido em branco na fonte)
+senador;1;al;JOSE REGIS BARROS CAVALCANTE;PCB;40659;;"Resultado Eleições 1990 — Alagoas" (relatório JasperReports, "Fonte: Repositório de dados do TSE"), cópia local data/tre/fontes/al/1990.pdf, p. 1
