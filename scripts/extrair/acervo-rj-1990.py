@@ -20,4 +20,4 @@ for cargo, n, nome, p, el in CANDS:
 for cargo in ('governador', 'senador'):
     for ib, v in sorted(COMP.items()): linhas.append((cargo, 1, ib, '#comparecimento', '', '', v))
 gravar('data/tre/1990/rj-acervo.csv', linhas, {(c, n) for c, n, _, _, el in CANDS if el == 'S'},
-       'Acervo de Ryden — TRE-RJ/SERPRO, «Demonstrativo da votação do candidato» (VP-005), divulgação final, eleições de 03/10/1990 (sem brancos e nulos por município)')
+       'Acervo Sigoli.TSE — TRE-RJ/SERPRO, «Demonstrativo da votação do candidato» (VP-005), divulgação final, eleições de 03/10/1990 (sem brancos e nulos por município)')

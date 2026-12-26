@@ -134,6 +134,6 @@ for l in DADOS.strip().splitlines():
                ('governador', 1, ib, '#comparecimento', '', '', v[5])]
     if nome == 'IPIRANGA DO PIAUI': notas.append((ib, 'Brancos: o documento imprime 1.145, mas o total do município e o da microrregião só fecham com 457 (usado).'))
 gravar('data/tre/1986/pi-acervo.csv', linhas, {('governador', '_ALBERTOSILVA')},
-       'Acervo de Ryden — «Eleições 86 – Governador», resultados por município e microrregião do Piauí (PDF escaneado)')
+       'Acervo Sigoli.TSE — «Eleições 86 – Governador», resultados por município e microrregião do Piauí (PDF escaneado)')
 with open('data/tre/1986/pi-acervo.notas.csv', 'w', encoding='utf8') as f:
     f.write('ibge;nota\n' + ''.join(f'{a};{b}\n' for a, b in notas))
