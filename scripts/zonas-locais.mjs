@@ -559,10 +559,16 @@ for (const E of estados.values()) {
 if (MUNICIPAL) {
   // eleição municipal: não há arquivo nacional
 } else if (existsSync(zipVotos('BR'))) {
-  await lerCsvDoZip(zipVotos('BR'), (n) => n.endsWith('.csv'), (f, c) => {
-    const E = estados.get(String(f[c.SG_UF]).toLowerCase());
-    if (E) somarLinha(E, f, c);
-  });
+  try {
+    await lerCsvDoZip(zipVotos('BR'), (n) => /\.csv$/i.test(n), (f, c) => {
+      const E = estados.get(String(f[c.SG_UF]).toLowerCase());
+      if (E) somarLinha(E, f, c);
+    });
+  } catch (e) {
+    // 1998: o arquivo nacional do TSE não traz CSV utilizável; Presidente fica sem zonas e locais (os outros cargos seguem)
+    if (ANO !== 1998) throw e;
+    console.warn(`votacao_secao_${ANO}_BR.zip: ${e.message}; Presidente fica sem zonas e locais`);
+  }
 } else console.warn(`votacao_secao_${ANO}_BR.zip ausente: Presidente fica sem zonas e locais`);
 
 // 4) grava tudo por UF
