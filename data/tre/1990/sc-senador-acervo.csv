@@ -1,0 +1,1303 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+senador;1;4200051;_PDS;Esperidiao Amin Helou Filho;PDS;602;S
+senador;1;4200051;_PSDB;Vilson Luiz de Souza;PSDB;762;
+senador;1;4200051;_PT;José Fritsch;PT;20;
+senador;1;4200051;_PRN;PRN;PRN;17;
+senador;1;4200051;#brancos;;;606;
+senador;1;4200051;#nulos;;;46;
+senador;1;4200101;_PDS;Esperidiao Amin Helou Filho;PDS;4413;S
+senador;1;4200101;_PSDB;Vilson Luiz de Souza;PSDB;978;
+senador;1;4200101;_PT;José Fritsch;PT;683;
+senador;1;4200101;_PRN;PRN;PRN;93;
+senador;1;4200101;#brancos;;;2579;
+senador;1;4200101;#nulos;;;480;
+senador;1;4200200;_PDS;Esperidiao Amin Helou Filho;PDS;2011;S
+senador;1;4200200;_PSDB;Vilson Luiz de Souza;PSDB;747;
+senador;1;4200200;_PT;José Fritsch;PT;71;
+senador;1;4200200;_PRN;PRN;PRN;42;
+senador;1;4200200;#brancos;;;977;
+senador;1;4200200;#nulos;;;223;
+senador;1;4200309;_PDS;Esperidiao Amin Helou Filho;PDS;1357;S
+senador;1;4200309;_PSDB;Vilson Luiz de Souza;PSDB;558;
+senador;1;4200309;_PT;José Fritsch;PT;110;
+senador;1;4200309;_PRN;PRN;PRN;43;
+senador;1;4200309;#brancos;;;516;
+senador;1;4200309;#nulos;;;159;
+senador;1;4200408;_PDS;Esperidiao Amin Helou Filho;PDS;1783;S
+senador;1;4200408;_PSDB;Vilson Luiz de Souza;PSDB;602;
+senador;1;4200408;_PT;José Fritsch;PT;130;
+senador;1;4200408;_PRN;PRN;PRN;37;
+senador;1;4200408;#brancos;;;1040;
+senador;1;4200408;#nulos;;;242;
+senador;1;4200507;_PDS;Esperidiao Amin Helou Filho;PDS;1904;S
+senador;1;4200507;_PSDB;Vilson Luiz de Souza;PSDB;446;
+senador;1;4200507;_PT;José Fritsch;PT;284;
+senador;1;4200507;_PRN;PRN;PRN;28;
+senador;1;4200507;#brancos;;;860;
+senador;1;4200507;#nulos;;;193;
+senador;1;4200606;_PDS;Esperidiao Amin Helou Filho;PDS;1760;S
+senador;1;4200606;_PSDB;Vilson Luiz de Souza;PSDB;371;
+senador;1;4200606;_PT;José Fritsch;PT;87;
+senador;1;4200606;_PRN;PRN;PRN;29;
+senador;1;4200606;#brancos;;;707;
+senador;1;4200606;#nulos;;;266;
+senador;1;4200705;_PDS;Esperidiao Amin Helou Filho;PDS;3395;S
+senador;1;4200705;_PSDB;Vilson Luiz de Souza;PSDB;816;
+senador;1;4200705;_PT;José Fritsch;PT;122;
+senador;1;4200705;_PRN;PRN;PRN;27;
+senador;1;4200705;#brancos;;;947;
+senador;1;4200705;#nulos;;;201;
+senador;1;4200804;_PDS;Esperidiao Amin Helou Filho;PDS;1651;S
+senador;1;4200804;_PSDB;Vilson Luiz de Souza;PSDB;534;
+senador;1;4200804;_PT;José Fritsch;PT;610;
+senador;1;4200804;_PRN;PRN;PRN;189;
+senador;1;4200804;#brancos;;;1771;
+senador;1;4200804;#nulos;;;281;
+senador;1;4200903;_PDS;Esperidiao Amin Helou Filho;PDS;2348;S
+senador;1;4200903;_PSDB;Vilson Luiz de Souza;PSDB;636;
+senador;1;4200903;_PT;José Fritsch;PT;129;
+senador;1;4200903;_PRN;PRN;PRN;24;
+senador;1;4200903;#brancos;;;807;
+senador;1;4200903;#nulos;;;169;
+senador;1;4201000;_PDS;Esperidiao Amin Helou Filho;PDS;2567;S
+senador;1;4201000;_PSDB;Vilson Luiz de Souza;PSDB;948;
+senador;1;4201000;_PT;José Fritsch;PT;151;
+senador;1;4201000;_PRN;PRN;PRN;67;
+senador;1;4201000;#brancos;;;2136;
+senador;1;4201000;#nulos;;;316;
+senador;1;4201109;_PDS;Esperidiao Amin Helou Filho;PDS;1300;S
+senador;1;4201109;_PSDB;Vilson Luiz de Souza;PSDB;324;
+senador;1;4201109;_PT;José Fritsch;PT;37;
+senador;1;4201109;_PRN;PRN;PRN;14;
+senador;1;4201109;#brancos;;;447;
+senador;1;4201109;#nulos;;;116;
+senador;1;4201208;_PDS;Esperidiao Amin Helou Filho;PDS;2021;S
+senador;1;4201208;_PSDB;Vilson Luiz de Souza;PSDB;734;
+senador;1;4201208;_PT;José Fritsch;PT;95;
+senador;1;4201208;_PRN;PRN;PRN;30;
+senador;1;4201208;#brancos;;;758;
+senador;1;4201208;#nulos;;;328;
+senador;1;4201257;_PDS;Esperidiao Amin Helou Filho;PDS;2342;S
+senador;1;4201257;_PSDB;Vilson Luiz de Souza;PSDB;599;
+senador;1;4201257;_PT;José Fritsch;PT;111;
+senador;1;4201257;_PRN;PRN;PRN;32;
+senador;1;4201257;#brancos;;;1017;
+senador;1;4201257;#nulos;;;408;
+senador;1;4201307;_PDS;Esperidiao Amin Helou Filho;PDS;2516;S
+senador;1;4201307;_PSDB;Vilson Luiz de Souza;PSDB;1105;
+senador;1;4201307;_PT;José Fritsch;PT;265;
+senador;1;4201307;_PRN;PRN;PRN;133;
+senador;1;4201307;#brancos;;;1987;
+senador;1;4201307;#nulos;;;645;
+senador;1;4201406;_PDS;Esperidiao Amin Helou Filho;PDS;10403;S
+senador;1;4201406;_PSDB;Vilson Luiz de Souza;PSDB;4518;
+senador;1;4201406;_PT;José Fritsch;PT;1925;
+senador;1;4201406;_PRN;PRN;PRN;265;
+senador;1;4201406;#brancos;;;6979;
+senador;1;4201406;#nulos;;;1659;
+senador;1;4201505;_PDS;Esperidiao Amin Helou Filho;PDS;1731;S
+senador;1;4201505;_PSDB;Vilson Luiz de Souza;PSDB;577;
+senador;1;4201505;_PT;José Fritsch;PT;93;
+senador;1;4201505;_PRN;PRN;PRN;41;
+senador;1;4201505;#brancos;;;1033;
+senador;1;4201505;#nulos;;;289;
+senador;1;4201604;_PDS;Esperidiao Amin Helou Filho;PDS;1238;S
+senador;1;4201604;_PSDB;Vilson Luiz de Souza;PSDB;253;
+senador;1;4201604;_PT;José Fritsch;PT;81;
+senador;1;4201604;_PRN;PRN;PRN;18;
+senador;1;4201604;#brancos;;;484;
+senador;1;4201604;#nulos;;;86;
+senador;1;4201703;_PDS;Esperidiao Amin Helou Filho;PDS;1418;S
+senador;1;4201703;_PSDB;Vilson Luiz de Souza;PSDB;698;
+senador;1;4201703;_PT;José Fritsch;PT;131;
+senador;1;4201703;_PRN;PRN;PRN;27;
+senador;1;4201703;#brancos;;;854;
+senador;1;4201703;#nulos;;;404;
+senador;1;4201802;_PDS;Esperidiao Amin Helou Filho;PDS;1344;S
+senador;1;4201802;_PSDB;Vilson Luiz de Souza;PSDB;486;
+senador;1;4201802;_PT;José Fritsch;PT;69;
+senador;1;4201802;_PRN;PRN;PRN;19;
+senador;1;4201802;#brancos;;;359;
+senador;1;4201802;#nulos;;;107;
+senador;1;4201901;_PDS;Esperidiao Amin Helou Filho;PDS;1874;S
+senador;1;4201901;_PSDB;Vilson Luiz de Souza;PSDB;446;
+senador;1;4201901;_PT;José Fritsch;PT;217;
+senador;1;4201901;_PRN;PRN;PRN;41;
+senador;1;4201901;#brancos;;;699;
+senador;1;4201901;#nulos;;;220;
+senador;1;4202008;_PDS;Esperidiao Amin Helou Filho;PDS;8354;S
+senador;1;4202008;_PSDB;Vilson Luiz de Souza;PSDB;3525;
+senador;1;4202008;_PT;José Fritsch;PT;1539;
+senador;1;4202008;_PRN;PRN;PRN;391;
+senador;1;4202008;#brancos;;;4791;
+senador;1;4202008;#nulos;;;2212;
+senador;1;4202107;_PDS;Esperidiao Amin Helou Filho;PDS;3231;S
+senador;1;4202107;_PSDB;Vilson Luiz de Souza;PSDB;1110;
+senador;1;4202107;_PT;José Fritsch;PT;198;
+senador;1;4202107;_PRN;PRN;PRN;98;
+senador;1;4202107;#brancos;;;2049;
+senador;1;4202107;#nulos;;;711;
+senador;1;4202206;_PDS;Esperidiao Amin Helou Filho;PDS;2691;S
+senador;1;4202206;_PSDB;Vilson Luiz de Souza;PSDB;812;
+senador;1;4202206;_PT;José Fritsch;PT;158;
+senador;1;4202206;_PRN;PRN;PRN;75;
+senador;1;4202206;#brancos;;;967;
+senador;1;4202206;#nulos;;;419;
+senador;1;4202305;_PDS;Esperidiao Amin Helou Filho;PDS;5642;S
+senador;1;4202305;_PSDB;Vilson Luiz de Souza;PSDB;1839;
+senador;1;4202305;_PT;José Fritsch;PT;684;
+senador;1;4202305;_PRN;PRN;PRN;196;
+senador;1;4202305;#brancos;;;4693;
+senador;1;4202305;#nulos;;;2943;
+senador;1;4202404;_PDS;Esperidiao Amin Helou Filho;PDS;46073;S
+senador;1;4202404;_PSDB;Vilson Luiz de Souza;PSDB;35365;
+senador;1;4202404;_PT;José Fritsch;PT;3393;
+senador;1;4202404;_PRN;PRN;PRN;999;
+senador;1;4202404;#brancos;;;18283;
+senador;1;4202404;#nulos;;;19169;
+senador;1;4202503;_PDS;Esperidiao Amin Helou Filho;PDS;1277;S
+senador;1;4202503;_PSDB;Vilson Luiz de Souza;PSDB;624;
+senador;1;4202503;_PT;José Fritsch;PT;38;
+senador;1;4202503;_PRN;PRN;PRN;30;
+senador;1;4202503;#brancos;;;776;
+senador;1;4202503;#nulos;;;73;
+senador;1;4202602;_PDS;Esperidiao Amin Helou Filho;PDS;2272;S
+senador;1;4202602;_PSDB;Vilson Luiz de Souza;PSDB;933;
+senador;1;4202602;_PT;José Fritsch;PT;99;
+senador;1;4202602;_PRN;PRN;PRN;36;
+senador;1;4202602;#brancos;;;995;
+senador;1;4202602;#nulos;;;169;
+senador;1;4202701;_PDS;Esperidiao Amin Helou Filho;PDS;1018;S
+senador;1;4202701;_PSDB;Vilson Luiz de Souza;PSDB;567;
+senador;1;4202701;_PT;José Fritsch;PT;87;
+senador;1;4202701;_PRN;PRN;PRN;20;
+senador;1;4202701;#brancos;;;798;
+senador;1;4202701;#nulos;;;205;
+senador;1;4202800;_PDS;Esperidiao Amin Helou Filho;PDS;4681;S
+senador;1;4202800;_PSDB;Vilson Luiz de Souza;PSDB;1935;
+senador;1;4202800;_PT;José Fritsch;PT;236;
+senador;1;4202800;_PRN;PRN;PRN;121;
+senador;1;4202800;#brancos;;;2041;
+senador;1;4202800;#nulos;;;528;
+senador;1;4202909;_PDS;Esperidiao Amin Helou Filho;PDS;11312;S
+senador;1;4202909;_PSDB;Vilson Luiz de Souza;PSDB;6528;
+senador;1;4202909;_PT;José Fritsch;PT;2175;
+senador;1;4202909;_PRN;PRN;PRN;514;
+senador;1;4202909;#brancos;;;8379;
+senador;1;4202909;#nulos;;;4335;
+senador;1;4203006;_PDS;Esperidiao Amin Helou Filho;PDS;11901;S
+senador;1;4203006;_PSDB;Vilson Luiz de Souza;PSDB;4074;
+senador;1;4203006;_PT;José Fritsch;PT;1831;
+senador;1;4203006;_PRN;PRN;PRN;613;
+senador;1;4203006;#brancos;;;8733;
+senador;1;4203006;#nulos;;;2043;
+senador;1;4203105;_PDS;Esperidiao Amin Helou Filho;PDS;1394;S
+senador;1;4203105;_PSDB;Vilson Luiz de Souza;PSDB;974;
+senador;1;4203105;_PT;José Fritsch;PT;307;
+senador;1;4203105;_PRN;PRN;PRN;76;
+senador;1;4203105;#brancos;;;1122;
+senador;1;4203105;#nulos;;;171;
+senador;1;4203204;_PDS;Esperidiao Amin Helou Filho;PDS;3635;S
+senador;1;4203204;_PSDB;Vilson Luiz de Souza;PSDB;2340;
+senador;1;4203204;_PT;José Fritsch;PT;273;
+senador;1;4203204;_PRN;PRN;PRN;155;
+senador;1;4203204;#brancos;;;3226;
+senador;1;4203204;#nulos;;;800;
+senador;1;4203303;_PDS;Esperidiao Amin Helou Filho;PDS;2495;S
+senador;1;4203303;_PSDB;Vilson Luiz de Souza;PSDB;804;
+senador;1;4203303;_PT;José Fritsch;PT;61;
+senador;1;4203303;_PRN;PRN;PRN;110;
+senador;1;4203303;#brancos;;;1615;
+senador;1;4203303;#nulos;;;458;
+senador;1;4203402;_PDS;Esperidiao Amin Helou Filho;PDS;3496;S
+senador;1;4203402;_PSDB;Vilson Luiz de Souza;PSDB;675;
+senador;1;4203402;_PT;José Fritsch;PT;122;
+senador;1;4203402;_PRN;PRN;PRN;103;
+senador;1;4203402;#brancos;;;2343;
+senador;1;4203402;#nulos;;;315;
+senador;1;4203501;_PDS;Esperidiao Amin Helou Filho;PDS;4905;S
+senador;1;4203501;_PSDB;Vilson Luiz de Souza;PSDB;900;
+senador;1;4203501;_PT;José Fritsch;PT;1806;
+senador;1;4203501;_PRN;PRN;PRN;139;
+senador;1;4203501;#brancos;;;3553;
+senador;1;4203501;#nulos;;;707;
+senador;1;4203600;_PDS;Esperidiao Amin Helou Filho;PDS;8656;S
+senador;1;4203600;_PSDB;Vilson Luiz de Souza;PSDB;3765;
+senador;1;4203600;_PT;José Fritsch;PT;525;
+senador;1;4203600;_PRN;PRN;PRN;232;
+senador;1;4203600;#brancos;;;8132;
+senador;1;4203600;#nulos;;;1371;
+senador;1;4203709;_PDS;Esperidiao Amin Helou Filho;PDS;1647;S
+senador;1;4203709;_PSDB;Vilson Luiz de Souza;PSDB;1248;
+senador;1;4203709;_PT;José Fritsch;PT;78;
+senador;1;4203709;_PRN;PRN;PRN;25;
+senador;1;4203709;#brancos;;;1291;
+senador;1;4203709;#nulos;;;201;
+senador;1;4203808;_PDS;Esperidiao Amin Helou Filho;PDS;13439;S
+senador;1;4203808;_PSDB;Vilson Luiz de Souza;PSDB;3257;
+senador;1;4203808;_PT;José Fritsch;PT;572;
+senador;1;4203808;_PRN;PRN;PRN;304;
+senador;1;4203808;#brancos;;;8717;
+senador;1;4203808;#nulos;;;2842;
+senador;1;4203907;_PDS;Esperidiao Amin Helou Filho;PDS;2847;S
+senador;1;4203907;_PSDB;Vilson Luiz de Souza;PSDB;1272;
+senador;1;4203907;_PT;José Fritsch;PT;401;
+senador;1;4203907;_PRN;PRN;PRN;115;
+senador;1;4203907;#brancos;;;2627;
+senador;1;4203907;#nulos;;;773;
+senador;1;4204004;_PDS;Esperidiao Amin Helou Filho;PDS;2678;S
+senador;1;4204004;_PSDB;Vilson Luiz de Souza;PSDB;1140;
+senador;1;4204004;_PT;José Fritsch;PT;273;
+senador;1;4204004;_PRN;PRN;PRN;63;
+senador;1;4204004;#brancos;;;2044;
+senador;1;4204004;#nulos;;;524;
+senador;1;4204103;_PDS;Esperidiao Amin Helou Filho;PDS;1973;S
+senador;1;4204103;_PSDB;Vilson Luiz de Souza;PSDB;1187;
+senador;1;4204103;_PT;José Fritsch;PT;672;
+senador;1;4204103;_PRN;PRN;PRN;36;
+senador;1;4204103;#brancos;;;1511;
+senador;1;4204103;#nulos;;;183;
+senador;1;4204152;_PDS;Esperidiao Amin Helou Filho;PDS;927;S
+senador;1;4204152;_PSDB;Vilson Luiz de Souza;PSDB;340;
+senador;1;4204152;_PT;José Fritsch;PT;30;
+senador;1;4204152;_PRN;PRN;PRN;17;
+senador;1;4204152;#brancos;;;687;
+senador;1;4204152;#nulos;;;70;
+senador;1;4204202;_PDS;Esperidiao Amin Helou Filho;PDS;24038;S
+senador;1;4204202;_PSDB;Vilson Luiz de Souza;PSDB;5917;
+senador;1;4204202;_PT;José Fritsch;PT;8965;
+senador;1;4204202;_PRN;PRN;PRN;584;
+senador;1;4204202;#brancos;;;14041;
+senador;1;4204202;#nulos;;;5291;
+senador;1;4204301;_PDS;Esperidiao Amin Helou Filho;PDS;12419;S
+senador;1;4204301;_PSDB;Vilson Luiz de Souza;PSDB;7833;
+senador;1;4204301;_PT;José Fritsch;PT;3139;
+senador;1;4204301;_PRN;PRN;PRN;746;
+senador;1;4204301;#brancos;;;9318;
+senador;1;4204301;#nulos;;;2907;
+senador;1;4204400;_PDS;Esperidiao Amin Helou Filho;PDS;3110;S
+senador;1;4204400;_PSDB;Vilson Luiz de Souza;PSDB;987;
+senador;1;4204400;_PT;José Fritsch;PT;1089;
+senador;1;4204400;_PRN;PRN;PRN;52;
+senador;1;4204400;#brancos;;;1311;
+senador;1;4204400;#nulos;;;379;
+senador;1;4204509;_PDS;Esperidiao Amin Helou Filho;PDS;2726;S
+senador;1;4204509;_PSDB;Vilson Luiz de Souza;PSDB;1044;
+senador;1;4204509;_PT;José Fritsch;PT;155;
+senador;1;4204509;_PRN;PRN;PRN;128;
+senador;1;4204509;#brancos;;;1535;
+senador;1;4204509;#nulos;;;720;
+senador;1;4204558;_PDS;Esperidiao Amin Helou Filho;PDS;2888;S
+senador;1;4204558;_PSDB;Vilson Luiz de Souza;PSDB;2140;
+senador;1;4204558;_PT;José Fritsch;PT;178;
+senador;1;4204558;_PRN;PRN;PRN;64;
+senador;1;4204558;#brancos;;;1980;
+senador;1;4204558;#nulos;;;239;
+senador;1;4204608;_PDS;Esperidiao Amin Helou Filho;PDS;25006;S
+senador;1;4204608;_PSDB;Vilson Luiz de Souza;PSDB;15690;
+senador;1;4204608;_PT;José Fritsch;PT;8248;
+senador;1;4204608;_PRN;PRN;PRN;1526;
+senador;1;4204608;#brancos;;;18588;
+senador;1;4204608;#nulos;;;10419;
+senador;1;4204707;_PDS;Esperidiao Amin Helou Filho;PDS;3123;S
+senador;1;4204707;_PSDB;Vilson Luiz de Souza;PSDB;1272;
+senador;1;4204707;_PT;José Fritsch;PT;548;
+senador;1;4204707;_PRN;PRN;PRN;185;
+senador;1;4204707;#brancos;;;1233;
+senador;1;4204707;#nulos;;;303;
+senador;1;4204806;_PDS;Esperidiao Amin Helou Filho;PDS;10286;S
+senador;1;4204806;_PSDB;Vilson Luiz de Souza;PSDB;3707;
+senador;1;4204806;_PT;José Fritsch;PT;1144;
+senador;1;4204806;_PRN;PRN;PRN;285;
+senador;1;4204806;#brancos;;;6411;
+senador;1;4204806;#nulos;;;1590;
+senador;1;4204905;_PDS;Esperidiao Amin Helou Filho;PDS;3251;S
+senador;1;4204905;_PSDB;Vilson Luiz de Souza;PSDB;1525;
+senador;1;4204905;_PT;José Fritsch;PT;1276;
+senador;1;4204905;_PRN;PRN;PRN;179;
+senador;1;4204905;#brancos;;;2020;
+senador;1;4204905;#nulos;;;568;
+senador;1;4205001;_PDS;Esperidiao Amin Helou Filho;PDS;3071;S
+senador;1;4205001;_PSDB;Vilson Luiz de Souza;PSDB;825;
+senador;1;4205001;_PT;José Fritsch;PT;986;
+senador;1;4205001;_PRN;PRN;PRN;105;
+senador;1;4205001;#brancos;;;2228;
+senador;1;4205001;#nulos;;;467;
+senador;1;4205100;_PDS;Esperidiao Amin Helou Filho;PDS;1087;S
+senador;1;4205100;_PSDB;Vilson Luiz de Souza;PSDB;286;
+senador;1;4205100;_PT;José Fritsch;PT;56;
+senador;1;4205100;_PRN;PRN;PRN;9;
+senador;1;4205100;#brancos;;;383;
+senador;1;4205100;#nulos;;;176;
+senador;1;4205159;_PDS;Esperidiao Amin Helou Filho;PDS;914;S
+senador;1;4205159;_PSDB;Vilson Luiz de Souza;PSDB;341;
+senador;1;4205159;_PT;José Fritsch;PT;75;
+senador;1;4205159;_PRN;PRN;PRN;20;
+senador;1;4205159;#brancos;;;415;
+senador;1;4205159;#nulos;;;89;
+senador;1;4205209;_PDS;Esperidiao Amin Helou Filho;PDS;1424;S
+senador;1;4205209;_PSDB;Vilson Luiz de Souza;PSDB;387;
+senador;1;4205209;_PT;José Fritsch;PT;53;
+senador;1;4205209;_PRN;PRN;PRN;28;
+senador;1;4205209;#brancos;;;987;
+senador;1;4205209;#nulos;;;188;
+senador;1;4205308;_PDS;Esperidiao Amin Helou Filho;PDS;1900;S
+senador;1;4205308;_PSDB;Vilson Luiz de Souza;PSDB;377;
+senador;1;4205308;_PT;José Fritsch;PT;552;
+senador;1;4205308;_PRN;PRN;PRN;50;
+senador;1;4205308;#brancos;;;1604;
+senador;1;4205308;#nulos;;;376;
+senador;1;4205407;_PDS;Esperidiao Amin Helou Filho;PDS;42749;S
+senador;1;4205407;_PSDB;Vilson Luiz de Souza;PSDB;32109;
+senador;1;4205407;_PT;José Fritsch;PT;14387;
+senador;1;4205407;_PRN;PRN;PRN;3458;
+senador;1;4205407;#brancos;;;34460;
+senador;1;4205407;#nulos;;;25288;
+senador;1;4205456;_PDS;Esperidiao Amin Helou Filho;PDS;2688;S
+senador;1;4205456;_PSDB;Vilson Luiz de Souza;PSDB;1521;
+senador;1;4205456;_PT;José Fritsch;PT;330;
+senador;1;4205456;_PRN;PRN;PRN;66;
+senador;1;4205456;#brancos;;;1570;
+senador;1;4205456;#nulos;;;585;
+senador;1;4205506;_PDS;Esperidiao Amin Helou Filho;PDS;4856;S
+senador;1;4205506;_PSDB;Vilson Luiz de Souza;PSDB;2535;
+senador;1;4205506;_PT;José Fritsch;PT;817;
+senador;1;4205506;_PRN;PRN;PRN;231;
+senador;1;4205506;#brancos;;;4495;
+senador;1;4205506;#nulos;;;1400;
+senador;1;4205605;_PDS;Esperidiao Amin Helou Filho;PDS;1609;S
+senador;1;4205605;_PSDB;Vilson Luiz de Souza;PSDB;593;
+senador;1;4205605;_PT;José Fritsch;PT;430;
+senador;1;4205605;_PRN;PRN;PRN;43;
+senador;1;4205605;#brancos;;;1003;
+senador;1;4205605;#nulos;;;188;
+senador;1;4205704;_PDS;Esperidiao Amin Helou Filho;PDS;2312;S
+senador;1;4205704;_PSDB;Vilson Luiz de Souza;PSDB;592;
+senador;1;4205704;_PT;José Fritsch;PT;164;
+senador;1;4205704;_PRN;PRN;PRN;70;
+senador;1;4205704;#brancos;;;1772;
+senador;1;4205704;#nulos;;;500;
+senador;1;4205803;_PDS;Esperidiao Amin Helou Filho;PDS;2040;S
+senador;1;4205803;_PSDB;Vilson Luiz de Souza;PSDB;444;
+senador;1;4205803;_PT;José Fritsch;PT;94;
+senador;1;4205803;_PRN;PRN;PRN;71;
+senador;1;4205803;#brancos;;;1121;
+senador;1;4205803;#nulos;;;468;
+senador;1;4205902;_PDS;Esperidiao Amin Helou Filho;PDS;7216;S
+senador;1;4205902;_PSDB;Vilson Luiz de Souza;PSDB;4235;
+senador;1;4205902;_PT;José Fritsch;PT;775;
+senador;1;4205902;_PRN;PRN;PRN;141;
+senador;1;4205902;#brancos;;;3779;
+senador;1;4205902;#nulos;;;2629;
+senador;1;4206009;_PDS;Esperidiao Amin Helou Filho;PDS;2153;S
+senador;1;4206009;_PSDB;Vilson Luiz de Souza;PSDB;747;
+senador;1;4206009;_PT;José Fritsch;PT;120;
+senador;1;4206009;_PRN;PRN;PRN;76;
+senador;1;4206009;#brancos;;;1720;
+senador;1;4206009;#nulos;;;590;
+senador;1;4206108;_PDS;Esperidiao Amin Helou Filho;PDS;1848;S
+senador;1;4206108;_PSDB;Vilson Luiz de Souza;PSDB;409;
+senador;1;4206108;_PT;José Fritsch;PT;220;
+senador;1;4206108;_PRN;PRN;PRN;70;
+senador;1;4206108;#brancos;;;779;
+senador;1;4206108;#nulos;;;239;
+senador;1;4206207;_PDS;Esperidiao Amin Helou Filho;PDS;2389;S
+senador;1;4206207;_PSDB;Vilson Luiz de Souza;PSDB;1662;
+senador;1;4206207;_PT;José Fritsch;PT;176;
+senador;1;4206207;_PRN;PRN;PRN;45;
+senador;1;4206207;#brancos;;;1290;
+senador;1;4206207;#nulos;;;263;
+senador;1;4206306;_PDS;Esperidiao Amin Helou Filho;PDS;2249;S
+senador;1;4206306;_PSDB;Vilson Luiz de Souza;PSDB;1216;
+senador;1;4206306;_PT;José Fritsch;PT;188;
+senador;1;4206306;_PRN;PRN;PRN;89;
+senador;1;4206306;#brancos;;;1298;
+senador;1;4206306;#nulos;;;671;
+senador;1;4206405;_PDS;Esperidiao Amin Helou Filho;PDS;2854;S
+senador;1;4206405;_PSDB;Vilson Luiz de Souza;PSDB;1180;
+senador;1;4206405;_PT;José Fritsch;PT;1349;
+senador;1;4206405;_PRN;PRN;PRN;177;
+senador;1;4206405;#brancos;;;1245;
+senador;1;4206405;#nulos;;;423;
+senador;1;4206504;_PDS;Esperidiao Amin Helou Filho;PDS;3898;S
+senador;1;4206504;_PSDB;Vilson Luiz de Souza;PSDB;1865;
+senador;1;4206504;_PT;José Fritsch;PT;311;
+senador;1;4206504;_PRN;PRN;PRN;176;
+senador;1;4206504;#brancos;;;2179;
+senador;1;4206504;#nulos;;;1168;
+senador;1;4206603;_PDS;Esperidiao Amin Helou Filho;PDS;1305;S
+senador;1;4206603;_PSDB;Vilson Luiz de Souza;PSDB;328;
+senador;1;4206603;_PT;José Fritsch;PT;317;
+senador;1;4206603;_PRN;PRN;PRN;27;
+senador;1;4206603;#brancos;;;562;
+senador;1;4206603;#nulos;;;178;
+senador;1;4206702;_PDS;Esperidiao Amin Helou Filho;PDS;3439;S
+senador;1;4206702;_PSDB;Vilson Luiz de Souza;PSDB;1434;
+senador;1;4206702;_PT;José Fritsch;PT;400;
+senador;1;4206702;_PRN;PRN;PRN;115;
+senador;1;4206702;#brancos;;;3146;
+senador;1;4206702;#nulos;;;1052;
+senador;1;4206801;_PDS;Esperidiao Amin Helou Filho;PDS;1088;S
+senador;1;4206801;_PSDB;Vilson Luiz de Souza;PSDB;433;
+senador;1;4206801;_PT;José Fritsch;PT;85;
+senador;1;4206801;_PRN;PRN;PRN;10;
+senador;1;4206801;#brancos;;;708;
+senador;1;4206801;#nulos;;;152;
+senador;1;4206900;_PDS;Esperidiao Amin Helou Filho;PDS;4025;S
+senador;1;4206900;_PSDB;Vilson Luiz de Souza;PSDB;1724;
+senador;1;4206900;_PT;José Fritsch;PT;210;
+senador;1;4206900;_PRN;PRN;PRN;139;
+senador;1;4206900;#brancos;;;1433;
+senador;1;4206900;#nulos;;;733;
+senador;1;4207007;_PDS;Esperidiao Amin Helou Filho;PDS;6469;S
+senador;1;4207007;_PSDB;Vilson Luiz de Souza;PSDB;2910;
+senador;1;4207007;_PT;José Fritsch;PT;1411;
+senador;1;4207007;_PRN;PRN;PRN;251;
+senador;1;4207007;#brancos;;;5139;
+senador;1;4207007;#nulos;;;2528;
+senador;1;4207106;_PDS;Esperidiao Amin Helou Filho;PDS;2407;S
+senador;1;4207106;_PSDB;Vilson Luiz de Souza;PSDB;1028;
+senador;1;4207106;_PT;José Fritsch;PT;99;
+senador;1;4207106;_PRN;PRN;PRN;29;
+senador;1;4207106;#brancos;;;972;
+senador;1;4207106;#nulos;;;603;
+senador;1;4207205;_PDS;Esperidiao Amin Helou Filho;PDS;5134;S
+senador;1;4207205;_PSDB;Vilson Luiz de Souza;PSDB;1100;
+senador;1;4207205;_PT;José Fritsch;PT;222;
+senador;1;4207205;_PRN;PRN;PRN;92;
+senador;1;4207205;#brancos;;;2258;
+senador;1;4207205;#nulos;;;854;
+senador;1;4207304;_PDS;Esperidiao Amin Helou Filho;PDS;6018;S
+senador;1;4207304;_PSDB;Vilson Luiz de Souza;PSDB;3088;
+senador;1;4207304;_PT;José Fritsch;PT;1930;
+senador;1;4207304;_PRN;PRN;PRN;164;
+senador;1;4207304;#brancos;;;4588;
+senador;1;4207304;#nulos;;;2032;
+senador;1;4207403;_PDS;Esperidiao Amin Helou Filho;PDS;1764;S
+senador;1;4207403;_PSDB;Vilson Luiz de Souza;PSDB;419;
+senador;1;4207403;_PT;José Fritsch;PT;84;
+senador;1;4207403;_PRN;PRN;PRN;16;
+senador;1;4207403;#brancos;;;369;
+senador;1;4207403;#nulos;;;102;
+senador;1;4207502;_PDS;Esperidiao Amin Helou Filho;PDS;7546;S
+senador;1;4207502;_PSDB;Vilson Luiz de Souza;PSDB;3216;
+senador;1;4207502;_PT;José Fritsch;PT;364;
+senador;1;4207502;_PRN;PRN;PRN;178;
+senador;1;4207502;#brancos;;;3265;
+senador;1;4207502;#nulos;;;2473;
+senador;1;4207601;_PDS;Esperidiao Amin Helou Filho;PDS;1344;S
+senador;1;4207601;_PSDB;Vilson Luiz de Souza;PSDB;484;
+senador;1;4207601;_PT;José Fritsch;PT;100;
+senador;1;4207601;_PRN;PRN;PRN;27;
+senador;1;4207601;#brancos;;;845;
+senador;1;4207601;#nulos;;;174;
+senador;1;4207650;_PDS;Esperidiao Amin Helou Filho;PDS;1991;S
+senador;1;4207650;_PSDB;Vilson Luiz de Souza;PSDB;992;
+senador;1;4207650;_PT;José Fritsch;PT;799;
+senador;1;4207650;_PRN;PRN;PRN;78;
+senador;1;4207650;#brancos;;;646;
+senador;1;4207650;#nulos;;;208;
+senador;1;4207700;_PDS;Esperidiao Amin Helou Filho;PDS;1690;S
+senador;1;4207700;_PSDB;Vilson Luiz de Souza;PSDB;391;
+senador;1;4207700;_PT;José Fritsch;PT;720;
+senador;1;4207700;_PRN;PRN;PRN;29;
+senador;1;4207700;#brancos;;;825;
+senador;1;4207700;#nulos;;;276;
+senador;1;4207759;_PDS;Esperidiao Amin Helou Filho;PDS;1223;S
+senador;1;4207759;_PSDB;Vilson Luiz de Souza;PSDB;484;
+senador;1;4207759;_PT;José Fritsch;PT;609;
+senador;1;4207759;_PRN;PRN;PRN;93;
+senador;1;4207759;#brancos;;;660;
+senador;1;4207759;#nulos;;;201;
+senador;1;4207809;_PDS;Esperidiao Amin Helou Filho;PDS;1501;S
+senador;1;4207809;_PSDB;Vilson Luiz de Souza;PSDB;655;
+senador;1;4207809;_PT;José Fritsch;PT;351;
+senador;1;4207809;_PRN;PRN;PRN;52;
+senador;1;4207809;#brancos;;;1178;
+senador;1;4207809;#nulos;;;232;
+senador;1;4207908;_PDS;Esperidiao Amin Helou Filho;PDS;2454;S
+senador;1;4207908;_PSDB;Vilson Luiz de Souza;PSDB;376;
+senador;1;4207908;_PT;José Fritsch;PT;124;
+senador;1;4207908;_PRN;PRN;PRN;69;
+senador;1;4207908;#brancos;;;1468;
+senador;1;4207908;#nulos;;;575;
+senador;1;4208005;_PDS;Esperidiao Amin Helou Filho;PDS;1493;S
+senador;1;4208005;_PSDB;Vilson Luiz de Souza;PSDB;1175;
+senador;1;4208005;_PT;José Fritsch;PT;579;
+senador;1;4208005;_PRN;PRN;PRN;57;
+senador;1;4208005;#brancos;;;1046;
+senador;1;4208005;#nulos;;;230;
+senador;1;4208104;_PDS;Esperidiao Amin Helou Filho;PDS;5144;S
+senador;1;4208104;_PSDB;Vilson Luiz de Souza;PSDB;2924;
+senador;1;4208104;_PT;José Fritsch;PT;273;
+senador;1;4208104;_PRN;PRN;PRN;160;
+senador;1;4208104;#brancos;;;4040;
+senador;1;4208104;#nulos;;;918;
+senador;1;4208203;_PDS;Esperidiao Amin Helou Filho;PDS;23224;S
+senador;1;4208203;_PSDB;Vilson Luiz de Souza;PSDB;9768;
+senador;1;4208203;_PT;José Fritsch;PT;3406;
+senador;1;4208203;_PRN;PRN;PRN;1142;
+senador;1;4208203;#brancos;;;16225;
+senador;1;4208203;#nulos;;;9122;
+senador;1;4208302;_PDS;Esperidiao Amin Helou Filho;PDS;2316;S
+senador;1;4208302;_PSDB;Vilson Luiz de Souza;PSDB;1010;
+senador;1;4208302;_PT;José Fritsch;PT;178;
+senador;1;4208302;_PRN;PRN;PRN;67;
+senador;1;4208302;#brancos;;;1661;
+senador;1;4208302;#nulos;;;556;
+senador;1;4208401;_PDS;Esperidiao Amin Helou Filho;PDS;3897;S
+senador;1;4208401;_PSDB;Vilson Luiz de Souza;PSDB;3460;
+senador;1;4208401;_PT;José Fritsch;PT;2029;
+senador;1;4208401;_PRN;PRN;PRN;203;
+senador;1;4208401;#brancos;;;1784;
+senador;1;4208401;#nulos;;;514;
+senador;1;4208450;_PDS;Esperidiao Amin Helou Filho;PDS;994;S
+senador;1;4208450;_PSDB;Vilson Luiz de Souza;PSDB;163;
+senador;1;4208450;_PT;José Fritsch;PT;27;
+senador;1;4208450;_PRN;PRN;PRN;40;
+senador;1;4208450;#brancos;;;485;
+senador;1;4208450;#nulos;;;147;
+senador;1;4208500;_PDS;Esperidiao Amin Helou Filho;PDS;6979;S
+senador;1;4208500;_PSDB;Vilson Luiz de Souza;PSDB;2171;
+senador;1;4208500;_PT;José Fritsch;PT;374;
+senador;1;4208500;_PRN;PRN;PRN;126;
+senador;1;4208500;#brancos;;;1767;
+senador;1;4208500;#nulos;;;720;
+senador;1;4208609;_PDS;Esperidiao Amin Helou Filho;PDS;1108;S
+senador;1;4208609;_PSDB;Vilson Luiz de Souza;PSDB;603;
+senador;1;4208609;_PT;José Fritsch;PT;100;
+senador;1;4208609;_PRN;PRN;PRN;41;
+senador;1;4208609;#brancos;;;771;
+senador;1;4208609;#nulos;;;139;
+senador;1;4208708;_PDS;Esperidiao Amin Helou Filho;PDS;2510;S
+senador;1;4208708;_PSDB;Vilson Luiz de Souza;PSDB;1629;
+senador;1;4208708;_PT;José Fritsch;PT;256;
+senador;1;4208708;_PRN;PRN;PRN;65;
+senador;1;4208708;#brancos;;;2169;
+senador;1;4208708;#nulos;;;389;
+senador;1;4208807;_PDS;Esperidiao Amin Helou Filho;PDS;4451;S
+senador;1;4208807;_PSDB;Vilson Luiz de Souza;PSDB;1508;
+senador;1;4208807;_PT;José Fritsch;PT;429;
+senador;1;4208807;_PRN;PRN;PRN;94;
+senador;1;4208807;#brancos;;;2844;
+senador;1;4208807;#nulos;;;600;
+senador;1;4208906;_PDS;Esperidiao Amin Helou Filho;PDS;16412;S
+senador;1;4208906;_PSDB;Vilson Luiz de Souza;PSDB;8052;
+senador;1;4208906;_PT;José Fritsch;PT;1561;
+senador;1;4208906;_PRN;PRN;PRN;691;
+senador;1;4208906;#brancos;;;11275;
+senador;1;4208906;#nulos;;;4952;
+senador;1;4209003;_PDS;Esperidiao Amin Helou Filho;PDS;6201;S
+senador;1;4209003;_PSDB;Vilson Luiz de Souza;PSDB;2764;
+senador;1;4209003;_PT;José Fritsch;PT;1013;
+senador;1;4209003;_PRN;PRN;PRN;220;
+senador;1;4209003;#brancos;;;4051;
+senador;1;4209003;#nulos;;;2157;
+senador;1;4209102;_PDS;Esperidiao Amin Helou Filho;PDS;62289;S
+senador;1;4209102;_PSDB;Vilson Luiz de Souza;PSDB;20535;
+senador;1;4209102;_PT;José Fritsch;PT;12244;
+senador;1;4209102;_PRN;PRN;PRN;3361;
+senador;1;4209102;#brancos;;;51146;
+senador;1;4209102;#nulos;;;36051;
+senador;1;4209151;_PDS;Esperidiao Amin Helou Filho;PDS;1060;S
+senador;1;4209151;_PSDB;Vilson Luiz de Souza;PSDB;696;
+senador;1;4209151;_PT;José Fritsch;PT;71;
+senador;1;4209151;_PRN;PRN;PRN;20;
+senador;1;4209151;#brancos;;;657;
+senador;1;4209151;#nulos;;;158;
+senador;1;4209201;_PDS;Esperidiao Amin Helou Filho;PDS;560;S
+senador;1;4209201;_PSDB;Vilson Luiz de Souza;PSDB;335;
+senador;1;4209201;_PT;José Fritsch;PT;42;
+senador;1;4209201;_PRN;PRN;PRN;7;
+senador;1;4209201;#brancos;;;414;
+senador;1;4209201;#nulos;;;89;
+senador;1;4209300;_PDS;Esperidiao Amin Helou Filho;PDS;34644;S
+senador;1;4209300;_PSDB;Vilson Luiz de Souza;PSDB;10673;
+senador;1;4209300;_PT;José Fritsch;PT;2542;
+senador;1;4209300;_PRN;PRN;PRN;1040;
+senador;1;4209300;#brancos;;;20285;
+senador;1;4209300;#nulos;;;6661;
+senador;1;4209409;_PDS;Esperidiao Amin Helou Filho;PDS;9982;S
+senador;1;4209409;_PSDB;Vilson Luiz de Souza;PSDB;3898;
+senador;1;4209409;_PT;José Fritsch;PT;1388;
+senador;1;4209409;_PRN;PRN;PRN;373;
+senador;1;4209409;#brancos;;;6706;
+senador;1;4209409;#nulos;;;3015;
+senador;1;4209508;_PDS;Esperidiao Amin Helou Filho;PDS;1492;S
+senador;1;4209508;_PSDB;Vilson Luiz de Souza;PSDB;747;
+senador;1;4209508;_PT;José Fritsch;PT;100;
+senador;1;4209508;_PRN;PRN;PRN;16;
+senador;1;4209508;#brancos;;;513;
+senador;1;4209508;#nulos;;;79;
+senador;1;4209607;_PDS;Esperidiao Amin Helou Filho;PDS;3744;S
+senador;1;4209607;_PSDB;Vilson Luiz de Souza;PSDB;1779;
+senador;1;4209607;_PT;José Fritsch;PT;391;
+senador;1;4209607;_PRN;PRN;PRN;62;
+senador;1;4209607;#brancos;;;1572;
+senador;1;4209607;#nulos;;;476;
+senador;1;4209706;_PDS;Esperidiao Amin Helou Filho;PDS;2134;S
+senador;1;4209706;_PSDB;Vilson Luiz de Souza;PSDB;742;
+senador;1;4209706;_PT;José Fritsch;PT;324;
+senador;1;4209706;_PRN;PRN;PRN;69;
+senador;1;4209706;#brancos;;;1701;
+senador;1;4209706;#nulos;;;308;
+senador;1;4209805;_PDS;Esperidiao Amin Helou Filho;PDS;1363;S
+senador;1;4209805;_PSDB;Vilson Luiz de Souza;PSDB;448;
+senador;1;4209805;_PT;José Fritsch;PT;32;
+senador;1;4209805;_PRN;PRN;PRN;11;
+senador;1;4209805;#brancos;;;467;
+senador;1;4209805;#nulos;;;107;
+senador;1;4209854;_PDS;Esperidiao Amin Helou Filho;PDS;1276;S
+senador;1;4209854;_PSDB;Vilson Luiz de Souza;PSDB;374;
+senador;1;4209854;_PT;José Fritsch;PT;300;
+senador;1;4209854;_PRN;PRN;PRN;41;
+senador;1;4209854;#brancos;;;799;
+senador;1;4209854;#nulos;;;136;
+senador;1;4209904;_PDS;Esperidiao Amin Helou Filho;PDS;2419;S
+senador;1;4209904;_PSDB;Vilson Luiz de Souza;PSDB;721;
+senador;1;4209904;_PT;José Fritsch;PT;116;
+senador;1;4209904;_PRN;PRN;PRN;80;
+senador;1;4209904;#brancos;;;803;
+senador;1;4209904;#nulos;;;441;
+senador;1;4210001;_PDS;Esperidiao Amin Helou Filho;PDS;1738;S
+senador;1;4210001;_PSDB;Vilson Luiz de Souza;PSDB;923;
+senador;1;4210001;_PT;José Fritsch;PT;227;
+senador;1;4210001;_PRN;PRN;PRN;44;
+senador;1;4210001;#brancos;;;849;
+senador;1;4210001;#nulos;;;340;
+senador;1;4210100;_PDS;Esperidiao Amin Helou Filho;PDS;11250;S
+senador;1;4210100;_PSDB;Vilson Luiz de Souza;PSDB;1643;
+senador;1;4210100;_PT;José Fritsch;PT;997;
+senador;1;4210100;_PRN;PRN;PRN;445;
+senador;1;4210100;#brancos;;;7621;
+senador;1;4210100;#nulos;;;4641;
+senador;1;4210209;_PDS;Esperidiao Amin Helou Filho;PDS;1204;S
+senador;1;4210209;_PSDB;Vilson Luiz de Souza;PSDB;401;
+senador;1;4210209;_PT;José Fritsch;PT;62;
+senador;1;4210209;_PRN;PRN;PRN;18;
+senador;1;4210209;#brancos;;;602;
+senador;1;4210209;#nulos;;;126;
+senador;1;4210308;_PDS;Esperidiao Amin Helou Filho;PDS;1794;S
+senador;1;4210308;_PSDB;Vilson Luiz de Souza;PSDB;449;
+senador;1;4210308;_PT;José Fritsch;PT;103;
+senador;1;4210308;_PRN;PRN;PRN;16;
+senador;1;4210308;#brancos;;;1242;
+senador;1;4210308;#nulos;;;250;
+senador;1;4210407;_PDS;Esperidiao Amin Helou Filho;PDS;1317;S
+senador;1;4210407;_PSDB;Vilson Luiz de Souza;PSDB;663;
+senador;1;4210407;_PT;José Fritsch;PT;187;
+senador;1;4210407;_PRN;PRN;PRN;30;
+senador;1;4210407;#brancos;;;1006;
+senador;1;4210407;#nulos;;;203;
+senador;1;4210506;_PDS;Esperidiao Amin Helou Filho;PDS;5064;S
+senador;1;4210506;_PSDB;Vilson Luiz de Souza;PSDB;2180;
+senador;1;4210506;_PT;José Fritsch;PT;1130;
+senador;1;4210506;_PRN;PRN;PRN;254;
+senador;1;4210506;#brancos;;;3569;
+senador;1;4210506;#nulos;;;996;
+senador;1;4210555;_PDS;Esperidiao Amin Helou Filho;PDS;1271;S
+senador;1;4210555;_PSDB;Vilson Luiz de Souza;PSDB;384;
+senador;1;4210555;_PT;José Fritsch;PT;258;
+senador;1;4210555;_PRN;PRN;PRN;23;
+senador;1;4210555;#brancos;;;945;
+senador;1;4210555;#nulos;;;165;
+senador;1;4210605;_PDS;Esperidiao Amin Helou Filho;PDS;3385;S
+senador;1;4210605;_PSDB;Vilson Luiz de Souza;PSDB;1056;
+senador;1;4210605;_PT;José Fritsch;PT;174;
+senador;1;4210605;_PRN;PRN;PRN;80;
+senador;1;4210605;#brancos;;;1368;
+senador;1;4210605;#nulos;;;982;
+senador;1;4210704;_PDS;Esperidiao Amin Helou Filho;PDS;1138;S
+senador;1;4210704;_PSDB;Vilson Luiz de Souza;PSDB;178;
+senador;1;4210704;_PT;José Fritsch;PT;258;
+senador;1;4210704;_PRN;PRN;PRN;32;
+senador;1;4210704;#brancos;;;713;
+senador;1;4210704;#nulos;;;242;
+senador;1;4210803;_PDS;Esperidiao Amin Helou Filho;PDS;2930;S
+senador;1;4210803;_PSDB;Vilson Luiz de Souza;PSDB;1066;
+senador;1;4210803;_PT;José Fritsch;PT;222;
+senador;1;4210803;_PRN;PRN;PRN;65;
+senador;1;4210803;#brancos;;;1471;
+senador;1;4210803;#nulos;;;348;
+senador;1;4210902;_PDS;Esperidiao Amin Helou Filho;PDS;2412;S
+senador;1;4210902;_PSDB;Vilson Luiz de Souza;PSDB;731;
+senador;1;4210902;_PT;José Fritsch;PT;737;
+senador;1;4210902;_PRN;PRN;PRN;85;
+senador;1;4210902;#brancos;;;1297;
+senador;1;4210902;#nulos;;;294;
+senador;1;4211009;_PDS;Esperidiao Amin Helou Filho;PDS;3974;S
+senador;1;4211009;_PSDB;Vilson Luiz de Souza;PSDB;1397;
+senador;1;4211009;_PT;José Fritsch;PT;1373;
+senador;1;4211009;_PRN;PRN;PRN;135;
+senador;1;4211009;#brancos;;;1553;
+senador;1;4211009;#nulos;;;343;
+senador;1;4211108;_PDS;Esperidiao Amin Helou Filho;PDS;2280;S
+senador;1;4211108;_PSDB;Vilson Luiz de Souza;PSDB;333;
+senador;1;4211108;_PT;José Fritsch;PT;68;
+senador;1;4211108;_PRN;PRN;PRN;33;
+senador;1;4211108;#brancos;;;1630;
+senador;1;4211108;#nulos;;;319;
+senador;1;4211207;_PDS;Esperidiao Amin Helou Filho;PDS;2399;S
+senador;1;4211207;_PSDB;Vilson Luiz de Souza;PSDB;1039;
+senador;1;4211207;_PT;José Fritsch;PT;322;
+senador;1;4211207;_PRN;PRN;PRN;84;
+senador;1;4211207;#brancos;;;2226;
+senador;1;4211207;#nulos;;;809;
+senador;1;4211306;_PDS;Esperidiao Amin Helou Filho;PDS;4685;S
+senador;1;4211306;_PSDB;Vilson Luiz de Souza;PSDB;2255;
+senador;1;4211306;_PT;José Fritsch;PT;499;
+senador;1;4211306;_PRN;PRN;PRN;132;
+senador;1;4211306;#brancos;;;2568;
+senador;1;4211306;#nulos;;;1643;
+senador;1;4211405;_PDS;Esperidiao Amin Helou Filho;PDS;851;S
+senador;1;4211405;_PSDB;Vilson Luiz de Souza;PSDB;283;
+senador;1;4211405;_PT;José Fritsch;PT;406;
+senador;1;4211405;_PRN;PRN;PRN;12;
+senador;1;4211405;#brancos;;;329;
+senador;1;4211405;#nulos;;;76;
+senador;1;4211504;_PDS;Esperidiao Amin Helou Filho;PDS;1890;S
+senador;1;4211504;_PSDB;Vilson Luiz de Souza;PSDB;1370;
+senador;1;4211504;_PT;José Fritsch;PT;146;
+senador;1;4211504;_PRN;PRN;PRN;56;
+senador;1;4211504;#brancos;;;1617;
+senador;1;4211504;#nulos;;;506;
+senador;1;4211603;_PDS;Esperidiao Amin Helou Filho;PDS;3075;S
+senador;1;4211603;_PSDB;Vilson Luiz de Souza;PSDB;916;
+senador;1;4211603;_PT;José Fritsch;PT;242;
+senador;1;4211603;_PRN;PRN;PRN;92;
+senador;1;4211603;#brancos;;;1539;
+senador;1;4211603;#nulos;;;494;
+senador;1;4211702;_PDS;Esperidiao Amin Helou Filho;PDS;4538;S
+senador;1;4211702;_PSDB;Vilson Luiz de Souza;PSDB;1991;
+senador;1;4211702;_PT;José Fritsch;PT;295;
+senador;1;4211702;_PRN;PRN;PRN;145;
+senador;1;4211702;#brancos;;;3143;
+senador;1;4211702;#nulos;;;984;
+senador;1;4211751;_PDS;Esperidiao Amin Helou Filho;PDS;3807;S
+senador;1;4211751;_PSDB;Vilson Luiz de Souza;PSDB;1432;
+senador;1;4211751;_PT;José Fritsch;PT;345;
+senador;1;4211751;_PRN;PRN;PRN;65;
+senador;1;4211751;#brancos;;;2465;
+senador;1;4211751;#nulos;;;649;
+senador;1;4211801;_PDS;Esperidiao Amin Helou Filho;PDS;1578;S
+senador;1;4211801;_PSDB;Vilson Luiz de Souza;PSDB;681;
+senador;1;4211801;_PT;José Fritsch;PT;158;
+senador;1;4211801;_PRN;PRN;PRN;47;
+senador;1;4211801;#brancos;;;1238;
+senador;1;4211801;#nulos;;;352;
+senador;1;4211900;_PDS;Esperidiao Amin Helou Filho;PDS;10227;S
+senador;1;4211900;_PSDB;Vilson Luiz de Souza;PSDB;4561;
+senador;1;4211900;_PT;José Fritsch;PT;1399;
+senador;1;4211900;_PRN;PRN;PRN;400;
+senador;1;4211900;#brancos;;;9393;
+senador;1;4211900;#nulos;;;6159;
+senador;1;4212007;_PDS;Esperidiao Amin Helou Filho;PDS;1287;S
+senador;1;4212007;_PSDB;Vilson Luiz de Souza;PSDB;642;
+senador;1;4212007;_PT;José Fritsch;PT;500;
+senador;1;4212007;_PRN;PRN;PRN;59;
+senador;1;4212007;#brancos;;;1520;
+senador;1;4212007;#nulos;;;295;
+senador;1;4212106;_PDS;Esperidiao Amin Helou Filho;PDS;4856;S
+senador;1;4212106;_PSDB;Vilson Luiz de Souza;PSDB;1900;
+senador;1;4212106;_PT;José Fritsch;PT;708;
+senador;1;4212106;_PRN;PRN;PRN;107;
+senador;1;4212106;#brancos;;;2270;
+senador;1;4212106;#nulos;;;484;
+senador;1;4212205;_PDS;Esperidiao Amin Helou Filho;PDS;3040;S
+senador;1;4212205;_PSDB;Vilson Luiz de Souza;PSDB;803;
+senador;1;4212205;_PT;José Fritsch;PT;587;
+senador;1;4212205;_PRN;PRN;PRN;72;
+senador;1;4212205;#brancos;;;3202;
+senador;1;4212205;#nulos;;;630;
+senador;1;4212304;_PDS;Esperidiao Amin Helou Filho;PDS;1539;S
+senador;1;4212304;_PSDB;Vilson Luiz de Souza;PSDB;393;
+senador;1;4212304;_PT;José Fritsch;PT;149;
+senador;1;4212304;_PRN;PRN;PRN;34;
+senador;1;4212304;#brancos;;;1382;
+senador;1;4212304;#nulos;;;342;
+senador;1;4212403;_PDS;Esperidiao Amin Helou Filho;PDS;1109;S
+senador;1;4212403;_PSDB;Vilson Luiz de Souza;PSDB;752;
+senador;1;4212403;_PT;José Fritsch;PT;140;
+senador;1;4212403;_PRN;PRN;PRN;48;
+senador;1;4212403;#brancos;;;1068;
+senador;1;4212403;#nulos;;;416;
+senador;1;4212502;_PDS;Esperidiao Amin Helou Filho;PDS;2971;S
+senador;1;4212502;_PSDB;Vilson Luiz de Souza;PSDB;596;
+senador;1;4212502;_PT;José Fritsch;PT;141;
+senador;1;4212502;_PRN;PRN;PRN;83;
+senador;1;4212502;#brancos;;;1471;
+senador;1;4212502;#nulos;;;632;
+senador;1;4212601;_PDS;Esperidiao Amin Helou Filho;PDS;1122;S
+senador;1;4212601;_PSDB;Vilson Luiz de Souza;PSDB;334;
+senador;1;4212601;_PT;José Fritsch;PT;132;
+senador;1;4212601;_PRN;PRN;PRN;22;
+senador;1;4212601;#brancos;;;397;
+senador;1;4212601;#nulos;;;83;
+senador;1;4212700;_PDS;Esperidiao Amin Helou Filho;PDS;2750;S
+senador;1;4212700;_PSDB;Vilson Luiz de Souza;PSDB;441;
+senador;1;4212700;_PT;José Fritsch;PT;76;
+senador;1;4212700;_PRN;PRN;PRN;30;
+senador;1;4212700;#brancos;;;581;
+senador;1;4212700;#nulos;;;245;
+senador;1;4212809;_PDS;Esperidiao Amin Helou Filho;PDS;1832;S
+senador;1;4212809;_PSDB;Vilson Luiz de Souza;PSDB;740;
+senador;1;4212809;_PT;José Fritsch;PT;130;
+senador;1;4212809;_PRN;PRN;PRN;57;
+senador;1;4212809;#brancos;;;1210;
+senador;1;4212809;#nulos;;;381;
+senador;1;4212908;_PDS;Esperidiao Amin Helou Filho;PDS;2521;S
+senador;1;4212908;_PSDB;Vilson Luiz de Souza;PSDB;995;
+senador;1;4212908;_PT;José Fritsch;PT;1021;
+senador;1;4212908;_PRN;PRN;PRN;135;
+senador;1;4212908;#brancos;;;1352;
+senador;1;4212908;#nulos;;;272;
+senador;1;4213005;_PDS;Esperidiao Amin Helou Filho;PDS;771;S
+senador;1;4213005;_PSDB;Vilson Luiz de Souza;PSDB;223;
+senador;1;4213005;_PT;José Fritsch;PT;36;
+senador;1;4213005;_PRN;PRN;PRN;12;
+senador;1;4213005;#brancos;;;374;
+senador;1;4213005;#nulos;;;72;
+senador;1;4213104;_PDS;Esperidiao Amin Helou Filho;PDS;1153;S
+senador;1;4213104;_PSDB;Vilson Luiz de Souza;PSDB;714;
+senador;1;4213104;_PT;José Fritsch;PT;131;
+senador;1;4213104;_PRN;PRN;PRN;27;
+senador;1;4213104;#brancos;;;667;
+senador;1;4213104;#nulos;;;149;
+senador;1;4213203;_PDS;Esperidiao Amin Helou Filho;PDS;4777;S
+senador;1;4213203;_PSDB;Vilson Luiz de Souza;PSDB;2233;
+senador;1;4213203;_PT;José Fritsch;PT;281;
+senador;1;4213203;_PRN;PRN;PRN;137;
+senador;1;4213203;#brancos;;;2564;
+senador;1;4213203;#nulos;;;1508;
+senador;1;4213302;_PDS;Esperidiao Amin Helou Filho;PDS;1255;S
+senador;1;4213302;_PSDB;Vilson Luiz de Souza;PSDB;410;
+senador;1;4213302;_PT;José Fritsch;PT;157;
+senador;1;4213302;_PRN;PRN;PRN;31;
+senador;1;4213302;#brancos;;;818;
+senador;1;4213302;#nulos;;;130;
+senador;1;4213401;_PDS;Esperidiao Amin Helou Filho;PDS;2713;S
+senador;1;4213401;_PSDB;Vilson Luiz de Souza;PSDB;965;
+senador;1;4213401;_PT;José Fritsch;PT;393;
+senador;1;4213401;_PRN;PRN;PRN;82;
+senador;1;4213401;#brancos;;;2088;
+senador;1;4213401;#nulos;;;382;
+senador;1;4213500;_PDS;Esperidiao Amin Helou Filho;PDS;1810;S
+senador;1;4213500;_PSDB;Vilson Luiz de Souza;PSDB;915;
+senador;1;4213500;_PT;José Fritsch;PT;95;
+senador;1;4213500;_PRN;PRN;PRN;53;
+senador;1;4213500;#brancos;;;1511;
+senador;1;4213500;#nulos;;;471;
+senador;1;4213609;_PDS;Esperidiao Amin Helou Filho;PDS;7706;S
+senador;1;4213609;_PSDB;Vilson Luiz de Souza;PSDB;1084;
+senador;1;4213609;_PT;José Fritsch;PT;562;
+senador;1;4213609;_PRN;PRN;PRN;216;
+senador;1;4213609;#brancos;;;3841;
+senador;1;4213609;#nulos;;;2822;
+senador;1;4213708;_PDS;Esperidiao Amin Helou Filho;PDS;3108;S
+senador;1;4213708;_PSDB;Vilson Luiz de Souza;PSDB;1271;
+senador;1;4213708;_PT;José Fritsch;PT;203;
+senador;1;4213708;_PRN;PRN;PRN;61;
+senador;1;4213708;#brancos;;;1566;
+senador;1;4213708;#nulos;;;289;
+senador;1;4213807;_PDS;Esperidiao Amin Helou Filho;PDS;2041;S
+senador;1;4213807;_PSDB;Vilson Luiz de Souza;PSDB;855;
+senador;1;4213807;_PT;José Fritsch;PT;138;
+senador;1;4213807;_PRN;PRN;PRN;75;
+senador;1;4213807;#brancos;;;1186;
+senador;1;4213807;#nulos;;;208;
+senador;1;4213906;_PDS;Esperidiao Amin Helou Filho;PDS;669;S
+senador;1;4213906;_PSDB;Vilson Luiz de Souza;PSDB;178;
+senador;1;4213906;_PT;José Fritsch;PT;135;
+senador;1;4213906;_PRN;PRN;PRN;14;
+senador;1;4213906;#brancos;;;282;
+senador;1;4213906;#nulos;;;75;
+senador;1;4214003;_PDS;Esperidiao Amin Helou Filho;PDS;3252;S
+senador;1;4214003;_PSDB;Vilson Luiz de Souza;PSDB;1549;
+senador;1;4214003;_PT;José Fritsch;PT;189;
+senador;1;4214003;_PRN;PRN;PRN;74;
+senador;1;4214003;#brancos;;;1281;
+senador;1;4214003;#nulos;;;497;
+senador;1;4214102;_PDS;Esperidiao Amin Helou Filho;PDS;894;S
+senador;1;4214102;_PSDB;Vilson Luiz de Souza;PSDB;426;
+senador;1;4214102;_PT;José Fritsch;PT;19;
+senador;1;4214102;_PRN;PRN;PRN;8;
+senador;1;4214102;#brancos;;;274;
+senador;1;4214102;#nulos;;;53;
+senador;1;4214201;_PDS;Esperidiao Amin Helou Filho;PDS;3858;S
+senador;1;4214201;_PSDB;Vilson Luiz de Souza;PSDB;1534;
+senador;1;4214201;_PT;José Fritsch;PT;2660;
+senador;1;4214201;_PRN;PRN;PRN;61;
+senador;1;4214201;#brancos;;;2043;
+senador;1;4214201;#nulos;;;498;
+senador;1;4214300;_PDS;Esperidiao Amin Helou Filho;PDS;997;S
+senador;1;4214300;_PSDB;Vilson Luiz de Souza;PSDB;141;
+senador;1;4214300;_PT;José Fritsch;PT;44;
+senador;1;4214300;_PRN;PRN;PRN;4;
+senador;1;4214300;#brancos;;;335;
+senador;1;4214300;#nulos;;;108;
+senador;1;4214409;_PDS;Esperidiao Amin Helou Filho;PDS;1828;S
+senador;1;4214409;_PSDB;Vilson Luiz de Souza;PSDB;474;
+senador;1;4214409;_PT;José Fritsch;PT;114;
+senador;1;4214409;_PRN;PRN;PRN;55;
+senador;1;4214409;#brancos;;;715;
+senador;1;4214409;#nulos;;;203;
+senador;1;4214508;_PDS;Esperidiao Amin Helou Filho;PDS;2189;S
+senador;1;4214508;_PSDB;Vilson Luiz de Souza;PSDB;508;
+senador;1;4214508;_PT;José Fritsch;PT;63;
+senador;1;4214508;_PRN;PRN;PRN;117;
+senador;1;4214508;#brancos;;;673;
+senador;1;4214508;#nulos;;;327;
+senador;1;4214607;_PDS;Esperidiao Amin Helou Filho;PDS;1970;S
+senador;1;4214607;_PSDB;Vilson Luiz de Souza;PSDB;779;
+senador;1;4214607;_PT;José Fritsch;PT;128;
+senador;1;4214607;_PRN;PRN;PRN;31;
+senador;1;4214607;#brancos;;;921;
+senador;1;4214607;#nulos;;;433;
+senador;1;4214706;_PDS;Esperidiao Amin Helou Filho;PDS;2347;S
+senador;1;4214706;_PSDB;Vilson Luiz de Souza;PSDB;1598;
+senador;1;4214706;_PT;José Fritsch;PT;129;
+senador;1;4214706;_PRN;PRN;PRN;52;
+senador;1;4214706;#brancos;;;1117;
+senador;1;4214706;#nulos;;;404;
+senador;1;4214805;_PDS;Esperidiao Amin Helou Filho;PDS;12779;S
+senador;1;4214805;_PSDB;Vilson Luiz de Souza;PSDB;3103;
+senador;1;4214805;_PT;José Fritsch;PT;1078;
+senador;1;4214805;_PRN;PRN;PRN;325;
+senador;1;4214805;#brancos;;;5166;
+senador;1;4214805;#nulos;;;3163;
+senador;1;4214904;_PDS;Esperidiao Amin Helou Filho;PDS;1702;S
+senador;1;4214904;_PSDB;Vilson Luiz de Souza;PSDB;333;
+senador;1;4214904;_PT;José Fritsch;PT;141;
+senador;1;4214904;_PRN;PRN;PRN;32;
+senador;1;4214904;#brancos;;;424;
+senador;1;4214904;#nulos;;;144;
+senador;1;4215000;_PDS;Esperidiao Amin Helou Filho;PDS;6762;S
+senador;1;4215000;_PSDB;Vilson Luiz de Souza;PSDB;1925;
+senador;1;4215000;_PT;José Fritsch;PT;266;
+senador;1;4215000;_PRN;PRN;PRN;350;
+senador;1;4215000;#brancos;;;3721;
+senador;1;4215000;#nulos;;;2408;
+senador;1;4215109;_PDS;Esperidiao Amin Helou Filho;PDS;2748;S
+senador;1;4215109;_PSDB;Vilson Luiz de Souza;PSDB;964;
+senador;1;4215109;_PT;José Fritsch;PT;116;
+senador;1;4215109;_PRN;PRN;PRN;38;
+senador;1;4215109;#brancos;;;1188;
+senador;1;4215109;#nulos;;;592;
+senador;1;4215208;_PDS;Esperidiao Amin Helou Filho;PDS;1335;S
+senador;1;4215208;_PSDB;Vilson Luiz de Souza;PSDB;606;
+senador;1;4215208;_PT;José Fritsch;PT;1278;
+senador;1;4215208;_PRN;PRN;PRN;126;
+senador;1;4215208;#brancos;;;1097;
+senador;1;4215208;#nulos;;;229;
+senador;1;4215307;_PDS;Esperidiao Amin Helou Filho;PDS;1668;S
+senador;1;4215307;_PSDB;Vilson Luiz de Souza;PSDB;1180;
+senador;1;4215307;_PT;José Fritsch;PT;121;
+senador;1;4215307;_PRN;PRN;PRN;21;
+senador;1;4215307;#brancos;;;747;
+senador;1;4215307;#nulos;;;193;
+senador;1;4215406;_PDS;Esperidiao Amin Helou Filho;PDS;1010;S
+senador;1;4215406;_PSDB;Vilson Luiz de Souza;PSDB;341;
+senador;1;4215406;_PT;José Fritsch;PT;73;
+senador;1;4215406;_PRN;PRN;PRN;15;
+senador;1;4215406;#brancos;;;508;
+senador;1;4215406;#nulos;;;113;
+senador;1;4215505;_PDS;Esperidiao Amin Helou Filho;PDS;2967;S
+senador;1;4215505;_PSDB;Vilson Luiz de Souza;PSDB;593;
+senador;1;4215505;_PT;José Fritsch;PT;122;
+senador;1;4215505;_PRN;PRN;PRN;98;
+senador;1;4215505;#brancos;;;2164;
+senador;1;4215505;#nulos;;;441;
+senador;1;4215604;_PDS;Esperidiao Amin Helou Filho;PDS;706;S
+senador;1;4215604;_PSDB;Vilson Luiz de Souza;PSDB;228;
+senador;1;4215604;_PT;José Fritsch;PT;78;
+senador;1;4215604;_PRN;PRN;PRN;11;
+senador;1;4215604;#brancos;;;268;
+senador;1;4215604;#nulos;;;49;
+senador;1;4215653;_PDS;Esperidiao Amin Helou Filho;PDS;1112;S
+senador;1;4215653;_PSDB;Vilson Luiz de Souza;PSDB;1167;
+senador;1;4215653;_PT;José Fritsch;PT;154;
+senador;1;4215653;_PRN;PRN;PRN;31;
+senador;1;4215653;#brancos;;;1272;
+senador;1;4215653;#nulos;;;226;
+senador;1;4215703;_PDS;Esperidiao Amin Helou Filho;PDS;3226;S
+senador;1;4215703;_PSDB;Vilson Luiz de Souza;PSDB;1239;
+senador;1;4215703;_PT;José Fritsch;PT;275;
+senador;1;4215703;_PRN;PRN;PRN;92;
+senador;1;4215703;#brancos;;;2035;
+senador;1;4215703;#nulos;;;1110;
+senador;1;4215802;_PDS;Esperidiao Amin Helou Filho;PDS;11394;S
+senador;1;4215802;_PSDB;Vilson Luiz de Souza;PSDB;3335;
+senador;1;4215802;_PT;José Fritsch;PT;784;
+senador;1;4215802;_PRN;PRN;PRN;849;
+senador;1;4215802;#brancos;;;7323;
+senador;1;4215802;#nulos;;;3971;
+senador;1;4215901;_PDS;Esperidiao Amin Helou Filho;PDS;1394;S
+senador;1;4215901;_PSDB;Vilson Luiz de Souza;PSDB;163;
+senador;1;4215901;_PT;José Fritsch;PT;61;
+senador;1;4215901;_PRN;PRN;PRN;15;
+senador;1;4215901;#brancos;;;370;
+senador;1;4215901;#nulos;;;164;
+senador;1;4216008;_PDS;Esperidiao Amin Helou Filho;PDS;3974;S
+senador;1;4216008;_PSDB;Vilson Luiz de Souza;PSDB;777;
+senador;1;4216008;_PT;José Fritsch;PT;552;
+senador;1;4216008;_PRN;PRN;PRN;66;
+senador;1;4216008;#brancos;;;1271;
+senador;1;4216008;#nulos;;;329;
+senador;1;4216107;_PDS;Esperidiao Amin Helou Filho;PDS;3274;S
+senador;1;4216107;_PSDB;Vilson Luiz de Souza;PSDB;977;
+senador;1;4216107;_PT;José Fritsch;PT;900;
+senador;1;4216107;_PRN;PRN;PRN;68;
+senador;1;4216107;#brancos;;;1692;
+senador;1;4216107;#nulos;;;415;
+senador;1;4216206;_PDS;Esperidiao Amin Helou Filho;PDS;5125;S
+senador;1;4216206;_PSDB;Vilson Luiz de Souza;PSDB;2363;
+senador;1;4216206;_PT;José Fritsch;PT;767;
+senador;1;4216206;_PRN;PRN;PRN;254;
+senador;1;4216206;#brancos;;;3423;
+senador;1;4216206;#nulos;;;1671;
+senador;1;4216305;_PDS;Esperidiao Amin Helou Filho;PDS;3501;S
+senador;1;4216305;_PSDB;Vilson Luiz de Souza;PSDB;1794;
+senador;1;4216305;_PT;José Fritsch;PT;255;
+senador;1;4216305;_PRN;PRN;PRN;54;
+senador;1;4216305;#brancos;;;1984;
+senador;1;4216305;#nulos;;;516;
+senador;1;4216404;_PDS;Esperidiao Amin Helou Filho;PDS;2176;S
+senador;1;4216404;_PSDB;Vilson Luiz de Souza;PSDB;1020;
+senador;1;4216404;_PT;José Fritsch;PT;123;
+senador;1;4216404;_PRN;PRN;PRN;40;
+senador;1;4216404;#brancos;;;1225;
+senador;1;4216404;#nulos;;;239;
+senador;1;4216503;_PDS;Esperidiao Amin Helou Filho;PDS;6403;S
+senador;1;4216503;_PSDB;Vilson Luiz de Souza;PSDB;2166;
+senador;1;4216503;_PT;José Fritsch;PT;291;
+senador;1;4216503;_PRN;PRN;PRN;238;
+senador;1;4216503;#brancos;;;3786;
+senador;1;4216503;#nulos;;;775;
+senador;1;4216602;_PDS;Esperidiao Amin Helou Filho;PDS;19990;S
+senador;1;4216602;_PSDB;Vilson Luiz de Souza;PSDB;8540;
+senador;1;4216602;_PT;José Fritsch;PT;3846;
+senador;1;4216602;_PRN;PRN;PRN;1097;
+senador;1;4216602;#brancos;;;16888;
+senador;1;4216602;#nulos;;;10831;
+senador;1;4216701;_PDS;Esperidiao Amin Helou Filho;PDS;3851;S
+senador;1;4216701;_PSDB;Vilson Luiz de Souza;PSDB;1498;
+senador;1;4216701;_PT;José Fritsch;PT;941;
+senador;1;4216701;_PRN;PRN;PRN;220;
+senador;1;4216701;#brancos;;;2268;
+senador;1;4216701;#nulos;;;806;
+senador;1;4216800;_PDS;Esperidiao Amin Helou Filho;PDS;2694;S
+senador;1;4216800;_PSDB;Vilson Luiz de Souza;PSDB;1571;
+senador;1;4216800;_PT;José Fritsch;PT;257;
+senador;1;4216800;_PRN;PRN;PRN;53;
+senador;1;4216800;#brancos;;;1867;
+senador;1;4216800;#nulos;;;210;
+senador;1;4216909;_PDS;Esperidiao Amin Helou Filho;PDS;4817;S
+senador;1;4216909;_PSDB;Vilson Luiz de Souza;PSDB;1167;
+senador;1;4216909;_PT;José Fritsch;PT;1774;
+senador;1;4216909;_PRN;PRN;PRN;181;
+senador;1;4216909;#brancos;;;3593;
+senador;1;4216909;#nulos;;;964;
+senador;1;4217006;_PDS;Esperidiao Amin Helou Filho;PDS;1914;S
+senador;1;4217006;_PSDB;Vilson Luiz de Souza;PSDB;386;
+senador;1;4217006;_PT;José Fritsch;PT;119;
+senador;1;4217006;_PRN;PRN;PRN;78;
+senador;1;4217006;#brancos;;;642;
+senador;1;4217006;#nulos;;;180;
+senador;1;4217105;_PDS;Esperidiao Amin Helou Filho;PDS;1458;S
+senador;1;4217105;_PSDB;Vilson Luiz de Souza;PSDB;153;
+senador;1;4217105;_PT;José Fritsch;PT;43;
+senador;1;4217105;_PRN;PRN;PRN;19;
+senador;1;4217105;#brancos;;;348;
+senador;1;4217105;#nulos;;;232;
+senador;1;4217204;_PDS;Esperidiao Amin Helou Filho;PDS;8336;S
+senador;1;4217204;_PSDB;Vilson Luiz de Souza;PSDB;3201;
+senador;1;4217204;_PT;José Fritsch;PT;3338;
+senador;1;4217204;_PRN;PRN;PRN;974;
+senador;1;4217204;#brancos;;;4923;
+senador;1;4217204;#nulos;;;1570;
+senador;1;4217303;_PDS;Esperidiao Amin Helou Filho;PDS;2271;S
+senador;1;4217303;_PSDB;Vilson Luiz de Souza;PSDB;493;
+senador;1;4217303;_PT;José Fritsch;PT;1548;
+senador;1;4217303;_PRN;PRN;PRN;52;
+senador;1;4217303;#brancos;;;788;
+senador;1;4217303;#nulos;;;202;
+senador;1;4217402;_PDS;Esperidiao Amin Helou Filho;PDS;1934;S
+senador;1;4217402;_PSDB;Vilson Luiz de Souza;PSDB;362;
+senador;1;4217402;_PT;José Fritsch;PT;106;
+senador;1;4217402;_PRN;PRN;PRN;178;
+senador;1;4217402;#brancos;;;567;
+senador;1;4217402;#nulos;;;328;
+senador;1;4217501;_PDS;Esperidiao Amin Helou Filho;PDS;4169;S
+senador;1;4217501;_PSDB;Vilson Luiz de Souza;PSDB;1265;
+senador;1;4217501;_PT;José Fritsch;PT;1483;
+senador;1;4217501;_PRN;PRN;PRN;124;
+senador;1;4217501;#brancos;;;2263;
+senador;1;4217501;#nulos;;;516;
+senador;1;4217550;_PDS;Esperidiao Amin Helou Filho;PDS;955;S
+senador;1;4217550;_PSDB;Vilson Luiz de Souza;PSDB;345;
+senador;1;4217550;_PT;José Fritsch;PT;346;
+senador;1;4217550;_PRN;PRN;PRN;77;
+senador;1;4217550;#brancos;;;561;
+senador;1;4217550;#nulos;;;120;
+senador;1;4217600;_PDS;Esperidiao Amin Helou Filho;PDS;3141;S
+senador;1;4217600;_PSDB;Vilson Luiz de Souza;PSDB;1699;
+senador;1;4217600;_PT;José Fritsch;PT;621;
+senador;1;4217600;_PRN;PRN;PRN;88;
+senador;1;4217600;#brancos;;;1962;
+senador;1;4217600;#nulos;;;776;
+senador;1;4217709;_PDS;Esperidiao Amin Helou Filho;PDS;4758;S
+senador;1;4217709;_PSDB;Vilson Luiz de Souza;PSDB;2110;
+senador;1;4217709;_PT;José Fritsch;PT;625;
+senador;1;4217709;_PRN;PRN;PRN;212;
+senador;1;4217709;#brancos;;;3266;
+senador;1;4217709;#nulos;;;725;
+senador;1;4217808;_PDS;Esperidiao Amin Helou Filho;PDS;5485;S
+senador;1;4217808;_PSDB;Vilson Luiz de Souza;PSDB;1625;
+senador;1;4217808;_PT;José Fritsch;PT;425;
+senador;1;4217808;_PRN;PRN;PRN;199;
+senador;1;4217808;#brancos;;;1984;
+senador;1;4217808;#nulos;;;946;
+senador;1;4217907;_PDS;Esperidiao Amin Helou Filho;PDS;2889;S
+senador;1;4217907;_PSDB;Vilson Luiz de Souza;PSDB;1072;
+senador;1;4217907;_PT;José Fritsch;PT;383;
+senador;1;4217907;_PRN;PRN;PRN;59;
+senador;1;4217907;#brancos;;;2153;
+senador;1;4217907;#nulos;;;401;
+senador;1;4218004;_PDS;Esperidiao Amin Helou Filho;PDS;4186;S
+senador;1;4218004;_PSDB;Vilson Luiz de Souza;PSDB;2449;
+senador;1;4218004;_PT;José Fritsch;PT;330;
+senador;1;4218004;_PRN;PRN;PRN;86;
+senador;1;4218004;#brancos;;;3396;
+senador;1;4218004;#nulos;;;886;
+senador;1;4218103;_PDS;Esperidiao Amin Helou Filho;PDS;1689;S
+senador;1;4218103;_PSDB;Vilson Luiz de Souza;PSDB;894;
+senador;1;4218103;_PT;José Fritsch;PT;132;
+senador;1;4218103;_PRN;PRN;PRN;23;
+senador;1;4218103;#brancos;;;889;
+senador;1;4218103;#nulos;;;159;
+senador;1;4218202;_PDS;Esperidiao Amin Helou Filho;PDS;6740;S
+senador;1;4218202;_PSDB;Vilson Luiz de Souza;PSDB;2496;
+senador;1;4218202;_PT;José Fritsch;PT;322;
+senador;1;4218202;_PRN;PRN;PRN;165;
+senador;1;4218202;#brancos;;;2984;
+senador;1;4218202;#nulos;;;1618;
+senador;1;4218251;_PDS;Esperidiao Amin Helou Filho;PDS;1070;S
+senador;1;4218251;_PSDB;Vilson Luiz de Souza;PSDB;295;
+senador;1;4218251;_PT;José Fritsch;PT;46;
+senador;1;4218251;_PRN;PRN;PRN;26;
+senador;1;4218251;#brancos;;;1081;
+senador;1;4218251;#nulos;;;173;
+senador;1;4218301;_PDS;Esperidiao Amin Helou Filho;PDS;3385;S
+senador;1;4218301;_PSDB;Vilson Luiz de Souza;PSDB;1083;
+senador;1;4218301;_PT;José Fritsch;PT;300;
+senador;1;4218301;_PRN;PRN;PRN;105;
+senador;1;4218301;#brancos;;;2487;
+senador;1;4218301;#nulos;;;833;
+senador;1;4218400;_PDS;Esperidiao Amin Helou Filho;PDS;2072;S
+senador;1;4218400;_PSDB;Vilson Luiz de Souza;PSDB;398;
+senador;1;4218400;_PT;José Fritsch;PT;129;
+senador;1;4218400;_PRN;PRN;PRN;50;
+senador;1;4218400;#brancos;;;1223;
+senador;1;4218400;#nulos;;;493;
+senador;1;4218509;_PDS;Esperidiao Amin Helou Filho;PDS;1433;S
+senador;1;4218509;_PSDB;Vilson Luiz de Souza;PSDB;301;
+senador;1;4218509;_PT;José Fritsch;PT;37;
+senador;1;4218509;_PRN;PRN;PRN;18;
+senador;1;4218509;#brancos;;;439;
+senador;1;4218509;#nulos;;;80;
+senador;1;4218608;_PDS;Esperidiao Amin Helou Filho;PDS;2882;S
+senador;1;4218608;_PSDB;Vilson Luiz de Souza;PSDB;632;
+senador;1;4218608;_PT;José Fritsch;PT;112;
+senador;1;4218608;_PRN;PRN;PRN;37;
+senador;1;4218608;#brancos;;;943;
+senador;1;4218608;#nulos;;;257;
+senador;1;4218707;_PDS;Esperidiao Amin Helou Filho;PDS;19312;S
+senador;1;4218707;_PSDB;Vilson Luiz de Souza;PSDB;8018;
+senador;1;4218707;_PT;José Fritsch;PT;4458;
+senador;1;4218707;_PRN;PRN;PRN;787;
+senador;1;4218707;#brancos;;;12911;
+senador;1;4218707;#nulos;;;7214;
+senador;1;4218756;_PDS;Esperidiao Amin Helou Filho;PDS;1218;S
+senador;1;4218756;_PSDB;Vilson Luiz de Souza;PSDB;753;
+senador;1;4218756;_PT;José Fritsch;PT;502;
+senador;1;4218756;_PRN;PRN;PRN;163;
+senador;1;4218756;#brancos;;;371;
+senador;1;4218756;#nulos;;;114;
+senador;1;4218806;_PDS;Esperidiao Amin Helou Filho;PDS;3202;S
+senador;1;4218806;_PSDB;Vilson Luiz de Souza;PSDB;1949;
+senador;1;4218806;_PT;José Fritsch;PT;353;
+senador;1;4218806;_PRN;PRN;PRN;80;
+senador;1;4218806;#brancos;;;1517;
+senador;1;4218806;#nulos;;;422;
+senador;1;4218855;_PDS;Esperidiao Amin Helou Filho;PDS;1490;S
+senador;1;4218855;_PSDB;Vilson Luiz de Souza;PSDB;577;
+senador;1;4218855;_PT;José Fritsch;PT;631;
+senador;1;4218855;_PRN;PRN;PRN;36;
+senador;1;4218855;#brancos;;;934;
+senador;1;4218855;#nulos;;;236;
+senador;1;4218905;_PDS;Esperidiao Amin Helou Filho;PDS;3934;S
+senador;1;4218905;_PSDB;Vilson Luiz de Souza;PSDB;810;
+senador;1;4218905;_PT;José Fritsch;PT;154;
+senador;1;4218905;_PRN;PRN;PRN;61;
+senador;1;4218905;#brancos;;;1704;
+senador;1;4218905;#nulos;;;258;
+senador;1;4218954;_PDS;Esperidiao Amin Helou Filho;PDS;855;S
+senador;1;4218954;_PSDB;Vilson Luiz de Souza;PSDB;209;
+senador;1;4218954;_PT;José Fritsch;PT;33;
+senador;1;4218954;_PRN;PRN;PRN;22;
+senador;1;4218954;#brancos;;;422;
+senador;1;4218954;#nulos;;;66;
+senador;1;4219002;_PDS;Esperidiao Amin Helou Filho;PDS;4975;S
+senador;1;4219002;_PSDB;Vilson Luiz de Souza;PSDB;3711;
+senador;1;4219002;_PT;José Fritsch;PT;1108;
+senador;1;4219002;_PRN;PRN;PRN;190;
+senador;1;4219002;#brancos;;;4503;
+senador;1;4219002;#nulos;;;2344;
+senador;1;4219101;_PDS;Esperidiao Amin Helou Filho;PDS;957;S
+senador;1;4219101;_PSDB;Vilson Luiz de Souza;PSDB;122;
+senador;1;4219101;_PT;José Fritsch;PT;83;
+senador;1;4219101;_PRN;PRN;PRN;13;
+senador;1;4219101;#brancos;;;347;
+senador;1;4219101;#nulos;;;107;
+senador;1;4219200;_PDS;Esperidiao Amin Helou Filho;PDS;2661;S
+senador;1;4219200;_PSDB;Vilson Luiz de Souza;PSDB;339;
+senador;1;4219200;_PT;José Fritsch;PT;146;
+senador;1;4219200;_PRN;PRN;PRN;31;
+senador;1;4219200;#brancos;;;619;
+senador;1;4219200;#nulos;;;218;
+senador;1;4219309;_PDS;Esperidiao Amin Helou Filho;PDS;7340;S
+senador;1;4219309;_PSDB;Vilson Luiz de Souza;PSDB;3844;
+senador;1;4219309;_PT;José Fritsch;PT;1037;
+senador;1;4219309;_PRN;PRN;PRN;289;
+senador;1;4219309;#brancos;;;5609;
+senador;1;4219309;#nulos;;;1811;
+senador;1;4219358;_PDS;Esperidiao Amin Helou Filho;PDS;1462;S
+senador;1;4219358;_PSDB;Vilson Luiz de Souza;PSDB;461;
+senador;1;4219358;_PT;José Fritsch;PT;175;
+senador;1;4219358;_PRN;PRN;PRN;26;
+senador;1;4219358;#brancos;;;717;
+senador;1;4219358;#nulos;;;186;
+senador;1;4219408;_PDS;Esperidiao Amin Helou Filho;PDS;1225;S
+senador;1;4219408;_PSDB;Vilson Luiz de Souza;PSDB;325;
+senador;1;4219408;_PT;José Fritsch;PT;69;
+senador;1;4219408;_PRN;PRN;PRN;14;
+senador;1;4219408;#brancos;;;321;
+senador;1;4219408;#nulos;;;119;
+senador;1;4219507;_PDS;Esperidiao Amin Helou Filho;PDS;7139;S
+senador;1;4219507;_PSDB;Vilson Luiz de Souza;PSDB;2929;
+senador;1;4219507;_PT;José Fritsch;PT;3138;
+senador;1;4219507;_PRN;PRN;PRN;204;
+senador;1;4219507;#brancos;;;5014;
+senador;1;4219507;#nulos;;;1537;
+senador;1;4219606;_PDS;Esperidiao Amin Helou Filho;PDS;1415;S
+senador;1;4219606;_PSDB;Vilson Luiz de Souza;PSDB;488;
+senador;1;4219606;_PT;José Fritsch;PT;443;
+senador;1;4219606;_PRN;PRN;PRN;15;
+senador;1;4219606;#brancos;;;444;
+senador;1;4219606;#nulos;;;85;
+senador;1;4219705;_PDS;Esperidiao Amin Helou Filho;PDS;4515;S
+senador;1;4219705;_PSDB;Vilson Luiz de Souza;PSDB;1984;
+senador;1;4219705;_PT;José Fritsch;PT;892;
+senador;1;4219705;_PRN;PRN;PRN;89;
+senador;1;4219705;#brancos;;;3664;
+senador;1;4219705;#nulos;;;791;

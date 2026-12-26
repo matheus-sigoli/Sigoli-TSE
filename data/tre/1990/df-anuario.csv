@@ -1,0 +1,16 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+governador;1;5300108;_PTR;Joaquim Roriz;PTR;366035;S
+governador;1;5300108;_PT;Carlos Saraiva;PT;133704;
+governador;1;5300108;_PDT;Maurício Corrêa;PDT;94239;
+governador;1;5300108;_PL;Elmo Serejo;PL;61485;
+governador;1;5300108;_PTdoB;Adolfo Lopes;PT do B;4208;
+governador;1;5300108;#eleitorado;;;893659;
+governador;1;5300108;#comparecimento;;;776639;
+senador;1;5300108;_PTR;Valmir Campelo;PTR;290422;S
+senador;1;5300108;_PT;Lauro Campos;PT;209743;
+senador;1;5300108;_PMDB;Lindberg Cury;PMDB;59001;
+senador;1;5300108;_PSDB;Pompeu de Sousa;PSDB;45332;
+senador;1;5300108;_PMN;Roosevelt Beltrão;PMN;6375;
+senador;1;5300108;_PTdoB;Dagoberto Sérvulo de Oliveira;PT do B;3579;
+senador;1;5300108;#eleitorado;;;893659;
+senador;1;5300108;#comparecimento;;;776639;

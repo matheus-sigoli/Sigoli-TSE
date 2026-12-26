@@ -1,0 +1,897 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+senador;1;5000203;154;Wilson Barbosa Martins;PMDB;570;S
+senador;1;5000203;141;Pedro Pedrossian;PTB;462;
+senador;1;5000203;151;Rachid Saldanha Derzi;PMDB;726;S
+senador;1;5000203;142;Paulo Coelho Machado;PTB;302;
+senador;1;5000203;155;João Totó da Camara;PMDB;208;
+senador;1;5000203;152;Roberto Moaccar Orro;PMDB;46;
+senador;1;5000203;153;Adir Pires Maia;PMDB;124;
+senador;1;5000203;156;Marco Lúcio Trajano dos Santos;PMDB;150;
+senador;1;5000203;132;Elvio Araújo Garabini;PT;26;
+senador;1;5000203;131;Geraldo Biancatelli;PT;30;
+senador;1;5000203;#eleitorado;;;2186;
+senador;1;5000203;#comparecimento;;;1952;
+senador;1;5000203;#brancos;;;895;
+senador;1;5000203;#nulos;;;365;
+senador;1;5000609;154;Wilson Barbosa Martins;PMDB;6238;S
+senador;1;5000609;141;Pedro Pedrossian;PTB;5559;
+senador;1;5000609;151;Rachid Saldanha Derzi;PMDB;5180;S
+senador;1;5000609;142;Paulo Coelho Machado;PTB;4584;
+senador;1;5000609;155;João Totó da Camara;PMDB;1270;
+senador;1;5000609;152;Roberto Moaccar Orro;PMDB;2375;
+senador;1;5000609;153;Adir Pires Maia;PMDB;246;
+senador;1;5000609;156;Marco Lúcio Trajano dos Santos;PMDB;172;
+senador;1;5000609;132;Elvio Araújo Garabini;PT;315;
+senador;1;5000609;131;Geraldo Biancatelli;PT;332;
+senador;1;5000609;#eleitorado;;;19506;
+senador;1;5000609;#comparecimento;;;18030;
+senador;1;5000609;#brancos;;;7278;
+senador;1;5000609;#nulos;;;2511;
+senador;1;5000708;154;Wilson Barbosa Martins;PMDB;3840;S
+senador;1;5000708;141;Pedro Pedrossian;PTB;2731;
+senador;1;5000708;151;Rachid Saldanha Derzi;PMDB;978;S
+senador;1;5000708;142;Paulo Coelho Machado;PTB;1951;
+senador;1;5000708;155;João Totó da Camara;PMDB;1087;
+senador;1;5000708;152;Roberto Moaccar Orro;PMDB;4080;
+senador;1;5000708;153;Adir Pires Maia;PMDB;151;
+senador;1;5000708;156;Marco Lúcio Trajano dos Santos;PMDB;134;
+senador;1;5000708;132;Elvio Araújo Garabini;PT;189;
+senador;1;5000708;131;Geraldo Biancatelli;PT;188;
+senador;1;5000708;#eleitorado;;;11831;
+senador;1;5000708;#comparecimento;;;11193;
+senador;1;5000708;#brancos;;;4988;
+senador;1;5000708;#nulos;;;2069;
+senador;1;5000807;154;Wilson Barbosa Martins;PMDB;1118;S
+senador;1;5000807;141;Pedro Pedrossian;PTB;513;
+senador;1;5000807;151;Rachid Saldanha Derzi;PMDB;723;S
+senador;1;5000807;142;Paulo Coelho Machado;PTB;440;
+senador;1;5000807;155;João Totó da Camara;PMDB;563;
+senador;1;5000807;152;Roberto Moaccar Orro;PMDB;847;
+senador;1;5000807;153;Adir Pires Maia;PMDB;54;
+senador;1;5000807;156;Marco Lúcio Trajano dos Santos;PMDB;53;
+senador;1;5000807;132;Elvio Araújo Garabini;PT;31;
+senador;1;5000807;131;Geraldo Biancatelli;PT;61;
+senador;1;5000807;#eleitorado;;;3391;
+senador;1;5000807;#comparecimento;;;3194;
+senador;1;5000807;#brancos;;;1820;
+senador;1;5000807;#nulos;;;165;
+senador;1;5000856;154;Wilson Barbosa Martins;PMDB;1895;S
+senador;1;5000856;141;Pedro Pedrossian;PTB;773;
+senador;1;5000856;151;Rachid Saldanha Derzi;PMDB;1555;S
+senador;1;5000856;142;Paulo Coelho Machado;PTB;582;
+senador;1;5000856;155;João Totó da Camara;PMDB;736;
+senador;1;5000856;152;Roberto Moaccar Orro;PMDB;882;
+senador;1;5000856;153;Adir Pires Maia;PMDB;60;
+senador;1;5000856;156;Marco Lúcio Trajano dos Santos;PMDB;55;
+senador;1;5000856;132;Elvio Araújo Garabini;PT;105;
+senador;1;5000856;131;Geraldo Biancatelli;PT;146;
+senador;1;5000856;#eleitorado;;;4720;
+senador;1;5000856;#comparecimento;;;4443;
+senador;1;5000856;#brancos;;;1429;
+senador;1;5000856;#nulos;;;668;
+senador;1;5000906;154;Wilson Barbosa Martins;PMDB;1483;S
+senador;1;5000906;141;Pedro Pedrossian;PTB;781;
+senador;1;5000906;151;Rachid Saldanha Derzi;PMDB;944;S
+senador;1;5000906;142;Paulo Coelho Machado;PTB;600;
+senador;1;5000906;155;João Totó da Camara;PMDB;548;
+senador;1;5000906;152;Roberto Moaccar Orro;PMDB;966;
+senador;1;5000906;153;Adir Pires Maia;PMDB;60;
+senador;1;5000906;156;Marco Lúcio Trajano dos Santos;PMDB;38;
+senador;1;5000906;132;Elvio Araújo Garabini;PT;39;
+senador;1;5000906;131;Geraldo Biancatelli;PT;56;
+senador;1;5000906;#eleitorado;;;3916;
+senador;1;5000906;#comparecimento;;;3647;
+senador;1;5000906;#brancos;;;1460;
+senador;1;5000906;#nulos;;;319;
+senador;1;5001003;154;Wilson Barbosa Martins;PMDB;2470;S
+senador;1;5001003;141;Pedro Pedrossian;PTB;1416;
+senador;1;5001003;151;Rachid Saldanha Derzi;PMDB;3788;S
+senador;1;5001003;142;Paulo Coelho Machado;PTB;963;
+senador;1;5001003;155;João Totó da Camara;PMDB;1718;
+senador;1;5001003;152;Roberto Moaccar Orro;PMDB;457;
+senador;1;5001003;153;Adir Pires Maia;PMDB;746;
+senador;1;5001003;156;Marco Lúcio Trajano dos Santos;PMDB;737;
+senador;1;5001003;132;Elvio Araújo Garabini;PT;95;
+senador;1;5001003;131;Geraldo Biancatelli;PT;154;
+senador;1;5001003;#eleitorado;;;8840;
+senador;1;5001003;#comparecimento;;;8359;
+senador;1;5001003;#brancos;;;3358;
+senador;1;5001003;#nulos;;;816;
+senador;1;5001102;154;Wilson Barbosa Martins;PMDB;5895;S
+senador;1;5001102;141;Pedro Pedrossian;PTB;5823;
+senador;1;5001102;151;Rachid Saldanha Derzi;PMDB;1033;S
+senador;1;5001102;142;Paulo Coelho Machado;PTB;4382;
+senador;1;5001102;155;João Totó da Camara;PMDB;1016;
+senador;1;5001102;152;Roberto Moaccar Orro;PMDB;6550;
+senador;1;5001102;153;Adir Pires Maia;PMDB;198;
+senador;1;5001102;156;Marco Lúcio Trajano dos Santos;PMDB;165;
+senador;1;5001102;132;Elvio Araújo Garabini;PT;328;
+senador;1;5001102;131;Geraldo Biancatelli;PT;266;
+senador;1;5001102;#eleitorado;;;18376;
+senador;1;5001102;#comparecimento;;;17400;
+senador;1;5001102;#brancos;;;6373;
+senador;1;5001102;#nulos;;;2771;
+senador;1;5001243;154;Wilson Barbosa Martins;PMDB;1004;S
+senador;1;5001243;141;Pedro Pedrossian;PTB;724;
+senador;1;5001243;151;Rachid Saldanha Derzi;PMDB;1362;S
+senador;1;5001243;142;Paulo Coelho Machado;PTB;456;
+senador;1;5001243;155;João Totó da Camara;PMDB;669;
+senador;1;5001243;152;Roberto Moaccar Orro;PMDB;284;
+senador;1;5001243;153;Adir Pires Maia;PMDB;43;
+senador;1;5001243;156;Marco Lúcio Trajano dos Santos;PMDB;44;
+senador;1;5001243;132;Elvio Araújo Garabini;PT;62;
+senador;1;5001243;131;Geraldo Biancatelli;PT;69;
+senador;1;5001243;#eleitorado;;;3908;
+senador;1;5001243;#comparecimento;;;3493;
+senador;1;5001243;#brancos;;;1781;
+senador;1;5001243;#nulos;;;488;
+senador;1;5001508;154;Wilson Barbosa Martins;PMDB;1080;S
+senador;1;5001508;141;Pedro Pedrossian;PTB;1114;
+senador;1;5001508;151;Rachid Saldanha Derzi;PMDB;905;S
+senador;1;5001508;142;Paulo Coelho Machado;PTB;853;
+senador;1;5001508;155;João Totó da Camara;PMDB;477;
+senador;1;5001508;152;Roberto Moaccar Orro;PMDB;624;
+senador;1;5001508;153;Adir Pires Maia;PMDB;47;
+senador;1;5001508;156;Marco Lúcio Trajano dos Santos;PMDB;38;
+senador;1;5001508;132;Elvio Araújo Garabini;PT;67;
+senador;1;5001508;131;Geraldo Biancatelli;PT;54;
+senador;1;5001508;#eleitorado;;;3939;
+senador;1;5001508;#comparecimento;;;3772;
+senador;1;5001508;#brancos;;;1692;
+senador;1;5001508;#nulos;;;593;
+senador;1;5001904;154;Wilson Barbosa Martins;PMDB;2311;S
+senador;1;5001904;141;Pedro Pedrossian;PTB;1259;
+senador;1;5001904;151;Rachid Saldanha Derzi;PMDB;1288;S
+senador;1;5001904;142;Paulo Coelho Machado;PTB;1082;
+senador;1;5001904;155;João Totó da Camara;PMDB;450;
+senador;1;5001904;152;Roberto Moaccar Orro;PMDB;1321;
+senador;1;5001904;153;Adir Pires Maia;PMDB;110;
+senador;1;5001904;156;Marco Lúcio Trajano dos Santos;PMDB;90;
+senador;1;5001904;132;Elvio Araújo Garabini;PT;95;
+senador;1;5001904;131;Geraldo Biancatelli;PT;114;
+senador;1;5001904;#eleitorado;;;6275;
+senador;1;5001904;#comparecimento;;;5869;
+senador;1;5001904;#brancos;;;2739;
+senador;1;5001904;#nulos;;;879;
+senador;1;5002001;154;Wilson Barbosa Martins;PMDB;1417;S
+senador;1;5002001;141;Pedro Pedrossian;PTB;609;
+senador;1;5002001;151;Rachid Saldanha Derzi;PMDB;1455;S
+senador;1;5002001;142;Paulo Coelho Machado;PTB;485;
+senador;1;5002001;155;João Totó da Camara;PMDB;510;
+senador;1;5002001;152;Roberto Moaccar Orro;PMDB;354;
+senador;1;5002001;153;Adir Pires Maia;PMDB;59;
+senador;1;5002001;156;Marco Lúcio Trajano dos Santos;PMDB;47;
+senador;1;5002001;132;Elvio Araújo Garabini;PT;62;
+senador;1;5002001;131;Geraldo Biancatelli;PT;71;
+senador;1;5002001;#eleitorado;;;3798;
+senador;1;5002001;#comparecimento;;;3575;
+senador;1;5002001;#brancos;;;1560;
+senador;1;5002001;#nulos;;;521;
+senador;1;5002100;154;Wilson Barbosa Martins;PMDB;3271;S
+senador;1;5002100;141;Pedro Pedrossian;PTB;3039;
+senador;1;5002100;151;Rachid Saldanha Derzi;PMDB;1442;S
+senador;1;5002100;142;Paulo Coelho Machado;PTB;2682;
+senador;1;5002100;155;João Totó da Camara;PMDB;571;
+senador;1;5002100;152;Roberto Moaccar Orro;PMDB;2327;
+senador;1;5002100;153;Adir Pires Maia;PMDB;163;
+senador;1;5002100;156;Marco Lúcio Trajano dos Santos;PMDB;53;
+senador;1;5002100;132;Elvio Araújo Garabini;PT;97;
+senador;1;5002100;131;Geraldo Biancatelli;PT;72;
+senador;1;5002100;#eleitorado;;;8627;
+senador;1;5002100;#comparecimento;;;8300;
+senador;1;5002100;#brancos;;;2135;
+senador;1;5002100;#nulos;;;748;
+senador;1;5002159;154;Wilson Barbosa Martins;PMDB;726;S
+senador;1;5002159;141;Pedro Pedrossian;PTB;815;
+senador;1;5002159;151;Rachid Saldanha Derzi;PMDB;475;S
+senador;1;5002159;142;Paulo Coelho Machado;PTB;557;
+senador;1;5002159;155;João Totó da Camara;PMDB;564;
+senador;1;5002159;152;Roberto Moaccar Orro;PMDB;866;
+senador;1;5002159;153;Adir Pires Maia;PMDB;45;
+senador;1;5002159;156;Marco Lúcio Trajano dos Santos;PMDB;49;
+senador;1;5002159;132;Elvio Araújo Garabini;PT;86;
+senador;1;5002159;131;Geraldo Biancatelli;PT;78;
+senador;1;5002159;#eleitorado;;;3081;
+senador;1;5002159;#comparecimento;;;2859;
+senador;1;5002159;#brancos;;;1041;
+senador;1;5002159;#nulos;;;416;
+senador;1;5002209;154;Wilson Barbosa Martins;PMDB;2487;S
+senador;1;5002209;141;Pedro Pedrossian;PTB;1626;
+senador;1;5002209;151;Rachid Saldanha Derzi;PMDB;1323;S
+senador;1;5002209;142;Paulo Coelho Machado;PTB;1361;
+senador;1;5002209;155;João Totó da Camara;PMDB;624;
+senador;1;5002209;152;Roberto Moaccar Orro;PMDB;1768;
+senador;1;5002209;153;Adir Pires Maia;PMDB;63;
+senador;1;5002209;156;Marco Lúcio Trajano dos Santos;PMDB;60;
+senador;1;5002209;132;Elvio Araújo Garabini;PT;83;
+senador;1;5002209;131;Geraldo Biancatelli;PT;57;
+senador;1;5002209;#eleitorado;;;6813;
+senador;1;5002209;#comparecimento;;;6461;
+senador;1;5002209;#brancos;;;2775;
+senador;1;5002209;#nulos;;;695;
+senador;1;5002308;154;Wilson Barbosa Martins;PMDB;633;S
+senador;1;5002308;141;Pedro Pedrossian;PTB;2039;
+senador;1;5002308;151;Rachid Saldanha Derzi;PMDB;1236;S
+senador;1;5002308;142;Paulo Coelho Machado;PTB;1715;
+senador;1;5002308;155;João Totó da Camara;PMDB;809;
+senador;1;5002308;152;Roberto Moaccar Orro;PMDB;237;
+senador;1;5002308;153;Adir Pires Maia;PMDB;437;
+senador;1;5002308;156;Marco Lúcio Trajano dos Santos;PMDB;545;
+senador;1;5002308;132;Elvio Araújo Garabini;PT;190;
+senador;1;5002308;131;Geraldo Biancatelli;PT;119;
+senador;1;5002308;#eleitorado;;;6897;
+senador;1;5002308;#comparecimento;;;6164;
+senador;1;5002308;#brancos;;;3315;
+senador;1;5002308;#nulos;;;1053;
+senador;1;5002407;154;Wilson Barbosa Martins;PMDB;3273;S
+senador;1;5002407;141;Pedro Pedrossian;PTB;2229;
+senador;1;5002407;151;Rachid Saldanha Derzi;PMDB;4851;S
+senador;1;5002407;142;Paulo Coelho Machado;PTB;1660;
+senador;1;5002407;155;João Totó da Camara;PMDB;3326;
+senador;1;5002407;152;Roberto Moaccar Orro;PMDB;1304;
+senador;1;5002407;153;Adir Pires Maia;PMDB;157;
+senador;1;5002407;156;Marco Lúcio Trajano dos Santos;PMDB;166;
+senador;1;5002407;132;Elvio Araújo Garabini;PT;228;
+senador;1;5002407;131;Geraldo Biancatelli;PT;278;
+senador;1;5002407;#eleitorado;;;12608;
+senador;1;5002407;#comparecimento;;;11961;
+senador;1;5002407;#brancos;;;5512;
+senador;1;5002407;#nulos;;;938;
+senador;1;5002605;154;Wilson Barbosa Martins;PMDB;1677;S
+senador;1;5002605;141;Pedro Pedrossian;PTB;2443;
+senador;1;5002605;151;Rachid Saldanha Derzi;PMDB;1568;S
+senador;1;5002605;142;Paulo Coelho Machado;PTB;1908;
+senador;1;5002605;155;João Totó da Camara;PMDB;1320;
+senador;1;5002605;152;Roberto Moaccar Orro;PMDB;1184;
+senador;1;5002605;153;Adir Pires Maia;PMDB;79;
+senador;1;5002605;156;Marco Lúcio Trajano dos Santos;PMDB;74;
+senador;1;5002605;132;Elvio Araújo Garabini;PT;211;
+senador;1;5002605;131;Geraldo Biancatelli;PT;185;
+senador;1;5002605;#eleitorado;;;7811;
+senador;1;5002605;#comparecimento;;;7308;
+senador;1;5002605;#brancos;;;3153;
+senador;1;5002605;#nulos;;;814;
+senador;1;5002704;154;Wilson Barbosa Martins;PMDB;67301;S
+senador;1;5002704;141;Pedro Pedrossian;PTB;83165;
+senador;1;5002704;151;Rachid Saldanha Derzi;PMDB;46309;S
+senador;1;5002704;142;Paulo Coelho Machado;PTB;60196;
+senador;1;5002704;155;João Totó da Camara;PMDB;23196;
+senador;1;5002704;152;Roberto Moaccar Orro;PMDB;33318;
+senador;1;5002704;153;Adir Pires Maia;PMDB;2734;
+senador;1;5002704;156;Marco Lúcio Trajano dos Santos;PMDB;1347;
+senador;1;5002704;132;Elvio Araújo Garabini;PT;6157;
+senador;1;5002704;131;Geraldo Biancatelli;PT;2694;
+senador;1;5002704;#eleitorado;;;218176;
+senador;1;5002704;#comparecimento;;;204945;
+senador;1;5002704;#brancos;;;56281;
+senador;1;5002704;#nulos;;;27192;
+senador;1;5002803;154;Wilson Barbosa Martins;PMDB;761;S
+senador;1;5002803;141;Pedro Pedrossian;PTB;513;
+senador;1;5002803;151;Rachid Saldanha Derzi;PMDB;254;S
+senador;1;5002803;142;Paulo Coelho Machado;PTB;457;
+senador;1;5002803;155;João Totó da Camara;PMDB;114;
+senador;1;5002803;152;Roberto Moaccar Orro;PMDB;615;
+senador;1;5002803;153;Adir Pires Maia;PMDB;27;
+senador;1;5002803;156;Marco Lúcio Trajano dos Santos;PMDB;22;
+senador;1;5002803;132;Elvio Araújo Garabini;PT;21;
+senador;1;5002803;131;Geraldo Biancatelli;PT;20;
+senador;1;5002803;#eleitorado;;;1948;
+senador;1;5002803;#comparecimento;;;1885;
+senador;1;5002803;#brancos;;;866;
+senador;1;5002803;#nulos;;;100;
+senador;1;5002902;154;Wilson Barbosa Martins;PMDB;4827;S
+senador;1;5002902;141;Pedro Pedrossian;PTB;2557;
+senador;1;5002902;151;Rachid Saldanha Derzi;PMDB;1452;S
+senador;1;5002902;142;Paulo Coelho Machado;PTB;1995;
+senador;1;5002902;155;João Totó da Camara;PMDB;1116;
+senador;1;5002902;152;Roberto Moaccar Orro;PMDB;4244;
+senador;1;5002902;153;Adir Pires Maia;PMDB;254;
+senador;1;5002902;156;Marco Lúcio Trajano dos Santos;PMDB;220;
+senador;1;5002902;132;Elvio Araújo Garabini;PT;181;
+senador;1;5002902;131;Geraldo Biancatelli;PT;183;
+senador;1;5002902;#eleitorado;;;11682;
+senador;1;5002902;#comparecimento;;;11036;
+senador;1;5002902;#brancos;;;3755;
+senador;1;5002902;#nulos;;;1288;
+senador;1;5003108;154;Wilson Barbosa Martins;PMDB;491;S
+senador;1;5003108;141;Pedro Pedrossian;PTB;515;
+senador;1;5003108;151;Rachid Saldanha Derzi;PMDB;438;S
+senador;1;5003108;142;Paulo Coelho Machado;PTB;393;
+senador;1;5003108;155;João Totó da Camara;PMDB;275;
+senador;1;5003108;152;Roberto Moaccar Orro;PMDB;277;
+senador;1;5003108;153;Adir Pires Maia;PMDB;23;
+senador;1;5003108;156;Marco Lúcio Trajano dos Santos;PMDB;15;
+senador;1;5003108;132;Elvio Araújo Garabini;PT;53;
+senador;1;5003108;131;Geraldo Biancatelli;PT;23;
+senador;1;5003108;#eleitorado;;;1820;
+senador;1;5003108;#comparecimento;;;1692;
+senador;1;5003108;#brancos;;;716;
+senador;1;5003108;#nulos;;;165;
+senador;1;5003207;154;Wilson Barbosa Martins;PMDB;17350;S
+senador;1;5003207;141;Pedro Pedrossian;PTB;8765;
+senador;1;5003207;151;Rachid Saldanha Derzi;PMDB;14435;S
+senador;1;5003207;142;Paulo Coelho Machado;PTB;3567;
+senador;1;5003207;155;João Totó da Camara;PMDB;2081;
+senador;1;5003207;152;Roberto Moaccar Orro;PMDB;2679;
+senador;1;5003207;153;Adir Pires Maia;PMDB;373;
+senador;1;5003207;156;Marco Lúcio Trajano dos Santos;PMDB;261;
+senador;1;5003207;132;Elvio Araújo Garabini;PT;592;
+senador;1;5003207;131;Geraldo Biancatelli;PT;580;
+senador;1;5003207;#eleitorado;;;39035;
+senador;1;5003207;#comparecimento;;;36206;
+senador;1;5003207;#brancos;;;14967;
+senador;1;5003207;#nulos;;;6762;
+senador;1;5003256;154;Wilson Barbosa Martins;PMDB;3026;S
+senador;1;5003256;141;Pedro Pedrossian;PTB;1335;
+senador;1;5003256;151;Rachid Saldanha Derzi;PMDB;2571;S
+senador;1;5003256;142;Paulo Coelho Machado;PTB;1142;
+senador;1;5003256;155;João Totó da Camara;PMDB;138;
+senador;1;5003256;152;Roberto Moaccar Orro;PMDB;453;
+senador;1;5003256;153;Adir Pires Maia;PMDB;74;
+senador;1;5003256;156;Marco Lúcio Trajano dos Santos;PMDB;49;
+senador;1;5003256;132;Elvio Araújo Garabini;PT;65;
+senador;1;5003256;131;Geraldo Biancatelli;PT;67;
+senador;1;5003256;#eleitorado;;;5933;
+senador;1;5003256;#comparecimento;;;5545;
+senador;1;5003256;#brancos;;;1658;
+senador;1;5003256;#nulos;;;512;
+senador;1;5003306;154;Wilson Barbosa Martins;PMDB;5361;S
+senador;1;5003306;141;Pedro Pedrossian;PTB;3880;
+senador;1;5003306;151;Rachid Saldanha Derzi;PMDB;4580;S
+senador;1;5003306;142;Paulo Coelho Machado;PTB;2715;
+senador;1;5003306;155;João Totó da Camara;PMDB;605;
+senador;1;5003306;152;Roberto Moaccar Orro;PMDB;950;
+senador;1;5003306;153;Adir Pires Maia;PMDB;152;
+senador;1;5003306;156;Marco Lúcio Trajano dos Santos;PMDB;154;
+senador;1;5003306;132;Elvio Araújo Garabini;PT;246;
+senador;1;5003306;131;Geraldo Biancatelli;PT;298;
+senador;1;5003306;#eleitorado;;;14215;
+senador;1;5003306;#comparecimento;;;13346;
+senador;1;5003306;#brancos;;;4485;
+senador;1;5003306;#nulos;;;3266;
+senador;1;5003454;154;Wilson Barbosa Martins;PMDB;977;S
+senador;1;5003454;141;Pedro Pedrossian;PTB;1754;
+senador;1;5003454;151;Rachid Saldanha Derzi;PMDB;2808;S
+senador;1;5003454;142;Paulo Coelho Machado;PTB;1401;
+senador;1;5003454;155;João Totó da Camara;PMDB;2504;
+senador;1;5003454;152;Roberto Moaccar Orro;PMDB;555;
+senador;1;5003454;153;Adir Pires Maia;PMDB;67;
+senador;1;5003454;156;Marco Lúcio Trajano dos Santos;PMDB;99;
+senador;1;5003454;132;Elvio Araújo Garabini;PT;203;
+senador;1;5003454;131;Geraldo Biancatelli;PT;230;
+senador;1;5003454;#eleitorado;;;7700;
+senador;1;5003454;#comparecimento;;;7229;
+senador;1;5003454;#brancos;;;1024;
+senador;1;5003454;#nulos;;;2836;
+senador;1;5003504;154;Wilson Barbosa Martins;PMDB;250;S
+senador;1;5003504;141;Pedro Pedrossian;PTB;687;
+senador;1;5003504;151;Rachid Saldanha Derzi;PMDB;1044;S
+senador;1;5003504;142;Paulo Coelho Machado;PTB;503;
+senador;1;5003504;155;João Totó da Camara;PMDB;1141;
+senador;1;5003504;152;Roberto Moaccar Orro;PMDB;207;
+senador;1;5003504;153;Adir Pires Maia;PMDB;15;
+senador;1;5003504;156;Marco Lúcio Trajano dos Santos;PMDB;21;
+senador;1;5003504;132;Elvio Araújo Garabini;PT;37;
+senador;1;5003504;131;Geraldo Biancatelli;PT;23;
+senador;1;5003504;#eleitorado;;;2720;
+senador;1;5003504;#comparecimento;;;2574;
+senador;1;5003504;#brancos;;;1033;
+senador;1;5003504;#nulos;;;187;
+senador;1;5003702;154;Wilson Barbosa Martins;PMDB;9994;S
+senador;1;5003702;141;Pedro Pedrossian;PTB;16739;
+senador;1;5003702;151;Rachid Saldanha Derzi;PMDB;20988;S
+senador;1;5003702;142;Paulo Coelho Machado;PTB;9656;
+senador;1;5003702;155;João Totó da Camara;PMDB;25192;
+senador;1;5003702;152;Roberto Moaccar Orro;PMDB;7464;
+senador;1;5003702;153;Adir Pires Maia;PMDB;632;
+senador;1;5003702;156;Marco Lúcio Trajano dos Santos;PMDB;561;
+senador;1;5003702;132;Elvio Araújo Garabini;PT;861;
+senador;1;5003702;131;Geraldo Biancatelli;PT;775;
+senador;1;5003702;#eleitorado;;;63432;
+senador;1;5003702;#comparecimento;;;59799;
+senador;1;5003702;#brancos;;;18227;
+senador;1;5003702;#nulos;;;8509;
+senador;1;5003751;154;Wilson Barbosa Martins;PMDB;1194;S
+senador;1;5003751;141;Pedro Pedrossian;PTB;1772;
+senador;1;5003751;151;Rachid Saldanha Derzi;PMDB;1572;S
+senador;1;5003751;142;Paulo Coelho Machado;PTB;1262;
+senador;1;5003751;155;João Totó da Camara;PMDB;1609;
+senador;1;5003751;152;Roberto Moaccar Orro;PMDB;1300;
+senador;1;5003751;153;Adir Pires Maia;PMDB;99;
+senador;1;5003751;156;Marco Lúcio Trajano dos Santos;PMDB;106;
+senador;1;5003751;132;Elvio Araújo Garabini;PT;176;
+senador;1;5003751;131;Geraldo Biancatelli;PT;168;
+senador;1;5003751;#eleitorado;;;6892;
+senador;1;5003751;#comparecimento;;;6213;
+senador;1;5003751;#brancos;;;2221;
+senador;1;5003751;#nulos;;;947;
+senador;1;5003801;154;Wilson Barbosa Martins;PMDB;2822;S
+senador;1;5003801;141;Pedro Pedrossian;PTB;4183;
+senador;1;5003801;151;Rachid Saldanha Derzi;PMDB;6634;S
+senador;1;5003801;142;Paulo Coelho Machado;PTB;3111;
+senador;1;5003801;155;João Totó da Camara;PMDB;6978;
+senador;1;5003801;152;Roberto Moaccar Orro;PMDB;2285;
+senador;1;5003801;153;Adir Pires Maia;PMDB;181;
+senador;1;5003801;156;Marco Lúcio Trajano dos Santos;PMDB;180;
+senador;1;5003801;132;Elvio Araújo Garabini;PT;300;
+senador;1;5003801;131;Geraldo Biancatelli;PT;302;
+senador;1;5003801;#eleitorado;;;18546;
+senador;1;5003801;#comparecimento;;;17626;
+senador;1;5003801;#brancos;;;6355;
+senador;1;5003801;#nulos;;;1921;
+senador;1;5004007;154;Wilson Barbosa Martins;PMDB;1418;S
+senador;1;5004007;141;Pedro Pedrossian;PTB;1782;
+senador;1;5004007;151;Rachid Saldanha Derzi;PMDB;2002;S
+senador;1;5004007;142;Paulo Coelho Machado;PTB;1245;
+senador;1;5004007;155;João Totó da Camara;PMDB;2286;
+senador;1;5004007;152;Roberto Moaccar Orro;PMDB;1220;
+senador;1;5004007;153;Adir Pires Maia;PMDB;66;
+senador;1;5004007;156;Marco Lúcio Trajano dos Santos;PMDB;66;
+senador;1;5004007;132;Elvio Araújo Garabini;PT;203;
+senador;1;5004007;131;Geraldo Biancatelli;PT;270;
+senador;1;5004007;#eleitorado;;;7173;
+senador;1;5004007;#comparecimento;;;6804;
+senador;1;5004007;#brancos;;;2184;
+senador;1;5004007;#nulos;;;866;
+senador;1;5004106;154;Wilson Barbosa Martins;PMDB;1209;S
+senador;1;5004106;141;Pedro Pedrossian;PTB;1645;
+senador;1;5004106;151;Rachid Saldanha Derzi;PMDB;837;S
+senador;1;5004106;142;Paulo Coelho Machado;PTB;1412;
+senador;1;5004106;155;João Totó da Camara;PMDB;651;
+senador;1;5004106;152;Roberto Moaccar Orro;PMDB;946;
+senador;1;5004106;153;Adir Pires Maia;PMDB;59;
+senador;1;5004106;156;Marco Lúcio Trajano dos Santos;PMDB;50;
+senador;1;5004106;132;Elvio Araújo Garabini;PT;96;
+senador;1;5004106;131;Geraldo Biancatelli;PT;64;
+senador;1;5004106;#eleitorado;;;4864;
+senador;1;5004106;#comparecimento;;;4633;
+senador;1;5004106;#brancos;;;1610;
+senador;1;5004106;#nulos;;;687;
+senador;1;5004304;154;Wilson Barbosa Martins;PMDB;1863;S
+senador;1;5004304;141;Pedro Pedrossian;PTB;1533;
+senador;1;5004304;151;Rachid Saldanha Derzi;PMDB;1993;S
+senador;1;5004304;142;Paulo Coelho Machado;PTB;1052;
+senador;1;5004304;155;João Totó da Camara;PMDB;249;
+senador;1;5004304;152;Roberto Moaccar Orro;PMDB;232;
+senador;1;5004304;153;Adir Pires Maia;PMDB;81;
+senador;1;5004304;156;Marco Lúcio Trajano dos Santos;PMDB;60;
+senador;1;5004304;132;Elvio Araújo Garabini;PT;73;
+senador;1;5004304;131;Geraldo Biancatelli;PT;101;
+senador;1;5004304;#eleitorado;;;5859;
+senador;1;5004304;#comparecimento;;;5152;
+senador;1;5004304;#brancos;;;2291;
+senador;1;5004304;#nulos;;;776;
+senador;1;5004403;154;Wilson Barbosa Martins;PMDB;1155;S
+senador;1;5004403;141;Pedro Pedrossian;PTB;540;
+senador;1;5004403;151;Rachid Saldanha Derzi;PMDB;206;S
+senador;1;5004403;142;Paulo Coelho Machado;PTB;435;
+senador;1;5004403;155;João Totó da Camara;PMDB;155;
+senador;1;5004403;152;Roberto Moaccar Orro;PMDB;131;
+senador;1;5004403;153;Adir Pires Maia;PMDB;1389;
+senador;1;5004403;156;Marco Lúcio Trajano dos Santos;PMDB;345;
+senador;1;5004403;132;Elvio Araújo Garabini;PT;42;
+senador;1;5004403;131;Geraldo Biancatelli;PT;62;
+senador;1;5004403;#eleitorado;;;3094;
+senador;1;5004403;#comparecimento;;;2864;
+senador;1;5004403;#brancos;;;1011;
+senador;1;5004403;#nulos;;;257;
+senador;1;5004502;154;Wilson Barbosa Martins;PMDB;1912;S
+senador;1;5004502;141;Pedro Pedrossian;PTB;1985;
+senador;1;5004502;151;Rachid Saldanha Derzi;PMDB;3103;S
+senador;1;5004502;142;Paulo Coelho Machado;PTB;1517;
+senador;1;5004502;155;João Totó da Camara;PMDB;2089;
+senador;1;5004502;152;Roberto Moaccar Orro;PMDB;622;
+senador;1;5004502;153;Adir Pires Maia;PMDB;59;
+senador;1;5004502;156;Marco Lúcio Trajano dos Santos;PMDB;70;
+senador;1;5004502;132;Elvio Araújo Garabini;PT;95;
+senador;1;5004502;131;Geraldo Biancatelli;PT;90;
+senador;1;5004502;#eleitorado;;;7653;
+senador;1;5004502;#comparecimento;;;7320;
+senador;1;5004502;#brancos;;;2260;
+senador;1;5004502;#nulos;;;838;
+senador;1;5004601;154;Wilson Barbosa Martins;PMDB;1329;S
+senador;1;5004601;141;Pedro Pedrossian;PTB;400;
+senador;1;5004601;151;Rachid Saldanha Derzi;PMDB;1646;S
+senador;1;5004601;142;Paulo Coelho Machado;PTB;282;
+senador;1;5004601;155;João Totó da Camara;PMDB;849;
+senador;1;5004601;152;Roberto Moaccar Orro;PMDB;480;
+senador;1;5004601;153;Adir Pires Maia;PMDB;72;
+senador;1;5004601;156;Marco Lúcio Trajano dos Santos;PMDB;71;
+senador;1;5004601;132;Elvio Araújo Garabini;PT;49;
+senador;1;5004601;131;Geraldo Biancatelli;PT;83;
+senador;1;5004601;#eleitorado;;;4262;
+senador;1;5004601;#comparecimento;;;3860;
+senador;1;5004601;#brancos;;;1706;
+senador;1;5004601;#nulos;;;753;
+senador;1;5004700;154;Wilson Barbosa Martins;PMDB;4355;S
+senador;1;5004700;141;Pedro Pedrossian;PTB;2730;
+senador;1;5004700;151;Rachid Saldanha Derzi;PMDB;2787;S
+senador;1;5004700;142;Paulo Coelho Machado;PTB;2282;
+senador;1;5004700;155;João Totó da Camara;PMDB;2631;
+senador;1;5004700;152;Roberto Moaccar Orro;PMDB;3592;
+senador;1;5004700;153;Adir Pires Maia;PMDB;171;
+senador;1;5004700;156;Marco Lúcio Trajano dos Santos;PMDB;136;
+senador;1;5004700;132;Elvio Araújo Garabini;PT;312;
+senador;1;5004700;131;Geraldo Biancatelli;PT;375;
+senador;1;5004700;#eleitorado;;;13868;
+senador;1;5004700;#comparecimento;;;13111;
+senador;1;5004700;#brancos;;;4614;
+senador;1;5004700;#nulos;;;2237;
+senador;1;5004908;154;Wilson Barbosa Martins;PMDB;779;S
+senador;1;5004908;141;Pedro Pedrossian;PTB;680;
+senador;1;5004908;151;Rachid Saldanha Derzi;PMDB;734;S
+senador;1;5004908;142;Paulo Coelho Machado;PTB;571;
+senador;1;5004908;155;João Totó da Camara;PMDB;136;
+senador;1;5004908;152;Roberto Moaccar Orro;PMDB;132;
+senador;1;5004908;153;Adir Pires Maia;PMDB;23;
+senador;1;5004908;156;Marco Lúcio Trajano dos Santos;PMDB;15;
+senador;1;5004908;132;Elvio Araújo Garabini;PT;33;
+senador;1;5004908;131;Geraldo Biancatelli;PT;24;
+senador;1;5004908;#eleitorado;;;2174;
+senador;1;5004908;#comparecimento;;;2072;
+senador;1;5004908;#brancos;;;783;
+senador;1;5004908;#nulos;;;234;
+senador;1;5005004;154;Wilson Barbosa Martins;PMDB;3581;S
+senador;1;5005004;141;Pedro Pedrossian;PTB;2285;
+senador;1;5005004;151;Rachid Saldanha Derzi;PMDB;2568;S
+senador;1;5005004;142;Paulo Coelho Machado;PTB;1831;
+senador;1;5005004;155;João Totó da Camara;PMDB;1116;
+senador;1;5005004;152;Roberto Moaccar Orro;PMDB;1955;
+senador;1;5005004;153;Adir Pires Maia;PMDB;117;
+senador;1;5005004;156;Marco Lúcio Trajano dos Santos;PMDB;68;
+senador;1;5005004;132;Elvio Araújo Garabini;PT;126;
+senador;1;5005004;131;Geraldo Biancatelli;PT;89;
+senador;1;5005004;#eleitorado;;;9132;
+senador;1;5005004;#comparecimento;;;8737;
+senador;1;5005004;#brancos;;;2863;
+senador;1;5005004;#nulos;;;875;
+senador;1;5005103;154;Wilson Barbosa Martins;PMDB;314;S
+senador;1;5005103;141;Pedro Pedrossian;PTB;495;
+senador;1;5005103;151;Rachid Saldanha Derzi;PMDB;1065;S
+senador;1;5005103;142;Paulo Coelho Machado;PTB;341;
+senador;1;5005103;155;João Totó da Camara;PMDB;1062;
+senador;1;5005103;152;Roberto Moaccar Orro;PMDB;209;
+senador;1;5005103;153;Adir Pires Maia;PMDB;26;
+senador;1;5005103;156;Marco Lúcio Trajano dos Santos;PMDB;30;
+senador;1;5005103;132;Elvio Araújo Garabini;PT;34;
+senador;1;5005103;131;Geraldo Biancatelli;PT;33;
+senador;1;5005103;#eleitorado;;;2565;
+senador;1;5005103;#comparecimento;;;2402;
+senador;1;5005103;#brancos;;;891;
+senador;1;5005103;#nulos;;;304;
+senador;1;5005202;154;Wilson Barbosa Martins;PMDB;1825;S
+senador;1;5005202;141;Pedro Pedrossian;PTB;913;
+senador;1;5005202;151;Rachid Saldanha Derzi;PMDB;1663;S
+senador;1;5005202;142;Paulo Coelho Machado;PTB;474;
+senador;1;5005202;155;João Totó da Camara;PMDB;433;
+senador;1;5005202;152;Roberto Moaccar Orro;PMDB;347;
+senador;1;5005202;153;Adir Pires Maia;PMDB;46;
+senador;1;5005202;156;Marco Lúcio Trajano dos Santos;PMDB;30;
+senador;1;5005202;132;Elvio Araújo Garabini;PT;66;
+senador;1;5005202;131;Geraldo Biancatelli;PT;54;
+senador;1;5005202;#eleitorado;;;4470;
+senador;1;5005202;#comparecimento;;;4160;
+senador;1;5005202;#brancos;;;1668;
+senador;1;5005202;#nulos;;;801;
+senador;1;5005400;154;Wilson Barbosa Martins;PMDB;4877;S
+senador;1;5005400;141;Pedro Pedrossian;PTB;1982;
+senador;1;5005400;151;Rachid Saldanha Derzi;PMDB;3848;S
+senador;1;5005400;142;Paulo Coelho Machado;PTB;1569;
+senador;1;5005400;155;João Totó da Camara;PMDB;742;
+senador;1;5005400;152;Roberto Moaccar Orro;PMDB;1274;
+senador;1;5005400;153;Adir Pires Maia;PMDB;101;
+senador;1;5005400;156;Marco Lúcio Trajano dos Santos;PMDB;70;
+senador;1;5005400;132;Elvio Araújo Garabini;PT;95;
+senador;1;5005400;131;Geraldo Biancatelli;PT;125;
+senador;1;5005400;#eleitorado;;;9786;
+senador;1;5005400;#comparecimento;;;9246;
+senador;1;5005400;#brancos;;;2814;
+senador;1;5005400;#nulos;;;995;
+senador;1;5005608;154;Wilson Barbosa Martins;PMDB;2043;S
+senador;1;5005608;141;Pedro Pedrossian;PTB;2804;
+senador;1;5005608;151;Rachid Saldanha Derzi;PMDB;1879;S
+senador;1;5005608;142;Paulo Coelho Machado;PTB;2221;
+senador;1;5005608;155;João Totó da Camara;PMDB;1200;
+senador;1;5005608;152;Roberto Moaccar Orro;PMDB;1712;
+senador;1;5005608;153;Adir Pires Maia;PMDB;99;
+senador;1;5005608;156;Marco Lúcio Trajano dos Santos;PMDB;78;
+senador;1;5005608;132;Elvio Araújo Garabini;PT;310;
+senador;1;5005608;131;Geraldo Biancatelli;PT;257;
+senador;1;5005608;#eleitorado;;;9239;
+senador;1;5005608;#comparecimento;;;8602;
+senador;1;5005608;#brancos;;;2679;
+senador;1;5005608;#nulos;;;1922;
+senador;1;5005681;154;Wilson Barbosa Martins;PMDB;5330;S
+senador;1;5005681;141;Pedro Pedrossian;PTB;3464;
+senador;1;5005681;151;Rachid Saldanha Derzi;PMDB;3159;S
+senador;1;5005681;142;Paulo Coelho Machado;PTB;2103;
+senador;1;5005681;155;João Totó da Camara;PMDB;1438;
+senador;1;5005681;152;Roberto Moaccar Orro;PMDB;3093;
+senador;1;5005681;153;Adir Pires Maia;PMDB;184;
+senador;1;5005681;156;Marco Lúcio Trajano dos Santos;PMDB;189;
+senador;1;5005681;132;Elvio Araújo Garabini;PT;314;
+senador;1;5005681;131;Geraldo Biancatelli;PT;385;
+senador;1;5005681;#eleitorado;;;15374;
+senador;1;5005681;#comparecimento;;;13801;
+senador;1;5005681;#brancos;;;5796;
+senador;1;5005681;#nulos;;;2147;
+senador;1;5005707;154;Wilson Barbosa Martins;PMDB;2979;S
+senador;1;5005707;141;Pedro Pedrossian;PTB;3298;
+senador;1;5005707;151;Rachid Saldanha Derzi;PMDB;4694;S
+senador;1;5005707;142;Paulo Coelho Machado;PTB;2450;
+senador;1;5005707;155;João Totó da Camara;PMDB;3442;
+senador;1;5005707;152;Roberto Moaccar Orro;PMDB;1457;
+senador;1;5005707;153;Adir Pires Maia;PMDB;201;
+senador;1;5005707;156;Marco Lúcio Trajano dos Santos;PMDB;200;
+senador;1;5005707;132;Elvio Araújo Garabini;PT;274;
+senador;1;5005707;131;Geraldo Biancatelli;PT;298;
+senador;1;5005707;#eleitorado;;;15177;
+senador;1;5005707;#comparecimento;;;14137;
+senador;1;5005707;#brancos;;;6602;
+senador;1;5005707;#nulos;;;2379;
+senador;1;5005806;154;Wilson Barbosa Martins;PMDB;1039;S
+senador;1;5005806;141;Pedro Pedrossian;PTB;1134;
+senador;1;5005806;151;Rachid Saldanha Derzi;PMDB;1129;S
+senador;1;5005806;142;Paulo Coelho Machado;PTB;847;
+senador;1;5005806;155;João Totó da Camara;PMDB;975;
+senador;1;5005806;152;Roberto Moaccar Orro;PMDB;824;
+senador;1;5005806;153;Adir Pires Maia;PMDB;95;
+senador;1;5005806;156;Marco Lúcio Trajano dos Santos;PMDB;66;
+senador;1;5005806;132;Elvio Araújo Garabini;PT;409;
+senador;1;5005806;131;Geraldo Biancatelli;PT;378;
+senador;1;5005806;#eleitorado;;;5005;
+senador;1;5005806;#comparecimento;;;4749;
+senador;1;5005806;#brancos;;;1892;
+senador;1;5005806;#nulos;;;710;
+senador;1;5006200;154;Wilson Barbosa Martins;PMDB;5319;S
+senador;1;5006200;141;Pedro Pedrossian;PTB;2431;
+senador;1;5006200;151;Rachid Saldanha Derzi;PMDB;4572;S
+senador;1;5006200;142;Paulo Coelho Machado;PTB;1739;
+senador;1;5006200;155;João Totó da Camara;PMDB;1152;
+senador;1;5006200;152;Roberto Moaccar Orro;PMDB;1239;
+senador;1;5006200;153;Adir Pires Maia;PMDB;188;
+senador;1;5006200;156;Marco Lúcio Trajano dos Santos;PMDB;134;
+senador;1;5006200;132;Elvio Araújo Garabini;PT;312;
+senador;1;5006200;131;Geraldo Biancatelli;PT;326;
+senador;1;5006200;#eleitorado;;;12805;
+senador;1;5006200;#comparecimento;;;12120;
+senador;1;5006200;#brancos;;;4621;
+senador;1;5006200;#nulos;;;2207;
+senador;1;5006309;154;Wilson Barbosa Martins;PMDB;6001;S
+senador;1;5006309;141;Pedro Pedrossian;PTB;4238;
+senador;1;5006309;151;Rachid Saldanha Derzi;PMDB;7669;S
+senador;1;5006309;142;Paulo Coelho Machado;PTB;2854;
+senador;1;5006309;155;João Totó da Camara;PMDB;3600;
+senador;1;5006309;152;Roberto Moaccar Orro;PMDB;1659;
+senador;1;5006309;153;Adir Pires Maia;PMDB;830;
+senador;1;5006309;156;Marco Lúcio Trajano dos Santos;PMDB;496;
+senador;1;5006309;132;Elvio Araújo Garabini;PT;292;
+senador;1;5006309;131;Geraldo Biancatelli;PT;340;
+senador;1;5006309;#eleitorado;;;19803;
+senador;1;5006309;#comparecimento;;;18890;
+senador;1;5006309;#brancos;;;7673;
+senador;1;5006309;#nulos;;;2128;
+senador;1;5006408;154;Wilson Barbosa Martins;PMDB;2843;S
+senador;1;5006408;141;Pedro Pedrossian;PTB;1538;
+senador;1;5006408;151;Rachid Saldanha Derzi;PMDB;1761;S
+senador;1;5006408;142;Paulo Coelho Machado;PTB;1245;
+senador;1;5006408;155;João Totó da Camara;PMDB;231;
+senador;1;5006408;152;Roberto Moaccar Orro;PMDB;1124;
+senador;1;5006408;153;Adir Pires Maia;PMDB;100;
+senador;1;5006408;156;Marco Lúcio Trajano dos Santos;PMDB;64;
+senador;1;5006408;132;Elvio Araújo Garabini;PT;106;
+senador;1;5006408;131;Geraldo Biancatelli;PT;143;
+senador;1;5006408;#eleitorado;;;6907;
+senador;1;5006408;#comparecimento;;;6360;
+senador;1;5006408;#brancos;;;2860;
+senador;1;5006408;#nulos;;;705;
+senador;1;5006606;154;Wilson Barbosa Martins;PMDB;11726;S
+senador;1;5006606;141;Pedro Pedrossian;PTB;7073;
+senador;1;5006606;151;Rachid Saldanha Derzi;PMDB;12634;S
+senador;1;5006606;142;Paulo Coelho Machado;PTB;3200;
+senador;1;5006606;155;João Totó da Camara;PMDB;4398;
+senador;1;5006606;152;Roberto Moaccar Orro;PMDB;3124;
+senador;1;5006606;153;Adir Pires Maia;PMDB;340;
+senador;1;5006606;156;Marco Lúcio Trajano dos Santos;PMDB;272;
+senador;1;5006606;132;Elvio Araújo Garabini;PT;313;
+senador;1;5006606;131;Geraldo Biancatelli;PT;476;
+senador;1;5006606;#eleitorado;;;33394;
+senador;1;5006606;#comparecimento;;;30059;
+senador;1;5006606;#brancos;;;11564;
+senador;1;5006606;#nulos;;;4998;
+senador;1;5006903;154;Wilson Barbosa Martins;PMDB;795;S
+senador;1;5006903;141;Pedro Pedrossian;PTB;1371;
+senador;1;5006903;151;Rachid Saldanha Derzi;PMDB;279;S
+senador;1;5006903;142;Paulo Coelho Machado;PTB;1114;
+senador;1;5006903;155;João Totó da Camara;PMDB;178;
+senador;1;5006903;152;Roberto Moaccar Orro;PMDB;831;
+senador;1;5006903;153;Adir Pires Maia;PMDB;29;
+senador;1;5006903;156;Marco Lúcio Trajano dos Santos;PMDB;20;
+senador;1;5006903;132;Elvio Araújo Garabini;PT;76;
+senador;1;5006903;131;Geraldo Biancatelli;PT;26;
+senador;1;5006903;#eleitorado;;;3478;
+senador;1;5006903;#comparecimento;;;3285;
+senador;1;5006903;#brancos;;;1571;
+senador;1;5006903;#nulos;;;280;
+senador;1;5007109;154;Wilson Barbosa Martins;PMDB;1550;S
+senador;1;5007109;141;Pedro Pedrossian;PTB;1081;
+senador;1;5007109;151;Rachid Saldanha Derzi;PMDB;1180;S
+senador;1;5007109;142;Paulo Coelho Machado;PTB;905;
+senador;1;5007109;155;João Totó da Camara;PMDB;114;
+senador;1;5007109;152;Roberto Moaccar Orro;PMDB;377;
+senador;1;5007109;153;Adir Pires Maia;PMDB;51;
+senador;1;5007109;156;Marco Lúcio Trajano dos Santos;PMDB;51;
+senador;1;5007109;132;Elvio Araújo Garabini;PT;57;
+senador;1;5007109;131;Geraldo Biancatelli;PT;55;
+senador;1;5007109;#eleitorado;;;3962;
+senador;1;5007109;#comparecimento;;;3710;
+senador;1;5007109;#brancos;;;1371;
+senador;1;5007109;#nulos;;;628;
+senador;1;5007208;154;Wilson Barbosa Martins;PMDB;1853;S
+senador;1;5007208;141;Pedro Pedrossian;PTB;2696;
+senador;1;5007208;151;Rachid Saldanha Derzi;PMDB;3576;S
+senador;1;5007208;142;Paulo Coelho Machado;PTB;2362;
+senador;1;5007208;155;João Totó da Camara;PMDB;2620;
+senador;1;5007208;152;Roberto Moaccar Orro;PMDB;622;
+senador;1;5007208;153;Adir Pires Maia;PMDB;87;
+senador;1;5007208;156;Marco Lúcio Trajano dos Santos;PMDB;107;
+senador;1;5007208;132;Elvio Araújo Garabini;PT;178;
+senador;1;5007208;131;Geraldo Biancatelli;PT;148;
+senador;1;5007208;#eleitorado;;;9807;
+senador;1;5007208;#comparecimento;;;9156;
+senador;1;5007208;#brancos;;;2985;
+senador;1;5007208;#nulos;;;1078;
+senador;1;5007307;154;Wilson Barbosa Martins;PMDB;1537;S
+senador;1;5007307;141;Pedro Pedrossian;PTB;917;
+senador;1;5007307;151;Rachid Saldanha Derzi;PMDB;1532;S
+senador;1;5007307;142;Paulo Coelho Machado;PTB;698;
+senador;1;5007307;155;João Totó da Camara;PMDB;271;
+senador;1;5007307;152;Roberto Moaccar Orro;PMDB;295;
+senador;1;5007307;153;Adir Pires Maia;PMDB;32;
+senador;1;5007307;156;Marco Lúcio Trajano dos Santos;PMDB;25;
+senador;1;5007307;132;Elvio Araújo Garabini;PT;35;
+senador;1;5007307;131;Geraldo Biancatelli;PT;69;
+senador;1;5007307;#eleitorado;;;3531;
+senador;1;5007307;#comparecimento;;;3330;
+senador;1;5007307;#brancos;;;936;
+senador;1;5007307;#nulos;;;313;
+senador;1;5007406;154;Wilson Barbosa Martins;PMDB;2267;S
+senador;1;5007406;141;Pedro Pedrossian;PTB;2788;
+senador;1;5007406;151;Rachid Saldanha Derzi;PMDB;2164;S
+senador;1;5007406;142;Paulo Coelho Machado;PTB;2395;
+senador;1;5007406;155;João Totó da Camara;PMDB;374;
+senador;1;5007406;152;Roberto Moaccar Orro;PMDB;293;
+senador;1;5007406;153;Adir Pires Maia;PMDB;82;
+senador;1;5007406;156;Marco Lúcio Trajano dos Santos;PMDB;69;
+senador;1;5007406;132;Elvio Araújo Garabini;PT;141;
+senador;1;5007406;131;Geraldo Biancatelli;PT;84;
+senador;1;5007406;#eleitorado;;;7457;
+senador;1;5007406;#comparecimento;;;7059;
+senador;1;5007406;#brancos;;;2616;
+senador;1;5007406;#nulos;;;845;
+senador;1;5007505;154;Wilson Barbosa Martins;PMDB;604;S
+senador;1;5007505;141;Pedro Pedrossian;PTB;658;
+senador;1;5007505;151;Rachid Saldanha Derzi;PMDB;530;S
+senador;1;5007505;142;Paulo Coelho Machado;PTB;515;
+senador;1;5007505;155;João Totó da Camara;PMDB;266;
+senador;1;5007505;152;Roberto Moaccar Orro;PMDB;317;
+senador;1;5007505;153;Adir Pires Maia;PMDB;57;
+senador;1;5007505;156;Marco Lúcio Trajano dos Santos;PMDB;61;
+senador;1;5007505;132;Elvio Araújo Garabini;PT;39;
+senador;1;5007505;131;Geraldo Biancatelli;PT;32;
+senador;1;5007505;#eleitorado;;;2175;
+senador;1;5007505;#comparecimento;;;2091;
+senador;1;5007505;#brancos;;;832;
+senador;1;5007505;#nulos;;;271;
+senador;1;5007695;154;Wilson Barbosa Martins;PMDB;1885;S
+senador;1;5007695;141;Pedro Pedrossian;PTB;1636;
+senador;1;5007695;151;Rachid Saldanha Derzi;PMDB;1053;S
+senador;1;5007695;142;Paulo Coelho Machado;PTB;1240;
+senador;1;5007695;155;João Totó da Camara;PMDB;223;
+senador;1;5007695;152;Roberto Moaccar Orro;PMDB;760;
+senador;1;5007695;153;Adir Pires Maia;PMDB;62;
+senador;1;5007695;156;Marco Lúcio Trajano dos Santos;PMDB;33;
+senador;1;5007695;132;Elvio Araújo Garabini;PT;66;
+senador;1;5007695;131;Geraldo Biancatelli;PT;62;
+senador;1;5007695;#eleitorado;;;5223;
+senador;1;5007695;#comparecimento;;;4788;
+senador;1;5007695;#brancos;;;1930;
+senador;1;5007695;#nulos;;;626;
+senador;1;5007703;154;Wilson Barbosa Martins;PMDB;3438;S
+senador;1;5007703;141;Pedro Pedrossian;PTB;2255;
+senador;1;5007703;151;Rachid Saldanha Derzi;PMDB;2174;S
+senador;1;5007703;142;Paulo Coelho Machado;PTB;1833;
+senador;1;5007703;155;João Totó da Camara;PMDB;743;
+senador;1;5007703;152;Roberto Moaccar Orro;PMDB;1935;
+senador;1;5007703;153;Adir Pires Maia;PMDB;167;
+senador;1;5007703;156;Marco Lúcio Trajano dos Santos;PMDB;140;
+senador;1;5007703;132;Elvio Araújo Garabini;PT;292;
+senador;1;5007703;131;Geraldo Biancatelli;PT;314;
+senador;1;5007703;#eleitorado;;;11827;
+senador;1;5007703;#comparecimento;;;10692;
+senador;1;5007703;#brancos;;;6045;
+senador;1;5007703;#nulos;;;2048;
+senador;1;5007802;154;Wilson Barbosa Martins;PMDB;196;S
+senador;1;5007802;141;Pedro Pedrossian;PTB;461;
+senador;1;5007802;151;Rachid Saldanha Derzi;PMDB;796;S
+senador;1;5007802;142;Paulo Coelho Machado;PTB;393;
+senador;1;5007802;155;João Totó da Camara;PMDB;704;
+senador;1;5007802;152;Roberto Moaccar Orro;PMDB;64;
+senador;1;5007802;153;Adir Pires Maia;PMDB;135;
+senador;1;5007802;156;Marco Lúcio Trajano dos Santos;PMDB;123;
+senador;1;5007802;132;Elvio Araújo Garabini;PT;40;
+senador;1;5007802;131;Geraldo Biancatelli;PT;53;
+senador;1;5007802;#eleitorado;;;2225;
+senador;1;5007802;#comparecimento;;;2133;
+senador;1;5007802;#brancos;;;1009;
+senador;1;5007802;#nulos;;;292;
+senador;1;5007901;154;Wilson Barbosa Martins;PMDB;2641;S
+senador;1;5007901;141;Pedro Pedrossian;PTB;2677;
+senador;1;5007901;151;Rachid Saldanha Derzi;PMDB;1366;S
+senador;1;5007901;142;Paulo Coelho Machado;PTB;2290;
+senador;1;5007901;155;João Totó da Camara;PMDB;413;
+senador;1;5007901;152;Roberto Moaccar Orro;PMDB;1516;
+senador;1;5007901;153;Adir Pires Maia;PMDB;74;
+senador;1;5007901;156;Marco Lúcio Trajano dos Santos;PMDB;59;
+senador;1;5007901;132;Elvio Araújo Garabini;PT;153;
+senador;1;5007901;131;Geraldo Biancatelli;PT;73;
+senador;1;5007901;#eleitorado;;;7512;
+senador;1;5007901;#comparecimento;;;7168;
+senador;1;5007901;#brancos;;;2334;
+senador;1;5007901;#nulos;;;740;
+senador;1;5007950;154;Wilson Barbosa Martins;PMDB;1423;S
+senador;1;5007950;141;Pedro Pedrossian;PTB;429;
+senador;1;5007950;151;Rachid Saldanha Derzi;PMDB;1354;S
+senador;1;5007950;142;Paulo Coelho Machado;PTB;286;
+senador;1;5007950;155;João Totó da Camara;PMDB;124;
+senador;1;5007950;152;Roberto Moaccar Orro;PMDB;132;
+senador;1;5007950;153;Adir Pires Maia;PMDB;49;
+senador;1;5007950;156;Marco Lúcio Trajano dos Santos;PMDB;46;
+senador;1;5007950;132;Elvio Araújo Garabini;PT;28;
+senador;1;5007950;131;Geraldo Biancatelli;PT;96;
+senador;1;5007950;#eleitorado;;;3222;
+senador;1;5007950;#comparecimento;;;2813;
+senador;1;5007950;#brancos;;;1295;
+senador;1;5007950;#nulos;;;364;
+senador;1;5007976;154;Wilson Barbosa Martins;PMDB;814;S
+senador;1;5007976;141;Pedro Pedrossian;PTB;223;
+senador;1;5007976;151;Rachid Saldanha Derzi;PMDB;814;S
+senador;1;5007976;142;Paulo Coelho Machado;PTB;144;
+senador;1;5007976;155;João Totó da Camara;PMDB;850;
+senador;1;5007976;152;Roberto Moaccar Orro;PMDB;786;
+senador;1;5007976;153;Adir Pires Maia;PMDB;39;
+senador;1;5007976;156;Marco Lúcio Trajano dos Santos;PMDB;36;
+senador;1;5007976;132;Elvio Araújo Garabini;PT;37;
+senador;1;5007976;131;Geraldo Biancatelli;PT;57;
+senador;1;5007976;#eleitorado;;;2827;
+senador;1;5007976;#comparecimento;;;2701;
+senador;1;5007976;#brancos;;;1243;
+senador;1;5007976;#nulos;;;359;
+senador;1;5008008;154;Wilson Barbosa Martins;PMDB;1270;S
+senador;1;5008008;141;Pedro Pedrossian;PTB;1517;
+senador;1;5008008;151;Rachid Saldanha Derzi;PMDB;1120;S
+senador;1;5008008;142;Paulo Coelho Machado;PTB;1152;
+senador;1;5008008;155;João Totó da Camara;PMDB;466;
+senador;1;5008008;152;Roberto Moaccar Orro;PMDB;490;
+senador;1;5008008;153;Adir Pires Maia;PMDB;59;
+senador;1;5008008;156;Marco Lúcio Trajano dos Santos;PMDB;49;
+senador;1;5008008;132;Elvio Araújo Garabini;PT;100;
+senador;1;5008008;131;Geraldo Biancatelli;PT;79;
+senador;1;5008008;#eleitorado;;;4740;
+senador;1;5008008;#comparecimento;;;4443;
+senador;1;5008008;#brancos;;;1949;
+senador;1;5008008;#nulos;;;635;
+senador;1;5008305;154;Wilson Barbosa Martins;PMDB;2556;S
+senador;1;5008305;141;Pedro Pedrossian;PTB;9192;
+senador;1;5008305;151;Rachid Saldanha Derzi;PMDB;3552;S
+senador;1;5008305;142;Paulo Coelho Machado;PTB;4243;
+senador;1;5008305;155;João Totó da Camara;PMDB;2362;
+senador;1;5008305;152;Roberto Moaccar Orro;PMDB;819;
+senador;1;5008305;153;Adir Pires Maia;PMDB;9114;
+senador;1;5008305;156;Marco Lúcio Trajano dos Santos;PMDB;8669;
+senador;1;5008305;132;Elvio Araújo Garabini;PT;550;
+senador;1;5008305;131;Geraldo Biancatelli;PT;481;
+senador;1;5008305;#eleitorado;;;31034;
+senador;1;5008305;#comparecimento;;;29565;
+senador;1;5008305;#brancos;;;11641;
+senador;1;5008305;#nulos;;;5951;
