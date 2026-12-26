@@ -4,7 +4,8 @@
  * deduplicação de requisições em andamento.
  */
 import { useEffect, useState } from 'react';
-import type { Arquivo, ArquivoResultado, CargoSlug, Municipio, Partido, Turno } from './dominio';
+import { cargoPorSlug, type Arquivo, type ArquivoResultado, type CargoSlug, type Municipio, type Partido, type Turno } from './dominio';
+import { cidadeHistorica } from './anos';
 import { ufDoIbge } from './resultados';
 import { caixaGeo } from './projecao';
 import polygonClipping from 'polygon-clipping';
@@ -196,7 +197,7 @@ export const lerNivel = (s: string | null, abr: string, cidade: boolean, regiao 
 export const urlResultadoNivel = (ano: number, cargo: CargoSlug, turno: Turno, abr: string, nivel: NivelArquivo, cid?: string | null) =>
   nivel === 'estados' ? `/data/${ano}/${cargo}/${turno}/estados.json`
     : nivel === 'municipios' ? urlResultadoParaTela(ano, cargo, turno, abr)
-    : (cargo === 'prefeito' || cargo === 'vereador') && cid ? `/data/${ano}/${cargo}/${turno}/cidade/${cid}.json`
+    : cargoPorSlug(cargo)?.municipal && cid ? `/data/${ano}/${cargo}/${turno}/cidade/${cid}.json`
       : `/data/${ano}/${cargo}/${turno}/${nivel}/${abr}.json`;
 
 export const useResultado = (ano: number, cargo: CargoSlug, turno: Turno, abr: string, nivel: NivelArquivo = 'municipios', cid?: string | null) => {
@@ -385,6 +386,10 @@ function trocarIds(fc: GeoJSON.FeatureCollection, troca: TrocaAreas): GeoJSON.Fe
   };
 }
 
+/** como montar as áreas de uma eleição municipal antiga (scripts/sp-prefeito.py): polígono da base → unidade da época */
+type DescArea = { base: 'distritos' | 'zonas-1994'; a: Record<string, string>; fora?: Record<string, string> };
+type DescCidade = { zonas?: DescArea; bairros?: DescArea };
+
 const cidadesCache = new Map<string, Promise<MalhaCidade>>();
 function buscarMalhaCidade(ano: number, ufPedida: string, ibge: string, nivel: 'zonas' | 'bairros' | 'locais'): Promise<MalhaCidade> {
   // vários estados juntos: a cidade é do estado dela
@@ -399,6 +404,24 @@ function buscarMalhaCidade(ano: number, ufPedida: string, ibge: string, nivel: '
       const comMalha = await buscar<Record<string, number>>(`/geo/bairros/${uf}/cidades.json`).catch(() => ({} as Record<string, number>));
       const bairrosIbge = async () => (ibge in comMalha ? toGeoJSON(await buscar<Topology>(`/geo/bairros/${uf}/${ibge}.json`), 'bairros') : VAZIA);
       let areas = VAZIA, linhas = VAZIA, pontos = VAZIA;
+      // eleição municipal antiga de uma cidade (ADR 0099): zonas e distritos da época montados com as malhas que o site
+      // já tem (distritos do IBGE de 2022, zonas de 1994, um município vizinho que era distrito da cidade)
+      const hist = cidadeHistorica(ano);
+      if (hist && hist.ibge === ibge && nivel !== 'locais' && hist.niveis.includes(nivel)) {
+        const desc = (await buscar<DescCidade>(`/geo/${ano}/cidade/${ibge}.json`))[nivel];
+        if (desc) {
+          let base = desc.base === 'distritos' ? await bairrosIbge()
+            : { type: 'FeatureCollection' as const, features: toGeoJSON(await buscar<Topology>(`/geo/1994/zonas-cidade/${uf}.json`), 'zonas').features.filter((f) => String(f.properties?.ibge) === ibge) };
+          if (desc.fora) {
+            const atual = await buscarMalha(uf, 2026);
+            base = { type: 'FeatureCollection', features: [...base.features, ...atual.municipios.features.filter((f) => String(f.id) in desc.fora!)] };
+          }
+          areas = trocarIds(base, { a: { ...desc.a, ...desc.fora } });
+          if (nivel === 'bairros') areas.features.forEach((f) => { f.properties = { ...f.properties, t: 'd' }; });
+          const bbox = caixaGeo({ type: 'FeatureCollection', features: [...cidade, ...areas.features] });
+          return { malha: { municipios: areas, linhas, bbox }, fundo, pontos };
+        }
+      }
       const ponto = (id: string, lon: number, lat: number, eleitorado: number): GeoJSON.Feature =>
         ({ type: 'Feature', id, properties: { id, eleitorado }, geometry: { type: 'Point', coordinates: [lon, lat] } });
 

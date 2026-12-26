@@ -7,7 +7,7 @@ import SEGUNDO_TURNO_2008 from './segundo-turno-prefeito-2008.json';
 import SEGUNDO_TURNO_2004 from './segundo-turno-prefeito-2004.json';
 import SEGUNDO_TURNO_2000 from './segundo-turno-prefeito-2000.json';
 
-export type CargoSlug = 'presidente' | 'vice-presidente' | 'governador' | 'vice-governador' | 'senador' | 'deputado-federal' | 'deputado-estadual' | 'prefeito' | 'vereador' | 'forma' | 'sistema' | 'camara' | 'regente';
+export type CargoSlug = 'presidente' | 'vice-presidente' | 'governador' | 'vice-governador' | 'senador' | 'deputado-federal' | 'deputado-estadual' | 'prefeito' | 'vice-prefeito' | 'vereador' | 'forma' | 'sistema' | 'camara' | 'regente';
 export type Turno = 1 | 2;
 export type TipoCargo = 'maj' | 'prop';
 
@@ -35,6 +35,8 @@ export const CARGOS: Cargo[] = [
   { slug: 'deputado-federal', nome: 'Deputado Federal', curto: 'Dep. Federal', tipo: 'prop', turnos: [1], federal: false },
   { slug: 'deputado-estadual', nome: 'Deputado Estadual', curto: 'Dep. Estadual', tipo: 'prop', turnos: [1], federal: false },
   { slug: 'prefeito', nome: 'Prefeito', curto: 'Prefeito', tipo: 'maj', turnos: [1, 2], federal: false, municipal: true },
+  // República de 1946: o vice-prefeito de São Paulo tinha eleição própria (1953–1965, ADR 0099)
+  { slug: 'vice-prefeito', nome: 'Vice-Prefeito', curto: 'Vice-Prefeito', tipo: 'maj', turnos: [1], federal: false, municipal: true },
   { slug: 'vereador', nome: 'Vereador', curto: 'Vereador', tipo: 'prop', turnos: [1], federal: false, municipal: true },
   // plebiscito de 21 de abril de 1993: as duas perguntas são os "cargos" e as opções, os "candidatos"
   { slug: 'forma', nome: 'Forma de governo', curto: 'Forma de governo', tipo: 'maj', turnos: [1], federal: true, plebiscito: true },
@@ -46,7 +48,9 @@ export const CARGOS: Cargo[] = [
 ];
 
 /** cidades com 2º turno de Prefeito, por ano e UF (public/data/{ano}/segundo-turno.json, scripts/municipal-tse.mjs) */
-export const SEGUNDO_TURNO_PREFEITO: Record<number, Record<string, string[]>> = { 2024: SEGUNDO_TURNO_2024, 2012: SEGUNDO_TURNO_2012, 2016: SEGUNDO_TURNO_2016, 2020: SEGUNDO_TURNO_2020, 2008: SEGUNDO_TURNO_2008, 2004: SEGUNDO_TURNO_2004, 2000: SEGUNDO_TURNO_2000 };
+export const SEGUNDO_TURNO_PREFEITO: Record<number, Record<string, string[]>> = { 2024: SEGUNDO_TURNO_2024, 2012: SEGUNDO_TURNO_2012, 2016: SEGUNDO_TURNO_2016, 2020: SEGUNDO_TURNO_2020, 2008: SEGUNDO_TURNO_2008, 2004: SEGUNDO_TURNO_2004, 2000: SEGUNDO_TURNO_2000,
+  // São Paulo, 1992 (ADR 0099): Maluf e Suplicy
+  1992: { sp: ['3550308'] } };
 
 export const cargoPorSlug = (s: string) => CARGOS.find((c) => c.slug === s);
 
@@ -176,6 +180,12 @@ export interface ArquivoResultado {
   juntos?: Record<string, string>;
   /** aviso de um município (ex.: "Resultado parcial (Jornal de Notícias, 23/01/1947).", data/tre/{ano}/{uf}.notas.csv) */
   notas?: Record<string, string>;
+  /** eleição municipal antiga de uma cidade (ADR 0099): nomes das zonas e distritos da época, aviso sobre o total final,
+   *  de onde vêm as áreas e o detalhamento da fonte */
+  nomes?: Record<string, string>;
+  aviso?: string;
+  malha?: string;
+  detalhe?: string;
   resumo?: undefined;
 }
 

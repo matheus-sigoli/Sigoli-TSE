@@ -7,7 +7,7 @@
  */
 import Link from 'next/link';
 import { useEffect, useId, useRef, useState } from 'react';
-import { anoMunicipal } from '@/lib/anos';
+import { anoComMunicipal, anoMunicipal } from '@/lib/anos';
 
 export const ERAS: { nome: string; de: number; ate: number }[] = [
   { nome: 'Nova República', de: 1985, ate: 9999 },
@@ -21,14 +21,18 @@ interface Props {
   ano: number;
   anos: number[];
   hrefAno: (a: number) => string;
+  /** o cargo aberto é municipal (anos com eleição geral e a municipal de São Paulo: 1955, 1965, 1988) */
+  municipal?: boolean;
 }
 
-export default function SeletorAno({ ano, anos, hrefAno }: Props) {
+export default function SeletorAno({ ano, anos, hrefAno, municipal }: Props) {
   const [aberto, setAberto] = useState(false);
-  const temMunicipais = anos.some(anoMunicipal);
-  const [tipo, setTipo] = useState<'gerais' | 'municipais'>(anoMunicipal(ano) ? 'municipais' : 'gerais');
-  useEffect(() => { setTipo(anoMunicipal(ano) ? 'municipais' : 'gerais'); }, [ano]);
-  const doTipo = anos.filter((a) => !temMunicipais || anoMunicipal(a) === (tipo === 'municipais'));
+  const temMunicipais = anos.some(anoComMunicipal);
+  const ehMunicipal = anoMunicipal(ano) || (!!municipal && anoComMunicipal(ano));
+  const [tipo, setTipo] = useState<'gerais' | 'municipais'>(ehMunicipal ? 'municipais' : 'gerais');
+  useEffect(() => { setTipo(ehMunicipal ? 'municipais' : 'gerais'); }, [ehMunicipal]);
+  // um ano com as duas (1955, 1965, 1988: a geral e a municipal de São Paulo) aparece nas duas listas
+  const doTipo = anos.filter((a) => !temMunicipais || (tipo === 'municipais' ? anoComMunicipal(a) : !anoMunicipal(a)));
   const caixa = useRef<HTMLDivElement>(null);
   const botao = useRef<HTMLButtonElement>(null);
   const idPainel = useId();
@@ -54,7 +58,7 @@ export default function SeletorAno({ ano, anos, hrefAno }: Props) {
         aria-controls={idPainel} onClick={() => setAberto((v) => !v)}
       >
         <strong>{ano}</strong>
-        {temMunicipais && anoMunicipal(ano) ? <span>Municipais</span> : era ? <span>{era.nome}</span> : null}
+        {temMunicipais && ehMunicipal ? <span>Municipais</span> : era ? <span>{era.nome}</span> : null}
         <i aria-hidden="true">▾</i>
       </button>
       {aberto ? (

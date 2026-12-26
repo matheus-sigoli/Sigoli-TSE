@@ -3,7 +3,7 @@
 import type { Arquivo, ArquivoResultado, Totais } from './dominio';
 
 /** majoritária, ou o arquivo da UF de uma eleição municipal (Prefeito: proporcional, um candidato por cidade) */
-const contavel = (a: ArquivoResultado) => a.tipo === 'maj' || (a.municipal && a.cargo === 'prefeito');
+const contavel = (a: ArquivoResultado) => a.tipo === 'maj' || (a.municipal && (a.cargo === 'prefeito' || a.cargo === 'vice-prefeito'));
 const votosDe = (a: ArquivoResultado, i: number) => (a.tipo === 'maj' ? a.total.c[i] ?? 0 : Object.values(a.mun).reduce((s, r) => {
   for (let j = 0; j < r.c.length; j += 2) if (r.c[j] === i) s += r.c[j + 1];
   return s;
