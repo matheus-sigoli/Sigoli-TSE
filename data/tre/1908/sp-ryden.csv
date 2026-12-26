@@ -1,0 +1,368 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+governador;1;3500709;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;373;S
+vice-governador;1;3500709;_FERNANDOPRESTES;Fernando Prestes;PRP;373;S
+governador;1;3526803;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;313;S
+vice-governador;1;3526803;_FERNANDOPRESTES;Fernando Prestes;PRP;313;S
+governador;1;3506003;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;186;S
+vice-governador;1;3506003;_FERNANDOPRESTES;Fernando Prestes;PRP;206;S
+governador;1;3501905;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;944;S
+governador;1;3501905;_OUTROS;Outros;Outros;20;
+vice-governador;1;3501905;_FERNANDOPRESTES;Fernando Prestes;PRP;943;S
+vice-governador;1;3501905;_OUTROS;Outros;Outros;1;
+governador;1;3537107;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;167;S
+vice-governador;1;3537107;_FERNANDOPRESTES;Fernando Prestes;PRP;168;S
+governador;1;3502705;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;440;S
+vice-governador;1;3502705;_FERNANDOPRESTES;Fernando Prestes;PRP;440;S
+governador;1;3503208;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;657;S
+governador;1;3503208;_OUTROS;Outros;Outros;1;
+vice-governador;1;3503208;_FERNANDOPRESTES;Fernando Prestes;PRP;657;S
+governador;1;3529302;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;186;S
+vice-governador;1;3529302;_FERNANDOPRESTES;Fernando Prestes;PRP;186;S
+governador;1;3503307;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;674;S
+vice-governador;1;3503307;_FERNANDOPRESTES;Fernando Prestes;PRP;674;S
+governador;1;3526704;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;398;S
+vice-governador;1;3526704;_FERNANDOPRESTES;Fernando Prestes;PRP;398;S
+governador;1;3503505;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;205;S
+vice-governador;1;3503505;_FERNANDOPRESTES;Fernando Prestes;PRP;205;S
+governador;1;3504107;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;379;S
+vice-governador;1;3504107;_FERNANDOPRESTES;Fernando Prestes;PRP;379;S
+governador;1;3532405;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;135;S
+vice-governador;1;3532405;_FERNANDOPRESTES;Fernando Prestes;PRP;135;S
+governador;1;3504503;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;365;S
+governador;1;3504503;_OUTROS;Outros;Outros;3;
+vice-governador;1;3504503;_FERNANDOPRESTES;Fernando Prestes;PRP;366;S
+vice-governador;1;3504503;_OUTROS;Outros;Outros;2;
+governador;1;3500550;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;300;S
+vice-governador;1;3500550;_FERNANDOPRESTES;Fernando Prestes;PRP;300;S
+governador;1;3599911;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;114;S
+vice-governador;1;3599911;_FERNANDOPRESTES;Fernando Prestes;PRP;114;S
+governador;1;3504909;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;321;S
+vice-governador;1;3504909;_FERNANDOPRESTES;Fernando Prestes;PRP;321;S
+governador;1;3505203;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;755;S
+vice-governador;1;3505203;_FERNANDOPRESTES;Fernando Prestes;PRP;755;S
+governador;1;3505500;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;369;S
+vice-governador;1;3505500;_FERNANDOPRESTES;Fernando Prestes;PRP;369;S
+governador;1;3505906;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;754;S
+vice-governador;1;3505906;_FERNANDOPRESTES;Fernando Prestes;PRP;754;S
+governador;1;3525102;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;247;S
+vice-governador;1;3525102;_FERNANDOPRESTES;Fernando Prestes;PRP;247;S
+governador;1;3506102;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;519;S
+vice-governador;1;3506102;_FERNANDOPRESTES;Fernando Prestes;PRP;519;S
+governador;1;3539509;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;398;S
+vice-governador;1;3539509;_FERNANDOPRESTES;Fernando Prestes;PRP;398;S
+governador;1;3513702;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;241;S
+vice-governador;1;3513702;_FERNANDOPRESTES;Fernando Prestes;PRP;241;S
+governador;1;3508603;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;317;S
+vice-governador;1;3508603;_FERNANDOPRESTES;Fernando Prestes;PRP;317;S
+governador;1;3513405;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;471;S
+vice-governador;1;3513405;_FERNANDOPRESTES;Fernando Prestes;PRP;471;S
+governador;1;3507506;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;494;S
+vice-governador;1;3507506;_FERNANDOPRESTES;Fernando Prestes;PRP;493;S
+governador;1;3502309;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;113;S
+vice-governador;1;3502309;_FERNANDOPRESTES;Fernando Prestes;PRP;113;S
+governador;1;3523503;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;208;S
+vice-governador;1;3523503;_FERNANDOPRESTES;Fernando Prestes;PRP;208;S
+governador;1;3507605;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;703;S
+vice-governador;1;3507605;_FERNANDOPRESTES;Fernando Prestes;PRP;706;S
+governador;1;3507902;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;415;S
+vice-governador;1;3507902;_FERNANDOPRESTES;Fernando Prestes;PRP;415;S
+governador;1;3508504;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;409;S
+governador;1;3508504;_OUTROS;Outros;Outros;1;
+vice-governador;1;3508504;_FERNANDOPRESTES;Fernando Prestes;PRP;410;S
+governador;1;3599910;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;278;S
+vice-governador;1;3599910;_FERNANDOPRESTES;Fernando Prestes;PRP;278;S
+governador;1;3509403;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;141;S
+vice-governador;1;3509403;_FERNANDOPRESTES;Fernando Prestes;PRP;143;S
+governador;1;3547908;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;162;S
+vice-governador;1;3547908;_FERNANDOPRESTES;Fernando Prestes;PRP;162;S
+governador;1;3509502;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;209;S
+governador;1;3509502;_OUTROS;Outros;Outros;9;
+vice-governador;1;3509502;_FERNANDOPRESTES;Fernando Prestes;PRP;211;S
+vice-governador;1;3509502;_OUTROS;Outros;Outros;2;
+governador;1;3514700;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;349;S
+vice-governador;1;3514700;_FERNANDOPRESTES;Fernando Prestes;PRP;349;S
+governador;1;3514700;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;85;S
+vice-governador;1;3514700;_FERNANDOPRESTES;Fernando Prestes;PRP;85;S
+governador;1;3509908;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;395;S
+vice-governador;1;3509908;_FERNANDOPRESTES;Fernando Prestes;PRP;395;S
+governador;1;3510203;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;228;S
+vice-governador;1;3510203;_FERNANDOPRESTES;Fernando Prestes;PRP;228;S
+governador;1;3550308;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;2332;S
+governador;1;3550308;_OUTROS;Outros;Outros;22;
+vice-governador;1;3550308;_FERNANDOPRESTES;Fernando Prestes;PRP;2343;S
+vice-governador;1;3550308;_OUTROS;Outros;Outros;3;
+governador;1;3513009;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;178;S
+vice-governador;1;3513009;_FERNANDOPRESTES;Fernando Prestes;PRP;178;S
+governador;1;3518800;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;81;S
+vice-governador;1;3518800;_FERNANDOPRESTES;Fernando Prestes;PRP;81;S
+governador;1;3528502;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;153;S
+vice-governador;1;3528502;_FERNANDOPRESTES;Fernando Prestes;PRP;153;S
+governador;1;3547304;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;197;S
+vice-governador;1;3547304;_FERNANDOPRESTES;Fernando Prestes;PRP;197;S
+governador;1;3599905;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;305;S
+vice-governador;1;3599905;_FERNANDOPRESTES;Fernando Prestes;PRP;304;S
+governador;1;3599918;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;513;S
+vice-governador;1;3599918;_FERNANDOPRESTES;Fernando Prestes;PRP;513;S
+governador;1;3510401;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;486;S
+vice-governador;1;3510401;_FERNANDOPRESTES;Fernando Prestes;PRP;485;S
+governador;1;3531803;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;124;S
+vice-governador;1;3531803;_FERNANDOPRESTES;Fernando Prestes;PRP;124;S
+governador;1;3510807;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;247;S
+vice-governador;1;3510807;_FERNANDOPRESTES;Fernando Prestes;PRP;247;S
+governador;1;3553302;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;172;S
+vice-governador;1;3553302;_FERNANDOPRESTES;Fernando Prestes;PRP;172;S
+governador;1;3513603;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;686;S
+vice-governador;1;3513603;_FERNANDOPRESTES;Fernando Prestes;PRP;687;S
+vice-governador;1;3513603;_OUTROS;Outros;Outros;1;
+governador;1;3514106;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;506;S
+vice-governador;1;3514106;_FERNANDOPRESTES;Fernando Prestes;PRP;506;S
+governador;1;3529807;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;172;S
+vice-governador;1;3529807;_FERNANDOPRESTES;Fernando Prestes;PRP;172;S
+governador;1;3515186;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;521;S
+vice-governador;1;3515186;_FERNANDOPRESTES;Fernando Prestes;PRP;520;S
+governador;1;3522406;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;848;S
+vice-governador;1;3522406;_FERNANDOPRESTES;Fernando Prestes;PRP;848;S
+governador;1;3521705;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;254;S
+vice-governador;1;3521705;_FERNANDOPRESTES;Fernando Prestes;PRP;254;S
+governador;1;3523206;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;326;S
+vice-governador;1;3523206;_FERNANDOPRESTES;Fernando Prestes;PRP;326;S
+governador;1;3599914;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;182;S
+vice-governador;1;3599914;_FERNANDOPRESTES;Fernando Prestes;PRP;182;S
+governador;1;3521804;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;229;S
+vice-governador;1;3521804;_FERNANDOPRESTES;Fernando Prestes;PRP;229;S
+governador;1;3516200;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;465;S
+vice-governador;1;3516200;_FERNANDOPRESTES;Fernando Prestes;PRP;463;S
+governador;1;3518404;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;813;S
+vice-governador;1;3518404;_FERNANDOPRESTES;Fernando Prestes;PRP;811;S
+vice-governador;1;3518404;_OUTROS;Outros;Outros;2;
+governador;1;3519600;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;305;S
+governador;1;3519600;_OUTROS;Outros;Outros;2;
+vice-governador;1;3519600;_FERNANDOPRESTES;Fernando Prestes;PRP;305;S
+vice-governador;1;3519600;_OUTROS;Outros;Outros;2;
+governador;1;3520103;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;682;S
+governador;1;3520103;_OUTROS;Outros;Outros;1;
+vice-governador;1;3520103;_FERNANDOPRESTES;Fernando Prestes;PRP;641;S
+vice-governador;1;3520103;_OUTROS;Outros;Outros;41;
+governador;1;3520301;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;732;S
+vice-governador;1;3520301;_FERNANDOPRESTES;Fernando Prestes;PRP;732;S
+governador;1;3522307;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;630;S
+vice-governador;1;3522307;_FERNANDOPRESTES;Fernando Prestes;PRP;631;S
+vice-governador;1;3522307;_OUTROS;Outros;Outros;1;
+governador;1;3550209;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;157;S
+vice-governador;1;3550209;_FERNANDOPRESTES;Fernando Prestes;PRP;157;S
+governador;1;3502200;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;297;S
+vice-governador;1;3502200;_FERNANDOPRESTES;Fernando Prestes;PRP;297;S
+governador;1;3522604;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;703;S
+vice-governador;1;3522604;_FERNANDOPRESTES;Fernando Prestes;PRP;703;S
+governador;1;3522802;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;513;S
+vice-governador;1;3522802;_FERNANDOPRESTES;Fernando Prestes;PRP;513;S
+governador;1;3524105;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;715;S
+vice-governador;1;3524105;_FERNANDOPRESTES;Fernando Prestes;PRP;715;S
+governador;1;3523404;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;715;S
+vice-governador;1;3523404;_FERNANDOPRESTES;Fernando Prestes;PRP;715;S
+governador;1;3524303;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;818;S
+governador;1;3524303;_OUTROS;Outros;Outros;1;
+vice-governador;1;3524303;_FERNANDOPRESTES;Fernando Prestes;PRP;819;S
+governador;1;3531308;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;326;S
+vice-governador;1;3531308;_FERNANDOPRESTES;Fernando Prestes;PRP;326;S
+governador;1;3524402;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;625;S
+vice-governador;1;3524402;_FERNANDOPRESTES;Fernando Prestes;PRP;625;S
+governador;1;3525300;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;711;S
+vice-governador;1;3525300;_FERNANDOPRESTES;Fernando Prestes;PRP;711;S
+governador;1;3536703;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;171;S
+vice-governador;1;3536703;_FERNANDOPRESTES;Fernando Prestes;PRP;171;S
+governador;1;3506805;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;216;S
+vice-governador;1;3506805;_FERNANDOPRESTES;Fernando Prestes;PRP;216;S
+governador;1;3524907;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;123;S
+vice-governador;1;3524907;_FERNANDOPRESTES;Fernando Prestes;PRP;123;S
+governador;1;3525904;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;407;S
+vice-governador;1;3525904;_FERNANDOPRESTES;Fernando Prestes;PRP;407;S
+governador;1;3526902;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;496;S
+vice-governador;1;3526902;_FERNANDOPRESTES;Fernando Prestes;PRP;495;S
+governador;1;3527207;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;679;S
+vice-governador;1;3527207;_FERNANDOPRESTES;Fernando Prestes;PRP;679;S
+governador;1;3538501;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;153;S
+vice-governador;1;3538501;_FERNANDOPRESTES;Fernando Prestes;PRP;153;S
+governador;1;3530508;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;676;S
+vice-governador;1;3530508;_FERNANDOPRESTES;Fernando Prestes;PRP;676;S
+governador;1;3530607;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;464;S
+vice-governador;1;3530607;_FERNANDOPRESTES;Fernando Prestes;PRP;464;S
+governador;1;3518305;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;113;S
+vice-governador;1;3518305;_FERNANDOPRESTES;Fernando Prestes;PRP;113;S
+governador;1;3530805;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;654;S
+vice-governador;1;3530805;_FERNANDOPRESTES;Fernando Prestes;PRP;655;S
+governador;1;3530706;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;142;S
+vice-governador;1;3530706;_FERNANDOPRESTES;Fernando Prestes;PRP;142;S
+governador;1;3534302;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;706;S
+vice-governador;1;3534302;_FERNANDOPRESTES;Fernando Prestes;PRP;706;S
+governador;1;3546306;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;175;S
+vice-governador;1;3546306;_FERNANDOPRESTES;Fernando Prestes;PRP;175;S
+governador;1;3535606;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;202;S
+vice-governador;1;3535606;_FERNANDOPRESTES;Fernando Prestes;PRP;202;S
+governador;1;3536307;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;353;S
+vice-governador;1;3536307;_FERNANDOPRESTES;Fernando Prestes;PRP;353;S
+governador;1;3537800;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;244;S
+vice-governador;1;3537800;_FERNANDOPRESTES;Fernando Prestes;PRP;244;S
+governador;1;3538006;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;573;S
+vice-governador;1;3538006;_FERNANDOPRESTES;Fernando Prestes;PRP;573;S
+governador;1;3538600;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;278;S
+vice-governador;1;3538600;_FERNANDOPRESTES;Fernando Prestes;PRP;278;S
+governador;1;3525508;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;224;S
+vice-governador;1;3525508;_FERNANDOPRESTES;Fernando Prestes;PRP;224;S
+governador;1;3538709;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;262;S
+vice-governador;1;3538709;_FERNANDOPRESTES;Fernando Prestes;PRP;262;S
+governador;1;3544004;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;186;S
+vice-governador;1;3544004;_FERNANDOPRESTES;Fernando Prestes;PRP;186;S
+governador;1;3545803;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;201;S
+vice-governador;1;3545803;_FERNANDOPRESTES;Fernando Prestes;PRP;201;S
+governador;1;3538808;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;518;S
+vice-governador;1;3538808;_FERNANDOPRESTES;Fernando Prestes;PRP;518;S
+governador;1;3515400;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;529;S
+vice-governador;1;3515400;_FERNANDOPRESTES;Fernando Prestes;PRP;529;S
+governador;1;3539301;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;491;S
+vice-governador;1;3539301;_FERNANDOPRESTES;Fernando Prestes;PRP;491;S
+governador;1;3599916;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;94;S
+vice-governador;1;3599916;_FERNANDOPRESTES;Fernando Prestes;PRP;94;S
+governador;1;3540705;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;214;S
+vice-governador;1;3540705;_FERNANDOPRESTES;Fernando Prestes;PRP;214;S
+governador;1;3540606;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;279;S
+vice-governador;1;3540606;_FERNANDOPRESTES;Fernando Prestes;PRP;279;S
+governador;1;3541901;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;264;S
+vice-governador;1;3541901;_FERNANDOPRESTES;Fernando Prestes;PRP;264;S
+governador;1;3526605;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;237;S
+vice-governador;1;3526605;_FERNANDOPRESTES;Fernando Prestes;PRP;237;S
+governador;1;3542909;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;485;S
+vice-governador;1;3542909;_FERNANDOPRESTES;Fernando Prestes;PRP;485;S
+governador;1;3506706;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;261;S
+vice-governador;1;3506706;_FERNANDOPRESTES;Fernando Prestes;PRP;261;S
+governador;1;3514304;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;152;S
+vice-governador;1;3514304;_FERNANDOPRESTES;Fernando Prestes;PRP;152;S
+governador;1;3543402;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;1218;S
+vice-governador;1;3543402;_FERNANDOPRESTES;Fernando Prestes;PRP;1218;S
+governador;1;3513108;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;426;S
+vice-governador;1;3513108;_FERNANDOPRESTES;Fernando Prestes;PRP;426;S
+governador;1;3502002;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;233;S
+vice-governador;1;3502002;_FERNANDOPRESTES;Fernando Prestes;PRP;233;S
+governador;1;3549805;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;617;S
+vice-governador;1;3549805;_FERNANDOPRESTES;Fernando Prestes;PRP;617;S
+governador;1;3546009;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;230;S
+vice-governador;1;3546009;_FERNANDOPRESTES;Fernando Prestes;PRP;230;S
+governador;1;3545001;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;205;S
+vice-governador;1;3545001;_FERNANDOPRESTES;Fernando Prestes;PRP;205;S
+governador;1;3546405;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;861;S
+vice-governador;1;3546405;_FERNANDOPRESTES;Fernando Prestes;PRP;861;S
+governador;1;3599907;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;230;S
+vice-governador;1;3599907;_FERNANDOPRESTES;Fernando Prestes;PRP;230;S
+governador;1;3550506;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;253;S
+vice-governador;1;3550506;_FERNANDOPRESTES;Fernando Prestes;PRP;253;S
+governador;1;3546801;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;203;S
+vice-governador;1;3546801;_FERNANDOPRESTES;Fernando Prestes;PRP;203;S
+governador;1;3599908;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;63;S
+vice-governador;1;3599908;_FERNANDOPRESTES;Fernando Prestes;PRP;63;S
+governador;1;3547502;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;539;S
+vice-governador;1;3547502;_FERNANDOPRESTES;Fernando Prestes;PRP;539;S
+governador;1;3548500;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;881;S
+governador;1;3548500;_OUTROS;Outros;Outros;1;
+vice-governador;1;3548500;_FERNANDOPRESTES;Fernando Prestes;PRP;881;S
+governador;1;3522109;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;98;S
+vice-governador;1;3522109;_FERNANDOPRESTES;Fernando Prestes;PRP;98;S
+governador;1;3551009;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;170;S
+vice-governador;1;3551009;_FERNANDOPRESTES;Fernando Prestes;PRP;170;S
+governador;1;3548609;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;744;S
+vice-governador;1;3548609;_FERNANDOPRESTES;Fernando Prestes;PRP;744;S
+governador;1;3548906;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;441;S
+governador;1;3548906;_OUTROS;Outros;Outros;2;
+vice-governador;1;3548906;_FERNANDOPRESTES;Fernando Prestes;PRP;443;S
+vice-governador;1;3548906;_OUTROS;Outros;Outros;1;
+governador;1;3549102;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;748;S
+governador;1;3549102;_OUTROS;Outros;Outros;1;
+vice-governador;1;3549102;_FERNANDOPRESTES;Fernando Prestes;PRP;749;S
+governador;1;3549607;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;159;S
+vice-governador;1;3549607;_FERNANDOPRESTES;Fernando Prestes;PRP;159;S
+governador;1;3549706;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;454;S
+vice-governador;1;3549706;_FERNANDOPRESTES;Fernando Prestes;PRP;454;S
+governador;1;3549904;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;404;S
+vice-governador;1;3549904;_FERNANDOPRESTES;Fernando Prestes;PRP;404;S
+governador;1;3550001;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;404;S
+vice-governador;1;3550001;_FERNANDOPRESTES;Fernando Prestes;PRP;404;S
+governador;1;3599909;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;226;S
+vice-governador;1;3599909;_FERNANDOPRESTES;Fernando Prestes;PRP;226;S
+governador;1;3532306;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;253;S
+vice-governador;1;3532306;_FERNANDOPRESTES;Fernando Prestes;PRP;253;S
+governador;1;3550100;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;495;S
+vice-governador;1;3550100;_FERNANDOPRESTES;Fernando Prestes;PRP;491;S
+vice-governador;1;3550100;_OUTROS;Outros;Outros;2;
+governador;1;3550407;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;134;S
+governador;1;3550407;_OUTROS;Outros;Outros;5;
+vice-governador;1;3550407;_FERNANDOPRESTES;Fernando Prestes;PRP;135;S
+vice-governador;1;3550407;_OUTROS;Outros;Outros;4;
+governador;1;3550605;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;284;S
+governador;1;3550605;_OUTROS;Outros;Outros;1;
+vice-governador;1;3550605;_FERNANDOPRESTES;Fernando Prestes;PRP;284;S
+vice-governador;1;3550605;_OUTROS;Outros;Outros;1;
+governador;1;3599906;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;542;S
+vice-governador;1;3599906;_FERNANDOPRESTES;Fernando Prestes;PRP;542;S
+governador;1;3550704;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;183;S
+vice-governador;1;3550704;_FERNANDOPRESTES;Fernando Prestes;PRP;182;S
+governador;1;3510500;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;62;S
+vice-governador;1;3510500;_FERNANDOPRESTES;Fernando Prestes;PRP;62;S
+governador;1;3550902;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;629;S
+vice-governador;1;3550902;_FERNANDOPRESTES;Fernando Prestes;PRP;629;S
+governador;1;3551108;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;119;S
+vice-governador;1;3551108;_FERNANDOPRESTES;Fernando Prestes;PRP;119;S
+governador;1;3537909;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;152;S
+vice-governador;1;3537909;_FERNANDOPRESTES;Fernando Prestes;PRP;152;S
+governador;1;3551603;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;652;S
+vice-governador;1;3551603;_FERNANDOPRESTES;Fernando Prestes;PRP;652;S
+governador;1;3551702;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;352;S
+vice-governador;1;3551702;_FERNANDOPRESTES;Fernando Prestes;PRP;352;S
+governador;1;3552007;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;280;S
+governador;1;3552007;_OUTROS;Outros;Outros;1;
+vice-governador;1;3552007;_FERNANDOPRESTES;Fernando Prestes;PRP;280;S
+vice-governador;1;3552007;_OUTROS;Outros;Outros;1;
+governador;1;3552106;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;419;S
+vice-governador;1;3552106;_FERNANDOPRESTES;Fernando Prestes;PRP;419;S
+governador;1;3552205;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;403;S
+vice-governador;1;3552205;_FERNANDOPRESTES;Fernando Prestes;PRP;405;S
+governador;1;3502903;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;170;S
+vice-governador;1;3502903;_FERNANDOPRESTES;Fernando Prestes;PRP;170;S
+governador;1;3553708;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;286;S
+vice-governador;1;3553708;_FERNANDOPRESTES;Fernando Prestes;PRP;291;S
+vice-governador;1;3553708;_OUTROS;Outros;Outros;1;
+governador;1;3554003;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;432;S
+vice-governador;1;3554003;_FERNANDOPRESTES;Fernando Prestes;PRP;436;S
+governador;1;3518503;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;176;S
+vice-governador;1;3518503;_FERNANDOPRESTES;Fernando Prestes;PRP;176;S
+governador;1;3537503;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;111;S
+vice-governador;1;3537503;_FERNANDOPRESTES;Fernando Prestes;PRP;111;S
+governador;1;3506904;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;65;S
+vice-governador;1;3506904;_FERNANDOPRESTES;Fernando Prestes;PRP;65;S
+governador;1;3554102;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;1177;S
+governador;1;3554102;_OUTROS;Outros;Outros;1;
+vice-governador;1;3554102;_FERNANDOPRESTES;Fernando Prestes;PRP;1175;S
+vice-governador;1;3554102;_OUTROS;Outros;Outros;1;
+governador;1;3554805;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;101;S
+vice-governador;1;3554805;_FERNANDOPRESTES;Fernando Prestes;PRP;101;S
+governador;1;3542305;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;348;S
+vice-governador;1;3542305;_FERNANDOPRESTES;Fernando Prestes;PRP;348;S
+governador;1;3554508;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;419;S
+vice-governador;1;3554508;_FERNANDOPRESTES;Fernando Prestes;PRP;420;S
+governador;1;3555406;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;208;S
+vice-governador;1;3555406;_FERNANDOPRESTES;Fernando Prestes;PRP;208;S
+governador;1;3519709;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;152;S
+vice-governador;1;3519709;_FERNANDOPRESTES;Fernando Prestes;PRP;152;S
+governador;1;3520400;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;149;S
+vice-governador;1;3520400;_FERNANDOPRESTES;Fernando Prestes;PRP;149;S
+governador;1;3514809;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;277;S
+governador;1;3514809;_OUTROS;Outros;Outros;23;
+vice-governador;1;3514809;_FERNANDOPRESTES;Fernando Prestes;PRP;300;S
+governador;1;3521200;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;229;S
+vice-governador;1;3521200;_FERNANDOPRESTES;Fernando Prestes;PRP;229;S
+governador;1;3523909;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;581;S
+vice-governador;1;3523909;_FERNANDOPRESTES;Fernando Prestes;PRP;585;S
+governador;1;3508405;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;128;S
+vice-governador;1;3508405;_FERNANDOPRESTES;Fernando Prestes;PRP;128;S
+governador;1;3520509;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;8;S
+vice-governador;1;3520509;_FERNANDOPRESTES;Fernando Prestes;PRP;8;S
+governador;1;3545209;_MANUELALBUQUERQUELINS;Manuel Albuquerque Lins;PRP;322;S
+vice-governador;1;3545209;_FERNANDOPRESTES;Fernando Prestes;PRP;322;S

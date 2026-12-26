@@ -3,7 +3,7 @@
 Malhas municipais históricas do acervo (Malhas/shp/Malha Municipal/05_malha_municipal_{ano}.zip: 1872, 1900, 1911, 1920,
 1933, 1940, 1991…) → data/malhas-historicas/BR{ano}/{uf}.geojson.gz, no mesmo formato das malhas do IBGE de
 scripts/malha-historica.py (a base de scripts/malha-historica.mjs). Servem às eleições de antes da malha de 1950
-(1835: a de 1872; 1947: a de 1940; 1988–1990: a de 1991, ADR 0097).
+(1835: a de 1872; 1947: a de 1940; República Velha: as de 1900, 1911 e 1920, ADR 0098; 1988–1990: a de 1991, ADR 0097).
 
 Os shapefiles vêm em policônica (SIRGAS 2000, meridiano central −54°, malha_estadual/shp.py) e já trazem o código do IBGE
 (o do município de hoje que é a sede) e o nome da época. UF pelo código (o Município Neutro / Distrito Federal, 3099901, é a cidade do Rio, 3304557; o TO e o MS
@@ -36,8 +36,8 @@ for z in a.zip:
     base = glob.glob(os.path.join(tmp, '**', '*.shp'), recursive=True)[0][:-4]
     porUf = collections.defaultdict(dict); sem = 0
     for reg, aneis in zip(dbf(base + '.dbf'), shp(base + '.shp')):
-        # campo do código: `codigo` (1872…1940) ou o primeiro com 7 dígitos (1991: BR91POLY_I); nome: `nome` ou NOMEMUNICP
-        cod = re.sub(r'\D', '', reg.get('codigo') or next((v for v in reg.values() if re.fullmatch(r'\d{7}', v)), ''))[:7]
+        # campo do código: `codigo` (1872…1940), GEOCODIGO (1911) ou o primeiro com 7 dígitos (1991: BR91POLY_I); nome: `nome`, NOMEMUNI ou NOMEMUNICP
+        cod = re.sub(r'\D', '', str(reg.get('codigo') or reg.get('GEOCODIGO') or next((v for v in reg.values() if re.fullmatch(r'\d{7}', str(v))), '')))[:7]
         # Município Neutro / Distrito Federal = a cidade do Rio de hoje; 1991: Itapipoca (CE) com o código trocado
         cod = {'3099901': '3304557', '2306045': '2306405'}.get(cod, cod)
         if len(cod) != 7 or cod[:2] not in UF or not aneis: sem += 1; continue
@@ -56,7 +56,7 @@ for z in a.zip:
         uf = UF[cod[:2]]
         f = porUf[uf].get(cod)
         if f: f['geometry']['coordinates'] += polys; continue
-        nome = re.sub(r'\s+', ' ', reg.get('nome') or reg.get('NOMEMUNICP') or '').strip()
+        nome = re.sub(r'\s+', ' ', str(reg.get('nome') or reg.get('NOMEMUNI') or reg.get('NOMEMUNICP') or '')).replace('\x92', "'").strip()
         if nome.isupper():  # (1991: em maiúsculas) o nome de hoje (com acentos) se é o mesmo, senão o da época; iniciais maiúsculas
             nome = titulo(hoje[cod] if chave(hoje.get(cod, '')) == chave(nome) else nome)
         porUf[uf][cod] = {'type': 'Feature', 'id': cod, 'properties': {'n': nome, 'h': titulo(hoje[cod]) if cod in hoje and hoje[cod].isupper() else hoje.get(cod, nome)},

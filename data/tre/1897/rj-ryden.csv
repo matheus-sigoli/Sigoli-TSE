@@ -1,0 +1,369 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+governador;1;3300209;_ALBERTOTORRES;Alberto Torres;PRF;598;S
+governador;1;3300209;_JOAOBATISTALAPER;João Batista Laper;PA;15;
+governador;1;3300209;_OUTROS;Outros;Outros;2;
+vice-governador;1;3300209;_FRANCISCOSOUZAMOTA;Francisco Souza Mota;PRF;603;S
+vice-governador;1;3300209;_PEDROAUGUSTOTAVARESJR;Pedro Augusto Tavares Jr.;PRF;593;S
+vice-governador;1;3300209;_SILVIODOSANTOSPAIVA;Silvio do Santos Paiva;PRF;591;S
+vice-governador;1;3300209;_JOAOFERREIRAGOULART;João Ferreira Goulart;João Ferreira Goulart;36;
+vice-governador;1;3300209;_LEOPOLDOTEIXEIRALEITE;Leopoldo Teixeira Leite;Leopoldo Teixeira Leite;16;
+vice-governador;1;3300209;_BARAODEIPIABAS;Barão de Ipiabas;Barão de Ipiabas;12;
+vice-governador;1;3300209;_OUTROS;Outros;Outros;3;
+governador;1;3303302;_ALBERTOTORRES;Alberto Torres;PRF;1115;S
+governador;1;3303302;_JOAOBATISTALAPER;João Batista Laper;PA;32;
+governador;1;3303302;_OUTROS;Outros;Outros;1;
+vice-governador;1;3303302;_FRANCISCOSOUZAMOTA;Francisco Souza Mota;PRF;1100;S
+vice-governador;1;3303302;_PEDROAUGUSTOTAVARESJR;Pedro Augusto Tavares Jr.;PRF;1103;S
+vice-governador;1;3303302;_SILVIODOSANTOSPAIVA;Silvio do Santos Paiva;PRF;1085;S
+vice-governador;1;3303302;_JOAOFERREIRAGOULART;João Ferreira Goulart;João Ferreira Goulart;38;
+vice-governador;1;3303302;_LEOPOLDOTEIXEIRALEITE;Leopoldo Teixeira Leite;Leopoldo Teixeira Leite;33;
+vice-governador;1;3303302;_BARAODEIPIABAS;Barão de Ipiabas;Barão de Ipiabas;27;
+vice-governador;1;3303302;_OUTROS;Outros;Outros;17;
+governador;1;3305604;_ALBERTOTORRES;Alberto Torres;PRF;582;S
+governador;1;3305604;_JOAOBATISTALAPER;João Batista Laper;PA;90;
+vice-governador;1;3305604;_FRANCISCOSOUZAMOTA;Francisco Souza Mota;PRF;591;S
+vice-governador;1;3305604;_PEDROAUGUSTOTAVARESJR;Pedro Augusto Tavares Jr.;PRF;583;S
+vice-governador;1;3305604;_SILVIODOSANTOSPAIVA;Silvio do Santos Paiva;PRF;583;S
+vice-governador;1;3305604;_JOAOFERREIRAGOULART;João Ferreira Goulart;João Ferreira Goulart;87;
+vice-governador;1;3305604;_LEOPOLDOTEIXEIRALEITE;Leopoldo Teixeira Leite;Leopoldo Teixeira Leite;91;
+vice-governador;1;3305604;_BARAODEIPIABAS;Barão de Ipiabas;Barão de Ipiabas;86;
+vice-governador;1;3305604;_OUTROS;Outros;Outros;1;
+governador;1;3301900;_ALBERTOTORRES;Alberto Torres;PRF;1273;S
+governador;1;3301900;_OUTROS;Outros;Outros;2;
+vice-governador;1;3301900;_FRANCISCOSOUZAMOTA;Francisco Souza Mota;PRF;1275;S
+vice-governador;1;3301900;_PEDROAUGUSTOTAVARESJR;Pedro Augusto Tavares Jr.;PRF;1275;S
+vice-governador;1;3301900;_SILVIODOSANTOSPAIVA;Silvio do Santos Paiva;PRF;1275;S
+governador;1;3301306;_ALBERTOTORRES;Alberto Torres;PRF;262;S
+governador;1;3301306;_JOAOBATISTALAPER;João Batista Laper;PA;65;
+vice-governador;1;3301306;_FRANCISCOSOUZAMOTA;Francisco Souza Mota;PRF;268;S
+vice-governador;1;3301306;_PEDROAUGUSTOTAVARESJR;Pedro Augusto Tavares Jr.;PRF;268;S
+vice-governador;1;3301306;_SILVIODOSANTOSPAIVA;Silvio do Santos Paiva;PRF;268;S
+vice-governador;1;3301306;_JOAOFERREIRAGOULART;João Ferreira Goulart;João Ferreira Goulart;54;
+vice-governador;1;3301306;_LEOPOLDOTEIXEIRALEITE;Leopoldo Teixeira Leite;Leopoldo Teixeira Leite;54;
+vice-governador;1;3301306;_BARAODEIPIABAS;Barão de Ipiabas;Barão de Ipiabas;54;
+governador;1;3302502;_ALBERTOTORRES;Alberto Torres;PRF;752;S
+vice-governador;1;3302502;_FRANCISCOSOUZAMOTA;Francisco Souza Mota;PRF;752;S
+vice-governador;1;3302502;_PEDROAUGUSTOTAVARESJR;Pedro Augusto Tavares Jr.;PRF;752;S
+vice-governador;1;3302502;_SILVIODOSANTOSPAIVA;Silvio do Santos Paiva;PRF;752;S
+governador;1;3305208;_ALBERTOTORRES;Alberto Torres;PRF;110;S
+governador;1;3305208;_JOAOBATISTALAPER;João Batista Laper;PA;153;
+vice-governador;1;3305208;_FRANCISCOSOUZAMOTA;Francisco Souza Mota;PRF;122;S
+vice-governador;1;3305208;_PEDROAUGUSTOTAVARESJR;Pedro Augusto Tavares Jr.;PRF;105;S
+vice-governador;1;3305208;_SILVIODOSANTOSPAIVA;Silvio do Santos Paiva;PRF;104;S
+vice-governador;1;3305208;_LEOPOLDOTEIXEIRALEITE;Leopoldo Teixeira Leite;Leopoldo Teixeira Leite;14;
+vice-governador;1;3305208;_BARAODEIPIABAS;Barão de Ipiabas;Barão de Ipiabas;154;
+vice-governador;1;3305208;_OUTROS;Outros;Outros;147;
+governador;1;3300704;_ALBERTOTORRES;Alberto Torres;PRF;392;S
+vice-governador;1;3300704;_FRANCISCOSOUZAMOTA;Francisco Souza Mota;PRF;218;S
+vice-governador;1;3300704;_PEDROAUGUSTOTAVARESJR;Pedro Augusto Tavares Jr.;PRF;310;S
+vice-governador;1;3300704;_SILVIODOSANTOSPAIVA;Silvio do Santos Paiva;PRF;262;S
+vice-governador;1;3300704;_OUTROS;Outros;Outros;222;
+governador;1;3304300;_ALBERTOTORRES;Alberto Torres;PRF;813;S
+vice-governador;1;3304300;_FRANCISCOSOUZAMOTA;Francisco Souza Mota;PRF;811;S
+vice-governador;1;3304300;_PEDROAUGUSTOTAVARESJR;Pedro Augusto Tavares Jr.;PRF;810;S
+vice-governador;1;3304300;_SILVIODOSANTOSPAIVA;Silvio do Santos Paiva;PRF;810;S
+governador;1;3305505;_ALBERTOTORRES;Alberto Torres;PRF;533;S
+governador;1;3305505;_JOAOBATISTALAPER;João Batista Laper;PA;104;
+vice-governador;1;3305505;_FRANCISCOSOUZAMOTA;Francisco Souza Mota;PRF;541;S
+vice-governador;1;3305505;_PEDROAUGUSTOTAVARESJR;Pedro Augusto Tavares Jr.;PRF;541;S
+vice-governador;1;3305505;_SILVIODOSANTOSPAIVA;Silvio do Santos Paiva;PRF;540;S
+vice-governador;1;3305505;_JOAOFERREIRAGOULART;João Ferreira Goulart;João Ferreira Goulart;97;
+vice-governador;1;3305505;_LEOPOLDOTEIXEIRALEITE;Leopoldo Teixeira Leite;Leopoldo Teixeira Leite;97;
+vice-governador;1;3305505;_BARAODEIPIABAS;Barão de Ipiabas;Barão de Ipiabas;101;
+governador;1;3304904;_ALBERTOTORRES;Alberto Torres;PRF;776;S
+governador;1;3304904;_JOAOBATISTALAPER;João Batista Laper;PA;56;
+vice-governador;1;3304904;_FRANCISCOSOUZAMOTA;Francisco Souza Mota;PRF;769;S
+vice-governador;1;3304904;_PEDROAUGUSTOTAVARESJR;Pedro Augusto Tavares Jr.;PRF;767;S
+vice-governador;1;3304904;_SILVIODOSANTOSPAIVA;Silvio do Santos Paiva;PRF;767;S
+vice-governador;1;3304904;_JOAOFERREIRAGOULART;João Ferreira Goulart;João Ferreira Goulart;67;
+vice-governador;1;3304904;_LEOPOLDOTEIXEIRALEITE;Leopoldo Teixeira Leite;Leopoldo Teixeira Leite;62;
+vice-governador;1;3304904;_BARAODEIPIABAS;Barão de Ipiabas;Barão de Ipiabas;63;
+vice-governador;1;3304904;_OUTROS;Outros;Outros;2;
+governador;1;3302700;_ALBERTOTORRES;Alberto Torres;PRF;354;S
+vice-governador;1;3302700;_FRANCISCOSOUZAMOTA;Francisco Souza Mota;PRF;353;S
+vice-governador;1;3302700;_PEDROAUGUSTOTAVARESJR;Pedro Augusto Tavares Jr.;PRF;353;S
+vice-governador;1;3302700;_SILVIODOSANTOSPAIVA;Silvio do Santos Paiva;PRF;353;S
+governador;1;3304607;_ALBERTOTORRES;Alberto Torres;PRF;419;S
+governador;1;3304607;_JOAOBATISTALAPER;João Batista Laper;PA;214;
+governador;1;3304607;_OUTROS;Outros;Outros;1;
+vice-governador;1;3304607;_FRANCISCOSOUZAMOTA;Francisco Souza Mota;PRF;408;S
+vice-governador;1;3304607;_PEDROAUGUSTOTAVARESJR;Pedro Augusto Tavares Jr.;PRF;407;S
+vice-governador;1;3304607;_SILVIODOSANTOSPAIVA;Silvio do Santos Paiva;PRF;407;S
+vice-governador;1;3304607;_JOAOFERREIRAGOULART;João Ferreira Goulart;João Ferreira Goulart;203;
+vice-governador;1;3304607;_LEOPOLDOTEIXEIRALEITE;Leopoldo Teixeira Leite;Leopoldo Teixeira Leite;205;
+vice-governador;1;3304607;_BARAODEIPIABAS;Barão de Ipiabas;Barão de Ipiabas;204;
+governador;1;3302403;_ALBERTOTORRES;Alberto Torres;PRF;1025;S
+governador;1;3302403;_JOAOBATISTALAPER;João Batista Laper;PA;233;
+governador;1;3302403;_OUTROS;Outros;Outros;1;
+vice-governador;1;3302403;_FRANCISCOSOUZAMOTA;Francisco Souza Mota;PRF;1030;S
+vice-governador;1;3302403;_PEDROAUGUSTOTAVARESJR;Pedro Augusto Tavares Jr.;PRF;1030;S
+vice-governador;1;3302403;_SILVIODOSANTOSPAIVA;Silvio do Santos Paiva;PRF;1028;S
+vice-governador;1;3302403;_JOAOFERREIRAGOULART;João Ferreira Goulart;João Ferreira Goulart;221;
+vice-governador;1;3302403;_LEOPOLDOTEIXEIRALEITE;Leopoldo Teixeira Leite;Leopoldo Teixeira Leite;201;
+vice-governador;1;3302403;_BARAODEIPIABAS;Barão de Ipiabas;Barão de Ipiabas;222;
+vice-governador;1;3302403;_OUTROS;Outros;Outros;19;
+governador;1;3305000;_ALBERTOTORRES;Alberto Torres;PRF;382;S
+governador;1;3305000;_JOAOBATISTALAPER;João Batista Laper;PA;29;
+vice-governador;1;3305000;_FRANCISCOSOUZAMOTA;Francisco Souza Mota;PRF;352;S
+vice-governador;1;3305000;_PEDROAUGUSTOTAVARESJR;Pedro Augusto Tavares Jr.;PRF;380;S
+vice-governador;1;3305000;_SILVIODOSANTOSPAIVA;Silvio do Santos Paiva;PRF;352;S
+vice-governador;1;3305000;_JOAOFERREIRAGOULART;João Ferreira Goulart;João Ferreira Goulart;31;
+vice-governador;1;3305000;_LEOPOLDOTEIXEIRALEITE;Leopoldo Teixeira Leite;Leopoldo Teixeira Leite;31;
+vice-governador;1;3305000;_BARAODEIPIABAS;Barão de Ipiabas;Barão de Ipiabas;31;
+vice-governador;1;3305000;_OUTROS;Outros;Outros;56;
+governador;1;3301009;_ALBERTOTORRES;Alberto Torres;PRF;820;S
+governador;1;3301009;_JOAOBATISTALAPER;João Batista Laper;PA;123;
+vice-governador;1;3301009;_FRANCISCOSOUZAMOTA;Francisco Souza Mota;PRF;816;S
+vice-governador;1;3301009;_PEDROAUGUSTOTAVARESJR;Pedro Augusto Tavares Jr.;PRF;816;S
+vice-governador;1;3301009;_SILVIODOSANTOSPAIVA;Silvio do Santos Paiva;PRF;817;S
+vice-governador;1;3301009;_JOAOFERREIRAGOULART;João Ferreira Goulart;João Ferreira Goulart;133;
+vice-governador;1;3301009;_LEOPOLDOTEIXEIRALEITE;Leopoldo Teixeira Leite;Leopoldo Teixeira Leite;124;
+vice-governador;1;3301009;_BARAODEIPIABAS;Barão de Ipiabas;Barão de Ipiabas;122;
+governador;1;3302205;_ALBERTOTORRES;Alberto Torres;PRF;792;S
+governador;1;3302205;_JOAOBATISTALAPER;João Batista Laper;PA;699;
+governador;1;3302205;_OUTROS;Outros;Outros;76;
+vice-governador;1;3302205;_FRANCISCOSOUZAMOTA;Francisco Souza Mota;PRF;863;S
+vice-governador;1;3302205;_PEDROAUGUSTOTAVARESJR;Pedro Augusto Tavares Jr.;PRF;863;S
+vice-governador;1;3302205;_SILVIODOSANTOSPAIVA;Silvio do Santos Paiva;PRF;859;S
+vice-governador;1;3302205;_JOAOFERREIRAGOULART;João Ferreira Goulart;João Ferreira Goulart;668;
+vice-governador;1;3302205;_LEOPOLDOTEIXEIRALEITE;Leopoldo Teixeira Leite;Leopoldo Teixeira Leite;676;
+vice-governador;1;3302205;_BARAODEIPIABAS;Barão de Ipiabas;Barão de Ipiabas;620;
+governador;1;3301603;_ALBERTOTORRES;Alberto Torres;PRF;228;S
+governador;1;3301603;_JOAOBATISTALAPER;João Batista Laper;PA;67;
+vice-governador;1;3301603;_FRANCISCOSOUZAMOTA;Francisco Souza Mota;PRF;229;S
+vice-governador;1;3301603;_PEDROAUGUSTOTAVARESJR;Pedro Augusto Tavares Jr.;PRF;229;S
+vice-governador;1;3301603;_SILVIODOSANTOSPAIVA;Silvio do Santos Paiva;PRF;229;S
+vice-governador;1;3301603;_JOAOFERREIRAGOULART;João Ferreira Goulart;João Ferreira Goulart;64;
+vice-governador;1;3301603;_LEOPOLDOTEIXEIRALEITE;Leopoldo Teixeira Leite;Leopoldo Teixeira Leite;67;
+vice-governador;1;3301603;_BARAODEIPIABAS;Barão de Ipiabas;Barão de Ipiabas;67;
+governador;1;3300506;_ALBERTOTORRES;Alberto Torres;PRF;746;S
+governador;1;3300506;_JOAOBATISTALAPER;João Batista Laper;PA;16;
+vice-governador;1;3300506;_FRANCISCOSOUZAMOTA;Francisco Souza Mota;PRF;746;S
+vice-governador;1;3300506;_PEDROAUGUSTOTAVARESJR;Pedro Augusto Tavares Jr.;PRF;746;S
+vice-governador;1;3300506;_SILVIODOSANTOSPAIVA;Silvio do Santos Paiva;PRF;746;S
+vice-governador;1;3300506;_JOAOFERREIRAGOULART;João Ferreira Goulart;João Ferreira Goulart;16;
+vice-governador;1;3300506;_LEOPOLDOTEIXEIRALEITE;Leopoldo Teixeira Leite;Leopoldo Teixeira Leite;16;
+vice-governador;1;3300506;_BARAODEIPIABAS;Barão de Ipiabas;Barão de Ipiabas;16;
+governador;1;3305901;_ALBERTOTORRES;Alberto Torres;PRF;244;S
+governador;1;3305901;_JOAOBATISTALAPER;João Batista Laper;PA;62;
+governador;1;3305901;_OUTROS;Outros;Outros;1;
+vice-governador;1;3305901;_FRANCISCOSOUZAMOTA;Francisco Souza Mota;PRF;248;S
+vice-governador;1;3305901;_PEDROAUGUSTOTAVARESJR;Pedro Augusto Tavares Jr.;PRF;248;S
+vice-governador;1;3305901;_SILVIODOSANTOSPAIVA;Silvio do Santos Paiva;PRF;248;S
+vice-governador;1;3305901;_JOAOFERREIRAGOULART;João Ferreira Goulart;João Ferreira Goulart;57;
+vice-governador;1;3305901;_LEOPOLDOTEIXEIRALEITE;Leopoldo Teixeira Leite;Leopoldo Teixeira Leite;57;
+vice-governador;1;3305901;_BARAODEIPIABAS;Barão de Ipiabas;Barão de Ipiabas;57;
+vice-governador;1;3305901;_OUTROS;Outros;Outros;1;
+governador;1;3300902;_ALBERTOTORRES;Alberto Torres;PRF;673;S
+governador;1;3300902;_JOAOBATISTALAPER;João Batista Laper;PA;341;
+vice-governador;1;3300902;_FRANCISCOSOUZAMOTA;Francisco Souza Mota;PRF;677;S
+vice-governador;1;3300902;_PEDROAUGUSTOTAVARESJR;Pedro Augusto Tavares Jr.;PRF;676;S
+vice-governador;1;3300902;_SILVIODOSANTOSPAIVA;Silvio do Santos Paiva;PRF;676;S
+vice-governador;1;3300902;_JOAOFERREIRAGOULART;João Ferreira Goulart;João Ferreira Goulart;346;
+vice-governador;1;3300902;_LEOPOLDOTEIXEIRALEITE;Leopoldo Teixeira Leite;Leopoldo Teixeira Leite;349;
+vice-governador;1;3300902;_BARAODEIPIABAS;Barão de Ipiabas;Barão de Ipiabas;96;
+governador;1;3302106;_ALBERTOTORRES;Alberto Torres;PRF;511;S
+governador;1;3302106;_JOAOBATISTALAPER;João Batista Laper;PA;84;
+vice-governador;1;3302106;_FRANCISCOSOUZAMOTA;Francisco Souza Mota;PRF;508;S
+vice-governador;1;3302106;_PEDROAUGUSTOTAVARESJR;Pedro Augusto Tavares Jr.;PRF;508;S
+vice-governador;1;3302106;_SILVIODOSANTOSPAIVA;Silvio do Santos Paiva;PRF;508;S
+vice-governador;1;3302106;_JOAOFERREIRAGOULART;João Ferreira Goulart;João Ferreira Goulart;84;
+vice-governador;1;3302106;_LEOPOLDOTEIXEIRALEITE;Leopoldo Teixeira Leite;Leopoldo Teixeira Leite;84;
+vice-governador;1;3302106;_BARAODEIPIABAS;Barão de Ipiabas;Barão de Ipiabas;84;
+vice-governador;1;3302106;_OUTROS;Outros;Outros;4;
+governador;1;3301108;_ALBERTOTORRES;Alberto Torres;PRF;777;S
+governador;1;3301108;_JOAOBATISTALAPER;João Batista Laper;PA;167;
+vice-governador;1;3301108;_FRANCISCOSOUZAMOTA;Francisco Souza Mota;PRF;799;S
+vice-governador;1;3301108;_PEDROAUGUSTOTAVARESJR;Pedro Augusto Tavares Jr.;PRF;799;S
+vice-governador;1;3301108;_SILVIODOSANTOSPAIVA;Silvio do Santos Paiva;PRF;799;S
+vice-governador;1;3301108;_JOAOFERREIRAGOULART;João Ferreira Goulart;João Ferreira Goulart;140;
+vice-governador;1;3301108;_LEOPOLDOTEIXEIRALEITE;Leopoldo Teixeira Leite;Leopoldo Teixeira Leite;139;
+vice-governador;1;3301108;_BARAODEIPIABAS;Barão de Ipiabas;Barão de Ipiabas;141;
+vice-governador;1;3301108;_OUTROS;Outros;Outros;6;
+governador;1;3305307;_ALBERTOTORRES;Alberto Torres;PRF;476;S
+governador;1;3305307;_JOAOBATISTALAPER;João Batista Laper;PA;14;
+vice-governador;1;3305307;_FRANCISCOSOUZAMOTA;Francisco Souza Mota;PRF;478;S
+vice-governador;1;3305307;_PEDROAUGUSTOTAVARESJR;Pedro Augusto Tavares Jr.;PRF;478;S
+vice-governador;1;3305307;_SILVIODOSANTOSPAIVA;Silvio do Santos Paiva;PRF;478;S
+vice-governador;1;3305307;_LEOPOLDOTEIXEIRALEITE;Leopoldo Teixeira Leite;Leopoldo Teixeira Leite;7;
+governador;1;3304706;_ALBERTOTORRES;Alberto Torres;PRF;897;S
+governador;1;3304706;_JOAOBATISTALAPER;João Batista Laper;PA;204;
+vice-governador;1;3304706;_FRANCISCOSOUZAMOTA;Francisco Souza Mota;PRF;894;S
+vice-governador;1;3304706;_PEDROAUGUSTOTAVARESJR;Pedro Augusto Tavares Jr.;PRF;896;S
+vice-governador;1;3304706;_SILVIODOSANTOSPAIVA;Silvio do Santos Paiva;PRF;894;S
+vice-governador;1;3304706;_JOAOFERREIRAGOULART;João Ferreira Goulart;João Ferreira Goulart;202;
+vice-governador;1;3304706;_LEOPOLDOTEIXEIRALEITE;Leopoldo Teixeira Leite;Leopoldo Teixeira Leite;202;
+vice-governador;1;3304706;_BARAODEIPIABAS;Barão de Ipiabas;Barão de Ipiabas;202;
+governador;1;3301207;_ALBERTOTORRES;Alberto Torres;PRF;218;S
+governador;1;3301207;_JOAOBATISTALAPER;João Batista Laper;PA;193;
+vice-governador;1;3301207;_FRANCISCOSOUZAMOTA;Francisco Souza Mota;PRF;214;S
+vice-governador;1;3301207;_PEDROAUGUSTOTAVARESJR;Pedro Augusto Tavares Jr.;PRF;214;S
+vice-governador;1;3301207;_SILVIODOSANTOSPAIVA;Silvio do Santos Paiva;PRF;214;S
+vice-governador;1;3301207;_JOAOFERREIRAGOULART;João Ferreira Goulart;João Ferreira Goulart;122;
+vice-governador;1;3301207;_LEOPOLDOTEIXEIRALEITE;Leopoldo Teixeira Leite;Leopoldo Teixeira Leite;122;
+vice-governador;1;3301207;_BARAODEIPIABAS;Barão de Ipiabas;Barão de Ipiabas;122;
+vice-governador;1;3301207;_OUTROS;Outros;Outros;2;
+governador;1;3304805;_ALBERTOTORRES;Alberto Torres;PRF;413;S
+governador;1;3304805;_JOAOBATISTALAPER;João Batista Laper;PA;390;
+governador;1;3304805;_OUTROS;Outros;Outros;1;
+vice-governador;1;3304805;_FRANCISCOSOUZAMOTA;Francisco Souza Mota;PRF;416;S
+vice-governador;1;3304805;_PEDROAUGUSTOTAVARESJR;Pedro Augusto Tavares Jr.;PRF;416;S
+vice-governador;1;3304805;_SILVIODOSANTOSPAIVA;Silvio do Santos Paiva;PRF;415;S
+vice-governador;1;3304805;_JOAOFERREIRAGOULART;João Ferreira Goulart;João Ferreira Goulart;392;
+vice-governador;1;3304805;_LEOPOLDOTEIXEIRALEITE;Leopoldo Teixeira Leite;Leopoldo Teixeira Leite;394;
+vice-governador;1;3304805;_BARAODEIPIABAS;Barão de Ipiabas;Barão de Ipiabas;392;
+vice-governador;1;3304805;_OUTROS;Outros;Outros;5;
+governador;1;3303401;_ALBERTOTORRES;Alberto Torres;PRF;393;S
+governador;1;3303401;_JOAOBATISTALAPER;João Batista Laper;PA;126;
+vice-governador;1;3303401;_FRANCISCOSOUZAMOTA;Francisco Souza Mota;PRF;395;S
+vice-governador;1;3303401;_PEDROAUGUSTOTAVARESJR;Pedro Augusto Tavares Jr.;PRF;395;S
+vice-governador;1;3303401;_SILVIODOSANTOSPAIVA;Silvio do Santos Paiva;PRF;395;S
+vice-governador;1;3303401;_JOAOFERREIRAGOULART;João Ferreira Goulart;João Ferreira Goulart;113;
+vice-governador;1;3303401;_LEOPOLDOTEIXEIRALEITE;Leopoldo Teixeira Leite;Leopoldo Teixeira Leite;113;
+vice-governador;1;3303401;_BARAODEIPIABAS;Barão de Ipiabas;Barão de Ipiabas;115;
+vice-governador;1;3303401;_OUTROS;Outros;Outros;7;
+governador;1;3303500;_ALBERTOTORRES;Alberto Torres;PRF;1094;S
+governador;1;3303500;_JOAOBATISTALAPER;João Batista Laper;PA;4;
+vice-governador;1;3303500;_FRANCISCOSOUZAMOTA;Francisco Souza Mota;PRF;1093;S
+vice-governador;1;3303500;_PEDROAUGUSTOTAVARESJR;Pedro Augusto Tavares Jr.;PRF;1093;S
+vice-governador;1;3303500;_SILVIODOSANTOSPAIVA;Silvio do Santos Paiva;PRF;1090;S
+vice-governador;1;3303500;_JOAOFERREIRAGOULART;João Ferreira Goulart;João Ferreira Goulart;12;
+vice-governador;1;3303500;_LEOPOLDOTEIXEIRALEITE;Leopoldo Teixeira Leite;Leopoldo Teixeira Leite;3;
+vice-governador;1;3303500;_BARAODEIPIABAS;Barão de Ipiabas;Barão de Ipiabas;3;
+governador;1;3303906;_ALBERTOTORRES;Alberto Torres;PRF;1014;S
+governador;1;3303906;_JOAOBATISTALAPER;João Batista Laper;PA;89;
+governador;1;3303906;_OUTROS;Outros;Outros;5;
+vice-governador;1;3303906;_FRANCISCOSOUZAMOTA;Francisco Souza Mota;PRF;1011;S
+vice-governador;1;3303906;_PEDROAUGUSTOTAVARESJR;Pedro Augusto Tavares Jr.;PRF;1009;S
+vice-governador;1;3303906;_SILVIODOSANTOSPAIVA;Silvio do Santos Paiva;PRF;1008;S
+vice-governador;1;3303906;_JOAOFERREIRAGOULART;João Ferreira Goulart;João Ferreira Goulart;87;
+vice-governador;1;3303906;_LEOPOLDOTEIXEIRALEITE;Leopoldo Teixeira Leite;Leopoldo Teixeira Leite;90;
+vice-governador;1;3303906;_BARAODEIPIABAS;Barão de Ipiabas;Barão de Ipiabas;88;
+vice-governador;1;3303906;_OUTROS;Outros;Outros;10;
+governador;1;3305406;_ALBERTOTORRES;Alberto Torres;PRF;272;S
+governador;1;3305406;_JOAOBATISTALAPER;João Batista Laper;PA;117;
+vice-governador;1;3305406;_FRANCISCOSOUZAMOTA;Francisco Souza Mota;PRF;276;S
+vice-governador;1;3305406;_PEDROAUGUSTOTAVARESJR;Pedro Augusto Tavares Jr.;PRF;276;S
+vice-governador;1;3305406;_SILVIODOSANTOSPAIVA;Silvio do Santos Paiva;PRF;276;S
+vice-governador;1;3305406;_JOAOFERREIRAGOULART;João Ferreira Goulart;João Ferreira Goulart;116;
+vice-governador;1;3305406;_LEOPOLDOTEIXEIRALEITE;Leopoldo Teixeira Leite;Leopoldo Teixeira Leite;116;
+vice-governador;1;3305406;_BARAODEIPIABAS;Barão de Ipiabas;Barão de Ipiabas;116;
+vice-governador;1;3305406;_OUTROS;Outros;Outros;4;
+governador;1;3305703;_ALBERTOTORRES;Alberto Torres;PRF;279;S
+governador;1;3305703;_JOAOBATISTALAPER;João Batista Laper;PA;50;
+governador;1;3305703;_OUTROS;Outros;Outros;1;
+vice-governador;1;3305703;_FRANCISCOSOUZAMOTA;Francisco Souza Mota;PRF;281;S
+vice-governador;1;3305703;_PEDROAUGUSTOTAVARESJR;Pedro Augusto Tavares Jr.;PRF;281;S
+vice-governador;1;3305703;_SILVIODOSANTOSPAIVA;Silvio do Santos Paiva;PRF;281;S
+vice-governador;1;3305703;_JOAOFERREIRAGOULART;João Ferreira Goulart;João Ferreira Goulart;49;
+vice-governador;1;3305703;_LEOPOLDOTEIXEIRALEITE;Leopoldo Teixeira Leite;Leopoldo Teixeira Leite;49;
+vice-governador;1;3305703;_BARAODEIPIABAS;Barão de Ipiabas;Barão de Ipiabas;49;
+governador;1;3302007;_ALBERTOTORRES;Alberto Torres;PRF;681;S
+vice-governador;1;3302007;_FRANCISCOSOUZAMOTA;Francisco Souza Mota;PRF;675;S
+vice-governador;1;3302007;_PEDROAUGUSTOTAVARESJR;Pedro Augusto Tavares Jr.;PRF;681;S
+vice-governador;1;3302007;_SILVIODOSANTOSPAIVA;Silvio do Santos Paiva;PRF;667;S
+vice-governador;1;3302007;_BARAODEIPIABAS;Barão de Ipiabas;Barão de Ipiabas;6;
+vice-governador;1;3302007;_OUTROS;Outros;Outros;14;
+governador;1;3304003;_ALBERTOTORRES;Alberto Torres;PRF;391;S
+vice-governador;1;3304003;_FRANCISCOSOUZAMOTA;Francisco Souza Mota;PRF;391;S
+vice-governador;1;3304003;_PEDROAUGUSTOTAVARESJR;Pedro Augusto Tavares Jr.;PRF;391;S
+vice-governador;1;3304003;_SILVIODOSANTOSPAIVA;Silvio do Santos Paiva;PRF;391;S
+governador;1;3303708;_ALBERTOTORRES;Alberto Torres;PRF;476;S
+governador;1;3303708;_JOAOBATISTALAPER;João Batista Laper;PA;25;
+governador;1;3303708;_OUTROS;Outros;Outros;5;
+vice-governador;1;3303708;_FRANCISCOSOUZAMOTA;Francisco Souza Mota;PRF;475;S
+vice-governador;1;3303708;_PEDROAUGUSTOTAVARESJR;Pedro Augusto Tavares Jr.;PRF;473;S
+vice-governador;1;3303708;_SILVIODOSANTOSPAIVA;Silvio do Santos Paiva;PRF;480;S
+vice-governador;1;3303708;_JOAOFERREIRAGOULART;João Ferreira Goulart;João Ferreira Goulart;20;
+vice-governador;1;3303708;_LEOPOLDOTEIXEIRALEITE;Leopoldo Teixeira Leite;Leopoldo Teixeira Leite;11;
+vice-governador;1;3303708;_BARAODEIPIABAS;Barão de Ipiabas;Barão de Ipiabas;28;
+vice-governador;1;3303708;_OUTROS;Outros;Outros;30;
+governador;1;3304201;_ALBERTOTORRES;Alberto Torres;PRF;982;S
+governador;1;3304201;_JOAOBATISTALAPER;João Batista Laper;PA;241;
+governador;1;3304201;_OUTROS;Outros;Outros;3;
+vice-governador;1;3304201;_FRANCISCOSOUZAMOTA;Francisco Souza Mota;PRF;986;S
+vice-governador;1;3304201;_PEDROAUGUSTOTAVARESJR;Pedro Augusto Tavares Jr.;PRF;986;S
+vice-governador;1;3304201;_SILVIODOSANTOSPAIVA;Silvio do Santos Paiva;PRF;986;S
+vice-governador;1;3304201;_JOAOFERREIRAGOULART;João Ferreira Goulart;João Ferreira Goulart;199;
+vice-governador;1;3304201;_LEOPOLDOTEIXEIRALEITE;Leopoldo Teixeira Leite;Leopoldo Teixeira Leite;199;
+vice-governador;1;3304201;_BARAODEIPIABAS;Barão de Ipiabas;Barão de Ipiabas;199;
+governador;1;3303807;_ALBERTOTORRES;Alberto Torres;PRF;507;S
+vice-governador;1;3303807;_FRANCISCOSOUZAMOTA;Francisco Souza Mota;PRF;507;S
+vice-governador;1;3303807;_PEDROAUGUSTOTAVARESJR;Pedro Augusto Tavares Jr.;PRF;507;S
+vice-governador;1;3303807;_SILVIODOSANTOSPAIVA;Silvio do Santos Paiva;PRF;507;S
+governador;1;3304409;_ALBERTOTORRES;Alberto Torres;PRF;594;S
+governador;1;3304409;_JOAOBATISTALAPER;João Batista Laper;PA;140;
+vice-governador;1;3304409;_FRANCISCOSOUZAMOTA;Francisco Souza Mota;PRF;595;S
+vice-governador;1;3304409;_PEDROAUGUSTOTAVARESJR;Pedro Augusto Tavares Jr.;PRF;574;S
+vice-governador;1;3304409;_SILVIODOSANTOSPAIVA;Silvio do Santos Paiva;PRF;550;S
+vice-governador;1;3304409;_JOAOFERREIRAGOULART;João Ferreira Goulart;João Ferreira Goulart;89;
+vice-governador;1;3304409;_LEOPOLDOTEIXEIRALEITE;Leopoldo Teixeira Leite;Leopoldo Teixeira Leite;137;
+vice-governador;1;3304409;_BARAODEIPIABAS;Barão de Ipiabas;Barão de Ipiabas;140;
+vice-governador;1;3304409;_OUTROS;Outros;Outros;96;
+governador;1;3302601;_ALBERTOTORRES;Alberto Torres;PRF;322;S
+vice-governador;1;3302601;_FRANCISCOSOUZAMOTA;Francisco Souza Mota;PRF;322;S
+vice-governador;1;3302601;_PEDROAUGUSTOTAVARESJR;Pedro Augusto Tavares Jr.;PRF;310;S
+vice-governador;1;3302601;_SILVIODOSANTOSPAIVA;Silvio do Santos Paiva;PRF;300;S
+vice-governador;1;3302601;_OUTROS;Outros;Outros;34;
+governador;1;3399902;_ALBERTOTORRES;Alberto Torres;PRF;607;S
+vice-governador;1;3399902;_FRANCISCOSOUZAMOTA;Francisco Souza Mota;PRF;606;S
+vice-governador;1;3399902;_PEDROAUGUSTOTAVARESJR;Pedro Augusto Tavares Jr.;PRF;605;S
+vice-governador;1;3399902;_SILVIODOSANTOSPAIVA;Silvio do Santos Paiva;PRF;605;S
+vice-governador;1;3399902;_JOAOFERREIRAGOULART;João Ferreira Goulart;João Ferreira Goulart;5;
+governador;1;3300100;_ALBERTOTORRES;Alberto Torres;PRF;400;S
+vice-governador;1;3300100;_FRANCISCOSOUZAMOTA;Francisco Souza Mota;PRF;400;S
+vice-governador;1;3300100;_PEDROAUGUSTOTAVARESJR;Pedro Augusto Tavares Jr.;PRF;397;S
+vice-governador;1;3300100;_SILVIODOSANTOSPAIVA;Silvio do Santos Paiva;PRF;395;S
+governador;1;3304508;_ALBERTOTORRES;Alberto Torres;PRF;331;S
+governador;1;3304508;_JOAOBATISTALAPER;João Batista Laper;PA;116;
+governador;1;3304508;_OUTROS;Outros;Outros;1;
+vice-governador;1;3304508;_FRANCISCOSOUZAMOTA;Francisco Souza Mota;PRF;334;S
+vice-governador;1;3304508;_PEDROAUGUSTOTAVARESJR;Pedro Augusto Tavares Jr.;PRF;323;S
+vice-governador;1;3304508;_SILVIODOSANTOSPAIVA;Silvio do Santos Paiva;PRF;346;S
+vice-governador;1;3304508;_JOAOFERREIRAGOULART;João Ferreira Goulart;João Ferreira Goulart;119;
+vice-governador;1;3304508;_LEOPOLDOTEIXEIRALEITE;Leopoldo Teixeira Leite;Leopoldo Teixeira Leite;108;
+vice-governador;1;3304508;_BARAODEIPIABAS;Barão de Ipiabas;Barão de Ipiabas;8;
+vice-governador;1;3304508;_OUTROS;Outros;Outros;120;
+governador;1;3306107;_ALBERTOTORRES;Alberto Torres;PRF;718;S
+governador;1;3306107;_JOAOBATISTALAPER;João Batista Laper;PA;363;
+governador;1;3306107;_OUTROS;Outros;Outros;1;
+vice-governador;1;3306107;_FRANCISCOSOUZAMOTA;Francisco Souza Mota;PRF;719;S
+vice-governador;1;3306107;_PEDROAUGUSTOTAVARESJR;Pedro Augusto Tavares Jr.;PRF;720;S
+vice-governador;1;3306107;_SILVIODOSANTOSPAIVA;Silvio do Santos Paiva;PRF;680;S
+vice-governador;1;3306107;_JOAOFERREIRAGOULART;João Ferreira Goulart;João Ferreira Goulart;365;
+vice-governador;1;3306107;_LEOPOLDOTEIXEIRALEITE;Leopoldo Teixeira Leite;Leopoldo Teixeira Leite;363;
+vice-governador;1;3306107;_BARAODEIPIABAS;Barão de Ipiabas;Barão de Ipiabas;11;
+vice-governador;1;3306107;_OUTROS;Outros;Outros;400;
+governador;1;3300308;_ALBERTOTORRES;Alberto Torres;PRF;274;S
+governador;1;3300308;_JOAOBATISTALAPER;João Batista Laper;PA;67;
+vice-governador;1;3300308;_FRANCISCOSOUZAMOTA;Francisco Souza Mota;PRF;270;S
+vice-governador;1;3300308;_PEDROAUGUSTOTAVARESJR;Pedro Augusto Tavares Jr.;PRF;269;S
+vice-governador;1;3300308;_SILVIODOSANTOSPAIVA;Silvio do Santos Paiva;PRF;275;S
+vice-governador;1;3300308;_JOAOFERREIRAGOULART;João Ferreira Goulart;João Ferreira Goulart;64;
+vice-governador;1;3300308;_LEOPOLDOTEIXEIRALEITE;Leopoldo Teixeira Leite;Leopoldo Teixeira Leite;62;
+vice-governador;1;3300308;_BARAODEIPIABAS;Barão de Ipiabas;Barão de Ipiabas;76;
+vice-governador;1;3300308;_OUTROS;Outros;Outros;6;
+governador;1;3300407;_ALBERTOTORRES;Alberto Torres;PRF;670;S
+governador;1;3300407;_JOAOBATISTALAPER;João Batista Laper;PA;73;
+vice-governador;1;3300407;_FRANCISCOSOUZAMOTA;Francisco Souza Mota;PRF;657;S
+vice-governador;1;3300407;_PEDROAUGUSTOTAVARESJR;Pedro Augusto Tavares Jr.;PRF;657;S
+vice-governador;1;3300407;_SILVIODOSANTOSPAIVA;Silvio do Santos Paiva;PRF;657;S
+vice-governador;1;3300407;_JOAOFERREIRAGOULART;João Ferreira Goulart;João Ferreira Goulart;89;
+vice-governador;1;3300407;_LEOPOLDOTEIXEIRALEITE;Leopoldo Teixeira Leite;Leopoldo Teixeira Leite;88;
+vice-governador;1;3300407;_BARAODEIPIABAS;Barão de Ipiabas;Barão de Ipiabas;88;
+governador;1;3305802;_ALBERTOTORRES;Alberto Torres;PRF;156;S
+governador;1;3305802;_JOAOBATISTALAPER;João Batista Laper;PA;30;
+vice-governador;1;3305802;_FRANCISCOSOUZAMOTA;Francisco Souza Mota;PRF;156;S
+vice-governador;1;3305802;_PEDROAUGUSTOTAVARESJR;Pedro Augusto Tavares Jr.;PRF;156;S
+vice-governador;1;3305802;_SILVIODOSANTOSPAIVA;Silvio do Santos Paiva;PRF;156;S
+vice-governador;1;3305802;_JOAOFERREIRAGOULART;João Ferreira Goulart;João Ferreira Goulart;30;
+vice-governador;1;3305802;_LEOPOLDOTEIXEIRALEITE;Leopoldo Teixeira Leite;Leopoldo Teixeira Leite;30;
+vice-governador;1;3305802;_BARAODEIPIABAS;Barão de Ipiabas;Barão de Ipiabas;30;
+governador;1;3306206;_ALBERTOTORRES;Alberto Torres;PRF;732;S
+governador;1;3306206;_JOAOBATISTALAPER;João Batista Laper;PA;323;
+vice-governador;1;3306206;_FRANCISCOSOUZAMOTA;Francisco Souza Mota;PRF;726;S
+vice-governador;1;3306206;_PEDROAUGUSTOTAVARESJR;Pedro Augusto Tavares Jr.;PRF;731;S
+vice-governador;1;3306206;_SILVIODOSANTOSPAIVA;Silvio do Santos Paiva;PRF;728;S
+vice-governador;1;3306206;_JOAOFERREIRAGOULART;João Ferreira Goulart;João Ferreira Goulart;325;
+vice-governador;1;3306206;_LEOPOLDOTEIXEIRALEITE;Leopoldo Teixeira Leite;Leopoldo Teixeira Leite;323;
+vice-governador;1;3306206;_BARAODEIPIABAS;Barão de Ipiabas;Barão de Ipiabas;321;

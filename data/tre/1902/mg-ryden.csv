@@ -1,0 +1,211 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+governador;1;3168804;_FRANCISCOSALLES;Francisco Salles;PRM;1065;S
+vice-governador;1;3168804;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;1067;S
+governador;1;3105608;_FRANCISCOSALLES;Francisco Salles;PRM;2072;S
+governador;1;3105608;_OUTROS;Outros;Outros;1;
+vice-governador;1;3105608;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;2073;S
+vice-governador;1;3105608;_OUTROS;Outros;Outros;1;
+governador;1;3138609;_FRANCISCOSALLES;Francisco Salles;PRM;644;S
+vice-governador;1;3138609;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;581;S
+vice-governador;1;3138609;_OUTROS;Outros;Outros;63;
+governador;1;3146107;_FRANCISCOSALLES;Francisco Salles;PRM;4499;S
+governador;1;3146107;_OUTROS;Outros;Outros;186;
+vice-governador;1;3146107;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;4335;S
+vice-governador;1;3146107;_OUTROS;Outros;Outros;105;
+governador;1;3140001;_FRANCISCOSALLES;Francisco Salles;PRM;2120;S
+governador;1;3140001;_OUTROS;Outros;Outros;15;
+vice-governador;1;3140001;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;2391;S
+vice-governador;1;3140001;_OUTROS;Outros;Outros;45;
+governador;1;3102100;_FRANCISCOSALLES;Francisco Salles;PRM;1839;S
+governador;1;3102100;_OUTROS;Outros;Outros;102;
+vice-governador;1;3102100;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;1836;S
+vice-governador;1;3102100;_OUTROS;Outros;Outros;132;
+governador;1;3102308;_FRANCISCOSALLES;Francisco Salles;PRM;345;S
+vice-governador;1;3102308;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;345;S
+governador;1;3152709;_FRANCISCOSALLES;Francisco Salles;PRM;1766;S
+vice-governador;1;3152709;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;1766;S
+governador;1;3118304;_FRANCISCOSALLES;Francisco Salles;PRM;2599;S
+governador;1;3118304;#nulos;;;1;
+vice-governador;1;3118304;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;2555;S
+vice-governador;1;3118304;#nulos;;;1;
+governador;1;3100302;_FRANCISCOSALLES;Francisco Salles;PRM;850;S
+governador;1;3100302;_OUTROS;Outros;Outros;5;
+governador;1;3100302;#nulos;;;21;
+vice-governador;1;3100302;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;855;S
+vice-governador;1;3100302;#nulos;;;1;
+governador;1;3113404;_FRANCISCOSALLES;Francisco Salles;PRM;2502;S
+governador;1;3113404;_OUTROS;Outros;Outros;31;
+vice-governador;1;3113404;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;2329;S
+vice-governador;1;3113404;_OUTROS;Outros;Outros;201;
+governador;1;3150802;_FRANCISCOSALLES;Francisco Salles;PRM;2299;S
+governador;1;3150802;_OUTROS;Outros;Outros;0;
+vice-governador;1;3150802;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;2297;S
+vice-governador;1;3150802;_OUTROS;Outros;Outros;11;
+governador;1;3102803;_FRANCISCOSALLES;Francisco Salles;PRM;1400;S
+vice-governador;1;3102803;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;1400;S
+vice-governador;1;3102803;_OUTROS;Outros;Outros;3;
+governador;1;3152105;_FRANCISCOSALLES;Francisco Salles;PRM;1639;S
+governador;1;3152105;_OUTROS;Outros;Outros;8;
+vice-governador;1;3152105;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;1602;S
+vice-governador;1;3152105;_OUTROS;Outros;Outros;32;
+governador;1;3162500;_FRANCISCOSALLES;Francisco Salles;PRM;522;S
+vice-governador;1;3162500;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;522;S
+governador;1;3139409;_FRANCISCOSALLES;Francisco Salles;PRM;910;S
+vice-governador;1;3139409;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;889;S
+vice-governador;1;3139409;_OUTROS;Outros;Outros;21;
+governador;1;3123908;_FRANCISCOSALLES;Francisco Salles;PRM;453;S
+vice-governador;1;3123908;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;453;S
+governador;1;3171303;_FRANCISCOSALLES;Francisco Salles;PRM;2182;S
+governador;1;3171303;_OUTROS;Outros;Outros;27;
+vice-governador;1;3171303;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;2195;S
+vice-governador;1;3171303;_OUTROS;Outros;Outros;14;
+governador;1;3155405;_FRANCISCOSALLES;Francisco Salles;PRM;616;S
+governador;1;3155405;_OUTROS;Outros;Outros;9;
+governador;1;3155405;#nulos;;;2;
+vice-governador;1;3155405;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;614;S
+vice-governador;1;3155405;_OUTROS;Outros;Outros;6;
+vice-governador;1;3155405;#nulos;;;2;
+governador;1;3139805;_FRANCISCOSALLES;Francisco Salles;PRM;1904;S
+vice-governador;1;3139805;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;1904;S
+governador;1;3162906;_FRANCISCOSALLES;Francisco Salles;PRM;1061;S
+governador;1;3162906;_OUTROS;Outros;Outros;10;
+vice-governador;1;3162906;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;795;S
+vice-governador;1;3162906;_OUTROS;Outros;Outros;275;
+governador;1;3169901;_FRANCISCOSALLES;Francisco Salles;PRM;1649;S
+governador;1;3169901;_OUTROS;Outros;Outros;10;
+vice-governador;1;3169901;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;1646;S
+governador;1;3172004;_FRANCISCOSALLES;Francisco Salles;PRM;767;S
+governador;1;3172004;_OUTROS;Outros;Outros;10;
+vice-governador;1;3172004;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;777;S
+governador;1;3155900;_FRANCISCOSALLES;Francisco Salles;PRM;1098;S
+vice-governador;1;3155900;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;1081;S
+governador;1;3146701;_FRANCISCOSALLES;Francisco Salles;PRM;1979;S
+vice-governador;1;3146701;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;1979;S
+governador;1;3143906;_FRANCISCOSALLES;Francisco Salles;PRM;3578;S
+governador;1;3143906;_OUTROS;Outros;Outros;8;
+vice-governador;1;3143906;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;3575;S
+vice-governador;1;3143906;_OUTROS;Outros;Outros;10;
+governador;1;3124906;_FRANCISCOSALLES;Francisco Salles;PRM;1109;S
+vice-governador;1;3124906;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;1109;S
+governador;1;3128501;_FRANCISCOSALLES;Francisco Salles;PRM;773;S
+governador;1;3128501;_OUTROS;Outros;Outros;226;
+vice-governador;1;3128501;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;999;S
+governador;1;3155801;_FRANCISCOSALLES;Francisco Salles;PRM;848;S
+governador;1;3155801;_OUTROS;Outros;Outros;1;
+vice-governador;1;3155801;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;729;S
+vice-governador;1;3155801;_OUTROS;Outros;Outros;120;
+governador;1;3115300;_FRANCISCOSALLES;Francisco Salles;PRM;281;S
+vice-governador;1;3115300;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;281;S
+governador;1;3136702;_FRANCISCOSALLES;Francisco Salles;PRM;281;S
+governador;1;3136702;_OUTROS;Outros;Outros;9;
+vice-governador;1;3136702;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;283;S
+vice-governador;1;3136702;_OUTROS;Outros;Outros;7;
+governador;1;3101508;_FRANCISCOSALLES;Francisco Salles;PRM;400;S
+vice-governador;1;3101508;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;386;S
+vice-governador;1;3101508;_OUTROS;Outros;Outros;5;
+governador;1;3113305;_FRANCISCOSALLES;Francisco Salles;PRM;11;S
+vice-governador;1;3113305;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;11;S
+governador;1;3138401;_FRANCISCOSALLES;Francisco Salles;PRM;771;S
+governador;1;3138401;_OUTROS;Outros;Outros;2;
+vice-governador;1;3138401;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;773;S
+vice-governador;1;3138401;_OUTROS;Outros;Outros;1;
+governador;1;3120508;_FRANCISCOSALLES;Francisco Salles;PRM;1885;S
+governador;1;3120508;_OUTROS;Outros;Outros;3;
+vice-governador;1;3120508;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;1860;S
+vice-governador;1;3120508;_OUTROS;Outros;Outros;28;
+governador;1;3132404;_FRANCISCOSALLES;Francisco Salles;PRM;938;S
+governador;1;3132404;_OUTROS;Outros;Outros;1;
+vice-governador;1;3132404;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;933;S
+vice-governador;1;3132404;_OUTROS;Outros;Outros;3;
+governador;1;3110905;_FRANCISCOSALLES;Francisco Salles;PRM;1883;S
+governador;1;3110905;_OUTROS;Outros;Outros;7;
+vice-governador;1;3110905;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;1786;S
+vice-governador;1;3110905;_OUTROS;Outros;Outros;44;
+governador;1;3110608;_FRANCISCOSALLES;Francisco Salles;PRM;2792;S
+governador;1;3110608;_OUTROS;Outros;Outros;47;
+vice-governador;1;3110608;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;2839;S
+governador;1;3137809;_FRANCISCOSALLES;Francisco Salles;PRM;1155;S
+vice-governador;1;3137809;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;1153;S
+vice-governador;1;3137809;_OUTROS;Outros;Outros;2;
+governador;1;3152600;_FRANCISCOSALLES;Francisco Salles;PRM;887;S
+governador;1;3152600;_OUTROS;Outros;Outros;9;
+vice-governador;1;3152600;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;901;S
+governador;1;3109501;_FRANCISCOSALLES;Francisco Salles;PRM;1891;S
+governador;1;3109501;_OUTROS;Outros;Outros;3;
+vice-governador;1;3109501;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;1891;S
+vice-governador;1;3109501;_OUTROS;Outros;Outros;3;
+governador;1;3162005;_FRANCISCOSALLES;Francisco Salles;PRM;3272;S
+vice-governador;1;3162005;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;3272;S
+governador;1;3169307;_FRANCISCOSALLES;Francisco Salles;PRM;1166;S
+vice-governador;1;3169307;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;1166;S
+governador;1;3169406;_FRANCISCOSALLES;Francisco Salles;PRM;1126;S
+vice-governador;1;3169406;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;1126;S
+governador;1;3110509;_FRANCISCOSALLES;Francisco Salles;PRM;1296;S
+vice-governador;1;3110509;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;1296;S
+governador;1;3147303;_FRANCISCOSALLES;Francisco Salles;PRM;2487;S
+vice-governador;1;3147303;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;2487;S
+governador;1;3134905;_FRANCISCOSALLES;Francisco Salles;PRM;663;S
+vice-governador;1;3134905;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;663;S
+governador;1;3125101;_FRANCISCOSALLES;Francisco Salles;PRM;853;S
+vice-governador;1;3125101;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;853;S
+governador;1;3149101;_FRANCISCOSALLES;Francisco Salles;PRM;395;S
+vice-governador;1;3149101;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;395;S
+governador;1;3138203;_FRANCISCOSALLES;Francisco Salles;PRM;587;S
+governador;1;3138203;_OUTROS;Outros;Outros;2;
+vice-governador;1;3138203;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;563;S
+vice-governador;1;3138203;_OUTROS;Outros;Outros;23;
+governador;1;3146008;_FRANCISCOSALLES;Francisco Salles;PRM;986;S
+vice-governador;1;3146008;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;985;S
+vice-governador;1;3146008;_OUTROS;Outros;Outros;1;
+governador;1;3114402;_FRANCISCOSALLES;Francisco Salles;PRM;439;S
+vice-governador;1;3114402;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;439;S
+governador;1;3111606;_FRANCISCOSALLES;Francisco Salles;PRM;1643;S
+vice-governador;1;3111606;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;1643;S
+governador;1;3101201;_FRANCISCOSALLES;Francisco Salles;PRM;981;S
+vice-governador;1;3101201;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;982;S
+governador;1;3107109;_FRANCISCOSALLES;Francisco Salles;PRM;529;S
+vice-governador;1;3107109;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;529;S
+governador;1;3159605;_FRANCISCOSALLES;Francisco Salles;PRM;1054;S
+governador;1;3159605;_OUTROS;Outros;Outros;1;
+vice-governador;1;3159605;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;1055;S
+governador;1;3170701;_FRANCISCOSALLES;Francisco Salles;PRM;1571;S
+vice-governador;1;3170701;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;1571;S
+governador;1;3152501;_FRANCISCOSALLES;Francisco Salles;PRM;734;S
+governador;1;3152501;_OUTROS;Outros;Outros;12;
+vice-governador;1;3152501;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;746;S
+governador;1;3104908;_FRANCISCOSALLES;Francisco Salles;PRM;1001;S
+vice-governador;1;3104908;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;1001;S
+governador;1;3115508;_FRANCISCOSALLES;Francisco Salles;PRM;481;S
+vice-governador;1;3115508;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;475;S
+governador;1;3110301;_FRANCISCOSALLES;Francisco Salles;PRM;1313;S
+vice-governador;1;3110301;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;1313;S
+governador;1;3103504;_FRANCISCOSALLES;Francisco Salles;PRM;926;S
+vice-governador;1;3103504;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;926;S
+governador;1;3124807;_FRANCISCOSALLES;Francisco Salles;PRM;702;S
+vice-governador;1;3124807;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;702;S
+governador;1;3126109;_FRANCISCOSALLES;Francisco Salles;PRM;766;S
+vice-governador;1;3126109;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;767;S
+governador;1;3152808;_FRANCISCOSALLES;Francisco Salles;PRM;761;S
+vice-governador;1;3152808;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;761;S
+governador;1;3104007;_FRANCISCOSALLES;Francisco Salles;PRM;1493;S
+vice-governador;1;3104007;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;1493;S
+governador;1;3108008;_FRANCISCOSALLES;Francisco Salles;PRM;815;S
+vice-governador;1;3108008;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;815;S
+governador;1;3151503;_FRANCISCOSALLES;Francisco Salles;PRM;1015;S
+vice-governador;1;3151503;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;1011;S
+vice-governador;1;3151503;_OUTROS;Outros;Outros;4;
+governador;1;3115102;_FRANCISCOSALLES;Francisco Salles;PRM;714;S
+vice-governador;1;3115102;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;705;S
+vice-governador;1;3115102;_OUTROS;Outros;Outros;10;
+governador;1;3101607;_FRANCISCOSALLES;Francisco Salles;PRM;1863;S
+vice-governador;1;3101607;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;1822;S
+governador;1;3142809;_FRANCISCOSALLES;Francisco Salles;PRM;386;S
+vice-governador;1;3142809;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;386;S
+governador;1;3156908;_FRANCISCOSALLES;Francisco Salles;PRM;716;S
+vice-governador;1;3156908;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;716;S
+governador;1;3143203;_FRANCISCOSALLES;Francisco Salles;PRM;480;S
+governador;1;3143203;_OUTROS;Outros;Outros;1;
+governador;1;3143203;#nulos;;;3;
+vice-governador;1;3143203;_PACIFICOGONCALVESMASCARENHAS;Pacifico Gonçalves Mascarenhas;PRM;462;S
+vice-governador;1;3143203;_OUTROS;Outros;Outros;1;
+vice-governador;1;3143203;#nulos;;;1;

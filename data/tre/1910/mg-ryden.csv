@@ -1,0 +1,533 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+governador;1;3146107;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;566;S
+governador;1;3146107;_CARVALHOBRITO;Carvalho Brito;PCM;93;
+governador;1;3146107;_OUTROS;Outros;Outros;2;
+vice-governador;1;3146107;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;555;S
+vice-governador;1;3146107;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;61;
+vice-governador;1;3146107;_OUTROS;Outros;Outros;35;
+governador;1;3105608;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;2245;S
+governador;1;3105608;_CARVALHOBRITO;Carvalho Brito;PCM;610;
+governador;1;3105608;_OUTROS;Outros;Outros;2;
+vice-governador;1;3105608;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;2246;S
+vice-governador;1;3105608;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;603;
+vice-governador;1;3105608;_OUTROS;Outros;Outros;4;
+governador;1;3160702;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;692;S
+governador;1;3160702;_CARVALHOBRITO;Carvalho Brito;PCM;17;
+vice-governador;1;3160702;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;692;S
+vice-governador;1;3160702;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;18;
+vice-governador;1;3160702;_OUTROS;Outros;Outros;2;
+governador;1;3138609;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;496;S
+governador;1;3138609;_CARVALHOBRITO;Carvalho Brito;PCM;430;
+vice-governador;1;3138609;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;472;S
+vice-governador;1;3138609;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;429;
+governador;1;3102803;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;798;S
+governador;1;3102803;_CARVALHOBRITO;Carvalho Brito;PCM;307;
+vice-governador;1;3102803;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;800;S
+vice-governador;1;3102803;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;307;
+governador;1;3162500;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;667;S
+governador;1;3162500;_CARVALHOBRITO;Carvalho Brito;PCM;293;
+governador;1;3162500;_OUTROS;Outros;Outros;1;
+vice-governador;1;3162500;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;754;S
+vice-governador;1;3162500;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;296;
+vice-governador;1;3162500;_OUTROS;Outros;Outros;9;
+governador;1;3168804;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;456;S
+governador;1;3168804;_CARVALHOBRITO;Carvalho Brito;PCM;7;
+governador;1;3168804;_OUTROS;Outros;Outros;11;
+vice-governador;1;3168804;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;465;S
+vice-governador;1;3168804;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;10;
+vice-governador;1;3168804;_OUTROS;Outros;Outros;1;
+governador;1;3152709;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;595;S
+governador;1;3152709;_CARVALHOBRITO;Carvalho Brito;PCM;115;
+governador;1;3152709;_OUTROS;Outros;Outros;2;
+vice-governador;1;3152709;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;596;S
+vice-governador;1;3152709;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;118;
+governador;1;3123908;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;943;S
+vice-governador;1;3123908;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;943;S
+governador;1;3118304;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;1177;S
+governador;1;3118304;_CARVALHOBRITO;Carvalho Brito;PCM;157;
+governador;1;3118304;_OUTROS;Outros;Outros;4;
+vice-governador;1;3118304;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;1171;S
+vice-governador;1;3118304;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;158;
+governador;1;3102308;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;30;S
+vice-governador;1;3102308;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;30;S
+governador;1;3140001;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;1215;S
+governador;1;3140001;_CARVALHOBRITO;Carvalho Brito;PCM;18;
+governador;1;3140001;_OUTROS;Outros;Outros;10;
+vice-governador;1;3140001;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;1243;S
+vice-governador;1;3140001;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;4;
+vice-governador;1;3140001;_OUTROS;Outros;Outros;4;
+governador;1;3150802;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;999;S
+governador;1;3150802;_CARVALHOBRITO;Carvalho Brito;PCM;26;
+governador;1;3150802;_OUTROS;Outros;Outros;23;
+vice-governador;1;3150802;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;816;S
+vice-governador;1;3150802;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;33;
+vice-governador;1;3150802;_OUTROS;Outros;Outros;202;
+governador;1;3102100;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;721;S
+governador;1;3102100;_CARVALHOBRITO;Carvalho Brito;PCM;89;
+vice-governador;1;3102100;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;750;S
+vice-governador;1;3102100;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;84;
+governador;1;3152105;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;1999;S
+governador;1;3152105;_CARVALHOBRITO;Carvalho Brito;PCM;756;
+governador;1;3152105;_OUTROS;Outros;Outros;6;
+vice-governador;1;3152105;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;2125;S
+vice-governador;1;3152105;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;636;
+vice-governador;1;3152105;_OUTROS;Outros;Outros;24;
+governador;1;3100302;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;898;S
+governador;1;3100302;_CARVALHOBRITO;Carvalho Brito;PCM;72;
+vice-governador;1;3100302;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;896;S
+vice-governador;1;3100302;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;72;
+governador;1;3139409;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;1661;S
+governador;1;3139409;_CARVALHOBRITO;Carvalho Brito;PCM;32;
+vice-governador;1;3139409;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;1668;S
+vice-governador;1;3139409;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;4;
+governador;1;3113404;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;1606;S
+vice-governador;1;3113404;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;1602;S
+governador;1;3138401;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;1240;S
+governador;1;3138401;_CARVALHOBRITO;Carvalho Brito;PCM;176;
+vice-governador;1;3138401;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;1256;S
+vice-governador;1;3138401;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;142;
+vice-governador;1;3138401;_OUTROS;Outros;Outros;29;
+governador;1;3136702;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;1573;S
+governador;1;3136702;_CARVALHOBRITO;Carvalho Brito;PCM;678;
+vice-governador;1;3136702;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;1536;S
+vice-governador;1;3136702;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;676;
+governador;1;3143906;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;1717;S
+governador;1;3143906;_CARVALHOBRITO;Carvalho Brito;PCM;121;
+governador;1;3143906;_OUTROS;Outros;Outros;7;
+vice-governador;1;3143906;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;1709;S
+vice-governador;1;3143906;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;120;
+vice-governador;1;3143906;_OUTROS;Outros;Outros;8;
+governador;1;3162906;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;451;S
+governador;1;3162906;_CARVALHOBRITO;Carvalho Brito;PCM;79;
+vice-governador;1;3162906;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;454;S
+vice-governador;1;3162906;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;74;
+vice-governador;1;3162906;_OUTROS;Outros;Outros;1;
+governador;1;3155405;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;469;S
+governador;1;3155405;_CARVALHOBRITO;Carvalho Brito;PCM;261;
+governador;1;3155405;_OUTROS;Outros;Outros;2;
+vice-governador;1;3155405;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;529;S
+vice-governador;1;3155405;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;205;
+vice-governador;1;3155405;_OUTROS;Outros;Outros;1;
+governador;1;3139805;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;672;S
+governador;1;3139805;_CARVALHOBRITO;Carvalho Brito;PCM;116;
+vice-governador;1;3139805;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;672;S
+vice-governador;1;3139805;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;111;
+vice-governador;1;3139805;_OUTROS;Outros;Outros;5;
+governador;1;3124906;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;507;S
+governador;1;3124906;_CARVALHOBRITO;Carvalho Brito;PCM;22;
+vice-governador;1;3124906;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;511;S
+vice-governador;1;3124906;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;22;
+governador;1;3169901;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;1639;S
+governador;1;3169901;_CARVALHOBRITO;Carvalho Brito;PCM;225;
+governador;1;3169901;_OUTROS;Outros;Outros;1;
+vice-governador;1;3169901;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;1639;S
+vice-governador;1;3169901;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;190;
+vice-governador;1;3169901;_OUTROS;Outros;Outros;24;
+governador;1;3155900;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;698;S
+governador;1;3155900;_CARVALHOBRITO;Carvalho Brito;PCM;80;
+vice-governador;1;3155900;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;696;S
+vice-governador;1;3155900;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;48;
+vice-governador;1;3155900;_OUTROS;Outros;Outros;34;
+governador;1;3155801;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;832;S
+governador;1;3155801;_CARVALHOBRITO;Carvalho Brito;PCM;598;
+vice-governador;1;3155801;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;850;S
+vice-governador;1;3155801;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;453;
+governador;1;3113305;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;1115;S
+governador;1;3113305;_CARVALHOBRITO;Carvalho Brito;PCM;327;
+vice-governador;1;3113305;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;1404;S
+vice-governador;1;3113305;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;29;
+vice-governador;1;3113305;_OUTROS;Outros;Outros;5;
+governador;1;3128501;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;834;S
+governador;1;3128501;_CARVALHOBRITO;Carvalho Brito;PCM;40;
+vice-governador;1;3128501;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;847;S
+vice-governador;1;3128501;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;19;
+governador;1;3115300;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;1313;S
+governador;1;3115300;_CARVALHOBRITO;Carvalho Brito;PCM;349;
+vice-governador;1;3115300;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;1307;S
+vice-governador;1;3115300;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;357;
+governador;1;3171303;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;817;S
+governador;1;3171303;_CARVALHOBRITO;Carvalho Brito;PCM;78;
+governador;1;3171303;_OUTROS;Outros;Outros;1;
+vice-governador;1;3171303;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;877;S
+governador;1;3172004;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;635;S
+governador;1;3172004;_CARVALHOBRITO;Carvalho Brito;PCM;146;
+governador;1;3172004;_OUTROS;Outros;Outros;1;
+vice-governador;1;3172004;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;635;S
+vice-governador;1;3172004;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;137;
+governador;1;3101508;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;387;S
+governador;1;3101508;_CARVALHOBRITO;Carvalho Brito;PCM;255;
+governador;1;3101508;_OUTROS;Outros;Outros;2;
+vice-governador;1;3101508;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;393;S
+vice-governador;1;3101508;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;253;
+governador;1;3146701;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;538;S
+governador;1;3146701;_CARVALHOBRITO;Carvalho Brito;PCM;90;
+governador;1;3146701;_OUTROS;Outros;Outros;2;
+vice-governador;1;3146701;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;546;S
+vice-governador;1;3146701;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;1;
+governador;1;3169406;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;227;S
+governador;1;3169406;_CARVALHOBRITO;Carvalho Brito;PCM;159;
+vice-governador;1;3169406;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;228;S
+vice-governador;1;3169406;_OUTROS;Outros;Outros;157;
+governador;1;3114105;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;313;S
+vice-governador;1;3114105;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;317;S
+vice-governador;1;3114105;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;1;
+governador;1;3109501;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;348;S
+governador;1;3109501;_CARVALHOBRITO;Carvalho Brito;PCM;134;
+vice-governador;1;3109501;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;347;S
+vice-governador;1;3109501;_OUTROS;Outros;Outros;134;
+governador;1;3151800;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;210;S
+governador;1;3151800;_CARVALHOBRITO;Carvalho Brito;PCM;35;
+governador;1;3151800;_OUTROS;Outros;Outros;0;
+vice-governador;1;3151800;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;209;S
+vice-governador;1;3151800;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;35;
+governador;1;3110905;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;354;S
+vice-governador;1;3110905;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;551;S
+vice-governador;1;3110905;_OUTROS;Outros;Outros;3;
+governador;1;3114402;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;329;S
+vice-governador;1;3114402;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;329;S
+vice-governador;1;3114402;_OUTROS;Outros;Outros;1;
+governador;1;3102605;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;498;S
+vice-governador;1;3102605;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;498;S
+governador;1;3132404;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;1249;S
+vice-governador;1;3132404;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;1249;S
+governador;1;3110608;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;553;S
+governador;1;3110608;_OUTROS;Outros;Outros;1;
+vice-governador;1;3110608;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;554;S
+governador;1;3149101;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;478;S
+vice-governador;1;3149101;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;478;S
+governador;1;3159605;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;484;S
+governador;1;3159605;_CARVALHOBRITO;Carvalho Brito;PCM;118;
+vice-governador;1;3159605;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;495;S
+vice-governador;1;3159605;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;117;
+vice-governador;1;3159605;_OUTROS;Outros;Outros;1;
+governador;1;3108909;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;557;S
+vice-governador;1;3108909;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;517;S
+governador;1;3162005;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;1053;S
+governador;1;3162005;_CARVALHOBRITO;Carvalho Brito;PCM;41;
+vice-governador;1;3162005;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;1052;S
+vice-governador;1;3162005;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;41;
+governador;1;3110301;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;956;S
+vice-governador;1;3110301;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;956;S
+governador;1;3125101;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;415;S
+vice-governador;1;3125101;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;415;S
+governador;1;3152600;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;1814;S
+governador;1;3152600;_OUTROS;Outros;Outros;1;
+vice-governador;1;3152600;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;1815;S
+governador;1;3146008;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;1570;S
+vice-governador;1;3146008;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;1570;S
+governador;1;3137809;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;956;S
+vice-governador;1;3137809;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;956;S
+governador;1;3101201;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;812;S
+governador;1;3101201;_CARVALHOBRITO;Carvalho Brito;PCM;16;
+vice-governador;1;3101201;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;819;S
+vice-governador;1;3101201;_OUTROS;Outros;Outros;8;
+governador;1;3104908;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;297;S
+governador;1;3104908;_CARVALHOBRITO;Carvalho Brito;PCM;24;
+vice-governador;1;3104908;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;298;S
+vice-governador;1;3104908;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;23;
+governador;1;3115508;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;193;S
+governador;1;3115508;_CARVALHOBRITO;Carvalho Brito;PCM;20;
+vice-governador;1;3115508;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;192;S
+vice-governador;1;3115508;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;20;
+governador;1;3147600;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;402;S
+governador;1;3147600;_CARVALHOBRITO;Carvalho Brito;PCM;1;
+vice-governador;1;3147600;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;402;S
+vice-governador;1;3147600;_OUTROS;Outros;Outros;1;
+governador;1;3147303;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;1035;S
+vice-governador;1;3147303;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;1035;S
+governador;1;3134905;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;719;S
+vice-governador;1;3134905;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;718;S
+governador;1;3169307;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;567;S
+vice-governador;1;3169307;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;566;S
+governador;1;3138203;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;1045;S
+governador;1;3138203;_CARVALHOBRITO;Carvalho Brito;PCM;424;
+governador;1;3138203;_OUTROS;Outros;Outros;7;
+vice-governador;1;3138203;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;1052;S
+vice-governador;1;3138203;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;423;
+vice-governador;1;3138203;_OUTROS;Outros;Outros;1;
+governador;1;3111606;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;487;S
+governador;1;3111606;_CARVALHOBRITO;Carvalho Brito;PCM;32;
+vice-governador;1;3111606;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;487;S
+vice-governador;1;3111606;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;32;
+governador;1;3170701;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;959;S
+governador;1;3170701;_CARVALHOBRITO;Carvalho Brito;PCM;6;
+vice-governador;1;3170701;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;959;S
+vice-governador;1;3170701;_OUTROS;Outros;Outros;6;
+governador;1;3107109;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;4;S
+governador;1;3107109;_CARVALHOBRITO;Carvalho Brito;PCM;339;
+vice-governador;1;3107109;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;4;S
+vice-governador;1;3107109;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;339;
+governador;1;3104007;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;1014;S
+governador;1;3104007;_OUTROS;Outros;Outros;1;
+vice-governador;1;3104007;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;1014;S
+vice-governador;1;3104007;_OUTROS;Outros;Outros;1;
+governador;1;3108008;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;337;S
+governador;1;3108008;_CARVALHOBRITO;Carvalho Brito;PCM;181;
+vice-governador;1;3108008;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;333;S
+vice-governador;1;3108008;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;185;
+governador;1;3126109;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;473;S
+governador;1;3126109;_CARVALHOBRITO;Carvalho Brito;PCM;243;
+governador;1;3126109;_OUTROS;Outros;Outros;2;
+vice-governador;1;3126109;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;480;S
+vice-governador;1;3126109;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;136;
+vice-governador;1;3126109;_OUTROS;Outros;Outros;4;
+governador;1;3127107;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;168;S
+vice-governador;1;3127107;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;168;S
+governador;1;3133501;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;825;S
+governador;1;3133501;_CARVALHOBRITO;Carvalho Brito;PCM;95;
+vice-governador;1;3133501;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;828;S
+vice-governador;1;3133501;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;96;
+governador;1;3139003;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;868;S
+governador;1;3139003;_CARVALHOBRITO;Carvalho Brito;PCM;1;
+vice-governador;1;3139003;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;869;S
+vice-governador;1;3139003;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;1;
+vice-governador;1;3139003;_OUTROS;Outros;Outros;1;
+governador;1;3143104;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;1161;S
+vice-governador;1;3143104;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;1161;S
+governador;1;3145604;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;971;S
+governador;1;3145604;_CARVALHOBRITO;Carvalho Brito;PCM;332;
+vice-governador;1;3145604;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;960;S
+vice-governador;1;3145604;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;109;
+vice-governador;1;3145604;_OUTROS;Outros;Outros;1;
+governador;1;3147006;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;852;S
+governador;1;3147006;_CARVALHOBRITO;Carvalho Brito;PCM;23;
+vice-governador;1;3147006;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;846;S
+vice-governador;1;3147006;_OUTROS;Outros;Outros;25;
+governador;1;3148103;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;866;S
+vice-governador;1;3148103;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;966;S
+governador;1;3115102;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;1046;S
+vice-governador;1;3115102;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;1046;S
+governador;1;3164704;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;752;S
+governador;1;3164704;_CARVALHOBRITO;Carvalho Brito;PCM;10;
+vice-governador;1;3164704;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;752;S
+vice-governador;1;3164704;_OUTROS;Outros;Outros;15;
+governador;1;3156908;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;2320;S
+governador;1;3156908;_CARVALHOBRITO;Carvalho Brito;PCM;215;
+governador;1;3156908;_OUTROS;Outros;Outros;2;
+vice-governador;1;3156908;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;2366;S
+vice-governador;1;3156908;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;166;
+vice-governador;1;3156908;_OUTROS;Outros;Outros;172;
+governador;1;3101607;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;237;S
+governador;1;3101607;_CARVALHOBRITO;Carvalho Brito;PCM;43;
+vice-governador;1;3101607;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;237;S
+vice-governador;1;3101607;_OUTROS;Outros;Outros;43;
+governador;1;3103504;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;303;S
+governador;1;3103504;_CARVALHOBRITO;Carvalho Brito;PCM;9;
+vice-governador;1;3103504;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;303;S
+vice-governador;1;3103504;_OUTROS;Outros;Outros;9;
+governador;1;3105103;_CARVALHOBRITO;Carvalho Brito;PCM;252;
+vice-governador;1;3105103;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;252;
+governador;1;3111200;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;660;S
+governador;1;3111200;_CARVALHOBRITO;Carvalho Brito;PCM;108;
+governador;1;3111200;_OUTROS;Outros;Outros;1;
+vice-governador;1;3111200;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;659;S
+vice-governador;1;3111200;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;97;
+governador;1;3124807;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;609;S
+vice-governador;1;3124807;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;609;S
+governador;1;3128303;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;410;S
+governador;1;3128303;_CARVALHOBRITO;Carvalho Brito;PCM;106;
+vice-governador;1;3128303;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;410;S
+vice-governador;1;3128303;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;104;
+governador;1;3142809;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;912;S
+governador;1;3142809;_CARVALHOBRITO;Carvalho Brito;PCM;41;
+vice-governador;1;3142809;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;952;S
+governador;1;3143203;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;1157;S
+governador;1;3143203;_CARVALHOBRITO;Carvalho Brito;PCM;32;
+vice-governador;1;3143203;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;1154;S
+vice-governador;1;3143203;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;34;
+governador;1;3144102;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;1194;S
+governador;1;3144102;_CARVALHOBRITO;Carvalho Brito;PCM;33;
+governador;1;3144102;_OUTROS;Outros;Outros;1;
+vice-governador;1;3144102;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;1195;S
+vice-governador;1;3144102;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;33;
+governador;1;3147907;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;449;S
+vice-governador;1;3147907;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;449;S
+governador;1;3151503;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;326;S
+governador;1;3151503;_CARVALHOBRITO;Carvalho Brito;PCM;122;
+vice-governador;1;3151503;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;326;S
+vice-governador;1;3151503;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;122;
+governador;1;3152808;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;248;S
+governador;1;3152808;_CARVALHOBRITO;Carvalho Brito;PCM;27;
+vice-governador;1;3152808;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;264;S
+vice-governador;1;3152808;_OUTROS;Outros;Outros;11;
+governador;1;3170206;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;113;S
+vice-governador;1;3170206;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;113;S
+governador;1;3145109;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;434;S
+vice-governador;1;3145109;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;434;S
+governador;1;3134202;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;213;S
+governador;1;3134202;_CARVALHOBRITO;Carvalho Brito;PCM;1;
+vice-governador;1;3134202;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;213;S
+vice-governador;1;3134202;_OUTROS;Outros;Outros;1;
+governador;1;3100203;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;597;S
+governador;1;3100203;_CARVALHOBRITO;Carvalho Brito;PCM;166;
+vice-governador;1;3100203;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;595;S
+vice-governador;1;3100203;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;167;
+governador;1;3106200;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;1161;S
+governador;1;3106200;_CARVALHOBRITO;Carvalho Brito;PCM;224;
+governador;1;3106200;_OUTROS;Outros;Outros;3;
+vice-governador;1;3106200;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;1161;S
+vice-governador;1;3106200;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;198;
+vice-governador;1;3106200;_OUTROS;Outros;Outros;5;
+governador;1;3108107;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;1010;S
+governador;1;3108107;_CARVALHOBRITO;Carvalho Brito;PCM;66;
+vice-governador;1;3108107;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;1010;S
+vice-governador;1;3108107;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;66;
+governador;1;3110004;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;492;S
+governador;1;3110004;_CARVALHOBRITO;Carvalho Brito;PCM;83;
+vice-governador;1;3110004;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;487;S
+vice-governador;1;3110004;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;80;
+vice-governador;1;3110004;_OUTROS;Outros;Outros;5;
+governador;1;3114303;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;364;S
+governador;1;3114303;_CARVALHOBRITO;Carvalho Brito;PCM;66;
+vice-governador;1;3114303;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;363;S
+vice-governador;1;3114303;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;67;
+governador;1;3120904;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;734;S
+governador;1;3120904;_CARVALHOBRITO;Carvalho Brito;PCM;37;
+vice-governador;1;3120904;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;729;S
+vice-governador;1;3120904;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;33;
+vice-governador;1;3120904;_OUTROS;Outros;Outros;8;
+governador;1;3117504;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;646;S
+governador;1;3117504;_CARVALHOBRITO;Carvalho Brito;PCM;407;
+governador;1;3117504;_OUTROS;Outros;Outros;6;
+vice-governador;1;3117504;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;651;S
+vice-governador;1;3117504;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;438;
+vice-governador;1;3117504;_OUTROS;Outros;Outros;6;
+governador;1;3123205;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;440;S
+governador;1;3123205;_CARVALHOBRITO;Carvalho Brito;PCM;83;
+vice-governador;1;3123205;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;440;S
+vice-governador;1;3123205;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;83;
+governador;1;3131703;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;364;S
+governador;1;3131703;_CARVALHOBRITO;Carvalho Brito;PCM;1149;
+governador;1;3131703;_OUTROS;Outros;Outros;3;
+vice-governador;1;3131703;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;370;S
+vice-governador;1;3131703;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;1114;
+governador;1;3133808;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;622;S
+governador;1;3133808;_CARVALHOBRITO;Carvalho Brito;PCM;29;
+vice-governador;1;3133808;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;623;S
+vice-governador;1;3133808;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;28;
+governador;1;3147105;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;611;S
+governador;1;3147105;_CARVALHOBRITO;Carvalho Brito;PCM;18;
+governador;1;3147105;_OUTROS;Outros;Outros;5;
+vice-governador;1;3147105;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;612;S
+vice-governador;1;3147105;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;18;
+vice-governador;1;3147105;_OUTROS;Outros;Outros;5;
+governador;1;3148004;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;465;S
+vice-governador;1;3148004;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;468;S
+vice-governador;1;3148004;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;3;
+governador;1;3151404;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;441;S
+governador;1;3151404;_CARVALHOBRITO;Carvalho Brito;PCM;445;
+vice-governador;1;3151404;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;422;S
+vice-governador;1;3151404;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;461;
+governador;1;3125903;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;452;S
+governador;1;3125903;_CARVALHOBRITO;Carvalho Brito;PCM;590;
+vice-governador;1;3125903;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;454;S
+vice-governador;1;3125903;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;588;
+governador;1;3160405;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;747;S
+vice-governador;1;3160405;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;747;S
+governador;1;3157203;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;282;S
+governador;1;3157203;_CARVALHOBRITO;Carvalho Brito;PCM;303;
+governador;1;3157203;_OUTROS;Outros;Outros;18;
+vice-governador;1;3157203;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;305;S
+vice-governador;1;3157203;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;323;
+vice-governador;1;3157203;_OUTROS;Outros;Outros;21;
+governador;1;3161007;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;587;S
+governador;1;3161007;_CARVALHOBRITO;Carvalho Brito;PCM;432;
+governador;1;3161007;_OUTROS;Outros;Outros;2;
+vice-governador;1;3161007;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;604;S
+vice-governador;1;3161007;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;404;
+vice-governador;1;3161007;_OUTROS;Outros;Outros;2;
+governador;1;3156700;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;475;S
+governador;1;3156700;_CARVALHOBRITO;Carvalho Brito;PCM;212;
+vice-governador;1;3156700;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;477;S
+vice-governador;1;3156700;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;211;
+vice-governador;1;3156700;_OUTROS;Outros;Outros;2;
+governador;1;3167103;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;1492;S
+governador;1;3167103;_CARVALHOBRITO;Carvalho Brito;PCM;89;
+vice-governador;1;3167103;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;1492;S
+vice-governador;1;3167103;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;89;
+governador;1;3157807;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;290;S
+governador;1;3157807;_CARVALHOBRITO;Carvalho Brito;PCM;316;
+governador;1;3157807;_OUTROS;Outros;Outros;3;
+vice-governador;1;3157807;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;295;S
+vice-governador;1;3157807;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;312;
+vice-governador;1;3157807;_OUTROS;Outros;Outros;1;
+governador;1;3124104;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;280;S
+governador;1;3124104;_CARVALHOBRITO;Carvalho Brito;PCM;24;
+vice-governador;1;3124104;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;212;S
+vice-governador;1;3124104;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;3;
+vice-governador;1;3124104;_OUTROS;Outros;Outros;18;
+governador;1;3128006;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;1057;S
+governador;1;3128006;_CARVALHOBRITO;Carvalho Brito;PCM;455;
+vice-governador;1;3128006;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;1055;S
+vice-governador;1;3128006;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;455;
+vice-governador;1;3128006;_OUTROS;Outros;Outros;1;
+governador;1;3167202;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;523;S
+governador;1;3167202;_CARVALHOBRITO;Carvalho Brito;PCM;362;
+governador;1;3167202;_OUTROS;Outros;Outros;1;
+vice-governador;1;3167202;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;513;S
+vice-governador;1;3167202;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;307;
+vice-governador;1;3167202;_OUTROS;Outros;Outros;62;
+governador;1;3144805;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;283;S
+governador;1;3144805;_CARVALHOBRITO;Carvalho Brito;PCM;19;
+governador;1;3144805;_OUTROS;Outros;Outros;1;
+vice-governador;1;3144805;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;294;S
+vice-governador;1;3144805;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;10;
+vice-governador;1;3144805;_OUTROS;Outros;Outros;1;
+governador;1;3121605;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;1361;S
+governador;1;3121605;_CARVALHOBRITO;Carvalho Brito;PCM;21;
+vice-governador;1;3121605;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;1334;S
+vice-governador;1;3121605;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;14;
+vice-governador;1;3121605;_OUTROS;Outros;Outros;23;
+governador;1;3141801;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;488;S
+governador;1;3141801;_CARVALHOBRITO;Carvalho Brito;PCM;169;
+vice-governador;1;3141801;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;488;S
+vice-governador;1;3141801;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;168;
+governador;1;3132503;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;441;S
+governador;1;3132503;_CARVALHOBRITO;Carvalho Brito;PCM;6;
+governador;1;3132503;_OUTROS;Outros;Outros;2;
+vice-governador;1;3132503;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;441;S
+vice-governador;1;3132503;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;7;
+governador;1;3107307;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;215;S
+governador;1;3107307;_CARVALHOBRITO;Carvalho Brito;PCM;24;
+vice-governador;1;3107307;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;216;S
+vice-governador;1;3107307;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;23;
+governador;1;3143302;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;1301;S
+governador;1;3143302;_CARVALHOBRITO;Carvalho Brito;PCM;9;
+governador;1;3143302;_OUTROS;Outros;Outros;1;
+vice-governador;1;3143302;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;1224;S
+vice-governador;1;3143302;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;6;
+vice-governador;1;3143302;_OUTROS;Outros;Outros;6;
+governador;1;3108602;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;566;S
+governador;1;3108602;_CARVALHOBRITO;Carvalho Brito;PCM;29;
+vice-governador;1;3108602;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;566;S
+vice-governador;1;3108602;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;29;
+governador;1;3148608;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;986;S
+governador;1;3148608;_CARVALHOBRITO;Carvalho Brito;PCM;237;
+vice-governador;1;3148608;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;938;S
+vice-governador;1;3148608;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;286;
+governador;1;3168606;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;1684;S
+governador;1;3168606;_OUTROS;Outros;Outros;3;
+vice-governador;1;3168606;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;1682;S
+vice-governador;1;3168606;_OUTROS;Outros;Outros;4;
+governador;1;3103405;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;909;S
+governador;1;3103405;_CARVALHOBRITO;Carvalho Brito;PCM;140;
+vice-governador;1;3103405;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;978;S
+vice-governador;1;3103405;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;70;
+governador;1;3142908;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;1049;S
+vice-governador;1;3142908;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;1049;S
+governador;1;3155603;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;793;S
+vice-governador;1;3155603;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;793;S
+governador;1;3157005;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;794;S
+governador;1;3157005;_CARVALHOBRITO;Carvalho Brito;PCM;5;
+vice-governador;1;3157005;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;799;S
+governador;1;3127800;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;542;S
+vice-governador;1;3127800;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;542;S
+governador;1;3135209;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;1489;S
+governador;1;3135209;_CARVALHOBRITO;Carvalho Brito;PCM;194;
+vice-governador;1;3135209;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;1489;S
+vice-governador;1;3135209;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;200;
+governador;1;3161106;_JULIOBUENOBRANDAO;Julio Bueno Brandão;PRM;576;S
+governador;1;3161106;_CARVALHOBRITO;Carvalho Brito;PCM;70;
+vice-governador;1;3161106;_ANTONIOMARTINSFERREIRADASILVA;Antonio Martins Ferreira da Silva;PRM;603;S
+vice-governador;1;3161106;_JOAQUIMFURTADOMENEZES;Joaquim Furtado Menezes;PCM;38;
+vice-governador;1;3161106;_OUTROS;Outros;Outros;5;

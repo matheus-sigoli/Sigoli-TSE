@@ -27,7 +27,7 @@ import { definirAnoCores, definirCoresEscolhidas, SEM_ELEICAO, TRACO_FINO } from
 import { capitalDoEstado, capitalDoPais } from '@/lib/capitais';
 import { montarCsv } from '@/lib/exportar';
 import { caixaGeo } from '@/lib/projecao';
-import { ELEICOES, fonteDoAno, soEstados, temCargo, temLocais, temZonas, zonasDeOutroAno } from '@/lib/anos';
+import { ELEICOES, fonteDoAno, soEstados, temCargo, temLocais, temPaginaUf, temZonas, zonasDeOutroAno } from '@/lib/anos';
 import Filtros from './Filtros';
 import { Alcas, useLarguras } from './Colunas';
 import Painel, { textoVitorias } from './Painel';
@@ -176,6 +176,8 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
       if ((nivel === 'zonas' || nivel === 'locais') && !cid && novaAbr !== 'br' && novaAbr !== 'exterior' && !extra.mun && !extra.cid) p.set('nivel', nivel);
       for (const [k, v] of Object.entries(extra)) p.set(k, v);
       const q = p.toString();
+      // República Velha (ADR 0098): estado sem página do cargo no ano (sem eleição ou sem resultado): o Brasil
+      if (!temPaginaUf(ano, novoCargo, novaAbr)) novaAbr = 'br';
       iniciarTransicao(() => router.push(`${rotaDe(novaAbr, novoCargo, ano)}${q ? `?${q}` : ''}`, { scroll: false }));
     },
     [cargoSlug, turno, router, nivel, cid, ano],
@@ -216,6 +218,8 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
         return rotaDe('br', so as CargoSlug, outro);
       }
       // 1998 não tem Presidente: vai para Governador (no Brasil, São Paulo); 1989 só tem Presidente
+      // República Velha (ADR 0098): o estado sem eleição do cargo naquele ano não tem página: o Brasil
+      if (temCargo(outro, cargoSlug) && abr !== 'br' && !temPaginaUf(outro, cargoSlug, abr)) return rotaDe('br', cargoSlug, outro);
       if (!temCargo(outro, cargoSlug)) {
         if (temCargo(outro, 'presidente')) return `${rotaDe(abr, 'presidente', outro)}${q ? `?${q}` : ''}`;
         // anos só com outro cargo (1978: Senador; 1982: Governador): o primeiro cargo do ano, na mesma abrangência

@@ -1,0 +1,322 @@
+[
+{
+"ano": 1918,
+"uf": "al",
+"cargo": "governador",
+"data": "12/03/1918",
+"rotulo": "Governador",
+"por": "votos ilegíveis ou impugnados na planilha: Mal. Gabino Bezouro «votos na planilha: «4.304 (impugnado)»»"
+},
+{
+"ano": 1891,
+"uf": "am",
+"cargo": "governador",
+"data": "27/06/1891",
+"rotulo": "Governador",
+"por": "eleição indireta (Assembleia/Congresso estadual)"
+},
+{
+"ano": 1891,
+"uf": "am",
+"cargo": "vice-governador",
+"data": "27/06/1891",
+"rotulo": "Vice-governador",
+"por": "eleição indireta (Assembleia/Congresso estadual)"
+},
+{
+"ano": 1916,
+"uf": "am",
+"cargo": "governador",
+"data": "1916",
+"rotulo": "Governador (apuração oposicionista)",
+"por": "apuração paralela (vale a «apuracao oficial»)"
+},
+{
+"ano": 1916,
+"uf": "am",
+"cargo": "vice-governador",
+"data": "1916",
+"rotulo": "Vice-governador (oposcionista)",
+"por": "apuração paralela (vale a «apuracao oficial»)"
+},
+{
+"ano": 1920,
+"uf": "am",
+"cargo": "governador",
+"data": "14/07/1920",
+"rotulo": "Governador (apuração PRL)",
+"por": "apuração paralela (vale a «apuracao oficial»)"
+},
+{
+"ano": 1923,
+"uf": "ba",
+"cargo": "governador",
+"data": "29/12/1923",
+"rotulo": "Governador (parecer aceito originalmente)",
+"por": "apuração paralela (vale a «parecer aceito apos intervencao federal»)"
+},
+{
+"ano": 1912,
+"uf": "ce",
+"cargo": "governador",
+"data": "11/04/1912",
+"rotulo": "Presidente (governo)",
+"por": "apuração paralela (vale a «oposicao»)"
+},
+{
+"ano": 1912,
+"uf": "ce",
+"cargo": "vice-governador-1",
+"data": "11/04/1912",
+"rotulo": "1º Vice- Presidente (opisição)",
+"por": "apuração paralela (vale a «oposicao»)"
+},
+{
+"ano": 1920,
+"uf": "ce",
+"cargo": "governador",
+"data": "11/04/1920",
+"rotulo": "Presidente (op.)",
+"por": "apuração paralela (vale a «gov.»)"
+},
+{
+"ano": 1924,
+"uf": "ce",
+"cargo": "senador",
+"data": "17/02/1924",
+"rotulo": "Senador",
+"por": "votos ilegíveis ou impugnados na planilha: José Pompeu Acioli «votos na planilha: «43.?05»»"
+},
+{
+"ano": 1892,
+"uf": "es",
+"cargo": "governador",
+"data": "02/05/1892 (indireta)",
+"rotulo": "Governador",
+"por": "eleição indireta (Assembleia/Congresso estadual)"
+},
+{
+"ano": 1899,
+"uf": "go",
+"cargo": "senador",
+"data": "31/12/1899",
+"rotulo": "Senador (suplementar)",
+"por": "segunda eleição do cargo no ano (fica a de 31/12/1899)"
+},
+{
+"ano": 1909,
+"uf": "go",
+"cargo": "governador",
+"data": "02/03/1909",
+"rotulo": "Presidente (governo)",
+"por": "apuração paralela (vale a «oposicao»)"
+},
+{
+"ano": 1891,
+"uf": "ma",
+"cargo": "governador",
+"data": "19/06/1891",
+"rotulo": "Governador",
+"por": "eleição indireta (Assembleia/Congresso estadual)"
+},
+{
+"ano": 1899,
+"uf": "mt",
+"cargo": "governador",
+"data": "20/07/1899 (Suplementar)",
+"rotulo": "Presidente",
+"por": "segunda eleição do cargo no ano (fica a de 1899)"
+},
+{
+"ano": 1891,
+"uf": "mg",
+"cargo": "governador",
+"data": "1891 (indireta)",
+"rotulo": "Presidente",
+"por": "eleição indireta (Assembleia/Congresso estadual)"
+},
+{
+"ano": 1891,
+"uf": "mg",
+"cargo": "vice-governador",
+"data": "1891 (indireta)",
+"rotulo": "Vice-Presidente",
+"por": "eleição indireta (Assembleia/Congresso estadual)"
+},
+{
+"ano": 1912,
+"uf": "pb",
+"cargo": "senador",
+"data": "22/03/1912 (suplementar)",
+"rotulo": "Senador",
+"por": "segunda eleição do cargo no ano (fica a de 30/01/1912)"
+},
+{
+"ano": 1907,
+"uf": "pr",
+"cargo": "governador",
+"data": "20/10/1907 (anuladas)",
+"rotulo": "Governador",
+"por": "apuração anulada"
+},
+{
+"ano": 1907,
+"uf": "pr",
+"cargo": "vice-governador-1",
+"data": "20/10/1907 (anuladas)",
+"rotulo": "1º Vice-governador",
+"por": "apuração anulada"
+},
+{
+"ano": 1915,
+"uf": "pr",
+"cargo": "vice-governador-1",
+"data": "07/11/1915",
+"rotulo": "1º Vice-presidente",
+"por": "votos ilegíveis ou impugnados na planilha: Joaquim Pereira «votos na planilha: «? (jornal cortado)»»"
+},
+{
+"ano": 1892,
+"uf": "pe",
+"cargo": "governador",
+"data": "09/04/1892 (indireta)",
+"rotulo": "Governador",
+"por": "eleição indireta (Assembleia/Congresso estadual)"
+},
+{
+"ano": 1922,
+"uf": "pe",
+"cargo": "governador",
+"data": "05/09/1922",
+"rotulo": "Governador",
+"por": "segunda eleição do cargo no ano (fica a de 27/05/1922)"
+},
+{
+"ano": 1912,
+"uf": "pi",
+"cargo": "governador",
+"data": "07/04/1912",
+"rotulo": "Governador",
+"por": "votos ilegíveis ou impugnados na planilha: Coriolano de Carvalho «votos na planilha: «1845 (impugnado)»», Areia Leão «votos na planilha: «108 (impugnado)»»"
+},
+{
+"ano": 1916,
+"uf": "pi",
+"cargo": "governador",
+"data": "07/04/1916",
+"rotulo": "Governador (governistas)",
+"por": "apuração paralela (vale a «dissidencia»)"
+},
+{
+"ano": 1916,
+"uf": "pi",
+"cargo": "vice-governador",
+"data": "07/04/1916",
+"rotulo": "Vice-Governador (governistas)",
+"por": "apuração paralela (vale a «dissidencia»)"
+},
+{
+"ano": 1915,
+"uf": "rn",
+"cargo": "senador",
+"data": "30/01/1915",
+"rotulo": "Senador (Suplementar)",
+"por": "segunda eleição do cargo no ano (fica a de 30/01/1915)"
+},
+{
+"ano": 1891,
+"uf": "rs",
+"cargo": "governador",
+"data": "14/01/1891 (indireta)",
+"rotulo": "Presidente",
+"por": "eleição indireta (Assembleia/Congresso estadual)"
+},
+{
+"ano": 1891,
+"uf": "rj",
+"cargo": "governador",
+"data": "10/05/1891 (indireta)",
+"rotulo": "Governador",
+"por": "eleição indireta (Assembleia/Congresso estadual)"
+},
+{
+"ano": 1891,
+"uf": "rj",
+"cargo": "vice-governador",
+"data": "10/05/1891 (indireta)",
+"rotulo": "Vice-Governador",
+"por": "eleição indireta (Assembleia/Congresso estadual)"
+},
+{
+"ano": 1892,
+"uf": "rj",
+"cargo": "governador",
+"data": "09/04/1892 (indireta)",
+"rotulo": "Presidente",
+"por": "eleição indireta (Assembleia/Congresso estadual)"
+},
+{
+"ano": 1892,
+"uf": "rj",
+"cargo": "vice-governador",
+"data": "09/04/1892 (indireta)",
+"rotulo": "Vice-Presidente",
+"por": "eleição indireta (Assembleia/Congresso estadual)"
+},
+{
+"ano": 1914,
+"uf": "rj",
+"cargo": "governador",
+"data": "12/07/1914",
+"rotulo": "Presidente (apuração botelhista)",
+"por": "apuração paralela (vale a «apuracao nilista»)"
+},
+{
+"ano": 1922,
+"uf": "rj",
+"cargo": "governador",
+"data": "09/07/1922 (anulada)",
+"rotulo": "Presidente (apuração Nilista)",
+"por": "apuração anulada"
+},
+{
+"ano": 1922,
+"uf": "rj",
+"cargo": "vice-governador",
+"data": "09/07/1922 (anulada)",
+"rotulo": "Vice-Presidente (apuração Nilista)",
+"por": "apuração anulada"
+},
+{
+"ano": 1894,
+"uf": "se",
+"cargo": "governador",
+"data": "30/7/1894",
+"rotulo": "Presidente Estadual (gov.)",
+"por": "apuração paralela (vale a «op.»)"
+},
+{
+"ano": 1899,
+"uf": "se",
+"cargo": "governador",
+"data": "30/07/1899",
+"rotulo": "Presidente Estadual (op.)",
+"por": "apuração paralela (vale a «gov.»)"
+},
+{
+"ano": 1899,
+"uf": "se",
+"cargo": "vice-governador",
+"data": "30/07/1899",
+"rotulo": "Vice-Presidente Estadual (op.)",
+"por": "apuração paralela (vale a «gov.»)"
+},
+{
+"ano": 1918,
+"uf": "al",
+"cargo": "vice-governador",
+"data": "12/03/1918",
+"rotulo": "Vice-Governador",
+"por": "total oficial com candidato impugnado: fica a soma dos municípios"
+}
+]
