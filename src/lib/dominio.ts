@@ -49,8 +49,8 @@ export const CARGOS: Cargo[] = [
 
 /** cidades com 2º turno de Prefeito, por ano e UF (public/data/{ano}/segundo-turno.json, scripts/municipal-tse.mjs) */
 export const SEGUNDO_TURNO_PREFEITO: Record<number, Record<string, string[]>> = { 2024: SEGUNDO_TURNO_2024, 2012: SEGUNDO_TURNO_2012, 2016: SEGUNDO_TURNO_2016, 2020: SEGUNDO_TURNO_2020, 2008: SEGUNDO_TURNO_2008, 2004: SEGUNDO_TURNO_2004, 2000: SEGUNDO_TURNO_2000,
-  // São Paulo, 1992 (ADR 0099): Maluf e Suplicy
-  1992: { sp: ['3550308'] } };
+  // São Paulo, 1992 (ADR 0099): Maluf e Suplicy; Rio de Janeiro, 1992 e 1996 (ADR 0100): Cesar Maia e Benedita, Conde e Cabral
+  1992: { sp: ['3550308'], rj: ['3304557'] }, 1996: { rj: ['3304557'] } };
 
 export const cargoPorSlug = (s: string) => CARGOS.find((c) => c.slug === s);
 
@@ -78,16 +78,20 @@ export const UFS: Record<string, string> = {
   sp: 'São Paulo', se: 'Sergipe', to: 'Tocantins',
 };
 
+/** UFs que não existem mais e têm página só nas eleições antigas de uma cidade só (ADR 0100: a Guanabara, que era a
+ *  cidade do Rio, com Governador e Vice por zona eleitoral) */
+export const UFS_EXTINTAS: Record<string, string> = { gb: 'Guanabara' };
+
 /** Abrangência da tela: Brasil, uma UF ou o exterior. */
 export type Abrangencia = 'br' | 'exterior' | keyof typeof UFS;
 
 export const nomeAbrangencia = (abr: string) =>
   abr === 'br' ? 'Brasil' : abr === 'exterior' ? 'Exterior'
     : abr.includes('+') ? abr.split('+').map((u) => u.toUpperCase()).join(' + ') // vários estados juntos
-      : UFS[abr] ?? abr.toUpperCase();
+      : UFS[abr] ?? UFS_EXTINTAS[abr] ?? abr.toUpperCase();
 
 export const abrangenciaValida = (abr: string, cargo: Cargo) =>
-  abr === 'br' || (abr === 'exterior' ? cargo.slug === 'presidente' : abr in UFS && !(cargo.municipal && abr === 'df'));
+  abr === 'br' || (abr === 'exterior' ? cargo.slug === 'presidente' : (abr in UFS || abr in UFS_EXTINTAS) && !(cargo.municipal && abr === 'df'));
 /** o DF não tem eleição municipal (nem Prefeito nem Vereador) */
 
 export const turnoDisponivel = (cargo: Cargo, abr: string, turno: Turno, ano = 2026, cid?: string | null) => {
@@ -173,7 +177,7 @@ export interface ArquivoResultado {
   oficial?: { fonte: string; municipios: number };
   /** eleição municipal: no arquivo da UF, candidatos de todas as cidades (cada um com `mun`); no da cidade, só os dela */
   municipal?: boolean;
-  /** arquivo da cidade (eleição municipal): UF da cidade */
+  /** arquivo da cidade (eleição municipal ou eleição antiga de uma cidade só, ADR 0100: também a Guanabara): UF da página */
   uf?: string;
   /** eleições antigas: município sem resultado neste cargo que votou junto com outro (mesma zona) → de quem é o resultado
    *  (scripts/juntos.py; o "z" da malha vale para todos os cargos do ano, este só para o cargo do arquivo) */

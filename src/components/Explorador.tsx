@@ -14,7 +14,7 @@ import { SEM_ELEICAO_GOVERNADOR } from '@/lib/semEleicao';
 import { usePathname, useRouter, useSearchParams } from 'next/navigation';
 import { useCallback, useEffect, useMemo, useState, useTransition } from 'react';
 import {
-  abrangenciaValida, cargoPorSlug, nomeAbrangencia, rotaDe, turnoDisponivel,
+  UFS_EXTINTAS, abrangenciaValida, cargoPorSlug, nomeAbrangencia, rotaDe, turnoDisponivel,
   type ArquivoResultado, type CargoSlug, type Turno,
 } from '@/lib/dominio';
 import { pct, titulo, votos } from '@/lib/formato';
@@ -93,8 +93,9 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
   // visão da cidade (duplo clique num município): ?cid={ibge}&nivel=zonas|bairros|locais
   // o DF é um município só (Brasília): abre direto na visão da cidade, com as zonas do DF.svg (ADR 0013)
   const CIDADE_UNICA: Record<string, string> = { df: '5300108' };
-  // eleição municipal antiga de uma cidade só (ADR 0099, São Paulo 1953–1992): abre direto nela, nos níveis da fonte
-  const historica = cargo.municipal ? cidadeHistorica(ano, cargoSlug) : null;
+  // eleição antiga de uma cidade só (ADR 0099, São Paulo 1953–1992; ADR 0100, Rio 1985–1996 e Guanabara 1962/1965):
+  // abre direto nela, nos níveis da fonte
+  const historica = cidadeHistorica(ano, cargoSlug, abr);
   const cidadeHist = historica && historica.niveis.length && abr === historica.uf ? historica : null;
   const cidadeUnica = CIDADE_UNICA[abr] ?? cidadeHist?.ibge ?? null;
   // ano sem zonas: só municípios, sem visão da cidade (1994: zonas só no Presidente, nas 17 UFs da votação por seção)
@@ -189,8 +190,9 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
   const hrefCargo = useCallback(
     (c: CargoSlug) => {
       const destino = cargoPorSlug(c)!;
-      const hDestino = destino.municipal ? cidadeHistorica(ano, c) : null;
-      const a = hDestino ? hDestino.uf : (abr === 'exterior' && c !== 'presidente') || composta ? 'br' : abr;
+      const hDestino = destino.municipal ? (cidadeHistorica(ano, c, abr) ?? cidadeHistorica(ano, c)) : null;
+      // UF extinta (Guanabara): só o cargo da cidade dela; os outros vão para o Brasil
+      const a = hDestino ? hDestino.uf : (abr === 'exterior' && c !== 'presidente') || composta || (abr in UFS_EXTINTAS && !cidadeHistorica(ano, c, abr)) ? 'br' : abr;
       const p = new URLSearchParams();
       if (composta) p.set('ufs', ufsJuntos.join(','));
       if (turno === 2 && turnoDisponivel(destino, a, 2, ano)) p.set('t', '2');
@@ -212,8 +214,10 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
       if (nivel !== 'municipios') p.set('nivel', nivel);
       if (porEstado && !soUf) p.set('det', 'uf');
       // ano com a eleição municipal de uma cidade só (ADR 0099): o cargo municipal vai para o estado dela
-      const hOutro = cargo.municipal && temCargo(outro, cargoSlug) ? cidadeHistorica(outro, cargoSlug) : null;
+      const hOutro = cargo.municipal && temCargo(outro, cargoSlug) ? (cidadeHistorica(outro, cargoSlug, abr) ?? cidadeHistorica(outro, cargoSlug)) : null;
       if (hOutro && hOutro.uf !== abr) return `${rotaDe(hOutro.uf, cargoSlug, outro)}${hOutro.niveis.length ? `?cid=${hOutro.ibge}` : ''}`;
+      // UF extinta (Guanabara, ADR 0100): o outro ano sem a cidade dela no cargo vai para o Brasil
+      if (abr in UFS_EXTINTAS && !cidadeHistorica(outro, cargoSlug, abr)) return rotaDe('br', temCargo(outro, cargoSlug) ? cargoSlug : 'presidente', outro);
       if (composta) {
         // vários estados juntos: o mesmo recorte no outro ano (se o ano tiver o cargo)
         p.set('ufs', ufsJuntos.join(','));
@@ -235,7 +239,7 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
         const so = ELEICOES.find((e) => e.ano === outro)?.soCargos?.[0];
         if (so) {
           const destino = cargoPorSlug(so)!;
-          const hSo = destino.municipal ? cidadeHistorica(outro, so) : null;
+          const hSo = destino.municipal ? (cidadeHistorica(outro, so, abr) ?? cidadeHistorica(outro, so)) : null;
           if (hSo) return `${rotaDe(hSo.uf, so as CargoSlug, outro)}${hSo.niveis.length ? `?cid=${hSo.ibge}` : ''}`;
           // eleição municipal: a mesma cidade continua aberta (o DF não tem eleição municipal: vai para o Brasil)
           const a = abr === 'exterior' || !abrangenciaValida(abr, destino) ? 'br' : abr;
@@ -252,7 +256,9 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
   // ---- dados
   // Na visão da cidade, cada nível tem seu arquivo por UF: zonas-cidade, bairros ou locais (ADRs 0009 e 0011)
   const nivelArquivo: NivelArquivo = porEstado ? 'estados' : cid ? (nivel === 'zonas' ? 'zonas-cidade' : nivel === 'locais' ? 'locais' : 'bairros') : regiaoLocais ? 'locais' : regiaoBairros ? 'bairros' : nivel === 'zonas' ? 'zonas-cidade' : 'municipios';
-  const resultadoBruto = useResultado(ano, cargoSlug, turno, abr, nivelArquivo, cargo.municipal ? cid : null);
+  // eleição municipal e eleição antiga de uma cidade só (também a Guanabara, ADR 0100): o arquivo da cidade
+  const daCidade = cargo.municipal || !!cidadeHist;
+  const resultadoBruto = useResultado(ano, cargoSlug, turno, abr, nivelArquivo, daCidade ? cid : null);
   // candidatos desmarcados (ADR 0066, majoritário): saem da soma e do mapa; as cores seguem o arquivo do estado, intacto
   const fds = useForaDaSoma<string>(`${ano}:${cargoSlug}:${turno}:${abr}:${cid ?? ''}`);
   const resultado = useMemo(() => {
@@ -261,7 +267,7 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
   }, [resultadoBruto, fds.fora, contarImp]);
   // arquivo do mapa do estado: a ordem das cores sai dele, para cada candidato ter a mesma cor em todos os níveis
   // (eleição municipal: na cidade, os candidatos são só os dela; a ordem das cores sai do arquivo da cidade)
-  const resultadoEstado = useResultado(ano, cargoSlug, turno, abr, cargo.municipal && cid ? nivelArquivo : 'municipios', cargo.municipal ? cid : null);
+  const resultadoEstado = useResultado(ano, cargoSlug, turno, abr, daCidade && cid ? nivelArquivo : 'municipios', daCidade ? cid : null);
   const malhaUf = useMalha(ano, abr, 'municipios');
   const malhaZonas = useMalha(ano, !cid && nivel === 'zonas' && abr !== 'br' && abr !== 'exterior' ? abr : '', 'zonas');
   const malhaEstados = useMalhaEstados(ano, porEstado);

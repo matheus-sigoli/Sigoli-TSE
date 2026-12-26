@@ -1,0 +1,35 @@
+ajuste afim do desenho do Rio ao contorno do município (IBGE): IoU 0.747 pela caixa → 0.968 ajustado; x = 0.00081948·u + 8.6e-06·v + -43.613477, y = 8.4e-06·u + -0.000758191·v + -22.736596
+===== 1962 — vice-governador, 1º turno, 15 zonas
+  soma das zonas = Total (Parcial): confere
+  soma das zonas = total final: difere: Eloy Dutra -24123, Lopo Coelho -19268, Mário Martins -1783, votantes -140259
+  total da cidade: Eloy Dutra 484842, Lopo Coelho 402292, Mário Martins 39998; t=[1198588, 1022217, 176371, 927132, 45682, 49403]
+  malha "Malha Guanabara (1960 E 1962).svg": 15 zonas; IoU do desenho com o contorno 0.968; frestas repartidas 1.1% da área; zonas sem desenho: nenhuma; desenhos sem zona no resultado: nenhum
+===== 1965 — governador, 1º turno, 25 zonas
+  soma das zonas = total: confere
+  total da cidade: Negrão de Lima 582026, Flexa Ribeiro 442363, Amaral Neto 40403, Aurélio Viana 25841, Hélio Damasceno 14140; t=[1367456, 1176014, 191442, 1104773, 5283, 65958]
+  malha "Malha RJ (1965).svg": 25 zonas; IoU do desenho com o contorno 0.968; frestas repartidas 1.1% da área; zonas sem desenho: nenhuma; desenhos sem zona no resultado: nenhum
+===== 1985 — prefeito, 1º turno, 26 zonas
+  coluna "Chagas" sem candidato na lista; sem coluna: FRANCISCO PAIVA RIBEIRO, CLEMIR ROCHA
+  soma das zonas = total: confere
+  total da cidade: Saturnino Braga 1059614, Rubem Medina 462486, Jorge Leite 231208, Marcelo Cerqueira 188088, Álvaro Valle 182219, Aarão Steinbruch 162351, Fernando Carvalho 47063, Carlos Imperial 31552, Wilson Farias 26432, Heitor Furtado 21428, Lincoln Sobral 17567, Ester de Almeida 12311, Sérgio Bernardes 9790, Wilson Leite Passos 6997, Antônio Pedreira 4785, José Abreu Monteiro 4512, Daniel Tourinho 3879, Iremir Dias Pereira 3677, Chagas 2364; t=[3222494, 2699168, 523326, 2478323, 59711, 161134]
+  malha "Malha RJ (1985 E 1988).svg": 26 zonas; IoU do desenho com o contorno 0.968; frestas repartidas 1.1% da área; zonas sem desenho: nenhuma; desenhos sem zona no resultado: nenhum
+===== 1988 — prefeito, 1º turno, 26 zonas
+  zonas com só parte dos candidatos: 26
+  soma das zonas = Total (Parcial): confere
+  soma das zonas = total final: difere: Marcello Alencar -312267, Jorge Bittar -123694, Álvaro Valle -83364, Artur da Távola -32383, José Colagrossi -36477, Roberto Jefferson -68156, Paulo Ramos -37500, Wagner Cavalcanti -17512, Aurizete Menezes -10669, Lincoln Sobral -9822, Antônio Vilardo -4100, Olindo Maia -3817, Luís Carlos de Oliveira -3548, Antônio Alcides -2959, votantes -1515823
+  total da cidade: Marcello Alencar 998008, Jorge Bittar 552149, Álvaro Valle 393761, Artur da Távola 154176, José Colagrossi 127766, Roberto Jefferson 68156, Paulo Ramos 37500, Wagner Cavalcanti 17512, Aurizete Menezes 10669, Lincoln Sobral 9822, Antônio Vilardo 4100, Olindo Maia 3817, Luís Carlos de Oliveira 3548, Antônio Alcides 2959; t=[3436802, 3153498, 283304, 2383943, 469543, 300012]
+  malha "Malha RJ (1985 E 1988).svg": 26 zonas; IoU do desenho com o contorno 0.968; frestas repartidas 1.1% da área; zonas sem desenho: nenhuma; desenhos sem zona no resultado: nenhum
+===== 1992-1 — prefeito, 1º turno, 26 zonas
+  zonas sem votos na planilha (sem cor, só no total): 14, 16, 25
+  soma das zonas = total: difere: Benedita da Silva -120380, Cesar Maia -65351, Cidinha Campos -80104, Albano Reis -37393, Amaral Netto -14716, João Mendes -14886, Francisco Dornelles -12802, Sérgio Cabral Filho -6211, Técio Lins e Silva -5057, Regina Gordilho -5119, Homero de Souza -1776, brancos -61681, nulos -58196, votantes -483672
+  total da cidade: Benedita da Silva 833559, Cesar Maia 551379, Cidinha Campos 466402, Albano Reis 262104, Amaral Netto 119432, João Mendes 109189, Francisco Dornelles 76484, Sérgio Cabral Filho 46786, Técio Lins e Silva 34850, Regina Gordilho 19257, Homero de Souza 11067; t=[3837920, 3331215, 506705, 2530509, 396456, 404250]
+  malha "Malha RJ (1992).svg": 26 zonas; IoU do desenho com o contorno 0.968; frestas repartidas 1.1% da área; zonas sem desenho: nenhuma; desenhos sem zona no resultado: nenhum
+===== 1992-2 — prefeito, 2º turno, 26 zonas
+  soma das zonas = total: confere
+  total da cidade: Cesar Maia 1430797, Benedita da Silva 1326678; t=[3837920, 3231109, 606811, 2757475, 35971, 437663]
+===== 1996-1 — só o total da cidade (96 zonas com %, sem votos)
+  total: soma dos candidatos 2960515 = úteis 2960515; úteis + brancos + nulos = 3404150 = votantes 3404150
+===== 1996-2 — só o total da cidade (96 zonas com %, sem votos)
+  total: soma dos candidatos 2791408 = úteis 2791408; úteis + brancos + nulos = 3307988 = votantes 3307988
+
+15 arquivos gravados.

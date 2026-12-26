@@ -32,14 +32,22 @@ export interface Eleicao {
   /** só resultado por estado (planilha, sem nada por município): o Brasil abre direto no mapa por estado e não há
    *  página por estado */
   soEstados?: boolean;
-  /** eleição municipal antiga de uma cidade só (ADR 0099, Prefeito e Vice-Prefeito de São Paulo, 1953–1992): os cargos
-   *  municipais do ano só existem nesta cidade, que abre direto na visão da cidade com os níveis que a fonte traz
-   *  (zonas eleitorais e/ou distritos da época); sem níveis, só o total da cidade no mapa do estado */
-  cidadeMunicipal?: { uf: string; ibge: string; niveis: ('zonas' | 'bairros')[] };
+  /** eleição antiga de uma cidade só (ADR 0099: Prefeito e Vice-Prefeito de São Paulo, 1953–1992; ADR 0100: Prefeito do
+   *  Rio de Janeiro, 1985–1996, e Governador/Vice da Guanabara, 1962 e 1965): os cargos (municipais, salvo `cargos`) do
+   *  ano só existem nestas cidades, que abrem direto na visão da cidade com os níveis que a fonte traz (zonas eleitorais
+   *  e/ou distritos da época); sem níveis, só o total da cidade no mapa do estado */
+  cidadeMunicipal?: CidadeHistorica[];
 }
 
+/** cidade de uma eleição antiga de uma cidade só; `uf` pode ser uma UF extinta (a Guanabara, `gb`, que era só a cidade
+ *  do Rio); `cargos`: os cargos dela no ano (se não, os municipais) */
+export type CidadeHistorica = { uf: string; ibge: string; niveis: ('zonas' | 'bairros')[]; cargos?: string[] };
+
 const SAO_PAULO = { uf: 'sp', ibge: '3550308' };
+const RIO = { uf: 'rj', ibge: '3304557' };
+const GUANABARA = { uf: 'gb', ibge: '3304557' };
 const FONTE_SP = 'Planilha "São Paulo - Municipal" do acervo Sigoli.TSE (créditos: Politicando o Brasil)';
+const FONTE_RJ = 'Planilha "Rio de Janeiro - Municipal + Guanabara - Governo" do acervo Sigoli.TSE (créditos: Politicando o Brasil; malhas das zonas da época: Politicando o Brasil)';
 
 export const ELEICOES: Eleicao[] = [
   {
@@ -104,16 +112,22 @@ export const ELEICOES: Eleicao[] = [
     zonasDe: 'locais de 1998 nos endereços de 2002',
   },
   {
+    ano: 1996, titulo: 'Eleição Municipal de 1996 no Rio de Janeiro', datas: '3 de outubro e 15 de novembro',
+    cargos: 'Prefeito do Rio de Janeiro, 1º e 2º turno (só o total da cidade: por zona eleitoral a fonte só traz porcentagens)', disponivel: true,
+    rota: '/1996/rj/prefeito', soCargos: ['prefeito'], semLocais: true, semZonas: true, cidadeMunicipal: [{ ...RIO, niveis: [] }],
+    fonte: FONTE_RJ,
+  },
+  {
     ano: 1994, titulo: 'Eleições Gerais 1994', datas: '3 de outubro e 15 de novembro',
     cargos: 'Presidente, Governador, Senador, Deputados (Presidente também por zona eleitoral, em 17 UFs, com os limites das zonas de 1998)', disponivel: true, rota: '/1994/br/presidente', semLocais: true,
     zonasDe: 'limites das zonas de 1998; cidade sem zona desenhada, pelo contorno do município',
     zonasSo: { cargos: ['presidente'], ufs: ['ac', 'al', 'am', 'ap', 'ba', 'go', 'ma', 'ms', 'pb', 'pe', 'pi', 'ro', 'rs', 'sc', 'se', 'sp', 'to'] },
   },
   {
-    ano: 1992, titulo: 'Eleição Municipal de 1992 em São Paulo', datas: '3 de outubro e 15 de novembro',
-    cargos: 'Prefeito de São Paulo, 1º e 2º turno, por zona eleitoral (zonas desenhadas com os limites de 1994)', disponivel: true,
-    rota: '/1992/sp/prefeito', soCargos: ['prefeito'], semLocais: true, cidadeMunicipal: { ...SAO_PAULO, niveis: ['zonas'] },
-    fonte: `${FONTE_SP}; dados por zona: Informações Eleitorais, SEADE/SP`,
+    ano: 1992, titulo: 'Eleição Municipal de 1992 em São Paulo e no Rio de Janeiro', datas: '3 de outubro e 15 de novembro',
+    cargos: 'Prefeito de São Paulo e do Rio de Janeiro, 1º e 2º turno, por zona eleitoral (zonas da época)', disponivel: true,
+    rota: '/1992/sp/prefeito', soCargos: ['prefeito'], semLocais: true, cidadeMunicipal: [{ ...SAO_PAULO, niveis: ['zonas'] }, { ...RIO, niveis: ['zonas'] }],
+    fonte: `${FONTE_SP}; dados por zona: Informações Eleitorais, SEADE/SP; Rio de Janeiro: ${FONTE_RJ}`,
   },
   {
     ano: 1993, titulo: 'Plebiscito de 1993', datas: '21 de abril',
@@ -135,9 +149,9 @@ export const ELEICOES: Eleicao[] = [
   },
   {
     ano: 1988, titulo: 'Eleições de 1988', datas: '15 de novembro',
-    cargos: 'Governador do Tocantins (primeira eleição do estado, criado pela Constituição de 1988) e Prefeito de São Paulo (por zona eleitoral, com os limites de 1994)', disponivel: true, rota: '/1988/to/governador',
-    semLocais: true, semZonas: true, soCargos: ['governador', 'prefeito'], cidadeMunicipal: { ...SAO_PAULO, niveis: ['zonas'] },
-    fonte: 'Acervo Sigoli.TSE (votos válidos por município)',
+    cargos: 'Governador do Tocantins (primeira eleição do estado, criado pela Constituição de 1988) e Prefeito de São Paulo e do Rio de Janeiro (por zona eleitoral, zonas da época; no Rio, por zona só o resultado parcial dos cinco primeiros)', disponivel: true, rota: '/1988/to/governador',
+    semLocais: true, semZonas: true, soCargos: ['governador', 'prefeito'], cidadeMunicipal: [{ ...SAO_PAULO, niveis: ['zonas'] }, { ...RIO, niveis: ['zonas'] }],
+    fonte: `Acervo Sigoli.TSE (votos válidos por município); Prefeito: ${FONTE_SP} e ${FONTE_RJ}`,
   },
   {
     ano: 1986, titulo: 'Eleições 1986', datas: '15 de novembro',
@@ -145,10 +159,10 @@ export const ELEICOES: Eleicao[] = [
     fonte: 'Acervo Sigoli.TSE e TREs (por município)',
   },
   {
-    ano: 1985, titulo: 'Eleição Municipal de 1985 em São Paulo', datas: '15 de novembro',
-    cargos: 'Prefeito de São Paulo, por zona eleitoral (limites de 1994) e por distrito/subdistrito de 1985 (casados com os distritos atuais do IBGE)', disponivel: true,
-    rota: '/1985/sp/prefeito', soCargos: ['prefeito'], semLocais: true, cidadeMunicipal: { ...SAO_PAULO, niveis: ['zonas', 'bairros'] },
-    fonte: `${FONTE_SP}; dados por zona e distrito: Informações Eleitorais, SEADE/SP`,
+    ano: 1985, titulo: 'Eleição Municipal de 1985 em São Paulo e no Rio de Janeiro', datas: '15 de novembro',
+    cargos: 'Prefeito de São Paulo, por zona eleitoral (zonas da época) e por distrito/subdistrito de 1985 (casados com os distritos atuais do IBGE); Prefeito do Rio de Janeiro, por zona eleitoral (zonas da época)', disponivel: true,
+    rota: '/1985/sp/prefeito', soCargos: ['prefeito'], semLocais: true, cidadeMunicipal: [{ ...SAO_PAULO, niveis: ['zonas', 'bairros'] }, { ...RIO, niveis: ['zonas'] }],
+    fonte: `${FONTE_SP}; dados por zona e distrito: Informações Eleitorais, SEADE/SP; Rio de Janeiro: ${FONTE_RJ}`,
   },
   {
     ano: 1982, titulo: 'Eleições 1982', datas: '15 de novembro',
@@ -181,20 +195,21 @@ export const ELEICOES: Eleicao[] = [
   },
   {
     ano: 1965, titulo: 'Eleições 1965', datas: '3 de outubro',
-    cargos: 'Prefeito e Vice-Prefeito de São Paulo (só o total da cidade, TRE-SP); Governador (por município: AL, MA, MG, MT, RN e SC; só o total do estado, da Wikipedia: GB, GO, PA e PR); Paraíba: Governador (TRE-PB, por município)', disponivel: true, rota: '/1965/mg/governador', semLocais: true, semZonas: true,
-    soCargos: ['governador', 'prefeito', 'vice-prefeito'], cidadeMunicipal: { ...SAO_PAULO, niveis: [] },
-    fonte: 'TRE-MG, TRE-SC e planilhas do acervo (por município)',
+    cargos: 'Prefeito e Vice-Prefeito de São Paulo (só o total da cidade, TRE-SP); Governador (por município: AL, MA, MG, MT, RN e SC; Guanabara por zona eleitoral; só o total do estado, da Wikipedia: GO, PA e PR); Paraíba: Governador (TRE-PB, por município)', disponivel: true, rota: '/1965/mg/governador', semLocais: true, semZonas: true,
+    soCargos: ['governador', 'prefeito', 'vice-prefeito'], cidadeMunicipal: [{ ...SAO_PAULO, niveis: [] }, { ...GUANABARA, niveis: ['zonas'], cargos: ['governador'] }],
+    fonte: `TRE-MG, TRE-SC e planilhas do acervo (por município); Guanabara: ${FONTE_RJ}`,
   },
   {
     ano: 1962, titulo: 'Eleições 1962', datas: '7 de outubro',
-    cargos: 'Governador e Senador (ES, PE e RS; PE por zona eleitoral) Vice-Governador (CE, só o total do estado) e Deputados (RS); Paraíba: Senador (TRE-PB, por município); Sergipe: Governador (por município); Governador só com o total do estado, da Wikipedia: AC, AM, BA, CE, PI, RJ e SP; Senador e Vice-Governador dos demais estados: só o total do estado (FGV CPDOC)', disponivel: true, rota: '/1962/pe/governador', semLocais: true, semZonas: true,
+    cargos: 'Governador e Senador (ES, PE e RS; PE por zona eleitoral) Vice-Governador (CE, só o total do estado; Guanabara por zona eleitoral) e Deputados (RS); Paraíba: Senador (TRE-PB, por município); Sergipe: Governador (por município); Governador só com o total do estado, da Wikipedia: AC, AM, BA, CE, PI, RJ e SP; Senador e Vice-Governador dos demais estados: só o total do estado (FGV CPDOC)', disponivel: true, rota: '/1962/pe/governador', semLocais: true, semZonas: true,
     soCargos: ['governador', 'vice-governador', 'senador', 'deputado-federal', 'deputado-estadual'],
-    fonte: 'TRE-RS e TRE-ES (por município) e TRE-PE, Relatório Final das Eleições de 1962 (por zona eleitoral); FGV CPDOC, Banco de dados eleitorais do Brasil (org. Jairo Nicolau, digitado dos Dados Estatísticos do TSE; totais dos estados)',
+    cidadeMunicipal: [{ ...GUANABARA, niveis: ['zonas'], cargos: ['vice-governador'] }],
+    fonte: 'TRE-RS e TRE-ES (por município) e TRE-PE, Relatório Final das Eleições de 1962 (por zona eleitoral); Guanabara (Vice-Governador por zona): planilha "Rio de Janeiro - Municipal + Guanabara - Governo" do acervo (créditos: Politicando o Brasil); FGV CPDOC, Banco de dados eleitorais do Brasil (org. Jairo Nicolau, digitado dos Dados Estatísticos do TSE; totais dos estados)',
   },
   {
     ano: 1961, titulo: 'Eleição Municipal de 1961 em São Paulo', datas: '26 de março',
     cargos: 'Prefeito e Vice-Prefeito de São Paulo, por distrito/subdistrito da época (casados com os distritos atuais do IBGE)', disponivel: true,
-    rota: '/1961/sp/prefeito', soCargos: ['prefeito', 'vice-prefeito'], semLocais: true, cidadeMunicipal: { ...SAO_PAULO, niveis: ['bairros'] },
+    rota: '/1961/sp/prefeito', soCargos: ['prefeito', 'vice-prefeito'], semLocais: true, cidadeMunicipal: [{ ...SAO_PAULO, niveis: ['bairros'] }],
     fonte: `${FONTE_SP}; votos por distrito: livro "Voto é Memória"`,
   },
   {
@@ -212,14 +227,14 @@ export const ELEICOES: Eleicao[] = [
   {
     ano: 1957, titulo: 'Eleição Municipal de 1957 em São Paulo', datas: '21 de março',
     cargos: 'Prefeito e Vice-Prefeito de São Paulo, por zona eleitoral e distrito/subdistrito da época (casados com os distritos atuais do IBGE)', disponivel: true,
-    rota: '/1957/sp/prefeito', soCargos: ['prefeito', 'vice-prefeito'], semLocais: true, cidadeMunicipal: { ...SAO_PAULO, niveis: ['zonas', 'bairros'] },
+    rota: '/1957/sp/prefeito', soCargos: ['prefeito', 'vice-prefeito'], semLocais: true, cidadeMunicipal: [{ ...SAO_PAULO, niveis: ['zonas', 'bairros'] }],
     fonte: `${FONTE_SP}; votos por distrito: livro "Voto é Memória"`,
   },
   {
     ano: 1955, titulo: 'Eleições 1955', datas: '3 de outubro',
     cargos: 'Prefeito e Vice-Prefeito de São Paulo (eleição suplementar de 22 de maio, por zona eleitoral e subdistrito da época); Presidente e Vice-Presidente (todo o Brasil) e Governador (AL, MG, MT, PR e SC; MG por zona eleitoral; MA, PA e RN só o total do estado, da Wikipedia) e Vice-Governador (MG e MT; MG por zona eleitoral, MT por junta apuradora; SC só o total do estado, da Wikipedia); Paraíba: Governador, Vice-Governador (TRE-PB, por município); Vice-Governador dos demais estados: só o total do estado (FGV CPDOC)', disponivel: true, rota: '/1955/br/presidente', semLocais: true, semZonas: true,
     soCargos: ['presidente', 'vice-presidente', 'governador', 'vice-governador', 'prefeito', 'vice-prefeito'],
-    cidadeMunicipal: { ...SAO_PAULO, niveis: ['zonas', 'bairros'] },
+    cidadeMunicipal: [{ ...SAO_PAULO, niveis: ['zonas', 'bairros'] }],
     fonte: 'Acervo Sigoli.TSE (banco de dados de Presidente e Vice por município), TRE-MG (por zona eleitoral), TRE-PR e TRE-SC (por município); FGV CPDOC, Banco de dados eleitorais do Brasil (org. Jairo Nicolau, digitado dos Dados Estatísticos do TSE; totais dos estados)',
   },
   {
@@ -231,7 +246,7 @@ export const ELEICOES: Eleicao[] = [
   {
     ano: 1953, titulo: 'Eleição Municipal de 1953 em São Paulo', datas: '',
     cargos: 'Prefeito e Vice-Prefeito de São Paulo, por zona eleitoral e distrito/subdistrito da época (casados com os distritos atuais do IBGE)', disponivel: true,
-    rota: '/1953/sp/prefeito', soCargos: ['prefeito', 'vice-prefeito'], semLocais: true, cidadeMunicipal: { ...SAO_PAULO, niveis: ['zonas', 'bairros'] },
+    rota: '/1953/sp/prefeito', soCargos: ['prefeito', 'vice-prefeito'], semLocais: true, cidadeMunicipal: [{ ...SAO_PAULO, niveis: ['zonas', 'bairros'] }],
     fonte: `${FONTE_SP}; votos por distrito: livro "Voto é Memória"`,
   },
   {
@@ -506,9 +521,12 @@ export const anoMunicipal = (ano: number) => { const c = ELEICOES.find((e) => e.
 /** ano com eleição municipal (só ela, ou junto da geral: 1955, 1965 e 1988 têm o Prefeito de São Paulo) */
 export const anoComMunicipal = (ano: number) => !!ELEICOES.find((e) => e.ano === ano)?.soCargos?.includes('prefeito');
 
-/** eleição municipal antiga de uma cidade só (ADR 0099): a cidade e os níveis do ano, para os cargos municipais */
-export const cidadeHistorica = (ano: number, cargo?: string) =>
-  (!cargo || MUNICIPAIS.includes(cargo) ? ELEICOES.find((e) => e.ano === ano)?.cidadeMunicipal ?? null : null);
+/** eleição antiga de uma cidade só (ADR 0099, 0100): as cidades do ano (do cargo, se dado: os municipais, salvo `cargos`) */
+export const cidadesHistoricas = (ano: number, cargo?: string): CidadeHistorica[] =>
+  (ELEICOES.find((e) => e.ano === ano)?.cidadeMunicipal ?? []).filter((h) => !cargo || (h.cargos ?? MUNICIPAIS).includes(cargo));
+/** a cidade do ano no estado `abr` (sem `abr`: a primeira), para o cargo */
+export const cidadeHistorica = (ano: number, cargo?: string, abr?: string) =>
+  cidadesHistoricas(ano, cargo).find((h) => !abr || h.uf === abr) ?? null;
 
 /** o ano tem locais de votação (visão Locais na cidade) */
 export const temLocais = (ano: number, cargo?: string) => { const e = ELEICOES.find((x) => x.ano === ano); return !e?.semLocais && !(cargo && e?.semLocaisCargos?.includes(cargo)); };
@@ -517,8 +535,11 @@ export const temLocais = (ano: number, cargo?: string) => { const e = ELEICOES.f
 export const temZonas = (ano: number, cargo?: string, abr?: string) => {
   const e = ELEICOES.find((x) => x.ano === ano);
   // eleição municipal antiga de uma cidade (ADR 0099): a visão da cidade, se a fonte tiver zonas ou distritos
-  const h = cargo ? cidadeHistorica(ano, cargo) : null;
-  if (h) return h.niveis.length > 0 && (!abr || abr === h.uf);
+  const hs = cargo ? cidadesHistoricas(ano, cargo) : [];
+  if (hs.length && (MUNICIPAIS.includes(cargo!) || !abr || hs.some((h) => h.uf === abr))) {
+    const h = abr ? hs.find((x) => x.uf === abr) : hs[0];
+    return !!h && h.niveis.length > 0;
+  }
   if (e?.zonasSo) return (!cargo || e.zonasSo.cargos.includes(cargo)) && (!abr || e.zonasSo.ufs.includes(abr));
   return !e?.semZonas;
 };
