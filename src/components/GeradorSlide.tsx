@@ -54,7 +54,6 @@ export interface DadosSlide {
 export const SITE = 'https://sigoli-tse.dev-matheussigoli.workers.dev';
 type MapaSvg = { svg: string; w: number; h: number } | null;
 /** public/logos/filiacao.json: {país: {ano: {NOME DO CANDIDATO: {k: chave da logo no manifesto, s: sigla}}}} */
-type Filiacoes = Record<string, Record<string, Record<string, { k?: string; s?: string }>>>;
 /** foto escolhida no computador: arrastar (dx, dy em fração do quadro), zoom e fundo tirado (ADR 0073) */
 type Imagem = HTMLImageElement | HTMLCanvasElement;
 interface Foto { orig: HTMLImageElement; semFundo: HTMLCanvasElement | null; usarSemFundo: boolean; z: number; dx: number; dy: number; tirando?: boolean; erro?: boolean; /** veio da pasta de fotos (ADR 0092): o arquivo */ auto?: string }
@@ -109,9 +108,8 @@ function carregarImagem(src: string): Promise<HTMLImageElement | null> {
 }
 
 /** nome da pasta da logo: o mesmo de scripts/logos-pastas.py */
-export const pastaLogo = (s: string) => s.replace(/[<>:"/\\|?*]/g, '-').trim().replace(/\.+$/, '');
-/** a mesma chave em maiúsculas e com os espaços juntados («Coligação  Lula Presidente» = «COLIGAÇÃO LULA PRESIDENTE») */
-export const normalizarChave = (s: string) => pastaLogo(s).toUpperCase().replace(/\s+/g, ' ').trim();
+import { acharLogos, normalizarChave, pastaLogo } from '@/lib/logos';
+export { normalizarChave, pastaLogo };
 const chaveLogo = (c: { logo?: string; logoCol?: string }) => (c.logo || c.logoCol ? `${c.logo ?? ''}|${c.logoCol ?? ''}` : undefined);
 
 import { type ArquivoFoto, type Pasta, abrirSeletor, acharFoto, daAcervo, daLista, daPasta, guardarPasta, licenca, pastaGuardada, temSeletorDePasta } from '@/lib/pastaFotos';
@@ -176,41 +174,21 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
   useEffect(() => {
     let vivo = true;
     if (!dados.pais) return;
-    const json = (u: string) => fetch(u).then((r) => (r.ok ? r.json() : {})).catch(() => ({}));
-    Promise.all([json('/logos/manifest.json'), json('/logos/filiacao.json')]).then(async ([m, fil]: [Record<string, Record<string, [number, number | null, string][]>>, Filiacoes]) => {
-      const doPais = m[dados.pais!] ?? {};
-      const ano = parseInt(dados.ano, 10) || 9999;
+    (async () => {
       const r: Record<string, HTMLImageElement> = {};
-      // filiação do candidato na eleição (ADR 0079): quando a chave é o nome da pessoa, vale a logo do partido dela
-      const filDoAno = fil[dados.pais!]?.[String(ano)] ?? {};
-      const filiacao = (c: CandidatoSlide) => filDoAno[normalizarChave(c.logo ?? '')] ?? filDoAno[normalizarChave(c.nome)] ?? filDoAno[normalizarChave(c.partido ?? '')];
       const siglas: Record<string, string> = {};
-      // logo do período da eleição: «1982-1992» vale de 1982 a 1992; sem anos vale sempre; se cair num buraco entre
-      // períodos (eleição de 1988 e logos de 1982-1986 e 1990-1992), vale a mais próxima até 2 anos de distância
-      const escolher = (ls: [number, number | null, string][]) => {
-        const ok = ls.filter(([de, ate]) => de <= ano && (ate === null || ano <= ate));
-        if (ok.length) return ok[ok.length - 1][2];
-        const dist = (de: number, ate: number | null) => (ano < de ? de - ano : ate !== null && ano > ate ? ano - ate : 0);
-        const perto = ls.map((e) => [dist(e[0], e[1]), e] as const).filter(([d]) => d <= 2).sort((x, y) => x[0] - y[0])[0];
-        return perto?.[1][2];
-      };
-      await Promise.all(dados.cands.map(async (c) => {
+      const achadas = await acharLogos(dados.pais!, dados.ano, dados.cands);
+      await Promise.all(dados.cands.map(async (c, i) => {
         const k = chaveLogo(c);
         if (!k || r[k]) return;
-        // a logo da coligação, se houver, vale no lugar da do partido; as chaves também valem em maiúsculas (normalizadas)
-        const achar = (x?: string) => (x ? doPais[x] ?? doPais[normalizarChave(x)] : undefined);
-        const doCol = achar(c.logoCol);
-        const ls0 = (doCol && escolher(doCol) ? doCol : undefined) ?? achar(c.logo) ?? achar(pastaLogo(c.partido ?? ''));
-        const f = filiacao(c);
-        if (f?.s) siglas[k] = f.s;
-        const ls = (ls0 && escolher(ls0) ? ls0 : undefined) ?? achar(f?.k) ?? [];
-        const a = escolher(ls);
-        if (!a) return;
-        const im = await carregarImagem(`/logos/${dados.pais}/${encodeURIComponent(a)}`);
+        if (achadas[i]?.sigla) siglas[k] = achadas[i].sigla!;
+        const u = achadas[i]?.url;
+        if (!u) return;
+        const im = await carregarImagem(u);
         if (im) r[k] = im;
       }));
       if (vivo) { setLogos(r); setSiglasFil(siglas); }
-    });
+    })();
     return () => { vivo = false; };
   }, [dados]);
   const fM = montserrat.style.fontFamily, fD = dmSans.style.fontFamily;

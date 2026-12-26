@@ -119,7 +119,7 @@ Gerado por `scripts/lacunas.py`. «Por município»: tem o mapa por município; 
 | Cargo | Por município | Só o total | Sem dados |
 |---|---|---|---|
 | Governador | BA, CE, ES, MA, MG, MS, MT, PB, PE, RJ, RS, SE, SP | AC, AL, AM, GO, PA, PI, PR, RN, RO, SC | — |
-| Senador | CE, MS, PB, PE, RS | — | AC, AL, AM, BA, ES, GO, MA, MG, MT, PA, PI, PR, RJ, RN, RO, SC, SE, SP |
+| Senador | CE, MG, MS, PB, PE, RS | — | AC, AL, AM, BA, ES, GO, MA, MT, PA, PI, PR, RJ, RN, RO, SC, SE, SP |
 | Deputado Federal | CE, RS | — | — |
 | Deputado Estadual | CE | — | — |
 
@@ -134,6 +134,6 @@ Gerado por `scripts/lacunas.py`. «Por município»: tem o mapa por município; 
 | Cargo | Por município | Só o total | Sem dados |
 |---|---|---|---|
 | Governador | AC, BA, CE, ES, GO, MA, MG, MS, MT, PA, PB, RJ, RN, RO, RS, SP | AL, AM, AP, PE, PI, PR, RR, SC, SE, TO | DF |
-| Senador | BA, CE, ES, MA, MS, PA, PB, PE, RN, RO, RS | — | AC, AL, AM, AP, DF, GO, MG, MT, PI, PR, RJ, RR, SC, SE, SP, TO |
+| Senador | BA, CE, ES, MA, MG, MS, PA, PB, PE, RN, RO, RS | — | AC, AL, AM, AP, DF, GO, MT, PI, PR, RJ, RR, SC, SE, SP, TO |
 | Deputado Federal | CE, MS, RN, RO, RS | — | — |
 | Deputado Estadual | CE, MS, RN, RO, RS | — | — |

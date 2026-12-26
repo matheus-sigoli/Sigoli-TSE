@@ -205,6 +205,9 @@ button, a, select, input { touch-action: manipulation; -webkit-tap-highlight-col
   font-variation-settings: 'wdth' 72; box-shadow: inset 0 0 0 2px rgb(255 255 255 / 0.12);
 }
 /* número do candidato dentro do círculo: diminui conforme a quantidade de dígitos */
+/* logo do partido no lugar do número (ADR 0096): contorno na cor do partido por fora do contorno branco da logo */
+.avatar-logo { background: #fff; box-shadow: 0 0 0 3px var(--cor); overflow: hidden; padding: 0; }
+.avatar-logo img { width: 100%; height: 100%; object-fit: contain; border-radius: 50%; display: block; }
 .avatar[data-digitos='3'] { font-size: 0.9375rem; }
 .avatar[data-digitos='4'] { font-size: 0.8125rem; font-variation-settings: 'wdth' 62; }
 .avatar[data-digitos='5'] { font-size: 0.6875rem; font-variation-settings: 'wdth' 58; }
