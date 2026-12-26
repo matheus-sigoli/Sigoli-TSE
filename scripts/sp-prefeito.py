@@ -14,10 +14,10 @@ Saída (só arquivos novos, poucos, no Worker de dados):
 Áreas: os distritos/subdistritos da época são casados com os 96 distritos atuais do IBGE (Censo 2022, a malha de
 bairros da cidade) pelo nome; sem o nome, pelo bairro dos locais de votação de 2024 com esse nome (o distrito com
 mais eleitores), desde que caia na zona da época. Unidades que caem no mesmo distrito são somadas numa área só.
-Zonas de 1953–1957: a união dos distritos dos seus subdistritos. Zonas de 1985–1992: os polígonos das zonas de 1994
-(as mais antigas do site, mesma numeração).
+Zonas de 1953–1957: a união dos distritos dos seus subdistritos. Zonas de 1985–1992: a malha da época do acervo
+("Malha SP (1985 a 1992).svg", Politicando o Brasil), georreferenciada (scripts/malha_svg.py, ADR 0100).
 
-Uso: python3 scripts/sp-prefeito.py
+Uso: python3 scripts/sp-prefeito.py --svg ".../Acervo de Mapas - Governador/Resultado/PBR"  (zonas de 1985–1992, ADR 0100)
 """
 import collections, json, os, re, shutil, sys, unicodedata
 from shapely.geometry import Polygon
@@ -457,7 +457,7 @@ def processar(chave):
                     confere(f'{z["n"]}ª zona = soma dos seus distritos', somar([u['regs'][k] for u in unidades if u['zona'] == z['nome']]), z['regs'][k], cands)
                 else:
                     nomes[zid] = f'Zona {z["n"]} ({z["nome"]})'
-                    notas[zid] = f'{z["n"]}ª Zona Eleitoral ({z["nome"]}). Área no mapa: a zona {z["n"]} com os limites de 1994 (não os da época).'
+                    notas[zid] = f'{z["n"]}ª Zona Eleitoral ({z["nome"]}). Área no mapa: a zona {z["n"]} como desenhada na malha das zonas de 1985 a 1992 do acervo (Politicando o Brasil), ajustada ao contorno do município.'
                     if ano == '1985':
                         confere(f'zona {z["n"]} = soma dos seus distritos', somar([u['regs'][k] for u in unidades if num_zona.get(u['zona']) == z['n']]), z['regs'][k], cands)
             soma_z = somar([z['regs'][k] for z in zonas])
@@ -508,10 +508,11 @@ def processar(chave):
                     (fora if x == OSASCO else a)[x] = f'{SP}-{zn}'
                 desc['zonas'] = {'base': 'distritos', 'a': a, **({'fora': fora} if fora else {})}
             else:
-                desc['zonas'] = {'base': 'zonas-1994', 'a': {f'{SP}-{z["n"]}': f'{SP}-{z["n"]}' for z in zonas if z['n'] in Z94}}
-                faltam = [z['n'] for z in zonas if z['n'] not in Z94]
-                depois = sorted(set(Z94) - {z['n'] for z in zonas}, key=int)
-                log(f'  zonas sem polígono de 1994: {faltam or "nenhuma"}; zonas de 1994 que ainda não existiam (sem cor): {depois}')
+                # zonas de 1985–1992: a malha da época do acervo (SVG, ADR 0100)
+                topo, ids = zonas_svg()
+                desc['zonas'] = {'base': 'propria', 'topo': topo, 'a': {i: i for i in ids}}
+                faltam = [z['n'] for z in zonas if f'{SP}-{z["n"]}' not in ids]
+                log(f'  zonas sem desenho na malha de 1985–1992: {faltam or "nenhuma"}')
         desc['malha'] = MALHA[ano]
         gravar(f'public/geo/{ano}/cidade/{SP}.json', desc)
 
@@ -526,10 +527,52 @@ MALHA = {
     '1955': 'distritos do IBGE (Censo 2022) casados com os subdistritos de 1955 pelo nome; zonas de 1955 desenhadas como a união dos distritos dos seus subdistritos',
     '1957': 'distritos do IBGE (Censo 2022) casados com os subdistritos de 1957 pelo nome; zonas de 1957 desenhadas como a união dos distritos dos seus subdistritos',
     '1961': 'distritos do IBGE (Censo 2022) casados com os subdistritos de 1961 pelo nome',
-    '1985': 'distritos do IBGE (Censo 2022) casados com os distritos/subdistritos de 1985 pelo nome; zonas desenhadas com as áreas das zonas de 1994 do site, posteriores à eleição (as zonas 371 a 376 ainda não existiam)',
-    '1988': 'zonas desenhadas com as áreas das zonas de 1994 do site, posteriores à eleição (as zonas 371 a 376 ainda não existiam)',
-    '1992': 'zonas desenhadas com as áreas das zonas de 1994 do site, posteriores à eleição (as zonas 371 a 376 ainda não existiam)',
+    '1985': 'distritos do IBGE (Censo 2022) casados com os distritos/subdistritos de 1985 pelo nome; zonas eleitorais de 1985 a 1992 da malha da época do acervo (Politicando o Brasil), ajustada ao contorno do município (IBGE)',
+    '1988': 'zonas eleitorais de 1985 a 1992 da malha da época do acervo (Politicando o Brasil), ajustada ao contorno do município (IBGE)',
+    '1992': 'zonas eleitorais de 1985 a 1992 da malha da época do acervo (Politicando o Brasil), ajustada ao contorno do município (IBGE)',
 }
+
+
+SVG_SP = None  # pasta dos SVG do acervo (--svg)
+_zonas_svg = None
+
+
+def zonas_svg():
+    """zonas de 1985–1992 da "Malha SP (1985 a 1992).svg" (acervo, Politicando o Brasil), georreferenciadas (ADR 0100).
+    O SVG (vetorizado de uma imagem) não tem ids nem números: cada polígono fica com o número da zona de 1994 (mesma
+    numeração; 371 a 376 ainda não existiam) com que mais se sobrepõe, numa atribuição um a um (húngaro)."""
+    global _zonas_svg
+    if _zonas_svg:
+        return _zonas_svg
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from malha_svg import contorno_municipio, georreferenciar, ler_svg, topologia
+    from scipy.optimize import linear_sum_assignment
+    if not SVG_SP:
+        sys.exit('faltou --svg (pasta com "Malha SP (1985 a 1992).svg")')
+    ps = [g for _, _, cor, g in ler_svg(os.path.join(SVG_SP, 'Malha SP (1985 a 1992).svg')) if cor != '#fefefe' and not g.is_empty]
+    geo, rel = georreferenciar({f'p{i}': g for i, g in enumerate(ps)}, contorno_municipio('sp', SP))
+    numeros = sorted({z for z in Z94 if not 371 <= int(z) <= 376}, key=int)
+    ks = list(geo)
+    custo = [[-geo[k].intersection(Z94[n]).area for n in numeros] for k in ks]
+    li, co = linear_sum_assignment(custo)
+    out = {}
+    log(f'===== malha das zonas de 1985–1992 ("Malha SP (1985 a 1992).svg"): {len(ks)} polígonos, {len(numeros)} zonas;'
+        f' IoU do desenho ajustado com o contorno {rel["iou"]:.3f} (pela caixa {rel["iou_caixa"]:.3f}); frestas repartidas {100 * rel["fresta"]:.1f}% da área')
+    for i, j in zip(li, co):
+        k, n = ks[i], numeros[j]
+        g = geo[k]
+        f = g.intersection(Z94[n]).area / g.area
+        if f < 0.5:
+            log(f'  zona {n}: só {round(100 * f)}% do desenho cai na zona {n} de 1994')
+        out[f'{SP}-{n}'] = g
+    sobra = [ks[i] for i in range(len(ks)) if i not in set(li)]
+    if sobra:
+        log(f'  polígonos sem zona: {sobra}')
+    medias = sorted(geo[ks[i]].intersection(Z94[numeros[j]]).area / geo[ks[i]].area for i, j in zip(li, co))
+    log(f'  parte de cada desenho que cai na zona de mesmo número de 1994: mínimo {round(100 * medias[0])}%, mediana {round(100 * medias[len(medias) // 2])}%')
+    topo = topologia([(k, g, {'id': k, 'ibge': SP, 'zona': k.split('-')[1]}) for k, g in sorted(out.items(), key=lambda x: int(x[0].split('-')[1]))], 'zonas')
+    _zonas_svg = (topo, set(out))
+    return _zonas_svg
 
 
 def ano_1965():
@@ -565,6 +608,8 @@ def ano_1965():
 
 
 if __name__ == '__main__':
+    if '--svg' in sys.argv:
+        SVG_SP = sys.argv[sys.argv.index('--svg') + 1]
     for chave in ANOS:
         processar(chave)
     ano_1965()

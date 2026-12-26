@@ -4,10 +4,10 @@ import { memo, useDeferredValue, useEffect, useId, useMemo, useRef, useState } f
 import { FAIXAS_LEGENDA, type Faixas } from '@/lib/cores';
 import type { Local, Malha, Nivel, Regioes, TipoRegiao } from '@/lib/dados';
 import { CONTINENTES, REGIOES_PAIS, continentesDe, regioesDoPais } from '@/lib/dados';
-import { UFS, abrangenciaValida, type Cargo, type Municipio } from '@/lib/dominio';
+import { UFS, UFS_EXTINTAS, abrangenciaValida, type Cargo, type Municipio } from '@/lib/dominio';
 import type { Linha } from '@/lib/resultados';
 import { semAcento, titulo } from '@/lib/formato';
-import { ELEICOES, cidadeHistorica, temLocais, temZonas } from '@/lib/anos';
+import { ELEICOES, cidadeHistorica, cidadesHistoricas, temLocais, temZonas } from '@/lib/anos';
 import SeletorAno from './SeletorAno';
 import SeletorEstados from './SeletorEstados';
 import SeletorPais from './SeletorPais';
@@ -152,8 +152,12 @@ function Filtros(p: Props) {
   const comRegiao = !!(p.regiaoSelecionada || p.cidadesEscolhidas) && !p.cidade && temLocais(p.ano, p.cargo.slug) && !p.cargo.municipal;
   // eleição municipal: no estado só municípios; zonas, bairros e locais na visão da cidade
   // estado (com ou sem região): Municípios | Zonas | Locais nos anos com locais de votação (ADR 0025)
-  // eleição municipal antiga de uma cidade (ADR 0099): só os níveis da fonte; "Bairros" são os distritos da época
-  const historica = p.cargo.municipal ? cidadeHistorica(p.ano, p.cargo.slug) : null;
+  // eleição antiga de uma cidade (ADR 0099, 0100): só os níveis da fonte; "Bairros" são os distritos da época
+  const historica = cidadeHistorica(p.ano, p.cargo.slug, p.abr);
+  // cargo municipal: só os estados das cidades do ano; UF extinta (Guanabara) com cidade no ano e cargo: entra na lista
+  const ufsHistoricas = cidadesHistoricas(p.ano, p.cargo.slug).map((h) => h.uf);
+  const soUfsHistoricas = p.cargo.municipal && ufsHistoricas.length > 0;
+  const extintas = Object.entries(UFS_EXTINTAS).filter(([uf]) => ufsHistoricas.includes(uf));
   const niveis = p.cidade && historica ? NIVEIS_CIDADE.filter((x) => (historica.niveis as Nivel[]).includes(x.n)).map((x) => (x.n === 'bairros' ? { ...x, rotulo: 'Distritos' } : x))
     : p.cidade ? NIVEIS_CIDADE.filter((x) => x.n === 'zonas' || temLocais(p.ano, p.cargo.slug)) : p.cargo.municipal ? [] : temLocais(p.ano, p.cargo.slug) ? (comRegiao ? NIVEIS_REGIAO_BAIRROS : NIVEIS_REGIAO) : NIVEIS_ESTADO;
 
@@ -177,8 +181,8 @@ function Filtros(p: Props) {
       <div className="campo campo-onde">
         <label htmlFor={idAbr}>Onde</label>
         <select id={idAbr} className="select" value={p.abr.includes('+') ? 'br' : p.abr} onChange={(e) => p.aoMudarAbrangencia(e.target.value)}>
-          {historica ? null : <option value="br">Brasil</option>}
-          {UFS_ORDENADAS.filter(([uf]) => abrangenciaValida(uf, p.cargo) && !p.detalheEstado?.fixo && (!historica || uf === historica.uf)).map(([uf, nome]) => <option key={uf} value={uf}>{nome}</option>)}
+          {soUfsHistoricas ? null : <option value="br">Brasil</option>}
+          {[...UFS_ORDENADAS, ...extintas].sort((a, b) => a[1].localeCompare(b[1], 'pt')).filter(([uf]) => abrangenciaValida(uf, p.cargo) && !p.detalheEstado?.fixo && (!soUfsHistoricas || ufsHistoricas.includes(uf))).map(([uf, nome]) => <option key={uf} value={uf}>{nome}</option>)}
           {p.cargo.slug === 'presidente' && !p.detalheEstado?.fixo ? <option value="exterior">Exterior</option> : null}
         </select>
         {p.estadosJuntos ? (
@@ -228,7 +232,7 @@ function Filtros(p: Props) {
           ) : null}
           <p className="marca-sub dica-nivel" style={{ marginTop: 6 }}>
             {p.cidade && historica ? (p.nivel === 'zonas'
-              ? `Zonas eleitorais de ${p.ano}. Clique numa zona para ver o resultado e o que ela reunia.`
+              ? `Zonas eleitorais de ${p.ano}${historica.uf === 'gb' ? ' (a Guanabara era só a cidade do Rio)' : ''}. Clique numa zona para ver o resultado e o que ela reunia.`
               : `Distritos e subdistritos de ${p.ano}, desenhados com os distritos atuais do IBGE (os que caem no mesmo distrito aparecem somados). Clique numa área para ver o resultado.`)
               : p.cidade ? DICA_CIDADE[p.nivel]
               : comRegiao && p.nivel === 'locais' ? `Todos os locais de votação ${p.cidadesEscolhidas ? 'das cidades escolhidas' : 'da região'} num mapa só. Clique num local para ver o resultado dele.`

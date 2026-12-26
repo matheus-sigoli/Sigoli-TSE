@@ -46,7 +46,8 @@ O que cada aba traz:
     cidade, sem área no mapa; a lista está em `data/sp-prefeito/conferencia.txt`.
   - zonas de 1953–1957 (6 zonas que eram grupos de subdistritos, sem relação com as zonas 1–6 de hoje): a união dos
     distritos dos seus subdistritos.
-  - zonas de 1985–1992: os polígonos das zonas de 1994 (as mais antigas do site, mesma numeração, elas mesmas refeitas do desenho de 1998 pela ADR 0097; o rodapé diz que são posteriores à eleição). As
+  - zonas de 1985–1992 (**substituído pela ADR 0100**: agora a malha das zonas da época do acervo, "Malha SP (1985 a
+    1992).svg"): os polígonos das zonas de 1994 (as mais antigas do site, mesma numeração, elas mesmas refeitas do desenho de 1998 pela ADR 0097; o rodapé diz que são posteriores à eleição). As
     zonas 371 a 376, criadas depois de 1992, ficam sem cor.
 - Dados reproduzíveis: as abas da planilha estão em `data/sp-prefeito/*.json` e `scripts/sp-prefeito.py` gera tudo e
   a conferência.

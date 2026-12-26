@@ -354,17 +354,24 @@
   zona 353 = soma dos seus distritos: confere
   soma das zonas = total: confere
   total da cidade (planilha): Jânio Quadros 1572260, Fernando Henrique 1431175, Eduardo Suplicy 827452, Francisco Rossi 68305, Ana Rosa Tenente 45068, Pedro Geraldo Costa 27887, Antônio Fernandes 8107, Ruy Côdo 4612, José Maria Eymael 4578, Armando Corrêa 4187, Rivailde Ovídio 4066; t=[4843368, 4190041, 653327, 3997697, 37575, 154769]
-  zonas sem polígono de 1994: nenhuma; zonas de 1994 que ainda não existiam (sem cor): ['371', '372', '373', '374', '375', '376']
+===== malha das zonas de 1985–1992 ("Malha SP (1985 a 1992).svg"): 35 polígonos, 35 zonas; IoU do desenho ajustado com o contorno 0.945 (pela caixa 0.943); frestas repartidas 5.2% da área
+  zona 327: só 21% do desenho cai na zona 327 de 1994
+  zona 346: só 38% do desenho cai na zona 346 de 1994
+  zona 259: só 40% do desenho cai na zona 259 de 1994
+  zona 328: só 40% do desenho cai na zona 328 de 1994
+  zona 280: só 8% do desenho cai na zona 280 de 1994
+  parte de cada desenho que cai na zona de mesmo número de 1994: mínimo 8%, mediana 82%
+  zonas sem desenho na malha de 1985–1992: nenhuma
 ===== 1988 — 0 distritos/subdistritos, 35 zonas
   -- prefeito, 1º turno
   soma das zonas = total: confere
   total da cidade (planilha): Luiza Erundina 1534592, Paulo Maluf 1257495, João Leiva 728874, José Serra 287345, João Mellão Neto 277281, Marco Mastrobuono 35225, José Maria Eymael 22667, Marco Antônio Caldas 5320, Luiz Pacces Filho 5170, Luiz Paulino 4953, Armando Corrêa 4251, José Galico 3723, Airton Soares 3342, Walter Zigrossi 2296; t=[5527930, 5142802, 385128, 4172534, 663384, 306884]
-  zonas sem polígono de 1994: nenhuma; zonas de 1994 que ainda não existiam (sem cor): ['371', '372', '373', '374', '375', '376']
+  zonas sem desenho na malha de 1985–1992: nenhuma
 ===== 1992-1 — 0 distritos/subdistritos, 35 zonas
   -- prefeito, 1º turno
   soma das zonas = total: confere
   total da cidade (planilha): Paulo Maluf 2036776, Eduardo Suplicy 1279231, Aloysio Nunes 537930, Fábio Feldmann 243097, José Maria Eymael 27627, Valmor Bolan 16245, Marcilio Duarte 12680, Antônio Belini 8859, José Vieira 7035; t=[6149253, 5465375, 683878, 4169480, 686126, 609769]
-  zonas sem polígono de 1994: nenhuma; zonas de 1994 que ainda não existiam (sem cor): ['371', '372', '373', '374', '375', '376']
+  zonas sem desenho na malha de 1985–1992: nenhuma
 ===== 1992-2 — 0 distritos/subdistritos, 35 zonas
   -- prefeito, 2º turno
   soma das zonas = total: confere

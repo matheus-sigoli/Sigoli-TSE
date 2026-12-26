@@ -82,7 +82,7 @@ const somaT = (a: Totais, b: Totais) => { for (let i = 0; i < 6; i++) a[i] += b[
 export function chavesDaAbrangencia(arq: ArquivoResultado, abr: string, ano?: number): string[] {
   const todas = Object.keys(arq.mun);
   // arquivo de uma cidade (eleição municipal): zonas, bairros e locais dela (os locais têm o código do TSE)
-  if (abr === 'br' || abr === 'exterior' || arq.abr === abr || (arq.municipal && arq.uf === abr)) return todas;
+  if (abr === 'br' || abr === 'exterior' || arq.abr === abr || (!!arq.uf && arq.uf === abr)) return todas;
   // vários estados juntos ("sp+rj")
   if (abr.includes('+')) { const ufs = new Set(abr.split('+')); return todas.filter((k) => ufs.has(ufDoIbge(k, ano)) || !/^\d{7}$/.test(k)); }
   return todas.filter((k) => ufDoIbge(k, ano) === abr);
@@ -111,7 +111,7 @@ function visaoCompleta(
   const prop = arq.tipo === 'prop';
   const chavesTela = chavesDaAbrangencia(arq, recorte.abr, recorte.ano);
   const chavesRecorte = recorte.municipios ? chavesTela.filter((k) => recorte.municipios!.has(k)) : chavesTela;
-  const usaTotalOficial = !recorte.municipios && (arq.abr === recorte.abr || (recorte.abr === 'exterior' && arq.abr === 'zz') || (!!arq.municipal && arq.uf === recorte.abr));
+  const usaTotalOficial = !recorte.municipios && (arq.abr === recorte.abr || (recorte.abr === 'exterior' && arq.abr === 'zz') || (!!arq.uf && arq.uf === recorte.abr));
   // eleição municipal, arquivo do estado: cada candidato disputa só a sua cidade (o % é sobre os válidos dela)
   const porCidade = !!arq.municipal && !arq.uf;
   const nomeCidade = porCidade && municipios ? new Map(municipios.map((m) => [m.ibge, m.nome])) : null;

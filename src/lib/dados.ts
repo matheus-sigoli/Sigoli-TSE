@@ -4,8 +4,8 @@
  * deduplicação de requisições em andamento.
  */
 import { useEffect, useState } from 'react';
-import { cargoPorSlug, type Arquivo, type ArquivoResultado, type CargoSlug, type Municipio, type Partido, type Turno } from './dominio';
-import { cidadeHistorica } from './anos';
+import { UFS_EXTINTAS, cargoPorSlug, type Arquivo, type ArquivoResultado, type CargoSlug, type Municipio, type Partido, type Turno } from './dominio';
+import { cidadeHistorica, cidadesHistoricas } from './anos';
 import { ufDoIbge } from './resultados';
 import { caixaGeo } from './projecao';
 import polygonClipping from 'polygon-clipping';
@@ -24,7 +24,7 @@ export class ArquivoAusente extends Error {
 const BASE_DADOS = process.env.NEXT_PUBLIC_DADOS_URL ?? '';
 /** eleições municipais (um arquivo por cidade): Worker próprio, para não passar do limite de arquivos do outro */
 const BASE_MUNICIPAL = process.env.NEXT_PUBLIC_DADOS_MUNICIPAL_URL ?? BASE_DADOS;
-const MUNICIPAL = /^\/(data|geo)\/(1996|2000|2004|2008|2012|2016|2020|2024)\//;
+const MUNICIPAL = /^\/(data|geo)\/(2000|2004|2008|2012|2016|2020|2024)\//;
 /** cada ano municipal tem o seu Worker (≈11 mil arquivos por ano): sigoli-tse-municipal (2024) e sigoli-tse-municipal-{ano} */
 const baseMunicipal = (url: string) => {
   const ano = MUNICIPAL.exec(url)?.[2];
@@ -124,7 +124,10 @@ async function urlMalha(abr: string, ano: number) {
 export type Malha = { municipios: GeoJSON.FeatureCollection; linhas: GeoJSON.FeatureCollection; bbox: [number, number, number, number] };
 
 const malhas = new Map<string, Promise<Malha>>();
+const MALHA_DA_EXTINTA: Record<string, string> = { gb: 'rj' };
 export function buscarMalha(abr: string, ano = 2026): Promise<Malha> {
+  // UF extinta (a Guanabara, ADR 0100): a malha do estado de hoje que a contém
+  if (abr in UFS_EXTINTAS) return buscarMalha(MALHA_DA_EXTINTA[abr], ano);
   const k = `${ano}:${abr}`;
   let p = malhas.get(k);
   if (!p && ehComposta(abr)) {
@@ -199,7 +202,8 @@ export const lerNivel = (s: string | null, abr: string, cidade: boolean, regiao 
 export const urlResultadoNivel = (ano: number, cargo: CargoSlug, turno: Turno, abr: string, nivel: NivelArquivo, cid?: string | null) =>
   nivel === 'estados' ? `/data/${ano}/${cargo}/${turno}/estados.json`
     : nivel === 'municipios' ? urlResultadoParaTela(ano, cargo, turno, abr)
-    : cargoPorSlug(cargo)?.municipal && cid ? `/data/${ano}/${cargo}/${turno}/cidade/${cid}.json`
+    // eleição antiga de uma cidade só (ADR 0099, 0100: também o Governador da Guanabara): o arquivo da cidade
+    : (cargoPorSlug(cargo)?.municipal || cidadeHistorica(ano, cargo, abr)) && cid ? `/data/${ano}/${cargo}/${turno}/cidade/${cid}.json`
       : `/data/${ano}/${cargo}/${turno}/${nivel}/${abr}.json`;
 
 export const useResultado = (ano: number, cargo: CargoSlug, turno: Turno, abr: string, nivel: NivelArquivo = 'municipios', cid?: string | null) => {
@@ -388,14 +392,15 @@ function trocarIds(fc: GeoJSON.FeatureCollection, troca: TrocaAreas): GeoJSON.Fe
   };
 }
 
-/** como montar as áreas de uma eleição municipal antiga (scripts/sp-prefeito.py): polígono da base → unidade da época */
-type DescArea = { base: 'distritos' | 'zonas-1994'; a: Record<string, string>; fora?: Record<string, string> };
+/** como montar as áreas de uma eleição municipal antiga (scripts/sp-prefeito.py, scripts/rj-guanabara.py): polígono da
+ *  base → unidade da época; `propria`: os polígonos vêm no próprio arquivo (`topo`, malha da época do acervo, ADR 0100) */
+type DescArea = { base: 'distritos' | 'zonas-1994' | 'propria'; a: Record<string, string>; fora?: Record<string, string>; topo?: Topology };
 type DescCidade = { zonas?: DescArea; bairros?: DescArea };
 
 const cidadesCache = new Map<string, Promise<MalhaCidade>>();
 function buscarMalhaCidade(ano: number, ufPedida: string, ibge: string, nivel: 'zonas' | 'bairros' | 'locais'): Promise<MalhaCidade> {
-  // vários estados juntos: a cidade é do estado dela
-  const uf = ehComposta(ufPedida) ? ufDoIbge(ibge) : ufPedida;
+  // vários estados juntos: a cidade é do estado dela; a Guanabara (UF extinta, ADR 0100): a cidade do Rio, na malha do RJ
+  const uf = ehComposta(ufPedida) || ufPedida in UFS_EXTINTAS ? ufDoIbge(ibge) : ufPedida;
   const k = `${ano}:${uf}:${ibge}:${nivel}`;
   let p = cidadesCache.get(k);
   if (!p) {
@@ -408,11 +413,12 @@ function buscarMalhaCidade(ano: number, ufPedida: string, ibge: string, nivel: '
       let areas = VAZIA, linhas = VAZIA, pontos = VAZIA;
       // eleição municipal antiga de uma cidade (ADR 0099): zonas e distritos da época montados com as malhas que o site
       // já tem (distritos do IBGE de 2022, zonas de 1994, um município vizinho que era distrito da cidade)
-      const hist = cidadeHistorica(ano);
-      if (hist && hist.ibge === ibge && nivel !== 'locais' && hist.niveis.includes(nivel)) {
+      const hist = cidadesHistoricas(ano).find((h) => h.ibge === ibge);
+      if (hist && nivel !== 'locais' && hist.niveis.includes(nivel)) {
         const desc = (await buscar<DescCidade>(`/geo/${ano}/cidade/${ibge}.json`))[nivel];
         if (desc) {
-          let base = desc.base === 'distritos' ? await bairrosIbge()
+          let base = desc.base === 'propria' ? toGeoJSON(desc.topo!, 'zonas')
+            : desc.base === 'distritos' ? await bairrosIbge()
             : { type: 'FeatureCollection' as const, features: toGeoJSON(await buscar<Topology>(`/geo/1994/zonas-cidade/${uf}.json`), 'zonas').features.filter((f) => String(f.properties?.ibge) === ibge) };
           if (desc.fora) {
             const atual = await buscarMalha(uf, 2026);
