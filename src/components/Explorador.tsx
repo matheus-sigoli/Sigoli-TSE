@@ -100,7 +100,7 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
   const nivelUrl = lerNivel(params.get('nivel'), abr, !!cid, !cid && comZonas, !cid && comZonas && !!(reg || cidsParam));
   // ano sem locais (1998): a cidade abre por zonas (sem locais, sem bairros)
   // eleição municipal: no estado só há municípios (zonas, bairros e locais ficam na visão da cidade, arquivo da cidade)
-  const nivel: Nivel = !comZonas || (cargo.municipal && !cid) ? 'municipios' : (nivelUrl === 'locais' || nivelUrl === 'bairros') && !temLocais(ano) ? (cid ? 'zonas' : 'municipios') : nivelUrl;
+  const nivel: Nivel = !comZonas || (cargo.municipal && !cid) ? 'municipios' : (nivelUrl === 'locais' || nivelUrl === 'bairros') && !temLocais(ano, cargo.slug) ? (cid ? 'zonas' : 'municipios') : nivelUrl;
   // micro ou mesorregião vista por locais de votação: os locais de todas as cidades dela num mapa só
   // locais de votação sem a cidade aberta: o estado inteiro ou a região escolhida (ADR 0025)
   const regiaoLocais = !cid && nivel === 'locais' && abr !== 'br' && abr !== 'exterior';
@@ -856,7 +856,7 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
   // só os locais de votação deles; filtro por bairro ligado → voltar a todos os locais
   const acoesSelecao = useMemo(() => {
     const a: { rotulo: string; detalhe?: string; acao: () => void }[] = [];
-    if (cargo.municipal || abr === 'br' || abr === 'exterior' || !comZonas || !temLocais(ano)) return a;
+    if (cargo.municipal || abr === 'br' || abr === 'exterior' || !comZonas || !temLocais(ano, cargo.slug)) return a;
     if (!cid && nivel === 'municipios' && multi) {
       const cids = selecao.join(',');
       a.push({ rotulo: `Ver estas ${selecao.length} cidades por bairros`, detalhe: 'os bairros de todas elas num mapa só', acao: () => atualizarBusca({ cids, reg: null, mun: null, bai: null, foco: null, nivel: 'bairros' }) });
@@ -888,8 +888,8 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
         regiaoSelecionada={reg}
         estadosJuntos={abrRota === 'br' && !cargo.municipal && !soUf ? {
           valor: composta ? new Set(ufsJuntos) : null,
-          nivelFino: temLocais(ano) ? 'local de votação' : 'município',
-          aoAplicar: (ids) => atualizarBusca({ ufs: ids ? ids.join(',') : null, nivel: ids && temLocais(ano) ? 'locais' : null, mun: null, reg: null, det: null, foco: null }),
+          nivelFino: temLocais(ano, cargo.slug) ? 'local de votação' : 'município',
+          aoAplicar: (ids) => atualizarBusca({ ufs: ids ? ids.join(',') : null, nivel: ids && temLocais(ano, cargo.slug) ? 'locais' : null, mun: null, reg: null, det: null, foco: null }),
         } : null}
         regioesPais={(abr === 'br' && !cid && nivel === 'municipios' && !!resultado.dados && (porEstado || !resultado.dados.resumo)) || (abr === 'exterior' && !!resultado.dados)}
         detalheEstado={abr === 'br' && !cargo.municipal ? { ativo: porEstado, fixo: soUf, aoMudar: (v) => atualizarBusca({ det: v ? 'uf' : null, mun: null, foco: null }) } : null}
