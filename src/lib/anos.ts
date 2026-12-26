@@ -19,6 +19,8 @@ export interface Eleicao {
   semPresidente?: boolean;
   /** sem zona eleitoral nos dados do TSE (1994: NR_ZONA = -3): só a visão por municípios */
   semZonas?: boolean;
+  /** as áreas das zonas não são do próprio ano (ADR 0097): de que ano são os limites, dito no rodapé do mapa */
+  zonasDe?: string;
   /** zonas só para estes cargos e UFs (1994: a votação por seção só tem Presidente, de 17 UFs) */
   zonasSo?: { cargos: string[]; ufs: string[] };
   /** só estes cargos (1989: eleição só de Presidente) */
@@ -90,10 +92,12 @@ export const ELEICOES: Eleicao[] = [
   {
     ano: 1998, titulo: 'Eleições Gerais 1998', datas: '4 e 25 de outubro',
     cargos: 'Presidente, Governador, Senador, Deputados (Governador, Senador e Deputados também por bairro e local de votação: seção de 1998 no local em que votou em 2002; Presidente só até a zona eleitoral)', disponivel: true, rota: '/1998/br/presidente', semLocaisCargos: ['presidente'],
+    zonasDe: 'locais de 1998 nos endereços de 2002',
   },
   {
     ano: 1994, titulo: 'Eleições Gerais 1994', datas: '3 de outubro e 15 de novembro',
-    cargos: 'Presidente, Governador, Senador, Deputados', disponivel: true, rota: '/1994/br/presidente', semLocais: true,
+    cargos: 'Presidente, Governador, Senador, Deputados (Presidente também por zona eleitoral, em 17 UFs, com os limites das zonas de 1998)', disponivel: true, rota: '/1994/br/presidente', semLocais: true,
+    zonasDe: 'limites das zonas de 1998; cidade sem zona desenhada, pelo contorno do município',
     zonasSo: { cargos: ['presidente'], ufs: ['ac', 'al', 'am', 'ap', 'ba', 'go', 'ma', 'ms', 'pb', 'pe', 'pi', 'ro', 'rs', 'sc', 'se', 'sp', 'to'] },
   },
   {
@@ -339,4 +343,7 @@ export const temCargo = (ano: number, cargo: string) => {
 export const soEstados = (ano: number) => !!ELEICOES.find((e) => e.ano === ano)?.soEstados;
 
 /** fonte dos resultados do ano, quando não é o TSE por município */
+/** de que ano são os limites das zonas, quando não são do próprio ano (1994: de 1998) */
+export const zonasDeOutroAno = (ano: number) => ELEICOES.find((e) => e.ano === ano)?.zonasDe ?? null;
+
 export const fonteDoAno = (ano: number) => ELEICOES.find((e) => e.ano === ano)?.fonte ?? null;
