@@ -1,0 +1,38 @@
+# Fotos dos candidatos: copia a pasta pública do Google Drive para public/fotos (ADR 0093).
+# Roda todo dia e quando pedido (Actions → «Fotos do Drive» → Run workflow). Só grava se alguma foto mudou.
+name: Fotos do Drive
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 9 * * *'
+  push:
+    branches: [fotos-drive]
+    paths:
+      - .github/workflows/fotos-drive.yml
+      - scripts/fotos-drive.mjs
+      - data/fotos-drive.json
+
+concurrency:
+  group: fotos-${{ github.ref }}
+
+permissions:
+  contents: write
+
+jobs:
+  fotos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-audit --no-fund --no-save sharp
+      - run: node scripts/fotos-drive.mjs
+      - name: Gravar as fotos
+        run: |
+          git add public/fotos
+          if git diff --cached --quiet; then echo "nenhuma foto mudou"; exit 0; fi
+          git -c user.name="Matheus Sigoli" -c user.email="224589668+matheus-sigoli@users.noreply.github.com" commit -qm "Fotos dos candidatos (Google Drive)"
+          git push -q origin HEAD:${{ github.ref_name }}
