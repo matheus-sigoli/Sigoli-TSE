@@ -2,7 +2,7 @@
   "name": "sigoli-tse",
   "version": "0.1.0",
   "private": true,
-  "description": "Sigoli.TSE — resultados eleitorais em mapas: o Brasil de 1835 a 2026, por município, zona e local de votação, e outros países.",
+  "description": "Sigoli.TSE — resultados eleitorais em mapas: o Brasil de 1835 a 2026, por município, zona e local de votação, e outros países (com candidatos impugnados recontados).",
   "type": "module",
   "engines": {
     "node": "22.x"
