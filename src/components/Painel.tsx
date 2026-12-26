@@ -85,14 +85,14 @@ function Painel(p: Props) {
   const desmarcavel = !!arquivo && !arquivo.resumo && arquivo.tipo === 'maj';
   const idDaLinha = (chave: string) => (arquivo && !arquivo.resumo && chave.startsWith('c:') ? arquivo.cands[Number(chave.slice(2))]?.id ?? null : null);
   const foraDaLista = (chave: string) => { const id = idDaLinha(chave); return !!id && p.fora.has(id); };
-  const [aba, setAba] = useState<'partidos' | 'candidatos'>(cargo.slug === 'prefeito' ? 'candidatos' : 'partidos');
+  const [aba, setAba] = useState<'partidos' | 'candidatos'>(cargo.slug === 'prefeito' || cargo.slug === 'vice-prefeito' ? 'candidatos' : 'partidos');
   const [limite, setLimite] = useState(POR_PAGINA);
   const [seletor, setSeletor] = useState<{ partido: string; nome: string; ordem: number; atual: Faixas } | null>(null);
   const abrirSeletor = useCallback((l: Linha) => setSeletor({ partido: l.partido, nome: l.nome, ordem: l.ordemPartido ?? 1, atual: l.faixas }), []);
   const fecharSeletor = useCallback(() => setSeletor(null), []);
   useEffect(() => setLimite(POR_PAGINA), [cargo.slug, abr, p.nomeRecorte]);
   // Prefeito: o arquivo do estado é por partido (cada cidade com a sua disputa), mas a lista abre nos candidatos
-  useEffect(() => setAba(cargo.slug === 'prefeito' ? 'candidatos' : 'partidos'), [cargo.slug]);
+  useEffect(() => setAba(cargo.slug === 'prefeito' || cargo.slug === 'vice-prefeito' ? 'candidatos' : 'partidos'), [cargo.slug]);
 
   // gaveta (celular)
   const [aberta, setAberta] = useState(false);
@@ -165,7 +165,7 @@ function Painel(p: Props) {
         {p.trilha.length ? (
           <nav className="trilha" aria-label="Voltar para">
             {p.trilha.map((t, i) => (
-              <span key={t.rotulo}>
+              <span key={`${i}-${t.rotulo}`}>
                 {i > 0 ? ' / ' : null}
                 {t.href ? <Link href={t.href} scroll={false}>{t.rotulo}</Link> : <button onClick={t.acao}>{t.rotulo}</button>}
               </span>
@@ -188,7 +188,8 @@ function Painel(p: Props) {
         ))}
         <p className="subtitulo">
           {cargo.nome}{p.ano >= 1989 ? `, ${turno}º turno` : ''}
-          {arquivo && !arquivo.resumo && arquivo.fonte ? `. ${(arquivo as { soEstados?: boolean }).soEstados ? 'Por estado' : /zona eleitoral/.test(arquivo.fonte) ? 'Por zona eleitoral (os municípios de cada zona aparecem juntos)' : 'Por município'}: ${(arquivo as { soEstados?: boolean }).soEstados ? arquivo.fonte.replace(/ \(votos por estado\)$/, '') : arquivo.fonte.split(',')[0]}`
+          {arquivo && !arquivo.resumo && (arquivo as { detalhe?: string }).detalhe ? `. ${(arquivo as { detalhe?: string }).detalhe}: ${arquivo.fonte?.split(' (')[0] ?? ''}`
+            : arquivo && !arquivo.resumo && arquivo.fonte ? `. ${(arquivo as { soEstados?: boolean }).soEstados ? 'Por estado' : /zona eleitoral/.test(arquivo.fonte) ? 'Por zona eleitoral (os municípios de cada zona aparecem juntos)' : 'Por município'}: ${(arquivo as { soEstados?: boolean }).soEstados ? arquivo.fonte.replace(/ \(votos por estado\)$/, '') : arquivo.fonte.split(',')[0]}`
             : arquivo && !arquivo.resumo && arquivo.oficial && !arquivo.oficial.municipios ? '. Votos válidos, só o total do estado'
             : p.ano < 1989 || p.ano === 1990 ? `. ${arquivo && !arquivo.resumo && !arquivo.semTotais && arquivo.total.t[1] ? 'Por' : 'Votos válidos, por'} município: acervo Sigoli.TSE` : p.ano === 1989 ? '. Totalização final, por município: Geografia do Voto' : p.ano !== 2026 ? '. Totalização final do TSE' : arquivo && !arquivo.resumo && arquivo.atualizado ? `. Dados do TSE de ${arquivo.atualizado.split(' ')[0]}` : ''}
         </p>

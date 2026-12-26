@@ -7,7 +7,7 @@ import { CONTINENTES, REGIOES_PAIS, continentesDe, regioesDoPais } from '@/lib/d
 import { UFS, abrangenciaValida, type Cargo, type Municipio } from '@/lib/dominio';
 import type { Linha } from '@/lib/resultados';
 import { semAcento, titulo } from '@/lib/formato';
-import { ELEICOES, temLocais, temZonas } from '@/lib/anos';
+import { ELEICOES, cidadeHistorica, temLocais, temZonas } from '@/lib/anos';
 import SeletorAno from './SeletorAno';
 import SeletorEstados from './SeletorEstados';
 import SeletorPais from './SeletorPais';
@@ -152,7 +152,10 @@ function Filtros(p: Props) {
   const comRegiao = !!(p.regiaoSelecionada || p.cidadesEscolhidas) && !p.cidade && temLocais(p.ano, p.cargo.slug) && !p.cargo.municipal;
   // eleição municipal: no estado só municípios; zonas, bairros e locais na visão da cidade
   // estado (com ou sem região): Municípios | Zonas | Locais nos anos com locais de votação (ADR 0025)
-  const niveis = p.cidade ? NIVEIS_CIDADE.filter((x) => x.n === 'zonas' || temLocais(p.ano, p.cargo.slug)) : p.cargo.municipal ? [] : temLocais(p.ano, p.cargo.slug) ? (comRegiao ? NIVEIS_REGIAO_BAIRROS : NIVEIS_REGIAO) : NIVEIS_ESTADO;
+  // eleição municipal antiga de uma cidade (ADR 0099): só os níveis da fonte; "Bairros" são os distritos da época
+  const historica = p.cargo.municipal ? cidadeHistorica(p.ano, p.cargo.slug) : null;
+  const niveis = p.cidade && historica ? NIVEIS_CIDADE.filter((x) => (historica.niveis as Nivel[]).includes(x.n)).map((x) => (x.n === 'bairros' ? { ...x, rotulo: 'Distritos' } : x))
+    : p.cidade ? NIVEIS_CIDADE.filter((x) => x.n === 'zonas' || temLocais(p.ano, p.cargo.slug)) : p.cargo.municipal ? [] : temLocais(p.ano, p.cargo.slug) ? (comRegiao ? NIVEIS_REGIAO_BAIRROS : NIVEIS_REGIAO) : NIVEIS_ESTADO;
 
   return (
     <aside className="filtros" aria-label="Filtros">
@@ -167,15 +170,15 @@ function Filtros(p: Props) {
       {ANOS_NO_AR.length > 1 ? (
         <div className="campo campo-ano">
           <span className="campo-rotulo" id="rot-ano">Eleição</span>
-          <SeletorAno ano={p.ano} anos={ANOS_NO_AR} hrefAno={p.hrefAno} />
+          <SeletorAno ano={p.ano} anos={ANOS_NO_AR} hrefAno={p.hrefAno} municipal={!!p.cargo.municipal} />
         </div>
       ) : null}
 
       <div className="campo campo-onde">
         <label htmlFor={idAbr}>Onde</label>
         <select id={idAbr} className="select" value={p.abr.includes('+') ? 'br' : p.abr} onChange={(e) => p.aoMudarAbrangencia(e.target.value)}>
-          <option value="br">Brasil</option>
-          {UFS_ORDENADAS.filter(([uf]) => abrangenciaValida(uf, p.cargo) && !p.detalheEstado?.fixo).map(([uf, nome]) => <option key={uf} value={uf}>{nome}</option>)}
+          {historica ? null : <option value="br">Brasil</option>}
+          {UFS_ORDENADAS.filter(([uf]) => abrangenciaValida(uf, p.cargo) && !p.detalheEstado?.fixo && (!historica || uf === historica.uf)).map(([uf, nome]) => <option key={uf} value={uf}>{nome}</option>)}
           {p.cargo.slug === 'presidente' && !p.detalheEstado?.fixo ? <option value="exterior">Exterior</option> : null}
         </select>
         {p.estadosJuntos ? (
@@ -224,13 +227,16 @@ function Filtros(p: Props) {
             </>
           ) : null}
           <p className="marca-sub dica-nivel" style={{ marginTop: 6 }}>
-            {p.cidade ? DICA_CIDADE[p.nivel]
+            {p.cidade && historica ? (p.nivel === 'zonas'
+              ? `Zonas eleitorais de ${p.ano}. Clique numa zona para ver o resultado e o que ela reunia.`
+              : `Distritos e subdistritos de ${p.ano}, desenhados com os distritos atuais do IBGE (os que caem no mesmo distrito aparecem somados). Clique numa área para ver o resultado.`)
+              : p.cidade ? DICA_CIDADE[p.nivel]
               : comRegiao && p.nivel === 'locais' ? `Todos os locais de votação ${p.cidadesEscolhidas ? 'das cidades escolhidas' : 'da região'} num mapa só. Clique num local para ver o resultado dele.`
               : comRegiao && p.nivel === 'bairros' ? `Os bairros ${p.cidadesEscolhidas ? 'das cidades escolhidas' : 'da região'} num mapa só. Escolha um ou mais bairros (shift + clique soma) para ver só os locais de votação deles.`
               : p.nivel === 'locais' ? 'Todos os locais de votação do estado num mapa só (pode demorar um pouco para carregar). Escolha uma região para ver só a dela.'
               : p.nivel === 'zonas' ? 'Cada zona conta numa cidade só: a cidade com uma zona aparece inteira; a com várias, dividida por zona. Escolha uma região (ex.: a metropolitana) para ver só a dela.'
               : comRegiao ? `Em Bairros e Locais, ${p.cidadesEscolhidas ? 'as cidades escolhidas aparecem' : 'a região inteira aparece'} por bairro ou local de votação. Dois cliques num município abrem só ele.`
-              : p.cargo.municipal ? `Cada município tem a cor do partido ${p.cargo.slug === 'prefeito' ? 'do candidato a prefeito mais votado' : 'mais votado para vereador'}. Dois cliques abrem a cidade, com zonas, bairros e locais de votação.`
+              : p.cargo.municipal ? `Cada município tem a cor do partido ${p.cargo.slug === 'vereador' ? 'mais votado para vereador' : `do candidato a ${p.cargo.nome.toLowerCase()} mais votado`}. Dois cliques abrem a cidade, com zonas, bairros e locais de votação.`
               : `Dois cliques num município abrem as zonas, os bairros e os locais de votação dele.${temLocais(p.ano, p.cargo.slug) ? ' Somando duas ou mais cidades, o painel oferece vê-las juntas por bairros ou por locais.' : ''}`}
             {' '}Shift + clique soma várias áreas.
           </p>
