@@ -8,7 +8,7 @@ Gerado por `scripts/lacunas.py`. «Por município»: tem o mapa por município; 
 
 | Cargo | Por município | Só o total | Sem dados |
 |---|---|---|---|
-| Senador | PB | — | AL, AM, BA, CE, ES, GO, MA, MG, MT, PA, PE, PI, PR, RJ, RN, RS, SC, SE, SP |
+| Senador | PB | AL, AM, BA, CE, DF, ES, GO, MA, MG, MT, PA, PE, PI, PR, RJ, RN, RS, SC, SE, SP | — |
 
 ## 1947
 
@@ -16,23 +16,23 @@ Gerado por `scripts/lacunas.py`. «Por município»: tem o mapa por município; 
 |---|---|---|---|
 | Governador | AL, BA, MG, PB, PE, PR, RS, SC, SP | AM, CE, ES, GO, MA, MT, PA, PI, RJ, RN, SE | — |
 | Vice-Governador | PB | — | — |
-| Senador | PB, PE | — | AL, AM, BA, CE, ES, GO, MA, MG, MT, PA, PI, PR, RJ, RN, RS, SC, SE, SP |
+| Senador | PB, PE | AL, AM, BA, CE, DF, ES, GO, MA, MG, MT, PA, PI, PR, RJ, RN, RS, SC, SE, SP | — |
 
 ## 1950
 
 | Cargo | Por município | Só o total | Sem dados |
 |---|---|---|---|
 | Governador | AL, BA, CE, MA, MG, PB, RS, SC | AM, ES, GO, MT, PA, PE, PI, PR, RJ, RN, SE, SP | — |
-| Vice-Governador | CE, MG, PB | — | — |
-| Senador | CE, PB, RS, SC | — | AL, AM, BA, ES, GO, MA, MG, MT, PA, PE, PI, PR, RJ, RN, SE, SP |
+| Vice-Governador | CE, MG, PB | AL, ES, GO, MA, MT, PI, RJ, RN, SE, SP | — |
+| Senador | CE, PB, RS, SC | AL, AM, BA, DF, ES, GO, MA, MG, MT, PA, PE, PI, PR, RJ, RN, SE, SP | — |
 
 ## 1954
 
 | Cargo | Por município | Só o total | Sem dados |
 |---|---|---|---|
 | Governador | BA, CE, ES, PE, RJ, RS | AM, GO, PI, SE, SP | AL, MA, MG, MT, PA, PB, PR, RN, SC |
-| Vice-Governador | CE, RJ | — | — |
-| Senador | BA, CE, ES, MT, PB, PE, RJ, RS | — | AL, AM, GO, MA, MG, PA, PI, PR, RN, SC, SE, SP |
+| Vice-Governador | CE, RJ | ES, GO, PI, SE, SP | — |
+| Senador | BA, CE, ES, MT, PB, PE, RJ, RS | AL, AM, DF, GO, MA, MG, PA, PI, PR, RN, SC, SE, SP | — |
 | Deputado Federal | RS | — | — |
 | Deputado Estadual | RS | — | — |
 
@@ -41,15 +41,15 @@ Gerado por `scripts/lacunas.py`. «Por município»: tem o mapa por município; 
 | Cargo | Por município | Só o total | Sem dados |
 |---|---|---|---|
 | Governador | AL, MG, MT, PB, PR, SC | MA, PA, RN | AM, BA, CE, ES, GO, PE, PI, RJ, RS, SE, SP |
-| Vice-Governador | MG, MT, PB | SC | — |
+| Vice-Governador | MG, MT, PB | AL, RN, SC | — |
 
 ## 1958
 
 | Cargo | Por município | Só o total | Sem dados |
 |---|---|---|---|
 | Governador | BA, CE, RS, SP | AM, ES, GO, PE, PI, RJ, SE | AL, MA, MG, MT, PA, PB, PR, RN, SC |
-| Vice-Governador | BA, CE, PE | SP | — |
-| Senador | BA, CE, PB, PE, RS | — | AL, AM, ES, GO, MA, MG, MT, PA, PI, PR, RJ, RN, SC, SE, SP |
+| Vice-Governador | BA, CE, PE | ES, GO, PI, RJ, SE, SP | — |
+| Senador | BA, CE, PB, PE, RS | AL, AM, DF, ES, GO, MA, MG, MT, PA, PI, PR, RJ, RN, SC, SE, SP | — |
 | Deputado Federal | RS | — | — |
 | Deputado Estadual | RS | — | — |
 
@@ -58,15 +58,15 @@ Gerado por `scripts/lacunas.py`. «Por município»: tem o mapa por município; 
 | Cargo | Por município | Só o total | Sem dados |
 |---|---|---|---|
 | Governador | AL, MG, PR, SC | GB, GO, MA, MT, PA, PB, RN | AM, BA, CE, ES, PE, PI, RJ, RS, SE, SP |
-| Vice-Governador | MG | SC | — |
+| Vice-Governador | MG | AL, GO, MA, MT, PA, PB, RN, SC | — |
 
 ## 1962
 
 | Cargo | Por município | Só o total | Sem dados |
 |---|---|---|---|
 | Governador | ES, PE, RS, SE | AC, AM, BA, CE, PI, RJ, SP | AL, GB, GO, MA, MG, MT, PA, PB, PR, RN, SC |
-| Vice-Governador | — | CE | — |
-| Senador | ES, PB, PE, RS | — | AC, AL, AM, BA, CE, GB, GO, MA, MG, MT, PA, PI, PR, RJ, RN, SC, SE, SP |
+| Vice-Governador | — | BA, CE, ES, GB, PE, PI, RJ, SE, SP | — |
+| Senador | ES, PB, PE, RS | AC, AL, AM, BA, CE, GB, GO, MA, MG, MT, PA, PI, PR, RJ, RN, SC, SE, SP | — |
 | Deputado Federal | RS | — | — |
 | Deputado Estadual | RS | — | — |
 

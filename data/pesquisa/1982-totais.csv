@@ -1,0 +1,10 @@
+cargo;turno;uf;candidato;partido;votos;eleito;fonte
+senador;1;go;MAURO BORGES TEIXEIRA;PMDB;599601;;TRE-GO, Resumo Oficial da Apuração, eleições de 15/11/1982 (apps.tre-go.jus.br/eleicoes-antigas/00026_1982.pdf), Senado Federal III-b; OCR: partido lido "PNOB", conferido pelo total do PMDB (313.109 + 599.601 = 912.710); a fonte não marca eleito
+senador;1;go;RUI BRASIL CAVALCANTE JUNIOR;PDS;358179;;TRE-GO, Resumo Oficial da Apuração, eleições de 15/11/1982 (apps.tre-go.jus.br/eleicoes-antigas/00026_1982.pdf), Senado Federal III-b
+senador;1;go;LAZARO FERREIRA BARBOSA;PMDB;313109;;TRE-GO, Resumo Oficial da Apuração, eleições de 15/11/1982 (apps.tre-go.jus.br/eleicoes-antigas/00026_1982.pdf), Senado Federal III-b
+senador;1;go;OSIRES TEIXEIRA;PDS;103353;;TRE-GO, Resumo Oficial da Apuração, eleições de 15/11/1982 (apps.tre-go.jus.br/eleicoes-antigas/00026_1982.pdf), Senado Federal III-b (partido por aspas de repetição)
+senador;1;go;PAULO AUGUSTO DE FARIA;PT;9341;;TRE-GO, Resumo Oficial da Apuração, eleições de 15/11/1982 (apps.tre-go.jus.br/eleicoes-antigas/00026_1982.pdf), Senado Federal III-b
+senador;1;go;JOSE ARIMATEIA SILVA;PDT;714;;TRE-GO, Resumo Oficial da Apuração, eleições de 15/11/1982 (apps.tre-go.jus.br/eleicoes-antigas/00026_1982.pdf), Senado Federal III-b
+senador;1;go;#brancos;;131947;;TRE-GO, Resumo Oficial da Apuração, eleições de 15/11/1982 (apps.tre-go.jus.br/eleicoes-antigas/00026_1982.pdf), Senado Federal III-a
+senador;1;go;#nulos;;44176;;TRE-GO, Resumo Oficial da Apuração, eleições de 15/11/1982 (apps.tre-go.jus.br/eleicoes-antigas/00026_1982.pdf), Senado Federal III-a
+senador;1;go;#comparecimento;;1560420;;TRE-GO, Resumo Oficial da Apuração, eleições de 15/11/1982 (apps.tre-go.jus.br/eleicoes-antigas/00026_1982.pdf), Senado Federal III-a
