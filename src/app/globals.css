@@ -803,3 +803,27 @@ html.arrastando-coluna, html.arrastando-coluna * { cursor: col-resize !important
   .filtros.simulador[data-recolhido='true'] > :not(.sim-barra-celular) { display: none; }
 }
 .slide-geral > div:empty { display: none; }
+
+/* Eleições indiretas (ADR 0091) */
+.colegio { max-width: 960px; margin: 0 auto; padding: 24px 20px 64px; color: var(--text); }
+.colegio h1 { font-size: var(--fs-5); margin: 8px 0 12px; }
+.colegio h2 { font-size: var(--fs-4); margin: 0 0 4px; }
+.colegio-volta a { color: var(--muted); text-decoration: none; }
+.colegio-lead, .colegio-sub, .colegio-fonte, .colegio-nota { color: var(--muted); font-size: var(--fs-2); line-height: 1.55; }
+.colegio-anos { display: flex; flex-wrap: wrap; gap: 6px; margin: 20px 0; }
+.colegio-anos button { border: 1px solid var(--line); background: var(--surface); color: var(--text); padding: 6px 14px; border-radius: var(--r-1); cursor: pointer; font-size: var(--fs-2); }
+.colegio-anos button.ativo { background: var(--text); color: var(--surface); }
+.colegio-bloco { border-top: 1px solid var(--line); padding: 24px 0; }
+.colegio-tabela { width: 100%; border-collapse: collapse; font-size: var(--fs-2); margin-top: 12px; }
+.colegio-tabela th, .colegio-tabela td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); }
+.colegio-tabela td:nth-child(n+4), .colegio-tabela th:nth-child(n+4) { text-align: right; }
+.colegio-tabela tr.eleito td:first-child { font-weight: 700; }
+.colegio-lista { columns: 2; padding-left: 18px; font-size: var(--fs-2); line-height: 1.7; }
+.arco { margin: 12px 0 0; }
+.arco svg { width: 100%; max-width: 640px; display: block; margin: 0 auto; }
+.arco-total { font-size: 0.14px; font-weight: 700; fill: var(--text); }
+.arco figcaption { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 16px; font-size: var(--fs-2); margin-top: 8px; }
+.arco-item i { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
+@media (max-width: 640px) { .colegio-lista { columns: 1; } }
+.slide-pasta { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 10px; }
+.slide-pasta .slide-dica { flex-basis: 100%; margin: 0; }

@@ -259,6 +259,51 @@ for (const g of grupos.values()) for (const k of g.cands.values()) {
 }
 console.log(`candidatos lidos: ${grupos.size} cargos/turnos/UFs`);
 
+// 2c) impugnados (ADR 0090): na urna, mas sem votos na votação por candidato — a retotalização tira de lá quem teve os
+// votos anulados (ou deixa com 0, «inapto»). Os votos dele vêm da votação por seção da UF, pelo número na urna; ficam
+// com `anulado` (fora dos válidos; o site só os soma quando o usuário pede).
+{
+  const alvo = new Map(); // uf → Map(`${slug}|${turno}|${nr}` → {g, k})
+  const pedir = (g, k) => { if (!alvo.has(g.uf)) alvo.set(g.uf, new Map()); alvo.get(g.uf).set(`${g.slug}|${g.turno}|${k.n}`, { g, k }); };
+  for (const g of grupos.values()) if (g.slug !== 'presidente') for (const k of g.cands.values()) if (k.anulado && k.votos === 0) pedir(g, k);
+  for (const [chave, cad] of titulares) {
+    const [uf, cd, turno, nr] = chave.split('|');
+    const slug = SLUG[Number(cd)], g = grupos.get(`${slug}/${turno}/${uf}`);
+    if (!g || slug === 'presidente') continue;
+    const fc = cad.f, cc = cad.c, sit = texto(fc[cc.DS_SIT_TOT_TURNO]);
+    if (!sit || sit.startsWith('#') || [...g.cands.values()].some((k) => k.n === nr)) continue;
+    const coligacao = /colig/i.test(fc[cc.TP_AGREMIACAO]);
+    const k = {
+      id: fc[cc.SQ_CANDIDATO], n: nr, nome: texto(fc[cc.NM_URNA_CANDIDATO]) || texto(fc[cc.NM_CANDIDATO]), partido: texto(fc[cc.SG_PARTIDO]),
+      situacao: 'Fora da totalização final', anulado: 'Anulado (fora da totalização final do TSE: candidatura indeferida ou renúncia)',
+      vices: vices.get(`${fc[cc.SG_UE]}|${cd}|${nr}`) ?? [], col: coligacao ? texto(fc[cc.NM_COLIGACAO]) : '',
+      comp: coligacao ? texto(fc[cc.DS_COMPOSICAO_COLIGACAO]) : '', votos: 0, eleito: false,
+    };
+    g.cands.set(k.id, k);
+    pedir(g, k);
+  }
+  for (const [uf, alvos] of alvo) {
+    const z = join(CACHE, `votacao_secao_${ANO}_${uf.toUpperCase()}.zip`);
+    await baixar(`${CDN}/votacao_secao/votacao_secao_${ANO}_${uf.toUpperCase()}.zip`, z);
+    await lerCsv(z, (n) => /\.csv$/i.test(n), (f, c) => {
+      if (!ordinaria(f[c.DT_ELEICAO])) return;
+      const a = alvos.get(`${SLUG[num(f[c.CD_CARGO])]}|${num(f[c.NR_TURNO])}|${num(f[c.NR_VOTAVEL])}`);
+      if (!a) return;
+      const chave = chaveMun(uf, f[c.CD_MUNICIPIO], f[c.NM_MUNICIPIO]);
+      if (!chave) return;
+      const v = num(f[c.QT_VOTOS]);
+      a.k.votos += v;
+      const m = munDe(a.g, chave);
+      m.c.set(a.k.id, (m.c.get(a.k.id) ?? 0) + v);
+    });
+    for (const { g, k } of alvos.values()) {
+      if (!k.votos) { g.cands.delete(k.id); continue; }
+      if (/^Nulo \(/.test(k.anulado)) k.anulado = 'Anulado (candidatura indeferida, votos retotalizados como nulos)';
+      console.log(`  impugnado, votos da votação por seção: ${g.slug}/${g.turno}/${uf} ${k.n} ${k.nome} ${k.votos}`);
+    }
+  }
+}
+
 // 3) votos dos partidos (legenda + nominais válidos)
 await lerCsv(zip('part'), porUf, (f, c) => {
   if (!ordinaria(f[c.DT_ELEICAO])) return;

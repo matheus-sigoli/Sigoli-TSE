@@ -1,0 +1,577 @@
+{
+ "presidente": [
+  {
+   "ano": 1964,
+   "data": "11 de abril de 1964",
+   "orgao": "Congresso Nacional",
+   "cands": [
+    {
+     "nome": "Castelo Branco",
+     "partido": "",
+     "votos": 361
+    },
+    {
+     "nome": "Juarez Távora",
+     "partido": "PDC",
+     "votos": 3
+    },
+    {
+     "nome": "Eurico Gaspar Dutra",
+     "partido": "PSD",
+     "votos": 2
+    }
+   ],
+   "abstencoesAusencias": 109,
+   "notaVice": "Vice eleito à parte, em dois escrutínios: José Maria Alkmin (PSD), 256 votos no 2º (Auro de Moura Andrade 9, Milton Campos 2, Juarez Távora 1).",
+   "fonte": "Wikipedia em português, «Eleição presidencial no Brasil em 1964»"
+  },
+  {
+   "ano": 1966,
+   "data": "3 de outubro de 1966",
+   "orgao": "Congresso Nacional",
+   "cands": [
+    {
+     "nome": "Arthur da Costa e Silva",
+     "partido": "ARENA",
+     "votos": 294,
+     "vice": "Pedro Aleixo"
+    }
+   ],
+   "abstencoes": 41,
+   "ausencias": 136,
+   "fonte": "Wikipedia em português, «Eleição presidencial no Brasil em 1966»"
+  },
+  {
+   "ano": 1969,
+   "data": "25 de outubro de 1969",
+   "orgao": "Congresso Nacional",
+   "cands": [
+    {
+     "nome": "Emílio Garrastazu Médici",
+     "partido": "ARENA",
+     "votos": 293,
+     "vice": "Augusto Rademaker"
+    }
+   ],
+   "abstencoes": 76,
+   "fonte": "Wikipedia em português, «Eleição presidencial no Brasil em 1969»"
+  },
+  {
+   "ano": 1974,
+   "data": "15 de janeiro de 1974",
+   "orgao": "Colégio Eleitoral",
+   "cands": [
+    {
+     "nome": "Ernesto Geisel",
+     "partido": "ARENA",
+     "votos": 400,
+     "vice": "Adalberto Pereira dos Santos"
+    },
+    {
+     "nome": "Ulysses Guimarães",
+     "partido": "MDB",
+     "votos": 76,
+     "vice": "Barbosa Lima Sobrinho"
+    }
+   ],
+   "brancos": 21,
+   "ausencias": 6,
+   "fonte": "Wikipedia em português, «Eleição presidencial no Brasil em 1974»"
+  },
+  {
+   "ano": 1978,
+   "data": "15 de outubro de 1978",
+   "orgao": "Colégio Eleitoral",
+   "cands": [
+    {
+     "nome": "João Figueiredo",
+     "partido": "ARENA",
+     "votos": 355,
+     "vice": "Aureliano Chaves"
+    },
+    {
+     "nome": "Euler Bentes Monteiro",
+     "partido": "MDB",
+     "votos": 226,
+     "vice": "Paulo Brossard"
+    }
+   ],
+   "abstencoes": 11,
+   "fonte": "Wikipedia em português, «Eleição presidencial no Brasil em 1978»"
+  },
+  {
+   "ano": 1985,
+   "data": "15 de janeiro de 1985",
+   "orgao": "Colégio Eleitoral",
+   "cands": [
+    {
+     "nome": "Tancredo Neves",
+     "partido": "PMDB",
+     "votos": 480,
+     "vice": "José Sarney"
+    },
+    {
+     "nome": "Paulo Maluf",
+     "partido": "PDS",
+     "votos": 180,
+     "vice": "Flávio Marcílio"
+    }
+   ],
+   "abstencoes": 26,
+   "fonte": "Wikipedia em português, «Eleição presidencial no Brasil em 1985»"
+  }
+ ],
+ "governadores": {
+  "1966": [
+   {
+    "estado": "Acre",
+    "nome": "Jorge Kalume"
+   },
+   {
+    "estado": "Alagoas",
+    "nome": "João Batista Tubino Lamenha Filho"
+   },
+   {
+    "estado": "Amazonas",
+    "nome": "Danilo Areosa"
+   },
+   {
+    "estado": "Bahia",
+    "nome": "Luís Viana Filho"
+   },
+   {
+    "estado": "Ceará",
+    "nome": "Plácido Castelo"
+   },
+   {
+    "estado": "Espírito Santo",
+    "nome": "Cristiano Dias Lopes"
+   },
+   {
+    "estado": "Pernambuco",
+    "nome": "Nilo Coelho"
+   },
+   {
+    "estado": "Piauí",
+    "nome": "Helvídio Nunes"
+   },
+   {
+    "estado": "Rio de Janeiro",
+    "nome": "Jeremias Fontes"
+   },
+   {
+    "estado": "Rio Grande do Sul",
+    "nome": "Peracchi Barcelos"
+   },
+   {
+    "estado": "São Paulo",
+    "nome": "Abreu Sodré"
+   },
+   {
+    "estado": "Sergipe",
+    "nome": "Lourival Batista"
+   }
+  ],
+  "1970": [
+   {
+    "estado": "Acre",
+    "nome": "Wanderley Dantas"
+   },
+   {
+    "estado": "Alagoas",
+    "nome": "Afrânio Lages"
+   },
+   {
+    "estado": "Amazonas",
+    "nome": "João Walter de Andrade"
+   },
+   {
+    "estado": "Bahia",
+    "nome": "Antônio Carlos Magalhães"
+   },
+   {
+    "estado": "Ceará",
+    "nome": "César Cals"
+   },
+   {
+    "estado": "Espírito Santo",
+    "nome": "Artur Gerhardt"
+   },
+   {
+    "estado": "Goiás",
+    "nome": "Leonino Caiado"
+   },
+   {
+    "estado": "Guanabara",
+    "nome": "Chagas Freitas"
+   },
+   {
+    "estado": "Maranhão",
+    "nome": "Pedro Santana"
+   },
+   {
+    "estado": "Mato Grosso",
+    "nome": "José Fragelli"
+   },
+   {
+    "estado": "Minas Gerais",
+    "nome": "Rondon Pacheco"
+   },
+   {
+    "estado": "Pará",
+    "nome": "Fernando Guilhon"
+   },
+   {
+    "estado": "Paraíba",
+    "nome": "Ernani Sátiro"
+   },
+   {
+    "estado": "Paraná",
+    "nome": "Haroldo Leon Peres Pedro Parigot Emílio Gomes"
+   },
+   {
+    "estado": "Pernambuco",
+    "nome": "Eraldo Gueiros"
+   },
+   {
+    "estado": "Piauí",
+    "nome": "Alberto Silva"
+   },
+   {
+    "estado": "Rio de Janeiro",
+    "nome": "Raimundo Padilha"
+   },
+   {
+    "estado": "Rio Grande do Norte",
+    "nome": "Cortez Pereira"
+   },
+   {
+    "estado": "Rio Grande do Sul",
+    "nome": "Euclides Triches"
+   },
+   {
+    "estado": "Santa Catarina",
+    "nome": "Colombo Sales"
+   },
+   {
+    "estado": "São Paulo",
+    "nome": "Laudo Natel"
+   },
+   {
+    "estado": "Sergipe",
+    "nome": "Paulo Barreto"
+   }
+  ],
+  "1974": [
+   {
+    "estado": "Acre",
+    "nome": "Geraldo Mesquita"
+   },
+   {
+    "estado": "Alagoas",
+    "nome": "Divaldo Suruagy"
+   },
+   {
+    "estado": "Amazonas",
+    "nome": "Enoque Reis"
+   },
+   {
+    "estado": "Bahia",
+    "nome": "Roberto Santos"
+   },
+   {
+    "estado": "Ceará",
+    "nome": "Adauto Bezerra"
+   },
+   {
+    "estado": "Espírito Santo",
+    "nome": "Élcio Álvares"
+   },
+   {
+    "estado": "Goiás",
+    "nome": "Irapuan Costa Júnior"
+   },
+   {
+    "estado": "Maranhão",
+    "nome": "Nunes Freire"
+   },
+   {
+    "estado": "Mato Grosso",
+    "nome": "José Garcia Neto"
+   },
+   {
+    "estado": "Minas Gerais",
+    "nome": "Aureliano Chaves"
+   },
+   {
+    "estado": "Pará",
+    "nome": "Aloysio Chaves"
+   },
+   {
+    "estado": "Paraíba",
+    "nome": "Ivan Bichara"
+   },
+   {
+    "estado": "Paraná",
+    "nome": "Jayme Canet Júnior"
+   },
+   {
+    "estado": "Pernambuco",
+    "nome": "Moura Cavalcanti"
+   },
+   {
+    "estado": "Piauí",
+    "nome": "Dirceu Arcoverde"
+   },
+   {
+    "estado": "Rio de Janeiro",
+    "nome": "Faria Lima"
+   },
+   {
+    "estado": "Rio Grande do Norte",
+    "nome": "Tarcísio Maia"
+   },
+   {
+    "estado": "Rio Grande do Sul",
+    "nome": "Sinval Guazzelli"
+   },
+   {
+    "estado": "Santa Catarina",
+    "nome": "Antônio Carlos Konder Reis"
+   },
+   {
+    "estado": "São Paulo",
+    "nome": "Paulo Egídio Martins"
+   },
+   {
+    "estado": "Sergipe",
+    "nome": "José Rollemberg"
+   }
+  ],
+  "1978": [
+   {
+    "estado": "Acre",
+    "nome": "Joaquim Macedo"
+   },
+   {
+    "estado": "Alagoas",
+    "nome": "Guilherme Palmeira"
+   },
+   {
+    "estado": "Amazonas",
+    "nome": "José Lindoso"
+   },
+   {
+    "estado": "Bahia",
+    "nome": "Antônio Carlos Magalhães"
+   },
+   {
+    "estado": "Ceará",
+    "nome": "Virgílio Távora"
+   },
+   {
+    "estado": "Espírito Santo",
+    "nome": "Eurico Resende"
+   },
+   {
+    "estado": "Goiás",
+    "nome": "Ary Valadão"
+   },
+   {
+    "estado": "Maranhão",
+    "nome": "João Castelo"
+   },
+   {
+    "estado": "Mato Grosso",
+    "nome": "Frederico Campos"
+   },
+   {
+    "estado": "Mato Grosso do Sul",
+    "nome": "Harry Amorim Marcelo Miranda Pedro Pedrossian"
+   },
+   {
+    "estado": "Minas Gerais",
+    "nome": "Francelino Pereira"
+   },
+   {
+    "estado": "Pará",
+    "nome": "Alacid Nunes"
+   },
+   {
+    "estado": "Paraíba",
+    "nome": "Tarcísio Burity"
+   },
+   {
+    "estado": "Paraná",
+    "nome": "Ney Braga"
+   },
+   {
+    "estado": "Pernambuco",
+    "nome": "Marco Maciel"
+   },
+   {
+    "estado": "Piauí",
+    "nome": "Lucídio Portela"
+   },
+   {
+    "estado": "Rio de Janeiro",
+    "nome": "Chagas Freitas"
+   },
+   {
+    "estado": "Rio Grande do Norte",
+    "nome": "Lavoisier Maia"
+   },
+   {
+    "estado": "Rio Grande do Sul",
+    "nome": "Amaral de Souza"
+   },
+   {
+    "estado": "Santa Catarina",
+    "nome": "Jorge Bornhausen"
+   },
+   {
+    "estado": "São Paulo",
+    "nome": "Paulo Maluf"
+   },
+   {
+    "estado": "Sergipe",
+    "nome": "Augusto Franco"
+   }
+  ]
+ },
+ "senadores1978": [
+  {
+   "estado": "Acre",
+   "uf": "ac",
+   "nome": "José Guiomard",
+   "partido": "ARENA"
+  },
+  {
+   "estado": "Alagoas",
+   "uf": "al",
+   "nome": "Arnon de Melo",
+   "partido": "ARENA"
+  },
+  {
+   "estado": "Amazonas",
+   "uf": "am",
+   "nome": "Raimundo Parente",
+   "partido": "ARENA"
+  },
+  {
+   "estado": "Bahia",
+   "uf": "ba",
+   "nome": "Jutahy Magalhães",
+   "partido": "ARENA"
+  },
+  {
+   "estado": "Ceará",
+   "uf": "ce",
+   "nome": "César Cals",
+   "partido": "ARENA"
+  },
+  {
+   "estado": "Espírito Santo",
+   "uf": "es",
+   "nome": "João Calmon",
+   "partido": "ARENA"
+  },
+  {
+   "estado": "Goiás",
+   "uf": "go",
+   "nome": "Benedito Ferreira",
+   "partido": "ARENA"
+  },
+  {
+   "estado": "Maranhão",
+   "uf": "ma",
+   "nome": "Alexandre Costa",
+   "partido": "ARENA"
+  },
+  {
+   "estado": "Mato Grosso",
+   "uf": "mt",
+   "nome": "Gastão Müller",
+   "partido": "ARENA"
+  },
+  {
+   "estado": "Mato Grosso do Sul",
+   "uf": "ms",
+   "nome": "Saldanha Derzi",
+   "partido": "ARENA"
+  },
+  {
+   "estado": "Minas Gerais",
+   "uf": "mg",
+   "nome": "Murilo Badaró",
+   "partido": "ARENA"
+  },
+  {
+   "estado": "Pará",
+   "uf": "pa",
+   "nome": "Gabriel Hermes",
+   "partido": "ARENA"
+  },
+  {
+   "estado": "Paraíba",
+   "uf": "pb",
+   "nome": "Milton Cabral",
+   "partido": "ARENA"
+  },
+  {
+   "estado": "Paraná",
+   "uf": "pr",
+   "nome": "Afonso Camargo",
+   "partido": "ARENA"
+  },
+  {
+   "estado": "Pernambuco",
+   "uf": "pe",
+   "nome": "Aderbal Jurema",
+   "partido": "ARENA"
+  },
+  {
+   "estado": "Piauí",
+   "uf": "pi",
+   "nome": "Helvídio Nunes",
+   "partido": "ARENA"
+  },
+  {
+   "estado": "Rio de Janeiro",
+   "uf": "rj",
+   "nome": "Amaral Peixoto",
+   "partido": "MDB"
+  },
+  {
+   "estado": "Rio Grande do Norte",
+   "uf": "rn",
+   "nome": "Dinarte Mariz",
+   "partido": "ARENA"
+  },
+  {
+   "estado": "Rio Grande do Sul",
+   "uf": "rs",
+   "nome": "Tarso Dutra",
+   "partido": "ARENA"
+  },
+  {
+   "estado": "Santa Catarina",
+   "uf": "sc",
+   "nome": "Lenoir Vargas",
+   "partido": "ARENA"
+  },
+  {
+   "estado": "São Paulo",
+   "uf": "sp",
+   "nome": "Amaral Furlan",
+   "partido": "ARENA"
+  },
+  {
+   "estado": "Sergipe",
+   "uf": "se",
+   "nome": "Lourival Batista",
+   "partido": "ARENA"
+  }
+ ],
+ "fonteBionicos": "Wikipedia em português, «Senador biônico» (listas de governadores e senadores biônicos)"
+}
