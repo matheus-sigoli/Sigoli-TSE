@@ -51,6 +51,18 @@ export function acharFoto(lista: ArquivoFoto[], nomes: string[], ano: number): A
   return melhor?.f ?? null;
 }
 
+/** acervo do site (ADR 0093): as fotos da pasta do Google Drive do projeto, copiadas para /fotos pelo GitHub Actions */
+let acervo: Promise<ArquivoFoto[]> | null = null;
+export function daAcervo(): Promise<ArquivoFoto[]> {
+  acervo ??= fetch('/fotos/fotos.json')
+    .then((r) => (r.ok ? r.json() : { fotos: [] }))
+    .then((j: { fotos: { arquivo: string; src: string }[] }) => j.fotos
+      .map((f) => ler(`${f.arquivo}.webp`, async () => new File([await (await fetch(f.src)).blob()], `${f.arquivo}.webp`, { type: 'image/webp' })))
+      .filter((x): x is ArquivoFoto => !!x))
+    .catch(() => []);
+  return acervo;
+}
+
 // a pasta escolhida no Chrome/Edge fica guardada no IndexedDB (só o «atalho»; as fotos continuam no computador)
 const BANCO = 'sigoli-fotos', LOJA = 'pasta';
 function banco(): Promise<IDBDatabase> {
