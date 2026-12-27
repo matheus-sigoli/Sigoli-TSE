@@ -2,6 +2,8 @@
 // próprio de arquivos estáticos, com CORS para o site: cada ano municipal tem ≈11 mil arquivos e o limite é de 20 mil por
 // Worker (src/lib/dados.ts troca sigoli-tse-municipal por sigoli-tse-municipal-2008). O build da Cloudflare roda
 // "ANO_MUNICIPAL=2008 npm run build:municipal-ano".
+// Também serve 1998 (ADR 0094) e os outros países (ADR 0103). O gatilho do build só olha public/*/2008: quando eles mudam,
+// mexer neste arquivo faz o Worker ser refeito (última vez: Paraguai 1993 e locais de 1998, dezembro de 2026).
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "sigoli-tse-municipal-2008",

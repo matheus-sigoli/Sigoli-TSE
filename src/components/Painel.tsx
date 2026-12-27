@@ -189,7 +189,7 @@ function Painel(p: Props) {
         <p className="subtitulo">
           {cargo.nome}{p.ano >= 1989 ? `, ${turno}º turno` : ''}
           {arquivo && !arquivo.resumo && (arquivo as { detalhe?: string }).detalhe ? `. ${(arquivo as { detalhe?: string }).detalhe}: ${arquivo.fonte?.split(' (')[0] ?? ''}`
-            : arquivo && !arquivo.resumo && arquivo.fonte ? `. ${(arquivo as { soEstados?: boolean }).soEstados ? 'Por estado' : /zona eleitoral/.test(arquivo.fonte) ? 'Por zona eleitoral (os municípios de cada zona aparecem juntos)' : 'Por município'}: ${(arquivo as { soEstados?: boolean }).soEstados ? arquivo.fonte.replace(/ \(votos por estado\)$/, '') : arquivo.fonte.split(',')[0]}`
+            : arquivo && (!arquivo.resumo || arquivo.municipal) && arquivo.fonte ? `. ${(arquivo as { soEstados?: boolean }).soEstados ? 'Por estado' : /zona eleitoral/.test(arquivo.fonte) ? 'Por zona eleitoral (os municípios de cada zona aparecem juntos)' : 'Por município'}: ${(arquivo as { soEstados?: boolean }).soEstados ? arquivo.fonte.replace(/ \(votos por estado\)$/, '') : arquivo.fonte.split(',')[0]}`
             : arquivo && !arquivo.resumo && arquivo.oficial && !arquivo.oficial.municipios ? '. Votos válidos, só o total do estado'
             : p.ano < 1989 || p.ano === 1990 ? `. ${arquivo && !arquivo.resumo && !arquivo.semTotais && arquivo.total.t[1] ? 'Por' : 'Votos válidos, por'} município: acervo Sigoli.TSE` : p.ano === 1989 ? '. Totalização final, por município: Geografia do Voto' : p.ano !== 2026 ? '. Totalização final do TSE' : arquivo && !arquivo.resumo && arquivo.atualizado ? `. Dados do TSE de ${arquivo.atualizado.split(' ')[0]}` : ''}
         </p>
@@ -349,7 +349,7 @@ function Painel(p: Props) {
       ) : null}
 
       <footer className="rodape">
-        Fonte: {arquivo && !arquivo.resumo && arquivo.fonte ? <>{arquivo.fonte}</>
+        Fonte: {arquivo && (!arquivo.resumo || arquivo.municipal) && arquivo.fonte ? <>{arquivo.fonte}</>
           : p.ano === 2026 ? <a href="https://resultados.tse.jus.br" target="_blank" rel="noreferrer">TSE, resultados oficiais 2026</a>
           : p.ano < 1989 || p.ano === 1990 ? <>acervo de planilhas de Matheus Sigoli (votos válidos por município){p.ano === 1978 ? ', conferido com os totais do Senado Federal' : ''}</>
           : p.ano === 1989 ? <><a href="https://geografiadovoto.com/fontes/" target="_blank" rel="noreferrer">Geografia do Voto</a> (IpeaData com correções), conferido com o <a href="https://dadosabertos.tse.jus.br/dataset/resultados-1989" target="_blank" rel="noreferrer">TSE por UF</a>; exterior por país: livros do TSE <i>Eleições 89</i>, Turnos I e II</>
