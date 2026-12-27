@@ -138,7 +138,10 @@ export const ELEICOES: Eleicao[] = [
   },
   {
     ano: 1990, titulo: 'Eleições 1990', datas: '3 de outubro e 25 de novembro',
-    cargos: 'Governador (por município: AC, AL, AP, BA, CE, ES, GO, MA, MG, MS, MT, PA, PB, PI, RJ, RN, RO, RS e SP, PI só no 2º turno e metade dos municípios; só o total do estado, da Wikipedia: AM, PE, PR, RR, SC, SE e TO, AL, AP e PI no 1º turno, RO no 2º), Senador (BA, CE, ES, MS, PA, PB, PE, RN, RO e RS; MA só com parte dos municípios e ES sem 3) e Deputados (CE, MS, RN, RO e RS)', disponivel: true, rota: '/1990/sp/governador', semLocais: true, semZonas: true,
+    cargos: 'Governador (por município: AC, AL, AP, BA, CE, ES, GO, MA, MG, MS, MT, PA, PB, PI, RJ, RN, RO, RS e SP, PI só no 2º turno e metade dos municípios; só o total do estado, da Wikipedia: AM, PE, PR, RR, SC, SE e TO, AL, AP e PI no 1º turno, RO no 2º), Senador (BA, CE, ES, MS, PA, PB, PE, RN, RO e RS; MA só com parte dos municípios e ES sem 3) e Deputados (CE, MS, RN, RO e RS); Distrito Federal: Governador e Senador por zona eleitoral (11 zonas)', disponivel: true, rota: '/1990/sp/governador', semLocais: true,
+    // só o DF tem zonas em 1990 (as 11 da época, ADR 0102)
+    zonasSo: { cargos: ['governador', 'senador'], ufs: ['df'] },
+    zonasDe: 'zonas da época reconstituídas sobre a malha do IBGE (desenho de EleData-BR, traçado estimado)',
     soCargos: ['governador', 'senador', 'deputado-federal', 'deputado-estadual'],
     fonte: 'Acervo Sigoli.TSE e TREs (por município)',
   },
