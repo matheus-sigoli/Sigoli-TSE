@@ -9,7 +9,8 @@ import json, os, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from comum import gravar
 
-CARGO = {'gov': 'governador', 'vgov': 'vice-governador', 'pres': 'presidente', 'vpres': 'vice-presidente', 'sen': 'senador'}
+CARGO = {'gov': 'governador', 'vgov': 'vice-governador', 'pres': 'presidente', 'vpres': 'vice-presidente', 'sen': 'senador',
+         'depf': 'deputado-federal', 'depe': 'deputado-estadual'}
 UF = {11: 'ro', 12: 'ac', 13: 'am', 14: 'rr', 15: 'pa', 16: 'ap', 17: 'to', 21: 'ma', 22: 'pi', 23: 'ce', 24: 'rn', 25: 'pb', 26: 'pe',
       27: 'al', 28: 'se', 29: 'ba', 31: 'mg', 32: 'es', 33: 'rj', 35: 'sp', 41: 'pr', 42: 'sc', 43: 'rs', 50: 'ms', 51: 'mt', 52: 'go', 53: 'df'}
 ESTADO = {'sp': ['Seade'], 'rs': ['NUPERGS'], 'rj': ['TRE-RJ'], 'ba': ['TRE-BA']}
@@ -44,13 +45,17 @@ for eid, e in lote['eleicoes'].items():
             for k, v in r.items():
                 if k.startswith('v') and k[1:].isdigit():
                     num = k[1:]
-                    nome, partido, el = (nomes.get(num) or [f'Candidato {num}', e['partidos'].get(num, ''), 0])[:3]
+                    # Deputados do DataCross: votos por partido (sem candidato); o partido entra como «candidato»
+                    sem = e['partidos'].get(num) if cargo.startswith('deputado') else f'Candidato {num}'
+                    nome, partido, el = (nomes.get(num) or [sem, e['partidos'].get(num, ''), 0])[:3]
                     linhas.append((cargo, turno, ib, '_' + num, nome, partido or e['partidos'].get(num, ''), int(round(v))))
                     if el: eleitos.add((cargo, '_' + num))
             for k, alvo in (('brancos', '#brancos'), ('nulos', '#nulos'), ('comp', '#comparecimento'), ('aptos', '#eleitorado')):
                 if r.get(k) is not None: linhas.append((cargo, turno, ib, alvo, '', '', int(round(r[k]))))
         if not any(l[3].startswith('_') for l in linhas): continue
         fonte = f"DataCross (datacross-br.pages.dev, de @datacross_br e @mroctoz) — {fonte_uf(e, uf)}"
+        if cargo.startswith('deputado') and not nomes:
+            fonte += ' (votos por partido)'
         os.makedirs(f'data/tre/{ano}', exist_ok=True)
         gravar(f'data/tre/{ano}/{uf}-{cargo}{"-t2" if turno == 2 else ""}-datacross.csv', linhas, eleitos, fonte)
         feitos.append((ano, cargo, turno, uf))
