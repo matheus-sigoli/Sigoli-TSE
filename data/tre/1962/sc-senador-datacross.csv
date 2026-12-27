@@ -1,0 +1,715 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+senador;1;4200101;_14704;Saulo Ramos;S/P;149;
+senador;1;4200101;_14703;Martinho Callado Júnior;S/P;278;
+senador;1;4200101;_14701;Attílio Fontana;S/P;706;S
+senador;1;4200101;_14700;Antônio Carlos Konder Reis;S/P;554;S
+senador;1;4200101;_14702;Armindo Marcílio Doutel de Andrade;S/P;490;
+senador;1;4200101;#brancos;;;471;
+senador;1;4200101;#nulos;;;140;
+senador;1;4218608;_14704;Saulo Ramos;S/P;107;
+senador;1;4218608;_14703;Martinho Callado Júnior;S/P;243;
+senador;1;4218608;_14701;Attílio Fontana;S/P;1621;S
+senador;1;4218608;_14700;Antônio Carlos Konder Reis;S/P;1707;S
+senador;1;4218608;_14702;Armindo Marcílio Doutel de Andrade;S/P;786;
+senador;1;4218608;#brancos;;;2337;
+senador;1;4218608;#nulos;;;71;
+senador;1;4200408;_14704;Saulo Ramos;S/P;87;
+senador;1;4200408;_14703;Martinho Callado Júnior;S/P;388;
+senador;1;4200408;_14701;Attílio Fontana;S/P;697;S
+senador;1;4200408;_14700;Antônio Carlos Konder Reis;S/P;842;S
+senador;1;4200408;_14702;Armindo Marcílio Doutel de Andrade;S/P;186;
+senador;1;4200408;#brancos;;;728;
+senador;1;4200408;#nulos;;;36;
+senador;1;4215703;_14704;Saulo Ramos;S/P;343;
+senador;1;4215703;_14703;Martinho Callado Júnior;S/P;719;
+senador;1;4215703;_14701;Attílio Fontana;S/P;2392;S
+senador;1;4215703;_14700;Antônio Carlos Konder Reis;S/P;2808;S
+senador;1;4215703;_14702;Armindo Marcílio Doutel de Andrade;S/P;306;
+senador;1;4215703;#brancos;;;3765;
+senador;1;4215703;#nulos;;;93;
+senador;1;4202602;_14704;Saulo Ramos;S/P;788;
+senador;1;4202602;_14703;Martinho Callado Júnior;S/P;858;
+senador;1;4202602;_14701;Attílio Fontana;S/P;2467;S
+senador;1;4202602;_14700;Antônio Carlos Konder Reis;S/P;2441;S
+senador;1;4202602;_14702;Armindo Marcílio Doutel de Andrade;S/P;264;
+senador;1;4202602;#brancos;;;3240;
+senador;1;4202602;#nulos;;;192;
+senador;1;4216602;_14704;Saulo Ramos;S/P;607;
+senador;1;4216602;_14703;Martinho Callado Júnior;S/P;1033;
+senador;1;4216602;_14701;Attílio Fontana;S/P;3506;S
+senador;1;4216602;_14700;Antônio Carlos Konder Reis;S/P;3462;S
+senador;1;4216602;_14702;Armindo Marcílio Doutel de Andrade;S/P;670;
+senador;1;4216602;#brancos;;;3537;
+senador;1;4216602;#nulos;;;471;
+senador;1;4209300;_14704;Saulo Ramos;S/P;2838;
+senador;1;4209300;_14703;Martinho Callado Júnior;S/P;1960;
+senador;1;4209300;_14701;Attílio Fontana;S/P;14444;S
+senador;1;4209300;_14700;Antônio Carlos Konder Reis;S/P;10170;S
+senador;1;4209300;_14702;Armindo Marcílio Doutel de Andrade;S/P;5885;
+senador;1;4209300;#brancos;;;17699;
+senador;1;4209300;#nulos;;;1436;
+senador;1;4201307;_14704;Saulo Ramos;S/P;420;
+senador;1;4201307;_14703;Martinho Callado Júnior;S/P;412;
+senador;1;4201307;_14701;Attílio Fontana;S/P;1553;S
+senador;1;4201307;_14700;Antônio Carlos Konder Reis;S/P;1219;S
+senador;1;4201307;_14702;Armindo Marcílio Doutel de Andrade;S/P;719;
+senador;1;4201307;#brancos;;;2589;
+senador;1;4201307;#nulos;;;264;
+senador;1;4201406;_14704;Saulo Ramos;S/P;241;
+senador;1;4201406;_14703;Martinho Callado Júnior;S/P;277;
+senador;1;4201406;_14701;Attílio Fontana;S/P;2618;S
+senador;1;4201406;_14700;Antônio Carlos Konder Reis;S/P;3003;S
+senador;1;4201406;_14702;Armindo Marcílio Doutel de Andrade;S/P;1967;
+senador;1;4201406;#brancos;;;4164;
+senador;1;4201406;#nulos;;;548;
+senador;1;4201505;_14704;Saulo Ramos;S/P;31;
+senador;1;4201505;_14703;Martinho Callado Júnior;S/P;277;
+senador;1;4201505;_14701;Attílio Fontana;S/P;644;S
+senador;1;4201505;_14700;Antônio Carlos Konder Reis;S/P;697;S
+senador;1;4201505;_14702;Armindo Marcílio Doutel de Andrade;S/P;65;
+senador;1;4201505;#brancos;;;905;
+senador;1;4201505;#nulos;;;15;
+senador;1;4219309;_14704;Saulo Ramos;S/P;370;
+senador;1;4219309;_14703;Martinho Callado Júnior;S/P;1266;
+senador;1;4219309;_14701;Attílio Fontana;S/P;3564;S
+senador;1;4219309;_14700;Antônio Carlos Konder Reis;S/P;3880;S
+senador;1;4219309;_14702;Armindo Marcílio Doutel de Andrade;S/P;959;
+senador;1;4219309;#brancos;;;2001;
+senador;1;4219309;#nulos;;;360;
+senador;1;4215109;_14704;Saulo Ramos;S/P;263;
+senador;1;4215109;_14703;Martinho Callado Júnior;S/P;677;
+senador;1;4215109;_14701;Attílio Fontana;S/P;2591;S
+senador;1;4215109;_14700;Antônio Carlos Konder Reis;S/P;3935;S
+senador;1;4215109;_14702;Armindo Marcílio Doutel de Andrade;S/P;312;
+senador;1;4215109;#brancos;;;3254;
+senador;1;4215109;#nulos;;;116;
+senador;1;4202305;_14704;Saulo Ramos;S/P;337;
+senador;1;4202305;_14703;Martinho Callado Júnior;S/P;546;
+senador;1;4202305;_14701;Attílio Fontana;S/P;2853;S
+senador;1;4202305;_14700;Antônio Carlos Konder Reis;S/P;2649;S
+senador;1;4202305;_14702;Armindo Marcílio Doutel de Andrade;S/P;750;
+senador;1;4202305;#brancos;;;3467;
+senador;1;4202305;#nulos;;;252;
+senador;1;4202404;_14704;Saulo Ramos;S/P;1687;
+senador;1;4202404;_14703;Martinho Callado Júnior;S/P;3147;
+senador;1;4202404;_14701;Attílio Fontana;S/P;8203;S
+senador;1;4202404;_14700;Antônio Carlos Konder Reis;S/P;13380;S
+senador;1;4202404;_14702;Armindo Marcílio Doutel de Andrade;S/P;5101;
+senador;1;4202404;#brancos;;;9418;
+senador;1;4202404;#nulos;;;840;
+senador;1;4202909;_14704;Saulo Ramos;S/P;962;
+senador;1;4202909;_14703;Martinho Callado Júnior;S/P;948;
+senador;1;4202909;_14701;Attílio Fontana;S/P;5889;S
+senador;1;4202909;_14700;Antônio Carlos Konder Reis;S/P;7837;S
+senador;1;4202909;_14702;Armindo Marcílio Doutel de Andrade;S/P;2450;
+senador;1;4202909;#brancos;;;6193;
+senador;1;4202909;#nulos;;;327;
+senador;1;4202800;_14704;Saulo Ramos;S/P;475;
+senador;1;4202800;_14703;Martinho Callado Júnior;S/P;586;
+senador;1;4202800;_14701;Attílio Fontana;S/P;1443;S
+senador;1;4202800;_14700;Antônio Carlos Konder Reis;S/P;1816;S
+senador;1;4202800;_14702;Armindo Marcílio Doutel de Andrade;S/P;311;
+senador;1;4202800;#brancos;;;1285;
+senador;1;4202800;#nulos;;;110;
+senador;1;4203006;_14704;Saulo Ramos;S/P;618;
+senador;1;4203006;_14703;Martinho Callado Júnior;S/P;569;
+senador;1;4203006;_14701;Attílio Fontana;S/P;3129;S
+senador;1;4203006;_14700;Antônio Carlos Konder Reis;S/P;2782;S
+senador;1;4203006;_14702;Armindo Marcílio Doutel de Andrade;S/P;1813;
+senador;1;4203006;#brancos;;;2393;
+senador;1;4203006;#nulos;;;368;
+senador;1;4203204;_14704;Saulo Ramos;S/P;222;
+senador;1;4203204;_14703;Martinho Callado Júnior;S/P;269;
+senador;1;4203204;_14701;Attílio Fontana;S/P;1102;S
+senador;1;4203204;_14700;Antônio Carlos Konder Reis;S/P;1564;S
+senador;1;4203204;_14702;Armindo Marcílio Doutel de Andrade;S/P;1060;
+senador;1;4203204;#brancos;;;2075;
+senador;1;4203204;#nulos;;;186;
+senador;1;4203303;_14704;Saulo Ramos;S/P;94;
+senador;1;4203303;_14703;Martinho Callado Júnior;S/P;669;
+senador;1;4203303;_14701;Attílio Fontana;S/P;679;S
+senador;1;4203303;_14700;Antônio Carlos Konder Reis;S/P;880;S
+senador;1;4203303;_14702;Armindo Marcílio Doutel de Andrade;S/P;162;
+senador;1;4203303;#brancos;;;746;
+senador;1;4203303;#nulos;;;72;
+senador;1;4203501;_14704;Saulo Ramos;S/P;32;
+senador;1;4203501;_14703;Martinho Callado Júnior;S/P;156;
+senador;1;4203501;_14701;Attílio Fontana;S/P;479;S
+senador;1;4203501;_14700;Antônio Carlos Konder Reis;S/P;385;S
+senador;1;4203501;_14702;Armindo Marcílio Doutel de Andrade;S/P;235;
+senador;1;4203501;#brancos;;;539;
+senador;1;4203501;#nulos;;;82;
+senador;1;4203600;_14704;Saulo Ramos;S/P;641;
+senador;1;4203600;_14703;Martinho Callado Júnior;S/P;1240;
+senador;1;4203600;_14701;Attílio Fontana;S/P;5194;S
+senador;1;4203600;_14700;Antônio Carlos Konder Reis;S/P;3764;S
+senador;1;4203600;_14702;Armindo Marcílio Doutel de Andrade;S/P;1712;
+senador;1;4203600;#brancos;;;4457;
+senador;1;4203600;#nulos;;;462;
+senador;1;4203808;_14704;Saulo Ramos;S/P;713;
+senador;1;4203808;_14703;Martinho Callado Júnior;S/P;1838;
+senador;1;4203808;_14701;Attílio Fontana;S/P;4462;S
+senador;1;4203808;_14700;Antônio Carlos Konder Reis;S/P;4149;S
+senador;1;4203808;_14702;Armindo Marcílio Doutel de Andrade;S/P;3297;
+senador;1;4203808;#brancos;;;4461;
+senador;1;4203808;#nulos;;;594;
+senador;1;4203907;_14704;Saulo Ramos;S/P;465;
+senador;1;4203907;_14703;Martinho Callado Júnior;S/P;1410;
+senador;1;4203907;_14701;Attílio Fontana;S/P;2468;S
+senador;1;4203907;_14700;Antônio Carlos Konder Reis;S/P;3105;S
+senador;1;4203907;_14702;Armindo Marcílio Doutel de Andrade;S/P;699;
+senador;1;4203907;#brancos;;;2267;
+senador;1;4203907;#nulos;;;200;
+senador;1;4204202;_14704;Saulo Ramos;S/P;583;
+senador;1;4204202;_14703;Martinho Callado Júnior;S/P;1600;
+senador;1;4204202;_14701;Attílio Fontana;S/P;5780;S
+senador;1;4204202;_14700;Antônio Carlos Konder Reis;S/P;3940;S
+senador;1;4204202;_14702;Armindo Marcílio Doutel de Andrade;S/P;2990;
+senador;1;4204202;#brancos;;;5301;
+senador;1;4204202;#nulos;;;352;
+senador;1;4204301;_14704;Saulo Ramos;S/P;1855;
+senador;1;4204301;_14703;Martinho Callado Júnior;S/P;765;
+senador;1;4204301;_14701;Attílio Fontana;S/P;5552;S
+senador;1;4204301;_14700;Antônio Carlos Konder Reis;S/P;5035;S
+senador;1;4204301;_14702;Armindo Marcílio Doutel de Andrade;S/P;883;
+senador;1;4204301;#brancos;;;5209;
+senador;1;4204301;#nulos;;;389;
+senador;1;4204509;_14704;Saulo Ramos;S/P;100;
+senador;1;4204509;_14703;Martinho Callado Júnior;S/P;218;
+senador;1;4204509;_14701;Attílio Fontana;S/P;929;S
+senador;1;4204509;_14700;Antônio Carlos Konder Reis;S/P;785;S
+senador;1;4204509;_14702;Armindo Marcílio Doutel de Andrade;S/P;587;
+senador;1;4204509;#brancos;;;715;
+senador;1;4204509;#nulos;;;150;
+senador;1;4204608;_14704;Saulo Ramos;S/P;1232;
+senador;1;4204608;_14703;Martinho Callado Júnior;S/P;1172;
+senador;1;4204608;_14701;Attílio Fontana;S/P;7455;S
+senador;1;4204608;_14700;Antônio Carlos Konder Reis;S/P;4916;S
+senador;1;4204608;_14702;Armindo Marcílio Doutel de Andrade;S/P;4514;
+senador;1;4204608;#brancos;;;9078;
+senador;1;4204608;#nulos;;;389;
+senador;1;4204707;_14704;Saulo Ramos;S/P;163;
+senador;1;4204707;_14703;Martinho Callado Júnior;S/P;128;
+senador;1;4204707;_14701;Attílio Fontana;S/P;789;S
+senador;1;4204707;_14700;Antônio Carlos Konder Reis;S/P;1077;S
+senador;1;4204707;_14702;Armindo Marcílio Doutel de Andrade;S/P;398;
+senador;1;4204707;#brancos;;;929;
+senador;1;4204707;#nulos;;;28;
+senador;1;4204806;_14704;Saulo Ramos;S/P;754;
+senador;1;4204806;_14703;Martinho Callado Júnior;S/P;666;
+senador;1;4204806;_14701;Attílio Fontana;S/P;3670;S
+senador;1;4204806;_14700;Antônio Carlos Konder Reis;S/P;2790;S
+senador;1;4204806;_14702;Armindo Marcílio Doutel de Andrade;S/P;2099;
+senador;1;4204806;#brancos;;;4950;
+senador;1;4204806;#nulos;;;581;
+senador;1;4204905;_14704;Saulo Ramos;S/P;106;
+senador;1;4204905;_14703;Martinho Callado Júnior;S/P;40;
+senador;1;4204905;_14701;Attílio Fontana;S/P;964;S
+senador;1;4204905;_14700;Antônio Carlos Konder Reis;S/P;1050;S
+senador;1;4204905;_14702;Armindo Marcílio Doutel de Andrade;S/P;193;
+senador;1;4204905;#brancos;;;658;
+senador;1;4204905;#nulos;;;25;
+senador;1;4205001;_14704;Saulo Ramos;S/P;230;
+senador;1;4205001;_14703;Martinho Callado Júnior;S/P;239;
+senador;1;4205001;_14701;Attílio Fontana;S/P;1096;S
+senador;1;4205001;_14700;Antônio Carlos Konder Reis;S/P;1250;S
+senador;1;4205001;_14702;Armindo Marcílio Doutel de Andrade;S/P;492;
+senador;1;4205001;#brancos;;;1244;
+senador;1;4205001;#nulos;;;63;
+senador;1;4214003;_14704;Saulo Ramos;S/P;193;
+senador;1;4214003;_14703;Martinho Callado Júnior;S/P;2027;
+senador;1;4214003;_14701;Attílio Fontana;S/P;1563;S
+senador;1;4214003;_14700;Antônio Carlos Konder Reis;S/P;3766;S
+senador;1;4214003;_14702;Armindo Marcílio Doutel de Andrade;S/P;223;
+senador;1;4214003;#brancos;;;1408;
+senador;1;4214003;#nulos;;;122;
+senador;1;4205308;_14704;Saulo Ramos;S/P;51;
+senador;1;4205308;_14703;Martinho Callado Júnior;S/P;290;
+senador;1;4205308;_14701;Attílio Fontana;S/P;795;S
+senador;1;4205308;_14700;Antônio Carlos Konder Reis;S/P;600;S
+senador;1;4205308;_14702;Armindo Marcílio Doutel de Andrade;S/P;176;
+senador;1;4205308;#brancos;;;336;
+senador;1;4205308;#nulos;;;78;
+senador;1;4205407;_14704;Saulo Ramos;S/P;4925;
+senador;1;4205407;_14703;Martinho Callado Júnior;S/P;4861;
+senador;1;4205407;_14701;Attílio Fontana;S/P;9529;S
+senador;1;4205407;_14700;Antônio Carlos Konder Reis;S/P;10968;S
+senador;1;4205407;_14702;Armindo Marcílio Doutel de Andrade;S/P;6394;
+senador;1;4205407;#brancos;;;18906;
+senador;1;4205407;#nulos;;;3395;
+senador;1;4211900;_14704;Saulo Ramos;S/P;569;
+senador;1;4211900;_14703;Martinho Callado Júnior;S/P;1069;
+senador;1;4211900;_14701;Attílio Fontana;S/P;3199;S
+senador;1;4211900;_14700;Antônio Carlos Konder Reis;S/P;2384;S
+senador;1;4211900;_14702;Armindo Marcílio Doutel de Andrade;S/P;1216;
+senador;1;4211900;#brancos;;;4677;
+senador;1;4211900;#nulos;;;278;
+senador;1;4205902;_14704;Saulo Ramos;S/P;181;
+senador;1;4205902;_14703;Martinho Callado Júnior;S/P;440;
+senador;1;4205902;_14701;Attílio Fontana;S/P;2315;S
+senador;1;4205902;_14700;Antônio Carlos Konder Reis;S/P;2997;S
+senador;1;4205902;_14702;Armindo Marcílio Doutel de Andrade;S/P;601;
+senador;1;4205902;#brancos;;;3227;
+senador;1;4205902;#nulos;;;137;
+senador;1;4206108;_14704;Saulo Ramos;S/P;34;
+senador;1;4206108;_14703;Martinho Callado Júnior;S/P;88;
+senador;1;4206108;_14701;Attílio Fontana;S/P;1002;S
+senador;1;4206108;_14700;Antônio Carlos Konder Reis;S/P;397;S
+senador;1;4206108;_14702;Armindo Marcílio Doutel de Andrade;S/P;40;
+senador;1;4206108;#brancos;;;1063;
+senador;1;4206108;#nulos;;;32;
+senador;1;4218707;_14704;Saulo Ramos;S/P;2076;
+senador;1;4218707;_14703;Martinho Callado Júnior;S/P;2272;
+senador;1;4218707;_14701;Attílio Fontana;S/P;8059;S
+senador;1;4218707;_14700;Antônio Carlos Konder Reis;S/P;6506;S
+senador;1;4218707;_14702;Armindo Marcílio Doutel de Andrade;S/P;3446;
+senador;1;4218707;#brancos;;;11801;
+senador;1;4218707;#nulos;;;682;
+senador;1;4217204;_14704;Saulo Ramos;S/P;492;
+senador;1;4217204;_14703;Martinho Callado Júnior;S/P;193;
+senador;1;4217204;_14701;Attílio Fontana;S/P;3012;S
+senador;1;4217204;_14700;Antônio Carlos Konder Reis;S/P;3612;S
+senador;1;4217204;_14702;Armindo Marcílio Doutel de Andrade;S/P;700;
+senador;1;4217204;#brancos;;;1914;
+senador;1;4217204;#nulos;;;135;
+senador;1;4206504;_14704;Saulo Ramos;S/P;193;
+senador;1;4206504;_14703;Martinho Callado Júnior;S/P;516;
+senador;1;4206504;_14701;Attílio Fontana;S/P;3123;S
+senador;1;4206504;_14700;Antônio Carlos Konder Reis;S/P;3007;S
+senador;1;4206504;_14702;Armindo Marcílio Doutel de Andrade;S/P;673;
+senador;1;4206504;#brancos;;;3621;
+senador;1;4206504;#nulos;;;139;
+senador;1;4206702;_14704;Saulo Ramos;S/P;163;
+senador;1;4206702;_14703;Martinho Callado Júnior;S/P;612;
+senador;1;4206702;_14701;Attílio Fontana;S/P;1161;S
+senador;1;4206702;_14700;Antônio Carlos Konder Reis;S/P;1048;S
+senador;1;4206702;_14702;Armindo Marcílio Doutel de Andrade;S/P;576;
+senador;1;4206702;#brancos;;;1396;
+senador;1;4206702;#nulos;;;202;
+senador;1;4209003;_14704;Saulo Ramos;S/P;657;
+senador;1;4209003;_14703;Martinho Callado Júnior;S/P;2890;
+senador;1;4209003;_14701;Attílio Fontana;S/P;4345;S
+senador;1;4209003;_14700;Antônio Carlos Konder Reis;S/P;4981;S
+senador;1;4209003;_14702;Armindo Marcílio Doutel de Andrade;S/P;1337;
+senador;1;4209003;#brancos;;;5272;
+senador;1;4209003;#nulos;;;474;
+senador;1;4206900;_14704;Saulo Ramos;S/P;254;
+senador;1;4206900;_14703;Martinho Callado Júnior;S/P;714;
+senador;1;4206900;_14701;Attílio Fontana;S/P;2589;S
+senador;1;4206900;_14700;Antônio Carlos Konder Reis;S/P;2831;S
+senador;1;4206900;_14702;Armindo Marcílio Doutel de Andrade;S/P;776;
+senador;1;4206900;#brancos;;;2679;
+senador;1;4206900;#nulos;;;169;
+senador;1;4207106;_14704;Saulo Ramos;S/P;114;
+senador;1;4207106;_14703;Martinho Callado Júnior;S/P;136;
+senador;1;4207106;_14701;Attílio Fontana;S/P;1050;S
+senador;1;4207106;_14700;Antônio Carlos Konder Reis;S/P;1327;S
+senador;1;4207106;_14702;Armindo Marcílio Doutel de Andrade;S/P;316;
+senador;1;4207106;#brancos;;;2119;
+senador;1;4207106;#nulos;;;112;
+senador;1;4207205;_14704;Saulo Ramos;S/P;133;
+senador;1;4207205;_14703;Martinho Callado Júnior;S/P;659;
+senador;1;4207205;_14701;Attílio Fontana;S/P;2888;S
+senador;1;4207205;_14700;Antônio Carlos Konder Reis;S/P;1790;S
+senador;1;4207205;_14702;Armindo Marcílio Doutel de Andrade;S/P;312;
+senador;1;4207205;#brancos;;;3570;
+senador;1;4207205;#nulos;;;230;
+senador;1;4207304;_14704;Saulo Ramos;S/P;497;
+senador;1;4207304;_14703;Martinho Callado Júnior;S/P;202;
+senador;1;4207304;_14701;Attílio Fontana;S/P;1187;S
+senador;1;4207304;_14700;Antônio Carlos Konder Reis;S/P;1216;S
+senador;1;4207304;_14702;Armindo Marcílio Doutel de Andrade;S/P;1363;
+senador;1;4207304;#brancos;;;2107;
+senador;1;4207304;#nulos;;;212;
+senador;1;4208500;_14704;Saulo Ramos;S/P;352;
+senador;1;4208500;_14703;Martinho Callado Júnior;S/P;802;
+senador;1;4208500;_14701;Attílio Fontana;S/P;3599;S
+senador;1;4208500;_14700;Antônio Carlos Konder Reis;S/P;3639;S
+senador;1;4208500;_14702;Armindo Marcílio Doutel de Andrade;S/P;520;
+senador;1;4208500;#brancos;;;3623;
+senador;1;4208500;#nulos;;;163;
+senador;1;4207502;_14704;Saulo Ramos;S/P;337;
+senador;1;4207502;_14703;Martinho Callado Júnior;S/P;897;
+senador;1;4207502;_14701;Attílio Fontana;S/P;3022;S
+senador;1;4207502;_14700;Antônio Carlos Konder Reis;S/P;3440;S
+senador;1;4207502;_14702;Armindo Marcílio Doutel de Andrade;S/P;1434;
+senador;1;4207502;#brancos;;;4000;
+senador;1;4207502;#nulos;;;300;
+senador;1;4213609;_14704;Saulo Ramos;S/P;598;
+senador;1;4213609;_14703;Martinho Callado Júnior;S/P;861;
+senador;1;4213609;_14701;Attílio Fontana;S/P;3335;S
+senador;1;4213609;_14700;Antônio Carlos Konder Reis;S/P;2506;S
+senador;1;4213609;_14702;Armindo Marcílio Doutel de Andrade;S/P;2015;
+senador;1;4213609;#brancos;;;3105;
+senador;1;4213609;#nulos;;;586;
+senador;1;4208005;_14704;Saulo Ramos;S/P;125;
+senador;1;4208005;_14703;Martinho Callado Júnior;S/P;116;
+senador;1;4208005;_14701;Attílio Fontana;S/P;749;S
+senador;1;4208005;_14700;Antônio Carlos Konder Reis;S/P;1116;S
+senador;1;4208005;_14702;Armindo Marcílio Doutel de Andrade;S/P;90;
+senador;1;4208005;#brancos;;;794;
+senador;1;4208005;#nulos;;;18;
+senador;1;4208104;_14704;Saulo Ramos;S/P;228;
+senador;1;4208104;_14703;Martinho Callado Júnior;S/P;1057;
+senador;1;4208104;_14701;Attílio Fontana;S/P;2131;S
+senador;1;4208104;_14700;Antônio Carlos Konder Reis;S/P;2132;S
+senador;1;4208104;_14702;Armindo Marcílio Doutel de Andrade;S/P;712;
+senador;1;4208104;#brancos;;;2814;
+senador;1;4208104;#nulos;;;278;
+senador;1;4208203;_14704;Saulo Ramos;S/P;993;
+senador;1;4208203;_14703;Martinho Callado Júnior;S/P;1399;
+senador;1;4208203;_14701;Attílio Fontana;S/P;5000;S
+senador;1;4208203;_14700;Antônio Carlos Konder Reis;S/P;6149;S
+senador;1;4208203;_14702;Armindo Marcílio Doutel de Andrade;S/P;5095;
+senador;1;4208203;#brancos;;;7472;
+senador;1;4208203;#nulos;;;1152;
+senador;1;4213500;_14704;Saulo Ramos;S/P;147;
+senador;1;4213500;_14703;Martinho Callado Júnior;S/P;125;
+senador;1;4213500;_14701;Attílio Fontana;S/P;814;S
+senador;1;4213500;_14700;Antônio Carlos Konder Reis;S/P;627;S
+senador;1;4213500;_14702;Armindo Marcílio Doutel de Andrade;S/P;242;
+senador;1;4213500;#brancos;;;1958;
+senador;1;4213500;#nulos;;;73;
+senador;1;4208401;_14704;Saulo Ramos;S/P;120;
+senador;1;4208401;_14703;Martinho Callado Júnior;S/P;855;
+senador;1;4208401;_14701;Attílio Fontana;S/P;2479;S
+senador;1;4208401;_14700;Antônio Carlos Konder Reis;S/P;3742;S
+senador;1;4208401;_14702;Armindo Marcílio Doutel de Andrade;S/P;94;
+senador;1;4208401;#brancos;;;1184;
+senador;1;4208401;#nulos;;;60;
+senador;1;4208708;_14704;Saulo Ramos;S/P;40;
+senador;1;4208708;_14703;Martinho Callado Júnior;S/P;65;
+senador;1;4208708;_14701;Attílio Fontana;S/P;1149;S
+senador;1;4208708;_14700;Antônio Carlos Konder Reis;S/P;1060;S
+senador;1;4208708;_14702;Armindo Marcílio Doutel de Andrade;S/P;248;
+senador;1;4208708;#brancos;;;2026;
+senador;1;4208708;#nulos;;;126;
+senador;1;4208807;_14704;Saulo Ramos;S/P;173;
+senador;1;4208807;_14703;Martinho Callado Júnior;S/P;334;
+senador;1;4208807;_14701;Attílio Fontana;S/P;1546;S
+senador;1;4208807;_14700;Antônio Carlos Konder Reis;S/P;658;S
+senador;1;4208807;_14702;Armindo Marcílio Doutel de Andrade;S/P;351;
+senador;1;4208807;#brancos;;;2148;
+senador;1;4208807;#nulos;;;126;
+senador;1;4208906;_14704;Saulo Ramos;S/P;481;
+senador;1;4208906;_14703;Martinho Callado Júnior;S/P;2676;
+senador;1;4208906;_14701;Attílio Fontana;S/P;3212;S
+senador;1;4208906;_14700;Antônio Carlos Konder Reis;S/P;3860;S
+senador;1;4208906;_14702;Armindo Marcílio Doutel de Andrade;S/P;1759;
+senador;1;4208906;#brancos;;;1838;
+senador;1;4208906;#nulos;;;236;
+senador;1;4209102;_14704;Saulo Ramos;S/P;2295;
+senador;1;4209102;_14703;Martinho Callado Júnior;S/P;3928;
+senador;1;4209102;_14701;Attílio Fontana;S/P;8350;S
+senador;1;4209102;_14700;Antônio Carlos Konder Reis;S/P;12918;S
+senador;1;4209102;_14702;Armindo Marcílio Doutel de Andrade;S/P;8951;
+senador;1;4209102;#brancos;;;18825;
+senador;1;4209102;#nulos;;;1389;
+senador;1;4209409;_14704;Saulo Ramos;S/P;879;
+senador;1;4209409;_14703;Martinho Callado Júnior;S/P;756;
+senador;1;4209409;_14701;Attílio Fontana;S/P;2668;S
+senador;1;4209409;_14700;Antônio Carlos Konder Reis;S/P;3358;S
+senador;1;4209409;_14702;Armindo Marcílio Doutel de Andrade;S/P;2032;
+senador;1;4209409;#brancos;;;3935;
+senador;1;4209409;#nulos;;;878;
+senador;1;4214805;_14704;Saulo Ramos;S/P;620;
+senador;1;4214805;_14703;Martinho Callado Júnior;S/P;3415;
+senador;1;4214805;_14701;Attílio Fontana;S/P;5727;S
+senador;1;4214805;_14700;Antônio Carlos Konder Reis;S/P;8005;S
+senador;1;4214805;_14702;Armindo Marcílio Doutel de Andrade;S/P;2533;
+senador;1;4214805;#brancos;;;6398;
+senador;1;4214805;#nulos;;;270;
+senador;1;4209607;_14704;Saulo Ramos;S/P;286;
+senador;1;4209607;_14703;Martinho Callado Júnior;S/P;493;
+senador;1;4209607;_14701;Attílio Fontana;S/P;1871;S
+senador;1;4209607;_14700;Antônio Carlos Konder Reis;S/P;1723;S
+senador;1;4209607;_14702;Armindo Marcílio Doutel de Andrade;S/P;1877;
+senador;1;4209607;#brancos;;;1546;
+senador;1;4209607;#nulos;;;60;
+senador;1;4209706;_14704;Saulo Ramos;S/P;444;
+senador;1;4209706;_14703;Martinho Callado Júnior;S/P;95;
+senador;1;4209706;_14701;Attílio Fontana;S/P;432;S
+senador;1;4209706;_14700;Antônio Carlos Konder Reis;S/P;570;S
+senador;1;4209706;_14702;Armindo Marcílio Doutel de Andrade;S/P;228;
+senador;1;4209706;#brancos;;;415;
+senador;1;4209706;#nulos;;;60;
+senador;1;4210001;_14704;Saulo Ramos;S/P;30;
+senador;1;4210001;_14703;Martinho Callado Júnior;S/P;75;
+senador;1;4210001;_14701;Attílio Fontana;S/P;1246;S
+senador;1;4210001;_14700;Antônio Carlos Konder Reis;S/P;1550;S
+senador;1;4210001;_14702;Armindo Marcílio Doutel de Andrade;S/P;98;
+senador;1;4210001;#brancos;;;1463;
+senador;1;4210001;#nulos;;;22;
+senador;1;4210100;_14704;Saulo Ramos;S/P;492;
+senador;1;4210100;_14703;Martinho Callado Júnior;S/P;1885;
+senador;1;4210100;_14701;Attílio Fontana;S/P;2368;S
+senador;1;4210100;_14700;Antônio Carlos Konder Reis;S/P;2536;S
+senador;1;4210100;_14702;Armindo Marcílio Doutel de Andrade;S/P;1691;
+senador;1;4210100;#brancos;;;2275;
+senador;1;4210100;#nulos;;;285;
+senador;1;4216305;_14704;Saulo Ramos;S/P;182;
+senador;1;4216305;_14703;Martinho Callado Júnior;S/P;360;
+senador;1;4216305;_14701;Attílio Fontana;S/P;1779;S
+senador;1;4216305;_14700;Antônio Carlos Konder Reis;S/P;1404;S
+senador;1;4216305;_14702;Armindo Marcílio Doutel de Andrade;S/P;244;
+senador;1;4216305;#brancos;;;3005;
+senador;1;4216305;#nulos;;;70;
+senador;1;4210506;_14704;Saulo Ramos;S/P;116;
+senador;1;4210506;_14703;Martinho Callado Júnior;S/P;91;
+senador;1;4210506;_14701;Attílio Fontana;S/P;919;S
+senador;1;4210506;_14700;Antônio Carlos Konder Reis;S/P;994;S
+senador;1;4210506;_14702;Armindo Marcílio Doutel de Andrade;S/P;299;
+senador;1;4210506;#brancos;;;516;
+senador;1;4210506;#nulos;;;29;
+senador;1;4218806;_14704;Saulo Ramos;S/P;157;
+senador;1;4218806;_14703;Martinho Callado Júnior;S/P;388;
+senador;1;4218806;_14701;Attílio Fontana;S/P;2801;S
+senador;1;4218806;_14700;Antônio Carlos Konder Reis;S/P;2764;S
+senador;1;4218806;_14702;Armindo Marcílio Doutel de Andrade;S/P;1170;
+senador;1;4218806;#brancos;;;3482;
+senador;1;4218806;#nulos;;;332;
+senador;1;4216008;_14704;Saulo Ramos;S/P;129;
+senador;1;4216008;_14703;Martinho Callado Júnior;S/P;215;
+senador;1;4216008;_14701;Attílio Fontana;S/P;4292;S
+senador;1;4216008;_14700;Antônio Carlos Konder Reis;S/P;4568;S
+senador;1;4216008;_14702;Armindo Marcílio Doutel de Andrade;S/P;437;
+senador;1;4216008;#brancos;;;1243;
+senador;1;4216008;#nulos;;;92;
+senador;1;4211009;_14704;Saulo Ramos;S/P;84;
+senador;1;4211009;_14703;Martinho Callado Júnior;S/P;104;
+senador;1;4211009;_14701;Attílio Fontana;S/P;1300;S
+senador;1;4211009;_14700;Antônio Carlos Konder Reis;S/P;2212;S
+senador;1;4211009;_14702;Armindo Marcílio Doutel de Andrade;S/P;229;
+senador;1;4211009;#brancos;;;1843;
+senador;1;4211009;#nulos;;;66;
+senador;1;4212205;_14704;Saulo Ramos;S/P;154;
+senador;1;4212205;_14703;Martinho Callado Júnior;S/P;189;
+senador;1;4212205;_14701;Attílio Fontana;S/P;1694;S
+senador;1;4212205;_14700;Antônio Carlos Konder Reis;S/P;1029;S
+senador;1;4212205;_14702;Armindo Marcílio Doutel de Andrade;S/P;1023;
+senador;1;4212205;#brancos;;;1611;
+senador;1;4212205;#nulos;;;130;
+senador;1;4219002;_14704;Saulo Ramos;S/P;562;
+senador;1;4219002;_14703;Martinho Callado Júnior;S/P;326;
+senador;1;4219002;_14701;Attílio Fontana;S/P;3131;S
+senador;1;4219002;_14700;Antônio Carlos Konder Reis;S/P;2323;S
+senador;1;4219002;_14702;Armindo Marcílio Doutel de Andrade;S/P;1525;
+senador;1;4219002;#brancos;;;2760;
+senador;1;4219002;#nulos;;;201;
+senador;1;4211504;_14704;Saulo Ramos;S/P;171;
+senador;1;4211504;_14703;Martinho Callado Júnior;S/P;392;
+senador;1;4211504;_14701;Attílio Fontana;S/P;1483;S
+senador;1;4211504;_14700;Antônio Carlos Konder Reis;S/P;1772;S
+senador;1;4211504;_14702;Armindo Marcílio Doutel de Andrade;S/P;147;
+senador;1;4211504;#brancos;;;2549;
+senador;1;4211504;#nulos;;;76;
+senador;1;4211603;_14704;Saulo Ramos;S/P;138;
+senador;1;4211603;_14703;Martinho Callado Júnior;S/P;597;
+senador;1;4211603;_14701;Attílio Fontana;S/P;1588;S
+senador;1;4211603;_14700;Antônio Carlos Konder Reis;S/P;1578;S
+senador;1;4211603;_14702;Armindo Marcílio Doutel de Andrade;S/P;240;
+senador;1;4211603;#brancos;;;1479;
+senador;1;4211603;#nulos;;;66;
+senador;1;4211702;_14704;Saulo Ramos;S/P;358;
+senador;1;4211702;_14703;Martinho Callado Júnior;S/P;821;
+senador;1;4211702;_14701;Attílio Fontana;S/P;2018;S
+senador;1;4211702;_14700;Antônio Carlos Konder Reis;S/P;2204;S
+senador;1;4211702;_14702;Armindo Marcílio Doutel de Andrade;S/P;741;
+senador;1;4211702;#brancos;;;2130;
+senador;1;4211702;#nulos;;;126;
+senador;1;4212106;_14704;Saulo Ramos;S/P;704;
+senador;1;4212106;_14703;Martinho Callado Júnior;S/P;219;
+senador;1;4212106;_14701;Attílio Fontana;S/P;1855;S
+senador;1;4212106;_14700;Antônio Carlos Konder Reis;S/P;2212;S
+senador;1;4212106;_14702;Armindo Marcílio Doutel de Andrade;S/P;845;
+senador;1;4212106;#brancos;;;666;
+senador;1;4212106;#nulos;;;427;
+senador;1;4212502;_14704;Saulo Ramos;S/P;134;
+senador;1;4212502;_14703;Martinho Callado Júnior;S/P;153;
+senador;1;4212502;_14701;Attílio Fontana;S/P;1058;S
+senador;1;4212502;_14700;Antônio Carlos Konder Reis;S/P;880;S
+senador;1;4212502;_14702;Armindo Marcílio Doutel de Andrade;S/P;666;
+senador;1;4212502;#brancos;;;1344;
+senador;1;4212502;#nulos;;;107;
+senador;1;4213104;_14704;Saulo Ramos;S/P;1219;
+senador;1;4213104;_14703;Martinho Callado Júnior;S/P;350;
+senador;1;4213104;_14701;Attílio Fontana;S/P;1444;S
+senador;1;4213104;_14700;Antônio Carlos Konder Reis;S/P;2212;S
+senador;1;4213104;_14702;Armindo Marcílio Doutel de Andrade;S/P;432;
+senador;1;4213104;#brancos;;;1405;
+senador;1;4213104;#nulos;;;136;
+senador;1;4213203;_14704;Saulo Ramos;S/P;270;
+senador;1;4213203;_14703;Martinho Callado Júnior;S/P;136;
+senador;1;4213203;_14701;Attílio Fontana;S/P;1198;S
+senador;1;4213203;_14700;Antônio Carlos Konder Reis;S/P;1989;S
+senador;1;4213203;_14702;Armindo Marcílio Doutel de Andrade;S/P;489;
+senador;1;4213203;#brancos;;;2435;
+senador;1;4213203;#nulos;;;187;
+senador;1;4213401;_14704;Saulo Ramos;S/P;126;
+senador;1;4213401;_14703;Martinho Callado Júnior;S/P;285;
+senador;1;4213401;_14701;Attílio Fontana;S/P;504;S
+senador;1;4213401;_14700;Antônio Carlos Konder Reis;S/P;456;S
+senador;1;4213401;_14702;Armindo Marcílio Doutel de Andrade;S/P;141;
+senador;1;4213401;#brancos;;;294;
+senador;1;4213401;#nulos;;;24;
+senador;1;4213708;_14704;Saulo Ramos;S/P;73;
+senador;1;4213708;_14703;Martinho Callado Júnior;S/P;187;
+senador;1;4213708;_14701;Attílio Fontana;S/P;1069;S
+senador;1;4213708;_14700;Antônio Carlos Konder Reis;S/P;1243;S
+senador;1;4213708;_14702;Armindo Marcílio Doutel de Andrade;S/P;158;
+senador;1;4213708;#brancos;;;1930;
+senador;1;4213708;#nulos;;;54;
+senador;1;4213807;_14704;Saulo Ramos;S/P;44;
+senador;1;4213807;_14703;Martinho Callado Júnior;S/P;122;
+senador;1;4213807;_14701;Attílio Fontana;S/P;623;S
+senador;1;4213807;_14700;Antônio Carlos Konder Reis;S/P;472;S
+senador;1;4213807;_14702;Armindo Marcílio Doutel de Andrade;S/P;437;
+senador;1;4213807;#brancos;;;624;
+senador;1;4213807;#nulos;;;100;
+senador;1;4214409;_14704;Saulo Ramos;S/P;262;
+senador;1;4214409;_14703;Martinho Callado Júnior;S/P;429;
+senador;1;4214409;_14701;Attílio Fontana;S/P;634;S
+senador;1;4214409;_14700;Antônio Carlos Konder Reis;S/P;805;S
+senador;1;4214409;_14702;Armindo Marcílio Doutel de Andrade;S/P;380;
+senador;1;4214409;#brancos;;;420;
+senador;1;4214409;#nulos;;;82;
+senador;1;4217808;_14704;Saulo Ramos;S/P;234;
+senador;1;4217808;_14703;Martinho Callado Júnior;S/P;2212;
+senador;1;4217808;_14701;Attílio Fontana;S/P;2562;S
+senador;1;4217808;_14700;Antônio Carlos Konder Reis;S/P;4479;S
+senador;1;4217808;_14702;Armindo Marcílio Doutel de Andrade;S/P;421;
+senador;1;4217808;#brancos;;;3162;
+senador;1;4217808;#nulos;;;156;
+senador;1;4214607;_14704;Saulo Ramos;S/P;63;
+senador;1;4214607;_14703;Martinho Callado Júnior;S/P;847;
+senador;1;4214607;_14701;Attílio Fontana;S/P;854;S
+senador;1;4214607;_14700;Antônio Carlos Konder Reis;S/P;1484;S
+senador;1;4214607;_14702;Armindo Marcílio Doutel de Andrade;S/P;142;
+senador;1;4214607;#brancos;;;1286;
+senador;1;4214607;#nulos;;;48;
+senador;1;4218202;_14704;Saulo Ramos;S/P;223;
+senador;1;4218202;_14703;Martinho Callado Júnior;S/P;397;
+senador;1;4218202;_14701;Attílio Fontana;S/P;4012;S
+senador;1;4218202;_14700;Antônio Carlos Konder Reis;S/P;4349;S
+senador;1;4218202;_14702;Armindo Marcílio Doutel de Andrade;S/P;686;
+senador;1;4218202;#brancos;;;3011;
+senador;1;4218202;#nulos;;;226;
+senador;1;4214904;_14704;Saulo Ramos;S/P;64;
+senador;1;4214904;_14703;Martinho Callado Júnior;S/P;663;
+senador;1;4214904;_14701;Attílio Fontana;S/P;857;S
+senador;1;4214904;_14700;Antônio Carlos Konder Reis;S/P;947;S
+senador;1;4214904;_14702;Armindo Marcílio Doutel de Andrade;S/P;91;
+senador;1;4214904;#brancos;;;938;
+senador;1;4214904;#nulos;;;34;
+senador;1;4215000;_14704;Saulo Ramos;S/P;226;
+senador;1;4215000;_14703;Martinho Callado Júnior;S/P;855;
+senador;1;4215000;_14701;Attílio Fontana;S/P;1245;S
+senador;1;4215000;_14700;Antônio Carlos Konder Reis;S/P;1443;S
+senador;1;4215000;_14702;Armindo Marcílio Doutel de Andrade;S/P;867;
+senador;1;4215000;#brancos;;;654;
+senador;1;4215000;#nulos;;;154;
+senador;1;4215505;_14704;Saulo Ramos;S/P;211;
+senador;1;4215505;_14703;Martinho Callado Júnior;S/P;96;
+senador;1;4215505;_14701;Attílio Fontana;S/P;1036;S
+senador;1;4215505;_14700;Antônio Carlos Konder Reis;S/P;891;S
+senador;1;4215505;_14702;Armindo Marcílio Doutel de Andrade;S/P;520;
+senador;1;4215505;#brancos;;;1206;
+senador;1;4215505;#nulos;;;214;
+senador;1;4215802;_14704;Saulo Ramos;S/P;251;
+senador;1;4215802;_14703;Martinho Callado Júnior;S/P;752;
+senador;1;4215802;_14701;Attílio Fontana;S/P;2289;S
+senador;1;4215802;_14700;Antônio Carlos Konder Reis;S/P;2484;S
+senador;1;4215802;_14702;Armindo Marcílio Doutel de Andrade;S/P;1005;
+senador;1;4215802;#brancos;;;1601;
+senador;1;4215802;#nulos;;;336;
+senador;1;4216206;_14704;Saulo Ramos;S/P;445;
+senador;1;4216206;_14703;Martinho Callado Júnior;S/P;555;
+senador;1;4216206;_14701;Attílio Fontana;S/P;1694;S
+senador;1;4216206;_14700;Antônio Carlos Konder Reis;S/P;1871;S
+senador;1;4216206;_14702;Armindo Marcílio Doutel de Andrade;S/P;2182;
+senador;1;4216206;#brancos;;;3597;
+senador;1;4216206;#nulos;;;880;
+senador;1;4217709;_14704;Saulo Ramos;S/P;100;
+senador;1;4217709;_14703;Martinho Callado Júnior;S/P;154;
+senador;1;4217709;_14701;Attílio Fontana;S/P;2447;S
+senador;1;4217709;_14700;Antônio Carlos Konder Reis;S/P;2585;S
+senador;1;4217709;_14702;Armindo Marcílio Doutel de Andrade;S/P;543;
+senador;1;4217709;#brancos;;;4815;
+senador;1;4217709;#nulos;;;348;
+senador;1;4216503;_14704;Saulo Ramos;S/P;707;
+senador;1;4216503;_14703;Martinho Callado Júnior;S/P;310;
+senador;1;4216503;_14701;Attílio Fontana;S/P;2840;S
+senador;1;4216503;_14700;Antônio Carlos Konder Reis;S/P;3520;S
+senador;1;4216503;_14702;Armindo Marcílio Doutel de Andrade;S/P;1256;
+senador;1;4216503;#brancos;;;4601;
+senador;1;4216503;#nulos;;;178;
+senador;1;4216701;_14704;Saulo Ramos;S/P;53;
+senador;1;4216701;_14703;Martinho Callado Júnior;S/P;111;
+senador;1;4216701;_14701;Attílio Fontana;S/P;660;S
+senador;1;4216701;_14700;Antônio Carlos Konder Reis;S/P;638;S
+senador;1;4216701;_14702;Armindo Marcílio Doutel de Andrade;S/P;141;
+senador;1;4216701;#brancos;;;750;
+senador;1;4216701;#nulos;;;45;
+senador;1;4216909;_14704;Saulo Ramos;S/P;97;
+senador;1;4216909;_14703;Martinho Callado Júnior;S/P;215;
+senador;1;4216909;_14701;Attílio Fontana;S/P;1019;S
+senador;1;4216909;_14700;Antônio Carlos Konder Reis;S/P;645;S
+senador;1;4216909;_14702;Armindo Marcílio Doutel de Andrade;S/P;460;
+senador;1;4216909;#brancos;;;1074;
+senador;1;4216909;#nulos;;;58;
+senador;1;4217501;_14704;Saulo Ramos;S/P;341;
+senador;1;4217501;_14703;Martinho Callado Júnior;S/P;267;
+senador;1;4217501;_14701;Attílio Fontana;S/P;2359;S
+senador;1;4217501;_14700;Antônio Carlos Konder Reis;S/P;1838;S
+senador;1;4217501;_14702;Armindo Marcílio Doutel de Andrade;S/P;242;
+senador;1;4217501;#brancos;;;2013;
+senador;1;4217501;#nulos;;;76;
+senador;1;4217600;_14704;Saulo Ramos;S/P;258;
+senador;1;4217600;_14703;Martinho Callado Júnior;S/P;284;
+senador;1;4217600;_14701;Attílio Fontana;S/P;1548;S
+senador;1;4217600;_14700;Antônio Carlos Konder Reis;S/P;1322;S
+senador;1;4217600;_14702;Armindo Marcílio Doutel de Andrade;S/P;859;
+senador;1;4217600;#brancos;;;1575;
+senador;1;4217600;#nulos;;;48;
+senador;1;4217907;_14704;Saulo Ramos;S/P;166;
+senador;1;4217907;_14703;Martinho Callado Júnior;S/P;559;
+senador;1;4217907;_14701;Attílio Fontana;S/P;2158;S
+senador;1;4217907;_14700;Antônio Carlos Konder Reis;S/P;2335;S
+senador;1;4217907;_14702;Armindo Marcílio Doutel de Andrade;S/P;291;
+senador;1;4217907;#brancos;;;1337;
+senador;1;4217907;#nulos;;;86;
+senador;1;4218004;_14704;Saulo Ramos;S/P;326;
+senador;1;4218004;_14703;Martinho Callado Júnior;S/P;502;
+senador;1;4218004;_14701;Attílio Fontana;S/P;2302;S
+senador;1;4218004;_14700;Antônio Carlos Konder Reis;S/P;2012;S
+senador;1;4218004;_14702;Armindo Marcílio Doutel de Andrade;S/P;718;
+senador;1;4218004;#brancos;;;3121;
+senador;1;4218004;#nulos;;;151;
+senador;1;4218905;_14704;Saulo Ramos;S/P;253;
+senador;1;4218905;_14703;Martinho Callado Júnior;S/P;296;
+senador;1;4218905;_14701;Attílio Fontana;S/P;1622;S
+senador;1;4218905;_14700;Antônio Carlos Konder Reis;S/P;2056;S
+senador;1;4218905;_14702;Armindo Marcílio Doutel de Andrade;S/P;425;
+senador;1;4218905;#brancos;;;2090;
+senador;1;4218905;#nulos;;;80;
+senador;1;4219200;_14704;Saulo Ramos;S/P;77;
+senador;1;4219200;_14703;Martinho Callado Júnior;S/P;543;
+senador;1;4219200;_14701;Attílio Fontana;S/P;1259;S
+senador;1;4219200;_14700;Antônio Carlos Konder Reis;S/P;1300;S
+senador;1;4219200;_14702;Armindo Marcílio Doutel de Andrade;S/P;56;
+senador;1;4219200;#brancos;;;903;
+senador;1;4219200;#nulos;;;26;
+senador;1;4219507;_14704;Saulo Ramos;S/P;257;
+senador;1;4219507;_14703;Martinho Callado Júnior;S/P;1150;
+senador;1;4219507;_14701;Attílio Fontana;S/P;1207;S
+senador;1;4219507;_14700;Antônio Carlos Konder Reis;S/P;1425;S
+senador;1;4219507;_14702;Armindo Marcílio Doutel de Andrade;S/P;799;
+senador;1;4219507;#brancos;;;874;
+senador;1;4219507;#nulos;;;280;
+senador;1;4219705;_14704;Saulo Ramos;S/P;192;
+senador;1;4219705;_14703;Martinho Callado Júnior;S/P;456;
+senador;1;4219705;_14701;Attílio Fontana;S/P;2109;S
+senador;1;4219705;_14700;Antônio Carlos Konder Reis;S/P;1594;S
+senador;1;4219705;_14702;Armindo Marcílio Doutel de Andrade;S/P;956;
+senador;1;4219705;#brancos;;;2715;
+senador;1;4219705;#nulos;;;146;

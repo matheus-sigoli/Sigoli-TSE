@@ -1,0 +1,811 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+governador;1;4100103;_14800;Paulo Pimentel;PTN;647;S
+governador;1;4100103;_8200;Bento Munhoz da Rocha Neto;PR;783;
+governador;1;4100103;#brancos;;;39;
+governador;1;4100103;#nulos;;;44;
+governador;1;4100103;#comparecimento;;;1513;
+governador;1;4103107;_14800;Paulo Pimentel;PTN;1871;S
+governador;1;4103107;_8200;Bento Munhoz da Rocha Neto;PR;2417;
+governador;1;4103107;#brancos;;;50;
+governador;1;4103107;#nulos;;;195;
+governador;1;4103107;#comparecimento;;;4533;
+governador;1;4127601;_14800;Paulo Pimentel;PTN;1211;S
+governador;1;4127601;_8200;Bento Munhoz da Rocha Neto;PR;1869;
+governador;1;4127601;#brancos;;;52;
+governador;1;4127601;#nulos;;;32;
+governador;1;4127601;#comparecimento;;;3164;
+governador;1;4100400;_14800;Paulo Pimentel;PTN;1187;S
+governador;1;4100400;_8200;Bento Munhoz da Rocha Neto;PR;2215;
+governador;1;4100400;#brancos;;;31;
+governador;1;4100400;#nulos;;;40;
+governador;1;4100400;#comparecimento;;;3473;
+governador;1;4100608;_14800;Paulo Pimentel;PTN;2695;S
+governador;1;4100608;_8200;Bento Munhoz da Rocha Neto;PR;1951;
+governador;1;4100608;#brancos;;;175;
+governador;1;4100608;#nulos;;;62;
+governador;1;4100608;#comparecimento;;;4883;
+governador;1;4106605;_14800;Paulo Pimentel;PTN;19476;S
+governador;1;4106605;_8200;Bento Munhoz da Rocha Neto;PR;12993;
+governador;1;4106605;#brancos;;;1319;
+governador;1;4106605;#nulos;;;943;
+governador;1;4106605;#comparecimento;;;34731;
+governador;1;4100806;_14800;Paulo Pimentel;PTN;818;S
+governador;1;4100806;_8200;Bento Munhoz da Rocha Neto;PR;1044;
+governador;1;4100806;#brancos;;;40;
+governador;1;4100806;#nulos;;;75;
+governador;1;4100806;#comparecimento;;;1977;
+governador;1;4118402;_14800;Paulo Pimentel;PTN;7412;S
+governador;1;4118402;_8200;Bento Munhoz da Rocha Neto;PR;6084;
+governador;1;4118402;#brancos;;;255;
+governador;1;4118402;#nulos;;;317;
+governador;1;4118402;#comparecimento;;;14068;
+governador;1;4104501;_14800;Paulo Pimentel;PTN;5796;S
+governador;1;4104501;_8200;Bento Munhoz da Rocha Neto;PR;4876;
+governador;1;4104501;#brancos;;;225;
+governador;1;4104501;#nulos;;;173;
+governador;1;4104501;#comparecimento;;;11070;
+governador;1;4101101;_14800;Paulo Pimentel;PTN;1558;S
+governador;1;4101101;_8200;Bento Munhoz da Rocha Neto;PR;1992;
+governador;1;4101101;#brancos;;;79;
+governador;1;4101101;#nulos;;;117;
+governador;1;4101101;#comparecimento;;;3746;
+governador;1;4101200;_14800;Paulo Pimentel;PTN;1961;S
+governador;1;4101200;_8200;Bento Munhoz da Rocha Neto;PR;1594;
+governador;1;4101200;#brancos;;;43;
+governador;1;4101200;#nulos;;;88;
+governador;1;4101200;#comparecimento;;;3686;
+governador;1;4113205;_14800;Paulo Pimentel;PTN;3394;S
+governador;1;4113205;_8200;Bento Munhoz da Rocha Neto;PR;3197;
+governador;1;4113205;#brancos;;;77;
+governador;1;4113205;#nulos;;;134;
+governador;1;4113205;#comparecimento;;;6802;
+governador;1;4101408;_14800;Paulo Pimentel;PTN;6083;S
+governador;1;4101408;_8200;Bento Munhoz da Rocha Neto;PR;7408;
+governador;1;4101408;#brancos;;;137;
+governador;1;4101408;#nulos;;;309;
+governador;1;4101408;#comparecimento;;;13937;
+governador;1;4101507;_14800;Paulo Pimentel;PTN;6507;S
+governador;1;4101507;_8200;Bento Munhoz da Rocha Neto;PR;2581;
+governador;1;4101507;#brancos;;;120;
+governador;1;4101507;#nulos;;;195;
+governador;1;4101507;#comparecimento;;;9403;
+governador;1;4101606;_14800;Paulo Pimentel;PTN;631;S
+governador;1;4101606;_8200;Bento Munhoz da Rocha Neto;PR;956;
+governador;1;4101606;#brancos;;;19;
+governador;1;4101606;#nulos;;;38;
+governador;1;4101606;#comparecimento;;;1644;
+governador;1;4101705;_14800;Paulo Pimentel;PTN;2013;S
+governador;1;4101705;_8200;Bento Munhoz da Rocha Neto;PR;1312;
+governador;1;4101705;#brancos;;;43;
+governador;1;4101705;#nulos;;;77;
+governador;1;4101705;#comparecimento;;;3445;
+governador;1;4101804;_14800;Paulo Pimentel;PTN;1834;S
+governador;1;4101804;_8200;Bento Munhoz da Rocha Neto;PR;2395;
+governador;1;4101804;#brancos;;;23;
+governador;1;4101804;#nulos;;;63;
+governador;1;4101804;#comparecimento;;;4315;
+governador;1;4101903;_14800;Paulo Pimentel;PTN;2391;S
+governador;1;4101903;_8200;Bento Munhoz da Rocha Neto;PR;2017;
+governador;1;4101903;#brancos;;;42;
+governador;1;4101903;#nulos;;;53;
+governador;1;4101903;#comparecimento;;;4503;
+governador;1;4102109;_14800;Paulo Pimentel;PTN;3254;S
+governador;1;4102109;_8200;Bento Munhoz da Rocha Neto;PR;1432;
+governador;1;4102109;#brancos;;;89;
+governador;1;4102109;#nulos;;;128;
+governador;1;4102109;#comparecimento;;;4903;
+governador;1;4116901;_14800;Paulo Pimentel;PTN;6319;S
+governador;1;4116901;_8200;Bento Munhoz da Rocha Neto;PR;3333;
+governador;1;4116901;#brancos;;;353;
+governador;1;4116901;#nulos;;;253;
+governador;1;4116901;#comparecimento;;;10258;
+governador;1;4104204;_14800;Paulo Pimentel;PTN;3051;S
+governador;1;4104204;_8200;Bento Munhoz da Rocha Neto;PR;4736;
+governador;1;4104204;#brancos;;;52;
+governador;1;4104204;#nulos;;;88;
+governador;1;4104204;#comparecimento;;;7927;
+governador;1;4102406;_14800;Paulo Pimentel;PTN;2506;S
+governador;1;4102406;_8200;Bento Munhoz da Rocha Neto;PR;2714;
+governador;1;4102406;#brancos;;;59;
+governador;1;4102406;#nulos;;;163;
+governador;1;4102406;#comparecimento;;;5442;
+governador;1;4104303;_14800;Paulo Pimentel;PTN;16659;S
+governador;1;4104303;_8200;Bento Munhoz da Rocha Neto;PR;10728;
+governador;1;4104303;#brancos;;;686;
+governador;1;4104303;#nulos;;;610;
+governador;1;4104303;#comparecimento;;;28683;
+governador;1;4102604;_14800;Paulo Pimentel;PTN;1799;S
+governador;1;4102604;_8200;Bento Munhoz da Rocha Neto;PR;1217;
+governador;1;4102604;#brancos;;;44;
+governador;1;4102604;#nulos;;;52;
+governador;1;4102604;#comparecimento;;;3112;
+governador;1;4111803;_14800;Paulo Pimentel;PTN;4085;S
+governador;1;4111803;_8200;Bento Munhoz da Rocha Neto;PR;4667;
+governador;1;4111803;#brancos;;;103;
+governador;1;4111803;#nulos;;;267;
+governador;1;4111803;#comparecimento;;;9122;
+governador;1;4102802;_14800;Paulo Pimentel;PTN;2639;S
+governador;1;4102802;_8200;Bento Munhoz da Rocha Neto;PR;2073;
+governador;1;4102802;#brancos;;;47;
+governador;1;4102802;#nulos;;;99;
+governador;1;4102802;#comparecimento;;;4858;
+governador;1;4102901;_14800;Paulo Pimentel;PTN;776;S
+governador;1;4102901;_8200;Bento Munhoz da Rocha Neto;PR;746;
+governador;1;4102901;#brancos;;;14;
+governador;1;4102901;#nulos;;;21;
+governador;1;4102901;#comparecimento;;;1557;
+governador;1;4103206;_14800;Paulo Pimentel;PTN;1034;S
+governador;1;4103206;_8200;Bento Munhoz da Rocha Neto;PR;967;
+governador;1;4103206;#brancos;;;36;
+governador;1;4103206;#nulos;;;51;
+governador;1;4103206;#comparecimento;;;2088;
+governador;1;4103305;_14800;Paulo Pimentel;PTN;1825;S
+governador;1;4103305;_8200;Bento Munhoz da Rocha Neto;PR;1091;
+governador;1;4103305;#brancos;;;51;
+governador;1;4103305;#nulos;;;36;
+governador;1;4103305;#comparecimento;;;3003;
+governador;1;4103404;_14800;Paulo Pimentel;PTN;486;S
+governador;1;4103404;_8200;Bento Munhoz da Rocha Neto;PR;720;
+governador;1;4103404;#brancos;;;22;
+governador;1;4103404;#nulos;;;25;
+governador;1;4103404;#comparecimento;;;1253;
+governador;1;4103503;_14800;Paulo Pimentel;PTN;978;S
+governador;1;4103503;_8200;Bento Munhoz da Rocha Neto;PR;694;
+governador;1;4103503;#brancos;;;19;
+governador;1;4103503;#nulos;;;40;
+governador;1;4103503;#comparecimento;;;1731;
+governador;1;4103602;_14800;Paulo Pimentel;PTN;2757;S
+governador;1;4103602;_8200;Bento Munhoz da Rocha Neto;PR;3533;
+governador;1;4103602;#brancos;;;75;
+governador;1;4103602;#nulos;;;168;
+governador;1;4103602;#comparecimento;;;6533;
+governador;1;4103701;_14800;Paulo Pimentel;PTN;3798;S
+governador;1;4103701;_8200;Bento Munhoz da Rocha Neto;PR;2381;
+governador;1;4103701;#brancos;;;87;
+governador;1;4103701;#nulos;;;109;
+governador;1;4103701;#comparecimento;;;6375;
+governador;1;4104006;_14800;Paulo Pimentel;PTN;448;S
+governador;1;4104006;_8200;Bento Munhoz da Rocha Neto;PR;812;
+governador;1;4104006;#brancos;;;8;
+governador;1;4104006;#nulos;;;21;
+governador;1;4104006;#comparecimento;;;1289;
+governador;1;4122305;_14800;Paulo Pimentel;PTN;4165;S
+governador;1;4122305;_8200;Bento Munhoz da Rocha Neto;PR;3976;
+governador;1;4122305;#brancos;;;72;
+governador;1;4122305;#nulos;;;253;
+governador;1;4122305;#comparecimento;;;8466;
+governador;1;4104402;_14800;Paulo Pimentel;PTN;1788;S
+governador;1;4104402;_8200;Bento Munhoz da Rocha Neto;PR;790;
+governador;1;4104402;#brancos;;;54;
+governador;1;4104402;#nulos;;;57;
+governador;1;4104402;#comparecimento;;;2689;
+governador;1;4104808;_14800;Paulo Pimentel;PTN;9463;S
+governador;1;4104808;_8200;Bento Munhoz da Rocha Neto;PR;6360;
+governador;1;4104808;#brancos;;;386;
+governador;1;4104808;#nulos;;;447;
+governador;1;4104808;#comparecimento;;;16656;
+governador;1;4104709;_14800;Paulo Pimentel;PTN;1974;S
+governador;1;4104709;_8200;Bento Munhoz da Rocha Neto;PR;1430;
+governador;1;4104709;#brancos;;;46;
+governador;1;4104709;#nulos;;;56;
+governador;1;4104709;#comparecimento;;;3506;
+governador;1;4104907;_14800;Paulo Pimentel;PTN;2645;S
+governador;1;4104907;_8200;Bento Munhoz da Rocha Neto;PR;3266;
+governador;1;4104907;#brancos;;;80;
+governador;1;4104907;#nulos;;;195;
+governador;1;4104907;#comparecimento;;;6186;
+governador;1;4109302;_14800;Paulo Pimentel;PTN;1701;S
+governador;1;4109302;_8200;Bento Munhoz da Rocha Neto;PR;2169;
+governador;1;4109302;#brancos;;;85;
+governador;1;4109302;#nulos;;;95;
+governador;1;4109302;#comparecimento;;;4050;
+governador;1;4105102;_14800;Paulo Pimentel;PTN;1871;S
+governador;1;4105102;_8200;Bento Munhoz da Rocha Neto;PR;1385;
+governador;1;4105102;#brancos;;;42;
+governador;1;4105102;#nulos;;;62;
+governador;1;4105102;#comparecimento;;;3360;
+governador;1;4105201;_14800;Paulo Pimentel;PTN;769;S
+governador;1;4105201;_8200;Bento Munhoz da Rocha Neto;PR;828;
+governador;1;4105201;#brancos;;;24;
+governador;1;4105201;#nulos;;;38;
+governador;1;4105201;#comparecimento;;;1659;
+governador;1;4105409;_14800;Paulo Pimentel;PTN;2694;S
+governador;1;4105409;_8200;Bento Munhoz da Rocha Neto;PR;2666;
+governador;1;4105409;#brancos;;;66;
+governador;1;4105409;#nulos;;;111;
+governador;1;4105409;#comparecimento;;;5537;
+governador;1;4105508;_14800;Paulo Pimentel;PTN;5377;S
+governador;1;4105508;_8200;Bento Munhoz da Rocha Neto;PR;3221;
+governador;1;4105508;#brancos;;;227;
+governador;1;4105508;#nulos;;;343;
+governador;1;4105508;#comparecimento;;;9168;
+governador;1;4122602;_14800;Paulo Pimentel;PTN;6020;S
+governador;1;4122602;_8200;Bento Munhoz da Rocha Neto;PR;4551;
+governador;1;4122602;#brancos;;;211;
+governador;1;4122602;#nulos;;;393;
+governador;1;4122602;#comparecimento;;;11175;
+governador;1;4105706;_14800;Paulo Pimentel;PTN;4880;S
+governador;1;4105706;_8200;Bento Munhoz da Rocha Neto;PR;3764;
+governador;1;4105706;#brancos;;;120;
+governador;1;4105706;#nulos;;;250;
+governador;1;4105706;#comparecimento;;;9014;
+governador;1;4105805;_14800;Paulo Pimentel;PTN;1449;S
+governador;1;4105805;_8200;Bento Munhoz da Rocha Neto;PR;2022;
+governador;1;4105805;#brancos;;;18;
+governador;1;4105805;#nulos;;;69;
+governador;1;4105805;#comparecimento;;;3558;
+governador;1;4105904;_14800;Paulo Pimentel;PTN;1670;S
+governador;1;4105904;_8200;Bento Munhoz da Rocha Neto;PR;820;
+governador;1;4105904;#brancos;;;64;
+governador;1;4105904;#nulos;;;64;
+governador;1;4105904;#comparecimento;;;2618;
+governador;1;4106001;_14800;Paulo Pimentel;PTN;1728;S
+governador;1;4106001;_8200;Bento Munhoz da Rocha Neto;PR;1552;
+governador;1;4106001;#brancos;;;68;
+governador;1;4106001;#nulos;;;56;
+governador;1;4106001;#comparecimento;;;3404;
+governador;1;4111704;_14800;Paulo Pimentel;PTN;1075;S
+governador;1;4111704;_8200;Bento Munhoz da Rocha Neto;PR;1588;
+governador;1;4111704;#brancos;;;91;
+governador;1;4111704;#nulos;;;117;
+governador;1;4111704;#comparecimento;;;2871;
+governador;1;4106209;_14800;Paulo Pimentel;PTN;697;S
+governador;1;4106209;_8200;Bento Munhoz da Rocha Neto;PR;888;
+governador;1;4106209;#brancos;;;21;
+governador;1;4106209;#nulos;;;21;
+governador;1;4106209;#comparecimento;;;1627;
+governador;1;4106407;_14800;Paulo Pimentel;PTN;3345;S
+governador;1;4106407;_8200;Bento Munhoz da Rocha Neto;PR;5268;
+governador;1;4106407;#brancos;;;103;
+governador;1;4106407;#nulos;;;190;
+governador;1;4106407;#comparecimento;;;8906;
+governador;1;4106506;_14800;Paulo Pimentel;PTN;2057;S
+governador;1;4106506;_8200;Bento Munhoz da Rocha Neto;PR;1338;
+governador;1;4106506;#brancos;;;45;
+governador;1;4106506;#nulos;;;36;
+governador;1;4106506;#comparecimento;;;3476;
+governador;1;4106704;_14800;Paulo Pimentel;PTN;499;S
+governador;1;4106704;_8200;Bento Munhoz da Rocha Neto;PR;326;
+governador;1;4106704;#brancos;;;24;
+governador;1;4106704;#nulos;;;19;
+governador;1;4106704;#comparecimento;;;868;
+governador;1;4106803;_14800;Paulo Pimentel;PTN;1169;S
+governador;1;4106803;_8200;Bento Munhoz da Rocha Neto;PR;746;
+governador;1;4106803;#brancos;;;28;
+governador;1;4106803;#nulos;;;61;
+governador;1;4106803;#comparecimento;;;2004;
+governador;1;4106902;_14800;Paulo Pimentel;PTN;62646;S
+governador;1;4106902;_8200;Bento Munhoz da Rocha Neto;PR;75826;
+governador;1;4106902;#brancos;;;856;
+governador;1;4106902;#nulos;;;3925;
+governador;1;4106902;#comparecimento;;;143253;
+governador;1;4107009;_14800;Paulo Pimentel;PTN;1641;S
+governador;1;4107009;_8200;Bento Munhoz da Rocha Neto;PR;1655;
+governador;1;4107009;#brancos;;;38;
+governador;1;4107009;#nulos;;;64;
+governador;1;4107009;#comparecimento;;;3398;
+governador;1;4117107;_14800;Paulo Pimentel;PTN;2831;S
+governador;1;4117107;_8200;Bento Munhoz da Rocha Neto;PR;1741;
+governador;1;4117107;#brancos;;;105;
+governador;1;4117107;#nulos;;;129;
+governador;1;4117107;#comparecimento;;;4806;
+governador;1;4118501;_14800;Paulo Pimentel;PTN;6461;S
+governador;1;4118501;_8200;Bento Munhoz da Rocha Neto;PR;5954;
+governador;1;4118501;#brancos;;;111;
+governador;1;4118501;#nulos;;;166;
+governador;1;4118501;#comparecimento;;;12692;
+governador;1;4115200;_14800;Paulo Pimentel;PTN;15954;S
+governador;1;4115200;_8200;Bento Munhoz da Rocha Neto;PR;12977;
+governador;1;4115200;#brancos;;;454;
+governador;1;4115200;#nulos;;;739;
+governador;1;4115200;#comparecimento;;;30124;
+governador;1;4108403;_14800;Paulo Pimentel;PTN;4204;S
+governador;1;4108403;_8200;Bento Munhoz da Rocha Neto;PR;4702;
+governador;1;4108403;#brancos;;;104;
+governador;1;4108403;#nulos;;;130;
+governador;1;4108403;#comparecimento;;;9140;
+governador;1;4107504;_14800;Paulo Pimentel;PTN;1656;S
+governador;1;4107504;_8200;Bento Munhoz da Rocha Neto;PR;1017;
+governador;1;4107504;#brancos;;;64;
+governador;1;4107504;#nulos;;;66;
+governador;1;4107504;#comparecimento;;;2803;
+governador;1;4107603;_14800;Paulo Pimentel;PTN;2343;S
+governador;1;4107603;_8200;Bento Munhoz da Rocha Neto;PR;1361;
+governador;1;4107603;#brancos;;;50;
+governador;1;4107603;#nulos;;;74;
+governador;1;4107603;#comparecimento;;;3828;
+governador;1;4107801;_14800;Paulo Pimentel;PTN;1642;S
+governador;1;4107801;_8200;Bento Munhoz da Rocha Neto;PR;829;
+governador;1;4107801;#brancos;;;72;
+governador;1;4107801;#nulos;;;98;
+governador;1;4107801;#comparecimento;;;2641;
+governador;1;4108007;_14800;Paulo Pimentel;PTN;2246;S
+governador;1;4108007;_8200;Bento Munhoz da Rocha Neto;PR;1086;
+governador;1;4108007;#brancos;;;84;
+governador;1;4108007;#nulos;;;113;
+governador;1;4108007;#comparecimento;;;3529;
+governador;1;4110003;_14800;Paulo Pimentel;PTN;1533;S
+governador;1;4110003;_8200;Bento Munhoz da Rocha Neto;PR;1207;
+governador;1;4110003;#brancos;;;37;
+governador;1;4110003;#nulos;;;52;
+governador;1;4110003;#comparecimento;;;2829;
+governador;1;4108304;_14800;Paulo Pimentel;PTN;6312;S
+governador;1;4108304;_8200;Bento Munhoz da Rocha Neto;PR;4071;
+governador;1;4108304;#brancos;;;154;
+governador;1;4108304;#nulos;;;184;
+governador;1;4108304;#comparecimento;;;10721;
+governador;1;4117602;_14800;Paulo Pimentel;PTN;2374;S
+governador;1;4117602;_8200;Bento Munhoz da Rocha Neto;PR;2557;
+governador;1;4117602;#brancos;;;21;
+governador;1;4117602;#nulos;;;71;
+governador;1;4117602;#comparecimento;;;5023;
+governador;1;4108601;_14800;Paulo Pimentel;PTN;4325;S
+governador;1;4108601;_8200;Bento Munhoz da Rocha Neto;PR;3181;
+governador;1;4108601;#brancos;;;199;
+governador;1;4108601;#nulos;;;215;
+governador;1;4108601;#comparecimento;;;7920;
+governador;1;4108809;_14800;Paulo Pimentel;PTN;3363;S
+governador;1;4108809;_8200;Bento Munhoz da Rocha Neto;PR;3736;
+governador;1;4108809;#brancos;;;175;
+governador;1;4108809;#nulos;;;161;
+governador;1;4108809;#comparecimento;;;7435;
+governador;1;4112801;_14800;Paulo Pimentel;PTN;1603;S
+governador;1;4112801;_8200;Bento Munhoz da Rocha Neto;PR;1605;
+governador;1;4112801;#brancos;;;42;
+governador;1;4112801;#nulos;;;48;
+governador;1;4112801;#comparecimento;;;3298;
+governador;1;4109203;_14800;Paulo Pimentel;PTN;2437;S
+governador;1;4109203;_8200;Bento Munhoz da Rocha Neto;PR;1701;
+governador;1;4109203;#brancos;;;63;
+governador;1;4109203;#nulos;;;110;
+governador;1;4109203;#comparecimento;;;4311;
+governador;1;4109401;_14800;Paulo Pimentel;PTN;8038;S
+governador;1;4109401;_8200;Bento Munhoz da Rocha Neto;PR;9468;
+governador;1;4109401;#brancos;;;210;
+governador;1;4109401;#nulos;;;412;
+governador;1;4109401;#comparecimento;;;18128;
+governador;1;4109500;_14800;Paulo Pimentel;PTN;580;S
+governador;1;4109500;_8200;Bento Munhoz da Rocha Neto;PR;413;
+governador;1;4109500;#brancos;;;14;
+governador;1;4109500;#nulos;;;17;
+governador;1;4109500;#comparecimento;;;1024;
+governador;1;4109609;_14800;Paulo Pimentel;PTN;1191;S
+governador;1;4109609;_8200;Bento Munhoz da Rocha Neto;PR;977;
+governador;1;4109609;#brancos;;;18;
+governador;1;4109609;#nulos;;;30;
+governador;1;4109609;#comparecimento;;;2216;
+governador;1;4109708;_14800;Paulo Pimentel;PTN;2188;S
+governador;1;4109708;_8200;Bento Munhoz da Rocha Neto;PR;2009;
+governador;1;4109708;#brancos;;;65;
+governador;1;4109708;#nulos;;;74;
+governador;1;4109708;#comparecimento;;;4336;
+governador;1;4109807;_14800;Paulo Pimentel;PTN;2626;S
+governador;1;4109807;_8200;Bento Munhoz da Rocha Neto;PR;2968;
+governador;1;4109807;#brancos;;;80;
+governador;1;4109807;#nulos;;;88;
+governador;1;4109807;#comparecimento;;;5762;
+governador;1;4110102;_14800;Paulo Pimentel;PTN;1994;S
+governador;1;4110102;_8200;Bento Munhoz da Rocha Neto;PR;1657;
+governador;1;4110102;#brancos;;;25;
+governador;1;4110102;#nulos;;;72;
+governador;1;4110102;#comparecimento;;;3748;
+governador;1;4118105;_14800;Paulo Pimentel;PTN;2494;S
+governador;1;4118105;_8200;Bento Munhoz da Rocha Neto;PR;2151;
+governador;1;4118105;#brancos;;;113;
+governador;1;4118105;#nulos;;;122;
+governador;1;4118105;#comparecimento;;;4880;
+governador;1;4110508;_14800;Paulo Pimentel;PTN;1805;S
+governador;1;4110508;_8200;Bento Munhoz da Rocha Neto;PR;1568;
+governador;1;4110508;#brancos;;;31;
+governador;1;4110508;#nulos;;;59;
+governador;1;4110508;#comparecimento;;;3463;
+governador;1;4110706;_14800;Paulo Pimentel;PTN;3625;S
+governador;1;4110706;_8200;Bento Munhoz da Rocha Neto;PR;3526;
+governador;1;4110706;#brancos;;;35;
+governador;1;4110706;#nulos;;;173;
+governador;1;4110706;#comparecimento;;;7359;
+governador;1;4110904;_14800;Paulo Pimentel;PTN;1614;S
+governador;1;4110904;_8200;Bento Munhoz da Rocha Neto;PR;1248;
+governador;1;4110904;#brancos;;;111;
+governador;1;4110904;#nulos;;;94;
+governador;1;4110904;#comparecimento;;;3067;
+governador;1;4111001;_14800;Paulo Pimentel;PTN;1048;S
+governador;1;4111001;_8200;Bento Munhoz da Rocha Neto;PR;858;
+governador;1;4111001;#brancos;;;49;
+governador;1;4111001;#nulos;;;72;
+governador;1;4111001;#comparecimento;;;2027;
+governador;1;4123709;_14800;Paulo Pimentel;PTN;3704;S
+governador;1;4123709;_8200;Bento Munhoz da Rocha Neto;PR;2443;
+governador;1;4123709;#brancos;;;134;
+governador;1;4123709;#nulos;;;156;
+governador;1;4123709;#comparecimento;;;6437;
+governador;1;4114500;_14800;Paulo Pimentel;PTN;8673;S
+governador;1;4114500;_8200;Bento Munhoz da Rocha Neto;PR;4807;
+governador;1;4114500;#brancos;;;402;
+governador;1;4114500;#nulos;;;224;
+governador;1;4114500;#comparecimento;;;14106;
+governador;1;4111902;_14800;Paulo Pimentel;PTN;1750;S
+governador;1;4111902;_8200;Bento Munhoz da Rocha Neto;PR;1634;
+governador;1;4111902;#brancos;;;53;
+governador;1;4111902;#nulos;;;70;
+governador;1;4111902;#comparecimento;;;3507;
+governador;1;4112009;_14800;Paulo Pimentel;PTN;1557;S
+governador;1;4112009;_8200;Bento Munhoz da Rocha Neto;PR;1074;
+governador;1;4112009;#brancos;;;24;
+governador;1;4112009;#nulos;;;61;
+governador;1;4112009;#comparecimento;;;2716;
+governador;1;4112108;_14800;Paulo Pimentel;PTN;4452;S
+governador;1;4112108;_8200;Bento Munhoz da Rocha Neto;PR;2760;
+governador;1;4112108;#brancos;;;176;
+governador;1;4112108;#nulos;;;221;
+governador;1;4112108;#comparecimento;;;7609;
+governador;1;4112306;_14800;Paulo Pimentel;PTN;426;S
+governador;1;4112306;_8200;Bento Munhoz da Rocha Neto;PR;326;
+governador;1;4112306;#brancos;;;12;
+governador;1;4112306;#nulos;;;17;
+governador;1;4112306;#comparecimento;;;781;
+governador;1;4112702;_14800;Paulo Pimentel;PTN;946;S
+governador;1;4112702;_8200;Bento Munhoz da Rocha Neto;PR;966;
+governador;1;4112702;#brancos;;;27;
+governador;1;4112702;#nulos;;;22;
+governador;1;4112702;#comparecimento;;;1961;
+governador;1;4112900;_14800;Paulo Pimentel;PTN;735;S
+governador;1;4112900;_8200;Bento Munhoz da Rocha Neto;PR;997;
+governador;1;4112900;#brancos;;;17;
+governador;1;4112900;#nulos;;;29;
+governador;1;4112900;#comparecimento;;;1778;
+governador;1;4113007;_14800;Paulo Pimentel;PTN;868;S
+governador;1;4113007;_8200;Bento Munhoz da Rocha Neto;PR;579;
+governador;1;4113007;#brancos;;;27;
+governador;1;4113007;#nulos;;;38;
+governador;1;4113007;#comparecimento;;;1512;
+governador;1;4113304;_14800;Paulo Pimentel;PTN;3239;S
+governador;1;4113304;_8200;Bento Munhoz da Rocha Neto;PR;2598;
+governador;1;4113304;#brancos;;;77;
+governador;1;4113304;#nulos;;;128;
+governador;1;4113304;#comparecimento;;;6042;
+governador;1;4113403;_14800;Paulo Pimentel;PTN;925;S
+governador;1;4113403;_8200;Bento Munhoz da Rocha Neto;PR;1126;
+governador;1;4113403;#brancos;;;36;
+governador;1;4113403;#nulos;;;72;
+governador;1;4113403;#comparecimento;;;2159;
+governador;1;4113502;_14800;Paulo Pimentel;PTN;3366;S
+governador;1;4113502;_8200;Bento Munhoz da Rocha Neto;PR;1080;
+governador;1;4113502;#brancos;;;103;
+governador;1;4113502;#nulos;;;119;
+governador;1;4113502;#comparecimento;;;4668;
+governador;1;4113601;_14800;Paulo Pimentel;PTN;586;S
+governador;1;4113601;_8200;Bento Munhoz da Rocha Neto;PR;477;
+governador;1;4113601;#brancos;;;15;
+governador;1;4113601;#nulos;;;19;
+governador;1;4113601;#comparecimento;;;1097;
+governador;1;4113700;_14800;Paulo Pimentel;PTN;20456;S
+governador;1;4113700;_8200;Bento Munhoz da Rocha Neto;PR;12114;
+governador;1;4113700;#brancos;;;294;
+governador;1;4113700;#nulos;;;657;
+governador;1;4113700;#comparecimento;;;33521;
+governador;1;4113809;_14800;Paulo Pimentel;PTN;871;S
+governador;1;4113809;_8200;Bento Munhoz da Rocha Neto;PR;1001;
+governador;1;4113809;#brancos;;;31;
+governador;1;4113809;#nulos;;;38;
+governador;1;4113809;#comparecimento;;;1941;
+governador;1;4113908;_14800;Paulo Pimentel;PTN;1005;S
+governador;1;4113908;_8200;Bento Munhoz da Rocha Neto;PR;1220;
+governador;1;4113908;#brancos;;;16;
+governador;1;4113908;#nulos;;;60;
+governador;1;4113908;#comparecimento;;;2301;
+governador;1;4114104;_14800;Paulo Pimentel;PTN;3137;S
+governador;1;4114104;_8200;Bento Munhoz da Rocha Neto;PR;1865;
+governador;1;4114104;#brancos;;;139;
+governador;1;4114104;#nulos;;;152;
+governador;1;4114104;#comparecimento;;;5293;
+governador;1;4114203;_14800;Paulo Pimentel;PTN;2446;S
+governador;1;4114203;_8200;Bento Munhoz da Rocha Neto;PR;2504;
+governador;1;4114203;#brancos;;;40;
+governador;1;4114203;#nulos;;;125;
+governador;1;4114203;#comparecimento;;;5115;
+governador;1;4125506;_14800;Paulo Pimentel;PTN;3283;S
+governador;1;4125506;_8200;Bento Munhoz da Rocha Neto;PR;5279;
+governador;1;4125506;#brancos;;;75;
+governador;1;4125506;#nulos;;;128;
+governador;1;4125506;#comparecimento;;;8765;
+governador;1;4114401;_14800;Paulo Pimentel;PTN;946;S
+governador;1;4114401;_8200;Bento Munhoz da Rocha Neto;PR;953;
+governador;1;4114401;#brancos;;;28;
+governador;1;4114401;#nulos;;;34;
+governador;1;4114401;#comparecimento;;;1961;
+governador;1;4127700;_14800;Paulo Pimentel;PTN;7452;S
+governador;1;4127700;_8200;Bento Munhoz da Rocha Neto;PR;5622;
+governador;1;4127700;#brancos;;;291;
+governador;1;4127700;#nulos;;;142;
+governador;1;4127700;#comparecimento;;;13507;
+governador;1;4114807;_14800;Paulo Pimentel;PTN;2827;S
+governador;1;4114807;_8200;Bento Munhoz da Rocha Neto;PR;2293;
+governador;1;4114807;#brancos;;;121;
+governador;1;4114807;#nulos;;;175;
+governador;1;4114807;#comparecimento;;;5416;
+governador;1;4114906;_14800;Paulo Pimentel;PTN;2755;S
+governador;1;4114906;_8200;Bento Munhoz da Rocha Neto;PR;1245;
+governador;1;4114906;#brancos;;;53;
+governador;1;4114906;#nulos;;;85;
+governador;1;4114906;#comparecimento;;;4138;
+governador;1;4118006;_14800;Paulo Pimentel;PTN;2231;S
+governador;1;4118006;_8200;Bento Munhoz da Rocha Neto;PR;1717;
+governador;1;4118006;#brancos;;;80;
+governador;1;4118006;#nulos;;;73;
+governador;1;4118006;#comparecimento;;;4101;
+governador;1;4116208;_14800;Paulo Pimentel;PTN;1555;S
+governador;1;4116208;_8200;Bento Munhoz da Rocha Neto;PR;1817;
+governador;1;4116208;#brancos;;;30;
+governador;1;4116208;#nulos;;;77;
+governador;1;4116208;#comparecimento;;;3479;
+governador;1;4116307;_14800;Paulo Pimentel;PTN;867;S
+governador;1;4116307;_8200;Bento Munhoz da Rocha Neto;PR;425;
+governador;1;4116307;#brancos;;;51;
+governador;1;4116307;#nulos;;;55;
+governador;1;4116307;#comparecimento;;;1398;
+governador;1;4126009;_14800;Paulo Pimentel;PTN;2118;S
+governador;1;4126009;_8200;Bento Munhoz da Rocha Neto;PR;1664;
+governador;1;4126009;#brancos;;;64;
+governador;1;4126009;#nulos;;;84;
+governador;1;4126009;#comparecimento;;;3930;
+governador;1;4117008;_14800;Paulo Pimentel;PTN;862;S
+governador;1;4117008;_8200;Bento Munhoz da Rocha Neto;PR;587;
+governador;1;4117008;#brancos;;;20;
+governador;1;4117008;#nulos;;;29;
+governador;1;4117008;#comparecimento;;;1498;
+governador;1;4117305;_14800;Paulo Pimentel;PTN;653;S
+governador;1;4117305;_8200;Bento Munhoz da Rocha Neto;PR;932;
+governador;1;4117305;#brancos;;;13;
+governador;1;4117305;#nulos;;;21;
+governador;1;4117305;#comparecimento;;;1619;
+governador;1;4117701;_14800;Paulo Pimentel;PTN;1768;S
+governador;1;4117701;_8200;Bento Munhoz da Rocha Neto;PR;2642;
+governador;1;4117701;#brancos;;;51;
+governador;1;4117701;#nulos;;;111;
+governador;1;4117701;#comparecimento;;;4572;
+governador;1;4119608;_14800;Paulo Pimentel;PTN;5098;S
+governador;1;4119608;_8200;Bento Munhoz da Rocha Neto;PR;3601;
+governador;1;4119608;#brancos;;;101;
+governador;1;4119608;#nulos;;;249;
+governador;1;4119608;#comparecimento;;;9049;
+governador;1;4118204;_14800;Paulo Pimentel;PTN;6259;S
+governador;1;4118204;_8200;Bento Munhoz da Rocha Neto;PR;6671;
+governador;1;4118204;#brancos;;;93;
+governador;1;4118204;#nulos;;;290;
+governador;1;4118204;#comparecimento;;;13313;
+governador;1;4128203;_14800;Paulo Pimentel;PTN;4740;S
+governador;1;4128203;_8200;Bento Munhoz da Rocha Neto;PR;5558;
+governador;1;4128203;#brancos;;;86;
+governador;1;4128203;#nulos;;;198;
+governador;1;4128203;#comparecimento;;;10582;
+governador;1;4118709;_14800;Paulo Pimentel;PTN;319;S
+governador;1;4118709;_8200;Bento Munhoz da Rocha Neto;PR;630;
+governador;1;4118709;#brancos;;;10;
+governador;1;4118709;#nulos;;;23;
+governador;1;4118709;#comparecimento;;;982;
+governador;1;4118808;_14800;Paulo Pimentel;PTN;1870;S
+governador;1;4118808;_8200;Bento Munhoz da Rocha Neto;PR;1612;
+governador;1;4118808;#brancos;;;41;
+governador;1;4118808;#nulos;;;89;
+governador;1;4118808;#comparecimento;;;3612;
+governador;1;4119202;_14800;Paulo Pimentel;PTN;581;S
+governador;1;4119202;_8200;Bento Munhoz da Rocha Neto;PR;994;
+governador;1;4119202;#brancos;;;15;
+governador;1;4119202;#nulos;;;45;
+governador;1;4119202;#comparecimento;;;1635;
+governador;1;4119400;_14800;Paulo Pimentel;PTN;1627;S
+governador;1;4119400;_8200;Bento Munhoz da Rocha Neto;PR;1525;
+governador;1;4119400;#brancos;;;19;
+governador;1;4119400;#nulos;;;83;
+governador;1;4119400;#comparecimento;;;3254;
+governador;1;4119509;_14800;Paulo Pimentel;PTN;2068;S
+governador;1;4119509;_8200;Bento Munhoz da Rocha Neto;PR;2251;
+governador;1;4119509;#brancos;;;21;
+governador;1;4119509;#nulos;;;44;
+governador;1;4119509;#comparecimento;;;4384;
+governador;1;4119905;_14800;Paulo Pimentel;PTN;12574;S
+governador;1;4119905;_8200;Bento Munhoz da Rocha Neto;PR;12390;
+governador;1;4119905;#brancos;;;177;
+governador;1;4119905;#nulos;;;966;
+governador;1;4119905;#comparecimento;;;26107;
+governador;1;4120002;_14800;Paulo Pimentel;PTN;5077;S
+governador;1;4120002;_8200;Bento Munhoz da Rocha Neto;PR;1193;
+governador;1;4120002;#brancos;;;111;
+governador;1;4120002;#nulos;;;142;
+governador;1;4120002;#comparecimento;;;6523;
+governador;1;4120101;_14800;Paulo Pimentel;PTN;818;S
+governador;1;4120101;_8200;Bento Munhoz da Rocha Neto;PR;653;
+governador;1;4120101;#brancos;;;16;
+governador;1;4120101;#nulos;;;43;
+governador;1;4120101;#comparecimento;;;1530;
+governador;1;4120507;_14800;Paulo Pimentel;PTN;1943;S
+governador;1;4120507;_8200;Bento Munhoz da Rocha Neto;PR;919;
+governador;1;4120507;#brancos;;;25;
+governador;1;4120507;#nulos;;;59;
+governador;1;4120507;#comparecimento;;;2946;
+governador;1;4120606;_14800;Paulo Pimentel;PTN;2748;S
+governador;1;4120606;_8200;Bento Munhoz da Rocha Neto;PR;2665;
+governador;1;4120606;#brancos;;;47;
+governador;1;4120606;#nulos;;;124;
+governador;1;4120606;#comparecimento;;;5584;
+governador;1;4120705;_14800;Paulo Pimentel;PTN;615;S
+governador;1;4120705;_8200;Bento Munhoz da Rocha Neto;PR;873;
+governador;1;4120705;#brancos;;;10;
+governador;1;4120705;#nulos;;;26;
+governador;1;4120705;#comparecimento;;;1524;
+governador;1;4121000;_14800;Paulo Pimentel;PTN;879;S
+governador;1;4121000;_8200;Bento Munhoz da Rocha Neto;PR;721;
+governador;1;4121000;#brancos;;;24;
+governador;1;4121000;#nulos;;;27;
+governador;1;4121000;#comparecimento;;;1651;
+governador;1;4128401;_14800;Paulo Pimentel;PTN;2872;S
+governador;1;4128401;_8200;Bento Munhoz da Rocha Neto;PR;2985;
+governador;1;4128401;#brancos;;;114;
+governador;1;4128401;#nulos;;;143;
+governador;1;4128401;#comparecimento;;;6114;
+governador;1;4121505;_14800;Paulo Pimentel;PTN;947;S
+governador;1;4121505;_8200;Bento Munhoz da Rocha Neto;PR;1711;
+governador;1;4121505;#brancos;;;19;
+governador;1;4121505;#nulos;;;52;
+governador;1;4121505;#comparecimento;;;2729;
+governador;1;4121703;_14800;Paulo Pimentel;PTN;1430;S
+governador;1;4121703;_8200;Bento Munhoz da Rocha Neto;PR;1017;
+governador;1;4121703;#brancos;;;41;
+governador;1;4121703;#nulos;;;47;
+governador;1;4121703;#comparecimento;;;2535;
+governador;1;4121802;_14800;Paulo Pimentel;PTN;1279;S
+governador;1;4121802;_8200;Bento Munhoz da Rocha Neto;PR;2014;
+governador;1;4121802;#brancos;;;43;
+governador;1;4121802;#nulos;;;82;
+governador;1;4121802;#comparecimento;;;3418;
+governador;1;4121901;_14800;Paulo Pimentel;PTN;1276;S
+governador;1;4121901;_8200;Bento Munhoz da Rocha Neto;PR;1707;
+governador;1;4121901;#brancos;;;52;
+governador;1;4121901;#nulos;;;119;
+governador;1;4121901;#comparecimento;;;3154;
+governador;1;4122008;_14800;Paulo Pimentel;PTN;898;S
+governador;1;4122008;_8200;Bento Munhoz da Rocha Neto;PR;1217;
+governador;1;4122008;#brancos;;;16;
+governador;1;4122008;#nulos;;;56;
+governador;1;4122008;#comparecimento;;;2187;
+governador;1;4122206;_14800;Paulo Pimentel;PTN;981;S
+governador;1;4122206;_8200;Bento Munhoz da Rocha Neto;PR;1724;
+governador;1;4122206;#brancos;;;18;
+governador;1;4122206;#nulos;;;58;
+governador;1;4122206;#comparecimento;;;2781;
+governador;1;4122404;_14800;Paulo Pimentel;PTN;5546;S
+governador;1;4122404;_8200;Bento Munhoz da Rocha Neto;PR;3674;
+governador;1;4122404;#brancos;;;116;
+governador;1;4122404;#nulos;;;143;
+governador;1;4122404;#comparecimento;;;9479;
+governador;1;4122701;_14800;Paulo Pimentel;PTN;1647;S
+governador;1;4122701;_8200;Bento Munhoz da Rocha Neto;PR;644;
+governador;1;4122701;#brancos;;;22;
+governador;1;4122701;#nulos;;;60;
+governador;1;4122701;#comparecimento;;;2373;
+governador;1;4126603;_14800;Paulo Pimentel;PTN;3104;S
+governador;1;4126603;_8200;Bento Munhoz da Rocha Neto;PR;2473;
+governador;1;4126603;#brancos;;;63;
+governador;1;4126603;#nulos;;;88;
+governador;1;4126603;#comparecimento;;;5728;
+governador;1;4123105;_14800;Paulo Pimentel;PTN;476;S
+governador;1;4123105;_8200;Bento Munhoz da Rocha Neto;PR;460;
+governador;1;4123105;#brancos;;;30;
+governador;1;4123105;#nulos;;;35;
+governador;1;4123105;#comparecimento;;;1001;
+governador;1;4124707;_14800;Paulo Pimentel;PTN;2673;S
+governador;1;4124707;_8200;Bento Munhoz da Rocha Neto;PR;2526;
+governador;1;4124707;#brancos;;;124;
+governador;1;4124707;#nulos;;;149;
+governador;1;4124707;#comparecimento;;;5472;
+governador;1;4123303;_14800;Paulo Pimentel;PTN;1626;S
+governador;1;4123303;_8200;Bento Munhoz da Rocha Neto;PR;621;
+governador;1;4123303;#brancos;;;23;
+governador;1;4123303;#nulos;;;60;
+governador;1;4123303;#comparecimento;;;2330;
+governador;1;4123402;_14800;Paulo Pimentel;PTN;948;S
+governador;1;4123402;_8200;Bento Munhoz da Rocha Neto;PR;704;
+governador;1;4123402;#brancos;;;39;
+governador;1;4123402;#nulos;;;48;
+governador;1;4123402;#comparecimento;;;1739;
+governador;1;4123907;_14800;Paulo Pimentel;PTN;2084;S
+governador;1;4123907;_8200;Bento Munhoz da Rocha Neto;PR;2008;
+governador;1;4123907;#brancos;;;54;
+governador;1;4123907;#nulos;;;74;
+governador;1;4123907;#comparecimento;;;4220;
+governador;1;4128500;_14800;Paulo Pimentel;PTN;2113;S
+governador;1;4128500;_8200;Bento Munhoz da Rocha Neto;PR;1953;
+governador;1;4128500;#brancos;;;36;
+governador;1;4128500;#nulos;;;85;
+governador;1;4128500;#comparecimento;;;4187;
+governador;1;4124103;_14800;Paulo Pimentel;PTN;2554;S
+governador;1;4124103;_8200;Bento Munhoz da Rocha Neto;PR;2150;
+governador;1;4124103;#brancos;;;64;
+governador;1;4124103;#nulos;;;171;
+governador;1;4124103;#comparecimento;;;4939;
+governador;1;4124905;_14800;Paulo Pimentel;PTN;1988;S
+governador;1;4124905;_8200;Bento Munhoz da Rocha Neto;PR;1577;
+governador;1;4124905;#brancos;;;143;
+governador;1;4124905;#nulos;;;65;
+governador;1;4124905;#comparecimento;;;3773;
+governador;1;4124400;_14800;Paulo Pimentel;PTN;2060;S
+governador;1;4124400;_8200;Bento Munhoz da Rocha Neto;PR;1494;
+governador;1;4124400;#brancos;;;59;
+governador;1;4124400;#nulos;;;52;
+governador;1;4124400;#comparecimento;;;3665;
+governador;1;4124509;_14800;Paulo Pimentel;PTN;724;S
+governador;1;4124509;_8200;Bento Munhoz da Rocha Neto;PR;531;
+governador;1;4124509;#brancos;;;12;
+governador;1;4124509;#nulos;;;14;
+governador;1;4124509;#comparecimento;;;1281;
+governador;1;4124608;_14800;Paulo Pimentel;PTN;998;S
+governador;1;4124608;_8200;Bento Munhoz da Rocha Neto;PR;588;
+governador;1;4124608;#brancos;;;23;
+governador;1;4124608;#nulos;;;29;
+governador;1;4124608;#comparecimento;;;1638;
+governador;1;4125100;_14800;Paulo Pimentel;PTN;1014;S
+governador;1;4125100;_8200;Bento Munhoz da Rocha Neto;PR;800;
+governador;1;4125100;#brancos;;;19;
+governador;1;4125100;#nulos;;;37;
+governador;1;4125100;#comparecimento;;;1870;
+governador;1;4125308;_14800;Paulo Pimentel;PTN;1854;S
+governador;1;4125308;_8200;Bento Munhoz da Rocha Neto;PR;812;
+governador;1;4125308;#brancos;;;75;
+governador;1;4125308;#nulos;;;83;
+governador;1;4125308;#comparecimento;;;2824;
+governador;1;4125605;_14800;Paulo Pimentel;PTN;1728;S
+governador;1;4125605;_8200;Bento Munhoz da Rocha Neto;PR;1809;
+governador;1;4125605;#brancos;;;31;
+governador;1;4125605;#nulos;;;35;
+governador;1;4125605;#comparecimento;;;3603;
+governador;1;4125803;_14800;Paulo Pimentel;PTN;804;S
+governador;1;4125803;_8200;Bento Munhoz da Rocha Neto;PR;1143;
+governador;1;4125803;#brancos;;;38;
+governador;1;4125803;#nulos;;;64;
+governador;1;4125803;#comparecimento;;;2049;
+governador;1;4126306;_14800;Paulo Pimentel;PTN;878;S
+governador;1;4126306;_8200;Bento Munhoz da Rocha Neto;PR;916;
+governador;1;4126306;#brancos;;;34;
+governador;1;4126306;#nulos;;;33;
+governador;1;4126306;#comparecimento;;;1861;
+governador;1;4126405;_14800;Paulo Pimentel;PTN;700;S
+governador;1;4126405;_8200;Bento Munhoz da Rocha Neto;PR;916;
+governador;1;4126405;#brancos;;;16;
+governador;1;4126405;#nulos;;;25;
+governador;1;4126405;#comparecimento;;;1657;
+governador;1;4126504;_14800;Paulo Pimentel;PTN;1969;S
+governador;1;4126504;_8200;Bento Munhoz da Rocha Neto;PR;1713;
+governador;1;4126504;#brancos;;;30;
+governador;1;4126504;#nulos;;;77;
+governador;1;4126504;#comparecimento;;;3789;
+governador;1;4126702;_14800;Paulo Pimentel;PTN;1158;S
+governador;1;4126702;_8200;Bento Munhoz da Rocha Neto;PR;647;
+governador;1;4126702;#brancos;;;40;
+governador;1;4126702;#nulos;;;49;
+governador;1;4126702;#comparecimento;;;1894;
+governador;1;4127007;_14800;Paulo Pimentel;PTN;859;S
+governador;1;4127007;_8200;Bento Munhoz da Rocha Neto;PR;790;
+governador;1;4127007;#brancos;;;26;
+governador;1;4127007;#nulos;;;70;
+governador;1;4127007;#comparecimento;;;1745;
+governador;1;4127502;_14800;Paulo Pimentel;PTN;3558;S
+governador;1;4127502;_8200;Bento Munhoz da Rocha Neto;PR;4191;
+governador;1;4127502;#brancos;;;110;
+governador;1;4127502;#nulos;;;120;
+governador;1;4127502;#comparecimento;;;7979;
+governador;1;4127205;_14800;Paulo Pimentel;PTN;1792;S
+governador;1;4127205;_8200;Bento Munhoz da Rocha Neto;PR;1946;
+governador;1;4127205;#brancos;;;57;
+governador;1;4127205;#nulos;;;80;
+governador;1;4127205;#comparecimento;;;3875;
+governador;1;4127304;_14800;Paulo Pimentel;PTN;1477;S
+governador;1;4127304;_8200;Bento Munhoz da Rocha Neto;PR;675;
+governador;1;4127304;#brancos;;;25;
+governador;1;4127304;#nulos;;;47;
+governador;1;4127304;#comparecimento;;;2224;
+governador;1;4127809;_14800;Paulo Pimentel;PTN;1572;S
+governador;1;4127809;_8200;Bento Munhoz da Rocha Neto;PR;1612;
+governador;1;4127809;#brancos;;;19;
+governador;1;4127809;#nulos;;;66;
+governador;1;4127809;#comparecimento;;;3269;
