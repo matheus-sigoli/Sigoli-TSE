@@ -1,0 +1,63 @@
+ano,uf,cargo,nome,partido,fonte
+1902,se,presidente,Rodrigues Alves,PRP,site: public/data/1902/presidente/1/br.json
+1902,se,presidente,Quintino Bocaiuva,PR-RJ,site: public/data/1902/presidente/1/br.json
+1902,se,vice-presidente,Silviano Brandão,PRM,site: public/data/1902/vice-presidente/1/br.json
+1902,se,vice-presidente,Justo Chermont,PR-PA,site: public/data/1902/vice-presidente/1/br.json
+1906,pr,presidente,Afonso Pena,PRM,site: public/data/1906/presidente/1/br.json
+1906,pr,vice-presidente,Nilo Peçanha,PR-RJ,site: public/data/1906/vice-presidente/1/br.json
+1910,mt,presidente,Hermes da Fonseca,PRCON,site: public/data/1910/presidente/1/br.json
+1910,mt,presidente,Ruy Barbosa,PR-BA,site: public/data/1910/presidente/1/br.json
+1910,pr,presidente,Hermes da Fonseca,PRCON,site: public/data/1910/presidente/1/br.json
+1910,pr,presidente,Ruy Barbosa,PR-BA,site: public/data/1910/presidente/1/br.json
+1910,rs,presidente,Hermes da Fonseca,PRCON,site: public/data/1910/presidente/1/br.json
+1910,rs,presidente,Ruy Barbosa,PR-BA,site: public/data/1910/presidente/1/br.json
+1910,sc,presidente,Hermes da Fonseca,PRCON,site: public/data/1910/presidente/1/br.json
+1910,sc,presidente,Ruy Barbosa,PR-BA,site: public/data/1910/presidente/1/br.json
+1918,pr,presidente,Rodrigues Alves,PRP,site: public/data/1918/presidente/1/br.json
+1918,pr,vice-presidente,Delfim Moreira,PRM,site: public/data/1918/vice-presidente/1/br.json
+1922,am,presidente,Nilo Peçanha,PR-RJ,site: public/data/1922/presidente/1/br.json
+1922,ba,presidente,Nilo Peçanha,PR-RJ,site: public/data/1922/presidente/1/br.json
+1922,ce,presidente,Nilo Peçanha,PR-RJ,site: public/data/1922/presidente/1/br.json
+1922,mg,presidente,Nilo Peçanha,PR-RJ,site: public/data/1922/presidente/1/br.json
+1922,pr,presidente,Nilo Peçanha,PR-RJ,site: public/data/1922/presidente/1/br.json
+1922,rj,presidente,Nilo Peçanha,PR-RJ,site: public/data/1922/presidente/1/br.json
+1922,sp,presidente,Nilo Peçanha,PR-RJ,site: public/data/1922/presidente/1/br.json
+1922,am,vice-presidente,J. J. Seabra,PRD-BA,site: public/data/1922/vice-presidente/1/br.json
+1922,am,vice-presidente,Urbano Santos,PR-MA,site: public/data/1922/vice-presidente/1/br.json
+1922,ba,vice-presidente,J. J. Seabra,PRD-BA,site: public/data/1922/vice-presidente/1/br.json
+1922,ba,vice-presidente,Urbano Santos,PR-MA,site: public/data/1922/vice-presidente/1/br.json
+1922,ce,vice-presidente,Urbano Santos,PR-MA,site: public/data/1922/vice-presidente/1/br.json
+1922,ce,vice-presidente,J. J. Seabra,PRD-BA,site: public/data/1922/vice-presidente/1/br.json
+1922,mg,vice-presidente,Urbano Santos,PR-MA,site: public/data/1922/vice-presidente/1/br.json
+1922,mg,vice-presidente,J. J. Seabra,PRD-BA,site: public/data/1922/vice-presidente/1/br.json
+1922,rj,vice-presidente,J. J. Seabra,PRD-BA,site: public/data/1922/vice-presidente/1/br.json
+1922,rj,vice-presidente,Urbano Santos,PR-MA,site: public/data/1922/vice-presidente/1/br.json
+1922,sp,vice-presidente,Urbano Santos,PR-MA,site: public/data/1922/vice-presidente/1/br.json
+1922,sp,vice-presidente,J. J. Seabra,PRD-BA,site: public/data/1922/vice-presidente/1/br.json
+1926,pe,presidente,Washington Luís,PRP,site: public/data/1926/presidente/1/br.json
+1926,pr,presidente,Washington Luís,PRP,site: public/data/1926/presidente/1/br.json
+1930,mg,vice-presidente,João Pessoa,AL,site: public/data/1930/vice-presidente/1/br.json
+1930,mg,vice-presidente,Vital Soares,PR-BA,site: public/data/1930/vice-presidente/1/br.json
+1950,es,governador,Jones dos Santos Neves,PSD,Wikipédia: Eleições estaduais em Espírito Santo em 1950
+1950,es,governador,Afonso Schwab,PR,Wikipédia: Eleições estaduais em Espírito Santo em 1950
+1922,am,presidente,Arthur Bernardes,PRM,"site (br.json do ano, mesmo candidato com a grafia do site): Artur Bernardes"
+1922,ba,presidente,Arthur Bernardes,PRM,"site (br.json do ano, mesmo candidato com a grafia do site): Artur Bernardes"
+1922,ce,presidente,Arthur Bernardes,PRM,"site (br.json do ano, mesmo candidato com a grafia do site): Artur Bernardes"
+1922,mg,presidente,Arthur Bernardes,PRM,"site (br.json do ano, mesmo candidato com a grafia do site): Artur Bernardes"
+1922,pr,presidente,Arthur Bernardes,PRM,"site (br.json do ano, mesmo candidato com a grafia do site): Artur Bernardes"
+1922,rj,presidente,Arthur Bernardes,PRM,"site (br.json do ano, mesmo candidato com a grafia do site): Artur Bernardes"
+1922,sp,presidente,Arthur Bernardes,PRM,"site (br.json do ano, mesmo candidato com a grafia do site): Artur Bernardes"
+1926,pe,vice-presidente,Mello Vianna,PRM,"site (br.json do ano, mesmo candidato com a grafia do site): Melo Viana"
+1926,pr,vice-presidente,Mello Vianna,PRM,"site (br.json do ano, mesmo candidato com a grafia do site): Melo Viana"
+1962,sc,senador,Antônio Carlos Konder Reis,UDN,"Wikipédia: Eleições estaduais em Santa Catarina em 1962 (tabela do Senado, pela votação)"
+1962,sc,senador,Attílio Fontana,PSD,"Wikipédia: Eleições estaduais em Santa Catarina em 1962 (tabela do Senado, pela votação)"
+1962,sc,senador,Armindo Marcílio Doutel de Andrade,PTB,"Wikipédia: Eleições estaduais em Santa Catarina em 1962 (tabela do Senado, pela votação)"
+1962,sc,senador,Martinho Callado Júnior,PDC,"Wikipédia: Eleições estaduais em Santa Catarina em 1962 (tabela do Senado, pela votação)"
+1962,sc,senador,Saulo Ramos,PST,"Wikipédia: Eleições estaduais em Santa Catarina em 1962 (tabela do Senado, pela votação)"
+1962,pe,vice-governador,Paulo Pessoa Guerra,PSD,"Wikipédia: Eleições estaduais em Pernambuco em 1962 (tabela de vice-governador, pela votação)"
+1962,pe,vice-governador,Manoel Cesar de Moraes Rêgo,UDN,"Wikipédia: Eleições estaduais em Pernambuco em 1962 (tabela de vice-governador, pela votação)"
+1962,pe,vice-governador,Alcides Teixeira,PDC,"Wikipédia: Eleições estaduais em Pernambuco em 1962 (tabela de vice-governador, pela votação)"
+1962,pr,senador,Amaury de Oliveira e Silva,PTB,Wikipédia: Eleições estaduais no Paraná em 1962 (senadores eleitos)
+1962,pr,senador,Adolpho de Oliveira Franco,UDN,Wikipédia: Eleições estaduais no Paraná em 1962 (senadores eleitos)
+1950,es,senador,Carlos Fernando Monteiro Lindenberg,PSD,Wikipédia: Eleições estaduais no Espírito Santo em 1950 (senador eleito)
+1945,rj,senador,Hugo Borghi,PTB,Wikipédia: Hugo Borghi (eleito deputado federal pelo PTB em 1945)

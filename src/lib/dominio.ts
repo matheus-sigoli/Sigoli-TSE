@@ -220,6 +220,8 @@ export interface ArquivoResumo {
   bancadas?: [string, number][];
   /** (como no ArquivoResultado) */
   juntos?: Record<string, string>;
+  /** estados só com o total (sem municípios): no mapa por município ficam em cinza (scripts/resumo-br.mjs) */
+  soTotal?: string[];
 }
 
 export type Arquivo = ArquivoResultado | ArquivoResumo;
