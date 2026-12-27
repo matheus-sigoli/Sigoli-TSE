@@ -1,0 +1,7 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+sistema;1;3304557;_PRESIDENCIALISMO;PRESIDENCIALISMO;PRESIDENCIALISMO;768143;S
+sistema;1;3304557;_PARLAMENTARISMO;PARLAMENTARISMO;PARLAMENTARISMO;227077;
+sistema;1;3304557;#brancos;;;11462;
+sistema;1;3304557;#nulos;;;40677;
+sistema;1;3304557;#comparecimento;;;1047539;
+sistema;1;3304557;#eleitorado;;;1198588;

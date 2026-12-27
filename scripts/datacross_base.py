@@ -1,6 +1,6 @@
 import json, gzip, struct, os, urllib.request, numpy as np
 H='https://huggingface.co/datasets/octoz/eledata/resolve/main/'
-D=os.environ.get('DATACROSS_CACHE', '/tmp/datacross/'); os.makedirs(D, exist_ok=True)
+D=os.environ.get('DATACROSS_CACHE', '/home/claude/dc/hf/'); os.makedirs(D, exist_ok=True)
 ND=-2147483648
 def get(p):
     f=D+p.replace('/','__')
