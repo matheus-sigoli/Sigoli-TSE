@@ -42,6 +42,8 @@ interface Props {
   nivel: Nivel;
   /** nome da cidade aberta (visão da cidade) */
   cidade: string | null;
+  /** código IBGE da cidade aberta (locais por cidade, ADR 0110) */
+  cidadeIbge?: string | null;
   /** ausente quando a UF é uma cidade só (DF): não há estado para voltar */
   aoFecharCidade?: () => void;
   aoMudarNivel: (n: Nivel) => void;
@@ -151,7 +153,7 @@ function Filtros(p: Props) {
     const l = gruposRegiao.filter((r) => atual.has(r.s)).map((r) => r.s);
     p.aoMudarRegiao(l.length && l.length < gruposRegiao.length ? l.join(',') : null);
   };
-  const comRegiao = !!(p.regiaoSelecionada || p.cidadesEscolhidas) && !p.cidade && temLocais(p.ano, p.cargo.slug) && !p.cargo.municipal;
+  const comRegiao = !!(p.regiaoSelecionada || p.cidadesEscolhidas) && !p.cidade && temLocais(p.ano, p.cargo.slug, p.abr) && !p.cargo.municipal;
   // eleição municipal: no estado só municípios; zonas, bairros e locais na visão da cidade
   // estado (com ou sem região): Municípios | Zonas | Locais nos anos com locais de votação (ADR 0025)
   // eleição antiga de uma cidade (ADR 0099, 0100): só os níveis da fonte; "Bairros" são os distritos da época
@@ -161,7 +163,7 @@ function Filtros(p: Props) {
   const soUfsHistoricas = p.cargo.municipal && ufsHistoricas.length > 0;
   const extintas = Object.entries(UFS_EXTINTAS).filter(([uf]) => ufsHistoricas.includes(uf));
   const niveis = p.cidade && historica ? NIVEIS_CIDADE.filter((x) => (historica.niveis as Nivel[]).includes(x.n)).map((x) => (x.n === 'bairros' ? { ...x, rotulo: 'Distritos' } : x))
-    : p.cidade ? NIVEIS_CIDADE.filter((x) => x.n === 'zonas' || temLocais(p.ano, p.cargo.slug)) : p.cargo.municipal ? [] : temLocais(p.ano, p.cargo.slug) ? (comRegiao ? NIVEIS_REGIAO_BAIRROS : NIVEIS_REGIAO) : NIVEIS_ESTADO;
+    : p.cidade ? NIVEIS_CIDADE.filter((x) => x.n === 'zonas' || temLocais(p.ano, p.cargo.slug, p.abr, p.cidadeIbge)) : p.cargo.municipal ? [] : temLocais(p.ano, p.cargo.slug, p.abr) ? (comRegiao ? NIVEIS_REGIAO_BAIRROS : NIVEIS_REGIAO) : NIVEIS_ESTADO;
 
   return (
     <aside className="filtros" aria-label="Filtros">
@@ -245,7 +247,7 @@ function Filtros(p: Props) {
               : p.nivel === 'zonas' ? 'Cada zona conta numa cidade só: a cidade com uma zona aparece inteira; a com várias, dividida por zona. Escolha uma região (ex.: a metropolitana) para ver só a dela.'
               : comRegiao ? `Em Bairros e Locais, ${p.cidadesEscolhidas ? 'as cidades escolhidas aparecem' : 'a região inteira aparece'} por bairro ou local de votação. Dois cliques num município abrem só ele.`
               : p.cargo.municipal ? `Cada município tem a cor do partido ${p.cargo.slug === 'vereador' ? 'mais votado para vereador' : `do candidato a ${p.cargo.nome.toLowerCase()} mais votado`}. Dois cliques abrem a cidade, com zonas, bairros e locais de votação.`
-              : `Dois cliques num município abrem as zonas, os bairros e os locais de votação dele.${temLocais(p.ano, p.cargo.slug) ? ' Somando duas ou mais cidades, o painel oferece vê-las juntas por bairros ou por locais.' : ''}`}
+              : `Dois cliques num município abrem as zonas, os bairros e os locais de votação dele.${temLocais(p.ano, p.cargo.slug, p.abr) ? ' Somando duas ou mais cidades, o painel oferece vê-las juntas por bairros ou por locais.' : ''}`}
             {' '}Shift + clique soma várias áreas.
           </p>
         </div>

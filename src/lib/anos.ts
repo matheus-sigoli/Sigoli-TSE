@@ -3,7 +3,17 @@ import ZONAS_DC from './zonas-datacross.json';
 
 type RegraZonas = { cargos: string[]; ufs: string[] };
 /** zonas antigas do DataCross (ADR 0109; scripts/datacross-zonas.py): por ano, os cargos e UFs com zonas */
-const zonasDataCross = (ano: number): RegraZonas[] => (ZONAS_DC as Record<string, RegraZonas[]>)[String(ano)] ?? [];
+const zonasDataCross = (ano: number): RegraZonas[] => {
+  const r = (ZONAS_DC as unknown as Record<string, unknown>)[String(ano)];
+  return Array.isArray(r) ? (r as RegraZonas[]) : [];
+};
+/** locais de votação do DataCross (ADR 0110; scripts/datacross-locais.py): por ano, cargo e UF, as cidades com locais */
+const locaisDataCross = (ano: number, cargo?: string, abr?: string, ibge?: string | null) => {
+  const r = (ZONAS_DC as unknown as { locais?: Record<string, Record<string, Record<string, string[]>>> }).locais?.[String(ano)];
+  if (!r) return false;
+  return Object.entries(r).some(([c, ufs]) => (!cargo || c === cargo)
+    && Object.entries(ufs).some(([u, ibs]) => (!abr || u === abr) && (!ibge || ibs.includes(ibge))));
+};
 const ZONAS_DC_TEXTO = 'zonas das capitais e grandes cidades: DataCross (datacross-br.pages.dev, de @datacross_br e @mroctoz), traçado presumido onde não há mapa da época; as outras cidades, inteiras';
 
 /**
@@ -125,7 +135,7 @@ export const ELEICOES: Eleicao[] = [
   },
   {
     ano: 1994, titulo: 'Eleições Gerais 1994', datas: '3 de outubro e 15 de novembro',
-    cargos: 'Presidente, Governador, Senador, Deputados (Presidente também por zona eleitoral, em 17 UFs e no DF, com os limites das zonas de 1998; Distrito Federal: Governador, nos dois turnos, e Senador também por zona, das tabelas do anuário do DF)', disponivel: true, rota: '/1994/br/presidente', semLocais: true,
+    cargos: 'Presidente, Governador, Senador, Deputados (Presidente também por zona eleitoral, em 17 UFs e no DF, com os limites das zonas de 1998; Distrito Federal: Governador, nos dois turnos, e Senador também por zona, das tabelas do anuário do DF); DataCross: Governador e Senador por zona na Grande São Paulo e em Santa Catarina, e locais de votação e bairros (Presidente em AC, AL, AM, AP, BA, GO, MA, MS, PB, PE, PI, RO, RS, SC, SE, SP e TO; Governador e Senador na Grande São Paulo e em Santa Catarina)', disponivel: true, rota: '/1994/br/presidente', semLocais: true,
     zonasDe: 'limites das zonas de 1998 (no DF, as 14 de 1998 juntadas nas 12 de 1994); cidade sem zona desenhada, pelo contorno do município',
     zonasSo: [
       { cargos: ['presidente'], ufs: ['ac', 'al', 'am', 'ap', 'ba', 'df', 'go', 'ma', 'ms', 'pb', 'pe', 'pi', 'ro', 'rs', 'sc', 'se', 'sp', 'to'] },
@@ -553,7 +563,7 @@ export const cidadeHistorica = (ano: number, cargo?: string, abr?: string) =>
   cidadesHistoricas(ano, cargo).find((h) => !abr || h.uf === abr) ?? null;
 
 /** o ano tem locais de votação (visão Locais na cidade) */
-export const temLocais = (ano: number, cargo?: string) => { const e = ELEICOES.find((x) => x.ano === ano); return !e?.semLocais && !(cargo && e?.semLocaisCargos?.includes(cargo)); };
+export const temLocais = (ano: number, cargo?: string, abr?: string, ibge?: string | null) => { if (locaisDataCross(ano, cargo, abr, ibge)) return true; const e = ELEICOES.find((x) => x.ano === ano); return !e?.semLocais && !(cargo && e?.semLocaisCargos?.includes(cargo)); };
 
 /** o ano tem as zonas eleitorais (visão Zonas e a visão da cidade) */
 export const temZonas = (ano: number, cargo?: string, abr?: string) => {

@@ -45,7 +45,7 @@ export async function montarCidade(o: {
   corMunicipio: string; contornoMunicipio: GeoJSON.Feature | undefined; daltonico: boolean;
 }): Promise<CidadeWiki> {
   const niveis: Exclude<NivelWiki, 'municipio'>[] = [];
-  if (temLocais(o.ano, o.cargo)) niveis.push('locais', 'bairros');
+  if (temLocais(o.ano, o.cargo, o.uf, o.ibge)) niveis.push('locais', 'bairros');
   if (temZonas(o.ano, o.cargo, o.uf)) niveis.push('zonas');
   for (const nivel of niveis) {
     let m: MalhaCidade, arq: Arquivo;

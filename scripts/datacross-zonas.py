@@ -207,9 +207,19 @@ def rodar(eid, malhas, regras, log):
         log.append(f'{eid} {uf}: {len(cidades)} cidade(s) por zona ({sum(len(z) for _, z in cidades)} zonas)')
 
 
+def arquivo_malha(ano, uf):
+    """a malha municipal do ano como o site a acha (public/geo/{ano}/malhas.json; senão, a de hoje)"""
+    lista = os.path.join(RAIZ, f'public/geo/{ano}/malhas.json')
+    trocadas = json.load(open(lista)) if os.path.exists(lista) else []
+    return os.path.join(RAIZ, f'public/geo/{ano}/uf/{uf}.json' if f'uf/{uf}.json' in trocadas else f'public/geo/uf/{uf}.json')
+
+
 def desenhar(ano, uf, m):
-    am = os.path.join(RAIZ, f'public/geo/{ano}/uf/{uf}.json')
-    munis = feicoes(json.load(open(am)), 'municipios') if os.path.exists(am) else {}
+    am = arquivo_malha(ano, uf)
+    if uf == 'gb':  # a Guanabara usa a malha do estado do Rio (dados.ts, MALHA_DA_EXTINTA)
+        am = arquivo_malha(ano, 'rj')
+    # o Distrito Federal antes de 1960 era a cidade do Rio: sem malha própria, só as zonas
+    munis = {} if uf == 'df' and ano < 1960 else feicoes(json.load(open(am)), 'municipios')
     feats = []
     for ib in sorted(m['munis'] | set(m['zonas'])):
         if ib not in munis:
@@ -254,7 +264,9 @@ if __name__ == '__main__':
     for (ano, uf), m in sorted(malhas.items()):
         desenhar(ano, uf, m)
     caminho = os.path.join(RAIZ, 'src/lib/zonas-datacross.json')
-    antigo = json.load(open(caminho)) if os.path.exists(caminho) and len(sys.argv) > 1 else {}
+    antigo = json.load(open(caminho)) if os.path.exists(caminho) else {}
+    if len(sys.argv) == 1:  # rodada completa: refaz as regras dos anos que este script gera
+        antigo = {k: v for k, v in antigo.items() if not k.isdigit() or int(k) > 1992}
     for ano, cs in regras.items():
         r = defaultdict(set)
         for x in antigo.get(str(ano), []):
