@@ -1,0 +1,761 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+senador;1;2600104;_13701;Agostinho Dias de Oliveira;PCB;12;
+senador;1;2600104;_14001;Júlio Celso de Albuquerque Belo;UDN;885;
+senador;1;2600104;_14000;Padre Felix Pimentel Barreto;UDN;1110;
+senador;1;2600104;_13700;Luiz Carlos Prestes;PCB;14;
+senador;1;2600104;_13601;Etelvino Lins de Albuquerque;PSD;2196;S
+senador;1;2600104;_13600;Antônio de Novais Filho;PSD;1976;S
+senador;1;2600104;_8200;Nadir Toledo Cabral;PR;0;
+senador;1;2600104;_8201;Dorgival Torres Galindo;PR;0;
+senador;1;2600104;_13900;Getúlio Dornelles Vargas;PTB;3;
+senador;1;2600104;_13901;José Segadas Viana;PTB;0;
+senador;1;2600401;_13701;Agostinho Dias de Oliveira;PCB;251;
+senador;1;2600401;_14001;Júlio Celso de Albuquerque Belo;UDN;318;
+senador;1;2600401;_14000;Padre Felix Pimentel Barreto;UDN;358;
+senador;1;2600401;_13700;Luiz Carlos Prestes;PCB;252;
+senador;1;2600401;_13601;Etelvino Lins de Albuquerque;PSD;601;S
+senador;1;2600401;_13600;Antônio de Novais Filho;PSD;791;S
+senador;1;2600401;_8200;Nadir Toledo Cabral;PR;67;
+senador;1;2600401;_8201;Dorgival Torres Galindo;PR;1;
+senador;1;2600401;_13900;Getúlio Dornelles Vargas;PTB;190;
+senador;1;2600401;_13901;José Segadas Viana;PTB;5;
+senador;1;2600500;_13701;Agostinho Dias de Oliveira;PCB;24;
+senador;1;2600500;_14001;Júlio Celso de Albuquerque Belo;UDN;660;
+senador;1;2600500;_14000;Padre Felix Pimentel Barreto;UDN;660;
+senador;1;2600500;_13700;Luiz Carlos Prestes;PCB;24;
+senador;1;2600500;_13601;Etelvino Lins de Albuquerque;PSD;1262;S
+senador;1;2600500;_13600;Antônio de Novais Filho;PSD;1069;S
+senador;1;2600500;_8200;Nadir Toledo Cabral;PR;0;
+senador;1;2600500;_8201;Dorgival Torres Galindo;PR;0;
+senador;1;2600500;_13900;Getúlio Dornelles Vargas;PTB;0;
+senador;1;2600500;_13901;José Segadas Viana;PTB;0;
+senador;1;2600708;_13701;Agostinho Dias de Oliveira;PCB;203;
+senador;1;2600708;_14001;Júlio Celso de Albuquerque Belo;UDN;1020;
+senador;1;2600708;_14000;Padre Felix Pimentel Barreto;UDN;1056;
+senador;1;2600708;_13700;Luiz Carlos Prestes;PCB;204;
+senador;1;2600708;_13601;Etelvino Lins de Albuquerque;PSD;1402;S
+senador;1;2600708;_13600;Antônio de Novais Filho;PSD;1439;S
+senador;1;2600708;_8200;Nadir Toledo Cabral;PR;0;
+senador;1;2600708;_8201;Dorgival Torres Galindo;PR;0;
+senador;1;2600708;_13900;Getúlio Dornelles Vargas;PTB;23;
+senador;1;2600708;_13901;José Segadas Viana;PTB;0;
+senador;1;2600807;_13701;Agostinho Dias de Oliveira;PCB;2;
+senador;1;2600807;_14001;Júlio Celso de Albuquerque Belo;UDN;1846;
+senador;1;2600807;_14000;Padre Felix Pimentel Barreto;UDN;1846;
+senador;1;2600807;_13700;Luiz Carlos Prestes;PCB;2;
+senador;1;2600807;_13601;Etelvino Lins de Albuquerque;PSD;1724;S
+senador;1;2600807;_13600;Antônio de Novais Filho;PSD;1723;S
+senador;1;2600807;_8200;Nadir Toledo Cabral;PR;0;
+senador;1;2600807;_8201;Dorgival Torres Galindo;PR;0;
+senador;1;2600807;_13900;Getúlio Dornelles Vargas;PTB;2;
+senador;1;2600807;_13901;José Segadas Viana;PTB;2;
+senador;1;2600906;_13701;Agostinho Dias de Oliveira;PCB;247;
+senador;1;2600906;_14001;Júlio Celso de Albuquerque Belo;UDN;689;
+senador;1;2600906;_14000;Padre Felix Pimentel Barreto;UDN;821;
+senador;1;2600906;_13700;Luiz Carlos Prestes;PCB;254;
+senador;1;2600906;_13601;Etelvino Lins de Albuquerque;PSD;495;S
+senador;1;2600906;_13600;Antônio de Novais Filho;PSD;729;S
+senador;1;2600906;_8200;Nadir Toledo Cabral;PR;21;
+senador;1;2600906;_8201;Dorgival Torres Galindo;PR;8;
+senador;1;2600906;_13900;Getúlio Dornelles Vargas;PTB;52;
+senador;1;2600906;_13901;José Segadas Viana;PTB;11;
+senador;1;2601102;_13701;Agostinho Dias de Oliveira;PCB;0;
+senador;1;2601102;_14001;Júlio Celso de Albuquerque Belo;UDN;0;
+senador;1;2601102;_14000;Padre Felix Pimentel Barreto;UDN;614;
+senador;1;2601102;_13700;Luiz Carlos Prestes;PCB;0;
+senador;1;2601102;_13601;Etelvino Lins de Albuquerque;PSD;479;S
+senador;1;2601102;_13600;Antônio de Novais Filho;PSD;320;S
+senador;1;2601102;_8200;Nadir Toledo Cabral;PR;221;
+senador;1;2601102;_8201;Dorgival Torres Galindo;PR;0;
+senador;1;2601102;_13900;Getúlio Dornelles Vargas;PTB;0;
+senador;1;2601102;_13901;José Segadas Viana;PTB;0;
+senador;1;2601201;_13701;Agostinho Dias de Oliveira;PCB;144;
+senador;1;2601201;_14001;Júlio Celso de Albuquerque Belo;UDN;646;
+senador;1;2601201;_14000;Padre Felix Pimentel Barreto;UDN;684;
+senador;1;2601201;_13700;Luiz Carlos Prestes;PCB;146;
+senador;1;2601201;_13601;Etelvino Lins de Albuquerque;PSD;911;S
+senador;1;2601201;_13600;Antônio de Novais Filho;PSD;927;S
+senador;1;2601201;_8200;Nadir Toledo Cabral;PR;57;
+senador;1;2601201;_8201;Dorgival Torres Galindo;PR;104;
+senador;1;2601201;_13900;Getúlio Dornelles Vargas;PTB;114;
+senador;1;2601201;_13901;José Segadas Viana;PTB;0;
+senador;1;2601409;_13701;Agostinho Dias de Oliveira;PCB;409;
+senador;1;2601409;_14001;Júlio Celso de Albuquerque Belo;UDN;610;
+senador;1;2601409;_14000;Padre Felix Pimentel Barreto;UDN;389;
+senador;1;2601409;_13700;Luiz Carlos Prestes;PCB;416;
+senador;1;2601409;_13601;Etelvino Lins de Albuquerque;PSD;1133;S
+senador;1;2601409;_13600;Antônio de Novais Filho;PSD;1351;S
+senador;1;2601409;_8200;Nadir Toledo Cabral;PR;160;
+senador;1;2601409;_8201;Dorgival Torres Galindo;PR;0;
+senador;1;2601409;_13900;Getúlio Dornelles Vargas;PTB;199;
+senador;1;2601409;_13901;José Segadas Viana;PTB;5;
+senador;1;2601607;_13701;Agostinho Dias de Oliveira;PCB;0;
+senador;1;2601607;_14001;Júlio Celso de Albuquerque Belo;UDN;261;
+senador;1;2601607;_14000;Padre Felix Pimentel Barreto;UDN;265;
+senador;1;2601607;_13700;Luiz Carlos Prestes;PCB;0;
+senador;1;2601607;_13601;Etelvino Lins de Albuquerque;PSD;853;S
+senador;1;2601607;_13600;Antônio de Novais Filho;PSD;876;S
+senador;1;2601607;_8200;Nadir Toledo Cabral;PR;79;
+senador;1;2601607;_8201;Dorgival Torres Galindo;PR;52;
+senador;1;2601607;_13900;Getúlio Dornelles Vargas;PTB;0;
+senador;1;2601607;_13901;José Segadas Viana;PTB;0;
+senador;1;2601706;_13701;Agostinho Dias de Oliveira;PCB;58;
+senador;1;2601706;_14001;Júlio Celso de Albuquerque Belo;UDN;750;
+senador;1;2601706;_14000;Padre Felix Pimentel Barreto;UDN;769;
+senador;1;2601706;_13700;Luiz Carlos Prestes;PCB;58;
+senador;1;2601706;_13601;Etelvino Lins de Albuquerque;PSD;1809;S
+senador;1;2601706;_13600;Antônio de Novais Filho;PSD;1710;S
+senador;1;2601706;_8200;Nadir Toledo Cabral;PR;4;
+senador;1;2601706;_8201;Dorgival Torres Galindo;PR;3;
+senador;1;2601706;_13900;Getúlio Dornelles Vargas;PTB;0;
+senador;1;2601706;_13901;José Segadas Viana;PTB;0;
+senador;1;2601904;_13701;Agostinho Dias de Oliveira;PCB;60;
+senador;1;2601904;_14001;Júlio Celso de Albuquerque Belo;UDN;893;
+senador;1;2601904;_14000;Padre Felix Pimentel Barreto;UDN;943;
+senador;1;2601904;_13700;Luiz Carlos Prestes;PCB;61;
+senador;1;2601904;_13601;Etelvino Lins de Albuquerque;PSD;2431;S
+senador;1;2601904;_13600;Antônio de Novais Filho;PSD;2364;S
+senador;1;2601904;_8200;Nadir Toledo Cabral;PR;23;
+senador;1;2601904;_8201;Dorgival Torres Galindo;PR;5;
+senador;1;2601904;_13900;Getúlio Dornelles Vargas;PTB;19;
+senador;1;2601904;_13901;José Segadas Viana;PTB;11;
+senador;1;2602001;_13701;Agostinho Dias de Oliveira;PCB;0;
+senador;1;2602001;_14001;Júlio Celso de Albuquerque Belo;UDN;869;
+senador;1;2602001;_14000;Padre Felix Pimentel Barreto;UDN;873;
+senador;1;2602001;_13700;Luiz Carlos Prestes;PCB;13;
+senador;1;2602001;_13601;Etelvino Lins de Albuquerque;PSD;1210;S
+senador;1;2602001;_13600;Antônio de Novais Filho;PSD;1210;S
+senador;1;2602001;_8200;Nadir Toledo Cabral;PR;13;
+senador;1;2602001;_8201;Dorgival Torres Galindo;PR;5;
+senador;1;2602001;_13900;Getúlio Dornelles Vargas;PTB;4;
+senador;1;2602001;_13901;José Segadas Viana;PTB;0;
+senador;1;2602100;_13701;Agostinho Dias de Oliveira;PCB;1;
+senador;1;2602100;_14001;Júlio Celso de Albuquerque Belo;UDN;1864;
+senador;1;2602100;_14000;Padre Felix Pimentel Barreto;UDN;1864;
+senador;1;2602100;_13700;Luiz Carlos Prestes;PCB;1;
+senador;1;2602100;_13601;Etelvino Lins de Albuquerque;PSD;1495;S
+senador;1;2602100;_13600;Antônio de Novais Filho;PSD;1501;S
+senador;1;2602100;_8200;Nadir Toledo Cabral;PR;0;
+senador;1;2602100;_8201;Dorgival Torres Galindo;PR;0;
+senador;1;2602100;_13900;Getúlio Dornelles Vargas;PTB;0;
+senador;1;2602100;_13901;José Segadas Viana;PTB;0;
+senador;1;2602209;_13701;Agostinho Dias de Oliveira;PCB;43;
+senador;1;2602209;_14001;Júlio Celso de Albuquerque Belo;UDN;856;
+senador;1;2602209;_14000;Padre Felix Pimentel Barreto;UDN;867;
+senador;1;2602209;_13700;Luiz Carlos Prestes;PCB;43;
+senador;1;2602209;_13601;Etelvino Lins de Albuquerque;PSD;2165;S
+senador;1;2602209;_13600;Antônio de Novais Filho;PSD;2131;S
+senador;1;2602209;_8200;Nadir Toledo Cabral;PR;80;
+senador;1;2602209;_8201;Dorgival Torres Galindo;PR;0;
+senador;1;2602209;_13900;Getúlio Dornelles Vargas;PTB;0;
+senador;1;2602209;_13901;José Segadas Viana;PTB;0;
+senador;1;2602308;_13701;Agostinho Dias de Oliveira;PCB;26;
+senador;1;2602308;_14001;Júlio Celso de Albuquerque Belo;UDN;404;
+senador;1;2602308;_14000;Padre Felix Pimentel Barreto;UDN;402;
+senador;1;2602308;_13700;Luiz Carlos Prestes;PCB;28;
+senador;1;2602308;_13601;Etelvino Lins de Albuquerque;PSD;1116;S
+senador;1;2602308;_13600;Antônio de Novais Filho;PSD;1116;S
+senador;1;2602308;_8200;Nadir Toledo Cabral;PR;0;
+senador;1;2602308;_8201;Dorgival Torres Galindo;PR;0;
+senador;1;2602308;_13900;Getúlio Dornelles Vargas;PTB;7;
+senador;1;2602308;_13901;José Segadas Viana;PTB;5;
+senador;1;2602605;_13701;Agostinho Dias de Oliveira;PCB;4;
+senador;1;2602605;_14001;Júlio Celso de Albuquerque Belo;UDN;668;
+senador;1;2602605;_14000;Padre Felix Pimentel Barreto;UDN;838;
+senador;1;2602605;_13700;Luiz Carlos Prestes;PCB;4;
+senador;1;2602605;_13601;Etelvino Lins de Albuquerque;PSD;1057;S
+senador;1;2602605;_13600;Antônio de Novais Filho;PSD;1208;S
+senador;1;2602605;_8200;Nadir Toledo Cabral;PR;23;
+senador;1;2602605;_8201;Dorgival Torres Galindo;PR;0;
+senador;1;2602605;_13900;Getúlio Dornelles Vargas;PTB;0;
+senador;1;2602605;_13901;José Segadas Viana;PTB;0;
+senador;1;2602803;_13701;Agostinho Dias de Oliveira;PCB;17;
+senador;1;2602803;_14001;Júlio Celso de Albuquerque Belo;UDN;736;
+senador;1;2602803;_14000;Padre Felix Pimentel Barreto;UDN;807;
+senador;1;2602803;_13700;Luiz Carlos Prestes;PCB;18;
+senador;1;2602803;_13601;Etelvino Lins de Albuquerque;PSD;1018;S
+senador;1;2602803;_13600;Antônio de Novais Filho;PSD;1095;S
+senador;1;2602803;_8200;Nadir Toledo Cabral;PR;186;
+senador;1;2602803;_8201;Dorgival Torres Galindo;PR;188;
+senador;1;2602803;_13900;Getúlio Dornelles Vargas;PTB;0;
+senador;1;2602803;_13901;José Segadas Viana;PTB;0;
+senador;1;2602902;_13701;Agostinho Dias de Oliveira;PCB;689;
+senador;1;2602902;_14001;Júlio Celso de Albuquerque Belo;UDN;209;
+senador;1;2602902;_14000;Padre Felix Pimentel Barreto;UDN;376;
+senador;1;2602902;_13700;Luiz Carlos Prestes;PCB;706;
+senador;1;2602902;_13601;Etelvino Lins de Albuquerque;PSD;534;S
+senador;1;2602902;_13600;Antônio de Novais Filho;PSD;764;S
+senador;1;2602902;_8200;Nadir Toledo Cabral;PR;20;
+senador;1;2602902;_8201;Dorgival Torres Galindo;PR;12;
+senador;1;2602902;_13900;Getúlio Dornelles Vargas;PTB;196;
+senador;1;2602902;_13901;José Segadas Viana;PTB;151;
+senador;1;2603009;_13701;Agostinho Dias de Oliveira;PCB;1;
+senador;1;2603009;_14001;Júlio Celso de Albuquerque Belo;UDN;30;
+senador;1;2603009;_14000;Padre Felix Pimentel Barreto;UDN;63;
+senador;1;2603009;_13700;Luiz Carlos Prestes;PCB;1;
+senador;1;2603009;_13601;Etelvino Lins de Albuquerque;PSD;271;S
+senador;1;2603009;_13600;Antônio de Novais Filho;PSD;451;S
+senador;1;2603009;_8200;Nadir Toledo Cabral;PR;282;
+senador;1;2603009;_8201;Dorgival Torres Galindo;PR;135;
+senador;1;2603009;_13900;Getúlio Dornelles Vargas;PTB;0;
+senador;1;2603009;_13901;José Segadas Viana;PTB;0;
+senador;1;2603702;_13701;Agostinho Dias de Oliveira;PCB;100;
+senador;1;2603702;_14001;Júlio Celso de Albuquerque Belo;UDN;1537;
+senador;1;2603702;_14000;Padre Felix Pimentel Barreto;UDN;1607;
+senador;1;2603702;_13700;Luiz Carlos Prestes;PCB;103;
+senador;1;2603702;_13601;Etelvino Lins de Albuquerque;PSD;2070;S
+senador;1;2603702;_13600;Antônio de Novais Filho;PSD;2309;S
+senador;1;2603702;_8200;Nadir Toledo Cabral;PR;3;
+senador;1;2603702;_8201;Dorgival Torres Galindo;PR;2;
+senador;1;2603702;_13900;Getúlio Dornelles Vargas;PTB;4;
+senador;1;2603702;_13901;José Segadas Viana;PTB;1;
+senador;1;2604007;_13701;Agostinho Dias de Oliveira;PCB;487;
+senador;1;2604007;_14001;Júlio Celso de Albuquerque Belo;UDN;522;
+senador;1;2604007;_14000;Padre Felix Pimentel Barreto;UDN;587;
+senador;1;2604007;_13700;Luiz Carlos Prestes;PCB;488;
+senador;1;2604007;_13601;Etelvino Lins de Albuquerque;PSD;1375;S
+senador;1;2604007;_13600;Antônio de Novais Filho;PSD;703;S
+senador;1;2604007;_8200;Nadir Toledo Cabral;PR;45;
+senador;1;2604007;_8201;Dorgival Torres Galindo;PR;5;
+senador;1;2604007;_13900;Getúlio Dornelles Vargas;PTB;242;
+senador;1;2604007;_13901;José Segadas Viana;PTB;6;
+senador;1;2604106;_13701;Agostinho Dias de Oliveira;PCB;364;
+senador;1;2604106;_14001;Júlio Celso de Albuquerque Belo;UDN;2468;
+senador;1;2604106;_14000;Padre Felix Pimentel Barreto;UDN;2808;
+senador;1;2604106;_13700;Luiz Carlos Prestes;PCB;370;
+senador;1;2604106;_13601;Etelvino Lins de Albuquerque;PSD;4701;S
+senador;1;2604106;_13600;Antônio de Novais Filho;PSD;4993;S
+senador;1;2604106;_8200;Nadir Toledo Cabral;PR;126;
+senador;1;2604106;_8201;Dorgival Torres Galindo;PR;7;
+senador;1;2604106;_13900;Getúlio Dornelles Vargas;PTB;13;
+senador;1;2604106;_13901;José Segadas Viana;PTB;4;
+senador;1;2604205;_13701;Agostinho Dias de Oliveira;PCB;245;
+senador;1;2604205;_14001;Júlio Celso de Albuquerque Belo;UDN;1414;
+senador;1;2604205;_14000;Padre Felix Pimentel Barreto;UDN;1437;
+senador;1;2604205;_13700;Luiz Carlos Prestes;PCB;248;
+senador;1;2604205;_13601;Etelvino Lins de Albuquerque;PSD;707;S
+senador;1;2604205;_13600;Antônio de Novais Filho;PSD;707;S
+senador;1;2604205;_8200;Nadir Toledo Cabral;PR;95;
+senador;1;2604205;_8201;Dorgival Torres Galindo;PR;0;
+senador;1;2604205;_13900;Getúlio Dornelles Vargas;PTB;1000;
+senador;1;2604205;_13901;José Segadas Viana;PTB;857;
+senador;1;2604700;_13701;Agostinho Dias de Oliveira;PCB;4;
+senador;1;2604700;_14001;Júlio Celso de Albuquerque Belo;UDN;1017;
+senador;1;2604700;_14000;Padre Felix Pimentel Barreto;UDN;1215;
+senador;1;2604700;_13700;Luiz Carlos Prestes;PCB;8;
+senador;1;2604700;_13601;Etelvino Lins de Albuquerque;PSD;935;S
+senador;1;2604700;_13600;Antônio de Novais Filho;PSD;1020;S
+senador;1;2604700;_8200;Nadir Toledo Cabral;PR;11;
+senador;1;2604700;_8201;Dorgival Torres Galindo;PR;0;
+senador;1;2604700;_13900;Getúlio Dornelles Vargas;PTB;0;
+senador;1;2604700;_13901;José Segadas Viana;PTB;0;
+senador;1;2605103;_13701;Agostinho Dias de Oliveira;PCB;9;
+senador;1;2605103;_14001;Júlio Celso de Albuquerque Belo;UDN;858;
+senador;1;2605103;_14000;Padre Felix Pimentel Barreto;UDN;864;
+senador;1;2605103;_13700;Luiz Carlos Prestes;PCB;9;
+senador;1;2605103;_13601;Etelvino Lins de Albuquerque;PSD;413;S
+senador;1;2605103;_13600;Antônio de Novais Filho;PSD;321;S
+senador;1;2605103;_8200;Nadir Toledo Cabral;PR;10;
+senador;1;2605103;_8201;Dorgival Torres Galindo;PR;3;
+senador;1;2605103;_13900;Getúlio Dornelles Vargas;PTB;0;
+senador;1;2605103;_13901;José Segadas Viana;PTB;0;
+senador;1;2605202;_13701;Agostinho Dias de Oliveira;PCB;448;
+senador;1;2605202;_14001;Júlio Celso de Albuquerque Belo;UDN;228;
+senador;1;2605202;_14000;Padre Felix Pimentel Barreto;UDN;470;
+senador;1;2605202;_13700;Luiz Carlos Prestes;PCB;452;
+senador;1;2605202;_13601;Etelvino Lins de Albuquerque;PSD;518;S
+senador;1;2605202;_13600;Antônio de Novais Filho;PSD;1482;S
+senador;1;2605202;_8200;Nadir Toledo Cabral;PR;13;
+senador;1;2605202;_8201;Dorgival Torres Galindo;PR;17;
+senador;1;2605202;_13900;Getúlio Dornelles Vargas;PTB;74;
+senador;1;2605202;_13901;José Segadas Viana;PTB;5;
+senador;1;2605301;_13701;Agostinho Dias de Oliveira;PCB;0;
+senador;1;2605301;_14001;Júlio Celso de Albuquerque Belo;UDN;584;
+senador;1;2605301;_14000;Padre Felix Pimentel Barreto;UDN;695;
+senador;1;2605301;_13700;Luiz Carlos Prestes;PCB;0;
+senador;1;2605301;_13601;Etelvino Lins de Albuquerque;PSD;1262;S
+senador;1;2605301;_13600;Antônio de Novais Filho;PSD;1262;S
+senador;1;2605301;_8200;Nadir Toledo Cabral;PR;108;
+senador;1;2605301;_8201;Dorgival Torres Galindo;PR;0;
+senador;1;2605301;_13900;Getúlio Dornelles Vargas;PTB;0;
+senador;1;2605301;_13901;José Segadas Viana;PTB;0;
+senador;1;2605608;_13701;Agostinho Dias de Oliveira;PCB;2;
+senador;1;2605608;_14001;Júlio Celso de Albuquerque Belo;UDN;509;
+senador;1;2605608;_14000;Padre Felix Pimentel Barreto;UDN;517;
+senador;1;2605608;_13700;Luiz Carlos Prestes;PCB;9;
+senador;1;2605608;_13601;Etelvino Lins de Albuquerque;PSD;1119;S
+senador;1;2605608;_13600;Antônio de Novais Filho;PSD;1126;S
+senador;1;2605608;_8200;Nadir Toledo Cabral;PR;14;
+senador;1;2605608;_8201;Dorgival Torres Galindo;PR;1;
+senador;1;2605608;_13900;Getúlio Dornelles Vargas;PTB;2;
+senador;1;2605608;_13901;José Segadas Viana;PTB;0;
+senador;1;2605707;_13701;Agostinho Dias de Oliveira;PCB;0;
+senador;1;2605707;_14001;Júlio Celso de Albuquerque Belo;UDN;232;
+senador;1;2605707;_14000;Padre Felix Pimentel Barreto;UDN;1198;
+senador;1;2605707;_13700;Luiz Carlos Prestes;PCB;0;
+senador;1;2605707;_13601;Etelvino Lins de Albuquerque;PSD;1807;S
+senador;1;2605707;_13600;Antônio de Novais Filho;PSD;1809;S
+senador;1;2605707;_8200;Nadir Toledo Cabral;PR;1221;
+senador;1;2605707;_8201;Dorgival Torres Galindo;PR;92;
+senador;1;2605707;_13900;Getúlio Dornelles Vargas;PTB;0;
+senador;1;2605707;_13901;José Segadas Viana;PTB;0;
+senador;1;2605905;_13701;Agostinho Dias de Oliveira;PCB;147;
+senador;1;2605905;_14001;Júlio Celso de Albuquerque Belo;UDN;37;
+senador;1;2605905;_14000;Padre Felix Pimentel Barreto;UDN;44;
+senador;1;2605905;_13700;Luiz Carlos Prestes;PCB;147;
+senador;1;2605905;_13601;Etelvino Lins de Albuquerque;PSD;436;S
+senador;1;2605905;_13600;Antônio de Novais Filho;PSD;459;S
+senador;1;2605905;_8200;Nadir Toledo Cabral;PR;67;
+senador;1;2605905;_8201;Dorgival Torres Galindo;PR;12;
+senador;1;2605905;_13900;Getúlio Dornelles Vargas;PTB;46;
+senador;1;2605905;_13901;José Segadas Viana;PTB;37;
+senador;1;2606002;_13701;Agostinho Dias de Oliveira;PCB;492;
+senador;1;2606002;_14001;Júlio Celso de Albuquerque Belo;UDN;2437;
+senador;1;2606002;_14000;Padre Felix Pimentel Barreto;UDN;2488;
+senador;1;2606002;_13700;Luiz Carlos Prestes;PCB;497;
+senador;1;2606002;_13601;Etelvino Lins de Albuquerque;PSD;3223;S
+senador;1;2606002;_13600;Antônio de Novais Filho;PSD;2784;S
+senador;1;2606002;_8200;Nadir Toledo Cabral;PR;93;
+senador;1;2606002;_8201;Dorgival Torres Galindo;PR;1;
+senador;1;2606002;_13900;Getúlio Dornelles Vargas;PTB;33;
+senador;1;2606002;_13901;José Segadas Viana;PTB;3;
+senador;1;2606101;_13701;Agostinho Dias de Oliveira;PCB;6;
+senador;1;2606101;_14001;Júlio Celso de Albuquerque Belo;UDN;396;
+senador;1;2606101;_14000;Padre Felix Pimentel Barreto;UDN;398;
+senador;1;2606101;_13700;Luiz Carlos Prestes;PCB;6;
+senador;1;2606101;_13601;Etelvino Lins de Albuquerque;PSD;1105;S
+senador;1;2606101;_13600;Antônio de Novais Filho;PSD;1123;S
+senador;1;2606101;_8200;Nadir Toledo Cabral;PR;0;
+senador;1;2606101;_8201;Dorgival Torres Galindo;PR;0;
+senador;1;2606101;_13900;Getúlio Dornelles Vargas;PTB;0;
+senador;1;2606101;_13901;José Segadas Viana;PTB;0;
+senador;1;2606200;_13701;Agostinho Dias de Oliveira;PCB;875;
+senador;1;2606200;_14001;Júlio Celso de Albuquerque Belo;UDN;1004;
+senador;1;2606200;_14000;Padre Felix Pimentel Barreto;UDN;1178;
+senador;1;2606200;_13700;Luiz Carlos Prestes;PCB;877;
+senador;1;2606200;_13601;Etelvino Lins de Albuquerque;PSD;1182;S
+senador;1;2606200;_13600;Antônio de Novais Filho;PSD;1505;S
+senador;1;2606200;_8200;Nadir Toledo Cabral;PR;4;
+senador;1;2606200;_8201;Dorgival Torres Galindo;PR;0;
+senador;1;2606200;_13900;Getúlio Dornelles Vargas;PTB;84;
+senador;1;2606200;_13901;José Segadas Viana;PTB;0;
+senador;1;2606408;_13701;Agostinho Dias de Oliveira;PCB;222;
+senador;1;2606408;_14001;Júlio Celso de Albuquerque Belo;UDN;326;
+senador;1;2606408;_14000;Padre Felix Pimentel Barreto;UDN;394;
+senador;1;2606408;_13700;Luiz Carlos Prestes;PCB;226;
+senador;1;2606408;_13601;Etelvino Lins de Albuquerque;PSD;2378;S
+senador;1;2606408;_13600;Antônio de Novais Filho;PSD;2424;S
+senador;1;2606408;_8200;Nadir Toledo Cabral;PR;246;
+senador;1;2606408;_8201;Dorgival Torres Galindo;PR;150;
+senador;1;2606408;_13900;Getúlio Dornelles Vargas;PTB;3;
+senador;1;2606408;_13901;José Segadas Viana;PTB;0;
+senador;1;2607000;_13701;Agostinho Dias de Oliveira;PCB;0;
+senador;1;2607000;_14001;Júlio Celso de Albuquerque Belo;UDN;96;
+senador;1;2607000;_14000;Padre Felix Pimentel Barreto;UDN;96;
+senador;1;2607000;_13700;Luiz Carlos Prestes;PCB;0;
+senador;1;2607000;_13601;Etelvino Lins de Albuquerque;PSD;723;S
+senador;1;2607000;_13600;Antônio de Novais Filho;PSD;723;S
+senador;1;2607000;_8200;Nadir Toledo Cabral;PR;82;
+senador;1;2607000;_8201;Dorgival Torres Galindo;PR;82;
+senador;1;2607000;_13900;Getúlio Dornelles Vargas;PTB;0;
+senador;1;2607000;_13901;José Segadas Viana;PTB;0;
+senador;1;2607208;_13701;Agostinho Dias de Oliveira;PCB;203;
+senador;1;2607208;_14001;Júlio Celso de Albuquerque Belo;UDN;362;
+senador;1;2607208;_14000;Padre Felix Pimentel Barreto;UDN;411;
+senador;1;2607208;_13700;Luiz Carlos Prestes;PCB;204;
+senador;1;2607208;_13601;Etelvino Lins de Albuquerque;PSD;514;S
+senador;1;2607208;_13600;Antônio de Novais Filho;PSD;705;S
+senador;1;2607208;_8200;Nadir Toledo Cabral;PR;13;
+senador;1;2607208;_8201;Dorgival Torres Galindo;PR;1;
+senador;1;2607208;_13900;Getúlio Dornelles Vargas;PTB;118;
+senador;1;2607208;_13901;José Segadas Viana;PTB;3;
+senador;1;2607653;_13701;Agostinho Dias de Oliveira;PCB;146;
+senador;1;2607653;_14001;Júlio Celso de Albuquerque Belo;UDN;422;
+senador;1;2607653;_14000;Padre Felix Pimentel Barreto;UDN;434;
+senador;1;2607653;_13700;Luiz Carlos Prestes;PCB;149;
+senador;1;2607653;_13601;Etelvino Lins de Albuquerque;PSD;611;S
+senador;1;2607653;_13600;Antônio de Novais Filho;PSD;636;S
+senador;1;2607653;_8200;Nadir Toledo Cabral;PR;0;
+senador;1;2607653;_8201;Dorgival Torres Galindo;PR;0;
+senador;1;2607653;_13900;Getúlio Dornelles Vargas;PTB;0;
+senador;1;2607653;_13901;José Segadas Viana;PTB;0;
+senador;1;2607901;_13701;Agostinho Dias de Oliveira;PCB;1826;
+senador;1;2607901;_14001;Júlio Celso de Albuquerque Belo;UDN;370;
+senador;1;2607901;_14000;Padre Felix Pimentel Barreto;UDN;601;
+senador;1;2607901;_13700;Luiz Carlos Prestes;PCB;1831;
+senador;1;2607901;_13601;Etelvino Lins de Albuquerque;PSD;1057;S
+senador;1;2607901;_13600;Antônio de Novais Filho;PSD;1401;S
+senador;1;2607901;_8200;Nadir Toledo Cabral;PR;121;
+senador;1;2607901;_8201;Dorgival Torres Galindo;PR;39;
+senador;1;2607901;_13900;Getúlio Dornelles Vargas;PTB;92;
+senador;1;2607901;_13901;José Segadas Viana;PTB;2;
+senador;1;2608404;_13701;Agostinho Dias de Oliveira;PCB;1;
+senador;1;2608404;_14001;Júlio Celso de Albuquerque Belo;UDN;869;
+senador;1;2608404;_14000;Padre Felix Pimentel Barreto;UDN;869;
+senador;1;2608404;_13700;Luiz Carlos Prestes;PCB;1;
+senador;1;2608404;_13601;Etelvino Lins de Albuquerque;PSD;218;S
+senador;1;2608404;_13600;Antônio de Novais Filho;PSD;218;S
+senador;1;2608404;_8200;Nadir Toledo Cabral;PR;0;
+senador;1;2608404;_8201;Dorgival Torres Galindo;PR;0;
+senador;1;2608404;_13900;Getúlio Dornelles Vargas;PTB;0;
+senador;1;2608404;_13901;José Segadas Viana;PTB;0;
+senador;1;2608909;_13701;Agostinho Dias de Oliveira;PCB;227;
+senador;1;2608909;_14001;Júlio Celso de Albuquerque Belo;UDN;472;
+senador;1;2608909;_14000;Padre Felix Pimentel Barreto;UDN;483;
+senador;1;2608909;_13700;Luiz Carlos Prestes;PCB;227;
+senador;1;2608909;_13601;Etelvino Lins de Albuquerque;PSD;3946;S
+senador;1;2608909;_13600;Antônio de Novais Filho;PSD;4000;S
+senador;1;2608909;_8200;Nadir Toledo Cabral;PR;128;
+senador;1;2608909;_8201;Dorgival Torres Galindo;PR;4;
+senador;1;2608909;_13900;Getúlio Dornelles Vargas;PTB;1;
+senador;1;2608909;_13901;José Segadas Viana;PTB;0;
+senador;1;2609402;_13701;Agostinho Dias de Oliveira;PCB;814;
+senador;1;2609402;_14001;Júlio Celso de Albuquerque Belo;UDN;163;
+senador;1;2609402;_14000;Padre Felix Pimentel Barreto;UDN;193;
+senador;1;2609402;_13700;Luiz Carlos Prestes;PCB;814;
+senador;1;2609402;_13601;Etelvino Lins de Albuquerque;PSD;970;S
+senador;1;2609402;_13600;Antônio de Novais Filho;PSD;999;S
+senador;1;2609402;_8200;Nadir Toledo Cabral;PR;33;
+senador;1;2609402;_8201;Dorgival Torres Galindo;PR;19;
+senador;1;2609402;_13900;Getúlio Dornelles Vargas;PTB;76;
+senador;1;2609402;_13901;José Segadas Viana;PTB;0;
+senador;1;2609501;_13701;Agostinho Dias de Oliveira;PCB;264;
+senador;1;2609501;_14001;Júlio Celso de Albuquerque Belo;UDN;597;
+senador;1;2609501;_14000;Padre Felix Pimentel Barreto;UDN;652;
+senador;1;2609501;_13700;Luiz Carlos Prestes;PCB;275;
+senador;1;2609501;_13601;Etelvino Lins de Albuquerque;PSD;1846;S
+senador;1;2609501;_13600;Antônio de Novais Filho;PSD;1062;S
+senador;1;2609501;_8200;Nadir Toledo Cabral;PR;6;
+senador;1;2609501;_8201;Dorgival Torres Galindo;PR;1;
+senador;1;2609501;_13900;Getúlio Dornelles Vargas;PTB;298;
+senador;1;2609501;_13901;José Segadas Viana;PTB;0;
+senador;1;2609600;_13701;Agostinho Dias de Oliveira;PCB;2879;
+senador;1;2609600;_14001;Júlio Celso de Albuquerque Belo;UDN;1098;
+senador;1;2609600;_14000;Padre Felix Pimentel Barreto;UDN;1425;
+senador;1;2609600;_13700;Luiz Carlos Prestes;PCB;2911;
+senador;1;2609600;_13601;Etelvino Lins de Albuquerque;PSD;1198;S
+senador;1;2609600;_13600;Antônio de Novais Filho;PSD;1801;S
+senador;1;2609600;_8200;Nadir Toledo Cabral;PR;132;
+senador;1;2609600;_8201;Dorgival Torres Galindo;PR;9;
+senador;1;2609600;_13900;Getúlio Dornelles Vargas;PTB;136;
+senador;1;2609600;_13901;José Segadas Viana;PTB;5;
+senador;1;2609907;_13701;Agostinho Dias de Oliveira;PCB;0;
+senador;1;2609907;_14001;Júlio Celso de Albuquerque Belo;UDN;120;
+senador;1;2609907;_14000;Padre Felix Pimentel Barreto;UDN;121;
+senador;1;2609907;_13700;Luiz Carlos Prestes;PCB;2;
+senador;1;2609907;_13601;Etelvino Lins de Albuquerque;PSD;1707;S
+senador;1;2609907;_13600;Antônio de Novais Filho;PSD;1655;S
+senador;1;2609907;_8200;Nadir Toledo Cabral;PR;820;
+senador;1;2609907;_8201;Dorgival Torres Galindo;PR;820;
+senador;1;2609907;_13900;Getúlio Dornelles Vargas;PTB;3;
+senador;1;2609907;_13901;José Segadas Viana;PTB;0;
+senador;1;2610004;_13701;Agostinho Dias de Oliveira;PCB;415;
+senador;1;2610004;_14001;Júlio Celso de Albuquerque Belo;UDN;452;
+senador;1;2610004;_14000;Padre Felix Pimentel Barreto;UDN;469;
+senador;1;2610004;_13700;Luiz Carlos Prestes;PCB;503;
+senador;1;2610004;_13601;Etelvino Lins de Albuquerque;PSD;692;S
+senador;1;2610004;_13600;Antônio de Novais Filho;PSD;869;S
+senador;1;2610004;_8200;Nadir Toledo Cabral;PR;41;
+senador;1;2610004;_8201;Dorgival Torres Galindo;PR;12;
+senador;1;2610004;_13900;Getúlio Dornelles Vargas;PTB;362;
+senador;1;2610004;_13901;José Segadas Viana;PTB;24;
+senador;1;2610202;_13701;Agostinho Dias de Oliveira;PCB;17;
+senador;1;2610202;_14001;Júlio Celso de Albuquerque Belo;UDN;1165;
+senador;1;2610202;_14000;Padre Felix Pimentel Barreto;UDN;1166;
+senador;1;2610202;_13700;Luiz Carlos Prestes;PCB;17;
+senador;1;2610202;_13601;Etelvino Lins de Albuquerque;PSD;1696;S
+senador;1;2610202;_13600;Antônio de Novais Filho;PSD;1696;S
+senador;1;2610202;_8200;Nadir Toledo Cabral;PR;47;
+senador;1;2610202;_8201;Dorgival Torres Galindo;PR;47;
+senador;1;2610202;_13900;Getúlio Dornelles Vargas;PTB;10;
+senador;1;2610202;_13901;José Segadas Viana;PTB;10;
+senador;1;2610400;_13701;Agostinho Dias de Oliveira;PCB;0;
+senador;1;2610400;_14001;Júlio Celso de Albuquerque Belo;UDN;409;
+senador;1;2610400;_14000;Padre Felix Pimentel Barreto;UDN;411;
+senador;1;2610400;_13700;Luiz Carlos Prestes;PCB;0;
+senador;1;2610400;_13601;Etelvino Lins de Albuquerque;PSD;381;S
+senador;1;2610400;_13600;Antônio de Novais Filho;PSD;383;S
+senador;1;2610400;_8200;Nadir Toledo Cabral;PR;232;
+senador;1;2610400;_8201;Dorgival Torres Galindo;PR;232;
+senador;1;2610400;_13900;Getúlio Dornelles Vargas;PTB;0;
+senador;1;2610400;_13901;José Segadas Viana;PTB;0;
+senador;1;2610608;_13701;Agostinho Dias de Oliveira;PCB;459;
+senador;1;2610608;_14001;Júlio Celso de Albuquerque Belo;UDN;326;
+senador;1;2610608;_14000;Padre Felix Pimentel Barreto;UDN;346;
+senador;1;2610608;_13700;Luiz Carlos Prestes;PCB;463;
+senador;1;2610608;_13601;Etelvino Lins de Albuquerque;PSD;1040;S
+senador;1;2610608;_13600;Antônio de Novais Filho;PSD;1024;S
+senador;1;2610608;_8200;Nadir Toledo Cabral;PR;6;
+senador;1;2610608;_8201;Dorgival Torres Galindo;PR;6;
+senador;1;2610608;_13900;Getúlio Dornelles Vargas;PTB;23;
+senador;1;2610608;_13901;José Segadas Viana;PTB;0;
+senador;1;2610707;_13701;Agostinho Dias de Oliveira;PCB;2220;
+senador;1;2610707;_14001;Júlio Celso de Albuquerque Belo;UDN;558;
+senador;1;2610707;_14000;Padre Felix Pimentel Barreto;UDN;924;
+senador;1;2610707;_13700;Luiz Carlos Prestes;PCB;2225;
+senador;1;2610707;_13601;Etelvino Lins de Albuquerque;PSD;3151;S
+senador;1;2610707;_13600;Antônio de Novais Filho;PSD;2601;S
+senador;1;2610707;_8200;Nadir Toledo Cabral;PR;261;
+senador;1;2610707;_8201;Dorgival Torres Galindo;PR;5;
+senador;1;2610707;_13900;Getúlio Dornelles Vargas;PTB;93;
+senador;1;2610707;_13901;José Segadas Viana;PTB;26;
+senador;1;2610806;_13701;Agostinho Dias de Oliveira;PCB;9;
+senador;1;2610806;_14001;Júlio Celso de Albuquerque Belo;UDN;229;
+senador;1;2610806;_14000;Padre Felix Pimentel Barreto;UDN;227;
+senador;1;2610806;_13700;Luiz Carlos Prestes;PCB;9;
+senador;1;2610806;_13601;Etelvino Lins de Albuquerque;PSD;949;S
+senador;1;2610806;_13600;Antônio de Novais Filho;PSD;806;S
+senador;1;2610806;_8200;Nadir Toledo Cabral;PR;882;
+senador;1;2610806;_8201;Dorgival Torres Galindo;PR;883;
+senador;1;2610806;_13900;Getúlio Dornelles Vargas;PTB;0;
+senador;1;2610806;_13901;José Segadas Viana;PTB;0;
+senador;1;2610905;_13701;Agostinho Dias de Oliveira;PCB;63;
+senador;1;2610905;_14001;Júlio Celso de Albuquerque Belo;UDN;374;
+senador;1;2610905;_14000;Padre Felix Pimentel Barreto;UDN;426;
+senador;1;2610905;_13700;Luiz Carlos Prestes;PCB;65;
+senador;1;2610905;_13601;Etelvino Lins de Albuquerque;PSD;3783;S
+senador;1;2610905;_13600;Antônio de Novais Filho;PSD;3825;S
+senador;1;2610905;_8200;Nadir Toledo Cabral;PR;1057;
+senador;1;2610905;_8201;Dorgival Torres Galindo;PR;1101;
+senador;1;2610905;_13900;Getúlio Dornelles Vargas;PTB;18;
+senador;1;2610905;_13901;José Segadas Viana;PTB;17;
+senador;1;2611002;_13701;Agostinho Dias de Oliveira;PCB;13;
+senador;1;2611002;_14001;Júlio Celso de Albuquerque Belo;UDN;470;
+senador;1;2611002;_14000;Padre Felix Pimentel Barreto;UDN;564;
+senador;1;2611002;_13700;Luiz Carlos Prestes;PCB;13;
+senador;1;2611002;_13601;Etelvino Lins de Albuquerque;PSD;804;S
+senador;1;2611002;_13600;Antônio de Novais Filho;PSD;822;S
+senador;1;2611002;_8200;Nadir Toledo Cabral;PR;63;
+senador;1;2611002;_8201;Dorgival Torres Galindo;PR;43;
+senador;1;2611002;_13900;Getúlio Dornelles Vargas;PTB;18;
+senador;1;2611002;_13901;José Segadas Viana;PTB;0;
+senador;1;2611101;_13701;Agostinho Dias de Oliveira;PCB;13;
+senador;1;2611101;_14001;Júlio Celso de Albuquerque Belo;UDN;196;
+senador;1;2611101;_14000;Padre Felix Pimentel Barreto;UDN;204;
+senador;1;2611101;_13700;Luiz Carlos Prestes;PCB;17;
+senador;1;2611101;_13601;Etelvino Lins de Albuquerque;PSD;1303;S
+senador;1;2611101;_13600;Antônio de Novais Filho;PSD;1328;S
+senador;1;2611101;_8200;Nadir Toledo Cabral;PR;518;
+senador;1;2611101;_8201;Dorgival Torres Galindo;PR;246;
+senador;1;2611101;_13900;Getúlio Dornelles Vargas;PTB;0;
+senador;1;2611101;_13901;José Segadas Viana;PTB;0;
+senador;1;2611507;_13701;Agostinho Dias de Oliveira;PCB;16;
+senador;1;2611507;_14001;Júlio Celso de Albuquerque Belo;UDN;224;
+senador;1;2611507;_14000;Padre Felix Pimentel Barreto;UDN;228;
+senador;1;2611507;_13700;Luiz Carlos Prestes;PCB;18;
+senador;1;2611507;_13601;Etelvino Lins de Albuquerque;PSD;725;S
+senador;1;2611507;_13600;Antônio de Novais Filho;PSD;825;S
+senador;1;2611507;_8200;Nadir Toledo Cabral;PR;24;
+senador;1;2611507;_8201;Dorgival Torres Galindo;PR;5;
+senador;1;2611507;_13900;Getúlio Dornelles Vargas;PTB;105;
+senador;1;2611507;_13901;José Segadas Viana;PTB;42;
+senador;1;2611606;_13701;Agostinho Dias de Oliveira;PCB;30352;
+senador;1;2611606;_14001;Júlio Celso de Albuquerque Belo;UDN;13283;
+senador;1;2611606;_14000;Padre Felix Pimentel Barreto;UDN;17342;
+senador;1;2611606;_13700;Luiz Carlos Prestes;PCB;31004;
+senador;1;2611606;_13601;Etelvino Lins de Albuquerque;PSD;9134;S
+senador;1;2611606;_13600;Antônio de Novais Filho;PSD;15740;S
+senador;1;2611606;_8200;Nadir Toledo Cabral;PR;2269;
+senador;1;2611606;_8201;Dorgival Torres Galindo;PR;261;
+senador;1;2611606;_13900;Getúlio Dornelles Vargas;PTB;2096;
+senador;1;2611606;_13901;José Segadas Viana;PTB;348;
+senador;1;2611804;_13701;Agostinho Dias de Oliveira;PCB;200;
+senador;1;2611804;_14001;Júlio Celso de Albuquerque Belo;UDN;166;
+senador;1;2611804;_14000;Padre Felix Pimentel Barreto;UDN;237;
+senador;1;2611804;_13700;Luiz Carlos Prestes;PCB;251;
+senador;1;2611804;_13601;Etelvino Lins de Albuquerque;PSD;271;S
+senador;1;2611804;_13600;Antônio de Novais Filho;PSD;452;S
+senador;1;2611804;_8200;Nadir Toledo Cabral;PR;28;
+senador;1;2611804;_8201;Dorgival Torres Galindo;PR;0;
+senador;1;2611804;_13900;Getúlio Dornelles Vargas;PTB;383;
+senador;1;2611804;_13901;José Segadas Viana;PTB;320;
+senador;1;2611903;_13701;Agostinho Dias de Oliveira;PCB;311;
+senador;1;2611903;_14001;Júlio Celso de Albuquerque Belo;UDN;130;
+senador;1;2611903;_14000;Padre Felix Pimentel Barreto;UDN;141;
+senador;1;2611903;_13700;Luiz Carlos Prestes;PCB;315;
+senador;1;2611903;_13601;Etelvino Lins de Albuquerque;PSD;574;S
+senador;1;2611903;_13600;Antônio de Novais Filho;PSD;622;S
+senador;1;2611903;_8200;Nadir Toledo Cabral;PR;9;
+senador;1;2611903;_8201;Dorgival Torres Galindo;PR;7;
+senador;1;2611903;_13900;Getúlio Dornelles Vargas;PTB;89;
+senador;1;2611903;_13901;José Segadas Viana;PTB;2;
+senador;1;2612208;_13701;Agostinho Dias de Oliveira;PCB;6;
+senador;1;2612208;_14001;Júlio Celso de Albuquerque Belo;UDN;551;
+senador;1;2612208;_14000;Padre Felix Pimentel Barreto;UDN;551;
+senador;1;2612208;_13700;Luiz Carlos Prestes;PCB;6;
+senador;1;2612208;_13601;Etelvino Lins de Albuquerque;PSD;1402;S
+senador;1;2612208;_13600;Antônio de Novais Filho;PSD;1402;S
+senador;1;2612208;_8200;Nadir Toledo Cabral;PR;19;
+senador;1;2612208;_8201;Dorgival Torres Galindo;PR;19;
+senador;1;2612208;_13900;Getúlio Dornelles Vargas;PTB;0;
+senador;1;2612208;_13901;José Segadas Viana;PTB;0;
+senador;1;2612604;_13701;Agostinho Dias de Oliveira;PCB;0;
+senador;1;2612604;_14001;Júlio Celso de Albuquerque Belo;UDN;73;
+senador;1;2612604;_14000;Padre Felix Pimentel Barreto;UDN;80;
+senador;1;2612604;_13700;Luiz Carlos Prestes;PCB;0;
+senador;1;2612604;_13601;Etelvino Lins de Albuquerque;PSD;466;S
+senador;1;2612604;_13600;Antônio de Novais Filho;PSD;476;S
+senador;1;2612604;_8200;Nadir Toledo Cabral;PR;162;
+senador;1;2612604;_8201;Dorgival Torres Galindo;PR;1;
+senador;1;2612604;_13900;Getúlio Dornelles Vargas;PTB;0;
+senador;1;2612604;_13901;José Segadas Viana;PTB;0;
+senador;1;2613008;_13701;Agostinho Dias de Oliveira;PCB;8;
+senador;1;2613008;_14001;Júlio Celso de Albuquerque Belo;UDN;681;
+senador;1;2613008;_14000;Padre Felix Pimentel Barreto;UDN;693;
+senador;1;2613008;_13700;Luiz Carlos Prestes;PCB;8;
+senador;1;2613008;_13601;Etelvino Lins de Albuquerque;PSD;1800;S
+senador;1;2613008;_13600;Antônio de Novais Filho;PSD;1805;S
+senador;1;2613008;_8200;Nadir Toledo Cabral;PR;75;
+senador;1;2613008;_8201;Dorgival Torres Galindo;PR;21;
+senador;1;2613008;_13900;Getúlio Dornelles Vargas;PTB;0;
+senador;1;2613008;_13901;José Segadas Viana;PTB;0;
+senador;1;2613107;_13701;Agostinho Dias de Oliveira;PCB;130;
+senador;1;2613107;_14001;Júlio Celso de Albuquerque Belo;UDN;730;
+senador;1;2613107;_14000;Padre Felix Pimentel Barreto;UDN;737;
+senador;1;2613107;_13700;Luiz Carlos Prestes;PCB;131;
+senador;1;2613107;_13601;Etelvino Lins de Albuquerque;PSD;970;S
+senador;1;2613107;_13600;Antônio de Novais Filho;PSD;981;S
+senador;1;2613107;_8200;Nadir Toledo Cabral;PR;5;
+senador;1;2613107;_8201;Dorgival Torres Galindo;PR;3;
+senador;1;2613107;_13900;Getúlio Dornelles Vargas;PTB;15;
+senador;1;2613107;_13901;José Segadas Viana;PTB;9;
+senador;1;2613305;_13701;Agostinho Dias de Oliveira;PCB;6;
+senador;1;2613305;_14001;Júlio Celso de Albuquerque Belo;UDN;609;
+senador;1;2613305;_14000;Padre Felix Pimentel Barreto;UDN;609;
+senador;1;2613305;_13700;Luiz Carlos Prestes;PCB;6;
+senador;1;2613305;_13601;Etelvino Lins de Albuquerque;PSD;851;S
+senador;1;2613305;_13600;Antônio de Novais Filho;PSD;851;S
+senador;1;2613305;_8200;Nadir Toledo Cabral;PR;0;
+senador;1;2613305;_8201;Dorgival Torres Galindo;PR;0;
+senador;1;2613305;_13900;Getúlio Dornelles Vargas;PTB;4;
+senador;1;2613305;_13901;José Segadas Viana;PTB;0;
+senador;1;2613503;_13701;Agostinho Dias de Oliveira;PCB;6;
+senador;1;2613503;_14001;Júlio Celso de Albuquerque Belo;UDN;146;
+senador;1;2613503;_14000;Padre Felix Pimentel Barreto;UDN;147;
+senador;1;2613503;_13700;Luiz Carlos Prestes;PCB;6;
+senador;1;2613503;_13601;Etelvino Lins de Albuquerque;PSD;1250;S
+senador;1;2613503;_13600;Antônio de Novais Filho;PSD;1250;S
+senador;1;2613503;_8200;Nadir Toledo Cabral;PR;367;
+senador;1;2613503;_8201;Dorgival Torres Galindo;PR;365;
+senador;1;2613503;_13900;Getúlio Dornelles Vargas;PTB;0;
+senador;1;2613503;_13901;José Segadas Viana;PTB;0;
+senador;1;2613602;_13701;Agostinho Dias de Oliveira;PCB;0;
+senador;1;2613602;_14001;Júlio Celso de Albuquerque Belo;UDN;1749;
+senador;1;2613602;_14000;Padre Felix Pimentel Barreto;UDN;1720;
+senador;1;2613602;_13700;Luiz Carlos Prestes;PCB;0;
+senador;1;2613602;_13601;Etelvino Lins de Albuquerque;PSD;1854;S
+senador;1;2613602;_13600;Antônio de Novais Filho;PSD;1715;S
+senador;1;2613602;_8200;Nadir Toledo Cabral;PR;0;
+senador;1;2613602;_8201;Dorgival Torres Galindo;PR;0;
+senador;1;2613602;_13900;Getúlio Dornelles Vargas;PTB;1;
+senador;1;2613602;_13901;José Segadas Viana;PTB;0;
+senador;1;2613701;_13701;Agostinho Dias de Oliveira;PCB;964;
+senador;1;2613701;_14001;Júlio Celso de Albuquerque Belo;UDN;224;
+senador;1;2613701;_14000;Padre Felix Pimentel Barreto;UDN;549;
+senador;1;2613701;_13700;Luiz Carlos Prestes;PCB;964;
+senador;1;2613701;_13601;Etelvino Lins de Albuquerque;PSD;957;S
+senador;1;2613701;_13600;Antônio de Novais Filho;PSD;1315;S
+senador;1;2613701;_8200;Nadir Toledo Cabral;PR;18;
+senador;1;2613701;_8201;Dorgival Torres Galindo;PR;7;
+senador;1;2613701;_13900;Getúlio Dornelles Vargas;PTB;29;
+senador;1;2613701;_13901;José Segadas Viana;PTB;15;
+senador;1;2613909;_13701;Agostinho Dias de Oliveira;PCB;17;
+senador;1;2613909;_14001;Júlio Celso de Albuquerque Belo;UDN;629;
+senador;1;2613909;_14000;Padre Felix Pimentel Barreto;UDN;996;
+senador;1;2613909;_13700;Luiz Carlos Prestes;PCB;18;
+senador;1;2613909;_13601;Etelvino Lins de Albuquerque;PSD;2531;S
+senador;1;2613909;_13600;Antônio de Novais Filho;PSD;2540;S
+senador;1;2613909;_8200;Nadir Toledo Cabral;PR;730;
+senador;1;2613909;_8201;Dorgival Torres Galindo;PR;372;
+senador;1;2613909;_13900;Getúlio Dornelles Vargas;PTB;4;
+senador;1;2613909;_13901;José Segadas Viana;PTB;0;
+senador;1;2614006;_13701;Agostinho Dias de Oliveira;PCB;0;
+senador;1;2614006;_14001;Júlio Celso de Albuquerque Belo;UDN;52;
+senador;1;2614006;_14000;Padre Felix Pimentel Barreto;UDN;53;
+senador;1;2614006;_13700;Luiz Carlos Prestes;PCB;0;
+senador;1;2614006;_13601;Etelvino Lins de Albuquerque;PSD;2258;S
+senador;1;2614006;_13600;Antônio de Novais Filho;PSD;2215;S
+senador;1;2614006;_8200;Nadir Toledo Cabral;PR;3;
+senador;1;2614006;_8201;Dorgival Torres Galindo;PR;47;
+senador;1;2614006;_13900;Getúlio Dornelles Vargas;PTB;0;
+senador;1;2614006;_13901;José Segadas Viana;PTB;0;
+senador;1;2614105;_13701;Agostinho Dias de Oliveira;PCB;68;
+senador;1;2614105;_14001;Júlio Celso de Albuquerque Belo;UDN;1525;
+senador;1;2614105;_14000;Padre Felix Pimentel Barreto;UDN;1532;
+senador;1;2614105;_13700;Luiz Carlos Prestes;PCB;76;
+senador;1;2614105;_13601;Etelvino Lins de Albuquerque;PSD;2209;S
+senador;1;2614105;_13600;Antônio de Novais Filho;PSD;422;S
+senador;1;2614105;_8200;Nadir Toledo Cabral;PR;15;
+senador;1;2614105;_8201;Dorgival Torres Galindo;PR;11;
+senador;1;2614105;_13900;Getúlio Dornelles Vargas;PTB;648;
+senador;1;2614105;_13901;José Segadas Viana;PTB;0;
+senador;1;2614204;_13701;Agostinho Dias de Oliveira;PCB;77;
+senador;1;2614204;_14001;Júlio Celso de Albuquerque Belo;UDN;134;
+senador;1;2614204;_14000;Padre Felix Pimentel Barreto;UDN;142;
+senador;1;2614204;_13700;Luiz Carlos Prestes;PCB;92;
+senador;1;2614204;_13601;Etelvino Lins de Albuquerque;PSD;371;S
+senador;1;2614204;_13600;Antônio de Novais Filho;PSD;492;S
+senador;1;2614204;_8200;Nadir Toledo Cabral;PR;2;
+senador;1;2614204;_8201;Dorgival Torres Galindo;PR;0;
+senador;1;2614204;_13900;Getúlio Dornelles Vargas;PTB;130;
+senador;1;2614204;_13901;José Segadas Viana;PTB;2;
+senador;1;2614501;_13701;Agostinho Dias de Oliveira;PCB;121;
+senador;1;2614501;_14001;Júlio Celso de Albuquerque Belo;UDN;2464;
+senador;1;2614501;_14000;Padre Felix Pimentel Barreto;UDN;2476;
+senador;1;2614501;_13700;Luiz Carlos Prestes;PCB;121;
+senador;1;2614501;_13601;Etelvino Lins de Albuquerque;PSD;1810;S
+senador;1;2614501;_13600;Antônio de Novais Filho;PSD;2175;S
+senador;1;2614501;_8200;Nadir Toledo Cabral;PR;8;
+senador;1;2614501;_8201;Dorgival Torres Galindo;PR;0;
+senador;1;2614501;_13900;Getúlio Dornelles Vargas;PTB;16;
+senador;1;2614501;_13901;José Segadas Viana;PTB;0;
+senador;1;2615003;_13701;Agostinho Dias de Oliveira;PCB;2;
+senador;1;2615003;_14001;Júlio Celso de Albuquerque Belo;UDN;908;
+senador;1;2615003;_14000;Padre Felix Pimentel Barreto;UDN;884;
+senador;1;2615003;_13700;Luiz Carlos Prestes;PCB;2;
+senador;1;2615003;_13601;Etelvino Lins de Albuquerque;PSD;1573;S
+senador;1;2615003;_13600;Antônio de Novais Filho;PSD;1574;S
+senador;1;2615003;_8200;Nadir Toledo Cabral;PR;13;
+senador;1;2615003;_8201;Dorgival Torres Galindo;PR;0;
+senador;1;2615003;_13900;Getúlio Dornelles Vargas;PTB;0;
+senador;1;2615003;_13901;José Segadas Viana;PTB;0;
+senador;1;2615300;_13701;Agostinho Dias de Oliveira;PCB;421;
+senador;1;2615300;_14001;Júlio Celso de Albuquerque Belo;UDN;1134;
+senador;1;2615300;_14000;Padre Felix Pimentel Barreto;UDN;1187;
+senador;1;2615300;_13700;Luiz Carlos Prestes;PCB;421;
+senador;1;2615300;_13601;Etelvino Lins de Albuquerque;PSD;2348;S
+senador;1;2615300;_13600;Antônio de Novais Filho;PSD;2181;S
+senador;1;2615300;_8200;Nadir Toledo Cabral;PR;24;
+senador;1;2615300;_8201;Dorgival Torres Galindo;PR;0;
+senador;1;2615300;_13900;Getúlio Dornelles Vargas;PTB;0;
+senador;1;2615300;_13901;José Segadas Viana;PTB;0;
+senador;1;2615706;_13701;Agostinho Dias de Oliveira;PCB;15;
+senador;1;2615706;_14001;Júlio Celso de Albuquerque Belo;UDN;1599;
+senador;1;2615706;_14000;Padre Felix Pimentel Barreto;UDN;2040;
+senador;1;2615706;_13700;Luiz Carlos Prestes;PCB;15;
+senador;1;2615706;_13601;Etelvino Lins de Albuquerque;PSD;378;S
+senador;1;2615706;_13600;Antônio de Novais Filho;PSD;814;S
+senador;1;2615706;_8200;Nadir Toledo Cabral;PR;23;
+senador;1;2615706;_8201;Dorgival Torres Galindo;PR;18;
+senador;1;2615706;_13900;Getúlio Dornelles Vargas;PTB;0;
+senador;1;2615706;_13901;José Segadas Viana;PTB;0;
+senador;1;2616209;_13701;Agostinho Dias de Oliveira;PCB;4;
+senador;1;2616209;_14001;Júlio Celso de Albuquerque Belo;UDN;632;
+senador;1;2616209;_14000;Padre Felix Pimentel Barreto;UDN;632;
+senador;1;2616209;_13700;Luiz Carlos Prestes;PCB;8;
+senador;1;2616209;_13601;Etelvino Lins de Albuquerque;PSD;1422;S
+senador;1;2616209;_13600;Antônio de Novais Filho;PSD;1422;S
+senador;1;2616209;_8200;Nadir Toledo Cabral;PR;3;
+senador;1;2616209;_8201;Dorgival Torres Galindo;PR;0;
+senador;1;2616209;_13900;Getúlio Dornelles Vargas;PTB;0;
+senador;1;2616209;_13901;José Segadas Viana;PTB;0;
+senador;1;2616407;_13701;Agostinho Dias de Oliveira;PCB;354;
+senador;1;2616407;_14001;Júlio Celso de Albuquerque Belo;UDN;1453;
+senador;1;2616407;_14000;Padre Felix Pimentel Barreto;UDN;1661;
+senador;1;2616407;_13700;Luiz Carlos Prestes;PCB;371;
+senador;1;2616407;_13601;Etelvino Lins de Albuquerque;PSD;2018;S
+senador;1;2616407;_13600;Antônio de Novais Filho;PSD;2317;S
+senador;1;2616407;_8200;Nadir Toledo Cabral;PR;30;
+senador;1;2616407;_8201;Dorgival Torres Galindo;PR;0;
+senador;1;2616407;_13900;Getúlio Dornelles Vargas;PTB;17;
+senador;1;2616407;_13901;José Segadas Viana;PTB;11;

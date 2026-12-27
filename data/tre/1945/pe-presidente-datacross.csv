@@ -1,0 +1,305 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+presidente;1;2600104;_1001;Eurico Gaspar Dutra;PSD;2336;S
+presidente;1;2600104;_1002;Eduardo Gomes;UDN;1037;
+presidente;1;2600104;_1003;Yeddo Fiuza;PCB;3;
+presidente;1;2600104;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2600401;_1001;Eurico Gaspar Dutra;PSD;914;S
+presidente;1;2600401;_1002;Eduardo Gomes;UDN;405;
+presidente;1;2600401;_1003;Yeddo Fiuza;PCB;233;
+presidente;1;2600401;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2600500;_1001;Eurico Gaspar Dutra;PSD;1221;S
+presidente;1;2600500;_1002;Eduardo Gomes;UDN;703;
+presidente;1;2600500;_1003;Yeddo Fiuza;PCB;17;
+presidente;1;2600500;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2600708;_1001;Eurico Gaspar Dutra;PSD;1326;S
+presidente;1;2600708;_1002;Eduardo Gomes;UDN;1168;
+presidente;1;2600708;_1003;Yeddo Fiuza;PCB;111;
+presidente;1;2600708;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2600807;_1001;Eurico Gaspar Dutra;PSD;1732;S
+presidente;1;2600807;_1002;Eduardo Gomes;UDN;1859;
+presidente;1;2600807;_1003;Yeddo Fiuza;PCB;0;
+presidente;1;2600807;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2600906;_1001;Eurico Gaspar Dutra;PSD;724;S
+presidente;1;2600906;_1002;Eduardo Gomes;UDN;820;
+presidente;1;2600906;_1003;Yeddo Fiuza;PCB;197;
+presidente;1;2600906;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2601102;_1001;Eurico Gaspar Dutra;PSD;776;S
+presidente;1;2601102;_1002;Eduardo Gomes;UDN;892;
+presidente;1;2601102;_1003;Yeddo Fiuza;PCB;25;
+presidente;1;2601102;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2601201;_1001;Eurico Gaspar Dutra;PSD;1292;S
+presidente;1;2601201;_1002;Eduardo Gomes;UDN;791;
+presidente;1;2601201;_1003;Yeddo Fiuza;PCB;87;
+presidente;1;2601201;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2601409;_1001;Eurico Gaspar Dutra;PSD;1429;S
+presidente;1;2601409;_1002;Eduardo Gomes;UDN;605;
+presidente;1;2601409;_1003;Yeddo Fiuza;PCB;357;
+presidente;1;2601409;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2601607;_1001;Eurico Gaspar Dutra;PSD;771;S
+presidente;1;2601607;_1002;Eduardo Gomes;UDN;315;
+presidente;1;2601607;_1003;Yeddo Fiuza;PCB;0;
+presidente;1;2601607;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2601706;_1001;Eurico Gaspar Dutra;PSD;1836;S
+presidente;1;2601706;_1002;Eduardo Gomes;UDN;853;
+presidente;1;2601706;_1003;Yeddo Fiuza;PCB;29;
+presidente;1;2601706;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2601904;_1001;Eurico Gaspar Dutra;PSD;2499;S
+presidente;1;2601904;_1002;Eduardo Gomes;UDN;985;
+presidente;1;2601904;_1003;Yeddo Fiuza;PCB;54;
+presidente;1;2601904;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2602001;_1001;Eurico Gaspar Dutra;PSD;1233;S
+presidente;1;2602001;_1002;Eduardo Gomes;UDN;1077;
+presidente;1;2602001;_1003;Yeddo Fiuza;PCB;1;
+presidente;1;2602001;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2602100;_1001;Eurico Gaspar Dutra;PSD;1512;S
+presidente;1;2602100;_1002;Eduardo Gomes;UDN;1892;
+presidente;1;2602100;_1003;Yeddo Fiuza;PCB;0;
+presidente;1;2602100;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2602209;_1001;Eurico Gaspar Dutra;PSD;2198;S
+presidente;1;2602209;_1002;Eduardo Gomes;UDN;976;
+presidente;1;2602209;_1003;Yeddo Fiuza;PCB;26;
+presidente;1;2602209;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2602308;_1001;Eurico Gaspar Dutra;PSD;1152;S
+presidente;1;2602308;_1002;Eduardo Gomes;UDN;409;
+presidente;1;2602308;_1003;Yeddo Fiuza;PCB;10;
+presidente;1;2602308;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2602605;_1001;Eurico Gaspar Dutra;PSD;1168;S
+presidente;1;2602605;_1002;Eduardo Gomes;UDN;786;
+presidente;1;2602605;_1003;Yeddo Fiuza;PCB;2;
+presidente;1;2602605;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2602803;_1001;Eurico Gaspar Dutra;PSD;1250;S
+presidente;1;2602803;_1002;Eduardo Gomes;UDN;983;
+presidente;1;2602803;_1003;Yeddo Fiuza;PCB;7;
+presidente;1;2602803;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2602902;_1001;Eurico Gaspar Dutra;PSD;816;S
+presidente;1;2602902;_1002;Eduardo Gomes;UDN;420;
+presidente;1;2602902;_1003;Yeddo Fiuza;PCB;652;
+presidente;1;2602902;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2603009;_1001;Eurico Gaspar Dutra;PSD;228;S
+presidente;1;2603009;_1002;Eduardo Gomes;UDN;434;
+presidente;1;2603009;_1003;Yeddo Fiuza;PCB;0;
+presidente;1;2603009;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2603702;_1001;Eurico Gaspar Dutra;PSD;2277;S
+presidente;1;2603702;_1002;Eduardo Gomes;UDN;1652;
+presidente;1;2603702;_1003;Yeddo Fiuza;PCB;74;
+presidente;1;2603702;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2604007;_1001;Eurico Gaspar Dutra;PSD;1491;S
+presidente;1;2604007;_1002;Eduardo Gomes;UDN;713;
+presidente;1;2604007;_1003;Yeddo Fiuza;PCB;409;
+presidente;1;2604007;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2604106;_1001;Eurico Gaspar Dutra;PSD;4917;S
+presidente;1;2604106;_1002;Eduardo Gomes;UDN;2898;
+presidente;1;2604106;_1003;Yeddo Fiuza;PCB;292;
+presidente;1;2604106;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2604205;_1001;Eurico Gaspar Dutra;PSD;1775;S
+presidente;1;2604205;_1002;Eduardo Gomes;UDN;1629;
+presidente;1;2604205;_1003;Yeddo Fiuza;PCB;141;
+presidente;1;2604205;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2604700;_1001;Eurico Gaspar Dutra;PSD;957;S
+presidente;1;2604700;_1002;Eduardo Gomes;UDN;1238;
+presidente;1;2604700;_1003;Yeddo Fiuza;PCB;3;
+presidente;1;2604700;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2605103;_1001;Eurico Gaspar Dutra;PSD;437;S
+presidente;1;2605103;_1002;Eduardo Gomes;UDN;879;
+presidente;1;2605103;_1003;Yeddo Fiuza;PCB;0;
+presidente;1;2605103;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2605202;_1001;Eurico Gaspar Dutra;PSD;1238;S
+presidente;1;2605202;_1002;Eduardo Gomes;UDN;525;
+presidente;1;2605202;_1003;Yeddo Fiuza;PCB;441;
+presidente;1;2605202;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2605301;_1001;Eurico Gaspar Dutra;PSD;1353;S
+presidente;1;2605301;_1002;Eduardo Gomes;UDN;729;
+presidente;1;2605301;_1003;Yeddo Fiuza;PCB;0;
+presidente;1;2605301;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2605608;_1001;Eurico Gaspar Dutra;PSD;1146;S
+presidente;1;2605608;_1002;Eduardo Gomes;UDN;554;
+presidente;1;2605608;_1003;Yeddo Fiuza;PCB;2;
+presidente;1;2605608;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2605707;_1001;Eurico Gaspar Dutra;PSD;1835;S
+presidente;1;2605707;_1002;Eduardo Gomes;UDN;1464;
+presidente;1;2605707;_1003;Yeddo Fiuza;PCB;0;
+presidente;1;2605707;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2605905;_1001;Eurico Gaspar Dutra;PSD;494;S
+presidente;1;2605905;_1002;Eduardo Gomes;UDN;146;
+presidente;1;2605905;_1003;Yeddo Fiuza;PCB;140;
+presidente;1;2605905;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2606002;_1001;Eurico Gaspar Dutra;PSD;3730;S
+presidente;1;2606002;_1002;Eduardo Gomes;UDN;2528;
+presidente;1;2606002;_1003;Yeddo Fiuza;PCB;391;
+presidente;1;2606002;_1004;Mário Rollim Telles;PAN;1;
+presidente;1;2606101;_1001;Eurico Gaspar Dutra;PSD;1149;S
+presidente;1;2606101;_1002;Eduardo Gomes;UDN;411;
+presidente;1;2606101;_1003;Yeddo Fiuza;PCB;8;
+presidente;1;2606101;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2606200;_1001;Eurico Gaspar Dutra;PSD;1405;S
+presidente;1;2606200;_1002;Eduardo Gomes;UDN;1347;
+presidente;1;2606200;_1003;Yeddo Fiuza;PCB;710;
+presidente;1;2606200;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2606408;_1001;Eurico Gaspar Dutra;PSD;2316;S
+presidente;1;2606408;_1002;Eduardo Gomes;UDN;579;
+presidente;1;2606408;_1003;Yeddo Fiuza;PCB;157;
+presidente;1;2606408;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2607000;_1001;Eurico Gaspar Dutra;PSD;757;S
+presidente;1;2607000;_1002;Eduardo Gomes;UDN;195;
+presidente;1;2607000;_1003;Yeddo Fiuza;PCB;0;
+presidente;1;2607000;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2607208;_1001;Eurico Gaspar Dutra;PSD;729;S
+presidente;1;2607208;_1002;Eduardo Gomes;UDN;401;
+presidente;1;2607208;_1003;Yeddo Fiuza;PCB;181;
+presidente;1;2607208;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2607653;_1001;Eurico Gaspar Dutra;PSD;635;S
+presidente;1;2607653;_1002;Eduardo Gomes;UDN;461;
+presidente;1;2607653;_1003;Yeddo Fiuza;PCB;143;
+presidente;1;2607653;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2607901;_1001;Eurico Gaspar Dutra;PSD;1329;S
+presidente;1;2607901;_1002;Eduardo Gomes;UDN;789;
+presidente;1;2607901;_1003;Yeddo Fiuza;PCB;1755;
+presidente;1;2607901;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2608404;_1001;Eurico Gaspar Dutra;PSD;223;S
+presidente;1;2608404;_1002;Eduardo Gomes;UDN;872;
+presidente;1;2608404;_1003;Yeddo Fiuza;PCB;1;
+presidente;1;2608404;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2608909;_1001;Eurico Gaspar Dutra;PSD;4063;S
+presidente;1;2608909;_1002;Eduardo Gomes;UDN;666;
+presidente;1;2608909;_1003;Yeddo Fiuza;PCB;165;
+presidente;1;2608909;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2609402;_1001;Eurico Gaspar Dutra;PSD;1180;S
+presidente;1;2609402;_1002;Eduardo Gomes;UDN;282;
+presidente;1;2609402;_1003;Yeddo Fiuza;PCB;775;
+presidente;1;2609402;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2609501;_1001;Eurico Gaspar Dutra;PSD;2114;S
+presidente;1;2609501;_1002;Eduardo Gomes;UDN;735;
+presidente;1;2609501;_1003;Yeddo Fiuza;PCB;140;
+presidente;1;2609501;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2609600;_1001;Eurico Gaspar Dutra;PSD;1499;S
+presidente;1;2609600;_1002;Eduardo Gomes;UDN;1948;
+presidente;1;2609600;_1003;Yeddo Fiuza;PCB;2652;
+presidente;1;2609600;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2609907;_1001;Eurico Gaspar Dutra;PSD;1716;S
+presidente;1;2609907;_1002;Eduardo Gomes;UDN;968;
+presidente;1;2609907;_1003;Yeddo Fiuza;PCB;0;
+presidente;1;2609907;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2610004;_1001;Eurico Gaspar Dutra;PSD;1185;S
+presidente;1;2610004;_1002;Eduardo Gomes;UDN;569;
+presidente;1;2610004;_1003;Yeddo Fiuza;PCB;383;
+presidente;1;2610004;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2610202;_1001;Eurico Gaspar Dutra;PSD;1710;S
+presidente;1;2610202;_1002;Eduardo Gomes;UDN;1220;
+presidente;1;2610202;_1003;Yeddo Fiuza;PCB;15;
+presidente;1;2610202;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2610400;_1001;Eurico Gaspar Dutra;PSD;391;S
+presidente;1;2610400;_1002;Eduardo Gomes;UDN;640;
+presidente;1;2610400;_1003;Yeddo Fiuza;PCB;0;
+presidente;1;2610400;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2610608;_1001;Eurico Gaspar Dutra;PSD;1155;S
+presidente;1;2610608;_1002;Eduardo Gomes;UDN;398;
+presidente;1;2610608;_1003;Yeddo Fiuza;PCB;356;
+presidente;1;2610608;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2610707;_1001;Eurico Gaspar Dutra;PSD;3945;S
+presidente;1;2610707;_1002;Eduardo Gomes;UDN;577;
+presidente;1;2610707;_1003;Yeddo Fiuza;PCB;2133;
+presidente;1;2610707;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2610806;_1001;Eurico Gaspar Dutra;PSD;958;S
+presidente;1;2610806;_1002;Eduardo Gomes;UDN;1097;
+presidente;1;2610806;_1003;Yeddo Fiuza;PCB;9;
+presidente;1;2610806;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2610905;_1001;Eurico Gaspar Dutra;PSD;4235;S
+presidente;1;2610905;_1002;Eduardo Gomes;UDN;1331;
+presidente;1;2610905;_1003;Yeddo Fiuza;PCB;48;
+presidente;1;2610905;_1004;Mário Rollim Telles;PAN;1;
+presidente;1;2611002;_1001;Eurico Gaspar Dutra;PSD;970;S
+presidente;1;2611002;_1002;Eduardo Gomes;UDN;748;
+presidente;1;2611002;_1003;Yeddo Fiuza;PCB;9;
+presidente;1;2611002;_1004;Mário Rollim Telles;PAN;2;
+presidente;1;2611101;_1001;Eurico Gaspar Dutra;PSD;1444;S
+presidente;1;2611101;_1002;Eduardo Gomes;UDN;740;
+presidente;1;2611101;_1003;Yeddo Fiuza;PCB;12;
+presidente;1;2611101;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2611507;_1001;Eurico Gaspar Dutra;PSD;812;S
+presidente;1;2611507;_1002;Eduardo Gomes;UDN;349;
+presidente;1;2611507;_1003;Yeddo Fiuza;PCB;12;
+presidente;1;2611507;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2611606;_1001;Eurico Gaspar Dutra;PSD;13359;S
+presidente;1;2611606;_1002;Eduardo Gomes;UDN;25150;
+presidente;1;2611606;_1003;Yeddo Fiuza;PCB;27127;
+presidente;1;2611606;_1004;Mário Rollim Telles;PAN;4;
+presidente;1;2611804;_1001;Eurico Gaspar Dutra;PSD;615;S
+presidente;1;2611804;_1002;Eduardo Gomes;UDN;319;
+presidente;1;2611804;_1003;Yeddo Fiuza;PCB;341;
+presidente;1;2611804;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2611903;_1001;Eurico Gaspar Dutra;PSD;621;S
+presidente;1;2611903;_1002;Eduardo Gomes;UDN;195;
+presidente;1;2611903;_1003;Yeddo Fiuza;PCB;326;
+presidente;1;2611903;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2612208;_1001;Eurico Gaspar Dutra;PSD;1428;S
+presidente;1;2612208;_1002;Eduardo Gomes;UDN;569;
+presidente;1;2612208;_1003;Yeddo Fiuza;PCB;3;
+presidente;1;2612208;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2612604;_1001;Eurico Gaspar Dutra;PSD;482;S
+presidente;1;2612604;_1002;Eduardo Gomes;UDN;227;
+presidente;1;2612604;_1003;Yeddo Fiuza;PCB;0;
+presidente;1;2612604;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2613008;_1001;Eurico Gaspar Dutra;PSD;1843;S
+presidente;1;2613008;_1002;Eduardo Gomes;UDN;776;
+presidente;1;2613008;_1003;Yeddo Fiuza;PCB;8;
+presidente;1;2613008;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2613107;_1001;Eurico Gaspar Dutra;PSD;1044;S
+presidente;1;2613107;_1002;Eduardo Gomes;UDN;753;
+presidente;1;2613107;_1003;Yeddo Fiuza;PCB;100;
+presidente;1;2613107;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2613305;_1001;Eurico Gaspar Dutra;PSD;883;S
+presidente;1;2613305;_1002;Eduardo Gomes;UDN;607;
+presidente;1;2613305;_1003;Yeddo Fiuza;PCB;6;
+presidente;1;2613305;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2613503;_1001;Eurico Gaspar Dutra;PSD;1254;S
+presidente;1;2613503;_1002;Eduardo Gomes;UDN;522;
+presidente;1;2613503;_1003;Yeddo Fiuza;PCB;5;
+presidente;1;2613503;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2613602;_1001;Eurico Gaspar Dutra;PSD;1987;S
+presidente;1;2613602;_1002;Eduardo Gomes;UDN;1788;
+presidente;1;2613602;_1003;Yeddo Fiuza;PCB;0;
+presidente;1;2613602;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2613701;_1001;Eurico Gaspar Dutra;PSD;1360;S
+presidente;1;2613701;_1002;Eduardo Gomes;UDN;371;
+presidente;1;2613701;_1003;Yeddo Fiuza;PCB;954;
+presidente;1;2613701;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2613909;_1001;Eurico Gaspar Dutra;PSD;2551;S
+presidente;1;2613909;_1002;Eduardo Gomes;UDN;1380;
+presidente;1;2613909;_1003;Yeddo Fiuza;PCB;11;
+presidente;1;2613909;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2614006;_1001;Eurico Gaspar Dutra;PSD;2258;S
+presidente;1;2614006;_1002;Eduardo Gomes;UDN;71;
+presidente;1;2614006;_1003;Yeddo Fiuza;PCB;0;
+presidente;1;2614006;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2614105;_1001;Eurico Gaspar Dutra;PSD;2137;S
+presidente;1;2614105;_1002;Eduardo Gomes;UDN;1663;
+presidente;1;2614105;_1003;Yeddo Fiuza;PCB;51;
+presidente;1;2614105;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2614204;_1001;Eurico Gaspar Dutra;PSD;502;S
+presidente;1;2614204;_1002;Eduardo Gomes;UDN;160;
+presidente;1;2614204;_1003;Yeddo Fiuza;PCB;72;
+presidente;1;2614204;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2614501;_1001;Eurico Gaspar Dutra;PSD;2272;S
+presidente;1;2614501;_1002;Eduardo Gomes;UDN;2316;
+presidente;1;2614501;_1003;Yeddo Fiuza;PCB;107;
+presidente;1;2614501;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2615003;_1001;Eurico Gaspar Dutra;PSD;1612;S
+presidente;1;2615003;_1002;Eduardo Gomes;UDN;924;
+presidente;1;2615003;_1003;Yeddo Fiuza;PCB;1;
+presidente;1;2615003;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2615300;_1001;Eurico Gaspar Dutra;PSD;2417;S
+presidente;1;2615300;_1002;Eduardo Gomes;UDN;1322;
+presidente;1;2615300;_1003;Yeddo Fiuza;PCB;321;
+presidente;1;2615300;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2615706;_1001;Eurico Gaspar Dutra;PSD;430;S
+presidente;1;2615706;_1002;Eduardo Gomes;UDN;2025;
+presidente;1;2615706;_1003;Yeddo Fiuza;PCB;11;
+presidente;1;2615706;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2616209;_1001;Eurico Gaspar Dutra;PSD;1444;S
+presidente;1;2616209;_1002;Eduardo Gomes;UDN;645;
+presidente;1;2616209;_1003;Yeddo Fiuza;PCB;5;
+presidente;1;2616209;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;2616407;_1001;Eurico Gaspar Dutra;PSD;2322;S
+presidente;1;2616407;_1002;Eduardo Gomes;UDN;1687;
+presidente;1;2616407;_1003;Yeddo Fiuza;PCB;256;
+presidente;1;2616407;_1004;Mário Rollim Telles;PAN;0;

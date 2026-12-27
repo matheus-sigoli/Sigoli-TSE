@@ -1,0 +1,471 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+senador;1;4101200;_13701;Otávio da Silveira;PCB;210;
+senador;1;4101200;_14001;João Alves da Rocha Loures;UDN;911;
+senador;1;4101200;_14000;José Pereira de Macedo;UDN;928;
+senador;1;4101200;_13700;Luiz Carlos Prestes;PCB;237;
+senador;1;4101200;_13601;Roberto Glasser;PSD;1917;S
+senador;1;4101200;_13600;Flavio Carvalho Guimarães;PSD;1996;S
+senador;1;4101200;_13800;Tasso Azevedo da Silveira;PRP;50;
+senador;1;4101200;_13801;Manoel Vieira Barreto de Alencar;PRP;42;
+senador;1;4101200;_13900;Getúlio Dornelles Vargas;PTB;687;
+senador;1;4101200;_13901;Teodorico Ferreira Martins;PTB;301;
+senador;1;4101408;_13701;Otávio da Silveira;PCB;228;
+senador;1;4101408;_14001;João Alves da Rocha Loures;UDN;511;
+senador;1;4101408;_14000;José Pereira de Macedo;UDN;944;
+senador;1;4101408;_13700;Luiz Carlos Prestes;PCB;231;
+senador;1;4101408;_13601;Roberto Glasser;PSD;3631;S
+senador;1;4101408;_13600;Flavio Carvalho Guimarães;PSD;3631;S
+senador;1;4101408;_13800;Tasso Azevedo da Silveira;PRP;318;
+senador;1;4101408;_13801;Manoel Vieira Barreto de Alencar;PRP;318;
+senador;1;4101408;_13900;Getúlio Dornelles Vargas;PTB;2913;
+senador;1;4101408;_13901;Teodorico Ferreira Martins;PTB;329;
+senador;1;4101804;_13701;Otávio da Silveira;PCB;15;
+senador;1;4101804;_14001;João Alves da Rocha Loures;UDN;997;
+senador;1;4101804;_14000;José Pereira de Macedo;UDN;1023;
+senador;1;4101804;_13700;Luiz Carlos Prestes;PCB;16;
+senador;1;4101804;_13601;Roberto Glasser;PSD;383;S
+senador;1;4101804;_13600;Flavio Carvalho Guimarães;PSD;399;S
+senador;1;4101804;_13800;Tasso Azevedo da Silveira;PRP;56;
+senador;1;4101804;_13801;Manoel Vieira Barreto de Alencar;PRP;56;
+senador;1;4101804;_13900;Getúlio Dornelles Vargas;PTB;313;
+senador;1;4101804;_13901;Teodorico Ferreira Martins;PTB;240;
+senador;1;4101903;_13701;Otávio da Silveira;PCB;34;
+senador;1;4101903;_14001;João Alves da Rocha Loures;UDN;592;
+senador;1;4101903;_14000;José Pereira de Macedo;UDN;653;
+senador;1;4101903;_13700;Luiz Carlos Prestes;PCB;34;
+senador;1;4101903;_13601;Roberto Glasser;PSD;1345;S
+senador;1;4101903;_13600;Flavio Carvalho Guimarães;PSD;1365;S
+senador;1;4101903;_13800;Tasso Azevedo da Silveira;PRP;33;
+senador;1;4101903;_13801;Manoel Vieira Barreto de Alencar;PRP;36;
+senador;1;4101903;_13900;Getúlio Dornelles Vargas;PTB;852;
+senador;1;4101903;_13901;Teodorico Ferreira Martins;PTB;146;
+senador;1;4103602;_13701;Otávio da Silveira;PCB;254;
+senador;1;4103602;_14001;João Alves da Rocha Loures;UDN;1321;
+senador;1;4103602;_14000;José Pereira de Macedo;UDN;1619;
+senador;1;4103602;_13700;Luiz Carlos Prestes;PCB;255;
+senador;1;4103602;_13601;Roberto Glasser;PSD;2299;S
+senador;1;4103602;_13600;Flavio Carvalho Guimarães;PSD;2414;S
+senador;1;4103602;_13800;Tasso Azevedo da Silveira;PRP;107;
+senador;1;4103602;_13801;Manoel Vieira Barreto de Alencar;PRP;107;
+senador;1;4103602;_13900;Getúlio Dornelles Vargas;PTB;2565;
+senador;1;4103602;_13901;Teodorico Ferreira Martins;PTB;235;
+senador;1;4104204;_13701;Otávio da Silveira;PCB;60;
+senador;1;4104204;_14001;João Alves da Rocha Loures;UDN;179;
+senador;1;4104204;_14000;José Pereira de Macedo;UDN;936;
+senador;1;4104204;_13700;Luiz Carlos Prestes;PCB;61;
+senador;1;4104204;_13601;Roberto Glasser;PSD;3368;S
+senador;1;4104204;_13600;Flavio Carvalho Guimarães;PSD;2006;S
+senador;1;4104204;_13800;Tasso Azevedo da Silveira;PRP;241;
+senador;1;4104204;_13801;Manoel Vieira Barreto de Alencar;PRP;240;
+senador;1;4104204;_13900;Getúlio Dornelles Vargas;PTB;911;
+senador;1;4104204;_13901;Teodorico Ferreira Martins;PTB;202;
+senador;1;4104709;_13701;Otávio da Silveira;PCB;0;
+senador;1;4104709;_14001;João Alves da Rocha Loures;UDN;202;
+senador;1;4104709;_14000;José Pereira de Macedo;UDN;214;
+senador;1;4104709;_13700;Luiz Carlos Prestes;PCB;2;
+senador;1;4104709;_13601;Roberto Glasser;PSD;580;S
+senador;1;4104709;_13600;Flavio Carvalho Guimarães;PSD;582;S
+senador;1;4104709;_13800;Tasso Azevedo da Silveira;PRP;0;
+senador;1;4104709;_13801;Manoel Vieira Barreto de Alencar;PRP;0;
+senador;1;4104709;_13900;Getúlio Dornelles Vargas;PTB;34;
+senador;1;4104709;_13901;Teodorico Ferreira Martins;PTB;3;
+senador;1;4104907;_13701;Otávio da Silveira;PCB;24;
+senador;1;4104907;_14001;João Alves da Rocha Loures;UDN;1634;
+senador;1;4104907;_14000;José Pereira de Macedo;UDN;1617;
+senador;1;4104907;_13700;Luiz Carlos Prestes;PCB;26;
+senador;1;4104907;_13601;Roberto Glasser;PSD;1748;S
+senador;1;4104907;_13600;Flavio Carvalho Guimarães;PSD;1654;S
+senador;1;4104907;_13800;Tasso Azevedo da Silveira;PRP;223;
+senador;1;4104907;_13801;Manoel Vieira Barreto de Alencar;PRP;224;
+senador;1;4104907;_13900;Getúlio Dornelles Vargas;PTB;229;
+senador;1;4104907;_13901;Teodorico Ferreira Martins;PTB;61;
+senador;1;4105201;_13701;Otávio da Silveira;PCB;4;
+senador;1;4105201;_14001;João Alves da Rocha Loures;UDN;456;
+senador;1;4105201;_14000;José Pereira de Macedo;UDN;459;
+senador;1;4105201;_13700;Luiz Carlos Prestes;PCB;4;
+senador;1;4105201;_13601;Roberto Glasser;PSD;912;S
+senador;1;4105201;_13600;Flavio Carvalho Guimarães;PSD;913;S
+senador;1;4105201;_13800;Tasso Azevedo da Silveira;PRP;7;
+senador;1;4105201;_13801;Manoel Vieira Barreto de Alencar;PRP;7;
+senador;1;4105201;_13900;Getúlio Dornelles Vargas;PTB;154;
+senador;1;4105201;_13901;Teodorico Ferreira Martins;PTB;90;
+senador;1;4106001;_13701;Otávio da Silveira;PCB;0;
+senador;1;4106001;_14001;João Alves da Rocha Loures;UDN;15;
+senador;1;4106001;_14000;José Pereira de Macedo;UDN;30;
+senador;1;4106001;_13700;Luiz Carlos Prestes;PCB;0;
+senador;1;4106001;_13601;Roberto Glasser;PSD;152;S
+senador;1;4106001;_13600;Flavio Carvalho Guimarães;PSD;158;S
+senador;1;4106001;_13800;Tasso Azevedo da Silveira;PRP;8;
+senador;1;4106001;_13801;Manoel Vieira Barreto de Alencar;PRP;8;
+senador;1;4106001;_13900;Getúlio Dornelles Vargas;PTB;45;
+senador;1;4106001;_13901;Teodorico Ferreira Martins;PTB;3;
+senador;1;4106407;_13701;Otávio da Silveira;PCB;117;
+senador;1;4106407;_14001;João Alves da Rocha Loures;UDN;788;
+senador;1;4106407;_14000;José Pereira de Macedo;UDN;788;
+senador;1;4106407;_13700;Luiz Carlos Prestes;PCB;177;
+senador;1;4106407;_13601;Roberto Glasser;PSD;216;S
+senador;1;4106407;_13600;Flavio Carvalho Guimarães;PSD;218;S
+senador;1;4106407;_13800;Tasso Azevedo da Silveira;PRP;2;
+senador;1;4106407;_13801;Manoel Vieira Barreto de Alencar;PRP;2;
+senador;1;4106407;_13900;Getúlio Dornelles Vargas;PTB;1938;
+senador;1;4106407;_13901;Teodorico Ferreira Martins;PTB;41;
+senador;1;4106902;_13701;Otávio da Silveira;PCB;3046;
+senador;1;4106902;_14001;João Alves da Rocha Loures;UDN;9056;
+senador;1;4106902;_14000;José Pereira de Macedo;UDN;11317;
+senador;1;4106902;_13700;Luiz Carlos Prestes;PCB;3211;
+senador;1;4106902;_13601;Roberto Glasser;PSD;5109;S
+senador;1;4106902;_13600;Flavio Carvalho Guimarães;PSD;7073;S
+senador;1;4106902;_13800;Tasso Azevedo da Silveira;PRP;3664;
+senador;1;4106902;_13801;Manoel Vieira Barreto de Alencar;PRP;2934;
+senador;1;4106902;_13900;Getúlio Dornelles Vargas;PTB;16919;
+senador;1;4106902;_13901;Teodorico Ferreira Martins;PTB;10752;
+senador;1;4109401;_13701;Otávio da Silveira;PCB;11;
+senador;1;4109401;_14001;João Alves da Rocha Loures;UDN;1043;
+senador;1;4109401;_14000;José Pereira de Macedo;UDN;1044;
+senador;1;4109401;_13700;Luiz Carlos Prestes;PCB;11;
+senador;1;4109401;_13601;Roberto Glasser;PSD;2788;S
+senador;1;4109401;_13600;Flavio Carvalho Guimarães;PSD;2656;S
+senador;1;4109401;_13800;Tasso Azevedo da Silveira;PRP;443;
+senador;1;4109401;_13801;Manoel Vieira Barreto de Alencar;PRP;536;
+senador;1;4109401;_13900;Getúlio Dornelles Vargas;PTB;919;
+senador;1;4109401;_13901;Teodorico Ferreira Martins;PTB;82;
+senador;1;4110102;_13701;Otávio da Silveira;PCB;14;
+senador;1;4110102;_14001;João Alves da Rocha Loures;UDN;314;
+senador;1;4110102;_14000;José Pereira de Macedo;UDN;314;
+senador;1;4110102;_13700;Luiz Carlos Prestes;PCB;17;
+senador;1;4110102;_13601;Roberto Glasser;PSD;994;S
+senador;1;4110102;_13600;Flavio Carvalho Guimarães;PSD;1002;S
+senador;1;4110102;_13800;Tasso Azevedo da Silveira;PRP;108;
+senador;1;4110102;_13801;Manoel Vieira Barreto de Alencar;PRP;108;
+senador;1;4110102;_13900;Getúlio Dornelles Vargas;PTB;794;
+senador;1;4110102;_13901;Teodorico Ferreira Martins;PTB;148;
+senador;1;4110508;_13701;Otávio da Silveira;PCB;3;
+senador;1;4110508;_14001;João Alves da Rocha Loures;UDN;664;
+senador;1;4110508;_14000;José Pereira de Macedo;UDN;665;
+senador;1;4110508;_13700;Luiz Carlos Prestes;PCB;3;
+senador;1;4110508;_13601;Roberto Glasser;PSD;1350;S
+senador;1;4110508;_13600;Flavio Carvalho Guimarães;PSD;1352;S
+senador;1;4110508;_13800;Tasso Azevedo da Silveira;PRP;134;
+senador;1;4110508;_13801;Manoel Vieira Barreto de Alencar;PRP;134;
+senador;1;4110508;_13900;Getúlio Dornelles Vargas;PTB;237;
+senador;1;4110508;_13901;Teodorico Ferreira Martins;PTB;173;
+senador;1;4110706;_13701;Otávio da Silveira;PCB;70;
+senador;1;4110706;_14001;João Alves da Rocha Loures;UDN;928;
+senador;1;4110706;_14000;José Pereira de Macedo;UDN;929;
+senador;1;4110706;_13700;Luiz Carlos Prestes;PCB;70;
+senador;1;4110706;_13601;Roberto Glasser;PSD;1750;S
+senador;1;4110706;_13600;Flavio Carvalho Guimarães;PSD;1703;S
+senador;1;4110706;_13800;Tasso Azevedo da Silveira;PRP;198;
+senador;1;4110706;_13801;Manoel Vieira Barreto de Alencar;PRP;149;
+senador;1;4110706;_13900;Getúlio Dornelles Vargas;PTB;1856;
+senador;1;4110706;_13901;Teodorico Ferreira Martins;PTB;345;
+senador;1;4111803;_13701;Otávio da Silveira;PCB;122;
+senador;1;4111803;_14001;João Alves da Rocha Loures;UDN;498;
+senador;1;4111803;_14000;José Pereira de Macedo;UDN;541;
+senador;1;4111803;_13700;Luiz Carlos Prestes;PCB;124;
+senador;1;4111803;_13601;Roberto Glasser;PSD;810;S
+senador;1;4111803;_13600;Flavio Carvalho Guimarães;PSD;1879;S
+senador;1;4111803;_13800;Tasso Azevedo da Silveira;PRP;275;
+senador;1;4111803;_13801;Manoel Vieira Barreto de Alencar;PRP;275;
+senador;1;4111803;_13900;Getúlio Dornelles Vargas;PTB;2450;
+senador;1;4111803;_13901;Teodorico Ferreira Martins;PTB;14;
+senador;1;4112009;_13701;Otávio da Silveira;PCB;66;
+senador;1;4112009;_14001;João Alves da Rocha Loures;UDN;554;
+senador;1;4112009;_14000;José Pereira de Macedo;UDN;559;
+senador;1;4112009;_13700;Luiz Carlos Prestes;PCB;66;
+senador;1;4112009;_13601;Roberto Glasser;PSD;1231;S
+senador;1;4112009;_13600;Flavio Carvalho Guimarães;PSD;1116;S
+senador;1;4112009;_13800;Tasso Azevedo da Silveira;PRP;15;
+senador;1;4112009;_13801;Manoel Vieira Barreto de Alencar;PRP;14;
+senador;1;4112009;_13900;Getúlio Dornelles Vargas;PTB;1299;
+senador;1;4112009;_13901;Teodorico Ferreira Martins;PTB;41;
+senador;1;4112801;_13701;Otávio da Silveira;PCB;8;
+senador;1;4112801;_14001;João Alves da Rocha Loures;UDN;235;
+senador;1;4112801;_14000;José Pereira de Macedo;UDN;391;
+senador;1;4112801;_13700;Luiz Carlos Prestes;PCB;8;
+senador;1;4112801;_13601;Roberto Glasser;PSD;563;S
+senador;1;4112801;_13600;Flavio Carvalho Guimarães;PSD;570;S
+senador;1;4112801;_13800;Tasso Azevedo da Silveira;PRP;10;
+senador;1;4112801;_13801;Manoel Vieira Barreto de Alencar;PRP;10;
+senador;1;4112801;_13900;Getúlio Dornelles Vargas;PTB;21;
+senador;1;4112801;_13901;Teodorico Ferreira Martins;PTB;10;
+senador;1;4113205;_13701;Otávio da Silveira;PCB;13;
+senador;1;4113205;_14001;João Alves da Rocha Loures;UDN;1949;
+senador;1;4113205;_14000;José Pereira de Macedo;UDN;1958;
+senador;1;4113205;_13700;Luiz Carlos Prestes;PCB;13;
+senador;1;4113205;_13601;Roberto Glasser;PSD;2507;S
+senador;1;4113205;_13600;Flavio Carvalho Guimarães;PSD;2807;S
+senador;1;4113205;_13800;Tasso Azevedo da Silveira;PRP;226;
+senador;1;4113205;_13801;Manoel Vieira Barreto de Alencar;PRP;226;
+senador;1;4113205;_13900;Getúlio Dornelles Vargas;PTB;599;
+senador;1;4113205;_13901;Teodorico Ferreira Martins;PTB;263;
+senador;1;4113700;_13701;Otávio da Silveira;PCB;451;
+senador;1;4113700;_14001;João Alves da Rocha Loures;UDN;337;
+senador;1;4113700;_14000;José Pereira de Macedo;UDN;1833;
+senador;1;4113700;_13700;Luiz Carlos Prestes;PCB;452;
+senador;1;4113700;_13601;Roberto Glasser;PSD;4624;S
+senador;1;4113700;_13600;Flavio Carvalho Guimarães;PSD;4645;S
+senador;1;4113700;_13800;Tasso Azevedo da Silveira;PRP;230;
+senador;1;4113700;_13801;Manoel Vieira Barreto de Alencar;PRP;230;
+senador;1;4113700;_13900;Getúlio Dornelles Vargas;PTB;908;
+senador;1;4113700;_13901;Teodorico Ferreira Martins;PTB;760;
+senador;1;4113908;_13701;Otávio da Silveira;PCB;13;
+senador;1;4113908;_14001;João Alves da Rocha Loures;UDN;612;
+senador;1;4113908;_14000;José Pereira de Macedo;UDN;624;
+senador;1;4113908;_13700;Luiz Carlos Prestes;PCB;15;
+senador;1;4113908;_13601;Roberto Glasser;PSD;1216;S
+senador;1;4113908;_13600;Flavio Carvalho Guimarães;PSD;2050;S
+senador;1;4113908;_13800;Tasso Azevedo da Silveira;PRP;20;
+senador;1;4113908;_13801;Manoel Vieira Barreto de Alencar;PRP;20;
+senador;1;4113908;_13900;Getúlio Dornelles Vargas;PTB;12;
+senador;1;4113908;_13901;Teodorico Ferreira Martins;PTB;7;
+senador;1;4117602;_13701;Otávio da Silveira;PCB;0;
+senador;1;4117602;_14001;João Alves da Rocha Loures;UDN;282;
+senador;1;4117602;_14000;José Pereira de Macedo;UDN;297;
+senador;1;4117602;_13700;Luiz Carlos Prestes;PCB;0;
+senador;1;4117602;_13601;Roberto Glasser;PSD;1545;S
+senador;1;4117602;_13600;Flavio Carvalho Guimarães;PSD;1787;S
+senador;1;4117602;_13800;Tasso Azevedo da Silveira;PRP;10;
+senador;1;4117602;_13801;Manoel Vieira Barreto de Alencar;PRP;3;
+senador;1;4117602;_13900;Getúlio Dornelles Vargas;PTB;497;
+senador;1;4117602;_13901;Teodorico Ferreira Martins;PTB;205;
+senador;1;4117701;_13701;Otávio da Silveira;PCB;18;
+senador;1;4117701;_14001;João Alves da Rocha Loures;UDN;441;
+senador;1;4117701;_14000;José Pereira de Macedo;UDN;488;
+senador;1;4117701;_13700;Luiz Carlos Prestes;PCB;28;
+senador;1;4117701;_13601;Roberto Glasser;PSD;2430;S
+senador;1;4117701;_13600;Flavio Carvalho Guimarães;PSD;1980;S
+senador;1;4117701;_13800;Tasso Azevedo da Silveira;PRP;7;
+senador;1;4117701;_13801;Manoel Vieira Barreto de Alencar;PRP;56;
+senador;1;4117701;_13900;Getúlio Dornelles Vargas;PTB;1214;
+senador;1;4117701;_13901;Teodorico Ferreira Martins;PTB;212;
+senador;1;4118204;_13701;Otávio da Silveira;PCB;541;
+senador;1;4118204;_14001;João Alves da Rocha Loures;UDN;1062;
+senador;1;4118204;_14000;José Pereira de Macedo;UDN;1072;
+senador;1;4118204;_13700;Luiz Carlos Prestes;PCB;749;
+senador;1;4118204;_13601;Roberto Glasser;PSD;1812;S
+senador;1;4118204;_13600;Flavio Carvalho Guimarães;PSD;2184;S
+senador;1;4118204;_13800;Tasso Azevedo da Silveira;PRP;55;
+senador;1;4118204;_13801;Manoel Vieira Barreto de Alencar;PRP;60;
+senador;1;4118204;_13900;Getúlio Dornelles Vargas;PTB;1217;
+senador;1;4118204;_13901;Teodorico Ferreira Martins;PTB;243;
+senador;1;4119400;_13701;Otávio da Silveira;PCB;1;
+senador;1;4119400;_14001;João Alves da Rocha Loures;UDN;599;
+senador;1;4119400;_14000;José Pereira de Macedo;UDN;620;
+senador;1;4119400;_13700;Luiz Carlos Prestes;PCB;1;
+senador;1;4119400;_13601;Roberto Glasser;PSD;617;S
+senador;1;4119400;_13600;Flavio Carvalho Guimarães;PSD;734;S
+senador;1;4119400;_13800;Tasso Azevedo da Silveira;PRP;55;
+senador;1;4119400;_13801;Manoel Vieira Barreto de Alencar;PRP;57;
+senador;1;4119400;_13900;Getúlio Dornelles Vargas;PTB;373;
+senador;1;4119400;_13901;Teodorico Ferreira Martins;PTB;350;
+senador;1;4119509;_13701;Otávio da Silveira;PCB;65;
+senador;1;4119509;_14001;João Alves da Rocha Loures;UDN;282;
+senador;1;4119509;_14000;José Pereira de Macedo;UDN;295;
+senador;1;4119509;_13700;Luiz Carlos Prestes;PCB;66;
+senador;1;4119509;_13601;Roberto Glasser;PSD;679;S
+senador;1;4119509;_13600;Flavio Carvalho Guimarães;PSD;787;S
+senador;1;4119509;_13800;Tasso Azevedo da Silveira;PRP;60;
+senador;1;4119509;_13801;Manoel Vieira Barreto de Alencar;PRP;53;
+senador;1;4119509;_13900;Getúlio Dornelles Vargas;PTB;856;
+senador;1;4119509;_13901;Teodorico Ferreira Martins;PTB;433;
+senador;1;4119608;_13701;Otávio da Silveira;PCB;1;
+senador;1;4119608;_14001;João Alves da Rocha Loures;UDN;547;
+senador;1;4119608;_14000;José Pereira de Macedo;UDN;547;
+senador;1;4119608;_13700;Luiz Carlos Prestes;PCB;1;
+senador;1;4119608;_13601;Roberto Glasser;PSD;1703;S
+senador;1;4119608;_13600;Flavio Carvalho Guimarães;PSD;1703;S
+senador;1;4119608;_13800;Tasso Azevedo da Silveira;PRP;7;
+senador;1;4119608;_13801;Manoel Vieira Barreto de Alencar;PRP;7;
+senador;1;4119608;_13900;Getúlio Dornelles Vargas;PTB;0;
+senador;1;4119608;_13901;Teodorico Ferreira Martins;PTB;0;
+senador;1;4119905;_13701;Otávio da Silveira;PCB;451;
+senador;1;4119905;_14001;João Alves da Rocha Loures;UDN;1632;
+senador;1;4119905;_14000;José Pereira de Macedo;UDN;1684;
+senador;1;4119905;_13700;Luiz Carlos Prestes;PCB;480;
+senador;1;4119905;_13601;Roberto Glasser;PSD;735;S
+senador;1;4119905;_13600;Flavio Carvalho Guimarães;PSD;1337;S
+senador;1;4119905;_13800;Tasso Azevedo da Silveira;PRP;413;
+senador;1;4119905;_13801;Manoel Vieira Barreto de Alencar;PRP;585;
+senador;1;4119905;_13900;Getúlio Dornelles Vargas;PTB;4794;
+senador;1;4119905;_13901;Teodorico Ferreira Martins;PTB;1783;
+senador;1;4120606;_13701;Otávio da Silveira;PCB;2;
+senador;1;4120606;_14001;João Alves da Rocha Loures;UDN;992;
+senador;1;4120606;_14000;José Pereira de Macedo;UDN;992;
+senador;1;4120606;_13700;Luiz Carlos Prestes;PCB;0;
+senador;1;4120606;_13601;Roberto Glasser;PSD;836;S
+senador;1;4120606;_13600;Flavio Carvalho Guimarães;PSD;855;S
+senador;1;4120606;_13800;Tasso Azevedo da Silveira;PRP;188;
+senador;1;4120606;_13801;Manoel Vieira Barreto de Alencar;PRP;188;
+senador;1;4120606;_13900;Getúlio Dornelles Vargas;PTB;575;
+senador;1;4120606;_13901;Teodorico Ferreira Martins;PTB;320;
+senador;1;4121505;_13701;Otávio da Silveira;PCB;0;
+senador;1;4121505;_14001;João Alves da Rocha Loures;UDN;142;
+senador;1;4121505;_14000;José Pereira de Macedo;UDN;144;
+senador;1;4121505;_13700;Luiz Carlos Prestes;PCB;0;
+senador;1;4121505;_13601;Roberto Glasser;PSD;448;S
+senador;1;4121505;_13600;Flavio Carvalho Guimarães;PSD;420;S
+senador;1;4121505;_13800;Tasso Azevedo da Silveira;PRP;50;
+senador;1;4121505;_13801;Manoel Vieira Barreto de Alencar;PRP;18;
+senador;1;4121505;_13900;Getúlio Dornelles Vargas;PTB;361;
+senador;1;4121505;_13901;Teodorico Ferreira Martins;PTB;175;
+senador;1;4121703;_13701;Otávio da Silveira;PCB;0;
+senador;1;4121703;_14001;João Alves da Rocha Loures;UDN;295;
+senador;1;4121703;_14000;José Pereira de Macedo;UDN;295;
+senador;1;4121703;_13700;Luiz Carlos Prestes;PCB;0;
+senador;1;4121703;_13601;Roberto Glasser;PSD;1522;S
+senador;1;4121703;_13600;Flavio Carvalho Guimarães;PSD;1522;S
+senador;1;4121703;_13800;Tasso Azevedo da Silveira;PRP;0;
+senador;1;4121703;_13801;Manoel Vieira Barreto de Alencar;PRP;0;
+senador;1;4121703;_13900;Getúlio Dornelles Vargas;PTB;6;
+senador;1;4121703;_13901;Teodorico Ferreira Martins;PTB;0;
+senador;1;4121802;_13701;Otávio da Silveira;PCB;0;
+senador;1;4121802;_14001;João Alves da Rocha Loures;UDN;434;
+senador;1;4121802;_14000;José Pereira de Macedo;UDN;524;
+senador;1;4121802;_13700;Luiz Carlos Prestes;PCB;4;
+senador;1;4121802;_13601;Roberto Glasser;PSD;760;S
+senador;1;4121802;_13600;Flavio Carvalho Guimarães;PSD;760;S
+senador;1;4121802;_13800;Tasso Azevedo da Silveira;PRP;0;
+senador;1;4121802;_13801;Manoel Vieira Barreto de Alencar;PRP;0;
+senador;1;4121802;_13900;Getúlio Dornelles Vargas;PTB;143;
+senador;1;4121802;_13901;Teodorico Ferreira Martins;PTB;0;
+senador;1;4122008;_13701;Otávio da Silveira;PCB;3;
+senador;1;4122008;_14001;João Alves da Rocha Loures;UDN;306;
+senador;1;4122008;_14000;José Pereira de Macedo;UDN;306;
+senador;1;4122008;_13700;Luiz Carlos Prestes;PCB;3;
+senador;1;4122008;_13601;Roberto Glasser;PSD;350;S
+senador;1;4122008;_13600;Flavio Carvalho Guimarães;PSD;368;S
+senador;1;4122008;_13800;Tasso Azevedo da Silveira;PRP;0;
+senador;1;4122008;_13801;Manoel Vieira Barreto de Alencar;PRP;0;
+senador;1;4122008;_13900;Getúlio Dornelles Vargas;PTB;384;
+senador;1;4122008;_13901;Teodorico Ferreira Martins;PTB;0;
+senador;1;4122305;_13701;Otávio da Silveira;PCB;16;
+senador;1;4122305;_14001;João Alves da Rocha Loures;UDN;782;
+senador;1;4122305;_14000;José Pereira de Macedo;UDN;781;
+senador;1;4122305;_13700;Luiz Carlos Prestes;PCB;15;
+senador;1;4122305;_13601;Roberto Glasser;PSD;1112;S
+senador;1;4122305;_13600;Flavio Carvalho Guimarães;PSD;1594;S
+senador;1;4122305;_13800;Tasso Azevedo da Silveira;PRP;398;
+senador;1;4122305;_13801;Manoel Vieira Barreto de Alencar;PRP;397;
+senador;1;4122305;_13900;Getúlio Dornelles Vargas;PTB;1368;
+senador;1;4122305;_13901;Teodorico Ferreira Martins;PTB;788;
+senador;1;4124103;_13701;Otávio da Silveira;PCB;37;
+senador;1;4124103;_14001;João Alves da Rocha Loures;UDN;1107;
+senador;1;4124103;_14000;José Pereira de Macedo;UDN;1308;
+senador;1;4124103;_13700;Luiz Carlos Prestes;PCB;43;
+senador;1;4124103;_13601;Roberto Glasser;PSD;1587;S
+senador;1;4124103;_13600;Flavio Carvalho Guimarães;PSD;1386;S
+senador;1;4124103;_13800;Tasso Azevedo da Silveira;PRP;134;
+senador;1;4124103;_13801;Manoel Vieira Barreto de Alencar;PRP;135;
+senador;1;4124103;_13900;Getúlio Dornelles Vargas;PTB;1660;
+senador;1;4124103;_13901;Teodorico Ferreira Martins;PTB;856;
+senador;1;4125100;_13701;Otávio da Silveira;PCB;4;
+senador;1;4125100;_14001;João Alves da Rocha Loures;UDN;159;
+senador;1;4125100;_14000;José Pereira de Macedo;UDN;159;
+senador;1;4125100;_13700;Luiz Carlos Prestes;PCB;7;
+senador;1;4125100;_13601;Roberto Glasser;PSD;711;S
+senador;1;4125100;_13600;Flavio Carvalho Guimarães;PSD;714;S
+senador;1;4125100;_13800;Tasso Azevedo da Silveira;PRP;1;
+senador;1;4125100;_13801;Manoel Vieira Barreto de Alencar;PRP;1;
+senador;1;4125100;_13900;Getúlio Dornelles Vargas;PTB;206;
+senador;1;4125100;_13901;Teodorico Ferreira Martins;PTB;0;
+senador;1;4125506;_13701;Otávio da Silveira;PCB;25;
+senador;1;4125506;_14001;João Alves da Rocha Loures;UDN;569;
+senador;1;4125506;_14000;José Pereira de Macedo;UDN;582;
+senador;1;4125506;_13700;Luiz Carlos Prestes;PCB;26;
+senador;1;4125506;_13601;Roberto Glasser;PSD;2495;S
+senador;1;4125506;_13600;Flavio Carvalho Guimarães;PSD;3176;S
+senador;1;4125506;_13800;Tasso Azevedo da Silveira;PRP;390;
+senador;1;4125506;_13801;Manoel Vieira Barreto de Alencar;PRP;318;
+senador;1;4125506;_13900;Getúlio Dornelles Vargas;PTB;1290;
+senador;1;4125506;_13901;Teodorico Ferreira Martins;PTB;170;
+senador;1;4125605;_13701;Otávio da Silveira;PCB;0;
+senador;1;4125605;_14001;João Alves da Rocha Loures;UDN;795;
+senador;1;4125605;_14000;José Pereira de Macedo;UDN;798;
+senador;1;4125605;_13700;Luiz Carlos Prestes;PCB;2;
+senador;1;4125605;_13601;Roberto Glasser;PSD;933;S
+senador;1;4125605;_13600;Flavio Carvalho Guimarães;PSD;1241;S
+senador;1;4125605;_13800;Tasso Azevedo da Silveira;PRP;56;
+senador;1;4125605;_13801;Manoel Vieira Barreto de Alencar;PRP;55;
+senador;1;4125605;_13900;Getúlio Dornelles Vargas;PTB;1120;
+senador;1;4125605;_13901;Teodorico Ferreira Martins;PTB;0;
+senador;1;4126306;_13701;Otávio da Silveira;PCB;7;
+senador;1;4126306;_14001;João Alves da Rocha Loures;UDN;78;
+senador;1;4126306;_14000;José Pereira de Macedo;UDN;78;
+senador;1;4126306;_13700;Luiz Carlos Prestes;PCB;7;
+senador;1;4126306;_13601;Roberto Glasser;PSD;294;S
+senador;1;4126306;_13600;Flavio Carvalho Guimarães;PSD;292;S
+senador;1;4126306;_13800;Tasso Azevedo da Silveira;PRP;0;
+senador;1;4126306;_13801;Manoel Vieira Barreto de Alencar;PRP;0;
+senador;1;4126306;_13900;Getúlio Dornelles Vargas;PTB;77;
+senador;1;4126306;_13901;Teodorico Ferreira Martins;PTB;1;
+senador;1;4126504;_13701;Otávio da Silveira;PCB;260;
+senador;1;4126504;_14001;João Alves da Rocha Loures;UDN;1100;
+senador;1;4126504;_14000;José Pereira de Macedo;UDN;1255;
+senador;1;4126504;_13700;Luiz Carlos Prestes;PCB;297;
+senador;1;4126504;_13601;Roberto Glasser;PSD;3772;S
+senador;1;4126504;_13600;Flavio Carvalho Guimarães;PSD;3773;S
+senador;1;4126504;_13800;Tasso Azevedo da Silveira;PRP;27;
+senador;1;4126504;_13801;Manoel Vieira Barreto de Alencar;PRP;27;
+senador;1;4126504;_13900;Getúlio Dornelles Vargas;PTB;495;
+senador;1;4126504;_13901;Teodorico Ferreira Martins;PTB;347;
+senador;1;4126603;_13701;Otávio da Silveira;PCB;16;
+senador;1;4126603;_14001;João Alves da Rocha Loures;UDN;413;
+senador;1;4126603;_14000;José Pereira de Macedo;UDN;534;
+senador;1;4126603;_13700;Luiz Carlos Prestes;PCB;25;
+senador;1;4126603;_13601;Roberto Glasser;PSD;989;S
+senador;1;4126603;_13600;Flavio Carvalho Guimarães;PSD;991;S
+senador;1;4126603;_13800;Tasso Azevedo da Silveira;PRP;4;
+senador;1;4126603;_13801;Manoel Vieira Barreto de Alencar;PRP;5;
+senador;1;4126603;_13900;Getúlio Dornelles Vargas;PTB;205;
+senador;1;4126603;_13901;Teodorico Ferreira Martins;PTB;196;
+senador;1;4127007;_13701;Otávio da Silveira;PCB;3;
+senador;1;4127007;_14001;João Alves da Rocha Loures;UDN;184;
+senador;1;4127007;_14000;José Pereira de Macedo;UDN;189;
+senador;1;4127007;_13700;Luiz Carlos Prestes;PCB;3;
+senador;1;4127007;_13601;Roberto Glasser;PSD;414;S
+senador;1;4127007;_13600;Flavio Carvalho Guimarães;PSD;420;S
+senador;1;4127007;_13800;Tasso Azevedo da Silveira;PRP;27;
+senador;1;4127007;_13801;Manoel Vieira Barreto de Alencar;PRP;27;
+senador;1;4127007;_13900;Getúlio Dornelles Vargas;PTB;574;
+senador;1;4127007;_13901;Teodorico Ferreira Martins;PTB;151;
+senador;1;4127502;_13701;Otávio da Silveira;PCB;31;
+senador;1;4127502;_14001;João Alves da Rocha Loures;UDN;527;
+senador;1;4127502;_14000;José Pereira de Macedo;UDN;527;
+senador;1;4127502;_13700;Luiz Carlos Prestes;PCB;31;
+senador;1;4127502;_13601;Roberto Glasser;PSD;1680;S
+senador;1;4127502;_13600;Flavio Carvalho Guimarães;PSD;1691;S
+senador;1;4127502;_13800;Tasso Azevedo da Silveira;PRP;2;
+senador;1;4127502;_13801;Manoel Vieira Barreto de Alencar;PRP;2;
+senador;1;4127502;_13900;Getúlio Dornelles Vargas;PTB;1326;
+senador;1;4127502;_13901;Teodorico Ferreira Martins;PTB;1324;
+senador;1;4127809;_13701;Otávio da Silveira;PCB;1;
+senador;1;4127809;_14001;João Alves da Rocha Loures;UDN;488;
+senador;1;4127809;_14000;José Pereira de Macedo;UDN;503;
+senador;1;4127809;_13700;Luiz Carlos Prestes;PCB;3;
+senador;1;4127809;_13601;Roberto Glasser;PSD;1188;S
+senador;1;4127809;_13600;Flavio Carvalho Guimarães;PSD;1186;S
+senador;1;4127809;_13800;Tasso Azevedo da Silveira;PRP;19;
+senador;1;4127809;_13801;Manoel Vieira Barreto de Alencar;PRP;19;
+senador;1;4127809;_13900;Getúlio Dornelles Vargas;PTB;220;
+senador;1;4127809;_13901;Teodorico Ferreira Martins;PTB;169;
+senador;1;4128203;_13701;Otávio da Silveira;PCB;29;
+senador;1;4128203;_14001;João Alves da Rocha Loures;UDN;919;
+senador;1;4128203;_14000;José Pereira de Macedo;UDN;923;
+senador;1;4128203;_13700;Luiz Carlos Prestes;PCB;38;
+senador;1;4128203;_13601;Roberto Glasser;PSD;1559;S
+senador;1;4128203;_13600;Flavio Carvalho Guimarães;PSD;3379;S
+senador;1;4128203;_13800;Tasso Azevedo da Silveira;PRP;42;
+senador;1;4128203;_13801;Manoel Vieira Barreto de Alencar;PRP;39;
+senador;1;4128203;_13900;Getúlio Dornelles Vargas;PTB;1931;
+senador;1;4128203;_13901;Teodorico Ferreira Martins;PTB;2;
+senador;1;4128500;_13701;Otávio da Silveira;PCB;5;
+senador;1;4128500;_14001;João Alves da Rocha Loures;UDN;91;
+senador;1;4128500;_14000;José Pereira de Macedo;UDN;676;
+senador;1;4128500;_13700;Luiz Carlos Prestes;PCB;8;
+senador;1;4128500;_13601;Roberto Glasser;PSD;351;S
+senador;1;4128500;_13600;Flavio Carvalho Guimarães;PSD;352;S
+senador;1;4128500;_13800;Tasso Azevedo da Silveira;PRP;13;
+senador;1;4128500;_13801;Manoel Vieira Barreto de Alencar;PRP;12;
+senador;1;4128500;_13900;Getúlio Dornelles Vargas;PTB;209;
+senador;1;4128500;_13901;Teodorico Ferreira Martins;PTB;83;

@@ -1,0 +1,511 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+senador;1;2600104;_26300;Paulo Pessoa Guerra;ARENA;5784;S
+senador;1;2600104;_26400;José Ermirio de Morais;MDB;2551;
+senador;1;2600104;_26301;Wilson de Queiroz Campos;ARENA;5464;S
+senador;1;2600104;#brancos;;;3771;
+senador;1;2600104;#nulos;;;534;
+senador;1;2600104;#comparecimento;;;9052;
+senador;1;2600302;_26300;Paulo Pessoa Guerra;ARENA;1298;S
+senador;1;2600302;_26400;José Ermirio de Morais;MDB;504;
+senador;1;2600302;_26301;Wilson de Queiroz Campos;ARENA;2061;S
+senador;1;2600302;#brancos;;;1852;
+senador;1;2600302;#nulos;;;117;
+senador;1;2600302;#comparecimento;;;2916;
+senador;1;2600401;_26300;Paulo Pessoa Guerra;ARENA;1632;S
+senador;1;2600401;_26400;José Ermirio de Morais;MDB;2213;
+senador;1;2600401;_26301;Wilson de Queiroz Campos;ARENA;1490;S
+senador;1;2600401;#brancos;;;2421;
+senador;1;2600401;#nulos;;;556;
+senador;1;2600401;#comparecimento;;;4156;
+senador;1;2600500;_26300;Paulo Pessoa Guerra;ARENA;2678;S
+senador;1;2600500;_26400;José Ermirio de Morais;MDB;1443;
+senador;1;2600500;_26301;Wilson de Queiroz Campos;ARENA;2306;S
+senador;1;2600500;#brancos;;;2149;
+senador;1;2600500;#nulos;;;392;
+senador;1;2600500;#comparecimento;;;4484;
+senador;1;2600708;_26300;Paulo Pessoa Guerra;ARENA;2814;S
+senador;1;2600708;_26400;José Ermirio de Morais;MDB;4419;
+senador;1;2600708;_26301;Wilson de Queiroz Campos;ARENA;2314;S
+senador;1;2600708;#brancos;;;4781;
+senador;1;2600708;#nulos;;;330;
+senador;1;2600708;#comparecimento;;;7329;
+senador;1;2600807;_26300;Paulo Pessoa Guerra;ARENA;3327;S
+senador;1;2600807;_26400;José Ermirio de Morais;MDB;999;
+senador;1;2600807;_26301;Wilson de Queiroz Campos;ARENA;3128;S
+senador;1;2600807;#brancos;;;2031;
+senador;1;2600807;#nulos;;;307;
+senador;1;2600807;#comparecimento;;;4896;
+senador;1;2600906;_26300;Paulo Pessoa Guerra;ARENA;2608;S
+senador;1;2600906;_26400;José Ermirio de Morais;MDB;1291;
+senador;1;2600906;_26301;Wilson de Queiroz Campos;ARENA;2276;S
+senador;1;2600906;#brancos;;;1965;
+senador;1;2600906;#nulos;;;462;
+senador;1;2600906;#comparecimento;;;4301;
+senador;1;2601003;_26300;Paulo Pessoa Guerra;ARENA;3850;S
+senador;1;2601003;_26400;José Ermirio de Morais;MDB;1454;
+senador;1;2601003;_26301;Wilson de Queiroz Campos;ARENA;2962;S
+senador;1;2601003;#brancos;;;2395;
+senador;1;2601003;#nulos;;;325;
+senador;1;2601003;#comparecimento;;;5493;
+senador;1;2601102;_26300;Paulo Pessoa Guerra;ARENA;6361;S
+senador;1;2601102;_26400;José Ermirio de Morais;MDB;2159;
+senador;1;2601102;_26301;Wilson de Queiroz Campos;ARENA;4544;S
+senador;1;2601102;#brancos;;;1404;
+senador;1;2601102;#nulos;;;178;
+senador;1;2601102;#comparecimento;;;7323;
+senador;1;2601201;_26300;Paulo Pessoa Guerra;ARENA;5121;S
+senador;1;2601201;_26400;José Ermirio de Morais;MDB;2958;
+senador;1;2601201;_26301;Wilson de Queiroz Campos;ARENA;5292;S
+senador;1;2601201;#brancos;;;3681;
+senador;1;2601201;#nulos;;;1080;
+senador;1;2601201;#comparecimento;;;9066;
+senador;1;2601409;_26300;Paulo Pessoa Guerra;ARENA;3157;S
+senador;1;2601409;_26400;José Ermirio de Morais;MDB;2185;
+senador;1;2601409;_26301;Wilson de Queiroz Campos;ARENA;2758;S
+senador;1;2601409;#brancos;;;3070;
+senador;1;2601409;#nulos;;;278;
+senador;1;2601409;#comparecimento;;;5724;
+senador;1;2601607;_26300;Paulo Pessoa Guerra;ARENA;2845;S
+senador;1;2601607;_26400;José Ermirio de Morais;MDB;982;
+senador;1;2601607;_26301;Wilson de Queiroz Campos;ARENA;2598;S
+senador;1;2601607;#brancos;;;744;
+senador;1;2601607;#nulos;;;115;
+senador;1;2601607;#comparecimento;;;3642;
+senador;1;2601706;_26300;Paulo Pessoa Guerra;ARENA;6229;S
+senador;1;2601706;_26400;José Ermirio de Morais;MDB;3215;
+senador;1;2601706;_26301;Wilson de Queiroz Campos;ARENA;5980;S
+senador;1;2601706;#brancos;;;4396;
+senador;1;2601706;#nulos;;;278;
+senador;1;2601706;#comparecimento;;;10049;
+senador;1;2601904;_26300;Paulo Pessoa Guerra;ARENA;6324;S
+senador;1;2601904;_26400;José Ermirio de Morais;MDB;4431;
+senador;1;2601904;_26301;Wilson de Queiroz Campos;ARENA;6999;S
+senador;1;2601904;#brancos;;;6914;
+senador;1;2601904;#nulos;;;482;
+senador;1;2601904;#comparecimento;;;12575;
+senador;1;2602001;_26300;Paulo Pessoa Guerra;ARENA;3441;S
+senador;1;2602001;_26400;José Ermirio de Morais;MDB;1057;
+senador;1;2602001;_26301;Wilson de Queiroz Campos;ARENA;3772;S
+senador;1;2602001;#brancos;;;2046;
+senador;1;2602001;#nulos;;;176;
+senador;1;2602001;#comparecimento;;;5246;
+senador;1;2602100;_26300;Paulo Pessoa Guerra;ARENA;7125;S
+senador;1;2602100;_26400;José Ermirio de Morais;MDB;914;
+senador;1;2602100;_26301;Wilson de Queiroz Campos;ARENA;6563;S
+senador;1;2602100;#brancos;;;2341;
+senador;1;2602100;#nulos;;;637;
+senador;1;2602100;#comparecimento;;;8790;
+senador;1;2602209;_26300;Paulo Pessoa Guerra;ARENA;7313;S
+senador;1;2602209;_26400;José Ermirio de Morais;MDB;4362;
+senador;1;2602209;_26301;Wilson de Queiroz Campos;ARENA;6197;S
+senador;1;2602209;#brancos;;;5640;
+senador;1;2602209;#nulos;;;588;
+senador;1;2602209;#comparecimento;;;12050;
+senador;1;2602308;_26300;Paulo Pessoa Guerra;ARENA;2781;S
+senador;1;2602308;_26400;José Ermirio de Morais;MDB;1264;
+senador;1;2602308;_26301;Wilson de Queiroz Campos;ARENA;3125;S
+senador;1;2602308;#brancos;;;2644;
+senador;1;2602308;#nulos;;;370;
+senador;1;2602308;#comparecimento;;;5092;
+senador;1;2602605;_26300;Paulo Pessoa Guerra;ARENA;5560;S
+senador;1;2602605;_26400;José Ermirio de Morais;MDB;1047;
+senador;1;2602605;_26301;Wilson de Queiroz Campos;ARENA;5195;S
+senador;1;2602605;#brancos;;;2056;
+senador;1;2602605;#nulos;;;174;
+senador;1;2602605;#comparecimento;;;7016;
+senador;1;2602803;_26300;Paulo Pessoa Guerra;ARENA;2960;S
+senador;1;2602803;_26400;José Ermirio de Morais;MDB;2300;
+senador;1;2602803;_26301;Wilson de Queiroz Campos;ARENA;3168;S
+senador;1;2602803;#brancos;;;2236;
+senador;1;2602803;#nulos;;;388;
+senador;1;2602803;#comparecimento;;;5526;
+senador;1;2602902;_26300;Paulo Pessoa Guerra;ARENA;4542;S
+senador;1;2602902;_26400;José Ermirio de Morais;MDB;4455;
+senador;1;2602902;_26301;Wilson de Queiroz Campos;ARENA;3613;S
+senador;1;2602902;#brancos;;;5879;
+senador;1;2602902;#nulos;;;1883;
+senador;1;2602902;#comparecimento;;;10186;
+senador;1;2603009;_26300;Paulo Pessoa Guerra;ARENA;3045;S
+senador;1;2603009;_26400;José Ermirio de Morais;MDB;2248;
+senador;1;2603009;_26301;Wilson de Queiroz Campos;ARENA;1985;S
+senador;1;2603009;#brancos;;;948;
+senador;1;2603009;#nulos;;;410;
+senador;1;2603009;#comparecimento;;;4318;
+senador;1;2603702;_26300;Paulo Pessoa Guerra;ARENA;3247;S
+senador;1;2603702;_26400;José Ermirio de Morais;MDB;1513;
+senador;1;2603702;_26301;Wilson de Queiroz Campos;ARENA;2811;S
+senador;1;2603702;#brancos;;;2212;
+senador;1;2603702;#nulos;;;323;
+senador;1;2603702;#comparecimento;;;5053;
+senador;1;2604007;_26300;Paulo Pessoa Guerra;ARENA;3193;S
+senador;1;2604007;_26400;José Ermirio de Morais;MDB;3336;
+senador;1;2604007;_26301;Wilson de Queiroz Campos;ARENA;3062;S
+senador;1;2604007;#brancos;;;3051;
+senador;1;2604007;#nulos;;;548;
+senador;1;2604007;#comparecimento;;;6595;
+senador;1;2604106;_26300;Paulo Pessoa Guerra;ARENA;15737;S
+senador;1;2604106;_26400;José Ermirio de Morais;MDB;11464;
+senador;1;2604106;_26301;Wilson de Queiroz Campos;ARENA;14492;S
+senador;1;2604106;#brancos;;;14375;
+senador;1;2604106;#nulos;;;3292;
+senador;1;2604106;#comparecimento;;;29680;
+senador;1;2604205;_26300;Paulo Pessoa Guerra;ARENA;3825;S
+senador;1;2604205;_26400;José Ermirio de Morais;MDB;2249;
+senador;1;2604205;_26301;Wilson de Queiroz Campos;ARENA;3712;S
+senador;1;2604205;#brancos;;;2782;
+senador;1;2604205;#nulos;;;574;
+senador;1;2604205;#comparecimento;;;6571;
+senador;1;2604700;_26300;Paulo Pessoa Guerra;ARENA;3032;S
+senador;1;2604700;_26400;José Ermirio de Morais;MDB;1208;
+senador;1;2604700;_26301;Wilson de Queiroz Campos;ARENA;3443;S
+senador;1;2604700;#brancos;;;1079;
+senador;1;2604700;#nulos;;;192;
+senador;1;2604700;#comparecimento;;;4477;
+senador;1;2605103;_26300;Paulo Pessoa Guerra;ARENA;3874;S
+senador;1;2605103;_26400;José Ermirio de Morais;MDB;929;
+senador;1;2605103;_26301;Wilson de Queiroz Campos;ARENA;4525;S
+senador;1;2605103;#brancos;;;1290;
+senador;1;2605103;#nulos;;;134;
+senador;1;2605103;#comparecimento;;;5376;
+senador;1;2605202;_26300;Paulo Pessoa Guerra;ARENA;3374;S
+senador;1;2605202;_26400;José Ermirio de Morais;MDB;3157;
+senador;1;2605202;_26301;Wilson de Queiroz Campos;ARENA;2853;S
+senador;1;2605202;#brancos;;;4584;
+senador;1;2605202;#nulos;;;638;
+senador;1;2605202;#comparecimento;;;7303;
+senador;1;2605301;_26300;Paulo Pessoa Guerra;ARENA;2876;S
+senador;1;2605301;_26400;José Ermirio de Morais;MDB;762;
+senador;1;2605301;_26301;Wilson de Queiroz Campos;ARENA;3246;S
+senador;1;2605301;#brancos;;;1684;
+senador;1;2605301;#nulos;;;112;
+senador;1;2605301;#comparecimento;;;4340;
+senador;1;2605608;_26300;Paulo Pessoa Guerra;ARENA;1459;S
+senador;1;2605608;_26400;José Ermirio de Morais;MDB;1608;
+senador;1;2605608;_26301;Wilson de Queiroz Campos;ARENA;2054;S
+senador;1;2605608;#brancos;;;1439;
+senador;1;2605608;#nulos;;;160;
+senador;1;2605608;#comparecimento;;;3360;
+senador;1;2605707;_26300;Paulo Pessoa Guerra;ARENA;4727;S
+senador;1;2605707;_26400;José Ermirio de Morais;MDB;2487;
+senador;1;2605707;_26301;Wilson de Queiroz Campos;ARENA;4559;S
+senador;1;2605707;#brancos;;;4435;
+senador;1;2605707;#nulos;;;90;
+senador;1;2605707;#comparecimento;;;8149;
+senador;1;2605905;_26300;Paulo Pessoa Guerra;ARENA;1006;S
+senador;1;2605905;_26400;José Ermirio de Morais;MDB;1003;
+senador;1;2605905;_26301;Wilson de Queiroz Campos;ARENA;851;S
+senador;1;2605905;#brancos;;;1250;
+senador;1;2605905;#nulos;;;238;
+senador;1;2605905;#comparecimento;;;2174;
+senador;1;2606002;_26300;Paulo Pessoa Guerra;ARENA;13365;S
+senador;1;2606002;_26400;José Ermirio de Morais;MDB;5608;
+senador;1;2606002;_26301;Wilson de Queiroz Campos;ARENA;10223;S
+senador;1;2606002;#brancos;;;9265;
+senador;1;2606002;#nulos;;;1357;
+senador;1;2606002;#comparecimento;;;19909;
+senador;1;2606101;_26300;Paulo Pessoa Guerra;ARENA;4445;S
+senador;1;2606101;_26400;José Ermirio de Morais;MDB;2106;
+senador;1;2606101;_26301;Wilson de Queiroz Campos;ARENA;3767;S
+senador;1;2606101;#brancos;;;3280;
+senador;1;2606101;#nulos;;;400;
+senador;1;2606101;#comparecimento;;;6999;
+senador;1;2606200;_26300;Paulo Pessoa Guerra;ARENA;4850;S
+senador;1;2606200;_26400;José Ermirio de Morais;MDB;7735;
+senador;1;2606200;_26301;Wilson de Queiroz Campos;ARENA;4324;S
+senador;1;2606200;#brancos;;;8181;
+senador;1;2606200;#nulos;;;1102;
+senador;1;2606200;#comparecimento;;;13096;
+senador;1;2606408;_26300;Paulo Pessoa Guerra;ARENA;4523;S
+senador;1;2606408;_26400;José Ermirio de Morais;MDB;3612;
+senador;1;2606408;_26301;Wilson de Queiroz Campos;ARENA;4619;S
+senador;1;2606408;#brancos;;;4911;
+senador;1;2606408;#nulos;;;281;
+senador;1;2606408;#comparecimento;;;8973;
+senador;1;2606804;_26300;Paulo Pessoa Guerra;ARENA;3680;S
+senador;1;2606804;_26400;José Ermirio de Morais;MDB;3505;
+senador;1;2606804;_26301;Wilson de Queiroz Campos;ARENA;1748;S
+senador;1;2606804;#brancos;;;3485;
+senador;1;2606804;#nulos;;;338;
+senador;1;2606804;#comparecimento;;;6378;
+senador;1;2607000;_26300;Paulo Pessoa Guerra;ARENA;3113;S
+senador;1;2607000;_26400;José Ermirio de Morais;MDB;609;
+senador;1;2607000;_26301;Wilson de Queiroz Campos;ARENA;3026;S
+senador;1;2607000;#brancos;;;1197;
+senador;1;2607000;#nulos;;;161;
+senador;1;2607000;#comparecimento;;;4053;
+senador;1;2607208;_26300;Paulo Pessoa Guerra;ARENA;2312;S
+senador;1;2607208;_26400;José Ermirio de Morais;MDB;1479;
+senador;1;2607208;_26301;Wilson de Queiroz Campos;ARENA;1983;S
+senador;1;2607208;#brancos;;;1926;
+senador;1;2607208;#nulos;;;434;
+senador;1;2607208;#comparecimento;;;4067;
+senador;1;2607653;_26300;Paulo Pessoa Guerra;ARENA;2996;S
+senador;1;2607653;_26400;José Ermirio de Morais;MDB;2364;
+senador;1;2607653;_26301;Wilson de Queiroz Campos;ARENA;2946;S
+senador;1;2607653;#brancos;;;2862;
+senador;1;2607653;#nulos;;;190;
+senador;1;2607653;#comparecimento;;;5679;
+senador;1;2607901;_26300;Paulo Pessoa Guerra;ARENA;10527;S
+senador;1;2607901;_26400;José Ermirio de Morais;MDB;13264;
+senador;1;2607901;_26301;Wilson de Queiroz Campos;ARENA;7785;S
+senador;1;2607901;#brancos;;;14250;
+senador;1;2607901;#nulos;;;6124;
+senador;1;2607901;#comparecimento;;;25975;
+senador;1;2608107;_26300;Paulo Pessoa Guerra;ARENA;884;S
+senador;1;2608107;_26400;José Ermirio de Morais;MDB;1097;
+senador;1;2608107;_26301;Wilson de Queiroz Campos;ARENA;858;S
+senador;1;2608107;#brancos;;;1231;
+senador;1;2608107;#nulos;;;254;
+senador;1;2608107;#comparecimento;;;2162;
+senador;1;2608800;_26300;Paulo Pessoa Guerra;ARENA;3748;S
+senador;1;2608800;_26400;José Ermirio de Morais;MDB;2184;
+senador;1;2608800;_26301;Wilson de Queiroz Campos;ARENA;2492;S
+senador;1;2608800;#brancos;;;2438;
+senador;1;2608800;#nulos;;;294;
+senador;1;2608800;#comparecimento;;;5578;
+senador;1;2608909;_26300;Paulo Pessoa Guerra;ARENA;7386;S
+senador;1;2608909;_26400;José Ermirio de Morais;MDB;7421;
+senador;1;2608909;_26301;Wilson de Queiroz Campos;ARENA;8102;S
+senador;1;2608909;#brancos;;;7649;
+senador;1;2608909;#nulos;;;1392;
+senador;1;2608909;#comparecimento;;;15975;
+senador;1;2609006;_26300;Paulo Pessoa Guerra;ARENA;3315;S
+senador;1;2609006;_26400;José Ermirio de Morais;MDB;2111;
+senador;1;2609006;_26301;Wilson de Queiroz Campos;ARENA;2298;S
+senador;1;2609006;#brancos;;;2130;
+senador;1;2609006;#nulos;;;300;
+senador;1;2609006;#comparecimento;;;5077;
+senador;1;2609402;_26300;Paulo Pessoa Guerra;ARENA;3149;S
+senador;1;2609402;_26400;José Ermirio de Morais;MDB;3590;
+senador;1;2609402;_26301;Wilson de Queiroz Campos;ARENA;2579;S
+senador;1;2609402;#brancos;;;4421;
+senador;1;2609402;#nulos;;;991;
+senador;1;2609402;#comparecimento;;;7365;
+senador;1;2609501;_26300;Paulo Pessoa Guerra;ARENA;4068;S
+senador;1;2609501;_26400;José Ermirio de Morais;MDB;4121;
+senador;1;2609501;_26301;Wilson de Queiroz Campos;ARENA;3154;S
+senador;1;2609501;#brancos;;;3997;
+senador;1;2609501;#nulos;;;782;
+senador;1;2609501;#comparecimento;;;8061;
+senador;1;2609600;_26300;Paulo Pessoa Guerra;ARENA;15667;S
+senador;1;2609600;_26400;José Ermirio de Morais;MDB;17735;
+senador;1;2609600;_26301;Wilson de Queiroz Campos;ARENA;11734;S
+senador;1;2609600;#brancos;;;18962;
+senador;1;2609600;#nulos;;;4452;
+senador;1;2609600;#comparecimento;;;34275;
+senador;1;2609907;_26300;Paulo Pessoa Guerra;ARENA;8491;S
+senador;1;2609907;_26400;José Ermirio de Morais;MDB;1344;
+senador;1;2609907;_26301;Wilson de Queiroz Campos;ARENA;8015;S
+senador;1;2609907;#brancos;;;2679;
+senador;1;2609907;#nulos;;;261;
+senador;1;2609907;#comparecimento;;;10395;
+senador;1;2610004;_26300;Paulo Pessoa Guerra;ARENA;2953;S
+senador;1;2610004;_26400;José Ermirio de Morais;MDB;3114;
+senador;1;2610004;_26301;Wilson de Queiroz Campos;ARENA;2578;S
+senador;1;2610004;#brancos;;;4214;
+senador;1;2610004;#nulos;;;1261;
+senador;1;2610004;#comparecimento;;;7060;
+senador;1;2610202;_26300;Paulo Pessoa Guerra;ARENA;6146;S
+senador;1;2610202;_26400;José Ermirio de Morais;MDB;1280;
+senador;1;2610202;_26301;Wilson de Queiroz Campos;ARENA;6580;S
+senador;1;2610202;#brancos;;;2504;
+senador;1;2610202;#nulos;;;212;
+senador;1;2610202;#comparecimento;;;8361;
+senador;1;2610400;_26300;Paulo Pessoa Guerra;ARENA;3108;S
+senador;1;2610400;_26400;José Ermirio de Morais;MDB;693;
+senador;1;2610400;_26301;Wilson de Queiroz Campos;ARENA;3399;S
+senador;1;2610400;#brancos;;;1243;
+senador;1;2610400;#nulos;;;157;
+senador;1;2610400;#comparecimento;;;4300;
+senador;1;2610509;_26300;Paulo Pessoa Guerra;ARENA;769;S
+senador;1;2610509;_26400;José Ermirio de Morais;MDB;911;
+senador;1;2610509;_26301;Wilson de Queiroz Campos;ARENA;731;S
+senador;1;2610509;#brancos;;;1485;
+senador;1;2610509;#nulos;;;300;
+senador;1;2610509;#comparecimento;;;2098;
+senador;1;2610608;_26300;Paulo Pessoa Guerra;ARENA;4733;S
+senador;1;2610608;_26400;José Ermirio de Morais;MDB;4262;
+senador;1;2610608;_26301;Wilson de Queiroz Campos;ARENA;4250;S
+senador;1;2610608;#brancos;;;4593;
+senador;1;2610608;#nulos;;;800;
+senador;1;2610608;#comparecimento;;;9319;
+senador;1;2610707;_26300;Paulo Pessoa Guerra;ARENA;5431;S
+senador;1;2610707;_26400;José Ermirio de Morais;MDB;8818;
+senador;1;2610707;_26301;Wilson de Queiroz Campos;ARENA;3528;S
+senador;1;2610707;#brancos;;;8631;
+senador;1;2610707;#nulos;;;1504;
+senador;1;2610707;#comparecimento;;;13956;
+senador;1;2610806;_26300;Paulo Pessoa Guerra;ARENA;3966;S
+senador;1;2610806;_26400;José Ermirio de Morais;MDB;1297;
+senador;1;2610806;_26301;Wilson de Queiroz Campos;ARENA;3753;S
+senador;1;2610806;#brancos;;;1784;
+senador;1;2610806;#nulos;;;294;
+senador;1;2610806;#comparecimento;;;5547;
+senador;1;2610905;_26300;Paulo Pessoa Guerra;ARENA;7606;S
+senador;1;2610905;_26400;José Ermirio de Morais;MDB;4371;
+senador;1;2610905;_26301;Wilson de Queiroz Campos;ARENA;6959;S
+senador;1;2610905;#brancos;;;5488;
+senador;1;2610905;#nulos;;;1490;
+senador;1;2610905;#comparecimento;;;12957;
+senador;1;2611002;_26300;Paulo Pessoa Guerra;ARENA;2652;S
+senador;1;2611002;_26400;José Ermirio de Morais;MDB;977;
+senador;1;2611002;_26301;Wilson de Queiroz Campos;ARENA;1655;S
+senador;1;2611002;#brancos;;;1344;
+senador;1;2611002;#nulos;;;154;
+senador;1;2611002;#comparecimento;;;3391;
+senador;1;2611101;_26300;Paulo Pessoa Guerra;ARENA;8872;S
+senador;1;2611101;_26400;José Ermirio de Morais;MDB;3144;
+senador;1;2611101;_26301;Wilson de Queiroz Campos;ARENA;7613;S
+senador;1;2611101;#brancos;;;3392;
+senador;1;2611101;#nulos;;;789;
+senador;1;2611101;#comparecimento;;;11905;
+senador;1;2611507;_26300;Paulo Pessoa Guerra;ARENA;2890;S
+senador;1;2611507;_26400;José Ermirio de Morais;MDB;771;
+senador;1;2611507;_26301;Wilson de Queiroz Campos;ARENA;2584;S
+senador;1;2611507;#brancos;;;1886;
+senador;1;2611507;#nulos;;;299;
+senador;1;2611507;#comparecimento;;;4215;
+senador;1;2611606;_26300;Paulo Pessoa Guerra;ARENA;113465;S
+senador;1;2611606;_26400;José Ermirio de Morais;MDB;124370;
+senador;1;2611606;_26301;Wilson de Queiroz Campos;ARENA;85380;S
+senador;1;2611606;#brancos;;;134108;
+senador;1;2611606;#nulos;;;38241;
+senador;1;2611606;#comparecimento;;;247782;
+senador;1;2611804;_26300;Paulo Pessoa Guerra;ARENA;2550;S
+senador;1;2611804;_26400;José Ermirio de Morais;MDB;1760;
+senador;1;2611804;_26301;Wilson de Queiroz Campos;ARENA;1993;S
+senador;1;2611804;#brancos;;;2139;
+senador;1;2611804;#nulos;;;638;
+senador;1;2611804;#comparecimento;;;4540;
+senador;1;2611903;_26300;Paulo Pessoa Guerra;ARENA;2412;S
+senador;1;2611903;_26400;José Ermirio de Morais;MDB;1736;
+senador;1;2611903;_26301;Wilson de Queiroz Campos;ARENA;1646;S
+senador;1;2611903;#brancos;;;1298;
+senador;1;2611903;#nulos;;;314;
+senador;1;2611903;#comparecimento;;;3703;
+senador;1;2612208;_26300;Paulo Pessoa Guerra;ARENA;5621;S
+senador;1;2612208;_26400;José Ermirio de Morais;MDB;1357;
+senador;1;2612208;_26301;Wilson de Queiroz Campos;ARENA;5360;S
+senador;1;2612208;#brancos;;;3096;
+senador;1;2612208;#nulos;;;272;
+senador;1;2612208;#comparecimento;;;7853;
+senador;1;2612604;_26300;Paulo Pessoa Guerra;ARENA;1851;S
+senador;1;2612604;_26400;José Ermirio de Morais;MDB;539;
+senador;1;2612604;_26301;Wilson de Queiroz Campos;ARENA;1737;S
+senador;1;2612604;#brancos;;;714;
+senador;1;2612604;#nulos;;;77;
+senador;1;2612604;#comparecimento;;;2459;
+senador;1;2613008;_26300;Paulo Pessoa Guerra;ARENA;3378;S
+senador;1;2613008;_26400;José Ermirio de Morais;MDB;3259;
+senador;1;2613008;_26301;Wilson de Queiroz Campos;ARENA;2356;S
+senador;1;2613008;#brancos;;;3299;
+senador;1;2613008;#nulos;;;326;
+senador;1;2613008;#comparecimento;;;6309;
+senador;1;2613107;_26300;Paulo Pessoa Guerra;ARENA;4600;S
+senador;1;2613107;_26400;José Ermirio de Morais;MDB;2052;
+senador;1;2613107;_26301;Wilson de Queiroz Campos;ARENA;4723;S
+senador;1;2613107;#brancos;;;3010;
+senador;1;2613107;#nulos;;;401;
+senador;1;2613107;#comparecimento;;;7393;
+senador;1;2613305;_26300;Paulo Pessoa Guerra;ARENA;1772;S
+senador;1;2613305;_26400;José Ermirio de Morais;MDB;1369;
+senador;1;2613305;_26301;Wilson de Queiroz Campos;ARENA;1385;S
+senador;1;2613305;#brancos;;;1608;
+senador;1;2613305;#nulos;;;194;
+senador;1;2613305;#comparecimento;;;3164;
+senador;1;2613503;_26300;Paulo Pessoa Guerra;ARENA;2912;S
+senador;1;2613503;_26400;José Ermirio de Morais;MDB;556;
+senador;1;2613503;_26301;Wilson de Queiroz Campos;ARENA;2606;S
+senador;1;2613503;#brancos;;;422;
+senador;1;2613503;#nulos;;;3520;
+senador;1;2613503;#comparecimento;;;5008;
+senador;1;2613602;_26300;Paulo Pessoa Guerra;ARENA;6664;S
+senador;1;2613602;_26400;José Ermirio de Morais;MDB;2772;
+senador;1;2613602;_26301;Wilson de Queiroz Campos;ARENA;7698;S
+senador;1;2613602;#brancos;;;4234;
+senador;1;2613602;#nulos;;;396;
+senador;1;2613602;#comparecimento;;;10882;
+senador;1;2613701;_26300;Paulo Pessoa Guerra;ARENA;5211;S
+senador;1;2613701;_26400;José Ermirio de Morais;MDB;6276;
+senador;1;2613701;_26301;Wilson de Queiroz Campos;ARENA;4976;S
+senador;1;2613701;#brancos;;;5701;
+senador;1;2613701;#nulos;;;1286;
+senador;1;2613701;#comparecimento;;;11725;
+senador;1;2613909;_26300;Paulo Pessoa Guerra;ARENA;8265;S
+senador;1;2613909;_26400;José Ermirio de Morais;MDB;2544;
+senador;1;2613909;_26301;Wilson de Queiroz Campos;ARENA;6658;S
+senador;1;2613909;#brancos;;;3815;
+senador;1;2613909;#nulos;;;598;
+senador;1;2613909;#comparecimento;;;10940;
+senador;1;2614006;_26300;Paulo Pessoa Guerra;ARENA;4667;S
+senador;1;2614006;_26400;José Ermirio de Morais;MDB;911;
+senador;1;2614006;_26301;Wilson de Queiroz Campos;ARENA;4381;S
+senador;1;2614006;#brancos;;;1400;
+senador;1;2614006;#nulos;;;191;
+senador;1;2614006;#comparecimento;;;5775;
+senador;1;2614105;_26300;Paulo Pessoa Guerra;ARENA;5129;S
+senador;1;2614105;_26400;José Ermirio de Morais;MDB;1687;
+senador;1;2614105;_26301;Wilson de Queiroz Campos;ARENA;4909;S
+senador;1;2614105;#brancos;;;854;
+senador;1;2614105;#nulos;;;2037;
+senador;1;2614105;#comparecimento;;;7308;
+senador;1;2614204;_26300;Paulo Pessoa Guerra;ARENA;1929;S
+senador;1;2614204;_26400;José Ermirio de Morais;MDB;1509;
+senador;1;2614204;_26301;Wilson de Queiroz Campos;ARENA;838;S
+senador;1;2614204;#brancos;;;834;
+senador;1;2614204;#nulos;;;206;
+senador;1;2614204;#comparecimento;;;2658;
+senador;1;2614501;_26300;Paulo Pessoa Guerra;ARENA;5815;S
+senador;1;2614501;_26400;José Ermirio de Morais;MDB;2151;
+senador;1;2614501;_26301;Wilson de Queiroz Campos;ARENA;5880;S
+senador;1;2614501;#brancos;;;4181;
+senador;1;2614501;#nulos;;;483;
+senador;1;2614501;#comparecimento;;;9255;
+senador;1;2614600;_26300;Paulo Pessoa Guerra;ARENA;4319;S
+senador;1;2614600;_26400;José Ermirio de Morais;MDB;1059;
+senador;1;2614600;_26301;Wilson de Queiroz Campos;ARENA;3844;S
+senador;1;2614600;#brancos;;;2166;
+senador;1;2614600;#nulos;;;306;
+senador;1;2614600;#comparecimento;;;5847;
+senador;1;2614808;_26300;Paulo Pessoa Guerra;ARENA;1238;S
+senador;1;2614808;_26400;José Ermirio de Morais;MDB;964;
+senador;1;2614808;_26301;Wilson de Queiroz Campos;ARENA;1421;S
+senador;1;2614808;#brancos;;;1101;
+senador;1;2614808;#nulos;;;78;
+senador;1;2614808;#comparecimento;;;2401;
+senador;1;2615003;_26300;Paulo Pessoa Guerra;ARENA;5369;S
+senador;1;2615003;_26400;José Ermirio de Morais;MDB;1945;
+senador;1;2615003;_26301;Wilson de Queiroz Campos;ARENA;3953;S
+senador;1;2615003;#brancos;;;1587;
+senador;1;2615003;#nulos;;;190;
+senador;1;2615003;#comparecimento;;;6522;
+senador;1;2615300;_26300;Paulo Pessoa Guerra;ARENA;2504;S
+senador;1;2615300;_26400;José Ermirio de Morais;MDB;5785;
+senador;1;2615300;_26301;Wilson de Queiroz Campos;ARENA;2460;S
+senador;1;2615300;#brancos;;;6700;
+senador;1;2615300;#nulos;;;381;
+senador;1;2615300;#comparecimento;;;8915;
+senador;1;2615706;_26300;Paulo Pessoa Guerra;ARENA;3312;S
+senador;1;2615706;_26400;José Ermirio de Morais;MDB;1504;
+senador;1;2615706;_26301;Wilson de Queiroz Campos;ARENA;2155;S
+senador;1;2615706;#brancos;;;1605;
+senador;1;2615706;#nulos;;;158;
+senador;1;2615706;#comparecimento;;;4367;
+senador;1;2616209;_26300;Paulo Pessoa Guerra;ARENA;4674;S
+senador;1;2616209;_26400;José Ermirio de Morais;MDB;2104;
+senador;1;2616209;_26301;Wilson de Queiroz Campos;ARENA;5556;S
+senador;1;2616209;#brancos;;;3384;
+senador;1;2616209;#nulos;;;358;
+senador;1;2616209;#comparecimento;;;8038;
+senador;1;2616308;_26300;Paulo Pessoa Guerra;ARENA;764;S
+senador;1;2616308;_26400;José Ermirio de Morais;MDB;606;
+senador;1;2616308;_26301;Wilson de Queiroz Campos;ARENA;312;S
+senador;1;2616308;#brancos;;;933;
+senador;1;2616308;#nulos;;;57;
+senador;1;2616308;#comparecimento;;;1336;
+senador;1;2616407;_26300;Paulo Pessoa Guerra;ARENA;7039;S
+senador;1;2616407;_26400;José Ermirio de Morais;MDB;5035;
+senador;1;2616407;_26301;Wilson de Queiroz Campos;ARENA;6715;S
+senador;1;2616407;#brancos;;;6567;
+senador;1;2616407;#nulos;;;1262;
+senador;1;2616407;#comparecimento;;;13309;

@@ -1,0 +1,847 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+senador;1;2300101;_26300;Virgílio de Moraes Fernandes Távora;ARENA;924;S
+senador;1;2300101;_26400;Joaquim de Figueiredo Correia;MDB;342;
+senador;1;2300101;_26301;Wilson Gonçalves;ARENA;623;S
+senador;1;2300101;#brancos;;;233;
+senador;1;2300101;#nulos;;;4;
+senador;1;2300101;#comparecimento;;;1063;
+senador;1;2300200;_26300;Virgílio de Moraes Fernandes Távora;ARENA;9033;S
+senador;1;2300200;_26400;Joaquim de Figueiredo Correia;MDB;1215;
+senador;1;2300200;_26301;Wilson Gonçalves;ARENA;8109;S
+senador;1;2300200;#brancos;;;537;
+senador;1;2300200;#nulos;;;2166;
+senador;1;2300200;#comparecimento;;;10530;
+senador;1;2300309;_26300;Virgílio de Moraes Fernandes Távora;ARENA;6360;S
+senador;1;2300309;_26400;Joaquim de Figueiredo Correia;MDB;3154;
+senador;1;2300309;_26301;Wilson Gonçalves;ARENA;4693;S
+senador;1;2300309;#brancos;;;4475;
+senador;1;2300309;#nulos;;;286;
+senador;1;2300309;#comparecimento;;;9484;
+senador;1;2300408;_26300;Virgílio de Moraes Fernandes Távora;ARENA;1113;S
+senador;1;2300408;_26400;Joaquim de Figueiredo Correia;MDB;1285;
+senador;1;2300408;_26301;Wilson Gonçalves;ARENA;966;S
+senador;1;2300408;#brancos;;;1715;
+senador;1;2300408;#nulos;;;147;
+senador;1;2300408;#comparecimento;;;2613;
+senador;1;2300507;_26300;Virgílio de Moraes Fernandes Távora;ARENA;1241;S
+senador;1;2300507;_26400;Joaquim de Figueiredo Correia;MDB;298;
+senador;1;2300507;_26301;Wilson Gonçalves;ARENA;953;S
+senador;1;2300507;#brancos;;;1163;
+senador;1;2300507;#nulos;;;25;
+senador;1;2300507;#comparecimento;;;1840;
+senador;1;2300606;_26300;Virgílio de Moraes Fernandes Távora;ARENA;764;S
+senador;1;2300606;_26400;Joaquim de Figueiredo Correia;MDB;133;
+senador;1;2300606;_26301;Wilson Gonçalves;ARENA;699;S
+senador;1;2300606;#brancos;;;400;
+senador;1;2300606;#nulos;;;44;
+senador;1;2300606;#comparecimento;;;1020;
+senador;1;2300705;_26300;Virgílio de Moraes Fernandes Távora;ARENA;3091;S
+senador;1;2300705;_26400;Joaquim de Figueiredo Correia;MDB;1548;
+senador;1;2300705;_26301;Wilson Gonçalves;ARENA;1944;S
+senador;1;2300705;#brancos;;;1512;
+senador;1;2300705;#nulos;;;39;
+senador;1;2300705;#comparecimento;;;4067;
+senador;1;2300804;_26300;Virgílio de Moraes Fernandes Távora;ARENA;661;S
+senador;1;2300804;_26400;Joaquim de Figueiredo Correia;MDB;401;
+senador;1;2300804;_26301;Wilson Gonçalves;ARENA;583;S
+senador;1;2300804;#brancos;;;769;
+senador;1;2300804;#nulos;;;10;
+senador;1;2300804;#comparecimento;;;1212;
+senador;1;2300903;_26300;Virgílio de Moraes Fernandes Távora;ARENA;2829;S
+senador;1;2300903;_26400;Joaquim de Figueiredo Correia;MDB;816;
+senador;1;2300903;_26301;Wilson Gonçalves;ARENA;2554;S
+senador;1;2300903;#brancos;;;1305;
+senador;1;2300903;#nulos;;;84;
+senador;1;2300903;#comparecimento;;;3794;
+senador;1;2301000;_26300;Virgílio de Moraes Fernandes Távora;ARENA;3642;S
+senador;1;2301000;_26400;Joaquim de Figueiredo Correia;MDB;1759;
+senador;1;2301000;_26301;Wilson Gonçalves;ARENA;2058;S
+senador;1;2301000;#brancos;;;1952;
+senador;1;2301000;#nulos;;;141;
+senador;1;2301000;#comparecimento;;;4776;
+senador;1;2301109;_26300;Virgílio de Moraes Fernandes Távora;ARENA;4553;S
+senador;1;2301109;_26400;Joaquim de Figueiredo Correia;MDB;3415;
+senador;1;2301109;_26301;Wilson Gonçalves;ARENA;3697;S
+senador;1;2301109;#brancos;;;5229;
+senador;1;2301109;#nulos;;;124;
+senador;1;2301109;#comparecimento;;;8509;
+senador;1;2301208;_26300;Virgílio de Moraes Fernandes Távora;ARENA;4049;S
+senador;1;2301208;_26400;Joaquim de Figueiredo Correia;MDB;1693;
+senador;1;2301208;_26301;Wilson Gonçalves;ARENA;2444;S
+senador;1;2301208;#brancos;;;2719;
+senador;1;2301208;#nulos;;;61;
+senador;1;2301208;#comparecimento;;;5483;
+senador;1;2301307;_26300;Virgílio de Moraes Fernandes Távora;ARENA;1838;S
+senador;1;2301307;_26400;Joaquim de Figueiredo Correia;MDB;360;
+senador;1;2301307;_26301;Wilson Gonçalves;ARENA;1681;S
+senador;1;2301307;#brancos;;;394;
+senador;1;2301307;#nulos;;;183;
+senador;1;2301307;#comparecimento;;;2228;
+senador;1;2301406;_26300;Virgílio de Moraes Fernandes Távora;ARENA;809;S
+senador;1;2301406;_26400;Joaquim de Figueiredo Correia;MDB;369;
+senador;1;2301406;_26301;Wilson Gonçalves;ARENA;534;S
+senador;1;2301406;#brancos;;;154;
+senador;1;2301406;#nulos;;;342;
+senador;1;2301406;#comparecimento;;;1104;
+senador;1;2301505;_26300;Virgílio de Moraes Fernandes Távora;ARENA;1140;S
+senador;1;2301505;_26400;Joaquim de Figueiredo Correia;MDB;92;
+senador;1;2301505;_26301;Wilson Gonçalves;ARENA;1049;S
+senador;1;2301505;#brancos;;;361;
+senador;1;2301505;#nulos;;;10;
+senador;1;2301505;#comparecimento;;;1326;
+senador;1;2301604;_26300;Virgílio de Moraes Fernandes Távora;ARENA;2331;S
+senador;1;2301604;_26400;Joaquim de Figueiredo Correia;MDB;971;
+senador;1;2301604;_26301;Wilson Gonçalves;ARENA;1850;S
+senador;1;2301604;#brancos;;;1421;
+senador;1;2301604;#nulos;;;139;
+senador;1;2301604;#comparecimento;;;3356;
+senador;1;2301703;_26300;Virgílio de Moraes Fernandes Távora;ARENA;3590;S
+senador;1;2301703;_26400;Joaquim de Figueiredo Correia;MDB;2328;
+senador;1;2301703;_26301;Wilson Gonçalves;ARENA;2466;S
+senador;1;2301703;#brancos;;;2881;
+senador;1;2301703;#nulos;;;41;
+senador;1;2301703;#comparecimento;;;5653;
+senador;1;2301802;_26300;Virgílio de Moraes Fernandes Távora;ARENA;1610;S
+senador;1;2301802;_26400;Joaquim de Figueiredo Correia;MDB;192;
+senador;1;2301802;_26301;Wilson Gonçalves;ARENA;1512;S
+senador;1;2301802;#brancos;;;383;
+senador;1;2301802;#nulos;;;99;
+senador;1;2301802;#comparecimento;;;1898;
+senador;1;2301901;_26300;Virgílio de Moraes Fernandes Távora;ARENA;3677;S
+senador;1;2301901;_26400;Joaquim de Figueiredo Correia;MDB;1702;
+senador;1;2301901;_26301;Wilson Gonçalves;ARENA;2049;S
+senador;1;2301901;#brancos;;;1770;
+senador;1;2301901;#nulos;;;170;
+senador;1;2301901;#comparecimento;;;4684;
+senador;1;2302008;_26300;Virgílio de Moraes Fernandes Távora;ARENA;2454;S
+senador;1;2302008;_26400;Joaquim de Figueiredo Correia;MDB;696;
+senador;1;2302008;_26301;Wilson Gonçalves;ARENA;2074;S
+senador;1;2302008;#brancos;;;1600;
+senador;1;2302008;#nulos;;;42;
+senador;1;2302008;#comparecimento;;;3433;
+senador;1;2302107;_26300;Virgílio de Moraes Fernandes Távora;ARENA;3349;S
+senador;1;2302107;_26400;Joaquim de Figueiredo Correia;MDB;1756;
+senador;1;2302107;_26301;Wilson Gonçalves;ARENA;1685;S
+senador;1;2302107;#brancos;;;597;
+senador;1;2302107;#nulos;;;1957;
+senador;1;2302107;#comparecimento;;;4672;
+senador;1;2302206;_26300;Virgílio de Moraes Fernandes Távora;ARENA;4375;S
+senador;1;2302206;_26400;Joaquim de Figueiredo Correia;MDB;1028;
+senador;1;2302206;_26301;Wilson Gonçalves;ARENA;3475;S
+senador;1;2302206;#brancos;;;2132;
+senador;1;2302206;#nulos;;;266;
+senador;1;2302206;#comparecimento;;;5638;
+senador;1;2302305;_26300;Virgílio de Moraes Fernandes Távora;ARENA;2057;S
+senador;1;2302305;_26400;Joaquim de Figueiredo Correia;MDB;317;
+senador;1;2302305;_26301;Wilson Gonçalves;ARENA;1604;S
+senador;1;2302305;#brancos;;;1920;
+senador;1;2302305;#nulos;;;34;
+senador;1;2302305;#comparecimento;;;2966;
+senador;1;2302404;_26300;Virgílio de Moraes Fernandes Távora;ARENA;6492;S
+senador;1;2302404;_26400;Joaquim de Figueiredo Correia;MDB;1387;
+senador;1;2302404;_26301;Wilson Gonçalves;ARENA;5336;S
+senador;1;2302404;#brancos;;;3841;
+senador;1;2302404;#nulos;;;174;
+senador;1;2302404;#comparecimento;;;8615;
+senador;1;2302503;_26300;Virgílio de Moraes Fernandes Távora;ARENA;4611;S
+senador;1;2302503;_26400;Joaquim de Figueiredo Correia;MDB;920;
+senador;1;2302503;_26301;Wilson Gonçalves;ARENA;3915;S
+senador;1;2302503;#brancos;;;1947;
+senador;1;2302503;#nulos;;;83;
+senador;1;2302503;#comparecimento;;;5738;
+senador;1;2302602;_26300;Virgílio de Moraes Fernandes Távora;ARENA;5248;S
+senador;1;2302602;_26400;Joaquim de Figueiredo Correia;MDB;1347;
+senador;1;2302602;_26301;Wilson Gonçalves;ARENA;3957;S
+senador;1;2302602;#brancos;;;3794;
+senador;1;2302602;#nulos;;;516;
+senador;1;2302602;#comparecimento;;;7431;
+senador;1;2302701;_26300;Virgílio de Moraes Fernandes Távora;ARENA;2904;S
+senador;1;2302701;_26400;Joaquim de Figueiredo Correia;MDB;1567;
+senador;1;2302701;_26301;Wilson Gonçalves;ARENA;2644;S
+senador;1;2302701;#brancos;;;2513;
+senador;1;2302701;#nulos;;;80;
+senador;1;2302701;#comparecimento;;;4854;
+senador;1;2302800;_26300;Virgílio de Moraes Fernandes Távora;ARENA;3554;S
+senador;1;2302800;_26400;Joaquim de Figueiredo Correia;MDB;4021;
+senador;1;2302800;_26301;Wilson Gonçalves;ARENA;2580;S
+senador;1;2302800;#brancos;;;6585;
+senador;1;2302800;#nulos;;;216;
+senador;1;2302800;#comparecimento;;;8478;
+senador;1;2302909;_26300;Virgílio de Moraes Fernandes Távora;ARENA;1854;S
+senador;1;2302909;_26400;Joaquim de Figueiredo Correia;MDB;523;
+senador;1;2302909;_26301;Wilson Gonçalves;ARENA;1092;S
+senador;1;2302909;#brancos;;;248;
+senador;1;2302909;#nulos;;;1001;
+senador;1;2302909;#comparecimento;;;2359;
+senador;1;2303006;_26300;Virgílio de Moraes Fernandes Távora;ARENA;1520;S
+senador;1;2303006;_26400;Joaquim de Figueiredo Correia;MDB;531;
+senador;1;2303006;_26301;Wilson Gonçalves;ARENA;1276;S
+senador;1;2303006;#brancos;;;1042;
+senador;1;2303006;#nulos;;;89;
+senador;1;2303006;#comparecimento;;;2229;
+senador;1;2303105;_26300;Virgílio de Moraes Fernandes Távora;ARENA;3611;S
+senador;1;2303105;_26400;Joaquim de Figueiredo Correia;MDB;457;
+senador;1;2303105;_26301;Wilson Gonçalves;ARENA;3226;S
+senador;1;2303105;#brancos;;;923;
+senador;1;2303105;#nulos;;;927;
+senador;1;2303105;#comparecimento;;;4572;
+senador;1;2303204;_26300;Virgílio de Moraes Fernandes Távora;ARENA;1818;S
+senador;1;2303204;_26400;Joaquim de Figueiredo Correia;MDB;1727;
+senador;1;2303204;_26301;Wilson Gonçalves;ARENA;1411;S
+senador;1;2303204;#brancos;;;2789;
+senador;1;2303204;#nulos;;;19;
+senador;1;2303204;#comparecimento;;;3882;
+senador;1;2303303;_26300;Virgílio de Moraes Fernandes Távora;ARENA;2077;S
+senador;1;2303303;_26400;Joaquim de Figueiredo Correia;MDB;1739;
+senador;1;2303303;_26301;Wilson Gonçalves;ARENA;1524;S
+senador;1;2303303;#brancos;;;452;
+senador;1;2303303;#nulos;;;2128;
+senador;1;2303303;#comparecimento;;;3960;
+senador;1;2303402;_26300;Virgílio de Moraes Fernandes Távora;ARENA;749;S
+senador;1;2303402;_26400;Joaquim de Figueiredo Correia;MDB;163;
+senador;1;2303402;_26301;Wilson Gonçalves;ARENA;679;S
+senador;1;2303402;#brancos;;;412;
+senador;1;2303402;#nulos;;;5;
+senador;1;2303402;#comparecimento;;;1004;
+senador;1;2303501;_26300;Virgílio de Moraes Fernandes Távora;ARENA;6227;S
+senador;1;2303501;_26400;Joaquim de Figueiredo Correia;MDB;2394;
+senador;1;2303501;_26301;Wilson Gonçalves;ARENA;3552;S
+senador;1;2303501;#brancos;;;3451;
+senador;1;2303501;#nulos;;;224;
+senador;1;2303501;#comparecimento;;;7924;
+senador;1;2303600;_26300;Virgílio de Moraes Fernandes Távora;ARENA;1503;S
+senador;1;2303600;_26400;Joaquim de Figueiredo Correia;MDB;638;
+senador;1;2303600;_26301;Wilson Gonçalves;ARENA;1054;S
+senador;1;2303600;#brancos;;;805;
+senador;1;2303600;#nulos;;;66;
+senador;1;2303600;#comparecimento;;;2033;
+senador;1;2303709;_26300;Virgílio de Moraes Fernandes Távora;ARENA;8010;S
+senador;1;2303709;_26400;Joaquim de Figueiredo Correia;MDB;4992;
+senador;1;2303709;_26301;Wilson Gonçalves;ARENA;6148;S
+senador;1;2303709;#brancos;;;6799;
+senador;1;2303709;#nulos;;;871;
+senador;1;2303709;#comparecimento;;;13410;
+senador;1;2303808;_26300;Virgílio de Moraes Fernandes Távora;ARENA;5309;S
+senador;1;2303808;_26400;Joaquim de Figueiredo Correia;MDB;2751;
+senador;1;2303808;_26301;Wilson Gonçalves;ARENA;2839;S
+senador;1;2303808;#brancos;;;1917;
+senador;1;2303808;#nulos;;;132;
+senador;1;2303808;#comparecimento;;;6474;
+senador;1;2303907;_26300;Virgílio de Moraes Fernandes Távora;ARENA;1155;S
+senador;1;2303907;_26400;Joaquim de Figueiredo Correia;MDB;193;
+senador;1;2303907;_26301;Wilson Gonçalves;ARENA;1034;S
+senador;1;2303907;#brancos;;;906;
+senador;1;2303907;#nulos;;;48;
+senador;1;2303907;#comparecimento;;;1668;
+senador;1;2304004;_26300;Virgílio de Moraes Fernandes Távora;ARENA;2972;S
+senador;1;2304004;_26400;Joaquim de Figueiredo Correia;MDB;1135;
+senador;1;2304004;_26301;Wilson Gonçalves;ARENA;2389;S
+senador;1;2304004;#brancos;;;1863;
+senador;1;2304004;#nulos;;;121;
+senador;1;2304004;#comparecimento;;;4240;
+senador;1;2304103;_26300;Virgílio de Moraes Fernandes Távora;ARENA;9253;S
+senador;1;2304103;_26400;Joaquim de Figueiredo Correia;MDB;3310;
+senador;1;2304103;_26301;Wilson Gonçalves;ARENA;7845;S
+senador;1;2304103;#brancos;;;1666;
+senador;1;2304103;#nulos;;;6000;
+senador;1;2304103;#comparecimento;;;14037;
+senador;1;2304202;_26300;Virgílio de Moraes Fernandes Távora;ARENA;10381;S
+senador;1;2304202;_26400;Joaquim de Figueiredo Correia;MDB;5419;
+senador;1;2304202;_26301;Wilson Gonçalves;ARENA;6513;S
+senador;1;2304202;#brancos;;;3544;
+senador;1;2304202;#nulos;;;555;
+senador;1;2304202;#comparecimento;;;13206;
+senador;1;2304301;_26300;Virgílio de Moraes Fernandes Távora;ARENA;2039;S
+senador;1;2304301;_26400;Joaquim de Figueiredo Correia;MDB;1469;
+senador;1;2304301;_26301;Wilson Gonçalves;ARENA;1791;S
+senador;1;2304301;#brancos;;;1845;
+senador;1;2304301;#nulos;;;92;
+senador;1;2304301;#comparecimento;;;3618;
+senador;1;2304400;_26300;Virgílio de Moraes Fernandes Távora;ARENA;107968;S
+senador;1;2304400;_26400;Joaquim de Figueiredo Correia;MDB;92395;
+senador;1;2304400;_26301;Wilson Gonçalves;ARENA;52022;S
+senador;1;2304400;#brancos;;;81953;
+senador;1;2304400;#nulos;;;16884;
+senador;1;2304400;#comparecimento;;;175611;
+senador;1;2304509;_26300;Virgílio de Moraes Fernandes Távora;ARENA;903;S
+senador;1;2304509;_26400;Joaquim de Figueiredo Correia;MDB;191;
+senador;1;2304509;_26301;Wilson Gonçalves;ARENA;743;S
+senador;1;2304509;#brancos;;;647;
+senador;1;2304509;#nulos;;;76;
+senador;1;2304509;#comparecimento;;;1280;
+senador;1;2304608;_26300;Virgílio de Moraes Fernandes Távora;ARENA;1982;S
+senador;1;2304608;_26400;Joaquim de Figueiredo Correia;MDB;160;
+senador;1;2304608;_26301;Wilson Gonçalves;ARENA;1854;S
+senador;1;2304608;#brancos;;;224;
+senador;1;2304608;#nulos;;;36;
+senador;1;2304608;#comparecimento;;;2128;
+senador;1;2304707;_26300;Virgílio de Moraes Fernandes Távora;ARENA;2946;S
+senador;1;2304707;_26400;Joaquim de Figueiredo Correia;MDB;2103;
+senador;1;2304707;_26301;Wilson Gonçalves;ARENA;2526;S
+senador;1;2304707;#brancos;;;2925;
+senador;1;2304707;#nulos;;;82;
+senador;1;2304707;#comparecimento;;;5291;
+senador;1;2304806;_26300;Virgílio de Moraes Fernandes Távora;ARENA;636;S
+senador;1;2304806;_26400;Joaquim de Figueiredo Correia;MDB;281;
+senador;1;2304806;_26301;Wilson Gonçalves;ARENA;498;S
+senador;1;2304806;#brancos;;;413;
+senador;1;2304806;#nulos;;;8;
+senador;1;2304806;#comparecimento;;;918;
+senador;1;2304905;_26300;Virgílio de Moraes Fernandes Távora;ARENA;1395;S
+senador;1;2304905;_26400;Joaquim de Figueiredo Correia;MDB;347;
+senador;1;2304905;_26301;Wilson Gonçalves;ARENA;985;S
+senador;1;2304905;#brancos;;;149;
+senador;1;2304905;#nulos;;;558;
+senador;1;2304905;#comparecimento;;;1717;
+senador;1;2305001;_26300;Virgílio de Moraes Fernandes Távora;ARENA;1996;S
+senador;1;2305001;_26400;Joaquim de Figueiredo Correia;MDB;2782;
+senador;1;2305001;_26301;Wilson Gonçalves;ARENA;1519;S
+senador;1;2305001;#brancos;;;768;
+senador;1;2305001;#nulos;;;3919;
+senador;1;2305001;#comparecimento;;;5492;
+senador;1;2305100;_26300;Virgílio de Moraes Fernandes Távora;ARENA;902;S
+senador;1;2305100;_26400;Joaquim de Figueiredo Correia;MDB;403;
+senador;1;2305100;_26301;Wilson Gonçalves;ARENA;495;S
+senador;1;2305100;#brancos;;;114;
+senador;1;2305100;#nulos;;;402;
+senador;1;2305100;#comparecimento;;;1158;
+senador;1;2305209;_26300;Virgílio de Moraes Fernandes Távora;ARENA;2411;S
+senador;1;2305209;_26400;Joaquim de Figueiredo Correia;MDB;752;
+senador;1;2305209;_26301;Wilson Gonçalves;ARENA;2095;S
+senador;1;2305209;#brancos;;;1542;
+senador;1;2305209;#nulos;;;32;
+senador;1;2305209;#comparecimento;;;3416;
+senador;1;2305308;_26300;Virgílio de Moraes Fernandes Távora;ARENA;1413;S
+senador;1;2305308;_26400;Joaquim de Figueiredo Correia;MDB;224;
+senador;1;2305308;_26301;Wilson Gonçalves;ARENA;1204;S
+senador;1;2305308;#brancos;;;1183;
+senador;1;2305308;#nulos;;;118;
+senador;1;2305308;#comparecimento;;;2071;
+senador;1;2305407;_26300;Virgílio de Moraes Fernandes Távora;ARENA;3984;S
+senador;1;2305407;_26400;Joaquim de Figueiredo Correia;MDB;1163;
+senador;1;2305407;_26301;Wilson Gonçalves;ARENA;3090;S
+senador;1;2305407;#brancos;;;1441;
+senador;1;2305407;#nulos;;;152;
+senador;1;2305407;#comparecimento;;;4915;
+senador;1;2305506;_26300;Virgílio de Moraes Fernandes Távora;ARENA;10815;S
+senador;1;2305506;_26400;Joaquim de Figueiredo Correia;MDB;7397;
+senador;1;2305506;_26301;Wilson Gonçalves;ARENA;5979;S
+senador;1;2305506;#brancos;;;5145;
+senador;1;2305506;#nulos;;;158;
+senador;1;2305506;#comparecimento;;;14747;
+senador;1;2305605;_26300;Virgílio de Moraes Fernandes Távora;ARENA;6823;S
+senador;1;2305605;_26400;Joaquim de Figueiredo Correia;MDB;1296;
+senador;1;2305605;_26301;Wilson Gonçalves;ARENA;6166;S
+senador;1;2305605;#brancos;;;3276;
+senador;1;2305605;#nulos;;;79;
+senador;1;2305605;#comparecimento;;;8820;
+senador;1;2305704;_26300;Virgílio de Moraes Fernandes Távora;ARENA;2672;S
+senador;1;2305704;_26400;Joaquim de Figueiredo Correia;MDB;446;
+senador;1;2305704;_26301;Wilson Gonçalves;ARENA;2261;S
+senador;1;2305704;#brancos;;;851;
+senador;1;2305704;#nulos;;;66;
+senador;1;2305704;#comparecimento;;;3148;
+senador;1;2305803;_26300;Virgílio de Moraes Fernandes Távora;ARENA;5981;S
+senador;1;2305803;_26400;Joaquim de Figueiredo Correia;MDB;1725;
+senador;1;2305803;_26301;Wilson Gonçalves;ARENA;3947;S
+senador;1;2305803;#brancos;;;906;
+senador;1;2305803;#nulos;;;3735;
+senador;1;2305803;#comparecimento;;;8147;
+senador;1;2305902;_26300;Virgílio de Moraes Fernandes Távora;ARENA;3034;S
+senador;1;2305902;_26400;Joaquim de Figueiredo Correia;MDB;2206;
+senador;1;2305902;_26301;Wilson Gonçalves;ARENA;2573;S
+senador;1;2305902;#brancos;;;4447;
+senador;1;2305902;#nulos;;;94;
+senador;1;2305902;#comparecimento;;;6177;
+senador;1;2306009;_26300;Virgílio de Moraes Fernandes Távora;ARENA;2597;S
+senador;1;2306009;_26400;Joaquim de Figueiredo Correia;MDB;817;
+senador;1;2306009;_26301;Wilson Gonçalves;ARENA;1950;S
+senador;1;2306009;#brancos;;;1114;
+senador;1;2306009;#nulos;;;112;
+senador;1;2306009;#comparecimento;;;3295;
+senador;1;2306108;_26300;Virgílio de Moraes Fernandes Távora;ARENA;2262;S
+senador;1;2306108;_26400;Joaquim de Figueiredo Correia;MDB;920;
+senador;1;2306108;_26301;Wilson Gonçalves;ARENA;1853;S
+senador;1;2306108;#brancos;;;1899;
+senador;1;2306108;#nulos;;;34;
+senador;1;2306108;#comparecimento;;;3484;
+senador;1;2306207;_26300;Virgílio de Moraes Fernandes Távora;ARENA;1129;S
+senador;1;2306207;_26400;Joaquim de Figueiredo Correia;MDB;137;
+senador;1;2306207;_26301;Wilson Gonçalves;ARENA;1067;S
+senador;1;2306207;#brancos;;;342;
+senador;1;2306207;#nulos;;;35;
+senador;1;2306207;#comparecimento;;;1355;
+senador;1;2306306;_26300;Virgílio de Moraes Fernandes Távora;ARENA;5537;S
+senador;1;2306306;_26400;Joaquim de Figueiredo Correia;MDB;2673;
+senador;1;2306306;_26301;Wilson Gonçalves;ARENA;4483;S
+senador;1;2306306;#brancos;;;4727;
+senador;1;2306306;#nulos;;;84;
+senador;1;2306306;#comparecimento;;;8752;
+senador;1;2306405;_26300;Virgílio de Moraes Fernandes Távora;ARENA;12976;S
+senador;1;2306405;_26400;Joaquim de Figueiredo Correia;MDB;7173;
+senador;1;2306405;_26301;Wilson Gonçalves;ARENA;7809;S
+senador;1;2306405;#brancos;;;4335;
+senador;1;2306405;#nulos;;;397;
+senador;1;2306405;#comparecimento;;;16345;
+senador;1;2306504;_26300;Virgílio de Moraes Fernandes Távora;ARENA;1749;S
+senador;1;2306504;_26400;Joaquim de Figueiredo Correia;MDB;247;
+senador;1;2306504;_26301;Wilson Gonçalves;ARENA;1500;S
+senador;1;2306504;#brancos;;;390;
+senador;1;2306504;#nulos;;;804;
+senador;1;2306504;#comparecimento;;;2345;
+senador;1;2306603;_26300;Virgílio de Moraes Fernandes Távora;ARENA;1008;S
+senador;1;2306603;_26400;Joaquim de Figueiredo Correia;MDB;1069;
+senador;1;2306603;_26301;Wilson Gonçalves;ARENA;685;S
+senador;1;2306603;#brancos;;;1972;
+senador;1;2306603;#nulos;;;44;
+senador;1;2306603;#comparecimento;;;2389;
+senador;1;2306702;_26300;Virgílio de Moraes Fernandes Távora;ARENA;2233;S
+senador;1;2306702;_26400;Joaquim de Figueiredo Correia;MDB;1824;
+senador;1;2306702;_26301;Wilson Gonçalves;ARENA;1821;S
+senador;1;2306702;#brancos;;;3335;
+senador;1;2306702;#nulos;;;25;
+senador;1;2306702;#comparecimento;;;4619;
+senador;1;2306801;_26300;Virgílio de Moraes Fernandes Távora;ARENA;1369;S
+senador;1;2306801;_26400;Joaquim de Figueiredo Correia;MDB;695;
+senador;1;2306801;_26301;Wilson Gonçalves;ARENA;754;S
+senador;1;2306801;#brancos;;;1017;
+senador;1;2306801;#nulos;;;25;
+senador;1;2306801;#comparecimento;;;1930;
+senador;1;2306900;_26300;Virgílio de Moraes Fernandes Távora;ARENA;4674;S
+senador;1;2306900;_26400;Joaquim de Figueiredo Correia;MDB;1935;
+senador;1;2306900;_26301;Wilson Gonçalves;ARENA;3182;S
+senador;1;2306900;#brancos;;;2353;
+senador;1;2306900;#nulos;;;188;
+senador;1;2306900;#comparecimento;;;6166;
+senador;1;2307007;_26300;Virgílio de Moraes Fernandes Távora;ARENA;3746;S
+senador;1;2307007;_26400;Joaquim de Figueiredo Correia;MDB;1282;
+senador;1;2307007;_26301;Wilson Gonçalves;ARENA;3983;S
+senador;1;2307007;#brancos;;;2469;
+senador;1;2307007;#nulos;;;172;
+senador;1;2307007;#comparecimento;;;5826;
+senador;1;2307106;_26300;Virgílio de Moraes Fernandes Távora;ARENA;1977;S
+senador;1;2307106;_26400;Joaquim de Figueiredo Correia;MDB;763;
+senador;1;2307106;_26301;Wilson Gonçalves;ARENA;1708;S
+senador;1;2307106;#brancos;;;1253;
+senador;1;2307106;#nulos;;;93;
+senador;1;2307106;#comparecimento;;;2897;
+senador;1;2307205;_26300;Virgílio de Moraes Fernandes Távora;ARENA;963;S
+senador;1;2307205;_26400;Joaquim de Figueiredo Correia;MDB;207;
+senador;1;2307205;_26301;Wilson Gonçalves;ARENA;664;S
+senador;1;2307205;#brancos;;;423;
+senador;1;2307205;#nulos;;;17;
+senador;1;2307205;#comparecimento;;;1137;
+senador;1;2307304;_26300;Virgílio de Moraes Fernandes Távora;ARENA;17279;S
+senador;1;2307304;_26400;Joaquim de Figueiredo Correia;MDB;9062;
+senador;1;2307304;_26301;Wilson Gonçalves;ARENA;8995;S
+senador;1;2307304;#brancos;;;6013;
+senador;1;2307304;#nulos;;;185;
+senador;1;2307304;#comparecimento;;;20767;
+senador;1;2307403;_26300;Virgílio de Moraes Fernandes Távora;ARENA;2604;S
+senador;1;2307403;_26400;Joaquim de Figueiredo Correia;MDB;2067;
+senador;1;2307403;_26301;Wilson Gonçalves;ARENA;2188;S
+senador;1;2307403;#brancos;;;3169;
+senador;1;2307403;#nulos;;;36;
+senador;1;2307403;#comparecimento;;;5032;
+senador;1;2307502;_26300;Virgílio de Moraes Fernandes Távora;ARENA;3815;S
+senador;1;2307502;_26400;Joaquim de Figueiredo Correia;MDB;2361;
+senador;1;2307502;_26301;Wilson Gonçalves;ARENA;2394;S
+senador;1;2307502;#brancos;;;2075;
+senador;1;2307502;#nulos;;;113;
+senador;1;2307502;#comparecimento;;;5379;
+senador;1;2307601;_26300;Virgílio de Moraes Fernandes Távora;ARENA;5525;S
+senador;1;2307601;_26400;Joaquim de Figueiredo Correia;MDB;1754;
+senador;1;2307601;_26301;Wilson Gonçalves;ARENA;3858;S
+senador;1;2307601;#brancos;;;2288;
+senador;1;2307601;#nulos;;;99;
+senador;1;2307601;#comparecimento;;;6762;
+senador;1;2307700;_26300;Virgílio de Moraes Fernandes Távora;ARENA;10478;S
+senador;1;2307700;_26400;Joaquim de Figueiredo Correia;MDB;4766;
+senador;1;2307700;_26301;Wilson Gonçalves;ARENA;8903;S
+senador;1;2307700;#brancos;;;6528;
+senador;1;2307700;#nulos;;;281;
+senador;1;2307700;#comparecimento;;;15478;
+senador;1;2307809;_26300;Virgílio de Moraes Fernandes Távora;ARENA;2792;S
+senador;1;2307809;_26400;Joaquim de Figueiredo Correia;MDB;863;
+senador;1;2307809;_26301;Wilson Gonçalves;ARENA;2185;S
+senador;1;2307809;#brancos;;;1800;
+senador;1;2307809;#nulos;;;58;
+senador;1;2307809;#comparecimento;;;3849;
+senador;1;2307908;_26300;Virgílio de Moraes Fernandes Távora;ARENA;1046;S
+senador;1;2307908;_26400;Joaquim de Figueiredo Correia;MDB;299;
+senador;1;2307908;_26301;Wilson Gonçalves;ARENA;787;S
+senador;1;2307908;#brancos;;;562;
+senador;1;2307908;#nulos;;;24;
+senador;1;2307908;#comparecimento;;;1359;
+senador;1;2308005;_26300;Virgílio de Moraes Fernandes Távora;ARENA;2574;S
+senador;1;2308005;_26400;Joaquim de Figueiredo Correia;MDB;1906;
+senador;1;2308005;_26301;Wilson Gonçalves;ARENA;2125;S
+senador;1;2308005;#brancos;;;2953;
+senador;1;2308005;#nulos;;;298;
+senador;1;2308005;#comparecimento;;;4928;
+senador;1;2308104;_26300;Virgílio de Moraes Fernandes Távora;ARENA;2672;S
+senador;1;2308104;_26400;Joaquim de Figueiredo Correia;MDB;1280;
+senador;1;2308104;_26301;Wilson Gonçalves;ARENA;2534;S
+senador;1;2308104;#brancos;;;2116;
+senador;1;2308104;#nulos;;;108;
+senador;1;2308104;#comparecimento;;;4355;
+senador;1;2308203;_26300;Virgílio de Moraes Fernandes Távora;ARENA;1556;S
+senador;1;2308203;_26400;Joaquim de Figueiredo Correia;MDB;611;
+senador;1;2308203;_26301;Wilson Gonçalves;ARENA;1298;S
+senador;1;2308203;#brancos;;;1611;
+senador;1;2308203;#nulos;;;56;
+senador;1;2308203;#comparecimento;;;2566;
+senador;1;2308302;_26300;Virgílio de Moraes Fernandes Távora;ARENA;2058;S
+senador;1;2308302;_26400;Joaquim de Figueiredo Correia;MDB;860;
+senador;1;2308302;_26301;Wilson Gonçalves;ARENA;1402;S
+senador;1;2308302;#brancos;;;577;
+senador;1;2308302;#nulos;;;91;
+senador;1;2308302;#comparecimento;;;2494;
+senador;1;2308401;_26300;Virgílio de Moraes Fernandes Távora;ARENA;3598;S
+senador;1;2308401;_26400;Joaquim de Figueiredo Correia;MDB;1283;
+senador;1;2308401;_26301;Wilson Gonçalves;ARENA;2519;S
+senador;1;2308401;#brancos;;;1500;
+senador;1;2308401;#nulos;;;86;
+senador;1;2308401;#comparecimento;;;4493;
+senador;1;2308500;_26300;Virgílio de Moraes Fernandes Távora;ARENA;4917;S
+senador;1;2308500;_26400;Joaquim de Figueiredo Correia;MDB;4719;
+senador;1;2308500;_26301;Wilson Gonçalves;ARENA;4326;S
+senador;1;2308500;#brancos;;;8078;
+senador;1;2308500;#nulos;;;60;
+senador;1;2308500;#comparecimento;;;11050;
+senador;1;2308609;_26300;Virgílio de Moraes Fernandes Távora;ARENA;1746;S
+senador;1;2308609;_26400;Joaquim de Figueiredo Correia;MDB;418;
+senador;1;2308609;_26301;Wilson Gonçalves;ARENA;1223;S
+senador;1;2308609;#brancos;;;1273;
+senador;1;2308609;#nulos;;;92;
+senador;1;2308609;#comparecimento;;;2376;
+senador;1;2308708;_26300;Virgílio de Moraes Fernandes Távora;ARENA;9650;S
+senador;1;2308708;_26400;Joaquim de Figueiredo Correia;MDB;2446;
+senador;1;2308708;_26301;Wilson Gonçalves;ARENA;8429;S
+senador;1;2308708;#brancos;;;4967;
+senador;1;2308708;#nulos;;;284;
+senador;1;2308708;#comparecimento;;;12888;
+senador;1;2308807;_26300;Virgílio de Moraes Fernandes Távora;ARENA;1019;S
+senador;1;2308807;_26400;Joaquim de Figueiredo Correia;MDB;179;
+senador;1;2308807;_26301;Wilson Gonçalves;ARENA;894;S
+senador;1;2308807;#brancos;;;533;
+senador;1;2308807;#nulos;;;111;
+senador;1;2308807;#comparecimento;;;1368;
+senador;1;2308906;_26300;Virgílio de Moraes Fernandes Távora;ARENA;1373;S
+senador;1;2308906;_26400;Joaquim de Figueiredo Correia;MDB;799;
+senador;1;2308906;_26301;Wilson Gonçalves;ARENA;1200;S
+senador;1;2308906;#brancos;;;1954;
+senador;1;2308906;#nulos;;;24;
+senador;1;2308906;#comparecimento;;;2675;
+senador;1;2309003;_26300;Virgílio de Moraes Fernandes Távora;ARENA;1776;S
+senador;1;2309003;_26400;Joaquim de Figueiredo Correia;MDB;337;
+senador;1;2309003;_26301;Wilson Gonçalves;ARENA;1336;S
+senador;1;2309003;#brancos;;;1017;
+senador;1;2309003;#nulos;;;32;
+senador;1;2309003;#comparecimento;;;2249;
+senador;1;2309102;_26300;Virgílio de Moraes Fernandes Távora;ARENA;995;S
+senador;1;2309102;_26400;Joaquim de Figueiredo Correia;MDB;470;
+senador;1;2309102;_26301;Wilson Gonçalves;ARENA;499;S
+senador;1;2309102;#brancos;;;118;
+senador;1;2309102;#nulos;;;398;
+senador;1;2309102;#comparecimento;;;1240;
+senador;1;2309201;_26300;Virgílio de Moraes Fernandes Távora;ARENA;1501;S
+senador;1;2309201;_26400;Joaquim de Figueiredo Correia;MDB;320;
+senador;1;2309201;_26301;Wilson Gonçalves;ARENA;1253;S
+senador;1;2309201;#brancos;;;360;
+senador;1;2309201;#nulos;;;24;
+senador;1;2309201;#comparecimento;;;1729;
+senador;1;2309300;_26300;Virgílio de Moraes Fernandes Távora;ARENA;3942;S
+senador;1;2309300;_26400;Joaquim de Figueiredo Correia;MDB;2286;
+senador;1;2309300;_26301;Wilson Gonçalves;ARENA;3139;S
+senador;1;2309300;#brancos;;;3860;
+senador;1;2309300;#nulos;;;447;
+senador;1;2309300;#comparecimento;;;6837;
+senador;1;2309409;_26300;Virgílio de Moraes Fernandes Távora;ARENA;1042;S
+senador;1;2309409;_26400;Joaquim de Figueiredo Correia;MDB;1414;
+senador;1;2309409;_26301;Wilson Gonçalves;ARENA;846;S
+senador;1;2309409;#brancos;;;2101;
+senador;1;2309409;#nulos;;;17;
+senador;1;2309409;#comparecimento;;;2710;
+senador;1;2309508;_26300;Virgílio de Moraes Fernandes Távora;ARENA;2106;S
+senador;1;2309508;_26400;Joaquim de Figueiredo Correia;MDB;766;
+senador;1;2309508;_26301;Wilson Gonçalves;ARENA;1674;S
+senador;1;2309508;#brancos;;;1470;
+senador;1;2309508;#nulos;;;130;
+senador;1;2309508;#comparecimento;;;3073;
+senador;1;2309607;_26300;Virgílio de Moraes Fernandes Távora;ARENA;3940;S
+senador;1;2309607;_26400;Joaquim de Figueiredo Correia;MDB;1409;
+senador;1;2309607;_26301;Wilson Gonçalves;ARENA;2646;S
+senador;1;2309607;#brancos;;;3215;
+senador;1;2309607;#nulos;;;218;
+senador;1;2309607;#comparecimento;;;5714;
+senador;1;2309706;_26300;Virgílio de Moraes Fernandes Távora;ARENA;4302;S
+senador;1;2309706;_26400;Joaquim de Figueiredo Correia;MDB;2738;
+senador;1;2309706;_26301;Wilson Gonçalves;ARENA;3100;S
+senador;1;2309706;#brancos;;;4152;
+senador;1;2309706;#nulos;;;126;
+senador;1;2309706;#comparecimento;;;7209;
+senador;1;2309805;_26300;Virgílio de Moraes Fernandes Távora;ARENA;1048;S
+senador;1;2309805;_26400;Joaquim de Figueiredo Correia;MDB;773;
+senador;1;2309805;_26301;Wilson Gonçalves;ARENA;606;S
+senador;1;2309805;#brancos;;;335;
+senador;1;2309805;#nulos;;;1070;
+senador;1;2309805;#comparecimento;;;1916;
+senador;1;2309904;_26300;Virgílio de Moraes Fernandes Távora;ARENA;1182;S
+senador;1;2309904;_26400;Joaquim de Figueiredo Correia;MDB;87;
+senador;1;2309904;_26301;Wilson Gonçalves;ARENA;919;S
+senador;1;2309904;#brancos;;;578;
+senador;1;2309904;#nulos;;;6;
+senador;1;2309904;#comparecimento;;;1386;
+senador;1;2310001;_26300;Virgílio de Moraes Fernandes Távora;ARENA;715;S
+senador;1;2310001;_26400;Joaquim de Figueiredo Correia;MDB;424;
+senador;1;2310001;_26301;Wilson Gonçalves;ARENA;587;S
+senador;1;2310001;#brancos;;;848;
+senador;1;2310001;#nulos;;;28;
+senador;1;2310001;#comparecimento;;;1301;
+senador;1;2310100;_26300;Virgílio de Moraes Fernandes Távora;ARENA;1605;S
+senador;1;2310100;_26400;Joaquim de Figueiredo Correia;MDB;540;
+senador;1;2310100;_26301;Wilson Gonçalves;ARENA;1238;S
+senador;1;2310100;#brancos;;;1195;
+senador;1;2310100;#nulos;;;22;
+senador;1;2310100;#comparecimento;;;2300;
+senador;1;2310209;_26300;Virgílio de Moraes Fernandes Távora;ARENA;3287;S
+senador;1;2310209;_26400;Joaquim de Figueiredo Correia;MDB;1312;
+senador;1;2310209;_26301;Wilson Gonçalves;ARENA;2328;S
+senador;1;2310209;#brancos;;;3672;
+senador;1;2310209;#nulos;;;53;
+senador;1;2310209;#comparecimento;;;5326;
+senador;1;2310308;_26300;Virgílio de Moraes Fernandes Távora;ARENA;2877;S
+senador;1;2310308;_26400;Joaquim de Figueiredo Correia;MDB;2238;
+senador;1;2310308;_26301;Wilson Gonçalves;ARENA;2551;S
+senador;1;2310308;#brancos;;;3452;
+senador;1;2310308;#nulos;;;44;
+senador;1;2310308;#comparecimento;;;5581;
+senador;1;2310407;_26300;Virgílio de Moraes Fernandes Távora;ARENA;918;S
+senador;1;2310407;_26400;Joaquim de Figueiredo Correia;MDB;76;
+senador;1;2310407;_26301;Wilson Gonçalves;ARENA;952;S
+senador;1;2310407;#brancos;;;338;
+senador;1;2310407;#nulos;;;28;
+senador;1;2310407;#comparecimento;;;1156;
+senador;1;2310506;_26300;Virgílio de Moraes Fernandes Távora;ARENA;2128;S
+senador;1;2310506;_26400;Joaquim de Figueiredo Correia;MDB;2758;
+senador;1;2310506;_26301;Wilson Gonçalves;ARENA;3479;S
+senador;1;2310506;#brancos;;;6162;
+senador;1;2310506;#nulos;;;447;
+senador;1;2310506;#comparecimento;;;7487;
+senador;1;2310605;_26300;Virgílio de Moraes Fernandes Távora;ARENA;575;S
+senador;1;2310605;_26400;Joaquim de Figueiredo Correia;MDB;103;
+senador;1;2310605;_26301;Wilson Gonçalves;ARENA;480;S
+senador;1;2310605;#brancos;;;264;
+senador;1;2310605;#nulos;;;22;
+senador;1;2310605;#comparecimento;;;722;
+senador;1;2310704;_26300;Virgílio de Moraes Fernandes Távora;ARENA;7603;S
+senador;1;2310704;_26400;Joaquim de Figueiredo Correia;MDB;935;
+senador;1;2310704;_26301;Wilson Gonçalves;ARENA;6815;S
+senador;1;2310704;#brancos;;;1877;
+senador;1;2310704;#nulos;;;424;
+senador;1;2310704;#comparecimento;;;8827;
+senador;1;2310803;_26300;Virgílio de Moraes Fernandes Távora;ARENA;2279;S
+senador;1;2310803;_26400;Joaquim de Figueiredo Correia;MDB;1630;
+senador;1;2310803;_26301;Wilson Gonçalves;ARENA;2005;S
+senador;1;2310803;#brancos;;;2394;
+senador;1;2310803;#nulos;;;204;
+senador;1;2310803;#comparecimento;;;4256;
+senador;1;2310902;_26300;Virgílio de Moraes Fernandes Távora;ARENA;2932;S
+senador;1;2310902;_26400;Joaquim de Figueiredo Correia;MDB;650;
+senador;1;2310902;_26301;Wilson Gonçalves;ARENA;2676;S
+senador;1;2310902;#brancos;;;1443;
+senador;1;2310902;#nulos;;;43;
+senador;1;2310902;#comparecimento;;;3872;
+senador;1;2311009;_26300;Virgílio de Moraes Fernandes Távora;ARENA;159;S
+senador;1;2311009;_26400;Joaquim de Figueiredo Correia;MDB;780;
+senador;1;2311009;_26301;Wilson Gonçalves;ARENA;151;S
+senador;1;2311009;#brancos;;;1294;
+senador;1;2311009;#nulos;;;6;
+senador;1;2311009;#comparecimento;;;1195;
+senador;1;2311108;_26300;Virgílio de Moraes Fernandes Távora;ARENA;1354;S
+senador;1;2311108;_26400;Joaquim de Figueiredo Correia;MDB;281;
+senador;1;2311108;_26301;Wilson Gonçalves;ARENA;1092;S
+senador;1;2311108;#brancos;;;502;
+senador;1;2311108;#nulos;;;39;
+senador;1;2311108;#comparecimento;;;1634;
+senador;1;2311207;_26300;Virgílio de Moraes Fernandes Távora;ARENA;1169;S
+senador;1;2311207;_26400;Joaquim de Figueiredo Correia;MDB;88;
+senador;1;2311207;_26301;Wilson Gonçalves;ARENA;1108;S
+senador;1;2311207;#brancos;;;183;
+senador;1;2311207;#nulos;;;114;
+senador;1;2311207;#comparecimento;;;1331;
+senador;1;2311306;_26300;Virgílio de Moraes Fernandes Távora;ARENA;7473;S
+senador;1;2311306;_26400;Joaquim de Figueiredo Correia;MDB;8899;
+senador;1;2311306;_26301;Wilson Gonçalves;ARENA;4933;S
+senador;1;2311306;#brancos;;;13382;
+senador;1;2311306;#nulos;;;185;
+senador;1;2311306;#comparecimento;;;17436;
+senador;1;2311405;_26300;Virgílio de Moraes Fernandes Távora;ARENA;9070;S
+senador;1;2311405;_26400;Joaquim de Figueiredo Correia;MDB;4721;
+senador;1;2311405;_26301;Wilson Gonçalves;ARENA;6626;S
+senador;1;2311405;#brancos;;;8771;
+senador;1;2311405;#nulos;;;214;
+senador;1;2311405;#comparecimento;;;14701;
+senador;1;2311504;_26300;Virgílio de Moraes Fernandes Távora;ARENA;1623;S
+senador;1;2311504;_26400;Joaquim de Figueiredo Correia;MDB;979;
+senador;1;2311504;_26301;Wilson Gonçalves;ARENA;1232;S
+senador;1;2311504;#brancos;;;1196;
+senador;1;2311504;#nulos;;;204;
+senador;1;2311504;#comparecimento;;;2617;
+senador;1;2311603;_26300;Virgílio de Moraes Fernandes Távora;ARENA;6371;S
+senador;1;2311603;_26400;Joaquim de Figueiredo Correia;MDB;1423;
+senador;1;2311603;_26301;Wilson Gonçalves;ARENA;5178;S
+senador;1;2311603;#brancos;;;938;
+senador;1;2311603;#nulos;;;1968;
+senador;1;2311603;#comparecimento;;;7939;
+senador;1;2311702;_26300;Virgílio de Moraes Fernandes Távora;ARENA;2426;S
+senador;1;2311702;_26400;Joaquim de Figueiredo Correia;MDB;1997;
+senador;1;2311702;_26301;Wilson Gonçalves;ARENA;2075;S
+senador;1;2311702;#brancos;;;3372;
+senador;1;2311702;#nulos;;;44;
+senador;1;2311702;#comparecimento;;;4957;
+senador;1;2311801;_26300;Virgílio de Moraes Fernandes Távora;ARENA;6222;S
+senador;1;2311801;_26400;Joaquim de Figueiredo Correia;MDB;2617;
+senador;1;2311801;_26301;Wilson Gonçalves;ARENA;3986;S
+senador;1;2311801;#brancos;;;2898;
+senador;1;2311801;#nulos;;;265;
+senador;1;2311801;#comparecimento;;;7994;
+senador;1;2311900;_26300;Virgílio de Moraes Fernandes Távora;ARENA;2150;S
+senador;1;2311900;_26400;Joaquim de Figueiredo Correia;MDB;204;
+senador;1;2311900;_26301;Wilson Gonçalves;ARENA;2103;S
+senador;1;2311900;#brancos;;;139;
+senador;1;2311900;#nulos;;;428;
+senador;1;2311900;#comparecimento;;;2512;
+senador;1;2312007;_26300;Virgílio de Moraes Fernandes Távora;ARENA;2180;S
+senador;1;2312007;_26400;Joaquim de Figueiredo Correia;MDB;2962;
+senador;1;2312007;_26301;Wilson Gonçalves;ARENA;1297;S
+senador;1;2312007;#brancos;;;5377;
+senador;1;2312007;#nulos;;;62;
+senador;1;2312007;#comparecimento;;;5939;
+senador;1;2312106;_26300;Virgílio de Moraes Fernandes Távora;ARENA;1407;S
+senador;1;2312106;_26400;Joaquim de Figueiredo Correia;MDB;760;
+senador;1;2312106;_26301;Wilson Gonçalves;ARENA;1151;S
+senador;1;2312106;#brancos;;;1119;
+senador;1;2312106;#nulos;;;75;
+senador;1;2312106;#comparecimento;;;2256;
+senador;1;2312205;_26300;Virgílio de Moraes Fernandes Távora;ARENA;4008;S
+senador;1;2312205;_26400;Joaquim de Figueiredo Correia;MDB;1617;
+senador;1;2312205;_26301;Wilson Gonçalves;ARENA;2960;S
+senador;1;2312205;#brancos;;;2267;
+senador;1;2312205;#nulos;;;88;
+senador;1;2312205;#comparecimento;;;5470;
+senador;1;2312304;_26300;Virgílio de Moraes Fernandes Távora;ARENA;3081;S
+senador;1;2312304;_26400;Joaquim de Figueiredo Correia;MDB;1676;
+senador;1;2312304;_26301;Wilson Gonçalves;ARENA;2353;S
+senador;1;2312304;#brancos;;;3559;
+senador;1;2312304;#nulos;;;93;
+senador;1;2312304;#comparecimento;;;5381;
+senador;1;2312403;_26300;Virgílio de Moraes Fernandes Távora;ARENA;3089;S
+senador;1;2312403;_26400;Joaquim de Figueiredo Correia;MDB;730;
+senador;1;2312403;_26301;Wilson Gonçalves;ARENA;2577;S
+senador;1;2312403;#brancos;;;2039;
+senador;1;2312403;#nulos;;;115;
+senador;1;2312403;#comparecimento;;;4275;
+senador;1;2312502;_26300;Virgílio de Moraes Fernandes Távora;ARENA;1997;S
+senador;1;2312502;_26400;Joaquim de Figueiredo Correia;MDB;453;
+senador;1;2312502;_26301;Wilson Gonçalves;ARENA;1565;S
+senador;1;2312502;#brancos;;;682;
+senador;1;2312502;#nulos;;;19;
+senador;1;2312502;#comparecimento;;;2358;
+senador;1;2312601;_26300;Virgílio de Moraes Fernandes Távora;ARENA;2398;S
+senador;1;2312601;_26400;Joaquim de Figueiredo Correia;MDB;461;
+senador;1;2312601;_26301;Wilson Gonçalves;ARENA;1998;S
+senador;1;2312601;#brancos;;;1158;
+senador;1;2312601;#nulos;;;101;
+senador;1;2312601;#comparecimento;;;3058;
+senador;1;2312700;_26300;Virgílio de Moraes Fernandes Távora;ARENA;3879;S
+senador;1;2312700;_26400;Joaquim de Figueiredo Correia;MDB;2245;
+senador;1;2312700;_26301;Wilson Gonçalves;ARENA;2181;S
+senador;1;2312700;#brancos;;;2264;
+senador;1;2312700;#nulos;;;105;
+senador;1;2312700;#comparecimento;;;5337;
+senador;1;2312809;_26300;Virgílio de Moraes Fernandes Távora;ARENA;949;S
+senador;1;2312809;_26400;Joaquim de Figueiredo Correia;MDB;419;
+senador;1;2312809;_26301;Wilson Gonçalves;ARENA;815;S
+senador;1;2312809;#brancos;;;835;
+senador;1;2312809;#nulos;;;32;
+senador;1;2312809;#comparecimento;;;1525;
+senador;1;2312908;_26300;Virgílio de Moraes Fernandes Távora;ARENA;14303;S
+senador;1;2312908;_26400;Joaquim de Figueiredo Correia;MDB;10367;
+senador;1;2312908;_26301;Wilson Gonçalves;ARENA;9801;S
+senador;1;2312908;#brancos;;;12853;
+senador;1;2312908;#nulos;;;634;
+senador;1;2312908;#comparecimento;;;23979;
+senador;1;2313005;_26300;Virgílio de Moraes Fernandes Távora;ARENA;4233;S
+senador;1;2313005;_26400;Joaquim de Figueiredo Correia;MDB;3835;
+senador;1;2313005;_26301;Wilson Gonçalves;ARENA;3636;S
+senador;1;2313005;#brancos;;;6355;
+senador;1;2313005;#nulos;;;319;
+senador;1;2313005;#comparecimento;;;9189;
+senador;1;2313104;_26300;Virgílio de Moraes Fernandes Távora;ARENA;2494;S
+senador;1;2313104;_26400;Joaquim de Figueiredo Correia;MDB;2502;
+senador;1;2313104;_26301;Wilson Gonçalves;ARENA;1905;S
+senador;1;2313104;#brancos;;;3478;
+senador;1;2313104;#nulos;;;27;
+senador;1;2313104;#comparecimento;;;5203;
+senador;1;2313203;_26300;Virgílio de Moraes Fernandes Távora;ARENA;2598;S
+senador;1;2313203;_26400;Joaquim de Figueiredo Correia;MDB;916;
+senador;1;2313203;_26301;Wilson Gonçalves;ARENA;1793;S
+senador;1;2313203;#brancos;;;1939;
+senador;1;2313203;#nulos;;;164;
+senador;1;2313203;#comparecimento;;;3705;
+senador;1;2313302;_26300;Virgílio de Moraes Fernandes Távora;ARENA;6221;S
+senador;1;2313302;_26400;Joaquim de Figueiredo Correia;MDB;3343;
+senador;1;2313302;_26301;Wilson Gonçalves;ARENA;5789;S
+senador;1;2313302;#brancos;;;5954;
+senador;1;2313302;#nulos;;;131;
+senador;1;2313302;#comparecimento;;;10719;
+senador;1;2313401;_26300;Virgílio de Moraes Fernandes Távora;ARENA;3658;S
+senador;1;2313401;_26400;Joaquim de Figueiredo Correia;MDB;1102;
+senador;1;2313401;_26301;Wilson Gonçalves;ARENA;2444;S
+senador;1;2313401;#brancos;;;2479;
+senador;1;2313401;#nulos;;;311;
+senador;1;2313401;#comparecimento;;;4997;
+senador;1;2313500;_26300;Virgílio de Moraes Fernandes Távora;ARENA;2882;S
+senador;1;2313500;_26400;Joaquim de Figueiredo Correia;MDB;1017;
+senador;1;2313500;_26301;Wilson Gonçalves;ARENA;2027;S
+senador;1;2313500;#brancos;;;573;
+senador;1;2313500;#nulos;;;1139;
+senador;1;2313500;#comparecimento;;;3819;
+senador;1;2313609;_26300;Virgílio de Moraes Fernandes Távora;ARENA;2063;S
+senador;1;2313609;_26400;Joaquim de Figueiredo Correia;MDB;440;
+senador;1;2313609;_26301;Wilson Gonçalves;ARENA;1735;S
+senador;1;2313609;#brancos;;;1516;
+senador;1;2313609;#nulos;;;40;
+senador;1;2313609;#comparecimento;;;2897;
+senador;1;2313708;_26300;Virgílio de Moraes Fernandes Távora;ARENA;1400;S
+senador;1;2313708;_26400;Joaquim de Figueiredo Correia;MDB;168;
+senador;1;2313708;_26301;Wilson Gonçalves;ARENA;1437;S
+senador;1;2313708;#brancos;;;673;
+senador;1;2313708;#nulos;;;14;
+senador;1;2313708;#comparecimento;;;1846;
+senador;1;2313807;_26300;Virgílio de Moraes Fernandes Távora;ARENA;3850;S
+senador;1;2313807;_26400;Joaquim de Figueiredo Correia;MDB;1867;
+senador;1;2313807;_26301;Wilson Gonçalves;ARENA;2997;S
+senador;1;2313807;#brancos;;;3171;
+senador;1;2313807;#nulos;;;149;
+senador;1;2313807;#comparecimento;;;6017;
+senador;1;2313906;_26300;Virgílio de Moraes Fernandes Távora;ARENA;854;S
+senador;1;2313906;_26400;Joaquim de Figueiredo Correia;MDB;808;
+senador;1;2313906;_26301;Wilson Gonçalves;ARENA;513;S
+senador;1;2313906;#brancos;;;1495;
+senador;1;2313906;#nulos;;;62;
+senador;1;2313906;#comparecimento;;;1866;
+senador;1;2314003;_26300;Virgílio de Moraes Fernandes Távora;ARENA;3934;S
+senador;1;2314003;_26400;Joaquim de Figueiredo Correia;MDB;3699;
+senador;1;2314003;_26301;Wilson Gonçalves;ARENA;1473;S
+senador;1;2314003;#brancos;;;2488;
+senador;1;2314003;#nulos;;;112;
+senador;1;2314003;#comparecimento;;;5853;
+senador;1;2314102;_26300;Virgílio de Moraes Fernandes Távora;ARENA;3094;S
+senador;1;2314102;_26400;Joaquim de Figueiredo Correia;MDB;2065;
+senador;1;2314102;_26301;Wilson Gonçalves;ARENA;2519;S
+senador;1;2314102;#brancos;;;2918;
+senador;1;2314102;#nulos;;;32;
+senador;1;2314102;#comparecimento;;;5314;

@@ -1,0 +1,478 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+senador;1;3200102;_26300;Moacyr Dalla;ARENA;5847;S
+senador;1;3200102;_26400;Ferdinand Berredo de Menezes;MDB;703;
+senador;1;3200102;_26401;Hélio Carlos Manhães;MDB;1691;
+senador;1;3200102;_26402;Raul Giuberti;MDB;150;
+senador;1;3200102;_26301;Carlos Alberto Lindenberg Von Schilgen;ARENA;1616;
+senador;1;3200102;_26302;Setembrino Idwaldo Netto Pelissart;ARENA;711;
+senador;1;3200102;#brancos;;;1067;
+senador;1;3200102;#nulos;;;760;
+senador;1;3200102;#comparecimento;;;12545;
+senador;1;3200201;_26300;Moacyr Dalla;ARENA;2255;S
+senador;1;3200201;_26400;Ferdinand Berredo de Menezes;MDB;1242;
+senador;1;3200201;_26401;Hélio Carlos Manhães;MDB;3587;
+senador;1;3200201;_26402;Raul Giuberti;MDB;115;
+senador;1;3200201;_26301;Carlos Alberto Lindenberg Von Schilgen;ARENA;3183;
+senador;1;3200201;_26302;Setembrino Idwaldo Netto Pelissart;ARENA;313;
+senador;1;3200201;#brancos;;;870;
+senador;1;3200201;#nulos;;;1287;
+senador;1;3200201;#comparecimento;;;12852;
+senador;1;3200300;_26300;Moacyr Dalla;ARENA;1391;S
+senador;1;3200300;_26400;Ferdinand Berredo de Menezes;MDB;319;
+senador;1;3200300;_26401;Hélio Carlos Manhães;MDB;680;
+senador;1;3200300;_26402;Raul Giuberti;MDB;29;
+senador;1;3200300;_26301;Carlos Alberto Lindenberg Von Schilgen;ARENA;571;
+senador;1;3200300;_26302;Setembrino Idwaldo Netto Pelissart;ARENA;712;
+senador;1;3200300;#brancos;;;286;
+senador;1;3200300;#nulos;;;199;
+senador;1;3200300;#comparecimento;;;4187;
+senador;1;3200409;_26300;Moacyr Dalla;ARENA;1172;S
+senador;1;3200409;_26400;Ferdinand Berredo de Menezes;MDB;388;
+senador;1;3200409;_26401;Hélio Carlos Manhães;MDB;405;
+senador;1;3200409;_26402;Raul Giuberti;MDB;17;
+senador;1;3200409;_26301;Carlos Alberto Lindenberg Von Schilgen;ARENA;1061;
+senador;1;3200409;_26302;Setembrino Idwaldo Netto Pelissart;ARENA;112;
+senador;1;3200409;#brancos;;;297;
+senador;1;3200409;#nulos;;;253;
+senador;1;3200409;#comparecimento;;;3705;
+senador;1;3200508;_26300;Moacyr Dalla;ARENA;1360;S
+senador;1;3200508;_26400;Ferdinand Berredo de Menezes;MDB;107;
+senador;1;3200508;_26401;Hélio Carlos Manhães;MDB;132;
+senador;1;3200508;_26402;Raul Giuberti;MDB;37;
+senador;1;3200508;_26301;Carlos Alberto Lindenberg Von Schilgen;ARENA;91;
+senador;1;3200508;_26302;Setembrino Idwaldo Netto Pelissart;ARENA;71;
+senador;1;3200508;#brancos;;;139;
+senador;1;3200508;#nulos;;;114;
+senador;1;3200508;#comparecimento;;;2051;
+senador;1;3200607;_26300;Moacyr Dalla;ARENA;3012;S
+senador;1;3200607;_26400;Ferdinand Berredo de Menezes;MDB;1303;
+senador;1;3200607;_26401;Hélio Carlos Manhães;MDB;740;
+senador;1;3200607;_26402;Raul Giuberti;MDB;144;
+senador;1;3200607;_26301;Carlos Alberto Lindenberg Von Schilgen;ARENA;1118;
+senador;1;3200607;_26302;Setembrino Idwaldo Netto Pelissart;ARENA;1253;
+senador;1;3200607;#brancos;;;684;
+senador;1;3200607;#nulos;;;682;
+senador;1;3200607;#comparecimento;;;8936;
+senador;1;3200706;_26300;Moacyr Dalla;ARENA;1783;S
+senador;1;3200706;_26400;Ferdinand Berredo de Menezes;MDB;59;
+senador;1;3200706;_26401;Hélio Carlos Manhães;MDB;1023;
+senador;1;3200706;_26402;Raul Giuberti;MDB;9;
+senador;1;3200706;_26301;Carlos Alberto Lindenberg Von Schilgen;ARENA;228;
+senador;1;3200706;_26302;Setembrino Idwaldo Netto Pelissart;ARENA;43;
+senador;1;3200706;#brancos;;;184;
+senador;1;3200706;#nulos;;;191;
+senador;1;3200706;#comparecimento;;;3520;
+senador;1;3200805;_26300;Moacyr Dalla;ARENA;2294;S
+senador;1;3200805;_26400;Ferdinand Berredo de Menezes;MDB;1162;
+senador;1;3200805;_26401;Hélio Carlos Manhães;MDB;786;
+senador;1;3200805;_26402;Raul Giuberti;MDB;1249;
+senador;1;3200805;_26301;Carlos Alberto Lindenberg Von Schilgen;ARENA;1618;
+senador;1;3200805;_26302;Setembrino Idwaldo Netto Pelissart;ARENA;264;
+senador;1;3200805;#brancos;;;728;
+senador;1;3200805;#nulos;;;677;
+senador;1;3200805;#comparecimento;;;8778;
+senador;1;3200904;_26300;Moacyr Dalla;ARENA;5371;S
+senador;1;3200904;_26400;Ferdinand Berredo de Menezes;MDB;2886;
+senador;1;3200904;_26401;Hélio Carlos Manhães;MDB;687;
+senador;1;3200904;_26402;Raul Giuberti;MDB;391;
+senador;1;3200904;_26301;Carlos Alberto Lindenberg Von Schilgen;ARENA;921;
+senador;1;3200904;_26302;Setembrino Idwaldo Netto Pelissart;ARENA;257;
+senador;1;3200904;#brancos;;;1133;
+senador;1;3200904;#nulos;;;1067;
+senador;1;3200904;#comparecimento;;;12713;
+senador;1;3201001;_26300;Moacyr Dalla;ARENA;375;S
+senador;1;3201001;_26400;Ferdinand Berredo de Menezes;MDB;591;
+senador;1;3201001;_26401;Hélio Carlos Manhães;MDB;117;
+senador;1;3201001;_26402;Raul Giuberti;MDB;65;
+senador;1;3201001;_26301;Carlos Alberto Lindenberg Von Schilgen;ARENA;1366;
+senador;1;3201001;_26302;Setembrino Idwaldo Netto Pelissart;ARENA;60;
+senador;1;3201001;#brancos;;;227;
+senador;1;3201001;#nulos;;;243;
+senador;1;3201001;#comparecimento;;;3044;
+senador;1;3201100;_26300;Moacyr Dalla;ARENA;816;S
+senador;1;3201100;_26400;Ferdinand Berredo de Menezes;MDB;121;
+senador;1;3201100;_26401;Hélio Carlos Manhães;MDB;391;
+senador;1;3201100;_26402;Raul Giuberti;MDB;40;
+senador;1;3201100;_26301;Carlos Alberto Lindenberg Von Schilgen;ARENA;592;
+senador;1;3201100;_26302;Setembrino Idwaldo Netto Pelissart;ARENA;95;
+senador;1;3201100;#brancos;;;190;
+senador;1;3201100;#nulos;;;150;
+senador;1;3201100;#comparecimento;;;2395;
+senador;1;3201209;_26300;Moacyr Dalla;ARENA;2987;S
+senador;1;3201209;_26400;Ferdinand Berredo de Menezes;MDB;710;
+senador;1;3201209;_26401;Hélio Carlos Manhães;MDB;21562;
+senador;1;3201209;_26402;Raul Giuberti;MDB;167;
+senador;1;3201209;_26301;Carlos Alberto Lindenberg Von Schilgen;ARENA;8730;
+senador;1;3201209;_26302;Setembrino Idwaldo Netto Pelissart;ARENA;1547;
+senador;1;3201209;#brancos;;;1645;
+senador;1;3201209;#nulos;;;2644;
+senador;1;3201209;#comparecimento;;;39992;
+senador;1;3201308;_26300;Moacyr Dalla;ARENA;4987;S
+senador;1;3201308;_26400;Ferdinand Berredo de Menezes;MDB;11357;
+senador;1;3201308;_26401;Hélio Carlos Manhães;MDB;9810;
+senador;1;3201308;_26402;Raul Giuberti;MDB;1170;
+senador;1;3201308;_26301;Carlos Alberto Lindenberg Von Schilgen;ARENA;5919;
+senador;1;3201308;_26302;Setembrino Idwaldo Netto Pelissart;ARENA;3891;
+senador;1;3201308;#brancos;;;4842;
+senador;1;3201308;#nulos;;;5680;
+senador;1;3201308;#comparecimento;;;47656;
+senador;1;3201407;_26300;Moacyr Dalla;ARENA;2703;S
+senador;1;3201407;_26400;Ferdinand Berredo de Menezes;MDB;228;
+senador;1;3201407;_26401;Hélio Carlos Manhães;MDB;3732;
+senador;1;3201407;_26402;Raul Giuberti;MDB;43;
+senador;1;3201407;_26301;Carlos Alberto Lindenberg Von Schilgen;ARENA;862;
+senador;1;3201407;_26302;Setembrino Idwaldo Netto Pelissart;ARENA;346;
+senador;1;3201407;#brancos;;;460;
+senador;1;3201407;#nulos;;;657;
+senador;1;3201407;#comparecimento;;;9031;
+senador;1;3201506;_26300;Moacyr Dalla;ARENA;13317;S
+senador;1;3201506;_26400;Ferdinand Berredo de Menezes;MDB;1236;
+senador;1;3201506;_26401;Hélio Carlos Manhães;MDB;1158;
+senador;1;3201506;_26402;Raul Giuberti;MDB;16060;
+senador;1;3201506;_26301;Carlos Alberto Lindenberg Von Schilgen;ARENA;2018;
+senador;1;3201506;_26302;Setembrino Idwaldo Netto Pelissart;ARENA;676;
+senador;1;3201506;#brancos;;;1672;
+senador;1;3201506;#nulos;;;2657;
+senador;1;3201506;#comparecimento;;;38794;
+senador;1;3201605;_26300;Moacyr Dalla;ARENA;2681;S
+senador;1;3201605;_26400;Ferdinand Berredo de Menezes;MDB;1354;
+senador;1;3201605;_26401;Hélio Carlos Manhães;MDB;413;
+senador;1;3201605;_26402;Raul Giuberti;MDB;258;
+senador;1;3201605;_26301;Carlos Alberto Lindenberg Von Schilgen;ARENA;998;
+senador;1;3201605;_26302;Setembrino Idwaldo Netto Pelissart;ARENA;365;
+senador;1;3201605;#brancos;;;674;
+senador;1;3201605;#nulos;;;666;
+senador;1;3201605;#comparecimento;;;7409;
+senador;1;3201704;_26300;Moacyr Dalla;ARENA;1012;S
+senador;1;3201704;_26400;Ferdinand Berredo de Menezes;MDB;212;
+senador;1;3201704;_26401;Hélio Carlos Manhães;MDB;1197;
+senador;1;3201704;_26402;Raul Giuberti;MDB;31;
+senador;1;3201704;_26301;Carlos Alberto Lindenberg Von Schilgen;ARENA;1731;
+senador;1;3201704;_26302;Setembrino Idwaldo Netto Pelissart;ARENA;261;
+senador;1;3201704;#brancos;;;364;
+senador;1;3201704;#nulos;;;349;
+senador;1;3201704;#comparecimento;;;5157;
+senador;1;3201803;_26300;Moacyr Dalla;ARENA;291;S
+senador;1;3201803;_26400;Ferdinand Berredo de Menezes;MDB;234;
+senador;1;3201803;_26401;Hélio Carlos Manhães;MDB;248;
+senador;1;3201803;_26402;Raul Giuberti;MDB;21;
+senador;1;3201803;_26301;Carlos Alberto Lindenberg Von Schilgen;ARENA;26;
+senador;1;3201803;_26302;Setembrino Idwaldo Netto Pelissart;ARENA;14;
+senador;1;3201803;#brancos;;;58;
+senador;1;3201803;#nulos;;;86;
+senador;1;3201803;#comparecimento;;;978;
+senador;1;3201902;_26300;Moacyr Dalla;ARENA;2057;S
+senador;1;3201902;_26400;Ferdinand Berredo de Menezes;MDB;771;
+senador;1;3201902;_26401;Hélio Carlos Manhães;MDB;1529;
+senador;1;3201902;_26402;Raul Giuberti;MDB;219;
+senador;1;3201902;_26301;Carlos Alberto Lindenberg Von Schilgen;ARENA;3141;
+senador;1;3201902;_26302;Setembrino Idwaldo Netto Pelissart;ARENA;436;
+senador;1;3201902;#brancos;;;934;
+senador;1;3201902;#nulos;;;682;
+senador;1;3201902;#comparecimento;;;9769;
+senador;1;3202009;_26300;Moacyr Dalla;ARENA;834;S
+senador;1;3202009;_26400;Ferdinand Berredo de Menezes;MDB;133;
+senador;1;3202009;_26401;Hélio Carlos Manhães;MDB;417;
+senador;1;3202009;_26402;Raul Giuberti;MDB;15;
+senador;1;3202009;_26301;Carlos Alberto Lindenberg Von Schilgen;ARENA;39;
+senador;1;3202009;_26302;Setembrino Idwaldo Netto Pelissart;ARENA;126;
+senador;1;3202009;#brancos;;;140;
+senador;1;3202009;#nulos;;;90;
+senador;1;3202009;#comparecimento;;;1794;
+senador;1;3202108;_26300;Moacyr Dalla;ARENA;2308;S
+senador;1;3202108;_26400;Ferdinand Berredo de Menezes;MDB;2012;
+senador;1;3202108;_26401;Hélio Carlos Manhães;MDB;384;
+senador;1;3202108;_26402;Raul Giuberti;MDB;282;
+senador;1;3202108;_26301;Carlos Alberto Lindenberg Von Schilgen;ARENA;416;
+senador;1;3202108;_26302;Setembrino Idwaldo Netto Pelissart;ARENA;895;
+senador;1;3202108;#brancos;;;859;
+senador;1;3202108;#nulos;;;770;
+senador;1;3202108;#comparecimento;;;7926;
+senador;1;3202207;_26300;Moacyr Dalla;ARENA;611;S
+senador;1;3202207;_26400;Ferdinand Berredo de Menezes;MDB;1443;
+senador;1;3202207;_26401;Hélio Carlos Manhães;MDB;322;
+senador;1;3202207;_26402;Raul Giuberti;MDB;121;
+senador;1;3202207;_26301;Carlos Alberto Lindenberg Von Schilgen;ARENA;807;
+senador;1;3202207;_26302;Setembrino Idwaldo Netto Pelissart;ARENA;272;
+senador;1;3202207;#brancos;;;299;
+senador;1;3202207;#nulos;;;298;
+senador;1;3202207;#comparecimento;;;4173;
+senador;1;3202306;_26300;Moacyr Dalla;ARENA;2231;S
+senador;1;3202306;_26400;Ferdinand Berredo de Menezes;MDB;1310;
+senador;1;3202306;_26401;Hélio Carlos Manhães;MDB;1417;
+senador;1;3202306;_26402;Raul Giuberti;MDB;81;
+senador;1;3202306;_26301;Carlos Alberto Lindenberg Von Schilgen;ARENA;421;
+senador;1;3202306;_26302;Setembrino Idwaldo Netto Pelissart;ARENA;200;
+senador;1;3202306;#brancos;;;586;
+senador;1;3202306;#nulos;;;529;
+senador;1;3202306;#comparecimento;;;6775;
+senador;1;3202405;_26300;Moacyr Dalla;ARENA;1795;S
+senador;1;3202405;_26400;Ferdinand Berredo de Menezes;MDB;2104;
+senador;1;3202405;_26401;Hélio Carlos Manhães;MDB;1841;
+senador;1;3202405;_26402;Raul Giuberti;MDB;197;
+senador;1;3202405;_26301;Carlos Alberto Lindenberg Von Schilgen;ARENA;3721;
+senador;1;3202405;_26302;Setembrino Idwaldo Netto Pelissart;ARENA;356;
+senador;1;3202405;#brancos;;;918;
+senador;1;3202405;#nulos;;;1139;
+senador;1;3202405;#comparecimento;;;12071;
+senador;1;3202504;_26300;Moacyr Dalla;ARENA;1419;S
+senador;1;3202504;_26400;Ferdinand Berredo de Menezes;MDB;1754;
+senador;1;3202504;_26401;Hélio Carlos Manhães;MDB;524;
+senador;1;3202504;_26402;Raul Giuberti;MDB;347;
+senador;1;3202504;_26301;Carlos Alberto Lindenberg Von Schilgen;ARENA;1059;
+senador;1;3202504;_26302;Setembrino Idwaldo Netto Pelissart;ARENA;1589;
+senador;1;3202504;#brancos;;;863;
+senador;1;3202504;#nulos;;;603;
+senador;1;3202504;#comparecimento;;;8158;
+senador;1;3202603;_26300;Moacyr Dalla;ARENA;1427;S
+senador;1;3202603;_26400;Ferdinand Berredo de Menezes;MDB;232;
+senador;1;3202603;_26401;Hélio Carlos Manhães;MDB;507;
+senador;1;3202603;_26402;Raul Giuberti;MDB;14;
+senador;1;3202603;_26301;Carlos Alberto Lindenberg Von Schilgen;ARENA;568;
+senador;1;3202603;_26302;Setembrino Idwaldo Netto Pelissart;ARENA;73;
+senador;1;3202603;#brancos;;;244;
+senador;1;3202603;#nulos;;;236;
+senador;1;3202603;#comparecimento;;;3301;
+senador;1;3202702;_26300;Moacyr Dalla;ARENA;1909;S
+senador;1;3202702;_26400;Ferdinand Berredo de Menezes;MDB;507;
+senador;1;3202702;_26401;Hélio Carlos Manhães;MDB;425;
+senador;1;3202702;_26402;Raul Giuberti;MDB;323;
+senador;1;3202702;_26301;Carlos Alberto Lindenberg Von Schilgen;ARENA;429;
+senador;1;3202702;_26302;Setembrino Idwaldo Netto Pelissart;ARENA;146;
+senador;1;3202702;#brancos;;;260;
+senador;1;3202702;#nulos;;;202;
+senador;1;3202702;#comparecimento;;;4201;
+senador;1;3202801;_26300;Moacyr Dalla;ARENA;1285;S
+senador;1;3202801;_26400;Ferdinand Berredo de Menezes;MDB;189;
+senador;1;3202801;_26401;Hélio Carlos Manhães;MDB;3742;
+senador;1;3202801;_26402;Raul Giuberti;MDB;101;
+senador;1;3202801;_26301;Carlos Alberto Lindenberg Von Schilgen;ARENA;3144;
+senador;1;3202801;_26302;Setembrino Idwaldo Netto Pelissart;ARENA;251;
+senador;1;3202801;#brancos;;;795;
+senador;1;3202801;#nulos;;;683;
+senador;1;3202801;#comparecimento;;;10190;
+senador;1;3202900;_26300;Moacyr Dalla;ARENA;443;S
+senador;1;3202900;_26400;Ferdinand Berredo de Menezes;MDB;1460;
+senador;1;3202900;_26401;Hélio Carlos Manhães;MDB;153;
+senador;1;3202900;_26402;Raul Giuberti;MDB;99;
+senador;1;3202900;_26301;Carlos Alberto Lindenberg Von Schilgen;ARENA;273;
+senador;1;3202900;_26302;Setembrino Idwaldo Netto Pelissart;ARENA;727;
+senador;1;3202900;#brancos;;;208;
+senador;1;3202900;#nulos;;;149;
+senador;1;3202900;#comparecimento;;;3512;
+senador;1;3203007;_26300;Moacyr Dalla;ARENA;1832;S
+senador;1;3203007;_26400;Ferdinand Berredo de Menezes;MDB;3452;
+senador;1;3203007;_26401;Hélio Carlos Manhães;MDB;555;
+senador;1;3203007;_26402;Raul Giuberti;MDB;78;
+senador;1;3203007;_26301;Carlos Alberto Lindenberg Von Schilgen;ARENA;2802;
+senador;1;3203007;_26302;Setembrino Idwaldo Netto Pelissart;ARENA;163;
+senador;1;3203007;#brancos;;;993;
+senador;1;3203007;#nulos;;;877;
+senador;1;3203007;#comparecimento;;;10752;
+senador;1;3203106;_26300;Moacyr Dalla;ARENA;930;S
+senador;1;3203106;_26400;Ferdinand Berredo de Menezes;MDB;531;
+senador;1;3203106;_26401;Hélio Carlos Manhães;MDB;800;
+senador;1;3203106;_26402;Raul Giuberti;MDB;22;
+senador;1;3203106;_26301;Carlos Alberto Lindenberg Von Schilgen;ARENA;281;
+senador;1;3203106;_26302;Setembrino Idwaldo Netto Pelissart;ARENA;84;
+senador;1;3203106;#brancos;;;179;
+senador;1;3203106;#nulos;;;230;
+senador;1;3203106;#comparecimento;;;3057;
+senador;1;3203205;_26300;Moacyr Dalla;ARENA;7543;S
+senador;1;3203205;_26400;Ferdinand Berredo de Menezes;MDB;12616;
+senador;1;3203205;_26401;Hélio Carlos Manhães;MDB;1780;
+senador;1;3203205;_26402;Raul Giuberti;MDB;795;
+senador;1;3203205;_26301;Carlos Alberto Lindenberg Von Schilgen;ARENA;4567;
+senador;1;3203205;_26302;Setembrino Idwaldo Netto Pelissart;ARENA;1088;
+senador;1;3203205;#brancos;;;2002;
+senador;1;3203205;#nulos;;;2119;
+senador;1;3203205;#comparecimento;;;32510;
+senador;1;3203304;_26300;Moacyr Dalla;ARENA;2910;S
+senador;1;3203304;_26400;Ferdinand Berredo de Menezes;MDB;200;
+senador;1;3203304;_26401;Hélio Carlos Manhães;MDB;138;
+senador;1;3203304;_26402;Raul Giuberti;MDB;102;
+senador;1;3203304;_26301;Carlos Alberto Lindenberg Von Schilgen;ARENA;136;
+senador;1;3203304;_26302;Setembrino Idwaldo Netto Pelissart;ARENA;301;
+senador;1;3203304;#brancos;;;294;
+senador;1;3203304;#nulos;;;178;
+senador;1;3203304;#comparecimento;;;4259;
+senador;1;3203403;_26300;Moacyr Dalla;ARENA;1756;S
+senador;1;3203403;_26400;Ferdinand Berredo de Menezes;MDB;284;
+senador;1;3203403;_26401;Hélio Carlos Manhães;MDB;3079;
+senador;1;3203403;_26402;Raul Giuberti;MDB;107;
+senador;1;3203403;_26301;Carlos Alberto Lindenberg Von Schilgen;ARENA;2138;
+senador;1;3203403;_26302;Setembrino Idwaldo Netto Pelissart;ARENA;465;
+senador;1;3203403;#brancos;;;576;
+senador;1;3203403;#nulos;;;652;
+senador;1;3203403;#comparecimento;;;9057;
+senador;1;3203502;_26300;Moacyr Dalla;ARENA;1518;S
+senador;1;3203502;_26400;Ferdinand Berredo de Menezes;MDB;1148;
+senador;1;3203502;_26401;Hélio Carlos Manhães;MDB;148;
+senador;1;3203502;_26402;Raul Giuberti;MDB;26;
+senador;1;3203502;_26301;Carlos Alberto Lindenberg Von Schilgen;ARENA;305;
+senador;1;3203502;_26302;Setembrino Idwaldo Netto Pelissart;ARENA;202;
+senador;1;3203502;#brancos;;;208;
+senador;1;3203502;#nulos;;;219;
+senador;1;3203502;#comparecimento;;;3774;
+senador;1;3203601;_26300;Moacyr Dalla;ARENA;1779;S
+senador;1;3203601;_26400;Ferdinand Berredo de Menezes;MDB;1265;
+senador;1;3203601;_26401;Hélio Carlos Manhães;MDB;120;
+senador;1;3203601;_26402;Raul Giuberti;MDB;23;
+senador;1;3203601;_26301;Carlos Alberto Lindenberg Von Schilgen;ARENA;117;
+senador;1;3203601;_26302;Setembrino Idwaldo Netto Pelissart;ARENA;199;
+senador;1;3203601;#brancos;;;267;
+senador;1;3203601;#nulos;;;177;
+senador;1;3203601;#comparecimento;;;3947;
+senador;1;3203700;_26300;Moacyr Dalla;ARENA;1118;S
+senador;1;3203700;_26400;Ferdinand Berredo de Menezes;MDB;533;
+senador;1;3203700;_26401;Hélio Carlos Manhães;MDB;1299;
+senador;1;3203700;_26402;Raul Giuberti;MDB;55;
+senador;1;3203700;_26301;Carlos Alberto Lindenberg Von Schilgen;ARENA;1551;
+senador;1;3203700;_26302;Setembrino Idwaldo Netto Pelissart;ARENA;197;
+senador;1;3203700;#brancos;;;402;
+senador;1;3203700;#nulos;;;418;
+senador;1;3203700;#comparecimento;;;5573;
+senador;1;3203809;_26300;Moacyr Dalla;ARENA;1680;S
+senador;1;3203809;_26400;Ferdinand Berredo de Menezes;MDB;195;
+senador;1;3203809;_26401;Hélio Carlos Manhães;MDB;1675;
+senador;1;3203809;_26402;Raul Giuberti;MDB;47;
+senador;1;3203809;_26301;Carlos Alberto Lindenberg Von Schilgen;ARENA;1238;
+senador;1;3203809;_26302;Setembrino Idwaldo Netto Pelissart;ARENA;98;
+senador;1;3203809;#brancos;;;377;
+senador;1;3203809;#nulos;;;322;
+senador;1;3203809;#comparecimento;;;5632;
+senador;1;3203908;_26300;Moacyr Dalla;ARENA;3472;S
+senador;1;3203908;_26400;Ferdinand Berredo de Menezes;MDB;2717;
+senador;1;3203908;_26401;Hélio Carlos Manhães;MDB;1090;
+senador;1;3203908;_26402;Raul Giuberti;MDB;408;
+senador;1;3203908;_26301;Carlos Alberto Lindenberg Von Schilgen;ARENA;1283;
+senador;1;3203908;_26302;Setembrino Idwaldo Netto Pelissart;ARENA;616;
+senador;1;3203908;#brancos;;;869;
+senador;1;3203908;#nulos;;;790;
+senador;1;3203908;#comparecimento;;;11245;
+senador;1;3204005;_26300;Moacyr Dalla;ARENA;4225;S
+senador;1;3204005;_26400;Ferdinand Berredo de Menezes;MDB;512;
+senador;1;3204005;_26401;Hélio Carlos Manhães;MDB;283;
+senador;1;3204005;_26402;Raul Giuberti;MDB;2577;
+senador;1;3204005;_26301;Carlos Alberto Lindenberg Von Schilgen;ARENA;165;
+senador;1;3204005;_26302;Setembrino Idwaldo Netto Pelissart;ARENA;157;
+senador;1;3204005;#brancos;;;664;
+senador;1;3204005;#nulos;;;460;
+senador;1;3204005;#comparecimento;;;9043;
+senador;1;3204104;_26300;Moacyr Dalla;ARENA;1340;S
+senador;1;3204104;_26400;Ferdinand Berredo de Menezes;MDB;2560;
+senador;1;3204104;_26401;Hélio Carlos Manhães;MDB;243;
+senador;1;3204104;_26402;Raul Giuberti;MDB;96;
+senador;1;3204104;_26301;Carlos Alberto Lindenberg Von Schilgen;ARENA;332;
+senador;1;3204104;_26302;Setembrino Idwaldo Netto Pelissart;ARENA;896;
+senador;1;3204104;#brancos;;;366;
+senador;1;3204104;#nulos;;;482;
+senador;1;3204104;#comparecimento;;;6315;
+senador;1;3204203;_26300;Moacyr Dalla;ARENA;326;S
+senador;1;3204203;_26400;Ferdinand Berredo de Menezes;MDB;55;
+senador;1;3204203;_26401;Hélio Carlos Manhães;MDB;671;
+senador;1;3204203;_26402;Raul Giuberti;MDB;5;
+senador;1;3204203;_26301;Carlos Alberto Lindenberg Von Schilgen;ARENA;439;
+senador;1;3204203;_26302;Setembrino Idwaldo Netto Pelissart;ARENA;27;
+senador;1;3204203;#brancos;;;163;
+senador;1;3204203;#nulos;;;118;
+senador;1;3204203;#comparecimento;;;1804;
+senador;1;3204302;_26300;Moacyr Dalla;ARENA;871;S
+senador;1;3204302;_26400;Ferdinand Berredo de Menezes;MDB;58;
+senador;1;3204302;_26401;Hélio Carlos Manhães;MDB;1347;
+senador;1;3204302;_26402;Raul Giuberti;MDB;25;
+senador;1;3204302;_26301;Carlos Alberto Lindenberg Von Schilgen;ARENA;427;
+senador;1;3204302;_26302;Setembrino Idwaldo Netto Pelissart;ARENA;87;
+senador;1;3204302;#brancos;;;152;
+senador;1;3204302;#nulos;;;245;
+senador;1;3204302;#comparecimento;;;3212;
+senador;1;3204401;_26300;Moacyr Dalla;ARENA;909;S
+senador;1;3204401;_26400;Ferdinand Berredo de Menezes;MDB;38;
+senador;1;3204401;_26401;Hélio Carlos Manhães;MDB;1643;
+senador;1;3204401;_26402;Raul Giuberti;MDB;12;
+senador;1;3204401;_26301;Carlos Alberto Lindenberg Von Schilgen;ARENA;322;
+senador;1;3204401;_26302;Setembrino Idwaldo Netto Pelissart;ARENA;197;
+senador;1;3204401;#brancos;;;173;
+senador;1;3204401;#nulos;;;197;
+senador;1;3204401;#comparecimento;;;3491;
+senador;1;3204500;_26300;Moacyr Dalla;ARENA;385;S
+senador;1;3204500;_26400;Ferdinand Berredo de Menezes;MDB;1002;
+senador;1;3204500;_26401;Hélio Carlos Manhães;MDB;1081;
+senador;1;3204500;_26402;Raul Giuberti;MDB;166;
+senador;1;3204500;_26301;Carlos Alberto Lindenberg Von Schilgen;ARENA;1747;
+senador;1;3204500;_26302;Setembrino Idwaldo Netto Pelissart;ARENA;417;
+senador;1;3204500;#brancos;;;401;
+senador;1;3204500;#nulos;;;363;
+senador;1;3204500;#comparecimento;;;5562;
+senador;1;3204609;_26300;Moacyr Dalla;ARENA;2375;S
+senador;1;3204609;_26400;Ferdinand Berredo de Menezes;MDB;579;
+senador;1;3204609;_26401;Hélio Carlos Manhães;MDB;623;
+senador;1;3204609;_26402;Raul Giuberti;MDB;900;
+senador;1;3204609;_26301;Carlos Alberto Lindenberg Von Schilgen;ARENA;1074;
+senador;1;3204609;_26302;Setembrino Idwaldo Netto Pelissart;ARENA;1075;
+senador;1;3204609;#brancos;;;586;
+senador;1;3204609;#nulos;;;458;
+senador;1;3204609;#comparecimento;;;7670;
+senador;1;3204708;_26300;Moacyr Dalla;ARENA;1861;S
+senador;1;3204708;_26400;Ferdinand Berredo de Menezes;MDB;1534;
+senador;1;3204708;_26401;Hélio Carlos Manhães;MDB;1510;
+senador;1;3204708;_26402;Raul Giuberti;MDB;1189;
+senador;1;3204708;_26301;Carlos Alberto Lindenberg Von Schilgen;ARENA;1563;
+senador;1;3204708;_26302;Setembrino Idwaldo Netto Pelissart;ARENA;655;
+senador;1;3204708;#brancos;;;530;
+senador;1;3204708;#nulos;;;673;
+senador;1;3204708;#comparecimento;;;9515;
+senador;1;3204807;_26300;Moacyr Dalla;ARENA;1392;S
+senador;1;3204807;_26400;Ferdinand Berredo de Menezes;MDB;105;
+senador;1;3204807;_26401;Hélio Carlos Manhães;MDB;327;
+senador;1;3204807;_26402;Raul Giuberti;MDB;46;
+senador;1;3204807;_26301;Carlos Alberto Lindenberg Von Schilgen;ARENA;191;
+senador;1;3204807;_26302;Setembrino Idwaldo Netto Pelissart;ARENA;1318;
+senador;1;3204807;#brancos;;;318;
+senador;1;3204807;#nulos;;;254;
+senador;1;3204807;#comparecimento;;;3951;
+senador;1;3204906;_26300;Moacyr Dalla;ARENA;3463;S
+senador;1;3204906;_26400;Ferdinand Berredo de Menezes;MDB;3570;
+senador;1;3204906;_26401;Hélio Carlos Manhães;MDB;1735;
+senador;1;3204906;_26402;Raul Giuberti;MDB;493;
+senador;1;3204906;_26301;Carlos Alberto Lindenberg Von Schilgen;ARENA;1106;
+senador;1;3204906;_26302;Setembrino Idwaldo Netto Pelissart;ARENA;762;
+senador;1;3204906;#brancos;;;1248;
+senador;1;3204906;#nulos;;;887;
+senador;1;3204906;#comparecimento;;;13264;
+senador;1;3205002;_26300;Moacyr Dalla;ARENA;4602;S
+senador;1;3205002;_26400;Ferdinand Berredo de Menezes;MDB;3268;
+senador;1;3205002;_26401;Hélio Carlos Manhães;MDB;1528;
+senador;1;3205002;_26402;Raul Giuberti;MDB;425;
+senador;1;3205002;_26301;Carlos Alberto Lindenberg Von Schilgen;ARENA;2720;
+senador;1;3205002;_26302;Setembrino Idwaldo Netto Pelissart;ARENA;1712;
+senador;1;3205002;#brancos;;;2332;
+senador;1;3205002;#nulos;;;2476;
+senador;1;3205002;#comparecimento;;;19063;
+senador;1;3205101;_26300;Moacyr Dalla;ARENA;1943;S
+senador;1;3205101;_26400;Ferdinand Berredo de Menezes;MDB;1043;
+senador;1;3205101;_26401;Hélio Carlos Manhães;MDB;891;
+senador;1;3205101;_26402;Raul Giuberti;MDB;179;
+senador;1;3205101;_26301;Carlos Alberto Lindenberg Von Schilgen;ARENA;849;
+senador;1;3205101;_26302;Setembrino Idwaldo Netto Pelissart;ARENA;632;
+senador;1;3205101;#brancos;;;851;
+senador;1;3205101;#nulos;;;950;
+senador;1;3205101;#comparecimento;;;7338;
+senador;1;3205200;_26300;Moacyr Dalla;ARENA;6002;S
+senador;1;3205200;_26400;Ferdinand Berredo de Menezes;MDB;18410;
+senador;1;3205200;_26401;Hélio Carlos Manhães;MDB;6064;
+senador;1;3205200;_26402;Raul Giuberti;MDB;1655;
+senador;1;3205200;_26301;Carlos Alberto Lindenberg Von Schilgen;ARENA;8179;
+senador;1;3205200;_26302;Setembrino Idwaldo Netto Pelissart;ARENA;4852;
+senador;1;3205200;#brancos;;;4427;
+senador;1;3205200;#nulos;;;5425;
+senador;1;3205200;#comparecimento;;;55014;
+senador;1;3205309;_26300;Moacyr Dalla;ARENA;7328;S
+senador;1;3205309;_26400;Ferdinand Berredo de Menezes;MDB;22460;
+senador;1;3205309;_26401;Hélio Carlos Manhães;MDB;10969;
+senador;1;3205309;_26402;Raul Giuberti;MDB;2006;
+senador;1;3205309;_26301;Carlos Alberto Lindenberg Von Schilgen;ARENA;13806;
+senador;1;3205309;_26302;Setembrino Idwaldo Netto Pelissart;ARENA;12077;
+senador;1;3205309;#brancos;;;6470;
+senador;1;3205309;#nulos;;;6524;
+senador;1;3205309;#comparecimento;;;81640;

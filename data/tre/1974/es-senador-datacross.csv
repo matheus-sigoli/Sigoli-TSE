@@ -1,0 +1,266 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+senador;1;3200102;_26300;José Carlos da Fonseca;ARENA;6113;
+senador;1;3200102;_26400;Dirceu Cardoso;MDB;3330;S
+senador;1;3200102;#brancos;;;694;
+senador;1;3200102;#nulos;;;350;
+senador;1;3200102;#comparecimento;;;10487;
+senador;1;3200201;_26300;José Carlos da Fonseca;ARENA;4042;
+senador;1;3200201;_26400;Dirceu Cardoso;MDB;4752;S
+senador;1;3200201;#brancos;;;768;
+senador;1;3200201;#nulos;;;759;
+senador;1;3200201;#comparecimento;;;10321;
+senador;1;3200300;_26300;José Carlos da Fonseca;ARENA;1697;
+senador;1;3200300;_26400;Dirceu Cardoso;MDB;1383;S
+senador;1;3200300;#brancos;;;273;
+senador;1;3200300;#nulos;;;126;
+senador;1;3200300;#comparecimento;;;3479;
+senador;1;3200409;_26300;José Carlos da Fonseca;ARENA;1548;
+senador;1;3200409;_26400;Dirceu Cardoso;MDB;1073;S
+senador;1;3200409;#brancos;;;270;
+senador;1;3200409;#nulos;;;185;
+senador;1;3200409;#comparecimento;;;3076;
+senador;1;3200508;_26300;José Carlos da Fonseca;ARENA;1149;
+senador;1;3200508;_26400;Dirceu Cardoso;MDB;476;S
+senador;1;3200508;#brancos;;;121;
+senador;1;3200508;#nulos;;;75;
+senador;1;3200508;#comparecimento;;;1821;
+senador;1;3200607;_26300;José Carlos da Fonseca;ARENA;3275;
+senador;1;3200607;_26400;Dirceu Cardoso;MDB;2367;S
+senador;1;3200607;#brancos;;;669;
+senador;1;3200607;#nulos;;;347;
+senador;1;3200607;#comparecimento;;;6658;
+senador;1;3200706;_26300;José Carlos da Fonseca;ARENA;1498;
+senador;1;3200706;_26400;Dirceu Cardoso;MDB;852;S
+senador;1;3200706;#brancos;;;276;
+senador;1;3200706;#nulos;;;155;
+senador;1;3200706;#comparecimento;;;2781;
+senador;1;3200805;_26300;José Carlos da Fonseca;ARENA;3807;
+senador;1;3200805;_26400;Dirceu Cardoso;MDB;3217;S
+senador;1;3200805;#brancos;;;632;
+senador;1;3200805;#nulos;;;403;
+senador;1;3200805;#comparecimento;;;8059;
+senador;1;3200904;_26300;José Carlos da Fonseca;ARENA;4925;
+senador;1;3200904;_26400;Dirceu Cardoso;MDB;4712;S
+senador;1;3200904;#brancos;;;1282;
+senador;1;3200904;#nulos;;;658;
+senador;1;3200904;#comparecimento;;;11577;
+senador;1;3201001;_26300;José Carlos da Fonseca;ARENA;884;
+senador;1;3201001;_26400;Dirceu Cardoso;MDB;660;S
+senador;1;3201001;#brancos;;;200;
+senador;1;3201001;#nulos;;;75;
+senador;1;3201001;#comparecimento;;;1819;
+senador;1;3201100;_26300;José Carlos da Fonseca;ARENA;1123;
+senador;1;3201100;_26400;Dirceu Cardoso;MDB;645;S
+senador;1;3201100;#brancos;;;161;
+senador;1;3201100;#nulos;;;109;
+senador;1;3201100;#comparecimento;;;2038;
+senador;1;3201209;_26300;José Carlos da Fonseca;ARENA;10107;
+senador;1;3201209;_26400;Dirceu Cardoso;MDB;16303;S
+senador;1;3201209;#brancos;;;2024;
+senador;1;3201209;#nulos;;;1695;
+senador;1;3201209;#comparecimento;;;30129;
+senador;1;3201308;_26300;José Carlos da Fonseca;ARENA;8014;
+senador;1;3201308;_26400;Dirceu Cardoso;MDB;20571;S
+senador;1;3201308;#brancos;;;4699;
+senador;1;3201308;#nulos;;;3800;
+senador;1;3201308;#comparecimento;;;37084;
+senador;1;3201407;_26300;José Carlos da Fonseca;ARENA;3088;
+senador;1;3201407;_26400;Dirceu Cardoso;MDB;3243;S
+senador;1;3201407;#brancos;;;633;
+senador;1;3201407;#nulos;;;369;
+senador;1;3201407;#comparecimento;;;7333;
+senador;1;3201506;_26300;José Carlos da Fonseca;ARENA;11716;
+senador;1;3201506;_26400;Dirceu Cardoso;MDB;14250;S
+senador;1;3201506;#brancos;;;1393;
+senador;1;3201506;#nulos;;;1044;
+senador;1;3201506;#comparecimento;;;28403;
+senador;1;3201605;_26300;José Carlos da Fonseca;ARENA;2607;
+senador;1;3201605;_26400;Dirceu Cardoso;MDB;1709;S
+senador;1;3201605;#brancos;;;681;
+senador;1;3201605;#nulos;;;365;
+senador;1;3201605;#comparecimento;;;5362;
+senador;1;3201704;_26300;José Carlos da Fonseca;ARENA;2194;
+senador;1;3201704;_26400;Dirceu Cardoso;MDB;1365;S
+senador;1;3201704;#brancos;;;359;
+senador;1;3201704;#nulos;;;156;
+senador;1;3201704;#comparecimento;;;4074;
+senador;1;3201803;_26300;José Carlos da Fonseca;ARENA;262;
+senador;1;3201803;_26400;Dirceu Cardoso;MDB;449;S
+senador;1;3201803;#brancos;;;53;
+senador;1;3201803;#nulos;;;43;
+senador;1;3201803;#comparecimento;;;807;
+senador;1;3201902;_26300;José Carlos da Fonseca;ARENA;3980;
+senador;1;3201902;_26400;Dirceu Cardoso;MDB;2304;S
+senador;1;3201902;#brancos;;;1023;
+senador;1;3201902;#nulos;;;520;
+senador;1;3201902;#comparecimento;;;7827;
+senador;1;3202009;_26300;José Carlos da Fonseca;ARENA;609;
+senador;1;3202009;_26400;Dirceu Cardoso;MDB;418;S
+senador;1;3202009;#brancos;;;82;
+senador;1;3202009;#nulos;;;51;
+senador;1;3202009;#comparecimento;;;1160;
+senador;1;3202108;_26300;José Carlos da Fonseca;ARENA;2532;
+senador;1;3202108;_26400;Dirceu Cardoso;MDB;2261;S
+senador;1;3202108;#brancos;;;587;
+senador;1;3202108;#nulos;;;327;
+senador;1;3202108;#comparecimento;;;5707;
+senador;1;3202207;_26300;José Carlos da Fonseca;ARENA;1126;
+senador;1;3202207;_26400;Dirceu Cardoso;MDB;1777;S
+senador;1;3202207;#brancos;;;203;
+senador;1;3202207;#nulos;;;102;
+senador;1;3202207;#comparecimento;;;3208;
+senador;1;3202306;_26300;José Carlos da Fonseca;ARENA;2039;
+senador;1;3202306;_26400;Dirceu Cardoso;MDB;2467;S
+senador;1;3202306;#brancos;;;443;
+senador;1;3202306;#nulos;;;301;
+senador;1;3202306;#comparecimento;;;5250;
+senador;1;3202405;_26300;José Carlos da Fonseca;ARENA;3763;
+senador;1;3202405;_26400;Dirceu Cardoso;MDB;3574;S
+senador;1;3202405;#brancos;;;894;
+senador;1;3202405;#nulos;;;464;
+senador;1;3202405;#comparecimento;;;8695;
+senador;1;3202504;_26300;José Carlos da Fonseca;ARENA;3114;
+senador;1;3202504;_26400;Dirceu Cardoso;MDB;2276;S
+senador;1;3202504;#brancos;;;782;
+senador;1;3202504;#nulos;;;351;
+senador;1;3202504;#comparecimento;;;6523;
+senador;1;3202603;_26300;José Carlos da Fonseca;ARENA;1743;
+senador;1;3202603;_26400;Dirceu Cardoso;MDB;605;S
+senador;1;3202603;#brancos;;;231;
+senador;1;3202603;#nulos;;;120;
+senador;1;3202603;#comparecimento;;;2699;
+senador;1;3202702;_26300;José Carlos da Fonseca;ARENA;2172;
+senador;1;3202702;_26400;Dirceu Cardoso;MDB;1189;S
+senador;1;3202702;#brancos;;;237;
+senador;1;3202702;#nulos;;;149;
+senador;1;3202702;#comparecimento;;;3747;
+senador;1;3202801;_26300;José Carlos da Fonseca;ARENA;3065;
+senador;1;3202801;_26400;Dirceu Cardoso;MDB;3007;S
+senador;1;3202801;#brancos;;;896;
+senador;1;3202801;#nulos;;;491;
+senador;1;3202801;#comparecimento;;;7459;
+senador;1;3202900;_26300;José Carlos da Fonseca;ARENA;1422;
+senador;1;3202900;_26400;Dirceu Cardoso;MDB;1176;S
+senador;1;3202900;#brancos;;;194;
+senador;1;3202900;#nulos;;;123;
+senador;1;3202900;#comparecimento;;;2915;
+senador;1;3203007;_26300;José Carlos da Fonseca;ARENA;3422;
+senador;1;3203007;_26400;Dirceu Cardoso;MDB;3103;S
+senador;1;3203007;#brancos;;;592;
+senador;1;3203007;#nulos;;;344;
+senador;1;3203007;#comparecimento;;;7461;
+senador;1;3203106;_26300;José Carlos da Fonseca;ARENA;1134;
+senador;1;3203106;_26400;Dirceu Cardoso;MDB;1287;S
+senador;1;3203106;#brancos;;;205;
+senador;1;3203106;#nulos;;;158;
+senador;1;3203106;#comparecimento;;;2784;
+senador;1;3203205;_26300;José Carlos da Fonseca;ARENA;6639;
+senador;1;3203205;_26400;Dirceu Cardoso;MDB;10618;S
+senador;1;3203205;#brancos;;;1882;
+senador;1;3203205;#nulos;;;882;
+senador;1;3203205;#comparecimento;;;20021;
+senador;1;3203304;_26300;José Carlos da Fonseca;ARENA;2121;
+senador;1;3203304;_26400;Dirceu Cardoso;MDB;599;S
+senador;1;3203304;#brancos;;;222;
+senador;1;3203304;#nulos;;;139;
+senador;1;3203304;#comparecimento;;;3081;
+senador;1;3203403;_26300;José Carlos da Fonseca;ARENA;2787;
+senador;1;3203403;_26400;Dirceu Cardoso;MDB;3523;S
+senador;1;3203403;#brancos;;;504;
+senador;1;3203403;#nulos;;;307;
+senador;1;3203403;#comparecimento;;;7121;
+senador;1;3203502;_26300;José Carlos da Fonseca;ARENA;1925;
+senador;1;3203502;_26400;Dirceu Cardoso;MDB;1238;S
+senador;1;3203502;#brancos;;;295;
+senador;1;3203502;#nulos;;;140;
+senador;1;3203502;#comparecimento;;;3598;
+senador;1;3203601;_26300;José Carlos da Fonseca;ARENA;1720;
+senador;1;3203601;_26400;Dirceu Cardoso;MDB;874;S
+senador;1;3203601;#brancos;;;449;
+senador;1;3203601;#nulos;;;245;
+senador;1;3203601;#comparecimento;;;3288;
+senador;1;3203700;_26300;José Carlos da Fonseca;ARENA;1907;
+senador;1;3203700;_26400;Dirceu Cardoso;MDB;1405;S
+senador;1;3203700;#brancos;;;282;
+senador;1;3203700;#nulos;;;213;
+senador;1;3203700;#comparecimento;;;3807;
+senador;1;3203809;_26300;José Carlos da Fonseca;ARENA;1790;
+senador;1;3203809;_26400;Dirceu Cardoso;MDB;2476;S
+senador;1;3203809;#brancos;;;259;
+senador;1;3203809;#nulos;;;194;
+senador;1;3203809;#comparecimento;;;4719;
+senador;1;3203908;_26300;José Carlos da Fonseca;ARENA;2950;
+senador;1;3203908;_26400;Dirceu Cardoso;MDB;3198;S
+senador;1;3203908;#brancos;;;581;
+senador;1;3203908;#nulos;;;437;
+senador;1;3203908;#comparecimento;;;7166;
+senador;1;3204005;_26300;José Carlos da Fonseca;ARENA;3598;
+senador;1;3204005;_26400;Dirceu Cardoso;MDB;1832;S
+senador;1;3204005;#brancos;;;471;
+senador;1;3204005;#nulos;;;242;
+senador;1;3204005;#comparecimento;;;6143;
+senador;1;3204104;_26300;José Carlos da Fonseca;ARENA;1690;
+senador;1;3204104;_26400;Dirceu Cardoso;MDB;2125;S
+senador;1;3204104;#brancos;;;473;
+senador;1;3204104;#nulos;;;215;
+senador;1;3204104;#comparecimento;;;4503;
+senador;1;3204203;_26300;José Carlos da Fonseca;ARENA;624;
+senador;1;3204203;_26400;Dirceu Cardoso;MDB;413;S
+senador;1;3204203;#brancos;;;176;
+senador;1;3204203;#nulos;;;83;
+senador;1;3204203;#comparecimento;;;1296;
+senador;1;3204302;_26300;José Carlos da Fonseca;ARENA;1214;
+senador;1;3204302;_26400;Dirceu Cardoso;MDB;964;S
+senador;1;3204302;#brancos;;;222;
+senador;1;3204302;#nulos;;;119;
+senador;1;3204302;#comparecimento;;;2519;
+senador;1;3204401;_26300;José Carlos da Fonseca;ARENA;1631;
+senador;1;3204401;_26400;Dirceu Cardoso;MDB;1384;S
+senador;1;3204401;#brancos;;;217;
+senador;1;3204401;#nulos;;;102;
+senador;1;3204401;#comparecimento;;;3334;
+senador;1;3204500;_26300;José Carlos da Fonseca;ARENA;1781;
+senador;1;3204500;_26400;Dirceu Cardoso;MDB;1933;S
+senador;1;3204500;#brancos;;;422;
+senador;1;3204500;#nulos;;;220;
+senador;1;3204500;#comparecimento;;;4356;
+senador;1;3204609;_26300;José Carlos da Fonseca;ARENA;3058;
+senador;1;3204609;_26400;Dirceu Cardoso;MDB;2459;S
+senador;1;3204609;#brancos;;;600;
+senador;1;3204609;#nulos;;;366;
+senador;1;3204609;#comparecimento;;;6483;
+senador;1;3204708;_26300;José Carlos da Fonseca;ARENA;2527;
+senador;1;3204708;_26400;Dirceu Cardoso;MDB;3503;S
+senador;1;3204708;#brancos;;;376;
+senador;1;3204708;#nulos;;;358;
+senador;1;3204708;#comparecimento;;;6764;
+senador;1;3204807;_26300;José Carlos da Fonseca;ARENA;1994;
+senador;1;3204807;_26400;Dirceu Cardoso;MDB;836;S
+senador;1;3204807;#brancos;;;191;
+senador;1;3204807;#nulos;;;118;
+senador;1;3204807;#comparecimento;;;3139;
+senador;1;3204906;_26300;José Carlos da Fonseca;ARENA;2877;
+senador;1;3204906;_26400;Dirceu Cardoso;MDB;4107;S
+senador;1;3204906;#brancos;;;1110;
+senador;1;3204906;#nulos;;;648;
+senador;1;3204906;#comparecimento;;;8742;
+senador;1;3205002;_26300;José Carlos da Fonseca;ARENA;2845;
+senador;1;3205002;_26400;Dirceu Cardoso;MDB;4125;S
+senador;1;3205002;#brancos;;;898;
+senador;1;3205002;#nulos;;;1190;
+senador;1;3205002;#comparecimento;;;9058;
+senador;1;3205101;_26300;José Carlos da Fonseca;ARENA;1239;
+senador;1;3205101;_26400;Dirceu Cardoso;MDB;1239;S
+senador;1;3205101;#brancos;;;424;
+senador;1;3205101;#nulos;;;329;
+senador;1;3205101;#comparecimento;;;3231;
+senador;1;3205200;_26300;José Carlos da Fonseca;ARENA;8276;
+senador;1;3205200;_26400;Dirceu Cardoso;MDB;20681;S
+senador;1;3205200;#brancos;;;2868;
+senador;1;3205200;#nulos;;;3127;
+senador;1;3205200;#comparecimento;;;34952;
+senador;1;3205309;_26300;José Carlos da Fonseca;ARENA;14752;
+senador;1;3205309;_26400;Dirceu Cardoso;MDB;36462;S
+senador;1;3205309;#brancos;;;4757;
+senador;1;3205309;#nulos;;;4385;
+senador;1;3205309;#comparecimento;;;60356;

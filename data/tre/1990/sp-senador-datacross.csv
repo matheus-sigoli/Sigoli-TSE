@@ -1,0 +1,3432 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+senador;1;3500105;_13800;Elias Jorge;PRP;80;
+senador;1;3500105;_26500;Joaquim Antonio Ferreira Neto;PDS;3714;
+senador;1;3500105;_26700;Eduardo Matarazzo Suplicy;PT;2515;S
+senador;1;3500105;_27800;João Orlando Duarte da Cunha;PMN;101;
+senador;1;3500105;_30900;André Franco Montoro;PSDB;1941;
+senador;1;3500105;_32100;Lúcia Rienzo Varella;PLH;107;
+senador;1;3500204;_13800;Elias Jorge;PRP;17;
+senador;1;3500204;_26500;Joaquim Antonio Ferreira Neto;PDS;348;
+senador;1;3500204;_26700;Eduardo Matarazzo Suplicy;PT;175;S
+senador;1;3500204;_27800;João Orlando Duarte da Cunha;PMN;11;
+senador;1;3500204;_30900;André Franco Montoro;PSDB;124;
+senador;1;3500204;_32100;Lúcia Rienzo Varella;PLH;18;
+senador;1;3500303;_13800;Elias Jorge;PRP;116;
+senador;1;3500303;_26500;Joaquim Antonio Ferreira Neto;PDS;2618;
+senador;1;3500303;_26700;Eduardo Matarazzo Suplicy;PT;1547;S
+senador;1;3500303;_27800;João Orlando Duarte da Cunha;PMN;219;
+senador;1;3500303;_30900;André Franco Montoro;PSDB;887;
+senador;1;3500303;_32100;Lúcia Rienzo Varella;PLH;78;
+senador;1;3500402;_13800;Elias Jorge;PRP;32;
+senador;1;3500402;_26500;Joaquim Antonio Ferreira Neto;PDS;721;
+senador;1;3500402;_26700;Eduardo Matarazzo Suplicy;PT;449;S
+senador;1;3500402;_27800;João Orlando Duarte da Cunha;PMN;23;
+senador;1;3500402;_30900;André Franco Montoro;PSDB;249;
+senador;1;3500402;_32100;Lúcia Rienzo Varella;PLH;25;
+senador;1;3500501;_13800;Elias Jorge;PRP;48;
+senador;1;3500501;_26500;Joaquim Antonio Ferreira Neto;PDS;1325;
+senador;1;3500501;_26700;Eduardo Matarazzo Suplicy;PT;924;S
+senador;1;3500501;_27800;João Orlando Duarte da Cunha;PMN;44;
+senador;1;3500501;_30900;André Franco Montoro;PSDB;535;
+senador;1;3500501;_32100;Lúcia Rienzo Varella;PLH;35;
+senador;1;3500550;_13800;Elias Jorge;PRP;19;
+senador;1;3500550;_26500;Joaquim Antonio Ferreira Neto;PDS;1048;
+senador;1;3500550;_26700;Eduardo Matarazzo Suplicy;PT;263;S
+senador;1;3500550;_27800;João Orlando Duarte da Cunha;PMN;15;
+senador;1;3500550;_30900;André Franco Montoro;PSDB;236;
+senador;1;3500550;_32100;Lúcia Rienzo Varella;PLH;17;
+senador;1;3500600;_13800;Elias Jorge;PRP;11;
+senador;1;3500600;_26500;Joaquim Antonio Ferreira Neto;PDS;538;
+senador;1;3500600;_26700;Eduardo Matarazzo Suplicy;PT;278;S
+senador;1;3500600;_27800;João Orlando Duarte da Cunha;PMN;10;
+senador;1;3500600;_30900;André Franco Montoro;PSDB;103;
+senador;1;3500600;_32100;Lúcia Rienzo Varella;PLH;7;
+senador;1;3500709;_13800;Elias Jorge;PRP;86;
+senador;1;3500709;_26500;Joaquim Antonio Ferreira Neto;PDS;2774;
+senador;1;3500709;_26700;Eduardo Matarazzo Suplicy;PT;2703;S
+senador;1;3500709;_27800;João Orlando Duarte da Cunha;PMN;144;
+senador;1;3500709;_30900;André Franco Montoro;PSDB;838;
+senador;1;3500709;_32100;Lúcia Rienzo Varella;PLH;96;
+senador;1;3500808;_13800;Elias Jorge;PRP;14;
+senador;1;3500808;_26500;Joaquim Antonio Ferreira Neto;PDS;485;
+senador;1;3500808;_26700;Eduardo Matarazzo Suplicy;PT;410;S
+senador;1;3500808;_27800;João Orlando Duarte da Cunha;PMN;13;
+senador;1;3500808;_30900;André Franco Montoro;PSDB;221;
+senador;1;3500808;_32100;Lúcia Rienzo Varella;PLH;16;
+senador;1;3500907;_13800;Elias Jorge;PRP;12;
+senador;1;3500907;_26500;Joaquim Antonio Ferreira Neto;PDS;281;
+senador;1;3500907;_26700;Eduardo Matarazzo Suplicy;PT;122;S
+senador;1;3500907;_27800;João Orlando Duarte da Cunha;PMN;13;
+senador;1;3500907;_30900;André Franco Montoro;PSDB;90;
+senador;1;3500907;_32100;Lúcia Rienzo Varella;PLH;15;
+senador;1;3501004;_13800;Elias Jorge;PRP;39;
+senador;1;3501004;_26500;Joaquim Antonio Ferreira Neto;PDS;1628;
+senador;1;3501004;_26700;Eduardo Matarazzo Suplicy;PT;1130;S
+senador;1;3501004;_27800;João Orlando Duarte da Cunha;PMN;172;
+senador;1;3501004;_30900;André Franco Montoro;PSDB;329;
+senador;1;3501004;_32100;Lúcia Rienzo Varella;PLH;57;
+senador;1;3501103;_13800;Elias Jorge;PRP;20;
+senador;1;3501103;_26500;Joaquim Antonio Ferreira Neto;PDS;1011;
+senador;1;3501103;_26700;Eduardo Matarazzo Suplicy;PT;230;S
+senador;1;3501103;_27800;João Orlando Duarte da Cunha;PMN;31;
+senador;1;3501103;_30900;André Franco Montoro;PSDB;152;
+senador;1;3501103;_32100;Lúcia Rienzo Varella;PLH;25;
+senador;1;3501202;_13800;Elias Jorge;PRP;8;
+senador;1;3501202;_26500;Joaquim Antonio Ferreira Neto;PDS;823;
+senador;1;3501202;_26700;Eduardo Matarazzo Suplicy;PT;202;S
+senador;1;3501202;_27800;João Orlando Duarte da Cunha;PMN;19;
+senador;1;3501202;_30900;André Franco Montoro;PSDB;158;
+senador;1;3501202;_32100;Lúcia Rienzo Varella;PLH;14;
+senador;1;3501301;_13800;Elias Jorge;PRP;51;
+senador;1;3501301;_26500;Joaquim Antonio Ferreira Neto;PDS;1774;
+senador;1;3501301;_26700;Eduardo Matarazzo Suplicy;PT;1144;S
+senador;1;3501301;_27800;João Orlando Duarte da Cunha;PMN;38;
+senador;1;3501301;_30900;André Franco Montoro;PSDB;664;
+senador;1;3501301;_32100;Lúcia Rienzo Varella;PLH;52;
+senador;1;3501400;_13800;Elias Jorge;PRP;14;
+senador;1;3501400;_26500;Joaquim Antonio Ferreira Neto;PDS;332;
+senador;1;3501400;_26700;Eduardo Matarazzo Suplicy;PT;90;S
+senador;1;3501400;_27800;João Orlando Duarte da Cunha;PMN;16;
+senador;1;3501400;_30900;André Franco Montoro;PSDB;75;
+senador;1;3501400;_32100;Lúcia Rienzo Varella;PLH;15;
+senador;1;3501509;_13800;Elias Jorge;PRP;17;
+senador;1;3501509;_26500;Joaquim Antonio Ferreira Neto;PDS;299;
+senador;1;3501509;_26700;Eduardo Matarazzo Suplicy;PT;96;S
+senador;1;3501509;_27800;João Orlando Duarte da Cunha;PMN;18;
+senador;1;3501509;_30900;André Franco Montoro;PSDB;230;
+senador;1;3501509;_32100;Lúcia Rienzo Varella;PLH;20;
+senador;1;3501608;_13800;Elias Jorge;PRP;579;
+senador;1;3501608;_26500;Joaquim Antonio Ferreira Neto;PDS;18626;
+senador;1;3501608;_26700;Eduardo Matarazzo Suplicy;PT;19372;S
+senador;1;3501608;_27800;João Orlando Duarte da Cunha;PMN;656;
+senador;1;3501608;_30900;André Franco Montoro;PSDB;5958;
+senador;1;3501608;_32100;Lúcia Rienzo Varella;PLH;436;
+senador;1;3501707;_13800;Elias Jorge;PRP;57;
+senador;1;3501707;_26500;Joaquim Antonio Ferreira Neto;PDS;1065;
+senador;1;3501707;_26700;Eduardo Matarazzo Suplicy;PT;1028;S
+senador;1;3501707;_27800;João Orlando Duarte da Cunha;PMN;92;
+senador;1;3501707;_30900;André Franco Montoro;PSDB;541;
+senador;1;3501707;_32100;Lúcia Rienzo Varella;PLH;78;
+senador;1;3501806;_13800;Elias Jorge;PRP;21;
+senador;1;3501806;_26500;Joaquim Antonio Ferreira Neto;PDS;1041;
+senador;1;3501806;_26700;Eduardo Matarazzo Suplicy;PT;199;S
+senador;1;3501806;_27800;João Orlando Duarte da Cunha;PMN;15;
+senador;1;3501806;_30900;André Franco Montoro;PSDB;146;
+senador;1;3501806;_32100;Lúcia Rienzo Varella;PLH;21;
+senador;1;3501905;_13800;Elias Jorge;PRP;142;
+senador;1;3501905;_26500;Joaquim Antonio Ferreira Neto;PDS;6122;
+senador;1;3501905;_26700;Eduardo Matarazzo Suplicy;PT;4359;S
+senador;1;3501905;_27800;João Orlando Duarte da Cunha;PMN;222;
+senador;1;3501905;_30900;André Franco Montoro;PSDB;1559;
+senador;1;3501905;_32100;Lúcia Rienzo Varella;PLH;150;
+senador;1;3502002;_13800;Elias Jorge;PRP;8;
+senador;1;3502002;_26500;Joaquim Antonio Ferreira Neto;PDS;588;
+senador;1;3502002;_26700;Eduardo Matarazzo Suplicy;PT;175;S
+senador;1;3502002;_27800;João Orlando Duarte da Cunha;PMN;13;
+senador;1;3502002;_30900;André Franco Montoro;PSDB;108;
+senador;1;3502002;_32100;Lúcia Rienzo Varella;PLH;8;
+senador;1;3502101;_13800;Elias Jorge;PRP;183;
+senador;1;3502101;_26500;Joaquim Antonio Ferreira Neto;PDS;4549;
+senador;1;3502101;_26700;Eduardo Matarazzo Suplicy;PT;4593;S
+senador;1;3502101;_27800;João Orlando Duarte da Cunha;PMN;235;
+senador;1;3502101;_30900;André Franco Montoro;PSDB;2403;
+senador;1;3502101;_32100;Lúcia Rienzo Varella;PLH;231;
+senador;1;3502200;_13800;Elias Jorge;PRP;85;
+senador;1;3502200;_26500;Joaquim Antonio Ferreira Neto;PDS;1986;
+senador;1;3502200;_26700;Eduardo Matarazzo Suplicy;PT;1967;S
+senador;1;3502200;_27800;João Orlando Duarte da Cunha;PMN;84;
+senador;1;3502200;_30900;André Franco Montoro;PSDB;849;
+senador;1;3502200;_32100;Lúcia Rienzo Varella;PLH;76;
+senador;1;3502309;_13800;Elias Jorge;PRP;14;
+senador;1;3502309;_26500;Joaquim Antonio Ferreira Neto;PDS;491;
+senador;1;3502309;_26700;Eduardo Matarazzo Suplicy;PT;210;S
+senador;1;3502309;_27800;João Orlando Duarte da Cunha;PMN;32;
+senador;1;3502309;_30900;André Franco Montoro;PSDB;203;
+senador;1;3502309;_32100;Lúcia Rienzo Varella;PLH;21;
+senador;1;3502408;_13800;Elias Jorge;PRP;3;
+senador;1;3502408;_26500;Joaquim Antonio Ferreira Neto;PDS;407;
+senador;1;3502408;_26700;Eduardo Matarazzo Suplicy;PT;180;S
+senador;1;3502408;_27800;João Orlando Duarte da Cunha;PMN;16;
+senador;1;3502408;_30900;André Franco Montoro;PSDB;92;
+senador;1;3502408;_32100;Lúcia Rienzo Varella;PLH;9;
+senador;1;3502507;_13800;Elias Jorge;PRP;111;
+senador;1;3502507;_26500;Joaquim Antonio Ferreira Neto;PDS;4809;
+senador;1;3502507;_26700;Eduardo Matarazzo Suplicy;PT;4548;S
+senador;1;3502507;_27800;João Orlando Duarte da Cunha;PMN;160;
+senador;1;3502507;_30900;André Franco Montoro;PSDB;2239;
+senador;1;3502507;_32100;Lúcia Rienzo Varella;PLH;130;
+senador;1;3502606;_13800;Elias Jorge;PRP;16;
+senador;1;3502606;_26500;Joaquim Antonio Ferreira Neto;PDS;675;
+senador;1;3502606;_26700;Eduardo Matarazzo Suplicy;PT;283;S
+senador;1;3502606;_27800;João Orlando Duarte da Cunha;PMN;26;
+senador;1;3502606;_30900;André Franco Montoro;PSDB;211;
+senador;1;3502606;_32100;Lúcia Rienzo Varella;PLH;25;
+senador;1;3502705;_13800;Elias Jorge;PRP;192;
+senador;1;3502705;_26500;Joaquim Antonio Ferreira Neto;PDS;2786;
+senador;1;3502705;_26700;Eduardo Matarazzo Suplicy;PT;1190;S
+senador;1;3502705;_27800;João Orlando Duarte da Cunha;PMN;411;
+senador;1;3502705;_30900;André Franco Montoro;PSDB;917;
+senador;1;3502705;_32100;Lúcia Rienzo Varella;PLH;136;
+senador;1;3502804;_13800;Elias Jorge;PRP;391;
+senador;1;3502804;_26500;Joaquim Antonio Ferreira Neto;PDS;18182;
+senador;1;3502804;_26700;Eduardo Matarazzo Suplicy;PT;16144;S
+senador;1;3502804;_27800;João Orlando Duarte da Cunha;PMN;546;
+senador;1;3502804;_30900;André Franco Montoro;PSDB;7591;
+senador;1;3502804;_32100;Lúcia Rienzo Varella;PLH;571;
+senador;1;3502903;_13800;Elias Jorge;PRP;43;
+senador;1;3502903;_26500;Joaquim Antonio Ferreira Neto;PDS;1844;
+senador;1;3502903;_26700;Eduardo Matarazzo Suplicy;PT;1123;S
+senador;1;3502903;_27800;João Orlando Duarte da Cunha;PMN;46;
+senador;1;3502903;_30900;André Franco Montoro;PSDB;383;
+senador;1;3502903;_32100;Lúcia Rienzo Varella;PLH;46;
+senador;1;3503000;_13800;Elias Jorge;PRP;22;
+senador;1;3503000;_26500;Joaquim Antonio Ferreira Neto;PDS;171;
+senador;1;3503000;_26700;Eduardo Matarazzo Suplicy;PT;196;S
+senador;1;3503000;_27800;João Orlando Duarte da Cunha;PMN;49;
+senador;1;3503000;_30900;André Franco Montoro;PSDB;122;
+senador;1;3503000;_32100;Lúcia Rienzo Varella;PLH;24;
+senador;1;3503109;_13800;Elias Jorge;PRP;21;
+senador;1;3503109;_26500;Joaquim Antonio Ferreira Neto;PDS;585;
+senador;1;3503109;_26700;Eduardo Matarazzo Suplicy;PT;229;S
+senador;1;3503109;_27800;João Orlando Duarte da Cunha;PMN;43;
+senador;1;3503109;_30900;André Franco Montoro;PSDB;181;
+senador;1;3503109;_32100;Lúcia Rienzo Varella;PLH;30;
+senador;1;3503208;_13800;Elias Jorge;PRP;405;
+senador;1;3503208;_26500;Joaquim Antonio Ferreira Neto;PDS;13121;
+senador;1;3503208;_26700;Eduardo Matarazzo Suplicy;PT;21326;S
+senador;1;3503208;_27800;João Orlando Duarte da Cunha;PMN;757;
+senador;1;3503208;_30900;André Franco Montoro;PSDB;9008;
+senador;1;3503208;_32100;Lúcia Rienzo Varella;PLH;463;
+senador;1;3503307;_13800;Elias Jorge;PRP;151;
+senador;1;3503307;_26500;Joaquim Antonio Ferreira Neto;PDS;12332;
+senador;1;3503307;_26700;Eduardo Matarazzo Suplicy;PT;7235;S
+senador;1;3503307;_27800;João Orlando Duarte da Cunha;PMN;177;
+senador;1;3503307;_30900;André Franco Montoro;PSDB;1775;
+senador;1;3503307;_32100;Lúcia Rienzo Varella;PLH;172;
+senador;1;3503406;_13800;Elias Jorge;PRP;22;
+senador;1;3503406;_26500;Joaquim Antonio Ferreira Neto;PDS;1182;
+senador;1;3503406;_26700;Eduardo Matarazzo Suplicy;PT;379;S
+senador;1;3503406;_27800;João Orlando Duarte da Cunha;PMN;24;
+senador;1;3503406;_30900;André Franco Montoro;PSDB;155;
+senador;1;3503406;_32100;Lúcia Rienzo Varella;PLH;29;
+senador;1;3503505;_13800;Elias Jorge;PRP;19;
+senador;1;3503505;_26500;Joaquim Antonio Ferreira Neto;PDS;271;
+senador;1;3503505;_26700;Eduardo Matarazzo Suplicy;PT;188;S
+senador;1;3503505;_27800;João Orlando Duarte da Cunha;PMN;23;
+senador;1;3503505;_30900;André Franco Montoro;PSDB;137;
+senador;1;3503505;_32100;Lúcia Rienzo Varella;PLH;14;
+senador;1;3503604;_13800;Elias Jorge;PRP;47;
+senador;1;3503604;_26500;Joaquim Antonio Ferreira Neto;PDS;623;
+senador;1;3503604;_26700;Eduardo Matarazzo Suplicy;PT;386;S
+senador;1;3503604;_27800;João Orlando Duarte da Cunha;PMN;42;
+senador;1;3503604;_30900;André Franco Montoro;PSDB;228;
+senador;1;3503604;_32100;Lúcia Rienzo Varella;PLH;39;
+senador;1;3503703;_13800;Elias Jorge;PRP;17;
+senador;1;3503703;_26500;Joaquim Antonio Ferreira Neto;PDS;648;
+senador;1;3503703;_26700;Eduardo Matarazzo Suplicy;PT;255;S
+senador;1;3503703;_27800;João Orlando Duarte da Cunha;PMN;52;
+senador;1;3503703;_30900;André Franco Montoro;PSDB;210;
+senador;1;3503703;_32100;Lúcia Rienzo Varella;PLH;21;
+senador;1;3503802;_13800;Elias Jorge;PRP;135;
+senador;1;3503802;_26500;Joaquim Antonio Ferreira Neto;PDS;2995;
+senador;1;3503802;_26700;Eduardo Matarazzo Suplicy;PT;1464;S
+senador;1;3503802;_27800;João Orlando Duarte da Cunha;PMN;119;
+senador;1;3503802;_30900;André Franco Montoro;PSDB;714;
+senador;1;3503802;_32100;Lúcia Rienzo Varella;PLH;105;
+senador;1;3503901;_13800;Elias Jorge;PRP;140;
+senador;1;3503901;_26500;Joaquim Antonio Ferreira Neto;PDS;4844;
+senador;1;3503901;_26700;Eduardo Matarazzo Suplicy;PT;4134;S
+senador;1;3503901;_27800;João Orlando Duarte da Cunha;PMN;170;
+senador;1;3503901;_30900;André Franco Montoro;PSDB;898;
+senador;1;3503901;_32100;Lúcia Rienzo Varella;PLH;163;
+senador;1;3504008;_13800;Elias Jorge;PRP;227;
+senador;1;3504008;_26500;Joaquim Antonio Ferreira Neto;PDS;7634;
+senador;1;3504008;_26700;Eduardo Matarazzo Suplicy;PT;9025;S
+senador;1;3504008;_27800;João Orlando Duarte da Cunha;PMN;316;
+senador;1;3504008;_30900;André Franco Montoro;PSDB;4453;
+senador;1;3504008;_32100;Lúcia Rienzo Varella;PLH;292;
+senador;1;3504107;_13800;Elias Jorge;PRP;244;
+senador;1;3504107;_26500;Joaquim Antonio Ferreira Neto;PDS;10178;
+senador;1;3504107;_26700;Eduardo Matarazzo Suplicy;PT;8155;S
+senador;1;3504107;_27800;João Orlando Duarte da Cunha;PMN;321;
+senador;1;3504107;_30900;André Franco Montoro;PSDB;2004;
+senador;1;3504107;_32100;Lúcia Rienzo Varella;PLH;265;
+senador;1;3504206;_13800;Elias Jorge;PRP;43;
+senador;1;3504206;_26500;Joaquim Antonio Ferreira Neto;PDS;2368;
+senador;1;3504206;_26700;Eduardo Matarazzo Suplicy;PT;627;S
+senador;1;3504206;_27800;João Orlando Duarte da Cunha;PMN;44;
+senador;1;3504206;_30900;André Franco Montoro;PSDB;658;
+senador;1;3504206;_32100;Lúcia Rienzo Varella;PLH;38;
+senador;1;3504305;_13800;Elias Jorge;PRP;25;
+senador;1;3504305;_26500;Joaquim Antonio Ferreira Neto;PDS;391;
+senador;1;3504305;_26700;Eduardo Matarazzo Suplicy;PT;247;S
+senador;1;3504305;_27800;João Orlando Duarte da Cunha;PMN;19;
+senador;1;3504305;_30900;André Franco Montoro;PSDB;264;
+senador;1;3504305;_32100;Lúcia Rienzo Varella;PLH;24;
+senador;1;3504404;_13800;Elias Jorge;PRP;32;
+senador;1;3504404;_26500;Joaquim Antonio Ferreira Neto;PDS;1229;
+senador;1;3504404;_26700;Eduardo Matarazzo Suplicy;PT;508;S
+senador;1;3504404;_27800;João Orlando Duarte da Cunha;PMN;24;
+senador;1;3504404;_30900;André Franco Montoro;PSDB;198;
+senador;1;3504404;_32100;Lúcia Rienzo Varella;PLH;30;
+senador;1;3504503;_13800;Elias Jorge;PRP;245;
+senador;1;3504503;_26500;Joaquim Antonio Ferreira Neto;PDS;6678;
+senador;1;3504503;_26700;Eduardo Matarazzo Suplicy;PT;4851;S
+senador;1;3504503;_27800;João Orlando Duarte da Cunha;PMN;235;
+senador;1;3504503;_30900;André Franco Montoro;PSDB;2654;
+senador;1;3504503;_32100;Lúcia Rienzo Varella;PLH;148;
+senador;1;3504602;_13800;Elias Jorge;PRP;15;
+senador;1;3504602;_26500;Joaquim Antonio Ferreira Neto;PDS;883;
+senador;1;3504602;_26700;Eduardo Matarazzo Suplicy;PT;407;S
+senador;1;3504602;_27800;João Orlando Duarte da Cunha;PMN;18;
+senador;1;3504602;_30900;André Franco Montoro;PSDB;231;
+senador;1;3504602;_32100;Lúcia Rienzo Varella;PLH;15;
+senador;1;3504701;_13800;Elias Jorge;PRP;5;
+senador;1;3504701;_26500;Joaquim Antonio Ferreira Neto;PDS;145;
+senador;1;3504701;_26700;Eduardo Matarazzo Suplicy;PT;35;S
+senador;1;3504701;_27800;João Orlando Duarte da Cunha;PMN;4;
+senador;1;3504701;_30900;André Franco Montoro;PSDB;49;
+senador;1;3504701;_32100;Lúcia Rienzo Varella;PLH;13;
+senador;1;3504800;_13800;Elias Jorge;PRP;21;
+senador;1;3504800;_26500;Joaquim Antonio Ferreira Neto;PDS;954;
+senador;1;3504800;_26700;Eduardo Matarazzo Suplicy;PT;402;S
+senador;1;3504800;_27800;João Orlando Duarte da Cunha;PMN;10;
+senador;1;3504800;_30900;André Franco Montoro;PSDB;318;
+senador;1;3504800;_32100;Lúcia Rienzo Varella;PLH;23;
+senador;1;3504909;_13800;Elias Jorge;PRP;82;
+senador;1;3504909;_26500;Joaquim Antonio Ferreira Neto;PDS;1689;
+senador;1;3504909;_26700;Eduardo Matarazzo Suplicy;PT;548;S
+senador;1;3504909;_27800;João Orlando Duarte da Cunha;PMN;97;
+senador;1;3504909;_30900;André Franco Montoro;PSDB;867;
+senador;1;3504909;_32100;Lúcia Rienzo Varella;PLH;65;
+senador;1;3505005;_13800;Elias Jorge;PRP;15;
+senador;1;3505005;_26500;Joaquim Antonio Ferreira Neto;PDS;351;
+senador;1;3505005;_26700;Eduardo Matarazzo Suplicy;PT;79;S
+senador;1;3505005;_27800;João Orlando Duarte da Cunha;PMN;4;
+senador;1;3505005;_30900;André Franco Montoro;PSDB;211;
+senador;1;3505005;_32100;Lúcia Rienzo Varella;PLH;9;
+senador;1;3505104;_13800;Elias Jorge;PRP;25;
+senador;1;3505104;_26500;Joaquim Antonio Ferreira Neto;PDS;793;
+senador;1;3505104;_26700;Eduardo Matarazzo Suplicy;PT;242;S
+senador;1;3505104;_27800;João Orlando Duarte da Cunha;PMN;28;
+senador;1;3505104;_30900;André Franco Montoro;PSDB;228;
+senador;1;3505104;_32100;Lúcia Rienzo Varella;PLH;25;
+senador;1;3505203;_13800;Elias Jorge;PRP;152;
+senador;1;3505203;_26500;Joaquim Antonio Ferreira Neto;PDS;3206;
+senador;1;3505203;_26700;Eduardo Matarazzo Suplicy;PT;2045;S
+senador;1;3505203;_27800;João Orlando Duarte da Cunha;PMN;58;
+senador;1;3505203;_30900;André Franco Montoro;PSDB;763;
+senador;1;3505203;_32100;Lúcia Rienzo Varella;PLH;69;
+senador;1;3505302;_13800;Elias Jorge;PRP;102;
+senador;1;3505302;_26500;Joaquim Antonio Ferreira Neto;PDS;3727;
+senador;1;3505302;_26700;Eduardo Matarazzo Suplicy;PT;3329;S
+senador;1;3505302;_27800;João Orlando Duarte da Cunha;PMN;130;
+senador;1;3505302;_30900;André Franco Montoro;PSDB;1046;
+senador;1;3505302;_32100;Lúcia Rienzo Varella;PLH;123;
+senador;1;3505401;_13800;Elias Jorge;PRP;38;
+senador;1;3505401;_26500;Joaquim Antonio Ferreira Neto;PDS;362;
+senador;1;3505401;_26700;Eduardo Matarazzo Suplicy;PT;247;S
+senador;1;3505401;_27800;João Orlando Duarte da Cunha;PMN;25;
+senador;1;3505401;_30900;André Franco Montoro;PSDB;68;
+senador;1;3505401;_32100;Lúcia Rienzo Varella;PLH;31;
+senador;1;3505500;_13800;Elias Jorge;PRP;211;
+senador;1;3505500;_26500;Joaquim Antonio Ferreira Neto;PDS;9375;
+senador;1;3505500;_26700;Eduardo Matarazzo Suplicy;PT;8622;S
+senador;1;3505500;_27800;João Orlando Duarte da Cunha;PMN;700;
+senador;1;3505500;_30900;André Franco Montoro;PSDB;4135;
+senador;1;3505500;_32100;Lúcia Rienzo Varella;PLH;316;
+senador;1;3505609;_13800;Elias Jorge;PRP;61;
+senador;1;3505609;_26500;Joaquim Antonio Ferreira Neto;PDS;1151;
+senador;1;3505609;_26700;Eduardo Matarazzo Suplicy;PT;648;S
+senador;1;3505609;_27800;João Orlando Duarte da Cunha;PMN;339;
+senador;1;3505609;_30900;André Franco Montoro;PSDB;895;
+senador;1;3505609;_32100;Lúcia Rienzo Varella;PLH;66;
+senador;1;3505708;_13800;Elias Jorge;PRP;706;
+senador;1;3505708;_26500;Joaquim Antonio Ferreira Neto;PDS;14623;
+senador;1;3505708;_26700;Eduardo Matarazzo Suplicy;PT;15618;S
+senador;1;3505708;_27800;João Orlando Duarte da Cunha;PMN;649;
+senador;1;3505708;_30900;André Franco Montoro;PSDB;4095;
+senador;1;3505708;_32100;Lúcia Rienzo Varella;PLH;498;
+senador;1;3505807;_13800;Elias Jorge;PRP;50;
+senador;1;3505807;_26500;Joaquim Antonio Ferreira Neto;PDS;1326;
+senador;1;3505807;_26700;Eduardo Matarazzo Suplicy;PT;862;S
+senador;1;3505807;_27800;João Orlando Duarte da Cunha;PMN;80;
+senador;1;3505807;_30900;André Franco Montoro;PSDB;1113;
+senador;1;3505807;_32100;Lúcia Rienzo Varella;PLH;85;
+senador;1;3505906;_13800;Elias Jorge;PRP;125;
+senador;1;3505906;_26500;Joaquim Antonio Ferreira Neto;PDS;5586;
+senador;1;3505906;_26700;Eduardo Matarazzo Suplicy;PT;3171;S
+senador;1;3505906;_27800;João Orlando Duarte da Cunha;PMN;517;
+senador;1;3505906;_30900;André Franco Montoro;PSDB;1472;
+senador;1;3505906;_32100;Lúcia Rienzo Varella;PLH;136;
+senador;1;3506003;_13800;Elias Jorge;PRP;492;
+senador;1;3506003;_26500;Joaquim Antonio Ferreira Neto;PDS;20655;
+senador;1;3506003;_26700;Eduardo Matarazzo Suplicy;PT;33102;S
+senador;1;3506003;_27800;João Orlando Duarte da Cunha;PMN;781;
+senador;1;3506003;_30900;André Franco Montoro;PSDB;12637;
+senador;1;3506003;_32100;Lúcia Rienzo Varella;PLH;699;
+senador;1;3506102;_13800;Elias Jorge;PRP;214;
+senador;1;3506102;_26500;Joaquim Antonio Ferreira Neto;PDS;6458;
+senador;1;3506102;_26700;Eduardo Matarazzo Suplicy;PT;4916;S
+senador;1;3506102;_27800;João Orlando Duarte da Cunha;PMN;636;
+senador;1;3506102;_30900;André Franco Montoro;PSDB;1795;
+senador;1;3506102;_32100;Lúcia Rienzo Varella;PLH;224;
+senador;1;3506201;_13800;Elias Jorge;PRP;10;
+senador;1;3506201;_26500;Joaquim Antonio Ferreira Neto;PDS;327;
+senador;1;3506201;_26700;Eduardo Matarazzo Suplicy;PT;122;S
+senador;1;3506201;_27800;João Orlando Duarte da Cunha;PMN;4;
+senador;1;3506201;_30900;André Franco Montoro;PSDB;56;
+senador;1;3506201;_32100;Lúcia Rienzo Varella;PLH;17;
+senador;1;3506300;_13800;Elias Jorge;PRP;39;
+senador;1;3506300;_26500;Joaquim Antonio Ferreira Neto;PDS;855;
+senador;1;3506300;_26700;Eduardo Matarazzo Suplicy;PT;739;S
+senador;1;3506300;_27800;João Orlando Duarte da Cunha;PMN;52;
+senador;1;3506300;_30900;André Franco Montoro;PSDB;490;
+senador;1;3506300;_32100;Lúcia Rienzo Varella;PLH;41;
+senador;1;3506409;_13800;Elias Jorge;PRP;14;
+senador;1;3506409;_26500;Joaquim Antonio Ferreira Neto;PDS;917;
+senador;1;3506409;_26700;Eduardo Matarazzo Suplicy;PT;345;S
+senador;1;3506409;_27800;João Orlando Duarte da Cunha;PMN;11;
+senador;1;3506409;_30900;André Franco Montoro;PSDB;203;
+senador;1;3506409;_32100;Lúcia Rienzo Varella;PLH;19;
+senador;1;3506508;_13800;Elias Jorge;PRP;171;
+senador;1;3506508;_26500;Joaquim Antonio Ferreira Neto;PDS;10522;
+senador;1;3506508;_26700;Eduardo Matarazzo Suplicy;PT;5689;S
+senador;1;3506508;_27800;João Orlando Duarte da Cunha;PMN;163;
+senador;1;3506508;_30900;André Franco Montoro;PSDB;2503;
+senador;1;3506508;_32100;Lúcia Rienzo Varella;PLH;177;
+senador;1;3506607;_13800;Elias Jorge;PRP;62;
+senador;1;3506607;_26500;Joaquim Antonio Ferreira Neto;PDS;2340;
+senador;1;3506607;_26700;Eduardo Matarazzo Suplicy;PT;1411;S
+senador;1;3506607;_27800;João Orlando Duarte da Cunha;PMN;59;
+senador;1;3506607;_30900;André Franco Montoro;PSDB;553;
+senador;1;3506607;_32100;Lúcia Rienzo Varella;PLH;73;
+senador;1;3506706;_13800;Elias Jorge;PRP;66;
+senador;1;3506706;_26500;Joaquim Antonio Ferreira Neto;PDS;1255;
+senador;1;3506706;_26700;Eduardo Matarazzo Suplicy;PT;429;S
+senador;1;3506706;_27800;João Orlando Duarte da Cunha;PMN;72;
+senador;1;3506706;_30900;André Franco Montoro;PSDB;397;
+senador;1;3506706;_32100;Lúcia Rienzo Varella;PLH;45;
+senador;1;3506805;_13800;Elias Jorge;PRP;23;
+senador;1;3506805;_26500;Joaquim Antonio Ferreira Neto;PDS;635;
+senador;1;3506805;_26700;Eduardo Matarazzo Suplicy;PT;615;S
+senador;1;3506805;_27800;João Orlando Duarte da Cunha;PMN;31;
+senador;1;3506805;_30900;André Franco Montoro;PSDB;233;
+senador;1;3506805;_32100;Lúcia Rienzo Varella;PLH;28;
+senador;1;3506904;_13800;Elias Jorge;PRP;25;
+senador;1;3506904;_26500;Joaquim Antonio Ferreira Neto;PDS;738;
+senador;1;3506904;_26700;Eduardo Matarazzo Suplicy;PT;246;S
+senador;1;3506904;_27800;João Orlando Duarte da Cunha;PMN;21;
+senador;1;3506904;_30900;André Franco Montoro;PSDB;112;
+senador;1;3506904;_32100;Lúcia Rienzo Varella;PLH;19;
+senador;1;3507001;_13800;Elias Jorge;PRP;78;
+senador;1;3507001;_26500;Joaquim Antonio Ferreira Neto;PDS;2519;
+senador;1;3507001;_26700;Eduardo Matarazzo Suplicy;PT;1503;S
+senador;1;3507001;_27800;João Orlando Duarte da Cunha;PMN;78;
+senador;1;3507001;_30900;André Franco Montoro;PSDB;517;
+senador;1;3507001;_32100;Lúcia Rienzo Varella;PLH;73;
+senador;1;3507100;_13800;Elias Jorge;PRP;30;
+senador;1;3507100;_26500;Joaquim Antonio Ferreira Neto;PDS;1577;
+senador;1;3507100;_26700;Eduardo Matarazzo Suplicy;PT;954;S
+senador;1;3507100;_27800;João Orlando Duarte da Cunha;PMN;44;
+senador;1;3507100;_30900;André Franco Montoro;PSDB;268;
+senador;1;3507100;_32100;Lúcia Rienzo Varella;PLH;44;
+senador;1;3507209;_13800;Elias Jorge;PRP;11;
+senador;1;3507209;_26500;Joaquim Antonio Ferreira Neto;PDS;135;
+senador;1;3507209;_27800;João Orlando Duarte da Cunha;PMN;11;
+senador;1;3507209;_30900;André Franco Montoro;PSDB;41;
+senador;1;3507209;_32100;Lúcia Rienzo Varella;PLH;6;
+senador;1;3507308;_13800;Elias Jorge;PRP;25;
+senador;1;3507308;_26500;Joaquim Antonio Ferreira Neto;PDS;593;
+senador;1;3507308;_26700;Eduardo Matarazzo Suplicy;PT;201;S
+senador;1;3507308;_27800;João Orlando Duarte da Cunha;PMN;16;
+senador;1;3507308;_30900;André Franco Montoro;PSDB;178;
+senador;1;3507308;_32100;Lúcia Rienzo Varella;PLH;15;
+senador;1;3507407;_13800;Elias Jorge;PRP;50;
+senador;1;3507407;_26500;Joaquim Antonio Ferreira Neto;PDS;1233;
+senador;1;3507407;_26700;Eduardo Matarazzo Suplicy;PT;545;S
+senador;1;3507407;_27800;João Orlando Duarte da Cunha;PMN;77;
+senador;1;3507407;_30900;André Franco Montoro;PSDB;273;
+senador;1;3507407;_32100;Lúcia Rienzo Varella;PLH;42;
+senador;1;3507506;_13800;Elias Jorge;PRP;240;
+senador;1;3507506;_26500;Joaquim Antonio Ferreira Neto;PDS;7273;
+senador;1;3507506;_26700;Eduardo Matarazzo Suplicy;PT;13495;S
+senador;1;3507506;_27800;João Orlando Duarte da Cunha;PMN;288;
+senador;1;3507506;_30900;André Franco Montoro;PSDB;5821;
+senador;1;3507506;_32100;Lúcia Rienzo Varella;PLH;213;
+senador;1;3507605;_13800;Elias Jorge;PRP;496;
+senador;1;3507605;_26500;Joaquim Antonio Ferreira Neto;PDS;12435;
+senador;1;3507605;_26700;Eduardo Matarazzo Suplicy;PT;12075;S
+senador;1;3507605;_27800;João Orlando Duarte da Cunha;PMN;488;
+senador;1;3507605;_30900;André Franco Montoro;PSDB;3585;
+senador;1;3507605;_32100;Lúcia Rienzo Varella;PLH;391;
+senador;1;3507704;_13800;Elias Jorge;PRP;9;
+senador;1;3507704;_26500;Joaquim Antonio Ferreira Neto;PDS;923;
+senador;1;3507704;_26700;Eduardo Matarazzo Suplicy;PT;182;S
+senador;1;3507704;_27800;João Orlando Duarte da Cunha;PMN;16;
+senador;1;3507704;_30900;André Franco Montoro;PSDB;280;
+senador;1;3507704;_32100;Lúcia Rienzo Varella;PLH;16;
+senador;1;3507803;_13800;Elias Jorge;PRP;46;
+senador;1;3507803;_26500;Joaquim Antonio Ferreira Neto;PDS;1677;
+senador;1;3507803;_26700;Eduardo Matarazzo Suplicy;PT;913;S
+senador;1;3507803;_27800;João Orlando Duarte da Cunha;PMN;256;
+senador;1;3507803;_30900;André Franco Montoro;PSDB;394;
+senador;1;3507803;_32100;Lúcia Rienzo Varella;PLH;53;
+senador;1;3507902;_13800;Elias Jorge;PRP;39;
+senador;1;3507902;_26500;Joaquim Antonio Ferreira Neto;PDS;1914;
+senador;1;3507902;_26700;Eduardo Matarazzo Suplicy;PT;761;S
+senador;1;3507902;_27800;João Orlando Duarte da Cunha;PMN;67;
+senador;1;3507902;_30900;André Franco Montoro;PSDB;404;
+senador;1;3507902;_32100;Lúcia Rienzo Varella;PLH;45;
+senador;1;3508009;_13800;Elias Jorge;PRP;32;
+senador;1;3508009;_26500;Joaquim Antonio Ferreira Neto;PDS;2115;
+senador;1;3508009;_26700;Eduardo Matarazzo Suplicy;PT;701;S
+senador;1;3508009;_27800;João Orlando Duarte da Cunha;PMN;52;
+senador;1;3508009;_30900;André Franco Montoro;PSDB;263;
+senador;1;3508009;_32100;Lúcia Rienzo Varella;PLH;29;
+senador;1;3508108;_13800;Elias Jorge;PRP;30;
+senador;1;3508108;_26500;Joaquim Antonio Ferreira Neto;PDS;2029;
+senador;1;3508108;_26700;Eduardo Matarazzo Suplicy;PT;579;S
+senador;1;3508108;_27800;João Orlando Duarte da Cunha;PMN;36;
+senador;1;3508108;_30900;André Franco Montoro;PSDB;498;
+senador;1;3508108;_32100;Lúcia Rienzo Varella;PLH;37;
+senador;1;3508207;_13800;Elias Jorge;PRP;11;
+senador;1;3508207;_26500;Joaquim Antonio Ferreira Neto;PDS;376;
+senador;1;3508207;_26700;Eduardo Matarazzo Suplicy;PT;94;S
+senador;1;3508207;_27800;João Orlando Duarte da Cunha;PMN;30;
+senador;1;3508207;_30900;André Franco Montoro;PSDB;134;
+senador;1;3508207;_32100;Lúcia Rienzo Varella;PLH;9;
+senador;1;3508306;_13800;Elias Jorge;PRP;13;
+senador;1;3508306;_26500;Joaquim Antonio Ferreira Neto;PDS;443;
+senador;1;3508306;_26700;Eduardo Matarazzo Suplicy;PT;225;S
+senador;1;3508306;_27800;João Orlando Duarte da Cunha;PMN;18;
+senador;1;3508306;_30900;André Franco Montoro;PSDB;155;
+senador;1;3508306;_32100;Lúcia Rienzo Varella;PLH;20;
+senador;1;3508405;_13800;Elias Jorge;PRP;96;
+senador;1;3508405;_26500;Joaquim Antonio Ferreira Neto;PDS;1712;
+senador;1;3508405;_26700;Eduardo Matarazzo Suplicy;PT;1168;S
+senador;1;3508405;_27800;João Orlando Duarte da Cunha;PMN;84;
+senador;1;3508405;_30900;André Franco Montoro;PSDB;571;
+senador;1;3508405;_32100;Lúcia Rienzo Varella;PLH;73;
+senador;1;3508504;_13800;Elias Jorge;PRP;240;
+senador;1;3508504;_26500;Joaquim Antonio Ferreira Neto;PDS;7644;
+senador;1;3508504;_26700;Eduardo Matarazzo Suplicy;PT;9254;S
+senador;1;3508504;_27800;João Orlando Duarte da Cunha;PMN;225;
+senador;1;3508504;_30900;André Franco Montoro;PSDB;1929;
+senador;1;3508504;_32100;Lúcia Rienzo Varella;PLH;208;
+senador;1;3508603;_13800;Elias Jorge;PRP;96;
+senador;1;3508603;_26500;Joaquim Antonio Ferreira Neto;PDS;2003;
+senador;1;3508603;_26700;Eduardo Matarazzo Suplicy;PT;2790;S
+senador;1;3508603;_27800;João Orlando Duarte da Cunha;PMN;117;
+senador;1;3508603;_30900;André Franco Montoro;PSDB;899;
+senador;1;3508603;_32100;Lúcia Rienzo Varella;PLH;75;
+senador;1;3508702;_13800;Elias Jorge;PRP;82;
+senador;1;3508702;_26500;Joaquim Antonio Ferreira Neto;PDS;1553;
+senador;1;3508702;_26700;Eduardo Matarazzo Suplicy;PT;866;S
+senador;1;3508702;_27800;João Orlando Duarte da Cunha;PMN;84;
+senador;1;3508702;_30900;André Franco Montoro;PSDB;519;
+senador;1;3508702;_32100;Lúcia Rienzo Varella;PLH;61;
+senador;1;3508801;_13800;Elias Jorge;PRP;40;
+senador;1;3508801;_26500;Joaquim Antonio Ferreira Neto;PDS;1507;
+senador;1;3508801;_26700;Eduardo Matarazzo Suplicy;PT;914;S
+senador;1;3508801;_27800;João Orlando Duarte da Cunha;PMN;62;
+senador;1;3508801;_30900;André Franco Montoro;PSDB;475;
+senador;1;3508801;_32100;Lúcia Rienzo Varella;PLH;46;
+senador;1;3508900;_13800;Elias Jorge;PRP;15;
+senador;1;3508900;_26500;Joaquim Antonio Ferreira Neto;PDS;487;
+senador;1;3508900;_26700;Eduardo Matarazzo Suplicy;PT;205;S
+senador;1;3508900;_27800;João Orlando Duarte da Cunha;PMN;9;
+senador;1;3508900;_30900;André Franco Montoro;PSDB;64;
+senador;1;3508900;_32100;Lúcia Rienzo Varella;PLH;23;
+senador;1;3509007;_13800;Elias Jorge;PRP;144;
+senador;1;3509007;_26500;Joaquim Antonio Ferreira Neto;PDS;5425;
+senador;1;3509007;_26700;Eduardo Matarazzo Suplicy;PT;5085;S
+senador;1;3509007;_27800;João Orlando Duarte da Cunha;PMN;142;
+senador;1;3509007;_30900;André Franco Montoro;PSDB;1088;
+senador;1;3509007;_32100;Lúcia Rienzo Varella;PLH;160;
+senador;1;3509106;_13800;Elias Jorge;PRP;25;
+senador;1;3509106;_26500;Joaquim Antonio Ferreira Neto;PDS;545;
+senador;1;3509106;_26700;Eduardo Matarazzo Suplicy;PT;131;S
+senador;1;3509106;_27800;João Orlando Duarte da Cunha;PMN;16;
+senador;1;3509106;_30900;André Franco Montoro;PSDB;158;
+senador;1;3509106;_32100;Lúcia Rienzo Varella;PLH;26;
+senador;1;3509205;_13800;Elias Jorge;PRP;166;
+senador;1;3509205;_26500;Joaquim Antonio Ferreira Neto;PDS;3490;
+senador;1;3509205;_26700;Eduardo Matarazzo Suplicy;PT;3886;S
+senador;1;3509205;_27800;João Orlando Duarte da Cunha;PMN;140;
+senador;1;3509205;_30900;André Franco Montoro;PSDB;883;
+senador;1;3509205;_32100;Lúcia Rienzo Varella;PLH;142;
+senador;1;3509304;_13800;Elias Jorge;PRP;42;
+senador;1;3509304;_26500;Joaquim Antonio Ferreira Neto;PDS;844;
+senador;1;3509304;_26700;Eduardo Matarazzo Suplicy;PT;423;S
+senador;1;3509304;_27800;João Orlando Duarte da Cunha;PMN;71;
+senador;1;3509304;_30900;André Franco Montoro;PSDB;354;
+senador;1;3509304;_32100;Lúcia Rienzo Varella;PLH;45;
+senador;1;3509403;_13800;Elias Jorge;PRP;66;
+senador;1;3509403;_26500;Joaquim Antonio Ferreira Neto;PDS;2017;
+senador;1;3509403;_26700;Eduardo Matarazzo Suplicy;PT;1159;S
+senador;1;3509403;_27800;João Orlando Duarte da Cunha;PMN;271;
+senador;1;3509403;_30900;André Franco Montoro;PSDB;650;
+senador;1;3509403;_32100;Lúcia Rienzo Varella;PLH;74;
+senador;1;3509502;_13800;Elias Jorge;PRP;1993;
+senador;1;3509502;_26500;Joaquim Antonio Ferreira Neto;PDS;74153;
+senador;1;3509502;_26700;Eduardo Matarazzo Suplicy;PT;112911;S
+senador;1;3509502;_27800;João Orlando Duarte da Cunha;PMN;3257;
+senador;1;3509502;_30900;André Franco Montoro;PSDB;39624;
+senador;1;3509502;_32100;Lúcia Rienzo Varella;PLH;3198;
+senador;1;3509601;_13800;Elias Jorge;PRP;137;
+senador;1;3509601;_26500;Joaquim Antonio Ferreira Neto;PDS;4073;
+senador;1;3509601;_26700;Eduardo Matarazzo Suplicy;PT;5223;S
+senador;1;3509601;_27800;João Orlando Duarte da Cunha;PMN;146;
+senador;1;3509601;_30900;André Franco Montoro;PSDB;1301;
+senador;1;3509601;_32100;Lúcia Rienzo Varella;PLH;154;
+senador;1;3509700;_13800;Elias Jorge;PRP;123;
+senador;1;3509700;_26500;Joaquim Antonio Ferreira Neto;PDS;4497;
+senador;1;3509700;_26700;Eduardo Matarazzo Suplicy;PT;2843;S
+senador;1;3509700;_27800;João Orlando Duarte da Cunha;PMN;137;
+senador;1;3509700;_30900;André Franco Montoro;PSDB;1072;
+senador;1;3509700;_32100;Lúcia Rienzo Varella;PLH;128;
+senador;1;3509809;_13800;Elias Jorge;PRP;16;
+senador;1;3509809;_26500;Joaquim Antonio Ferreira Neto;PDS;563;
+senador;1;3509809;_26700;Eduardo Matarazzo Suplicy;PT;242;S
+senador;1;3509809;_27800;João Orlando Duarte da Cunha;PMN;21;
+senador;1;3509809;_30900;André Franco Montoro;PSDB;116;
+senador;1;3509809;_32100;Lúcia Rienzo Varella;PLH;20;
+senador;1;3509908;_13800;Elias Jorge;PRP;47;
+senador;1;3509908;_26500;Joaquim Antonio Ferreira Neto;PDS;1112;
+senador;1;3509908;_26700;Eduardo Matarazzo Suplicy;PT;523;S
+senador;1;3509908;_27800;João Orlando Duarte da Cunha;PMN;22;
+senador;1;3509908;_30900;André Franco Montoro;PSDB;376;
+senador;1;3509908;_32100;Lúcia Rienzo Varella;PLH;32;
+senador;1;3510005;_13800;Elias Jorge;PRP;79;
+senador;1;3510005;_26500;Joaquim Antonio Ferreira Neto;PDS;2713;
+senador;1;3510005;_26700;Eduardo Matarazzo Suplicy;PT;1688;S
+senador;1;3510005;_27800;João Orlando Duarte da Cunha;PMN;191;
+senador;1;3510005;_30900;André Franco Montoro;PSDB;797;
+senador;1;3510005;_32100;Lúcia Rienzo Varella;PLH;89;
+senador;1;3510104;_13800;Elias Jorge;PRP;9;
+senador;1;3510104;_26500;Joaquim Antonio Ferreira Neto;PDS;367;
+senador;1;3510104;_26700;Eduardo Matarazzo Suplicy;PT;238;S
+senador;1;3510104;_27800;João Orlando Duarte da Cunha;PMN;24;
+senador;1;3510104;_30900;André Franco Montoro;PSDB;93;
+senador;1;3510104;_32100;Lúcia Rienzo Varella;PLH;13;
+senador;1;3510203;_13800;Elias Jorge;PRP;246;
+senador;1;3510203;_26500;Joaquim Antonio Ferreira Neto;PDS;4966;
+senador;1;3510203;_26700;Eduardo Matarazzo Suplicy;PT;2801;S
+senador;1;3510203;_27800;João Orlando Duarte da Cunha;PMN;179;
+senador;1;3510203;_30900;André Franco Montoro;PSDB;1572;
+senador;1;3510203;_32100;Lúcia Rienzo Varella;PLH;175;
+senador;1;3510302;_13800;Elias Jorge;PRP;57;
+senador;1;3510302;_26500;Joaquim Antonio Ferreira Neto;PDS;1063;
+senador;1;3510302;_26700;Eduardo Matarazzo Suplicy;PT;382;S
+senador;1;3510302;_27800;João Orlando Duarte da Cunha;PMN;29;
+senador;1;3510302;_30900;André Franco Montoro;PSDB;254;
+senador;1;3510302;_32100;Lúcia Rienzo Varella;PLH;44;
+senador;1;3510401;_13800;Elias Jorge;PRP;122;
+senador;1;3510401;_26500;Joaquim Antonio Ferreira Neto;PDS;3240;
+senador;1;3510401;_26700;Eduardo Matarazzo Suplicy;PT;2659;S
+senador;1;3510401;_27800;João Orlando Duarte da Cunha;PMN;194;
+senador;1;3510401;_30900;André Franco Montoro;PSDB;1037;
+senador;1;3510401;_32100;Lúcia Rienzo Varella;PLH;122;
+senador;1;3510500;_13800;Elias Jorge;PRP;173;
+senador;1;3510500;_26500;Joaquim Antonio Ferreira Neto;PDS;5411;
+senador;1;3510500;_26700;Eduardo Matarazzo Suplicy;PT;4611;S
+senador;1;3510500;_27800;João Orlando Duarte da Cunha;PMN;184;
+senador;1;3510500;_30900;André Franco Montoro;PSDB;1487;
+senador;1;3510500;_32100;Lúcia Rienzo Varella;PLH;163;
+senador;1;3510609;_13800;Elias Jorge;PRP;859;
+senador;1;3510609;_26500;Joaquim Antonio Ferreira Neto;PDS;25329;
+senador;1;3510609;_26700;Eduardo Matarazzo Suplicy;PT;33233;S
+senador;1;3510609;_27800;João Orlando Duarte da Cunha;PMN;1635;
+senador;1;3510609;_30900;André Franco Montoro;PSDB;7653;
+senador;1;3510609;_32100;Lúcia Rienzo Varella;PLH;903;
+senador;1;3510708;_13800;Elias Jorge;PRP;36;
+senador;1;3510708;_26500;Joaquim Antonio Ferreira Neto;PDS;1563;
+senador;1;3510708;_26700;Eduardo Matarazzo Suplicy;PT;538;S
+senador;1;3510708;_27800;João Orlando Duarte da Cunha;PMN;36;
+senador;1;3510708;_30900;André Franco Montoro;PSDB;306;
+senador;1;3510708;_32100;Lúcia Rienzo Varella;PLH;31;
+senador;1;3510807;_13800;Elias Jorge;PRP;57;
+senador;1;3510807;_26500;Joaquim Antonio Ferreira Neto;PDS;2353;
+senador;1;3510807;_26700;Eduardo Matarazzo Suplicy;PT;1560;S
+senador;1;3510807;_27800;João Orlando Duarte da Cunha;PMN;96;
+senador;1;3510807;_30900;André Franco Montoro;PSDB;1328;
+senador;1;3510807;_32100;Lúcia Rienzo Varella;PLH;48;
+senador;1;3510906;_13800;Elias Jorge;PRP;18;
+senador;1;3510906;_26500;Joaquim Antonio Ferreira Neto;PDS;333;
+senador;1;3510906;_26700;Eduardo Matarazzo Suplicy;PT;98;S
+senador;1;3510906;_27800;João Orlando Duarte da Cunha;PMN;29;
+senador;1;3510906;_30900;André Franco Montoro;PSDB;62;
+senador;1;3510906;_32100;Lúcia Rienzo Varella;PLH;6;
+senador;1;3511003;_13800;Elias Jorge;PRP;66;
+senador;1;3511003;_26500;Joaquim Antonio Ferreira Neto;PDS;1501;
+senador;1;3511003;_26700;Eduardo Matarazzo Suplicy;PT;756;S
+senador;1;3511003;_27800;João Orlando Duarte da Cunha;PMN;67;
+senador;1;3511003;_30900;André Franco Montoro;PSDB;614;
+senador;1;3511003;_32100;Lúcia Rienzo Varella;PLH;63;
+senador;1;3511102;_13800;Elias Jorge;PRP;205;
+senador;1;3511102;_26500;Joaquim Antonio Ferreira Neto;PDS;10801;
+senador;1;3511102;_26700;Eduardo Matarazzo Suplicy;PT;9298;S
+senador;1;3511102;_27800;João Orlando Duarte da Cunha;PMN;414;
+senador;1;3511102;_30900;André Franco Montoro;PSDB;3426;
+senador;1;3511102;_32100;Lúcia Rienzo Varella;PLH;262;
+senador;1;3511201;_13800;Elias Jorge;PRP;25;
+senador;1;3511201;_26500;Joaquim Antonio Ferreira Neto;PDS;736;
+senador;1;3511201;_26700;Eduardo Matarazzo Suplicy;PT;379;S
+senador;1;3511201;_27800;João Orlando Duarte da Cunha;PMN;43;
+senador;1;3511201;_30900;André Franco Montoro;PSDB;281;
+senador;1;3511201;_32100;Lúcia Rienzo Varella;PLH;21;
+senador;1;3511300;_13800;Elias Jorge;PRP;21;
+senador;1;3511300;_26500;Joaquim Antonio Ferreira Neto;PDS;569;
+senador;1;3511300;_26700;Eduardo Matarazzo Suplicy;PT;481;S
+senador;1;3511300;_27800;João Orlando Duarte da Cunha;PMN;17;
+senador;1;3511300;_30900;André Franco Montoro;PSDB;250;
+senador;1;3511300;_32100;Lúcia Rienzo Varella;PLH;10;
+senador;1;3511409;_13800;Elias Jorge;PRP;70;
+senador;1;3511409;_26500;Joaquim Antonio Ferreira Neto;PDS;1731;
+senador;1;3511409;_26700;Eduardo Matarazzo Suplicy;PT;718;S
+senador;1;3511409;_27800;João Orlando Duarte da Cunha;PMN;47;
+senador;1;3511409;_30900;André Franco Montoro;PSDB;299;
+senador;1;3511409;_32100;Lúcia Rienzo Varella;PLH;40;
+senador;1;3511508;_13800;Elias Jorge;PRP;56;
+senador;1;3511508;_26500;Joaquim Antonio Ferreira Neto;PDS;2275;
+senador;1;3511508;_26700;Eduardo Matarazzo Suplicy;PT;2165;S
+senador;1;3511508;_27800;João Orlando Duarte da Cunha;PMN;50;
+senador;1;3511508;_30900;André Franco Montoro;PSDB;680;
+senador;1;3511508;_32100;Lúcia Rienzo Varella;PLH;57;
+senador;1;3511607;_13800;Elias Jorge;PRP;36;
+senador;1;3511607;_26500;Joaquim Antonio Ferreira Neto;PDS;1574;
+senador;1;3511607;_26700;Eduardo Matarazzo Suplicy;PT;564;S
+senador;1;3511607;_27800;João Orlando Duarte da Cunha;PMN;35;
+senador;1;3511607;_30900;André Franco Montoro;PSDB;234;
+senador;1;3511607;_32100;Lúcia Rienzo Varella;PLH;34;
+senador;1;3511706;_13800;Elias Jorge;PRP;82;
+senador;1;3511706;_26500;Joaquim Antonio Ferreira Neto;PDS;1043;
+senador;1;3511706;_26700;Eduardo Matarazzo Suplicy;PT;617;S
+senador;1;3511706;_27800;João Orlando Duarte da Cunha;PMN;52;
+senador;1;3511706;_30900;André Franco Montoro;PSDB;454;
+senador;1;3511706;_32100;Lúcia Rienzo Varella;PLH;53;
+senador;1;3511904;_13800;Elias Jorge;PRP;20;
+senador;1;3511904;_26500;Joaquim Antonio Ferreira Neto;PDS;780;
+senador;1;3511904;_26700;Eduardo Matarazzo Suplicy;PT;272;S
+senador;1;3511904;_27800;João Orlando Duarte da Cunha;PMN;15;
+senador;1;3511904;_30900;André Franco Montoro;PSDB;162;
+senador;1;3511904;_32100;Lúcia Rienzo Varella;PLH;15;
+senador;1;3512001;_13800;Elias Jorge;PRP;50;
+senador;1;3512001;_26500;Joaquim Antonio Ferreira Neto;PDS;1667;
+senador;1;3512001;_26700;Eduardo Matarazzo Suplicy;PT;961;S
+senador;1;3512001;_27800;João Orlando Duarte da Cunha;PMN;242;
+senador;1;3512001;_30900;André Franco Montoro;PSDB;715;
+senador;1;3512001;_32100;Lúcia Rienzo Varella;PLH;56;
+senador;1;3512100;_13800;Elias Jorge;PRP;25;
+senador;1;3512100;_26500;Joaquim Antonio Ferreira Neto;PDS;724;
+senador;1;3512100;_26700;Eduardo Matarazzo Suplicy;PT;197;S
+senador;1;3512100;_27800;João Orlando Duarte da Cunha;PMN;40;
+senador;1;3512100;_30900;André Franco Montoro;PSDB;145;
+senador;1;3512100;_32100;Lúcia Rienzo Varella;PLH;21;
+senador;1;3512209;_13800;Elias Jorge;PRP;146;
+senador;1;3512209;_26500;Joaquim Antonio Ferreira Neto;PDS;2512;
+senador;1;3512209;_26700;Eduardo Matarazzo Suplicy;PT;722;S
+senador;1;3512209;_27800;João Orlando Duarte da Cunha;PMN;67;
+senador;1;3512209;_30900;André Franco Montoro;PSDB;384;
+senador;1;3512209;_32100;Lúcia Rienzo Varella;PLH;59;
+senador;1;3512308;_13800;Elias Jorge;PRP;44;
+senador;1;3512308;_26500;Joaquim Antonio Ferreira Neto;PDS;1440;
+senador;1;3512308;_26700;Eduardo Matarazzo Suplicy;PT;1078;S
+senador;1;3512308;_27800;João Orlando Duarte da Cunha;PMN;66;
+senador;1;3512308;_30900;André Franco Montoro;PSDB;556;
+senador;1;3512308;_32100;Lúcia Rienzo Varella;PLH;44;
+senador;1;3512407;_13800;Elias Jorge;PRP;41;
+senador;1;3512407;_26500;Joaquim Antonio Ferreira Neto;PDS;1826;
+senador;1;3512407;_26700;Eduardo Matarazzo Suplicy;PT;1065;S
+senador;1;3512407;_27800;João Orlando Duarte da Cunha;PMN;48;
+senador;1;3512407;_30900;André Franco Montoro;PSDB;370;
+senador;1;3512407;_32100;Lúcia Rienzo Varella;PLH;41;
+senador;1;3512506;_13800;Elias Jorge;PRP;14;
+senador;1;3512506;_26500;Joaquim Antonio Ferreira Neto;PDS;688;
+senador;1;3512506;_26700;Eduardo Matarazzo Suplicy;PT;341;S
+senador;1;3512506;_27800;João Orlando Duarte da Cunha;PMN;16;
+senador;1;3512506;_30900;André Franco Montoro;PSDB;194;
+senador;1;3512506;_32100;Lúcia Rienzo Varella;PLH;20;
+senador;1;3512605;_13800;Elias Jorge;PRP;20;
+senador;1;3512605;_26500;Joaquim Antonio Ferreira Neto;PDS;1458;
+senador;1;3512605;_26700;Eduardo Matarazzo Suplicy;PT;206;S
+senador;1;3512605;_27800;João Orlando Duarte da Cunha;PMN;20;
+senador;1;3512605;_30900;André Franco Montoro;PSDB;139;
+senador;1;3512605;_32100;Lúcia Rienzo Varella;PLH;19;
+senador;1;3512704;_13800;Elias Jorge;PRP;17;
+senador;1;3512704;_26500;Joaquim Antonio Ferreira Neto;PDS;444;
+senador;1;3512704;_26700;Eduardo Matarazzo Suplicy;PT;172;S
+senador;1;3512704;_27800;João Orlando Duarte da Cunha;PMN;24;
+senador;1;3512704;_30900;André Franco Montoro;PSDB;123;
+senador;1;3512704;_32100;Lúcia Rienzo Varella;PLH;13;
+senador;1;3512803;_13800;Elias Jorge;PRP;148;
+senador;1;3512803;_26500;Joaquim Antonio Ferreira Neto;PDS;3227;
+senador;1;3512803;_26700;Eduardo Matarazzo Suplicy;PT;4368;S
+senador;1;3512803;_27800;João Orlando Duarte da Cunha;PMN;175;
+senador;1;3512803;_30900;André Franco Montoro;PSDB;875;
+senador;1;3512803;_32100;Lúcia Rienzo Varella;PLH;121;
+senador;1;3512902;_13800;Elias Jorge;PRP;20;
+senador;1;3512902;_26500;Joaquim Antonio Ferreira Neto;PDS;874;
+senador;1;3512902;_26700;Eduardo Matarazzo Suplicy;PT;299;S
+senador;1;3512902;_27800;João Orlando Duarte da Cunha;PMN;18;
+senador;1;3512902;_30900;André Franco Montoro;PSDB;271;
+senador;1;3512902;_32100;Lúcia Rienzo Varella;PLH;19;
+senador;1;3513009;_13800;Elias Jorge;PRP;423;
+senador;1;3513009;_26500;Joaquim Antonio Ferreira Neto;PDS;10737;
+senador;1;3513009;_26700;Eduardo Matarazzo Suplicy;PT;11493;S
+senador;1;3513009;_27800;João Orlando Duarte da Cunha;PMN;459;
+senador;1;3513009;_30900;André Franco Montoro;PSDB;2112;
+senador;1;3513009;_32100;Lúcia Rienzo Varella;PLH;287;
+senador;1;3513108;_13800;Elias Jorge;PRP;75;
+senador;1;3513108;_26500;Joaquim Antonio Ferreira Neto;PDS;2501;
+senador;1;3513108;_26700;Eduardo Matarazzo Suplicy;PT;1453;S
+senador;1;3513108;_27800;João Orlando Duarte da Cunha;PMN;368;
+senador;1;3513108;_30900;André Franco Montoro;PSDB;792;
+senador;1;3513108;_32100;Lúcia Rienzo Varella;PLH;88;
+senador;1;3513207;_13800;Elias Jorge;PRP;21;
+senador;1;3513207;_26500;Joaquim Antonio Ferreira Neto;PDS;454;
+senador;1;3513207;_26700;Eduardo Matarazzo Suplicy;PT;253;S
+senador;1;3513207;_27800;João Orlando Duarte da Cunha;PMN;27;
+senador;1;3513207;_30900;André Franco Montoro;PSDB;272;
+senador;1;3513207;_32100;Lúcia Rienzo Varella;PLH;16;
+senador;1;3513306;_13800;Elias Jorge;PRP;31;
+senador;1;3513306;_26500;Joaquim Antonio Ferreira Neto;PDS;516;
+senador;1;3513306;_26700;Eduardo Matarazzo Suplicy;PT;260;S
+senador;1;3513306;_27800;João Orlando Duarte da Cunha;PMN;28;
+senador;1;3513306;_30900;André Franco Montoro;PSDB;139;
+senador;1;3513306;_32100;Lúcia Rienzo Varella;PLH;26;
+senador;1;3513405;_13800;Elias Jorge;PRP;167;
+senador;1;3513405;_26500;Joaquim Antonio Ferreira Neto;PDS;5589;
+senador;1;3513405;_26700;Eduardo Matarazzo Suplicy;PT;6888;S
+senador;1;3513405;_27800;João Orlando Duarte da Cunha;PMN;359;
+senador;1;3513405;_30900;André Franco Montoro;PSDB;3149;
+senador;1;3513405;_32100;Lúcia Rienzo Varella;PLH;241;
+senador;1;3513504;_13800;Elias Jorge;PRP;279;
+senador;1;3513504;_26500;Joaquim Antonio Ferreira Neto;PDS;7866;
+senador;1;3513504;_26700;Eduardo Matarazzo Suplicy;PT;13757;S
+senador;1;3513504;_27800;João Orlando Duarte da Cunha;PMN;345;
+senador;1;3513504;_30900;André Franco Montoro;PSDB;6794;
+senador;1;3513504;_32100;Lúcia Rienzo Varella;PLH;333;
+senador;1;3513603;_13800;Elias Jorge;PRP;117;
+senador;1;3513603;_26500;Joaquim Antonio Ferreira Neto;PDS;1499;
+senador;1;3513603;_26700;Eduardo Matarazzo Suplicy;PT;1043;S
+senador;1;3513603;_27800;João Orlando Duarte da Cunha;PMN;130;
+senador;1;3513603;_30900;André Franco Montoro;PSDB;1153;
+senador;1;3513603;_32100;Lúcia Rienzo Varella;PLH;93;
+senador;1;3513702;_13800;Elias Jorge;PRP;83;
+senador;1;3513702;_26500;Joaquim Antonio Ferreira Neto;PDS;3914;
+senador;1;3513702;_26700;Eduardo Matarazzo Suplicy;PT;1629;S
+senador;1;3513702;_27800;João Orlando Duarte da Cunha;PMN;131;
+senador;1;3513702;_30900;André Franco Montoro;PSDB;617;
+senador;1;3513702;_32100;Lúcia Rienzo Varella;PLH;65;
+senador;1;3513801;_13800;Elias Jorge;PRP;1082;
+senador;1;3513801;_26500;Joaquim Antonio Ferreira Neto;PDS;26981;
+senador;1;3513801;_26700;Eduardo Matarazzo Suplicy;PT;55635;S
+senador;1;3513801;_27800;João Orlando Duarte da Cunha;PMN;1399;
+senador;1;3513801;_30900;André Franco Montoro;PSDB;6842;
+senador;1;3513801;_32100;Lúcia Rienzo Varella;PLH;1007;
+senador;1;3513900;_13800;Elias Jorge;PRP;36;
+senador;1;3513900;_26500;Joaquim Antonio Ferreira Neto;PDS;979;
+senador;1;3513900;_26700;Eduardo Matarazzo Suplicy;PT;384;S
+senador;1;3513900;_27800;João Orlando Duarte da Cunha;PMN;73;
+senador;1;3513900;_30900;André Franco Montoro;PSDB;422;
+senador;1;3513900;_32100;Lúcia Rienzo Varella;PLH;31;
+senador;1;3514007;_13800;Elias Jorge;PRP;21;
+senador;1;3514007;_26500;Joaquim Antonio Ferreira Neto;PDS;539;
+senador;1;3514007;_26700;Eduardo Matarazzo Suplicy;PT;512;S
+senador;1;3514007;_27800;João Orlando Duarte da Cunha;PMN;22;
+senador;1;3514007;_30900;André Franco Montoro;PSDB;131;
+senador;1;3514007;_32100;Lúcia Rienzo Varella;PLH;22;
+senador;1;3514106;_13800;Elias Jorge;PRP;61;
+senador;1;3514106;_26500;Joaquim Antonio Ferreira Neto;PDS;1813;
+senador;1;3514106;_26700;Eduardo Matarazzo Suplicy;PT;1670;S
+senador;1;3514106;_27800;João Orlando Duarte da Cunha;PMN;137;
+senador;1;3514106;_30900;André Franco Montoro;PSDB;678;
+senador;1;3514106;_32100;Lúcia Rienzo Varella;PLH;57;
+senador;1;3514205;_13800;Elias Jorge;PRP;12;
+senador;1;3514205;_26500;Joaquim Antonio Ferreira Neto;PDS;542;
+senador;1;3514205;_26700;Eduardo Matarazzo Suplicy;PT;84;S
+senador;1;3514205;_27800;João Orlando Duarte da Cunha;PMN;6;
+senador;1;3514205;_30900;André Franco Montoro;PSDB;44;
+senador;1;3514205;_32100;Lúcia Rienzo Varella;PLH;9;
+senador;1;3514304;_13800;Elias Jorge;PRP;28;
+senador;1;3514304;_26500;Joaquim Antonio Ferreira Neto;PDS;660;
+senador;1;3514304;_26700;Eduardo Matarazzo Suplicy;PT;598;S
+senador;1;3514304;_27800;João Orlando Duarte da Cunha;PMN;39;
+senador;1;3514304;_30900;André Franco Montoro;PSDB;129;
+senador;1;3514304;_32100;Lúcia Rienzo Varella;PLH;15;
+senador;1;3514403;_13800;Elias Jorge;PRP;81;
+senador;1;3514403;_26500;Joaquim Antonio Ferreira Neto;PDS;4835;
+senador;1;3514403;_26700;Eduardo Matarazzo Suplicy;PT;2254;S
+senador;1;3514403;_27800;João Orlando Duarte da Cunha;PMN;141;
+senador;1;3514403;_30900;André Franco Montoro;PSDB;2231;
+senador;1;3514403;_32100;Lúcia Rienzo Varella;PLH;141;
+senador;1;3514502;_13800;Elias Jorge;PRP;45;
+senador;1;3514502;_26500;Joaquim Antonio Ferreira Neto;PDS;1208;
+senador;1;3514502;_26700;Eduardo Matarazzo Suplicy;PT;1435;S
+senador;1;3514502;_27800;João Orlando Duarte da Cunha;PMN;45;
+senador;1;3514502;_30900;André Franco Montoro;PSDB;379;
+senador;1;3514502;_32100;Lúcia Rienzo Varella;PLH;42;
+senador;1;3514601;_13800;Elias Jorge;PRP;43;
+senador;1;3514601;_26500;Joaquim Antonio Ferreira Neto;PDS;559;
+senador;1;3514601;_26700;Eduardo Matarazzo Suplicy;PT;248;S
+senador;1;3514601;_27800;João Orlando Duarte da Cunha;PMN;101;
+senador;1;3514601;_30900;André Franco Montoro;PSDB;130;
+senador;1;3514601;_32100;Lúcia Rienzo Varella;PLH;19;
+senador;1;3514700;_13800;Elias Jorge;PRP;27;
+senador;1;3514700;_26500;Joaquim Antonio Ferreira Neto;PDS;880;
+senador;1;3514700;_26700;Eduardo Matarazzo Suplicy;PT;337;S
+senador;1;3514700;_27800;João Orlando Duarte da Cunha;PMN;31;
+senador;1;3514700;_30900;André Franco Montoro;PSDB;146;
+senador;1;3514700;_32100;Lúcia Rienzo Varella;PLH;25;
+senador;1;3514809;_13800;Elias Jorge;PRP;68;
+senador;1;3514809;_26500;Joaquim Antonio Ferreira Neto;PDS;1438;
+senador;1;3514809;_26700;Eduardo Matarazzo Suplicy;PT;596;S
+senador;1;3514809;_27800;João Orlando Duarte da Cunha;PMN;66;
+senador;1;3514809;_30900;André Franco Montoro;PSDB;497;
+senador;1;3514809;_32100;Lúcia Rienzo Varella;PLH;45;
+senador;1;3514908;_13800;Elias Jorge;PRP;42;
+senador;1;3514908;_26500;Joaquim Antonio Ferreira Neto;PDS;792;
+senador;1;3514908;_26700;Eduardo Matarazzo Suplicy;PT;299;S
+senador;1;3514908;_27800;João Orlando Duarte da Cunha;PMN;35;
+senador;1;3514908;_30900;André Franco Montoro;PSDB;146;
+senador;1;3514908;_32100;Lúcia Rienzo Varella;PLH;43;
+senador;1;3515004;_13800;Elias Jorge;PRP;535;
+senador;1;3515004;_26500;Joaquim Antonio Ferreira Neto;PDS;14116;
+senador;1;3515004;_26700;Eduardo Matarazzo Suplicy;PT;15381;S
+senador;1;3515004;_27800;João Orlando Duarte da Cunha;PMN;632;
+senador;1;3515004;_30900;André Franco Montoro;PSDB;3678;
+senador;1;3515004;_32100;Lúcia Rienzo Varella;PLH;495;
+senador;1;3515103;_13800;Elias Jorge;PRP;142;
+senador;1;3515103;_26500;Joaquim Antonio Ferreira Neto;PDS;5270;
+senador;1;3515103;_26700;Eduardo Matarazzo Suplicy;PT;3095;S
+senador;1;3515103;_27800;João Orlando Duarte da Cunha;PMN;157;
+senador;1;3515103;_30900;André Franco Montoro;PSDB;914;
+senador;1;3515103;_32100;Lúcia Rienzo Varella;PLH;123;
+senador;1;3515186;_13800;Elias Jorge;PRP;162;
+senador;1;3515186;_26500;Joaquim Antonio Ferreira Neto;PDS;5283;
+senador;1;3515186;_26700;Eduardo Matarazzo Suplicy;PT;3139;S
+senador;1;3515186;_27800;João Orlando Duarte da Cunha;PMN;145;
+senador;1;3515186;_30900;André Franco Montoro;PSDB;1122;
+senador;1;3515186;_32100;Lúcia Rienzo Varella;PLH;114;
+senador;1;3515202;_13800;Elias Jorge;PRP;21;
+senador;1;3515202;_26500;Joaquim Antonio Ferreira Neto;PDS;1314;
+senador;1;3515202;_26700;Eduardo Matarazzo Suplicy;PT;487;S
+senador;1;3515202;_27800;João Orlando Duarte da Cunha;PMN;50;
+senador;1;3515202;_30900;André Franco Montoro;PSDB;410;
+senador;1;3515202;_32100;Lúcia Rienzo Varella;PLH;36;
+senador;1;3515301;_13800;Elias Jorge;PRP;11;
+senador;1;3515301;_26500;Joaquim Antonio Ferreira Neto;PDS;413;
+senador;1;3515301;_26700;Eduardo Matarazzo Suplicy;PT;102;S
+senador;1;3515301;_27800;João Orlando Duarte da Cunha;PMN;10;
+senador;1;3515301;_30900;André Franco Montoro;PSDB;218;
+senador;1;3515301;_32100;Lúcia Rienzo Varella;PLH;19;
+senador;1;3515400;_13800;Elias Jorge;PRP;35;
+senador;1;3515400;_26500;Joaquim Antonio Ferreira Neto;PDS;1646;
+senador;1;3515400;_26700;Eduardo Matarazzo Suplicy;PT;974;S
+senador;1;3515400;_27800;João Orlando Duarte da Cunha;PMN;46;
+senador;1;3515400;_30900;André Franco Montoro;PSDB;1067;
+senador;1;3515400;_32100;Lúcia Rienzo Varella;PLH;42;
+senador;1;3515509;_13800;Elias Jorge;PRP;104;
+senador;1;3515509;_26500;Joaquim Antonio Ferreira Neto;PDS;5633;
+senador;1;3515509;_26700;Eduardo Matarazzo Suplicy;PT;5557;S
+senador;1;3515509;_27800;João Orlando Duarte da Cunha;PMN;161;
+senador;1;3515509;_30900;André Franco Montoro;PSDB;2626;
+senador;1;3515509;_32100;Lúcia Rienzo Varella;PLH;177;
+senador;1;3515608;_13800;Elias Jorge;PRP;12;
+senador;1;3515608;_26500;Joaquim Antonio Ferreira Neto;PDS;709;
+senador;1;3515608;_26700;Eduardo Matarazzo Suplicy;PT;258;S
+senador;1;3515608;_27800;João Orlando Duarte da Cunha;PMN;53;
+senador;1;3515608;_30900;André Franco Montoro;PSDB;159;
+senador;1;3515608;_32100;Lúcia Rienzo Varella;PLH;14;
+senador;1;3515707;_13800;Elias Jorge;PRP;288;
+senador;1;3515707;_26500;Joaquim Antonio Ferreira Neto;PDS;8848;
+senador;1;3515707;_26700;Eduardo Matarazzo Suplicy;PT;9548;S
+senador;1;3515707;_27800;João Orlando Duarte da Cunha;PMN;297;
+senador;1;3515707;_30900;André Franco Montoro;PSDB;2608;
+senador;1;3515707;_32100;Lúcia Rienzo Varella;PLH;301;
+senador;1;3515806;_13800;Elias Jorge;PRP;6;
+senador;1;3515806;_26500;Joaquim Antonio Ferreira Neto;PDS;405;
+senador;1;3515806;_26700;Eduardo Matarazzo Suplicy;PT;76;S
+senador;1;3515806;_27800;João Orlando Duarte da Cunha;PMN;3;
+senador;1;3515806;_30900;André Franco Montoro;PSDB;67;
+senador;1;3515806;_32100;Lúcia Rienzo Varella;PLH;10;
+senador;1;3515905;_13800;Elias Jorge;PRP;12;
+senador;1;3515905;_26500;Joaquim Antonio Ferreira Neto;PDS;457;
+senador;1;3515905;_26700;Eduardo Matarazzo Suplicy;PT;260;S
+senador;1;3515905;_27800;João Orlando Duarte da Cunha;PMN;6;
+senador;1;3515905;_30900;André Franco Montoro;PSDB;84;
+senador;1;3515905;_32100;Lúcia Rienzo Varella;PLH;11;
+senador;1;3516002;_13800;Elias Jorge;PRP;34;
+senador;1;3516002;_26500;Joaquim Antonio Ferreira Neto;PDS;1456;
+senador;1;3516002;_26700;Eduardo Matarazzo Suplicy;PT;443;S
+senador;1;3516002;_27800;João Orlando Duarte da Cunha;PMN;43;
+senador;1;3516002;_30900;André Franco Montoro;PSDB;472;
+senador;1;3516002;_32100;Lúcia Rienzo Varella;PLH;40;
+senador;1;3516101;_13800;Elias Jorge;PRP;17;
+senador;1;3516101;_26500;Joaquim Antonio Ferreira Neto;PDS;568;
+senador;1;3516101;_26700;Eduardo Matarazzo Suplicy;PT;215;S
+senador;1;3516101;_27800;João Orlando Duarte da Cunha;PMN;37;
+senador;1;3516101;_30900;André Franco Montoro;PSDB;131;
+senador;1;3516101;_32100;Lúcia Rienzo Varella;PLH;23;
+senador;1;3516200;_13800;Elias Jorge;PRP;522;
+senador;1;3516200;_26500;Joaquim Antonio Ferreira Neto;PDS;17631;
+senador;1;3516200;_26700;Eduardo Matarazzo Suplicy;PT;23754;S
+senador;1;3516200;_27800;João Orlando Duarte da Cunha;PMN;1465;
+senador;1;3516200;_30900;André Franco Montoro;PSDB;7777;
+senador;1;3516200;_32100;Lúcia Rienzo Varella;PLH;602;
+senador;1;3516309;_13800;Elias Jorge;PRP;234;
+senador;1;3516309;_26500;Joaquim Antonio Ferreira Neto;PDS;5883;
+senador;1;3516309;_26700;Eduardo Matarazzo Suplicy;PT;5062;S
+senador;1;3516309;_27800;João Orlando Duarte da Cunha;PMN;252;
+senador;1;3516309;_30900;André Franco Montoro;PSDB;1555;
+senador;1;3516309;_32100;Lúcia Rienzo Varella;PLH;211;
+senador;1;3516408;_13800;Elias Jorge;PRP;244;
+senador;1;3516408;_26500;Joaquim Antonio Ferreira Neto;PDS;8070;
+senador;1;3516408;_26700;Eduardo Matarazzo Suplicy;PT;7608;S
+senador;1;3516408;_27800;João Orlando Duarte da Cunha;PMN;285;
+senador;1;3516408;_30900;André Franco Montoro;PSDB;2320;
+senador;1;3516408;_32100;Lúcia Rienzo Varella;PLH;264;
+senador;1;3516507;_13800;Elias Jorge;PRP;21;
+senador;1;3516507;_26500;Joaquim Antonio Ferreira Neto;PDS;269;
+senador;1;3516507;_26700;Eduardo Matarazzo Suplicy;PT;85;S
+senador;1;3516507;_27800;João Orlando Duarte da Cunha;PMN;7;
+senador;1;3516507;_30900;André Franco Montoro;PSDB;130;
+senador;1;3516507;_32100;Lúcia Rienzo Varella;PLH;14;
+senador;1;3516606;_13800;Elias Jorge;PRP;29;
+senador;1;3516606;_26500;Joaquim Antonio Ferreira Neto;PDS;575;
+senador;1;3516606;_26700;Eduardo Matarazzo Suplicy;PT;508;S
+senador;1;3516606;_27800;João Orlando Duarte da Cunha;PMN;46;
+senador;1;3516606;_30900;André Franco Montoro;PSDB;343;
+senador;1;3516606;_32100;Lúcia Rienzo Varella;PLH;25;
+senador;1;3516705;_13800;Elias Jorge;PRP;120;
+senador;1;3516705;_26500;Joaquim Antonio Ferreira Neto;PDS;4250;
+senador;1;3516705;_26700;Eduardo Matarazzo Suplicy;PT;2933;S
+senador;1;3516705;_27800;João Orlando Duarte da Cunha;PMN;180;
+senador;1;3516705;_30900;André Franco Montoro;PSDB;1351;
+senador;1;3516705;_32100;Lúcia Rienzo Varella;PLH;115;
+senador;1;3516804;_13800;Elias Jorge;PRP;8;
+senador;1;3516804;_26500;Joaquim Antonio Ferreira Neto;PDS;613;
+senador;1;3516804;_26700;Eduardo Matarazzo Suplicy;PT;223;S
+senador;1;3516804;_27800;João Orlando Duarte da Cunha;PMN;10;
+senador;1;3516804;_30900;André Franco Montoro;PSDB;154;
+senador;1;3516804;_32100;Lúcia Rienzo Varella;PLH;20;
+senador;1;3516903;_13800;Elias Jorge;PRP;37;
+senador;1;3516903;_26500;Joaquim Antonio Ferreira Neto;PDS;1674;
+senador;1;3516903;_26700;Eduardo Matarazzo Suplicy;PT;797;S
+senador;1;3516903;_27800;João Orlando Duarte da Cunha;PMN;37;
+senador;1;3516903;_30900;André Franco Montoro;PSDB;797;
+senador;1;3516903;_32100;Lúcia Rienzo Varella;PLH;53;
+senador;1;3517000;_13800;Elias Jorge;PRP;42;
+senador;1;3517000;_26500;Joaquim Antonio Ferreira Neto;PDS;1287;
+senador;1;3517000;_26700;Eduardo Matarazzo Suplicy;PT;508;S
+senador;1;3517000;_27800;João Orlando Duarte da Cunha;PMN;58;
+senador;1;3517000;_30900;André Franco Montoro;PSDB;546;
+senador;1;3517000;_32100;Lúcia Rienzo Varella;PLH;45;
+senador;1;3517109;_13800;Elias Jorge;PRP;17;
+senador;1;3517109;_26500;Joaquim Antonio Ferreira Neto;PDS;561;
+senador;1;3517109;_26700;Eduardo Matarazzo Suplicy;PT;211;S
+senador;1;3517109;_27800;João Orlando Duarte da Cunha;PMN;16;
+senador;1;3517109;_30900;André Franco Montoro;PSDB;178;
+senador;1;3517109;_32100;Lúcia Rienzo Varella;PLH;22;
+senador;1;3517208;_13800;Elias Jorge;PRP;30;
+senador;1;3517208;_26500;Joaquim Antonio Ferreira Neto;PDS;762;
+senador;1;3517208;_26700;Eduardo Matarazzo Suplicy;PT;381;S
+senador;1;3517208;_27800;João Orlando Duarte da Cunha;PMN;25;
+senador;1;3517208;_30900;André Franco Montoro;PSDB;274;
+senador;1;3517208;_32100;Lúcia Rienzo Varella;PLH;15;
+senador;1;3517307;_13800;Elias Jorge;PRP;17;
+senador;1;3517307;_26500;Joaquim Antonio Ferreira Neto;PDS;683;
+senador;1;3517307;_26700;Eduardo Matarazzo Suplicy;PT;250;S
+senador;1;3517307;_27800;João Orlando Duarte da Cunha;PMN;29;
+senador;1;3517307;_30900;André Franco Montoro;PSDB;537;
+senador;1;3517307;_32100;Lúcia Rienzo Varella;PLH;37;
+senador;1;3517406;_13800;Elias Jorge;PRP;92;
+senador;1;3517406;_26500;Joaquim Antonio Ferreira Neto;PDS;2368;
+senador;1;3517406;_26700;Eduardo Matarazzo Suplicy;PT;1855;S
+senador;1;3517406;_27800;João Orlando Duarte da Cunha;PMN;351;
+senador;1;3517406;_30900;André Franco Montoro;PSDB;1685;
+senador;1;3517406;_32100;Lúcia Rienzo Varella;PLH;101;
+senador;1;3517505;_13800;Elias Jorge;PRP;39;
+senador;1;3517505;_26500;Joaquim Antonio Ferreira Neto;PDS;1106;
+senador;1;3517505;_26700;Eduardo Matarazzo Suplicy;PT;658;S
+senador;1;3517505;_27800;João Orlando Duarte da Cunha;PMN;39;
+senador;1;3517505;_30900;André Franco Montoro;PSDB;321;
+senador;1;3517505;_32100;Lúcia Rienzo Varella;PLH;56;
+senador;1;3517604;_13800;Elias Jorge;PRP;89;
+senador;1;3517604;_26500;Joaquim Antonio Ferreira Neto;PDS;1013;
+senador;1;3517604;_26700;Eduardo Matarazzo Suplicy;PT;1045;S
+senador;1;3517604;_27800;João Orlando Duarte da Cunha;PMN;144;
+senador;1;3517604;_30900;André Franco Montoro;PSDB;273;
+senador;1;3517604;_32100;Lúcia Rienzo Varella;PLH;65;
+senador;1;3517703;_13800;Elias Jorge;PRP;49;
+senador;1;3517703;_26500;Joaquim Antonio Ferreira Neto;PDS;2258;
+senador;1;3517703;_26700;Eduardo Matarazzo Suplicy;PT;876;S
+senador;1;3517703;_27800;João Orlando Duarte da Cunha;PMN;161;
+senador;1;3517703;_30900;André Franco Montoro;PSDB;254;
+senador;1;3517703;_32100;Lúcia Rienzo Varella;PLH;74;
+senador;1;3517802;_13800;Elias Jorge;PRP;34;
+senador;1;3517802;_26500;Joaquim Antonio Ferreira Neto;PDS;1074;
+senador;1;3517802;_26700;Eduardo Matarazzo Suplicy;PT;599;S
+senador;1;3517802;_27800;João Orlando Duarte da Cunha;PMN;34;
+senador;1;3517802;_30900;André Franco Montoro;PSDB;273;
+senador;1;3517802;_32100;Lúcia Rienzo Varella;PLH;38;
+senador;1;3517901;_13800;Elias Jorge;PRP;22;
+senador;1;3517901;_26500;Joaquim Antonio Ferreira Neto;PDS;701;
+senador;1;3517901;_26700;Eduardo Matarazzo Suplicy;PT;412;S
+senador;1;3517901;_27800;João Orlando Duarte da Cunha;PMN;44;
+senador;1;3517901;_30900;André Franco Montoro;PSDB;242;
+senador;1;3517901;_32100;Lúcia Rienzo Varella;PLH;32;
+senador;1;3518008;_13800;Elias Jorge;PRP;27;
+senador;1;3518008;_26500;Joaquim Antonio Ferreira Neto;PDS;1099;
+senador;1;3518008;_26700;Eduardo Matarazzo Suplicy;PT;433;S
+senador;1;3518008;_27800;João Orlando Duarte da Cunha;PMN;27;
+senador;1;3518008;_30900;André Franco Montoro;PSDB;213;
+senador;1;3518008;_32100;Lúcia Rienzo Varella;PLH;27;
+senador;1;3518107;_13800;Elias Jorge;PRP;17;
+senador;1;3518107;_26500;Joaquim Antonio Ferreira Neto;PDS;535;
+senador;1;3518107;_26700;Eduardo Matarazzo Suplicy;PT;170;S
+senador;1;3518107;_27800;João Orlando Duarte da Cunha;PMN;15;
+senador;1;3518107;_30900;André Franco Montoro;PSDB;99;
+senador;1;3518107;_32100;Lúcia Rienzo Varella;PLH;21;
+senador;1;3518206;_13800;Elias Jorge;PRP;76;
+senador;1;3518206;_26500;Joaquim Antonio Ferreira Neto;PDS;2663;
+senador;1;3518206;_26700;Eduardo Matarazzo Suplicy;PT;2243;S
+senador;1;3518206;_27800;João Orlando Duarte da Cunha;PMN;105;
+senador;1;3518206;_30900;André Franco Montoro;PSDB;900;
+senador;1;3518206;_32100;Lúcia Rienzo Varella;PLH;112;
+senador;1;3518305;_13800;Elias Jorge;PRP;95;
+senador;1;3518305;_26500;Joaquim Antonio Ferreira Neto;PDS;2668;
+senador;1;3518305;_26700;Eduardo Matarazzo Suplicy;PT;1731;S
+senador;1;3518305;_27800;João Orlando Duarte da Cunha;PMN;87;
+senador;1;3518305;_30900;André Franco Montoro;PSDB;404;
+senador;1;3518305;_32100;Lúcia Rienzo Varella;PLH;79;
+senador;1;3518404;_13800;Elias Jorge;PRP;265;
+senador;1;3518404;_26500;Joaquim Antonio Ferreira Neto;PDS;10865;
+senador;1;3518404;_26700;Eduardo Matarazzo Suplicy;PT;13310;S
+senador;1;3518404;_27800;João Orlando Duarte da Cunha;PMN;430;
+senador;1;3518404;_30900;André Franco Montoro;PSDB;5743;
+senador;1;3518404;_32100;Lúcia Rienzo Varella;PLH;303;
+senador;1;3518503;_13800;Elias Jorge;PRP;36;
+senador;1;3518503;_26500;Joaquim Antonio Ferreira Neto;PDS;1199;
+senador;1;3518503;_26700;Eduardo Matarazzo Suplicy;PT;444;S
+senador;1;3518503;_27800;João Orlando Duarte da Cunha;PMN;42;
+senador;1;3518503;_30900;André Franco Montoro;PSDB;341;
+senador;1;3518503;_32100;Lúcia Rienzo Varella;PLH;41;
+senador;1;3518602;_13800;Elias Jorge;PRP;106;
+senador;1;3518602;_26500;Joaquim Antonio Ferreira Neto;PDS;2203;
+senador;1;3518602;_26700;Eduardo Matarazzo Suplicy;PT;1683;S
+senador;1;3518602;_27800;João Orlando Duarte da Cunha;PMN;476;
+senador;1;3518602;_30900;André Franco Montoro;PSDB;701;
+senador;1;3518602;_32100;Lúcia Rienzo Varella;PLH;83;
+senador;1;3518701;_13800;Elias Jorge;PRP;663;
+senador;1;3518701;_26500;Joaquim Antonio Ferreira Neto;PDS;25409;
+senador;1;3518701;_26700;Eduardo Matarazzo Suplicy;PT;25227;S
+senador;1;3518701;_27800;João Orlando Duarte da Cunha;PMN;828;
+senador;1;3518701;_30900;André Franco Montoro;PSDB;5868;
+senador;1;3518701;_32100;Lúcia Rienzo Varella;PLH;873;
+senador;1;3518800;_13800;Elias Jorge;PRP;2814;
+senador;1;3518800;_26500;Joaquim Antonio Ferreira Neto;PDS;77636;
+senador;1;3518800;_26700;Eduardo Matarazzo Suplicy;PT;95949;S
+senador;1;3518800;_27800;João Orlando Duarte da Cunha;PMN;2605;
+senador;1;3518800;_30900;André Franco Montoro;PSDB;16584;
+senador;1;3518800;_32100;Lúcia Rienzo Varella;PLH;2398;
+senador;1;3518909;_13800;Elias Jorge;PRP;34;
+senador;1;3518909;_26500;Joaquim Antonio Ferreira Neto;PDS;447;
+senador;1;3518909;_26700;Eduardo Matarazzo Suplicy;PT;149;S
+senador;1;3518909;_27800;João Orlando Duarte da Cunha;PMN;28;
+senador;1;3518909;_30900;André Franco Montoro;PSDB;174;
+senador;1;3518909;_32100;Lúcia Rienzo Varella;PLH;25;
+senador;1;3519006;_13800;Elias Jorge;PRP;26;
+senador;1;3519006;_26500;Joaquim Antonio Ferreira Neto;PDS;825;
+senador;1;3519006;_26700;Eduardo Matarazzo Suplicy;PT;251;S
+senador;1;3519006;_27800;João Orlando Duarte da Cunha;PMN;23;
+senador;1;3519006;_30900;André Franco Montoro;PSDB;225;
+senador;1;3519006;_32100;Lúcia Rienzo Varella;PLH;24;
+senador;1;3519105;_13800;Elias Jorge;PRP;19;
+senador;1;3519105;_26500;Joaquim Antonio Ferreira Neto;PDS;1020;
+senador;1;3519105;_26700;Eduardo Matarazzo Suplicy;PT;424;S
+senador;1;3519105;_27800;João Orlando Duarte da Cunha;PMN;28;
+senador;1;3519105;_30900;André Franco Montoro;PSDB;274;
+senador;1;3519105;_32100;Lúcia Rienzo Varella;PLH;37;
+senador;1;3519204;_13800;Elias Jorge;PRP;25;
+senador;1;3519204;_26500;Joaquim Antonio Ferreira Neto;PDS;578;
+senador;1;3519204;_26700;Eduardo Matarazzo Suplicy;PT;189;S
+senador;1;3519204;_27800;João Orlando Duarte da Cunha;PMN;25;
+senador;1;3519204;_30900;André Franco Montoro;PSDB;574;
+senador;1;3519204;_32100;Lúcia Rienzo Varella;PLH;25;
+senador;1;3519303;_13800;Elias Jorge;PRP;75;
+senador;1;3519303;_26500;Joaquim Antonio Ferreira Neto;PDS;1500;
+senador;1;3519303;_26700;Eduardo Matarazzo Suplicy;PT;976;S
+senador;1;3519303;_27800;João Orlando Duarte da Cunha;PMN;111;
+senador;1;3519303;_30900;André Franco Montoro;PSDB;574;
+senador;1;3519303;_32100;Lúcia Rienzo Varella;PLH;75;
+senador;1;3519402;_13800;Elias Jorge;PRP;39;
+senador;1;3519402;_26500;Joaquim Antonio Ferreira Neto;PDS;1044;
+senador;1;3519402;_26700;Eduardo Matarazzo Suplicy;PT;487;S
+senador;1;3519402;_27800;João Orlando Duarte da Cunha;PMN;32;
+senador;1;3519402;_30900;André Franco Montoro;PSDB;345;
+senador;1;3519402;_32100;Lúcia Rienzo Varella;PLH;26;
+senador;1;3519501;_13800;Elias Jorge;PRP;28;
+senador;1;3519501;_26500;Joaquim Antonio Ferreira Neto;PDS;983;
+senador;1;3519501;_26700;Eduardo Matarazzo Suplicy;PT;415;S
+senador;1;3519501;_27800;João Orlando Duarte da Cunha;PMN;52;
+senador;1;3519501;_30900;André Franco Montoro;PSDB;152;
+senador;1;3519501;_32100;Lúcia Rienzo Varella;PLH;20;
+senador;1;3519600;_13800;Elias Jorge;PRP;144;
+senador;1;3519600;_26500;Joaquim Antonio Ferreira Neto;PDS;4090;
+senador;1;3519600;_26700;Eduardo Matarazzo Suplicy;PT;2810;S
+senador;1;3519600;_27800;João Orlando Duarte da Cunha;PMN;180;
+senador;1;3519600;_30900;André Franco Montoro;PSDB;1275;
+senador;1;3519600;_32100;Lúcia Rienzo Varella;PLH;161;
+senador;1;3519709;_13800;Elias Jorge;PRP;208;
+senador;1;3519709;_26500;Joaquim Antonio Ferreira Neto;PDS;4766;
+senador;1;3519709;_26700;Eduardo Matarazzo Suplicy;PT;1955;S
+senador;1;3519709;_27800;João Orlando Duarte da Cunha;PMN;197;
+senador;1;3519709;_30900;André Franco Montoro;PSDB;2389;
+senador;1;3519709;_32100;Lúcia Rienzo Varella;PLH;151;
+senador;1;3519808;_13800;Elias Jorge;PRP;23;
+senador;1;3519808;_26500;Joaquim Antonio Ferreira Neto;PDS;1007;
+senador;1;3519808;_26700;Eduardo Matarazzo Suplicy;PT;568;S
+senador;1;3519808;_27800;João Orlando Duarte da Cunha;PMN;29;
+senador;1;3519808;_30900;André Franco Montoro;PSDB;239;
+senador;1;3519808;_32100;Lúcia Rienzo Varella;PLH;16;
+senador;1;3519907;_13800;Elias Jorge;PRP;48;
+senador;1;3519907;_26500;Joaquim Antonio Ferreira Neto;PDS;1012;
+senador;1;3519907;_26700;Eduardo Matarazzo Suplicy;PT;328;S
+senador;1;3519907;_27800;João Orlando Duarte da Cunha;PMN;51;
+senador;1;3519907;_30900;André Franco Montoro;PSDB;543;
+senador;1;3519907;_32100;Lúcia Rienzo Varella;PLH;46;
+senador;1;3520004;_13800;Elias Jorge;PRP;84;
+senador;1;3520004;_26500;Joaquim Antonio Ferreira Neto;PDS;1103;
+senador;1;3520004;_26700;Eduardo Matarazzo Suplicy;PT;1464;S
+senador;1;3520004;_27800;João Orlando Duarte da Cunha;PMN;93;
+senador;1;3520004;_30900;André Franco Montoro;PSDB;550;
+senador;1;3520004;_32100;Lúcia Rienzo Varella;PLH;87;
+senador;1;3520103;_13800;Elias Jorge;PRP;86;
+senador;1;3520103;_26500;Joaquim Antonio Ferreira Neto;PDS;1806;
+senador;1;3520103;_26700;Eduardo Matarazzo Suplicy;PT;1356;S
+senador;1;3520103;_27800;João Orlando Duarte da Cunha;PMN;317;
+senador;1;3520103;_30900;André Franco Montoro;PSDB;1021;
+senador;1;3520103;_32100;Lúcia Rienzo Varella;PLH;95;
+senador;1;3520202;_13800;Elias Jorge;PRP;33;
+senador;1;3520202;_26500;Joaquim Antonio Ferreira Neto;PDS;1260;
+senador;1;3520202;_26700;Eduardo Matarazzo Suplicy;PT;564;S
+senador;1;3520202;_27800;João Orlando Duarte da Cunha;PMN;31;
+senador;1;3520202;_30900;André Franco Montoro;PSDB;207;
+senador;1;3520202;_32100;Lúcia Rienzo Varella;PLH;25;
+senador;1;3520301;_13800;Elias Jorge;PRP;104;
+senador;1;3520301;_26500;Joaquim Antonio Ferreira Neto;PDS;4220;
+senador;1;3520301;_26700;Eduardo Matarazzo Suplicy;PT;1368;S
+senador;1;3520301;_27800;João Orlando Duarte da Cunha;PMN;84;
+senador;1;3520301;_30900;André Franco Montoro;PSDB;607;
+senador;1;3520301;_32100;Lúcia Rienzo Varella;PLH;72;
+senador;1;3520400;_13800;Elias Jorge;PRP;52;
+senador;1;3520400;_26500;Joaquim Antonio Ferreira Neto;PDS;1730;
+senador;1;3520400;_26700;Eduardo Matarazzo Suplicy;PT;989;S
+senador;1;3520400;_27800;João Orlando Duarte da Cunha;PMN;56;
+senador;1;3520400;_30900;André Franco Montoro;PSDB;354;
+senador;1;3520400;_32100;Lúcia Rienzo Varella;PLH;42;
+senador;1;3520509;_13800;Elias Jorge;PRP;271;
+senador;1;3520509;_26500;Joaquim Antonio Ferreira Neto;PDS;8896;
+senador;1;3520509;_26700;Eduardo Matarazzo Suplicy;PT;11275;S
+senador;1;3520509;_27800;João Orlando Duarte da Cunha;PMN;370;
+senador;1;3520509;_30900;André Franco Montoro;PSDB;1955;
+senador;1;3520509;_32100;Lúcia Rienzo Varella;PLH;347;
+senador;1;3520608;_13800;Elias Jorge;PRP;22;
+senador;1;3520608;_26500;Joaquim Antonio Ferreira Neto;PDS;545;
+senador;1;3520608;_26700;Eduardo Matarazzo Suplicy;PT;292;S
+senador;1;3520608;_27800;João Orlando Duarte da Cunha;PMN;13;
+senador;1;3520608;_30900;André Franco Montoro;PSDB;167;
+senador;1;3520608;_32100;Lúcia Rienzo Varella;PLH;20;
+senador;1;3520707;_13800;Elias Jorge;PRP;21;
+senador;1;3520707;_26500;Joaquim Antonio Ferreira Neto;PDS;910;
+senador;1;3520707;_26700;Eduardo Matarazzo Suplicy;PT;310;S
+senador;1;3520707;_27800;João Orlando Duarte da Cunha;PMN;16;
+senador;1;3520707;_30900;André Franco Montoro;PSDB;191;
+senador;1;3520707;_32100;Lúcia Rienzo Varella;PLH;17;
+senador;1;3520806;_13800;Elias Jorge;PRP;11;
+senador;1;3520806;_26500;Joaquim Antonio Ferreira Neto;PDS;602;
+senador;1;3520806;_26700;Eduardo Matarazzo Suplicy;PT;114;S
+senador;1;3520806;_27800;João Orlando Duarte da Cunha;PMN;7;
+senador;1;3520806;_30900;André Franco Montoro;PSDB;93;
+senador;1;3520806;_32100;Lúcia Rienzo Varella;PLH;15;
+senador;1;3520905;_13800;Elias Jorge;PRP;62;
+senador;1;3520905;_26500;Joaquim Antonio Ferreira Neto;PDS;995;
+senador;1;3520905;_26700;Eduardo Matarazzo Suplicy;PT;928;S
+senador;1;3520905;_27800;João Orlando Duarte da Cunha;PMN;55;
+senador;1;3520905;_30900;André Franco Montoro;PSDB;371;
+senador;1;3520905;_32100;Lúcia Rienzo Varella;PLH;44;
+senador;1;3521002;_13800;Elias Jorge;PRP;28;
+senador;1;3521002;_26500;Joaquim Antonio Ferreira Neto;PDS;976;
+senador;1;3521002;_26700;Eduardo Matarazzo Suplicy;PT;727;S
+senador;1;3521002;_27800;João Orlando Duarte da Cunha;PMN;39;
+senador;1;3521002;_30900;André Franco Montoro;PSDB;242;
+senador;1;3521002;_32100;Lúcia Rienzo Varella;PLH;30;
+senador;1;3521101;_13800;Elias Jorge;PRP;13;
+senador;1;3521101;_26500;Joaquim Antonio Ferreira Neto;PDS;582;
+senador;1;3521101;_26700;Eduardo Matarazzo Suplicy;PT;155;S
+senador;1;3521101;_27800;João Orlando Duarte da Cunha;PMN;19;
+senador;1;3521101;_30900;André Franco Montoro;PSDB;66;
+senador;1;3521101;_32100;Lúcia Rienzo Varella;PLH;15;
+senador;1;3521200;_13800;Elias Jorge;PRP;21;
+senador;1;3521200;_26500;Joaquim Antonio Ferreira Neto;PDS;378;
+senador;1;3521200;_26700;Eduardo Matarazzo Suplicy;PT;166;S
+senador;1;3521200;_27800;João Orlando Duarte da Cunha;PMN;21;
+senador;1;3521200;_30900;André Franco Montoro;PSDB;122;
+senador;1;3521200;_32100;Lúcia Rienzo Varella;PLH;19;
+senador;1;3521309;_13800;Elias Jorge;PRP;25;
+senador;1;3521309;_26500;Joaquim Antonio Ferreira Neto;PDS;819;
+senador;1;3521309;_26700;Eduardo Matarazzo Suplicy;PT;411;S
+senador;1;3521309;_27800;João Orlando Duarte da Cunha;PMN;128;
+senador;1;3521309;_30900;André Franco Montoro;PSDB;228;
+senador;1;3521309;_32100;Lúcia Rienzo Varella;PLH;30;
+senador;1;3521408;_13800;Elias Jorge;PRP;39;
+senador;1;3521408;_26500;Joaquim Antonio Ferreira Neto;PDS;1456;
+senador;1;3521408;_26700;Eduardo Matarazzo Suplicy;PT;998;S
+senador;1;3521408;_27800;João Orlando Duarte da Cunha;PMN;53;
+senador;1;3521408;_30900;André Franco Montoro;PSDB;350;
+senador;1;3521408;_32100;Lúcia Rienzo Varella;PLH;39;
+senador;1;3521507;_13800;Elias Jorge;PRP;24;
+senador;1;3521507;_26500;Joaquim Antonio Ferreira Neto;PDS;692;
+senador;1;3521507;_26700;Eduardo Matarazzo Suplicy;PT;331;S
+senador;1;3521507;_27800;João Orlando Duarte da Cunha;PMN;13;
+senador;1;3521507;_30900;André Franco Montoro;PSDB;210;
+senador;1;3521507;_32100;Lúcia Rienzo Varella;PLH;26;
+senador;1;3521606;_13800;Elias Jorge;PRP;26;
+senador;1;3521606;_26500;Joaquim Antonio Ferreira Neto;PDS;989;
+senador;1;3521606;_26700;Eduardo Matarazzo Suplicy;PT;384;S
+senador;1;3521606;_27800;João Orlando Duarte da Cunha;PMN;32;
+senador;1;3521606;_30900;André Franco Montoro;PSDB;340;
+senador;1;3521606;_32100;Lúcia Rienzo Varella;PLH;36;
+senador;1;3521705;_13800;Elias Jorge;PRP;47;
+senador;1;3521705;_26500;Joaquim Antonio Ferreira Neto;PDS;2059;
+senador;1;3521705;_26700;Eduardo Matarazzo Suplicy;PT;605;S
+senador;1;3521705;_27800;João Orlando Duarte da Cunha;PMN;44;
+senador;1;3521705;_30900;André Franco Montoro;PSDB;855;
+senador;1;3521705;_32100;Lúcia Rienzo Varella;PLH;36;
+senador;1;3521804;_13800;Elias Jorge;PRP;67;
+senador;1;3521804;_26500;Joaquim Antonio Ferreira Neto;PDS;1879;
+senador;1;3521804;_26700;Eduardo Matarazzo Suplicy;PT;663;S
+senador;1;3521804;_27800;João Orlando Duarte da Cunha;PMN;70;
+senador;1;3521804;_30900;André Franco Montoro;PSDB;385;
+senador;1;3521804;_32100;Lúcia Rienzo Varella;PLH;69;
+senador;1;3521903;_13800;Elias Jorge;PRP;51;
+senador;1;3521903;_26500;Joaquim Antonio Ferreira Neto;PDS;1834;
+senador;1;3521903;_26700;Eduardo Matarazzo Suplicy;PT;625;S
+senador;1;3521903;_27800;João Orlando Duarte da Cunha;PMN;66;
+senador;1;3521903;_30900;André Franco Montoro;PSDB;331;
+senador;1;3521903;_32100;Lúcia Rienzo Varella;PLH;39;
+senador;1;3522000;_13800;Elias Jorge;PRP;21;
+senador;1;3522000;_26500;Joaquim Antonio Ferreira Neto;PDS;428;
+senador;1;3522000;_26700;Eduardo Matarazzo Suplicy;PT;91;S
+senador;1;3522000;_27800;João Orlando Duarte da Cunha;PMN;9;
+senador;1;3522000;_30900;André Franco Montoro;PSDB;108;
+senador;1;3522000;_32100;Lúcia Rienzo Varella;PLH;13;
+senador;1;3522109;_13800;Elias Jorge;PRP;162;
+senador;1;3522109;_26500;Joaquim Antonio Ferreira Neto;PDS;6456;
+senador;1;3522109;_26700;Eduardo Matarazzo Suplicy;PT;4633;S
+senador;1;3522109;_27800;João Orlando Duarte da Cunha;PMN;173;
+senador;1;3522109;_30900;André Franco Montoro;PSDB;1656;
+senador;1;3522109;_32100;Lúcia Rienzo Varella;PLH;122;
+senador;1;3522208;_13800;Elias Jorge;PRP;424;
+senador;1;3522208;_26500;Joaquim Antonio Ferreira Neto;PDS;10699;
+senador;1;3522208;_26700;Eduardo Matarazzo Suplicy;PT;7889;S
+senador;1;3522208;_27800;João Orlando Duarte da Cunha;PMN;479;
+senador;1;3522208;_30900;André Franco Montoro;PSDB;2553;
+senador;1;3522208;_32100;Lúcia Rienzo Varella;PLH;320;
+senador;1;3522307;_13800;Elias Jorge;PRP;350;
+senador;1;3522307;_26500;Joaquim Antonio Ferreira Neto;PDS;11028;
+senador;1;3522307;_26700;Eduardo Matarazzo Suplicy;PT;11286;S
+senador;1;3522307;_27800;João Orlando Duarte da Cunha;PMN;363;
+senador;1;3522307;_30900;André Franco Montoro;PSDB;5247;
+senador;1;3522307;_32100;Lúcia Rienzo Varella;PLH;329;
+senador;1;3522406;_13800;Elias Jorge;PRP;283;
+senador;1;3522406;_26500;Joaquim Antonio Ferreira Neto;PDS;8415;
+senador;1;3522406;_26700;Eduardo Matarazzo Suplicy;PT;5244;S
+senador;1;3522406;_27800;João Orlando Duarte da Cunha;PMN;262;
+senador;1;3522406;_30900;André Franco Montoro;PSDB;2609;
+senador;1;3522406;_32100;Lúcia Rienzo Varella;PLH;200;
+senador;1;3522505;_13800;Elias Jorge;PRP;376;
+senador;1;3522505;_26500;Joaquim Antonio Ferreira Neto;PDS;9087;
+senador;1;3522505;_26700;Eduardo Matarazzo Suplicy;PT;8978;S
+senador;1;3522505;_27800;João Orlando Duarte da Cunha;PMN;456;
+senador;1;3522505;_30900;André Franco Montoro;PSDB;2826;
+senador;1;3522505;_32100;Lúcia Rienzo Varella;PLH;299;
+senador;1;3522604;_13800;Elias Jorge;PRP;505;
+senador;1;3522604;_26500;Joaquim Antonio Ferreira Neto;PDS;5139;
+senador;1;3522604;_26700;Eduardo Matarazzo Suplicy;PT;5058;S
+senador;1;3522604;_27800;João Orlando Duarte da Cunha;PMN;298;
+senador;1;3522604;_30900;André Franco Montoro;PSDB;1498;
+senador;1;3522604;_32100;Lúcia Rienzo Varella;PLH;218;
+senador;1;3522703;_13800;Elias Jorge;PRP;122;
+senador;1;3522703;_26500;Joaquim Antonio Ferreira Neto;PDS;3460;
+senador;1;3522703;_26700;Eduardo Matarazzo Suplicy;PT;1944;S
+senador;1;3522703;_27800;João Orlando Duarte da Cunha;PMN;248;
+senador;1;3522703;_30900;André Franco Montoro;PSDB;884;
+senador;1;3522703;_32100;Lúcia Rienzo Varella;PLH;107;
+senador;1;3522802;_13800;Elias Jorge;PRP;36;
+senador;1;3522802;_26500;Joaquim Antonio Ferreira Neto;PDS;1951;
+senador;1;3522802;_26700;Eduardo Matarazzo Suplicy;PT;451;S
+senador;1;3522802;_27800;João Orlando Duarte da Cunha;PMN;37;
+senador;1;3522802;_30900;André Franco Montoro;PSDB;359;
+senador;1;3522802;_32100;Lúcia Rienzo Varella;PLH;30;
+senador;1;3522901;_13800;Elias Jorge;PRP;24;
+senador;1;3522901;_26500;Joaquim Antonio Ferreira Neto;PDS;711;
+senador;1;3522901;_26700;Eduardo Matarazzo Suplicy;PT;686;S
+senador;1;3522901;_27800;João Orlando Duarte da Cunha;PMN;41;
+senador;1;3522901;_30900;André Franco Montoro;PSDB;202;
+senador;1;3522901;_32100;Lúcia Rienzo Varella;PLH;42;
+senador;1;3523008;_13800;Elias Jorge;PRP;15;
+senador;1;3523008;_26500;Joaquim Antonio Ferreira Neto;PDS;430;
+senador;1;3523008;_26700;Eduardo Matarazzo Suplicy;PT;141;S
+senador;1;3523008;_27800;João Orlando Duarte da Cunha;PMN;22;
+senador;1;3523008;_30900;André Franco Montoro;PSDB;162;
+senador;1;3523008;_32100;Lúcia Rienzo Varella;PLH;19;
+senador;1;3523107;_13800;Elias Jorge;PRP;470;
+senador;1;3523107;_26500;Joaquim Antonio Ferreira Neto;PDS;10864;
+senador;1;3523107;_26700;Eduardo Matarazzo Suplicy;PT;11490;S
+senador;1;3523107;_27800;João Orlando Duarte da Cunha;PMN;596;
+senador;1;3523107;_30900;André Franco Montoro;PSDB;2912;
+senador;1;3523107;_32100;Lúcia Rienzo Varella;PLH;528;
+senador;1;3523206;_13800;Elias Jorge;PRP;167;
+senador;1;3523206;_26500;Joaquim Antonio Ferreira Neto;PDS;5077;
+senador;1;3523206;_26700;Eduardo Matarazzo Suplicy;PT;2449;S
+senador;1;3523206;_27800;João Orlando Duarte da Cunha;PMN;207;
+senador;1;3523206;_30900;André Franco Montoro;PSDB;1661;
+senador;1;3523206;_32100;Lúcia Rienzo Varella;PLH;196;
+senador;1;3523305;_13800;Elias Jorge;PRP;43;
+senador;1;3523305;_26500;Joaquim Antonio Ferreira Neto;PDS;1316;
+senador;1;3523305;_26700;Eduardo Matarazzo Suplicy;PT;559;S
+senador;1;3523305;_27800;João Orlando Duarte da Cunha;PMN;43;
+senador;1;3523305;_30900;André Franco Montoro;PSDB;459;
+senador;1;3523305;_32100;Lúcia Rienzo Varella;PLH;37;
+senador;1;3523404;_13800;Elias Jorge;PRP;189;
+senador;1;3523404;_26500;Joaquim Antonio Ferreira Neto;PDS;8710;
+senador;1;3523404;_26700;Eduardo Matarazzo Suplicy;PT;6182;S
+senador;1;3523404;_27800;João Orlando Duarte da Cunha;PMN;269;
+senador;1;3523404;_30900;André Franco Montoro;PSDB;1245;
+senador;1;3523404;_32100;Lúcia Rienzo Varella;PLH;226;
+senador;1;3523503;_13800;Elias Jorge;PRP;68;
+senador;1;3523503;_26500;Joaquim Antonio Ferreira Neto;PDS;1248;
+senador;1;3523503;_26700;Eduardo Matarazzo Suplicy;PT;608;S
+senador;1;3523503;_27800;João Orlando Duarte da Cunha;PMN;65;
+senador;1;3523503;_30900;André Franco Montoro;PSDB;333;
+senador;1;3523503;_32100;Lúcia Rienzo Varella;PLH;46;
+senador;1;3523602;_13800;Elias Jorge;PRP;21;
+senador;1;3523602;_26500;Joaquim Antonio Ferreira Neto;PDS;997;
+senador;1;3523602;_26700;Eduardo Matarazzo Suplicy;PT;555;S
+senador;1;3523602;_27800;João Orlando Duarte da Cunha;PMN;37;
+senador;1;3523602;_30900;André Franco Montoro;PSDB;288;
+senador;1;3523602;_32100;Lúcia Rienzo Varella;PLH;29;
+senador;1;3523701;_13800;Elias Jorge;PRP;29;
+senador;1;3523701;_26500;Joaquim Antonio Ferreira Neto;PDS;435;
+senador;1;3523701;_26700;Eduardo Matarazzo Suplicy;PT;190;S
+senador;1;3523701;_27800;João Orlando Duarte da Cunha;PMN;28;
+senador;1;3523701;_30900;André Franco Montoro;PSDB;129;
+senador;1;3523701;_32100;Lúcia Rienzo Varella;PLH;24;
+senador;1;3523800;_13800;Elias Jorge;PRP;36;
+senador;1;3523800;_26500;Joaquim Antonio Ferreira Neto;PDS;1017;
+senador;1;3523800;_26700;Eduardo Matarazzo Suplicy;PT;281;S
+senador;1;3523800;_27800;João Orlando Duarte da Cunha;PMN;39;
+senador;1;3523800;_30900;André Franco Montoro;PSDB;271;
+senador;1;3523800;_32100;Lúcia Rienzo Varella;PLH;21;
+senador;1;3523909;_13800;Elias Jorge;PRP;269;
+senador;1;3523909;_26500;Joaquim Antonio Ferreira Neto;PDS;11050;
+senador;1;3523909;_26700;Eduardo Matarazzo Suplicy;PT;10011;S
+senador;1;3523909;_27800;João Orlando Duarte da Cunha;PMN;355;
+senador;1;3523909;_30900;André Franco Montoro;PSDB;3535;
+senador;1;3523909;_32100;Lúcia Rienzo Varella;PLH;337;
+senador;1;3524006;_13800;Elias Jorge;PRP;62;
+senador;1;3524006;_26500;Joaquim Antonio Ferreira Neto;PDS;1295;
+senador;1;3524006;_26700;Eduardo Matarazzo Suplicy;PT;1079;S
+senador;1;3524006;_27800;João Orlando Duarte da Cunha;PMN;69;
+senador;1;3524006;_30900;André Franco Montoro;PSDB;466;
+senador;1;3524006;_32100;Lúcia Rienzo Varella;PLH;62;
+senador;1;3524105;_13800;Elias Jorge;PRP;110;
+senador;1;3524105;_26500;Joaquim Antonio Ferreira Neto;PDS;2689;
+senador;1;3524105;_26700;Eduardo Matarazzo Suplicy;PT;2215;S
+senador;1;3524105;_27800;João Orlando Duarte da Cunha;PMN;539;
+senador;1;3524105;_30900;André Franco Montoro;PSDB;1322;
+senador;1;3524105;_32100;Lúcia Rienzo Varella;PLH;140;
+senador;1;3524204;_13800;Elias Jorge;PRP;32;
+senador;1;3524204;_26500;Joaquim Antonio Ferreira Neto;PDS;760;
+senador;1;3524204;_26700;Eduardo Matarazzo Suplicy;PT;367;S
+senador;1;3524204;_27800;João Orlando Duarte da Cunha;PMN;66;
+senador;1;3524204;_30900;André Franco Montoro;PSDB;206;
+senador;1;3524204;_32100;Lúcia Rienzo Varella;PLH;13;
+senador;1;3524303;_13800;Elias Jorge;PRP;152;
+senador;1;3524303;_26500;Joaquim Antonio Ferreira Neto;PDS;6649;
+senador;1;3524303;_26700;Eduardo Matarazzo Suplicy;PT;5844;S
+senador;1;3524303;_27800;João Orlando Duarte da Cunha;PMN;842;
+senador;1;3524303;_30900;André Franco Montoro;PSDB;2268;
+senador;1;3524303;_32100;Lúcia Rienzo Varella;PLH;172;
+senador;1;3524402;_13800;Elias Jorge;PRP;429;
+senador;1;3524402;_26500;Joaquim Antonio Ferreira Neto;PDS;17690;
+senador;1;3524402;_26700;Eduardo Matarazzo Suplicy;PT;25295;S
+senador;1;3524402;_27800;João Orlando Duarte da Cunha;PMN;579;
+senador;1;3524402;_30900;André Franco Montoro;PSDB;4129;
+senador;1;3524402;_32100;Lúcia Rienzo Varella;PLH;548;
+senador;1;3524501;_13800;Elias Jorge;PRP;13;
+senador;1;3524501;_26500;Joaquim Antonio Ferreira Neto;PDS;421;
+senador;1;3524501;_26700;Eduardo Matarazzo Suplicy;PT;163;S
+senador;1;3524501;_27800;João Orlando Duarte da Cunha;PMN;14;
+senador;1;3524501;_30900;André Franco Montoro;PSDB;127;
+senador;1;3524501;_32100;Lúcia Rienzo Varella;PLH;14;
+senador;1;3524600;_13800;Elias Jorge;PRP;152;
+senador;1;3524600;_26500;Joaquim Antonio Ferreira Neto;PDS;2885;
+senador;1;3524600;_26700;Eduardo Matarazzo Suplicy;PT;1868;S
+senador;1;3524600;_27800;João Orlando Duarte da Cunha;PMN;127;
+senador;1;3524600;_30900;André Franco Montoro;PSDB;1093;
+senador;1;3524600;_32100;Lúcia Rienzo Varella;PLH;138;
+senador;1;3524709;_13800;Elias Jorge;PRP;53;
+senador;1;3524709;_26500;Joaquim Antonio Ferreira Neto;PDS;1709;
+senador;1;3524709;_26700;Eduardo Matarazzo Suplicy;PT;1630;S
+senador;1;3524709;_27800;João Orlando Duarte da Cunha;PMN;74;
+senador;1;3524709;_30900;André Franco Montoro;PSDB;595;
+senador;1;3524709;_32100;Lúcia Rienzo Varella;PLH;63;
+senador;1;3524808;_13800;Elias Jorge;PRP;111;
+senador;1;3524808;_26500;Joaquim Antonio Ferreira Neto;PDS;5763;
+senador;1;3524808;_26700;Eduardo Matarazzo Suplicy;PT;3601;S
+senador;1;3524808;_27800;João Orlando Duarte da Cunha;PMN;140;
+senador;1;3524808;_30900;André Franco Montoro;PSDB;1842;
+senador;1;3524808;_32100;Lúcia Rienzo Varella;PLH;136;
+senador;1;3524907;_13800;Elias Jorge;PRP;14;
+senador;1;3524907;_26500;Joaquim Antonio Ferreira Neto;PDS;615;
+senador;1;3524907;_26700;Eduardo Matarazzo Suplicy;PT;292;S
+senador;1;3524907;_27800;João Orlando Duarte da Cunha;PMN;15;
+senador;1;3524907;_30900;André Franco Montoro;PSDB;50;
+senador;1;3524907;_32100;Lúcia Rienzo Varella;PLH;15;
+senador;1;3525003;_13800;Elias Jorge;PRP;265;
+senador;1;3525003;_26500;Joaquim Antonio Ferreira Neto;PDS;5640;
+senador;1;3525003;_26700;Eduardo Matarazzo Suplicy;PT;6719;S
+senador;1;3525003;_27800;João Orlando Duarte da Cunha;PMN;307;
+senador;1;3525003;_30900;André Franco Montoro;PSDB;1671;
+senador;1;3525003;_32100;Lúcia Rienzo Varella;PLH;207;
+senador;1;3525102;_13800;Elias Jorge;PRP;94;
+senador;1;3525102;_26500;Joaquim Antonio Ferreira Neto;PDS;2882;
+senador;1;3525102;_26700;Eduardo Matarazzo Suplicy;PT;1222;S
+senador;1;3525102;_27800;João Orlando Duarte da Cunha;PMN;414;
+senador;1;3525102;_30900;André Franco Montoro;PSDB;575;
+senador;1;3525102;_32100;Lúcia Rienzo Varella;PLH;95;
+senador;1;3525201;_13800;Elias Jorge;PRP;29;
+senador;1;3525201;_26500;Joaquim Antonio Ferreira Neto;PDS;1325;
+senador;1;3525201;_26700;Eduardo Matarazzo Suplicy;PT;460;S
+senador;1;3525201;_27800;João Orlando Duarte da Cunha;PMN;30;
+senador;1;3525201;_30900;André Franco Montoro;PSDB;168;
+senador;1;3525201;_32100;Lúcia Rienzo Varella;PLH;40;
+senador;1;3525300;_13800;Elias Jorge;PRP;229;
+senador;1;3525300;_26500;Joaquim Antonio Ferreira Neto;PDS;11084;
+senador;1;3525300;_26700;Eduardo Matarazzo Suplicy;PT;9651;S
+senador;1;3525300;_27800;João Orlando Duarte da Cunha;PMN;318;
+senador;1;3525300;_30900;André Franco Montoro;PSDB;3729;
+senador;1;3525300;_32100;Lúcia Rienzo Varella;PLH;248;
+senador;1;3525409;_13800;Elias Jorge;PRP;13;
+senador;1;3525409;_26500;Joaquim Antonio Ferreira Neto;PDS;397;
+senador;1;3525409;_26700;Eduardo Matarazzo Suplicy;PT;184;S
+senador;1;3525409;_27800;João Orlando Duarte da Cunha;PMN;23;
+senador;1;3525409;_30900;André Franco Montoro;PSDB;93;
+senador;1;3525409;_32100;Lúcia Rienzo Varella;PLH;23;
+senador;1;3525508;_13800;Elias Jorge;PRP;30;
+senador;1;3525508;_26500;Joaquim Antonio Ferreira Neto;PDS;1561;
+senador;1;3525508;_26700;Eduardo Matarazzo Suplicy;PT;523;S
+senador;1;3525508;_27800;João Orlando Duarte da Cunha;PMN;29;
+senador;1;3525508;_30900;André Franco Montoro;PSDB;126;
+senador;1;3525508;_32100;Lúcia Rienzo Varella;PLH;41;
+senador;1;3525607;_13800;Elias Jorge;PRP;11;
+senador;1;3525607;_26500;Joaquim Antonio Ferreira Neto;PDS;479;
+senador;1;3525607;_26700;Eduardo Matarazzo Suplicy;PT;71;S
+senador;1;3525607;_27800;João Orlando Duarte da Cunha;PMN;16;
+senador;1;3525607;_30900;André Franco Montoro;PSDB;74;
+senador;1;3525607;_32100;Lúcia Rienzo Varella;PLH;15;
+senador;1;3525706;_13800;Elias Jorge;PRP;70;
+senador;1;3525706;_26500;Joaquim Antonio Ferreira Neto;PDS;3065;
+senador;1;3525706;_26700;Eduardo Matarazzo Suplicy;PT;1745;S
+senador;1;3525706;_27800;João Orlando Duarte da Cunha;PMN;74;
+senador;1;3525706;_30900;André Franco Montoro;PSDB;848;
+senador;1;3525706;_32100;Lúcia Rienzo Varella;PLH;87;
+senador;1;3525805;_13800;Elias Jorge;PRP;15;
+senador;1;3525805;_26500;Joaquim Antonio Ferreira Neto;PDS;399;
+senador;1;3525805;_26700;Eduardo Matarazzo Suplicy;PT;188;S
+senador;1;3525805;_27800;João Orlando Duarte da Cunha;PMN;22;
+senador;1;3525805;_30900;André Franco Montoro;PSDB;192;
+senador;1;3525805;_32100;Lúcia Rienzo Varella;PLH;24;
+senador;1;3525904;_13800;Elias Jorge;PRP;828;
+senador;1;3525904;_26500;Joaquim Antonio Ferreira Neto;PDS;27380;
+senador;1;3525904;_26700;Eduardo Matarazzo Suplicy;PT;47903;S
+senador;1;3525904;_27800;João Orlando Duarte da Cunha;PMN;1046;
+senador;1;3525904;_30900;André Franco Montoro;PSDB;8909;
+senador;1;3525904;_32100;Lúcia Rienzo Varella;PLH;985;
+senador;1;3526001;_13800;Elias Jorge;PRP;64;
+senador;1;3526001;_26500;Joaquim Antonio Ferreira Neto;PDS;2027;
+senador;1;3526001;_26700;Eduardo Matarazzo Suplicy;PT;1300;S
+senador;1;3526001;_27800;João Orlando Duarte da Cunha;PMN;43;
+senador;1;3526001;_30900;André Franco Montoro;PSDB;634;
+senador;1;3526001;_32100;Lúcia Rienzo Varella;PLH;70;
+senador;1;3526100;_13800;Elias Jorge;PRP;86;
+senador;1;3526100;_26500;Joaquim Antonio Ferreira Neto;PDS;2275;
+senador;1;3526100;_26700;Eduardo Matarazzo Suplicy;PT;679;S
+senador;1;3526100;_27800;João Orlando Duarte da Cunha;PMN;113;
+senador;1;3526100;_30900;André Franco Montoro;PSDB;566;
+senador;1;3526100;_32100;Lúcia Rienzo Varella;PLH;63;
+senador;1;3526209;_13800;Elias Jorge;PRP;87;
+senador;1;3526209;_26500;Joaquim Antonio Ferreira Neto;PDS;2716;
+senador;1;3526209;_26700;Eduardo Matarazzo Suplicy;PT;908;S
+senador;1;3526209;_27800;João Orlando Duarte da Cunha;PMN;88;
+senador;1;3526209;_30900;André Franco Montoro;PSDB;369;
+senador;1;3526209;_32100;Lúcia Rienzo Varella;PLH;82;
+senador;1;3526308;_13800;Elias Jorge;PRP;48;
+senador;1;3526308;_26500;Joaquim Antonio Ferreira Neto;PDS;1172;
+senador;1;3526308;_26700;Eduardo Matarazzo Suplicy;PT;460;S
+senador;1;3526308;_27800;João Orlando Duarte da Cunha;PMN;39;
+senador;1;3526308;_30900;André Franco Montoro;PSDB;586;
+senador;1;3526308;_32100;Lúcia Rienzo Varella;PLH;27;
+senador;1;3526407;_13800;Elias Jorge;PRP;55;
+senador;1;3526407;_26500;Joaquim Antonio Ferreira Neto;PDS;2184;
+senador;1;3526407;_26700;Eduardo Matarazzo Suplicy;PT;1401;S
+senador;1;3526407;_27800;João Orlando Duarte da Cunha;PMN;52;
+senador;1;3526407;_30900;André Franco Montoro;PSDB;722;
+senador;1;3526407;_32100;Lúcia Rienzo Varella;PLH;40;
+senador;1;3526506;_13800;Elias Jorge;PRP;30;
+senador;1;3526506;_26500;Joaquim Antonio Ferreira Neto;PDS;938;
+senador;1;3526506;_26700;Eduardo Matarazzo Suplicy;PT;308;S
+senador;1;3526506;_27800;João Orlando Duarte da Cunha;PMN;10;
+senador;1;3526506;_30900;André Franco Montoro;PSDB;102;
+senador;1;3526506;_32100;Lúcia Rienzo Varella;PLH;20;
+senador;1;3526605;_13800;Elias Jorge;PRP;20;
+senador;1;3526605;_26500;Joaquim Antonio Ferreira Neto;PDS;472;
+senador;1;3526605;_26700;Eduardo Matarazzo Suplicy;PT;265;S
+senador;1;3526605;_27800;João Orlando Duarte da Cunha;PMN;21;
+senador;1;3526605;_30900;André Franco Montoro;PSDB;222;
+senador;1;3526605;_32100;Lúcia Rienzo Varella;PLH;30;
+senador;1;3526704;_13800;Elias Jorge;PRP;211;
+senador;1;3526704;_26500;Joaquim Antonio Ferreira Neto;PDS;7157;
+senador;1;3526704;_26700;Eduardo Matarazzo Suplicy;PT;5037;S
+senador;1;3526704;_27800;João Orlando Duarte da Cunha;PMN;308;
+senador;1;3526704;_30900;André Franco Montoro;PSDB;1585;
+senador;1;3526704;_32100;Lúcia Rienzo Varella;PLH;197;
+senador;1;3526803;_13800;Elias Jorge;PRP;126;
+senador;1;3526803;_26500;Joaquim Antonio Ferreira Neto;PDS;4436;
+senador;1;3526803;_26700;Eduardo Matarazzo Suplicy;PT;3584;S
+senador;1;3526803;_27800;João Orlando Duarte da Cunha;PMN;155;
+senador;1;3526803;_30900;André Franco Montoro;PSDB;1171;
+senador;1;3526803;_32100;Lúcia Rienzo Varella;PLH;143;
+senador;1;3526902;_13800;Elias Jorge;PRP;574;
+senador;1;3526902;_26500;Joaquim Antonio Ferreira Neto;PDS;26001;
+senador;1;3526902;_26700;Eduardo Matarazzo Suplicy;PT;20970;S
+senador;1;3526902;_27800;João Orlando Duarte da Cunha;PMN;835;
+senador;1;3526902;_30900;André Franco Montoro;PSDB;6164;
+senador;1;3526902;_32100;Lúcia Rienzo Varella;PLH;731;
+senador;1;3527009;_13800;Elias Jorge;PRP;19;
+senador;1;3527009;_26500;Joaquim Antonio Ferreira Neto;PDS;759;
+senador;1;3527009;_26700;Eduardo Matarazzo Suplicy;PT;310;S
+senador;1;3527009;_27800;João Orlando Duarte da Cunha;PMN;16;
+senador;1;3527009;_30900;André Franco Montoro;PSDB;86;
+senador;1;3527009;_32100;Lúcia Rienzo Varella;PLH;19;
+senador;1;3527108;_13800;Elias Jorge;PRP;143;
+senador;1;3527108;_26500;Joaquim Antonio Ferreira Neto;PDS;7207;
+senador;1;3527108;_26700;Eduardo Matarazzo Suplicy;PT;5693;S
+senador;1;3527108;_27800;João Orlando Duarte da Cunha;PMN;193;
+senador;1;3527108;_30900;André Franco Montoro;PSDB;3220;
+senador;1;3527108;_32100;Lúcia Rienzo Varella;PLH;219;
+senador;1;3527207;_13800;Elias Jorge;PRP;191;
+senador;1;3527207;_26500;Joaquim Antonio Ferreira Neto;PDS;7824;
+senador;1;3527207;_26700;Eduardo Matarazzo Suplicy;PT;8565;S
+senador;1;3527207;_27800;João Orlando Duarte da Cunha;PMN;353;
+senador;1;3527207;_30900;André Franco Montoro;PSDB;2961;
+senador;1;3527207;_32100;Lúcia Rienzo Varella;PLH;246;
+senador;1;3527306;_13800;Elias Jorge;PRP;50;
+senador;1;3527306;_26500;Joaquim Antonio Ferreira Neto;PDS;1608;
+senador;1;3527306;_26700;Eduardo Matarazzo Suplicy;PT;1154;S
+senador;1;3527306;_27800;João Orlando Duarte da Cunha;PMN;79;
+senador;1;3527306;_30900;André Franco Montoro;PSDB;316;
+senador;1;3527306;_32100;Lúcia Rienzo Varella;PLH;73;
+senador;1;3527405;_13800;Elias Jorge;PRP;66;
+senador;1;3527405;_26500;Joaquim Antonio Ferreira Neto;PDS;2153;
+senador;1;3527405;_26700;Eduardo Matarazzo Suplicy;PT;1175;S
+senador;1;3527405;_27800;João Orlando Duarte da Cunha;PMN;80;
+senador;1;3527405;_30900;André Franco Montoro;PSDB;981;
+senador;1;3527405;_32100;Lúcia Rienzo Varella;PLH;88;
+senador;1;3527504;_13800;Elias Jorge;PRP;5;
+senador;1;3527504;_26500;Joaquim Antonio Ferreira Neto;PDS;293;
+senador;1;3527504;_26700;Eduardo Matarazzo Suplicy;PT;108;S
+senador;1;3527504;_27800;João Orlando Duarte da Cunha;PMN;8;
+senador;1;3527504;_30900;André Franco Montoro;PSDB;49;
+senador;1;3527504;_32100;Lúcia Rienzo Varella;PLH;13;
+senador;1;3527603;_13800;Elias Jorge;PRP;24;
+senador;1;3527603;_26500;Joaquim Antonio Ferreira Neto;PDS;400;
+senador;1;3527603;_26700;Eduardo Matarazzo Suplicy;PT;152;S
+senador;1;3527603;_27800;João Orlando Duarte da Cunha;PMN;78;
+senador;1;3527603;_30900;André Franco Montoro;PSDB;161;
+senador;1;3527603;_32100;Lúcia Rienzo Varella;PLH;20;
+senador;1;3527702;_13800;Elias Jorge;PRP;14;
+senador;1;3527702;_26500;Joaquim Antonio Ferreira Neto;PDS;466;
+senador;1;3527702;_26700;Eduardo Matarazzo Suplicy;PT;176;S
+senador;1;3527702;_27800;João Orlando Duarte da Cunha;PMN;25;
+senador;1;3527702;_30900;André Franco Montoro;PSDB;128;
+senador;1;3527702;_32100;Lúcia Rienzo Varella;PLH;13;
+senador;1;3527801;_13800;Elias Jorge;PRP;14;
+senador;1;3527801;_26500;Joaquim Antonio Ferreira Neto;PDS;206;
+senador;1;3527801;_26700;Eduardo Matarazzo Suplicy;PT;74;S
+senador;1;3527801;_27800;João Orlando Duarte da Cunha;PMN;16;
+senador;1;3527801;_30900;André Franco Montoro;PSDB;182;
+senador;1;3527801;_32100;Lúcia Rienzo Varella;PLH;13;
+senador;1;3527900;_13800;Elias Jorge;PRP;11;
+senador;1;3527900;_26500;Joaquim Antonio Ferreira Neto;PDS;264;
+senador;1;3527900;_26700;Eduardo Matarazzo Suplicy;PT;138;S
+senador;1;3527900;_27800;João Orlando Duarte da Cunha;PMN;9;
+senador;1;3527900;_30900;André Franco Montoro;PSDB;99;
+senador;1;3527900;_32100;Lúcia Rienzo Varella;PLH;13;
+senador;1;3528007;_13800;Elias Jorge;PRP;55;
+senador;1;3528007;_26500;Joaquim Antonio Ferreira Neto;PDS;1233;
+senador;1;3528007;_26700;Eduardo Matarazzo Suplicy;PT;870;S
+senador;1;3528007;_27800;João Orlando Duarte da Cunha;PMN;55;
+senador;1;3528007;_30900;André Franco Montoro;PSDB;427;
+senador;1;3528007;_32100;Lúcia Rienzo Varella;PLH;83;
+senador;1;3528106;_13800;Elias Jorge;PRP;19;
+senador;1;3528106;_26500;Joaquim Antonio Ferreira Neto;PDS;885;
+senador;1;3528106;_26700;Eduardo Matarazzo Suplicy;PT;413;S
+senador;1;3528106;_27800;João Orlando Duarte da Cunha;PMN;15;
+senador;1;3528106;_30900;André Franco Montoro;PSDB;235;
+senador;1;3528106;_32100;Lúcia Rienzo Varella;PLH;33;
+senador;1;3528205;_13800;Elias Jorge;PRP;12;
+senador;1;3528205;_26500;Joaquim Antonio Ferreira Neto;PDS;806;
+senador;1;3528205;_26700;Eduardo Matarazzo Suplicy;PT;151;S
+senador;1;3528205;_27800;João Orlando Duarte da Cunha;PMN;18;
+senador;1;3528205;_30900;André Franco Montoro;PSDB;266;
+senador;1;3528205;_32100;Lúcia Rienzo Varella;PLH;13;
+senador;1;3528304;_13800;Elias Jorge;PRP;17;
+senador;1;3528304;_26500;Joaquim Antonio Ferreira Neto;PDS;577;
+senador;1;3528304;_26700;Eduardo Matarazzo Suplicy;PT;140;S
+senador;1;3528304;_27800;João Orlando Duarte da Cunha;PMN;10;
+senador;1;3528304;_30900;André Franco Montoro;PSDB;117;
+senador;1;3528304;_32100;Lúcia Rienzo Varella;PLH;11;
+senador;1;3528403;_13800;Elias Jorge;PRP;181;
+senador;1;3528403;_26500;Joaquim Antonio Ferreira Neto;PDS;3891;
+senador;1;3528403;_26700;Eduardo Matarazzo Suplicy;PT;5751;S
+senador;1;3528403;_27800;João Orlando Duarte da Cunha;PMN;212;
+senador;1;3528403;_30900;André Franco Montoro;PSDB;1239;
+senador;1;3528403;_32100;Lúcia Rienzo Varella;PLH;171;
+senador;1;3528502;_13800;Elias Jorge;PRP;157;
+senador;1;3528502;_26500;Joaquim Antonio Ferreira Neto;PDS;5447;
+senador;1;3528502;_26700;Eduardo Matarazzo Suplicy;PT;4213;S
+senador;1;3528502;_27800;João Orlando Duarte da Cunha;PMN;178;
+senador;1;3528502;_30900;André Franco Montoro;PSDB;1105;
+senador;1;3528502;_32100;Lúcia Rienzo Varella;PLH;155;
+senador;1;3528601;_13800;Elias Jorge;PRP;24;
+senador;1;3528601;_26500;Joaquim Antonio Ferreira Neto;PDS;845;
+senador;1;3528601;_26700;Eduardo Matarazzo Suplicy;PT;278;S
+senador;1;3528601;_27800;João Orlando Duarte da Cunha;PMN;24;
+senador;1;3528601;_30900;André Franco Montoro;PSDB;458;
+senador;1;3528601;_32100;Lúcia Rienzo Varella;PLH;33;
+senador;1;3528700;_13800;Elias Jorge;PRP;24;
+senador;1;3528700;_26500;Joaquim Antonio Ferreira Neto;PDS;737;
+senador;1;3528700;_26700;Eduardo Matarazzo Suplicy;PT;154;S
+senador;1;3528700;_27800;João Orlando Duarte da Cunha;PMN;26;
+senador;1;3528700;_30900;André Franco Montoro;PSDB;145;
+senador;1;3528700;_32100;Lúcia Rienzo Varella;PLH;21;
+senador;1;3528809;_13800;Elias Jorge;PRP;52;
+senador;1;3528809;_26500;Joaquim Antonio Ferreira Neto;PDS;1473;
+senador;1;3528809;_26700;Eduardo Matarazzo Suplicy;PT;643;S
+senador;1;3528809;_27800;João Orlando Duarte da Cunha;PMN;65;
+senador;1;3528809;_30900;André Franco Montoro;PSDB;378;
+senador;1;3528809;_32100;Lúcia Rienzo Varella;PLH;50;
+senador;1;3528908;_13800;Elias Jorge;PRP;14;
+senador;1;3528908;_26500;Joaquim Antonio Ferreira Neto;PDS;792;
+senador;1;3528908;_26700;Eduardo Matarazzo Suplicy;PT;145;S
+senador;1;3528908;_27800;João Orlando Duarte da Cunha;PMN;12;
+senador;1;3528908;_30900;André Franco Montoro;PSDB;180;
+senador;1;3528908;_32100;Lúcia Rienzo Varella;PLH;18;
+senador;1;3529005;_13800;Elias Jorge;PRP;396;
+senador;1;3529005;_26500;Joaquim Antonio Ferreira Neto;PDS;17597;
+senador;1;3529005;_26700;Eduardo Matarazzo Suplicy;PT;16148;S
+senador;1;3529005;_27800;João Orlando Duarte da Cunha;PMN;536;
+senador;1;3529005;_30900;André Franco Montoro;PSDB;8782;
+senador;1;3529005;_32100;Lúcia Rienzo Varella;PLH;510;
+senador;1;3529104;_13800;Elias Jorge;PRP;6;
+senador;1;3529104;_26500;Joaquim Antonio Ferreira Neto;PDS;301;
+senador;1;3529104;_26700;Eduardo Matarazzo Suplicy;PT;105;S
+senador;1;3529104;_27800;João Orlando Duarte da Cunha;PMN;9;
+senador;1;3529104;_30900;André Franco Montoro;PSDB;102;
+senador;1;3529104;_32100;Lúcia Rienzo Varella;PLH;9;
+senador;1;3529203;_13800;Elias Jorge;PRP;69;
+senador;1;3529203;_26500;Joaquim Antonio Ferreira Neto;PDS;2930;
+senador;1;3529203;_26700;Eduardo Matarazzo Suplicy;PT;1023;S
+senador;1;3529203;_27800;João Orlando Duarte da Cunha;PMN;61;
+senador;1;3529203;_30900;André Franco Montoro;PSDB;692;
+senador;1;3529203;_32100;Lúcia Rienzo Varella;PLH;85;
+senador;1;3529302;_13800;Elias Jorge;PRP;159;
+senador;1;3529302;_26500;Joaquim Antonio Ferreira Neto;PDS;3925;
+senador;1;3529302;_26700;Eduardo Matarazzo Suplicy;PT;6592;S
+senador;1;3529302;_27800;João Orlando Duarte da Cunha;PMN;306;
+senador;1;3529302;_30900;André Franco Montoro;PSDB;1368;
+senador;1;3529302;_32100;Lúcia Rienzo Varella;PLH;185;
+senador;1;3529401;_13800;Elias Jorge;PRP;1106;
+senador;1;3529401;_26500;Joaquim Antonio Ferreira Neto;PDS;19887;
+senador;1;3529401;_26700;Eduardo Matarazzo Suplicy;PT;53020;S
+senador;1;3529401;_27800;João Orlando Duarte da Cunha;PMN;1177;
+senador;1;3529401;_30900;André Franco Montoro;PSDB;8706;
+senador;1;3529401;_32100;Lúcia Rienzo Varella;PLH;994;
+senador;1;3529500;_13800;Elias Jorge;PRP;15;
+senador;1;3529500;_26500;Joaquim Antonio Ferreira Neto;PDS;481;
+senador;1;3529500;_26700;Eduardo Matarazzo Suplicy;PT;187;S
+senador;1;3529500;_27800;João Orlando Duarte da Cunha;PMN;7;
+senador;1;3529500;_30900;André Franco Montoro;PSDB;124;
+senador;1;3529500;_32100;Lúcia Rienzo Varella;PLH;13;
+senador;1;3529609;_13800;Elias Jorge;PRP;16;
+senador;1;3529609;_26500;Joaquim Antonio Ferreira Neto;PDS;370;
+senador;1;3529609;_26700;Eduardo Matarazzo Suplicy;PT;363;S
+senador;1;3529609;_27800;João Orlando Duarte da Cunha;PMN;18;
+senador;1;3529609;_30900;André Franco Montoro;PSDB;130;
+senador;1;3529609;_32100;Lúcia Rienzo Varella;PLH;17;
+senador;1;3529708;_13800;Elias Jorge;PRP;45;
+senador;1;3529708;_26500;Joaquim Antonio Ferreira Neto;PDS;1867;
+senador;1;3529708;_26700;Eduardo Matarazzo Suplicy;PT;736;S
+senador;1;3529708;_27800;João Orlando Duarte da Cunha;PMN;184;
+senador;1;3529708;_30900;André Franco Montoro;PSDB;446;
+senador;1;3529708;_32100;Lúcia Rienzo Varella;PLH;62;
+senador;1;3529807;_13800;Elias Jorge;PRP;31;
+senador;1;3529807;_26500;Joaquim Antonio Ferreira Neto;PDS;774;
+senador;1;3529807;_26700;Eduardo Matarazzo Suplicy;PT;640;S
+senador;1;3529807;_27800;João Orlando Duarte da Cunha;PMN;37;
+senador;1;3529807;_30900;André Franco Montoro;PSDB;209;
+senador;1;3529807;_32100;Lúcia Rienzo Varella;PLH;28;
+senador;1;3529906;_13800;Elias Jorge;PRP;71;
+senador;1;3529906;_26500;Joaquim Antonio Ferreira Neto;PDS;2506;
+senador;1;3529906;_26700;Eduardo Matarazzo Suplicy;PT;796;S
+senador;1;3529906;_27800;João Orlando Duarte da Cunha;PMN;66;
+senador;1;3529906;_30900;André Franco Montoro;PSDB;405;
+senador;1;3529906;_32100;Lúcia Rienzo Varella;PLH;53;
+senador;1;3530003;_13800;Elias Jorge;PRP;10;
+senador;1;3530003;_26500;Joaquim Antonio Ferreira Neto;PDS;414;
+senador;1;3530003;_26700;Eduardo Matarazzo Suplicy;PT;97;S
+senador;1;3530003;_27800;João Orlando Duarte da Cunha;PMN;10;
+senador;1;3530003;_30900;André Franco Montoro;PSDB;105;
+senador;1;3530003;_32100;Lúcia Rienzo Varella;PLH;10;
+senador;1;3530102;_13800;Elias Jorge;PRP;82;
+senador;1;3530102;_26500;Joaquim Antonio Ferreira Neto;PDS;2160;
+senador;1;3530102;_26700;Eduardo Matarazzo Suplicy;PT;1866;S
+senador;1;3530102;_27800;João Orlando Duarte da Cunha;PMN;103;
+senador;1;3530102;_30900;André Franco Montoro;PSDB;934;
+senador;1;3530102;_32100;Lúcia Rienzo Varella;PLH;94;
+senador;1;3530201;_13800;Elias Jorge;PRP;48;
+senador;1;3530201;_26500;Joaquim Antonio Ferreira Neto;PDS;2678;
+senador;1;3530201;_26700;Eduardo Matarazzo Suplicy;PT;721;S
+senador;1;3530201;_27800;João Orlando Duarte da Cunha;PMN;57;
+senador;1;3530201;_30900;André Franco Montoro;PSDB;481;
+senador;1;3530201;_32100;Lúcia Rienzo Varella;PLH;60;
+senador;1;3530300;_13800;Elias Jorge;PRP;107;
+senador;1;3530300;_26500;Joaquim Antonio Ferreira Neto;PDS;4423;
+senador;1;3530300;_26700;Eduardo Matarazzo Suplicy;PT;3158;S
+senador;1;3530300;_27800;João Orlando Duarte da Cunha;PMN;114;
+senador;1;3530300;_30900;André Franco Montoro;PSDB;1376;
+senador;1;3530300;_32100;Lúcia Rienzo Varella;PLH;103;
+senador;1;3530409;_13800;Elias Jorge;PRP;14;
+senador;1;3530409;_26500;Joaquim Antonio Ferreira Neto;PDS;338;
+senador;1;3530409;_26700;Eduardo Matarazzo Suplicy;PT;175;S
+senador;1;3530409;_27800;João Orlando Duarte da Cunha;PMN;8;
+senador;1;3530409;_30900;André Franco Montoro;PSDB;170;
+senador;1;3530409;_32100;Lúcia Rienzo Varella;PLH;13;
+senador;1;3530508;_13800;Elias Jorge;PRP;152;
+senador;1;3530508;_26500;Joaquim Antonio Ferreira Neto;PDS;5637;
+senador;1;3530508;_26700;Eduardo Matarazzo Suplicy;PT;4223;S
+senador;1;3530508;_27800;João Orlando Duarte da Cunha;PMN;398;
+senador;1;3530508;_30900;André Franco Montoro;PSDB;1997;
+senador;1;3530508;_32100;Lúcia Rienzo Varella;PLH;188;
+senador;1;3530607;_13800;Elias Jorge;PRP;691;
+senador;1;3530607;_26500;Joaquim Antonio Ferreira Neto;PDS;34095;
+senador;1;3530607;_26700;Eduardo Matarazzo Suplicy;PT;37496;S
+senador;1;3530607;_27800;João Orlando Duarte da Cunha;PMN;955;
+senador;1;3530607;_30900;André Franco Montoro;PSDB;7712;
+senador;1;3530607;_32100;Lúcia Rienzo Varella;PLH;852;
+senador;1;3530706;_13800;Elias Jorge;PRP;1684;
+senador;1;3530706;_26500;Joaquim Antonio Ferreira Neto;PDS;8032;
+senador;1;3530706;_26700;Eduardo Matarazzo Suplicy;PT;9061;S
+senador;1;3530706;_27800;João Orlando Duarte da Cunha;PMN;282;
+senador;1;3530706;_30900;André Franco Montoro;PSDB;2302;
+senador;1;3530706;_32100;Lúcia Rienzo Varella;PLH;265;
+senador;1;3530805;_13800;Elias Jorge;PRP;288;
+senador;1;3530805;_26500;Joaquim Antonio Ferreira Neto;PDS;8434;
+senador;1;3530805;_26700;Eduardo Matarazzo Suplicy;PT;6319;S
+senador;1;3530805;_27800;João Orlando Duarte da Cunha;PMN;182;
+senador;1;3530805;_30900;André Franco Montoro;PSDB;1780;
+senador;1;3530805;_32100;Lúcia Rienzo Varella;PLH;185;
+senador;1;3530904;_13800;Elias Jorge;PRP;17;
+senador;1;3530904;_26500;Joaquim Antonio Ferreira Neto;PDS;343;
+senador;1;3530904;_26700;Eduardo Matarazzo Suplicy;PT;95;S
+senador;1;3530904;_27800;João Orlando Duarte da Cunha;PMN;17;
+senador;1;3530904;_30900;André Franco Montoro;PSDB;57;
+senador;1;3530904;_32100;Lúcia Rienzo Varella;PLH;19;
+senador;1;3531001;_13800;Elias Jorge;PRP;8;
+senador;1;3531001;_26500;Joaquim Antonio Ferreira Neto;PDS;363;
+senador;1;3531001;_26700;Eduardo Matarazzo Suplicy;PT;96;S
+senador;1;3531001;_27800;João Orlando Duarte da Cunha;PMN;5;
+senador;1;3531001;_30900;André Franco Montoro;PSDB;153;
+senador;1;3531001;_32100;Lúcia Rienzo Varella;PLH;13;
+senador;1;3531100;_13800;Elias Jorge;PRP;50;
+senador;1;3531100;_26500;Joaquim Antonio Ferreira Neto;PDS;3327;
+senador;1;3531100;_26700;Eduardo Matarazzo Suplicy;PT;2169;S
+senador;1;3531100;_27800;João Orlando Duarte da Cunha;PMN;57;
+senador;1;3531100;_30900;André Franco Montoro;PSDB;592;
+senador;1;3531100;_32100;Lúcia Rienzo Varella;PLH;73;
+senador;1;3531209;_13800;Elias Jorge;PRP;19;
+senador;1;3531209;_26500;Joaquim Antonio Ferreira Neto;PDS;549;
+senador;1;3531209;_26700;Eduardo Matarazzo Suplicy;PT;425;S
+senador;1;3531209;_27800;João Orlando Duarte da Cunha;PMN;17;
+senador;1;3531209;_30900;André Franco Montoro;PSDB;197;
+senador;1;3531209;_32100;Lúcia Rienzo Varella;PLH;24;
+senador;1;3531308;_13800;Elias Jorge;PRP;119;
+senador;1;3531308;_26500;Joaquim Antonio Ferreira Neto;PDS;3669;
+senador;1;3531308;_26700;Eduardo Matarazzo Suplicy;PT;2642;S
+senador;1;3531308;_27800;João Orlando Duarte da Cunha;PMN;702;
+senador;1;3531308;_30900;André Franco Montoro;PSDB;639;
+senador;1;3531308;_32100;Lúcia Rienzo Varella;PLH;96;
+senador;1;3531407;_13800;Elias Jorge;PRP;41;
+senador;1;3531407;_26500;Joaquim Antonio Ferreira Neto;PDS;2337;
+senador;1;3531407;_26700;Eduardo Matarazzo Suplicy;PT;1566;S
+senador;1;3531407;_27800;João Orlando Duarte da Cunha;PMN;59;
+senador;1;3531407;_30900;André Franco Montoro;PSDB;612;
+senador;1;3531407;_32100;Lúcia Rienzo Varella;PLH;48;
+senador;1;3531506;_13800;Elias Jorge;PRP;67;
+senador;1;3531506;_26500;Joaquim Antonio Ferreira Neto;PDS;1603;
+senador;1;3531506;_26700;Eduardo Matarazzo Suplicy;PT;842;S
+senador;1;3531506;_27800;João Orlando Duarte da Cunha;PMN;165;
+senador;1;3531506;_30900;André Franco Montoro;PSDB;568;
+senador;1;3531506;_32100;Lúcia Rienzo Varella;PLH;53;
+senador;1;3531605;_13800;Elias Jorge;PRP;8;
+senador;1;3531605;_26500;Joaquim Antonio Ferreira Neto;PDS;648;
+senador;1;3531605;_26700;Eduardo Matarazzo Suplicy;PT;193;S
+senador;1;3531605;_27800;João Orlando Duarte da Cunha;PMN;23;
+senador;1;3531605;_30900;André Franco Montoro;PSDB;143;
+senador;1;3531605;_32100;Lúcia Rienzo Varella;PLH;20;
+senador;1;3531704;_13800;Elias Jorge;PRP;21;
+senador;1;3531704;_26500;Joaquim Antonio Ferreira Neto;PDS;619;
+senador;1;3531704;_26700;Eduardo Matarazzo Suplicy;PT;477;S
+senador;1;3531704;_27800;João Orlando Duarte da Cunha;PMN;20;
+senador;1;3531704;_30900;André Franco Montoro;PSDB;105;
+senador;1;3531704;_32100;Lúcia Rienzo Varella;PLH;17;
+senador;1;3531803;_13800;Elias Jorge;PRP;72;
+senador;1;3531803;_26500;Joaquim Antonio Ferreira Neto;PDS;1427;
+senador;1;3531803;_26700;Eduardo Matarazzo Suplicy;PT;1372;S
+senador;1;3531803;_27800;João Orlando Duarte da Cunha;PMN;94;
+senador;1;3531803;_30900;André Franco Montoro;PSDB;637;
+senador;1;3531803;_32100;Lúcia Rienzo Varella;PLH;82;
+senador;1;3531902;_13800;Elias Jorge;PRP;84;
+senador;1;3531902;_26500;Joaquim Antonio Ferreira Neto;PDS;2527;
+senador;1;3531902;_26700;Eduardo Matarazzo Suplicy;PT;869;S
+senador;1;3531902;_27800;João Orlando Duarte da Cunha;PMN;301;
+senador;1;3531902;_30900;André Franco Montoro;PSDB;494;
+senador;1;3531902;_32100;Lúcia Rienzo Varella;PLH;74;
+senador;1;3532009;_13800;Elias Jorge;PRP;33;
+senador;1;3532009;_26500;Joaquim Antonio Ferreira Neto;PDS;1443;
+senador;1;3532009;_26700;Eduardo Matarazzo Suplicy;PT;541;S
+senador;1;3532009;_27800;João Orlando Duarte da Cunha;PMN;25;
+senador;1;3532009;_30900;André Franco Montoro;PSDB;183;
+senador;1;3532009;_32100;Lúcia Rienzo Varella;PLH;60;
+senador;1;3532108;_13800;Elias Jorge;PRP;22;
+senador;1;3532108;_26500;Joaquim Antonio Ferreira Neto;PDS;703;
+senador;1;3532108;_26700;Eduardo Matarazzo Suplicy;PT;277;S
+senador;1;3532108;_27800;João Orlando Duarte da Cunha;PMN;28;
+senador;1;3532108;_30900;André Franco Montoro;PSDB;131;
+senador;1;3532108;_32100;Lúcia Rienzo Varella;PLH;11;
+senador;1;3532207;_13800;Elias Jorge;PRP;12;
+senador;1;3532207;_26500;Joaquim Antonio Ferreira Neto;PDS;578;
+senador;1;3532207;_26700;Eduardo Matarazzo Suplicy;PT;95;S
+senador;1;3532207;_27800;João Orlando Duarte da Cunha;PMN;12;
+senador;1;3532207;_30900;André Franco Montoro;PSDB;95;
+senador;1;3532207;_32100;Lúcia Rienzo Varella;PLH;5;
+senador;1;3532306;_13800;Elias Jorge;PRP;37;
+senador;1;3532306;_26500;Joaquim Antonio Ferreira Neto;PDS;1232;
+senador;1;3532306;_26700;Eduardo Matarazzo Suplicy;PT;477;S
+senador;1;3532306;_27800;João Orlando Duarte da Cunha;PMN;29;
+senador;1;3532306;_30900;André Franco Montoro;PSDB;238;
+senador;1;3532306;_32100;Lúcia Rienzo Varella;PLH;30;
+senador;1;3532405;_13800;Elias Jorge;PRP;63;
+senador;1;3532405;_26500;Joaquim Antonio Ferreira Neto;PDS;1086;
+senador;1;3532405;_26700;Eduardo Matarazzo Suplicy;PT;471;S
+senador;1;3532405;_27800;João Orlando Duarte da Cunha;PMN;59;
+senador;1;3532405;_30900;André Franco Montoro;PSDB;184;
+senador;1;3532405;_32100;Lúcia Rienzo Varella;PLH;60;
+senador;1;3532504;_13800;Elias Jorge;PRP;27;
+senador;1;3532504;_26500;Joaquim Antonio Ferreira Neto;PDS;1565;
+senador;1;3532504;_26700;Eduardo Matarazzo Suplicy;PT;597;S
+senador;1;3532504;_27800;João Orlando Duarte da Cunha;PMN;28;
+senador;1;3532504;_30900;André Franco Montoro;PSDB;244;
+senador;1;3532504;_32100;Lúcia Rienzo Varella;PLH;29;
+senador;1;3532603;_13800;Elias Jorge;PRP;24;
+senador;1;3532603;_26500;Joaquim Antonio Ferreira Neto;PDS;1380;
+senador;1;3532603;_26700;Eduardo Matarazzo Suplicy;PT;694;S
+senador;1;3532603;_27800;João Orlando Duarte da Cunha;PMN;29;
+senador;1;3532603;_30900;André Franco Montoro;PSDB;419;
+senador;1;3532603;_32100;Lúcia Rienzo Varella;PLH;29;
+senador;1;3532702;_13800;Elias Jorge;PRP;18;
+senador;1;3532702;_26500;Joaquim Antonio Ferreira Neto;PDS;433;
+senador;1;3532702;_26700;Eduardo Matarazzo Suplicy;PT;147;S
+senador;1;3532702;_27800;João Orlando Duarte da Cunha;PMN;20;
+senador;1;3532702;_30900;André Franco Montoro;PSDB;116;
+senador;1;3532702;_32100;Lúcia Rienzo Varella;PLH;10;
+senador;1;3532801;_13800;Elias Jorge;PRP;20;
+senador;1;3532801;_26500;Joaquim Antonio Ferreira Neto;PDS;564;
+senador;1;3532801;_26700;Eduardo Matarazzo Suplicy;PT;352;S
+senador;1;3532801;_27800;João Orlando Duarte da Cunha;PMN;15;
+senador;1;3532801;_30900;André Franco Montoro;PSDB;203;
+senador;1;3532801;_32100;Lúcia Rienzo Varella;PLH;12;
+senador;1;3532900;_13800;Elias Jorge;PRP;25;
+senador;1;3532900;_26500;Joaquim Antonio Ferreira Neto;PDS;665;
+senador;1;3532900;_26700;Eduardo Matarazzo Suplicy;PT;356;S
+senador;1;3532900;_27800;João Orlando Duarte da Cunha;PMN;48;
+senador;1;3532900;_30900;André Franco Montoro;PSDB;200;
+senador;1;3532900;_32100;Lúcia Rienzo Varella;PLH;16;
+senador;1;3533007;_13800;Elias Jorge;PRP;43;
+senador;1;3533007;_26500;Joaquim Antonio Ferreira Neto;PDS;1722;
+senador;1;3533007;_26700;Eduardo Matarazzo Suplicy;PT;888;S
+senador;1;3533007;_27800;João Orlando Duarte da Cunha;PMN;59;
+senador;1;3533007;_30900;André Franco Montoro;PSDB;489;
+senador;1;3533007;_32100;Lúcia Rienzo Varella;PLH;48;
+senador;1;3533106;_13800;Elias Jorge;PRP;10;
+senador;1;3533106;_26500;Joaquim Antonio Ferreira Neto;PDS;429;
+senador;1;3533106;_26700;Eduardo Matarazzo Suplicy;PT;127;S
+senador;1;3533106;_27800;João Orlando Duarte da Cunha;PMN;15;
+senador;1;3533106;_30900;André Franco Montoro;PSDB;158;
+senador;1;3533106;_32100;Lúcia Rienzo Varella;PLH;9;
+senador;1;3533205;_13800;Elias Jorge;PRP;17;
+senador;1;3533205;_26500;Joaquim Antonio Ferreira Neto;PDS;356;
+senador;1;3533205;_26700;Eduardo Matarazzo Suplicy;PT;160;S
+senador;1;3533205;_27800;João Orlando Duarte da Cunha;PMN;15;
+senador;1;3533205;_30900;André Franco Montoro;PSDB;140;
+senador;1;3533205;_32100;Lúcia Rienzo Varella;PLH;12;
+senador;1;3533304;_13800;Elias Jorge;PRP;22;
+senador;1;3533304;_26500;Joaquim Antonio Ferreira Neto;PDS;463;
+senador;1;3533304;_26700;Eduardo Matarazzo Suplicy;PT;190;S
+senador;1;3533304;_27800;João Orlando Duarte da Cunha;PMN;22;
+senador;1;3533304;_30900;André Franco Montoro;PSDB;121;
+senador;1;3533304;_32100;Lúcia Rienzo Varella;PLH;21;
+senador;1;3533403;_13800;Elias Jorge;PRP;115;
+senador;1;3533403;_26500;Joaquim Antonio Ferreira Neto;PDS;3274;
+senador;1;3533403;_26700;Eduardo Matarazzo Suplicy;PT;3678;S
+senador;1;3533403;_27800;João Orlando Duarte da Cunha;PMN;108;
+senador;1;3533403;_30900;André Franco Montoro;PSDB;1073;
+senador;1;3533403;_32100;Lúcia Rienzo Varella;PLH;100;
+senador;1;3533502;_13800;Elias Jorge;PRP;114;
+senador;1;3533502;_26500;Joaquim Antonio Ferreira Neto;PDS;2223;
+senador;1;3533502;_26700;Eduardo Matarazzo Suplicy;PT;2475;S
+senador;1;3533502;_27800;João Orlando Duarte da Cunha;PMN;151;
+senador;1;3533502;_30900;André Franco Montoro;PSDB;1555;
+senador;1;3533502;_32100;Lúcia Rienzo Varella;PLH;120;
+senador;1;3533601;_13800;Elias Jorge;PRP;22;
+senador;1;3533601;_26500;Joaquim Antonio Ferreira Neto;PDS;830;
+senador;1;3533601;_26700;Eduardo Matarazzo Suplicy;PT;279;S
+senador;1;3533601;_27800;João Orlando Duarte da Cunha;PMN;49;
+senador;1;3533601;_30900;André Franco Montoro;PSDB;254;
+senador;1;3533601;_32100;Lúcia Rienzo Varella;PLH;15;
+senador;1;3533700;_13800;Elias Jorge;PRP;16;
+senador;1;3533700;_26500;Joaquim Antonio Ferreira Neto;PDS;904;
+senador;1;3533700;_26700;Eduardo Matarazzo Suplicy;PT;192;S
+senador;1;3533700;_27800;João Orlando Duarte da Cunha;PMN;15;
+senador;1;3533700;_30900;André Franco Montoro;PSDB;139;
+senador;1;3533700;_32100;Lúcia Rienzo Varella;PLH;27;
+senador;1;3533809;_13800;Elias Jorge;PRP;15;
+senador;1;3533809;_26500;Joaquim Antonio Ferreira Neto;PDS;497;
+senador;1;3533809;_26700;Eduardo Matarazzo Suplicy;PT;154;S
+senador;1;3533809;_27800;João Orlando Duarte da Cunha;PMN;18;
+senador;1;3533809;_30900;André Franco Montoro;PSDB;157;
+senador;1;3533809;_32100;Lúcia Rienzo Varella;PLH;11;
+senador;1;3533908;_13800;Elias Jorge;PRP;117;
+senador;1;3533908;_26500;Joaquim Antonio Ferreira Neto;PDS;5382;
+senador;1;3533908;_26700;Eduardo Matarazzo Suplicy;PT;2680;S
+senador;1;3533908;_27800;João Orlando Duarte da Cunha;PMN;199;
+senador;1;3533908;_30900;André Franco Montoro;PSDB;1604;
+senador;1;3533908;_32100;Lúcia Rienzo Varella;PLH;141;
+senador;1;3534005;_13800;Elias Jorge;PRP;14;
+senador;1;3534005;_26500;Joaquim Antonio Ferreira Neto;PDS;346;
+senador;1;3534005;_26700;Eduardo Matarazzo Suplicy;PT;180;S
+senador;1;3534005;_27800;João Orlando Duarte da Cunha;PMN;18;
+senador;1;3534005;_30900;André Franco Montoro;PSDB;122;
+senador;1;3534005;_32100;Lúcia Rienzo Varella;PLH;16;
+senador;1;3534104;_13800;Elias Jorge;PRP;39;
+senador;1;3534104;_26500;Joaquim Antonio Ferreira Neto;PDS;629;
+senador;1;3534104;_26700;Eduardo Matarazzo Suplicy;PT;606;S
+senador;1;3534104;_27800;João Orlando Duarte da Cunha;PMN;50;
+senador;1;3534104;_30900;André Franco Montoro;PSDB;348;
+senador;1;3534104;_32100;Lúcia Rienzo Varella;PLH;44;
+senador;1;3534203;_13800;Elias Jorge;PRP;14;
+senador;1;3534203;_26500;Joaquim Antonio Ferreira Neto;PDS;697;
+senador;1;3534203;_26700;Eduardo Matarazzo Suplicy;PT;123;S
+senador;1;3534203;_27800;João Orlando Duarte da Cunha;PMN;16;
+senador;1;3534203;_30900;André Franco Montoro;PSDB;59;
+senador;1;3534203;_32100;Lúcia Rienzo Varella;PLH;9;
+senador;1;3534302;_13800;Elias Jorge;PRP;73;
+senador;1;3534302;_26500;Joaquim Antonio Ferreira Neto;PDS;3370;
+senador;1;3534302;_26700;Eduardo Matarazzo Suplicy;PT;2343;S
+senador;1;3534302;_27800;João Orlando Duarte da Cunha;PMN;364;
+senador;1;3534302;_30900;André Franco Montoro;PSDB;636;
+senador;1;3534302;_32100;Lúcia Rienzo Varella;PLH;81;
+senador;1;3534401;_13800;Elias Jorge;PRP;1960;
+senador;1;3534401;_26500;Joaquim Antonio Ferreira Neto;PDS;69825;
+senador;1;3534401;_26700;Eduardo Matarazzo Suplicy;PT;99220;S
+senador;1;3534401;_27800;João Orlando Duarte da Cunha;PMN;2915;
+senador;1;3534401;_30900;André Franco Montoro;PSDB;15309;
+senador;1;3534401;_32100;Lúcia Rienzo Varella;PLH;1963;
+senador;1;3534500;_13800;Elias Jorge;PRP;10;
+senador;1;3534500;_26500;Joaquim Antonio Ferreira Neto;PDS;360;
+senador;1;3534500;_26700;Eduardo Matarazzo Suplicy;PT;125;S
+senador;1;3534500;_27800;João Orlando Duarte da Cunha;PMN;11;
+senador;1;3534500;_30900;André Franco Montoro;PSDB;145;
+senador;1;3534500;_32100;Lúcia Rienzo Varella;PLH;9;
+senador;1;3534609;_13800;Elias Jorge;PRP;77;
+senador;1;3534609;_26500;Joaquim Antonio Ferreira Neto;PDS;3401;
+senador;1;3534609;_26700;Eduardo Matarazzo Suplicy;PT;1568;S
+senador;1;3534609;_27800;João Orlando Duarte da Cunha;PMN;109;
+senador;1;3534609;_30900;André Franco Montoro;PSDB;1304;
+senador;1;3534609;_32100;Lúcia Rienzo Varella;PLH;109;
+senador;1;3534708;_13800;Elias Jorge;PRP;205;
+senador;1;3534708;_26500;Joaquim Antonio Ferreira Neto;PDS;8468;
+senador;1;3534708;_26700;Eduardo Matarazzo Suplicy;PT;5873;S
+senador;1;3534708;_27800;João Orlando Duarte da Cunha;PMN;237;
+senador;1;3534708;_30900;André Franco Montoro;PSDB;3514;
+senador;1;3534708;_32100;Lúcia Rienzo Varella;PLH;252;
+senador;1;3534807;_13800;Elias Jorge;PRP;33;
+senador;1;3534807;_26500;Joaquim Antonio Ferreira Neto;PDS;773;
+senador;1;3534807;_26700;Eduardo Matarazzo Suplicy;PT;171;S
+senador;1;3534807;_27800;João Orlando Duarte da Cunha;PMN;24;
+senador;1;3534807;_30900;André Franco Montoro;PSDB;239;
+senador;1;3534807;_32100;Lúcia Rienzo Varella;PLH;48;
+senador;1;3534906;_13800;Elias Jorge;PRP;45;
+senador;1;3534906;_26500;Joaquim Antonio Ferreira Neto;PDS;1695;
+senador;1;3534906;_26700;Eduardo Matarazzo Suplicy;PT;770;S
+senador;1;3534906;_27800;João Orlando Duarte da Cunha;PMN;31;
+senador;1;3534906;_30900;André Franco Montoro;PSDB;339;
+senador;1;3534906;_32100;Lúcia Rienzo Varella;PLH;37;
+senador;1;3535002;_13800;Elias Jorge;PRP;29;
+senador;1;3535002;_26500;Joaquim Antonio Ferreira Neto;PDS;1616;
+senador;1;3535002;_26700;Eduardo Matarazzo Suplicy;PT;502;S
+senador;1;3535002;_27800;João Orlando Duarte da Cunha;PMN;26;
+senador;1;3535002;_30900;André Franco Montoro;PSDB;215;
+senador;1;3535002;_32100;Lúcia Rienzo Varella;PLH;36;
+senador;1;3535101;_13800;Elias Jorge;PRP;35;
+senador;1;3535101;_26500;Joaquim Antonio Ferreira Neto;PDS;514;
+senador;1;3535101;_26700;Eduardo Matarazzo Suplicy;PT;209;S
+senador;1;3535101;_27800;João Orlando Duarte da Cunha;PMN;72;
+senador;1;3535101;_30900;André Franco Montoro;PSDB;334;
+senador;1;3535101;_32100;Lúcia Rienzo Varella;PLH;27;
+senador;1;3535200;_13800;Elias Jorge;PRP;32;
+senador;1;3535200;_26500;Joaquim Antonio Ferreira Neto;PDS;1127;
+senador;1;3535200;_26700;Eduardo Matarazzo Suplicy;PT;512;S
+senador;1;3535200;_27800;João Orlando Duarte da Cunha;PMN;33;
+senador;1;3535200;_30900;André Franco Montoro;PSDB;453;
+senador;1;3535200;_32100;Lúcia Rienzo Varella;PLH;39;
+senador;1;3535309;_13800;Elias Jorge;PRP;78;
+senador;1;3535309;_26500;Joaquim Antonio Ferreira Neto;PDS;2663;
+senador;1;3535309;_26700;Eduardo Matarazzo Suplicy;PT;1484;S
+senador;1;3535309;_27800;João Orlando Duarte da Cunha;PMN;158;
+senador;1;3535309;_30900;André Franco Montoro;PSDB;607;
+senador;1;3535309;_32100;Lúcia Rienzo Varella;PLH;70;
+senador;1;3535408;_13800;Elias Jorge;PRP;33;
+senador;1;3535408;_26500;Joaquim Antonio Ferreira Neto;PDS;998;
+senador;1;3535408;_26700;Eduardo Matarazzo Suplicy;PT;461;S
+senador;1;3535408;_27800;João Orlando Duarte da Cunha;PMN;39;
+senador;1;3535408;_30900;André Franco Montoro;PSDB;441;
+senador;1;3535408;_32100;Lúcia Rienzo Varella;PLH;51;
+senador;1;3535507;_13800;Elias Jorge;PRP;97;
+senador;1;3535507;_26500;Joaquim Antonio Ferreira Neto;PDS;2682;
+senador;1;3535507;_26700;Eduardo Matarazzo Suplicy;PT;2184;S
+senador;1;3535507;_27800;João Orlando Duarte da Cunha;PMN;116;
+senador;1;3535507;_30900;André Franco Montoro;PSDB;1634;
+senador;1;3535507;_32100;Lúcia Rienzo Varella;PLH;135;
+senador;1;3535606;_13800;Elias Jorge;PRP;71;
+senador;1;3535606;_26500;Joaquim Antonio Ferreira Neto;PDS;1987;
+senador;1;3535606;_26700;Eduardo Matarazzo Suplicy;PT;1667;S
+senador;1;3535606;_27800;João Orlando Duarte da Cunha;PMN;59;
+senador;1;3535606;_30900;André Franco Montoro;PSDB;361;
+senador;1;3535606;_32100;Lúcia Rienzo Varella;PLH;67;
+senador;1;3535705;_13800;Elias Jorge;PRP;11;
+senador;1;3535705;_26500;Joaquim Antonio Ferreira Neto;PDS;708;
+senador;1;3535705;_26700;Eduardo Matarazzo Suplicy;PT;169;S
+senador;1;3535705;_27800;João Orlando Duarte da Cunha;PMN;18;
+senador;1;3535705;_30900;André Franco Montoro;PSDB;79;
+senador;1;3535705;_32100;Lúcia Rienzo Varella;PLH;7;
+senador;1;3535804;_13800;Elias Jorge;PRP;40;
+senador;1;3535804;_26500;Joaquim Antonio Ferreira Neto;PDS;1802;
+senador;1;3535804;_26700;Eduardo Matarazzo Suplicy;PT;337;S
+senador;1;3535804;_27800;João Orlando Duarte da Cunha;PMN;35;
+senador;1;3535804;_30900;André Franco Montoro;PSDB;330;
+senador;1;3535804;_32100;Lúcia Rienzo Varella;PLH;34;
+senador;1;3535903;_13800;Elias Jorge;PRP;28;
+senador;1;3535903;_26500;Joaquim Antonio Ferreira Neto;PDS;914;
+senador;1;3535903;_26700;Eduardo Matarazzo Suplicy;PT;232;S
+senador;1;3535903;_27800;João Orlando Duarte da Cunha;PMN;24;
+senador;1;3535903;_30900;André Franco Montoro;PSDB;178;
+senador;1;3535903;_32100;Lúcia Rienzo Varella;PLH;26;
+senador;1;3536000;_13800;Elias Jorge;PRP;35;
+senador;1;3536000;_26500;Joaquim Antonio Ferreira Neto;PDS;1217;
+senador;1;3536000;_26700;Eduardo Matarazzo Suplicy;PT;411;S
+senador;1;3536000;_27800;João Orlando Duarte da Cunha;PMN;34;
+senador;1;3536000;_30900;André Franco Montoro;PSDB;460;
+senador;1;3536000;_32100;Lúcia Rienzo Varella;PLH;45;
+senador;1;3536109;_13800;Elias Jorge;PRP;16;
+senador;1;3536109;_26500;Joaquim Antonio Ferreira Neto;PDS;353;
+senador;1;3536109;_26700;Eduardo Matarazzo Suplicy;PT;178;S
+senador;1;3536109;_27800;João Orlando Duarte da Cunha;PMN;22;
+senador;1;3536109;_30900;André Franco Montoro;PSDB;62;
+senador;1;3536109;_32100;Lúcia Rienzo Varella;PLH;18;
+senador;1;3536208;_13800;Elias Jorge;PRP;43;
+senador;1;3536208;_26500;Joaquim Antonio Ferreira Neto;PDS;1525;
+senador;1;3536208;_26700;Eduardo Matarazzo Suplicy;PT;685;S
+senador;1;3536208;_27800;João Orlando Duarte da Cunha;PMN;49;
+senador;1;3536208;_30900;André Franco Montoro;PSDB;652;
+senador;1;3536208;_32100;Lúcia Rienzo Varella;PLH;46;
+senador;1;3536307;_13800;Elias Jorge;PRP;38;
+senador;1;3536307;_26500;Joaquim Antonio Ferreira Neto;PDS;837;
+senador;1;3536307;_26700;Eduardo Matarazzo Suplicy;PT;517;S
+senador;1;3536307;_27800;João Orlando Duarte da Cunha;PMN;60;
+senador;1;3536307;_30900;André Franco Montoro;PSDB;309;
+senador;1;3536307;_32100;Lúcia Rienzo Varella;PLH;40;
+senador;1;3536406;_13800;Elias Jorge;PRP;20;
+senador;1;3536406;_26500;Joaquim Antonio Ferreira Neto;PDS;652;
+senador;1;3536406;_26700;Eduardo Matarazzo Suplicy;PT;129;S
+senador;1;3536406;_27800;João Orlando Duarte da Cunha;PMN;17;
+senador;1;3536406;_30900;André Franco Montoro;PSDB;149;
+senador;1;3536406;_32100;Lúcia Rienzo Varella;PLH;17;
+senador;1;3536505;_13800;Elias Jorge;PRP;143;
+senador;1;3536505;_26500;Joaquim Antonio Ferreira Neto;PDS;3603;
+senador;1;3536505;_26700;Eduardo Matarazzo Suplicy;PT;4253;S
+senador;1;3536505;_27800;João Orlando Duarte da Cunha;PMN;187;
+senador;1;3536505;_30900;André Franco Montoro;PSDB;927;
+senador;1;3536505;_32100;Lúcia Rienzo Varella;PLH;149;
+senador;1;3536604;_13800;Elias Jorge;PRP;27;
+senador;1;3536604;_26500;Joaquim Antonio Ferreira Neto;PDS;1032;
+senador;1;3536604;_26700;Eduardo Matarazzo Suplicy;PT;411;S
+senador;1;3536604;_27800;João Orlando Duarte da Cunha;PMN;38;
+senador;1;3536604;_30900;André Franco Montoro;PSDB;197;
+senador;1;3536604;_32100;Lúcia Rienzo Varella;PLH;37;
+senador;1;3536703;_13800;Elias Jorge;PRP;95;
+senador;1;3536703;_26500;Joaquim Antonio Ferreira Neto;PDS;3022;
+senador;1;3536703;_26700;Eduardo Matarazzo Suplicy;PT;2147;S
+senador;1;3536703;_27800;João Orlando Duarte da Cunha;PMN;129;
+senador;1;3536703;_30900;André Franco Montoro;PSDB;1032;
+senador;1;3536703;_32100;Lúcia Rienzo Varella;PLH;115;
+senador;1;3536802;_13800;Elias Jorge;PRP;38;
+senador;1;3536802;_26500;Joaquim Antonio Ferreira Neto;PDS;467;
+senador;1;3536802;_26700;Eduardo Matarazzo Suplicy;PT;295;S
+senador;1;3536802;_27800;João Orlando Duarte da Cunha;PMN;28;
+senador;1;3536802;_30900;André Franco Montoro;PSDB;164;
+senador;1;3536802;_32100;Lúcia Rienzo Varella;PLH;18;
+senador;1;3536901;_13800;Elias Jorge;PRP;9;
+senador;1;3536901;_26500;Joaquim Antonio Ferreira Neto;PDS;466;
+senador;1;3536901;_26700;Eduardo Matarazzo Suplicy;PT;144;S
+senador;1;3536901;_27800;João Orlando Duarte da Cunha;PMN;6;
+senador;1;3536901;_30900;André Franco Montoro;PSDB;163;
+senador;1;3536901;_32100;Lúcia Rienzo Varella;PLH;9;
+senador;1;3537008;_13800;Elias Jorge;PRP;43;
+senador;1;3537008;_26500;Joaquim Antonio Ferreira Neto;PDS;571;
+senador;1;3537008;_26700;Eduardo Matarazzo Suplicy;PT;767;S
+senador;1;3537008;_27800;João Orlando Duarte da Cunha;PMN;64;
+senador;1;3537008;_30900;André Franco Montoro;PSDB;315;
+senador;1;3537008;_32100;Lúcia Rienzo Varella;PLH;47;
+senador;1;3537107;_13800;Elias Jorge;PRP;82;
+senador;1;3537107;_26500;Joaquim Antonio Ferreira Neto;PDS;3647;
+senador;1;3537107;_26700;Eduardo Matarazzo Suplicy;PT;2193;S
+senador;1;3537107;_27800;João Orlando Duarte da Cunha;PMN;123;
+senador;1;3537107;_30900;André Franco Montoro;PSDB;593;
+senador;1;3537107;_32100;Lúcia Rienzo Varella;PLH;95;
+senador;1;3537206;_13800;Elias Jorge;PRP;29;
+senador;1;3537206;_26500;Joaquim Antonio Ferreira Neto;PDS;944;
+senador;1;3537206;_26700;Eduardo Matarazzo Suplicy;PT;397;S
+senador;1;3537206;_27800;João Orlando Duarte da Cunha;PMN;26;
+senador;1;3537206;_30900;André Franco Montoro;PSDB;270;
+senador;1;3537206;_32100;Lúcia Rienzo Varella;PLH;33;
+senador;1;3537305;_13800;Elias Jorge;PRP;147;
+senador;1;3537305;_26500;Joaquim Antonio Ferreira Neto;PDS;5483;
+senador;1;3537305;_26700;Eduardo Matarazzo Suplicy;PT;4870;S
+senador;1;3537305;_27800;João Orlando Duarte da Cunha;PMN;147;
+senador;1;3537305;_30900;André Franco Montoro;PSDB;1848;
+senador;1;3537305;_32100;Lúcia Rienzo Varella;PLH;166;
+senador;1;3537404;_13800;Elias Jorge;PRP;131;
+senador;1;3537404;_26500;Joaquim Antonio Ferreira Neto;PDS;5179;
+senador;1;3537404;_26700;Eduardo Matarazzo Suplicy;PT;4694;S
+senador;1;3537404;_27800;João Orlando Duarte da Cunha;PMN;169;
+senador;1;3537404;_30900;André Franco Montoro;PSDB;2833;
+senador;1;3537404;_32100;Lúcia Rienzo Varella;PLH;167;
+senador;1;3537503;_13800;Elias Jorge;PRP;20;
+senador;1;3537503;_26500;Joaquim Antonio Ferreira Neto;PDS;918;
+senador;1;3537503;_26700;Eduardo Matarazzo Suplicy;PT;388;S
+senador;1;3537503;_27800;João Orlando Duarte da Cunha;PMN;15;
+senador;1;3537503;_30900;André Franco Montoro;PSDB;194;
+senador;1;3537503;_32100;Lúcia Rienzo Varella;PLH;26;
+senador;1;3537602;_13800;Elias Jorge;PRP;100;
+senador;1;3537602;_26500;Joaquim Antonio Ferreira Neto;PDS;4805;
+senador;1;3537602;_26700;Eduardo Matarazzo Suplicy;PT;2932;S
+senador;1;3537602;_27800;João Orlando Duarte da Cunha;PMN;101;
+senador;1;3537602;_30900;André Franco Montoro;PSDB;1068;
+senador;1;3537602;_32100;Lúcia Rienzo Varella;PLH;95;
+senador;1;3537701;_13800;Elias Jorge;PRP;18;
+senador;1;3537701;_26500;Joaquim Antonio Ferreira Neto;PDS;516;
+senador;1;3537701;_26700;Eduardo Matarazzo Suplicy;PT;154;S
+senador;1;3537701;_27800;João Orlando Duarte da Cunha;PMN;20;
+senador;1;3537701;_30900;André Franco Montoro;PSDB;165;
+senador;1;3537701;_32100;Lúcia Rienzo Varella;PLH;19;
+senador;1;3537800;_13800;Elias Jorge;PRP;161;
+senador;1;3537800;_26500;Joaquim Antonio Ferreira Neto;PDS;5007;
+senador;1;3537800;_26700;Eduardo Matarazzo Suplicy;PT;2593;S
+senador;1;3537800;_27800;João Orlando Duarte da Cunha;PMN;164;
+senador;1;3537800;_30900;André Franco Montoro;PSDB;1405;
+senador;1;3537800;_32100;Lúcia Rienzo Varella;PLH;137;
+senador;1;3537909;_13800;Elias Jorge;PRP;68;
+senador;1;3537909;_26500;Joaquim Antonio Ferreira Neto;PDS;2407;
+senador;1;3537909;_26700;Eduardo Matarazzo Suplicy;PT;751;S
+senador;1;3537909;_27800;João Orlando Duarte da Cunha;PMN;39;
+senador;1;3537909;_30900;André Franco Montoro;PSDB;590;
+senador;1;3537909;_32100;Lúcia Rienzo Varella;PLH;46;
+senador;1;3538006;_13800;Elias Jorge;PRP;269;
+senador;1;3538006;_26500;Joaquim Antonio Ferreira Neto;PDS;7079;
+senador;1;3538006;_26700;Eduardo Matarazzo Suplicy;PT;10801;S
+senador;1;3538006;_27800;João Orlando Duarte da Cunha;PMN;474;
+senador;1;3538006;_30900;André Franco Montoro;PSDB;6776;
+senador;1;3538006;_32100;Lúcia Rienzo Varella;PLH;291;
+senador;1;3538105;_13800;Elias Jorge;PRP;27;
+senador;1;3538105;_26500;Joaquim Antonio Ferreira Neto;PDS;1119;
+senador;1;3538105;_26700;Eduardo Matarazzo Suplicy;PT;726;S
+senador;1;3538105;_27800;João Orlando Duarte da Cunha;PMN;61;
+senador;1;3538105;_30900;André Franco Montoro;PSDB;558;
+senador;1;3538105;_32100;Lúcia Rienzo Varella;PLH;40;
+senador;1;3538204;_13800;Elias Jorge;PRP;37;
+senador;1;3538204;_26500;Joaquim Antonio Ferreira Neto;PDS;996;
+senador;1;3538204;_26700;Eduardo Matarazzo Suplicy;PT;479;S
+senador;1;3538204;_27800;João Orlando Duarte da Cunha;PMN;38;
+senador;1;3538204;_30900;André Franco Montoro;PSDB;238;
+senador;1;3538204;_32100;Lúcia Rienzo Varella;PLH;40;
+senador;1;3538303;_13800;Elias Jorge;PRP;14;
+senador;1;3538303;_26500;Joaquim Antonio Ferreira Neto;PDS;431;
+senador;1;3538303;_26700;Eduardo Matarazzo Suplicy;PT;152;S
+senador;1;3538303;_27800;João Orlando Duarte da Cunha;PMN;6;
+senador;1;3538303;_30900;André Franco Montoro;PSDB;66;
+senador;1;3538303;_32100;Lúcia Rienzo Varella;PLH;13;
+senador;1;3538501;_13800;Elias Jorge;PRP;70;
+senador;1;3538501;_26500;Joaquim Antonio Ferreira Neto;PDS;1076;
+senador;1;3538501;_26700;Eduardo Matarazzo Suplicy;PT;1634;S
+senador;1;3538501;_27800;João Orlando Duarte da Cunha;PMN;63;
+senador;1;3538501;_30900;André Franco Montoro;PSDB;1158;
+senador;1;3538501;_32100;Lúcia Rienzo Varella;PLH;61;
+senador;1;3538600;_13800;Elias Jorge;PRP;55;
+senador;1;3538600;_26500;Joaquim Antonio Ferreira Neto;PDS;2305;
+senador;1;3538600;_26700;Eduardo Matarazzo Suplicy;PT;1272;S
+senador;1;3538600;_27800;João Orlando Duarte da Cunha;PMN;78;
+senador;1;3538600;_30900;André Franco Montoro;PSDB;523;
+senador;1;3538600;_32100;Lúcia Rienzo Varella;PLH;75;
+senador;1;3538709;_13800;Elias Jorge;PRP;1601;
+senador;1;3538709;_26500;Joaquim Antonio Ferreira Neto;PDS;27102;
+senador;1;3538709;_26700;Eduardo Matarazzo Suplicy;PT;29420;S
+senador;1;3538709;_27800;João Orlando Duarte da Cunha;PMN;1073;
+senador;1;3538709;_30900;André Franco Montoro;PSDB;13461;
+senador;1;3538709;_32100;Lúcia Rienzo Varella;PLH;1073;
+senador;1;3538808;_13800;Elias Jorge;PRP;96;
+senador;1;3538808;_26500;Joaquim Antonio Ferreira Neto;PDS;3216;
+senador;1;3538808;_26700;Eduardo Matarazzo Suplicy;PT;2177;S
+senador;1;3538808;_27800;João Orlando Duarte da Cunha;PMN;129;
+senador;1;3538808;_30900;André Franco Montoro;PSDB;995;
+senador;1;3538808;_32100;Lúcia Rienzo Varella;PLH;96;
+senador;1;3538907;_13800;Elias Jorge;PRP;56;
+senador;1;3538907;_26500;Joaquim Antonio Ferreira Neto;PDS;1936;
+senador;1;3538907;_26700;Eduardo Matarazzo Suplicy;PT;1046;S
+senador;1;3538907;_27800;João Orlando Duarte da Cunha;PMN;74;
+senador;1;3538907;_30900;André Franco Montoro;PSDB;1260;
+senador;1;3538907;_32100;Lúcia Rienzo Varella;PLH;60;
+senador;1;3539004;_13800;Elias Jorge;PRP;30;
+senador;1;3539004;_26500;Joaquim Antonio Ferreira Neto;PDS;688;
+senador;1;3539004;_26700;Eduardo Matarazzo Suplicy;PT;350;S
+senador;1;3539004;_27800;João Orlando Duarte da Cunha;PMN;230;
+senador;1;3539004;_30900;André Franco Montoro;PSDB;259;
+senador;1;3539004;_32100;Lúcia Rienzo Varella;PLH;29;
+senador;1;3539103;_13800;Elias Jorge;PRP;41;
+senador;1;3539103;_26500;Joaquim Antonio Ferreira Neto;PDS;1376;
+senador;1;3539103;_26700;Eduardo Matarazzo Suplicy;PT;605;S
+senador;1;3539103;_27800;João Orlando Duarte da Cunha;PMN;40;
+senador;1;3539103;_30900;André Franco Montoro;PSDB;204;
+senador;1;3539103;_32100;Lúcia Rienzo Varella;PLH;31;
+senador;1;3539202;_13800;Elias Jorge;PRP;72;
+senador;1;3539202;_26500;Joaquim Antonio Ferreira Neto;PDS;2099;
+senador;1;3539202;_26700;Eduardo Matarazzo Suplicy;PT;1559;S
+senador;1;3539202;_27800;João Orlando Duarte da Cunha;PMN;89;
+senador;1;3539202;_30900;André Franco Montoro;PSDB;732;
+senador;1;3539202;_32100;Lúcia Rienzo Varella;PLH;70;
+senador;1;3539301;_13800;Elias Jorge;PRP;127;
+senador;1;3539301;_26500;Joaquim Antonio Ferreira Neto;PDS;7210;
+senador;1;3539301;_26700;Eduardo Matarazzo Suplicy;PT;5277;S
+senador;1;3539301;_27800;João Orlando Duarte da Cunha;PMN;291;
+senador;1;3539301;_30900;André Franco Montoro;PSDB;2991;
+senador;1;3539301;_32100;Lúcia Rienzo Varella;PLH;185;
+senador;1;3539400;_13800;Elias Jorge;PRP;24;
+senador;1;3539400;_26500;Joaquim Antonio Ferreira Neto;PDS;1028;
+senador;1;3539400;_26700;Eduardo Matarazzo Suplicy;PT;826;S
+senador;1;3539400;_27800;João Orlando Duarte da Cunha;PMN;36;
+senador;1;3539400;_30900;André Franco Montoro;PSDB;437;
+senador;1;3539400;_32100;Lúcia Rienzo Varella;PLH;32;
+senador;1;3539509;_13800;Elias Jorge;PRP;128;
+senador;1;3539509;_26500;Joaquim Antonio Ferreira Neto;PDS;2001;
+senador;1;3539509;_26700;Eduardo Matarazzo Suplicy;PT;1221;S
+senador;1;3539509;_27800;João Orlando Duarte da Cunha;PMN;392;
+senador;1;3539509;_30900;André Franco Montoro;PSDB;873;
+senador;1;3539509;_32100;Lúcia Rienzo Varella;PLH;109;
+senador;1;3539608;_13800;Elias Jorge;PRP;31;
+senador;1;3539608;_26500;Joaquim Antonio Ferreira Neto;PDS;770;
+senador;1;3539608;_26700;Eduardo Matarazzo Suplicy;PT;237;S
+senador;1;3539608;_27800;João Orlando Duarte da Cunha;PMN;27;
+senador;1;3539608;_30900;André Franco Montoro;PSDB;294;
+senador;1;3539608;_32100;Lúcia Rienzo Varella;PLH;25;
+senador;1;3539707;_13800;Elias Jorge;PRP;10;
+senador;1;3539707;_26500;Joaquim Antonio Ferreira Neto;PDS;538;
+senador;1;3539707;_26700;Eduardo Matarazzo Suplicy;PT;107;S
+senador;1;3539707;_27800;João Orlando Duarte da Cunha;PMN;20;
+senador;1;3539707;_30900;André Franco Montoro;PSDB;75;
+senador;1;3539707;_32100;Lúcia Rienzo Varella;PLH;6;
+senador;1;3539806;_13800;Elias Jorge;PRP;230;
+senador;1;3539806;_26500;Joaquim Antonio Ferreira Neto;PDS;8633;
+senador;1;3539806;_26700;Eduardo Matarazzo Suplicy;PT;10742;S
+senador;1;3539806;_27800;João Orlando Duarte da Cunha;PMN;311;
+senador;1;3539806;_30900;André Franco Montoro;PSDB;2594;
+senador;1;3539806;_32100;Lúcia Rienzo Varella;PLH;277;
+senador;1;3539905;_13800;Elias Jorge;PRP;11;
+senador;1;3539905;_26500;Joaquim Antonio Ferreira Neto;PDS;731;
+senador;1;3539905;_26700;Eduardo Matarazzo Suplicy;PT;400;S
+senador;1;3539905;_27800;João Orlando Duarte da Cunha;PMN;15;
+senador;1;3539905;_30900;André Franco Montoro;PSDB;225;
+senador;1;3539905;_32100;Lúcia Rienzo Varella;PLH;10;
+senador;1;3540002;_13800;Elias Jorge;PRP;48;
+senador;1;3540002;_26500;Joaquim Antonio Ferreira Neto;PDS;1582;
+senador;1;3540002;_26700;Eduardo Matarazzo Suplicy;PT;1422;S
+senador;1;3540002;_27800;João Orlando Duarte da Cunha;PMN;61;
+senador;1;3540002;_30900;André Franco Montoro;PSDB;1046;
+senador;1;3540002;_32100;Lúcia Rienzo Varella;PLH;50;
+senador;1;3540101;_13800;Elias Jorge;PRP;20;
+senador;1;3540101;_26500;Joaquim Antonio Ferreira Neto;PDS;528;
+senador;1;3540101;_26700;Eduardo Matarazzo Suplicy;PT;193;S
+senador;1;3540101;_27800;João Orlando Duarte da Cunha;PMN;20;
+senador;1;3540101;_30900;André Franco Montoro;PSDB;160;
+senador;1;3540101;_32100;Lúcia Rienzo Varella;PLH;16;
+senador;1;3540200;_13800;Elias Jorge;PRP;87;
+senador;1;3540200;_26500;Joaquim Antonio Ferreira Neto;PDS;1823;
+senador;1;3540200;_26700;Eduardo Matarazzo Suplicy;PT;1377;S
+senador;1;3540200;_27800;João Orlando Duarte da Cunha;PMN;417;
+senador;1;3540200;_30900;André Franco Montoro;PSDB;623;
+senador;1;3540200;_32100;Lúcia Rienzo Varella;PLH;85;
+senador;1;3540309;_13800;Elias Jorge;PRP;7;
+senador;1;3540309;_26500;Joaquim Antonio Ferreira Neto;PDS;349;
+senador;1;3540309;_26700;Eduardo Matarazzo Suplicy;PT;182;S
+senador;1;3540309;_27800;João Orlando Duarte da Cunha;PMN;12;
+senador;1;3540309;_30900;André Franco Montoro;PSDB;129;
+senador;1;3540309;_32100;Lúcia Rienzo Varella;PLH;13;
+senador;1;3540408;_13800;Elias Jorge;PRP;19;
+senador;1;3540408;_26500;Joaquim Antonio Ferreira Neto;PDS;842;
+senador;1;3540408;_26700;Eduardo Matarazzo Suplicy;PT;228;S
+senador;1;3540408;_27800;João Orlando Duarte da Cunha;PMN;16;
+senador;1;3540408;_30900;André Franco Montoro;PSDB;131;
+senador;1;3540408;_32100;Lúcia Rienzo Varella;PLH;17;
+senador;1;3540507;_13800;Elias Jorge;PRP;21;
+senador;1;3540507;_26500;Joaquim Antonio Ferreira Neto;PDS;1295;
+senador;1;3540507;_26700;Eduardo Matarazzo Suplicy;PT;415;S
+senador;1;3540507;_27800;João Orlando Duarte da Cunha;PMN;32;
+senador;1;3540507;_30900;André Franco Montoro;PSDB;380;
+senador;1;3540507;_32100;Lúcia Rienzo Varella;PLH;35;
+senador;1;3540606;_13800;Elias Jorge;PRP;127;
+senador;1;3540606;_26500;Joaquim Antonio Ferreira Neto;PDS;3401;
+senador;1;3540606;_26700;Eduardo Matarazzo Suplicy;PT;2437;S
+senador;1;3540606;_27800;João Orlando Duarte da Cunha;PMN;132;
+senador;1;3540606;_30900;André Franco Montoro;PSDB;883;
+senador;1;3540606;_32100;Lúcia Rienzo Varella;PLH;121;
+senador;1;3540705;_13800;Elias Jorge;PRP;117;
+senador;1;3540705;_26500;Joaquim Antonio Ferreira Neto;PDS;4651;
+senador;1;3540705;_26700;Eduardo Matarazzo Suplicy;PT;3896;S
+senador;1;3540705;_27800;João Orlando Duarte da Cunha;PMN;209;
+senador;1;3540705;_30900;André Franco Montoro;PSDB;1368;
+senador;1;3540705;_32100;Lúcia Rienzo Varella;PLH;122;
+senador;1;3540804;_13800;Elias Jorge;PRP;45;
+senador;1;3540804;_26500;Joaquim Antonio Ferreira Neto;PDS;1136;
+senador;1;3540804;_26700;Eduardo Matarazzo Suplicy;PT;840;S
+senador;1;3540804;_27800;João Orlando Duarte da Cunha;PMN;32;
+senador;1;3540804;_30900;André Franco Montoro;PSDB;503;
+senador;1;3540804;_32100;Lúcia Rienzo Varella;PLH;39;
+senador;1;3540903;_13800;Elias Jorge;PRP;38;
+senador;1;3540903;_26500;Joaquim Antonio Ferreira Neto;PDS;1422;
+senador;1;3540903;_26700;Eduardo Matarazzo Suplicy;PT;612;S
+senador;1;3540903;_27800;João Orlando Duarte da Cunha;PMN;174;
+senador;1;3540903;_30900;André Franco Montoro;PSDB;224;
+senador;1;3540903;_32100;Lúcia Rienzo Varella;PLH;40;
+senador;1;3541000;_13800;Elias Jorge;PRP;259;
+senador;1;3541000;_26500;Joaquim Antonio Ferreira Neto;PDS;16761;
+senador;1;3541000;_26700;Eduardo Matarazzo Suplicy;PT;11454;S
+senador;1;3541000;_27800;João Orlando Duarte da Cunha;PMN;359;
+senador;1;3541000;_30900;André Franco Montoro;PSDB;3443;
+senador;1;3541000;_32100;Lúcia Rienzo Varella;PLH;305;
+senador;1;3541109;_13800;Elias Jorge;PRP;34;
+senador;1;3541109;_26500;Joaquim Antonio Ferreira Neto;PDS;481;
+senador;1;3541109;_26700;Eduardo Matarazzo Suplicy;PT;408;S
+senador;1;3541109;_27800;João Orlando Duarte da Cunha;PMN;25;
+senador;1;3541109;_30900;André Franco Montoro;PSDB;218;
+senador;1;3541109;_32100;Lúcia Rienzo Varella;PLH;26;
+senador;1;3541208;_13800;Elias Jorge;PRP;54;
+senador;1;3541208;_26500;Joaquim Antonio Ferreira Neto;PDS;1644;
+senador;1;3541208;_26700;Eduardo Matarazzo Suplicy;PT;1466;S
+senador;1;3541208;_27800;João Orlando Duarte da Cunha;PMN;43;
+senador;1;3541208;_30900;André Franco Montoro;PSDB;621;
+senador;1;3541208;_32100;Lúcia Rienzo Varella;PLH;36;
+senador;1;3541307;_13800;Elias Jorge;PRP;117;
+senador;1;3541307;_26500;Joaquim Antonio Ferreira Neto;PDS;3917;
+senador;1;3541307;_26700;Eduardo Matarazzo Suplicy;PT;1951;S
+senador;1;3541307;_27800;João Orlando Duarte da Cunha;PMN;107;
+senador;1;3541307;_30900;André Franco Montoro;PSDB;1326;
+senador;1;3541307;_32100;Lúcia Rienzo Varella;PLH;128;
+senador;1;3541406;_13800;Elias Jorge;PRP;391;
+senador;1;3541406;_26500;Joaquim Antonio Ferreira Neto;PDS;20649;
+senador;1;3541406;_26700;Eduardo Matarazzo Suplicy;PT;16136;S
+senador;1;3541406;_27800;João Orlando Duarte da Cunha;PMN;465;
+senador;1;3541406;_30900;André Franco Montoro;PSDB;8309;
+senador;1;3541406;_32100;Lúcia Rienzo Varella;PLH;530;
+senador;1;3541505;_13800;Elias Jorge;PRP;132;
+senador;1;3541505;_26500;Joaquim Antonio Ferreira Neto;PDS;3993;
+senador;1;3541505;_26700;Eduardo Matarazzo Suplicy;PT;2223;S
+senador;1;3541505;_27800;João Orlando Duarte da Cunha;PMN;125;
+senador;1;3541505;_30900;André Franco Montoro;PSDB;1471;
+senador;1;3541505;_32100;Lúcia Rienzo Varella;PLH;143;
+senador;1;3541604;_13800;Elias Jorge;PRP;73;
+senador;1;3541604;_26500;Joaquim Antonio Ferreira Neto;PDS;3198;
+senador;1;3541604;_26700;Eduardo Matarazzo Suplicy;PT;1840;S
+senador;1;3541604;_27800;João Orlando Duarte da Cunha;PMN;100;
+senador;1;3541604;_30900;André Franco Montoro;PSDB;782;
+senador;1;3541604;_32100;Lúcia Rienzo Varella;PLH;85;
+senador;1;3541703;_13800;Elias Jorge;PRP;37;
+senador;1;3541703;_26500;Joaquim Antonio Ferreira Neto;PDS;950;
+senador;1;3541703;_26700;Eduardo Matarazzo Suplicy;PT;511;S
+senador;1;3541703;_27800;João Orlando Duarte da Cunha;PMN;37;
+senador;1;3541703;_30900;André Franco Montoro;PSDB;507;
+senador;1;3541703;_32100;Lúcia Rienzo Varella;PLH;49;
+senador;1;3541802;_13800;Elias Jorge;PRP;13;
+senador;1;3541802;_26500;Joaquim Antonio Ferreira Neto;PDS;405;
+senador;1;3541802;_26700;Eduardo Matarazzo Suplicy;PT;49;S
+senador;1;3541802;_27800;João Orlando Duarte da Cunha;PMN;9;
+senador;1;3541802;_30900;André Franco Montoro;PSDB;58;
+senador;1;3541802;_32100;Lúcia Rienzo Varella;PLH;8;
+senador;1;3541901;_13800;Elias Jorge;PRP;44;
+senador;1;3541901;_26500;Joaquim Antonio Ferreira Neto;PDS;934;
+senador;1;3541901;_26700;Eduardo Matarazzo Suplicy;PT;330;S
+senador;1;3541901;_27800;João Orlando Duarte da Cunha;PMN;51;
+senador;1;3541901;_30900;André Franco Montoro;PSDB;236;
+senador;1;3541901;_32100;Lúcia Rienzo Varella;PLH;38;
+senador;1;3542008;_13800;Elias Jorge;PRP;16;
+senador;1;3542008;_26500;Joaquim Antonio Ferreira Neto;PDS;484;
+senador;1;3542008;_26700;Eduardo Matarazzo Suplicy;PT;232;S
+senador;1;3542008;_27800;João Orlando Duarte da Cunha;PMN;17;
+senador;1;3542008;_30900;André Franco Montoro;PSDB;236;
+senador;1;3542008;_32100;Lúcia Rienzo Varella;PLH;17;
+senador;1;3542107;_13800;Elias Jorge;PRP;31;
+senador;1;3542107;_26500;Joaquim Antonio Ferreira Neto;PDS;1030;
+senador;1;3542107;_26700;Eduardo Matarazzo Suplicy;PT;579;S
+senador;1;3542107;_27800;João Orlando Duarte da Cunha;PMN;49;
+senador;1;3542107;_30900;André Franco Montoro;PSDB;311;
+senador;1;3542107;_32100;Lúcia Rienzo Varella;PLH;35;
+senador;1;3542206;_13800;Elias Jorge;PRP;102;
+senador;1;3542206;_26500;Joaquim Antonio Ferreira Neto;PDS;2289;
+senador;1;3542206;_26700;Eduardo Matarazzo Suplicy;PT;2211;S
+senador;1;3542206;_27800;João Orlando Duarte da Cunha;PMN;101;
+senador;1;3542206;_30900;André Franco Montoro;PSDB;1402;
+senador;1;3542206;_32100;Lúcia Rienzo Varella;PLH;112;
+senador;1;3542305;_13800;Elias Jorge;PRP;31;
+senador;1;3542305;_26500;Joaquim Antonio Ferreira Neto;PDS;973;
+senador;1;3542305;_26700;Eduardo Matarazzo Suplicy;PT;588;S
+senador;1;3542305;_27800;João Orlando Duarte da Cunha;PMN;15;
+senador;1;3542305;_30900;André Franco Montoro;PSDB;233;
+senador;1;3542305;_32100;Lúcia Rienzo Varella;PLH;24;
+senador;1;3542404;_13800;Elias Jorge;PRP;39;
+senador;1;3542404;_26500;Joaquim Antonio Ferreira Neto;PDS;1524;
+senador;1;3542404;_26700;Eduardo Matarazzo Suplicy;PT;965;S
+senador;1;3542404;_27800;João Orlando Duarte da Cunha;PMN;44;
+senador;1;3542404;_30900;André Franco Montoro;PSDB;682;
+senador;1;3542404;_32100;Lúcia Rienzo Varella;PLH;60;
+senador;1;3542503;_13800;Elias Jorge;PRP;30;
+senador;1;3542503;_26500;Joaquim Antonio Ferreira Neto;PDS;639;
+senador;1;3542503;_26700;Eduardo Matarazzo Suplicy;PT;215;S
+senador;1;3542503;_27800;João Orlando Duarte da Cunha;PMN;22;
+senador;1;3542503;_30900;André Franco Montoro;PSDB;208;
+senador;1;3542503;_32100;Lúcia Rienzo Varella;PLH;24;
+senador;1;3542602;_13800;Elias Jorge;PRP;250;
+senador;1;3542602;_26500;Joaquim Antonio Ferreira Neto;PDS;5508;
+senador;1;3542602;_26700;Eduardo Matarazzo Suplicy;PT;3388;S
+senador;1;3542602;_27800;João Orlando Duarte da Cunha;PMN;175;
+senador;1;3542602;_30900;André Franco Montoro;PSDB;1720;
+senador;1;3542602;_32100;Lúcia Rienzo Varella;PLH;180;
+senador;1;3542701;_13800;Elias Jorge;PRP;33;
+senador;1;3542701;_26500;Joaquim Antonio Ferreira Neto;PDS;422;
+senador;1;3542701;_26700;Eduardo Matarazzo Suplicy;PT;380;S
+senador;1;3542701;_27800;João Orlando Duarte da Cunha;PMN;46;
+senador;1;3542701;_30900;André Franco Montoro;PSDB;134;
+senador;1;3542701;_32100;Lúcia Rienzo Varella;PLH;29;
+senador;1;3542800;_13800;Elias Jorge;PRP;54;
+senador;1;3542800;_26500;Joaquim Antonio Ferreira Neto;PDS;871;
+senador;1;3542800;_26700;Eduardo Matarazzo Suplicy;PT;191;S
+senador;1;3542800;_27800;João Orlando Duarte da Cunha;PMN;79;
+senador;1;3542800;_30900;André Franco Montoro;PSDB;117;
+senador;1;3542800;_32100;Lúcia Rienzo Varella;PLH;44;
+senador;1;3542909;_13800;Elias Jorge;PRP;32;
+senador;1;3542909;_26500;Joaquim Antonio Ferreira Neto;PDS;1008;
+senador;1;3542909;_26700;Eduardo Matarazzo Suplicy;PT;571;S
+senador;1;3542909;_27800;João Orlando Duarte da Cunha;PMN;43;
+senador;1;3542909;_30900;André Franco Montoro;PSDB;362;
+senador;1;3542909;_32100;Lúcia Rienzo Varella;PLH;33;
+senador;1;3543006;_13800;Elias Jorge;PRP;102;
+senador;1;3543006;_26500;Joaquim Antonio Ferreira Neto;PDS;1522;
+senador;1;3543006;_26700;Eduardo Matarazzo Suplicy;PT;461;S
+senador;1;3543006;_27800;João Orlando Duarte da Cunha;PMN;93;
+senador;1;3543006;_30900;André Franco Montoro;PSDB;354;
+senador;1;3543006;_32100;Lúcia Rienzo Varella;PLH;52;
+senador;1;3543105;_13800;Elias Jorge;PRP;14;
+senador;1;3543105;_26500;Joaquim Antonio Ferreira Neto;PDS;493;
+senador;1;3543105;_26700;Eduardo Matarazzo Suplicy;PT;100;S
+senador;1;3543105;_27800;João Orlando Duarte da Cunha;PMN;15;
+senador;1;3543105;_30900;André Franco Montoro;PSDB;74;
+senador;1;3543105;_32100;Lúcia Rienzo Varella;PLH;17;
+senador;1;3543204;_13800;Elias Jorge;PRP;14;
+senador;1;3543204;_26500;Joaquim Antonio Ferreira Neto;PDS;578;
+senador;1;3543204;_26700;Eduardo Matarazzo Suplicy;PT;423;S
+senador;1;3543204;_27800;João Orlando Duarte da Cunha;PMN;30;
+senador;1;3543204;_30900;André Franco Montoro;PSDB;148;
+senador;1;3543204;_32100;Lúcia Rienzo Varella;PLH;18;
+senador;1;3543303;_13800;Elias Jorge;PRP;237;
+senador;1;3543303;_26500;Joaquim Antonio Ferreira Neto;PDS;8893;
+senador;1;3543303;_26700;Eduardo Matarazzo Suplicy;PT;15044;S
+senador;1;3543303;_27800;João Orlando Duarte da Cunha;PMN;325;
+senador;1;3543303;_30900;André Franco Montoro;PSDB;2372;
+senador;1;3543303;_32100;Lúcia Rienzo Varella;PLH;243;
+senador;1;3543402;_13800;Elias Jorge;PRP;1142;
+senador;1;3543402;_26500;Joaquim Antonio Ferreira Neto;PDS;47250;
+senador;1;3543402;_26700;Eduardo Matarazzo Suplicy;PT;55011;S
+senador;1;3543402;_27800;João Orlando Duarte da Cunha;PMN;11690;
+senador;1;3543402;_30900;André Franco Montoro;PSDB;15966;
+senador;1;3543402;_32100;Lúcia Rienzo Varella;PLH;1399;
+senador;1;3543501;_13800;Elias Jorge;PRP;38;
+senador;1;3543501;_26500;Joaquim Antonio Ferreira Neto;PDS;975;
+senador;1;3543501;_26700;Eduardo Matarazzo Suplicy;PT;294;S
+senador;1;3543501;_27800;João Orlando Duarte da Cunha;PMN;38;
+senador;1;3543501;_30900;André Franco Montoro;PSDB;202;
+senador;1;3543501;_32100;Lúcia Rienzo Varella;PLH;26;
+senador;1;3543600;_13800;Elias Jorge;PRP;20;
+senador;1;3543600;_26500;Joaquim Antonio Ferreira Neto;PDS;208;
+senador;1;3543600;_26700;Eduardo Matarazzo Suplicy;PT;207;S
+senador;1;3543600;_27800;João Orlando Duarte da Cunha;PMN;18;
+senador;1;3543600;_30900;André Franco Montoro;PSDB;142;
+senador;1;3543600;_32100;Lúcia Rienzo Varella;PLH;13;
+senador;1;3543709;_13800;Elias Jorge;PRP;37;
+senador;1;3543709;_26500;Joaquim Antonio Ferreira Neto;PDS;720;
+senador;1;3543709;_26700;Eduardo Matarazzo Suplicy;PT;777;S
+senador;1;3543709;_27800;João Orlando Duarte da Cunha;PMN;91;
+senador;1;3543709;_30900;André Franco Montoro;PSDB;359;
+senador;1;3543709;_32100;Lúcia Rienzo Varella;PLH;36;
+senador;1;3543808;_13800;Elias Jorge;PRP;35;
+senador;1;3543808;_26500;Joaquim Antonio Ferreira Neto;PDS;1558;
+senador;1;3543808;_26700;Eduardo Matarazzo Suplicy;PT;571;S
+senador;1;3543808;_27800;João Orlando Duarte da Cunha;PMN;61;
+senador;1;3543808;_30900;André Franco Montoro;PSDB;367;
+senador;1;3543808;_32100;Lúcia Rienzo Varella;PLH;37;
+senador;1;3543907;_13800;Elias Jorge;PRP;351;
+senador;1;3543907;_26500;Joaquim Antonio Ferreira Neto;PDS;18112;
+senador;1;3543907;_26700;Eduardo Matarazzo Suplicy;PT;15050;S
+senador;1;3543907;_27800;João Orlando Duarte da Cunha;PMN;531;
+senador;1;3543907;_30900;André Franco Montoro;PSDB;4477;
+senador;1;3543907;_32100;Lúcia Rienzo Varella;PLH;431;
+senador;1;3544004;_13800;Elias Jorge;PRP;86;
+senador;1;3544004;_26500;Joaquim Antonio Ferreira Neto;PDS;1909;
+senador;1;3544004;_26700;Eduardo Matarazzo Suplicy;PT;1167;S
+senador;1;3544004;_27800;João Orlando Duarte da Cunha;PMN;90;
+senador;1;3544004;_30900;André Franco Montoro;PSDB;556;
+senador;1;3544004;_32100;Lúcia Rienzo Varella;PLH;104;
+senador;1;3544103;_13800;Elias Jorge;PRP;142;
+senador;1;3544103;_26500;Joaquim Antonio Ferreira Neto;PDS;2326;
+senador;1;3544103;_26700;Eduardo Matarazzo Suplicy;PT;4190;S
+senador;1;3544103;_27800;João Orlando Duarte da Cunha;PMN;104;
+senador;1;3544103;_30900;André Franco Montoro;PSDB;824;
+senador;1;3544103;_32100;Lúcia Rienzo Varella;PLH;124;
+senador;1;3544202;_13800;Elias Jorge;PRP;23;
+senador;1;3544202;_26500;Joaquim Antonio Ferreira Neto;PDS;1168;
+senador;1;3544202;_26700;Eduardo Matarazzo Suplicy;PT;241;S
+senador;1;3544202;_27800;João Orlando Duarte da Cunha;PMN;26;
+senador;1;3544202;_30900;André Franco Montoro;PSDB;114;
+senador;1;3544202;_32100;Lúcia Rienzo Varella;PLH;39;
+senador;1;3544301;_13800;Elias Jorge;PRP;23;
+senador;1;3544301;_26500;Joaquim Antonio Ferreira Neto;PDS;438;
+senador;1;3544301;_26700;Eduardo Matarazzo Suplicy;PT;298;S
+senador;1;3544301;_27800;João Orlando Duarte da Cunha;PMN;23;
+senador;1;3544301;_30900;André Franco Montoro;PSDB;844;
+senador;1;3544301;_32100;Lúcia Rienzo Varella;PLH;13;
+senador;1;3544400;_13800;Elias Jorge;PRP;17;
+senador;1;3544400;_26500;Joaquim Antonio Ferreira Neto;PDS;288;
+senador;1;3544400;_26700;Eduardo Matarazzo Suplicy;PT;86;S
+senador;1;3544400;_27800;João Orlando Duarte da Cunha;PMN;18;
+senador;1;3544400;_30900;André Franco Montoro;PSDB;70;
+senador;1;3544400;_32100;Lúcia Rienzo Varella;PLH;9;
+senador;1;3544509;_13800;Elias Jorge;PRP;7;
+senador;1;3544509;_26500;Joaquim Antonio Ferreira Neto;PDS;274;
+senador;1;3544509;_26700;Eduardo Matarazzo Suplicy;PT;290;S
+senador;1;3544509;_27800;João Orlando Duarte da Cunha;PMN;10;
+senador;1;3544509;_30900;André Franco Montoro;PSDB;84;
+senador;1;3544509;_32100;Lúcia Rienzo Varella;PLH;12;
+senador;1;3544608;_13800;Elias Jorge;PRP;18;
+senador;1;3544608;_26500;Joaquim Antonio Ferreira Neto;PDS;582;
+senador;1;3544608;_26700;Eduardo Matarazzo Suplicy;PT;221;S
+senador;1;3544608;_27800;João Orlando Duarte da Cunha;PMN;19;
+senador;1;3544608;_30900;André Franco Montoro;PSDB;187;
+senador;1;3544608;_32100;Lúcia Rienzo Varella;PLH;17;
+senador;1;3544707;_13800;Elias Jorge;PRP;10;
+senador;1;3544707;_26500;Joaquim Antonio Ferreira Neto;PDS;312;
+senador;1;3544707;_26700;Eduardo Matarazzo Suplicy;PT;63;S
+senador;1;3544707;_27800;João Orlando Duarte da Cunha;PMN;7;
+senador;1;3544707;_30900;André Franco Montoro;PSDB;272;
+senador;1;3544707;_32100;Lúcia Rienzo Varella;PLH;12;
+senador;1;3544806;_13800;Elias Jorge;PRP;15;
+senador;1;3544806;_26500;Joaquim Antonio Ferreira Neto;PDS;441;
+senador;1;3544806;_26700;Eduardo Matarazzo Suplicy;PT;226;S
+senador;1;3544806;_27800;João Orlando Duarte da Cunha;PMN;17;
+senador;1;3544806;_30900;André Franco Montoro;PSDB;355;
+senador;1;3544806;_32100;Lúcia Rienzo Varella;PLH;13;
+senador;1;3544905;_13800;Elias Jorge;PRP;22;
+senador;1;3544905;_26500;Joaquim Antonio Ferreira Neto;PDS;612;
+senador;1;3544905;_26700;Eduardo Matarazzo Suplicy;PT;525;S
+senador;1;3544905;_27800;João Orlando Duarte da Cunha;PMN;95;
+senador;1;3544905;_30900;André Franco Montoro;PSDB;270;
+senador;1;3544905;_32100;Lúcia Rienzo Varella;PLH;24;
+senador;1;3545001;_13800;Elias Jorge;PRP;63;
+senador;1;3545001;_26500;Joaquim Antonio Ferreira Neto;PDS;1928;
+senador;1;3545001;_26700;Eduardo Matarazzo Suplicy;PT;1011;S
+senador;1;3545001;_27800;João Orlando Duarte da Cunha;PMN;53;
+senador;1;3545001;_30900;André Franco Montoro;PSDB;548;
+senador;1;3545001;_32100;Lúcia Rienzo Varella;PLH;59;
+senador;1;3545100;_13800;Elias Jorge;PRP;21;
+senador;1;3545100;_26500;Joaquim Antonio Ferreira Neto;PDS;706;
+senador;1;3545100;_26700;Eduardo Matarazzo Suplicy;PT;173;S
+senador;1;3545100;_27800;João Orlando Duarte da Cunha;PMN;25;
+senador;1;3545100;_30900;André Franco Montoro;PSDB;130;
+senador;1;3545100;_32100;Lúcia Rienzo Varella;PLH;30;
+senador;1;3545209;_13800;Elias Jorge;PRP;242;
+senador;1;3545209;_26500;Joaquim Antonio Ferreira Neto;PDS;8236;
+senador;1;3545209;_26700;Eduardo Matarazzo Suplicy;PT;7083;S
+senador;1;3545209;_27800;João Orlando Duarte da Cunha;PMN;288;
+senador;1;3545209;_30900;André Franco Montoro;PSDB;1422;
+senador;1;3545209;_32100;Lúcia Rienzo Varella;PLH;229;
+senador;1;3545308;_13800;Elias Jorge;PRP;81;
+senador;1;3545308;_26500;Joaquim Antonio Ferreira Neto;PDS;1931;
+senador;1;3545308;_26700;Eduardo Matarazzo Suplicy;PT;1400;S
+senador;1;3545308;_27800;João Orlando Duarte da Cunha;PMN;88;
+senador;1;3545308;_30900;André Franco Montoro;PSDB;636;
+senador;1;3545308;_32100;Lúcia Rienzo Varella;PLH;72;
+senador;1;3545407;_13800;Elias Jorge;PRP;27;
+senador;1;3545407;_26500;Joaquim Antonio Ferreira Neto;PDS;1106;
+senador;1;3545407;_26700;Eduardo Matarazzo Suplicy;PT;375;S
+senador;1;3545407;_27800;João Orlando Duarte da Cunha;PMN;38;
+senador;1;3545407;_30900;André Franco Montoro;PSDB;201;
+senador;1;3545407;_32100;Lúcia Rienzo Varella;PLH;23;
+senador;1;3545506;_13800;Elias Jorge;PRP;13;
+senador;1;3545506;_26500;Joaquim Antonio Ferreira Neto;PDS;299;
+senador;1;3545506;_26700;Eduardo Matarazzo Suplicy;PT;115;S
+senador;1;3545506;_27800;João Orlando Duarte da Cunha;PMN;6;
+senador;1;3545506;_30900;André Franco Montoro;PSDB;85;
+senador;1;3545506;_32100;Lúcia Rienzo Varella;PLH;22;
+senador;1;3545605;_13800;Elias Jorge;PRP;48;
+senador;1;3545605;_26500;Joaquim Antonio Ferreira Neto;PDS;1256;
+senador;1;3545605;_26700;Eduardo Matarazzo Suplicy;PT;648;S
+senador;1;3545605;_27800;João Orlando Duarte da Cunha;PMN;121;
+senador;1;3545605;_30900;André Franco Montoro;PSDB;429;
+senador;1;3545605;_32100;Lúcia Rienzo Varella;PLH;45;
+senador;1;3545704;_13800;Elias Jorge;PRP;22;
+senador;1;3545704;_26500;Joaquim Antonio Ferreira Neto;PDS;1257;
+senador;1;3545704;_26700;Eduardo Matarazzo Suplicy;PT;262;S
+senador;1;3545704;_27800;João Orlando Duarte da Cunha;PMN;33;
+senador;1;3545704;_30900;André Franco Montoro;PSDB;149;
+senador;1;3545704;_32100;Lúcia Rienzo Varella;PLH;35;
+senador;1;3545803;_13800;Elias Jorge;PRP;478;
+senador;1;3545803;_26500;Joaquim Antonio Ferreira Neto;PDS;9205;
+senador;1;3545803;_26700;Eduardo Matarazzo Suplicy;PT;11983;S
+senador;1;3545803;_27800;João Orlando Duarte da Cunha;PMN;506;
+senador;1;3545803;_30900;André Franco Montoro;PSDB;4809;
+senador;1;3545803;_32100;Lúcia Rienzo Varella;PLH;417;
+senador;1;3546009;_13800;Elias Jorge;PRP;61;
+senador;1;3546009;_26500;Joaquim Antonio Ferreira Neto;PDS;1361;
+senador;1;3546009;_26700;Eduardo Matarazzo Suplicy;PT;1332;S
+senador;1;3546009;_27800;João Orlando Duarte da Cunha;PMN;63;
+senador;1;3546009;_30900;André Franco Montoro;PSDB;372;
+senador;1;3546009;_32100;Lúcia Rienzo Varella;PLH;61;
+senador;1;3546108;_13800;Elias Jorge;PRP;9;
+senador;1;3546108;_26500;Joaquim Antonio Ferreira Neto;PDS;540;
+senador;1;3546108;_26700;Eduardo Matarazzo Suplicy;PT;168;S
+senador;1;3546108;_27800;João Orlando Duarte da Cunha;PMN;9;
+senador;1;3546108;_30900;André Franco Montoro;PSDB;66;
+senador;1;3546108;_32100;Lúcia Rienzo Varella;PLH;15;
+senador;1;3546207;_13800;Elias Jorge;PRP;9;
+senador;1;3546207;_26500;Joaquim Antonio Ferreira Neto;PDS;537;
+senador;1;3546207;_26700;Eduardo Matarazzo Suplicy;PT;182;S
+senador;1;3546207;_27800;João Orlando Duarte da Cunha;PMN;17;
+senador;1;3546207;_30900;André Franco Montoro;PSDB;89;
+senador;1;3546207;_32100;Lúcia Rienzo Varella;PLH;2;
+senador;1;3546306;_13800;Elias Jorge;PRP;64;
+senador;1;3546306;_26500;Joaquim Antonio Ferreira Neto;PDS;2059;
+senador;1;3546306;_26700;Eduardo Matarazzo Suplicy;PT;1281;S
+senador;1;3546306;_27800;João Orlando Duarte da Cunha;PMN;121;
+senador;1;3546306;_30900;André Franco Montoro;PSDB;679;
+senador;1;3546306;_32100;Lúcia Rienzo Varella;PLH;52;
+senador;1;3546405;_13800;Elias Jorge;PRP;133;
+senador;1;3546405;_26500;Joaquim Antonio Ferreira Neto;PDS;4222;
+senador;1;3546405;_26700;Eduardo Matarazzo Suplicy;PT;2672;S
+senador;1;3546405;_27800;João Orlando Duarte da Cunha;PMN;150;
+senador;1;3546405;_30900;André Franco Montoro;PSDB;1534;
+senador;1;3546405;_32100;Lúcia Rienzo Varella;PLH;118;
+senador;1;3546504;_13800;Elias Jorge;PRP;25;
+senador;1;3546504;_26500;Joaquim Antonio Ferreira Neto;PDS;518;
+senador;1;3546504;_26700;Eduardo Matarazzo Suplicy;PT;442;S
+senador;1;3546504;_27800;João Orlando Duarte da Cunha;PMN;43;
+senador;1;3546504;_30900;André Franco Montoro;PSDB;165;
+senador;1;3546504;_32100;Lúcia Rienzo Varella;PLH;13;
+senador;1;3546603;_13800;Elias Jorge;PRP;42;
+senador;1;3546603;_26500;Joaquim Antonio Ferreira Neto;PDS;2194;
+senador;1;3546603;_26700;Eduardo Matarazzo Suplicy;PT;1803;S
+senador;1;3546603;_27800;João Orlando Duarte da Cunha;PMN;54;
+senador;1;3546603;_30900;André Franco Montoro;PSDB;809;
+senador;1;3546603;_32100;Lúcia Rienzo Varella;PLH;67;
+senador;1;3546702;_13800;Elias Jorge;PRP;49;
+senador;1;3546702;_26500;Joaquim Antonio Ferreira Neto;PDS;1301;
+senador;1;3546702;_26700;Eduardo Matarazzo Suplicy;PT;688;S
+senador;1;3546702;_27800;João Orlando Duarte da Cunha;PMN;30;
+senador;1;3546702;_30900;André Franco Montoro;PSDB;264;
+senador;1;3546702;_32100;Lúcia Rienzo Varella;PLH;36;
+senador;1;3546801;_13800;Elias Jorge;PRP;136;
+senador;1;3546801;_26500;Joaquim Antonio Ferreira Neto;PDS;4727;
+senador;1;3546801;_26700;Eduardo Matarazzo Suplicy;PT;3444;S
+senador;1;3546801;_27800;João Orlando Duarte da Cunha;PMN;175;
+senador;1;3546801;_30900;André Franco Montoro;PSDB;1022;
+senador;1;3546801;_32100;Lúcia Rienzo Varella;PLH;149;
+senador;1;3546900;_13800;Elias Jorge;PRP;15;
+senador;1;3546900;_26500;Joaquim Antonio Ferreira Neto;PDS;391;
+senador;1;3546900;_26700;Eduardo Matarazzo Suplicy;PT;324;S
+senador;1;3546900;_27800;João Orlando Duarte da Cunha;PMN;43;
+senador;1;3546900;_30900;André Franco Montoro;PSDB;150;
+senador;1;3546900;_32100;Lúcia Rienzo Varella;PLH;22;
+senador;1;3547007;_13800;Elias Jorge;PRP;24;
+senador;1;3547007;_26500;Joaquim Antonio Ferreira Neto;PDS;331;
+senador;1;3547007;_26700;Eduardo Matarazzo Suplicy;PT;203;S
+senador;1;3547007;_27800;João Orlando Duarte da Cunha;PMN;24;
+senador;1;3547007;_30900;André Franco Montoro;PSDB;127;
+senador;1;3547007;_32100;Lúcia Rienzo Varella;PLH;23;
+senador;1;3547106;_13800;Elias Jorge;PRP;13;
+senador;1;3547106;_26500;Joaquim Antonio Ferreira Neto;PDS;486;
+senador;1;3547106;_26700;Eduardo Matarazzo Suplicy;PT;125;S
+senador;1;3547106;_27800;João Orlando Duarte da Cunha;PMN;14;
+senador;1;3547106;_30900;André Franco Montoro;PSDB;155;
+senador;1;3547106;_32100;Lúcia Rienzo Varella;PLH;16;
+senador;1;3547205;_13800;Elias Jorge;PRP;10;
+senador;1;3547205;_26500;Joaquim Antonio Ferreira Neto;PDS;484;
+senador;1;3547205;_26700;Eduardo Matarazzo Suplicy;PT;138;S
+senador;1;3547205;_27800;João Orlando Duarte da Cunha;PMN;9;
+senador;1;3547205;_30900;André Franco Montoro;PSDB;42;
+senador;1;3547205;_32100;Lúcia Rienzo Varella;PLH;7;
+senador;1;3547304;_13800;Elias Jorge;PRP;112;
+senador;1;3547304;_26500;Joaquim Antonio Ferreira Neto;PDS;3191;
+senador;1;3547304;_26700;Eduardo Matarazzo Suplicy;PT;2424;S
+senador;1;3547304;_27800;João Orlando Duarte da Cunha;PMN;107;
+senador;1;3547304;_30900;André Franco Montoro;PSDB;559;
+senador;1;3547304;_32100;Lúcia Rienzo Varella;PLH;94;
+senador;1;3547403;_13800;Elias Jorge;PRP;10;
+senador;1;3547403;_26500;Joaquim Antonio Ferreira Neto;PDS;543;
+senador;1;3547403;_26700;Eduardo Matarazzo Suplicy;PT;235;S
+senador;1;3547403;_27800;João Orlando Duarte da Cunha;PMN;10;
+senador;1;3547403;_30900;André Franco Montoro;PSDB;61;
+senador;1;3547403;_32100;Lúcia Rienzo Varella;PLH;17;
+senador;1;3547502;_13800;Elias Jorge;PRP;72;
+senador;1;3547502;_26500;Joaquim Antonio Ferreira Neto;PDS;2890;
+senador;1;3547502;_26700;Eduardo Matarazzo Suplicy;PT;1852;S
+senador;1;3547502;_27800;João Orlando Duarte da Cunha;PMN;173;
+senador;1;3547502;_30900;André Franco Montoro;PSDB;973;
+senador;1;3547502;_32100;Lúcia Rienzo Varella;PLH;62;
+senador;1;3547601;_13800;Elias Jorge;PRP;71;
+senador;1;3547601;_26500;Joaquim Antonio Ferreira Neto;PDS;1571;
+senador;1;3547601;_26700;Eduardo Matarazzo Suplicy;PT;2181;S
+senador;1;3547601;_27800;João Orlando Duarte da Cunha;PMN;221;
+senador;1;3547601;_30900;André Franco Montoro;PSDB;798;
+senador;1;3547601;_32100;Lúcia Rienzo Varella;PLH;65;
+senador;1;3547700;_13800;Elias Jorge;PRP;61;
+senador;1;3547700;_26500;Joaquim Antonio Ferreira Neto;PDS;2290;
+senador;1;3547700;_26700;Eduardo Matarazzo Suplicy;PT;1438;S
+senador;1;3547700;_27800;João Orlando Duarte da Cunha;PMN;91;
+senador;1;3547700;_30900;André Franco Montoro;PSDB;1017;
+senador;1;3547700;_32100;Lúcia Rienzo Varella;PLH;103;
+senador;1;3547809;_13800;Elias Jorge;PRP;1396;
+senador;1;3547809;_26500;Joaquim Antonio Ferreira Neto;PDS;76041;
+senador;1;3547809;_26700;Eduardo Matarazzo Suplicy;PT;151417;S
+senador;1;3547809;_27800;João Orlando Duarte da Cunha;PMN;2093;
+senador;1;3547809;_30900;André Franco Montoro;PSDB;14671;
+senador;1;3547809;_32100;Lúcia Rienzo Varella;PLH;1684;
+senador;1;3547908;_13800;Elias Jorge;PRP;31;
+senador;1;3547908;_26500;Joaquim Antonio Ferreira Neto;PDS;750;
+senador;1;3547908;_26700;Eduardo Matarazzo Suplicy;PT;291;S
+senador;1;3547908;_27800;João Orlando Duarte da Cunha;PMN;67;
+senador;1;3547908;_30900;André Franco Montoro;PSDB;146;
+senador;1;3547908;_32100;Lúcia Rienzo Varella;PLH;24;
+senador;1;3548005;_13800;Elias Jorge;PRP;61;
+senador;1;3548005;_26500;Joaquim Antonio Ferreira Neto;PDS;1093;
+senador;1;3548005;_26700;Eduardo Matarazzo Suplicy;PT;676;S
+senador;1;3548005;_27800;João Orlando Duarte da Cunha;PMN;64;
+senador;1;3548005;_30900;André Franco Montoro;PSDB;421;
+senador;1;3548005;_32100;Lúcia Rienzo Varella;PLH;63;
+senador;1;3548104;_13800;Elias Jorge;PRP;36;
+senador;1;3548104;_26500;Joaquim Antonio Ferreira Neto;PDS;733;
+senador;1;3548104;_26700;Eduardo Matarazzo Suplicy;PT;226;S
+senador;1;3548104;_27800;João Orlando Duarte da Cunha;PMN;24;
+senador;1;3548104;_30900;André Franco Montoro;PSDB;124;
+senador;1;3548104;_32100;Lúcia Rienzo Varella;PLH;16;
+senador;1;3548203;_13800;Elias Jorge;PRP;23;
+senador;1;3548203;_26500;Joaquim Antonio Ferreira Neto;PDS;801;
+senador;1;3548203;_26700;Eduardo Matarazzo Suplicy;PT;422;S
+senador;1;3548203;_27800;João Orlando Duarte da Cunha;PMN;18;
+senador;1;3548203;_30900;André Franco Montoro;PSDB;145;
+senador;1;3548203;_32100;Lúcia Rienzo Varella;PLH;23;
+senador;1;3548302;_13800;Elias Jorge;PRP;12;
+senador;1;3548302;_26500;Joaquim Antonio Ferreira Neto;PDS;461;
+senador;1;3548302;_26700;Eduardo Matarazzo Suplicy;PT;111;S
+senador;1;3548302;_27800;João Orlando Duarte da Cunha;PMN;12;
+senador;1;3548302;_30900;André Franco Montoro;PSDB;76;
+senador;1;3548302;_32100;Lúcia Rienzo Varella;PLH;8;
+senador;1;3548401;_13800;Elias Jorge;PRP;19;
+senador;1;3548401;_26500;Joaquim Antonio Ferreira Neto;PDS;581;
+senador;1;3548401;_26700;Eduardo Matarazzo Suplicy;PT;184;S
+senador;1;3548401;_27800;João Orlando Duarte da Cunha;PMN;11;
+senador;1;3548401;_30900;André Franco Montoro;PSDB;128;
+senador;1;3548401;_32100;Lúcia Rienzo Varella;PLH;15;
+senador;1;3548500;_13800;Elias Jorge;PRP;905;
+senador;1;3548500;_26500;Joaquim Antonio Ferreira Neto;PDS;71133;
+senador;1;3548500;_26700;Eduardo Matarazzo Suplicy;PT;99870;S
+senador;1;3548500;_27800;João Orlando Duarte da Cunha;PMN;1472;
+senador;1;3548500;_30900;André Franco Montoro;PSDB;21517;
+senador;1;3548500;_32100;Lúcia Rienzo Varella;PLH;1199;
+senador;1;3548609;_13800;Elias Jorge;PRP;49;
+senador;1;3548609;_26500;Joaquim Antonio Ferreira Neto;PDS;1202;
+senador;1;3548609;_26700;Eduardo Matarazzo Suplicy;PT;709;S
+senador;1;3548609;_27800;João Orlando Duarte da Cunha;PMN;42;
+senador;1;3548609;_30900;André Franco Montoro;PSDB;426;
+senador;1;3548609;_32100;Lúcia Rienzo Varella;PLH;33;
+senador;1;3548708;_13800;Elias Jorge;PRP;1270;
+senador;1;3548708;_26500;Joaquim Antonio Ferreira Neto;PDS;68018;
+senador;1;3548708;_26700;Eduardo Matarazzo Suplicy;PT;119031;S
+senador;1;3548708;_27800;João Orlando Duarte da Cunha;PMN;1730;
+senador;1;3548708;_30900;André Franco Montoro;PSDB;13355;
+senador;1;3548708;_32100;Lúcia Rienzo Varella;PLH;1423;
+senador;1;3548807;_13800;Elias Jorge;PRP;324;
+senador;1;3548807;_26500;Joaquim Antonio Ferreira Neto;PDS;31158;
+senador;1;3548807;_26700;Eduardo Matarazzo Suplicy;PT;43719;S
+senador;1;3548807;_27800;João Orlando Duarte da Cunha;PMN;531;
+senador;1;3548807;_30900;André Franco Montoro;PSDB;3102;
+senador;1;3548807;_32100;Lúcia Rienzo Varella;PLH;434;
+senador;1;3548906;_13800;Elias Jorge;PRP;322;
+senador;1;3548906;_26500;Joaquim Antonio Ferreira Neto;PDS;15820;
+senador;1;3548906;_26700;Eduardo Matarazzo Suplicy;PT;18277;S
+senador;1;3548906;_27800;João Orlando Duarte da Cunha;PMN;728;
+senador;1;3548906;_30900;André Franco Montoro;PSDB;6289;
+senador;1;3548906;_32100;Lúcia Rienzo Varella;PLH;374;
+senador;1;3549003;_13800;Elias Jorge;PRP;17;
+senador;1;3549003;_26500;Joaquim Antonio Ferreira Neto;PDS;603;
+senador;1;3549003;_26700;Eduardo Matarazzo Suplicy;PT;275;S
+senador;1;3549003;_27800;João Orlando Duarte da Cunha;PMN;22;
+senador;1;3549003;_30900;André Franco Montoro;PSDB;115;
+senador;1;3549003;_32100;Lúcia Rienzo Varella;PLH;18;
+senador;1;3549102;_13800;Elias Jorge;PRP;148;
+senador;1;3549102;_26500;Joaquim Antonio Ferreira Neto;PDS;6665;
+senador;1;3549102;_26700;Eduardo Matarazzo Suplicy;PT;5981;S
+senador;1;3549102;_27800;João Orlando Duarte da Cunha;PMN;328;
+senador;1;3549102;_30900;André Franco Montoro;PSDB;3542;
+senador;1;3549102;_32100;Lúcia Rienzo Varella;PLH;156;
+senador;1;3549201;_13800;Elias Jorge;PRP;9;
+senador;1;3549201;_26500;Joaquim Antonio Ferreira Neto;PDS;308;
+senador;1;3549201;_26700;Eduardo Matarazzo Suplicy;PT;264;S
+senador;1;3549201;_27800;João Orlando Duarte da Cunha;PMN;15;
+senador;1;3549201;_30900;André Franco Montoro;PSDB;120;
+senador;1;3549201;_32100;Lúcia Rienzo Varella;PLH;13;
+senador;1;3549300;_13800;Elias Jorge;PRP;14;
+senador;1;3549300;_26500;Joaquim Antonio Ferreira Neto;PDS;418;
+senador;1;3549300;_26700;Eduardo Matarazzo Suplicy;PT;192;S
+senador;1;3549300;_27800;João Orlando Duarte da Cunha;PMN;10;
+senador;1;3549300;_30900;André Franco Montoro;PSDB;87;
+senador;1;3549300;_32100;Lúcia Rienzo Varella;PLH;6;
+senador;1;3549409;_13800;Elias Jorge;PRP;93;
+senador;1;3549409;_26500;Joaquim Antonio Ferreira Neto;PDS;3027;
+senador;1;3549409;_26700;Eduardo Matarazzo Suplicy;PT;3386;S
+senador;1;3549409;_27800;João Orlando Duarte da Cunha;PMN;457;
+senador;1;3549409;_30900;André Franco Montoro;PSDB;1396;
+senador;1;3549409;_32100;Lúcia Rienzo Varella;PLH;99;
+senador;1;3549508;_13800;Elias Jorge;PRP;20;
+senador;1;3549508;_26500;Joaquim Antonio Ferreira Neto;PDS;529;
+senador;1;3549508;_26700;Eduardo Matarazzo Suplicy;PT;241;S
+senador;1;3549508;_27800;João Orlando Duarte da Cunha;PMN;53;
+senador;1;3549508;_30900;André Franco Montoro;PSDB;130;
+senador;1;3549508;_32100;Lúcia Rienzo Varella;PLH;32;
+senador;1;3549607;_13800;Elias Jorge;PRP;26;
+senador;1;3549607;_26500;Joaquim Antonio Ferreira Neto;PDS;546;
+senador;1;3549607;_26700;Eduardo Matarazzo Suplicy;PT;180;S
+senador;1;3549607;_27800;João Orlando Duarte da Cunha;PMN;20;
+senador;1;3549607;_30900;André Franco Montoro;PSDB;233;
+senador;1;3549607;_32100;Lúcia Rienzo Varella;PLH;15;
+senador;1;3549706;_13800;Elias Jorge;PRP;150;
+senador;1;3549706;_26500;Joaquim Antonio Ferreira Neto;PDS;5358;
+senador;1;3549706;_26700;Eduardo Matarazzo Suplicy;PT;2858;S
+senador;1;3549706;_27800;João Orlando Duarte da Cunha;PMN;268;
+senador;1;3549706;_30900;André Franco Montoro;PSDB;2660;
+senador;1;3549706;_32100;Lúcia Rienzo Varella;PLH;104;
+senador;1;3549805;_13800;Elias Jorge;PRP;556;
+senador;1;3549805;_26500;Joaquim Antonio Ferreira Neto;PDS;28079;
+senador;1;3549805;_26700;Eduardo Matarazzo Suplicy;PT;31591;S
+senador;1;3549805;_27800;João Orlando Duarte da Cunha;PMN;751;
+senador;1;3549805;_30900;André Franco Montoro;PSDB;12730;
+senador;1;3549805;_32100;Lúcia Rienzo Varella;PLH;732;
+senador;1;3549904;_13800;Elias Jorge;PRP;1153;
+senador;1;3549904;_26500;Joaquim Antonio Ferreira Neto;PDS;41771;
+senador;1;3549904;_26700;Eduardo Matarazzo Suplicy;PT;66840;S
+senador;1;3549904;_27800;João Orlando Duarte da Cunha;PMN;1508;
+senador;1;3549904;_30900;André Franco Montoro;PSDB;9195;
+senador;1;3549904;_32100;Lúcia Rienzo Varella;PLH;1436;
+senador;1;3550001;_13800;Elias Jorge;PRP;91;
+senador;1;3550001;_26500;Joaquim Antonio Ferreira Neto;PDS;1821;
+senador;1;3550001;_26700;Eduardo Matarazzo Suplicy;PT;1225;S
+senador;1;3550001;_27800;João Orlando Duarte da Cunha;PMN;77;
+senador;1;3550001;_30900;André Franco Montoro;PSDB;532;
+senador;1;3550001;_32100;Lúcia Rienzo Varella;PLH;80;
+senador;1;3550100;_13800;Elias Jorge;PRP;109;
+senador;1;3550100;_26500;Joaquim Antonio Ferreira Neto;PDS;3576;
+senador;1;3550100;_26700;Eduardo Matarazzo Suplicy;PT;2366;S
+senador;1;3550100;_27800;João Orlando Duarte da Cunha;PMN;146;
+senador;1;3550100;_30900;André Franco Montoro;PSDB;1130;
+senador;1;3550100;_32100;Lúcia Rienzo Varella;PLH;109;
+senador;1;3550209;_13800;Elias Jorge;PRP;97;
+senador;1;3550209;_26500;Joaquim Antonio Ferreira Neto;PDS;3462;
+senador;1;3550209;_26700;Eduardo Matarazzo Suplicy;PT;1588;S
+senador;1;3550209;_27800;João Orlando Duarte da Cunha;PMN;91;
+senador;1;3550209;_30900;André Franco Montoro;PSDB;708;
+senador;1;3550209;_32100;Lúcia Rienzo Varella;PLH;88;
+senador;1;3550308;_13800;Elias Jorge;PRP;25309;
+senador;1;3550308;_26500;Joaquim Antonio Ferreira Neto;PDS;1470824;
+senador;1;3550308;_26700;Eduardo Matarazzo Suplicy;PT;1731349;S
+senador;1;3550308;_27800;João Orlando Duarte da Cunha;PMN;35897;
+senador;1;3550308;_30900;André Franco Montoro;PSDB;318207;
+senador;1;3550308;_32100;Lúcia Rienzo Varella;PLH;26347;
+senador;1;3550407;_13800;Elias Jorge;PRP;89;
+senador;1;3550407;_26500;Joaquim Antonio Ferreira Neto;PDS;2833;
+senador;1;3550407;_26700;Eduardo Matarazzo Suplicy;PT;1144;S
+senador;1;3550407;_27800;João Orlando Duarte da Cunha;PMN;98;
+senador;1;3550407;_30900;André Franco Montoro;PSDB;725;
+senador;1;3550407;_32100;Lúcia Rienzo Varella;PLH;60;
+senador;1;3550506;_13800;Elias Jorge;PRP;48;
+senador;1;3550506;_26500;Joaquim Antonio Ferreira Neto;PDS;738;
+senador;1;3550506;_26700;Eduardo Matarazzo Suplicy;PT;323;S
+senador;1;3550506;_27800;João Orlando Duarte da Cunha;PMN;48;
+senador;1;3550506;_30900;André Franco Montoro;PSDB;320;
+senador;1;3550506;_32100;Lúcia Rienzo Varella;PLH;37;
+senador;1;3550605;_13800;Elias Jorge;PRP;230;
+senador;1;3550605;_26500;Joaquim Antonio Ferreira Neto;PDS;7905;
+senador;1;3550605;_26700;Eduardo Matarazzo Suplicy;PT;6574;S
+senador;1;3550605;_27800;João Orlando Duarte da Cunha;PMN;246;
+senador;1;3550605;_30900;André Franco Montoro;PSDB;1644;
+senador;1;3550605;_32100;Lúcia Rienzo Varella;PLH;219;
+senador;1;3550704;_13800;Elias Jorge;PRP;140;
+senador;1;3550704;_26500;Joaquim Antonio Ferreira Neto;PDS;3478;
+senador;1;3550704;_26700;Eduardo Matarazzo Suplicy;PT;3144;S
+senador;1;3550704;_27800;João Orlando Duarte da Cunha;PMN;144;
+senador;1;3550704;_30900;André Franco Montoro;PSDB;1236;
+senador;1;3550704;_32100;Lúcia Rienzo Varella;PLH;105;
+senador;1;3550803;_13800;Elias Jorge;PRP;55;
+senador;1;3550803;_26500;Joaquim Antonio Ferreira Neto;PDS;1093;
+senador;1;3550803;_26700;Eduardo Matarazzo Suplicy;PT;578;S
+senador;1;3550803;_27800;João Orlando Duarte da Cunha;PMN;55;
+senador;1;3550803;_30900;André Franco Montoro;PSDB;466;
+senador;1;3550803;_32100;Lúcia Rienzo Varella;PLH;49;
+senador;1;3550902;_13800;Elias Jorge;PRP;56;
+senador;1;3550902;_26500;Joaquim Antonio Ferreira Neto;PDS;1526;
+senador;1;3550902;_26700;Eduardo Matarazzo Suplicy;PT;1138;S
+senador;1;3550902;_27800;João Orlando Duarte da Cunha;PMN;201;
+senador;1;3550902;_30900;André Franco Montoro;PSDB;623;
+senador;1;3550902;_32100;Lúcia Rienzo Varella;PLH;33;
+senador;1;3551009;_13800;Elias Jorge;PRP;723;
+senador;1;3551009;_26500;Joaquim Antonio Ferreira Neto;PDS;28924;
+senador;1;3551009;_26700;Eduardo Matarazzo Suplicy;PT;38693;S
+senador;1;3551009;_27800;João Orlando Duarte da Cunha;PMN;804;
+senador;1;3551009;_30900;André Franco Montoro;PSDB;11832;
+senador;1;3551009;_32100;Lúcia Rienzo Varella;PLH;908;
+senador;1;3551108;_13800;Elias Jorge;PRP;29;
+senador;1;3551108;_26500;Joaquim Antonio Ferreira Neto;PDS;1009;
+senador;1;3551108;_26700;Eduardo Matarazzo Suplicy;PT;386;S
+senador;1;3551108;_27800;João Orlando Duarte da Cunha;PMN;18;
+senador;1;3551108;_30900;André Franco Montoro;PSDB;189;
+senador;1;3551108;_32100;Lúcia Rienzo Varella;PLH;22;
+senador;1;3551207;_13800;Elias Jorge;PRP;20;
+senador;1;3551207;_26500;Joaquim Antonio Ferreira Neto;PDS;586;
+senador;1;3551207;_26700;Eduardo Matarazzo Suplicy;PT;163;S
+senador;1;3551207;_27800;João Orlando Duarte da Cunha;PMN;13;
+senador;1;3551207;_30900;André Franco Montoro;PSDB;100;
+senador;1;3551207;_32100;Lúcia Rienzo Varella;PLH;19;
+senador;1;3551306;_13800;Elias Jorge;PRP;7;
+senador;1;3551306;_26500;Joaquim Antonio Ferreira Neto;PDS;352;
+senador;1;3551306;_26700;Eduardo Matarazzo Suplicy;PT;87;S
+senador;1;3551306;_27800;João Orlando Duarte da Cunha;PMN;7;
+senador;1;3551306;_30900;André Franco Montoro;PSDB;92;
+senador;1;3551306;_32100;Lúcia Rienzo Varella;PLH;10;
+senador;1;3551405;_13800;Elias Jorge;PRP;21;
+senador;1;3551405;_26500;Joaquim Antonio Ferreira Neto;PDS;519;
+senador;1;3551405;_26700;Eduardo Matarazzo Suplicy;PT;259;S
+senador;1;3551405;_27800;João Orlando Duarte da Cunha;PMN;112;
+senador;1;3551405;_30900;André Franco Montoro;PSDB;266;
+senador;1;3551405;_32100;Lúcia Rienzo Varella;PLH;19;
+senador;1;3551504;_13800;Elias Jorge;PRP;79;
+senador;1;3551504;_26500;Joaquim Antonio Ferreira Neto;PDS;1682;
+senador;1;3551504;_26700;Eduardo Matarazzo Suplicy;PT;1186;S
+senador;1;3551504;_27800;João Orlando Duarte da Cunha;PMN;478;
+senador;1;3551504;_30900;André Franco Montoro;PSDB;1093;
+senador;1;3551504;_32100;Lúcia Rienzo Varella;PLH;62;
+senador;1;3551603;_13800;Elias Jorge;PRP;212;
+senador;1;3551603;_26500;Joaquim Antonio Ferreira Neto;PDS;2710;
+senador;1;3551603;_26700;Eduardo Matarazzo Suplicy;PT;1506;S
+senador;1;3551603;_27800;João Orlando Duarte da Cunha;PMN;95;
+senador;1;3551603;_30900;André Franco Montoro;PSDB;567;
+senador;1;3551603;_32100;Lúcia Rienzo Varella;PLH;51;
+senador;1;3551702;_13800;Elias Jorge;PRP;219;
+senador;1;3551702;_26500;Joaquim Antonio Ferreira Neto;PDS;6890;
+senador;1;3551702;_26700;Eduardo Matarazzo Suplicy;PT;7757;S
+senador;1;3551702;_27800;João Orlando Duarte da Cunha;PMN;1063;
+senador;1;3551702;_30900;André Franco Montoro;PSDB;2501;
+senador;1;3551702;_32100;Lúcia Rienzo Varella;PLH;228;
+senador;1;3551801;_13800;Elias Jorge;PRP;66;
+senador;1;3551801;_26500;Joaquim Antonio Ferreira Neto;PDS;1302;
+senador;1;3551801;_26700;Eduardo Matarazzo Suplicy;PT;506;S
+senador;1;3551801;_27800;João Orlando Duarte da Cunha;PMN;46;
+senador;1;3551801;_30900;André Franco Montoro;PSDB;275;
+senador;1;3551801;_32100;Lúcia Rienzo Varella;PLH;38;
+senador;1;3551900;_13800;Elias Jorge;PRP;59;
+senador;1;3551900;_26500;Joaquim Antonio Ferreira Neto;PDS;1171;
+senador;1;3551900;_26700;Eduardo Matarazzo Suplicy;PT;358;S
+senador;1;3551900;_27800;João Orlando Duarte da Cunha;PMN;75;
+senador;1;3551900;_30900;André Franco Montoro;PSDB;335;
+senador;1;3551900;_32100;Lúcia Rienzo Varella;PLH;44;
+senador;1;3552007;_13800;Elias Jorge;PRP;28;
+senador;1;3552007;_26500;Joaquim Antonio Ferreira Neto;PDS;607;
+senador;1;3552007;_26700;Eduardo Matarazzo Suplicy;PT;355;S
+senador;1;3552007;_27800;João Orlando Duarte da Cunha;PMN;17;
+senador;1;3552007;_30900;André Franco Montoro;PSDB;231;
+senador;1;3552007;_32100;Lúcia Rienzo Varella;PLH;22;
+senador;1;3552106;_13800;Elias Jorge;PRP;69;
+senador;1;3552106;_26500;Joaquim Antonio Ferreira Neto;PDS;2939;
+senador;1;3552106;_26700;Eduardo Matarazzo Suplicy;PT;2152;S
+senador;1;3552106;_27800;João Orlando Duarte da Cunha;PMN;77;
+senador;1;3552106;_30900;André Franco Montoro;PSDB;611;
+senador;1;3552106;_32100;Lúcia Rienzo Varella;PLH;78;
+senador;1;3552205;_13800;Elias Jorge;PRP;952;
+senador;1;3552205;_26500;Joaquim Antonio Ferreira Neto;PDS;35388;
+senador;1;3552205;_26700;Eduardo Matarazzo Suplicy;PT;57292;S
+senador;1;3552205;_27800;João Orlando Duarte da Cunha;PMN;1392;
+senador;1;3552205;_30900;André Franco Montoro;PSDB;14306;
+senador;1;3552205;_32100;Lúcia Rienzo Varella;PLH;1329;
+senador;1;3552304;_13800;Elias Jorge;PRP;30;
+senador;1;3552304;_26500;Joaquim Antonio Ferreira Neto;PDS;878;
+senador;1;3552304;_26700;Eduardo Matarazzo Suplicy;PT;317;S
+senador;1;3552304;_27800;João Orlando Duarte da Cunha;PMN;16;
+senador;1;3552304;_30900;André Franco Montoro;PSDB;206;
+senador;1;3552304;_32100;Lúcia Rienzo Varella;PLH;19;
+senador;1;3552403;_13800;Elias Jorge;PRP;590;
+senador;1;3552403;_26500;Joaquim Antonio Ferreira Neto;PDS;11860;
+senador;1;3552403;_26700;Eduardo Matarazzo Suplicy;PT;14999;S
+senador;1;3552403;_27800;João Orlando Duarte da Cunha;PMN;738;
+senador;1;3552403;_30900;André Franco Montoro;PSDB;5274;
+senador;1;3552403;_32100;Lúcia Rienzo Varella;PLH;725;
+senador;1;3552502;_13800;Elias Jorge;PRP;475;
+senador;1;3552502;_26500;Joaquim Antonio Ferreira Neto;PDS;16537;
+senador;1;3552502;_26700;Eduardo Matarazzo Suplicy;PT;18144;S
+senador;1;3552502;_27800;João Orlando Duarte da Cunha;PMN;642;
+senador;1;3552502;_30900;André Franco Montoro;PSDB;4044;
+senador;1;3552502;_32100;Lúcia Rienzo Varella;PLH;539;
+senador;1;3552601;_13800;Elias Jorge;PRP;46;
+senador;1;3552601;_26500;Joaquim Antonio Ferreira Neto;PDS;1250;
+senador;1;3552601;_26700;Eduardo Matarazzo Suplicy;PT;505;S
+senador;1;3552601;_27800;João Orlando Duarte da Cunha;PMN;70;
+senador;1;3552601;_30900;André Franco Montoro;PSDB;359;
+senador;1;3552601;_32100;Lúcia Rienzo Varella;PLH;48;
+senador;1;3552700;_13800;Elias Jorge;PRP;56;
+senador;1;3552700;_26500;Joaquim Antonio Ferreira Neto;PDS;970;
+senador;1;3552700;_26700;Eduardo Matarazzo Suplicy;PT;683;S
+senador;1;3552700;_27800;João Orlando Duarte da Cunha;PMN;49;
+senador;1;3552700;_30900;André Franco Montoro;PSDB;154;
+senador;1;3552700;_32100;Lúcia Rienzo Varella;PLH;36;
+senador;1;3552809;_13800;Elias Jorge;PRP;479;
+senador;1;3552809;_26500;Joaquim Antonio Ferreira Neto;PDS;17790;
+senador;1;3552809;_26700;Eduardo Matarazzo Suplicy;PT;20318;S
+senador;1;3552809;_27800;João Orlando Duarte da Cunha;PMN;624;
+senador;1;3552809;_30900;André Franco Montoro;PSDB;4473;
+senador;1;3552809;_32100;Lúcia Rienzo Varella;PLH;459;
+senador;1;3552908;_13800;Elias Jorge;PRP;15;
+senador;1;3552908;_26500;Joaquim Antonio Ferreira Neto;PDS;793;
+senador;1;3552908;_26700;Eduardo Matarazzo Suplicy;PT;157;S
+senador;1;3552908;_27800;João Orlando Duarte da Cunha;PMN;18;
+senador;1;3552908;_30900;André Franco Montoro;PSDB;167;
+senador;1;3552908;_32100;Lúcia Rienzo Varella;PLH;19;
+senador;1;3553005;_13800;Elias Jorge;PRP;22;
+senador;1;3553005;_26500;Joaquim Antonio Ferreira Neto;PDS;1370;
+senador;1;3553005;_26700;Eduardo Matarazzo Suplicy;PT;241;S
+senador;1;3553005;_27800;João Orlando Duarte da Cunha;PMN;20;
+senador;1;3553005;_30900;André Franco Montoro;PSDB;158;
+senador;1;3553005;_32100;Lúcia Rienzo Varella;PLH;12;
+senador;1;3553104;_13800;Elias Jorge;PRP;16;
+senador;1;3553104;_26500;Joaquim Antonio Ferreira Neto;PDS;396;
+senador;1;3553104;_26700;Eduardo Matarazzo Suplicy;PT;223;S
+senador;1;3553104;_27800;João Orlando Duarte da Cunha;PMN;66;
+senador;1;3553104;_30900;André Franco Montoro;PSDB;99;
+senador;1;3553104;_32100;Lúcia Rienzo Varella;PLH;5;
+senador;1;3553203;_13800;Elias Jorge;PRP;19;
+senador;1;3553203;_26500;Joaquim Antonio Ferreira Neto;PDS;535;
+senador;1;3553203;_26700;Eduardo Matarazzo Suplicy;PT;244;S
+senador;1;3553203;_27800;João Orlando Duarte da Cunha;PMN;49;
+senador;1;3553203;_30900;André Franco Montoro;PSDB;221;
+senador;1;3553203;_32100;Lúcia Rienzo Varella;PLH;17;
+senador;1;3553302;_13800;Elias Jorge;PRP;71;
+senador;1;3553302;_26500;Joaquim Antonio Ferreira Neto;PDS;1959;
+senador;1;3553302;_26700;Eduardo Matarazzo Suplicy;PT;1246;S
+senador;1;3553302;_27800;João Orlando Duarte da Cunha;PMN;88;
+senador;1;3553302;_30900;André Franco Montoro;PSDB;472;
+senador;1;3553302;_32100;Lúcia Rienzo Varella;PLH;58;
+senador;1;3553401;_13800;Elias Jorge;PRP;68;
+senador;1;3553401;_26500;Joaquim Antonio Ferreira Neto;PDS;3238;
+senador;1;3553401;_26700;Eduardo Matarazzo Suplicy;PT;1502;S
+senador;1;3553401;_27800;João Orlando Duarte da Cunha;PMN;63;
+senador;1;3553401;_30900;André Franco Montoro;PSDB;746;
+senador;1;3553401;_32100;Lúcia Rienzo Varella;PLH;58;
+senador;1;3553500;_13800;Elias Jorge;PRP;30;
+senador;1;3553500;_26500;Joaquim Antonio Ferreira Neto;PDS;886;
+senador;1;3553500;_26700;Eduardo Matarazzo Suplicy;PT;296;S
+senador;1;3553500;_27800;João Orlando Duarte da Cunha;PMN;16;
+senador;1;3553500;_30900;André Franco Montoro;PSDB;147;
+senador;1;3553500;_32100;Lúcia Rienzo Varella;PLH;19;
+senador;1;3553609;_13800;Elias Jorge;PRP;64;
+senador;1;3553609;_26500;Joaquim Antonio Ferreira Neto;PDS;1379;
+senador;1;3553609;_26700;Eduardo Matarazzo Suplicy;PT;642;S
+senador;1;3553609;_27800;João Orlando Duarte da Cunha;PMN;65;
+senador;1;3553609;_30900;André Franco Montoro;PSDB;542;
+senador;1;3553609;_32100;Lúcia Rienzo Varella;PLH;44;
+senador;1;3553708;_13800;Elias Jorge;PRP;166;
+senador;1;3553708;_26500;Joaquim Antonio Ferreira Neto;PDS;5868;
+senador;1;3553708;_26700;Eduardo Matarazzo Suplicy;PT;3804;S
+senador;1;3553708;_27800;João Orlando Duarte da Cunha;PMN;248;
+senador;1;3553708;_30900;André Franco Montoro;PSDB;872;
+senador;1;3553708;_32100;Lúcia Rienzo Varella;PLH;113;
+senador;1;3553807;_13800;Elias Jorge;PRP;55;
+senador;1;3553807;_26500;Joaquim Antonio Ferreira Neto;PDS;2650;
+senador;1;3553807;_26700;Eduardo Matarazzo Suplicy;PT;805;S
+senador;1;3553807;_27800;João Orlando Duarte da Cunha;PMN;40;
+senador;1;3553807;_30900;André Franco Montoro;PSDB;355;
+senador;1;3553807;_32100;Lúcia Rienzo Varella;PLH;50;
+senador;1;3553906;_13800;Elias Jorge;PRP;34;
+senador;1;3553906;_26500;Joaquim Antonio Ferreira Neto;PDS;609;
+senador;1;3553906;_26700;Eduardo Matarazzo Suplicy;PT;285;S
+senador;1;3553906;_27800;João Orlando Duarte da Cunha;PMN;23;
+senador;1;3553906;_30900;André Franco Montoro;PSDB;164;
+senador;1;3553906;_32100;Lúcia Rienzo Varella;PLH;31;
+senador;1;3554003;_13800;Elias Jorge;PRP;240;
+senador;1;3554003;_26500;Joaquim Antonio Ferreira Neto;PDS;8884;
+senador;1;3554003;_26700;Eduardo Matarazzo Suplicy;PT;6560;S
+senador;1;3554003;_27800;João Orlando Duarte da Cunha;PMN;368;
+senador;1;3554003;_30900;André Franco Montoro;PSDB;2463;
+senador;1;3554003;_32100;Lúcia Rienzo Varella;PLH;228;
+senador;1;3554102;_13800;Elias Jorge;PRP;545;
+senador;1;3554102;_26500;Joaquim Antonio Ferreira Neto;PDS;21445;
+senador;1;3554102;_26700;Eduardo Matarazzo Suplicy;PT;29221;S
+senador;1;3554102;_27800;João Orlando Duarte da Cunha;PMN;629;
+senador;1;3554102;_30900;André Franco Montoro;PSDB;9222;
+senador;1;3554102;_32100;Lúcia Rienzo Varella;PLH;592;
+senador;1;3554201;_13800;Elias Jorge;PRP;9;
+senador;1;3554201;_26500;Joaquim Antonio Ferreira Neto;PDS;667;
+senador;1;3554201;_26700;Eduardo Matarazzo Suplicy;PT;126;S
+senador;1;3554201;_27800;João Orlando Duarte da Cunha;PMN;21;
+senador;1;3554201;_30900;André Franco Montoro;PSDB;90;
+senador;1;3554201;_32100;Lúcia Rienzo Varella;PLH;19;
+senador;1;3554300;_13800;Elias Jorge;PRP;157;
+senador;1;3554300;_26500;Joaquim Antonio Ferreira Neto;PDS;5236;
+senador;1;3554300;_26700;Eduardo Matarazzo Suplicy;PT;2543;S
+senador;1;3554300;_27800;João Orlando Duarte da Cunha;PMN;206;
+senador;1;3554300;_30900;André Franco Montoro;PSDB;3017;
+senador;1;3554300;_32100;Lúcia Rienzo Varella;PLH;175;
+senador;1;3554409;_13800;Elias Jorge;PRP;18;
+senador;1;3554409;_26500;Joaquim Antonio Ferreira Neto;PDS;763;
+senador;1;3554409;_26700;Eduardo Matarazzo Suplicy;PT;430;S
+senador;1;3554409;_27800;João Orlando Duarte da Cunha;PMN;57;
+senador;1;3554409;_30900;André Franco Montoro;PSDB;292;
+senador;1;3554409;_32100;Lúcia Rienzo Varella;PLH;27;
+senador;1;3554508;_13800;Elias Jorge;PRP;53;
+senador;1;3554508;_26500;Joaquim Antonio Ferreira Neto;PDS;3323;
+senador;1;3554508;_26700;Eduardo Matarazzo Suplicy;PT;3057;S
+senador;1;3554508;_27800;João Orlando Duarte da Cunha;PMN;69;
+senador;1;3554508;_30900;André Franco Montoro;PSDB;938;
+senador;1;3554508;_32100;Lúcia Rienzo Varella;PLH;60;
+senador;1;3554607;_13800;Elias Jorge;PRP;22;
+senador;1;3554607;_26500;Joaquim Antonio Ferreira Neto;PDS;439;
+senador;1;3554607;_26700;Eduardo Matarazzo Suplicy;PT;136;S
+senador;1;3554607;_27800;João Orlando Duarte da Cunha;PMN;21;
+senador;1;3554607;_30900;André Franco Montoro;PSDB;101;
+senador;1;3554607;_32100;Lúcia Rienzo Varella;PLH;14;
+senador;1;3554706;_13800;Elias Jorge;PRP;21;
+senador;1;3554706;_26500;Joaquim Antonio Ferreira Neto;PDS;1102;
+senador;1;3554706;_26700;Eduardo Matarazzo Suplicy;PT;576;S
+senador;1;3554706;_27800;João Orlando Duarte da Cunha;PMN;35;
+senador;1;3554706;_30900;André Franco Montoro;PSDB;325;
+senador;1;3554706;_32100;Lúcia Rienzo Varella;PLH;26;
+senador;1;3554805;_13800;Elias Jorge;PRP;68;
+senador;1;3554805;_26500;Joaquim Antonio Ferreira Neto;PDS;2511;
+senador;1;3554805;_26700;Eduardo Matarazzo Suplicy;PT;2343;S
+senador;1;3554805;_27800;João Orlando Duarte da Cunha;PMN;93;
+senador;1;3554805;_30900;André Franco Montoro;PSDB;923;
+senador;1;3554805;_32100;Lúcia Rienzo Varella;PLH;82;
+senador;1;3554904;_13800;Elias Jorge;PRP;18;
+senador;1;3554904;_26500;Joaquim Antonio Ferreira Neto;PDS;1104;
+senador;1;3554904;_26700;Eduardo Matarazzo Suplicy;PT;493;S
+senador;1;3554904;_27800;João Orlando Duarte da Cunha;PMN;16;
+senador;1;3554904;_30900;André Franco Montoro;PSDB;241;
+senador;1;3554904;_32100;Lúcia Rienzo Varella;PLH;25;
+senador;1;3555000;_13800;Elias Jorge;PRP;170;
+senador;1;3555000;_26500;Joaquim Antonio Ferreira Neto;PDS;5304;
+senador;1;3555000;_26700;Eduardo Matarazzo Suplicy;PT;4520;S
+senador;1;3555000;_27800;João Orlando Duarte da Cunha;PMN;176;
+senador;1;3555000;_30900;André Franco Montoro;PSDB;3092;
+senador;1;3555000;_32100;Lúcia Rienzo Varella;PLH;206;
+senador;1;3555109;_13800;Elias Jorge;PRP;28;
+senador;1;3555109;_26500;Joaquim Antonio Ferreira Neto;PDS;1768;
+senador;1;3555109;_26700;Eduardo Matarazzo Suplicy;PT;943;S
+senador;1;3555109;_27800;João Orlando Duarte da Cunha;PMN;51;
+senador;1;3555109;_30900;André Franco Montoro;PSDB;682;
+senador;1;3555109;_32100;Lúcia Rienzo Varella;PLH;40;
+senador;1;3555208;_13800;Elias Jorge;PRP;13;
+senador;1;3555208;_26500;Joaquim Antonio Ferreira Neto;PDS;647;
+senador;1;3555208;_26700;Eduardo Matarazzo Suplicy;PT;187;S
+senador;1;3555208;_27800;João Orlando Duarte da Cunha;PMN;14;
+senador;1;3555208;_30900;André Franco Montoro;PSDB;142;
+senador;1;3555208;_32100;Lúcia Rienzo Varella;PLH;22;
+senador;1;3555307;_13800;Elias Jorge;PRP;13;
+senador;1;3555307;_26500;Joaquim Antonio Ferreira Neto;PDS;525;
+senador;1;3555307;_26700;Eduardo Matarazzo Suplicy;PT;193;S
+senador;1;3555307;_27800;João Orlando Duarte da Cunha;PMN;17;
+senador;1;3555307;_30900;André Franco Montoro;PSDB;99;
+senador;1;3555307;_32100;Lúcia Rienzo Varella;PLH;9;
+senador;1;3555406;_13800;Elias Jorge;PRP;236;
+senador;1;3555406;_26500;Joaquim Antonio Ferreira Neto;PDS;4423;
+senador;1;3555406;_26700;Eduardo Matarazzo Suplicy;PT;3265;S
+senador;1;3555406;_27800;João Orlando Duarte da Cunha;PMN;233;
+senador;1;3555406;_30900;André Franco Montoro;PSDB;1099;
+senador;1;3555406;_32100;Lúcia Rienzo Varella;PLH;199;
+senador;1;3555505;_13800;Elias Jorge;PRP;13;
+senador;1;3555505;_26500;Joaquim Antonio Ferreira Neto;PDS;717;
+senador;1;3555505;_26700;Eduardo Matarazzo Suplicy;PT;161;S
+senador;1;3555505;_27800;João Orlando Duarte da Cunha;PMN;16;
+senador;1;3555505;_30900;André Franco Montoro;PSDB;75;
+senador;1;3555505;_32100;Lúcia Rienzo Varella;PLH;19;
+senador;1;3555604;_13800;Elias Jorge;PRP;24;
+senador;1;3555604;_26500;Joaquim Antonio Ferreira Neto;PDS;457;
+senador;1;3555604;_26700;Eduardo Matarazzo Suplicy;PT;565;S
+senador;1;3555604;_27800;João Orlando Duarte da Cunha;PMN;24;
+senador;1;3555604;_30900;André Franco Montoro;PSDB;282;
+senador;1;3555604;_32100;Lúcia Rienzo Varella;PLH;29;
+senador;1;3555703;_13800;Elias Jorge;PRP;8;
+senador;1;3555703;_26500;Joaquim Antonio Ferreira Neto;PDS;296;
+senador;1;3555703;_26700;Eduardo Matarazzo Suplicy;PT;64;S
+senador;1;3555703;_27800;João Orlando Duarte da Cunha;PMN;6;
+senador;1;3555703;_30900;André Franco Montoro;PSDB;58;
+senador;1;3555703;_32100;Lúcia Rienzo Varella;PLH;9;
+senador;1;3555802;_13800;Elias Jorge;PRP;38;
+senador;1;3555802;_26500;Joaquim Antonio Ferreira Neto;PDS;1813;
+senador;1;3555802;_26700;Eduardo Matarazzo Suplicy;PT;662;S
+senador;1;3555802;_27800;João Orlando Duarte da Cunha;PMN;46;
+senador;1;3555802;_30900;André Franco Montoro;PSDB;345;
+senador;1;3555802;_32100;Lúcia Rienzo Varella;PLH;49;
+senador;1;3555901;_13800;Elias Jorge;PRP;9;
+senador;1;3555901;_26500;Joaquim Antonio Ferreira Neto;PDS;230;
+senador;1;3555901;_26700;Eduardo Matarazzo Suplicy;PT;120;S
+senador;1;3555901;_27800;João Orlando Duarte da Cunha;PMN;14;
+senador;1;3555901;_30900;André Franco Montoro;PSDB;64;
+senador;1;3555901;_32100;Lúcia Rienzo Varella;PLH;3;
+senador;1;3556008;_13800;Elias Jorge;PRP;52;
+senador;1;3556008;_26500;Joaquim Antonio Ferreira Neto;PDS;918;
+senador;1;3556008;_26700;Eduardo Matarazzo Suplicy;PT;673;S
+senador;1;3556008;_27800;João Orlando Duarte da Cunha;PMN;41;
+senador;1;3556008;_30900;André Franco Montoro;PSDB;972;
+senador;1;3556008;_32100;Lúcia Rienzo Varella;PLH;24;
+senador;1;3556107;_13800;Elias Jorge;PRP;11;
+senador;1;3556107;_26500;Joaquim Antonio Ferreira Neto;PDS;560;
+senador;1;3556107;_26700;Eduardo Matarazzo Suplicy;PT;236;S
+senador;1;3556107;_27800;João Orlando Duarte da Cunha;PMN;16;
+senador;1;3556107;_30900;André Franco Montoro;PSDB;180;
+senador;1;3556107;_32100;Lúcia Rienzo Varella;PLH;12;
+senador;1;3556206;_13800;Elias Jorge;PRP;156;
+senador;1;3556206;_26500;Joaquim Antonio Ferreira Neto;PDS;6440;
+senador;1;3556206;_26700;Eduardo Matarazzo Suplicy;PT;6975;S
+senador;1;3556206;_27800;João Orlando Duarte da Cunha;PMN;218;
+senador;1;3556206;_30900;André Franco Montoro;PSDB;1357;
+senador;1;3556206;_32100;Lúcia Rienzo Varella;PLH;217;
+senador;1;3556305;_13800;Elias Jorge;PRP;67;
+senador;1;3556305;_26500;Joaquim Antonio Ferreira Neto;PDS;1657;
+senador;1;3556305;_26700;Eduardo Matarazzo Suplicy;PT;1042;S
+senador;1;3556305;_27800;João Orlando Duarte da Cunha;PMN;74;
+senador;1;3556305;_30900;André Franco Montoro;PSDB;456;
+senador;1;3556305;_32100;Lúcia Rienzo Varella;PLH;53;
+senador;1;3556404;_13800;Elias Jorge;PRP;83;
+senador;1;3556404;_26500;Joaquim Antonio Ferreira Neto;PDS;2610;
+senador;1;3556404;_26700;Eduardo Matarazzo Suplicy;PT;1295;S
+senador;1;3556404;_27800;João Orlando Duarte da Cunha;PMN;141;
+senador;1;3556404;_30900;André Franco Montoro;PSDB;1558;
+senador;1;3556404;_32100;Lúcia Rienzo Varella;PLH;67;
+senador;1;3556453;_13800;Elias Jorge;PRP;91;
+senador;1;3556453;_26500;Joaquim Antonio Ferreira Neto;PDS;2131;
+senador;1;3556453;_26700;Eduardo Matarazzo Suplicy;PT;2072;S
+senador;1;3556453;_27800;João Orlando Duarte da Cunha;PMN;76;
+senador;1;3556453;_30900;André Franco Montoro;PSDB;615;
+senador;1;3556453;_32100;Lúcia Rienzo Varella;PLH;88;
+senador;1;3556503;_13800;Elias Jorge;PRP;231;
+senador;1;3556503;_26500;Joaquim Antonio Ferreira Neto;PDS;3760;
+senador;1;3556503;_26700;Eduardo Matarazzo Suplicy;PT;7018;S
+senador;1;3556503;_27800;João Orlando Duarte da Cunha;PMN;271;
+senador;1;3556503;_30900;André Franco Montoro;PSDB;2050;
+senador;1;3556503;_32100;Lúcia Rienzo Varella;PLH;242;
+senador;1;3556602;_13800;Elias Jorge;PRP;57;
+senador;1;3556602;_26500;Joaquim Antonio Ferreira Neto;PDS;1247;
+senador;1;3556602;_26700;Eduardo Matarazzo Suplicy;PT;702;S
+senador;1;3556602;_27800;João Orlando Duarte da Cunha;PMN;60;
+senador;1;3556602;_30900;André Franco Montoro;PSDB;474;
+senador;1;3556602;_32100;Lúcia Rienzo Varella;PLH;39;
+senador;1;3556701;_13800;Elias Jorge;PRP;89;
+senador;1;3556701;_26500;Joaquim Antonio Ferreira Neto;PDS;3556;
+senador;1;3556701;_26700;Eduardo Matarazzo Suplicy;PT;3850;S
+senador;1;3556701;_27800;João Orlando Duarte da Cunha;PMN;132;
+senador;1;3556701;_30900;André Franco Montoro;PSDB;630;
+senador;1;3556701;_32100;Lúcia Rienzo Varella;PLH;107;
+senador;1;3556800;_13800;Elias Jorge;PRP;50;
+senador;1;3556800;_26500;Joaquim Antonio Ferreira Neto;PDS;1810;
+senador;1;3556800;_26700;Eduardo Matarazzo Suplicy;PT;498;S
+senador;1;3556800;_27800;João Orlando Duarte da Cunha;PMN;136;
+senador;1;3556800;_30900;André Franco Montoro;PSDB;456;
+senador;1;3556800;_32100;Lúcia Rienzo Varella;PLH;23;
+senador;1;3556909;_13800;Elias Jorge;PRP;16;
+senador;1;3556909;_26500;Joaquim Antonio Ferreira Neto;PDS;487;
+senador;1;3556909;_26700;Eduardo Matarazzo Suplicy;PT;173;S
+senador;1;3556909;_27800;João Orlando Duarte da Cunha;PMN;78;
+senador;1;3556909;_30900;André Franco Montoro;PSDB;92;
+senador;1;3556909;_32100;Lúcia Rienzo Varella;PLH;15;
+senador;1;3557006;_13800;Elias Jorge;PRP;307;
+senador;1;3557006;_26500;Joaquim Antonio Ferreira Neto;PDS;5458;
+senador;1;3557006;_26700;Eduardo Matarazzo Suplicy;PT;10374;S
+senador;1;3557006;_27800;João Orlando Duarte da Cunha;PMN;321;
+senador;1;3557006;_30900;André Franco Montoro;PSDB;2726;
+senador;1;3557006;_32100;Lúcia Rienzo Varella;PLH;239;
+senador;1;3557105;_13800;Elias Jorge;PRP;142;
+senador;1;3557105;_26500;Joaquim Antonio Ferreira Neto;PDS;7135;
+senador;1;3557105;_26700;Eduardo Matarazzo Suplicy;PT;5302;S
+senador;1;3557105;_27800;João Orlando Duarte da Cunha;PMN;345;
+senador;1;3557105;_30900;André Franco Montoro;PSDB;2384;
+senador;1;3557105;_32100;Lúcia Rienzo Varella;PLH;216;
+senador;1;3557204;_13800;Elias Jorge;PRP;57;
+senador;1;3557204;_26500;Joaquim Antonio Ferreira Neto;PDS;1330;
+senador;1;3557204;_26700;Eduardo Matarazzo Suplicy;PT;890;S
+senador;1;3557204;_27800;João Orlando Duarte da Cunha;PMN;61;
+senador;1;3557204;_30900;André Franco Montoro;PSDB;487;
+senador;1;3557204;_32100;Lúcia Rienzo Varella;PLH;59;

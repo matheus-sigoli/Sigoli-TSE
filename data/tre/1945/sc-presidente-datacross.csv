@@ -1,0 +1,265 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+presidente;1;4201406;_1001;Eurico Gaspar Dutra;PSD;4380;S
+presidente;1;4201406;_1002;Eduardo Gomes;UDN;1874;
+presidente;1;4201406;_1003;Yeddo Fiuza;PCB;13;
+presidente;1;4201406;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;4201406;#brancos;;;63;
+presidente;1;4201406;#nulos;;;7;
+presidente;1;4201406;#comparecimento;;;6413;
+presidente;1;4201406;#eleitorado;;;7253;
+presidente;1;4202305;_1001;Eurico Gaspar Dutra;PSD;1170;S
+presidente;1;4202305;_1002;Eduardo Gomes;UDN;1113;
+presidente;1;4202305;_1003;Yeddo Fiuza;PCB;19;
+presidente;1;4202305;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;4202305;#brancos;;;0;
+presidente;1;4202305;#nulos;;;30;
+presidente;1;4202305;#comparecimento;;;2942;
+presidente;1;4202305;#eleitorado;;;3401;
+presidente;1;4202404;_1001;Eurico Gaspar Dutra;PSD;5047;S
+presidente;1;4202404;_1002;Eduardo Gomes;UDN;7327;
+presidente;1;4202404;_1003;Yeddo Fiuza;PCB;33;
+presidente;1;4202404;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;4202404;#brancos;;;133;
+presidente;1;4202404;#nulos;;;23;
+presidente;1;4202404;#comparecimento;;;12809;
+presidente;1;4202404;#eleitorado;;;15215;
+presidente;1;4202602;_1001;Eurico Gaspar Dutra;PSD;2091;S
+presidente;1;4202602;_1002;Eduardo Gomes;UDN;1680;
+presidente;1;4202602;_1003;Yeddo Fiuza;PCB;1;
+presidente;1;4202602;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;4202602;#brancos;;;3;
+presidente;1;4202602;#nulos;;;15;
+presidente;1;4202602;#comparecimento;;;3995;
+presidente;1;4202602;#eleitorado;;;4729;
+presidente;1;4202909;_1001;Eurico Gaspar Dutra;PSD;3857;S
+presidente;1;4202909;_1002;Eduardo Gomes;UDN;1060;
+presidente;1;4202909;_1003;Yeddo Fiuza;PCB;3;
+presidente;1;4202909;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;4202909;#brancos;;;27;
+presidente;1;4202909;#nulos;;;0;
+presidente;1;4202909;#comparecimento;;;4946;
+presidente;1;4202909;#eleitorado;;;5428;
+presidente;1;4203006;_1001;Eurico Gaspar Dutra;PSD;5670;S
+presidente;1;4203006;_1002;Eduardo Gomes;UDN;1446;
+presidente;1;4203006;_1003;Yeddo Fiuza;PCB;40;
+presidente;1;4203006;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;4203006;#brancos;;;152;
+presidente;1;4203006;#nulos;;;204;
+presidente;1;4203006;#comparecimento;;;8271;
+presidente;1;4203006;#eleitorado;;;9465;
+presidente;1;4203600;_1001;Eurico Gaspar Dutra;PSD;4810;S
+presidente;1;4203600;_1002;Eduardo Gomes;UDN;1617;
+presidente;1;4203600;_1003;Yeddo Fiuza;PCB;2;
+presidente;1;4203600;_1004;Mário Rollim Telles;PAN;1;
+presidente;1;4203600;#brancos;;;20;
+presidente;1;4203600;#nulos;;;0;
+presidente;1;4203600;#comparecimento;;;6650;
+presidente;1;4203600;#eleitorado;;;7964;
+presidente;1;4203808;_1001;Eurico Gaspar Dutra;PSD;4694;S
+presidente;1;4203808;_1002;Eduardo Gomes;UDN;1480;
+presidente;1;4203808;_1003;Yeddo Fiuza;PCB;18;
+presidente;1;4203808;_1004;Mário Rollim Telles;PAN;3;
+presidente;1;4203808;#brancos;;;109;
+presidente;1;4203808;#nulos;;;49;
+presidente;1;4203808;#comparecimento;;;6344;
+presidente;1;4203808;#eleitorado;;;7079;
+presidente;1;4204301;_1001;Eurico Gaspar Dutra;PSD;5837;S
+presidente;1;4204301;_1002;Eduardo Gomes;UDN;556;
+presidente;1;4204301;_1003;Yeddo Fiuza;PCB;13;
+presidente;1;4204301;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;4204301;#brancos;;;57;
+presidente;1;4204301;#nulos;;;0;
+presidente;1;4204301;#comparecimento;;;6349;
+presidente;1;4204301;#eleitorado;;;7346;
+presidente;1;4204608;_1001;Eurico Gaspar Dutra;PSD;3832;S
+presidente;1;4204608;_1002;Eduardo Gomes;UDN;879;
+presidente;1;4204608;_1003;Yeddo Fiuza;PCB;62;
+presidente;1;4204608;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;4204608;#brancos;;;54;
+presidente;1;4204608;#nulos;;;0;
+presidente;1;4204608;#comparecimento;;;4839;
+presidente;1;4204608;#eleitorado;;;5689;
+presidente;1;4204806;_1001;Eurico Gaspar Dutra;PSD;2191;S
+presidente;1;4204806;_1002;Eduardo Gomes;UDN;1227;
+presidente;1;4204806;_1003;Yeddo Fiuza;PCB;4;
+presidente;1;4204806;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;4204806;#brancos;;;65;
+presidente;1;4204806;#nulos;;;0;
+presidente;1;4204806;#comparecimento;;;3513;
+presidente;1;4204806;#eleitorado;;;4008;
+presidente;1;4205407;_1001;Eurico Gaspar Dutra;PSD;8092;S
+presidente;1;4205407;_1002;Eduardo Gomes;UDN;5811;
+presidente;1;4205407;_1003;Yeddo Fiuza;PCB;763;
+presidente;1;4205407;_1004;Mário Rollim Telles;PAN;2;
+presidente;1;4205407;#brancos;;;94;
+presidente;1;4205407;#nulos;;;62;
+presidente;1;4205407;#comparecimento;;;14901;
+presidente;1;4205407;#eleitorado;;;16662;
+presidente;1;4206900;_1001;Eurico Gaspar Dutra;PSD;2257;S
+presidente;1;4206900;_1002;Eduardo Gomes;UDN;1572;
+presidente;1;4206900;_1003;Yeddo Fiuza;PCB;3;
+presidente;1;4206900;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;4206900;#brancos;;;12;
+presidente;1;4206900;#nulos;;;2;
+presidente;1;4206900;#comparecimento;;;3940;
+presidente;1;4206900;#eleitorado;;;4326;
+presidente;1;4207502;_1001;Eurico Gaspar Dutra;PSD;1929;S
+presidente;1;4207502;_1002;Eduardo Gomes;UDN;4422;
+presidente;1;4207502;_1003;Yeddo Fiuza;PCB;0;
+presidente;1;4207502;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;4207502;#brancos;;;53;
+presidente;1;4207502;#nulos;;;18;
+presidente;1;4207502;#comparecimento;;;7086;
+presidente;1;4207502;#eleitorado;;;7795;
+presidente;1;4208203;_1001;Eurico Gaspar Dutra;PSD;5164;S
+presidente;1;4208203;_1002;Eduardo Gomes;UDN;5016;
+presidente;1;4208203;_1003;Yeddo Fiuza;PCB;109;
+presidente;1;4208203;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;4208203;#brancos;;;32;
+presidente;1;4208203;#nulos;;;42;
+presidente;1;4208203;#comparecimento;;;10629;
+presidente;1;4208203;#eleitorado;;;12000;
+presidente;1;4208906;_1001;Eurico Gaspar Dutra;PSD;4437;S
+presidente;1;4208906;_1002;Eduardo Gomes;UDN;1551;
+presidente;1;4208906;_1003;Yeddo Fiuza;PCB;11;
+presidente;1;4208906;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;4208906;#brancos;;;59;
+presidente;1;4208906;#nulos;;;21;
+presidente;1;4208906;#comparecimento;;;6283;
+presidente;1;4208906;#eleitorado;;;6926;
+presidente;1;4209003;_1001;Eurico Gaspar Dutra;PSD;4105;S
+presidente;1;4209003;_1002;Eduardo Gomes;UDN;1670;
+presidente;1;4209003;_1003;Yeddo Fiuza;PCB;2;
+presidente;1;4209003;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;4209003;#brancos;;;67;
+presidente;1;4209003;#nulos;;;47;
+presidente;1;4209003;#comparecimento;;;5871;
+presidente;1;4209003;#eleitorado;;;6902;
+presidente;1;4209102;_1001;Eurico Gaspar Dutra;PSD;7203;S
+presidente;1;4209102;_1002;Eduardo Gomes;UDN;2970;
+presidente;1;4209102;_1003;Yeddo Fiuza;PCB;137;
+presidente;1;4209102;_1004;Mário Rollim Telles;PAN;27;
+presidente;1;4209102;#brancos;;;113;
+presidente;1;4209102;#nulos;;;26;
+presidente;1;4209102;#comparecimento;;;10513;
+presidente;1;4209102;#eleitorado;;;11962;
+presidente;1;4209300;_1001;Eurico Gaspar Dutra;PSD;6697;S
+presidente;1;4209300;_1002;Eduardo Gomes;UDN;3660;
+presidente;1;4209300;_1003;Yeddo Fiuza;PCB;10;
+presidente;1;4209300;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;4209300;#brancos;;;224;
+presidente;1;4209300;#nulos;;;159;
+presidente;1;4209300;#comparecimento;;;10869;
+presidente;1;4209300;#eleitorado;;;13606;
+presidente;1;4209409;_1001;Eurico Gaspar Dutra;PSD;4886;S
+presidente;1;4209409;_1002;Eduardo Gomes;UDN;2142;
+presidente;1;4209409;_1003;Yeddo Fiuza;PCB;203;
+presidente;1;4209409;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;4209409;#brancos;;;99;
+presidente;1;4209409;#nulos;;;46;
+presidente;1;4209409;#comparecimento;;;7859;
+presidente;1;4209409;#eleitorado;;;8890;
+presidente;1;4210100;_1001;Eurico Gaspar Dutra;PSD;6301;S
+presidente;1;4210100;_1002;Eduardo Gomes;UDN;1009;
+presidente;1;4210100;_1003;Yeddo Fiuza;PCB;23;
+presidente;1;4210100;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;4210100;#brancos;;;99;
+presidente;1;4210100;#nulos;;;0;
+presidente;1;4210100;#comparecimento;;;7498;
+presidente;1;4210100;#eleitorado;;;8040;
+presidente;1;4211702;_1001;Eurico Gaspar Dutra;PSD;3756;S
+presidente;1;4211702;_1002;Eduardo Gomes;UDN;378;
+presidente;1;4211702;_1003;Yeddo Fiuza;PCB;3;
+presidente;1;4211702;_1004;Mário Rollim Telles;PAN;4;
+presidente;1;4211702;#brancos;;;0;
+presidente;1;4211702;#nulos;;;0;
+presidente;1;4211702;#comparecimento;;;4104;
+presidente;1;4211702;#eleitorado;;;4425;
+presidente;1;4211900;_1001;Eurico Gaspar Dutra;PSD;3031;S
+presidente;1;4211900;_1002;Eduardo Gomes;UDN;2217;
+presidente;1;4211900;_1003;Yeddo Fiuza;PCB;9;
+presidente;1;4211900;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;4211900;#brancos;;;31;
+presidente;1;4211900;#nulos;;;4;
+presidente;1;4211900;#comparecimento;;;5749;
+presidente;1;4211900;#eleitorado;;;6420;
+presidente;1;4213609;_1001;Eurico Gaspar Dutra;PSD;3322;S
+presidente;1;4213609;_1002;Eduardo Gomes;UDN;896;
+presidente;1;4213609;_1003;Yeddo Fiuza;PCB;27;
+presidente;1;4213609;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;4213609;#brancos;;;68;
+presidente;1;4213609;#nulos;;;12;
+presidente;1;4213609;#comparecimento;;;4327;
+presidente;1;4213609;#eleitorado;;;4691;
+presidente;1;4214805;_1001;Eurico Gaspar Dutra;PSD;4856;S
+presidente;1;4214805;_1002;Eduardo Gomes;UDN;4572;
+presidente;1;4214805;_1003;Yeddo Fiuza;PCB;5;
+presidente;1;4214805;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;4214805;#brancos;;;86;
+presidente;1;4214805;#nulos;;;0;
+presidente;1;4214805;#comparecimento;;;9673;
+presidente;1;4214805;#eleitorado;;;11613;
+presidente;1;4215802;_1001;Eurico Gaspar Dutra;PSD;3065;S
+presidente;1;4215802;_1002;Eduardo Gomes;UDN;1290;
+presidente;1;4215802;_1003;Yeddo Fiuza;PCB;2;
+presidente;1;4215802;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;4215802;#brancos;;;0;
+presidente;1;4215802;#nulos;;;0;
+presidente;1;4215802;#comparecimento;;;4404;
+presidente;1;4215802;#eleitorado;;;4859;
+presidente;1;4216206;_1001;Eurico Gaspar Dutra;PSD;3897;S
+presidente;1;4216206;_1002;Eduardo Gomes;UDN;1218;
+presidente;1;4216206;_1003;Yeddo Fiuza;PCB;173;
+presidente;1;4216206;_1004;Mário Rollim Telles;PAN;1;
+presidente;1;4216206;#brancos;;;25;
+presidente;1;4216206;#nulos;;;5;
+presidente;1;4216206;#comparecimento;;;5388;
+presidente;1;4216206;#eleitorado;;;5840;
+presidente;1;4216503;_1001;Eurico Gaspar Dutra;PSD;1830;S
+presidente;1;4216503;_1002;Eduardo Gomes;UDN;1699;
+presidente;1;4216503;_1003;Yeddo Fiuza;PCB;4;
+presidente;1;4216503;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;4216503;#brancos;;;1;
+presidente;1;4216503;#nulos;;;1;
+presidente;1;4216503;#comparecimento;;;3925;
+presidente;1;4216503;#eleitorado;;;4569;
+presidente;1;4216602;_1001;Eurico Gaspar Dutra;PSD;2307;S
+presidente;1;4216602;_1002;Eduardo Gomes;UDN;1360;
+presidente;1;4216602;_1003;Yeddo Fiuza;PCB;20;
+presidente;1;4216602;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;4216602;#brancos;;;23;
+presidente;1;4216602;#nulos;;;0;
+presidente;1;4216602;#comparecimento;;;3914;
+presidente;1;4216602;#eleitorado;;;4308;
+presidente;1;4218004;_1001;Eurico Gaspar Dutra;PSD;4941;S
+presidente;1;4218004;_1002;Eduardo Gomes;UDN;2030;
+presidente;1;4218004;_1003;Yeddo Fiuza;PCB;7;
+presidente;1;4218004;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;4218004;#brancos;;;60;
+presidente;1;4218004;#nulos;;;100;
+presidente;1;4218004;#comparecimento;;;7148;
+presidente;1;4218004;#eleitorado;;;8258;
+presidente;1;4218202;_1001;Eurico Gaspar Dutra;PSD;1864;S
+presidente;1;4218202;_1002;Eduardo Gomes;UDN;1602;
+presidente;1;4218202;_1003;Yeddo Fiuza;PCB;0;
+presidente;1;4218202;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;4218202;#brancos;;;24;
+presidente;1;4218202;#nulos;;;12;
+presidente;1;4218202;#comparecimento;;;3516;
+presidente;1;4218202;#eleitorado;;;3791;
+presidente;1;4218707;_1001;Eurico Gaspar Dutra;PSD;6292;S
+presidente;1;4218707;_1002;Eduardo Gomes;UDN;1628;
+presidente;1;4218707;_1003;Yeddo Fiuza;PCB;39;
+presidente;1;4218707;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;4218707;#brancos;;;19;
+presidente;1;4218707;#nulos;;;9;
+presidente;1;4218707;#comparecimento;;;8739;
+presidente;1;4218707;#eleitorado;;;10646;
+presidente;1;4219002;_1001;Eurico Gaspar Dutra;PSD;2588;S
+presidente;1;4219002;_1002;Eduardo Gomes;UDN;704;
+presidente;1;4219002;_1003;Yeddo Fiuza;PCB;44;
+presidente;1;4219002;_1004;Mário Rollim Telles;PAN;0;
+presidente;1;4219002;#brancos;;;30;
+presidente;1;4219002;#nulos;;;17;
+presidente;1;4219002;#comparecimento;;;3410;
+presidente;1;4219002;#eleitorado;;;3980;

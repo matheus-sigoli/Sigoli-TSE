@@ -1,0 +1,827 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+senador;1;2200103;_26500;Lucidio Portella Nunes;PDS;1236;S
+senador;1;2200103;_27800;Anselmo Oliveira de Moraes;PMN;19;
+senador;1;2200103;_31500;Paulo de Tarso M. e Freitas;PRN;826;
+senador;1;2200103;_26800;Francisco Pedrosa Silva;PDT;82;
+senador;1;2200103;#brancos;;;1047;
+senador;1;2200103;#nulos;;;66;
+senador;1;2200103;#comparecimento;;;3276;
+senador;1;2200202;_26500;Lucidio Portella Nunes;PDS;3122;S
+senador;1;2200202;_27800;Anselmo Oliveira de Moraes;PMN;37;
+senador;1;2200202;_31500;Paulo de Tarso M. e Freitas;PRN;1721;
+senador;1;2200202;_26800;Francisco Pedrosa Silva;PDT;328;
+senador;1;2200202;#brancos;;;2564;
+senador;1;2200202;#nulos;;;293;
+senador;1;2200202;#comparecimento;;;8065;
+senador;1;2200251;_26500;Lucidio Portella Nunes;PDS;1769;S
+senador;1;2200251;_27800;Anselmo Oliveira de Moraes;PMN;17;
+senador;1;2200251;_31500;Paulo de Tarso M. e Freitas;PRN;631;
+senador;1;2200251;_26800;Francisco Pedrosa Silva;PDT;198;
+senador;1;2200251;#brancos;;;768;
+senador;1;2200251;#nulos;;;60;
+senador;1;2200251;#comparecimento;;;3443;
+senador;1;2200301;_26500;Lucidio Portella Nunes;PDS;2799;S
+senador;1;2200301;_27800;Anselmo Oliveira de Moraes;PMN;49;
+senador;1;2200301;_31500;Paulo de Tarso M. e Freitas;PRN;3535;
+senador;1;2200301;_26800;Francisco Pedrosa Silva;PDT;346;
+senador;1;2200301;#brancos;;;2545;
+senador;1;2200301;#nulos;;;158;
+senador;1;2200301;#comparecimento;;;9432;
+senador;1;2200400;_26500;Lucidio Portella Nunes;PDS;4784;S
+senador;1;2200400;_27800;Anselmo Oliveira de Moraes;PMN;143;
+senador;1;2200400;_31500;Paulo de Tarso M. e Freitas;PRN;4715;
+senador;1;2200400;_26800;Francisco Pedrosa Silva;PDT;1241;
+senador;1;2200400;#brancos;;;8718;
+senador;1;2200400;#nulos;;;1113;
+senador;1;2200400;#comparecimento;;;20714;
+senador;1;2200509;_26500;Lucidio Portella Nunes;PDS;2975;S
+senador;1;2200509;_27800;Anselmo Oliveira de Moraes;PMN;72;
+senador;1;2200509;_31500;Paulo de Tarso M. e Freitas;PRN;2261;
+senador;1;2200509;_26800;Francisco Pedrosa Silva;PDT;675;
+senador;1;2200509;#brancos;;;2590;
+senador;1;2200509;#nulos;;;290;
+senador;1;2200509;#comparecimento;;;8863;
+senador;1;2200608;_26500;Lucidio Portella Nunes;PDS;1496;S
+senador;1;2200608;_27800;Anselmo Oliveira de Moraes;PMN;37;
+senador;1;2200608;_31500;Paulo de Tarso M. e Freitas;PRN;1359;
+senador;1;2200608;_26800;Francisco Pedrosa Silva;PDT;294;
+senador;1;2200608;#brancos;;;1289;
+senador;1;2200608;#nulos;;;189;
+senador;1;2200608;#comparecimento;;;4664;
+senador;1;2200707;_26500;Lucidio Portella Nunes;PDS;1579;S
+senador;1;2200707;_27800;Anselmo Oliveira de Moraes;PMN;23;
+senador;1;2200707;_31500;Paulo de Tarso M. e Freitas;PRN;1724;
+senador;1;2200707;_26800;Francisco Pedrosa Silva;PDT;97;
+senador;1;2200707;#brancos;;;1346;
+senador;1;2200707;#nulos;;;113;
+senador;1;2200707;#comparecimento;;;4882;
+senador;1;2200806;_26500;Lucidio Portella Nunes;PDS;913;S
+senador;1;2200806;_27800;Anselmo Oliveira de Moraes;PMN;4;
+senador;1;2200806;_31500;Paulo de Tarso M. e Freitas;PRN;507;
+senador;1;2200806;_26800;Francisco Pedrosa Silva;PDT;33;
+senador;1;2200806;#brancos;;;708;
+senador;1;2200806;#nulos;;;35;
+senador;1;2200806;#comparecimento;;;2200;
+senador;1;2200905;_26500;Lucidio Portella Nunes;PDS;2063;S
+senador;1;2200905;_27800;Anselmo Oliveira de Moraes;PMN;23;
+senador;1;2200905;_31500;Paulo de Tarso M. e Freitas;PRN;675;
+senador;1;2200905;_26800;Francisco Pedrosa Silva;PDT;164;
+senador;1;2200905;#brancos;;;1599;
+senador;1;2200905;#nulos;;;138;
+senador;1;2200905;#comparecimento;;;4662;
+senador;1;2201002;_26500;Lucidio Portella Nunes;PDS;996;S
+senador;1;2201002;_27800;Anselmo Oliveira de Moraes;PMN;15;
+senador;1;2201002;_31500;Paulo de Tarso M. e Freitas;PRN;684;
+senador;1;2201002;_26800;Francisco Pedrosa Silva;PDT;166;
+senador;1;2201002;#brancos;;;639;
+senador;1;2201002;#nulos;;;93;
+senador;1;2201002;#comparecimento;;;2593;
+senador;1;2201101;_26500;Lucidio Portella Nunes;PDS;1699;S
+senador;1;2201101;_27800;Anselmo Oliveira de Moraes;PMN;30;
+senador;1;2201101;_31500;Paulo de Tarso M. e Freitas;PRN;1711;
+senador;1;2201101;_26800;Francisco Pedrosa Silva;PDT;109;
+senador;1;2201101;#brancos;;;1912;
+senador;1;2201101;#nulos;;;126;
+senador;1;2201101;#comparecimento;;;5587;
+senador;1;2201200;_26500;Lucidio Portella Nunes;PDS;5803;S
+senador;1;2201200;_27800;Anselmo Oliveira de Moraes;PMN;104;
+senador;1;2201200;_31500;Paulo de Tarso M. e Freitas;PRN;7041;
+senador;1;2201200;_26800;Francisco Pedrosa Silva;PDT;1152;
+senador;1;2201200;#brancos;;;6482;
+senador;1;2201200;#nulos;;;468;
+senador;1;2201200;#comparecimento;;;21050;
+senador;1;2201309;_26500;Lucidio Portella Nunes;PDS;544;S
+senador;1;2201309;_27800;Anselmo Oliveira de Moraes;PMN;15;
+senador;1;2201309;_31500;Paulo de Tarso M. e Freitas;PRN;368;
+senador;1;2201309;_26800;Francisco Pedrosa Silva;PDT;27;
+senador;1;2201309;#brancos;;;714;
+senador;1;2201309;#nulos;;;84;
+senador;1;2201309;#comparecimento;;;1752;
+senador;1;2201408;_26500;Lucidio Portella Nunes;PDS;1935;S
+senador;1;2201408;_27800;Anselmo Oliveira de Moraes;PMN;35;
+senador;1;2201408;_31500;Paulo de Tarso M. e Freitas;PRN;660;
+senador;1;2201408;_26800;Francisco Pedrosa Silva;PDT;175;
+senador;1;2201408;#brancos;;;1823;
+senador;1;2201408;#nulos;;;134;
+senador;1;2201408;#comparecimento;;;4762;
+senador;1;2201507;_26500;Lucidio Portella Nunes;PDS;4416;S
+senador;1;2201507;_27800;Anselmo Oliveira de Moraes;PMN;68;
+senador;1;2201507;_31500;Paulo de Tarso M. e Freitas;PRN;1510;
+senador;1;2201507;_26800;Francisco Pedrosa Silva;PDT;558;
+senador;1;2201507;#brancos;;;3814;
+senador;1;2201507;#nulos;;;274;
+senador;1;2201507;#comparecimento;;;10640;
+senador;1;2201606;_26500;Lucidio Portella Nunes;PDS;2742;S
+senador;1;2201606;_27800;Anselmo Oliveira de Moraes;PMN;29;
+senador;1;2201606;_31500;Paulo de Tarso M. e Freitas;PRN;864;
+senador;1;2201606;_26800;Francisco Pedrosa Silva;PDT;213;
+senador;1;2201606;#brancos;;;2195;
+senador;1;2201606;#nulos;;;167;
+senador;1;2201606;#comparecimento;;;6210;
+senador;1;2201705;_26500;Lucidio Portella Nunes;PDS;1029;S
+senador;1;2201705;_27800;Anselmo Oliveira de Moraes;PMN;15;
+senador;1;2201705;_31500;Paulo de Tarso M. e Freitas;PRN;1846;
+senador;1;2201705;_26800;Francisco Pedrosa Silva;PDT;143;
+senador;1;2201705;#brancos;;;1113;
+senador;1;2201705;#nulos;;;104;
+senador;1;2201705;#comparecimento;;;4250;
+senador;1;2201804;_26500;Lucidio Portella Nunes;PDS;1118;S
+senador;1;2201804;_27800;Anselmo Oliveira de Moraes;PMN;10;
+senador;1;2201804;_31500;Paulo de Tarso M. e Freitas;PRN;1009;
+senador;1;2201804;_26800;Francisco Pedrosa Silva;PDT;181;
+senador;1;2201804;#brancos;;;764;
+senador;1;2201804;#nulos;;;77;
+senador;1;2201804;#comparecimento;;;3159;
+senador;1;2201903;_26500;Lucidio Portella Nunes;PDS;3311;S
+senador;1;2201903;_27800;Anselmo Oliveira de Moraes;PMN;40;
+senador;1;2201903;_31500;Paulo de Tarso M. e Freitas;PRN;822;
+senador;1;2201903;_26800;Francisco Pedrosa Silva;PDT;217;
+senador;1;2201903;#brancos;;;3039;
+senador;1;2201903;#nulos;;;262;
+senador;1;2201903;#comparecimento;;;7691;
+senador;1;2202000;_26500;Lucidio Portella Nunes;PDS;6159;S
+senador;1;2202000;_27800;Anselmo Oliveira de Moraes;PMN;120;
+senador;1;2202000;_31500;Paulo de Tarso M. e Freitas;PRN;3271;
+senador;1;2202000;_26800;Francisco Pedrosa Silva;PDT;509;
+senador;1;2202000;#brancos;;;4996;
+senador;1;2202000;#nulos;;;680;
+senador;1;2202000;#comparecimento;;;15735;
+senador;1;2202109;_26500;Lucidio Portella Nunes;PDS;1553;S
+senador;1;2202109;_27800;Anselmo Oliveira de Moraes;PMN;8;
+senador;1;2202109;_31500;Paulo de Tarso M. e Freitas;PRN;410;
+senador;1;2202109;_26800;Francisco Pedrosa Silva;PDT;42;
+senador;1;2202109;#brancos;;;747;
+senador;1;2202109;#nulos;;;90;
+senador;1;2202109;#comparecimento;;;2850;
+senador;1;2202208;_26500;Lucidio Portella Nunes;PDS;9992;S
+senador;1;2202208;_27800;Anselmo Oliveira de Moraes;PMN;261;
+senador;1;2202208;_31500;Paulo de Tarso M. e Freitas;PRN;9327;
+senador;1;2202208;_26800;Francisco Pedrosa Silva;PDT;2521;
+senador;1;2202208;#brancos;;;11229;
+senador;1;2202208;#nulos;;;1608;
+senador;1;2202208;#comparecimento;;;34938;
+senador;1;2202307;_26500;Lucidio Portella Nunes;PDS;3926;S
+senador;1;2202307;_27800;Anselmo Oliveira de Moraes;PMN;56;
+senador;1;2202307;_31500;Paulo de Tarso M. e Freitas;PRN;3398;
+senador;1;2202307;_26800;Francisco Pedrosa Silva;PDT;268;
+senador;1;2202307;#brancos;;;5373;
+senador;1;2202307;#nulos;;;261;
+senador;1;2202307;#comparecimento;;;13282;
+senador;1;2202406;_26500;Lucidio Portella Nunes;PDS;1736;S
+senador;1;2202406;_27800;Anselmo Oliveira de Moraes;PMN;23;
+senador;1;2202406;_31500;Paulo de Tarso M. e Freitas;PRN;1807;
+senador;1;2202406;_26800;Francisco Pedrosa Silva;PDT;129;
+senador;1;2202406;#brancos;;;1554;
+senador;1;2202406;#nulos;;;150;
+senador;1;2202406;#comparecimento;;;5399;
+senador;1;2202505;_26500;Lucidio Portella Nunes;PDS;2572;S
+senador;1;2202505;_27800;Anselmo Oliveira de Moraes;PMN;37;
+senador;1;2202505;_31500;Paulo de Tarso M. e Freitas;PRN;574;
+senador;1;2202505;_26800;Francisco Pedrosa Silva;PDT;123;
+senador;1;2202505;#brancos;;;1768;
+senador;1;2202505;#nulos;;;189;
+senador;1;2202505;#comparecimento;;;5263;
+senador;1;2202604;_26500;Lucidio Portella Nunes;PDS;6685;S
+senador;1;2202604;_27800;Anselmo Oliveira de Moraes;PMN;88;
+senador;1;2202604;_31500;Paulo de Tarso M. e Freitas;PRN;2699;
+senador;1;2202604;_26800;Francisco Pedrosa Silva;PDT;441;
+senador;1;2202604;#brancos;;;4255;
+senador;1;2202604;#nulos;;;376;
+senador;1;2202604;#comparecimento;;;14544;
+senador;1;2202703;_26500;Lucidio Portella Nunes;PDS;3896;S
+senador;1;2202703;_27800;Anselmo Oliveira de Moraes;PMN;47;
+senador;1;2202703;_31500;Paulo de Tarso M. e Freitas;PRN;4655;
+senador;1;2202703;_26800;Francisco Pedrosa Silva;PDT;237;
+senador;1;2202703;#brancos;;;3263;
+senador;1;2202703;#nulos;;;366;
+senador;1;2202703;#comparecimento;;;12464;
+senador;1;2202802;_26500;Lucidio Portella Nunes;PDS;1683;S
+senador;1;2202802;_27800;Anselmo Oliveira de Moraes;PMN;15;
+senador;1;2202802;_31500;Paulo de Tarso M. e Freitas;PRN;560;
+senador;1;2202802;_26800;Francisco Pedrosa Silva;PDT;70;
+senador;1;2202802;#brancos;;;1603;
+senador;1;2202802;#nulos;;;127;
+senador;1;2202802;#comparecimento;;;4058;
+senador;1;2202901;_26500;Lucidio Portella Nunes;PDS;3210;S
+senador;1;2202901;_27800;Anselmo Oliveira de Moraes;PMN;55;
+senador;1;2202901;_31500;Paulo de Tarso M. e Freitas;PRN;1810;
+senador;1;2202901;_26800;Francisco Pedrosa Silva;PDT;191;
+senador;1;2202901;#brancos;;;4948;
+senador;1;2202901;#nulos;;;326;
+senador;1;2202901;#comparecimento;;;10540;
+senador;1;2203008;_26500;Lucidio Portella Nunes;PDS;1550;S
+senador;1;2203008;_27800;Anselmo Oliveira de Moraes;PMN;8;
+senador;1;2203008;_31500;Paulo de Tarso M. e Freitas;PRN;403;
+senador;1;2203008;_26800;Francisco Pedrosa Silva;PDT;52;
+senador;1;2203008;#brancos;;;875;
+senador;1;2203008;#nulos;;;50;
+senador;1;2203008;#comparecimento;;;2938;
+senador;1;2203107;_26500;Lucidio Portella Nunes;PDS;1671;S
+senador;1;2203107;_27800;Anselmo Oliveira de Moraes;PMN;30;
+senador;1;2203107;_31500;Paulo de Tarso M. e Freitas;PRN;822;
+senador;1;2203107;_26800;Francisco Pedrosa Silva;PDT;133;
+senador;1;2203107;#brancos;;;1905;
+senador;1;2203107;#nulos;;;177;
+senador;1;2203107;#comparecimento;;;4738;
+senador;1;2203206;_26500;Lucidio Portella Nunes;PDS;2842;S
+senador;1;2203206;_27800;Anselmo Oliveira de Moraes;PMN;37;
+senador;1;2203206;_31500;Paulo de Tarso M. e Freitas;PRN;556;
+senador;1;2203206;_26800;Francisco Pedrosa Silva;PDT;115;
+senador;1;2203206;#brancos;;;2036;
+senador;1;2203206;#nulos;;;142;
+senador;1;2203206;#comparecimento;;;5728;
+senador;1;2203305;_26500;Lucidio Portella Nunes;PDS;1391;S
+senador;1;2203305;_27800;Anselmo Oliveira de Moraes;PMN;71;
+senador;1;2203305;_31500;Paulo de Tarso M. e Freitas;PRN;2440;
+senador;1;2203305;_26800;Francisco Pedrosa Silva;PDT;288;
+senador;1;2203305;#brancos;;;2880;
+senador;1;2203305;#nulos;;;357;
+senador;1;2203305;#comparecimento;;;7427;
+senador;1;2203354;_26500;Lucidio Portella Nunes;PDS;2223;S
+senador;1;2203354;_27800;Anselmo Oliveira de Moraes;PMN;27;
+senador;1;2203354;_31500;Paulo de Tarso M. e Freitas;PRN;964;
+senador;1;2203354;_26800;Francisco Pedrosa Silva;PDT;144;
+senador;1;2203354;#brancos;;;1822;
+senador;1;2203354;#nulos;;;129;
+senador;1;2203354;#comparecimento;;;5309;
+senador;1;2203404;_26500;Lucidio Portella Nunes;PDS;1072;S
+senador;1;2203404;_27800;Anselmo Oliveira de Moraes;PMN;8;
+senador;1;2203404;_31500;Paulo de Tarso M. e Freitas;PRN;992;
+senador;1;2203404;_26800;Francisco Pedrosa Silva;PDT;187;
+senador;1;2203404;#brancos;;;793;
+senador;1;2203404;#nulos;;;94;
+senador;1;2203404;#comparecimento;;;3146;
+senador;1;2203420;_26500;Lucidio Portella Nunes;PDS;880;S
+senador;1;2203420;_27800;Anselmo Oliveira de Moraes;PMN;13;
+senador;1;2203420;_31500;Paulo de Tarso M. e Freitas;PRN;451;
+senador;1;2203420;_26800;Francisco Pedrosa Silva;PDT;70;
+senador;1;2203420;#brancos;;;863;
+senador;1;2203420;#nulos;;;65;
+senador;1;2203420;#comparecimento;;;2342;
+senador;1;2203453;_26500;Lucidio Portella Nunes;PDS;2994;S
+senador;1;2203453;_27800;Anselmo Oliveira de Moraes;PMN;10;
+senador;1;2203453;_31500;Paulo de Tarso M. e Freitas;PRN;180;
+senador;1;2203453;_26800;Francisco Pedrosa Silva;PDT;29;
+senador;1;2203453;#brancos;;;580;
+senador;1;2203453;#nulos;;;37;
+senador;1;2203453;#comparecimento;;;3830;
+senador;1;2203503;_26500;Lucidio Portella Nunes;PDS;3310;S
+senador;1;2203503;_27800;Anselmo Oliveira de Moraes;PMN;56;
+senador;1;2203503;_31500;Paulo de Tarso M. e Freitas;PRN;2312;
+senador;1;2203503;_26800;Francisco Pedrosa Silva;PDT;301;
+senador;1;2203503;#brancos;;;2616;
+senador;1;2203503;#nulos;;;239;
+senador;1;2203503;#comparecimento;;;8834;
+senador;1;2203602;_26500;Lucidio Portella Nunes;PDS;1449;S
+senador;1;2203602;_27800;Anselmo Oliveira de Moraes;PMN;15;
+senador;1;2203602;_31500;Paulo de Tarso M. e Freitas;PRN;758;
+senador;1;2203602;_26800;Francisco Pedrosa Silva;PDT;144;
+senador;1;2203602;#brancos;;;1466;
+senador;1;2203602;#nulos;;;105;
+senador;1;2203602;#comparecimento;;;3937;
+senador;1;2203701;_26500;Lucidio Portella Nunes;PDS;4468;S
+senador;1;2203701;_27800;Anselmo Oliveira de Moraes;PMN;105;
+senador;1;2203701;_31500;Paulo de Tarso M. e Freitas;PRN;3213;
+senador;1;2203701;_26800;Francisco Pedrosa Silva;PDT;2008;
+senador;1;2203701;#brancos;;;5369;
+senador;1;2203701;#nulos;;;840;
+senador;1;2203701;#comparecimento;;;16003;
+senador;1;2203800;_26500;Lucidio Portella Nunes;PDS;838;S
+senador;1;2203800;_27800;Anselmo Oliveira de Moraes;PMN;9;
+senador;1;2203800;_31500;Paulo de Tarso M. e Freitas;PRN;621;
+senador;1;2203800;_26800;Francisco Pedrosa Silva;PDT;44;
+senador;1;2203800;#brancos;;;721;
+senador;1;2203800;#nulos;;;47;
+senador;1;2203800;#comparecimento;;;2280;
+senador;1;2203909;_26500;Lucidio Portella Nunes;PDS;4525;S
+senador;1;2203909;_27800;Anselmo Oliveira de Moraes;PMN;164;
+senador;1;2203909;_31500;Paulo de Tarso M. e Freitas;PRN;4223;
+senador;1;2203909;_26800;Francisco Pedrosa Silva;PDT;4909;
+senador;1;2203909;#brancos;;;5934;
+senador;1;2203909;#nulos;;;1591;
+senador;1;2203909;#comparecimento;;;21346;
+senador;1;2204006;_26500;Lucidio Portella Nunes;PDS;1277;S
+senador;1;2204006;_27800;Anselmo Oliveira de Moraes;PMN;9;
+senador;1;2204006;_31500;Paulo de Tarso M. e Freitas;PRN;615;
+senador;1;2204006;_26800;Francisco Pedrosa Silva;PDT;131;
+senador;1;2204006;#brancos;;;917;
+senador;1;2204006;#nulos;;;72;
+senador;1;2204006;#comparecimento;;;3021;
+senador;1;2204105;_26500;Lucidio Portella Nunes;PDS;978;S
+senador;1;2204105;_27800;Anselmo Oliveira de Moraes;PMN;18;
+senador;1;2204105;_31500;Paulo de Tarso M. e Freitas;PRN;557;
+senador;1;2204105;_26800;Francisco Pedrosa Silva;PDT;304;
+senador;1;2204105;#brancos;;;926;
+senador;1;2204105;#nulos;;;96;
+senador;1;2204105;#comparecimento;;;2879;
+senador;1;2204204;_26500;Lucidio Portella Nunes;PDS;1264;S
+senador;1;2204204;_27800;Anselmo Oliveira de Moraes;PMN;23;
+senador;1;2204204;_31500;Paulo de Tarso M. e Freitas;PRN;838;
+senador;1;2204204;_26800;Francisco Pedrosa Silva;PDT;356;
+senador;1;2204204;#brancos;;;1129;
+senador;1;2204204;#nulos;;;105;
+senador;1;2204204;#comparecimento;;;3715;
+senador;1;2204303;_26500;Lucidio Portella Nunes;PDS;2066;S
+senador;1;2204303;_27800;Anselmo Oliveira de Moraes;PMN;40;
+senador;1;2204303;_31500;Paulo de Tarso M. e Freitas;PRN;1825;
+senador;1;2204303;_26800;Francisco Pedrosa Silva;PDT;328;
+senador;1;2204303;#brancos;;;3739;
+senador;1;2204303;#nulos;;;231;
+senador;1;2204303;#comparecimento;;;8229;
+senador;1;2204402;_26500;Lucidio Portella Nunes;PDS;953;S
+senador;1;2204402;_27800;Anselmo Oliveira de Moraes;PMN;19;
+senador;1;2204402;_31500;Paulo de Tarso M. e Freitas;PRN;1016;
+senador;1;2204402;_26800;Francisco Pedrosa Silva;PDT;87;
+senador;1;2204402;#brancos;;;1648;
+senador;1;2204402;#nulos;;;230;
+senador;1;2204402;#comparecimento;;;3953;
+senador;1;2204501;_26500;Lucidio Portella Nunes;PDS;2114;S
+senador;1;2204501;_27800;Anselmo Oliveira de Moraes;PMN;29;
+senador;1;2204501;_31500;Paulo de Tarso M. e Freitas;PRN;874;
+senador;1;2204501;_26800;Francisco Pedrosa Silva;PDT;226;
+senador;1;2204501;#brancos;;;1126;
+senador;1;2204501;#nulos;;;401;
+senador;1;2204501;#comparecimento;;;4770;
+senador;1;2204600;_26500;Lucidio Portella Nunes;PDS;1080;S
+senador;1;2204600;_27800;Anselmo Oliveira de Moraes;PMN;16;
+senador;1;2204600;_31500;Paulo de Tarso M. e Freitas;PRN;595;
+senador;1;2204600;_26800;Francisco Pedrosa Silva;PDT;64;
+senador;1;2204600;#brancos;;;588;
+senador;1;2204600;#nulos;;;56;
+senador;1;2204600;#comparecimento;;;2399;
+senador;1;2204709;_26500;Lucidio Portella Nunes;PDS;2775;S
+senador;1;2204709;_27800;Anselmo Oliveira de Moraes;PMN;30;
+senador;1;2204709;_31500;Paulo de Tarso M. e Freitas;PRN;1514;
+senador;1;2204709;_26800;Francisco Pedrosa Silva;PDT;230;
+senador;1;2204709;#brancos;;;1919;
+senador;1;2204709;#nulos;;;170;
+senador;1;2204709;#comparecimento;;;6638;
+senador;1;2204808;_26500;Lucidio Portella Nunes;PDS;1387;S
+senador;1;2204808;_27800;Anselmo Oliveira de Moraes;PMN;16;
+senador;1;2204808;_31500;Paulo de Tarso M. e Freitas;PRN;802;
+senador;1;2204808;_26800;Francisco Pedrosa Silva;PDT;232;
+senador;1;2204808;#brancos;;;1296;
+senador;1;2204808;#nulos;;;159;
+senador;1;2204808;#comparecimento;;;3892;
+senador;1;2204907;_26500;Lucidio Portella Nunes;PDS;1445;S
+senador;1;2204907;_27800;Anselmo Oliveira de Moraes;PMN;20;
+senador;1;2204907;_31500;Paulo de Tarso M. e Freitas;PRN;516;
+senador;1;2204907;_26800;Francisco Pedrosa Silva;PDT;65;
+senador;1;2204907;#brancos;;;1402;
+senador;1;2204907;#nulos;;;126;
+senador;1;2204907;#comparecimento;;;3574;
+senador;1;2205003;_26500;Lucidio Portella Nunes;PDS;2366;S
+senador;1;2205003;_27800;Anselmo Oliveira de Moraes;PMN;67;
+senador;1;2205003;_31500;Paulo de Tarso M. e Freitas;PRN;969;
+senador;1;2205003;_26800;Francisco Pedrosa Silva;PDT;333;
+senador;1;2205003;#brancos;;;3055;
+senador;1;2205003;#nulos;;;425;
+senador;1;2205003;#comparecimento;;;7215;
+senador;1;2205102;_26500;Lucidio Portella Nunes;PDS;1553;S
+senador;1;2205102;_27800;Anselmo Oliveira de Moraes;PMN;21;
+senador;1;2205102;_31500;Paulo de Tarso M. e Freitas;PRN;1882;
+senador;1;2205102;_26800;Francisco Pedrosa Silva;PDT;153;
+senador;1;2205102;#brancos;;;1923;
+senador;1;2205102;#nulos;;;138;
+senador;1;2205102;#comparecimento;;;5670;
+senador;1;2205201;_26500;Lucidio Portella Nunes;PDS;3514;S
+senador;1;2205201;_27800;Anselmo Oliveira de Moraes;PMN;73;
+senador;1;2205201;_31500;Paulo de Tarso M. e Freitas;PRN;4963;
+senador;1;2205201;_26800;Francisco Pedrosa Silva;PDT;430;
+senador;1;2205201;#brancos;;;4685;
+senador;1;2205201;#nulos;;;351;
+senador;1;2205201;#comparecimento;;;14016;
+senador;1;2205300;_26500;Lucidio Portella Nunes;PDS;1007;S
+senador;1;2205300;_27800;Anselmo Oliveira de Moraes;PMN;16;
+senador;1;2205300;_31500;Paulo de Tarso M. e Freitas;PRN;1225;
+senador;1;2205300;_26800;Francisco Pedrosa Silva;PDT;126;
+senador;1;2205300;#brancos;;;1316;
+senador;1;2205300;#nulos;;;164;
+senador;1;2205300;#comparecimento;;;3854;
+senador;1;2205409;_26500;Lucidio Portella Nunes;PDS;1734;S
+senador;1;2205409;_27800;Anselmo Oliveira de Moraes;PMN;26;
+senador;1;2205409;_31500;Paulo de Tarso M. e Freitas;PRN;1106;
+senador;1;2205409;_26800;Francisco Pedrosa Silva;PDT;208;
+senador;1;2205409;#brancos;;;2189;
+senador;1;2205409;#nulos;;;226;
+senador;1;2205409;#comparecimento;;;5489;
+senador;1;2205508;_26500;Lucidio Portella Nunes;PDS;5853;S
+senador;1;2205508;_27800;Anselmo Oliveira de Moraes;PMN;104;
+senador;1;2205508;_31500;Paulo de Tarso M. e Freitas;PRN;4137;
+senador;1;2205508;_26800;Francisco Pedrosa Silva;PDT;507;
+senador;1;2205508;#brancos;;;4330;
+senador;1;2205508;#nulos;;;419;
+senador;1;2205508;#comparecimento;;;15350;
+senador;1;2205607;_26500;Lucidio Portella Nunes;PDS;1548;S
+senador;1;2205607;_27800;Anselmo Oliveira de Moraes;PMN;12;
+senador;1;2205607;_31500;Paulo de Tarso M. e Freitas;PRN;712;
+senador;1;2205607;_26800;Francisco Pedrosa Silva;PDT;56;
+senador;1;2205607;#brancos;;;506;
+senador;1;2205607;#nulos;;;83;
+senador;1;2205607;#comparecimento;;;2917;
+senador;1;2205706;_26500;Lucidio Portella Nunes;PDS;3042;S
+senador;1;2205706;_27800;Anselmo Oliveira de Moraes;PMN;105;
+senador;1;2205706;_31500;Paulo de Tarso M. e Freitas;PRN;6071;
+senador;1;2205706;_26800;Francisco Pedrosa Silva;PDT;333;
+senador;1;2205706;#brancos;;;4768;
+senador;1;2205706;#nulos;;;462;
+senador;1;2205706;#comparecimento;;;14781;
+senador;1;2205805;_26500;Lucidio Portella Nunes;PDS;6138;S
+senador;1;2205805;_27800;Anselmo Oliveira de Moraes;PMN;51;
+senador;1;2205805;_31500;Paulo de Tarso M. e Freitas;PRN;3385;
+senador;1;2205805;_26800;Francisco Pedrosa Silva;PDT;445;
+senador;1;2205805;#brancos;;;5176;
+senador;1;2205805;#nulos;;;333;
+senador;1;2205805;#comparecimento;;;15528;
+senador;1;2205904;_26500;Lucidio Portella Nunes;PDS;1295;S
+senador;1;2205904;_27800;Anselmo Oliveira de Moraes;PMN;15;
+senador;1;2205904;_31500;Paulo de Tarso M. e Freitas;PRN;242;
+senador;1;2205904;_26800;Francisco Pedrosa Silva;PDT;61;
+senador;1;2205904;#brancos;;;971;
+senador;1;2205904;#nulos;;;78;
+senador;1;2205904;#comparecimento;;;2662;
+senador;1;2206001;_26500;Lucidio Portella Nunes;PDS;1459;S
+senador;1;2206001;_27800;Anselmo Oliveira de Moraes;PMN;6;
+senador;1;2206001;_31500;Paulo de Tarso M. e Freitas;PRN;445;
+senador;1;2206001;_26800;Francisco Pedrosa Silva;PDT;72;
+senador;1;2206001;#brancos;;;580;
+senador;1;2206001;#nulos;;;49;
+senador;1;2206001;#comparecimento;;;2611;
+senador;1;2206100;_26500;Lucidio Portella Nunes;PDS;2554;S
+senador;1;2206100;_27800;Anselmo Oliveira de Moraes;PMN;29;
+senador;1;2206100;_31500;Paulo de Tarso M. e Freitas;PRN;1171;
+senador;1;2206100;_26800;Francisco Pedrosa Silva;PDT;220;
+senador;1;2206100;#brancos;;;2204;
+senador;1;2206100;#nulos;;;277;
+senador;1;2206100;#comparecimento;;;6455;
+senador;1;2206209;_26500;Lucidio Portella Nunes;PDS;4024;S
+senador;1;2206209;_27800;Anselmo Oliveira de Moraes;PMN;99;
+senador;1;2206209;_31500;Paulo de Tarso M. e Freitas;PRN;2773;
+senador;1;2206209;_26800;Francisco Pedrosa Silva;PDT;436;
+senador;1;2206209;#brancos;;;4816;
+senador;1;2206209;#nulos;;;422;
+senador;1;2206209;#comparecimento;;;12570;
+senador;1;2206308;_26500;Lucidio Portella Nunes;PDS;389;S
+senador;1;2206308;_27800;Anselmo Oliveira de Moraes;PMN;0;
+senador;1;2206308;_31500;Paulo de Tarso M. e Freitas;PRN;80;
+senador;1;2206308;_26800;Francisco Pedrosa Silva;PDT;13;
+senador;1;2206308;#brancos;;;190;
+senador;1;2206308;#nulos;;;22;
+senador;1;2206308;#comparecimento;;;694;
+senador;1;2206407;_26500;Lucidio Portella Nunes;PDS;1803;S
+senador;1;2206407;_27800;Anselmo Oliveira de Moraes;PMN;41;
+senador;1;2206407;_31500;Paulo de Tarso M. e Freitas;PRN;2200;
+senador;1;2206407;_26800;Francisco Pedrosa Silva;PDT;358;
+senador;1;2206407;#brancos;;;2127;
+senador;1;2206407;#nulos;;;200;
+senador;1;2206407;#comparecimento;;;6729;
+senador;1;2206506;_26500;Lucidio Portella Nunes;PDS;1643;S
+senador;1;2206506;_27800;Anselmo Oliveira de Moraes;PMN;30;
+senador;1;2206506;_31500;Paulo de Tarso M. e Freitas;PRN;625;
+senador;1;2206506;_26800;Francisco Pedrosa Silva;PDT;243;
+senador;1;2206506;#brancos;;;1314;
+senador;1;2206506;#nulos;;;128;
+senador;1;2206506;#comparecimento;;;3983;
+senador;1;2206605;_26500;Lucidio Portella Nunes;PDS;2102;S
+senador;1;2206605;_27800;Anselmo Oliveira de Moraes;PMN;19;
+senador;1;2206605;_31500;Paulo de Tarso M. e Freitas;PRN;823;
+senador;1;2206605;_26800;Francisco Pedrosa Silva;PDT;88;
+senador;1;2206605;#brancos;;;1220;
+senador;1;2206605;#nulos;;;76;
+senador;1;2206605;#comparecimento;;;4328;
+senador;1;2206704;_26500;Lucidio Portella Nunes;PDS;1204;S
+senador;1;2206704;_27800;Anselmo Oliveira de Moraes;PMN;20;
+senador;1;2206704;_31500;Paulo de Tarso M. e Freitas;PRN;1347;
+senador;1;2206704;_26800;Francisco Pedrosa Silva;PDT;152;
+senador;1;2206704;#brancos;;;1083;
+senador;1;2206704;#nulos;;;138;
+senador;1;2206704;#comparecimento;;;3944;
+senador;1;2206803;_26500;Lucidio Portella Nunes;PDS;1426;S
+senador;1;2206803;_27800;Anselmo Oliveira de Moraes;PMN;15;
+senador;1;2206803;_31500;Paulo de Tarso M. e Freitas;PRN;1008;
+senador;1;2206803;_26800;Francisco Pedrosa Silva;PDT;195;
+senador;1;2206803;#brancos;;;1074;
+senador;1;2206803;#nulos;;;73;
+senador;1;2206803;#comparecimento;;;3791;
+senador;1;2206902;_26500;Lucidio Portella Nunes;PDS;1591;S
+senador;1;2206902;_27800;Anselmo Oliveira de Moraes;PMN;25;
+senador;1;2206902;_31500;Paulo de Tarso M. e Freitas;PRN;452;
+senador;1;2206902;_26800;Francisco Pedrosa Silva;PDT;234;
+senador;1;2206902;#brancos;;;1143;
+senador;1;2206902;#nulos;;;175;
+senador;1;2206902;#comparecimento;;;3620;
+senador;1;2207009;_26500;Lucidio Portella Nunes;PDS;10345;S
+senador;1;2207009;_27800;Anselmo Oliveira de Moraes;PMN;140;
+senador;1;2207009;_31500;Paulo de Tarso M. e Freitas;PRN;5905;
+senador;1;2207009;_26800;Francisco Pedrosa Silva;PDT;1010;
+senador;1;2207009;#brancos;;;6344;
+senador;1;2207009;#nulos;;;747;
+senador;1;2207009;#comparecimento;;;24491;
+senador;1;2207207;_26500;Lucidio Portella Nunes;PDS;3563;S
+senador;1;2207207;_27800;Anselmo Oliveira de Moraes;PMN;38;
+senador;1;2207207;_31500;Paulo de Tarso M. e Freitas;PRN;1820;
+senador;1;2207207;_26800;Francisco Pedrosa Silva;PDT;352;
+senador;1;2207207;#brancos;;;4020;
+senador;1;2207207;#nulos;;;216;
+senador;1;2207207;#comparecimento;;;10009;
+senador;1;2207306;_26500;Lucidio Portella Nunes;PDS;896;S
+senador;1;2207306;_27800;Anselmo Oliveira de Moraes;PMN;8;
+senador;1;2207306;_31500;Paulo de Tarso M. e Freitas;PRN;831;
+senador;1;2207306;_26800;Francisco Pedrosa Silva;PDT;62;
+senador;1;2207306;#brancos;;;640;
+senador;1;2207306;#nulos;;;108;
+senador;1;2207306;#comparecimento;;;2545;
+senador;1;2207405;_26500;Lucidio Portella Nunes;PDS;826;S
+senador;1;2207405;_27800;Anselmo Oliveira de Moraes;PMN;8;
+senador;1;2207405;_31500;Paulo de Tarso M. e Freitas;PRN;509;
+senador;1;2207405;_26800;Francisco Pedrosa Silva;PDT;31;
+senador;1;2207405;#brancos;;;641;
+senador;1;2207405;#nulos;;;59;
+senador;1;2207405;#comparecimento;;;2074;
+senador;1;2207504;_26500;Lucidio Portella Nunes;PDS;2383;S
+senador;1;2207504;_27800;Anselmo Oliveira de Moraes;PMN;35;
+senador;1;2207504;_31500;Paulo de Tarso M. e Freitas;PRN;1539;
+senador;1;2207504;_26800;Francisco Pedrosa Silva;PDT;276;
+senador;1;2207504;#brancos;;;2163;
+senador;1;2207504;#nulos;;;164;
+senador;1;2207504;#comparecimento;;;6560;
+senador;1;2207603;_26500;Lucidio Portella Nunes;PDS;951;S
+senador;1;2207603;_27800;Anselmo Oliveira de Moraes;PMN;26;
+senador;1;2207603;_31500;Paulo de Tarso M. e Freitas;PRN;1531;
+senador;1;2207603;_26800;Francisco Pedrosa Silva;PDT;85;
+senador;1;2207603;#brancos;;;1988;
+senador;1;2207603;#nulos;;;156;
+senador;1;2207603;#comparecimento;;;4737;
+senador;1;2207702;_26500;Lucidio Portella Nunes;PDS;14778;S
+senador;1;2207702;_27800;Anselmo Oliveira de Moraes;PMN;495;
+senador;1;2207702;_31500;Paulo de Tarso M. e Freitas;PRN;14471;
+senador;1;2207702;_26800;Francisco Pedrosa Silva;PDT;3526;
+senador;1;2207702;#brancos;;;13521;
+senador;1;2207702;#nulos;;;2731;
+senador;1;2207702;#comparecimento;;;49522;
+senador;1;2207801;_26500;Lucidio Portella Nunes;PDS;7579;S
+senador;1;2207801;_27800;Anselmo Oliveira de Moraes;PMN;129;
+senador;1;2207801;_31500;Paulo de Tarso M. e Freitas;PRN;1112;
+senador;1;2207801;_26800;Francisco Pedrosa Silva;PDT;682;
+senador;1;2207801;#brancos;;;6069;
+senador;1;2207801;#nulos;;;1147;
+senador;1;2207801;#comparecimento;;;16718;
+senador;1;2207900;_26500;Lucidio Portella Nunes;PDS;6428;S
+senador;1;2207900;_27800;Anselmo Oliveira de Moraes;PMN;75;
+senador;1;2207900;_31500;Paulo de Tarso M. e Freitas;PRN;5617;
+senador;1;2207900;_26800;Francisco Pedrosa Silva;PDT;659;
+senador;1;2207900;#brancos;;;5987;
+senador;1;2207900;#nulos;;;495;
+senador;1;2207900;#comparecimento;;;19261;
+senador;1;2208007;_26500;Lucidio Portella Nunes;PDS;8576;S
+senador;1;2208007;_27800;Anselmo Oliveira de Moraes;PMN;214;
+senador;1;2208007;_31500;Paulo de Tarso M. e Freitas;PRN;9994;
+senador;1;2208007;_26800;Francisco Pedrosa Silva;PDT;2931;
+senador;1;2208007;#brancos;;;11553;
+senador;1;2208007;#nulos;;;2153;
+senador;1;2208007;#comparecimento;;;35421;
+senador;1;2208106;_26500;Lucidio Portella Nunes;PDS;2588;S
+senador;1;2208106;_27800;Anselmo Oliveira de Moraes;PMN;24;
+senador;1;2208106;_31500;Paulo de Tarso M. e Freitas;PRN;945;
+senador;1;2208106;_26800;Francisco Pedrosa Silva;PDT;258;
+senador;1;2208106;#brancos;;;1489;
+senador;1;2208106;#nulos;;;103;
+senador;1;2208106;#comparecimento;;;5407;
+senador;1;2208205;_26500;Lucidio Portella Nunes;PDS;3792;S
+senador;1;2208205;_27800;Anselmo Oliveira de Moraes;PMN;41;
+senador;1;2208205;_31500;Paulo de Tarso M. e Freitas;PRN;728;
+senador;1;2208205;_26800;Francisco Pedrosa Silva;PDT;620;
+senador;1;2208205;#brancos;;;1929;
+senador;1;2208205;#nulos;;;213;
+senador;1;2208205;#comparecimento;;;7323;
+senador;1;2208304;_26500;Lucidio Portella Nunes;PDS;3953;S
+senador;1;2208304;_27800;Anselmo Oliveira de Moraes;PMN;55;
+senador;1;2208304;_31500;Paulo de Tarso M. e Freitas;PRN;7140;
+senador;1;2208304;_26800;Francisco Pedrosa Silva;PDT;413;
+senador;1;2208304;#brancos;;;4824;
+senador;1;2208304;#nulos;;;345;
+senador;1;2208304;#comparecimento;;;16730;
+senador;1;2208403;_26500;Lucidio Portella Nunes;PDS;10988;S
+senador;1;2208403;_27800;Anselmo Oliveira de Moraes;PMN;116;
+senador;1;2208403;_31500;Paulo de Tarso M. e Freitas;PRN;6300;
+senador;1;2208403;_26800;Francisco Pedrosa Silva;PDT;1245;
+senador;1;2208403;#brancos;;;9258;
+senador;1;2208403;#nulos;;;1031;
+senador;1;2208403;#comparecimento;;;28938;
+senador;1;2208502;_26500;Lucidio Portella Nunes;PDS;1591;S
+senador;1;2208502;_27800;Anselmo Oliveira de Moraes;PMN;33;
+senador;1;2208502;_31500;Paulo de Tarso M. e Freitas;PRN;2849;
+senador;1;2208502;_26800;Francisco Pedrosa Silva;PDT;169;
+senador;1;2208502;#brancos;;;1539;
+senador;1;2208502;#nulos;;;123;
+senador;1;2208502;#comparecimento;;;6304;
+senador;1;2208601;_26500;Lucidio Portella Nunes;PDS;1155;S
+senador;1;2208601;_27800;Anselmo Oliveira de Moraes;PMN;4;
+senador;1;2208601;_31500;Paulo de Tarso M. e Freitas;PRN;200;
+senador;1;2208601;_26800;Francisco Pedrosa Silva;PDT;43;
+senador;1;2208601;#brancos;;;491;
+senador;1;2208601;#nulos;;;17;
+senador;1;2208601;#comparecimento;;;1910;
+senador;1;2208700;_26500;Lucidio Portella Nunes;PDS;804;S
+senador;1;2208700;_27800;Anselmo Oliveira de Moraes;PMN;16;
+senador;1;2208700;_31500;Paulo de Tarso M. e Freitas;PRN;775;
+senador;1;2208700;_26800;Francisco Pedrosa Silva;PDT;152;
+senador;1;2208700;#brancos;;;1031;
+senador;1;2208700;#nulos;;;56;
+senador;1;2208700;#comparecimento;;;2834;
+senador;1;2208809;_26500;Lucidio Portella Nunes;PDS;5191;S
+senador;1;2208809;_27800;Anselmo Oliveira de Moraes;PMN;54;
+senador;1;2208809;_31500;Paulo de Tarso M. e Freitas;PRN;2367;
+senador;1;2208809;_26800;Francisco Pedrosa Silva;PDT;376;
+senador;1;2208809;#brancos;;;2617;
+senador;1;2208809;#nulos;;;258;
+senador;1;2208809;#comparecimento;;;10863;
+senador;1;2208908;_26500;Lucidio Portella Nunes;PDS;1467;S
+senador;1;2208908;_27800;Anselmo Oliveira de Moraes;PMN;29;
+senador;1;2208908;_31500;Paulo de Tarso M. e Freitas;PRN;1196;
+senador;1;2208908;_26800;Francisco Pedrosa Silva;PDT;79;
+senador;1;2208908;#brancos;;;1719;
+senador;1;2208908;#nulos;;;125;
+senador;1;2208908;#comparecimento;;;4615;
+senador;1;2209005;_26500;Lucidio Portella Nunes;PDS;1813;S
+senador;1;2209005;_27800;Anselmo Oliveira de Moraes;PMN;11;
+senador;1;2209005;_31500;Paulo de Tarso M. e Freitas;PRN;875;
+senador;1;2209005;_26800;Francisco Pedrosa Silva;PDT;102;
+senador;1;2209005;#brancos;;;1683;
+senador;1;2209005;#nulos;;;56;
+senador;1;2209005;#comparecimento;;;4540;
+senador;1;2209104;_26500;Lucidio Portella Nunes;PDS;2120;S
+senador;1;2209104;_27800;Anselmo Oliveira de Moraes;PMN;47;
+senador;1;2209104;_31500;Paulo de Tarso M. e Freitas;PRN;1521;
+senador;1;2209104;_26800;Francisco Pedrosa Silva;PDT;182;
+senador;1;2209104;#brancos;;;1447;
+senador;1;2209104;#nulos;;;140;
+senador;1;2209104;#comparecimento;;;5457;
+senador;1;2209203;_26500;Lucidio Portella Nunes;PDS;728;S
+senador;1;2209203;_27800;Anselmo Oliveira de Moraes;PMN;5;
+senador;1;2209203;_31500;Paulo de Tarso M. e Freitas;PRN;636;
+senador;1;2209203;_26800;Francisco Pedrosa Silva;PDT;42;
+senador;1;2209203;#brancos;;;872;
+senador;1;2209203;#nulos;;;48;
+senador;1;2209203;#comparecimento;;;2331;
+senador;1;2209302;_26500;Lucidio Portella Nunes;PDS;574;S
+senador;1;2209302;_27800;Anselmo Oliveira de Moraes;PMN;11;
+senador;1;2209302;_31500;Paulo de Tarso M. e Freitas;PRN;302;
+senador;1;2209302;_26800;Francisco Pedrosa Silva;PDT;36;
+senador;1;2209302;#brancos;;;915;
+senador;1;2209302;#nulos;;;57;
+senador;1;2209302;#comparecimento;;;1895;
+senador;1;2209401;_26500;Lucidio Portella Nunes;PDS;1416;S
+senador;1;2209401;_27800;Anselmo Oliveira de Moraes;PMN;7;
+senador;1;2209401;_31500;Paulo de Tarso M. e Freitas;PRN;704;
+senador;1;2209401;_26800;Francisco Pedrosa Silva;PDT;107;
+senador;1;2209401;#brancos;;;513;
+senador;1;2209401;#nulos;;;73;
+senador;1;2209401;#comparecimento;;;2820;
+senador;1;2209500;_26500;Lucidio Portella Nunes;PDS;1467;S
+senador;1;2209500;_27800;Anselmo Oliveira de Moraes;PMN;12;
+senador;1;2209500;_31500;Paulo de Tarso M. e Freitas;PRN;399;
+senador;1;2209500;_26800;Francisco Pedrosa Silva;PDT;101;
+senador;1;2209500;#brancos;;;1011;
+senador;1;2209500;#nulos;;;87;
+senador;1;2209500;#comparecimento;;;3077;
+senador;1;2209609;_26500;Lucidio Portella Nunes;PDS;1740;S
+senador;1;2209609;_27800;Anselmo Oliveira de Moraes;PMN;12;
+senador;1;2209609;_31500;Paulo de Tarso M. e Freitas;PRN;795;
+senador;1;2209609;_26800;Francisco Pedrosa Silva;PDT;132;
+senador;1;2209609;#brancos;;;967;
+senador;1;2209609;#nulos;;;30;
+senador;1;2209609;#comparecimento;;;3676;
+senador;1;2209708;_26500;Lucidio Portella Nunes;PDS;1531;S
+senador;1;2209708;_27800;Anselmo Oliveira de Moraes;PMN;11;
+senador;1;2209708;_31500;Paulo de Tarso M. e Freitas;PRN;745;
+senador;1;2209708;_26800;Francisco Pedrosa Silva;PDT;141;
+senador;1;2209708;#brancos;;;751;
+senador;1;2209708;#nulos;;;112;
+senador;1;2209708;#comparecimento;;;3291;
+senador;1;2209807;_26500;Lucidio Portella Nunes;PDS;1350;S
+senador;1;2209807;_27800;Anselmo Oliveira de Moraes;PMN;5;
+senador;1;2209807;_31500;Paulo de Tarso M. e Freitas;PRN;807;
+senador;1;2209807;_26800;Francisco Pedrosa Silva;PDT;73;
+senador;1;2209807;#brancos;;;496;
+senador;1;2209807;#nulos;;;43;
+senador;1;2209807;#comparecimento;;;2774;
+senador;1;2209856;_26500;Lucidio Portella Nunes;PDS;1582;S
+senador;1;2209856;_27800;Anselmo Oliveira de Moraes;PMN;9;
+senador;1;2209856;_31500;Paulo de Tarso M. e Freitas;PRN;1017;
+senador;1;2209856;_26800;Francisco Pedrosa Silva;PDT;95;
+senador;1;2209856;#brancos;;;865;
+senador;1;2209856;#nulos;;;59;
+senador;1;2209856;#comparecimento;;;3627;
+senador;1;2209906;_26500;Lucidio Portella Nunes;PDS;1510;S
+senador;1;2209906;_27800;Anselmo Oliveira de Moraes;PMN;16;
+senador;1;2209906;_31500;Paulo de Tarso M. e Freitas;PRN;913;
+senador;1;2209906;_26800;Francisco Pedrosa Silva;PDT;126;
+senador;1;2209906;#brancos;;;952;
+senador;1;2209906;#nulos;;;90;
+senador;1;2209906;#comparecimento;;;3607;
+senador;1;2210003;_26500;Lucidio Portella Nunes;PDS;5753;S
+senador;1;2210003;_27800;Anselmo Oliveira de Moraes;PMN;79;
+senador;1;2210003;_31500;Paulo de Tarso M. e Freitas;PRN;6576;
+senador;1;2210003;_26800;Francisco Pedrosa Silva;PDT;591;
+senador;1;2210003;#brancos;;;5292;
+senador;1;2210003;#nulos;;;463;
+senador;1;2210003;#comparecimento;;;18754;
+senador;1;2210102;_26500;Lucidio Portella Nunes;PDS;1037;S
+senador;1;2210102;_27800;Anselmo Oliveira de Moraes;PMN;21;
+senador;1;2210102;_31500;Paulo de Tarso M. e Freitas;PRN;457;
+senador;1;2210102;_26800;Francisco Pedrosa Silva;PDT;167;
+senador;1;2210102;#brancos;;;1033;
+senador;1;2210102;#nulos;;;95;
+senador;1;2210102;#comparecimento;;;2810;
+senador;1;2210201;_26500;Lucidio Portella Nunes;PDS;1334;S
+senador;1;2210201;_27800;Anselmo Oliveira de Moraes;PMN;13;
+senador;1;2210201;_31500;Paulo de Tarso M. e Freitas;PRN;1574;
+senador;1;2210201;_26800;Francisco Pedrosa Silva;PDT;66;
+senador;1;2210201;#brancos;;;777;
+senador;1;2210201;#nulos;;;57;
+senador;1;2210201;#comparecimento;;;3821;
+senador;1;2210300;_26500;Lucidio Portella Nunes;PDS;2109;S
+senador;1;2210300;_27800;Anselmo Oliveira de Moraes;PMN;35;
+senador;1;2210300;_31500;Paulo de Tarso M. e Freitas;PRN;1278;
+senador;1;2210300;_26800;Francisco Pedrosa Silva;PDT;178;
+senador;1;2210300;#brancos;;;1320;
+senador;1;2210300;#nulos;;;126;
+senador;1;2210300;#comparecimento;;;5046;
+senador;1;2210409;_26500;Lucidio Portella Nunes;PDS;5290;S
+senador;1;2210409;_27800;Anselmo Oliveira de Moraes;PMN;31;
+senador;1;2210409;_31500;Paulo de Tarso M. e Freitas;PRN;5213;
+senador;1;2210409;_26800;Francisco Pedrosa Silva;PDT;258;
+senador;1;2210409;#brancos;;;1913;
+senador;1;2210409;#nulos;;;144;
+senador;1;2210409;#comparecimento;;;12849;
+senador;1;2210508;_26500;Lucidio Portella Nunes;PDS;2684;S
+senador;1;2210508;_27800;Anselmo Oliveira de Moraes;PMN;22;
+senador;1;2210508;_31500;Paulo de Tarso M. e Freitas;PRN;1553;
+senador;1;2210508;_26800;Francisco Pedrosa Silva;PDT;225;
+senador;1;2210508;#brancos;;;1858;
+senador;1;2210508;#nulos;;;125;
+senador;1;2210508;#comparecimento;;;6467;
+senador;1;2210607;_26500;Lucidio Portella Nunes;PDS;6824;S
+senador;1;2210607;_27800;Anselmo Oliveira de Moraes;PMN;129;
+senador;1;2210607;_31500;Paulo de Tarso M. e Freitas;PRN;4647;
+senador;1;2210607;_26800;Francisco Pedrosa Silva;PDT;550;
+senador;1;2210607;#brancos;;;8072;
+senador;1;2210607;#nulos;;;497;
+senador;1;2210607;#comparecimento;;;20719;
+senador;1;2210706;_26500;Lucidio Portella Nunes;PDS;3954;S
+senador;1;2210706;_27800;Anselmo Oliveira de Moraes;PMN;81;
+senador;1;2210706;_31500;Paulo de Tarso M. e Freitas;PRN;1391;
+senador;1;2210706;_26800;Francisco Pedrosa Silva;PDT;539;
+senador;1;2210706;#brancos;;;3603;
+senador;1;2210706;#nulos;;;527;
+senador;1;2210706;#comparecimento;;;10095;
+senador;1;2210805;_26500;Lucidio Portella Nunes;PDS;2839;S
+senador;1;2210805;_27800;Anselmo Oliveira de Moraes;PMN;33;
+senador;1;2210805;_31500;Paulo de Tarso M. e Freitas;PRN;1370;
+senador;1;2210805;_26800;Francisco Pedrosa Silva;PDT;226;
+senador;1;2210805;#brancos;;;2444;
+senador;1;2210805;#nulos;;;440;
+senador;1;2210805;#comparecimento;;;7352;
+senador;1;2210904;_26500;Lucidio Portella Nunes;PDS;674;S
+senador;1;2210904;_27800;Anselmo Oliveira de Moraes;PMN;5;
+senador;1;2210904;_31500;Paulo de Tarso M. e Freitas;PRN;817;
+senador;1;2210904;_26800;Francisco Pedrosa Silva;PDT;104;
+senador;1;2210904;#brancos;;;875;
+senador;1;2210904;#nulos;;;92;
+senador;1;2210904;#comparecimento;;;2567;
+senador;1;2211001;_26500;Lucidio Portella Nunes;PDS;44238;S
+senador;1;2211001;_27800;Anselmo Oliveira de Moraes;PMN;2661;
+senador;1;2211001;_31500;Paulo de Tarso M. e Freitas;PRN;73873;
+senador;1;2211001;_26800;Francisco Pedrosa Silva;PDT;27195;
+senador;1;2211001;#brancos;;;64407;
+senador;1;2211001;#nulos;;;14138;
+senador;1;2211001;#comparecimento;;;226512;
+senador;1;2211100;_26500;Lucidio Portella Nunes;PDS;5638;S
+senador;1;2211100;_27800;Anselmo Oliveira de Moraes;PMN;138;
+senador;1;2211100;_31500;Paulo de Tarso M. e Freitas;PRN;4394;
+senador;1;2211100;_26800;Francisco Pedrosa Silva;PDT;910;
+senador;1;2211100;#brancos;;;7954;
+senador;1;2211100;#nulos;;;545;
+senador;1;2211100;#comparecimento;;;19579;
+senador;1;2211209;_26500;Lucidio Portella Nunes;PDS;2444;S
+senador;1;2211209;_27800;Anselmo Oliveira de Moraes;PMN;23;
+senador;1;2211209;_31500;Paulo de Tarso M. e Freitas;PRN;1923;
+senador;1;2211209;_26800;Francisco Pedrosa Silva;PDT;169;
+senador;1;2211209;#brancos;;;2234;
+senador;1;2211209;#nulos;;;196;
+senador;1;2211209;#comparecimento;;;6989;
+senador;1;2211308;_26500;Lucidio Portella Nunes;PDS;5280;S
+senador;1;2211308;_27800;Anselmo Oliveira de Moraes;PMN;58;
+senador;1;2211308;_31500;Paulo de Tarso M. e Freitas;PRN;1545;
+senador;1;2211308;_26800;Francisco Pedrosa Silva;PDT;432;
+senador;1;2211308;#brancos;;;2844;
+senador;1;2211308;#nulos;;;343;
+senador;1;2211308;#comparecimento;;;10502;
+senador;1;2211407;_26500;Lucidio Portella Nunes;PDS;1661;S
+senador;1;2211407;_27800;Anselmo Oliveira de Moraes;PMN;19;
+senador;1;2211407;_31500;Paulo de Tarso M. e Freitas;PRN;878;
+senador;1;2211407;_26800;Francisco Pedrosa Silva;PDT;162;
+senador;1;2211407;#brancos;;;994;
+senador;1;2211407;#nulos;;;119;
+senador;1;2211407;#comparecimento;;;3833;

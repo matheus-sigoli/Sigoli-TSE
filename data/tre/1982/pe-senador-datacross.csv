@@ -1,0 +1,1170 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+senador;1;2600054;_13900;Helio Jose Nunes da Silva;PTB;67;
+senador;1;2600054;_26500;Marco Antonio de Oliveira Maciel;PDS;6503;S
+senador;1;2600054;_26600;Cid Feijo Sampaio;PMDB;6462;
+senador;1;2600054;_26700;Bruno Costa de Albuquerque Maranhão;PT;2;
+senador;1;2600054;#brancos;;;1001;
+senador;1;2600054;#nulos;;;357;
+senador;1;2600054;#comparecimento;;;14392;
+senador;1;2600104;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2600104;_26500;Marco Antonio de Oliveira Maciel;PDS;6013;S
+senador;1;2600104;_26600;Cid Feijo Sampaio;PMDB;1454;
+senador;1;2600104;_26700;Bruno Costa de Albuquerque Maranhão;PT;6;
+senador;1;2600104;#brancos;;;924;
+senador;1;2600104;#nulos;;;242;
+senador;1;2600104;#comparecimento;;;8639;
+senador;1;2600203;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2600203;_26500;Marco Antonio de Oliveira Maciel;PDS;2708;S
+senador;1;2600203;_26600;Cid Feijo Sampaio;PMDB;1601;
+senador;1;2600203;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2600203;#brancos;;;114;
+senador;1;2600203;#nulos;;;78;
+senador;1;2600203;#comparecimento;;;4501;
+senador;1;2600302;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2600302;_26500;Marco Antonio de Oliveira Maciel;PDS;2694;S
+senador;1;2600302;_26600;Cid Feijo Sampaio;PMDB;2335;
+senador;1;2600302;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2600302;#brancos;;;299;
+senador;1;2600302;#nulos;;;147;
+senador;1;2600302;#comparecimento;;;5475;
+senador;1;2600401;_13900;Helio Jose Nunes da Silva;PTB;21;
+senador;1;2600401;_26500;Marco Antonio de Oliveira Maciel;PDS;3132;S
+senador;1;2600401;_26600;Cid Feijo Sampaio;PMDB;3957;
+senador;1;2600401;_26700;Bruno Costa de Albuquerque Maranhão;PT;21;
+senador;1;2600401;#brancos;;;650;
+senador;1;2600401;#nulos;;;284;
+senador;1;2600401;#comparecimento;;;8065;
+senador;1;2600500;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2600500;_26500;Marco Antonio de Oliveira Maciel;PDS;4887;S
+senador;1;2600500;_26600;Cid Feijo Sampaio;PMDB;3372;
+senador;1;2600500;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2600500;#brancos;;;807;
+senador;1;2600500;#nulos;;;307;
+senador;1;2600500;#comparecimento;;;9373;
+senador;1;2600609;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2600609;_26500;Marco Antonio de Oliveira Maciel;PDS;3715;S
+senador;1;2600609;_26600;Cid Feijo Sampaio;PMDB;163;
+senador;1;2600609;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2600609;#brancos;;;327;
+senador;1;2600609;#nulos;;;95;
+senador;1;2600609;#comparecimento;;;4300;
+senador;1;2600708;_13900;Helio Jose Nunes da Silva;PTB;2;
+senador;1;2600708;_26500;Marco Antonio de Oliveira Maciel;PDS;2004;S
+senador;1;2600708;_26600;Cid Feijo Sampaio;PMDB;7195;
+senador;1;2600708;_26700;Bruno Costa de Albuquerque Maranhão;PT;1;
+senador;1;2600708;#brancos;;;619;
+senador;1;2600708;#nulos;;;161;
+senador;1;2600708;#comparecimento;;;9982;
+senador;1;2600807;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2600807;_26500;Marco Antonio de Oliveira Maciel;PDS;5777;S
+senador;1;2600807;_26600;Cid Feijo Sampaio;PMDB;275;
+senador;1;2600807;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2600807;#brancos;;;798;
+senador;1;2600807;#nulos;;;149;
+senador;1;2600807;#comparecimento;;;6999;
+senador;1;2600906;_13900;Helio Jose Nunes da Silva;PTB;34;
+senador;1;2600906;_26500;Marco Antonio de Oliveira Maciel;PDS;2188;S
+senador;1;2600906;_26600;Cid Feijo Sampaio;PMDB;1759;
+senador;1;2600906;_26700;Bruno Costa de Albuquerque Maranhão;PT;1;
+senador;1;2600906;#brancos;;;396;
+senador;1;2600906;#nulos;;;168;
+senador;1;2600906;#comparecimento;;;4546;
+senador;1;2601003;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2601003;_26500;Marco Antonio de Oliveira Maciel;PDS;996;S
+senador;1;2601003;_26600;Cid Feijo Sampaio;PMDB;1347;
+senador;1;2601003;_26700;Bruno Costa de Albuquerque Maranhão;PT;1;
+senador;1;2601003;#brancos;;;112;
+senador;1;2601003;#nulos;;;48;
+senador;1;2601003;#comparecimento;;;2504;
+senador;1;2601102;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2601102;_26500;Marco Antonio de Oliveira Maciel;PDS;10197;S
+senador;1;2601102;_26600;Cid Feijo Sampaio;PMDB;2766;
+senador;1;2601102;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2601102;#brancos;;;1014;
+senador;1;2601102;#nulos;;;363;
+senador;1;2601102;#comparecimento;;;14340;
+senador;1;2601201;_13900;Helio Jose Nunes da Silva;PTB;2;
+senador;1;2601201;_26500;Marco Antonio de Oliveira Maciel;PDS;9316;S
+senador;1;2601201;_26600;Cid Feijo Sampaio;PMDB;4645;
+senador;1;2601201;_26700;Bruno Costa de Albuquerque Maranhão;PT;40;
+senador;1;2601201;#brancos;;;1496;
+senador;1;2601201;#nulos;;;422;
+senador;1;2601201;#comparecimento;;;15921;
+senador;1;2601300;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2601300;_26500;Marco Antonio de Oliveira Maciel;PDS;914;S
+senador;1;2601300;_26600;Cid Feijo Sampaio;PMDB;971;
+senador;1;2601300;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2601300;#brancos;;;146;
+senador;1;2601300;#nulos;;;35;
+senador;1;2601300;#comparecimento;;;2066;
+senador;1;2601409;_13900;Helio Jose Nunes da Silva;PTB;6;
+senador;1;2601409;_26500;Marco Antonio de Oliveira Maciel;PDS;4281;S
+senador;1;2601409;_26600;Cid Feijo Sampaio;PMDB;3760;
+senador;1;2601409;_26700;Bruno Costa de Albuquerque Maranhão;PT;1;
+senador;1;2601409;#brancos;;;595;
+senador;1;2601409;#nulos;;;358;
+senador;1;2601409;#comparecimento;;;9001;
+senador;1;2601508;_13900;Helio Jose Nunes da Silva;PTB;4;
+senador;1;2601508;_26500;Marco Antonio de Oliveira Maciel;PDS;1657;S
+senador;1;2601508;_26600;Cid Feijo Sampaio;PMDB;1200;
+senador;1;2601508;_26700;Bruno Costa de Albuquerque Maranhão;PT;1;
+senador;1;2601508;#brancos;;;359;
+senador;1;2601508;#nulos;;;89;
+senador;1;2601508;#comparecimento;;;3310;
+senador;1;2601607;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2601607;_26500;Marco Antonio de Oliveira Maciel;PDS;3529;S
+senador;1;2601607;_26600;Cid Feijo Sampaio;PMDB;1901;
+senador;1;2601607;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2601607;#brancos;;;669;
+senador;1;2601607;#nulos;;;197;
+senador;1;2601607;#comparecimento;;;6296;
+senador;1;2601706;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2601706;_26500;Marco Antonio de Oliveira Maciel;PDS;12511;S
+senador;1;2601706;_26600;Cid Feijo Sampaio;PMDB;1335;
+senador;1;2601706;_26700;Bruno Costa de Albuquerque Maranhão;PT;3;
+senador;1;2601706;#brancos;;;1474;
+senador;1;2601706;#nulos;;;313;
+senador;1;2601706;#comparecimento;;;15636;
+senador;1;2601805;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2601805;_26500;Marco Antonio de Oliveira Maciel;PDS;1793;S
+senador;1;2601805;_26600;Cid Feijo Sampaio;PMDB;132;
+senador;1;2601805;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2601805;#brancos;;;717;
+senador;1;2601805;#nulos;;;104;
+senador;1;2601805;#comparecimento;;;2746;
+senador;1;2601904;_13900;Helio Jose Nunes da Silva;PTB;1;
+senador;1;2601904;_26500;Marco Antonio de Oliveira Maciel;PDS;9403;S
+senador;1;2601904;_26600;Cid Feijo Sampaio;PMDB;3531;
+senador;1;2601904;_26700;Bruno Costa de Albuquerque Maranhão;PT;4;
+senador;1;2601904;#brancos;;;2636;
+senador;1;2601904;#nulos;;;610;
+senador;1;2601904;#comparecimento;;;16185;
+senador;1;2602001;_13900;Helio Jose Nunes da Silva;PTB;1;
+senador;1;2602001;_26500;Marco Antonio de Oliveira Maciel;PDS;7846;S
+senador;1;2602001;_26600;Cid Feijo Sampaio;PMDB;147;
+senador;1;2602001;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2602001;#brancos;;;1107;
+senador;1;2602001;#nulos;;;233;
+senador;1;2602001;#comparecimento;;;9334;
+senador;1;2602100;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2602100;_26500;Marco Antonio de Oliveira Maciel;PDS;6782;S
+senador;1;2602100;_26600;Cid Feijo Sampaio;PMDB;1404;
+senador;1;2602100;_26700;Bruno Costa de Albuquerque Maranhão;PT;1;
+senador;1;2602100;#brancos;;;1292;
+senador;1;2602100;#nulos;;;397;
+senador;1;2602100;#comparecimento;;;9876;
+senador;1;2602209;_13900;Helio Jose Nunes da Silva;PTB;5;
+senador;1;2602209;_26500;Marco Antonio de Oliveira Maciel;PDS;3373;S
+senador;1;2602209;_26600;Cid Feijo Sampaio;PMDB;5518;
+senador;1;2602209;_26700;Bruno Costa de Albuquerque Maranhão;PT;1;
+senador;1;2602209;#brancos;;;520;
+senador;1;2602209;#nulos;;;263;
+senador;1;2602209;#comparecimento;;;9680;
+senador;1;2602308;_13900;Helio Jose Nunes da Silva;PTB;6;
+senador;1;2602308;_26500;Marco Antonio de Oliveira Maciel;PDS;5548;S
+senador;1;2602308;_26600;Cid Feijo Sampaio;PMDB;784;
+senador;1;2602308;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2602308;#brancos;;;2568;
+senador;1;2602308;#nulos;;;133;
+senador;1;2602308;#comparecimento;;;9039;
+senador;1;2602407;_13900;Helio Jose Nunes da Silva;PTB;1;
+senador;1;2602407;_26500;Marco Antonio de Oliveira Maciel;PDS;3248;S
+senador;1;2602407;_26600;Cid Feijo Sampaio;PMDB;127;
+senador;1;2602407;_26700;Bruno Costa de Albuquerque Maranhão;PT;4;
+senador;1;2602407;#brancos;;;883;
+senador;1;2602407;#nulos;;;165;
+senador;1;2602407;#comparecimento;;;4428;
+senador;1;2602506;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2602506;_26500;Marco Antonio de Oliveira Maciel;PDS;1470;S
+senador;1;2602506;_26600;Cid Feijo Sampaio;PMDB;240;
+senador;1;2602506;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2602506;#brancos;;;153;
+senador;1;2602506;#nulos;;;98;
+senador;1;2602506;#comparecimento;;;1961;
+senador;1;2602605;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2602605;_26500;Marco Antonio de Oliveira Maciel;PDS;6715;S
+senador;1;2602605;_26600;Cid Feijo Sampaio;PMDB;229;
+senador;1;2602605;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2602605;#brancos;;;573;
+senador;1;2602605;#nulos;;;71;
+senador;1;2602605;#comparecimento;;;7588;
+senador;1;2602704;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2602704;_26500;Marco Antonio de Oliveira Maciel;PDS;1506;S
+senador;1;2602704;_26600;Cid Feijo Sampaio;PMDB;1503;
+senador;1;2602704;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2602704;#brancos;;;222;
+senador;1;2602704;#nulos;;;154;
+senador;1;2602704;#comparecimento;;;3385;
+senador;1;2602803;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2602803;_26500;Marco Antonio de Oliveira Maciel;PDS;6356;S
+senador;1;2602803;_26600;Cid Feijo Sampaio;PMDB;236;
+senador;1;2602803;_26700;Bruno Costa de Albuquerque Maranhão;PT;1;
+senador;1;2602803;#brancos;;;1008;
+senador;1;2602803;#nulos;;;334;
+senador;1;2602803;#comparecimento;;;7935;
+senador;1;2602902;_13900;Helio Jose Nunes da Silva;PTB;1399;
+senador;1;2602902;_26500;Marco Antonio de Oliveira Maciel;PDS;7570;S
+senador;1;2602902;_26600;Cid Feijo Sampaio;PMDB;18563;
+senador;1;2602902;_26700;Bruno Costa de Albuquerque Maranhão;PT;16;
+senador;1;2602902;#brancos;;;1951;
+senador;1;2602902;#nulos;;;1321;
+senador;1;2602902;#comparecimento;;;30820;
+senador;1;2603009;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2603009;_26500;Marco Antonio de Oliveira Maciel;PDS;4675;S
+senador;1;2603009;_26600;Cid Feijo Sampaio;PMDB;2351;
+senador;1;2603009;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2603009;#brancos;;;292;
+senador;1;2603009;#nulos;;;140;
+senador;1;2603009;#comparecimento;;;7458;
+senador;1;2603108;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2603108;_26500;Marco Antonio de Oliveira Maciel;PDS;2760;S
+senador;1;2603108;_26600;Cid Feijo Sampaio;PMDB;1129;
+senador;1;2603108;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2603108;#brancos;;;700;
+senador;1;2603108;#nulos;;;63;
+senador;1;2603108;#comparecimento;;;4652;
+senador;1;2603207;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2603207;_26500;Marco Antonio de Oliveira Maciel;PDS;3364;S
+senador;1;2603207;_26600;Cid Feijo Sampaio;PMDB;102;
+senador;1;2603207;_26700;Bruno Costa de Albuquerque Maranhão;PT;1;
+senador;1;2603207;#brancos;;;542;
+senador;1;2603207;#nulos;;;133;
+senador;1;2603207;#comparecimento;;;4142;
+senador;1;2603306;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2603306;_26500;Marco Antonio de Oliveira Maciel;PDS;1743;S
+senador;1;2603306;_26600;Cid Feijo Sampaio;PMDB;342;
+senador;1;2603306;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2603306;#brancos;;;226;
+senador;1;2603306;#nulos;;;33;
+senador;1;2603306;#comparecimento;;;2344;
+senador;1;2603405;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2603405;_26500;Marco Antonio de Oliveira Maciel;PDS;1636;S
+senador;1;2603405;_26600;Cid Feijo Sampaio;PMDB;223;
+senador;1;2603405;_26700;Bruno Costa de Albuquerque Maranhão;PT;3;
+senador;1;2603405;#brancos;;;657;
+senador;1;2603405;#nulos;;;148;
+senador;1;2603405;#comparecimento;;;2667;
+senador;1;2603454;_13900;Helio Jose Nunes da Silva;PTB;131;
+senador;1;2603454;_26500;Marco Antonio de Oliveira Maciel;PDS;5705;S
+senador;1;2603454;_26600;Cid Feijo Sampaio;PMDB;14208;
+senador;1;2603454;_26700;Bruno Costa de Albuquerque Maranhão;PT;77;
+senador;1;2603454;#brancos;;;1148;
+senador;1;2603454;#nulos;;;648;
+senador;1;2603454;#comparecimento;;;21917;
+senador;1;2603504;_13900;Helio Jose Nunes da Silva;PTB;1;
+senador;1;2603504;_26500;Marco Antonio de Oliveira Maciel;PDS;2500;S
+senador;1;2603504;_26600;Cid Feijo Sampaio;PMDB;431;
+senador;1;2603504;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2603504;#brancos;;;1029;
+senador;1;2603504;#nulos;;;128;
+senador;1;2603504;#comparecimento;;;4089;
+senador;1;2603603;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2603603;_26500;Marco Antonio de Oliveira Maciel;PDS;1544;S
+senador;1;2603603;_26600;Cid Feijo Sampaio;PMDB;1988;
+senador;1;2603603;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2603603;#brancos;;;145;
+senador;1;2603603;#nulos;;;27;
+senador;1;2603603;#comparecimento;;;3704;
+senador;1;2603702;_13900;Helio Jose Nunes da Silva;PTB;1;
+senador;1;2603702;_26500;Marco Antonio de Oliveira Maciel;PDS;4859;S
+senador;1;2603702;_26600;Cid Feijo Sampaio;PMDB;262;
+senador;1;2603702;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2603702;#brancos;;;2040;
+senador;1;2603702;#nulos;;;152;
+senador;1;2603702;#comparecimento;;;7314;
+senador;1;2603801;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2603801;_26500;Marco Antonio de Oliveira Maciel;PDS;3702;S
+senador;1;2603801;_26600;Cid Feijo Sampaio;PMDB;215;
+senador;1;2603801;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2603801;#brancos;;;667;
+senador;1;2603801;#nulos;;;133;
+senador;1;2603801;#comparecimento;;;4717;
+senador;1;2603900;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2603900;_26500;Marco Antonio de Oliveira Maciel;PDS;5373;S
+senador;1;2603900;_26600;Cid Feijo Sampaio;PMDB;1087;
+senador;1;2603900;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2603900;#brancos;;;615;
+senador;1;2603900;#nulos;;;686;
+senador;1;2603900;#comparecimento;;;7761;
+senador;1;2604007;_13900;Helio Jose Nunes da Silva;PTB;64;
+senador;1;2604007;_26500;Marco Antonio de Oliveira Maciel;PDS;6955;S
+senador;1;2604007;_26600;Cid Feijo Sampaio;PMDB;8742;
+senador;1;2604007;_26700;Bruno Costa de Albuquerque Maranhão;PT;8;
+senador;1;2604007;#brancos;;;1122;
+senador;1;2604007;#nulos;;;462;
+senador;1;2604007;#comparecimento;;;17353;
+senador;1;2604106;_13900;Helio Jose Nunes da Silva;PTB;15;
+senador;1;2604106;_26500;Marco Antonio de Oliveira Maciel;PDS;24273;S
+senador;1;2604106;_26600;Cid Feijo Sampaio;PMDB;24454;
+senador;1;2604106;_26700;Bruno Costa de Albuquerque Maranhão;PT;78;
+senador;1;2604106;#brancos;;;3452;
+senador;1;2604106;#nulos;;;1725;
+senador;1;2604106;#comparecimento;;;53997;
+senador;1;2604205;_13900;Helio Jose Nunes da Silva;PTB;5;
+senador;1;2604205;_26500;Marco Antonio de Oliveira Maciel;PDS;2956;S
+senador;1;2604205;_26600;Cid Feijo Sampaio;PMDB;4468;
+senador;1;2604205;_26700;Bruno Costa de Albuquerque Maranhão;PT;15;
+senador;1;2604205;#brancos;;;504;
+senador;1;2604205;#nulos;;;209;
+senador;1;2604205;#comparecimento;;;8157;
+senador;1;2604304;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2604304;_26500;Marco Antonio de Oliveira Maciel;PDS;2286;S
+senador;1;2604304;_26600;Cid Feijo Sampaio;PMDB;10;
+senador;1;2604304;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2604304;#brancos;;;144;
+senador;1;2604304;#nulos;;;193;
+senador;1;2604304;#comparecimento;;;2633;
+senador;1;2604403;_13900;Helio Jose Nunes da Silva;PTB;22;
+senador;1;2604403;_26500;Marco Antonio de Oliveira Maciel;PDS;1972;S
+senador;1;2604403;_26600;Cid Feijo Sampaio;PMDB;1111;
+senador;1;2604403;_26700;Bruno Costa de Albuquerque Maranhão;PT;2;
+senador;1;2604403;#brancos;;;478;
+senador;1;2604403;#nulos;;;120;
+senador;1;2604403;#comparecimento;;;3705;
+senador;1;2604502;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2604502;_26500;Marco Antonio de Oliveira Maciel;PDS;4755;S
+senador;1;2604502;_26600;Cid Feijo Sampaio;PMDB;261;
+senador;1;2604502;_26700;Bruno Costa de Albuquerque Maranhão;PT;4;
+senador;1;2604502;#brancos;;;1053;
+senador;1;2604502;#nulos;;;164;
+senador;1;2604502;#comparecimento;;;6237;
+senador;1;2604601;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2604601;_26500;Marco Antonio de Oliveira Maciel;PDS;2822;S
+senador;1;2604601;_26600;Cid Feijo Sampaio;PMDB;1391;
+senador;1;2604601;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2604601;#brancos;;;366;
+senador;1;2604601;#nulos;;;52;
+senador;1;2604601;#comparecimento;;;4631;
+senador;1;2604700;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2604700;_26500;Marco Antonio de Oliveira Maciel;PDS;3671;S
+senador;1;2604700;_26600;Cid Feijo Sampaio;PMDB;179;
+senador;1;2604700;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2604700;#brancos;;;494;
+senador;1;2604700;#nulos;;;165;
+senador;1;2604700;#comparecimento;;;4509;
+senador;1;2604809;_13900;Helio Jose Nunes da Silva;PTB;6;
+senador;1;2604809;_26500;Marco Antonio de Oliveira Maciel;PDS;1710;S
+senador;1;2604809;_26600;Cid Feijo Sampaio;PMDB;1926;
+senador;1;2604809;_26700;Bruno Costa de Albuquerque Maranhão;PT;2;
+senador;1;2604809;#brancos;;;614;
+senador;1;2604809;#nulos;;;184;
+senador;1;2604809;#comparecimento;;;4442;
+senador;1;2604908;_13900;Helio Jose Nunes da Silva;PTB;1;
+senador;1;2604908;_26500;Marco Antonio de Oliveira Maciel;PDS;4060;S
+senador;1;2604908;_26600;Cid Feijo Sampaio;PMDB;355;
+senador;1;2604908;_26700;Bruno Costa de Albuquerque Maranhão;PT;1;
+senador;1;2604908;#brancos;;;962;
+senador;1;2604908;#nulos;;;108;
+senador;1;2604908;#comparecimento;;;5487;
+senador;1;2605004;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2605004;_26500;Marco Antonio de Oliveira Maciel;PDS;4849;S
+senador;1;2605004;_26600;Cid Feijo Sampaio;PMDB;202;
+senador;1;2605004;_26700;Bruno Costa de Albuquerque Maranhão;PT;1;
+senador;1;2605004;#brancos;;;996;
+senador;1;2605004;#nulos;;;236;
+senador;1;2605004;#comparecimento;;;6284;
+senador;1;2605103;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2605103;_26500;Marco Antonio de Oliveira Maciel;PDS;5773;S
+senador;1;2605103;_26600;Cid Feijo Sampaio;PMDB;250;
+senador;1;2605103;_26700;Bruno Costa de Albuquerque Maranhão;PT;2;
+senador;1;2605103;#brancos;;;1403;
+senador;1;2605103;#nulos;;;246;
+senador;1;2605103;#comparecimento;;;7674;
+senador;1;2605202;_13900;Helio Jose Nunes da Silva;PTB;201;
+senador;1;2605202;_26500;Marco Antonio de Oliveira Maciel;PDS;5077;S
+senador;1;2605202;_26600;Cid Feijo Sampaio;PMDB;8470;
+senador;1;2605202;_26700;Bruno Costa de Albuquerque Maranhão;PT;11;
+senador;1;2605202;#brancos;;;888;
+senador;1;2605202;#nulos;;;599;
+senador;1;2605202;#comparecimento;;;15246;
+senador;1;2605301;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2605301;_26500;Marco Antonio de Oliveira Maciel;PDS;6131;S
+senador;1;2605301;_26600;Cid Feijo Sampaio;PMDB;176;
+senador;1;2605301;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2605301;#brancos;;;1232;
+senador;1;2605301;#nulos;;;579;
+senador;1;2605301;#comparecimento;;;8118;
+senador;1;2605400;_13900;Helio Jose Nunes da Silva;PTB;21;
+senador;1;2605400;_26500;Marco Antonio de Oliveira Maciel;PDS;4224;S
+senador;1;2605400;_26600;Cid Feijo Sampaio;PMDB;893;
+senador;1;2605400;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2605400;#brancos;;;900;
+senador;1;2605400;#nulos;;;129;
+senador;1;2605400;#comparecimento;;;6167;
+senador;1;2605509;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2605509;_26500;Marco Antonio de Oliveira Maciel;PDS;1688;S
+senador;1;2605509;_26600;Cid Feijo Sampaio;PMDB;1418;
+senador;1;2605509;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2605509;#brancos;;;161;
+senador;1;2605509;#nulos;;;19;
+senador;1;2605509;#comparecimento;;;3286;
+senador;1;2605608;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2605608;_26500;Marco Antonio de Oliveira Maciel;PDS;3145;S
+senador;1;2605608;_26600;Cid Feijo Sampaio;PMDB;2002;
+senador;1;2605608;_26700;Bruno Costa de Albuquerque Maranhão;PT;1;
+senador;1;2605608;#brancos;;;514;
+senador;1;2605608;#nulos;;;230;
+senador;1;2605608;#comparecimento;;;5892;
+senador;1;2605707;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2605707;_26500;Marco Antonio de Oliveira Maciel;PDS;11015;S
+senador;1;2605707;_26600;Cid Feijo Sampaio;PMDB;447;
+senador;1;2605707;_26700;Bruno Costa de Albuquerque Maranhão;PT;14;
+senador;1;2605707;#brancos;;;2004;
+senador;1;2605707;#nulos;;;230;
+senador;1;2605707;#comparecimento;;;13710;
+senador;1;2605806;_13900;Helio Jose Nunes da Silva;PTB;2;
+senador;1;2605806;_26500;Marco Antonio de Oliveira Maciel;PDS;3951;S
+senador;1;2605806;_26600;Cid Feijo Sampaio;PMDB;110;
+senador;1;2605806;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2605806;#brancos;;;527;
+senador;1;2605806;#nulos;;;151;
+senador;1;2605806;#comparecimento;;;4741;
+senador;1;2605905;_13900;Helio Jose Nunes da Silva;PTB;20;
+senador;1;2605905;_26500;Marco Antonio de Oliveira Maciel;PDS;1931;S
+senador;1;2605905;_26600;Cid Feijo Sampaio;PMDB;2023;
+senador;1;2605905;_26700;Bruno Costa de Albuquerque Maranhão;PT;1;
+senador;1;2605905;#brancos;;;271;
+senador;1;2605905;#nulos;;;121;
+senador;1;2605905;#comparecimento;;;4367;
+senador;1;2606002;_13900;Helio Jose Nunes da Silva;PTB;2;
+senador;1;2606002;_26500;Marco Antonio de Oliveira Maciel;PDS;13280;S
+senador;1;2606002;_26600;Cid Feijo Sampaio;PMDB;8893;
+senador;1;2606002;_26700;Bruno Costa de Albuquerque Maranhão;PT;103;
+senador;1;2606002;#brancos;;;2520;
+senador;1;2606002;#nulos;;;828;
+senador;1;2606002;#comparecimento;;;25626;
+senador;1;2606101;_13900;Helio Jose Nunes da Silva;PTB;116;
+senador;1;2606101;_26500;Marco Antonio de Oliveira Maciel;PDS;3578;S
+senador;1;2606101;_26600;Cid Feijo Sampaio;PMDB;1071;
+senador;1;2606101;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2606101;#brancos;;;1067;
+senador;1;2606101;#nulos;;;240;
+senador;1;2606101;#comparecimento;;;6072;
+senador;1;2606200;_13900;Helio Jose Nunes da Silva;PTB;2;
+senador;1;2606200;_26500;Marco Antonio de Oliveira Maciel;PDS;5476;S
+senador;1;2606200;_26600;Cid Feijo Sampaio;PMDB;12156;
+senador;1;2606200;_26700;Bruno Costa de Albuquerque Maranhão;PT;2;
+senador;1;2606200;#brancos;;;1391;
+senador;1;2606200;#nulos;;;222;
+senador;1;2606200;#comparecimento;;;19249;
+senador;1;2606309;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2606309;_26500;Marco Antonio de Oliveira Maciel;PDS;1879;S
+senador;1;2606309;_26600;Cid Feijo Sampaio;PMDB;23;
+senador;1;2606309;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2606309;#brancos;;;205;
+senador;1;2606309;#nulos;;;27;
+senador;1;2606309;#comparecimento;;;2134;
+senador;1;2606408;_13900;Helio Jose Nunes da Silva;PTB;9;
+senador;1;2606408;_26500;Marco Antonio de Oliveira Maciel;PDS;6778;S
+senador;1;2606408;_26600;Cid Feijo Sampaio;PMDB;6064;
+senador;1;2606408;_26700;Bruno Costa de Albuquerque Maranhão;PT;18;
+senador;1;2606408;#brancos;;;1894;
+senador;1;2606408;#nulos;;;511;
+senador;1;2606408;#comparecimento;;;15274;
+senador;1;2606507;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2606507;_26500;Marco Antonio de Oliveira Maciel;PDS;2196;S
+senador;1;2606507;_26600;Cid Feijo Sampaio;PMDB;56;
+senador;1;2606507;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2606507;#brancos;;;474;
+senador;1;2606507;#nulos;;;708;
+senador;1;2606507;#comparecimento;;;3434;
+senador;1;2606606;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2606606;_26500;Marco Antonio de Oliveira Maciel;PDS;3440;S
+senador;1;2606606;_26600;Cid Feijo Sampaio;PMDB;126;
+senador;1;2606606;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2606606;#brancos;;;302;
+senador;1;2606606;#nulos;;;103;
+senador;1;2606606;#comparecimento;;;3971;
+senador;1;2606705;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2606705;_26500;Marco Antonio de Oliveira Maciel;PDS;2198;S
+senador;1;2606705;_26600;Cid Feijo Sampaio;PMDB;10;
+senador;1;2606705;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2606705;#brancos;;;236;
+senador;1;2606705;#nulos;;;24;
+senador;1;2606705;#comparecimento;;;2468;
+senador;1;2606804;_13900;Helio Jose Nunes da Silva;PTB;8;
+senador;1;2606804;_26500;Marco Antonio de Oliveira Maciel;PDS;6384;S
+senador;1;2606804;_26600;Cid Feijo Sampaio;PMDB;11835;
+senador;1;2606804;_26700;Bruno Costa de Albuquerque Maranhão;PT;5;
+senador;1;2606804;#brancos;;;1105;
+senador;1;2606804;#nulos;;;1188;
+senador;1;2606804;#comparecimento;;;20525;
+senador;1;2606903;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2606903;_26500;Marco Antonio de Oliveira Maciel;PDS;1756;S
+senador;1;2606903;_26600;Cid Feijo Sampaio;PMDB;1547;
+senador;1;2606903;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2606903;#brancos;;;252;
+senador;1;2606903;#nulos;;;110;
+senador;1;2606903;#comparecimento;;;3665;
+senador;1;2607000;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2607000;_26500;Marco Antonio de Oliveira Maciel;PDS;3908;S
+senador;1;2607000;_26600;Cid Feijo Sampaio;PMDB;69;
+senador;1;2607000;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2607000;#brancos;;;313;
+senador;1;2607000;#nulos;;;547;
+senador;1;2607000;#comparecimento;;;4837;
+senador;1;2607109;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2607109;_26500;Marco Antonio de Oliveira Maciel;PDS;872;S
+senador;1;2607109;_26600;Cid Feijo Sampaio;PMDB;463;
+senador;1;2607109;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2607109;#brancos;;;78;
+senador;1;2607109;#nulos;;;34;
+senador;1;2607109;#comparecimento;;;1447;
+senador;1;2607208;_13900;Helio Jose Nunes da Silva;PTB;134;
+senador;1;2607208;_26500;Marco Antonio de Oliveira Maciel;PDS;2212;S
+senador;1;2607208;_26600;Cid Feijo Sampaio;PMDB;6755;
+senador;1;2607208;_26700;Bruno Costa de Albuquerque Maranhão;PT;1;
+senador;1;2607208;#brancos;;;699;
+senador;1;2607208;#nulos;;;359;
+senador;1;2607208;#comparecimento;;;10160;
+senador;1;2607307;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2607307;_26500;Marco Antonio de Oliveira Maciel;PDS;4449;S
+senador;1;2607307;_26600;Cid Feijo Sampaio;PMDB;249;
+senador;1;2607307;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2607307;#brancos;;;581;
+senador;1;2607307;#nulos;;;87;
+senador;1;2607307;#comparecimento;;;5366;
+senador;1;2607406;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2607406;_26500;Marco Antonio de Oliveira Maciel;PDS;1030;S
+senador;1;2607406;_26600;Cid Feijo Sampaio;PMDB;1043;
+senador;1;2607406;_26700;Bruno Costa de Albuquerque Maranhão;PT;1;
+senador;1;2607406;#brancos;;;120;
+senador;1;2607406;#nulos;;;30;
+senador;1;2607406;#comparecimento;;;2224;
+senador;1;2607505;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2607505;_26500;Marco Antonio de Oliveira Maciel;PDS;3156;S
+senador;1;2607505;_26600;Cid Feijo Sampaio;PMDB;2251;
+senador;1;2607505;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2607505;#brancos;;;482;
+senador;1;2607505;#nulos;;;190;
+senador;1;2607505;#comparecimento;;;6079;
+senador;1;2607604;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2607604;_26500;Marco Antonio de Oliveira Maciel;PDS;1994;S
+senador;1;2607604;_26600;Cid Feijo Sampaio;PMDB;1043;
+senador;1;2607604;_26700;Bruno Costa de Albuquerque Maranhão;PT;3;
+senador;1;2607604;#brancos;;;538;
+senador;1;2607604;#nulos;;;86;
+senador;1;2607604;#comparecimento;;;3664;
+senador;1;2607653;_13900;Helio Jose Nunes da Silva;PTB;1;
+senador;1;2607653;_26500;Marco Antonio de Oliveira Maciel;PDS;2590;S
+senador;1;2607653;_26600;Cid Feijo Sampaio;PMDB;3510;
+senador;1;2607653;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2607653;#brancos;;;450;
+senador;1;2607653;#nulos;;;87;
+senador;1;2607653;#comparecimento;;;6638;
+senador;1;2607703;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2607703;_26500;Marco Antonio de Oliveira Maciel;PDS;2077;S
+senador;1;2607703;_26600;Cid Feijo Sampaio;PMDB;2937;
+senador;1;2607703;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2607703;#brancos;;;137;
+senador;1;2607703;#nulos;;;155;
+senador;1;2607703;#comparecimento;;;5306;
+senador;1;2607752;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2607752;_26500;Marco Antonio de Oliveira Maciel;PDS;992;S
+senador;1;2607752;_26600;Cid Feijo Sampaio;PMDB;2171;
+senador;1;2607752;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2607752;#brancos;;;130;
+senador;1;2607752;#nulos;;;84;
+senador;1;2607752;#comparecimento;;;3377;
+senador;1;2607802;_13900;Helio Jose Nunes da Silva;PTB;2;
+senador;1;2607802;_26500;Marco Antonio de Oliveira Maciel;PDS;1618;S
+senador;1;2607802;_26600;Cid Feijo Sampaio;PMDB;966;
+senador;1;2607802;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2607802;#brancos;;;468;
+senador;1;2607802;#nulos;;;74;
+senador;1;2607802;#comparecimento;;;3128;
+senador;1;2607901;_13900;Helio Jose Nunes da Silva;PTB;735;
+senador;1;2607901;_26500;Marco Antonio de Oliveira Maciel;PDS;34009;S
+senador;1;2607901;_26600;Cid Feijo Sampaio;PMDB;61314;
+senador;1;2607901;_26700;Bruno Costa de Albuquerque Maranhão;PT;218;
+senador;1;2607901;#brancos;;;7025;
+senador;1;2607901;#nulos;;;3555;
+senador;1;2607901;#comparecimento;;;106856;
+senador;1;2608008;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2608008;_26500;Marco Antonio de Oliveira Maciel;PDS;3258;S
+senador;1;2608008;_26600;Cid Feijo Sampaio;PMDB;41;
+senador;1;2608008;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2608008;#brancos;;;415;
+senador;1;2608008;#nulos;;;23;
+senador;1;2608008;#comparecimento;;;3737;
+senador;1;2608107;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2608107;_26500;Marco Antonio de Oliveira Maciel;PDS;6029;S
+senador;1;2608107;_26600;Cid Feijo Sampaio;PMDB;356;
+senador;1;2608107;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2608107;#brancos;;;1375;
+senador;1;2608107;#nulos;;;123;
+senador;1;2608107;#comparecimento;;;7883;
+senador;1;2608206;_13900;Helio Jose Nunes da Silva;PTB;15;
+senador;1;2608206;_26500;Marco Antonio de Oliveira Maciel;PDS;1563;S
+senador;1;2608206;_26600;Cid Feijo Sampaio;PMDB;2575;
+senador;1;2608206;_26700;Bruno Costa de Albuquerque Maranhão;PT;1;
+senador;1;2608206;#brancos;;;200;
+senador;1;2608206;#nulos;;;124;
+senador;1;2608206;#comparecimento;;;4478;
+senador;1;2608305;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2608305;_26500;Marco Antonio de Oliveira Maciel;PDS;2644;S
+senador;1;2608305;_26600;Cid Feijo Sampaio;PMDB;1471;
+senador;1;2608305;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2608305;#brancos;;;183;
+senador;1;2608305;#nulos;;;130;
+senador;1;2608305;#comparecimento;;;4428;
+senador;1;2608404;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2608404;_26500;Marco Antonio de Oliveira Maciel;PDS;3768;S
+senador;1;2608404;_26600;Cid Feijo Sampaio;PMDB;83;
+senador;1;2608404;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2608404;#brancos;;;300;
+senador;1;2608404;#nulos;;;124;
+senador;1;2608404;#comparecimento;;;4275;
+senador;1;2608503;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2608503;_26500;Marco Antonio de Oliveira Maciel;PDS;2308;S
+senador;1;2608503;_26600;Cid Feijo Sampaio;PMDB;2916;
+senador;1;2608503;_26700;Bruno Costa de Albuquerque Maranhão;PT;1;
+senador;1;2608503;#brancos;;;231;
+senador;1;2608503;#nulos;;;179;
+senador;1;2608503;#comparecimento;;;5635;
+senador;1;2608602;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2608602;_26500;Marco Antonio de Oliveira Maciel;PDS;2871;S
+senador;1;2608602;_26600;Cid Feijo Sampaio;PMDB;65;
+senador;1;2608602;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2608602;#brancos;;;393;
+senador;1;2608602;#nulos;;;52;
+senador;1;2608602;#comparecimento;;;3381;
+senador;1;2608701;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2608701;_26500;Marco Antonio de Oliveira Maciel;PDS;2857;S
+senador;1;2608701;_26600;Cid Feijo Sampaio;PMDB;281;
+senador;1;2608701;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2608701;#brancos;;;908;
+senador;1;2608701;#nulos;;;105;
+senador;1;2608701;#comparecimento;;;4151;
+senador;1;2608800;_13900;Helio Jose Nunes da Silva;PTB;1;
+senador;1;2608800;_26500;Marco Antonio de Oliveira Maciel;PDS;8824;S
+senador;1;2608800;_26600;Cid Feijo Sampaio;PMDB;269;
+senador;1;2608800;_26700;Bruno Costa de Albuquerque Maranhão;PT;1;
+senador;1;2608800;#brancos;;;1122;
+senador;1;2608800;#nulos;;;242;
+senador;1;2608800;#comparecimento;;;10459;
+senador;1;2608909;_13900;Helio Jose Nunes da Silva;PTB;2;
+senador;1;2608909;_26500;Marco Antonio de Oliveira Maciel;PDS;8309;S
+senador;1;2608909;_26600;Cid Feijo Sampaio;PMDB;9588;
+senador;1;2608909;_26700;Bruno Costa de Albuquerque Maranhão;PT;34;
+senador;1;2608909;#brancos;;;1077;
+senador;1;2608909;#nulos;;;711;
+senador;1;2608909;#comparecimento;;;19721;
+senador;1;2609006;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2609006;_26500;Marco Antonio de Oliveira Maciel;PDS;6356;S
+senador;1;2609006;_26600;Cid Feijo Sampaio;PMDB;660;
+senador;1;2609006;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2609006;#brancos;;;1348;
+senador;1;2609006;#nulos;;;368;
+senador;1;2609006;#comparecimento;;;8732;
+senador;1;2609105;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2609105;_26500;Marco Antonio de Oliveira Maciel;PDS;2409;S
+senador;1;2609105;_26600;Cid Feijo Sampaio;PMDB;79;
+senador;1;2609105;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2609105;#brancos;;;592;
+senador;1;2609105;#nulos;;;50;
+senador;1;2609105;#comparecimento;;;3130;
+senador;1;2609204;_13900;Helio Jose Nunes da Silva;PTB;189;
+senador;1;2609204;_26500;Marco Antonio de Oliveira Maciel;PDS;1719;S
+senador;1;2609204;_26600;Cid Feijo Sampaio;PMDB;1365;
+senador;1;2609204;_26700;Bruno Costa de Albuquerque Maranhão;PT;12;
+senador;1;2609204;#brancos;;;469;
+senador;1;2609204;#nulos;;;168;
+senador;1;2609204;#comparecimento;;;3922;
+senador;1;2609303;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2609303;_26500;Marco Antonio de Oliveira Maciel;PDS;1882;S
+senador;1;2609303;_26600;Cid Feijo Sampaio;PMDB;795;
+senador;1;2609303;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2609303;#brancos;;;244;
+senador;1;2609303;#nulos;;;133;
+senador;1;2609303;#comparecimento;;;3054;
+senador;1;2609402;_13900;Helio Jose Nunes da Silva;PTB;1803;
+senador;1;2609402;_26500;Marco Antonio de Oliveira Maciel;PDS;4556;S
+senador;1;2609402;_26600;Cid Feijo Sampaio;PMDB;5934;
+senador;1;2609402;_26700;Bruno Costa de Albuquerque Maranhão;PT;33;
+senador;1;2609402;#brancos;;;1488;
+senador;1;2609402;#nulos;;;350;
+senador;1;2609402;#comparecimento;;;14164;
+senador;1;2609501;_13900;Helio Jose Nunes da Silva;PTB;2;
+senador;1;2609501;_26500;Marco Antonio de Oliveira Maciel;PDS;4816;S
+senador;1;2609501;_26600;Cid Feijo Sampaio;PMDB;6339;
+senador;1;2609501;_26700;Bruno Costa de Albuquerque Maranhão;PT;13;
+senador;1;2609501;#brancos;;;567;
+senador;1;2609501;#nulos;;;371;
+senador;1;2609501;#comparecimento;;;12108;
+senador;1;2609600;_13900;Helio Jose Nunes da Silva;PTB;152;
+senador;1;2609600;_26500;Marco Antonio de Oliveira Maciel;PDS;26189;S
+senador;1;2609600;_26600;Cid Feijo Sampaio;PMDB;71941;
+senador;1;2609600;_26700;Bruno Costa de Albuquerque Maranhão;PT;363;
+senador;1;2609600;#brancos;;;4965;
+senador;1;2609600;#nulos;;;3593;
+senador;1;2609600;#comparecimento;;;107203;
+senador;1;2609709;_13900;Helio Jose Nunes da Silva;PTB;1;
+senador;1;2609709;_26500;Marco Antonio de Oliveira Maciel;PDS;3647;S
+senador;1;2609709;_26600;Cid Feijo Sampaio;PMDB;516;
+senador;1;2609709;_26700;Bruno Costa de Albuquerque Maranhão;PT;1;
+senador;1;2609709;#brancos;;;919;
+senador;1;2609709;#nulos;;;200;
+senador;1;2609709;#comparecimento;;;5284;
+senador;1;2609808;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2609808;_26500;Marco Antonio de Oliveira Maciel;PDS;2368;S
+senador;1;2609808;_26600;Cid Feijo Sampaio;PMDB;54;
+senador;1;2609808;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2609808;#brancos;;;113;
+senador;1;2609808;#nulos;;;14;
+senador;1;2609808;#comparecimento;;;2549;
+senador;1;2609907;_13900;Helio Jose Nunes da Silva;PTB;3;
+senador;1;2609907;_26500;Marco Antonio de Oliveira Maciel;PDS;12573;S
+senador;1;2609907;_26600;Cid Feijo Sampaio;PMDB;4558;
+senador;1;2609907;_26700;Bruno Costa de Albuquerque Maranhão;PT;1;
+senador;1;2609907;#brancos;;;1362;
+senador;1;2609907;#nulos;;;511;
+senador;1;2609907;#comparecimento;;;19008;
+senador;1;2610004;_13900;Helio Jose Nunes da Silva;PTB;45;
+senador;1;2610004;_26500;Marco Antonio de Oliveira Maciel;PDS;6770;S
+senador;1;2610004;_26600;Cid Feijo Sampaio;PMDB;8041;
+senador;1;2610004;_26700;Bruno Costa de Albuquerque Maranhão;PT;11;
+senador;1;2610004;#brancos;;;797;
+senador;1;2610004;#nulos;;;432;
+senador;1;2610004;#comparecimento;;;16096;
+senador;1;2610103;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2610103;_26500;Marco Antonio de Oliveira Maciel;PDS;2143;S
+senador;1;2610103;_26600;Cid Feijo Sampaio;PMDB;182;
+senador;1;2610103;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2610103;#brancos;;;397;
+senador;1;2610103;#nulos;;;58;
+senador;1;2610103;#comparecimento;;;2780;
+senador;1;2610202;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2610202;_26500;Marco Antonio de Oliveira Maciel;PDS;5518;S
+senador;1;2610202;_26600;Cid Feijo Sampaio;PMDB;340;
+senador;1;2610202;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2610202;#brancos;;;538;
+senador;1;2610202;#nulos;;;160;
+senador;1;2610202;#comparecimento;;;6556;
+senador;1;2610301;_13900;Helio Jose Nunes da Silva;PTB;1;
+senador;1;2610301;_26500;Marco Antonio de Oliveira Maciel;PDS;2623;S
+senador;1;2610301;_26600;Cid Feijo Sampaio;PMDB;527;
+senador;1;2610301;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2610301;#brancos;;;328;
+senador;1;2610301;#nulos;;;134;
+senador;1;2610301;#comparecimento;;;3613;
+senador;1;2610400;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2610400;_26500;Marco Antonio de Oliveira Maciel;PDS;3912;S
+senador;1;2610400;_26600;Cid Feijo Sampaio;PMDB;130;
+senador;1;2610400;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2610400;#brancos;;;1745;
+senador;1;2610400;#nulos;;;69;
+senador;1;2610400;#comparecimento;;;5856;
+senador;1;2610509;_13900;Helio Jose Nunes da Silva;PTB;2;
+senador;1;2610509;_26500;Marco Antonio de Oliveira Maciel;PDS;3038;S
+senador;1;2610509;_26600;Cid Feijo Sampaio;PMDB;3467;
+senador;1;2610509;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2610509;#brancos;;;301;
+senador;1;2610509;#nulos;;;146;
+senador;1;2610509;#comparecimento;;;6954;
+senador;1;2610608;_13900;Helio Jose Nunes da Silva;PTB;134;
+senador;1;2610608;_26500;Marco Antonio de Oliveira Maciel;PDS;3814;S
+senador;1;2610608;_26600;Cid Feijo Sampaio;PMDB;4656;
+senador;1;2610608;_26700;Bruno Costa de Albuquerque Maranhão;PT;4;
+senador;1;2610608;#brancos;;;796;
+senador;1;2610608;#nulos;;;522;
+senador;1;2610608;#comparecimento;;;9926;
+senador;1;2610707;_13900;Helio Jose Nunes da Silva;PTB;15;
+senador;1;2610707;_26500;Marco Antonio de Oliveira Maciel;PDS;10919;S
+senador;1;2610707;_26600;Cid Feijo Sampaio;PMDB;14885;
+senador;1;2610707;_26700;Bruno Costa de Albuquerque Maranhão;PT;15;
+senador;1;2610707;#brancos;;;1910;
+senador;1;2610707;#nulos;;;981;
+senador;1;2610707;#comparecimento;;;28725;
+senador;1;2610806;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2610806;_26500;Marco Antonio de Oliveira Maciel;PDS;5074;S
+senador;1;2610806;_26600;Cid Feijo Sampaio;PMDB;156;
+senador;1;2610806;_26700;Bruno Costa de Albuquerque Maranhão;PT;10;
+senador;1;2610806;#brancos;;;1191;
+senador;1;2610806;#nulos;;;182;
+senador;1;2610806;#comparecimento;;;6613;
+senador;1;2610905;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2610905;_26500;Marco Antonio de Oliveira Maciel;PDS;11783;S
+senador;1;2610905;_26600;Cid Feijo Sampaio;PMDB;3823;
+senador;1;2610905;_26700;Bruno Costa de Albuquerque Maranhão;PT;2;
+senador;1;2610905;#brancos;;;1394;
+senador;1;2610905;#nulos;;;554;
+senador;1;2610905;#comparecimento;;;17556;
+senador;1;2611002;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2611002;_26500;Marco Antonio de Oliveira Maciel;PDS;5650;S
+senador;1;2611002;_26600;Cid Feijo Sampaio;PMDB;799;
+senador;1;2611002;_26700;Bruno Costa de Albuquerque Maranhão;PT;611;
+senador;1;2611002;#brancos;;;1419;
+senador;1;2611002;#nulos;;;878;
+senador;1;2611002;#comparecimento;;;9357;
+senador;1;2611101;_13900;Helio Jose Nunes da Silva;PTB;2;
+senador;1;2611101;_26500;Marco Antonio de Oliveira Maciel;PDS;19374;S
+senador;1;2611101;_26600;Cid Feijo Sampaio;PMDB;10842;
+senador;1;2611101;_26700;Bruno Costa de Albuquerque Maranhão;PT;6;
+senador;1;2611101;#brancos;;;1710;
+senador;1;2611101;#nulos;;;850;
+senador;1;2611101;#comparecimento;;;32784;
+senador;1;2611200;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2611200;_26500;Marco Antonio de Oliveira Maciel;PDS;2950;S
+senador;1;2611200;_26600;Cid Feijo Sampaio;PMDB;235;
+senador;1;2611200;_26700;Bruno Costa de Albuquerque Maranhão;PT;1;
+senador;1;2611200;#brancos;;;238;
+senador;1;2611200;#nulos;;;46;
+senador;1;2611200;#comparecimento;;;3470;
+senador;1;2611309;_13900;Helio Jose Nunes da Silva;PTB;3;
+senador;1;2611309;_26500;Marco Antonio de Oliveira Maciel;PDS;4753;S
+senador;1;2611309;_26600;Cid Feijo Sampaio;PMDB;1139;
+senador;1;2611309;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2611309;#brancos;;;1190;
+senador;1;2611309;#nulos;;;226;
+senador;1;2611309;#comparecimento;;;7311;
+senador;1;2611408;_13900;Helio Jose Nunes da Silva;PTB;36;
+senador;1;2611408;_26500;Marco Antonio de Oliveira Maciel;PDS;1833;S
+senador;1;2611408;_26600;Cid Feijo Sampaio;PMDB;1384;
+senador;1;2611408;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2611408;#brancos;;;288;
+senador;1;2611408;#nulos;;;131;
+senador;1;2611408;#comparecimento;;;3672;
+senador;1;2611507;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2611507;_26500;Marco Antonio de Oliveira Maciel;PDS;2984;S
+senador;1;2611507;_26600;Cid Feijo Sampaio;PMDB;743;
+senador;1;2611507;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2611507;#brancos;;;741;
+senador;1;2611507;#nulos;;;210;
+senador;1;2611507;#comparecimento;;;4678;
+senador;1;2611606;_13900;Helio Jose Nunes da Silva;PTB;1348;
+senador;1;2611606;_26500;Marco Antonio de Oliveira Maciel;PDS;131379;S
+senador;1;2611606;_26600;Cid Feijo Sampaio;PMDB;260839;
+senador;1;2611606;_26700;Bruno Costa de Albuquerque Maranhão;PT;1783;
+senador;1;2611606;#brancos;;;20603;
+senador;1;2611606;#nulos;;;14340;
+senador;1;2611606;#comparecimento;;;430292;
+senador;1;2611705;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2611705;_26500;Marco Antonio de Oliveira Maciel;PDS;4182;S
+senador;1;2611705;_26600;Cid Feijo Sampaio;PMDB;501;
+senador;1;2611705;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2611705;#brancos;;;430;
+senador;1;2611705;#nulos;;;97;
+senador;1;2611705;#comparecimento;;;5210;
+senador;1;2611804;_13900;Helio Jose Nunes da Silva;PTB;32;
+senador;1;2611804;_26500;Marco Antonio de Oliveira Maciel;PDS;3577;S
+senador;1;2611804;_26600;Cid Feijo Sampaio;PMDB;4869;
+senador;1;2611804;_26700;Bruno Costa de Albuquerque Maranhão;PT;20;
+senador;1;2611804;#brancos;;;655;
+senador;1;2611804;#nulos;;;489;
+senador;1;2611804;#comparecimento;;;9642;
+senador;1;2611903;_13900;Helio Jose Nunes da Silva;PTB;4;
+senador;1;2611903;_26500;Marco Antonio de Oliveira Maciel;PDS;3996;S
+senador;1;2611903;_26600;Cid Feijo Sampaio;PMDB;3029;
+senador;1;2611903;_26700;Bruno Costa de Albuquerque Maranhão;PT;1;
+senador;1;2611903;#brancos;;;1202;
+senador;1;2611903;#nulos;;;147;
+senador;1;2611903;#comparecimento;;;8379;
+senador;1;2612000;_13900;Helio Jose Nunes da Silva;PTB;2;
+senador;1;2612000;_26500;Marco Antonio de Oliveira Maciel;PDS;1396;S
+senador;1;2612000;_26600;Cid Feijo Sampaio;PMDB;2520;
+senador;1;2612000;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2612000;#brancos;;;382;
+senador;1;2612000;#nulos;;;160;
+senador;1;2612000;#comparecimento;;;4460;
+senador;1;2612109;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2612109;_26500;Marco Antonio de Oliveira Maciel;PDS;1368;S
+senador;1;2612109;_26600;Cid Feijo Sampaio;PMDB;85;
+senador;1;2612109;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2612109;#brancos;;;399;
+senador;1;2612109;#nulos;;;22;
+senador;1;2612109;#comparecimento;;;1874;
+senador;1;2612208;_13900;Helio Jose Nunes da Silva;PTB;1;
+senador;1;2612208;_26500;Marco Antonio de Oliveira Maciel;PDS;7970;S
+senador;1;2612208;_26600;Cid Feijo Sampaio;PMDB;1844;
+senador;1;2612208;_26700;Bruno Costa de Albuquerque Maranhão;PT;1;
+senador;1;2612208;#brancos;;;2982;
+senador;1;2612208;#nulos;;;289;
+senador;1;2612208;#comparecimento;;;13087;
+senador;1;2612307;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2612307;_26500;Marco Antonio de Oliveira Maciel;PDS;3234;S
+senador;1;2612307;_26600;Cid Feijo Sampaio;PMDB;57;
+senador;1;2612307;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2612307;#brancos;;;576;
+senador;1;2612307;#nulos;;;85;
+senador;1;2612307;#comparecimento;;;3952;
+senador;1;2612406;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2612406;_26500;Marco Antonio de Oliveira Maciel;PDS;4529;S
+senador;1;2612406;_26600;Cid Feijo Sampaio;PMDB;146;
+senador;1;2612406;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2612406;#brancos;;;625;
+senador;1;2612406;#nulos;;;146;
+senador;1;2612406;#comparecimento;;;5446;
+senador;1;2612505;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2612505;_26500;Marco Antonio de Oliveira Maciel;PDS;7920;S
+senador;1;2612505;_26600;Cid Feijo Sampaio;PMDB;335;
+senador;1;2612505;_26700;Bruno Costa de Albuquerque Maranhão;PT;1;
+senador;1;2612505;#brancos;;;989;
+senador;1;2612505;#nulos;;;595;
+senador;1;2612505;#comparecimento;;;9840;
+senador;1;2612604;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2612604;_26500;Marco Antonio de Oliveira Maciel;PDS;3889;S
+senador;1;2612604;_26600;Cid Feijo Sampaio;PMDB;2638;
+senador;1;2612604;_26700;Bruno Costa de Albuquerque Maranhão;PT;5;
+senador;1;2612604;#brancos;;;506;
+senador;1;2612604;#nulos;;;294;
+senador;1;2612604;#comparecimento;;;7332;
+senador;1;2612703;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2612703;_26500;Marco Antonio de Oliveira Maciel;PDS;2027;S
+senador;1;2612703;_26600;Cid Feijo Sampaio;PMDB;265;
+senador;1;2612703;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2612703;#brancos;;;802;
+senador;1;2612703;#nulos;;;211;
+senador;1;2612703;#comparecimento;;;3305;
+senador;1;2612802;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2612802;_26500;Marco Antonio de Oliveira Maciel;PDS;2682;S
+senador;1;2612802;_26600;Cid Feijo Sampaio;PMDB;29;
+senador;1;2612802;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2612802;#brancos;;;336;
+senador;1;2612802;#nulos;;;163;
+senador;1;2612802;#comparecimento;;;3210;
+senador;1;2612901;_13900;Helio Jose Nunes da Silva;PTB;5;
+senador;1;2612901;_26500;Marco Antonio de Oliveira Maciel;PDS;615;S
+senador;1;2612901;_26600;Cid Feijo Sampaio;PMDB;1377;
+senador;1;2612901;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2612901;#brancos;;;144;
+senador;1;2612901;#nulos;;;89;
+senador;1;2612901;#comparecimento;;;2230;
+senador;1;2613008;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2613008;_26500;Marco Antonio de Oliveira Maciel;PDS;4802;S
+senador;1;2613008;_26600;Cid Feijo Sampaio;PMDB;3228;
+senador;1;2613008;_26700;Bruno Costa de Albuquerque Maranhão;PT;2;
+senador;1;2613008;#brancos;;;465;
+senador;1;2613008;#nulos;;;248;
+senador;1;2613008;#comparecimento;;;8745;
+senador;1;2613107;_13900;Helio Jose Nunes da Silva;PTB;6;
+senador;1;2613107;_26500;Marco Antonio de Oliveira Maciel;PDS;4187;S
+senador;1;2613107;_26600;Cid Feijo Sampaio;PMDB;4163;
+senador;1;2613107;_26700;Bruno Costa de Albuquerque Maranhão;PT;5;
+senador;1;2613107;#brancos;;;712;
+senador;1;2613107;#nulos;;;185;
+senador;1;2613107;#comparecimento;;;9258;
+senador;1;2613206;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2613206;_26500;Marco Antonio de Oliveira Maciel;PDS;3552;S
+senador;1;2613206;_26600;Cid Feijo Sampaio;PMDB;149;
+senador;1;2613206;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2613206;#brancos;;;763;
+senador;1;2613206;#nulos;;;158;
+senador;1;2613206;#comparecimento;;;4622;
+senador;1;2613305;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2613305;_26500;Marco Antonio de Oliveira Maciel;PDS;3140;S
+senador;1;2613305;_26600;Cid Feijo Sampaio;PMDB;1278;
+senador;1;2613305;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2613305;#brancos;;;328;
+senador;1;2613305;#nulos;;;233;
+senador;1;2613305;#comparecimento;;;4979;
+senador;1;2613404;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2613404;_26500;Marco Antonio de Oliveira Maciel;PDS;692;S
+senador;1;2613404;_26600;Cid Feijo Sampaio;PMDB;1085;
+senador;1;2613404;_26700;Bruno Costa de Albuquerque Maranhão;PT;1;
+senador;1;2613404;#brancos;;;161;
+senador;1;2613404;#nulos;;;81;
+senador;1;2613404;#comparecimento;;;2020;
+senador;1;2613503;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2613503;_26500;Marco Antonio de Oliveira Maciel;PDS;6302;S
+senador;1;2613503;_26600;Cid Feijo Sampaio;PMDB;196;
+senador;1;2613503;_26700;Bruno Costa de Albuquerque Maranhão;PT;40;
+senador;1;2613503;#brancos;;;954;
+senador;1;2613503;#nulos;;;171;
+senador;1;2613503;#comparecimento;;;7663;
+senador;1;2613602;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2613602;_26500;Marco Antonio de Oliveira Maciel;PDS;8594;S
+senador;1;2613602;_26600;Cid Feijo Sampaio;PMDB;301;
+senador;1;2613602;_26700;Bruno Costa de Albuquerque Maranhão;PT;31;
+senador;1;2613602;#brancos;;;879;
+senador;1;2613602;#nulos;;;334;
+senador;1;2613602;#comparecimento;;;10139;
+senador;1;2613701;_13900;Helio Jose Nunes da Silva;PTB;47;
+senador;1;2613701;_26500;Marco Antonio de Oliveira Maciel;PDS;6004;S
+senador;1;2613701;_26600;Cid Feijo Sampaio;PMDB;8038;
+senador;1;2613701;_26700;Bruno Costa de Albuquerque Maranhão;PT;32;
+senador;1;2613701;#brancos;;;1071;
+senador;1;2613701;#nulos;;;628;
+senador;1;2613701;#comparecimento;;;15820;
+senador;1;2613800;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2613800;_26500;Marco Antonio de Oliveira Maciel;PDS;1692;S
+senador;1;2613800;_26600;Cid Feijo Sampaio;PMDB;1261;
+senador;1;2613800;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2613800;#brancos;;;219;
+senador;1;2613800;#nulos;;;108;
+senador;1;2613800;#comparecimento;;;3280;
+senador;1;2613909;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2613909;_26500;Marco Antonio de Oliveira Maciel;PDS;14460;S
+senador;1;2613909;_26600;Cid Feijo Sampaio;PMDB;912;
+senador;1;2613909;_26700;Bruno Costa de Albuquerque Maranhão;PT;127;
+senador;1;2613909;#brancos;;;4322;
+senador;1;2613909;#nulos;;;366;
+senador;1;2613909;#comparecimento;;;20187;
+senador;1;2614006;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2614006;_26500;Marco Antonio de Oliveira Maciel;PDS;4579;S
+senador;1;2614006;_26600;Cid Feijo Sampaio;PMDB;425;
+senador;1;2614006;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2614006;#brancos;;;510;
+senador;1;2614006;#nulos;;;225;
+senador;1;2614006;#comparecimento;;;5739;
+senador;1;2614105;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2614105;_26500;Marco Antonio de Oliveira Maciel;PDS;8132;S
+senador;1;2614105;_26600;Cid Feijo Sampaio;PMDB;797;
+senador;1;2614105;_26700;Bruno Costa de Albuquerque Maranhão;PT;2;
+senador;1;2614105;#brancos;;;1552;
+senador;1;2614105;#nulos;;;259;
+senador;1;2614105;#comparecimento;;;10742;
+senador;1;2614204;_13900;Helio Jose Nunes da Silva;PTB;11;
+senador;1;2614204;_26500;Marco Antonio de Oliveira Maciel;PDS;3309;S
+senador;1;2614204;_26600;Cid Feijo Sampaio;PMDB;4196;
+senador;1;2614204;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2614204;#brancos;;;503;
+senador;1;2614204;#nulos;;;523;
+senador;1;2614204;#comparecimento;;;8542;
+senador;1;2614303;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2614303;_26500;Marco Antonio de Oliveira Maciel;PDS;2892;S
+senador;1;2614303;_26600;Cid Feijo Sampaio;PMDB;189;
+senador;1;2614303;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2614303;#brancos;;;304;
+senador;1;2614303;#nulos;;;331;
+senador;1;2614303;#comparecimento;;;3716;
+senador;1;2614402;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2614402;_26500;Marco Antonio de Oliveira Maciel;PDS;1391;S
+senador;1;2614402;_26600;Cid Feijo Sampaio;PMDB;167;
+senador;1;2614402;_26700;Bruno Costa de Albuquerque Maranhão;PT;1;
+senador;1;2614402;#brancos;;;347;
+senador;1;2614402;#nulos;;;48;
+senador;1;2614402;#comparecimento;;;1954;
+senador;1;2614501;_13900;Helio Jose Nunes da Silva;PTB;62;
+senador;1;2614501;_26500;Marco Antonio de Oliveira Maciel;PDS;10984;S
+senador;1;2614501;_26600;Cid Feijo Sampaio;PMDB;3586;
+senador;1;2614501;_26700;Bruno Costa de Albuquerque Maranhão;PT;22;
+senador;1;2614501;#brancos;;;3460;
+senador;1;2614501;#nulos;;;501;
+senador;1;2614501;#comparecimento;;;18615;
+senador;1;2614600;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2614600;_26500;Marco Antonio de Oliveira Maciel;PDS;5623;S
+senador;1;2614600;_26600;Cid Feijo Sampaio;PMDB;306;
+senador;1;2614600;_26700;Bruno Costa de Albuquerque Maranhão;PT;2;
+senador;1;2614600;#brancos;;;1022;
+senador;1;2614600;#nulos;;;115;
+senador;1;2614600;#comparecimento;;;7068;
+senador;1;2614709;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2614709;_26500;Marco Antonio de Oliveira Maciel;PDS;2517;S
+senador;1;2614709;_26600;Cid Feijo Sampaio;PMDB;462;
+senador;1;2614709;_26700;Bruno Costa de Albuquerque Maranhão;PT;2;
+senador;1;2614709;#brancos;;;300;
+senador;1;2614709;#nulos;;;41;
+senador;1;2614709;#comparecimento;;;3322;
+senador;1;2614808;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2614808;_26500;Marco Antonio de Oliveira Maciel;PDS;3882;S
+senador;1;2614808;_26600;Cid Feijo Sampaio;PMDB;36;
+senador;1;2614808;_26700;Bruno Costa de Albuquerque Maranhão;PT;9;
+senador;1;2614808;#brancos;;;256;
+senador;1;2614808;#nulos;;;22;
+senador;1;2614808;#comparecimento;;;4205;
+senador;1;2615003;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2615003;_26500;Marco Antonio de Oliveira Maciel;PDS;4166;S
+senador;1;2615003;_26600;Cid Feijo Sampaio;PMDB;699;
+senador;1;2615003;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2615003;#brancos;;;576;
+senador;1;2615003;#nulos;;;251;
+senador;1;2615003;#comparecimento;;;5692;
+senador;1;2615102;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2615102;_26500;Marco Antonio de Oliveira Maciel;PDS;1543;S
+senador;1;2615102;_26600;Cid Feijo Sampaio;PMDB;19;
+senador;1;2615102;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2615102;#brancos;;;170;
+senador;1;2615102;#nulos;;;47;
+senador;1;2615102;#comparecimento;;;1779;
+senador;1;2615201;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2615201;_26500;Marco Antonio de Oliveira Maciel;PDS;2516;S
+senador;1;2615201;_26600;Cid Feijo Sampaio;PMDB;225;
+senador;1;2615201;_26700;Bruno Costa de Albuquerque Maranhão;PT;1;
+senador;1;2615201;#brancos;;;266;
+senador;1;2615201;#nulos;;;51;
+senador;1;2615201;#comparecimento;;;3059;
+senador;1;2615300;_13900;Helio Jose Nunes da Silva;PTB;6;
+senador;1;2615300;_26500;Marco Antonio de Oliveira Maciel;PDS;4576;S
+senador;1;2615300;_26600;Cid Feijo Sampaio;PMDB;8615;
+senador;1;2615300;_26700;Bruno Costa de Albuquerque Maranhão;PT;5;
+senador;1;2615300;#brancos;;;906;
+senador;1;2615300;#nulos;;;405;
+senador;1;2615300;#comparecimento;;;14513;
+senador;1;2615409;_13900;Helio Jose Nunes da Silva;PTB;1;
+senador;1;2615409;_26500;Marco Antonio de Oliveira Maciel;PDS;3221;S
+senador;1;2615409;_26600;Cid Feijo Sampaio;PMDB;114;
+senador;1;2615409;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2615409;#brancos;;;564;
+senador;1;2615409;#nulos;;;125;
+senador;1;2615409;#comparecimento;;;4025;
+senador;1;2615508;_13900;Helio Jose Nunes da Silva;PTB;1;
+senador;1;2615508;_26500;Marco Antonio de Oliveira Maciel;PDS;1284;S
+senador;1;2615508;_26600;Cid Feijo Sampaio;PMDB;2815;
+senador;1;2615508;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2615508;#brancos;;;262;
+senador;1;2615508;#nulos;;;224;
+senador;1;2615508;#comparecimento;;;4586;
+senador;1;2615607;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2615607;_26500;Marco Antonio de Oliveira Maciel;PDS;4748;S
+senador;1;2615607;_26600;Cid Feijo Sampaio;PMDB;148;
+senador;1;2615607;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2615607;#brancos;;;509;
+senador;1;2615607;#nulos;;;110;
+senador;1;2615607;#comparecimento;;;5515;
+senador;1;2615706;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2615706;_26500;Marco Antonio de Oliveira Maciel;PDS;5903;S
+senador;1;2615706;_26600;Cid Feijo Sampaio;PMDB;1029;
+senador;1;2615706;_26700;Bruno Costa de Albuquerque Maranhão;PT;4;
+senador;1;2615706;#brancos;;;1423;
+senador;1;2615706;#nulos;;;315;
+senador;1;2615706;#comparecimento;;;8674;
+senador;1;2615805;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2615805;_26500;Marco Antonio de Oliveira Maciel;PDS;2536;S
+senador;1;2615805;_26600;Cid Feijo Sampaio;PMDB;23;
+senador;1;2615805;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2615805;#brancos;;;344;
+senador;1;2615805;#nulos;;;84;
+senador;1;2615805;#comparecimento;;;2987;
+senador;1;2615904;_13900;Helio Jose Nunes da Silva;PTB;1;
+senador;1;2615904;_26500;Marco Antonio de Oliveira Maciel;PDS;2402;S
+senador;1;2615904;_26600;Cid Feijo Sampaio;PMDB;79;
+senador;1;2615904;_26700;Bruno Costa de Albuquerque Maranhão;PT;0;
+senador;1;2615904;#brancos;;;229;
+senador;1;2615904;#nulos;;;120;
+senador;1;2615904;#comparecimento;;;2831;
+senador;1;2616001;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2616001;_26500;Marco Antonio de Oliveira Maciel;PDS;3190;S
+senador;1;2616001;_26600;Cid Feijo Sampaio;PMDB;132;
+senador;1;2616001;_26700;Bruno Costa de Albuquerque Maranhão;PT;1;
+senador;1;2616001;#brancos;;;344;
+senador;1;2616001;#nulos;;;61;
+senador;1;2616001;#comparecimento;;;3728;
+senador;1;2616100;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2616100;_26500;Marco Antonio de Oliveira Maciel;PDS;1804;S
+senador;1;2616100;_26600;Cid Feijo Sampaio;PMDB;110;
+senador;1;2616100;_26700;Bruno Costa de Albuquerque Maranhão;PT;1;
+senador;1;2616100;#brancos;;;622;
+senador;1;2616100;#nulos;;;114;
+senador;1;2616100;#comparecimento;;;2651;
+senador;1;2616209;_13900;Helio Jose Nunes da Silva;PTB;21;
+senador;1;2616209;_26500;Marco Antonio de Oliveira Maciel;PDS;2536;S
+senador;1;2616209;_26600;Cid Feijo Sampaio;PMDB;1897;
+senador;1;2616209;_26700;Bruno Costa de Albuquerque Maranhão;PT;3;
+senador;1;2616209;#brancos;;;211;
+senador;1;2616209;#nulos;;;170;
+senador;1;2616209;#comparecimento;;;4838;
+senador;1;2616308;_13900;Helio Jose Nunes da Silva;PTB;0;
+senador;1;2616308;_26500;Marco Antonio de Oliveira Maciel;PDS;3746;S
+senador;1;2616308;_26600;Cid Feijo Sampaio;PMDB;2797;
+senador;1;2616308;_26700;Bruno Costa de Albuquerque Maranhão;PT;1;
+senador;1;2616308;#brancos;;;500;
+senador;1;2616308;#nulos;;;297;
+senador;1;2616308;#comparecimento;;;7341;
+senador;1;2616407;_13900;Helio Jose Nunes da Silva;PTB;52;
+senador;1;2616407;_26500;Marco Antonio de Oliveira Maciel;PDS;12720;S
+senador;1;2616407;_26600;Cid Feijo Sampaio;PMDB;12411;
+senador;1;2616407;_26700;Bruno Costa de Albuquerque Maranhão;PT;62;
+senador;1;2616407;#brancos;;;2595;
+senador;1;2616407;#nulos;;;819;
+senador;1;2616407;#comparecimento;;;28659;

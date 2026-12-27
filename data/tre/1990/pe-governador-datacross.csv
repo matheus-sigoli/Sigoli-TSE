@@ -1,0 +1,841 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+governador;1;2600054;_26600;Jarbas de Andrade Vasconcelos;PMDB;9583;
+governador;1;2600054;_26700;Paulo Rubem Santiago Ferreira;PT;1322;
+governador;1;2600054;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;11381;S
+governador;1;2600054;_13900;Jose Batista de Souza;PTB;163;
+governador;1;2600054;_31800;Alexandre Jose Ferreira dos Santos;PSL;60;
+governador;1;2600104;_26600;Jarbas de Andrade Vasconcelos;PMDB;6169;
+governador;1;2600104;_26700;Paulo Rubem Santiago Ferreira;PT;126;
+governador;1;2600104;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;5277;S
+governador;1;2600104;_13900;Jose Batista de Souza;PTB;113;
+governador;1;2600104;_31800;Alexandre Jose Ferreira dos Santos;PSL;70;
+governador;1;2600203;_26600;Jarbas de Andrade Vasconcelos;PMDB;3308;
+governador;1;2600203;_26700;Paulo Rubem Santiago Ferreira;PT;105;
+governador;1;2600203;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;1946;S
+governador;1;2600203;_13900;Jose Batista de Souza;PTB;94;
+governador;1;2600203;_31800;Alexandre Jose Ferreira dos Santos;PSL;70;
+governador;1;2600302;_26600;Jarbas de Andrade Vasconcelos;PMDB;2552;
+governador;1;2600302;_26700;Paulo Rubem Santiago Ferreira;PT;94;
+governador;1;2600302;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;4151;S
+governador;1;2600302;_13900;Jose Batista de Souza;PTB;145;
+governador;1;2600302;_31800;Alexandre Jose Ferreira dos Santos;PSL;72;
+governador;1;2600401;_26600;Jarbas de Andrade Vasconcelos;PMDB;5429;
+governador;1;2600401;_26700;Paulo Rubem Santiago Ferreira;PT;160;
+governador;1;2600401;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;4004;S
+governador;1;2600401;_13900;Jose Batista de Souza;PTB;257;
+governador;1;2600401;_31800;Alexandre Jose Ferreira dos Santos;PSL;86;
+governador;1;2600500;_26600;Jarbas de Andrade Vasconcelos;PMDB;3219;
+governador;1;2600500;_26700;Paulo Rubem Santiago Ferreira;PT;201;
+governador;1;2600500;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;6308;S
+governador;1;2600500;_13900;Jose Batista de Souza;PTB;218;
+governador;1;2600500;_31800;Alexandre Jose Ferreira dos Santos;PSL;136;
+governador;1;2600609;_26600;Jarbas de Andrade Vasconcelos;PMDB;973;
+governador;1;2600609;_26700;Paulo Rubem Santiago Ferreira;PT;48;
+governador;1;2600609;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;3735;S
+governador;1;2600609;_13900;Jose Batista de Souza;PTB;80;
+governador;1;2600609;_31800;Alexandre Jose Ferreira dos Santos;PSL;21;
+governador;1;2600708;_26600;Jarbas de Andrade Vasconcelos;PMDB;9466;
+governador;1;2600708;_26700;Paulo Rubem Santiago Ferreira;PT;179;
+governador;1;2600708;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;3640;S
+governador;1;2600708;_13900;Jose Batista de Souza;PTB;105;
+governador;1;2600708;_31800;Alexandre Jose Ferreira dos Santos;PSL;86;
+governador;1;2600807;_26600;Jarbas de Andrade Vasconcelos;PMDB;1270;
+governador;1;2600807;_26700;Paulo Rubem Santiago Ferreira;PT;103;
+governador;1;2600807;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;6018;S
+governador;1;2600807;_13900;Jose Batista de Souza;PTB;174;
+governador;1;2600807;_31800;Alexandre Jose Ferreira dos Santos;PSL;74;
+governador;1;2600906;_26600;Jarbas de Andrade Vasconcelos;PMDB;2607;
+governador;1;2600906;_26700;Paulo Rubem Santiago Ferreira;PT;69;
+governador;1;2600906;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;2472;S
+governador;1;2600906;_13900;Jose Batista de Souza;PTB;98;
+governador;1;2600906;_31800;Alexandre Jose Ferreira dos Santos;PSL;29;
+governador;1;2601003;_26600;Jarbas de Andrade Vasconcelos;PMDB;2059;
+governador;1;2601003;_26700;Paulo Rubem Santiago Ferreira;PT;56;
+governador;1;2601003;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;1295;S
+governador;1;2601003;_13900;Jose Batista de Souza;PTB;32;
+governador;1;2601003;_31800;Alexandre Jose Ferreira dos Santos;PSL;34;
+governador;1;2601102;_26600;Jarbas de Andrade Vasconcelos;PMDB;3793;
+governador;1;2601102;_26700;Paulo Rubem Santiago Ferreira;PT;532;
+governador;1;2601102;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;12051;S
+governador;1;2601102;_13900;Jose Batista de Souza;PTB;563;
+governador;1;2601102;_31800;Alexandre Jose Ferreira dos Santos;PSL;140;
+governador;1;2601201;_26600;Jarbas de Andrade Vasconcelos;PMDB;6659;
+governador;1;2601201;_26700;Paulo Rubem Santiago Ferreira;PT;500;
+governador;1;2601201;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;11421;S
+governador;1;2601201;_13900;Jose Batista de Souza;PTB;196;
+governador;1;2601201;_31800;Alexandre Jose Ferreira dos Santos;PSL;76;
+governador;1;2601300;_26600;Jarbas de Andrade Vasconcelos;PMDB;2203;
+governador;1;2601300;_26700;Paulo Rubem Santiago Ferreira;PT;35;
+governador;1;2601300;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;1595;S
+governador;1;2601300;_13900;Jose Batista de Souza;PTB;43;
+governador;1;2601300;_31800;Alexandre Jose Ferreira dos Santos;PSL;50;
+governador;1;2601409;_26600;Jarbas de Andrade Vasconcelos;PMDB;5848;
+governador;1;2601409;_26700;Paulo Rubem Santiago Ferreira;PT;219;
+governador;1;2601409;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;5991;S
+governador;1;2601409;_13900;Jose Batista de Souza;PTB;105;
+governador;1;2601409;_31800;Alexandre Jose Ferreira dos Santos;PSL;58;
+governador;1;2601508;_26600;Jarbas de Andrade Vasconcelos;PMDB;1695;
+governador;1;2601508;_26700;Paulo Rubem Santiago Ferreira;PT;60;
+governador;1;2601508;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;2366;S
+governador;1;2601508;_13900;Jose Batista de Souza;PTB;69;
+governador;1;2601508;_31800;Alexandre Jose Ferreira dos Santos;PSL;44;
+governador;1;2601607;_26600;Jarbas de Andrade Vasconcelos;PMDB;2302;
+governador;1;2601607;_26700;Paulo Rubem Santiago Ferreira;PT;156;
+governador;1;2601607;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;5216;S
+governador;1;2601607;_13900;Jose Batista de Souza;PTB;128;
+governador;1;2601607;_31800;Alexandre Jose Ferreira dos Santos;PSL;38;
+governador;1;2601706;_26600;Jarbas de Andrade Vasconcelos;PMDB;7173;
+governador;1;2601706;_26700;Paulo Rubem Santiago Ferreira;PT;387;
+governador;1;2601706;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;10908;S
+governador;1;2601706;_13900;Jose Batista de Souza;PTB;430;
+governador;1;2601706;_31800;Alexandre Jose Ferreira dos Santos;PSL;169;
+governador;1;2601805;_26600;Jarbas de Andrade Vasconcelos;PMDB;768;
+governador;1;2601805;_26700;Paulo Rubem Santiago Ferreira;PT;57;
+governador;1;2601805;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;2598;S
+governador;1;2601805;_13900;Jose Batista de Souza;PTB;115;
+governador;1;2601805;_31800;Alexandre Jose Ferreira dos Santos;PSL;32;
+governador;1;2601904;_26600;Jarbas de Andrade Vasconcelos;PMDB;4555;
+governador;1;2601904;_26700;Paulo Rubem Santiago Ferreira;PT;239;
+governador;1;2601904;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;9509;S
+governador;1;2601904;_13900;Jose Batista de Souza;PTB;294;
+governador;1;2601904;_31800;Alexandre Jose Ferreira dos Santos;PSL;104;
+governador;1;2602001;_26600;Jarbas de Andrade Vasconcelos;PMDB;2866;
+governador;1;2602001;_26700;Paulo Rubem Santiago Ferreira;PT;126;
+governador;1;2602001;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;6991;S
+governador;1;2602001;_13900;Jose Batista de Souza;PTB;159;
+governador;1;2602001;_31800;Alexandre Jose Ferreira dos Santos;PSL;83;
+governador;1;2602100;_26600;Jarbas de Andrade Vasconcelos;PMDB;3491;
+governador;1;2602100;_26700;Paulo Rubem Santiago Ferreira;PT;181;
+governador;1;2602100;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;6169;S
+governador;1;2602100;_13900;Jose Batista de Souza;PTB;299;
+governador;1;2602100;_31800;Alexandre Jose Ferreira dos Santos;PSL;95;
+governador;1;2602209;_26600;Jarbas de Andrade Vasconcelos;PMDB;4538;
+governador;1;2602209;_26700;Paulo Rubem Santiago Ferreira;PT;136;
+governador;1;2602209;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;6376;S
+governador;1;2602209;_13900;Jose Batista de Souza;PTB;167;
+governador;1;2602209;_31800;Alexandre Jose Ferreira dos Santos;PSL;98;
+governador;1;2602308;_26600;Jarbas de Andrade Vasconcelos;PMDB;4887;
+governador;1;2602308;_26700;Paulo Rubem Santiago Ferreira;PT;237;
+governador;1;2602308;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;3821;S
+governador;1;2602308;_13900;Jose Batista de Souza;PTB;192;
+governador;1;2602308;_31800;Alexandre Jose Ferreira dos Santos;PSL;55;
+governador;1;2602407;_26600;Jarbas de Andrade Vasconcelos;PMDB;1851;
+governador;1;2602407;_26700;Paulo Rubem Santiago Ferreira;PT;51;
+governador;1;2602407;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;1709;S
+governador;1;2602407;_13900;Jose Batista de Souza;PTB;84;
+governador;1;2602407;_31800;Alexandre Jose Ferreira dos Santos;PSL;37;
+governador;1;2602506;_26600;Jarbas de Andrade Vasconcelos;PMDB;1206;
+governador;1;2602506;_26700;Paulo Rubem Santiago Ferreira;PT;31;
+governador;1;2602506;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;1940;S
+governador;1;2602506;_13900;Jose Batista de Souza;PTB;51;
+governador;1;2602506;_31800;Alexandre Jose Ferreira dos Santos;PSL;21;
+governador;1;2602605;_26600;Jarbas de Andrade Vasconcelos;PMDB;2271;
+governador;1;2602605;_26700;Paulo Rubem Santiago Ferreira;PT;153;
+governador;1;2602605;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;6497;S
+governador;1;2602605;_13900;Jose Batista de Souza;PTB;159;
+governador;1;2602605;_31800;Alexandre Jose Ferreira dos Santos;PSL;66;
+governador;1;2602704;_26600;Jarbas de Andrade Vasconcelos;PMDB;3026;
+governador;1;2602704;_26700;Paulo Rubem Santiago Ferreira;PT;38;
+governador;1;2602704;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;1299;S
+governador;1;2602704;_13900;Jose Batista de Souza;PTB;37;
+governador;1;2602704;_31800;Alexandre Jose Ferreira dos Santos;PSL;21;
+governador;1;2602803;_26600;Jarbas de Andrade Vasconcelos;PMDB;2929;
+governador;1;2602803;_26700;Paulo Rubem Santiago Ferreira;PT;165;
+governador;1;2602803;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;7080;S
+governador;1;2602803;_13900;Jose Batista de Souza;PTB;276;
+governador;1;2602803;_31800;Alexandre Jose Ferreira dos Santos;PSL;161;
+governador;1;2602902;_26600;Jarbas de Andrade Vasconcelos;PMDB;16967;
+governador;1;2602902;_26700;Paulo Rubem Santiago Ferreira;PT;1493;
+governador;1;2602902;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;17849;S
+governador;1;2602902;_13900;Jose Batista de Souza;PTB;455;
+governador;1;2602902;_31800;Alexandre Jose Ferreira dos Santos;PSL;145;
+governador;1;2603009;_26600;Jarbas de Andrade Vasconcelos;PMDB;1839;
+governador;1;2603009;_26700;Paulo Rubem Santiago Ferreira;PT;233;
+governador;1;2603009;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;4922;S
+governador;1;2603009;_13900;Jose Batista de Souza;PTB;185;
+governador;1;2603009;_31800;Alexandre Jose Ferreira dos Santos;PSL;53;
+governador;1;2603108;_26600;Jarbas de Andrade Vasconcelos;PMDB;2667;
+governador;1;2603108;_26700;Paulo Rubem Santiago Ferreira;PT;108;
+governador;1;2603108;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;3281;S
+governador;1;2603108;_13900;Jose Batista de Souza;PTB;85;
+governador;1;2603108;_31800;Alexandre Jose Ferreira dos Santos;PSL;44;
+governador;1;2603207;_26600;Jarbas de Andrade Vasconcelos;PMDB;2621;
+governador;1;2603207;_26700;Paulo Rubem Santiago Ferreira;PT;87;
+governador;1;2603207;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;2947;S
+governador;1;2603207;_13900;Jose Batista de Souza;PTB;114;
+governador;1;2603207;_31800;Alexandre Jose Ferreira dos Santos;PSL;60;
+governador;1;2603306;_26600;Jarbas de Andrade Vasconcelos;PMDB;995;
+governador;1;2603306;_26700;Paulo Rubem Santiago Ferreira;PT;34;
+governador;1;2603306;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;1972;S
+governador;1;2603306;_13900;Jose Batista de Souza;PTB;51;
+governador;1;2603306;_31800;Alexandre Jose Ferreira dos Santos;PSL;17;
+governador;1;2603405;_26600;Jarbas de Andrade Vasconcelos;PMDB;725;
+governador;1;2603405;_26700;Paulo Rubem Santiago Ferreira;PT;49;
+governador;1;2603405;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;2120;S
+governador;1;2603405;_13900;Jose Batista de Souza;PTB;72;
+governador;1;2603405;_31800;Alexandre Jose Ferreira dos Santos;PSL;23;
+governador;1;2603454;_26600;Jarbas de Andrade Vasconcelos;PMDB;17412;
+governador;1;2603454;_26700;Paulo Rubem Santiago Ferreira;PT;1247;
+governador;1;2603454;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;14100;S
+governador;1;2603454;_13900;Jose Batista de Souza;PTB;193;
+governador;1;2603454;_31800;Alexandre Jose Ferreira dos Santos;PSL;79;
+governador;1;2603504;_26600;Jarbas de Andrade Vasconcelos;PMDB;1385;
+governador;1;2603504;_26700;Paulo Rubem Santiago Ferreira;PT;73;
+governador;1;2603504;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;3376;S
+governador;1;2603504;_13900;Jose Batista de Souza;PTB;129;
+governador;1;2603504;_31800;Alexandre Jose Ferreira dos Santos;PSL;55;
+governador;1;2603603;_26600;Jarbas de Andrade Vasconcelos;PMDB;1876;
+governador;1;2603603;_26700;Paulo Rubem Santiago Ferreira;PT;45;
+governador;1;2603603;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;1510;S
+governador;1;2603603;_13900;Jose Batista de Souza;PTB;36;
+governador;1;2603603;_31800;Alexandre Jose Ferreira dos Santos;PSL;18;
+governador;1;2603702;_26600;Jarbas de Andrade Vasconcelos;PMDB;4515;
+governador;1;2603702;_26700;Paulo Rubem Santiago Ferreira;PT;100;
+governador;1;2603702;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;3563;S
+governador;1;2603702;_13900;Jose Batista de Souza;PTB;92;
+governador;1;2603702;_31800;Alexandre Jose Ferreira dos Santos;PSL;72;
+governador;1;2603801;_26600;Jarbas de Andrade Vasconcelos;PMDB;4483;
+governador;1;2603801;_26700;Paulo Rubem Santiago Ferreira;PT;92;
+governador;1;2603801;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;2694;S
+governador;1;2603801;_13900;Jose Batista de Souza;PTB;64;
+governador;1;2603801;_31800;Alexandre Jose Ferreira dos Santos;PSL;51;
+governador;1;2603900;_26600;Jarbas de Andrade Vasconcelos;PMDB;3012;
+governador;1;2603900;_26700;Paulo Rubem Santiago Ferreira;PT;91;
+governador;1;2603900;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;5437;S
+governador;1;2603900;_13900;Jose Batista de Souza;PTB;190;
+governador;1;2603900;_31800;Alexandre Jose Ferreira dos Santos;PSL;75;
+governador;1;2604007;_26600;Jarbas de Andrade Vasconcelos;PMDB;11611;
+governador;1;2604007;_26700;Paulo Rubem Santiago Ferreira;PT;363;
+governador;1;2604007;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;10124;S
+governador;1;2604007;_13900;Jose Batista de Souza;PTB;184;
+governador;1;2604007;_31800;Alexandre Jose Ferreira dos Santos;PSL;98;
+governador;1;2604106;_26600;Jarbas de Andrade Vasconcelos;PMDB;35596;
+governador;1;2604106;_26700;Paulo Rubem Santiago Ferreira;PT;1129;
+governador;1;2604106;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;33144;S
+governador;1;2604106;_13900;Jose Batista de Souza;PTB;708;
+governador;1;2604106;_31800;Alexandre Jose Ferreira dos Santos;PSL;290;
+governador;1;2604205;_26600;Jarbas de Andrade Vasconcelos;PMDB;5436;
+governador;1;2604205;_26700;Paulo Rubem Santiago Ferreira;PT;246;
+governador;1;2604205;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;3964;S
+governador;1;2604205;_13900;Jose Batista de Souza;PTB;78;
+governador;1;2604205;_31800;Alexandre Jose Ferreira dos Santos;PSL;60;
+governador;1;2604304;_26600;Jarbas de Andrade Vasconcelos;PMDB;1279;
+governador;1;2604304;_26700;Paulo Rubem Santiago Ferreira;PT;52;
+governador;1;2604304;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;2430;S
+governador;1;2604304;_13900;Jose Batista de Souza;PTB;68;
+governador;1;2604304;_31800;Alexandre Jose Ferreira dos Santos;PSL;33;
+governador;1;2604403;_26600;Jarbas de Andrade Vasconcelos;PMDB;2945;
+governador;1;2604403;_26700;Paulo Rubem Santiago Ferreira;PT;69;
+governador;1;2604403;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;1459;S
+governador;1;2604403;_13900;Jose Batista de Souza;PTB;24;
+governador;1;2604403;_31800;Alexandre Jose Ferreira dos Santos;PSL;27;
+governador;1;2604502;_26600;Jarbas de Andrade Vasconcelos;PMDB;3546;
+governador;1;2604502;_26700;Paulo Rubem Santiago Ferreira;PT;79;
+governador;1;2604502;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;3883;S
+governador;1;2604502;_13900;Jose Batista de Souza;PTB;92;
+governador;1;2604502;_31800;Alexandre Jose Ferreira dos Santos;PSL;43;
+governador;1;2604601;_26600;Jarbas de Andrade Vasconcelos;PMDB;5175;
+governador;1;2604601;_26700;Paulo Rubem Santiago Ferreira;PT;80;
+governador;1;2604601;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;2356;S
+governador;1;2604601;_13900;Jose Batista de Souza;PTB;62;
+governador;1;2604601;_31800;Alexandre Jose Ferreira dos Santos;PSL;50;
+governador;1;2604700;_26600;Jarbas de Andrade Vasconcelos;PMDB;2215;
+governador;1;2604700;_26700;Paulo Rubem Santiago Ferreira;PT;97;
+governador;1;2604700;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;2760;S
+governador;1;2604700;_13900;Jose Batista de Souza;PTB;93;
+governador;1;2604700;_31800;Alexandre Jose Ferreira dos Santos;PSL;38;
+governador;1;2604809;_26600;Jarbas de Andrade Vasconcelos;PMDB;3193;
+governador;1;2604809;_26700;Paulo Rubem Santiago Ferreira;PT;87;
+governador;1;2604809;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;1184;S
+governador;1;2604809;_13900;Jose Batista de Souza;PTB;101;
+governador;1;2604809;_31800;Alexandre Jose Ferreira dos Santos;PSL;43;
+governador;1;2604908;_26600;Jarbas de Andrade Vasconcelos;PMDB;2488;
+governador;1;2604908;_26700;Paulo Rubem Santiago Ferreira;PT;84;
+governador;1;2604908;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;3656;S
+governador;1;2604908;_13900;Jose Batista de Souza;PTB;105;
+governador;1;2604908;_31800;Alexandre Jose Ferreira dos Santos;PSL;64;
+governador;1;2605004;_26600;Jarbas de Andrade Vasconcelos;PMDB;2479;
+governador;1;2605004;_26700;Paulo Rubem Santiago Ferreira;PT;94;
+governador;1;2605004;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;4871;S
+governador;1;2605004;_13900;Jose Batista de Souza;PTB;136;
+governador;1;2605004;_31800;Alexandre Jose Ferreira dos Santos;PSL;85;
+governador;1;2605103;_26600;Jarbas de Andrade Vasconcelos;PMDB;4190;
+governador;1;2605103;_26700;Paulo Rubem Santiago Ferreira;PT;145;
+governador;1;2605103;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;5351;S
+governador;1;2605103;_13900;Jose Batista de Souza;PTB;118;
+governador;1;2605103;_31800;Alexandre Jose Ferreira dos Santos;PSL;84;
+governador;1;2605202;_26600;Jarbas de Andrade Vasconcelos;PMDB;8404;
+governador;1;2605202;_26700;Paulo Rubem Santiago Ferreira;PT;294;
+governador;1;2605202;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;7209;S
+governador;1;2605202;_13900;Jose Batista de Souza;PTB;152;
+governador;1;2605202;_31800;Alexandre Jose Ferreira dos Santos;PSL;75;
+governador;1;2605301;_26600;Jarbas de Andrade Vasconcelos;PMDB;2017;
+governador;1;2605301;_26700;Paulo Rubem Santiago Ferreira;PT;367;
+governador;1;2605301;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;7583;S
+governador;1;2605301;_13900;Jose Batista de Souza;PTB;271;
+governador;1;2605301;_31800;Alexandre Jose Ferreira dos Santos;PSL;91;
+governador;1;2605400;_26600;Jarbas de Andrade Vasconcelos;PMDB;3671;
+governador;1;2605400;_26700;Paulo Rubem Santiago Ferreira;PT;102;
+governador;1;2605400;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;3276;S
+governador;1;2605400;_13900;Jose Batista de Souza;PTB;53;
+governador;1;2605400;_31800;Alexandre Jose Ferreira dos Santos;PSL;52;
+governador;1;2605459;_26600;Jarbas de Andrade Vasconcelos;PMDB;102;
+governador;1;2605459;_26700;Paulo Rubem Santiago Ferreira;PT;21;
+governador;1;2605459;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;339;S
+governador;1;2605459;_13900;Jose Batista de Souza;PTB;4;
+governador;1;2605459;_31800;Alexandre Jose Ferreira dos Santos;PSL;3;
+governador;1;2605509;_26600;Jarbas de Andrade Vasconcelos;PMDB;1868;
+governador;1;2605509;_26700;Paulo Rubem Santiago Ferreira;PT;41;
+governador;1;2605509;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;1794;S
+governador;1;2605509;_13900;Jose Batista de Souza;PTB;36;
+governador;1;2605509;_31800;Alexandre Jose Ferreira dos Santos;PSL;25;
+governador;1;2605608;_26600;Jarbas de Andrade Vasconcelos;PMDB;2804;
+governador;1;2605608;_26700;Paulo Rubem Santiago Ferreira;PT;140;
+governador;1;2605608;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;4997;S
+governador;1;2605608;_13900;Jose Batista de Souza;PTB;145;
+governador;1;2605608;_31800;Alexandre Jose Ferreira dos Santos;PSL;86;
+governador;1;2605707;_26600;Jarbas de Andrade Vasconcelos;PMDB;5315;
+governador;1;2605707;_26700;Paulo Rubem Santiago Ferreira;PT;255;
+governador;1;2605707;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;6235;S
+governador;1;2605707;_13900;Jose Batista de Souza;PTB;227;
+governador;1;2605707;_31800;Alexandre Jose Ferreira dos Santos;PSL;103;
+governador;1;2605806;_26600;Jarbas de Andrade Vasconcelos;PMDB;1826;
+governador;1;2605806;_26700;Paulo Rubem Santiago Ferreira;PT;74;
+governador;1;2605806;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;3593;S
+governador;1;2605806;_13900;Jose Batista de Souza;PTB;79;
+governador;1;2605806;_31800;Alexandre Jose Ferreira dos Santos;PSL;42;
+governador;1;2605905;_26600;Jarbas de Andrade Vasconcelos;PMDB;3246;
+governador;1;2605905;_26700;Paulo Rubem Santiago Ferreira;PT;115;
+governador;1;2605905;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;2535;S
+governador;1;2605905;_13900;Jose Batista de Souza;PTB;98;
+governador;1;2605905;_31800;Alexandre Jose Ferreira dos Santos;PSL;50;
+governador;1;2606002;_26600;Jarbas de Andrade Vasconcelos;PMDB;12186;
+governador;1;2606002;_26700;Paulo Rubem Santiago Ferreira;PT;519;
+governador;1;2606002;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;16213;S
+governador;1;2606002;_13900;Jose Batista de Souza;PTB;268;
+governador;1;2606002;_31800;Alexandre Jose Ferreira dos Santos;PSL;123;
+governador;1;2606101;_26600;Jarbas de Andrade Vasconcelos;PMDB;4222;
+governador;1;2606101;_26700;Paulo Rubem Santiago Ferreira;PT;115;
+governador;1;2606101;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;4477;S
+governador;1;2606101;_13900;Jose Batista de Souza;PTB;103;
+governador;1;2606101;_31800;Alexandre Jose Ferreira dos Santos;PSL;61;
+governador;1;2606200;_26600;Jarbas de Andrade Vasconcelos;PMDB;8619;
+governador;1;2606200;_26700;Paulo Rubem Santiago Ferreira;PT;298;
+governador;1;2606200;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;9266;S
+governador;1;2606200;_13900;Jose Batista de Souza;PTB;189;
+governador;1;2606200;_31800;Alexandre Jose Ferreira dos Santos;PSL;65;
+governador;1;2606309;_26600;Jarbas de Andrade Vasconcelos;PMDB;1404;
+governador;1;2606309;_26700;Paulo Rubem Santiago Ferreira;PT;64;
+governador;1;2606309;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;1395;S
+governador;1;2606309;_13900;Jose Batista de Souza;PTB;50;
+governador;1;2606309;_31800;Alexandre Jose Ferreira dos Santos;PSL;39;
+governador;1;2606408;_26600;Jarbas de Andrade Vasconcelos;PMDB;7463;
+governador;1;2606408;_26700;Paulo Rubem Santiago Ferreira;PT;255;
+governador;1;2606408;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;10092;S
+governador;1;2606408;_13900;Jose Batista de Souza;PTB;155;
+governador;1;2606408;_31800;Alexandre Jose Ferreira dos Santos;PSL;67;
+governador;1;2606507;_26600;Jarbas de Andrade Vasconcelos;PMDB;778;
+governador;1;2606507;_26700;Paulo Rubem Santiago Ferreira;PT;92;
+governador;1;2606507;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;3751;S
+governador;1;2606507;_13900;Jose Batista de Souza;PTB;93;
+governador;1;2606507;_31800;Alexandre Jose Ferreira dos Santos;PSL;69;
+governador;1;2606606;_26600;Jarbas de Andrade Vasconcelos;PMDB;2700;
+governador;1;2606606;_26700;Paulo Rubem Santiago Ferreira;PT;169;
+governador;1;2606606;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;4387;S
+governador;1;2606606;_13900;Jose Batista de Souza;PTB;140;
+governador;1;2606606;_31800;Alexandre Jose Ferreira dos Santos;PSL;76;
+governador;1;2606705;_26600;Jarbas de Andrade Vasconcelos;PMDB;752;
+governador;1;2606705;_26700;Paulo Rubem Santiago Ferreira;PT;27;
+governador;1;2606705;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;1927;S
+governador;1;2606705;_13900;Jose Batista de Souza;PTB;44;
+governador;1;2606705;_31800;Alexandre Jose Ferreira dos Santos;PSL;34;
+governador;1;2606804;_26600;Jarbas de Andrade Vasconcelos;PMDB;10193;
+governador;1;2606804;_26700;Paulo Rubem Santiago Ferreira;PT;587;
+governador;1;2606804;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;10403;S
+governador;1;2606804;_13900;Jose Batista de Souza;PTB;249;
+governador;1;2606804;_31800;Alexandre Jose Ferreira dos Santos;PSL;113;
+governador;1;2606903;_26600;Jarbas de Andrade Vasconcelos;PMDB;1958;
+governador;1;2606903;_26700;Paulo Rubem Santiago Ferreira;PT;73;
+governador;1;2606903;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;2461;S
+governador;1;2606903;_13900;Jose Batista de Souza;PTB;82;
+governador;1;2606903;_31800;Alexandre Jose Ferreira dos Santos;PSL;52;
+governador;1;2607000;_26600;Jarbas de Andrade Vasconcelos;PMDB;1713;
+governador;1;2607000;_26700;Paulo Rubem Santiago Ferreira;PT;116;
+governador;1;2607000;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;3657;S
+governador;1;2607000;_13900;Jose Batista de Souza;PTB;207;
+governador;1;2607000;_31800;Alexandre Jose Ferreira dos Santos;PSL;85;
+governador;1;2607109;_26600;Jarbas de Andrade Vasconcelos;PMDB;820;
+governador;1;2607109;_26700;Paulo Rubem Santiago Ferreira;PT;30;
+governador;1;2607109;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;1047;S
+governador;1;2607109;_13900;Jose Batista de Souza;PTB;25;
+governador;1;2607109;_31800;Alexandre Jose Ferreira dos Santos;PSL;9;
+governador;1;2607208;_26600;Jarbas de Andrade Vasconcelos;PMDB;5530;
+governador;1;2607208;_26700;Paulo Rubem Santiago Ferreira;PT;205;
+governador;1;2607208;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;4895;S
+governador;1;2607208;_13900;Jose Batista de Souza;PTB;193;
+governador;1;2607208;_31800;Alexandre Jose Ferreira dos Santos;PSL;63;
+governador;1;2607307;_26600;Jarbas de Andrade Vasconcelos;PMDB;2060;
+governador;1;2607307;_26700;Paulo Rubem Santiago Ferreira;PT;204;
+governador;1;2607307;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;4011;S
+governador;1;2607307;_13900;Jose Batista de Souza;PTB;168;
+governador;1;2607307;_31800;Alexandre Jose Ferreira dos Santos;PSL;67;
+governador;1;2607406;_26600;Jarbas de Andrade Vasconcelos;PMDB;237;
+governador;1;2607406;_26700;Paulo Rubem Santiago Ferreira;PT;22;
+governador;1;2607406;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;1286;S
+governador;1;2607406;_13900;Jose Batista de Souza;PTB;32;
+governador;1;2607406;_31800;Alexandre Jose Ferreira dos Santos;PSL;5;
+governador;1;2607505;_26600;Jarbas de Andrade Vasconcelos;PMDB;1686;
+governador;1;2607505;_26700;Paulo Rubem Santiago Ferreira;PT;118;
+governador;1;2607505;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;4519;S
+governador;1;2607505;_13900;Jose Batista de Souza;PTB;175;
+governador;1;2607505;_31800;Alexandre Jose Ferreira dos Santos;PSL;69;
+governador;1;2607604;_26600;Jarbas de Andrade Vasconcelos;PMDB;1142;
+governador;1;2607604;_26700;Paulo Rubem Santiago Ferreira;PT;74;
+governador;1;2607604;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;2823;S
+governador;1;2607604;_13900;Jose Batista de Souza;PTB;42;
+governador;1;2607604;_31800;Alexandre Jose Ferreira dos Santos;PSL;10;
+governador;1;2607653;_26600;Jarbas de Andrade Vasconcelos;PMDB;4199;
+governador;1;2607653;_26700;Paulo Rubem Santiago Ferreira;PT;125;
+governador;1;2607653;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;4070;S
+governador;1;2607653;_13900;Jose Batista de Souza;PTB;130;
+governador;1;2607653;_31800;Alexandre Jose Ferreira dos Santos;PSL;56;
+governador;1;2607703;_26600;Jarbas de Andrade Vasconcelos;PMDB;3577;
+governador;1;2607703;_26700;Paulo Rubem Santiago Ferreira;PT;117;
+governador;1;2607703;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;2490;S
+governador;1;2607703;_13900;Jose Batista de Souza;PTB;60;
+governador;1;2607703;_31800;Alexandre Jose Ferreira dos Santos;PSL;41;
+governador;1;2607752;_26600;Jarbas de Andrade Vasconcelos;PMDB;2411;
+governador;1;2607752;_26700;Paulo Rubem Santiago Ferreira;PT;114;
+governador;1;2607752;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;2211;S
+governador;1;2607752;_13900;Jose Batista de Souza;PTB;59;
+governador;1;2607752;_31800;Alexandre Jose Ferreira dos Santos;PSL;22;
+governador;1;2607802;_26600;Jarbas de Andrade Vasconcelos;PMDB;3911;
+governador;1;2607802;_26700;Paulo Rubem Santiago Ferreira;PT;57;
+governador;1;2607802;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;1346;S
+governador;1;2607802;_13900;Jose Batista de Souza;PTB;29;
+governador;1;2607802;_31800;Alexandre Jose Ferreira dos Santos;PSL;30;
+governador;1;2607901;_26600;Jarbas de Andrade Vasconcelos;PMDB;61075;
+governador;1;2607901;_26700;Paulo Rubem Santiago Ferreira;PT;4053;
+governador;1;2607901;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;60039;S
+governador;1;2607901;_13900;Jose Batista de Souza;PTB;956;
+governador;1;2607901;_31800;Alexandre Jose Ferreira dos Santos;PSL;369;
+governador;1;2608008;_26600;Jarbas de Andrade Vasconcelos;PMDB;2567;
+governador;1;2608008;_26700;Paulo Rubem Santiago Ferreira;PT;96;
+governador;1;2608008;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;2097;S
+governador;1;2608008;_13900;Jose Batista de Souza;PTB;81;
+governador;1;2608008;_31800;Alexandre Jose Ferreira dos Santos;PSL;53;
+governador;1;2608107;_26600;Jarbas de Andrade Vasconcelos;PMDB;4393;
+governador;1;2608107;_26700;Paulo Rubem Santiago Ferreira;PT;130;
+governador;1;2608107;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;4903;S
+governador;1;2608107;_13900;Jose Batista de Souza;PTB;108;
+governador;1;2608107;_31800;Alexandre Jose Ferreira dos Santos;PSL;68;
+governador;1;2608206;_26600;Jarbas de Andrade Vasconcelos;PMDB;3680;
+governador;1;2608206;_26700;Paulo Rubem Santiago Ferreira;PT;105;
+governador;1;2608206;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;1733;S
+governador;1;2608206;_13900;Jose Batista de Souza;PTB;97;
+governador;1;2608206;_31800;Alexandre Jose Ferreira dos Santos;PSL;47;
+governador;1;2608305;_26600;Jarbas de Andrade Vasconcelos;PMDB;2420;
+governador;1;2608305;_26700;Paulo Rubem Santiago Ferreira;PT;104;
+governador;1;2608305;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;3976;S
+governador;1;2608305;_13900;Jose Batista de Souza;PTB;139;
+governador;1;2608305;_31800;Alexandre Jose Ferreira dos Santos;PSL;51;
+governador;1;2608404;_26600;Jarbas de Andrade Vasconcelos;PMDB;483;
+governador;1;2608404;_26700;Paulo Rubem Santiago Ferreira;PT;49;
+governador;1;2608404;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;3592;S
+governador;1;2608404;_13900;Jose Batista de Souza;PTB;115;
+governador;1;2608404;_31800;Alexandre Jose Ferreira dos Santos;PSL;56;
+governador;1;2608503;_26600;Jarbas de Andrade Vasconcelos;PMDB;4522;
+governador;1;2608503;_26700;Paulo Rubem Santiago Ferreira;PT;76;
+governador;1;2608503;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;2597;S
+governador;1;2608503;_13900;Jose Batista de Souza;PTB;74;
+governador;1;2608503;_31800;Alexandre Jose Ferreira dos Santos;PSL;60;
+governador;1;2608602;_26600;Jarbas de Andrade Vasconcelos;PMDB;1781;
+governador;1;2608602;_26700;Paulo Rubem Santiago Ferreira;PT;64;
+governador;1;2608602;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;2167;S
+governador;1;2608602;_13900;Jose Batista de Souza;PTB;97;
+governador;1;2608602;_31800;Alexandre Jose Ferreira dos Santos;PSL;47;
+governador;1;2608701;_26600;Jarbas de Andrade Vasconcelos;PMDB;1639;
+governador;1;2608701;_26700;Paulo Rubem Santiago Ferreira;PT;55;
+governador;1;2608701;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;2362;S
+governador;1;2608701;_13900;Jose Batista de Souza;PTB;76;
+governador;1;2608701;_31800;Alexandre Jose Ferreira dos Santos;PSL;54;
+governador;1;2608800;_26600;Jarbas de Andrade Vasconcelos;PMDB;4941;
+governador;1;2608800;_26700;Paulo Rubem Santiago Ferreira;PT;183;
+governador;1;2608800;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;6114;S
+governador;1;2608800;_13900;Jose Batista de Souza;PTB;123;
+governador;1;2608800;_31800;Alexandre Jose Ferreira dos Santos;PSL;64;
+governador;1;2608909;_26600;Jarbas de Andrade Vasconcelos;PMDB;10938;
+governador;1;2608909;_26700;Paulo Rubem Santiago Ferreira;PT;315;
+governador;1;2608909;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;9616;S
+governador;1;2608909;_13900;Jose Batista de Souza;PTB;163;
+governador;1;2608909;_31800;Alexandre Jose Ferreira dos Santos;PSL;95;
+governador;1;2609006;_26600;Jarbas de Andrade Vasconcelos;PMDB;4207;
+governador;1;2609006;_26700;Paulo Rubem Santiago Ferreira;PT;164;
+governador;1;2609006;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;6138;S
+governador;1;2609006;_13900;Jose Batista de Souza;PTB;169;
+governador;1;2609006;_31800;Alexandre Jose Ferreira dos Santos;PSL;91;
+governador;1;2609105;_26600;Jarbas de Andrade Vasconcelos;PMDB;1818;
+governador;1;2609105;_26700;Paulo Rubem Santiago Ferreira;PT;29;
+governador;1;2609105;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;1605;S
+governador;1;2609105;_13900;Jose Batista de Souza;PTB;51;
+governador;1;2609105;_31800;Alexandre Jose Ferreira dos Santos;PSL;18;
+governador;1;2609204;_26600;Jarbas de Andrade Vasconcelos;PMDB;3014;
+governador;1;2609204;_26700;Paulo Rubem Santiago Ferreira;PT;91;
+governador;1;2609204;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;1931;S
+governador;1;2609204;_13900;Jose Batista de Souza;PTB;109;
+governador;1;2609204;_31800;Alexandre Jose Ferreira dos Santos;PSL;50;
+governador;1;2609303;_26600;Jarbas de Andrade Vasconcelos;PMDB;1225;
+governador;1;2609303;_26700;Paulo Rubem Santiago Ferreira;PT;103;
+governador;1;2609303;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;2793;S
+governador;1;2609303;_13900;Jose Batista de Souza;PTB;107;
+governador;1;2609303;_31800;Alexandre Jose Ferreira dos Santos;PSL;34;
+governador;1;2609402;_26600;Jarbas de Andrade Vasconcelos;PMDB;6816;
+governador;1;2609402;_26700;Paulo Rubem Santiago Ferreira;PT;416;
+governador;1;2609402;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;6838;S
+governador;1;2609402;_13900;Jose Batista de Souza;PTB;120;
+governador;1;2609402;_31800;Alexandre Jose Ferreira dos Santos;PSL;44;
+governador;1;2609501;_26600;Jarbas de Andrade Vasconcelos;PMDB;5103;
+governador;1;2609501;_26700;Paulo Rubem Santiago Ferreira;PT;164;
+governador;1;2609501;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;5507;S
+governador;1;2609501;_13900;Jose Batista de Souza;PTB;78;
+governador;1;2609501;_31800;Alexandre Jose Ferreira dos Santos;PSL;45;
+governador;1;2609600;_26600;Jarbas de Andrade Vasconcelos;PMDB;62034;
+governador;1;2609600;_26700;Paulo Rubem Santiago Ferreira;PT;5807;
+governador;1;2609600;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;63331;S
+governador;1;2609600;_13900;Jose Batista de Souza;PTB;562;
+governador;1;2609600;_31800;Alexandre Jose Ferreira dos Santos;PSL;325;
+governador;1;2609709;_26600;Jarbas de Andrade Vasconcelos;PMDB;2895;
+governador;1;2609709;_26700;Paulo Rubem Santiago Ferreira;PT;92;
+governador;1;2609709;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;3894;S
+governador;1;2609709;_13900;Jose Batista de Souza;PTB;97;
+governador;1;2609709;_31800;Alexandre Jose Ferreira dos Santos;PSL;60;
+governador;1;2609808;_26600;Jarbas de Andrade Vasconcelos;PMDB;2318;
+governador;1;2609808;_26700;Paulo Rubem Santiago Ferreira;PT;142;
+governador;1;2609808;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;1747;S
+governador;1;2609808;_13900;Jose Batista de Souza;PTB;70;
+governador;1;2609808;_31800;Alexandre Jose Ferreira dos Santos;PSL;34;
+governador;1;2609907;_26600;Jarbas de Andrade Vasconcelos;PMDB;5013;
+governador;1;2609907;_26700;Paulo Rubem Santiago Ferreira;PT;1116;
+governador;1;2609907;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;13553;S
+governador;1;2609907;_13900;Jose Batista de Souza;PTB;404;
+governador;1;2609907;_31800;Alexandre Jose Ferreira dos Santos;PSL;183;
+governador;1;2610004;_26600;Jarbas de Andrade Vasconcelos;PMDB;9122;
+governador;1;2610004;_26700;Paulo Rubem Santiago Ferreira;PT;349;
+governador;1;2610004;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;5808;S
+governador;1;2610004;_13900;Jose Batista de Souza;PTB;230;
+governador;1;2610004;_31800;Alexandre Jose Ferreira dos Santos;PSL;115;
+governador;1;2610103;_26600;Jarbas de Andrade Vasconcelos;PMDB;569;
+governador;1;2610103;_26700;Paulo Rubem Santiago Ferreira;PT;37;
+governador;1;2610103;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;1964;S
+governador;1;2610103;_13900;Jose Batista de Souza;PTB;68;
+governador;1;2610103;_31800;Alexandre Jose Ferreira dos Santos;PSL;26;
+governador;1;2610202;_26600;Jarbas de Andrade Vasconcelos;PMDB;3329;
+governador;1;2610202;_26700;Paulo Rubem Santiago Ferreira;PT;119;
+governador;1;2610202;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;4877;S
+governador;1;2610202;_13900;Jose Batista de Souza;PTB;122;
+governador;1;2610202;_31800;Alexandre Jose Ferreira dos Santos;PSL;113;
+governador;1;2610301;_26600;Jarbas de Andrade Vasconcelos;PMDB;1932;
+governador;1;2610301;_26700;Paulo Rubem Santiago Ferreira;PT;66;
+governador;1;2610301;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;2185;S
+governador;1;2610301;_13900;Jose Batista de Souza;PTB;74;
+governador;1;2610301;_31800;Alexandre Jose Ferreira dos Santos;PSL;62;
+governador;1;2610400;_26600;Jarbas de Andrade Vasconcelos;PMDB;2736;
+governador;1;2610400;_26700;Paulo Rubem Santiago Ferreira;PT;96;
+governador;1;2610400;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;4061;S
+governador;1;2610400;_13900;Jose Batista de Souza;PTB;140;
+governador;1;2610400;_31800;Alexandre Jose Ferreira dos Santos;PSL;55;
+governador;1;2610509;_26600;Jarbas de Andrade Vasconcelos;PMDB;6887;
+governador;1;2610509;_26700;Paulo Rubem Santiago Ferreira;PT;139;
+governador;1;2610509;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;4114;S
+governador;1;2610509;_13900;Jose Batista de Souza;PTB;119;
+governador;1;2610509;_31800;Alexandre Jose Ferreira dos Santos;PSL;116;
+governador;1;2610608;_26600;Jarbas de Andrade Vasconcelos;PMDB;6142;
+governador;1;2610608;_26700;Paulo Rubem Santiago Ferreira;PT;176;
+governador;1;2610608;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;5525;S
+governador;1;2610608;_13900;Jose Batista de Souza;PTB;112;
+governador;1;2610608;_31800;Alexandre Jose Ferreira dos Santos;PSL;60;
+governador;1;2610707;_26600;Jarbas de Andrade Vasconcelos;PMDB;24265;
+governador;1;2610707;_26700;Paulo Rubem Santiago Ferreira;PT;3051;
+governador;1;2610707;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;32601;S
+governador;1;2610707;_13900;Jose Batista de Souza;PTB;479;
+governador;1;2610707;_31800;Alexandre Jose Ferreira dos Santos;PSL;161;
+governador;1;2610806;_26600;Jarbas de Andrade Vasconcelos;PMDB;2068;
+governador;1;2610806;_26700;Paulo Rubem Santiago Ferreira;PT;100;
+governador;1;2610806;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;5312;S
+governador;1;2610806;_13900;Jose Batista de Souza;PTB;169;
+governador;1;2610806;_31800;Alexandre Jose Ferreira dos Santos;PSL;58;
+governador;1;2610905;_26600;Jarbas de Andrade Vasconcelos;PMDB;5718;
+governador;1;2610905;_26700;Paulo Rubem Santiago Ferreira;PT;328;
+governador;1;2610905;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;13966;S
+governador;1;2610905;_13900;Jose Batista de Souza;PTB;333;
+governador;1;2610905;_31800;Alexandre Jose Ferreira dos Santos;PSL;131;
+governador;1;2611002;_26600;Jarbas de Andrade Vasconcelos;PMDB;3584;
+governador;1;2611002;_26700;Paulo Rubem Santiago Ferreira;PT;893;
+governador;1;2611002;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;4432;S
+governador;1;2611002;_13900;Jose Batista de Souza;PTB;167;
+governador;1;2611002;_31800;Alexandre Jose Ferreira dos Santos;PSL;45;
+governador;1;2611101;_26600;Jarbas de Andrade Vasconcelos;PMDB;21217;
+governador;1;2611101;_26700;Paulo Rubem Santiago Ferreira;PT;1128;
+governador;1;2611101;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;27784;S
+governador;1;2611101;_13900;Jose Batista de Souza;PTB;616;
+governador;1;2611101;_31800;Alexandre Jose Ferreira dos Santos;PSL;252;
+governador;1;2611200;_26600;Jarbas de Andrade Vasconcelos;PMDB;854;
+governador;1;2611200;_26700;Paulo Rubem Santiago Ferreira;PT;53;
+governador;1;2611200;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;3190;S
+governador;1;2611200;_13900;Jose Batista de Souza;PTB;90;
+governador;1;2611200;_31800;Alexandre Jose Ferreira dos Santos;PSL;48;
+governador;1;2611309;_26600;Jarbas de Andrade Vasconcelos;PMDB;3919;
+governador;1;2611309;_26700;Paulo Rubem Santiago Ferreira;PT;110;
+governador;1;2611309;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;2910;S
+governador;1;2611309;_13900;Jose Batista de Souza;PTB;122;
+governador;1;2611309;_31800;Alexandre Jose Ferreira dos Santos;PSL;43;
+governador;1;2611408;_26600;Jarbas de Andrade Vasconcelos;PMDB;2168;
+governador;1;2611408;_26700;Paulo Rubem Santiago Ferreira;PT;42;
+governador;1;2611408;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;1617;S
+governador;1;2611408;_13900;Jose Batista de Souza;PTB;39;
+governador;1;2611408;_31800;Alexandre Jose Ferreira dos Santos;PSL;22;
+governador;1;2611507;_26600;Jarbas de Andrade Vasconcelos;PMDB;3123;
+governador;1;2611507;_26700;Paulo Rubem Santiago Ferreira;PT;110;
+governador;1;2611507;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;2979;S
+governador;1;2611507;_13900;Jose Batista de Souza;PTB;103;
+governador;1;2611507;_31800;Alexandre Jose Ferreira dos Santos;PSL;94;
+governador;1;2611606;_26600;Jarbas de Andrade Vasconcelos;PMDB;285208;
+governador;1;2611606;_26700;Paulo Rubem Santiago Ferreira;PT;19399;
+governador;1;2611606;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;252147;S
+governador;1;2611606;_13900;Jose Batista de Souza;PTB;1789;
+governador;1;2611606;_31800;Alexandre Jose Ferreira dos Santos;PSL;1104;
+governador;1;2611705;_26600;Jarbas de Andrade Vasconcelos;PMDB;3845;
+governador;1;2611705;_26700;Paulo Rubem Santiago Ferreira;PT;93;
+governador;1;2611705;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;3394;S
+governador;1;2611705;_13900;Jose Batista de Souza;PTB;145;
+governador;1;2611705;_31800;Alexandre Jose Ferreira dos Santos;PSL;62;
+governador;1;2611804;_26600;Jarbas de Andrade Vasconcelos;PMDB;6168;
+governador;1;2611804;_26700;Paulo Rubem Santiago Ferreira;PT;199;
+governador;1;2611804;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;5998;S
+governador;1;2611804;_13900;Jose Batista de Souza;PTB;204;
+governador;1;2611804;_31800;Alexandre Jose Ferreira dos Santos;PSL;77;
+governador;1;2611903;_26600;Jarbas de Andrade Vasconcelos;PMDB;4644;
+governador;1;2611903;_26700;Paulo Rubem Santiago Ferreira;PT;158;
+governador;1;2611903;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;3755;S
+governador;1;2611903;_13900;Jose Batista de Souza;PTB;122;
+governador;1;2611903;_31800;Alexandre Jose Ferreira dos Santos;PSL;60;
+governador;1;2612000;_26600;Jarbas de Andrade Vasconcelos;PMDB;1407;
+governador;1;2612000;_26700;Paulo Rubem Santiago Ferreira;PT;90;
+governador;1;2612000;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;2968;S
+governador;1;2612000;_13900;Jose Batista de Souza;PTB;108;
+governador;1;2612000;_31800;Alexandre Jose Ferreira dos Santos;PSL;39;
+governador;1;2612109;_26600;Jarbas de Andrade Vasconcelos;PMDB;890;
+governador;1;2612109;_26700;Paulo Rubem Santiago Ferreira;PT;35;
+governador;1;2612109;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;1983;S
+governador;1;2612109;_13900;Jose Batista de Souza;PTB;51;
+governador;1;2612109;_31800;Alexandre Jose Ferreira dos Santos;PSL;33;
+governador;1;2612208;_26600;Jarbas de Andrade Vasconcelos;PMDB;6187;
+governador;1;2612208;_26700;Paulo Rubem Santiago Ferreira;PT;219;
+governador;1;2612208;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;8280;S
+governador;1;2612208;_13900;Jose Batista de Souza;PTB;170;
+governador;1;2612208;_31800;Alexandre Jose Ferreira dos Santos;PSL;79;
+governador;1;2612307;_26600;Jarbas de Andrade Vasconcelos;PMDB;2253;
+governador;1;2612307;_26700;Paulo Rubem Santiago Ferreira;PT;78;
+governador;1;2612307;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;3159;S
+governador;1;2612307;_13900;Jose Batista de Souza;PTB;94;
+governador;1;2612307;_31800;Alexandre Jose Ferreira dos Santos;PSL;64;
+governador;1;2612406;_26600;Jarbas de Andrade Vasconcelos;PMDB;1625;
+governador;1;2612406;_26700;Paulo Rubem Santiago Ferreira;PT;133;
+governador;1;2612406;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;4007;S
+governador;1;2612406;_13900;Jose Batista de Souza;PTB;147;
+governador;1;2612406;_31800;Alexandre Jose Ferreira dos Santos;PSL;57;
+governador;1;2612505;_26600;Jarbas de Andrade Vasconcelos;PMDB;7681;
+governador;1;2612505;_26700;Paulo Rubem Santiago Ferreira;PT;264;
+governador;1;2612505;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;9367;S
+governador;1;2612505;_13900;Jose Batista de Souza;PTB;220;
+governador;1;2612505;_31800;Alexandre Jose Ferreira dos Santos;PSL;83;
+governador;1;2612604;_26600;Jarbas de Andrade Vasconcelos;PMDB;3897;
+governador;1;2612604;_26700;Paulo Rubem Santiago Ferreira;PT;485;
+governador;1;2612604;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;4891;S
+governador;1;2612604;_13900;Jose Batista de Souza;PTB;239;
+governador;1;2612604;_31800;Alexandre Jose Ferreira dos Santos;PSL;79;
+governador;1;2612703;_26600;Jarbas de Andrade Vasconcelos;PMDB;2762;
+governador;1;2612703;_26700;Paulo Rubem Santiago Ferreira;PT;71;
+governador;1;2612703;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;1595;S
+governador;1;2612703;_13900;Jose Batista de Souza;PTB;55;
+governador;1;2612703;_31800;Alexandre Jose Ferreira dos Santos;PSL;47;
+governador;1;2612802;_26600;Jarbas de Andrade Vasconcelos;PMDB;1347;
+governador;1;2612802;_26700;Paulo Rubem Santiago Ferreira;PT;51;
+governador;1;2612802;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;2326;S
+governador;1;2612802;_13900;Jose Batista de Souza;PTB;72;
+governador;1;2612802;_31800;Alexandre Jose Ferreira dos Santos;PSL;32;
+governador;1;2612901;_26600;Jarbas de Andrade Vasconcelos;PMDB;1893;
+governador;1;2612901;_26700;Paulo Rubem Santiago Ferreira;PT;57;
+governador;1;2612901;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;1003;S
+governador;1;2612901;_13900;Jose Batista de Souza;PTB;55;
+governador;1;2612901;_31800;Alexandre Jose Ferreira dos Santos;PSL;42;
+governador;1;2613008;_26600;Jarbas de Andrade Vasconcelos;PMDB;3675;
+governador;1;2613008;_26700;Paulo Rubem Santiago Ferreira;PT;222;
+governador;1;2613008;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;7303;S
+governador;1;2613008;_13900;Jose Batista de Souza;PTB;190;
+governador;1;2613008;_31800;Alexandre Jose Ferreira dos Santos;PSL;80;
+governador;1;2613107;_26600;Jarbas de Andrade Vasconcelos;PMDB;2656;
+governador;1;2613107;_26700;Paulo Rubem Santiago Ferreira;PT;185;
+governador;1;2613107;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;6664;S
+governador;1;2613107;_13900;Jose Batista de Souza;PTB;212;
+governador;1;2613107;_31800;Alexandre Jose Ferreira dos Santos;PSL;71;
+governador;1;2613206;_26600;Jarbas de Andrade Vasconcelos;PMDB;3889;
+governador;1;2613206;_26700;Paulo Rubem Santiago Ferreira;PT;83;
+governador;1;2613206;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;2394;S
+governador;1;2613206;_13900;Jose Batista de Souza;PTB;97;
+governador;1;2613206;_31800;Alexandre Jose Ferreira dos Santos;PSL;56;
+governador;1;2613305;_26600;Jarbas de Andrade Vasconcelos;PMDB;1696;
+governador;1;2613305;_26700;Paulo Rubem Santiago Ferreira;PT;93;
+governador;1;2613305;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;4342;S
+governador;1;2613305;_13900;Jose Batista de Souza;PTB;148;
+governador;1;2613305;_31800;Alexandre Jose Ferreira dos Santos;PSL;70;
+governador;1;2613404;_26600;Jarbas de Andrade Vasconcelos;PMDB;1488;
+governador;1;2613404;_26700;Paulo Rubem Santiago Ferreira;PT;43;
+governador;1;2613404;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;1548;S
+governador;1;2613404;_13900;Jose Batista de Souza;PTB;59;
+governador;1;2613404;_31800;Alexandre Jose Ferreira dos Santos;PSL;16;
+governador;1;2613503;_26600;Jarbas de Andrade Vasconcelos;PMDB;2866;
+governador;1;2613503;_26700;Paulo Rubem Santiago Ferreira;PT;213;
+governador;1;2613503;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;5877;S
+governador;1;2613503;_13900;Jose Batista de Souza;PTB;191;
+governador;1;2613503;_31800;Alexandre Jose Ferreira dos Santos;PSL;73;
+governador;1;2613602;_26600;Jarbas de Andrade Vasconcelos;PMDB;3857;
+governador;1;2613602;_26700;Paulo Rubem Santiago Ferreira;PT;190;
+governador;1;2613602;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;6848;S
+governador;1;2613602;_13900;Jose Batista de Souza;PTB;166;
+governador;1;2613602;_31800;Alexandre Jose Ferreira dos Santos;PSL;42;
+governador;1;2613701;_26600;Jarbas de Andrade Vasconcelos;PMDB;12187;
+governador;1;2613701;_26700;Paulo Rubem Santiago Ferreira;PT;877;
+governador;1;2613701;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;11268;S
+governador;1;2613701;_13900;Jose Batista de Souza;PTB;265;
+governador;1;2613701;_31800;Alexandre Jose Ferreira dos Santos;PSL;97;
+governador;1;2613800;_26600;Jarbas de Andrade Vasconcelos;PMDB;3231;
+governador;1;2613800;_26700;Paulo Rubem Santiago Ferreira;PT;78;
+governador;1;2613800;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;2249;S
+governador;1;2613800;_13900;Jose Batista de Souza;PTB;57;
+governador;1;2613800;_31800;Alexandre Jose Ferreira dos Santos;PSL;54;
+governador;1;2613909;_26600;Jarbas de Andrade Vasconcelos;PMDB;6397;
+governador;1;2613909;_26700;Paulo Rubem Santiago Ferreira;PT;643;
+governador;1;2613909;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;13084;S
+governador;1;2613909;_13900;Jose Batista de Souza;PTB;517;
+governador;1;2613909;_31800;Alexandre Jose Ferreira dos Santos;PSL;125;
+governador;1;2614006;_26600;Jarbas de Andrade Vasconcelos;PMDB;1684;
+governador;1;2614006;_26700;Paulo Rubem Santiago Ferreira;PT;99;
+governador;1;2614006;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;3395;S
+governador;1;2614006;_13900;Jose Batista de Souza;PTB;101;
+governador;1;2614006;_31800;Alexandre Jose Ferreira dos Santos;PSL;44;
+governador;1;2614105;_26600;Jarbas de Andrade Vasconcelos;PMDB;3097;
+governador;1;2614105;_26700;Paulo Rubem Santiago Ferreira;PT;224;
+governador;1;2614105;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;8508;S
+governador;1;2614105;_13900;Jose Batista de Souza;PTB;152;
+governador;1;2614105;_31800;Alexandre Jose Ferreira dos Santos;PSL;62;
+governador;1;2614204;_26600;Jarbas de Andrade Vasconcelos;PMDB;4268;
+governador;1;2614204;_26700;Paulo Rubem Santiago Ferreira;PT;148;
+governador;1;2614204;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;3759;S
+governador;1;2614204;_13900;Jose Batista de Souza;PTB;152;
+governador;1;2614204;_31800;Alexandre Jose Ferreira dos Santos;PSL;58;
+governador;1;2614303;_26600;Jarbas de Andrade Vasconcelos;PMDB;1248;
+governador;1;2614303;_26700;Paulo Rubem Santiago Ferreira;PT;81;
+governador;1;2614303;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;2440;S
+governador;1;2614303;_13900;Jose Batista de Souza;PTB;57;
+governador;1;2614303;_31800;Alexandre Jose Ferreira dos Santos;PSL;31;
+governador;1;2614402;_26600;Jarbas de Andrade Vasconcelos;PMDB;587;
+governador;1;2614402;_26700;Paulo Rubem Santiago Ferreira;PT;62;
+governador;1;2614402;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;1595;S
+governador;1;2614402;_13900;Jose Batista de Souza;PTB;73;
+governador;1;2614402;_31800;Alexandre Jose Ferreira dos Santos;PSL;15;
+governador;1;2614501;_26600;Jarbas de Andrade Vasconcelos;PMDB;8738;
+governador;1;2614501;_26700;Paulo Rubem Santiago Ferreira;PT;372;
+governador;1;2614501;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;14857;S
+governador;1;2614501;_13900;Jose Batista de Souza;PTB;355;
+governador;1;2614501;_31800;Alexandre Jose Ferreira dos Santos;PSL;222;
+governador;1;2614600;_26600;Jarbas de Andrade Vasconcelos;PMDB;4752;
+governador;1;2614600;_26700;Paulo Rubem Santiago Ferreira;PT;158;
+governador;1;2614600;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;3939;S
+governador;1;2614600;_13900;Jose Batista de Souza;PTB;95;
+governador;1;2614600;_31800;Alexandre Jose Ferreira dos Santos;PSL;57;
+governador;1;2614709;_26600;Jarbas de Andrade Vasconcelos;PMDB;1605;
+governador;1;2614709;_26700;Paulo Rubem Santiago Ferreira;PT;74;
+governador;1;2614709;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;2043;S
+governador;1;2614709;_13900;Jose Batista de Souza;PTB;71;
+governador;1;2614709;_31800;Alexandre Jose Ferreira dos Santos;PSL;46;
+governador;1;2614808;_26600;Jarbas de Andrade Vasconcelos;PMDB;1494;
+governador;1;2614808;_26700;Paulo Rubem Santiago Ferreira;PT;90;
+governador;1;2614808;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;3219;S
+governador;1;2614808;_13900;Jose Batista de Souza;PTB;107;
+governador;1;2614808;_31800;Alexandre Jose Ferreira dos Santos;PSL;34;
+governador;1;2615003;_26600;Jarbas de Andrade Vasconcelos;PMDB;2183;
+governador;1;2615003;_26700;Paulo Rubem Santiago Ferreira;PT;80;
+governador;1;2615003;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;4607;S
+governador;1;2615003;_13900;Jose Batista de Souza;PTB;81;
+governador;1;2615003;_31800;Alexandre Jose Ferreira dos Santos;PSL;47;
+governador;1;2615102;_26600;Jarbas de Andrade Vasconcelos;PMDB;745;
+governador;1;2615102;_26700;Paulo Rubem Santiago Ferreira;PT;37;
+governador;1;2615102;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;1462;S
+governador;1;2615102;_13900;Jose Batista de Souza;PTB;66;
+governador;1;2615102;_31800;Alexandre Jose Ferreira dos Santos;PSL;23;
+governador;1;2615201;_26600;Jarbas de Andrade Vasconcelos;PMDB;1327;
+governador;1;2615201;_26700;Paulo Rubem Santiago Ferreira;PT;43;
+governador;1;2615201;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;2044;S
+governador;1;2615201;_13900;Jose Batista de Souza;PTB;58;
+governador;1;2615201;_31800;Alexandre Jose Ferreira dos Santos;PSL;33;
+governador;1;2615300;_26600;Jarbas de Andrade Vasconcelos;PMDB;7780;
+governador;1;2615300;_26700;Paulo Rubem Santiago Ferreira;PT;344;
+governador;1;2615300;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;9770;S
+governador;1;2615300;_13900;Jose Batista de Souza;PTB;196;
+governador;1;2615300;_31800;Alexandre Jose Ferreira dos Santos;PSL;69;
+governador;1;2615409;_26600;Jarbas de Andrade Vasconcelos;PMDB;1793;
+governador;1;2615409;_26700;Paulo Rubem Santiago Ferreira;PT;83;
+governador;1;2615409;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;4119;S
+governador;1;2615409;_13900;Jose Batista de Souza;PTB;114;
+governador;1;2615409;_31800;Alexandre Jose Ferreira dos Santos;PSL;30;
+governador;1;2615508;_26600;Jarbas de Andrade Vasconcelos;PMDB;2658;
+governador;1;2615508;_26700;Paulo Rubem Santiago Ferreira;PT;46;
+governador;1;2615508;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;1692;S
+governador;1;2615508;_13900;Jose Batista de Souza;PTB;36;
+governador;1;2615508;_31800;Alexandre Jose Ferreira dos Santos;PSL;24;
+governador;1;2615607;_26600;Jarbas de Andrade Vasconcelos;PMDB;1063;
+governador;1;2615607;_26700;Paulo Rubem Santiago Ferreira;PT;188;
+governador;1;2615607;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;3821;S
+governador;1;2615607;_13900;Jose Batista de Souza;PTB;164;
+governador;1;2615607;_31800;Alexandre Jose Ferreira dos Santos;PSL;50;
+governador;1;2615706;_26600;Jarbas de Andrade Vasconcelos;PMDB;4206;
+governador;1;2615706;_26700;Paulo Rubem Santiago Ferreira;PT;172;
+governador;1;2615706;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;4635;S
+governador;1;2615706;_13900;Jose Batista de Souza;PTB;164;
+governador;1;2615706;_31800;Alexandre Jose Ferreira dos Santos;PSL;57;
+governador;1;2615805;_26600;Jarbas de Andrade Vasconcelos;PMDB;908;
+governador;1;2615805;_26700;Paulo Rubem Santiago Ferreira;PT;92;
+governador;1;2615805;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;4278;S
+governador;1;2615805;_13900;Jose Batista de Souza;PTB;131;
+governador;1;2615805;_31800;Alexandre Jose Ferreira dos Santos;PSL;57;
+governador;1;2615904;_26600;Jarbas de Andrade Vasconcelos;PMDB;938;
+governador;1;2615904;_26700;Paulo Rubem Santiago Ferreira;PT;77;
+governador;1;2615904;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;2504;S
+governador;1;2615904;_13900;Jose Batista de Souza;PTB;75;
+governador;1;2615904;_31800;Alexandre Jose Ferreira dos Santos;PSL;16;
+governador;1;2616001;_26600;Jarbas de Andrade Vasconcelos;PMDB;738;
+governador;1;2616001;_26700;Paulo Rubem Santiago Ferreira;PT;69;
+governador;1;2616001;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;4347;S
+governador;1;2616001;_13900;Jose Batista de Souza;PTB;113;
+governador;1;2616001;_31800;Alexandre Jose Ferreira dos Santos;PSL;26;
+governador;1;2616100;_26600;Jarbas de Andrade Vasconcelos;PMDB;910;
+governador;1;2616100;_26700;Paulo Rubem Santiago Ferreira;PT;36;
+governador;1;2616100;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;2180;S
+governador;1;2616100;_13900;Jose Batista de Souza;PTB;63;
+governador;1;2616100;_31800;Alexandre Jose Ferreira dos Santos;PSL;24;
+governador;1;2616209;_26600;Jarbas de Andrade Vasconcelos;PMDB;1051;
+governador;1;2616209;_26700;Paulo Rubem Santiago Ferreira;PT;64;
+governador;1;2616209;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;4333;S
+governador;1;2616209;_13900;Jose Batista de Souza;PTB;90;
+governador;1;2616209;_31800;Alexandre Jose Ferreira dos Santos;PSL;28;
+governador;1;2616308;_26600;Jarbas de Andrade Vasconcelos;PMDB;5954;
+governador;1;2616308;_26700;Paulo Rubem Santiago Ferreira;PT;154;
+governador;1;2616308;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;5187;S
+governador;1;2616308;_13900;Jose Batista de Souza;PTB;109;
+governador;1;2616308;_31800;Alexandre Jose Ferreira dos Santos;PSL;75;
+governador;1;2616407;_26600;Jarbas de Andrade Vasconcelos;PMDB;12214;
+governador;1;2616407;_26700;Paulo Rubem Santiago Ferreira;PT;605;
+governador;1;2616407;_27400;Joaquim Francisco de Freitas Cavalcanti;PFL;16279;S
+governador;1;2616407;_13900;Jose Batista de Souza;PTB;377;
+governador;1;2616407;_31800;Alexandre Jose Ferreira dos Santos;PSL;108;

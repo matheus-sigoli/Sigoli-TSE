@@ -1,0 +1,461 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+senador;1;2600104;_26300;João Cleofas de Oliveira;ARENA;5624;
+senador;1;2600104;_26400;Marcos de Barros Freire;MDB;1487;S
+senador;1;2600104;#brancos;;;638;
+senador;1;2600104;#nulos;;;436;
+senador;1;2600104;#comparecimento;;;8185;
+senador;1;2600203;_26300;João Cleofas de Oliveira;ARENA;1708;
+senador;1;2600203;_26400;Marcos de Barros Freire;MDB;201;S
+senador;1;2600203;#brancos;;;185;
+senador;1;2600203;#nulos;;;65;
+senador;1;2600203;#comparecimento;;;2159;
+senador;1;2600302;_26300;João Cleofas de Oliveira;ARENA;2971;
+senador;1;2600302;_26400;Marcos de Barros Freire;MDB;980;S
+senador;1;2600302;#brancos;;;279;
+senador;1;2600302;#nulos;;;167;
+senador;1;2600302;#comparecimento;;;4397;
+senador;1;2600401;_26300;João Cleofas de Oliveira;ARENA;1969;
+senador;1;2600401;_26400;Marcos de Barros Freire;MDB;2604;S
+senador;1;2600401;#brancos;;;423;
+senador;1;2600401;#nulos;;;324;
+senador;1;2600401;#comparecimento;;;5320;
+senador;1;2600500;_26300;João Cleofas de Oliveira;ARENA;4197;
+senador;1;2600500;_26400;Marcos de Barros Freire;MDB;3174;S
+senador;1;2600500;#brancos;;;630;
+senador;1;2600500;#nulos;;;432;
+senador;1;2600500;#comparecimento;;;8433;
+senador;1;2600708;_26300;João Cleofas de Oliveira;ARENA;1261;
+senador;1;2600708;_26400;Marcos de Barros Freire;MDB;4169;S
+senador;1;2600708;#brancos;;;315;
+senador;1;2600708;#nulos;;;151;
+senador;1;2600708;#comparecimento;;;5896;
+senador;1;2600807;_26300;João Cleofas de Oliveira;ARENA;4536;
+senador;1;2600807;_26400;Marcos de Barros Freire;MDB;1269;S
+senador;1;2600807;#brancos;;;586;
+senador;1;2600807;#nulos;;;303;
+senador;1;2600807;#comparecimento;;;6694;
+senador;1;2600906;_26300;João Cleofas de Oliveira;ARENA;1738;
+senador;1;2600906;_26400;Marcos de Barros Freire;MDB;3027;S
+senador;1;2600906;#brancos;;;413;
+senador;1;2600906;#nulos;;;371;
+senador;1;2600906;#comparecimento;;;5549;
+senador;1;2601003;_26300;João Cleofas de Oliveira;ARENA;3313;
+senador;1;2601003;_26400;Marcos de Barros Freire;MDB;2093;S
+senador;1;2601003;#brancos;;;575;
+senador;1;2601003;#nulos;;;374;
+senador;1;2601003;#comparecimento;;;6355;
+senador;1;2601102;_26300;João Cleofas de Oliveira;ARENA;7693;
+senador;1;2601102;_26400;Marcos de Barros Freire;MDB;2106;S
+senador;1;2601102;#brancos;;;800;
+senador;1;2601102;#nulos;;;293;
+senador;1;2601102;#comparecimento;;;10892;
+senador;1;2601201;_26300;João Cleofas de Oliveira;ARENA;4372;
+senador;1;2601201;_26400;Marcos de Barros Freire;MDB;5227;S
+senador;1;2601201;#brancos;;;623;
+senador;1;2601201;#nulos;;;587;
+senador;1;2601201;#comparecimento;;;10809;
+senador;1;2601409;_26300;João Cleofas de Oliveira;ARENA;2187;
+senador;1;2601409;_26400;Marcos de Barros Freire;MDB;5334;S
+senador;1;2601409;#brancos;;;467;
+senador;1;2601409;#nulos;;;373;
+senador;1;2601409;#comparecimento;;;8361;
+senador;1;2601607;_26300;João Cleofas de Oliveira;ARENA;3608;
+senador;1;2601607;_26400;Marcos de Barros Freire;MDB;1094;S
+senador;1;2601607;#brancos;;;275;
+senador;1;2601607;#nulos;;;221;
+senador;1;2601607;#comparecimento;;;5198;
+senador;1;2601706;_26300;João Cleofas de Oliveira;ARENA;7937;
+senador;1;2601706;_26400;Marcos de Barros Freire;MDB;4385;S
+senador;1;2601706;#brancos;;;862;
+senador;1;2601706;#nulos;;;381;
+senador;1;2601706;#comparecimento;;;13565;
+senador;1;2601805;_26300;João Cleofas de Oliveira;ARENA;1934;
+senador;1;2601805;_26400;Marcos de Barros Freire;MDB;139;S
+senador;1;2601805;#brancos;;;112;
+senador;1;2601805;#nulos;;;71;
+senador;1;2601805;#comparecimento;;;2256;
+senador;1;2601904;_26300;João Cleofas de Oliveira;ARENA;8688;
+senador;1;2601904;_26400;Marcos de Barros Freire;MDB;6287;S
+senador;1;2601904;#brancos;;;1251;
+senador;1;2601904;#nulos;;;959;
+senador;1;2601904;#comparecimento;;;17185;
+senador;1;2602001;_26300;João Cleofas de Oliveira;ARENA;5565;
+senador;1;2602001;_26400;Marcos de Barros Freire;MDB;763;S
+senador;1;2602001;#brancos;;;722;
+senador;1;2602001;#nulos;;;159;
+senador;1;2602001;#comparecimento;;;7209;
+senador;1;2602100;_26300;João Cleofas de Oliveira;ARENA;9344;
+senador;1;2602100;_26400;Marcos de Barros Freire;MDB;2012;S
+senador;1;2602100;#brancos;;;1132;
+senador;1;2602100;#nulos;;;648;
+senador;1;2602100;#comparecimento;;;13136;
+senador;1;2602209;_26300;João Cleofas de Oliveira;ARENA;3040;
+senador;1;2602209;_26400;Marcos de Barros Freire;MDB;3771;S
+senador;1;2602209;#brancos;;;409;
+senador;1;2602209;#nulos;;;261;
+senador;1;2602209;#comparecimento;;;7481;
+senador;1;2602308;_26300;João Cleofas de Oliveira;ARENA;3958;
+senador;1;2602308;_26400;Marcos de Barros Freire;MDB;1870;S
+senador;1;2602308;#brancos;;;560;
+senador;1;2602308;#nulos;;;244;
+senador;1;2602308;#comparecimento;;;6632;
+senador;1;2602605;_26300;João Cleofas de Oliveira;ARENA;6121;
+senador;1;2602605;_26400;Marcos de Barros Freire;MDB;1292;S
+senador;1;2602605;#brancos;;;724;
+senador;1;2602605;#nulos;;;273;
+senador;1;2602605;#comparecimento;;;8410;
+senador;1;2602803;_26300;João Cleofas de Oliveira;ARENA;4715;
+senador;1;2602803;_26400;Marcos de Barros Freire;MDB;1560;S
+senador;1;2602803;#brancos;;;656;
+senador;1;2602803;#nulos;;;375;
+senador;1;2602803;#comparecimento;;;7306;
+senador;1;2602902;_26300;João Cleofas de Oliveira;ARENA;3050;
+senador;1;2602902;_26400;Marcos de Barros Freire;MDB;11818;S
+senador;1;2602902;#brancos;;;1054;
+senador;1;2602902;#nulos;;;989;
+senador;1;2602902;#comparecimento;;;16911;
+senador;1;2603009;_26300;João Cleofas de Oliveira;ARENA;5101;
+senador;1;2603009;_26400;Marcos de Barros Freire;MDB;990;S
+senador;1;2603009;#brancos;;;385;
+senador;1;2603009;#nulos;;;236;
+senador;1;2603009;#comparecimento;;;6712;
+senador;1;2603702;_26300;João Cleofas de Oliveira;ARENA;3509;
+senador;1;2603702;_26400;Marcos de Barros Freire;MDB;1951;S
+senador;1;2603702;#brancos;;;497;
+senador;1;2603702;#nulos;;;402;
+senador;1;2603702;#comparecimento;;;6359;
+senador;1;2603900;_26300;João Cleofas de Oliveira;ARENA;3546;
+senador;1;2603900;_26400;Marcos de Barros Freire;MDB;1072;S
+senador;1;2603900;#brancos;;;485;
+senador;1;2603900;#nulos;;;404;
+senador;1;2603900;#comparecimento;;;5507;
+senador;1;2604007;_26300;João Cleofas de Oliveira;ARENA;2550;
+senador;1;2604007;_26400;Marcos de Barros Freire;MDB;5726;S
+senador;1;2604007;#brancos;;;370;
+senador;1;2604007;#nulos;;;309;
+senador;1;2604007;#comparecimento;;;8955;
+senador;1;2604106;_26300;João Cleofas de Oliveira;ARENA;14951;
+senador;1;2604106;_26400;Marcos de Barros Freire;MDB;15769;S
+senador;1;2604106;#brancos;;;1265;
+senador;1;2604106;#nulos;;;1512;
+senador;1;2604106;#comparecimento;;;33497;
+senador;1;2604205;_26300;João Cleofas de Oliveira;ARENA;3749;
+senador;1;2604205;_26400;Marcos de Barros Freire;MDB;4863;S
+senador;1;2604205;#brancos;;;614;
+senador;1;2604205;#nulos;;;515;
+senador;1;2604205;#comparecimento;;;9741;
+senador;1;2604700;_26300;João Cleofas de Oliveira;ARENA;3889;
+senador;1;2604700;_26400;Marcos de Barros Freire;MDB;1172;S
+senador;1;2604700;#brancos;;;399;
+senador;1;2604700;#nulos;;;309;
+senador;1;2604700;#comparecimento;;;5769;
+senador;1;2605004;_26300;João Cleofas de Oliveira;ARENA;2984;
+senador;1;2605004;_26400;Marcos de Barros Freire;MDB;693;S
+senador;1;2605004;#brancos;;;226;
+senador;1;2605004;#nulos;;;104;
+senador;1;2605004;#comparecimento;;;4007;
+senador;1;2605103;_26300;João Cleofas de Oliveira;ARENA;3074;
+senador;1;2605103;_26400;Marcos de Barros Freire;MDB;846;S
+senador;1;2605103;#brancos;;;585;
+senador;1;2605103;#nulos;;;308;
+senador;1;2605103;#comparecimento;;;4813;
+senador;1;2605202;_26300;João Cleofas de Oliveira;ARENA;2675;
+senador;1;2605202;_26400;Marcos de Barros Freire;MDB;6177;S
+senador;1;2605202;#brancos;;;607;
+senador;1;2605202;#nulos;;;640;
+senador;1;2605202;#comparecimento;;;10099;
+senador;1;2605301;_26300;João Cleofas de Oliveira;ARENA;3028;
+senador;1;2605301;_26400;Marcos de Barros Freire;MDB;456;S
+senador;1;2605301;#brancos;;;547;
+senador;1;2605301;#nulos;;;318;
+senador;1;2605301;#comparecimento;;;4349;
+senador;1;2605608;_26300;João Cleofas de Oliveira;ARENA;3662;
+senador;1;2605608;_26400;Marcos de Barros Freire;MDB;852;S
+senador;1;2605608;#brancos;;;472;
+senador;1;2605608;#nulos;;;270;
+senador;1;2605608;#comparecimento;;;5256;
+senador;1;2605707;_26300;João Cleofas de Oliveira;ARENA;7426;
+senador;1;2605707;_26400;Marcos de Barros Freire;MDB;1770;S
+senador;1;2605707;#brancos;;;1096;
+senador;1;2605707;#nulos;;;264;
+senador;1;2605707;#comparecimento;;;10556;
+senador;1;2605905;_26300;João Cleofas de Oliveira;ARENA;874;
+senador;1;2605905;_26400;Marcos de Barros Freire;MDB;1420;S
+senador;1;2605905;#brancos;;;145;
+senador;1;2605905;#nulos;;;89;
+senador;1;2605905;#comparecimento;;;2528;
+senador;1;2606002;_26300;João Cleofas de Oliveira;ARENA;11308;
+senador;1;2606002;_26400;Marcos de Barros Freire;MDB;10523;S
+senador;1;2606002;#brancos;;;1350;
+senador;1;2606002;#nulos;;;1326;
+senador;1;2606002;#comparecimento;;;24507;
+senador;1;2606101;_26300;João Cleofas de Oliveira;ARENA;4835;
+senador;1;2606101;_26400;Marcos de Barros Freire;MDB;3418;S
+senador;1;2606101;#brancos;;;903;
+senador;1;2606101;#nulos;;;561;
+senador;1;2606101;#comparecimento;;;9717;
+senador;1;2606200;_26300;João Cleofas de Oliveira;ARENA;4604;
+senador;1;2606200;_26400;Marcos de Barros Freire;MDB;10181;S
+senador;1;2606200;#brancos;;;964;
+senador;1;2606200;#nulos;;;655;
+senador;1;2606200;#comparecimento;;;16404;
+senador;1;2606408;_26300;João Cleofas de Oliveira;ARENA;5534;
+senador;1;2606408;_26400;Marcos de Barros Freire;MDB;4348;S
+senador;1;2606408;#brancos;;;868;
+senador;1;2606408;#nulos;;;825;
+senador;1;2606408;#comparecimento;;;11575;
+senador;1;2606804;_26300;João Cleofas de Oliveira;ARENA;3313;
+senador;1;2606804;_26400;Marcos de Barros Freire;MDB;8364;S
+senador;1;2606804;#brancos;;;876;
+senador;1;2606804;#nulos;;;735;
+senador;1;2606804;#comparecimento;;;13288;
+senador;1;2607000;_26300;João Cleofas de Oliveira;ARENA;4272;
+senador;1;2607000;_26400;Marcos de Barros Freire;MDB;863;S
+senador;1;2607000;#brancos;;;686;
+senador;1;2607000;#nulos;;;247;
+senador;1;2607000;#comparecimento;;;6068;
+senador;1;2607208;_26300;João Cleofas de Oliveira;ARENA;1422;
+senador;1;2607208;_26400;Marcos de Barros Freire;MDB;3775;S
+senador;1;2607208;#brancos;;;550;
+senador;1;2607208;#nulos;;;335;
+senador;1;2607208;#comparecimento;;;6082;
+senador;1;2607653;_26300;João Cleofas de Oliveira;ARENA;3027;
+senador;1;2607653;_26400;Marcos de Barros Freire;MDB;4911;S
+senador;1;2607653;#brancos;;;439;
+senador;1;2607653;#nulos;;;157;
+senador;1;2607653;#comparecimento;;;8534;
+senador;1;2607703;_26300;João Cleofas de Oliveira;ARENA;3254;
+senador;1;2607703;_26400;Marcos de Barros Freire;MDB;1247;S
+senador;1;2607703;#brancos;;;709;
+senador;1;2607703;#nulos;;;242;
+senador;1;2607703;#comparecimento;;;5452;
+senador;1;2607901;_26300;João Cleofas de Oliveira;ARENA;7625;
+senador;1;2607901;_26400;Marcos de Barros Freire;MDB;29876;S
+senador;1;2607901;#brancos;;;3258;
+senador;1;2607901;#nulos;;;3105;
+senador;1;2607901;#comparecimento;;;43864;
+senador;1;2608107;_26300;João Cleofas de Oliveira;ARENA;2864;
+senador;1;2608107;_26400;Marcos de Barros Freire;MDB;1628;S
+senador;1;2608107;#brancos;;;268;
+senador;1;2608107;#nulos;;;119;
+senador;1;2608107;#comparecimento;;;4879;
+senador;1;2608800;_26300;João Cleofas de Oliveira;ARENA;5595;
+senador;1;2608800;_26400;Marcos de Barros Freire;MDB;1152;S
+senador;1;2608800;#brancos;;;567;
+senador;1;2608800;#nulos;;;202;
+senador;1;2608800;#comparecimento;;;7516;
+senador;1;2608909;_26300;João Cleofas de Oliveira;ARENA;5584;
+senador;1;2608909;_26400;Marcos de Barros Freire;MDB;8511;S
+senador;1;2608909;#brancos;;;726;
+senador;1;2608909;#nulos;;;621;
+senador;1;2608909;#comparecimento;;;15442;
+senador;1;2609006;_26300;João Cleofas de Oliveira;ARENA;5207;
+senador;1;2609006;_26400;Marcos de Barros Freire;MDB;1469;S
+senador;1;2609006;#brancos;;;637;
+senador;1;2609006;#nulos;;;264;
+senador;1;2609006;#comparecimento;;;7577;
+senador;1;2609402;_26300;João Cleofas de Oliveira;ARENA;2301;
+senador;1;2609402;_26400;Marcos de Barros Freire;MDB;5670;S
+senador;1;2609402;#brancos;;;424;
+senador;1;2609402;#nulos;;;468;
+senador;1;2609402;#comparecimento;;;8863;
+senador;1;2609501;_26300;João Cleofas de Oliveira;ARENA;3701;
+senador;1;2609501;_26400;Marcos de Barros Freire;MDB;5634;S
+senador;1;2609501;#brancos;;;621;
+senador;1;2609501;#nulos;;;367;
+senador;1;2609501;#comparecimento;;;10323;
+senador;1;2609600;_26300;João Cleofas de Oliveira;ARENA;9809;
+senador;1;2609600;_26400;Marcos de Barros Freire;MDB;39445;S
+senador;1;2609600;#brancos;;;1820;
+senador;1;2609600;#nulos;;;2108;
+senador;1;2609600;#comparecimento;;;53182;
+senador;1;2609709;_26300;João Cleofas de Oliveira;ARENA;2307;
+senador;1;2609709;_26400;Marcos de Barros Freire;MDB;1127;S
+senador;1;2609709;#brancos;;;240;
+senador;1;2609709;#nulos;;;157;
+senador;1;2609709;#comparecimento;;;3831;
+senador;1;2609907;_26300;João Cleofas de Oliveira;ARENA;11964;
+senador;1;2609907;_26400;Marcos de Barros Freire;MDB;2975;S
+senador;1;2609907;#brancos;;;1488;
+senador;1;2609907;#nulos;;;565;
+senador;1;2609907;#comparecimento;;;16992;
+senador;1;2610004;_26300;João Cleofas de Oliveira;ARENA;2334;
+senador;1;2610004;_26400;Marcos de Barros Freire;MDB;8352;S
+senador;1;2610004;#brancos;;;784;
+senador;1;2610004;#nulos;;;566;
+senador;1;2610004;#comparecimento;;;12036;
+senador;1;2610202;_26300;João Cleofas de Oliveira;ARENA;4912;
+senador;1;2610202;_26400;Marcos de Barros Freire;MDB;1188;S
+senador;1;2610202;#brancos;;;696;
+senador;1;2610202;#nulos;;;260;
+senador;1;2610202;#comparecimento;;;7056;
+senador;1;2610400;_26300;João Cleofas de Oliveira;ARENA;4487;
+senador;1;2610400;_26400;Marcos de Barros Freire;MDB;823;S
+senador;1;2610400;#brancos;;;445;
+senador;1;2610400;#nulos;;;154;
+senador;1;2610400;#comparecimento;;;5909;
+senador;1;2610509;_26300;João Cleofas de Oliveira;ARENA;4133;
+senador;1;2610509;_26400;Marcos de Barros Freire;MDB;2502;S
+senador;1;2610509;#brancos;;;520;
+senador;1;2610509;#nulos;;;326;
+senador;1;2610509;#comparecimento;;;7481;
+senador;1;2610608;_26300;João Cleofas de Oliveira;ARENA;3439;
+senador;1;2610608;_26400;Marcos de Barros Freire;MDB;5661;S
+senador;1;2610608;#brancos;;;699;
+senador;1;2610608;#nulos;;;559;
+senador;1;2610608;#comparecimento;;;10358;
+senador;1;2610707;_26300;João Cleofas de Oliveira;ARENA;2964;
+senador;1;2610707;_26400;Marcos de Barros Freire;MDB;15441;S
+senador;1;2610707;#brancos;;;862;
+senador;1;2610707;#nulos;;;663;
+senador;1;2610707;#comparecimento;;;19930;
+senador;1;2610806;_26300;João Cleofas de Oliveira;ARENA;4634;
+senador;1;2610806;_26400;Marcos de Barros Freire;MDB;2064;S
+senador;1;2610806;#brancos;;;451;
+senador;1;2610806;#nulos;;;276;
+senador;1;2610806;#comparecimento;;;7425;
+senador;1;2610905;_26300;João Cleofas de Oliveira;ARENA;8334;
+senador;1;2610905;_26400;Marcos de Barros Freire;MDB;6814;S
+senador;1;2610905;#brancos;;;728;
+senador;1;2610905;#nulos;;;727;
+senador;1;2610905;#comparecimento;;;16603;
+senador;1;2611002;_26300;João Cleofas de Oliveira;ARENA;2721;
+senador;1;2611002;_26400;Marcos de Barros Freire;MDB;1078;S
+senador;1;2611002;#brancos;;;369;
+senador;1;2611002;#nulos;;;198;
+senador;1;2611002;#comparecimento;;;4366;
+senador;1;2611101;_26300;João Cleofas de Oliveira;ARENA;7693;
+senador;1;2611101;_26400;Marcos de Barros Freire;MDB;5573;S
+senador;1;2611101;#brancos;;;1144;
+senador;1;2611101;#nulos;;;856;
+senador;1;2611101;#comparecimento;;;15266;
+senador;1;2611507;_26300;João Cleofas de Oliveira;ARENA;1939;
+senador;1;2611507;_26400;Marcos de Barros Freire;MDB;1963;S
+senador;1;2611507;#brancos;;;537;
+senador;1;2611507;#nulos;;;308;
+senador;1;2611507;#comparecimento;;;4747;
+senador;1;2611606;_26300;João Cleofas de Oliveira;ARENA;59790;
+senador;1;2611606;_26400;Marcos de Barros Freire;MDB;222933;S
+senador;1;2611606;#brancos;;;14663;
+senador;1;2611606;#nulos;;;13399;
+senador;1;2611606;#comparecimento;;;310785;
+senador;1;2611705;_26300;João Cleofas de Oliveira;ARENA;2652;
+senador;1;2611705;_26400;Marcos de Barros Freire;MDB;709;S
+senador;1;2611705;#brancos;;;248;
+senador;1;2611705;#nulos;;;123;
+senador;1;2611705;#comparecimento;;;3732;
+senador;1;2611804;_26300;João Cleofas de Oliveira;ARENA;2512;
+senador;1;2611804;_26400;Marcos de Barros Freire;MDB;4052;S
+senador;1;2611804;#brancos;;;457;
+senador;1;2611804;#nulos;;;362;
+senador;1;2611804;#comparecimento;;;7383;
+senador;1;2611903;_26300;João Cleofas de Oliveira;ARENA;1890;
+senador;1;2611903;_26400;Marcos de Barros Freire;MDB;2491;S
+senador;1;2611903;#brancos;;;296;
+senador;1;2611903;#nulos;;;263;
+senador;1;2611903;#comparecimento;;;4940;
+senador;1;2612208;_26300;João Cleofas de Oliveira;ARENA;5808;
+senador;1;2612208;_26400;Marcos de Barros Freire;MDB;2198;S
+senador;1;2612208;#brancos;;;646;
+senador;1;2612208;#nulos;;;276;
+senador;1;2612208;#comparecimento;;;8928;
+senador;1;2612604;_26300;João Cleofas de Oliveira;ARENA;2109;
+senador;1;2612604;_26400;Marcos de Barros Freire;MDB;811;S
+senador;1;2612604;#brancos;;;398;
+senador;1;2612604;#nulos;;;140;
+senador;1;2612604;#comparecimento;;;3458;
+senador;1;2613008;_26300;João Cleofas de Oliveira;ARENA;3706;
+senador;1;2613008;_26400;Marcos de Barros Freire;MDB;4878;S
+senador;1;2613008;#brancos;;;579;
+senador;1;2613008;#nulos;;;415;
+senador;1;2613008;#comparecimento;;;9578;
+senador;1;2613107;_26300;João Cleofas de Oliveira;ARENA;6900;
+senador;1;2613107;_26400;Marcos de Barros Freire;MDB;3627;S
+senador;1;2613107;#brancos;;;930;
+senador;1;2613107;#nulos;;;630;
+senador;1;2613107;#comparecimento;;;12087;
+senador;1;2613305;_26300;João Cleofas de Oliveira;ARENA;2391;
+senador;1;2613305;_26400;Marcos de Barros Freire;MDB;774;S
+senador;1;2613305;#brancos;;;350;
+senador;1;2613305;#nulos;;;226;
+senador;1;2613305;#comparecimento;;;3741;
+senador;1;2613503;_26300;João Cleofas de Oliveira;ARENA;5723;
+senador;1;2613503;_26400;Marcos de Barros Freire;MDB;1106;S
+senador;1;2613503;#brancos;;;891;
+senador;1;2613503;#nulos;;;252;
+senador;1;2613503;#comparecimento;;;7972;
+senador;1;2613602;_26300;João Cleofas de Oliveira;ARENA;5693;
+senador;1;2613602;_26400;Marcos de Barros Freire;MDB;2691;S
+senador;1;2613602;#brancos;;;827;
+senador;1;2613602;#nulos;;;516;
+senador;1;2613602;#comparecimento;;;9727;
+senador;1;2613701;_26300;João Cleofas de Oliveira;ARENA;3315;
+senador;1;2613701;_26400;Marcos de Barros Freire;MDB;11124;S
+senador;1;2613701;#brancos;;;851;
+senador;1;2613701;#nulos;;;867;
+senador;1;2613701;#comparecimento;;;16157;
+senador;1;2613909;_26300;João Cleofas de Oliveira;ARENA;6492;
+senador;1;2613909;_26400;Marcos de Barros Freire;MDB;4655;S
+senador;1;2613909;#brancos;;;1534;
+senador;1;2613909;#nulos;;;614;
+senador;1;2613909;#comparecimento;;;13295;
+senador;1;2614006;_26300;João Cleofas de Oliveira;ARENA;6311;
+senador;1;2614006;_26400;Marcos de Barros Freire;MDB;775;S
+senador;1;2614006;#brancos;;;454;
+senador;1;2614006;#nulos;;;416;
+senador;1;2614006;#comparecimento;;;7956;
+senador;1;2614105;_26300;João Cleofas de Oliveira;ARENA;4426;
+senador;1;2614105;_26400;Marcos de Barros Freire;MDB;2278;S
+senador;1;2614105;#brancos;;;959;
+senador;1;2614105;#nulos;;;428;
+senador;1;2614105;#comparecimento;;;8091;
+senador;1;2614204;_26300;João Cleofas de Oliveira;ARENA;1545;
+senador;1;2614204;_26400;Marcos de Barros Freire;MDB;2214;S
+senador;1;2614204;#brancos;;;203;
+senador;1;2614204;#nulos;;;153;
+senador;1;2614204;#comparecimento;;;4115;
+senador;1;2614501;_26300;João Cleofas de Oliveira;ARENA;5547;
+senador;1;2614501;_26400;Marcos de Barros Freire;MDB;5682;S
+senador;1;2614501;#brancos;;;950;
+senador;1;2614501;#nulos;;;383;
+senador;1;2614501;#comparecimento;;;12562;
+senador;1;2614600;_26300;João Cleofas de Oliveira;ARENA;4495;
+senador;1;2614600;_26400;Marcos de Barros Freire;MDB;1107;S
+senador;1;2614600;#brancos;;;382;
+senador;1;2614600;#nulos;;;265;
+senador;1;2614600;#comparecimento;;;6249;
+senador;1;2614808;_26300;João Cleofas de Oliveira;ARENA;2467;
+senador;1;2614808;_26400;Marcos de Barros Freire;MDB;409;S
+senador;1;2614808;#brancos;;;231;
+senador;1;2614808;#nulos;;;70;
+senador;1;2614808;#comparecimento;;;3177;
+senador;1;2615003;_26300;João Cleofas de Oliveira;ARENA;6255;
+senador;1;2615003;_26400;Marcos de Barros Freire;MDB;1294;S
+senador;1;2615003;#brancos;;;517;
+senador;1;2615003;#nulos;;;281;
+senador;1;2615003;#comparecimento;;;8347;
+senador;1;2615300;_26300;João Cleofas de Oliveira;ARENA;2908;
+senador;1;2615300;_26400;Marcos de Barros Freire;MDB;7331;S
+senador;1;2615300;#brancos;;;545;
+senador;1;2615300;#nulos;;;358;
+senador;1;2615300;#comparecimento;;;11142;
+senador;1;2615706;_26300;João Cleofas de Oliveira;ARENA;3138;
+senador;1;2615706;_26400;Marcos de Barros Freire;MDB;1938;S
+senador;1;2615706;#brancos;;;776;
+senador;1;2615706;#nulos;;;382;
+senador;1;2615706;#comparecimento;;;6234;
+senador;1;2616209;_26300;João Cleofas de Oliveira;ARENA;8334;
+senador;1;2616209;_26400;Marcos de Barros Freire;MDB;3150;S
+senador;1;2616209;#brancos;;;762;
+senador;1;2616209;#nulos;;;428;
+senador;1;2616209;#comparecimento;;;12674;
+senador;1;2616308;_26300;João Cleofas de Oliveira;ARENA;2042;
+senador;1;2616308;_26400;Marcos de Barros Freire;MDB;2417;S
+senador;1;2616308;#brancos;;;273;
+senador;1;2616308;#nulos;;;123;
+senador;1;2616308;#comparecimento;;;4855;
+senador;1;2616407;_26300;João Cleofas de Oliveira;ARENA;14389;
+senador;1;2616407;_26400;Marcos de Barros Freire;MDB;7232;S
+senador;1;2616407;#brancos;;;1601;
+senador;1;2616407;#nulos;;;1177;
+senador;1;2616407;#comparecimento;;;24399;

@@ -1,0 +1,126 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+governador;1;3200102;_14700;Jones dos Santos Neves;S/P;2496;S
+governador;1;3200102;_14701;Afonso Schwab;S/P;1309;
+governador;1;3200102;#brancos;;;125;
+governador;1;3200102;#nulos;;;79;
+governador;1;3200102;#comparecimento;;;4009;
+governador;1;3200201;_14700;Jones dos Santos Neves;S/P;4926;S
+governador;1;3200201;_14701;Afonso Schwab;S/P;2736;
+governador;1;3200201;#brancos;;;528;
+governador;1;3200201;#nulos;;;454;
+governador;1;3200201;#comparecimento;;;8644;
+governador;1;3200300;_14700;Jones dos Santos Neves;S/P;2124;S
+governador;1;3200300;_14701;Afonso Schwab;S/P;1731;
+governador;1;3200300;#brancos;;;82;
+governador;1;3200300;#nulos;;;10;
+governador;1;3200300;#comparecimento;;;3947;
+governador;1;3200409;_14700;Jones dos Santos Neves;S/P;787;S
+governador;1;3200409;_14701;Afonso Schwab;S/P;731;
+governador;1;3200409;#brancos;;;37;
+governador;1;3200409;#nulos;;;21;
+governador;1;3200409;#comparecimento;;;1576;
+governador;1;3200607;_14700;Jones dos Santos Neves;S/P;1161;S
+governador;1;3200607;_14701;Afonso Schwab;S/P;808;
+governador;1;3200607;#brancos;;;62;
+governador;1;3200607;#nulos;;;240;
+governador;1;3200607;#comparecimento;;;2271;
+governador;1;3200805;_14700;Jones dos Santos Neves;S/P;1603;S
+governador;1;3200805;_14701;Afonso Schwab;S/P;673;
+governador;1;3200805;#brancos;;;52;
+governador;1;3200805;#nulos;;;7;
+governador;1;3200805;#comparecimento;;;2335;
+governador;1;3200904;_14700;Jones dos Santos Neves;S/P;1008;S
+governador;1;3200904;_14701;Afonso Schwab;S/P;823;
+governador;1;3200904;#brancos;;;203;
+governador;1;3200904;#nulos;;;49;
+governador;1;3200904;#comparecimento;;;2083;
+governador;1;3201209;_14700;Jones dos Santos Neves;S/P;6098;S
+governador;1;3201209;_14701;Afonso Schwab;S/P;5077;
+governador;1;3201209;#brancos;;;613;
+governador;1;3201209;#nulos;;;24;
+governador;1;3201209;#comparecimento;;;11812;
+governador;1;3201407;_14700;Jones dos Santos Neves;S/P;1983;S
+governador;1;3201407;_14701;Afonso Schwab;S/P;2114;
+governador;1;3201407;#brancos;;;1;
+governador;1;3201407;#nulos;;;349;
+governador;1;3201407;#comparecimento;;;4447;
+governador;1;3201506;_14700;Jones dos Santos Neves;S/P;4380;S
+governador;1;3201506;_14701;Afonso Schwab;S/P;4676;
+governador;1;3201506;#brancos;;;607;
+governador;1;3201506;#nulos;;;522;
+governador;1;3201506;#comparecimento;;;10185;
+governador;1;3201902;_14700;Jones dos Santos Neves;S/P;1768;S
+governador;1;3201902;_14701;Afonso Schwab;S/P;1788;
+governador;1;3201902;#brancos;;;44;
+governador;1;3201902;#nulos;;;25;
+governador;1;3201902;#comparecimento;;;3625;
+governador;1;3202306;_14700;Jones dos Santos Neves;S/P;3039;S
+governador;1;3202306;_14701;Afonso Schwab;S/P;1375;
+governador;1;3202306;#brancos;;;464;
+governador;1;3202306;#nulos;;;35;
+governador;1;3202306;#comparecimento;;;4913;
+governador;1;3202405;_14700;Jones dos Santos Neves;S/P;1044;S
+governador;1;3202405;_14701;Afonso Schwab;S/P;968;
+governador;1;3202405;#brancos;;;50;
+governador;1;3202405;#nulos;;;23;
+governador;1;3202405;#comparecimento;;;2085;
+governador;1;3202504;_14700;Jones dos Santos Neves;S/P;2441;S
+governador;1;3202504;_14701;Afonso Schwab;S/P;1671;
+governador;1;3202504;#brancos;;;68;
+governador;1;3202504;#nulos;;;100;
+governador;1;3202504;#comparecimento;;;4280;
+governador;1;3202702;_14700;Jones dos Santos Neves;S/P;1728;S
+governador;1;3202702;_14701;Afonso Schwab;S/P;1069;
+governador;1;3202702;#brancos;;;82;
+governador;1;3202702;#nulos;;;39;
+governador;1;3202702;#comparecimento;;;2918;
+governador;1;3202801;_14700;Jones dos Santos Neves;S/P;1572;S
+governador;1;3202801;_14701;Afonso Schwab;S/P;733;
+governador;1;3202801;#brancos;;;61;
+governador;1;3202801;#nulos;;;30;
+governador;1;3202801;#comparecimento;;;2396;
+governador;1;3203007;_14700;Jones dos Santos Neves;S/P;1725;S
+governador;1;3203007;_14701;Afonso Schwab;S/P;1288;
+governador;1;3203007;#brancos;;;125;
+governador;1;3203007;#nulos;;;169;
+governador;1;3203007;#comparecimento;;;3307;
+governador;1;3203205;_14700;Jones dos Santos Neves;S/P;1136;S
+governador;1;3203205;_14701;Afonso Schwab;S/P;1074;
+governador;1;3203205;#brancos;;;58;
+governador;1;3203205;#nulos;;;47;
+governador;1;3203205;#comparecimento;;;2315;
+governador;1;3203403;_14700;Jones dos Santos Neves;S/P;6851;S
+governador;1;3203403;_14701;Afonso Schwab;S/P;2396;
+governador;1;3203403;#brancos;;;399;
+governador;1;3203403;#nulos;;;99;
+governador;1;3203403;#comparecimento;;;9745;
+governador;1;3203700;_14700;Jones dos Santos Neves;S/P;1259;S
+governador;1;3203700;_14701;Afonso Schwab;S/P;944;
+governador;1;3203700;#brancos;;;93;
+governador;1;3203700;#nulos;;;61;
+governador;1;3203700;#comparecimento;;;2357;
+governador;1;3204500;_14700;Jones dos Santos Neves;S/P;1217;S
+governador;1;3204500;_14701;Afonso Schwab;S/P;751;
+governador;1;3204500;#brancos;;;96;
+governador;1;3204500;#nulos;;;6;
+governador;1;3204500;#comparecimento;;;2070;
+governador;1;3204609;_14700;Jones dos Santos Neves;S/P;890;S
+governador;1;3204609;_14701;Afonso Schwab;S/P;2046;
+governador;1;3204609;#brancos;;;165;
+governador;1;3204609;#nulos;;;4;
+governador;1;3204609;#comparecimento;;;3105;
+governador;1;3204807;_14700;Jones dos Santos Neves;S/P;1561;S
+governador;1;3204807;_14701;Afonso Schwab;S/P;1709;
+governador;1;3204807;#brancos;;;98;
+governador;1;3204807;#nulos;;;20;
+governador;1;3204807;#comparecimento;;;3388;
+governador;1;3204906;_14700;Jones dos Santos Neves;S/P;3278;S
+governador;1;3204906;_14701;Afonso Schwab;S/P;2740;
+governador;1;3204906;#brancos;;;152;
+governador;1;3204906;#nulos;;;261;
+governador;1;3204906;#comparecimento;;;6431;
+governador;1;3205309;_14700;Jones dos Santos Neves;S/P;15191;S
+governador;1;3205309;_14701;Afonso Schwab;S/P;8683;
+governador;1;3205309;#brancos;;;1063;
+governador;1;3205309;#nulos;;;1384;
+governador;1;3205309;#comparecimento;;;26321;

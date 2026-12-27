@@ -1,0 +1,1380 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+senador;1;4200101;_26300;Antônio Carlos Konder Reis;ARENA;2006;S
+senador;1;4200101;_26400;Romeu Sebastião Neves;MDB;1120;
+senador;1;4200101;_26301;Lenoir Vargas Ferreira;ARENA;2078;S
+senador;1;4200101;#brancos;;;2440;
+senador;1;4200101;#nulos;;;86;
+senador;1;4200101;#comparecimento;;;3865;
+senador;1;4200101;#eleitorado;;;4547;
+senador;1;4200200;_26300;Antônio Carlos Konder Reis;ARENA;1567;S
+senador;1;4200200;_26400;Romeu Sebastião Neves;MDB;271;
+senador;1;4200200;_26301;Lenoir Vargas Ferreira;ARENA;1444;S
+senador;1;4200200;#brancos;;;1073;
+senador;1;4200200;#nulos;;;213;
+senador;1;4200200;#comparecimento;;;2284;
+senador;1;4200200;#eleitorado;;;2452;
+senador;1;4200309;_26300;Antônio Carlos Konder Reis;ARENA;1100;S
+senador;1;4200309;_26400;Romeu Sebastião Neves;MDB;323;
+senador;1;4200309;_26301;Lenoir Vargas Ferreira;ARENA;1040;S
+senador;1;4200309;#brancos;;;1003;
+senador;1;4200309;#nulos;;;54;
+senador;1;4200309;#comparecimento;;;1760;
+senador;1;4200309;#eleitorado;;;2199;
+senador;1;4200408;_26300;Antônio Carlos Konder Reis;ARENA;1011;S
+senador;1;4200408;_26400;Romeu Sebastião Neves;MDB;747;
+senador;1;4200408;_26301;Lenoir Vargas Ferreira;ARENA;1008;S
+senador;1;4200408;#brancos;;;1644;
+senador;1;4200408;#nulos;;;54;
+senador;1;4200408;#comparecimento;;;2232;
+senador;1;4200408;#eleitorado;;;3048;
+senador;1;4200507;_26300;Antônio Carlos Konder Reis;ARENA;1075;S
+senador;1;4200507;_26400;Romeu Sebastião Neves;MDB;697;
+senador;1;4200507;_26301;Lenoir Vargas Ferreira;ARENA;1103;S
+senador;1;4200507;#brancos;;;1145;
+senador;1;4200507;#nulos;;;40;
+senador;1;4200507;#comparecimento;;;2030;
+senador;1;4200507;#eleitorado;;;2260;
+senador;1;4200606;_26300;Antônio Carlos Konder Reis;ARENA;1072;S
+senador;1;4200606;_26400;Romeu Sebastião Neves;MDB;321;
+senador;1;4200606;_26301;Lenoir Vargas Ferreira;ARENA;1079;S
+senador;1;4200606;#brancos;;;829;
+senador;1;4200606;#nulos;;;189;
+senador;1;4200606;#comparecimento;;;1745;
+senador;1;4200606;#eleitorado;;;1957;
+senador;1;4200705;_26300;Antônio Carlos Konder Reis;ARENA;2148;S
+senador;1;4200705;_26400;Romeu Sebastião Neves;MDB;615;
+senador;1;4200705;_26301;Lenoir Vargas Ferreira;ARENA;2224;S
+senador;1;4200705;#brancos;;;1401;
+senador;1;4200705;#nulos;;;108;
+senador;1;4200705;#comparecimento;;;3248;
+senador;1;4200705;#eleitorado;;;3943;
+senador;1;4200804;_26300;Antônio Carlos Konder Reis;ARENA;863;S
+senador;1;4200804;_26400;Romeu Sebastião Neves;MDB;459;
+senador;1;4200804;_26301;Lenoir Vargas Ferreira;ARENA;854;S
+senador;1;4200804;#brancos;;;858;
+senador;1;4200804;#nulos;;;36;
+senador;1;4200804;#comparecimento;;;1535;
+senador;1;4200804;#eleitorado;;;1725;
+senador;1;4200903;_26300;Antônio Carlos Konder Reis;ARENA;1771;S
+senador;1;4200903;_26400;Romeu Sebastião Neves;MDB;484;
+senador;1;4200903;_26301;Lenoir Vargas Ferreira;ARENA;1593;S
+senador;1;4200903;#brancos;;;1257;
+senador;1;4200903;#nulos;;;83;
+senador;1;4200903;#comparecimento;;;2594;
+senador;1;4200903;#eleitorado;;;2851;
+senador;1;4201000;_26300;Antônio Carlos Konder Reis;ARENA;2754;S
+senador;1;4201000;_26400;Romeu Sebastião Neves;MDB;1639;
+senador;1;4201000;_26301;Lenoir Vargas Ferreira;ARENA;2906;S
+senador;1;4201000;#brancos;;;2783;
+senador;1;4201000;#nulos;;;74;
+senador;1;4201000;#comparecimento;;;5078;
+senador;1;4201000;#eleitorado;;;5773;
+senador;1;4201109;_26300;Antônio Carlos Konder Reis;ARENA;721;S
+senador;1;4201109;_26400;Romeu Sebastião Neves;MDB;261;
+senador;1;4201109;_26301;Lenoir Vargas Ferreira;ARENA;708;S
+senador;1;4201109;#brancos;;;524;
+senador;1;4201109;#nulos;;;84;
+senador;1;4201109;#comparecimento;;;1149;
+senador;1;4201109;#eleitorado;;;1420;
+senador;1;4201208;_26300;Antônio Carlos Konder Reis;ARENA;1475;S
+senador;1;4201208;_26400;Romeu Sebastião Neves;MDB;375;
+senador;1;4201208;_26301;Lenoir Vargas Ferreira;ARENA;1543;S
+senador;1;4201208;#brancos;;;739;
+senador;1;4201208;#nulos;;;144;
+senador;1;4201208;#comparecimento;;;2138;
+senador;1;4201208;#eleitorado;;;2388;
+senador;1;4201307;_26300;Antônio Carlos Konder Reis;ARENA;1040;S
+senador;1;4201307;_26400;Romeu Sebastião Neves;MDB;898;
+senador;1;4201307;_26301;Lenoir Vargas Ferreira;ARENA;1033;S
+senador;1;4201307;#brancos;;;1615;
+senador;1;4201307;#nulos;;;98;
+senador;1;4201307;#comparecimento;;;2342;
+senador;1;4201307;#eleitorado;;;2809;
+senador;1;4201406;_26300;Antônio Carlos Konder Reis;ARENA;5112;S
+senador;1;4201406;_26400;Romeu Sebastião Neves;MDB;1595;
+senador;1;4201406;_26301;Lenoir Vargas Ferreira;ARENA;4925;S
+senador;1;4201406;#brancos;;;4775;
+senador;1;4201406;#nulos;;;299;
+senador;1;4201406;#comparecimento;;;8353;
+senador;1;4201406;#eleitorado;;;9584;
+senador;1;4201505;_26300;Antônio Carlos Konder Reis;ARENA;1548;S
+senador;1;4201505;_26400;Romeu Sebastião Neves;MDB;595;
+senador;1;4201505;_26301;Lenoir Vargas Ferreira;ARENA;1586;S
+senador;1;4201505;#brancos;;;795;
+senador;1;4201505;#nulos;;;72;
+senador;1;4201505;#comparecimento;;;2298;
+senador;1;4201505;#eleitorado;;;2722;
+senador;1;4201604;_26300;Antônio Carlos Konder Reis;ARENA;685;S
+senador;1;4201604;_26400;Romeu Sebastião Neves;MDB;102;
+senador;1;4201604;_26301;Lenoir Vargas Ferreira;ARENA;651;S
+senador;1;4201604;#brancos;;;318;
+senador;1;4201604;#nulos;;;18;
+senador;1;4201604;#comparecimento;;;887;
+senador;1;4201604;#eleitorado;;;1051;
+senador;1;4201703;_26300;Antônio Carlos Konder Reis;ARENA;755;S
+senador;1;4201703;_26400;Romeu Sebastião Neves;MDB;651;
+senador;1;4201703;_26301;Lenoir Vargas Ferreira;ARENA;628;S
+senador;1;4201703;#brancos;;;1314;
+senador;1;4201703;#nulos;;;70;
+senador;1;4201703;#comparecimento;;;1709;
+senador;1;4201703;#eleitorado;;;1956;
+senador;1;4201802;_26300;Antônio Carlos Konder Reis;ARENA;1071;S
+senador;1;4201802;_26400;Romeu Sebastião Neves;MDB;88;
+senador;1;4201802;_26301;Lenoir Vargas Ferreira;ARENA;1108;S
+senador;1;4201802;#brancos;;;359;
+senador;1;4201802;#nulos;;;36;
+senador;1;4201802;#comparecimento;;;1331;
+senador;1;4201802;#eleitorado;;;1581;
+senador;1;4201901;_26300;Antônio Carlos Konder Reis;ARENA;1388;S
+senador;1;4201901;_26400;Romeu Sebastião Neves;MDB;252;
+senador;1;4201901;_26301;Lenoir Vargas Ferreira;ARENA;1340;S
+senador;1;4201901;#brancos;;;965;
+senador;1;4201901;#nulos;;;83;
+senador;1;4201901;#comparecimento;;;2014;
+senador;1;4201901;#eleitorado;;;2157;
+senador;1;4202008;_26300;Antônio Carlos Konder Reis;ARENA;1895;S
+senador;1;4202008;_26400;Romeu Sebastião Neves;MDB;831;
+senador;1;4202008;_26301;Lenoir Vargas Ferreira;ARENA;1539;S
+senador;1;4202008;#brancos;;;2159;
+senador;1;4202008;#nulos;;;252;
+senador;1;4202008;#comparecimento;;;3338;
+senador;1;4202008;#eleitorado;;;3941;
+senador;1;4202107;_26300;Antônio Carlos Konder Reis;ARENA;1302;S
+senador;1;4202107;_26400;Romeu Sebastião Neves;MDB;1201;
+senador;1;4202107;_26301;Lenoir Vargas Ferreira;ARENA;1266;S
+senador;1;4202107;#brancos;;;2499;
+senador;1;4202107;#nulos;;;106;
+senador;1;4202107;#comparecimento;;;3187;
+senador;1;4202107;#eleitorado;;;3894;
+senador;1;4202206;_26300;Antônio Carlos Konder Reis;ARENA;2641;S
+senador;1;4202206;_26400;Romeu Sebastião Neves;MDB;1138;
+senador;1;4202206;_26301;Lenoir Vargas Ferreira;ARENA;2161;S
+senador;1;4202206;#brancos;;;3437;
+senador;1;4202206;#nulos;;;49;
+senador;1;4202206;#comparecimento;;;4713;
+senador;1;4202206;#eleitorado;;;5150;
+senador;1;4202305;_26300;Antônio Carlos Konder Reis;ARENA;2909;S
+senador;1;4202305;_26400;Romeu Sebastião Neves;MDB;769;
+senador;1;4202305;_26301;Lenoir Vargas Ferreira;ARENA;2579;S
+senador;1;4202305;#brancos;;;2567;
+senador;1;4202305;#nulos;;;534;
+senador;1;4202305;#comparecimento;;;4679;
+senador;1;4202305;#eleitorado;;;5323;
+senador;1;4202404;_26300;Antônio Carlos Konder Reis;ARENA;20701;S
+senador;1;4202404;_26400;Romeu Sebastião Neves;MDB;14560;
+senador;1;4202404;_26301;Lenoir Vargas Ferreira;ARENA;16239;S
+senador;1;4202404;#brancos;;;19457;
+senador;1;4202404;#nulos;;;3983;
+senador;1;4202404;#comparecimento;;;37470;
+senador;1;4202404;#eleitorado;;;42522;
+senador;1;4202503;_26300;Antônio Carlos Konder Reis;ARENA;1272;S
+senador;1;4202503;_26400;Romeu Sebastião Neves;MDB;329;
+senador;1;4202503;_26301;Lenoir Vargas Ferreira;ARENA;1185;S
+senador;1;4202503;#brancos;;;679;
+senador;1;4202503;#nulos;;;75;
+senador;1;4202503;#comparecimento;;;1770;
+senador;1;4202503;#eleitorado;;;2206;
+senador;1;4202602;_26300;Antônio Carlos Konder Reis;ARENA;2144;S
+senador;1;4202602;_26400;Romeu Sebastião Neves;MDB;483;
+senador;1;4202602;_26301;Lenoir Vargas Ferreira;ARENA;1927;S
+senador;1;4202602;#brancos;;;1296;
+senador;1;4202602;#nulos;;;56;
+senador;1;4202602;#comparecimento;;;2953;
+senador;1;4202602;#eleitorado;;;3779;
+senador;1;4202701;_26300;Antônio Carlos Konder Reis;ARENA;1034;S
+senador;1;4202701;_26400;Romeu Sebastião Neves;MDB;205;
+senador;1;4202701;_26301;Lenoir Vargas Ferreira;ARENA;921;S
+senador;1;4202701;#brancos;;;356;
+senador;1;4202701;#nulos;;;20;
+senador;1;4202701;#comparecimento;;;1268;
+senador;1;4202701;#eleitorado;;;1439;
+senador;1;4202800;_26300;Antônio Carlos Konder Reis;ARENA;2237;S
+senador;1;4202800;_26400;Romeu Sebastião Neves;MDB;1521;
+senador;1;4202800;_26301;Lenoir Vargas Ferreira;ARENA;2398;S
+senador;1;4202800;#brancos;;;2274;
+senador;1;4202800;#nulos;;;74;
+senador;1;4202800;#comparecimento;;;4252;
+senador;1;4202800;#eleitorado;;;4843;
+senador;1;4202909;_26300;Antônio Carlos Konder Reis;ARENA;9236;S
+senador;1;4202909;_26400;Romeu Sebastião Neves;MDB;3278;
+senador;1;4202909;_26301;Lenoir Vargas Ferreira;ARENA;7831;S
+senador;1;4202909;#brancos;;;6633;
+senador;1;4202909;#nulos;;;722;
+senador;1;4202909;#comparecimento;;;13850;
+senador;1;4202909;#eleitorado;;;15616;
+senador;1;4203006;_26300;Antônio Carlos Konder Reis;ARENA;5165;S
+senador;1;4203006;_26400;Romeu Sebastião Neves;MDB;2985;
+senador;1;4203006;_26301;Lenoir Vargas Ferreira;ARENA;4727;S
+senador;1;4203006;#brancos;;;5513;
+senador;1;4203006;#nulos;;;642;
+senador;1;4203006;#comparecimento;;;9516;
+senador;1;4203006;#eleitorado;;;11230;
+senador;1;4203105;_26300;Antônio Carlos Konder Reis;ARENA;887;S
+senador;1;4203105;_26400;Romeu Sebastião Neves;MDB;384;
+senador;1;4203105;_26301;Lenoir Vargas Ferreira;ARENA;856;S
+senador;1;4203105;#brancos;;;649;
+senador;1;4203105;#nulos;;;20;
+senador;1;4203105;#comparecimento;;;1398;
+senador;1;4203105;#eleitorado;;;1529;
+senador;1;4203204;_26300;Antônio Carlos Konder Reis;ARENA;1982;S
+senador;1;4203204;_26400;Romeu Sebastião Neves;MDB;981;
+senador;1;4203204;_26301;Lenoir Vargas Ferreira;ARENA;1651;S
+senador;1;4203204;#brancos;;;2439;
+senador;1;4203204;#nulos;;;177;
+senador;1;4203204;#comparecimento;;;3615;
+senador;1;4203204;#eleitorado;;;4250;
+senador;1;4203303;_26300;Antônio Carlos Konder Reis;ARENA;1411;S
+senador;1;4203303;_26400;Romeu Sebastião Neves;MDB;870;
+senador;1;4203303;_26301;Lenoir Vargas Ferreira;ARENA;1379;S
+senador;1;4203303;#brancos;;;1418;
+senador;1;4203303;#nulos;;;208;
+senador;1;4203303;#comparecimento;;;2645;
+senador;1;4203303;#eleitorado;;;2914;
+senador;1;4203402;_26300;Antônio Carlos Konder Reis;ARENA;1852;S
+senador;1;4203402;_26400;Romeu Sebastião Neves;MDB;1000;
+senador;1;4203402;_26301;Lenoir Vargas Ferreira;ARENA;1742;S
+senador;1;4203402;#brancos;;;1985;
+senador;1;4203402;#nulos;;;131;
+senador;1;4203402;#comparecimento;;;3355;
+senador;1;4203402;#eleitorado;;;3775;
+senador;1;4203501;_26300;Antônio Carlos Konder Reis;ARENA;1503;S
+senador;1;4203501;_26400;Romeu Sebastião Neves;MDB;1108;
+senador;1;4203501;_26301;Lenoir Vargas Ferreira;ARENA;1326;S
+senador;1;4203501;#brancos;;;2141;
+senador;1;4203501;#nulos;;;62;
+senador;1;4203501;#comparecimento;;;3070;
+senador;1;4203501;#eleitorado;;;3577;
+senador;1;4203600;_26300;Antônio Carlos Konder Reis;ARENA;4233;S
+senador;1;4203600;_26400;Romeu Sebastião Neves;MDB;5894;
+senador;1;4203600;_26301;Lenoir Vargas Ferreira;ARENA;3907;S
+senador;1;4203600;#brancos;;;9168;
+senador;1;4203600;#nulos;;;174;
+senador;1;4203600;#comparecimento;;;11688;
+senador;1;4203600;#eleitorado;;;14846;
+senador;1;4203709;_26300;Antônio Carlos Konder Reis;ARENA;1437;S
+senador;1;4203709;_26400;Romeu Sebastião Neves;MDB;366;
+senador;1;4203709;_26301;Lenoir Vargas Ferreira;ARENA;1260;S
+senador;1;4203709;#brancos;;;1230;
+senador;1;4203709;#nulos;;;79;
+senador;1;4203709;#comparecimento;;;2186;
+senador;1;4203709;#eleitorado;;;2656;
+senador;1;4203808;_26300;Antônio Carlos Konder Reis;ARENA;5375;S
+senador;1;4203808;_26400;Romeu Sebastião Neves;MDB;2861;
+senador;1;4203808;_26301;Lenoir Vargas Ferreira;ARENA;4949;S
+senador;1;4203808;#brancos;;;7153;
+senador;1;4203808;#nulos;;;580;
+senador;1;4203808;#comparecimento;;;10459;
+senador;1;4203808;#eleitorado;;;12600;
+senador;1;4203907;_26300;Antônio Carlos Konder Reis;ARENA;1934;S
+senador;1;4203907;_26400;Romeu Sebastião Neves;MDB;649;
+senador;1;4203907;_26301;Lenoir Vargas Ferreira;ARENA;1866;S
+senador;1;4203907;#brancos;;;1333;
+senador;1;4203907;#nulos;;;98;
+senador;1;4203907;#comparecimento;;;2940;
+senador;1;4203907;#eleitorado;;;3490;
+senador;1;4204004;_26300;Antônio Carlos Konder Reis;ARENA;798;S
+senador;1;4204004;_26400;Romeu Sebastião Neves;MDB;851;
+senador;1;4204004;_26301;Lenoir Vargas Ferreira;ARENA;827;S
+senador;1;4204004;#brancos;;;1459;
+senador;1;4204004;#nulos;;;37;
+senador;1;4204004;#comparecimento;;;1986;
+senador;1;4204004;#eleitorado;;;2542;
+senador;1;4204103;_26300;Antônio Carlos Konder Reis;ARENA;1013;S
+senador;1;4204103;_26400;Romeu Sebastião Neves;MDB;1385;
+senador;1;4204103;_26301;Lenoir Vargas Ferreira;ARENA;1010;S
+senador;1;4204103;#brancos;;;1756;
+senador;1;4204103;#nulos;;;56;
+senador;1;4204103;#comparecimento;;;2610;
+senador;1;4204103;#eleitorado;;;2771;
+senador;1;4204202;_26300;Antônio Carlos Konder Reis;ARENA;6842;S
+senador;1;4204202;_26400;Romeu Sebastião Neves;MDB;5855;
+senador;1;4204202;_26301;Lenoir Vargas Ferreira;ARENA;6668;S
+senador;1;4204202;#brancos;;;9421;
+senador;1;4204202;#nulos;;;520;
+senador;1;4204202;#comparecimento;;;14653;
+senador;1;4204202;#eleitorado;;;15949;
+senador;1;4204301;_26300;Antônio Carlos Konder Reis;ARENA;9941;S
+senador;1;4204301;_26400;Romeu Sebastião Neves;MDB;4232;
+senador;1;4204301;_26301;Lenoir Vargas Ferreira;ARENA;8734;S
+senador;1;4204301;#brancos;;;7629;
+senador;1;4204301;#nulos;;;634;
+senador;1;4204301;#comparecimento;;;15585;
+senador;1;4204301;#eleitorado;;;17292;
+senador;1;4204400;_26300;Antônio Carlos Konder Reis;ARENA;2154;S
+senador;1;4204400;_26400;Romeu Sebastião Neves;MDB;1673;
+senador;1;4204400;_26301;Lenoir Vargas Ferreira;ARENA;1949;S
+senador;1;4204400;#brancos;;;2482;
+senador;1;4204400;#nulos;;;178;
+senador;1;4204400;#comparecimento;;;4218;
+senador;1;4204400;#eleitorado;;;4563;
+senador;1;4204509;_26300;Antônio Carlos Konder Reis;ARENA;2193;S
+senador;1;4204509;_26400;Romeu Sebastião Neves;MDB;1042;
+senador;1;4204509;_26301;Lenoir Vargas Ferreira;ARENA;2112;S
+senador;1;4204509;#brancos;;;1861;
+senador;1;4204509;#nulos;;;132;
+senador;1;4204509;#comparecimento;;;3670;
+senador;1;4204509;#eleitorado;;;4038;
+senador;1;4204608;_26300;Antônio Carlos Konder Reis;ARENA;12444;S
+senador;1;4204608;_26400;Romeu Sebastião Neves;MDB;8107;
+senador;1;4204608;_26301;Lenoir Vargas Ferreira;ARENA;11270;S
+senador;1;4204608;#brancos;;;13738;
+senador;1;4204608;#nulos;;;875;
+senador;1;4204608;#comparecimento;;;23217;
+senador;1;4204608;#eleitorado;;;26823;
+senador;1;4204707;_26300;Antônio Carlos Konder Reis;ARENA;1562;S
+senador;1;4204707;_26400;Romeu Sebastião Neves;MDB;1755;
+senador;1;4204707;_26301;Lenoir Vargas Ferreira;ARENA;1458;S
+senador;1;4204707;#brancos;;;2936;
+senador;1;4204707;#nulos;;;67;
+senador;1;4204707;#comparecimento;;;3889;
+senador;1;4204707;#eleitorado;;;4293;
+senador;1;4204806;_26300;Antônio Carlos Konder Reis;ARENA;4708;S
+senador;1;4204806;_26400;Romeu Sebastião Neves;MDB;1967;
+senador;1;4204806;_26301;Lenoir Vargas Ferreira;ARENA;3550;S
+senador;1;4204806;#brancos;;;8078;
+senador;1;4204806;#nulos;;;265;
+senador;1;4204806;#comparecimento;;;9284;
+senador;1;4204806;#eleitorado;;;11443;
+senador;1;4204905;_26300;Antônio Carlos Konder Reis;ARENA;1458;S
+senador;1;4204905;_26400;Romeu Sebastião Neves;MDB;1176;
+senador;1;4204905;_26301;Lenoir Vargas Ferreira;ARENA;1442;S
+senador;1;4204905;#brancos;;;1938;
+senador;1;4204905;#nulos;;;48;
+senador;1;4204905;#comparecimento;;;3031;
+senador;1;4204905;#eleitorado;;;3305;
+senador;1;4205001;_26300;Antônio Carlos Konder Reis;ARENA;902;S
+senador;1;4205001;_26400;Romeu Sebastião Neves;MDB;560;
+senador;1;4205001;_26301;Lenoir Vargas Ferreira;ARENA;1011;S
+senador;1;4205001;#brancos;;;981;
+senador;1;4205001;#nulos;;;44;
+senador;1;4205001;#comparecimento;;;1749;
+senador;1;4205001;#eleitorado;;;2655;
+senador;1;4205100;_26300;Antônio Carlos Konder Reis;ARENA;949;S
+senador;1;4205100;_26400;Romeu Sebastião Neves;MDB;463;
+senador;1;4205100;_26301;Lenoir Vargas Ferreira;ARENA;929;S
+senador;1;4205100;#brancos;;;625;
+senador;1;4205100;#nulos;;;46;
+senador;1;4205100;#comparecimento;;;1506;
+senador;1;4205100;#eleitorado;;;1787;
+senador;1;4205209;_26300;Antônio Carlos Konder Reis;ARENA;778;S
+senador;1;4205209;_26400;Romeu Sebastião Neves;MDB;880;
+senador;1;4205209;_26301;Lenoir Vargas Ferreira;ARENA;766;S
+senador;1;4205209;#brancos;;;1406;
+senador;1;4205209;#nulos;;;44;
+senador;1;4205209;#comparecimento;;;1937;
+senador;1;4205209;#eleitorado;;;2416;
+senador;1;4205308;_26300;Antônio Carlos Konder Reis;ARENA;1063;S
+senador;1;4205308;_26400;Romeu Sebastião Neves;MDB;454;
+senador;1;4205308;_26301;Lenoir Vargas Ferreira;ARENA;1023;S
+senador;1;4205308;#brancos;;;910;
+senador;1;4205308;#nulos;;;30;
+senador;1;4205308;#comparecimento;;;1740;
+senador;1;4205308;#eleitorado;;;2044;
+senador;1;4205407;_26300;Antônio Carlos Konder Reis;ARENA;23790;S
+senador;1;4205407;_26400;Romeu Sebastião Neves;MDB;13262;
+senador;1;4205407;_26301;Lenoir Vargas Ferreira;ARENA;15189;S
+senador;1;4205407;#brancos;;;31796;
+senador;1;4205407;#nulos;;;7871;
+senador;1;4205407;#comparecimento;;;45954;
+senador;1;4205407;#eleitorado;;;51801;
+senador;1;4205506;_26300;Antônio Carlos Konder Reis;ARENA;1171;S
+senador;1;4205506;_26400;Romeu Sebastião Neves;MDB;359;
+senador;1;4205506;_26301;Lenoir Vargas Ferreira;ARENA;1159;S
+senador;1;4205506;#brancos;;;1591;
+senador;1;4205506;#nulos;;;72;
+senador;1;4205506;#comparecimento;;;2176;
+senador;1;4205506;#eleitorado;;;2840;
+senador;1;4205605;_26300;Antônio Carlos Konder Reis;ARENA;913;S
+senador;1;4205605;_26400;Romeu Sebastião Neves;MDB;675;
+senador;1;4205605;_26301;Lenoir Vargas Ferreira;ARENA;907;S
+senador;1;4205605;#brancos;;;1180;
+senador;1;4205605;#nulos;;;21;
+senador;1;4205605;#comparecimento;;;1848;
+senador;1;4205605;#eleitorado;;;2121;
+senador;1;4205704;_26300;Antônio Carlos Konder Reis;ARENA;1075;S
+senador;1;4205704;_26400;Romeu Sebastião Neves;MDB;253;
+senador;1;4205704;_26301;Lenoir Vargas Ferreira;ARENA;1025;S
+senador;1;4205704;#brancos;;;875;
+senador;1;4205704;#nulos;;;88;
+senador;1;4205704;#comparecimento;;;1658;
+senador;1;4205704;#eleitorado;;;1915;
+senador;1;4205803;_26300;Antônio Carlos Konder Reis;ARENA;927;S
+senador;1;4205803;_26400;Romeu Sebastião Neves;MDB;267;
+senador;1;4205803;_26301;Lenoir Vargas Ferreira;ARENA;962;S
+senador;1;4205803;#brancos;;;804;
+senador;1;4205803;#nulos;;;104;
+senador;1;4205803;#comparecimento;;;1532;
+senador;1;4205803;#eleitorado;;;1889;
+senador;1;4205902;_26300;Antônio Carlos Konder Reis;ARENA;4051;S
+senador;1;4205902;_26400;Romeu Sebastião Neves;MDB;1759;
+senador;1;4205902;_26301;Lenoir Vargas Ferreira;ARENA;3724;S
+senador;1;4205902;#brancos;;;3315;
+senador;1;4205902;#nulos;;;603;
+senador;1;4205902;#comparecimento;;;6726;
+senador;1;4205902;#eleitorado;;;7585;
+senador;1;4206009;_26300;Antônio Carlos Konder Reis;ARENA;1250;S
+senador;1;4206009;_26400;Romeu Sebastião Neves;MDB;148;
+senador;1;4206009;_26301;Lenoir Vargas Ferreira;ARENA;992;S
+senador;1;4206009;#brancos;;;676;
+senador;1;4206009;#nulos;;;88;
+senador;1;4206009;#comparecimento;;;1577;
+senador;1;4206009;#eleitorado;;;1830;
+senador;1;4206108;_26300;Antônio Carlos Konder Reis;ARENA;1374;S
+senador;1;4206108;_26400;Romeu Sebastião Neves;MDB;674;
+senador;1;4206108;_26301;Lenoir Vargas Ferreira;ARENA;1150;S
+senador;1;4206108;#brancos;;;466;
+senador;1;4206108;#nulos;;;16;
+senador;1;4206108;#comparecimento;;;1840;
+senador;1;4206108;#eleitorado;;;2110;
+senador;1;4206207;_26300;Antônio Carlos Konder Reis;ARENA;1521;S
+senador;1;4206207;_26400;Romeu Sebastião Neves;MDB;505;
+senador;1;4206207;_26301;Lenoir Vargas Ferreira;ARENA;1612;S
+senador;1;4206207;#brancos;;;1190;
+senador;1;4206207;#nulos;;;62;
+senador;1;4206207;#comparecimento;;;2445;
+senador;1;4206207;#eleitorado;;;3196;
+senador;1;4206306;_26300;Antônio Carlos Konder Reis;ARENA;1676;S
+senador;1;4206306;_26400;Romeu Sebastião Neves;MDB;426;
+senador;1;4206306;_26301;Lenoir Vargas Ferreira;ARENA;1547;S
+senador;1;4206306;#brancos;;;983;
+senador;1;4206306;#nulos;;;154;
+senador;1;4206306;#comparecimento;;;2393;
+senador;1;4206306;#eleitorado;;;2546;
+senador;1;4206405;_26300;Antônio Carlos Konder Reis;ARENA;1725;S
+senador;1;4206405;_26400;Romeu Sebastião Neves;MDB;725;
+senador;1;4206405;_26301;Lenoir Vargas Ferreira;ARENA;1760;S
+senador;1;4206405;#brancos;;;1224;
+senador;1;4206405;#nulos;;;56;
+senador;1;4206405;#comparecimento;;;2745;
+senador;1;4206405;#eleitorado;;;3003;
+senador;1;4206504;_26300;Antônio Carlos Konder Reis;ARENA;2378;S
+senador;1;4206504;_26400;Romeu Sebastião Neves;MDB;911;
+senador;1;4206504;_26301;Lenoir Vargas Ferreira;ARENA;2144;S
+senador;1;4206504;#brancos;;;1617;
+senador;1;4206504;#nulos;;;74;
+senador;1;4206504;#comparecimento;;;3562;
+senador;1;4206504;#eleitorado;;;3998;
+senador;1;4206603;_26300;Antônio Carlos Konder Reis;ARENA;603;S
+senador;1;4206603;_26400;Romeu Sebastião Neves;MDB;401;
+senador;1;4206603;_26301;Lenoir Vargas Ferreira;ARENA;601;S
+senador;1;4206603;#brancos;;;765;
+senador;1;4206603;#nulos;;;30;
+senador;1;4206603;#comparecimento;;;1200;
+senador;1;4206603;#eleitorado;;;1460;
+senador;1;4206702;_26300;Antônio Carlos Konder Reis;ARENA;1665;S
+senador;1;4206702;_26400;Romeu Sebastião Neves;MDB;1456;
+senador;1;4206702;_26301;Lenoir Vargas Ferreira;ARENA;1508;S
+senador;1;4206702;#brancos;;;3161;
+senador;1;4206702;#nulos;;;202;
+senador;1;4206702;#comparecimento;;;3996;
+senador;1;4206702;#eleitorado;;;5146;
+senador;1;4206801;_26300;Antônio Carlos Konder Reis;ARENA;740;S
+senador;1;4206801;_26400;Romeu Sebastião Neves;MDB;663;
+senador;1;4206801;_26301;Lenoir Vargas Ferreira;ARENA;722;S
+senador;1;4206801;#brancos;;;1090;
+senador;1;4206801;#nulos;;;37;
+senador;1;4206801;#comparecimento;;;1626;
+senador;1;4206801;#eleitorado;;;2206;
+senador;1;4206900;_26300;Antônio Carlos Konder Reis;ARENA;4085;S
+senador;1;4206900;_26400;Romeu Sebastião Neves;MDB;2636;
+senador;1;4206900;_26301;Lenoir Vargas Ferreira;ARENA;3810;S
+senador;1;4206900;#brancos;;;4153;
+senador;1;4206900;#nulos;;;274;
+senador;1;4206900;#comparecimento;;;7479;
+senador;1;4206900;#eleitorado;;;8451;
+senador;1;4207007;_26300;Antônio Carlos Konder Reis;ARENA;2603;S
+senador;1;4207007;_26400;Romeu Sebastião Neves;MDB;2029;
+senador;1;4207007;_26301;Lenoir Vargas Ferreira;ARENA;2384;S
+senador;1;4207007;#brancos;;;3524;
+senador;1;4207007;#nulos;;;112;
+senador;1;4207007;#comparecimento;;;5326;
+senador;1;4207007;#eleitorado;;;5982;
+senador;1;4207106;_26300;Antônio Carlos Konder Reis;ARENA;1651;S
+senador;1;4207106;_26400;Romeu Sebastião Neves;MDB;1007;
+senador;1;4207106;_26301;Lenoir Vargas Ferreira;ARENA;1406;S
+senador;1;4207106;#brancos;;;2061;
+senador;1;4207106;#nulos;;;343;
+senador;1;4207106;#comparecimento;;;3234;
+senador;1;4207106;#eleitorado;;;4210;
+senador;1;4207205;_26300;Antônio Carlos Konder Reis;ARENA;4380;S
+senador;1;4207205;_26400;Romeu Sebastião Neves;MDB;514;
+senador;1;4207205;_26301;Lenoir Vargas Ferreira;ARENA;4466;S
+senador;1;4207205;#brancos;;;2160;
+senador;1;4207205;#nulos;;;166;
+senador;1;4207205;#comparecimento;;;5843;
+senador;1;4207205;#eleitorado;;;6860;
+senador;1;4207304;_26300;Antônio Carlos Konder Reis;ARENA;2386;S
+senador;1;4207304;_26400;Romeu Sebastião Neves;MDB;2103;
+senador;1;4207304;_26301;Lenoir Vargas Ferreira;ARENA;2281;S
+senador;1;4207304;#brancos;;;3724;
+senador;1;4207304;#nulos;;;590;
+senador;1;4207304;#comparecimento;;;5542;
+senador;1;4207304;#eleitorado;;;6392;
+senador;1;4207403;_26300;Antônio Carlos Konder Reis;ARENA;536;S
+senador;1;4207403;_26400;Romeu Sebastião Neves;MDB;291;
+senador;1;4207403;_26301;Lenoir Vargas Ferreira;ARENA;558;S
+senador;1;4207403;#brancos;;;421;
+senador;1;4207403;#nulos;;;48;
+senador;1;4207403;#comparecimento;;;927;
+senador;1;4207403;#eleitorado;;;1096;
+senador;1;4207502;_26300;Antônio Carlos Konder Reis;ARENA;3939;S
+senador;1;4207502;_26400;Romeu Sebastião Neves;MDB;3118;
+senador;1;4207502;_26301;Lenoir Vargas Ferreira;ARENA;3402;S
+senador;1;4207502;#brancos;;;5400;
+senador;1;4207502;#nulos;;;591;
+senador;1;4207502;#comparecimento;;;8225;
+senador;1;4207502;#eleitorado;;;9077;
+senador;1;4207601;_26300;Antônio Carlos Konder Reis;ARENA;1088;S
+senador;1;4207601;_26400;Romeu Sebastião Neves;MDB;542;
+senador;1;4207601;_26301;Lenoir Vargas Ferreira;ARENA;1062;S
+senador;1;4207601;#brancos;;;864;
+senador;1;4207601;#nulos;;;48;
+senador;1;4207601;#comparecimento;;;1802;
+senador;1;4207601;#eleitorado;;;2061;
+senador;1;4207700;_26300;Antônio Carlos Konder Reis;ARENA;1433;S
+senador;1;4207700;_26400;Romeu Sebastião Neves;MDB;551;
+senador;1;4207700;_26301;Lenoir Vargas Ferreira;ARENA;1362;S
+senador;1;4207700;#brancos;;;1038;
+senador;1;4207700;#nulos;;;88;
+senador;1;4207700;#comparecimento;;;2236;
+senador;1;4207700;#eleitorado;;;2521;
+senador;1;4207809;_26300;Antônio Carlos Konder Reis;ARENA;754;S
+senador;1;4207809;_26400;Romeu Sebastião Neves;MDB;471;
+senador;1;4207809;_26301;Lenoir Vargas Ferreira;ARENA;726;S
+senador;1;4207809;#brancos;;;854;
+senador;1;4207809;#nulos;;;13;
+senador;1;4207809;#comparecimento;;;1409;
+senador;1;4207809;#eleitorado;;;1649;
+senador;1;4207908;_26300;Antônio Carlos Konder Reis;ARENA;1257;S
+senador;1;4207908;_26400;Romeu Sebastião Neves;MDB;364;
+senador;1;4207908;_26301;Lenoir Vargas Ferreira;ARENA;1213;S
+senador;1;4207908;#brancos;;;858;
+senador;1;4207908;#nulos;;;180;
+senador;1;4207908;#comparecimento;;;1936;
+senador;1;4207908;#eleitorado;;;2174;
+senador;1;4208005;_26300;Antônio Carlos Konder Reis;ARENA;1433;S
+senador;1;4208005;_26400;Romeu Sebastião Neves;MDB;631;
+senador;1;4208005;_26301;Lenoir Vargas Ferreira;ARENA;1389;S
+senador;1;4208005;#brancos;;;867;
+senador;1;4208005;#nulos;;;58;
+senador;1;4208005;#comparecimento;;;2189;
+senador;1;4208005;#eleitorado;;;2486;
+senador;1;4208104;_26300;Antônio Carlos Konder Reis;ARENA;5340;S
+senador;1;4208104;_26400;Romeu Sebastião Neves;MDB;509;
+senador;1;4208104;_26301;Lenoir Vargas Ferreira;ARENA;4904;S
+senador;1;4208104;#brancos;;;2509;
+senador;1;4208104;#nulos;;;268;
+senador;1;4208104;#comparecimento;;;6765;
+senador;1;4208104;#eleitorado;;;7517;
+senador;1;4208203;_26300;Antônio Carlos Konder Reis;ARENA;9850;S
+senador;1;4208203;_26400;Romeu Sebastião Neves;MDB;5323;
+senador;1;4208203;_26301;Lenoir Vargas Ferreira;ARENA;6956;S
+senador;1;4208203;#brancos;;;10372;
+senador;1;4208203;#nulos;;;2197;
+senador;1;4208203;#comparecimento;;;17349;
+senador;1;4208203;#eleitorado;;;21665;
+senador;1;4208302;_26300;Antônio Carlos Konder Reis;ARENA;549;S
+senador;1;4208302;_26400;Romeu Sebastião Neves;MDB;68;
+senador;1;4208302;_26301;Lenoir Vargas Ferreira;ARENA;541;S
+senador;1;4208302;#brancos;;;788;
+senador;1;4208302;#nulos;;;56;
+senador;1;4208302;#comparecimento;;;1001;
+senador;1;4208302;#eleitorado;;;1148;
+senador;1;4208401;_26300;Antônio Carlos Konder Reis;ARENA;5013;S
+senador;1;4208401;_26400;Romeu Sebastião Neves;MDB;1234;
+senador;1;4208401;_26301;Lenoir Vargas Ferreira;ARENA;4789;S
+senador;1;4208401;#brancos;;;2020;
+senador;1;4208401;#nulos;;;142;
+senador;1;4208401;#comparecimento;;;6599;
+senador;1;4208401;#eleitorado;;;7706;
+senador;1;4208500;_26300;Antônio Carlos Konder Reis;ARENA;3413;S
+senador;1;4208500;_26400;Romeu Sebastião Neves;MDB;971;
+senador;1;4208500;_26301;Lenoir Vargas Ferreira;ARENA;3490;S
+senador;1;4208500;#brancos;;;2060;
+senador;1;4208500;#nulos;;;344;
+senador;1;4208500;#comparecimento;;;5139;
+senador;1;4208500;#eleitorado;;;5777;
+senador;1;4208609;_26300;Antônio Carlos Konder Reis;ARENA;690;S
+senador;1;4208609;_26400;Romeu Sebastião Neves;MDB;593;
+senador;1;4208609;_26301;Lenoir Vargas Ferreira;ARENA;664;S
+senador;1;4208609;#brancos;;;887;
+senador;1;4208609;#nulos;;;28;
+senador;1;4208609;#comparecimento;;;1431;
+senador;1;4208609;#eleitorado;;;1858;
+senador;1;4208708;_26300;Antônio Carlos Konder Reis;ARENA;1670;S
+senador;1;4208708;_26400;Romeu Sebastião Neves;MDB;728;
+senador;1;4208708;_26301;Lenoir Vargas Ferreira;ARENA;1775;S
+senador;1;4208708;#brancos;;;2696;
+senador;1;4208708;#nulos;;;99;
+senador;1;4208708;#comparecimento;;;3484;
+senador;1;4208708;#eleitorado;;;3974;
+senador;1;4208807;_26300;Antônio Carlos Konder Reis;ARENA;2903;S
+senador;1;4208807;_26400;Romeu Sebastião Neves;MDB;796;
+senador;1;4208807;_26301;Lenoir Vargas Ferreira;ARENA;3037;S
+senador;1;4208807;#brancos;;;1652;
+senador;1;4208807;#nulos;;;64;
+senador;1;4208807;#comparecimento;;;4226;
+senador;1;4208807;#eleitorado;;;5008;
+senador;1;4208906;_26300;Antônio Carlos Konder Reis;ARENA;9648;S
+senador;1;4208906;_26400;Romeu Sebastião Neves;MDB;1711;
+senador;1;4208906;_26301;Lenoir Vargas Ferreira;ARENA;9735;S
+senador;1;4208906;#brancos;;;4687;
+senador;1;4208906;#nulos;;;267;
+senador;1;4208906;#comparecimento;;;13024;
+senador;1;4208906;#eleitorado;;;14075;
+senador;1;4209003;_26300;Antônio Carlos Konder Reis;ARENA;2821;S
+senador;1;4209003;_26400;Romeu Sebastião Neves;MDB;2617;
+senador;1;4209003;_26301;Lenoir Vargas Ferreira;ARENA;2350;S
+senador;1;4209003;#brancos;;;4729;
+senador;1;4209003;#nulos;;;203;
+senador;1;4209003;#comparecimento;;;6360;
+senador;1;4209003;#eleitorado;;;8174;
+senador;1;4209102;_26300;Antônio Carlos Konder Reis;ARENA;16692;S
+senador;1;4209102;_26400;Romeu Sebastião Neves;MDB;15828;
+senador;1;4209102;_26301;Lenoir Vargas Ferreira;ARENA;16845;S
+senador;1;4209102;#brancos;;;33155;
+senador;1;4209102;#nulos;;;7712;
+senador;1;4209102;#comparecimento;;;45116;
+senador;1;4209102;#eleitorado;;;51004;
+senador;1;4209201;_26300;Antônio Carlos Konder Reis;ARENA;666;S
+senador;1;4209201;_26400;Romeu Sebastião Neves;MDB;307;
+senador;1;4209201;_26301;Lenoir Vargas Ferreira;ARENA;497;S
+senador;1;4209201;#brancos;;;356;
+senador;1;4209201;#nulos;;;32;
+senador;1;4209201;#comparecimento;;;929;
+senador;1;4209201;#eleitorado;;;1039;
+senador;1;4209300;_26300;Antônio Carlos Konder Reis;ARENA;18992;S
+senador;1;4209300;_26400;Romeu Sebastião Neves;MDB;11523;
+senador;1;4209300;_26301;Lenoir Vargas Ferreira;ARENA;16179;S
+senador;1;4209300;#brancos;;;23254;
+senador;1;4209300;#nulos;;;2856;
+senador;1;4209300;#comparecimento;;;36402;
+senador;1;4209300;#eleitorado;;;42633;
+senador;1;4209409;_26300;Antônio Carlos Konder Reis;ARENA;5307;S
+senador;1;4209409;_26400;Romeu Sebastião Neves;MDB;3692;
+senador;1;4209409;_26301;Lenoir Vargas Ferreira;ARENA;4561;S
+senador;1;4209409;#brancos;;;8109;
+senador;1;4209409;#nulos;;;649;
+senador;1;4209409;#comparecimento;;;11159;
+senador;1;4209409;#eleitorado;;;13057;
+senador;1;4209508;_26300;Antônio Carlos Konder Reis;ARENA;982;S
+senador;1;4209508;_26400;Romeu Sebastião Neves;MDB;388;
+senador;1;4209508;_26301;Lenoir Vargas Ferreira;ARENA;871;S
+senador;1;4209508;#brancos;;;840;
+senador;1;4209508;#nulos;;;39;
+senador;1;4209508;#comparecimento;;;1560;
+senador;1;4209508;#eleitorado;;;1843;
+senador;1;4209607;_26300;Antônio Carlos Konder Reis;ARENA;2342;S
+senador;1;4209607;_26400;Romeu Sebastião Neves;MDB;1869;
+senador;1;4209607;_26301;Lenoir Vargas Ferreira;ARENA;2411;S
+senador;1;4209607;#brancos;;;2563;
+senador;1;4209607;#nulos;;;131;
+senador;1;4209607;#comparecimento;;;4658;
+senador;1;4209607;#eleitorado;;;5207;
+senador;1;4209706;_26300;Antônio Carlos Konder Reis;ARENA;1946;S
+senador;1;4209706;_26400;Romeu Sebastião Neves;MDB;235;
+senador;1;4209706;_26301;Lenoir Vargas Ferreira;ARENA;1967;S
+senador;1;4209706;#brancos;;;1311;
+senador;1;4209706;#nulos;;;51;
+senador;1;4209706;#comparecimento;;;2755;
+senador;1;4209706;#eleitorado;;;3421;
+senador;1;4209805;_26300;Antônio Carlos Konder Reis;ARENA;756;S
+senador;1;4209805;_26400;Romeu Sebastião Neves;MDB;236;
+senador;1;4209805;_26301;Lenoir Vargas Ferreira;ARENA;837;S
+senador;1;4209805;#brancos;;;453;
+senador;1;4209805;#nulos;;;24;
+senador;1;4209805;#comparecimento;;;1153;
+senador;1;4209805;#eleitorado;;;1409;
+senador;1;4209904;_26300;Antônio Carlos Konder Reis;ARENA;1330;S
+senador;1;4209904;_26400;Romeu Sebastião Neves;MDB;874;
+senador;1;4209904;_26301;Lenoir Vargas Ferreira;ARENA;1274;S
+senador;1;4209904;#brancos;;;1655;
+senador;1;4209904;#nulos;;;189;
+senador;1;4209904;#comparecimento;;;2661;
+senador;1;4209904;#eleitorado;;;3141;
+senador;1;4210001;_26300;Antônio Carlos Konder Reis;ARENA;1611;S
+senador;1;4210001;_26400;Romeu Sebastião Neves;MDB;1104;
+senador;1;4210001;_26301;Lenoir Vargas Ferreira;ARENA;1313;S
+senador;1;4210001;#brancos;;;1585;
+senador;1;4210001;#nulos;;;77;
+senador;1;4210001;#comparecimento;;;2845;
+senador;1;4210001;#eleitorado;;;3465;
+senador;1;4210100;_26300;Antônio Carlos Konder Reis;ARENA;7572;S
+senador;1;4210100;_26400;Romeu Sebastião Neves;MDB;2393;
+senador;1;4210100;_26301;Lenoir Vargas Ferreira;ARENA;6992;S
+senador;1;4210100;#brancos;;;5906;
+senador;1;4210100;#nulos;;;361;
+senador;1;4210100;#comparecimento;;;11612;
+senador;1;4210100;#eleitorado;;;12681;
+senador;1;4210209;_26300;Antônio Carlos Konder Reis;ARENA;1033;S
+senador;1;4210209;_26400;Romeu Sebastião Neves;MDB;155;
+senador;1;4210209;_26301;Lenoir Vargas Ferreira;ARENA;1023;S
+senador;1;4210209;#brancos;;;752;
+senador;1;4210209;#nulos;;;23;
+senador;1;4210209;#comparecimento;;;1493;
+senador;1;4210209;#eleitorado;;;1796;
+senador;1;4210308;_26300;Antônio Carlos Konder Reis;ARENA;738;S
+senador;1;4210308;_26400;Romeu Sebastião Neves;MDB;458;
+senador;1;4210308;_26301;Lenoir Vargas Ferreira;ARENA;790;S
+senador;1;4210308;#brancos;;;912;
+senador;1;4210308;#nulos;;;56;
+senador;1;4210308;#comparecimento;;;1477;
+senador;1;4210308;#eleitorado;;;1783;
+senador;1;4210407;_26300;Antônio Carlos Konder Reis;ARENA;694;S
+senador;1;4210407;_26400;Romeu Sebastião Neves;MDB;235;
+senador;1;4210407;_26301;Lenoir Vargas Ferreira;ARENA;722;S
+senador;1;4210407;#brancos;;;810;
+senador;1;4210407;#nulos;;;39;
+senador;1;4210407;#comparecimento;;;1250;
+senador;1;4210407;#eleitorado;;;1460;
+senador;1;4210506;_26300;Antônio Carlos Konder Reis;ARENA;1899;S
+senador;1;4210506;_26400;Romeu Sebastião Neves;MDB;2207;
+senador;1;4210506;_26301;Lenoir Vargas Ferreira;ARENA;1828;S
+senador;1;4210506;#brancos;;;3446;
+senador;1;4210506;#nulos;;;74;
+senador;1;4210506;#comparecimento;;;4727;
+senador;1;4210506;#eleitorado;;;5337;
+senador;1;4210605;_26300;Antônio Carlos Konder Reis;ARENA;3401;S
+senador;1;4210605;_26400;Romeu Sebastião Neves;MDB;1174;
+senador;1;4210605;_26301;Lenoir Vargas Ferreira;ARENA;3231;S
+senador;1;4210605;#brancos;;;1986;
+senador;1;4210605;#nulos;;;70;
+senador;1;4210605;#comparecimento;;;4931;
+senador;1;4210605;#eleitorado;;;5304;
+senador;1;4210704;_26300;Antônio Carlos Konder Reis;ARENA;940;S
+senador;1;4210704;_26400;Romeu Sebastião Neves;MDB;251;
+senador;1;4210704;_26301;Lenoir Vargas Ferreira;ARENA;914;S
+senador;1;4210704;#brancos;;;830;
+senador;1;4210704;#nulos;;;135;
+senador;1;4210704;#comparecimento;;;1535;
+senador;1;4210704;#eleitorado;;;1807;
+senador;1;4210803;_26300;Antônio Carlos Konder Reis;ARENA;2309;S
+senador;1;4210803;_26400;Romeu Sebastião Neves;MDB;401;
+senador;1;4210803;_26301;Lenoir Vargas Ferreira;ARENA;2357;S
+senador;1;4210803;#brancos;;;1135;
+senador;1;4210803;#nulos;;;64;
+senador;1;4210803;#comparecimento;;;3133;
+senador;1;4210803;#eleitorado;;;3483;
+senador;1;4210902;_26300;Antônio Carlos Konder Reis;ARENA;1511;S
+senador;1;4210902;_26400;Romeu Sebastião Neves;MDB;1501;
+senador;1;4210902;_26301;Lenoir Vargas Ferreira;ARENA;1347;S
+senador;1;4210902;#brancos;;;1923;
+senador;1;4210902;#nulos;;;54;
+senador;1;4210902;#comparecimento;;;3168;
+senador;1;4210902;#eleitorado;;;3502;
+senador;1;4211009;_26300;Antônio Carlos Konder Reis;ARENA;3431;S
+senador;1;4211009;_26400;Romeu Sebastião Neves;MDB;1403;
+senador;1;4211009;_26301;Lenoir Vargas Ferreira;ARENA;3287;S
+senador;1;4211009;#brancos;;;2531;
+senador;1;4211009;#nulos;;;204;
+senador;1;4211009;#comparecimento;;;5428;
+senador;1;4211009;#eleitorado;;;6305;
+senador;1;4211108;_26300;Antônio Carlos Konder Reis;ARENA;829;S
+senador;1;4211108;_26400;Romeu Sebastião Neves;MDB;635;
+senador;1;4211108;_26301;Lenoir Vargas Ferreira;ARENA;909;S
+senador;1;4211108;#brancos;;;1296;
+senador;1;4211108;#nulos;;;133;
+senador;1;4211108;#comparecimento;;;1901;
+senador;1;4211108;#eleitorado;;;2366;
+senador;1;4211207;_26300;Antônio Carlos Konder Reis;ARENA;1335;S
+senador;1;4211207;_26400;Romeu Sebastião Neves;MDB;428;
+senador;1;4211207;_26301;Lenoir Vargas Ferreira;ARENA;1042;S
+senador;1;4211207;#brancos;;;958;
+senador;1;4211207;#nulos;;;39;
+senador;1;4211207;#comparecimento;;;1901;
+senador;1;4211207;#eleitorado;;;2138;
+senador;1;4211306;_26300;Antônio Carlos Konder Reis;ARENA;1677;S
+senador;1;4211306;_26400;Romeu Sebastião Neves;MDB;883;
+senador;1;4211306;_26301;Lenoir Vargas Ferreira;ARENA;1208;S
+senador;1;4211306;#brancos;;;1983;
+senador;1;4211306;#nulos;;;277;
+senador;1;4211306;#comparecimento;;;3014;
+senador;1;4211306;#eleitorado;;;3720;
+senador;1;4211405;_26300;Antônio Carlos Konder Reis;ARENA;415;S
+senador;1;4211405;_26400;Romeu Sebastião Neves;MDB;264;
+senador;1;4211405;_26301;Lenoir Vargas Ferreira;ARENA;491;S
+senador;1;4211405;#brancos;;;424;
+senador;1;4211405;#nulos;;;20;
+senador;1;4211405;#comparecimento;;;807;
+senador;1;4211405;#eleitorado;;;866;
+senador;1;4211504;_26300;Antônio Carlos Konder Reis;ARENA;2380;S
+senador;1;4211504;_26400;Romeu Sebastião Neves;MDB;277;
+senador;1;4211504;_26301;Lenoir Vargas Ferreira;ARENA;2227;S
+senador;1;4211504;#brancos;;;1274;
+senador;1;4211504;#nulos;;;40;
+senador;1;4211504;#comparecimento;;;3099;
+senador;1;4211504;#eleitorado;;;3705;
+senador;1;4211603;_26300;Antônio Carlos Konder Reis;ARENA;1984;S
+senador;1;4211603;_26400;Romeu Sebastião Neves;MDB;485;
+senador;1;4211603;_26301;Lenoir Vargas Ferreira;ARENA;1972;S
+senador;1;4211603;#brancos;;;1233;
+senador;1;4211603;#nulos;;;66;
+senador;1;4211603;#comparecimento;;;2870;
+senador;1;4211603;#eleitorado;;;3267;
+senador;1;4211702;_26300;Antônio Carlos Konder Reis;ARENA;3431;S
+senador;1;4211702;_26400;Romeu Sebastião Neves;MDB;1216;
+senador;1;4211702;_26301;Lenoir Vargas Ferreira;ARENA;3936;S
+senador;1;4211702;#brancos;;;1937;
+senador;1;4211702;#nulos;;;182;
+senador;1;4211702;#comparecimento;;;5351;
+senador;1;4211702;#eleitorado;;;5924;
+senador;1;4211801;_26300;Antônio Carlos Konder Reis;ARENA;1604;S
+senador;1;4211801;_26400;Romeu Sebastião Neves;MDB;361;
+senador;1;4211801;_26301;Lenoir Vargas Ferreira;ARENA;1574;S
+senador;1;4211801;#brancos;;;755;
+senador;1;4211801;#nulos;;;96;
+senador;1;4211801;#comparecimento;;;2195;
+senador;1;4211801;#eleitorado;;;2581;
+senador;1;4211900;_26300;Antônio Carlos Konder Reis;ARENA;2925;S
+senador;1;4211900;_26400;Romeu Sebastião Neves;MDB;1427;
+senador;1;4211900;_26301;Lenoir Vargas Ferreira;ARENA;2797;S
+senador;1;4211900;#brancos;;;3381;
+senador;1;4211900;#nulos;;;732;
+senador;1;4211900;#comparecimento;;;5631;
+senador;1;4211900;#eleitorado;;;6357;
+senador;1;4212007;_26300;Antônio Carlos Konder Reis;ARENA;825;S
+senador;1;4212007;_26400;Romeu Sebastião Neves;MDB;470;
+senador;1;4212007;_26301;Lenoir Vargas Ferreira;ARENA;648;S
+senador;1;4212007;#brancos;;;585;
+senador;1;4212007;#nulos;;;24;
+senador;1;4212007;#comparecimento;;;1276;
+senador;1;4212007;#eleitorado;;;1559;
+senador;1;4212106;_26300;Antônio Carlos Konder Reis;ARENA;2550;S
+senador;1;4212106;_26400;Romeu Sebastião Neves;MDB;2179;
+senador;1;4212106;_26301;Lenoir Vargas Ferreira;ARENA;2871;S
+senador;1;4212106;#brancos;;;2782;
+senador;1;4212106;#nulos;;;82;
+senador;1;4212106;#comparecimento;;;5232;
+senador;1;4212106;#eleitorado;;;5996;
+senador;1;4212205;_26300;Antônio Carlos Konder Reis;ARENA;1560;S
+senador;1;4212205;_26400;Romeu Sebastião Neves;MDB;703;
+senador;1;4212205;_26301;Lenoir Vargas Ferreira;ARENA;1493;S
+senador;1;4212205;#brancos;;;1695;
+senador;1;4212205;#nulos;;;203;
+senador;1;4212205;#comparecimento;;;2827;
+senador;1;4212205;#eleitorado;;;3412;
+senador;1;4212304;_26300;Antônio Carlos Konder Reis;ARENA;952;S
+senador;1;4212304;_26400;Romeu Sebastião Neves;MDB;222;
+senador;1;4212304;_26301;Lenoir Vargas Ferreira;ARENA;931;S
+senador;1;4212304;#brancos;;;1083;
+senador;1;4212304;#nulos;;;94;
+senador;1;4212304;#comparecimento;;;1641;
+senador;1;4212304;#eleitorado;;;1927;
+senador;1;4212403;_26300;Antônio Carlos Konder Reis;ARENA;991;S
+senador;1;4212403;_26400;Romeu Sebastião Neves;MDB;527;
+senador;1;4212403;_26301;Lenoir Vargas Ferreira;ARENA;1109;S
+senador;1;4212403;#brancos;;;1261;
+senador;1;4212403;#nulos;;;88;
+senador;1;4212403;#comparecimento;;;1988;
+senador;1;4212403;#eleitorado;;;2261;
+senador;1;4212502;_26300;Antônio Carlos Konder Reis;ARENA;1221;S
+senador;1;4212502;_26400;Romeu Sebastião Neves;MDB;332;
+senador;1;4212502;_26301;Lenoir Vargas Ferreira;ARENA;1008;S
+senador;1;4212502;#brancos;;;1039;
+senador;1;4212502;#nulos;;;162;
+senador;1;4212502;#comparecimento;;;1881;
+senador;1;4212502;#eleitorado;;;2475;
+senador;1;4212601;_26300;Antônio Carlos Konder Reis;ARENA;666;S
+senador;1;4212601;_26400;Romeu Sebastião Neves;MDB;366;
+senador;1;4212601;_26301;Lenoir Vargas Ferreira;ARENA;486;S
+senador;1;4212601;#brancos;;;446;
+senador;1;4212601;#nulos;;;26;
+senador;1;4212601;#comparecimento;;;995;
+senador;1;4212601;#eleitorado;;;1314;
+senador;1;4212700;_26300;Antônio Carlos Konder Reis;ARENA;1754;S
+senador;1;4212700;_26400;Romeu Sebastião Neves;MDB;441;
+senador;1;4212700;_26301;Lenoir Vargas Ferreira;ARENA;1937;S
+senador;1;4212700;#brancos;;;696;
+senador;1;4212700;#nulos;;;76;
+senador;1;4212700;#comparecimento;;;2452;
+senador;1;4212700;#eleitorado;;;2742;
+senador;1;4212809;_26300;Antônio Carlos Konder Reis;ARENA;657;S
+senador;1;4212809;_26400;Romeu Sebastião Neves;MDB;534;
+senador;1;4212809;_26301;Lenoir Vargas Ferreira;ARENA;603;S
+senador;1;4212809;#brancos;;;974;
+senador;1;4212809;#nulos;;;56;
+senador;1;4212809;#comparecimento;;;1412;
+senador;1;4212809;#eleitorado;;;1749;
+senador;1;4212908;_26300;Antônio Carlos Konder Reis;ARENA;1241;S
+senador;1;4212908;_26400;Romeu Sebastião Neves;MDB;729;
+senador;1;4212908;_26301;Lenoir Vargas Ferreira;ARENA;1197;S
+senador;1;4212908;#brancos;;;1505;
+senador;1;4212908;#nulos;;;56;
+senador;1;4212908;#comparecimento;;;2364;
+senador;1;4212908;#eleitorado;;;2635;
+senador;1;4213005;_26300;Antônio Carlos Konder Reis;ARENA;503;S
+senador;1;4213005;_26400;Romeu Sebastião Neves;MDB;137;
+senador;1;4213005;_26301;Lenoir Vargas Ferreira;ARENA;456;S
+senador;1;4213005;#brancos;;;240;
+senador;1;4213005;#nulos;;;46;
+senador;1;4213005;#comparecimento;;;691;
+senador;1;4213005;#eleitorado;;;833;
+senador;1;4213104;_26300;Antônio Carlos Konder Reis;ARENA;1188;S
+senador;1;4213104;_26400;Romeu Sebastião Neves;MDB;264;
+senador;1;4213104;_26301;Lenoir Vargas Ferreira;ARENA;1159;S
+senador;1;4213104;#brancos;;;695;
+senador;1;4213104;#nulos;;;58;
+senador;1;4213104;#comparecimento;;;1682;
+senador;1;4213104;#eleitorado;;;2041;
+senador;1;4213203;_26300;Antônio Carlos Konder Reis;ARENA;3626;S
+senador;1;4213203;_26400;Romeu Sebastião Neves;MDB;1601;
+senador;1;4213203;_26301;Lenoir Vargas Ferreira;ARENA;3395;S
+senador;1;4213203;#brancos;;;2798;
+senador;1;4213203;#nulos;;;246;
+senador;1;4213203;#comparecimento;;;5833;
+senador;1;4213203;#eleitorado;;;6140;
+senador;1;4213302;_26300;Antônio Carlos Konder Reis;ARENA;1015;S
+senador;1;4213302;_26400;Romeu Sebastião Neves;MDB;306;
+senador;1;4213302;_26301;Lenoir Vargas Ferreira;ARENA;1038;S
+senador;1;4213302;#brancos;;;875;
+senador;1;4213302;#nulos;;;76;
+senador;1;4213302;#comparecimento;;;1655;
+senador;1;4213302;#eleitorado;;;1893;
+senador;1;4213401;_26300;Antônio Carlos Konder Reis;ARENA;1050;S
+senador;1;4213401;_26400;Romeu Sebastião Neves;MDB;709;
+senador;1;4213401;_26301;Lenoir Vargas Ferreira;ARENA;1121;S
+senador;1;4213401;#brancos;;;1330;
+senador;1;4213401;#nulos;;;80;
+senador;1;4213401;#comparecimento;;;2145;
+senador;1;4213401;#eleitorado;;;2480;
+senador;1;4213500;_26300;Antônio Carlos Konder Reis;ARENA;1084;S
+senador;1;4213500;_26400;Romeu Sebastião Neves;MDB;169;
+senador;1;4213500;_26301;Lenoir Vargas Ferreira;ARENA;946;S
+senador;1;4213500;#brancos;;;1011;
+senador;1;4213500;#nulos;;;58;
+senador;1;4213500;#comparecimento;;;1634;
+senador;1;4213500;#eleitorado;;;2203;
+senador;1;4213609;_26300;Antônio Carlos Konder Reis;ARENA;3517;S
+senador;1;4213609;_26400;Romeu Sebastião Neves;MDB;1497;
+senador;1;4213609;_26301;Lenoir Vargas Ferreira;ARENA;3292;S
+senador;1;4213609;#brancos;;;2870;
+senador;1;4213609;#nulos;;;846;
+senador;1;4213609;#comparecimento;;;6011;
+senador;1;4213609;#eleitorado;;;7074;
+senador;1;4213708;_26300;Antônio Carlos Konder Reis;ARENA;1818;S
+senador;1;4213708;_26400;Romeu Sebastião Neves;MDB;926;
+senador;1;4213708;_26301;Lenoir Vargas Ferreira;ARENA;1602;S
+senador;1;4213708;#brancos;;;1680;
+senador;1;4213708;#nulos;;;250;
+senador;1;4213708;#comparecimento;;;3138;
+senador;1;4213708;#eleitorado;;;3717;
+senador;1;4213807;_26300;Antônio Carlos Konder Reis;ARENA;1456;S
+senador;1;4213807;_26400;Romeu Sebastião Neves;MDB;349;
+senador;1;4213807;_26301;Lenoir Vargas Ferreira;ARENA;1434;S
+senador;1;4213807;#brancos;;;987;
+senador;1;4213807;#nulos;;;44;
+senador;1;4213807;#comparecimento;;;2135;
+senador;1;4213807;#eleitorado;;;2642;
+senador;1;4213906;_26300;Antônio Carlos Konder Reis;ARENA;479;S
+senador;1;4213906;_26400;Romeu Sebastião Neves;MDB;194;
+senador;1;4213906;_26301;Lenoir Vargas Ferreira;ARENA;474;S
+senador;1;4213906;#brancos;;;313;
+senador;1;4213906;#nulos;;;10;
+senador;1;4213906;#comparecimento;;;735;
+senador;1;4213906;#eleitorado;;;900;
+senador;1;4214003;_26300;Antônio Carlos Konder Reis;ARENA;2142;S
+senador;1;4214003;_26400;Romeu Sebastião Neves;MDB;1219;
+senador;1;4214003;_26301;Lenoir Vargas Ferreira;ARENA;1940;S
+senador;1;4214003;#brancos;;;2143;
+senador;1;4214003;#nulos;;;142;
+senador;1;4214003;#comparecimento;;;3793;
+senador;1;4214003;#eleitorado;;;4301;
+senador;1;4214102;_26300;Antônio Carlos Konder Reis;ARENA;878;S
+senador;1;4214102;_26400;Romeu Sebastião Neves;MDB;350;
+senador;1;4214102;_26301;Lenoir Vargas Ferreira;ARENA;810;S
+senador;1;4214102;#brancos;;;508;
+senador;1;4214102;#nulos;;;36;
+senador;1;4214102;#comparecimento;;;1291;
+senador;1;4214102;#eleitorado;;;1642;
+senador;1;4214201;_26300;Antônio Carlos Konder Reis;ARENA;1832;S
+senador;1;4214201;_26400;Romeu Sebastião Neves;MDB;1428;
+senador;1;4214201;_26301;Lenoir Vargas Ferreira;ARENA;1817;S
+senador;1;4214201;#brancos;;;2381;
+senador;1;4214201;#nulos;;;160;
+senador;1;4214201;#comparecimento;;;3809;
+senador;1;4214201;#eleitorado;;;4256;
+senador;1;4214300;_26300;Antônio Carlos Konder Reis;ARENA;567;S
+senador;1;4214300;_26400;Romeu Sebastião Neves;MDB;205;
+senador;1;4214300;_26301;Lenoir Vargas Ferreira;ARENA;600;S
+senador;1;4214300;#brancos;;;363;
+senador;1;4214300;#nulos;;;43;
+senador;1;4214300;#comparecimento;;;889;
+senador;1;4214300;#eleitorado;;;1019;
+senador;1;4214409;_26300;Antônio Carlos Konder Reis;ARENA;1351;S
+senador;1;4214409;_26400;Romeu Sebastião Neves;MDB;649;
+senador;1;4214409;_26301;Lenoir Vargas Ferreira;ARENA;1263;S
+senador;1;4214409;#brancos;;;1089;
+senador;1;4214409;#nulos;;;96;
+senador;1;4214409;#comparecimento;;;2224;
+senador;1;4214409;#eleitorado;;;2700;
+senador;1;4214508;_26300;Antônio Carlos Konder Reis;ARENA;1341;S
+senador;1;4214508;_26400;Romeu Sebastião Neves;MDB;143;
+senador;1;4214508;_26301;Lenoir Vargas Ferreira;ARENA;1368;S
+senador;1;4214508;#brancos;;;506;
+senador;1;4214508;#nulos;;;52;
+senador;1;4214508;#comparecimento;;;1705;
+senador;1;4214508;#eleitorado;;;1859;
+senador;1;4214607;_26300;Antônio Carlos Konder Reis;ARENA;1778;S
+senador;1;4214607;_26400;Romeu Sebastião Neves;MDB;891;
+senador;1;4214607;_26301;Lenoir Vargas Ferreira;ARENA;1757;S
+senador;1;4214607;#brancos;;;1758;
+senador;1;4214607;#nulos;;;186;
+senador;1;4214607;#comparecimento;;;3185;
+senador;1;4214607;#eleitorado;;;3923;
+senador;1;4214706;_26300;Antônio Carlos Konder Reis;ARENA;2016;S
+senador;1;4214706;_26400;Romeu Sebastião Neves;MDB;1193;
+senador;1;4214706;_26301;Lenoir Vargas Ferreira;ARENA;2003;S
+senador;1;4214706;#brancos;;;2405;
+senador;1;4214706;#nulos;;;39;
+senador;1;4214706;#comparecimento;;;3828;
+senador;1;4214706;#eleitorado;;;4205;
+senador;1;4214805;_26300;Antônio Carlos Konder Reis;ARENA;6259;S
+senador;1;4214805;_26400;Romeu Sebastião Neves;MDB;3187;
+senador;1;4214805;_26301;Lenoir Vargas Ferreira;ARENA;5665;S
+senador;1;4214805;#brancos;;;5651;
+senador;1;4214805;#nulos;;;824;
+senador;1;4214805;#comparecimento;;;10793;
+senador;1;4214805;#eleitorado;;;13142;
+senador;1;4214904;_26300;Antônio Carlos Konder Reis;ARENA;1115;S
+senador;1;4214904;_26400;Romeu Sebastião Neves;MDB;304;
+senador;1;4214904;_26301;Lenoir Vargas Ferreira;ARENA;1152;S
+senador;1;4214904;#brancos;;;507;
+senador;1;4214904;#nulos;;;22;
+senador;1;4214904;#comparecimento;;;1550;
+senador;1;4214904;#eleitorado;;;1721;
+senador;1;4215000;_26300;Antônio Carlos Konder Reis;ARENA;3115;S
+senador;1;4215000;_26400;Romeu Sebastião Neves;MDB;1342;
+senador;1;4215000;_26301;Lenoir Vargas Ferreira;ARENA;2862;S
+senador;1;4215000;#brancos;;;2233;
+senador;1;4215000;#nulos;;;504;
+senador;1;4215000;#comparecimento;;;5032;
+senador;1;4215000;#eleitorado;;;5454;
+senador;1;4215109;_26300;Antônio Carlos Konder Reis;ARENA;1318;S
+senador;1;4215109;_26400;Romeu Sebastião Neves;MDB;862;
+senador;1;4215109;_26301;Lenoir Vargas Ferreira;ARENA;1090;S
+senador;1;4215109;#brancos;;;2499;
+senador;1;4215109;#nulos;;;89;
+senador;1;4215109;#comparecimento;;;2929;
+senador;1;4215109;#eleitorado;;;3287;
+senador;1;4215208;_26300;Antônio Carlos Konder Reis;ARENA;678;S
+senador;1;4215208;_26400;Romeu Sebastião Neves;MDB;567;
+senador;1;4215208;_26301;Lenoir Vargas Ferreira;ARENA;532;S
+senador;1;4215208;#brancos;;;672;
+senador;1;4215208;#nulos;;;35;
+senador;1;4215208;#comparecimento;;;1242;
+senador;1;4215208;#eleitorado;;;1423;
+senador;1;4215307;_26300;Antônio Carlos Konder Reis;ARENA;1178;S
+senador;1;4215307;_26400;Romeu Sebastião Neves;MDB;291;
+senador;1;4215307;_26301;Lenoir Vargas Ferreira;ARENA;1314;S
+senador;1;4215307;#brancos;;;689;
+senador;1;4215307;#nulos;;;30;
+senador;1;4215307;#comparecimento;;;1751;
+senador;1;4215307;#eleitorado;;;1919;
+senador;1;4215406;_26300;Antônio Carlos Konder Reis;ARENA;469;S
+senador;1;4215406;_26400;Romeu Sebastião Neves;MDB;276;
+senador;1;4215406;_26301;Lenoir Vargas Ferreira;ARENA;487;S
+senador;1;4215406;#brancos;;;367;
+senador;1;4215406;#nulos;;;9;
+senador;1;4215406;#comparecimento;;;804;
+senador;1;4215406;#eleitorado;;;1000;
+senador;1;4215505;_26300;Antônio Carlos Konder Reis;ARENA;1460;S
+senador;1;4215505;_26400;Romeu Sebastião Neves;MDB;906;
+senador;1;4215505;_26301;Lenoir Vargas Ferreira;ARENA;1983;S
+senador;1;4215505;#brancos;;;2097;
+senador;1;4215505;#nulos;;;100;
+senador;1;4215505;#comparecimento;;;3273;
+senador;1;4215505;#eleitorado;;;4144;
+senador;1;4215604;_26300;Antônio Carlos Konder Reis;ARENA;431;S
+senador;1;4215604;_26400;Romeu Sebastião Neves;MDB;141;
+senador;1;4215604;_26301;Lenoir Vargas Ferreira;ARENA;419;S
+senador;1;4215604;#brancos;;;282;
+senador;1;4215604;#nulos;;;15;
+senador;1;4215604;#comparecimento;;;644;
+senador;1;4215604;#eleitorado;;;735;
+senador;1;4215703;_26300;Antônio Carlos Konder Reis;ARENA;2175;S
+senador;1;4215703;_26400;Romeu Sebastião Neves;MDB;786;
+senador;1;4215703;_26301;Lenoir Vargas Ferreira;ARENA;1982;S
+senador;1;4215703;#brancos;;;1785;
+senador;1;4215703;#nulos;;;258;
+senador;1;4215703;#comparecimento;;;3493;
+senador;1;4215703;#eleitorado;;;3983;
+senador;1;4215802;_26300;Antônio Carlos Konder Reis;ARENA;4470;S
+senador;1;4215802;_26400;Romeu Sebastião Neves;MDB;1129;
+senador;1;4215802;_26301;Lenoir Vargas Ferreira;ARENA;5318;S
+senador;1;4215802;#brancos;;;2750;
+senador;1;4215802;#nulos;;;603;
+senador;1;4215802;#comparecimento;;;7136;
+senador;1;4215802;#eleitorado;;;7700;
+senador;1;4215901;_26300;Antônio Carlos Konder Reis;ARENA;1005;S
+senador;1;4215901;_26400;Romeu Sebastião Neves;MDB;94;
+senador;1;4215901;_26301;Lenoir Vargas Ferreira;ARENA;972;S
+senador;1;4215901;#brancos;;;439;
+senador;1;4215901;#nulos;;;102;
+senador;1;4215901;#comparecimento;;;1306;
+senador;1;4215901;#eleitorado;;;1496;
+senador;1;4216008;_26300;Antônio Carlos Konder Reis;ARENA;1996;S
+senador;1;4216008;_26400;Romeu Sebastião Neves;MDB;1007;
+senador;1;4216008;_26301;Lenoir Vargas Ferreira;ARENA;1962;S
+senador;1;4216008;#brancos;;;1802;
+senador;1;4216008;#nulos;;;45;
+senador;1;4216008;#comparecimento;;;3406;
+senador;1;4216008;#eleitorado;;;3869;
+senador;1;4216107;_26300;Antônio Carlos Konder Reis;ARENA;1651;S
+senador;1;4216107;_26400;Romeu Sebastião Neves;MDB;293;
+senador;1;4216107;_26301;Lenoir Vargas Ferreira;ARENA;1779;S
+senador;1;4216107;#brancos;;;1046;
+senador;1;4216107;#nulos;;;59;
+senador;1;4216107;#comparecimento;;;2414;
+senador;1;4216107;#eleitorado;;;2802;
+senador;1;4216206;_26300;Antônio Carlos Konder Reis;ARENA;2541;S
+senador;1;4216206;_26400;Romeu Sebastião Neves;MDB;2808;
+senador;1;4216206;_26301;Lenoir Vargas Ferreira;ARENA;2361;S
+senador;1;4216206;#brancos;;;5203;
+senador;1;4216206;#nulos;;;303;
+senador;1;4216206;#comparecimento;;;6608;
+senador;1;4216206;#eleitorado;;;8061;
+senador;1;4216305;_26300;Antônio Carlos Konder Reis;ARENA;2357;S
+senador;1;4216305;_26400;Romeu Sebastião Neves;MDB;637;
+senador;1;4216305;_26301;Lenoir Vargas Ferreira;ARENA;2035;S
+senador;1;4216305;#brancos;;;2197;
+senador;1;4216305;#nulos;;;158;
+senador;1;4216305;#comparecimento;;;3692;
+senador;1;4216305;#eleitorado;;;4344;
+senador;1;4216404;_26300;Antônio Carlos Konder Reis;ARENA;1612;S
+senador;1;4216404;_26400;Romeu Sebastião Neves;MDB;384;
+senador;1;4216404;_26301;Lenoir Vargas Ferreira;ARENA;1636;S
+senador;1;4216404;#brancos;;;1109;
+senador;1;4216404;#nulos;;;39;
+senador;1;4216404;#comparecimento;;;2390;
+senador;1;4216404;#eleitorado;;;2885;
+senador;1;4216503;_26300;Antônio Carlos Konder Reis;ARENA;6164;S
+senador;1;4216503;_26400;Romeu Sebastião Neves;MDB;1504;
+senador;1;4216503;_26301;Lenoir Vargas Ferreira;ARENA;5654;S
+senador;1;4216503;#brancos;;;2705;
+senador;1;4216503;#nulos;;;243;
+senador;1;4216503;#comparecimento;;;8135;
+senador;1;4216503;#eleitorado;;;9905;
+senador;1;4216602;_26300;Antônio Carlos Konder Reis;ARENA;5387;S
+senador;1;4216602;_26400;Romeu Sebastião Neves;MDB;1997;
+senador;1;4216602;_26301;Lenoir Vargas Ferreira;ARENA;4553;S
+senador;1;4216602;#brancos;;;7023;
+senador;1;4216602;#nulos;;;836;
+senador;1;4216602;#comparecimento;;;9898;
+senador;1;4216602;#eleitorado;;;10876;
+senador;1;4216701;_26300;Antônio Carlos Konder Reis;ARENA;1850;S
+senador;1;4216701;_26400;Romeu Sebastião Neves;MDB;986;
+senador;1;4216701;_26301;Lenoir Vargas Ferreira;ARENA;1927;S
+senador;1;4216701;#brancos;;;1733;
+senador;1;4216701;#nulos;;;102;
+senador;1;4216701;#comparecimento;;;3299;
+senador;1;4216701;#eleitorado;;;4012;
+senador;1;4216800;_26300;Antônio Carlos Konder Reis;ARENA;2468;S
+senador;1;4216800;_26400;Romeu Sebastião Neves;MDB;682;
+senador;1;4216800;_26301;Lenoir Vargas Ferreira;ARENA;2417;S
+senador;1;4216800;#brancos;;;2202;
+senador;1;4216800;#nulos;;;143;
+senador;1;4216800;#comparecimento;;;3956;
+senador;1;4216800;#eleitorado;;;4492;
+senador;1;4216909;_26300;Antônio Carlos Konder Reis;ARENA;2114;S
+senador;1;4216909;_26400;Romeu Sebastião Neves;MDB;1808;
+senador;1;4216909;_26301;Lenoir Vargas Ferreira;ARENA;2041;S
+senador;1;4216909;#brancos;;;3067;
+senador;1;4216909;#nulos;;;78;
+senador;1;4216909;#comparecimento;;;4554;
+senador;1;4216909;#eleitorado;;;5068;
+senador;1;4217006;_26300;Antônio Carlos Konder Reis;ARENA;1133;S
+senador;1;4217006;_26400;Romeu Sebastião Neves;MDB;258;
+senador;1;4217006;_26301;Lenoir Vargas Ferreira;ARENA;1076;S
+senador;1;4217006;#brancos;;;558;
+senador;1;4217006;#nulos;;;25;
+senador;1;4217006;#comparecimento;;;1525;
+senador;1;4217006;#eleitorado;;;1770;
+senador;1;4217105;_26300;Antônio Carlos Konder Reis;ARENA;1096;S
+senador;1;4217105;_26400;Romeu Sebastião Neves;MDB;119;
+senador;1;4217105;_26301;Lenoir Vargas Ferreira;ARENA;1187;S
+senador;1;4217105;#brancos;;;317;
+senador;1;4217105;#nulos;;;21;
+senador;1;4217105;#comparecimento;;;1370;
+senador;1;4217105;#eleitorado;;;1615;
+senador;1;4217204;_26300;Antônio Carlos Konder Reis;ARENA;2628;S
+senador;1;4217204;_26400;Romeu Sebastião Neves;MDB;2958;
+senador;1;4217204;_26301;Lenoir Vargas Ferreira;ARENA;2458;S
+senador;1;4217204;#brancos;;;4807;
+senador;1;4217204;#nulos;;;169;
+senador;1;4217204;#comparecimento;;;6510;
+senador;1;4217204;#eleitorado;;;7309;
+senador;1;4217303;_26300;Antônio Carlos Konder Reis;ARENA;1343;S
+senador;1;4217303;_26400;Romeu Sebastião Neves;MDB;778;
+senador;1;4217303;_26301;Lenoir Vargas Ferreira;ARENA;1321;S
+senador;1;4217303;#brancos;;;1356;
+senador;1;4217303;#nulos;;;42;
+senador;1;4217303;#comparecimento;;;2420;
+senador;1;4217303;#eleitorado;;;2700;
+senador;1;4217402;_26300;Antônio Carlos Konder Reis;ARENA;1170;S
+senador;1;4217402;_26400;Romeu Sebastião Neves;MDB;178;
+senador;1;4217402;_26301;Lenoir Vargas Ferreira;ARENA;1190;S
+senador;1;4217402;#brancos;;;415;
+senador;1;4217402;#nulos;;;21;
+senador;1;4217402;#comparecimento;;;1487;
+senador;1;4217402;#eleitorado;;;1598;
+senador;1;4217501;_26300;Antônio Carlos Konder Reis;ARENA;2614;S
+senador;1;4217501;_26400;Romeu Sebastião Neves;MDB;1099;
+senador;1;4217501;_26301;Lenoir Vargas Ferreira;ARENA;2481;S
+senador;1;4217501;#brancos;;;1920;
+senador;1;4217501;#nulos;;;112;
+senador;1;4217501;#comparecimento;;;4113;
+senador;1;4217501;#eleitorado;;;4584;
+senador;1;4217600;_26300;Antônio Carlos Konder Reis;ARENA;2593;S
+senador;1;4217600;_26400;Romeu Sebastião Neves;MDB;992;
+senador;1;4217600;_26301;Lenoir Vargas Ferreira;ARENA;2563;S
+senador;1;4217600;#brancos;;;2028;
+senador;1;4217600;#nulos;;;52;
+senador;1;4217600;#comparecimento;;;4114;
+senador;1;4217600;#eleitorado;;;4812;
+senador;1;4217709;_26300;Antônio Carlos Konder Reis;ARENA;3094;S
+senador;1;4217709;_26400;Romeu Sebastião Neves;MDB;823;
+senador;1;4217709;_26301;Lenoir Vargas Ferreira;ARENA;2945;S
+senador;1;4217709;#brancos;;;3142;
+senador;1;4217709;#nulos;;;120;
+senador;1;4217709;#comparecimento;;;5062;
+senador;1;4217709;#eleitorado;;;6340;
+senador;1;4217808;_26300;Antônio Carlos Konder Reis;ARENA;4476;S
+senador;1;4217808;_26400;Romeu Sebastião Neves;MDB;840;
+senador;1;4217808;_26301;Lenoir Vargas Ferreira;ARENA;4423;S
+senador;1;4217808;#brancos;;;2337;
+senador;1;4217808;#nulos;;;192;
+senador;1;4217808;#comparecimento;;;6134;
+senador;1;4217808;#eleitorado;;;7043;
+senador;1;4217907;_26300;Antônio Carlos Konder Reis;ARENA;2278;S
+senador;1;4217907;_26400;Romeu Sebastião Neves;MDB;1301;
+senador;1;4217907;_26301;Lenoir Vargas Ferreira;ARENA;2104;S
+senador;1;4217907;#brancos;;;2416;
+senador;1;4217907;#nulos;;;205;
+senador;1;4217907;#comparecimento;;;4152;
+senador;1;4217907;#eleitorado;;;5040;
+senador;1;4218004;_26300;Antônio Carlos Konder Reis;ARENA;2696;S
+senador;1;4218004;_26400;Romeu Sebastião Neves;MDB;1035;
+senador;1;4218004;_26301;Lenoir Vargas Ferreira;ARENA;1965;S
+senador;1;4218004;#brancos;;;2227;
+senador;1;4218004;#nulos;;;165;
+senador;1;4218004;#comparecimento;;;4044;
+senador;1;4218004;#eleitorado;;;5019;
+senador;1;4218103;_26300;Antônio Carlos Konder Reis;ARENA;863;S
+senador;1;4218103;_26400;Romeu Sebastião Neves;MDB;719;
+senador;1;4218103;_26301;Lenoir Vargas Ferreira;ARENA;903;S
+senador;1;4218103;#brancos;;;1107;
+senador;1;4218103;#nulos;;;62;
+senador;1;4218103;#comparecimento;;;1827;
+senador;1;4218103;#eleitorado;;;2096;
+senador;1;4218202;_26300;Antônio Carlos Konder Reis;ARENA;2747;S
+senador;1;4218202;_26400;Romeu Sebastião Neves;MDB;1840;
+senador;1;4218202;_26301;Lenoir Vargas Ferreira;ARENA;2295;S
+senador;1;4218202;#brancos;;;3942;
+senador;1;4218202;#nulos;;;70;
+senador;1;4218202;#comparecimento;;;5447;
+senador;1;4218202;#eleitorado;;;5879;
+senador;1;4218301;_26300;Antônio Carlos Konder Reis;ARENA;680;S
+senador;1;4218301;_26400;Romeu Sebastião Neves;MDB;546;
+senador;1;4218301;_26301;Lenoir Vargas Ferreira;ARENA;806;S
+senador;1;4218301;#brancos;;;1012;
+senador;1;4218301;#nulos;;;114;
+senador;1;4218301;#comparecimento;;;1579;
+senador;1;4218301;#eleitorado;;;1849;
+senador;1;4218400;_26300;Antônio Carlos Konder Reis;ARENA;1679;S
+senador;1;4218400;_26400;Romeu Sebastião Neves;MDB;335;
+senador;1;4218400;_26301;Lenoir Vargas Ferreira;ARENA;1798;S
+senador;1;4218400;#brancos;;;1222;
+senador;1;4218400;#nulos;;;50;
+senador;1;4218400;#comparecimento;;;2542;
+senador;1;4218400;#eleitorado;;;2843;
+senador;1;4218509;_26300;Antônio Carlos Konder Reis;ARENA;444;S
+senador;1;4218509;_26400;Romeu Sebastião Neves;MDB;380;
+senador;1;4218509;_26301;Lenoir Vargas Ferreira;ARENA;435;S
+senador;1;4218509;#brancos;;;626;
+senador;1;4218509;#nulos;;;13;
+senador;1;4218509;#comparecimento;;;949;
+senador;1;4218509;#eleitorado;;;1247;
+senador;1;4218608;_26300;Antônio Carlos Konder Reis;ARENA;1602;S
+senador;1;4218608;_26400;Romeu Sebastião Neves;MDB;577;
+senador;1;4218608;_26301;Lenoir Vargas Ferreira;ARENA;1392;S
+senador;1;4218608;#brancos;;;1786;
+senador;1;4218608;#nulos;;;173;
+senador;1;4218608;#comparecimento;;;2765;
+senador;1;4218608;#eleitorado;;;3262;
+senador;1;4218707;_26300;Antônio Carlos Konder Reis;ARENA;9578;S
+senador;1;4218707;_26400;Romeu Sebastião Neves;MDB;9294;
+senador;1;4218707;_26301;Lenoir Vargas Ferreira;ARENA;9618;S
+senador;1;4218707;#brancos;;;10476;
+senador;1;4218707;#nulos;;;958;
+senador;1;4218707;#comparecimento;;;19962;
+senador;1;4218707;#eleitorado;;;23979;
+senador;1;4218806;_26300;Antônio Carlos Konder Reis;ARENA;1999;S
+senador;1;4218806;_26400;Romeu Sebastião Neves;MDB;918;
+senador;1;4218806;_26301;Lenoir Vargas Ferreira;ARENA;1855;S
+senador;1;4218806;#brancos;;;1970;
+senador;1;4218806;#nulos;;;102;
+senador;1;4218806;#comparecimento;;;3422;
+senador;1;4218806;#eleitorado;;;3925;
+senador;1;4218905;_26300;Antônio Carlos Konder Reis;ARENA;3446;S
+senador;1;4218905;_26400;Romeu Sebastião Neves;MDB;358;
+senador;1;4218905;_26301;Lenoir Vargas Ferreira;ARENA;3327;S
+senador;1;4218905;#brancos;;;1091;
+senador;1;4218905;#nulos;;;60;
+senador;1;4218905;#comparecimento;;;4141;
+senador;1;4218905;#eleitorado;;;5170;
+senador;1;4219002;_26300;Antônio Carlos Konder Reis;ARENA;2969;S
+senador;1;4219002;_26400;Romeu Sebastião Neves;MDB;2538;
+senador;1;4219002;_26301;Lenoir Vargas Ferreira;ARENA;3307;S
+senador;1;4219002;#brancos;;;3543;
+senador;1;4219002;#nulos;;;103;
+senador;1;4219002;#comparecimento;;;6230;
+senador;1;4219002;#eleitorado;;;6904;
+senador;1;4219101;_26300;Antônio Carlos Konder Reis;ARENA;499;S
+senador;1;4219101;_26400;Romeu Sebastião Neves;MDB;115;
+senador;1;4219101;_26301;Lenoir Vargas Ferreira;ARENA;489;S
+senador;1;4219101;#brancos;;;191;
+senador;1;4219101;#nulos;;;6;
+senador;1;4219101;#comparecimento;;;650;
+senador;1;4219101;#eleitorado;;;800;
+senador;1;4219200;_26300;Antônio Carlos Konder Reis;ARENA;1882;S
+senador;1;4219200;_26400;Romeu Sebastião Neves;MDB;474;
+senador;1;4219200;_26301;Lenoir Vargas Ferreira;ARENA;2016;S
+senador;1;4219200;#brancos;;;782;
+senador;1;4219200;#nulos;;;44;
+senador;1;4219200;#comparecimento;;;2599;
+senador;1;4219200;#eleitorado;;;3211;
+senador;1;4219309;_26300;Antônio Carlos Konder Reis;ARENA;3788;S
+senador;1;4219309;_26400;Romeu Sebastião Neves;MDB;1552;
+senador;1;4219309;_26301;Lenoir Vargas Ferreira;ARENA;3428;S
+senador;1;4219309;#brancos;;;4321;
+senador;1;4219309;#nulos;;;247;
+senador;1;4219309;#comparecimento;;;6668;
+senador;1;4219309;#eleitorado;;;7758;
+senador;1;4219408;_26300;Antônio Carlos Konder Reis;ARENA;652;S
+senador;1;4219408;_26400;Romeu Sebastião Neves;MDB;457;
+senador;1;4219408;_26301;Lenoir Vargas Ferreira;ARENA;641;S
+senador;1;4219408;#brancos;;;698;
+senador;1;4219408;#nulos;;;52;
+senador;1;4219408;#comparecimento;;;1250;
+senador;1;4219408;#eleitorado;;;1471;
+senador;1;4219507;_26300;Antônio Carlos Konder Reis;ARENA;5051;S
+senador;1;4219507;_26400;Romeu Sebastião Neves;MDB;1509;
+senador;1;4219507;_26301;Lenoir Vargas Ferreira;ARENA;4613;S
+senador;1;4219507;#brancos;;;3797;
+senador;1;4219507;#nulos;;;146;
+senador;1;4219507;#comparecimento;;;7558;
+senador;1;4219507;#eleitorado;;;8835;
+senador;1;4219606;_26300;Antônio Carlos Konder Reis;ARENA;999;S
+senador;1;4219606;_26400;Romeu Sebastião Neves;MDB;426;
+senador;1;4219606;_26301;Lenoir Vargas Ferreira;ARENA;960;S
+senador;1;4219606;#brancos;;;671;
+senador;1;4219606;#nulos;;;34;
+senador;1;4219606;#comparecimento;;;1545;
+senador;1;4219606;#eleitorado;;;1747;
+senador;1;4219705;_26300;Antônio Carlos Konder Reis;ARENA;3107;S
+senador;1;4219705;_26400;Romeu Sebastião Neves;MDB;1305;
+senador;1;4219705;_26301;Lenoir Vargas Ferreira;ARENA;3475;S
+senador;1;4219705;#brancos;;;3109;
+senador;1;4219705;#nulos;;;234;
+senador;1;4219705;#comparecimento;;;5615;
+senador;1;4219705;#eleitorado;;;6952;

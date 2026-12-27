@@ -1,0 +1,167 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+governador;1;5100300;_13600;Felinto Muller;PSD;556;
+governador;1;5100300;_13900;Wilson Fadul;PTB;14;
+governador;1;5100300;_14000;Fernando Corrêa da Costa;UDN;401;S
+governador;1;5100300;#brancos;;;26;
+governador;1;5100300;#nulos;;;33;
+governador;1;5100300;#comparecimento;;;1030;
+governador;1;5100300;#eleitorado;;;1739;
+governador;1;5100409;_13600;Felinto Muller;PSD;336;
+governador;1;5100409;_13900;Wilson Fadul;PTB;15;
+governador;1;5100409;_14000;Fernando Corrêa da Costa;UDN;874;S
+governador;1;5100409;#brancos;;;26;
+governador;1;5100409;#nulos;;;40;
+governador;1;5100409;#comparecimento;;;1291;
+governador;1;5100409;#eleitorado;;;1873;
+governador;1;5100508;_13600;Felinto Muller;PSD;977;
+governador;1;5100508;_13900;Wilson Fadul;PTB;81;
+governador;1;5100508;_14000;Fernando Corrêa da Costa;UDN;644;S
+governador;1;5100508;#brancos;;;52;
+governador;1;5100508;#nulos;;;68;
+governador;1;5100508;#comparecimento;;;1822;
+governador;1;5100508;#eleitorado;;;2352;
+governador;1;5101308;_13600;Felinto Muller;PSD;372;
+governador;1;5101308;_13900;Wilson Fadul;PTB;29;
+governador;1;5101308;_14000;Fernando Corrêa da Costa;UDN;406;S
+governador;1;5101308;#brancos;;;27;
+governador;1;5101308;#nulos;;;31;
+governador;1;5101308;#comparecimento;;;865;
+governador;1;5101308;#eleitorado;;;1120;
+governador;1;5101704;_13600;Felinto Muller;PSD;226;
+governador;1;5101704;_13900;Wilson Fadul;PTB;40;
+governador;1;5101704;_14000;Fernando Corrêa da Costa;UDN;284;S
+governador;1;5101704;#brancos;;;22;
+governador;1;5101704;#nulos;;;26;
+governador;1;5101704;#comparecimento;;;598;
+governador;1;5101704;#eleitorado;;;747;
+governador;1;5101803;_13600;Felinto Muller;PSD;322;
+governador;1;5101803;_13900;Wilson Fadul;PTB;138;
+governador;1;5101803;_14000;Fernando Corrêa da Costa;UDN;545;S
+governador;1;5101803;#brancos;;;54;
+governador;1;5101803;#nulos;;;64;
+governador;1;5101803;#comparecimento;;;1123;
+governador;1;5101803;#eleitorado;;;2356;
+governador;1;5102504;_13600;Felinto Muller;PSD;808;
+governador;1;5102504;_13900;Wilson Fadul;PTB;335;
+governador;1;5102504;_14000;Fernando Corrêa da Costa;UDN;1013;S
+governador;1;5102504;#brancos;;;91;
+governador;1;5102504;#nulos;;;123;
+governador;1;5102504;#comparecimento;;;2371;
+governador;1;5102504;#eleitorado;;;3085;
+governador;1;5103403;_13600;Felinto Muller;PSD;8045;
+governador;1;5103403;_13900;Wilson Fadul;PTB;892;
+governador;1;5103403;_14000;Fernando Corrêa da Costa;UDN;9211;S
+governador;1;5103403;#brancos;;;403;
+governador;1;5103403;#nulos;;;605;
+governador;1;5103403;#comparecimento;;;19156;
+governador;1;5103403;#eleitorado;;;23626;
+governador;1;5103502;_13600;Felinto Muller;PSD;195;
+governador;1;5103502;_13900;Wilson Fadul;PTB;25;
+governador;1;5103502;_14000;Fernando Corrêa da Costa;UDN;186;S
+governador;1;5103502;#brancos;;;11;
+governador;1;5103502;#nulos;;;8;
+governador;1;5103502;#comparecimento;;;425;
+governador;1;5103502;#eleitorado;;;588;
+governador;1;5103601;_13600;Felinto Muller;PSD;317;
+governador;1;5103601;_13900;Wilson Fadul;PTB;188;
+governador;1;5103601;_14000;Fernando Corrêa da Costa;UDN;574;S
+governador;1;5103601;#brancos;;;53;
+governador;1;5103601;#nulos;;;34;
+governador;1;5103601;#comparecimento;;;1166;
+governador;1;5104203;_13600;Felinto Muller;PSD;833;
+governador;1;5104203;_13900;Wilson Fadul;PTB;366;
+governador;1;5104203;_14000;Fernando Corrêa da Costa;UDN;826;S
+governador;1;5104203;#brancos;;;26;
+governador;1;5104203;#nulos;;;48;
+governador;1;5104203;#comparecimento;;;2099;
+governador;1;5104203;#eleitorado;;;2638;
+governador;1;5104609;_13600;Felinto Muller;PSD;236;
+governador;1;5104609;_13900;Wilson Fadul;PTB;33;
+governador;1;5104609;_14000;Fernando Corrêa da Costa;UDN;206;S
+governador;1;5104609;#brancos;;;20;
+governador;1;5104609;#nulos;;;12;
+governador;1;5104609;#comparecimento;;;507;
+governador;1;5104609;#eleitorado;;;532;
+governador;1;5105507;_13600;Felinto Muller;PSD;70;
+governador;1;5105507;_13900;Wilson Fadul;PTB;16;
+governador;1;5105507;_14000;Fernando Corrêa da Costa;UDN;68;S
+governador;1;5105507;#brancos;;;6;
+governador;1;5105507;#nulos;;;7;
+governador;1;5105507;#comparecimento;;;166;
+governador;1;5105507;#eleitorado;;;174;
+governador;1;5106000;_13600;Felinto Muller;PSD;409;
+governador;1;5106000;_13900;Wilson Fadul;PTB;37;
+governador;1;5106000;_14000;Fernando Corrêa da Costa;UDN;346;S
+governador;1;5106000;#brancos;;;21;
+governador;1;5106000;#nulos;;;27;
+governador;1;5106000;#comparecimento;;;840;
+governador;1;5106000;#eleitorado;;;1177;
+governador;1;5106109;_13600;Felinto Muller;PSD;964;
+governador;1;5106109;_13900;Wilson Fadul;PTB;124;
+governador;1;5106109;_14000;Fernando Corrêa da Costa;UDN;1298;S
+governador;1;5106109;#brancos;;;66;
+governador;1;5106109;#nulos;;;102;
+governador;1;5106109;#comparecimento;;;2554;
+governador;1;5106109;#eleitorado;;;3271;
+governador;1;5106505;_13600;Felinto Muller;PSD;1215;
+governador;1;5106505;_13900;Wilson Fadul;PTB;347;
+governador;1;5106505;_14000;Fernando Corrêa da Costa;UDN;835;S
+governador;1;5106505;#brancos;;;67;
+governador;1;5106505;#nulos;;;87;
+governador;1;5106505;#comparecimento;;;2551;
+governador;1;5106505;#eleitorado;;;3526;
+governador;1;5106703;_13600;Felinto Muller;PSD;250;
+governador;1;5106703;_13900;Wilson Fadul;PTB;29;
+governador;1;5106703;_14000;Fernando Corrêa da Costa;UDN;394;S
+governador;1;5106703;#brancos;;;21;
+governador;1;5106703;#nulos;;;31;
+governador;1;5106703;#comparecimento;;;725;
+governador;1;5106703;#eleitorado;;;750;
+governador;1;5107008;_13600;Felinto Muller;PSD;1660;
+governador;1;5107008;_13900;Wilson Fadul;PTB;252;
+governador;1;5107008;_14000;Fernando Corrêa da Costa;UDN;2093;S
+governador;1;5107008;#brancos;;;154;
+governador;1;5107008;#nulos;;;167;
+governador;1;5107008;#comparecimento;;;4326;
+governador;1;5107602;_13600;Felinto Muller;PSD;1948;
+governador;1;5107602;_13900;Wilson Fadul;PTB;206;
+governador;1;5107602;_14000;Fernando Corrêa da Costa;UDN;1438;S
+governador;1;5107602;#brancos;;;116;
+governador;1;5107602;#nulos;;;204;
+governador;1;5107602;#comparecimento;;;3912;
+governador;1;5107602;#eleitorado;;;5027;
+governador;1;5107701;_13600;Felinto Muller;PSD;1140;
+governador;1;5107701;_13900;Wilson Fadul;PTB;66;
+governador;1;5107701;_14000;Fernando Corrêa da Costa;UDN;736;S
+governador;1;5107701;#brancos;;;64;
+governador;1;5107701;#nulos;;;82;
+governador;1;5107701;#comparecimento;;;2088;
+governador;1;5107701;#eleitorado;;;2631;
+governador;1;5107800;_13600;Felinto Muller;PSD;911;
+governador;1;5107800;_13900;Wilson Fadul;PTB;243;
+governador;1;5107800;_14000;Fernando Corrêa da Costa;UDN;1300;S
+governador;1;5107800;#brancos;;;106;
+governador;1;5107800;#nulos;;;105;
+governador;1;5107800;#comparecimento;;;2665;
+governador;1;5107800;#eleitorado;;;3778;
+governador;1;5108105;_13600;Felinto Muller;PSD;456;
+governador;1;5108105;_13900;Wilson Fadul;PTB;212;
+governador;1;5108105;_14000;Fernando Corrêa da Costa;UDN;500;S
+governador;1;5108105;#brancos;;;35;
+governador;1;5108105;#nulos;;;32;
+governador;1;5108105;#comparecimento;;;1235;
+governador;1;5108105;#eleitorado;;;1587;
+governador;1;5108204;_13600;Felinto Muller;PSD;334;
+governador;1;5108204;_13900;Wilson Fadul;PTB;89;
+governador;1;5108204;_14000;Fernando Corrêa da Costa;UDN;286;S
+governador;1;5108204;#brancos;;;7;
+governador;1;5108204;#nulos;;;29;
+governador;1;5108204;#comparecimento;;;745;
+governador;1;5108204;#eleitorado;;;1093;
+governador;1;5108402;_13600;Felinto Muller;PSD;1381;
+governador;1;5108402;_13900;Wilson Fadul;PTB;146;
+governador;1;5108402;_14000;Fernando Corrêa da Costa;UDN;1397;S
+governador;1;5108402;#brancos;;;88;
+governador;1;5108402;#nulos;;;138;
+governador;1;5108402;#comparecimento;;;3150;
+governador;1;5108402;#eleitorado;;;3988;

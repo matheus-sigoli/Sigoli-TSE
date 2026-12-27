@@ -1,0 +1,1939 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+governador;2;4100103;_26600;Roberto Requião de Melo e Silva;PMDB;2228;S
+governador;2;4100103;_10800;José Carlos de Castro Martinez;PSC;1445;
+governador;2;4100103;#brancos;;;201;
+governador;2;4100103;#nulos;;;781;
+governador;2;4100103;#comparecimento;;;4655;
+governador;2;4100103;#eleitorado;;;6091;
+governador;2;4100202;_26600;Roberto Requião de Melo e Silva;PMDB;2375;S
+governador;2;4100202;_10800;José Carlos de Castro Martinez;PSC;1239;
+governador;2;4100202;#brancos;;;114;
+governador;2;4100202;#nulos;;;395;
+governador;2;4100202;#comparecimento;;;4123;
+governador;2;4100202;#eleitorado;;;5585;
+governador;2;4100301;_26600;Roberto Requião de Melo e Silva;PMDB;1870;S
+governador;2;4100301;_10800;José Carlos de Castro Martinez;PSC;1248;
+governador;2;4100301;#brancos;;;98;
+governador;2;4100301;#nulos;;;519;
+governador;2;4100301;#comparecimento;;;3735;
+governador;2;4100301;#eleitorado;;;4715;
+governador;2;4100400;_26600;Roberto Requião de Melo e Silva;PMDB;11789;S
+governador;2;4100400;_10800;José Carlos de Castro Martinez;PSC;7123;
+governador;2;4100400;#brancos;;;578;
+governador;2;4100400;#nulos;;;5011;
+governador;2;4100400;#comparecimento;;;24501;
+governador;2;4100400;#eleitorado;;;28236;
+governador;2;4100459;_26600;Roberto Requião de Melo e Silva;PMDB;1965;S
+governador;2;4100459;_10800;José Carlos de Castro Martinez;PSC;1210;
+governador;2;4100459;#brancos;;;51;
+governador;2;4100459;#nulos;;;204;
+governador;2;4100459;#comparecimento;;;3430;
+governador;2;4100459;#eleitorado;;;4580;
+governador;2;4100509;_26600;Roberto Requião de Melo e Silva;PMDB;6652;S
+governador;2;4100509;_10800;José Carlos de Castro Martinez;PSC;3280;
+governador;2;4100509;#brancos;;;329;
+governador;2;4100509;#nulos;;;3149;
+governador;2;4100509;#comparecimento;;;13410;
+governador;2;4100509;#eleitorado;;;17963;
+governador;2;4100608;_26600;Roberto Requião de Melo e Silva;PMDB;2103;S
+governador;2;4100608;_10800;José Carlos de Castro Martinez;PSC;2301;
+governador;2;4100608;#brancos;;;180;
+governador;2;4100608;#nulos;;;1490;
+governador;2;4100608;#comparecimento;;;6074;
+governador;2;4100608;#eleitorado;;;7407;
+governador;2;4100707;_26600;Roberto Requião de Melo e Silva;PMDB;4184;S
+governador;2;4100707;_10800;José Carlos de Castro Martinez;PSC;3798;
+governador;2;4100707;#brancos;;;188;
+governador;2;4100707;#nulos;;;1259;
+governador;2;4100707;#comparecimento;;;9429;
+governador;2;4100707;#eleitorado;;;12492;
+governador;2;4100806;_26600;Roberto Requião de Melo e Silva;PMDB;1975;S
+governador;2;4100806;_10800;José Carlos de Castro Martinez;PSC;2018;
+governador;2;4100806;#brancos;;;103;
+governador;2;4100806;#nulos;;;791;
+governador;2;4100806;#comparecimento;;;4887;
+governador;2;4100806;#eleitorado;;;6207;
+governador;2;4100905;_26600;Roberto Requião de Melo e Silva;PMDB;357;S
+governador;2;4100905;_10800;José Carlos de Castro Martinez;PSC;1747;
+governador;2;4100905;#brancos;;;30;
+governador;2;4100905;#nulos;;;121;
+governador;2;4100905;#comparecimento;;;2255;
+governador;2;4100905;#eleitorado;;;2905;
+governador;2;4101002;_26600;Roberto Requião de Melo e Silva;PMDB;4100;S
+governador;2;4101002;_10800;José Carlos de Castro Martinez;PSC;1477;
+governador;2;4101002;#brancos;;;147;
+governador;2;4101002;#nulos;;;951;
+governador;2;4101002;#comparecimento;;;6675;
+governador;2;4101002;#eleitorado;;;8629;
+governador;2;4101101;_26600;Roberto Requião de Melo e Silva;PMDB;3971;S
+governador;2;4101101;_10800;José Carlos de Castro Martinez;PSC;3900;
+governador;2;4101101;#brancos;;;154;
+governador;2;4101101;#nulos;;;1977;
+governador;2;4101101;#comparecimento;;;10002;
+governador;2;4101101;#eleitorado;;;11944;
+governador;2;4101200;_26600;Roberto Requião de Melo e Silva;PMDB;3631;S
+governador;2;4101200;_10800;José Carlos de Castro Martinez;PSC;3338;
+governador;2;4101200;#brancos;;;147;
+governador;2;4101200;#nulos;;;1515;
+governador;2;4101200;#comparecimento;;;8631;
+governador;2;4101200;#eleitorado;;;10440;
+governador;2;4101309;_26600;Roberto Requião de Melo e Silva;PMDB;1963;S
+governador;2;4101309;_10800;José Carlos de Castro Martinez;PSC;1359;
+governador;2;4101309;#brancos;;;127;
+governador;2;4101309;#nulos;;;678;
+governador;2;4101309;#comparecimento;;;4127;
+governador;2;4101309;#eleitorado;;;4587;
+governador;2;4101408;_26600;Roberto Requião de Melo e Silva;PMDB;17265;S
+governador;2;4101408;_10800;José Carlos de Castro Martinez;PSC;22983;
+governador;2;4101408;#brancos;;;661;
+governador;2;4101408;#nulos;;;8525;
+governador;2;4101408;#comparecimento;;;49434;
+governador;2;4101408;#eleitorado;;;58142;
+governador;2;4101507;_26600;Roberto Requião de Melo e Silva;PMDB;10244;S
+governador;2;4101507;_10800;José Carlos de Castro Martinez;PSC;16235;
+governador;2;4101507;#brancos;;;829;
+governador;2;4101507;#nulos;;;9100;
+governador;2;4101507;#comparecimento;;;36408;
+governador;2;4101507;#eleitorado;;;42430;
+governador;2;4101606;_26600;Roberto Requião de Melo e Silva;PMDB;3133;S
+governador;2;4101606;_10800;José Carlos de Castro Martinez;PSC;4270;
+governador;2;4101606;#brancos;;;213;
+governador;2;4101606;#nulos;;;1266;
+governador;2;4101606;#comparecimento;;;8882;
+governador;2;4101606;#eleitorado;;;10969;
+governador;2;4101705;_26600;Roberto Requião de Melo e Silva;PMDB;2495;S
+governador;2;4101705;_10800;José Carlos de Castro Martinez;PSC;3323;
+governador;2;4101705;#brancos;;;146;
+governador;2;4101705;#nulos;;;892;
+governador;2;4101705;#comparecimento;;;6856;
+governador;2;4101705;#eleitorado;;;8259;
+governador;2;4101804;_26600;Roberto Requião de Melo e Silva;PMDB;13438;S
+governador;2;4101804;_10800;José Carlos de Castro Martinez;PSC;7780;
+governador;2;4101804;#brancos;;;358;
+governador;2;4101804;#nulos;;;6381;
+governador;2;4101804;#comparecimento;;;27957;
+governador;2;4101804;#eleitorado;;;30484;
+governador;2;4101903;_26600;Roberto Requião de Melo e Silva;PMDB;5142;S
+governador;2;4101903;_10800;José Carlos de Castro Martinez;PSC;4071;
+governador;2;4101903;#brancos;;;249;
+governador;2;4101903;#nulos;;;1723;
+governador;2;4101903;#comparecimento;;;11185;
+governador;2;4101903;#eleitorado;;;14265;
+governador;2;4102000;_26600;Roberto Requião de Melo e Silva;PMDB;12986;S
+governador;2;4102000;_10800;José Carlos de Castro Martinez;PSC;4645;
+governador;2;4102000;#brancos;;;506;
+governador;2;4102000;#nulos;;;3413;
+governador;2;4102000;#comparecimento;;;21550;
+governador;2;4102000;#eleitorado;;;26833;
+governador;2;4102109;_26600;Roberto Requião de Melo e Silva;PMDB;7374;S
+governador;2;4102109;_10800;José Carlos de Castro Martinez;PSC;3779;
+governador;2;4102109;#brancos;;;138;
+governador;2;4102109;#nulos;;;1590;
+governador;2;4102109;#comparecimento;;;12881;
+governador;2;4102109;#eleitorado;;;14751;
+governador;2;4102208;_26600;Roberto Requião de Melo e Silva;PMDB;760;S
+governador;2;4102208;_10800;José Carlos de Castro Martinez;PSC;1334;
+governador;2;4102208;#brancos;;;90;
+governador;2;4102208;#nulos;;;354;
+governador;2;4102208;#comparecimento;;;2538;
+governador;2;4102208;#eleitorado;;;3112;
+governador;2;4102307;_26600;Roberto Requião de Melo e Silva;PMDB;2088;S
+governador;2;4102307;_10800;José Carlos de Castro Martinez;PSC;1498;
+governador;2;4102307;#brancos;;;62;
+governador;2;4102307;#nulos;;;688;
+governador;2;4102307;#comparecimento;;;4336;
+governador;2;4102307;#eleitorado;;;4778;
+governador;2;4102406;_26600;Roberto Requião de Melo e Silva;PMDB;7275;S
+governador;2;4102406;_10800;José Carlos de Castro Martinez;PSC;6770;
+governador;2;4102406;#brancos;;;408;
+governador;2;4102406;#nulos;;;2882;
+governador;2;4102406;#comparecimento;;;17335;
+governador;2;4102406;#eleitorado;;;20991;
+governador;2;4102505;_26600;Roberto Requião de Melo e Silva;PMDB;2606;S
+governador;2;4102505;_10800;José Carlos de Castro Martinez;PSC;4582;
+governador;2;4102505;#brancos;;;293;
+governador;2;4102505;#nulos;;;1655;
+governador;2;4102505;#comparecimento;;;9136;
+governador;2;4102505;#eleitorado;;;12449;
+governador;2;4102604;_26600;Roberto Requião de Melo e Silva;PMDB;3474;S
+governador;2;4102604;_10800;José Carlos de Castro Martinez;PSC;2449;
+governador;2;4102604;#brancos;;;143;
+governador;2;4102604;#nulos;;;665;
+governador;2;4102604;#comparecimento;;;6731;
+governador;2;4102604;#eleitorado;;;9060;
+governador;2;4102703;_26600;Roberto Requião de Melo e Silva;PMDB;1223;S
+governador;2;4102703;_10800;José Carlos de Castro Martinez;PSC;634;
+governador;2;4102703;#brancos;;;32;
+governador;2;4102703;#nulos;;;314;
+governador;2;4102703;#comparecimento;;;2203;
+governador;2;4102703;#eleitorado;;;2874;
+governador;2;4102802;_26600;Roberto Requião de Melo e Silva;PMDB;4556;S
+governador;2;4102802;_10800;José Carlos de Castro Martinez;PSC;2454;
+governador;2;4102802;#brancos;;;121;
+governador;2;4102802;#nulos;;;1036;
+governador;2;4102802;#comparecimento;;;8167;
+governador;2;4102802;#eleitorado;;;9558;
+governador;2;4102901;_26600;Roberto Requião de Melo e Silva;PMDB;1242;S
+governador;2;4102901;_10800;José Carlos de Castro Martinez;PSC;3697;
+governador;2;4102901;#brancos;;;111;
+governador;2;4102901;#nulos;;;1031;
+governador;2;4102901;#comparecimento;;;6081;
+governador;2;4102901;#eleitorado;;;7089;
+governador;2;4103008;_26600;Roberto Requião de Melo e Silva;PMDB;2343;S
+governador;2;4103008;_10800;José Carlos de Castro Martinez;PSC;1505;
+governador;2;4103008;#brancos;;;50;
+governador;2;4103008;#nulos;;;241;
+governador;2;4103008;#comparecimento;;;4139;
+governador;2;4103008;#eleitorado;;;5421;
+governador;2;4103057;_26600;Roberto Requião de Melo e Silva;PMDB;3174;S
+governador;2;4103057;_10800;José Carlos de Castro Martinez;PSC;1250;
+governador;2;4103057;#brancos;;;84;
+governador;2;4103057;#nulos;;;378;
+governador;2;4103057;#comparecimento;;;4886;
+governador;2;4103057;#eleitorado;;;7347;
+governador;2;4103107;_26600;Roberto Requião de Melo e Silva;PMDB;2180;S
+governador;2;4103107;_10800;José Carlos de Castro Martinez;PSC;2169;
+governador;2;4103107;#brancos;;;122;
+governador;2;4103107;#nulos;;;769;
+governador;2;4103107;#comparecimento;;;5240;
+governador;2;4103107;#eleitorado;;;6613;
+governador;2;4103206;_26600;Roberto Requião de Melo e Silva;PMDB;1521;S
+governador;2;4103206;_10800;José Carlos de Castro Martinez;PSC;1744;
+governador;2;4103206;#brancos;;;60;
+governador;2;4103206;#nulos;;;463;
+governador;2;4103206;#comparecimento;;;3788;
+governador;2;4103206;#eleitorado;;;4970;
+governador;2;4103305;_26600;Roberto Requião de Melo e Silva;PMDB;2273;S
+governador;2;4103305;_10800;José Carlos de Castro Martinez;PSC;3240;
+governador;2;4103305;#brancos;;;149;
+governador;2;4103305;#nulos;;;982;
+governador;2;4103305;#comparecimento;;;6644;
+governador;2;4103305;#eleitorado;;;8611;
+governador;2;4103354;_26600;Roberto Requião de Melo e Silva;PMDB;2171;S
+governador;2;4103354;_10800;José Carlos de Castro Martinez;PSC;1443;
+governador;2;4103354;#brancos;;;39;
+governador;2;4103354;#nulos;;;316;
+governador;2;4103354;#comparecimento;;;3969;
+governador;2;4103354;#eleitorado;;;5067;
+governador;2;4103404;_26600;Roberto Requião de Melo e Silva;PMDB;1030;S
+governador;2;4103404;_10800;José Carlos de Castro Martinez;PSC;297;
+governador;2;4103404;#brancos;;;27;
+governador;2;4103404;#nulos;;;66;
+governador;2;4103404;#comparecimento;;;1420;
+governador;2;4103404;#eleitorado;;;1665;
+governador;2;4103453;_26600;Roberto Requião de Melo e Silva;PMDB;2161;S
+governador;2;4103453;_10800;José Carlos de Castro Martinez;PSC;1511;
+governador;2;4103453;#brancos;;;50;
+governador;2;4103453;#nulos;;;445;
+governador;2;4103453;#comparecimento;;;4167;
+governador;2;4103453;#eleitorado;;;4963;
+governador;2;4103503;_26600;Roberto Requião de Melo e Silva;PMDB;1564;S
+governador;2;4103503;_10800;José Carlos de Castro Martinez;PSC;2116;
+governador;2;4103503;#brancos;;;137;
+governador;2;4103503;#nulos;;;771;
+governador;2;4103503;#comparecimento;;;4588;
+governador;2;4103503;#eleitorado;;;5676;
+governador;2;4103602;_26600;Roberto Requião de Melo e Silva;PMDB;7770;S
+governador;2;4103602;_10800;José Carlos de Castro Martinez;PSC;2339;
+governador;2;4103602;#brancos;;;90;
+governador;2;4103602;#nulos;;;1339;
+governador;2;4103602;#comparecimento;;;11538;
+governador;2;4103602;#eleitorado;;;13771;
+governador;2;4103701;_26600;Roberto Requião de Melo e Silva;PMDB;10518;S
+governador;2;4103701;_10800;José Carlos de Castro Martinez;PSC;13221;
+governador;2;4103701;#brancos;;;598;
+governador;2;4103701;#nulos;;;9460;
+governador;2;4103701;#comparecimento;;;33797;
+governador;2;4103701;#eleitorado;;;38281;
+governador;2;4103800;_26600;Roberto Requião de Melo e Silva;PMDB;2245;S
+governador;2;4103800;_10800;José Carlos de Castro Martinez;PSC;2476;
+governador;2;4103800;#brancos;;;121;
+governador;2;4103800;#nulos;;;1078;
+governador;2;4103800;#comparecimento;;;5920;
+governador;2;4103800;#eleitorado;;;7095;
+governador;2;4103909;_26600;Roberto Requião de Melo e Silva;PMDB;5053;S
+governador;2;4103909;_10800;José Carlos de Castro Martinez;PSC;3277;
+governador;2;4103909;#brancos;;;157;
+governador;2;4103909;#nulos;;;1529;
+governador;2;4103909;#comparecimento;;;10016;
+governador;2;4103909;#eleitorado;;;13276;
+governador;2;4104006;_26600;Roberto Requião de Melo e Silva;PMDB;4997;S
+governador;2;4104006;_10800;José Carlos de Castro Martinez;PSC;2699;
+governador;2;4104006;#brancos;;;133;
+governador;2;4104006;#nulos;;;1158;
+governador;2;4104006;#comparecimento;;;8987;
+governador;2;4104006;#eleitorado;;;10640;
+governador;2;4104055;_26600;Roberto Requião de Melo e Silva;PMDB;1092;S
+governador;2;4104055;_10800;José Carlos de Castro Martinez;PSC;568;
+governador;2;4104055;#brancos;;;41;
+governador;2;4104055;#nulos;;;185;
+governador;2;4104055;#comparecimento;;;1886;
+governador;2;4104055;#eleitorado;;;2536;
+governador;2;4104105;_26600;Roberto Requião de Melo e Silva;PMDB;1254;S
+governador;2;4104105;_10800;José Carlos de Castro Martinez;PSC;935;
+governador;2;4104105;#brancos;;;58;
+governador;2;4104105;#nulos;;;242;
+governador;2;4104105;#comparecimento;;;2489;
+governador;2;4104105;#eleitorado;;;3042;
+governador;2;4104204;_26600;Roberto Requião de Melo e Silva;PMDB;14215;S
+governador;2;4104204;_10800;José Carlos de Castro Martinez;PSC;13058;
+governador;2;4104204;#brancos;;;759;
+governador;2;4104204;#nulos;;;10215;
+governador;2;4104204;#comparecimento;;;38247;
+governador;2;4104204;#eleitorado;;;41982;
+governador;2;4104303;_26600;Roberto Requião de Melo e Silva;PMDB;15527;S
+governador;2;4104303;_10800;José Carlos de Castro Martinez;PSC;15332;
+governador;2;4104303;#brancos;;;595;
+governador;2;4104303;#nulos;;;6526;
+governador;2;4104303;#comparecimento;;;37980;
+governador;2;4104303;#eleitorado;;;46433;
+governador;2;4104402;_26600;Roberto Requião de Melo e Silva;PMDB;3823;S
+governador;2;4104402;_10800;José Carlos de Castro Martinez;PSC;3863;
+governador;2;4104402;#brancos;;;170;
+governador;2;4104402;#nulos;;;1020;
+governador;2;4104402;#comparecimento;;;8876;
+governador;2;4104402;#eleitorado;;;11017;
+governador;2;4104451;_26600;Roberto Requião de Melo e Silva;PMDB;4249;S
+governador;2;4104451;_10800;José Carlos de Castro Martinez;PSC;3725;
+governador;2;4104451;#brancos;;;185;
+governador;2;4104451;#nulos;;;937;
+governador;2;4104451;#comparecimento;;;9096;
+governador;2;4104451;#eleitorado;;;12168;
+governador;2;4104501;_26600;Roberto Requião de Melo e Silva;PMDB;5567;S
+governador;2;4104501;_10800;José Carlos de Castro Martinez;PSC;2462;
+governador;2;4104501;#brancos;;;168;
+governador;2;4104501;#nulos;;;2020;
+governador;2;4104501;#comparecimento;;;10217;
+governador;2;4104501;#eleitorado;;;13851;
+governador;2;4104600;_26600;Roberto Requião de Melo e Silva;PMDB;4467;S
+governador;2;4104600;_10800;José Carlos de Castro Martinez;PSC;2951;
+governador;2;4104600;#brancos;;;115;
+governador;2;4104600;#nulos;;;1105;
+governador;2;4104600;#comparecimento;;;8638;
+governador;2;4104600;#eleitorado;;;11944;
+governador;2;4104709;_26600;Roberto Requião de Melo e Silva;PMDB;3310;S
+governador;2;4104709;_10800;José Carlos de Castro Martinez;PSC;2377;
+governador;2;4104709;#brancos;;;139;
+governador;2;4104709;#nulos;;;830;
+governador;2;4104709;#comparecimento;;;6656;
+governador;2;4104709;#eleitorado;;;8803;
+governador;2;4104808;_26600;Roberto Requião de Melo e Silva;PMDB;45449;S
+governador;2;4104808;_10800;José Carlos de Castro Martinez;PSC;24850;
+governador;2;4104808;#brancos;;;830;
+governador;2;4104808;#nulos;;;14681;
+governador;2;4104808;#comparecimento;;;85810;
+governador;2;4104808;#eleitorado;;;106335;
+governador;2;4104907;_26600;Roberto Requião de Melo e Silva;PMDB;14556;S
+governador;2;4104907;_10800;José Carlos de Castro Martinez;PSC;11078;
+governador;2;4104907;#brancos;;;858;
+governador;2;4104907;#nulos;;;5326;
+governador;2;4104907;#comparecimento;;;31818;
+governador;2;4104907;#eleitorado;;;35491;
+governador;2;4105003;_26600;Roberto Requião de Melo e Silva;PMDB;1912;S
+governador;2;4105003;_10800;José Carlos de Castro Martinez;PSC;1839;
+governador;2;4105003;#brancos;;;84;
+governador;2;4105003;#nulos;;;434;
+governador;2;4105003;#comparecimento;;;4269;
+governador;2;4105003;#eleitorado;;;6744;
+governador;2;4105102;_26600;Roberto Requião de Melo e Silva;PMDB;3161;S
+governador;2;4105102;_10800;José Carlos de Castro Martinez;PSC;2337;
+governador;2;4105102;#brancos;;;102;
+governador;2;4105102;#nulos;;;904;
+governador;2;4105102;#comparecimento;;;6504;
+governador;2;4105102;#eleitorado;;;8214;
+governador;2;4105201;_26600;Roberto Requião de Melo e Silva;PMDB;4168;S
+governador;2;4105201;_10800;José Carlos de Castro Martinez;PSC;3865;
+governador;2;4105201;#brancos;;;363;
+governador;2;4105201;#nulos;;;867;
+governador;2;4105201;#comparecimento;;;9263;
+governador;2;4105201;#eleitorado;;;10946;
+governador;2;4105300;_26600;Roberto Requião de Melo e Silva;PMDB;2931;S
+governador;2;4105300;_10800;José Carlos de Castro Martinez;PSC;1445;
+governador;2;4105300;#brancos;;;74;
+governador;2;4105300;#nulos;;;957;
+governador;2;4105300;#comparecimento;;;5407;
+governador;2;4105300;#eleitorado;;;6742;
+governador;2;4105409;_26600;Roberto Requião de Melo e Silva;PMDB;6512;S
+governador;2;4105409;_10800;José Carlos de Castro Martinez;PSC;3221;
+governador;2;4105409;#brancos;;;211;
+governador;2;4105409;#nulos;;;1453;
+governador;2;4105409;#comparecimento;;;11397;
+governador;2;4105409;#eleitorado;;;14752;
+governador;2;4105508;_26600;Roberto Requião de Melo e Silva;PMDB;9755;S
+governador;2;4105508;_10800;José Carlos de Castro Martinez;PSC;10898;
+governador;2;4105508;#brancos;;;428;
+governador;2;4105508;#nulos;;;5447;
+governador;2;4105508;#comparecimento;;;26528;
+governador;2;4105508;#eleitorado;;;31517;
+governador;2;4105607;_26600;Roberto Requião de Melo e Silva;PMDB;1776;S
+governador;2;4105607;_10800;José Carlos de Castro Martinez;PSC;1679;
+governador;2;4105607;#brancos;;;118;
+governador;2;4105607;#nulos;;;913;
+governador;2;4105607;#comparecimento;;;4486;
+governador;2;4105607;#eleitorado;;;5533;
+governador;2;4105706;_26600;Roberto Requião de Melo e Silva;PMDB;3860;S
+governador;2;4105706;_10800;José Carlos de Castro Martinez;PSC;3193;
+governador;2;4105706;#brancos;;;281;
+governador;2;4105706;#nulos;;;1608;
+governador;2;4105706;#comparecimento;;;8942;
+governador;2;4105706;#eleitorado;;;11803;
+governador;2;4105805;_26600;Roberto Requião de Melo e Silva;PMDB;18550;S
+governador;2;4105805;_10800;José Carlos de Castro Martinez;PSC;12917;
+governador;2;4105805;#brancos;;;652;
+governador;2;4105805;#nulos;;;8973;
+governador;2;4105805;#comparecimento;;;41092;
+governador;2;4105805;#eleitorado;;;45623;
+governador;2;4105904;_26600;Roberto Requião de Melo e Silva;PMDB;3921;S
+governador;2;4105904;_10800;José Carlos de Castro Martinez;PSC;4883;
+governador;2;4105904;#brancos;;;221;
+governador;2;4105904;#nulos;;;1584;
+governador;2;4105904;#comparecimento;;;10609;
+governador;2;4105904;#eleitorado;;;12749;
+governador;2;4106001;_26600;Roberto Requião de Melo e Silva;PMDB;1389;S
+governador;2;4106001;_10800;José Carlos de Castro Martinez;PSC;1835;
+governador;2;4106001;#brancos;;;95;
+governador;2;4106001;#nulos;;;454;
+governador;2;4106001;#comparecimento;;;3773;
+governador;2;4106001;#eleitorado;;;5089;
+governador;2;4106100;_26600;Roberto Requião de Melo e Silva;PMDB;1443;S
+governador;2;4106100;_10800;José Carlos de Castro Martinez;PSC;467;
+governador;2;4106100;#brancos;;;39;
+governador;2;4106100;#nulos;;;159;
+governador;2;4106100;#comparecimento;;;2108;
+governador;2;4106100;#eleitorado;;;2816;
+governador;2;4106209;_26600;Roberto Requião de Melo e Silva;PMDB;1796;S
+governador;2;4106209;_10800;José Carlos de Castro Martinez;PSC;2617;
+governador;2;4106209;#brancos;;;93;
+governador;2;4106209;#nulos;;;1292;
+governador;2;4106209;#comparecimento;;;5798;
+governador;2;4106209;#eleitorado;;;6211;
+governador;2;4106308;_26600;Roberto Requião de Melo e Silva;PMDB;5528;S
+governador;2;4106308;_10800;José Carlos de Castro Martinez;PSC;5102;
+governador;2;4106308;#brancos;;;159;
+governador;2;4106308;#nulos;;;1153;
+governador;2;4106308;#comparecimento;;;11942;
+governador;2;4106308;#eleitorado;;;14760;
+governador;2;4106407;_26600;Roberto Requião de Melo e Silva;PMDB;10873;S
+governador;2;4106407;_10800;José Carlos de Castro Martinez;PSC;5884;
+governador;2;4106407;#brancos;;;478;
+governador;2;4106407;#nulos;;;5476;
+governador;2;4106407;#comparecimento;;;22711;
+governador;2;4106407;#eleitorado;;;26513;
+governador;2;4106506;_26600;Roberto Requião de Melo e Silva;PMDB;5774;S
+governador;2;4106506;_10800;José Carlos de Castro Martinez;PSC;3803;
+governador;2;4106506;#brancos;;;242;
+governador;2;4106506;#nulos;;;2428;
+governador;2;4106506;#comparecimento;;;12247;
+governador;2;4106506;#eleitorado;;;16068;
+governador;2;4106555;_26600;Roberto Requião de Melo e Silva;PMDB;1395;S
+governador;2;4106555;_10800;José Carlos de Castro Martinez;PSC;1188;
+governador;2;4106555;#brancos;;;87;
+governador;2;4106555;#nulos;;;368;
+governador;2;4106555;#comparecimento;;;3038;
+governador;2;4106555;#eleitorado;;;4261;
+governador;2;4106605;_26600;Roberto Requião de Melo e Silva;PMDB;4395;S
+governador;2;4106605;_10800;José Carlos de Castro Martinez;PSC;4674;
+governador;2;4106605;#brancos;;;312;
+governador;2;4106605;#nulos;;;3065;
+governador;2;4106605;#comparecimento;;;12446;
+governador;2;4106605;#eleitorado;;;15989;
+governador;2;4106704;_26600;Roberto Requião de Melo e Silva;PMDB;766;S
+governador;2;4106704;_10800;José Carlos de Castro Martinez;PSC;1272;
+governador;2;4106704;#brancos;;;45;
+governador;2;4106704;#nulos;;;570;
+governador;2;4106704;#comparecimento;;;2653;
+governador;2;4106704;#eleitorado;;;3398;
+governador;2;4106803;_26600;Roberto Requião de Melo e Silva;PMDB;1818;S
+governador;2;4106803;_10800;José Carlos de Castro Martinez;PSC;4308;
+governador;2;4106803;#brancos;;;302;
+governador;2;4106803;#nulos;;;1374;
+governador;2;4106803;#comparecimento;;;7802;
+governador;2;4106803;#eleitorado;;;8578;
+governador;2;4106902;_26600;Roberto Requião de Melo e Silva;PMDB;335110;S
+governador;2;4106902;_10800;José Carlos de Castro Martinez;PSC;216159;
+governador;2;4106902;#brancos;;;9610;
+governador;2;4106902;#nulos;;;171927;
+governador;2;4106902;#comparecimento;;;732806;
+governador;2;4106902;#eleitorado;;;829548;
+governador;2;4107009;_26600;Roberto Requião de Melo e Silva;PMDB;2485;S
+governador;2;4107009;_10800;José Carlos de Castro Martinez;PSC;2288;
+governador;2;4107009;#brancos;;;103;
+governador;2;4107009;#nulos;;;550;
+governador;2;4107009;#comparecimento;;;5426;
+governador;2;4107009;#eleitorado;;;6698;
+governador;2;4107108;_26600;Roberto Requião de Melo e Silva;PMDB;1008;S
+governador;2;4107108;_10800;José Carlos de Castro Martinez;PSC;2364;
+governador;2;4107108;#brancos;;;79;
+governador;2;4107108;#nulos;;;768;
+governador;2;4107108;#comparecimento;;;4219;
+governador;2;4107108;#eleitorado;;;5960;
+governador;2;4107157;_26600;Roberto Requião de Melo e Silva;PMDB;2069;S
+governador;2;4107157;_10800;José Carlos de Castro Martinez;PSC;560;
+governador;2;4107157;#brancos;;;43;
+governador;2;4107157;#nulos;;;185;
+governador;2;4107157;#comparecimento;;;2857;
+governador;2;4107157;#eleitorado;;;3946;
+governador;2;4107207;_26600;Roberto Requião de Melo e Silva;PMDB;12084;S
+governador;2;4107207;_10800;José Carlos de Castro Martinez;PSC;3841;
+governador;2;4107207;#brancos;;;396;
+governador;2;4107207;#nulos;;;2678;
+governador;2;4107207;#comparecimento;;;18999;
+governador;2;4107207;#eleitorado;;;24093;
+governador;2;4107256;_26600;Roberto Requião de Melo e Silva;PMDB;1352;S
+governador;2;4107256;_10800;José Carlos de Castro Martinez;PSC;1503;
+governador;2;4107256;#brancos;;;117;
+governador;2;4107256;#nulos;;;723;
+governador;2;4107256;#comparecimento;;;3695;
+governador;2;4107256;#eleitorado;;;5378;
+governador;2;4107306;_26600;Roberto Requião de Melo e Silva;PMDB;2323;S
+governador;2;4107306;_10800;José Carlos de Castro Martinez;PSC;1638;
+governador;2;4107306;#brancos;;;76;
+governador;2;4107306;#nulos;;;583;
+governador;2;4107306;#comparecimento;;;4620;
+governador;2;4107306;#eleitorado;;;5654;
+governador;2;4107405;_26600;Roberto Requião de Melo e Silva;PMDB;3252;S
+governador;2;4107405;_10800;José Carlos de Castro Martinez;PSC;2405;
+governador;2;4107405;#brancos;;;101;
+governador;2;4107405;#nulos;;;397;
+governador;2;4107405;#comparecimento;;;6155;
+governador;2;4107405;#eleitorado;;;7708;
+governador;2;4107504;_26600;Roberto Requião de Melo e Silva;PMDB;2572;S
+governador;2;4107504;_10800;José Carlos de Castro Martinez;PSC;3889;
+governador;2;4107504;#brancos;;;151;
+governador;2;4107504;#nulos;;;1300;
+governador;2;4107504;#comparecimento;;;7912;
+governador;2;4107504;#eleitorado;;;9581;
+governador;2;4107603;_26600;Roberto Requião de Melo e Silva;PMDB;6108;S
+governador;2;4107603;_10800;José Carlos de Castro Martinez;PSC;3527;
+governador;2;4107603;#brancos;;;173;
+governador;2;4107603;#nulos;;;600;
+governador;2;4107603;#comparecimento;;;10408;
+governador;2;4107603;#eleitorado;;;13148;
+governador;2;4107702;_26600;Roberto Requião de Melo e Silva;PMDB;1048;S
+governador;2;4107702;_10800;José Carlos de Castro Martinez;PSC;1753;
+governador;2;4107702;#brancos;;;61;
+governador;2;4107702;#nulos;;;459;
+governador;2;4107702;#comparecimento;;;3321;
+governador;2;4107702;#eleitorado;;;4442;
+governador;2;4107751;_26600;Roberto Requião de Melo e Silva;PMDB;1603;S
+governador;2;4107751;_10800;José Carlos de Castro Martinez;PSC;1877;
+governador;2;4107751;#brancos;;;73;
+governador;2;4107751;#nulos;;;776;
+governador;2;4107751;#comparecimento;;;4329;
+governador;2;4107751;#eleitorado;;;5795;
+governador;2;4107801;_26600;Roberto Requião de Melo e Silva;PMDB;2155;S
+governador;2;4107801;_10800;José Carlos de Castro Martinez;PSC;1420;
+governador;2;4107801;#brancos;;;64;
+governador;2;4107801;#nulos;;;313;
+governador;2;4107801;#comparecimento;;;3952;
+governador;2;4107801;#eleitorado;;;4684;
+governador;2;4107900;_26600;Roberto Requião de Melo e Silva;PMDB;1758;S
+governador;2;4107900;_10800;José Carlos de Castro Martinez;PSC;950;
+governador;2;4107900;#brancos;;;44;
+governador;2;4107900;#nulos;;;352;
+governador;2;4107900;#comparecimento;;;3104;
+governador;2;4107900;#eleitorado;;;3603;
+governador;2;4108007;_26600;Roberto Requião de Melo e Silva;PMDB;2467;S
+governador;2;4108007;_10800;José Carlos de Castro Martinez;PSC;2823;
+governador;2;4108007;#brancos;;;83;
+governador;2;4108007;#nulos;;;372;
+governador;2;4108007;#comparecimento;;;5745;
+governador;2;4108007;#eleitorado;;;7310;
+governador;2;4108106;_26600;Roberto Requião de Melo e Silva;PMDB;856;S
+governador;2;4108106;_10800;José Carlos de Castro Martinez;PSC;300;
+governador;2;4108106;#brancos;;;8;
+governador;2;4108106;#nulos;;;103;
+governador;2;4108106;#comparecimento;;;1267;
+governador;2;4108106;#eleitorado;;;1534;
+governador;2;4108205;_26600;Roberto Requião de Melo e Silva;PMDB;3739;S
+governador;2;4108205;_10800;José Carlos de Castro Martinez;PSC;2781;
+governador;2;4108205;#brancos;;;334;
+governador;2;4108205;#nulos;;;1523;
+governador;2;4108205;#comparecimento;;;8377;
+governador;2;4108205;#eleitorado;;;10582;
+governador;2;4108304;_26600;Roberto Requião de Melo e Silva;PMDB;38819;S
+governador;2;4108304;_10800;José Carlos de Castro Martinez;PSC;21369;
+governador;2;4108304;#brancos;;;1333;
+governador;2;4108304;#nulos;;;15382;
+governador;2;4108304;#comparecimento;;;76903;
+governador;2;4108304;#eleitorado;;;103667;
+governador;2;4108320;_26600;Roberto Requião de Melo e Silva;PMDB;2269;S
+governador;2;4108320;_10800;José Carlos de Castro Martinez;PSC;2100;
+governador;2;4108320;#brancos;;;103;
+governador;2;4108320;#nulos;;;759;
+governador;2;4108320;#comparecimento;;;5231;
+governador;2;4108320;#eleitorado;;;6685;
+governador;2;4108403;_26600;Roberto Requião de Melo e Silva;PMDB;13622;S
+governador;2;4108403;_10800;José Carlos de Castro Martinez;PSC;11570;
+governador;2;4108403;#brancos;;;479;
+governador;2;4108403;#nulos;;;4528;
+governador;2;4108403;#comparecimento;;;30199;
+governador;2;4108403;#eleitorado;;;36731;
+governador;2;4108502;_26600;Roberto Requião de Melo e Silva;PMDB;1474;S
+governador;2;4108502;_10800;José Carlos de Castro Martinez;PSC;3117;
+governador;2;4108502;#brancos;;;147;
+governador;2;4108502;#nulos;;;1055;
+governador;2;4108502;#comparecimento;;;5793;
+governador;2;4108502;#eleitorado;;;7399;
+governador;2;4108551;_26600;Roberto Requião de Melo e Silva;PMDB;1473;S
+governador;2;4108551;_10800;José Carlos de Castro Martinez;PSC;738;
+governador;2;4108551;#brancos;;;36;
+governador;2;4108551;#nulos;;;181;
+governador;2;4108551;#comparecimento;;;2428;
+governador;2;4108551;#eleitorado;;;3302;
+governador;2;4108601;_26600;Roberto Requião de Melo e Silva;PMDB;7723;S
+governador;2;4108601;_10800;José Carlos de Castro Martinez;PSC;7739;
+governador;2;4108601;#brancos;;;423;
+governador;2;4108601;#nulos;;;4433;
+governador;2;4108601;#comparecimento;;;20318;
+governador;2;4108601;#eleitorado;;;25316;
+governador;2;4108700;_26600;Roberto Requião de Melo e Silva;PMDB;2896;S
+governador;2;4108700;_10800;José Carlos de Castro Martinez;PSC;2535;
+governador;2;4108700;#brancos;;;121;
+governador;2;4108700;#nulos;;;310;
+governador;2;4108700;#comparecimento;;;5862;
+governador;2;4108700;#eleitorado;;;8314;
+governador;2;4108809;_26600;Roberto Requião de Melo e Silva;PMDB;5945;S
+governador;2;4108809;_10800;José Carlos de Castro Martinez;PSC;5750;
+governador;2;4108809;#brancos;;;356;
+governador;2;4108809;#nulos;;;2868;
+governador;2;4108809;#comparecimento;;;14919;
+governador;2;4108809;#eleitorado;;;19731;
+governador;2;4108908;_26600;Roberto Requião de Melo e Silva;PMDB;1154;S
+governador;2;4108908;_10800;José Carlos de Castro Martinez;PSC;1261;
+governador;2;4108908;#brancos;;;99;
+governador;2;4108908;#nulos;;;477;
+governador;2;4108908;#comparecimento;;;2991;
+governador;2;4108908;#eleitorado;;;4002;
+governador;2;4109005;_26600;Roberto Requião de Melo e Silva;PMDB;989;S
+governador;2;4109005;_10800;José Carlos de Castro Martinez;PSC;1138;
+governador;2;4109005;#brancos;;;52;
+governador;2;4109005;#nulos;;;281;
+governador;2;4109005;#comparecimento;;;2460;
+governador;2;4109005;#eleitorado;;;3316;
+governador;2;4109104;_26600;Roberto Requião de Melo e Silva;PMDB;779;S
+governador;2;4109104;_10800;José Carlos de Castro Martinez;PSC;410;
+governador;2;4109104;#brancos;;;24;
+governador;2;4109104;#nulos;;;138;
+governador;2;4109104;#comparecimento;;;1351;
+governador;2;4109104;#eleitorado;;;1708;
+governador;2;4109203;_26600;Roberto Requião de Melo e Silva;PMDB;1633;S
+governador;2;4109203;_10800;José Carlos de Castro Martinez;PSC;1104;
+governador;2;4109203;#brancos;;;54;
+governador;2;4109203;#nulos;;;336;
+governador;2;4109203;#comparecimento;;;3127;
+governador;2;4109203;#eleitorado;;;3793;
+governador;2;4109302;_26600;Roberto Requião de Melo e Silva;PMDB;5424;S
+governador;2;4109302;_10800;José Carlos de Castro Martinez;PSC;3798;
+governador;2;4109302;#brancos;;;247;
+governador;2;4109302;#nulos;;;1504;
+governador;2;4109302;#comparecimento;;;10973;
+governador;2;4109302;#eleitorado;;;15356;
+governador;2;4109401;_26600;Roberto Requião de Melo e Silva;PMDB;38599;S
+governador;2;4109401;_10800;José Carlos de Castro Martinez;PSC;21274;
+governador;2;4109401;#brancos;;;1504;
+governador;2;4109401;#nulos;;;12131;
+governador;2;4109401;#comparecimento;;;73508;
+governador;2;4109401;#eleitorado;;;86953;
+governador;2;4109500;_26600;Roberto Requião de Melo e Silva;PMDB;1596;S
+governador;2;4109500;_10800;José Carlos de Castro Martinez;PSC;988;
+governador;2;4109500;#brancos;;;97;
+governador;2;4109500;#nulos;;;355;
+governador;2;4109500;#comparecimento;;;3036;
+governador;2;4109500;#eleitorado;;;3953;
+governador;2;4109609;_26600;Roberto Requião de Melo e Silva;PMDB;2077;S
+governador;2;4109609;_10800;José Carlos de Castro Martinez;PSC;3766;
+governador;2;4109609;#brancos;;;171;
+governador;2;4109609;#nulos;;;1306;
+governador;2;4109609;#comparecimento;;;7320;
+governador;2;4109609;#eleitorado;;;9477;
+governador;2;4109708;_26600;Roberto Requião de Melo e Silva;PMDB;5341;S
+governador;2;4109708;_10800;José Carlos de Castro Martinez;PSC;5402;
+governador;2;4109708;#brancos;;;269;
+governador;2;4109708;#nulos;;;1610;
+governador;2;4109708;#comparecimento;;;12622;
+governador;2;4109708;#eleitorado;;;16273;
+governador;2;4109757;_26600;Roberto Requião de Melo e Silva;PMDB;1587;S
+governador;2;4109757;_10800;José Carlos de Castro Martinez;PSC;794;
+governador;2;4109757;#brancos;;;42;
+governador;2;4109757;#nulos;;;305;
+governador;2;4109757;#comparecimento;;;2728;
+governador;2;4109757;#eleitorado;;;3892;
+governador;2;4109807;_26600;Roberto Requião de Melo e Silva;PMDB;6638;S
+governador;2;4109807;_10800;José Carlos de Castro Martinez;PSC;5541;
+governador;2;4109807;#brancos;;;244;
+governador;2;4109807;#nulos;;;4305;
+governador;2;4109807;#comparecimento;;;16728;
+governador;2;4109807;#eleitorado;;;19009;
+governador;2;4109906;_26600;Roberto Requião de Melo e Silva;PMDB;2473;S
+governador;2;4109906;_10800;José Carlos de Castro Martinez;PSC;2758;
+governador;2;4109906;#brancos;;;172;
+governador;2;4109906;#nulos;;;1046;
+governador;2;4109906;#comparecimento;;;6449;
+governador;2;4109906;#eleitorado;;;9146;
+governador;2;4110003;_26600;Roberto Requião de Melo e Silva;PMDB;1309;S
+governador;2;4110003;_10800;José Carlos de Castro Martinez;PSC;1640;
+governador;2;4110003;#brancos;;;57;
+governador;2;4110003;#nulos;;;404;
+governador;2;4110003;#comparecimento;;;3410;
+governador;2;4110003;#eleitorado;;;4077;
+governador;2;4110102;_26600;Roberto Requião de Melo e Silva;PMDB;7180;S
+governador;2;4110102;_10800;José Carlos de Castro Martinez;PSC;4636;
+governador;2;4110102;#brancos;;;248;
+governador;2;4110102;#nulos;;;1608;
+governador;2;4110102;#comparecimento;;;13672;
+governador;2;4110102;#eleitorado;;;15095;
+governador;2;4110201;_26600;Roberto Requião de Melo e Silva;PMDB;2886;S
+governador;2;4110201;_10800;José Carlos de Castro Martinez;PSC;1323;
+governador;2;4110201;#brancos;;;67;
+governador;2;4110201;#nulos;;;547;
+governador;2;4110201;#comparecimento;;;4823;
+governador;2;4110201;#eleitorado;;;5900;
+governador;2;4110300;_26600;Roberto Requião de Melo e Silva;PMDB;964;S
+governador;2;4110300;_10800;José Carlos de Castro Martinez;PSC;395;
+governador;2;4110300;#brancos;;;17;
+governador;2;4110300;#nulos;;;83;
+governador;2;4110300;#comparecimento;;;1459;
+governador;2;4110300;#eleitorado;;;2012;
+governador;2;4110409;_26600;Roberto Requião de Melo e Silva;PMDB;1426;S
+governador;2;4110409;_10800;José Carlos de Castro Martinez;PSC;1815;
+governador;2;4110409;#brancos;;;77;
+governador;2;4110409;#nulos;;;784;
+governador;2;4110409;#comparecimento;;;4102;
+governador;2;4110409;#eleitorado;;;5425;
+governador;2;4110508;_26600;Roberto Requião de Melo e Silva;PMDB;3145;S
+governador;2;4110508;_10800;José Carlos de Castro Martinez;PSC;2061;
+governador;2;4110508;#brancos;;;131;
+governador;2;4110508;#nulos;;;537;
+governador;2;4110508;#comparecimento;;;5874;
+governador;2;4110508;#eleitorado;;;6667;
+governador;2;4110607;_26600;Roberto Requião de Melo e Silva;PMDB;6750;S
+governador;2;4110607;_10800;José Carlos de Castro Martinez;PSC;4687;
+governador;2;4110607;#brancos;;;238;
+governador;2;4110607;#nulos;;;1841;
+governador;2;4110607;#comparecimento;;;13516;
+governador;2;4110607;#eleitorado;;;17356;
+governador;2;4110706;_26600;Roberto Requião de Melo e Silva;PMDB;11555;S
+governador;2;4110706;_10800;José Carlos de Castro Martinez;PSC;8994;
+governador;2;4110706;#brancos;;;582;
+governador;2;4110706;#nulos;;;4812;
+governador;2;4110706;#comparecimento;;;25943;
+governador;2;4110706;#eleitorado;;;29112;
+governador;2;4110805;_26600;Roberto Requião de Melo e Silva;PMDB;3619;S
+governador;2;4110805;_10800;José Carlos de Castro Martinez;PSC;2544;
+governador;2;4110805;#brancos;;;125;
+governador;2;4110805;#nulos;;;485;
+governador;2;4110805;#comparecimento;;;6773;
+governador;2;4110805;#eleitorado;;;9277;
+governador;2;4110904;_26600;Roberto Requião de Melo e Silva;PMDB;1117;S
+governador;2;4110904;_10800;José Carlos de Castro Martinez;PSC;1101;
+governador;2;4110904;#brancos;;;69;
+governador;2;4110904;#nulos;;;329;
+governador;2;4110904;#comparecimento;;;2616;
+governador;2;4110904;#eleitorado;;;3481;
+governador;2;4111001;_26600;Roberto Requião de Melo e Silva;PMDB;2113;S
+governador;2;4111001;_10800;José Carlos de Castro Martinez;PSC;1552;
+governador;2;4111001;#brancos;;;70;
+governador;2;4111001;#nulos;;;355;
+governador;2;4111001;#comparecimento;;;4090;
+governador;2;4111001;#eleitorado;;;5155;
+governador;2;4111100;_26600;Roberto Requião de Melo e Silva;PMDB;1984;S
+governador;2;4111100;_10800;José Carlos de Castro Martinez;PSC;1254;
+governador;2;4111100;#brancos;;;84;
+governador;2;4111100;#nulos;;;332;
+governador;2;4111100;#comparecimento;;;3654;
+governador;2;4111100;#eleitorado;;;4630;
+governador;2;4111209;_26600;Roberto Requião de Melo e Silva;PMDB;2794;S
+governador;2;4111209;_10800;José Carlos de Castro Martinez;PSC;1244;
+governador;2;4111209;#brancos;;;98;
+governador;2;4111209;#nulos;;;1057;
+governador;2;4111209;#comparecimento;;;5193;
+governador;2;4111209;#eleitorado;;;6571;
+governador;2;4111308;_26600;Roberto Requião de Melo e Silva;PMDB;991;S
+governador;2;4111308;_10800;José Carlos de Castro Martinez;PSC;817;
+governador;2;4111308;#brancos;;;33;
+governador;2;4111308;#nulos;;;465;
+governador;2;4111308;#comparecimento;;;2306;
+governador;2;4111308;#eleitorado;;;3047;
+governador;2;4111407;_26600;Roberto Requião de Melo e Silva;PMDB;3177;S
+governador;2;4111407;_10800;José Carlos de Castro Martinez;PSC;1992;
+governador;2;4111407;#brancos;;;139;
+governador;2;4111407;#nulos;;;594;
+governador;2;4111407;#comparecimento;;;5902;
+governador;2;4111407;#eleitorado;;;6703;
+governador;2;4111506;_26600;Roberto Requião de Melo e Silva;PMDB;10659;S
+governador;2;4111506;_10800;José Carlos de Castro Martinez;PSC;10075;
+governador;2;4111506;#brancos;;;382;
+governador;2;4111506;#nulos;;;2503;
+governador;2;4111506;#comparecimento;;;23619;
+governador;2;4111506;#eleitorado;;;32921;
+governador;2;4111605;_26600;Roberto Requião de Melo e Silva;PMDB;1127;S
+governador;2;4111605;_10800;José Carlos de Castro Martinez;PSC;499;
+governador;2;4111605;#brancos;;;16;
+governador;2;4111605;#nulos;;;155;
+governador;2;4111605;#comparecimento;;;1797;
+governador;2;4111605;#eleitorado;;;2363;
+governador;2;4111704;_26600;Roberto Requião de Melo e Silva;PMDB;1568;S
+governador;2;4111704;_10800;José Carlos de Castro Martinez;PSC;590;
+governador;2;4111704;#brancos;;;72;
+governador;2;4111704;#nulos;;;223;
+governador;2;4111704;#comparecimento;;;2453;
+governador;2;4111704;#eleitorado;;;3118;
+governador;2;4111803;_26600;Roberto Requião de Melo e Silva;PMDB;7616;S
+governador;2;4111803;_10800;José Carlos de Castro Martinez;PSC;8340;
+governador;2;4111803;#brancos;;;388;
+governador;2;4111803;#nulos;;;4147;
+governador;2;4111803;#comparecimento;;;20491;
+governador;2;4111803;#eleitorado;;;25104;
+governador;2;4111902;_26600;Roberto Requião de Melo e Silva;PMDB;2691;S
+governador;2;4111902;_10800;José Carlos de Castro Martinez;PSC;2267;
+governador;2;4111902;#brancos;;;64;
+governador;2;4111902;#nulos;;;810;
+governador;2;4111902;#comparecimento;;;5832;
+governador;2;4111902;#eleitorado;;;6934;
+governador;2;4112009;_26600;Roberto Requião de Melo e Silva;PMDB;7344;S
+governador;2;4112009;_10800;José Carlos de Castro Martinez;PSC;2835;
+governador;2;4112009;#brancos;;;197;
+governador;2;4112009;#nulos;;;1282;
+governador;2;4112009;#comparecimento;;;11658;
+governador;2;4112009;#eleitorado;;;13837;
+governador;2;4112108;_26600;Roberto Requião de Melo e Silva;PMDB;3590;S
+governador;2;4112108;_10800;José Carlos de Castro Martinez;PSC;4979;
+governador;2;4112108;#brancos;;;199;
+governador;2;4112108;#nulos;;;2576;
+governador;2;4112108;#comparecimento;;;11344;
+governador;2;4112108;#eleitorado;;;13783;
+governador;2;4112207;_26600;Roberto Requião de Melo e Silva;PMDB;2355;S
+governador;2;4112207;_10800;José Carlos de Castro Martinez;PSC;2281;
+governador;2;4112207;#brancos;;;130;
+governador;2;4112207;#nulos;;;973;
+governador;2;4112207;#comparecimento;;;5739;
+governador;2;4112207;#eleitorado;;;7478;
+governador;2;4112306;_26600;Roberto Requião de Melo e Silva;PMDB;1324;S
+governador;2;4112306;_10800;José Carlos de Castro Martinez;PSC;766;
+governador;2;4112306;#brancos;;;52;
+governador;2;4112306;#nulos;;;240;
+governador;2;4112306;#comparecimento;;;2382;
+governador;2;4112306;#eleitorado;;;3293;
+governador;2;4112405;_26600;Roberto Requião de Melo e Silva;PMDB;2183;S
+governador;2;4112405;_10800;José Carlos de Castro Martinez;PSC;1921;
+governador;2;4112405;#brancos;;;73;
+governador;2;4112405;#nulos;;;1052;
+governador;2;4112405;#comparecimento;;;5229;
+governador;2;4112405;#eleitorado;;;6554;
+governador;2;4112504;_26600;Roberto Requião de Melo e Silva;PMDB;5117;S
+governador;2;4112504;_10800;José Carlos de Castro Martinez;PSC;4411;
+governador;2;4112504;#brancos;;;126;
+governador;2;4112504;#nulos;;;891;
+governador;2;4112504;#comparecimento;;;10545;
+governador;2;4112504;#eleitorado;;;14208;
+governador;2;4112603;_26600;Roberto Requião de Melo e Silva;PMDB;470;S
+governador;2;4112603;_10800;José Carlos de Castro Martinez;PSC;228;
+governador;2;4112603;#brancos;;;14;
+governador;2;4112603;#nulos;;;107;
+governador;2;4112603;#comparecimento;;;819;
+governador;2;4112603;#eleitorado;;;1025;
+governador;2;4112702;_26600;Roberto Requião de Melo e Silva;PMDB;2930;S
+governador;2;4112702;_10800;José Carlos de Castro Martinez;PSC;2492;
+governador;2;4112702;#brancos;;;89;
+governador;2;4112702;#nulos;;;952;
+governador;2;4112702;#comparecimento;;;6463;
+governador;2;4112702;#eleitorado;;;7868;
+governador;2;4112751;_26600;Roberto Requião de Melo e Silva;PMDB;3568;S
+governador;2;4112751;_10800;José Carlos de Castro Martinez;PSC;1751;
+governador;2;4112751;#brancos;;;125;
+governador;2;4112751;#nulos;;;1760;
+governador;2;4112751;#comparecimento;;;7204;
+governador;2;4112751;#eleitorado;;;9105;
+governador;2;4112801;_26600;Roberto Requião de Melo e Silva;PMDB;2470;S
+governador;2;4112801;_10800;José Carlos de Castro Martinez;PSC;1641;
+governador;2;4112801;#brancos;;;98;
+governador;2;4112801;#nulos;;;644;
+governador;2;4112801;#comparecimento;;;4853;
+governador;2;4112801;#eleitorado;;;6088;
+governador;2;4112900;_26600;Roberto Requião de Melo e Silva;PMDB;1282;S
+governador;2;4112900;_10800;José Carlos de Castro Martinez;PSC;512;
+governador;2;4112900;#brancos;;;42;
+governador;2;4112900;#nulos;;;144;
+governador;2;4112900;#comparecimento;;;1980;
+governador;2;4112900;#eleitorado;;;2626;
+governador;2;4112959;_26600;Roberto Requião de Melo e Silva;PMDB;1905;S
+governador;2;4112959;_10800;José Carlos de Castro Martinez;PSC;1477;
+governador;2;4112959;#brancos;;;78;
+governador;2;4112959;#nulos;;;645;
+governador;2;4112959;#comparecimento;;;4105;
+governador;2;4112959;#eleitorado;;;5078;
+governador;2;4113007;_26600;Roberto Requião de Melo e Silva;PMDB;1533;S
+governador;2;4113007;_10800;José Carlos de Castro Martinez;PSC;1400;
+governador;2;4113007;#brancos;;;70;
+governador;2;4113007;#nulos;;;792;
+governador;2;4113007;#comparecimento;;;3795;
+governador;2;4113007;#eleitorado;;;4674;
+governador;2;4113106;_26600;Roberto Requião de Melo e Silva;PMDB;1545;S
+governador;2;4113106;_10800;José Carlos de Castro Martinez;PSC;1790;
+governador;2;4113106;#brancos;;;62;
+governador;2;4113106;#nulos;;;391;
+governador;2;4113106;#comparecimento;;;3788;
+governador;2;4113106;#eleitorado;;;4762;
+governador;2;4113205;_26600;Roberto Requião de Melo e Silva;PMDB;6777;S
+governador;2;4113205;_10800;José Carlos de Castro Martinez;PSC;9583;
+governador;2;4113205;#brancos;;;453;
+governador;2;4113205;#nulos;;;4054;
+governador;2;4113205;#comparecimento;;;20867;
+governador;2;4113205;#eleitorado;;;22959;
+governador;2;4113304;_26600;Roberto Requião de Melo e Silva;PMDB;13516;S
+governador;2;4113304;_10800;José Carlos de Castro Martinez;PSC;6745;
+governador;2;4113304;#brancos;;;408;
+governador;2;4113304;#nulos;;;2862;
+governador;2;4113304;#comparecimento;;;23531;
+governador;2;4113304;#eleitorado;;;32806;
+governador;2;4113403;_26600;Roberto Requião de Melo e Silva;PMDB;1360;S
+governador;2;4113403;_10800;José Carlos de Castro Martinez;PSC;806;
+governador;2;4113403;#brancos;;;33;
+governador;2;4113403;#nulos;;;370;
+governador;2;4113403;#comparecimento;;;2569;
+governador;2;4113403;#eleitorado;;;3380;
+governador;2;4113452;_26600;Roberto Requião de Melo e Silva;PMDB;1857;S
+governador;2;4113452;_10800;José Carlos de Castro Martinez;PSC;936;
+governador;2;4113452;#brancos;;;46;
+governador;2;4113452;#nulos;;;276;
+governador;2;4113452;#comparecimento;;;3115;
+governador;2;4113452;#eleitorado;;;4428;
+governador;2;4113502;_26600;Roberto Requião de Melo e Silva;PMDB;2913;S
+governador;2;4113502;_10800;José Carlos de Castro Martinez;PSC;3634;
+governador;2;4113502;#brancos;;;135;
+governador;2;4113502;#nulos;;;1645;
+governador;2;4113502;#comparecimento;;;8327;
+governador;2;4113502;#eleitorado;;;10832;
+governador;2;4113601;_26600;Roberto Requião de Melo e Silva;PMDB;1387;S
+governador;2;4113601;_10800;José Carlos de Castro Martinez;PSC;728;
+governador;2;4113601;#brancos;;;30;
+governador;2;4113601;#nulos;;;141;
+governador;2;4113601;#comparecimento;;;2286;
+governador;2;4113601;#eleitorado;;;2998;
+governador;2;4113700;_26600;Roberto Requião de Melo e Silva;PMDB;61841;S
+governador;2;4113700;_10800;José Carlos de Castro Martinez;PSC;71171;
+governador;2;4113700;#brancos;;;3625;
+governador;2;4113700;#nulos;;;56602;
+governador;2;4113700;#comparecimento;;;193239;
+governador;2;4113700;#eleitorado;;;224652;
+governador;2;4113734;_26600;Roberto Requião de Melo e Silva;PMDB;2500;S
+governador;2;4113734;_10800;José Carlos de Castro Martinez;PSC;1009;
+governador;2;4113734;#brancos;;;134;
+governador;2;4113734;#nulos;;;466;
+governador;2;4113734;#comparecimento;;;4109;
+governador;2;4113734;#eleitorado;;;5214;
+governador;2;4113759;_26600;Roberto Requião de Melo e Silva;PMDB;1442;S
+governador;2;4113759;_10800;José Carlos de Castro Martinez;PSC;2065;
+governador;2;4113759;#brancos;;;130;
+governador;2;4113759;#nulos;;;590;
+governador;2;4113759;#comparecimento;;;4227;
+governador;2;4113759;#eleitorado;;;5863;
+governador;2;4113809;_26600;Roberto Requião de Melo e Silva;PMDB;1454;S
+governador;2;4113809;_10800;José Carlos de Castro Martinez;PSC;778;
+governador;2;4113809;#brancos;;;64;
+governador;2;4113809;#nulos;;;236;
+governador;2;4113809;#comparecimento;;;2532;
+governador;2;4113809;#eleitorado;;;3112;
+governador;2;4113908;_26600;Roberto Requião de Melo e Silva;PMDB;1528;S
+governador;2;4113908;_10800;José Carlos de Castro Martinez;PSC;2753;
+governador;2;4113908;#brancos;;;132;
+governador;2;4113908;#nulos;;;1866;
+governador;2;4113908;#comparecimento;;;6279;
+governador;2;4113908;#eleitorado;;;6958;
+governador;2;4114005;_26600;Roberto Requião de Melo e Silva;PMDB;4585;S
+governador;2;4114005;_10800;José Carlos de Castro Martinez;PSC;3124;
+governador;2;4114005;#brancos;;;115;
+governador;2;4114005;#nulos;;;902;
+governador;2;4114005;#comparecimento;;;8726;
+governador;2;4114005;#eleitorado;;;10739;
+governador;2;4114104;_26600;Roberto Requião de Melo e Silva;PMDB;3785;S
+governador;2;4114104;_10800;José Carlos de Castro Martinez;PSC;3346;
+governador;2;4114104;#brancos;;;111;
+governador;2;4114104;#nulos;;;1656;
+governador;2;4114104;#comparecimento;;;8898;
+governador;2;4114104;#eleitorado;;;10340;
+governador;2;4114203;_26600;Roberto Requião de Melo e Silva;PMDB;6322;S
+governador;2;4114203;_10800;José Carlos de Castro Martinez;PSC;5526;
+governador;2;4114203;#brancos;;;304;
+governador;2;4114203;#nulos;;;3297;
+governador;2;4114203;#comparecimento;;;15449;
+governador;2;4114203;#eleitorado;;;17909;
+governador;2;4114302;_26600;Roberto Requião de Melo e Silva;PMDB;6859;S
+governador;2;4114302;_10800;José Carlos de Castro Martinez;PSC;4051;
+governador;2;4114302;#brancos;;;270;
+governador;2;4114302;#nulos;;;2771;
+governador;2;4114302;#comparecimento;;;13951;
+governador;2;4114302;#eleitorado;;;16223;
+governador;2;4114401;_26600;Roberto Requião de Melo e Silva;PMDB;5268;S
+governador;2;4114401;_10800;José Carlos de Castro Martinez;PSC;3036;
+governador;2;4114401;#brancos;;;201;
+governador;2;4114401;#nulos;;;1073;
+governador;2;4114401;#comparecimento;;;9578;
+governador;2;4114401;#eleitorado;;;12657;
+governador;2;4114500;_26600;Roberto Requião de Melo e Silva;PMDB;2741;S
+governador;2;4114500;_10800;José Carlos de Castro Martinez;PSC;3257;
+governador;2;4114500;#brancos;;;56;
+governador;2;4114500;#nulos;;;369;
+governador;2;4114500;#comparecimento;;;6423;
+governador;2;4114500;#eleitorado;;;8322;
+governador;2;4114609;_26600;Roberto Requião de Melo e Silva;PMDB;12770;S
+governador;2;4114609;_10800;José Carlos de Castro Martinez;PSC;11333;
+governador;2;4114609;#brancos;;;557;
+governador;2;4114609;#nulos;;;4275;
+governador;2;4114609;#comparecimento;;;28935;
+governador;2;4114609;#eleitorado;;;34717;
+governador;2;4114708;_26600;Roberto Requião de Melo e Silva;PMDB;1598;S
+governador;2;4114708;_10800;José Carlos de Castro Martinez;PSC;2226;
+governador;2;4114708;#brancos;;;124;
+governador;2;4114708;#nulos;;;558;
+governador;2;4114708;#comparecimento;;;4506;
+governador;2;4114708;#eleitorado;;;6013;
+governador;2;4114807;_26600;Roberto Requião de Melo e Silva;PMDB;5419;S
+governador;2;4114807;_10800;José Carlos de Castro Martinez;PSC;4417;
+governador;2;4114807;#brancos;;;305;
+governador;2;4114807;#nulos;;;2592;
+governador;2;4114807;#comparecimento;;;12733;
+governador;2;4114807;#eleitorado;;;14610;
+governador;2;4114906;_26600;Roberto Requião de Melo e Silva;PMDB;3701;S
+governador;2;4114906;_10800;José Carlos de Castro Martinez;PSC;2757;
+governador;2;4114906;#brancos;;;160;
+governador;2;4114906;#nulos;;;717;
+governador;2;4114906;#comparecimento;;;7335;
+governador;2;4114906;#eleitorado;;;9585;
+governador;2;4115002;_26600;Roberto Requião de Melo e Silva;PMDB;1452;S
+governador;2;4115002;_10800;José Carlos de Castro Martinez;PSC;1206;
+governador;2;4115002;#brancos;;;134;
+governador;2;4115002;#nulos;;;538;
+governador;2;4115002;#comparecimento;;;3330;
+governador;2;4115002;#eleitorado;;;4298;
+governador;2;4115101;_26600;Roberto Requião de Melo e Silva;PMDB;2832;S
+governador;2;4115101;_10800;José Carlos de Castro Martinez;PSC;2156;
+governador;2;4115101;#brancos;;;151;
+governador;2;4115101;#nulos;;;968;
+governador;2;4115101;#comparecimento;;;6107;
+governador;2;4115101;#eleitorado;;;8384;
+governador;2;4115200;_26600;Roberto Requião de Melo e Silva;PMDB;43008;S
+governador;2;4115200;_10800;José Carlos de Castro Martinez;PSC;47319;
+governador;2;4115200;#brancos;;;2118;
+governador;2;4115200;#nulos;;;28575;
+governador;2;4115200;#comparecimento;;;121020;
+governador;2;4115200;#eleitorado;;;140451;
+governador;2;4115309;_26600;Roberto Requião de Melo e Silva;PMDB;1165;S
+governador;2;4115309;_10800;José Carlos de Castro Martinez;PSC;1254;
+governador;2;4115309;#brancos;;;79;
+governador;2;4115309;#nulos;;;1003;
+governador;2;4115309;#comparecimento;;;3501;
+governador;2;4115309;#eleitorado;;;4303;
+governador;2;4115408;_26600;Roberto Requião de Melo e Silva;PMDB;4168;S
+governador;2;4115408;_10800;José Carlos de Castro Martinez;PSC;2342;
+governador;2;4115408;#brancos;;;140;
+governador;2;4115408;#nulos;;;1016;
+governador;2;4115408;#comparecimento;;;7666;
+governador;2;4115408;#eleitorado;;;10673;
+governador;2;4115507;_26600;Roberto Requião de Melo e Silva;PMDB;1033;S
+governador;2;4115507;_10800;José Carlos de Castro Martinez;PSC;1623;
+governador;2;4115507;#brancos;;;29;
+governador;2;4115507;#nulos;;;411;
+governador;2;4115507;#comparecimento;;;3096;
+governador;2;4115507;#eleitorado;;;3893;
+governador;2;4115606;_26600;Roberto Requião de Melo e Silva;PMDB;4797;S
+governador;2;4115606;_10800;José Carlos de Castro Martinez;PSC;2653;
+governador;2;4115606;#brancos;;;99;
+governador;2;4115606;#nulos;;;1027;
+governador;2;4115606;#comparecimento;;;8576;
+governador;2;4115606;#eleitorado;;;11069;
+governador;2;4115705;_26600;Roberto Requião de Melo e Silva;PMDB;2555;S
+governador;2;4115705;_10800;José Carlos de Castro Martinez;PSC;1617;
+governador;2;4115705;#brancos;;;130;
+governador;2;4115705;#nulos;;;686;
+governador;2;4115705;#comparecimento;;;4988;
+governador;2;4115705;#eleitorado;;;6108;
+governador;2;4115804;_26600;Roberto Requião de Melo e Silva;PMDB;10856;S
+governador;2;4115804;_10800;José Carlos de Castro Martinez;PSC;5053;
+governador;2;4115804;#brancos;;;524;
+governador;2;4115804;#nulos;;;2843;
+governador;2;4115804;#comparecimento;;;19276;
+governador;2;4115804;#eleitorado;;;23537;
+governador;2;4115903;_26600;Roberto Requião de Melo e Silva;PMDB;796;S
+governador;2;4115903;_10800;José Carlos de Castro Martinez;PSC;487;
+governador;2;4115903;#brancos;;;31;
+governador;2;4115903;#nulos;;;76;
+governador;2;4115903;#comparecimento;;;1390;
+governador;2;4115903;#eleitorado;;;1872;
+governador;2;4116000;_26600;Roberto Requião de Melo e Silva;PMDB;1749;S
+governador;2;4116000;_10800;José Carlos de Castro Martinez;PSC;1266;
+governador;2;4116000;#brancos;;;51;
+governador;2;4116000;#nulos;;;206;
+governador;2;4116000;#comparecimento;;;3272;
+governador;2;4116000;#eleitorado;;;4134;
+governador;2;4116059;_26600;Roberto Requião de Melo e Silva;PMDB;3056;S
+governador;2;4116059;_10800;José Carlos de Castro Martinez;PSC;1856;
+governador;2;4116059;#brancos;;;105;
+governador;2;4116059;#nulos;;;667;
+governador;2;4116059;#comparecimento;;;5684;
+governador;2;4116059;#eleitorado;;;6901;
+governador;2;4116109;_26600;Roberto Requião de Melo e Silva;PMDB;3216;S
+governador;2;4116109;_10800;José Carlos de Castro Martinez;PSC;3178;
+governador;2;4116109;#brancos;;;251;
+governador;2;4116109;#nulos;;;1981;
+governador;2;4116109;#comparecimento;;;8626;
+governador;2;4116109;#eleitorado;;;11039;
+governador;2;4116208;_26600;Roberto Requião de Melo e Silva;PMDB;3322;S
+governador;2;4116208;_10800;José Carlos de Castro Martinez;PSC;2564;
+governador;2;4116208;#brancos;;;158;
+governador;2;4116208;#nulos;;;1359;
+governador;2;4116208;#comparecimento;;;7403;
+governador;2;4116208;#eleitorado;;;8846;
+governador;2;4116307;_26600;Roberto Requião de Melo e Silva;PMDB;937;S
+governador;2;4116307;_10800;José Carlos de Castro Martinez;PSC;1122;
+governador;2;4116307;#brancos;;;45;
+governador;2;4116307;#nulos;;;217;
+governador;2;4116307;#comparecimento;;;2321;
+governador;2;4116307;#eleitorado;;;2873;
+governador;2;4116406;_26600;Roberto Requião de Melo e Silva;PMDB;1037;S
+governador;2;4116406;_10800;José Carlos de Castro Martinez;PSC;801;
+governador;2;4116406;#brancos;;;65;
+governador;2;4116406;#nulos;;;223;
+governador;2;4116406;#comparecimento;;;2126;
+governador;2;4116406;#eleitorado;;;2840;
+governador;2;4116505;_26600;Roberto Requião de Melo e Silva;PMDB;351;S
+governador;2;4116505;_10800;José Carlos de Castro Martinez;PSC;270;
+governador;2;4116505;#brancos;;;15;
+governador;2;4116505;#nulos;;;73;
+governador;2;4116505;#comparecimento;;;709;
+governador;2;4116505;#eleitorado;;;867;
+governador;2;4116604;_26600;Roberto Requião de Melo e Silva;PMDB;1517;S
+governador;2;4116604;_10800;José Carlos de Castro Martinez;PSC;441;
+governador;2;4116604;#brancos;;;46;
+governador;2;4116604;#nulos;;;161;
+governador;2;4116604;#comparecimento;;;2165;
+governador;2;4116604;#eleitorado;;;2919;
+governador;2;4116703;_26600;Roberto Requião de Melo e Silva;PMDB;3881;S
+governador;2;4116703;_10800;José Carlos de Castro Martinez;PSC;3694;
+governador;2;4116703;#brancos;;;123;
+governador;2;4116703;#nulos;;;1005;
+governador;2;4116703;#comparecimento;;;8703;
+governador;2;4116703;#eleitorado;;;10744;
+governador;2;4116802;_26600;Roberto Requião de Melo e Silva;PMDB;2650;S
+governador;2;4116802;_10800;José Carlos de Castro Martinez;PSC;1953;
+governador;2;4116802;#brancos;;;93;
+governador;2;4116802;#nulos;;;686;
+governador;2;4116802;#comparecimento;;;5382;
+governador;2;4116802;#eleitorado;;;7400;
+governador;2;4116901;_26600;Roberto Requião de Melo e Silva;PMDB;4818;S
+governador;2;4116901;_10800;José Carlos de Castro Martinez;PSC;5036;
+governador;2;4116901;#brancos;;;224;
+governador;2;4116901;#nulos;;;2732;
+governador;2;4116901;#comparecimento;;;12810;
+governador;2;4116901;#eleitorado;;;15489;
+governador;2;4117008;_26600;Roberto Requião de Melo e Silva;PMDB;1859;S
+governador;2;4117008;_10800;José Carlos de Castro Martinez;PSC;1876;
+governador;2;4117008;#brancos;;;147;
+governador;2;4117008;#nulos;;;856;
+governador;2;4117008;#comparecimento;;;4738;
+governador;2;4117008;#eleitorado;;;6018;
+governador;2;4117107;_26600;Roberto Requião de Melo e Silva;PMDB;1401;S
+governador;2;4117107;_10800;José Carlos de Castro Martinez;PSC;4067;
+governador;2;4117107;#brancos;;;196;
+governador;2;4117107;#nulos;;;1010;
+governador;2;4117107;#comparecimento;;;6674;
+governador;2;4117107;#eleitorado;;;8636;
+governador;2;4117206;_26600;Roberto Requião de Melo e Silva;PMDB;1386;S
+governador;2;4117206;_10800;José Carlos de Castro Martinez;PSC;1230;
+governador;2;4117206;#brancos;;;55;
+governador;2;4117206;#nulos;;;655;
+governador;2;4117206;#comparecimento;;;3326;
+governador;2;4117206;#eleitorado;;;4457;
+governador;2;4117222;_26600;Roberto Requião de Melo e Silva;PMDB;1822;S
+governador;2;4117222;_10800;José Carlos de Castro Martinez;PSC;1754;
+governador;2;4117222;#brancos;;;88;
+governador;2;4117222;#nulos;;;532;
+governador;2;4117222;#comparecimento;;;4196;
+governador;2;4117222;#eleitorado;;;4976;
+governador;2;4117255;_26600;Roberto Requião de Melo e Silva;PMDB;3521;S
+governador;2;4117255;_10800;José Carlos de Castro Martinez;PSC;2026;
+governador;2;4117255;#brancos;;;121;
+governador;2;4117255;#nulos;;;453;
+governador;2;4117255;#comparecimento;;;6121;
+governador;2;4117255;#eleitorado;;;8173;
+governador;2;4117271;_26600;Roberto Requião de Melo e Silva;PMDB;3504;S
+governador;2;4117271;_10800;José Carlos de Castro Martinez;PSC;1195;
+governador;2;4117271;#brancos;;;134;
+governador;2;4117271;#nulos;;;334;
+governador;2;4117271;#comparecimento;;;5167;
+governador;2;4117271;#eleitorado;;;7549;
+governador;2;4117305;_26600;Roberto Requião de Melo e Silva;PMDB;3985;S
+governador;2;4117305;_10800;José Carlos de Castro Martinez;PSC;5905;
+governador;2;4117305;#brancos;;;307;
+governador;2;4117305;#nulos;;;853;
+governador;2;4117305;#comparecimento;;;11050;
+governador;2;4117305;#eleitorado;;;15691;
+governador;2;4117404;_26600;Roberto Requião de Melo e Silva;PMDB;1206;S
+governador;2;4117404;_10800;José Carlos de Castro Martinez;PSC;677;
+governador;2;4117404;#brancos;;;35;
+governador;2;4117404;#nulos;;;282;
+governador;2;4117404;#comparecimento;;;2200;
+governador;2;4117404;#eleitorado;;;2691;
+governador;2;4117453;_26600;Roberto Requião de Melo e Silva;PMDB;1495;S
+governador;2;4117453;_10800;José Carlos de Castro Martinez;PSC;1199;
+governador;2;4117453;#brancos;;;32;
+governador;2;4117453;#nulos;;;452;
+governador;2;4117453;#comparecimento;;;3178;
+governador;2;4117453;#eleitorado;;;3925;
+governador;2;4117503;_26600;Roberto Requião de Melo e Silva;PMDB;4286;S
+governador;2;4117503;_10800;José Carlos de Castro Martinez;PSC;3235;
+governador;2;4117503;#brancos;;;254;
+governador;2;4117503;#nulos;;;2148;
+governador;2;4117503;#comparecimento;;;9923;
+governador;2;4117503;#eleitorado;;;11387;
+governador;2;4117602;_26600;Roberto Requião de Melo e Silva;PMDB;6436;S
+governador;2;4117602;_10800;José Carlos de Castro Martinez;PSC;6606;
+governador;2;4117602;#brancos;;;361;
+governador;2;4117602;#nulos;;;2229;
+governador;2;4117602;#comparecimento;;;15632;
+governador;2;4117602;#eleitorado;;;19436;
+governador;2;4117701;_26600;Roberto Requião de Melo e Silva;PMDB;5480;S
+governador;2;4117701;_10800;José Carlos de Castro Martinez;PSC;6143;
+governador;2;4117701;#brancos;;;345;
+governador;2;4117701;#nulos;;;3047;
+governador;2;4117701;#comparecimento;;;15015;
+governador;2;4117701;#eleitorado;;;16761;
+governador;2;4117800;_26600;Roberto Requião de Melo e Silva;PMDB;3645;S
+governador;2;4117800;_10800;José Carlos de Castro Martinez;PSC;4073;
+governador;2;4117800;#brancos;;;222;
+governador;2;4117800;#nulos;;;1128;
+governador;2;4117800;#comparecimento;;;9068;
+governador;2;4117800;#eleitorado;;;12527;
+governador;2;4117909;_26600;Roberto Requião de Melo e Silva;PMDB;10427;S
+governador;2;4117909;_10800;José Carlos de Castro Martinez;PSC;3430;
+governador;2;4117909;#brancos;;;290;
+governador;2;4117909;#nulos;;;2652;
+governador;2;4117909;#comparecimento;;;16799;
+governador;2;4117909;#eleitorado;;;19960;
+governador;2;4118006;_26600;Roberto Requião de Melo e Silva;PMDB;1218;S
+governador;2;4118006;_10800;José Carlos de Castro Martinez;PSC;2390;
+governador;2;4118006;#brancos;;;102;
+governador;2;4118006;#nulos;;;909;
+governador;2;4118006;#comparecimento;;;4619;
+governador;2;4118006;#eleitorado;;;5602;
+governador;2;4118105;_26600;Roberto Requião de Melo e Silva;PMDB;1773;S
+governador;2;4118105;_10800;José Carlos de Castro Martinez;PSC;1772;
+governador;2;4118105;#brancos;;;68;
+governador;2;4118105;#nulos;;;563;
+governador;2;4118105;#comparecimento;;;4176;
+governador;2;4118105;#eleitorado;;;5088;
+governador;2;4118204;_26600;Roberto Requião de Melo e Silva;PMDB;27418;S
+governador;2;4118204;_10800;José Carlos de Castro Martinez;PSC;17026;
+governador;2;4118204;#brancos;;;854;
+governador;2;4118204;#nulos;;;7965;
+governador;2;4118204;#comparecimento;;;53263;
+governador;2;4118204;#eleitorado;;;60257;
+governador;2;4118303;_26600;Roberto Requião de Melo e Silva;PMDB;783;S
+governador;2;4118303;_10800;José Carlos de Castro Martinez;PSC;465;
+governador;2;4118303;#brancos;;;16;
+governador;2;4118303;#nulos;;;104;
+governador;2;4118303;#comparecimento;;;1368;
+governador;2;4118303;#eleitorado;;;1677;
+governador;2;4118402;_26600;Roberto Requião de Melo e Silva;PMDB;14937;S
+governador;2;4118402;_10800;José Carlos de Castro Martinez;PSC;13961;
+governador;2;4118402;#brancos;;;439;
+governador;2;4118402;#nulos;;;6475;
+governador;2;4118402;#comparecimento;;;35812;
+governador;2;4118402;#eleitorado;;;43700;
+governador;2;4118501;_26600;Roberto Requião de Melo e Silva;PMDB;10408;S
+governador;2;4118501;_10800;José Carlos de Castro Martinez;PSC;11140;
+governador;2;4118501;#brancos;;;336;
+governador;2;4118501;#nulos;;;5535;
+governador;2;4118501;#comparecimento;;;27419;
+governador;2;4118501;#eleitorado;;;34631;
+governador;2;4118600;_26600;Roberto Requião de Melo e Silva;PMDB;935;S
+governador;2;4118600;_10800;José Carlos de Castro Martinez;PSC;1213;
+governador;2;4118600;#brancos;;;43;
+governador;2;4118600;#nulos;;;510;
+governador;2;4118600;#comparecimento;;;2701;
+governador;2;4118600;#eleitorado;;;3020;
+governador;2;4118709;_26600;Roberto Requião de Melo e Silva;PMDB;852;S
+governador;2;4118709;_10800;José Carlos de Castro Martinez;PSC;1587;
+governador;2;4118709;#brancos;;;98;
+governador;2;4118709;#nulos;;;827;
+governador;2;4118709;#comparecimento;;;3364;
+governador;2;4118709;#eleitorado;;;3711;
+governador;2;4118808;_26600;Roberto Requião de Melo e Silva;PMDB;2720;S
+governador;2;4118808;_10800;José Carlos de Castro Martinez;PSC;3291;
+governador;2;4118808;#brancos;;;134;
+governador;2;4118808;#nulos;;;1190;
+governador;2;4118808;#comparecimento;;;7335;
+governador;2;4118808;#eleitorado;;;9389;
+governador;2;4118907;_26600;Roberto Requião de Melo e Silva;PMDB;4077;S
+governador;2;4118907;_10800;José Carlos de Castro Martinez;PSC;2647;
+governador;2;4118907;#brancos;;;220;
+governador;2;4118907;#nulos;;;1916;
+governador;2;4118907;#comparecimento;;;8860;
+governador;2;4118907;#eleitorado;;;11759;
+governador;2;4119004;_26600;Roberto Requião de Melo e Silva;PMDB;3527;S
+governador;2;4119004;_10800;José Carlos de Castro Martinez;PSC;1562;
+governador;2;4119004;#brancos;;;66;
+governador;2;4119004;#nulos;;;737;
+governador;2;4119004;#comparecimento;;;5892;
+governador;2;4119004;#eleitorado;;;7757;
+governador;2;4119103;_26600;Roberto Requião de Melo e Silva;PMDB;1383;S
+governador;2;4119103;_10800;José Carlos de Castro Martinez;PSC;1851;
+governador;2;4119103;#brancos;;;100;
+governador;2;4119103;#nulos;;;782;
+governador;2;4119103;#comparecimento;;;4116;
+governador;2;4119103;#eleitorado;;;4583;
+governador;2;4119202;_26600;Roberto Requião de Melo e Silva;PMDB;1515;S
+governador;2;4119202;_10800;José Carlos de Castro Martinez;PSC;1213;
+governador;2;4119202;#brancos;;;70;
+governador;2;4119202;#nulos;;;372;
+governador;2;4119202;#comparecimento;;;3170;
+governador;2;4119202;#eleitorado;;;4333;
+governador;2;4119301;_26600;Roberto Requião de Melo e Silva;PMDB;7670;S
+governador;2;4119301;_10800;José Carlos de Castro Martinez;PSC;4486;
+governador;2;4119301;#brancos;;;232;
+governador;2;4119301;#nulos;;;1475;
+governador;2;4119301;#comparecimento;;;13863;
+governador;2;4119301;#eleitorado;;;16857;
+governador;2;4119400;_26600;Roberto Requião de Melo e Silva;PMDB;5725;S
+governador;2;4119400;_10800;José Carlos de Castro Martinez;PSC;3626;
+governador;2;4119400;#brancos;;;244;
+governador;2;4119400;#nulos;;;1768;
+governador;2;4119400;#comparecimento;;;11363;
+governador;2;4119400;#eleitorado;;;12832;
+governador;2;4119509;_26600;Roberto Requião de Melo e Silva;PMDB;18035;S
+governador;2;4119509;_10800;José Carlos de Castro Martinez;PSC;14205;
+governador;2;4119509;#brancos;;;812;
+governador;2;4119509;#nulos;;;11431;
+governador;2;4119509;#comparecimento;;;44483;
+governador;2;4119509;#eleitorado;;;50043;
+governador;2;4119608;_26600;Roberto Requião de Melo e Silva;PMDB;14641;S
+governador;2;4119608;_10800;José Carlos de Castro Martinez;PSC;9332;
+governador;2;4119608;#brancos;;;507;
+governador;2;4119608;#nulos;;;2808;
+governador;2;4119608;#comparecimento;;;27288;
+governador;2;4119608;#eleitorado;;;34665;
+governador;2;4119707;_26600;Roberto Requião de Melo e Silva;PMDB;1121;S
+governador;2;4119707;_10800;José Carlos de Castro Martinez;PSC;907;
+governador;2;4119707;#brancos;;;23;
+governador;2;4119707;#nulos;;;201;
+governador;2;4119707;#comparecimento;;;2252;
+governador;2;4119707;#eleitorado;;;2748;
+governador;2;4119806;_26600;Roberto Requião de Melo e Silva;PMDB;3887;S
+governador;2;4119806;_10800;José Carlos de Castro Martinez;PSC;2006;
+governador;2;4119806;#brancos;;;111;
+governador;2;4119806;#nulos;;;1738;
+governador;2;4119806;#comparecimento;;;7742;
+governador;2;4119806;#eleitorado;;;10471;
+governador;2;4119905;_26600;Roberto Requião de Melo e Silva;PMDB;44876;S
+governador;2;4119905;_10800;José Carlos de Castro Martinez;PSC;44559;
+governador;2;4119905;#brancos;;;2378;
+governador;2;4119905;#nulos;;;25419;
+governador;2;4119905;#comparecimento;;;117232;
+governador;2;4119905;#eleitorado;;;133144;
+governador;2;4120002;_26600;Roberto Requião de Melo e Silva;PMDB;5703;S
+governador;2;4120002;_10800;José Carlos de Castro Martinez;PSC;2271;
+governador;2;4120002;#brancos;;;149;
+governador;2;4120002;#nulos;;;1043;
+governador;2;4120002;#comparecimento;;;9166;
+governador;2;4120002;#eleitorado;;;11541;
+governador;2;4120101;_26600;Roberto Requião de Melo e Silva;PMDB;805;S
+governador;2;4120101;_10800;José Carlos de Castro Martinez;PSC;762;
+governador;2;4120101;#brancos;;;45;
+governador;2;4120101;#nulos;;;368;
+governador;2;4120101;#comparecimento;;;1980;
+governador;2;4120101;#eleitorado;;;2407;
+governador;2;4120200;_26600;Roberto Requião de Melo e Silva;PMDB;1357;S
+governador;2;4120200;_10800;José Carlos de Castro Martinez;PSC;440;
+governador;2;4120200;#brancos;;;21;
+governador;2;4120200;#nulos;;;121;
+governador;2;4120200;#comparecimento;;;1939;
+governador;2;4120200;#eleitorado;;;2599;
+governador;2;4120309;_26600;Roberto Requião de Melo e Silva;PMDB;458;S
+governador;2;4120309;_10800;José Carlos de Castro Martinez;PSC;1337;
+governador;2;4120309;#brancos;;;42;
+governador;2;4120309;#nulos;;;386;
+governador;2;4120309;#comparecimento;;;2223;
+governador;2;4120309;#eleitorado;;;2724;
+governador;2;4120358;_26600;Roberto Requião de Melo e Silva;PMDB;2156;S
+governador;2;4120358;_10800;José Carlos de Castro Martinez;PSC;1540;
+governador;2;4120358;#brancos;;;62;
+governador;2;4120358;#nulos;;;567;
+governador;2;4120358;#comparecimento;;;4325;
+governador;2;4120358;#eleitorado;;;5496;
+governador;2;4120408;_26600;Roberto Requião de Melo e Silva;PMDB;1190;S
+governador;2;4120408;_10800;José Carlos de Castro Martinez;PSC;700;
+governador;2;4120408;#brancos;;;48;
+governador;2;4120408;#nulos;;;228;
+governador;2;4120408;#comparecimento;;;2166;
+governador;2;4120408;#eleitorado;;;2721;
+governador;2;4120507;_26600;Roberto Requião de Melo e Silva;PMDB;3048;S
+governador;2;4120507;_10800;José Carlos de Castro Martinez;PSC;1797;
+governador;2;4120507;#brancos;;;135;
+governador;2;4120507;#nulos;;;1331;
+governador;2;4120507;#comparecimento;;;6311;
+governador;2;4120507;#eleitorado;;;7484;
+governador;2;4120606;_26600;Roberto Requião de Melo e Silva;PMDB;6337;S
+governador;2;4120606;_10800;José Carlos de Castro Martinez;PSC;13682;
+governador;2;4120606;#brancos;;;445;
+governador;2;4120606;#nulos;;;3513;
+governador;2;4120606;#comparecimento;;;23977;
+governador;2;4120606;#eleitorado;;;27289;
+governador;2;4120705;_26600;Roberto Requião de Melo e Silva;PMDB;2014;S
+governador;2;4120705;_10800;José Carlos de Castro Martinez;PSC;1485;
+governador;2;4120705;#brancos;;;88;
+governador;2;4120705;#nulos;;;449;
+governador;2;4120705;#comparecimento;;;4036;
+governador;2;4120705;#eleitorado;;;4857;
+governador;2;4120804;_26600;Roberto Requião de Melo e Silva;PMDB;3044;S
+governador;2;4120804;_10800;José Carlos de Castro Martinez;PSC;1628;
+governador;2;4120804;#brancos;;;82;
+governador;2;4120804;#nulos;;;899;
+governador;2;4120804;#comparecimento;;;5653;
+governador;2;4120804;#eleitorado;;;6542;
+governador;2;4120903;_26600;Roberto Requião de Melo e Silva;PMDB;6149;S
+governador;2;4120903;_10800;José Carlos de Castro Martinez;PSC;5412;
+governador;2;4120903;#brancos;;;327;
+governador;2;4120903;#nulos;;;1936;
+governador;2;4120903;#comparecimento;;;13824;
+governador;2;4120903;#eleitorado;;;19405;
+governador;2;4121000;_26600;Roberto Requião de Melo e Silva;PMDB;2607;S
+governador;2;4121000;_10800;José Carlos de Castro Martinez;PSC;1505;
+governador;2;4121000;#brancos;;;83;
+governador;2;4121000;#nulos;;;427;
+governador;2;4121000;#comparecimento;;;4622;
+governador;2;4121000;#eleitorado;;;5948;
+governador;2;4121109;_26600;Roberto Requião de Melo e Silva;PMDB;1486;S
+governador;2;4121109;_10800;José Carlos de Castro Martinez;PSC;1515;
+governador;2;4121109;#brancos;;;54;
+governador;2;4121109;#nulos;;;379;
+governador;2;4121109;#comparecimento;;;3434;
+governador;2;4121109;#eleitorado;;;4556;
+governador;2;4121208;_26600;Roberto Requião de Melo e Silva;PMDB;2791;S
+governador;2;4121208;_10800;José Carlos de Castro Martinez;PSC;2747;
+governador;2;4121208;#brancos;;;219;
+governador;2;4121208;#nulos;;;1209;
+governador;2;4121208;#comparecimento;;;6966;
+governador;2;4121208;#eleitorado;;;7651;
+governador;2;4121307;_26600;Roberto Requião de Melo e Silva;PMDB;1163;S
+governador;2;4121307;_10800;José Carlos de Castro Martinez;PSC;1012;
+governador;2;4121307;#brancos;;;54;
+governador;2;4121307;#nulos;;;477;
+governador;2;4121307;#comparecimento;;;2706;
+governador;2;4121307;#eleitorado;;;3572;
+governador;2;4121406;_26600;Roberto Requião de Melo e Silva;PMDB;4581;S
+governador;2;4121406;_10800;José Carlos de Castro Martinez;PSC;2156;
+governador;2;4121406;#brancos;;;143;
+governador;2;4121406;#nulos;;;1690;
+governador;2;4121406;#comparecimento;;;8570;
+governador;2;4121406;#eleitorado;;;11359;
+governador;2;4121505;_26600;Roberto Requião de Melo e Silva;PMDB;3319;S
+governador;2;4121505;_10800;José Carlos de Castro Martinez;PSC;2021;
+governador;2;4121505;#brancos;;;133;
+governador;2;4121505;#nulos;;;1112;
+governador;2;4121505;#comparecimento;;;6585;
+governador;2;4121505;#eleitorado;;;7457;
+governador;2;4121604;_26600;Roberto Requião de Melo e Silva;PMDB;1580;S
+governador;2;4121604;_10800;José Carlos de Castro Martinez;PSC;1321;
+governador;2;4121604;#brancos;;;85;
+governador;2;4121604;#nulos;;;520;
+governador;2;4121604;#comparecimento;;;3506;
+governador;2;4121604;#eleitorado;;;4581;
+governador;2;4121703;_26600;Roberto Requião de Melo e Silva;PMDB;6621;S
+governador;2;4121703;_10800;José Carlos de Castro Martinez;PSC;3206;
+governador;2;4121703;#brancos;;;125;
+governador;2;4121703;#nulos;;;1162;
+governador;2;4121703;#comparecimento;;;11114;
+governador;2;4121703;#eleitorado;;;13330;
+governador;2;4121802;_26600;Roberto Requião de Melo e Silva;PMDB;2837;S
+governador;2;4121802;_10800;José Carlos de Castro Martinez;PSC;1632;
+governador;2;4121802;#brancos;;;121;
+governador;2;4121802;#nulos;;;1310;
+governador;2;4121802;#comparecimento;;;5900;
+governador;2;4121802;#eleitorado;;;7431;
+governador;2;4121901;_26600;Roberto Requião de Melo e Silva;PMDB;1933;S
+governador;2;4121901;_10800;José Carlos de Castro Martinez;PSC;3277;
+governador;2;4121901;#brancos;;;140;
+governador;2;4121901;#nulos;;;1100;
+governador;2;4121901;#comparecimento;;;6450;
+governador;2;4121901;#eleitorado;;;8733;
+governador;2;4122008;_26600;Roberto Requião de Melo e Silva;PMDB;2367;S
+governador;2;4122008;_10800;José Carlos de Castro Martinez;PSC;2480;
+governador;2;4122008;#brancos;;;115;
+governador;2;4122008;#nulos;;;1283;
+governador;2;4122008;#comparecimento;;;6245;
+governador;2;4122008;#eleitorado;;;6707;
+governador;2;4122107;_26600;Roberto Requião de Melo e Silva;PMDB;1215;S
+governador;2;4122107;_10800;José Carlos de Castro Martinez;PSC;1065;
+governador;2;4122107;#brancos;;;73;
+governador;2;4122107;#nulos;;;288;
+governador;2;4122107;#comparecimento;;;2641;
+governador;2;4122107;#eleitorado;;;3329;
+governador;2;4122206;_26600;Roberto Requião de Melo e Silva;PMDB;9435;S
+governador;2;4122206;_10800;José Carlos de Castro Martinez;PSC;6425;
+governador;2;4122206;#brancos;;;450;
+governador;2;4122206;#nulos;;;2909;
+governador;2;4122206;#comparecimento;;;19219;
+governador;2;4122206;#eleitorado;;;21813;
+governador;2;4122305;_26600;Roberto Requião de Melo e Silva;PMDB;4361;S
+governador;2;4122305;_10800;José Carlos de Castro Martinez;PSC;6003;
+governador;2;4122305;#brancos;;;356;
+governador;2;4122305;#nulos;;;2613;
+governador;2;4122305;#comparecimento;;;13333;
+governador;2;4122305;#eleitorado;;;15202;
+governador;2;4122404;_26600;Roberto Requião de Melo e Silva;PMDB;7920;S
+governador;2;4122404;_10800;José Carlos de Castro Martinez;PSC;9734;
+governador;2;4122404;#brancos;;;471;
+governador;2;4122404;#nulos;;;4776;
+governador;2;4122404;#comparecimento;;;22901;
+governador;2;4122404;#eleitorado;;;26484;
+governador;2;4122503;_26600;Roberto Requião de Melo e Silva;PMDB;3728;S
+governador;2;4122503;_10800;José Carlos de Castro Martinez;PSC;3372;
+governador;2;4122503;#brancos;;;133;
+governador;2;4122503;#nulos;;;761;
+governador;2;4122503;#comparecimento;;;7994;
+governador;2;4122503;#eleitorado;;;10891;
+governador;2;4122602;_26600;Roberto Requião de Melo e Silva;PMDB;2014;S
+governador;2;4122602;_10800;José Carlos de Castro Martinez;PSC;1978;
+governador;2;4122602;#brancos;;;75;
+governador;2;4122602;#nulos;;;549;
+governador;2;4122602;#comparecimento;;;4616;
+governador;2;4122602;#eleitorado;;;5760;
+governador;2;4122651;_26600;Roberto Requião de Melo e Silva;PMDB;2903;S
+governador;2;4122651;_10800;José Carlos de Castro Martinez;PSC;1957;
+governador;2;4122651;#brancos;;;101;
+governador;2;4122651;#nulos;;;225;
+governador;2;4122651;#comparecimento;;;5186;
+governador;2;4122651;#eleitorado;;;7332;
+governador;2;4122701;_26600;Roberto Requião de Melo e Silva;PMDB;1353;S
+governador;2;4122701;_10800;José Carlos de Castro Martinez;PSC;1465;
+governador;2;4122701;#brancos;;;50;
+governador;2;4122701;#nulos;;;433;
+governador;2;4122701;#comparecimento;;;3301;
+governador;2;4122701;#eleitorado;;;3796;
+governador;2;4122800;_26600;Roberto Requião de Melo e Silva;PMDB;2630;S
+governador;2;4122800;_10800;José Carlos de Castro Martinez;PSC;2782;
+governador;2;4122800;#brancos;;;113;
+governador;2;4122800;#nulos;;;444;
+governador;2;4122800;#comparecimento;;;5969;
+governador;2;4122800;#eleitorado;;;7403;
+governador;2;4122909;_26600;Roberto Requião de Melo e Silva;PMDB;1417;S
+governador;2;4122909;_10800;José Carlos de Castro Martinez;PSC;1498;
+governador;2;4122909;#brancos;;;45;
+governador;2;4122909;#nulos;;;224;
+governador;2;4122909;#comparecimento;;;3184;
+governador;2;4122909;#eleitorado;;;4366;
+governador;2;4123006;_26600;Roberto Requião de Melo e Silva;PMDB;4556;S
+governador;2;4123006;_10800;José Carlos de Castro Martinez;PSC;2028;
+governador;2;4123006;#brancos;;;173;
+governador;2;4123006;#nulos;;;840;
+governador;2;4123006;#comparecimento;;;7597;
+governador;2;4123006;#eleitorado;;;9834;
+governador;2;4123105;_26600;Roberto Requião de Melo e Silva;PMDB;908;S
+governador;2;4123105;_10800;José Carlos de Castro Martinez;PSC;1061;
+governador;2;4123105;#brancos;;;97;
+governador;2;4123105;#nulos;;;439;
+governador;2;4123105;#comparecimento;;;2505;
+governador;2;4123105;#eleitorado;;;3307;
+governador;2;4123204;_26600;Roberto Requião de Melo e Silva;PMDB;1941;S
+governador;2;4123204;_10800;José Carlos de Castro Martinez;PSC;1753;
+governador;2;4123204;#brancos;;;125;
+governador;2;4123204;#nulos;;;749;
+governador;2;4123204;#comparecimento;;;4568;
+governador;2;4123204;#eleitorado;;;5741;
+governador;2;4123303;_26600;Roberto Requião de Melo e Silva;PMDB;2559;S
+governador;2;4123303;_10800;José Carlos de Castro Martinez;PSC;1986;
+governador;2;4123303;#brancos;;;98;
+governador;2;4123303;#nulos;;;518;
+governador;2;4123303;#comparecimento;;;5161;
+governador;2;4123303;#eleitorado;;;6700;
+governador;2;4123402;_26600;Roberto Requião de Melo e Silva;PMDB;2024;S
+governador;2;4123402;_10800;José Carlos de Castro Martinez;PSC;2131;
+governador;2;4123402;#brancos;;;74;
+governador;2;4123402;#nulos;;;641;
+governador;2;4123402;#comparecimento;;;4870;
+governador;2;4123402;#eleitorado;;;5901;
+governador;2;4123501;_26600;Roberto Requião de Melo e Silva;PMDB;4905;S
+governador;2;4123501;_10800;José Carlos de Castro Martinez;PSC;3508;
+governador;2;4123501;#brancos;;;206;
+governador;2;4123501;#nulos;;;1327;
+governador;2;4123501;#comparecimento;;;9946;
+governador;2;4123501;#eleitorado;;;12560;
+governador;2;4123600;_26600;Roberto Requião de Melo e Silva;PMDB;691;S
+governador;2;4123600;_10800;José Carlos de Castro Martinez;PSC;459;
+governador;2;4123600;#brancos;;;37;
+governador;2;4123600;#nulos;;;84;
+governador;2;4123600;#comparecimento;;;1271;
+governador;2;4123600;#eleitorado;;;1661;
+governador;2;4123709;_26600;Roberto Requião de Melo e Silva;PMDB;2108;S
+governador;2;4123709;_10800;José Carlos de Castro Martinez;PSC;4407;
+governador;2;4123709;#brancos;;;149;
+governador;2;4123709;#nulos;;;824;
+governador;2;4123709;#comparecimento;;;7488;
+governador;2;4123709;#eleitorado;;;9573;
+governador;2;4123808;_26600;Roberto Requião de Melo e Silva;PMDB;3879;S
+governador;2;4123808;_10800;José Carlos de Castro Martinez;PSC;1722;
+governador;2;4123808;#brancos;;;114;
+governador;2;4123808;#nulos;;;761;
+governador;2;4123808;#comparecimento;;;6476;
+governador;2;4123808;#eleitorado;;;8539;
+governador;2;4123907;_26600;Roberto Requião de Melo e Silva;PMDB;4711;S
+governador;2;4123907;_10800;José Carlos de Castro Martinez;PSC;1737;
+governador;2;4123907;#brancos;;;159;
+governador;2;4123907;#nulos;;;1014;
+governador;2;4123907;#comparecimento;;;7621;
+governador;2;4123907;#eleitorado;;;9782;
+governador;2;4124004;_26600;Roberto Requião de Melo e Silva;PMDB;1914;S
+governador;2;4124004;_10800;José Carlos de Castro Martinez;PSC;1097;
+governador;2;4124004;#brancos;;;105;
+governador;2;4124004;#nulos;;;238;
+governador;2;4124004;#comparecimento;;;3354;
+governador;2;4124004;#eleitorado;;;4274;
+governador;2;4124020;_26600;Roberto Requião de Melo e Silva;PMDB;1637;S
+governador;2;4124020;_10800;José Carlos de Castro Martinez;PSC;1143;
+governador;2;4124020;#brancos;;;117;
+governador;2;4124020;#nulos;;;423;
+governador;2;4124020;#comparecimento;;;3320;
+governador;2;4124020;#eleitorado;;;4551;
+governador;2;4124053;_26600;Roberto Requião de Melo e Silva;PMDB;3064;S
+governador;2;4124053;_10800;José Carlos de Castro Martinez;PSC;1895;
+governador;2;4124053;#brancos;;;123;
+governador;2;4124053;#nulos;;;1571;
+governador;2;4124053;#comparecimento;;;6653;
+governador;2;4124053;#eleitorado;;;8182;
+governador;2;4124103;_26600;Roberto Requião de Melo e Silva;PMDB;8255;S
+governador;2;4124103;_10800;José Carlos de Castro Martinez;PSC;6977;
+governador;2;4124103;#brancos;;;452;
+governador;2;4124103;#nulos;;;3430;
+governador;2;4124103;#comparecimento;;;19114;
+governador;2;4124103;#eleitorado;;;22981;
+governador;2;4124202;_26600;Roberto Requião de Melo e Silva;PMDB;687;S
+governador;2;4124202;_10800;José Carlos de Castro Martinez;PSC;1002;
+governador;2;4124202;#brancos;;;38;
+governador;2;4124202;#nulos;;;197;
+governador;2;4124202;#comparecimento;;;1924;
+governador;2;4124202;#eleitorado;;;2481;
+governador;2;4124301;_26600;Roberto Requião de Melo e Silva;PMDB;933;S
+governador;2;4124301;_10800;José Carlos de Castro Martinez;PSC;497;
+governador;2;4124301;#brancos;;;41;
+governador;2;4124301;#nulos;;;189;
+governador;2;4124301;#comparecimento;;;1660;
+governador;2;4124301;#eleitorado;;;2545;
+governador;2;4124400;_26600;Roberto Requião de Melo e Silva;PMDB;5426;S
+governador;2;4124400;_10800;José Carlos de Castro Martinez;PSC;3220;
+governador;2;4124400;#brancos;;;202;
+governador;2;4124400;#nulos;;;1136;
+governador;2;4124400;#comparecimento;;;9984;
+governador;2;4124400;#eleitorado;;;13378;
+governador;2;4124509;_26600;Roberto Requião de Melo e Silva;PMDB;1584;S
+governador;2;4124509;_10800;José Carlos de Castro Martinez;PSC;1076;
+governador;2;4124509;#brancos;;;66;
+governador;2;4124509;#nulos;;;333;
+governador;2;4124509;#comparecimento;;;3059;
+governador;2;4124509;#eleitorado;;;3805;
+governador;2;4124608;_26600;Roberto Requião de Melo e Silva;PMDB;1423;S
+governador;2;4124608;_10800;José Carlos de Castro Martinez;PSC;1077;
+governador;2;4124608;#brancos;;;50;
+governador;2;4124608;#nulos;;;199;
+governador;2;4124608;#comparecimento;;;2749;
+governador;2;4124608;#eleitorado;;;3207;
+governador;2;4124707;_26600;Roberto Requião de Melo e Silva;PMDB;2845;S
+governador;2;4124707;_10800;José Carlos de Castro Martinez;PSC;2528;
+governador;2;4124707;#brancos;;;111;
+governador;2;4124707;#nulos;;;504;
+governador;2;4124707;#comparecimento;;;5988;
+governador;2;4124707;#eleitorado;;;7895;
+governador;2;4124806;_26600;Roberto Requião de Melo e Silva;PMDB;3964;S
+governador;2;4124806;_10800;José Carlos de Castro Martinez;PSC;2565;
+governador;2;4124806;#brancos;;;108;
+governador;2;4124806;#nulos;;;793;
+governador;2;4124806;#comparecimento;;;7430;
+governador;2;4124806;#eleitorado;;;9371;
+governador;2;4124905;_26600;Roberto Requião de Melo e Silva;PMDB;1444;S
+governador;2;4124905;_10800;José Carlos de Castro Martinez;PSC;1555;
+governador;2;4124905;#brancos;;;69;
+governador;2;4124905;#nulos;;;350;
+governador;2;4124905;#comparecimento;;;3418;
+governador;2;4124905;#eleitorado;;;4220;
+governador;2;4125001;_26600;Roberto Requião de Melo e Silva;PMDB;4650;S
+governador;2;4125001;_10800;José Carlos de Castro Martinez;PSC;3964;
+governador;2;4125001;#brancos;;;96;
+governador;2;4125001;#nulos;;;732;
+governador;2;4125001;#comparecimento;;;9442;
+governador;2;4125001;#eleitorado;;;12271;
+governador;2;4125100;_26600;Roberto Requião de Melo e Silva;PMDB;3222;S
+governador;2;4125100;_10800;José Carlos de Castro Martinez;PSC;1844;
+governador;2;4125100;#brancos;;;184;
+governador;2;4125100;#nulos;;;961;
+governador;2;4125100;#comparecimento;;;6211;
+governador;2;4125100;#eleitorado;;;6738;
+governador;2;4125209;_26600;Roberto Requião de Melo e Silva;PMDB;2185;S
+governador;2;4125209;_10800;José Carlos de Castro Martinez;PSC;2530;
+governador;2;4125209;#brancos;;;100;
+governador;2;4125209;#nulos;;;819;
+governador;2;4125209;#comparecimento;;;5634;
+governador;2;4125209;#eleitorado;;;7191;
+governador;2;4125308;_26600;Roberto Requião de Melo e Silva;PMDB;2043;S
+governador;2;4125308;_10800;José Carlos de Castro Martinez;PSC;1171;
+governador;2;4125308;#brancos;;;46;
+governador;2;4125308;#nulos;;;520;
+governador;2;4125308;#comparecimento;;;3780;
+governador;2;4125308;#eleitorado;;;4464;
+governador;2;4125357;_26600;Roberto Requião de Melo e Silva;PMDB;1999;S
+governador;2;4125357;_10800;José Carlos de Castro Martinez;PSC;1434;
+governador;2;4125357;#brancos;;;115;
+governador;2;4125357;#nulos;;;1303;
+governador;2;4125357;#comparecimento;;;4851;
+governador;2;4125357;#eleitorado;;;6527;
+governador;2;4125407;_26600;Roberto Requião de Melo e Silva;PMDB;2412;S
+governador;2;4125407;_10800;José Carlos de Castro Martinez;PSC;1344;
+governador;2;4125407;#brancos;;;65;
+governador;2;4125407;#nulos;;;254;
+governador;2;4125407;#comparecimento;;;4075;
+governador;2;4125407;#eleitorado;;;5024;
+governador;2;4125456;_26600;Roberto Requião de Melo e Silva;PMDB;1318;S
+governador;2;4125456;_10800;José Carlos de Castro Martinez;PSC;1072;
+governador;2;4125456;#brancos;;;45;
+governador;2;4125456;#nulos;;;507;
+governador;2;4125456;#comparecimento;;;2942;
+governador;2;4125456;#eleitorado;;;4015;
+governador;2;4125506;_26600;Roberto Requião de Melo e Silva;PMDB;19993;S
+governador;2;4125506;_10800;José Carlos de Castro Martinez;PSC;20302;
+governador;2;4125506;#brancos;;;1044;
+governador;2;4125506;#nulos;;;17917;
+governador;2;4125506;#comparecimento;;;59256;
+governador;2;4125506;#eleitorado;;;66771;
+governador;2;4125605;_26600;Roberto Requião de Melo e Silva;PMDB;6355;S
+governador;2;4125605;_10800;José Carlos de Castro Martinez;PSC;5717;
+governador;2;4125605;#brancos;;;402;
+governador;2;4125605;#nulos;;;3936;
+governador;2;4125605;#comparecimento;;;16410;
+governador;2;4125605;#eleitorado;;;18153;
+governador;2;4125704;_26600;Roberto Requião de Melo e Silva;PMDB;5916;S
+governador;2;4125704;_10800;José Carlos de Castro Martinez;PSC;4494;
+governador;2;4125704;#brancos;;;186;
+governador;2;4125704;#nulos;;;1529;
+governador;2;4125704;#comparecimento;;;12125;
+governador;2;4125704;#eleitorado;;;15131;
+governador;2;4125803;_26600;Roberto Requião de Melo e Silva;PMDB;2185;S
+governador;2;4125803;_10800;José Carlos de Castro Martinez;PSC;2364;
+governador;2;4125803;#brancos;;;61;
+governador;2;4125803;#nulos;;;707;
+governador;2;4125803;#comparecimento;;;5317;
+governador;2;4125803;#eleitorado;;;6632;
+governador;2;4125902;_26600;Roberto Requião de Melo e Silva;PMDB;1057;S
+governador;2;4125902;_10800;José Carlos de Castro Martinez;PSC;562;
+governador;2;4125902;#brancos;;;26;
+governador;2;4125902;#nulos;;;196;
+governador;2;4125902;#comparecimento;;;1841;
+governador;2;4125902;#eleitorado;;;2398;
+governador;2;4126009;_26600;Roberto Requião de Melo e Silva;PMDB;3538;S
+governador;2;4126009;_10800;José Carlos de Castro Martinez;PSC;785;
+governador;2;4126009;#brancos;;;53;
+governador;2;4126009;#nulos;;;242;
+governador;2;4126009;#comparecimento;;;4618;
+governador;2;4126009;#eleitorado;;;5813;
+governador;2;4126108;_26600;Roberto Requião de Melo e Silva;PMDB;1573;S
+governador;2;4126108;_10800;José Carlos de Castro Martinez;PSC;1076;
+governador;2;4126108;#brancos;;;64;
+governador;2;4126108;#nulos;;;661;
+governador;2;4126108;#comparecimento;;;3374;
+governador;2;4126108;#eleitorado;;;4604;
+governador;2;4126207;_26600;Roberto Requião de Melo e Silva;PMDB;2006;S
+governador;2;4126207;_10800;José Carlos de Castro Martinez;PSC;1005;
+governador;2;4126207;#brancos;;;73;
+governador;2;4126207;#nulos;;;278;
+governador;2;4126207;#comparecimento;;;3362;
+governador;2;4126207;#eleitorado;;;4361;
+governador;2;4126256;_26600;Roberto Requião de Melo e Silva;PMDB;6307;S
+governador;2;4126256;_10800;José Carlos de Castro Martinez;PSC;7292;
+governador;2;4126256;#brancos;;;422;
+governador;2;4126256;#nulos;;;5463;
+governador;2;4126256;#comparecimento;;;19484;
+governador;2;4126256;#eleitorado;;;23264;
+governador;2;4126306;_26600;Roberto Requião de Melo e Silva;PMDB;3818;S
+governador;2;4126306;_10800;José Carlos de Castro Martinez;PSC;1735;
+governador;2;4126306;#brancos;;;138;
+governador;2;4126306;#nulos;;;519;
+governador;2;4126306;#comparecimento;;;6210;
+governador;2;4126306;#eleitorado;;;7255;
+governador;2;4126405;_26600;Roberto Requião de Melo e Silva;PMDB;1896;S
+governador;2;4126405;_10800;José Carlos de Castro Martinez;PSC;1170;
+governador;2;4126405;#brancos;;;42;
+governador;2;4126405;#nulos;;;527;
+governador;2;4126405;#comparecimento;;;3635;
+governador;2;4126405;#eleitorado;;;4666;
+governador;2;4126504;_26600;Roberto Requião de Melo e Silva;PMDB;4031;S
+governador;2;4126504;_10800;José Carlos de Castro Martinez;PSC;2709;
+governador;2;4126504;#brancos;;;86;
+governador;2;4126504;#nulos;;;1258;
+governador;2;4126504;#comparecimento;;;8084;
+governador;2;4126504;#eleitorado;;;9494;
+governador;2;4126603;_26600;Roberto Requião de Melo e Silva;PMDB;2606;S
+governador;2;4126603;_10800;José Carlos de Castro Martinez;PSC;3337;
+governador;2;4126603;#brancos;;;118;
+governador;2;4126603;#nulos;;;1093;
+governador;2;4126603;#comparecimento;;;7154;
+governador;2;4126603;#eleitorado;;;9410;
+governador;2;4126652;_26600;Roberto Requião de Melo e Silva;PMDB;1747;S
+governador;2;4126652;_10800;José Carlos de Castro Martinez;PSC;418;
+governador;2;4126652;#brancos;;;46;
+governador;2;4126652;#nulos;;;308;
+governador;2;4126652;#comparecimento;;;2519;
+governador;2;4126652;#eleitorado;;;3448;
+governador;2;4126702;_26600;Roberto Requião de Melo e Silva;PMDB;1137;S
+governador;2;4126702;_10800;José Carlos de Castro Martinez;PSC;1164;
+governador;2;4126702;#brancos;;;56;
+governador;2;4126702;#nulos;;;582;
+governador;2;4126702;#comparecimento;;;2939;
+governador;2;4126702;#eleitorado;;;3648;
+governador;2;4126801;_26600;Roberto Requião de Melo e Silva;PMDB;2361;S
+governador;2;4126801;_10800;José Carlos de Castro Martinez;PSC;2772;
+governador;2;4126801;#brancos;;;115;
+governador;2;4126801;#nulos;;;1059;
+governador;2;4126801;#comparecimento;;;6307;
+governador;2;4126801;#eleitorado;;;8045;
+governador;2;4126900;_26600;Roberto Requião de Melo e Silva;PMDB;1514;S
+governador;2;4126900;_10800;José Carlos de Castro Martinez;PSC;2001;
+governador;2;4126900;#brancos;;;90;
+governador;2;4126900;#nulos;;;752;
+governador;2;4126900;#comparecimento;;;4357;
+governador;2;4126900;#eleitorado;;;5703;
+governador;2;4127007;_26600;Roberto Requião de Melo e Silva;PMDB;3383;S
+governador;2;4127007;_10800;José Carlos de Castro Martinez;PSC;1852;
+governador;2;4127007;#brancos;;;153;
+governador;2;4127007;#nulos;;;908;
+governador;2;4127007;#comparecimento;;;6296;
+governador;2;4127007;#eleitorado;;;7233;
+governador;2;4127106;_26600;Roberto Requião de Melo e Silva;PMDB;19364;S
+governador;2;4127106;_10800;José Carlos de Castro Martinez;PSC;7385;
+governador;2;4127106;#brancos;;;647;
+governador;2;4127106;#nulos;;;3985;
+governador;2;4127106;#comparecimento;;;31381;
+governador;2;4127106;#eleitorado;;;37612;
+governador;2;4127205;_26600;Roberto Requião de Melo e Silva;PMDB;4047;S
+governador;2;4127205;_10800;José Carlos de Castro Martinez;PSC;3177;
+governador;2;4127205;#brancos;;;140;
+governador;2;4127205;#nulos;;;1059;
+governador;2;4127205;#comparecimento;;;8423;
+governador;2;4127205;#eleitorado;;;10755;
+governador;2;4127304;_26600;Roberto Requião de Melo e Silva;PMDB;3534;S
+governador;2;4127304;_10800;José Carlos de Castro Martinez;PSC;3138;
+governador;2;4127304;#brancos;;;113;
+governador;2;4127304;#nulos;;;826;
+governador;2;4127304;#comparecimento;;;7611;
+governador;2;4127304;#eleitorado;;;9351;
+governador;2;4127403;_26600;Roberto Requião de Melo e Silva;PMDB;4069;S
+governador;2;4127403;_10800;José Carlos de Castro Martinez;PSC;5253;
+governador;2;4127403;#brancos;;;261;
+governador;2;4127403;#nulos;;;1683;
+governador;2;4127403;#comparecimento;;;11266;
+governador;2;4127403;#eleitorado;;;14277;
+governador;2;4127502;_26600;Roberto Requião de Melo e Silva;PMDB;5247;S
+governador;2;4127502;_10800;José Carlos de Castro Martinez;PSC;3795;
+governador;2;4127502;#brancos;;;197;
+governador;2;4127502;#nulos;;;1044;
+governador;2;4127502;#comparecimento;;;10283;
+governador;2;4127502;#eleitorado;;;12142;
+governador;2;4127601;_26600;Roberto Requião de Melo e Silva;PMDB;1552;S
+governador;2;4127601;_10800;José Carlos de Castro Martinez;PSC;2627;
+governador;2;4127601;#brancos;;;219;
+governador;2;4127601;#nulos;;;707;
+governador;2;4127601;#comparecimento;;;5105;
+governador;2;4127601;#eleitorado;;;6339;
+governador;2;4127700;_26600;Roberto Requião de Melo e Silva;PMDB;20113;S
+governador;2;4127700;_10800;José Carlos de Castro Martinez;PSC;15851;
+governador;2;4127700;#brancos;;;806;
+governador;2;4127700;#nulos;;;9706;
+governador;2;4127700;#comparecimento;;;46476;
+governador;2;4127700;#eleitorado;;;56069;
+governador;2;4127809;_26600;Roberto Requião de Melo e Silva;PMDB;2671;S
+governador;2;4127809;_10800;José Carlos de Castro Martinez;PSC;2151;
+governador;2;4127809;#brancos;;;113;
+governador;2;4127809;#nulos;;;662;
+governador;2;4127809;#comparecimento;;;5597;
+governador;2;4127809;#eleitorado;;;7115;
+governador;2;4127858;_26600;Roberto Requião de Melo e Silva;PMDB;2800;S
+governador;2;4127858;_10800;José Carlos de Castro Martinez;PSC;3174;
+governador;2;4127858;#brancos;;;71;
+governador;2;4127858;#nulos;;;428;
+governador;2;4127858;#comparecimento;;;6473;
+governador;2;4127858;#eleitorado;;;9458;
+governador;2;4127908;_26600;Roberto Requião de Melo e Silva;PMDB;2661;S
+governador;2;4127908;_10800;José Carlos de Castro Martinez;PSC;1889;
+governador;2;4127908;#brancos;;;106;
+governador;2;4127908;#nulos;;;826;
+governador;2;4127908;#comparecimento;;;5482;
+governador;2;4127908;#eleitorado;;;7051;
+governador;2;4127957;_26600;Roberto Requião de Melo e Silva;PMDB;2889;S
+governador;2;4127957;_10800;José Carlos de Castro Martinez;PSC;1117;
+governador;2;4127957;#brancos;;;73;
+governador;2;4127957;#nulos;;;755;
+governador;2;4127957;#comparecimento;;;4834;
+governador;2;4127957;#eleitorado;;;5787;
+governador;2;4127965;_26600;Roberto Requião de Melo e Silva;PMDB;3731;S
+governador;2;4127965;_10800;José Carlos de Castro Martinez;PSC;1521;
+governador;2;4127965;#brancos;;;150;
+governador;2;4127965;#nulos;;;674;
+governador;2;4127965;#comparecimento;;;6076;
+governador;2;4127965;#eleitorado;;;7280;
+governador;2;4128005;_26600;Roberto Requião de Melo e Silva;PMDB;7921;S
+governador;2;4128005;_10800;José Carlos de Castro Martinez;PSC;4373;
+governador;2;4128005;#brancos;;;233;
+governador;2;4128005;#nulos;;;1804;
+governador;2;4128005;#comparecimento;;;14331;
+governador;2;4128005;#eleitorado;;;17755;
+governador;2;4128104;_26600;Roberto Requião de Melo e Silva;PMDB;16643;S
+governador;2;4128104;_10800;José Carlos de Castro Martinez;PSC;23356;
+governador;2;4128104;#brancos;;;951;
+governador;2;4128104;#nulos;;;9171;
+governador;2;4128104;#comparecimento;;;50121;
+governador;2;4128104;#eleitorado;;;63710;
+governador;2;4128203;_26600;Roberto Requião de Melo e Silva;PMDB;7980;S
+governador;2;4128203;_10800;José Carlos de Castro Martinez;PSC;9918;
+governador;2;4128203;#brancos;;;427;
+governador;2;4128203;#nulos;;;5563;
+governador;2;4128203;#comparecimento;;;23888;
+governador;2;4128203;#eleitorado;;;28429;
+governador;2;4128302;_26600;Roberto Requião de Melo e Silva;PMDB;899;S
+governador;2;4128302;_10800;José Carlos de Castro Martinez;PSC;885;
+governador;2;4128302;#brancos;;;35;
+governador;2;4128302;#nulos;;;198;
+governador;2;4128302;#comparecimento;;;2017;
+governador;2;4128302;#eleitorado;;;2646;
+governador;2;4128401;_26600;Roberto Requião de Melo e Silva;PMDB;2965;S
+governador;2;4128401;_10800;José Carlos de Castro Martinez;PSC;2816;
+governador;2;4128401;#brancos;;;140;
+governador;2;4128401;#nulos;;;1172;
+governador;2;4128401;#comparecimento;;;7093;
+governador;2;4128401;#eleitorado;;;9127;
+governador;2;4128500;_26600;Roberto Requião de Melo e Silva;PMDB;5132;S
+governador;2;4128500;_10800;José Carlos de Castro Martinez;PSC;2686;
+governador;2;4128500;#brancos;;;172;
+governador;2;4128500;#nulos;;;1463;
+governador;2;4128500;#comparecimento;;;9453;
+governador;2;4128500;#eleitorado;;;11717;
+governador;2;4128559;_26600;Roberto Requião de Melo e Silva;PMDB;2446;S
+governador;2;4128559;_10800;José Carlos de Castro Martinez;PSC;2378;
+governador;2;4128559;#brancos;;;82;
+governador;2;4128559;#nulos;;;745;
+governador;2;4128559;#comparecimento;;;5651;
+governador;2;4128559;#eleitorado;;;7369;
+governador;2;4128609;_26600;Roberto Requião de Melo e Silva;PMDB;2694;S
+governador;2;4128609;_10800;José Carlos de Castro Martinez;PSC;2063;
+governador;2;4128609;#brancos;;;127;
+governador;2;4128609;#nulos;;;725;
+governador;2;4128609;#comparecimento;;;5609;
+governador;2;4128609;#eleitorado;;;6859;
+governador;2;4128708;_26600;Roberto Requião de Melo e Silva;PMDB;1500;S
+governador;2;4128708;_10800;José Carlos de Castro Martinez;PSC;874;
+governador;2;4128708;#brancos;;;62;
+governador;2;4128708;#nulos;;;566;
+governador;2;4128708;#comparecimento;;;3002;
+governador;2;4128708;#eleitorado;;;3931;
+governador;2;4128807;_26600;Roberto Requião de Melo e Silva;PMDB;2936;S
+governador;2;4128807;_10800;José Carlos de Castro Martinez;PSC;1735;
+governador;2;4128807;#brancos;;;96;
+governador;2;4128807;#nulos;;;552;
+governador;2;4128807;#comparecimento;;;5319;
+governador;2;4128807;#eleitorado;;;6947;

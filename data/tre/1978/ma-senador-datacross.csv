@@ -1,0 +1,781 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+senador;1;2100105;_26300;José Sarney;ARENA;291;S
+senador;1;2100105;_26400;José Mário Ribeiro da Costa;MDB;65;
+senador;1;2100105;_26301;José Américo de Souza;ARENA;50;
+senador;1;2100105;#brancos;;;89;
+senador;1;2100105;#nulos;;;35;
+senador;1;2100105;#comparecimento;;;530;
+senador;1;2100204;_26300;José Sarney;ARENA;1375;S
+senador;1;2100204;_26400;José Mário Ribeiro da Costa;MDB;210;
+senador;1;2100204;_26301;José Américo de Souza;ARENA;78;
+senador;1;2100204;#brancos;;;209;
+senador;1;2100204;#nulos;;;184;
+senador;1;2100204;#comparecimento;;;2056;
+senador;1;2100303;_26300;José Sarney;ARENA;1120;S
+senador;1;2100303;_26400;José Mário Ribeiro da Costa;MDB;161;
+senador;1;2100303;_26301;José Américo de Souza;ARENA;280;
+senador;1;2100303;#brancos;;;212;
+senador;1;2100303;#nulos;;;154;
+senador;1;2100303;#comparecimento;;;1927;
+senador;1;2100402;_26300;José Sarney;ARENA;1383;S
+senador;1;2100402;_26400;José Mário Ribeiro da Costa;MDB;279;
+senador;1;2100402;_26301;José Américo de Souza;ARENA;140;
+senador;1;2100402;#brancos;;;151;
+senador;1;2100402;#nulos;;;125;
+senador;1;2100402;#comparecimento;;;2078;
+senador;1;2100501;_26300;José Sarney;ARENA;1284;S
+senador;1;2100501;_26400;José Mário Ribeiro da Costa;MDB;77;
+senador;1;2100501;_26301;José Américo de Souza;ARENA;20;
+senador;1;2100501;#brancos;;;96;
+senador;1;2100501;#nulos;;;50;
+senador;1;2100501;#comparecimento;;;1527;
+senador;1;2100600;_26300;José Sarney;ARENA;1942;S
+senador;1;2100600;_26400;José Mário Ribeiro da Costa;MDB;180;
+senador;1;2100600;_26301;José Américo de Souza;ARENA;120;
+senador;1;2100600;#brancos;;;328;
+senador;1;2100600;#nulos;;;131;
+senador;1;2100600;#comparecimento;;;2701;
+senador;1;2100709;_26300;José Sarney;ARENA;1793;S
+senador;1;2100709;_26400;José Mário Ribeiro da Costa;MDB;656;
+senador;1;2100709;_26301;José Américo de Souza;ARENA;127;
+senador;1;2100709;#brancos;;;407;
+senador;1;2100709;#nulos;;;465;
+senador;1;2100709;#comparecimento;;;3448;
+senador;1;2100808;_26300;José Sarney;ARENA;1993;S
+senador;1;2100808;_26400;José Mário Ribeiro da Costa;MDB;112;
+senador;1;2100808;_26301;José Américo de Souza;ARENA;55;
+senador;1;2100808;#brancos;;;184;
+senador;1;2100808;#nulos;;;55;
+senador;1;2100808;#comparecimento;;;2399;
+senador;1;2100907;_26300;José Sarney;ARENA;5978;S
+senador;1;2100907;_26400;José Mário Ribeiro da Costa;MDB;1504;
+senador;1;2100907;_26301;José Américo de Souza;ARENA;93;
+senador;1;2100907;#brancos;;;801;
+senador;1;2100907;#nulos;;;571;
+senador;1;2100907;#comparecimento;;;8947;
+senador;1;2101004;_26300;José Sarney;ARENA;2196;S
+senador;1;2101004;_26400;José Mário Ribeiro da Costa;MDB;2461;
+senador;1;2101004;_26301;José Américo de Souza;ARENA;156;
+senador;1;2101004;#brancos;;;336;
+senador;1;2101004;#nulos;;;287;
+senador;1;2101004;#comparecimento;;;5436;
+senador;1;2101103;_26300;José Sarney;ARENA;1254;S
+senador;1;2101103;_26400;José Mário Ribeiro da Costa;MDB;235;
+senador;1;2101103;_26301;José Américo de Souza;ARENA;64;
+senador;1;2101103;#brancos;;;144;
+senador;1;2101103;#nulos;;;136;
+senador;1;2101103;#comparecimento;;;1833;
+senador;1;2101202;_26300;José Sarney;ARENA;7439;S
+senador;1;2101202;_26400;José Mário Ribeiro da Costa;MDB;7648;
+senador;1;2101202;_26301;José Américo de Souza;ARENA;747;
+senador;1;2101202;#brancos;;;1326;
+senador;1;2101202;#nulos;;;921;
+senador;1;2101202;#comparecimento;;;18081;
+senador;1;2101301;_26300;José Sarney;ARENA;1867;S
+senador;1;2101301;_26400;José Mário Ribeiro da Costa;MDB;257;
+senador;1;2101301;_26301;José Américo de Souza;ARENA;260;
+senador;1;2101301;#brancos;;;187;
+senador;1;2101301;#nulos;;;110;
+senador;1;2101301;#comparecimento;;;2681;
+senador;1;2101400;_26300;José Sarney;ARENA;3230;S
+senador;1;2101400;_26400;José Mário Ribeiro da Costa;MDB;515;
+senador;1;2101400;_26301;José Américo de Souza;ARENA;125;
+senador;1;2101400;#brancos;;;371;
+senador;1;2101400;#nulos;;;294;
+senador;1;2101400;#comparecimento;;;4535;
+senador;1;2101509;_26300;José Sarney;ARENA;1926;S
+senador;1;2101509;_26400;José Mário Ribeiro da Costa;MDB;320;
+senador;1;2101509;_26301;José Américo de Souza;ARENA;100;
+senador;1;2101509;#brancos;;;282;
+senador;1;2101509;#nulos;;;236;
+senador;1;2101509;#comparecimento;;;2864;
+senador;1;2101608;_26300;José Sarney;ARENA;4024;S
+senador;1;2101608;_26400;José Mário Ribeiro da Costa;MDB;736;
+senador;1;2101608;_26301;José Américo de Souza;ARENA;7900;
+senador;1;2101608;#brancos;;;1019;
+senador;1;2101608;#nulos;;;468;
+senador;1;2101608;#comparecimento;;;14147;
+senador;1;2101707;_26300;José Sarney;ARENA;3466;S
+senador;1;2101707;_26400;José Mário Ribeiro da Costa;MDB;493;
+senador;1;2101707;_26301;José Américo de Souza;ARENA;111;
+senador;1;2101707;#brancos;;;421;
+senador;1;2101707;#nulos;;;158;
+senador;1;2101707;#comparecimento;;;4649;
+senador;1;2101806;_26300;José Sarney;ARENA;1152;S
+senador;1;2101806;_26400;José Mário Ribeiro da Costa;MDB;58;
+senador;1;2101806;_26301;José Américo de Souza;ARENA;69;
+senador;1;2101806;#brancos;;;21;
+senador;1;2101806;#nulos;;;1;
+senador;1;2101806;#comparecimento;;;1301;
+senador;1;2101905;_26300;José Sarney;ARENA;2796;S
+senador;1;2101905;_26400;José Mário Ribeiro da Costa;MDB;1138;
+senador;1;2101905;_26301;José Américo de Souza;ARENA;177;
+senador;1;2101905;#brancos;;;607;
+senador;1;2101905;#nulos;;;430;
+senador;1;2101905;#comparecimento;;;5148;
+senador;1;2102002;_26300;José Sarney;ARENA;2690;S
+senador;1;2102002;_26400;José Mário Ribeiro da Costa;MDB;2091;
+senador;1;2102002;_26301;José Américo de Souza;ARENA;104;
+senador;1;2102002;#brancos;;;419;
+senador;1;2102002;#nulos;;;846;
+senador;1;2102002;#comparecimento;;;6150;
+senador;1;2102101;_26300;José Sarney;ARENA;4035;S
+senador;1;2102101;_26400;José Mário Ribeiro da Costa;MDB;285;
+senador;1;2102101;_26301;José Américo de Souza;ARENA;592;
+senador;1;2102101;#brancos;;;530;
+senador;1;2102101;#nulos;;;168;
+senador;1;2102101;#comparecimento;;;5610;
+senador;1;2102200;_26300;José Sarney;ARENA;2344;S
+senador;1;2102200;_26400;José Mário Ribeiro da Costa;MDB;285;
+senador;1;2102200;_26301;José Américo de Souza;ARENA;1524;
+senador;1;2102200;#brancos;;;574;
+senador;1;2102200;#nulos;;;281;
+senador;1;2102200;#comparecimento;;;5008;
+senador;1;2102309;_26300;José Sarney;ARENA;2762;S
+senador;1;2102309;_26400;José Mário Ribeiro da Costa;MDB;311;
+senador;1;2102309;_26301;José Américo de Souza;ARENA;88;
+senador;1;2102309;#brancos;;;387;
+senador;1;2102309;#nulos;;;150;
+senador;1;2102309;#comparecimento;;;3698;
+senador;1;2102408;_26300;José Sarney;ARENA;621;S
+senador;1;2102408;_26400;José Mário Ribeiro da Costa;MDB;676;
+senador;1;2102408;_26301;José Américo de Souza;ARENA;534;
+senador;1;2102408;#brancos;;;149;
+senador;1;2102408;#nulos;;;117;
+senador;1;2102408;#comparecimento;;;2097;
+senador;1;2102507;_26300;José Sarney;ARENA;2477;S
+senador;1;2102507;_26400;José Mário Ribeiro da Costa;MDB;291;
+senador;1;2102507;_26301;José Américo de Souza;ARENA;149;
+senador;1;2102507;#brancos;;;537;
+senador;1;2102507;#nulos;;;245;
+senador;1;2102507;#comparecimento;;;3699;
+senador;1;2102606;_26300;José Sarney;ARENA;2067;S
+senador;1;2102606;_26400;José Mário Ribeiro da Costa;MDB;210;
+senador;1;2102606;_26301;José Américo de Souza;ARENA;30;
+senador;1;2102606;#brancos;;;215;
+senador;1;2102606;#nulos;;;431;
+senador;1;2102606;#comparecimento;;;2953;
+senador;1;2102705;_26300;José Sarney;ARENA;873;S
+senador;1;2102705;_26400;José Mário Ribeiro da Costa;MDB;564;
+senador;1;2102705;_26301;José Américo de Souza;ARENA;261;
+senador;1;2102705;#brancos;;;206;
+senador;1;2102705;#nulos;;;208;
+senador;1;2102705;#comparecimento;;;2112;
+senador;1;2102804;_26300;José Sarney;ARENA;3575;S
+senador;1;2102804;_26400;José Mário Ribeiro da Costa;MDB;3026;
+senador;1;2102804;_26301;José Américo de Souza;ARENA;224;
+senador;1;2102804;#brancos;;;649;
+senador;1;2102804;#nulos;;;431;
+senador;1;2102804;#comparecimento;;;7905;
+senador;1;2102903;_26300;José Sarney;ARENA;2038;S
+senador;1;2102903;_26400;José Mário Ribeiro da Costa;MDB;324;
+senador;1;2102903;_26301;José Américo de Souza;ARENA;40;
+senador;1;2102903;#brancos;;;233;
+senador;1;2102903;#nulos;;;176;
+senador;1;2102903;#comparecimento;;;2811;
+senador;1;2103000;_26300;José Sarney;ARENA;8005;S
+senador;1;2103000;_26400;José Mário Ribeiro da Costa;MDB;2992;
+senador;1;2103000;_26301;José Américo de Souza;ARENA;3854;
+senador;1;2103000;#brancos;;;1777;
+senador;1;2103000;#nulos;;;1648;
+senador;1;2103000;#comparecimento;;;18276;
+senador;1;2103109;_26300;José Sarney;ARENA;1138;S
+senador;1;2103109;_26400;José Mário Ribeiro da Costa;MDB;144;
+senador;1;2103109;_26301;José Américo de Souza;ARENA;750;
+senador;1;2103109;#brancos;;;217;
+senador;1;2103109;#nulos;;;117;
+senador;1;2103109;#comparecimento;;;2366;
+senador;1;2103208;_26300;José Sarney;ARENA;8042;S
+senador;1;2103208;_26400;José Mário Ribeiro da Costa;MDB;644;
+senador;1;2103208;_26301;José Américo de Souza;ARENA;312;
+senador;1;2103208;#brancos;;;786;
+senador;1;2103208;#nulos;;;365;
+senador;1;2103208;#comparecimento;;;10149;
+senador;1;2103307;_26300;José Sarney;ARENA;6346;S
+senador;1;2103307;_26400;José Mário Ribeiro da Costa;MDB;4305;
+senador;1;2103307;_26301;José Américo de Souza;ARENA;2844;
+senador;1;2103307;#brancos;;;1516;
+senador;1;2103307;#nulos;;;1174;
+senador;1;2103307;#comparecimento;;;16185;
+senador;1;2103406;_26300;José Sarney;ARENA;1435;S
+senador;1;2103406;_26400;José Mário Ribeiro da Costa;MDB;403;
+senador;1;2103406;_26301;José Américo de Souza;ARENA;79;
+senador;1;2103406;#brancos;;;503;
+senador;1;2103406;#nulos;;;238;
+senador;1;2103406;#comparecimento;;;2658;
+senador;1;2103505;_26300;José Sarney;ARENA;3213;S
+senador;1;2103505;_26400;José Mário Ribeiro da Costa;MDB;351;
+senador;1;2103505;_26301;José Américo de Souza;ARENA;2799;
+senador;1;2103505;#brancos;;;564;
+senador;1;2103505;#nulos;;;197;
+senador;1;2103505;#comparecimento;;;7124;
+senador;1;2103604;_26300;José Sarney;ARENA;6408;S
+senador;1;2103604;_26400;José Mário Ribeiro da Costa;MDB;3962;
+senador;1;2103604;_26301;José Américo de Souza;ARENA;704;
+senador;1;2103604;#brancos;;;1250;
+senador;1;2103604;#nulos;;;1202;
+senador;1;2103604;#comparecimento;;;13526;
+senador;1;2103703;_26300;José Sarney;ARENA;3821;S
+senador;1;2103703;_26400;José Mário Ribeiro da Costa;MDB;609;
+senador;1;2103703;_26301;José Américo de Souza;ARENA;400;
+senador;1;2103703;#brancos;;;644;
+senador;1;2103703;#nulos;;;347;
+senador;1;2103703;#comparecimento;;;5821;
+senador;1;2103802;_26300;José Sarney;ARENA;2030;S
+senador;1;2103802;_26400;José Mário Ribeiro da Costa;MDB;739;
+senador;1;2103802;_26301;José Américo de Souza;ARENA;696;
+senador;1;2103802;#brancos;;;212;
+senador;1;2103802;#nulos;;;219;
+senador;1;2103802;#comparecimento;;;3896;
+senador;1;2103901;_26300;José Sarney;ARENA;942;S
+senador;1;2103901;_26400;José Mário Ribeiro da Costa;MDB;77;
+senador;1;2103901;_26301;José Américo de Souza;ARENA;773;
+senador;1;2103901;#brancos;;;157;
+senador;1;2103901;#nulos;;;113;
+senador;1;2103901;#comparecimento;;;2062;
+senador;1;2104008;_26300;José Sarney;ARENA;3529;S
+senador;1;2104008;_26400;José Mário Ribeiro da Costa;MDB;731;
+senador;1;2104008;_26301;José Américo de Souza;ARENA;888;
+senador;1;2104008;#brancos;;;656;
+senador;1;2104008;#nulos;;;254;
+senador;1;2104008;#comparecimento;;;6058;
+senador;1;2104107;_26300;José Sarney;ARENA;1344;S
+senador;1;2104107;_26400;José Mário Ribeiro da Costa;MDB;338;
+senador;1;2104107;_26301;José Américo de Souza;ARENA;44;
+senador;1;2104107;#brancos;;;152;
+senador;1;2104107;#nulos;;;137;
+senador;1;2104107;#comparecimento;;;2015;
+senador;1;2104206;_26300;José Sarney;ARENA;2496;S
+senador;1;2104206;_26400;José Mário Ribeiro da Costa;MDB;102;
+senador;1;2104206;_26301;José Américo de Souza;ARENA;72;
+senador;1;2104206;#brancos;;;187;
+senador;1;2104206;#nulos;;;102;
+senador;1;2104206;#comparecimento;;;2959;
+senador;1;2104305;_26300;José Sarney;ARENA;1652;S
+senador;1;2104305;_26400;José Mário Ribeiro da Costa;MDB;139;
+senador;1;2104305;_26301;José Américo de Souza;ARENA;13;
+senador;1;2104305;#brancos;;;131;
+senador;1;2104305;#nulos;;;98;
+senador;1;2104305;#comparecimento;;;2033;
+senador;1;2104404;_26300;José Sarney;ARENA;1857;S
+senador;1;2104404;_26400;José Mário Ribeiro da Costa;MDB;169;
+senador;1;2104404;_26301;José Américo de Souza;ARENA;1028;
+senador;1;2104404;#brancos;;;209;
+senador;1;2104404;#nulos;;;169;
+senador;1;2104404;#comparecimento;;;3432;
+senador;1;2104503;_26300;José Sarney;ARENA;1895;S
+senador;1;2104503;_26400;José Mário Ribeiro da Costa;MDB;173;
+senador;1;2104503;_26301;José Américo de Souza;ARENA;85;
+senador;1;2104503;#brancos;;;232;
+senador;1;2104503;#nulos;;;130;
+senador;1;2104503;#comparecimento;;;2515;
+senador;1;2104602;_26300;José Sarney;ARENA;2725;S
+senador;1;2104602;_26400;José Mário Ribeiro da Costa;MDB;134;
+senador;1;2104602;_26301;José Américo de Souza;ARENA;252;
+senador;1;2104602;#brancos;;;256;
+senador;1;2104602;#nulos;;;181;
+senador;1;2104602;#comparecimento;;;3548;
+senador;1;2104701;_26300;José Sarney;ARENA;1816;S
+senador;1;2104701;_26400;José Mário Ribeiro da Costa;MDB;47;
+senador;1;2104701;_26301;José Américo de Souza;ARENA;72;
+senador;1;2104701;#brancos;;;127;
+senador;1;2104701;#nulos;;;73;
+senador;1;2104701;#comparecimento;;;2135;
+senador;1;2104800;_26300;José Sarney;ARENA;4059;S
+senador;1;2104800;_26400;José Mário Ribeiro da Costa;MDB;894;
+senador;1;2104800;_26301;José Américo de Souza;ARENA;591;
+senador;1;2104800;#brancos;;;541;
+senador;1;2104800;#nulos;;;398;
+senador;1;2104800;#comparecimento;;;6483;
+senador;1;2104909;_26300;José Sarney;ARENA;580;S
+senador;1;2104909;_26400;José Mário Ribeiro da Costa;MDB;98;
+senador;1;2104909;_26301;José Américo de Souza;ARENA;1800;
+senador;1;2104909;#brancos;;;177;
+senador;1;2104909;#nulos;;;102;
+senador;1;2104909;#comparecimento;;;2757;
+senador;1;2105005;_26300;José Sarney;ARENA;2891;S
+senador;1;2105005;_26400;José Mário Ribeiro da Costa;MDB;256;
+senador;1;2105005;_26301;José Américo de Souza;ARENA;241;
+senador;1;2105005;#brancos;;;468;
+senador;1;2105005;#nulos;;;238;
+senador;1;2105005;#comparecimento;;;4094;
+senador;1;2105104;_26300;José Sarney;ARENA;1979;S
+senador;1;2105104;_26400;José Mário Ribeiro da Costa;MDB;161;
+senador;1;2105104;_26301;José Américo de Souza;ARENA;63;
+senador;1;2105104;#brancos;;;254;
+senador;1;2105104;#nulos;;;177;
+senador;1;2105104;#comparecimento;;;2634;
+senador;1;2105203;_26300;José Sarney;ARENA;2316;S
+senador;1;2105203;_26400;José Mário Ribeiro da Costa;MDB;260;
+senador;1;2105203;_26301;José Américo de Souza;ARENA;141;
+senador;1;2105203;#brancos;;;189;
+senador;1;2105203;#nulos;;;135;
+senador;1;2105203;#comparecimento;;;3041;
+senador;1;2105302;_26300;José Sarney;ARENA;16380;S
+senador;1;2105302;_26400;José Mário Ribeiro da Costa;MDB;9851;
+senador;1;2105302;_26301;José Américo de Souza;ARENA;2048;
+senador;1;2105302;#brancos;;;4483;
+senador;1;2105302;#nulos;;;3400;
+senador;1;2105302;#comparecimento;;;36162;
+senador;1;2105401;_26300;José Sarney;ARENA;3574;S
+senador;1;2105401;_26400;José Mário Ribeiro da Costa;MDB;2314;
+senador;1;2105401;_26301;José Américo de Souza;ARENA;465;
+senador;1;2105401;#brancos;;;605;
+senador;1;2105401;#nulos;;;794;
+senador;1;2105401;#comparecimento;;;7752;
+senador;1;2105500;_26300;José Sarney;ARENA;5833;S
+senador;1;2105500;_26400;José Mário Ribeiro da Costa;MDB;2081;
+senador;1;2105500;_26301;José Américo de Souza;ARENA;342;
+senador;1;2105500;#brancos;;;1112;
+senador;1;2105500;#nulos;;;653;
+senador;1;2105500;#comparecimento;;;10021;
+senador;1;2105609;_26300;José Sarney;ARENA;2303;S
+senador;1;2105609;_26400;José Mário Ribeiro da Costa;MDB;80;
+senador;1;2105609;_26301;José Américo de Souza;ARENA;44;
+senador;1;2105609;#brancos;;;245;
+senador;1;2105609;#nulos;;;76;
+senador;1;2105609;#comparecimento;;;2748;
+senador;1;2105708;_26300;José Sarney;ARENA;3943;S
+senador;1;2105708;_26400;José Mário Ribeiro da Costa;MDB;200;
+senador;1;2105708;_26301;José Américo de Souza;ARENA;152;
+senador;1;2105708;#brancos;;;273;
+senador;1;2105708;#nulos;;;102;
+senador;1;2105708;#comparecimento;;;4670;
+senador;1;2105807;_26300;José Sarney;ARENA;2554;S
+senador;1;2105807;_26400;José Mário Ribeiro da Costa;MDB;393;
+senador;1;2105807;_26301;José Américo de Souza;ARENA;317;
+senador;1;2105807;#brancos;;;313;
+senador;1;2105807;#nulos;;;165;
+senador;1;2105807;#comparecimento;;;3742;
+senador;1;2105906;_26300;José Sarney;ARENA;1891;S
+senador;1;2105906;_26400;José Mário Ribeiro da Costa;MDB;136;
+senador;1;2105906;_26301;José Américo de Souza;ARENA;31;
+senador;1;2105906;#brancos;;;264;
+senador;1;2105906;#nulos;;;89;
+senador;1;2105906;#comparecimento;;;2411;
+senador;1;2106003;_26300;José Sarney;ARENA;2226;S
+senador;1;2106003;_26400;José Mário Ribeiro da Costa;MDB;232;
+senador;1;2106003;_26301;José Américo de Souza;ARENA;235;
+senador;1;2106003;#brancos;;;291;
+senador;1;2106003;#nulos;;;170;
+senador;1;2106003;#comparecimento;;;3154;
+senador;1;2106102;_26300;José Sarney;ARENA;1727;S
+senador;1;2106102;_26400;José Mário Ribeiro da Costa;MDB;67;
+senador;1;2106102;_26301;José Américo de Souza;ARENA;69;
+senador;1;2106102;#brancos;;;244;
+senador;1;2106102;#nulos;;;53;
+senador;1;2106102;#comparecimento;;;2160;
+senador;1;2106201;_26300;José Sarney;ARENA;1079;S
+senador;1;2106201;_26400;José Mário Ribeiro da Costa;MDB;29;
+senador;1;2106201;_26301;José Américo de Souza;ARENA;10;
+senador;1;2106201;#brancos;;;81;
+senador;1;2106201;#nulos;;;38;
+senador;1;2106201;#comparecimento;;;1237;
+senador;1;2106300;_26300;José Sarney;ARENA;1673;S
+senador;1;2106300;_26400;José Mário Ribeiro da Costa;MDB;108;
+senador;1;2106300;_26301;José Américo de Souza;ARENA;139;
+senador;1;2106300;#brancos;;;160;
+senador;1;2106300;#nulos;;;65;
+senador;1;2106300;#comparecimento;;;2145;
+senador;1;2106409;_26300;José Sarney;ARENA;1841;S
+senador;1;2106409;_26400;José Mário Ribeiro da Costa;MDB;129;
+senador;1;2106409;_26301;José Américo de Souza;ARENA;40;
+senador;1;2106409;#brancos;;;152;
+senador;1;2106409;#nulos;;;58;
+senador;1;2106409;#comparecimento;;;2220;
+senador;1;2106508;_26300;José Sarney;ARENA;2054;S
+senador;1;2106508;_26400;José Mário Ribeiro da Costa;MDB;1069;
+senador;1;2106508;_26301;José Américo de Souza;ARENA;116;
+senador;1;2106508;#brancos;;;368;
+senador;1;2106508;#nulos;;;323;
+senador;1;2106508;#comparecimento;;;3930;
+senador;1;2106607;_26300;José Sarney;ARENA;1451;S
+senador;1;2106607;_26400;José Mário Ribeiro da Costa;MDB;92;
+senador;1;2106607;_26301;José Américo de Souza;ARENA;53;
+senador;1;2106607;#brancos;;;137;
+senador;1;2106607;#nulos;;;59;
+senador;1;2106607;#comparecimento;;;1792;
+senador;1;2106706;_26300;José Sarney;ARENA;2711;S
+senador;1;2106706;_26400;José Mário Ribeiro da Costa;MDB;79;
+senador;1;2106706;_26301;José Américo de Souza;ARENA;221;
+senador;1;2106706;#brancos;;;221;
+senador;1;2106706;#nulos;;;39;
+senador;1;2106706;#comparecimento;;;3271;
+senador;1;2106805;_26300;José Sarney;ARENA;1192;S
+senador;1;2106805;_26400;José Mário Ribeiro da Costa;MDB;131;
+senador;1;2106805;_26301;José Américo de Souza;ARENA;963;
+senador;1;2106805;#brancos;;;235;
+senador;1;2106805;#nulos;;;151;
+senador;1;2106805;#comparecimento;;;2672;
+senador;1;2106904;_26300;José Sarney;ARENA;2805;S
+senador;1;2106904;_26400;José Mário Ribeiro da Costa;MDB;3741;
+senador;1;2106904;_26301;José Américo de Souza;ARENA;338;
+senador;1;2106904;#brancos;;;626;
+senador;1;2106904;#nulos;;;587;
+senador;1;2106904;#comparecimento;;;8097;
+senador;1;2107001;_26300;José Sarney;ARENA;1368;S
+senador;1;2107001;_26400;José Mário Ribeiro da Costa;MDB;1400;
+senador;1;2107001;_26301;José Américo de Souza;ARENA;100;
+senador;1;2107001;#brancos;;;290;
+senador;1;2107001;#nulos;;;298;
+senador;1;2107001;#comparecimento;;;3456;
+senador;1;2107100;_26300;José Sarney;ARENA;1586;S
+senador;1;2107100;_26400;José Mário Ribeiro da Costa;MDB;118;
+senador;1;2107100;_26301;José Américo de Souza;ARENA;315;
+senador;1;2107100;#brancos;;;235;
+senador;1;2107100;#nulos;;;146;
+senador;1;2107100;#comparecimento;;;2400;
+senador;1;2107209;_26300;José Sarney;ARENA;627;S
+senador;1;2107209;_26400;José Mário Ribeiro da Costa;MDB;64;
+senador;1;2107209;_26301;José Américo de Souza;ARENA;108;
+senador;1;2107209;#brancos;;;82;
+senador;1;2107209;#nulos;;;271;
+senador;1;2107209;#comparecimento;;;1152;
+senador;1;2107308;_26300;José Sarney;ARENA;1244;S
+senador;1;2107308;_26400;José Mário Ribeiro da Costa;MDB;95;
+senador;1;2107308;_26301;José Américo de Souza;ARENA;40;
+senador;1;2107308;#brancos;;;152;
+senador;1;2107308;#nulos;;;47;
+senador;1;2107308;#comparecimento;;;1578;
+senador;1;2107407;_26300;José Sarney;ARENA;3368;S
+senador;1;2107407;_26400;José Mário Ribeiro da Costa;MDB;368;
+senador;1;2107407;_26301;José Américo de Souza;ARENA;109;
+senador;1;2107407;#brancos;;;409;
+senador;1;2107407;#nulos;;;148;
+senador;1;2107407;#comparecimento;;;4402;
+senador;1;2107506;_26300;José Sarney;ARENA;1756;S
+senador;1;2107506;_26400;José Mário Ribeiro da Costa;MDB;632;
+senador;1;2107506;_26301;José Américo de Souza;ARENA;421;
+senador;1;2107506;#brancos;;;586;
+senador;1;2107506;#nulos;;;634;
+senador;1;2107506;#comparecimento;;;4029;
+senador;1;2107605;_26300;José Sarney;ARENA;919;S
+senador;1;2107605;_26400;José Mário Ribeiro da Costa;MDB;1083;
+senador;1;2107605;_26301;José Américo de Souza;ARENA;39;
+senador;1;2107605;#brancos;;;179;
+senador;1;2107605;#nulos;;;139;
+senador;1;2107605;#comparecimento;;;2359;
+senador;1;2107704;_26300;José Sarney;ARENA;2508;S
+senador;1;2107704;_26400;José Mário Ribeiro da Costa;MDB;280;
+senador;1;2107704;_26301;José Américo de Souza;ARENA;450;
+senador;1;2107704;#brancos;;;380;
+senador;1;2107704;#nulos;;;177;
+senador;1;2107704;#comparecimento;;;3795;
+senador;1;2107803;_26300;José Sarney;ARENA;2950;S
+senador;1;2107803;_26400;José Mário Ribeiro da Costa;MDB;341;
+senador;1;2107803;_26301;José Américo de Souza;ARENA;144;
+senador;1;2107803;#brancos;;;384;
+senador;1;2107803;#nulos;;;264;
+senador;1;2107803;#comparecimento;;;4083;
+senador;1;2107902;_26300;José Sarney;ARENA;3425;S
+senador;1;2107902;_26400;José Mário Ribeiro da Costa;MDB;317;
+senador;1;2107902;_26301;José Américo de Souza;ARENA;102;
+senador;1;2107902;#brancos;;;496;
+senador;1;2107902;#nulos;;;304;
+senador;1;2107902;#comparecimento;;;4644;
+senador;1;2108009;_26300;José Sarney;ARENA;1563;S
+senador;1;2108009;_26400;José Mário Ribeiro da Costa;MDB;723;
+senador;1;2108009;_26301;José Américo de Souza;ARENA;282;
+senador;1;2108009;#brancos;;;702;
+senador;1;2108009;#nulos;;;183;
+senador;1;2108009;#comparecimento;;;3453;
+senador;1;2108108;_26300;José Sarney;ARENA;1639;S
+senador;1;2108108;_26400;José Mário Ribeiro da Costa;MDB;551;
+senador;1;2108108;_26301;José Américo de Souza;ARENA;55;
+senador;1;2108108;#brancos;;;192;
+senador;1;2108108;#nulos;;;136;
+senador;1;2108108;#comparecimento;;;2573;
+senador;1;2108207;_26300;José Sarney;ARENA;5368;S
+senador;1;2108207;_26400;José Mário Ribeiro da Costa;MDB;837;
+senador;1;2108207;_26301;José Américo de Souza;ARENA;3330;
+senador;1;2108207;#brancos;;;672;
+senador;1;2108207;#nulos;;;476;
+senador;1;2108207;#comparecimento;;;10683;
+senador;1;2108306;_26300;José Sarney;ARENA;3861;S
+senador;1;2108306;_26400;José Mário Ribeiro da Costa;MDB;873;
+senador;1;2108306;_26301;José Américo de Souza;ARENA;191;
+senador;1;2108306;#brancos;;;586;
+senador;1;2108306;#nulos;;;434;
+senador;1;2108306;#comparecimento;;;5945;
+senador;1;2108405;_26300;José Sarney;ARENA;1306;S
+senador;1;2108405;_26400;José Mário Ribeiro da Costa;MDB;967;
+senador;1;2108405;_26301;José Américo de Souza;ARENA;105;
+senador;1;2108405;#brancos;;;272;
+senador;1;2108405;#nulos;;;236;
+senador;1;2108405;#comparecimento;;;2886;
+senador;1;2108504;_26300;José Sarney;ARENA;5615;S
+senador;1;2108504;_26400;José Mário Ribeiro da Costa;MDB;1376;
+senador;1;2108504;_26301;José Américo de Souza;ARENA;146;
+senador;1;2108504;#brancos;;;662;
+senador;1;2108504;#nulos;;;534;
+senador;1;2108504;#comparecimento;;;8333;
+senador;1;2108603;_26300;José Sarney;ARENA;7109;S
+senador;1;2108603;_26400;José Mário Ribeiro da Costa;MDB;2074;
+senador;1;2108603;_26301;José Américo de Souza;ARENA;313;
+senador;1;2108603;#brancos;;;1100;
+senador;1;2108603;#nulos;;;1063;
+senador;1;2108603;#comparecimento;;;11659;
+senador;1;2108702;_26300;José Sarney;ARENA;1854;S
+senador;1;2108702;_26400;José Mário Ribeiro da Costa;MDB;1153;
+senador;1;2108702;_26301;José Américo de Souza;ARENA;60;
+senador;1;2108702;#brancos;;;183;
+senador;1;2108702;#nulos;;;164;
+senador;1;2108702;#comparecimento;;;3414;
+senador;1;2108801;_26300;José Sarney;ARENA;1606;S
+senador;1;2108801;_26400;José Mário Ribeiro da Costa;MDB;480;
+senador;1;2108801;_26301;José Américo de Souza;ARENA;276;
+senador;1;2108801;#brancos;;;204;
+senador;1;2108801;#nulos;;;478;
+senador;1;2108801;#comparecimento;;;3044;
+senador;1;2108900;_26300;José Sarney;ARENA;2424;S
+senador;1;2108900;_26400;José Mário Ribeiro da Costa;MDB;254;
+senador;1;2108900;_26301;José Américo de Souza;ARENA;341;
+senador;1;2108900;#brancos;;;410;
+senador;1;2108900;#nulos;;;277;
+senador;1;2108900;#comparecimento;;;3706;
+senador;1;2109007;_26300;José Sarney;ARENA;2459;S
+senador;1;2109007;_26400;José Mário Ribeiro da Costa;MDB;1034;
+senador;1;2109007;_26301;José Américo de Souza;ARENA;790;
+senador;1;2109007;#brancos;;;329;
+senador;1;2109007;#nulos;;;177;
+senador;1;2109007;#comparecimento;;;4789;
+senador;1;2109106;_26300;José Sarney;ARENA;6104;S
+senador;1;2109106;_26400;José Mário Ribeiro da Costa;MDB;919;
+senador;1;2109106;_26301;José Américo de Souza;ARENA;330;
+senador;1;2109106;#brancos;;;727;
+senador;1;2109106;#nulos;;;657;
+senador;1;2109106;#comparecimento;;;8737;
+senador;1;2109205;_26300;José Sarney;ARENA;749;S
+senador;1;2109205;_26400;José Mário Ribeiro da Costa;MDB;50;
+senador;1;2109205;_26301;José Américo de Souza;ARENA;19;
+senador;1;2109205;#brancos;;;93;
+senador;1;2109205;#nulos;;;23;
+senador;1;2109205;#comparecimento;;;934;
+senador;1;2109304;_26300;José Sarney;ARENA;806;S
+senador;1;2109304;_26400;José Mário Ribeiro da Costa;MDB;131;
+senador;1;2109304;_26301;José Américo de Souza;ARENA;139;
+senador;1;2109304;#brancos;;;77;
+senador;1;2109304;#nulos;;;64;
+senador;1;2109304;#comparecimento;;;1217;
+senador;1;2109403;_26300;José Sarney;ARENA;3554;S
+senador;1;2109403;_26400;José Mário Ribeiro da Costa;MDB;372;
+senador;1;2109403;_26301;José Américo de Souza;ARENA;260;
+senador;1;2109403;#brancos;;;363;
+senador;1;2109403;#nulos;;;207;
+senador;1;2109403;#comparecimento;;;4756;
+senador;1;2109502;_26300;José Sarney;ARENA;2655;S
+senador;1;2109502;_26400;José Mário Ribeiro da Costa;MDB;962;
+senador;1;2109502;_26301;José Américo de Souza;ARENA;101;
+senador;1;2109502;#brancos;;;288;
+senador;1;2109502;#nulos;;;210;
+senador;1;2109502;#comparecimento;;;4216;
+senador;1;2109601;_26300;José Sarney;ARENA;6071;S
+senador;1;2109601;_26400;José Mário Ribeiro da Costa;MDB;825;
+senador;1;2109601;_26301;José Américo de Souza;ARENA;502;
+senador;1;2109601;#brancos;;;673;
+senador;1;2109601;#nulos;;;267;
+senador;1;2109601;#comparecimento;;;8338;
+senador;1;2109700;_26300;José Sarney;ARENA;407;S
+senador;1;2109700;_26400;José Mário Ribeiro da Costa;MDB;31;
+senador;1;2109700;_26301;José Américo de Souza;ARENA;24;
+senador;1;2109700;#brancos;;;81;
+senador;1;2109700;#nulos;;;50;
+senador;1;2109700;#comparecimento;;;593;
+senador;1;2109809;_26300;José Sarney;ARENA;3485;S
+senador;1;2109809;_26400;José Mário Ribeiro da Costa;MDB;785;
+senador;1;2109809;_26301;José Américo de Souza;ARENA;138;
+senador;1;2109809;#brancos;;;577;
+senador;1;2109809;#nulos;;;295;
+senador;1;2109809;#comparecimento;;;5280;
+senador;1;2109908;_26300;José Sarney;ARENA;5970;S
+senador;1;2109908;_26400;José Mário Ribeiro da Costa;MDB;4831;
+senador;1;2109908;_26301;José Américo de Souza;ARENA;184;
+senador;1;2109908;#brancos;;;542;
+senador;1;2109908;#nulos;;;643;
+senador;1;2109908;#comparecimento;;;12170;
+senador;1;2110005;_26300;José Sarney;ARENA;3061;S
+senador;1;2110005;_26400;José Mário Ribeiro da Costa;MDB;3722;
+senador;1;2110005;_26301;José Américo de Souza;ARENA;429;
+senador;1;2110005;#brancos;;;778;
+senador;1;2110005;#nulos;;;754;
+senador;1;2110005;#comparecimento;;;8744;
+senador;1;2110104;_26300;José Sarney;ARENA;1696;S
+senador;1;2110104;_26400;José Mário Ribeiro da Costa;MDB;50;
+senador;1;2110104;_26301;José Américo de Souza;ARENA;22;
+senador;1;2110104;#brancos;;;134;
+senador;1;2110104;#nulos;;;62;
+senador;1;2110104;#comparecimento;;;1964;
+senador;1;2110203;_26300;José Sarney;ARENA;1792;S
+senador;1;2110203;_26400;José Mário Ribeiro da Costa;MDB;371;
+senador;1;2110203;_26301;José Américo de Souza;ARENA;263;
+senador;1;2110203;#brancos;;;245;
+senador;1;2110203;#nulos;;;124;
+senador;1;2110203;#comparecimento;;;2795;
+senador;1;2110302;_26300;José Sarney;ARENA;3903;S
+senador;1;2110302;_26400;José Mário Ribeiro da Costa;MDB;549;
+senador;1;2110302;_26301;José Américo de Souza;ARENA;301;
+senador;1;2110302;#brancos;;;378;
+senador;1;2110302;#nulos;;;244;
+senador;1;2110302;#comparecimento;;;5375;
+senador;1;2110401;_26300;José Sarney;ARENA;1290;S
+senador;1;2110401;_26400;José Mário Ribeiro da Costa;MDB;683;
+senador;1;2110401;_26301;José Américo de Souza;ARENA;39;
+senador;1;2110401;#brancos;;;121;
+senador;1;2110401;#nulos;;;81;
+senador;1;2110401;#comparecimento;;;2214;
+senador;1;2110500;_26300;José Sarney;ARENA;2121;S
+senador;1;2110500;_26400;José Mário Ribeiro da Costa;MDB;3091;
+senador;1;2110500;_26301;José Américo de Souza;ARENA;67;
+senador;1;2110500;#brancos;;;340;
+senador;1;2110500;#nulos;;;236;
+senador;1;2110500;#comparecimento;;;5855;
+senador;1;2110609;_26300;José Sarney;ARENA;3416;S
+senador;1;2110609;_26400;José Mário Ribeiro da Costa;MDB;196;
+senador;1;2110609;_26301;José Américo de Souza;ARENA;55;
+senador;1;2110609;#brancos;;;275;
+senador;1;2110609;#nulos;;;151;
+senador;1;2110609;#comparecimento;;;4093;
+senador;1;2110708;_26300;José Sarney;ARENA;3124;S
+senador;1;2110708;_26400;José Mário Ribeiro da Costa;MDB;629;
+senador;1;2110708;_26301;José Américo de Souza;ARENA;423;
+senador;1;2110708;#brancos;;;327;
+senador;1;2110708;#nulos;;;323;
+senador;1;2110708;#comparecimento;;;4826;
+senador;1;2110807;_26300;José Sarney;ARENA;934;S
+senador;1;2110807;_26400;José Mário Ribeiro da Costa;MDB;97;
+senador;1;2110807;_26301;José Américo de Souza;ARENA;116;
+senador;1;2110807;#brancos;;;129;
+senador;1;2110807;#nulos;;;68;
+senador;1;2110807;#comparecimento;;;1344;
+senador;1;2110906;_26300;José Sarney;ARENA;1426;S
+senador;1;2110906;_26400;José Mário Ribeiro da Costa;MDB;135;
+senador;1;2110906;_26301;José Américo de Souza;ARENA;42;
+senador;1;2110906;#brancos;;;188;
+senador;1;2110906;#nulos;;;111;
+senador;1;2110906;#comparecimento;;;1902;
+senador;1;2111003;_26300;José Sarney;ARENA;2149;S
+senador;1;2111003;_26400;José Mário Ribeiro da Costa;MDB;553;
+senador;1;2111003;_26301;José Américo de Souza;ARENA;2069;
+senador;1;2111003;#brancos;;;553;
+senador;1;2111003;#nulos;;;330;
+senador;1;2111003;#comparecimento;;;5654;
+senador;1;2111102;_26300;José Sarney;ARENA;3841;S
+senador;1;2111102;_26400;José Mário Ribeiro da Costa;MDB;373;
+senador;1;2111102;_26301;José Américo de Souza;ARENA;323;
+senador;1;2111102;#brancos;;;743;
+senador;1;2111102;#nulos;;;168;
+senador;1;2111102;#comparecimento;;;5448;
+senador;1;2111201;_26300;José Sarney;ARENA;4715;S
+senador;1;2111201;_26400;José Mário Ribeiro da Costa;MDB;1567;
+senador;1;2111201;_26301;José Américo de Souza;ARENA;937;
+senador;1;2111201;#brancos;;;1028;
+senador;1;2111201;#nulos;;;902;
+senador;1;2111201;#comparecimento;;;9149;
+senador;1;2111300;_26300;José Sarney;ARENA;38267;S
+senador;1;2111300;_26400;José Mário Ribeiro da Costa;MDB;45016;
+senador;1;2111300;_26301;José Américo de Souza;ARENA;7508;
+senador;1;2111300;#brancos;;;11024;
+senador;1;2111300;#nulos;;;8337;
+senador;1;2111300;#comparecimento;;;110152;
+senador;1;2111409;_26300;José Sarney;ARENA;3734;S
+senador;1;2111409;_26400;José Mário Ribeiro da Costa;MDB;921;
+senador;1;2111409;_26301;José Américo de Souza;ARENA;322;
+senador;1;2111409;#brancos;;;649;
+senador;1;2111409;#nulos;;;351;
+senador;1;2111409;#comparecimento;;;5977;
+senador;1;2111508;_26300;José Sarney;ARENA;2447;S
+senador;1;2111508;_26400;José Mário Ribeiro da Costa;MDB;812;
+senador;1;2111508;_26301;José Américo de Souza;ARENA;315;
+senador;1;2111508;#brancos;;;342;
+senador;1;2111508;#nulos;;;356;
+senador;1;2111508;#comparecimento;;;4272;
+senador;1;2111607;_26300;José Sarney;ARENA;1441;S
+senador;1;2111607;_26400;José Mário Ribeiro da Costa;MDB;337;
+senador;1;2111607;_26301;José Américo de Souza;ARENA;128;
+senador;1;2111607;#brancos;;;234;
+senador;1;2111607;#nulos;;;195;
+senador;1;2111607;#comparecimento;;;2335;
+senador;1;2111706;_26300;José Sarney;ARENA;1444;S
+senador;1;2111706;_26400;José Mário Ribeiro da Costa;MDB;554;
+senador;1;2111706;_26301;José Américo de Souza;ARENA;788;
+senador;1;2111706;#brancos;;;279;
+senador;1;2111706;#nulos;;;167;
+senador;1;2111706;#comparecimento;;;3232;
+senador;1;2111805;_26300;José Sarney;ARENA;1117;S
+senador;1;2111805;_26400;José Mário Ribeiro da Costa;MDB;277;
+senador;1;2111805;_26301;José Américo de Souza;ARENA;65;
+senador;1;2111805;#brancos;;;139;
+senador;1;2111805;#nulos;;;91;
+senador;1;2111805;#comparecimento;;;1689;
+senador;1;2111904;_26300;José Sarney;ARENA;1352;S
+senador;1;2111904;_26400;José Mário Ribeiro da Costa;MDB;168;
+senador;1;2111904;_26301;José Américo de Souza;ARENA;450;
+senador;1;2111904;#brancos;;;261;
+senador;1;2111904;#nulos;;;143;
+senador;1;2111904;#comparecimento;;;2374;
+senador;1;2112001;_26300;José Sarney;ARENA;628;S
+senador;1;2112001;_26400;José Mário Ribeiro da Costa;MDB;212;
+senador;1;2112001;_26301;José Américo de Souza;ARENA;39;
+senador;1;2112001;#brancos;;;108;
+senador;1;2112001;#nulos;;;83;
+senador;1;2112001;#comparecimento;;;1070;
+senador;1;2112100;_26300;José Sarney;ARENA;1980;S
+senador;1;2112100;_26400;José Mário Ribeiro da Costa;MDB;481;
+senador;1;2112100;_26301;José Américo de Souza;ARENA;535;
+senador;1;2112100;#brancos;;;230;
+senador;1;2112100;#nulos;;;172;
+senador;1;2112100;#comparecimento;;;3398;
+senador;1;2112209;_26300;José Sarney;ARENA;8444;S
+senador;1;2112209;_26400;José Mário Ribeiro da Costa;MDB;2874;
+senador;1;2112209;_26301;José Américo de Souza;ARENA;460;
+senador;1;2112209;#brancos;;;1418;
+senador;1;2112209;#nulos;;;1094;
+senador;1;2112209;#comparecimento;;;14290;
+senador;1;2112308;_26300;José Sarney;ARENA;5585;S
+senador;1;2112308;_26400;José Mário Ribeiro da Costa;MDB;1057;
+senador;1;2112308;_26301;José Américo de Souza;ARENA;622;
+senador;1;2112308;#brancos;;;837;
+senador;1;2112308;#nulos;;;636;
+senador;1;2112308;#comparecimento;;;8737;
+senador;1;2112407;_26300;José Sarney;ARENA;4694;S
+senador;1;2112407;_26400;José Mário Ribeiro da Costa;MDB;1276;
+senador;1;2112407;_26301;José Américo de Souza;ARENA;153;
+senador;1;2112407;#brancos;;;821;
+senador;1;2112407;#nulos;;;360;
+senador;1;2112407;#comparecimento;;;7304;
+senador;1;2112506;_26300;José Sarney;ARENA;4561;S
+senador;1;2112506;_26400;José Mário Ribeiro da Costa;MDB;362;
+senador;1;2112506;_26301;José Américo de Souza;ARENA;335;
+senador;1;2112506;#brancos;;;966;
+senador;1;2112506;#nulos;;;465;
+senador;1;2112506;#comparecimento;;;6689;
+senador;1;2112605;_26300;José Sarney;ARENA;2648;S
+senador;1;2112605;_26400;José Mário Ribeiro da Costa;MDB;290;
+senador;1;2112605;_26301;José Américo de Souza;ARENA;134;
+senador;1;2112605;#brancos;;;248;
+senador;1;2112605;#nulos;;;117;
+senador;1;2112605;#comparecimento;;;3437;
+senador;1;2112704;_26300;José Sarney;ARENA;2923;S
+senador;1;2112704;_26400;José Mário Ribeiro da Costa;MDB;551;
+senador;1;2112704;_26301;José Américo de Souza;ARENA;1083;
+senador;1;2112704;#brancos;;;325;
+senador;1;2112704;#nulos;;;303;
+senador;1;2112704;#comparecimento;;;5185;
+senador;1;2112803;_26300;José Sarney;ARENA;4944;S
+senador;1;2112803;_26400;José Mário Ribeiro da Costa;MDB;2137;
+senador;1;2112803;_26301;José Américo de Souza;ARENA;429;
+senador;1;2112803;#brancos;;;1213;
+senador;1;2112803;#nulos;;;611;
+senador;1;2112803;#comparecimento;;;9334;
+senador;1;2112902;_26300;José Sarney;ARENA;4402;S
+senador;1;2112902;_26400;José Mário Ribeiro da Costa;MDB;2659;
+senador;1;2112902;_26301;José Américo de Souza;ARENA;234;
+senador;1;2112902;#brancos;;;634;
+senador;1;2112902;#nulos;;;579;
+senador;1;2112902;#comparecimento;;;8508;
+senador;1;2113009;_26300;José Sarney;ARENA;3743;S
+senador;1;2113009;_26400;José Mário Ribeiro da Costa;MDB;1060;
+senador;1;2113009;_26301;José Américo de Souza;ARENA;136;
+senador;1;2113009;#brancos;;;458;
+senador;1;2113009;#nulos;;;397;
+senador;1;2113009;#comparecimento;;;5794;
