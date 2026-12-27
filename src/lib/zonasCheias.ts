@@ -22,7 +22,13 @@ function areaGeo(g: GeoJSON.Geometry | null) {
 }
 
 /** z: a malha de zonas (municipios = zonas, linhas = municípios do ano); r: o resultado por zona ("{ibge}-{zona}") */
-export function completarZonas(z: Malha, r: Res): Malha {
+export function completarZonas(z0: Malha, r: Res): Malha {
+  // cidade desenhada por zona, mas sem resultado por zona neste cargo (só a cidade inteira, «ibge-0»): sai o desenho das
+  // zonas e a cidade entra inteira (ADR 0110; 1994, Governador fora da Grande São Paulo e de Santa Catarina)
+  const comZona = new Set<string>();
+  for (const f of z0.municipios.features) if (String(f.id) in r) comZona.add(String((f.properties as { ibge?: string } | null)?.ibge));
+  const sem = z0.municipios.features.filter((f) => !comZona.has(String((f.properties as { ibge?: string } | null)?.ibge)) && `${(f.properties as { ibge?: string } | null)?.ibge}-0` in r);
+  const z = sem.length ? { ...z0, municipios: { ...z0.municipios, features: z0.municipios.features.filter((f) => !sem.includes(f)) } } : z0;
   const base = z.linhas;
   const desenhadas = new Set(z.municipios.features.map((f) => String(f.id)));
   const ibgeDe = (f: GeoJSON.Feature) => String((f.properties as { ibge?: string } | null)?.ibge);
