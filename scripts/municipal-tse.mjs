@@ -203,7 +203,11 @@ for (const [uf, alvo] of faltam) {
     m.c.clear(); m.p.clear();
   }
   const arqSecao = join(CACHE, `votacao_secao_${ANO}_${uf.toUpperCase()}.zip`);
-  await baixar(`${CDN}/votacao_secao/votacao_secao_${ANO}_${uf.toUpperCase()}.zip`, arqSecao);
+  // 1996: o TSE não publica o voto por seção; as cidades ficam sem os votos dos candidatos (só os totais do detalhe)
+  try { await baixar(`${CDN}/votacao_secao/votacao_secao_${ANO}_${uf.toUpperCase()}.zip`, arqSecao); } catch (e) {
+    console.warn(`  sem voto por seção de ${ANO} (${uf}): ${e.message} — ${[...alvo].join(', ')} ficam só com os totais`);
+    continue;
+  }
   await lerCsvDoZip(arqSecao, porUf, (f, c) => {
     if (num(f[c.CD_CARGO]) !== 11 || !ordinaria(f[c.DT_ELEICAO])) return;
     const turno = num(f[c.NR_TURNO]), tse = pad5(f[c.CD_MUNICIPIO]);
