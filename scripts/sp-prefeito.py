@@ -11,7 +11,7 @@ Saída (só arquivos novos, poucos, no Worker de dados):
   public/geo/{ano}/malhas.json e public/data/{ano}/municipios.json (anos que ainda não existiam no site)
   data/sp-prefeito/conferencia.txt                       somas conferidas e o que não casou
 
-Áreas: os distritos/subdistritos da época são casados com os 96 distritos atuais do IBGE (Censo 2022, a malha de
+Áreas (1985; 1953–1961 desde a ADR 0101 usam a malha da época, scripts/sp_populista_svg.py): os distritos/subdistritos da época são casados com os 96 distritos atuais do IBGE (Censo 2022, a malha de
 bairros da cidade) pelo nome; sem o nome, pelo bairro dos locais de votação de 2024 com esse nome (o distrito com
 mais eleitores), desde que caia na zona da época. Unidades que caem no mesmo distrito são somadas numa área só.
 Zonas de 1953–1957: a união dos distritos dos seus subdistritos. Zonas de 1985–1992: a malha da época do acervo
@@ -355,7 +355,29 @@ def processar(chave):
 
     # --- casamento dos distritos
     grupos = []  # cada grupo: set de áreas (distritos atuais ou Osasco) e unidades
-    if unidades:
+    pop = populista() if ano in POPULISTA else None
+    geo_d = geo_z = None
+    if unidades and pop:
+        # 1953–1961: a malha da época do acervo (ADR 0101), um polígono por distrito/subdistrito da planilha
+        svg, sobra = pop.distritos(ano, [u['nome'] for u in unidades])
+        if sobra:
+            log(f'  rótulos do desenho sem distrito na planilha: {sobra}')
+        for u in unidades:
+            gid = f'{SP}-d-{slug(u["nome"])}'
+            grupos.append({'id': gid, 'areas': ['svg'] if u['nome'] in svg else [], 'unidades': [u]})
+        sem = [u['nome'] for u in unidades if u['nome'] not in svg]
+        log(f'  malha {BASE_POP[ano]}: IoU do desenho com São Paulo + Osasco {pop.iou:.3f}; distritos da planilha sem desenho: {sem or "nenhum"}')
+        geo_d, rel = pop.geo({g['id']: svg[g['unidades'][0]['nome']] for g in grupos if g['areas']})
+        if zonas:
+            zn = {z['nome']: z['n'] for z in zonas}
+            geo_z, _ = pop.geo({f'{SP}-{zn[r]}': g for r, _, g in pop.zonas})
+            membros = {chave_pop(r): gr for r, gr, _ in pop.zonas_base}
+            for u in unidades:
+                k = chave_pop(u['nome'])
+                gr = next((v for kk, v in membros.items() if kk == k or (kk, k) in (('GUAIANAZES', 'GUAIANASES'), ('VIALBELA', 'VILABELA'), ('IBERAPUERA', 'IBIRAPUERA'), ('ACLIIMACAO', 'ACLIMACAO'), ('TUCURUVI', 'TUCURUVITREMEMBE'))), None)
+                if gr and gr != u['zona']:
+                    log(f'  {u["nome"]}: zona {u["zona"]} na planilha, desenhado na zona {gr}')
+    elif unidades:
         # 1ª passada (sem contexto): só os casamentos diretos, para servir de contexto aos demais
         diretos = collections.defaultdict(list)
         for u in unidades:
@@ -431,7 +453,11 @@ def processar(chave):
                 partes = []
                 if len(g['unidades']) > 1:
                     partes.append(f'Soma de {len(g["unidades"])} distritos/subdistritos de {ano}: {", ".join(u["nome"] for u in g["unidades"])}.')
-                if g['areas']:
+                if pop and g['areas']:
+                    partes.append(f'Área no mapa: o distrito/subdistrito como desenhado na malha {BASE_POP[ano]} do acervo (Politicando o Brasil), ajustada ao contorno de São Paulo e Osasco.')
+                elif pop:
+                    partes.append('Sem área no desenho da época: entra na soma da cidade, mas não aparece no mapa.')
+                elif g['areas']:
                     partes.append('Área no mapa: ' + ', '.join('o município de Osasco (era subdistrito da capital até 1962)' if a == OSASCO else f'distrito {DIST[a]} (limites de 2022)' for a in g['areas']) + '.')
                 else:
                     partes.append(f'Sem distrito atual correspondente: entra na soma da cidade, mas não tem área no mapa.')
@@ -453,7 +479,8 @@ def processar(chave):
                 if zonas_antigas:
                     nomes[zid] = f'{z["n"]}ª Zona ({z["nome"]})'
                     subs = [u['nome'] for u in unidades if u['zona'] == z['nome']]
-                    notas[zid] = f'Zona eleitoral de {ano}, com {len(subs)} distritos/subdistritos: {", ".join(subs)}. Área no mapa: a união dos distritos atuais deles.'
+                    notas[zid] = f'Zona eleitoral de {ano}, com {len(subs)} distritos/subdistritos: {", ".join(subs)}. ' + (
+                        'Área no mapa: a zona como desenhada nas zonas de 1953 do acervo (áreas juntas, Politicando o Brasil e Sigoli.TSE); o desenho põe alguns subdistritos em outra zona (ver a conferência).' if pop else 'Área no mapa: a união dos distritos atuais deles.')
                     confere(f'{z["n"]}ª zona = soma dos seus distritos', somar([u['regs'][k] for u in unidades if u['zona'] == z['nome']]), z['regs'][k], cands)
                 else:
                     nomes[zid] = f'Zona {z["n"]} ({z["nome"]})'
@@ -484,7 +511,16 @@ def processar(chave):
         gravar(f'public/data/{ano}/{cargo}/{turno}/cidade/{SP}.json', arq)
 
     # --- como desenhar as áreas (malhas que o site já tem)
-    if turno == 1:
+    if turno == 1 and pop:
+        from malha_svg import topologia
+        desc['bairros'] = {'base': 'propria', 'a': {k: k for k in geo_d},
+                           'topo': topologia([(k, g, {'id': k, 'ibge': SP}) for k, g in geo_d.items()], 'zonas')}
+        if geo_z:
+            desc['zonas'] = {'base': 'propria', 'a': {k: k for k in geo_z},
+                             'topo': topologia([(k, g, {'id': k, 'ibge': SP, 'zona': k.split('-')[1]}) for k, g in sorted(geo_z.items())], 'zonas')}
+        desc['malha'] = MALHA[ano]
+        gravar(f'public/geo/{ano}/cidade/{SP}.json', desc)
+    elif turno == 1:
         if grupos:
             a, fora = {}, {}
             for g in grupos:
@@ -523,14 +559,34 @@ DETALHE = {
     '1985': 'Por zona eleitoral e distrito/subdistrito de 1985', '1988': 'Por zona eleitoral', '1992': 'Por zona eleitoral',
 }
 MALHA = {
-    '1953': 'distritos do IBGE (Censo 2022) casados com os subdistritos de 1953 pelo nome; zonas de 1953 desenhadas como a união dos distritos dos seus subdistritos',
-    '1955': 'distritos do IBGE (Censo 2022) casados com os subdistritos de 1955 pelo nome; zonas de 1955 desenhadas como a união dos distritos dos seus subdistritos',
-    '1957': 'distritos do IBGE (Censo 2022) casados com os subdistritos de 1957 pelo nome; zonas de 1957 desenhadas como a união dos distritos dos seus subdistritos',
-    '1961': 'distritos do IBGE (Censo 2022) casados com os subdistritos de 1961 pelo nome',
+    '1953': 'distritos/subdistritos de 1953 e zonas de 1953 da malha da época do acervo (Politicando o Brasil), ajustada ao contorno de São Paulo e Osasco (IBGE)',
+    '1955': 'distritos/subdistritos da malha de 1957 do acervo (Politicando o Brasil; os subdistritos criados depois de 1955 voltam ao distrito de origem) e zonas de 1953, ajustadas ao contorno de São Paulo e Osasco (IBGE)',
+    '1957': 'distritos/subdistritos de 1957 da malha da época do acervo (Politicando o Brasil) e zonas de 1953, ajustadas ao contorno de São Paulo e Osasco (IBGE)',
+    '1961': 'distritos/subdistritos de 1961 da malha da época do acervo (Politicando o Brasil), ajustada ao contorno de São Paulo e Osasco (IBGE)',
     '1985': 'distritos do IBGE (Censo 2022) casados com os distritos/subdistritos de 1985 pelo nome; zonas eleitorais de 1985 a 1992 da malha da época do acervo (Politicando o Brasil), ajustada ao contorno do município (IBGE)',
     '1988': 'zonas eleitorais de 1985 a 1992 da malha da época do acervo (Politicando o Brasil), ajustada ao contorno do município (IBGE)',
     '1992': 'zonas eleitorais de 1985 a 1992 da malha da época do acervo (Politicando o Brasil), ajustada ao contorno do município (IBGE)',
 }
+
+
+POPULISTA = ('1953', '1955', '1957', '1961')
+BASE_POP = {'1953': 'de 1953', '1955': 'de 1957', '1957': 'de 1957', '1961': 'de 1961'}
+_pop = None
+
+
+def populista():
+    """malha de 1953–1961 do acervo (PBR/SP), se a pasta foi passada em --svg (ADR 0101)"""
+    global _pop
+    if _pop is None and SVG_SP and os.path.isdir(os.path.join(SVG_SP, 'SP', 'Distritos Rep Populista')):
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        from sp_populista_svg import Malha
+        _pop = Malha(os.path.join(SVG_SP, 'SP'))
+    return _pop
+
+
+def chave_pop(s):
+    from sp_populista_svg import chave
+    return chave(s)
 
 
 SVG_SP = None  # pasta dos SVG do acervo (--svg)

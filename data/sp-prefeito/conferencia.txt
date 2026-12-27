@@ -1,23 +1,10 @@
 ===== 1953 — 49 distritos/subdistritos, 6 zonas
-  distritos da época sem distrito atual (entram na soma, sem área no mapa): 1 — Ibirapuera
-  somados numa área (Liberdade): Aclimação, Liberdade
-  somados numa área (Mooca): Alto da Móoca, Móoca
-  somados numa área (Jardim Paulista): Cerqueira Cesar, Jardim América, Jardim Paulista
-  somados numa área (Vila Prudente): Vila Alpina, Vila Bela, Vila Califórnia, Vila Prudente
-    Aclimação → Liberdade (bairro dos locais de votação de 2024 (100% dos eleitores desse bairro))
-    Indianópolis → Moema (bairro dos locais de votação de 2024 (81% dos eleitores desse bairro))
-    Santa Ifigênia → República (bairro dos locais de votação de 2024 (100% dos eleitores desse bairro))
-    Alto da Móoca → Mooca (bairro dos locais de votação de 2024 (37% dos eleitores desse bairro))
-    São Miguel Paulista → São Miguel (nome atual (São Miguel))
-    Cerqueira Cesar → Jardim Paulista (bairro dos locais de votação de 2024 (100% dos eleitores desse bairro))
-    Jardim América → Jardim Paulista (bairro dos locais de votação de 2024 (78% dos eleitores desse bairro))
-    Nossa Senhora do Ó → Freguesia do Ó (nome atual (Freguesia do Ó))
-    Osasco → Osasco (o município de Osasco (subdistrito da capital até 1962))
-    Vila Madalena → Pinheiros (bairro dos locais de votação de 2024 (100% dos eleitores desse bairro))
-    Capela do Socorro → Socorro (nome atual (Socorro))
-    Vila Alpina → Vila Prudente (bairro dos locais de votação de 2024 (100% dos eleitores desse bairro))
-    Vila Bela → Vila Prudente (bairro dos locais de votação de 2024 (100% dos eleitores desse bairro))
-    Vila Califórnia → Vila Prudente (bairro dos locais de votação de 2024 (59% dos eleitores desse bairro))
+  malha de 1953: IoU do desenho com São Paulo + Osasco 0.985; distritos da planilha sem desenho: nenhum
+  Santo Amaro: zona Centro-Sul na planilha, desenhado na zona Sudeste-Sul
+  Bom Retiro: zona Nordeste-Sudeste na planilha, desenhado na zona Centro-Sul
+  Belém: zona Leste na planilha, desenhado na zona Nordeste-Sudeste
+  Santana: zona Leste na planilha, desenhado na zona Centro-Nordeste
+  Vila Bela: zona Sudeste-Sul na planilha, desenhado na zona Leste
   -- prefeito, 1º turno
   soma dos distritos = TOTAL (Parcial): difere: Francisco Cardoso +700, André Nunes Jr. +50, votantes +750
   soma dos distritos = total final do TRE: difere: Jânio Quadros +233, Francisco Cardoso +659, André Nunes Jr. +49, Ortiz Monteiro +145, brancos +222, nulos +1301, votantes +2609
@@ -43,25 +30,12 @@
   soma das zonas = total final do TRE: difere: Porfírio Da Paz -1869, Nobre Filho -1710, Nélson Rustici -100, Gouveia Júnior -121, brancos +1792, nulos +1342, votantes -666
   total da cidade (final do TRE): Porfírio Da Paz 284414, Nobre Filho 114362, Nélson Rustici 18726, Gouveia Júnior 3758; t=[767380, 433120, 334260, 421260, 5551, 6309]
 ===== 1955 — 49 distritos/subdistritos, 6 zonas
-  distritos da época sem distrito atual (entram na soma, sem área no mapa): 1 — Ibirapuera
-  somados numa área (Liberdade): Aclimação, Liberdade
-  somados numa área (Mooca): Alto da Móoca, Móoca
-  somados numa área (Jardim Paulista): Cerqueira Cesar, Jardim América, Jardim Paulista
-  somados numa área (Vila Prudente): Vila Alpina, Vila Bela, Vila Califórnia, Vila Prudente
-    Aclimação → Liberdade (bairro dos locais de votação de 2024 (100% dos eleitores desse bairro))
-    Indianópolis → Moema (bairro dos locais de votação de 2024 (81% dos eleitores desse bairro))
-    Santa Ifigênia → República (bairro dos locais de votação de 2024 (100% dos eleitores desse bairro))
-    Alto da Móoca → Mooca (bairro dos locais de votação de 2024 (37% dos eleitores desse bairro))
-    São Miguel Paulista → São Miguel (nome atual (São Miguel))
-    Cerqueira Cesar → Jardim Paulista (bairro dos locais de votação de 2024 (100% dos eleitores desse bairro))
-    Jardim América → Jardim Paulista (bairro dos locais de votação de 2024 (78% dos eleitores desse bairro))
-    Nossa Senhora do Ó → Freguesia do Ó (nome atual (Freguesia do Ó))
-    Osasco → Osasco (o município de Osasco (subdistrito da capital até 1962))
-    Vila Madalena → Pinheiros (bairro dos locais de votação de 2024 (100% dos eleitores desse bairro))
-    Capela do Socorro → Socorro (nome atual (Socorro))
-    Vila Alpina → Vila Prudente (bairro dos locais de votação de 2024 (100% dos eleitores desse bairro))
-    Vila Bela → Vila Prudente (bairro dos locais de votação de 2024 (100% dos eleitores desse bairro))
-    Vila Califórnia → Vila Prudente (bairro dos locais de votação de 2024 (59% dos eleitores desse bairro))
+  malha de 1957: IoU do desenho com São Paulo + Osasco 0.985; distritos da planilha sem desenho: nenhum
+  Santo Amaro: zona Centro-Sul na planilha, desenhado na zona Sudeste-Sul
+  Bom Retiro: zona Nordeste-Sudeste na planilha, desenhado na zona Centro-Sul
+  Belém: zona Leste na planilha, desenhado na zona Nordeste-Sudeste
+  Santana: zona Leste na planilha, desenhado na zona Centro-Nordeste
+  Vila Bela: zona Sudeste-Sul na planilha, desenhado na zona Leste
   -- prefeito, 1º turno
   soma dos distritos = TOTAL (Parcial): confere
   soma dos distritos = total final do TRE: difere: Lino De Mattos -2375, Homero Silva -1910, Emílio Carlos -163, Rogê Ferreira -877, José Loureiro Jr. -138, Queiroz Filho +14, brancos -240, nulos -385, votantes -6074
@@ -87,38 +61,12 @@
   soma das zonas = total final do TRE: difere: Wladimir Piza -1675, Nicolau Tuma -1773, Scalamandré Jr. -434, Cunha Ferraz -1438, João Fairbanks -181, brancos -988, nulos -526, votantes -7015
   total da cidade (final do TRE): Wladimir Piza 188108, Nicolau Tuma 91314, Scalamandré Jr. 81682, Cunha Ferraz 41771, João Fairbanks 10916; t=[767380, 453262, 314118, 413791, 20695, 18776]
 ===== 1957 — 69 distritos/subdistritos, 6 zonas
-  distritos da época sem distrito atual (entram na soma, sem área no mapa): 6 — Congonhas, Ibirapuera, Edu Chaves, Isolina Mazzei, Pacaembu, Vila Buarque
-  somados numa área (Liberdade): Aclimação, Liberdade
-  somados numa área (Barra Funda): Água Branca, Barra Funda
-  somados numa área (Santa Cecília): Campos Elíseos, Santa Cecília
-  somados numa área (Consolação): Consolação, Higienópolis
-  somados numa área (Perdizes): Perdizes, Sumaré, Vila Pompéia
-  somados numa área (Tucuruvi): Tucuruvi, Vila Mazzei
-  somados numa área (Mooca): Alto da Móoca, Móoca
-  somados numa área (Jardim Paulista): Cerqueira Cesar, Jardim América, Jardim Paulista
-  somados numa área (Vila Prudente): Vila Alpina, Vila Bela, Vila Califórnia, Vila Prudente
-    Aclimação → Liberdade (bairro dos locais de votação de 2024 (100% dos eleitores desse bairro))
-    Indianópolis → Moema (bairro dos locais de votação de 2024 (81% dos eleitores desse bairro))
-    Santa Ifigênia → República (bairro dos locais de votação de 2024 (100% dos eleitores desse bairro))
-    Água Branca → Barra Funda (bairro dos locais de votação de 2024 (67% dos eleitores desse bairro))
-    Campos Elíseos → Santa Cecília (bairro dos locais de votação de 2024 (100% dos eleitores desse bairro))
-    Higienópolis → Consolação (bairro dos locais de votação de 2024 (100% dos eleitores desse bairro))
-    Sumaré → Perdizes (bairro dos locais de votação de 2024 (100% dos eleitores desse bairro))
-    Vila Mazzei → Tucuruvi (bairro dos locais de votação de 2024 (100% dos eleitores desse bairro))
-    Vila Pompéia → Perdizes (bairro dos locais de votação de 2024 (100% dos eleitores desse bairro))
-    Alto da Móoca → Mooca (bairro dos locais de votação de 2024 (37% dos eleitores desse bairro))
-    São Miguel Paulista → São Miguel (nome atual (São Miguel))
-    Vila Carrão → Carrão (nome sem "vila")
-    Cerqueira Cesar → Jardim Paulista (bairro dos locais de votação de 2024 (100% dos eleitores desse bairro))
-    Jardim América → Jardim Paulista (bairro dos locais de votação de 2024 (78% dos eleitores desse bairro))
-    Nossa Senhora do Ó → Freguesia do Ó (nome atual (Freguesia do Ó))
-    Osasco → Osasco (o município de Osasco (subdistrito da capital até 1962))
-    Vila Madalena → Pinheiros (bairro dos locais de votação de 2024 (100% dos eleitores desse bairro))
-    Capela do Socorro → Socorro (nome atual (Socorro))
-    Vila Alpina → Vila Prudente (bairro dos locais de votação de 2024 (100% dos eleitores desse bairro))
-    Vila Bela → Vila Prudente (bairro dos locais de votação de 2024 (100% dos eleitores desse bairro))
-    Vila Califórnia → Vila Prudente (bairro dos locais de votação de 2024 (59% dos eleitores desse bairro))
-    Vila Sacomã → Sacomã (nome sem "vila")
+  malha de 1957: IoU do desenho com São Paulo + Osasco 0.985; distritos da planilha sem desenho: nenhum
+  Santo Amaro: zona Centro-Sul na planilha, desenhado na zona Sudeste-Sul
+  Bom Retiro: zona Nordeste-Sudeste na planilha, desenhado na zona Centro-Sul
+  Belém: zona Leste na planilha, desenhado na zona Nordeste-Sudeste
+  Santana: zona Leste na planilha, desenhado na zona Centro-Nordeste
+  Vila Bela: zona Sudeste-Sul na planilha, desenhado na zona Leste
   -- prefeito, 1º turno
   soma dos distritos = TOTAL (Parcial): difere: Adhemar De Barros -53, Oscar Horta -1, brancos -123, nulos -391, votantes -568
   soma dos distritos = total final do TRE: difere: Adhemar De Barros -463, Prestes Maia +1203, Oscar Horta +146, brancos -416, nulos -117, votantes +353
@@ -144,62 +92,7 @@
   soma das zonas = total final do TRE: difere: Cantídio Nogueira -4297, André Nunes Jr. -433, Pedro Geraldo Costa -1720, Hélio Mota -877, William Salém +1506, Ermano Marchetti -149, votantes -88361
   total da cidade (final do TRE): Cantídio Nogueira 280885, André Nunes Jr. 180371, Pedro Geraldo Costa 163548, Hélio Mota 66832, William Salém 39947, Ermano Marchetti 27888; t=[1178247, 841862, 336385, 759471, 58352, 24039]
 ===== 1961 — 105 distritos/subdistritos, 0 zonas
-  distritos da época sem distrito atual (entram na soma, sem área no mapa): 19 — Bairro da Previdência, Cidade Mãe do Céu, Cidade Vargas, Congonhas, Cruz das Almas - N. Sa. Ó, Edu Chaves, Estação XV de Novembro, Ibirapuera, Izolina Mazzei, Jardim Tremembé, Lausane Paulista, Pacaembu, Parada de Taipas, Parque da Lapa, Santa Terezinha, Vila Buarque, Vila Espanhola, Vila Palmeira - N. Sa. Ó, Vila Santa Maria - N. Sa. Ó
-  somados numa área (Liberdade): Aclimação, Liberdade
-  somados numa área (Barra Funda): Água Branca, Barra Funda
-  somados numa área (Mooca): Alto da Móoca, Móoca
-  somados numa área (Cachoeirinha): Cachoeirinha, Vila Nova Cachoeirinha
-  somados numa área (Santa Cecília): Campos Elíseos, Santa Cecília
-  somados numa área (Jardim Paulista): Cerqueira Cesar, Jardim América, Jardim Paulista
-  somados numa área (Consolação): Consolação, Higienópolis
-  somados numa área (Freguesia do Ó): Freguesia de Ó - N. Sa. Ó, Itaberaba - N. Sa. Ó., Moinho Velho - N. Sa. Ó, Nossa Senhora do Ó
-  somados numa área (Lapa): Lapa, Vila Anastácio, Vila Ipojuca, Vila Romana
-  somados numa área (Tucuruvi): Parada Inglesa, Tucuruvi, Vila Mazzei
-  somados numa área (Penha): Penha da França, Vila Esperança
-  somados numa área (Perdizes): Perdizes, Sumaré, Vila Pompéia
-  somados numa área (Vila Prudente): Vila Alpina, Vila Bela, Vila Califórnia, Vila Prudente
-  somados numa área (Vila Matilde): Vila Dalila, Vila Matilde
-  somados numa área (Jaguara): Vila Jaguara, Vila dos Remédios
-    Aclimação → Liberdade (bairro dos locais de votação de 2024 (100% dos eleitores desse bairro))
-    Água Branca → Barra Funda (bairro dos locais de votação de 2024 (67% dos eleitores desse bairro))
-    Alto da Móoca → Mooca (bairro dos locais de votação de 2024 (37% dos eleitores desse bairro))
-    Bairro do Limão → Limão (nome sem "bairro do")
-    Campos Elíseos → Santa Cecília (bairro dos locais de votação de 2024 (100% dos eleitores desse bairro))
-    Capela do Socorro → Socorro (nome atual (Socorro))
-    Cerqueira Cesar → Jardim Paulista (bairro dos locais de votação de 2024 (100% dos eleitores desse bairro))
-    Freguesia de Ó - N. Sa. Ó → Freguesia do Ó (nome atual (Freguesia do Ó))
-    Higienópolis → Consolação (bairro dos locais de votação de 2024 (100% dos eleitores desse bairro))
-    Indianópolis → Moema (bairro dos locais de votação de 2024 (81% dos eleitores desse bairro))
-    Itaberaba - N. Sa. Ó. → Freguesia do Ó (bairro dos locais de votação de 2024 (100% dos eleitores desse bairro))
-    Itaim - São Miguel → Itaim Paulista (nome atual (Itaim Paulista))
-    Jardim América → Jardim Paulista (bairro dos locais de votação de 2024 (78% dos eleitores desse bairro))
-    Moinho Velho - N. Sa. Ó → Freguesia do Ó (bairro dos locais de votação de 2024 (100% dos eleitores desse bairro))
-    Nossa Senhora do Ó → Freguesia do Ó (nome atual (Freguesia do Ó))
-    Osasco → Osasco (o município de Osasco (subdistrito da capital até 1962))
-    Parada Inglesa → Tucuruvi (bairro dos locais de votação de 2024 (100% dos eleitores desse bairro))
-    Penha da França → Penha (nome atual (Penha))
-    Santa Ifigênia → República (bairro dos locais de votação de 2024 (100% dos eleitores desse bairro))
-    São Miguel Paulista → São Miguel (nome atual (São Miguel))
-    Sumaré → Perdizes (bairro dos locais de votação de 2024 (100% dos eleitores desse bairro))
-    Vila Alpina → Vila Prudente (bairro dos locais de votação de 2024 (100% dos eleitores desse bairro))
-    Vila Anastácio → Lapa (bairro dos locais de votação de 2024 (100% dos eleitores desse bairro))
-    Vila Bela → Vila Prudente (bairro dos locais de votação de 2024 (100% dos eleitores desse bairro))
-    Vila Brasilândia - N. Sa. Ó → Brasilândia (nome sem "vila")
-    Vila Califórnia → Vila Prudente (bairro dos locais de votação de 2024 (59% dos eleitores desse bairro))
-    Vila Carrão → Carrão (nome sem "vila")
-    Vila Dalila → Vila Matilde (bairro dos locais de votação de 2024 (100% dos eleitores desse bairro))
-    Vila Esperança → Penha (bairro dos locais de votação de 2024 (100% dos eleitores desse bairro))
-    Vila Gustavo → Vila Medeiros (bairro dos locais de votação de 2024 (55% dos eleitores desse bairro))
-    Vila Ipojuca → Lapa (bairro dos locais de votação de 2024 (100% dos eleitores desse bairro))
-    Vila Jaguara → Jaguara (nome sem "vila")
-    Vila Madalena → Pinheiros (bairro dos locais de votação de 2024 (100% dos eleitores desse bairro))
-    Vila Mangalot → São Domingos (bairro dos locais de votação de 2024 (100% dos eleitores desse bairro))
-    Vila Mazzei → Tucuruvi (bairro dos locais de votação de 2024 (100% dos eleitores desse bairro))
-    Vila Nova Cachoeirinha → Cachoeirinha (bairro dos locais de votação de 2024 (100% dos eleitores desse bairro))
-    Vila Olímpia → Itaim Bibi (bairro dos locais de votação de 2024 (100% dos eleitores desse bairro))
-    Vila Pompéia → Perdizes (bairro dos locais de votação de 2024 (100% dos eleitores desse bairro))
-    Vila Romana → Lapa (bairro dos locais de votação de 2024 (100% dos eleitores desse bairro))
-    Vila dos Remédios → Jaguara (bairro dos locais de votação de 2024 (100% dos eleitores desse bairro))
+  malha de 1961: IoU do desenho com São Paulo + Osasco 0.985; distritos da planilha sem desenho: nenhum
   -- prefeito, 1º turno
   soma dos distritos = TOTAL (Parcial): confere
   soma dos distritos = total final do TRE: difere: Prestes Maia -9237, Emílio Carlos -4582, Cantídio Sampaio -4736, Farabulini Júnior -478, Ruy Novaes -1, brancos -207, nulos -1842, votantes -21083
