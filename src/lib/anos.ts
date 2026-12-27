@@ -24,7 +24,7 @@ export interface Eleicao {
   /** as áreas das zonas não são do próprio ano (ADR 0097): de que ano são os limites, dito no rodapé do mapa */
   zonasDe?: string;
   /** zonas só para estes cargos e UFs (1994: a votação por seção só tem Presidente, de 17 UFs) */
-  zonasSo?: { cargos: string[]; ufs: string[] };
+  zonasSo?: { cargos: string[]; ufs: string[] } | { cargos: string[]; ufs: string[] }[];
   /** só estes cargos (1989: eleição só de Presidente) */
   soCargos?: string[];
   /** de onde vêm os resultados, quando não é o TSE por município */
@@ -119,9 +119,12 @@ export const ELEICOES: Eleicao[] = [
   },
   {
     ano: 1994, titulo: 'Eleições Gerais 1994', datas: '3 de outubro e 15 de novembro',
-    cargos: 'Presidente, Governador, Senador, Deputados (Presidente também por zona eleitoral, em 17 UFs, com os limites das zonas de 1998)', disponivel: true, rota: '/1994/br/presidente', semLocais: true,
-    zonasDe: 'limites das zonas de 1998; cidade sem zona desenhada, pelo contorno do município',
-    zonasSo: { cargos: ['presidente'], ufs: ['ac', 'al', 'am', 'ap', 'ba', 'go', 'ma', 'ms', 'pb', 'pe', 'pi', 'ro', 'rs', 'sc', 'se', 'sp', 'to'] },
+    cargos: 'Presidente, Governador, Senador, Deputados (Presidente também por zona eleitoral, em 17 UFs e no DF, com os limites das zonas de 1998; Distrito Federal: Governador, nos dois turnos, e Senador também por zona, das tabelas do anuário do DF)', disponivel: true, rota: '/1994/br/presidente', semLocais: true,
+    zonasDe: 'limites das zonas de 1998 (no DF, as 14 de 1998 juntadas nas 12 de 1994); cidade sem zona desenhada, pelo contorno do município',
+    zonasSo: [
+      { cargos: ['presidente'], ufs: ['ac', 'al', 'am', 'ap', 'ba', 'df', 'go', 'ma', 'ms', 'pb', 'pe', 'pi', 'ro', 'rs', 'sc', 'se', 'sp', 'to'] },
+      { cargos: ['governador', 'senador'], ufs: ['df'] },
+    ],
   },
   {
     ano: 1992, titulo: 'Eleição Municipal de 1992 em São Paulo e no Rio de Janeiro', datas: '3 de outubro e 15 de novembro',
@@ -550,7 +553,10 @@ export const temZonas = (ano: number, cargo?: string, abr?: string) => {
     if (h && !MUNICIPAIS.includes(cargo!) && h.uf !== 'gb') return false;
     return !!h && h.niveis.length > 0;
   }
-  if (e?.zonasSo) return (!cargo || e.zonasSo.cargos.includes(cargo)) && (!abr || e.zonasSo.ufs.includes(abr));
+  if (e?.zonasSo) {
+    const regras = Array.isArray(e.zonasSo) ? e.zonasSo : [e.zonasSo];
+    return regras.some((r) => (!cargo || r.cargos.includes(cargo)) && (!abr || r.ufs.includes(abr)));
+  }
   return !e?.semZonas;
 };
 
