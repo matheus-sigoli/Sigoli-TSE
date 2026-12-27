@@ -13,7 +13,7 @@ VAZIO={'DE','DA','DO','DOS','DAS','E','ESCOLA','EE','EM','EMEF','EMEI','ESTADUAL
 def pal(s):
     s=unicodedata.normalize('NFD',s or '').encode('ascii','ignore').decode().upper()
     return set(re.sub(r'[^A-Z0-9 ]',' ',s).split())-VAZIO
-u=json.load(open(os.path.join(os.environ.get('DATACROSS_CACHE', '/tmp/datacross'), 'v___u.loc.json')))
+u=json.load(open(os.path.join(os.environ.get('DATACROSS_CACHE', '/home/claude/dc/hf/'), 'v___u.loc.json')))
 idx=defaultdict(list)
 for i in range(len(u['id'])):
     if u['orig'][i] in BOM and u['x'][i] is not None:
