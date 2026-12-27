@@ -1,0 +1,371 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+senador;1;2800100;_PFL1;Lourival Baptista;PFL;375;S
+senador;1;2800100;_PFL2;Antônio Fernandes Viana de Assis;PFL;417;
+senador;1;2800100;_PMDB1;Francisco Guimarães Rollemberg;PMDB;459;S
+senador;1;2800100;_PMDB2;João de Seixas Dória;PMDB;435;
+senador;1;2800100;_PT1;Luiz Alberto dos Santos;PT;52;
+senador;1;2800209;_PFL1;Lourival Baptista;PFL;3408;S
+senador;1;2800209;_PFL2;Antônio Fernandes Viana de Assis;PFL;3435;
+senador;1;2800209;_PMDB1;Francisco Guimarães Rollemberg;PMDB;2745;S
+senador;1;2800209;_PMDB2;João de Seixas Dória;PMDB;2465;
+senador;1;2800209;_PT1;Luiz Alberto dos Santos;PT;441;
+senador;1;2800308;_PFL1;Lourival Baptista;PFL;56560;S
+senador;1;2800308;_PFL2;Antônio Fernandes Viana de Assis;PFL;49545;
+senador;1;2800308;_PMDB1;Francisco Guimarães Rollemberg;PMDB;71140;S
+senador;1;2800308;_PMDB2;João de Seixas Dória;PMDB;58874;
+senador;1;2800308;_PT1;Luiz Alberto dos Santos;PT;28460;
+senador;1;2800407;_PFL1;Lourival Baptista;PFL;1959;S
+senador;1;2800407;_PFL2;Antônio Fernandes Viana de Assis;PFL;1946;
+senador;1;2800407;_PMDB1;Francisco Guimarães Rollemberg;PMDB;877;S
+senador;1;2800407;_PMDB2;João de Seixas Dória;PMDB;782;
+senador;1;2800407;_PT1;Luiz Alberto dos Santos;PT;211;
+senador;1;2800506;_PFL1;Lourival Baptista;PFL;1585;S
+senador;1;2800506;_PFL2;Antônio Fernandes Viana de Assis;PFL;1529;
+senador;1;2800506;_PMDB1;Francisco Guimarães Rollemberg;PMDB;2017;S
+senador;1;2800506;_PMDB2;João de Seixas Dória;PMDB;1722;
+senador;1;2800506;_PT1;Luiz Alberto dos Santos;PT;310;
+senador;1;2800605;_PFL1;Lourival Baptista;PFL;1520;S
+senador;1;2800605;_PFL2;Antônio Fernandes Viana de Assis;PFL;1373;
+senador;1;2800605;_PMDB1;Francisco Guimarães Rollemberg;PMDB;1688;S
+senador;1;2800605;_PMDB2;João de Seixas Dória;PMDB;1329;
+senador;1;2800605;_PT1;Luiz Alberto dos Santos;PT;408;
+senador;1;2800670;_PFL1;Lourival Baptista;PFL;3130;S
+senador;1;2800670;_PFL2;Antônio Fernandes Viana de Assis;PFL;1175;
+senador;1;2800670;_PMDB1;Francisco Guimarães Rollemberg;PMDB;5170;S
+senador;1;2800670;_PMDB2;João de Seixas Dória;PMDB;4747;
+senador;1;2800670;_PT1;Luiz Alberto dos Santos;PT;700;
+senador;1;2800704;_PFL1;Lourival Baptista;PFL;854;S
+senador;1;2800704;_PFL2;Antônio Fernandes Viana de Assis;PFL;836;
+senador;1;2800704;_PMDB1;Francisco Guimarães Rollemberg;PMDB;1058;S
+senador;1;2800704;_PMDB2;João de Seixas Dória;PMDB;1042;
+senador;1;2800704;_PT1;Luiz Alberto dos Santos;PT;186;
+senador;1;2801009;_PFL1;Lourival Baptista;PFL;2962;S
+senador;1;2801009;_PFL2;Antônio Fernandes Viana de Assis;PFL;2883;
+senador;1;2801009;_PMDB1;Francisco Guimarães Rollemberg;PMDB;2091;S
+senador;1;2801009;_PMDB2;João de Seixas Dória;PMDB;1631;
+senador;1;2801009;_PT1;Luiz Alberto dos Santos;PT;341;
+senador;1;2801207;_PFL1;Lourival Baptista;PFL;1306;S
+senador;1;2801207;_PFL2;Antônio Fernandes Viana de Assis;PFL;1348;
+senador;1;2801207;_PMDB1;Francisco Guimarães Rollemberg;PMDB;520;S
+senador;1;2801207;_PMDB2;João de Seixas Dória;PMDB;431;
+senador;1;2801207;_PT1;Luiz Alberto dos Santos;PT;113;
+senador;1;2801108;_PFL1;Lourival Baptista;PFL;747;S
+senador;1;2801108;_PFL2;Antônio Fernandes Viana de Assis;PFL;789;
+senador;1;2801108;_PMDB1;Francisco Guimarães Rollemberg;PMDB;611;S
+senador;1;2801108;_PMDB2;João de Seixas Dória;PMDB;739;
+senador;1;2801108;_PT1;Luiz Alberto dos Santos;PT;160;
+senador;1;2801306;_PFL1;Lourival Baptista;PFL;2823;S
+senador;1;2801306;_PFL2;Antônio Fernandes Viana de Assis;PFL;2673;
+senador;1;2801306;_PMDB1;Francisco Guimarães Rollemberg;PMDB;3263;S
+senador;1;2801306;_PMDB2;João de Seixas Dória;PMDB;2471;
+senador;1;2801306;_PT1;Luiz Alberto dos Santos;PT;786;
+senador;1;2801405;_PFL1;Lourival Baptista;PFL;3598;S
+senador;1;2801405;_PFL2;Antônio Fernandes Viana de Assis;PFL;3537;
+senador;1;2801405;_PMDB1;Francisco Guimarães Rollemberg;PMDB;2222;S
+senador;1;2801405;_PMDB2;João de Seixas Dória;PMDB;1864;
+senador;1;2801405;_PT1;Luiz Alberto dos Santos;PT;419;
+senador;1;2801504;_PFL1;Lourival Baptista;PFL;1008;S
+senador;1;2801504;_PFL2;Antônio Fernandes Viana de Assis;PFL;940;
+senador;1;2801504;_PMDB1;Francisco Guimarães Rollemberg;PMDB;1657;S
+senador;1;2801504;_PMDB2;João de Seixas Dória;PMDB;1401;
+senador;1;2801504;_PT1;Luiz Alberto dos Santos;PT;306;
+senador;1;2801603;_PFL1;Lourival Baptista;PFL;1084;S
+senador;1;2801603;_PFL2;Antônio Fernandes Viana de Assis;PFL;1131;
+senador;1;2801603;_PMDB1;Francisco Guimarães Rollemberg;PMDB;1534;S
+senador;1;2801603;_PMDB2;João de Seixas Dória;PMDB;1448;
+senador;1;2801603;_PT1;Luiz Alberto dos Santos;PT;228;
+senador;1;2801702;_PFL1;Lourival Baptista;PFL;1769;S
+senador;1;2801702;_PFL2;Antônio Fernandes Viana de Assis;PFL;1748;
+senador;1;2801702;_PMDB1;Francisco Guimarães Rollemberg;PMDB;1243;S
+senador;1;2801702;_PMDB2;João de Seixas Dória;PMDB;1001;
+senador;1;2801702;_PT1;Luiz Alberto dos Santos;PT;250;
+senador;1;2801900;_PFL1;Lourival Baptista;PFL;940;S
+senador;1;2801900;_PFL2;Antônio Fernandes Viana de Assis;PFL;938;
+senador;1;2801900;_PMDB1;Francisco Guimarães Rollemberg;PMDB;336;S
+senador;1;2801900;_PMDB2;João de Seixas Dória;PMDB;280;
+senador;1;2801900;_PT1;Luiz Alberto dos Santos;PT;90;
+senador;1;2802007;_PFL1;Lourival Baptista;PFL;568;S
+senador;1;2802007;_PFL2;Antônio Fernandes Viana de Assis;PFL;474;
+senador;1;2802007;_PMDB1;Francisco Guimarães Rollemberg;PMDB;664;S
+senador;1;2802007;_PMDB2;João de Seixas Dória;PMDB;482;
+senador;1;2802007;_PT1;Luiz Alberto dos Santos;PT;145;
+senador;1;2802106;_PFL1;Lourival Baptista;PFL;5132;S
+senador;1;2802106;_PFL2;Antônio Fernandes Viana de Assis;PFL;5184;
+senador;1;2802106;_PMDB1;Francisco Guimarães Rollemberg;PMDB;9238;S
+senador;1;2802106;_PMDB2;João de Seixas Dória;PMDB;8667;
+senador;1;2802106;_PT1;Luiz Alberto dos Santos;PT;1576;
+senador;1;2802205;_PFL1;Lourival Baptista;PFL;1094;S
+senador;1;2802205;_PFL2;Antônio Fernandes Viana de Assis;PFL;1003;
+senador;1;2802205;_PMDB1;Francisco Guimarães Rollemberg;PMDB;905;S
+senador;1;2802205;_PMDB2;João de Seixas Dória;PMDB;701;
+senador;1;2802205;_PT1;Luiz Alberto dos Santos;PT;164;
+senador;1;2802304;_PFL1;Lourival Baptista;PFL;2226;S
+senador;1;2802304;_PFL2;Antônio Fernandes Viana de Assis;PFL;2182;
+senador;1;2802304;_PMDB1;Francisco Guimarães Rollemberg;PMDB;1856;S
+senador;1;2802304;_PMDB2;João de Seixas Dória;PMDB;1644;
+senador;1;2802304;_PT1;Luiz Alberto dos Santos;PT;273;
+senador;1;2802403;_PFL1;Lourival Baptista;PFL;2464;S
+senador;1;2802403;_PFL2;Antônio Fernandes Viana de Assis;PFL;2431;
+senador;1;2802403;_PMDB1;Francisco Guimarães Rollemberg;PMDB;998;S
+senador;1;2802403;_PMDB2;João de Seixas Dória;PMDB;741;
+senador;1;2802403;_PT1;Luiz Alberto dos Santos;PT;188;
+senador;1;2802502;_PFL1;Lourival Baptista;PFL;632;S
+senador;1;2802502;_PFL2;Antônio Fernandes Viana de Assis;PFL;609;
+senador;1;2802502;_PMDB1;Francisco Guimarães Rollemberg;PMDB;409;S
+senador;1;2802502;_PMDB2;João de Seixas Dória;PMDB;291;
+senador;1;2802502;_PT1;Luiz Alberto dos Santos;PT;65;
+senador;1;2802601;_PFL1;Lourival Baptista;PFL;1211;S
+senador;1;2802601;_PFL2;Antônio Fernandes Viana de Assis;PFL;1183;
+senador;1;2802601;_PMDB1;Francisco Guimarães Rollemberg;PMDB;980;S
+senador;1;2802601;_PMDB2;João de Seixas Dória;PMDB;873;
+senador;1;2802601;_PT1;Luiz Alberto dos Santos;PT;226;
+senador;1;2802700;_PFL1;Lourival Baptista;PFL;1380;S
+senador;1;2802700;_PFL2;Antônio Fernandes Viana de Assis;PFL;1425;
+senador;1;2802700;_PMDB1;Francisco Guimarães Rollemberg;PMDB;1136;S
+senador;1;2802700;_PMDB2;João de Seixas Dória;PMDB;1057;
+senador;1;2802700;_PT1;Luiz Alberto dos Santos;PT;189;
+senador;1;2802809;_PFL1;Lourival Baptista;PFL;1549;S
+senador;1;2802809;_PFL2;Antônio Fernandes Viana de Assis;PFL;1629;
+senador;1;2802809;_PMDB1;Francisco Guimarães Rollemberg;PMDB;959;S
+senador;1;2802809;_PMDB2;João de Seixas Dória;PMDB;828;
+senador;1;2802809;_PT1;Luiz Alberto dos Santos;PT;212;
+senador;1;2802908;_PFL1;Lourival Baptista;PFL;11466;S
+senador;1;2802908;_PFL2;Antônio Fernandes Viana de Assis;PFL;10874;
+senador;1;2802908;_PMDB1;Francisco Guimarães Rollemberg;PMDB;10069;S
+senador;1;2802908;_PMDB2;João de Seixas Dória;PMDB;8013;
+senador;1;2802908;_PT1;Luiz Alberto dos Santos;PT;1946;
+senador;1;2803005;_PFL1;Lourival Baptista;PFL;5122;S
+senador;1;2803005;_PFL2;Antônio Fernandes Viana de Assis;PFL;5260;
+senador;1;2803005;_PMDB1;Francisco Guimarães Rollemberg;PMDB;4606;S
+senador;1;2803005;_PMDB2;João de Seixas Dória;PMDB;4075;
+senador;1;2803005;_PT1;Luiz Alberto dos Santos;PT;596;
+senador;1;2803104;_PFL1;Lourival Baptista;PFL;1135;S
+senador;1;2803104;_PFL2;Antônio Fernandes Viana de Assis;PFL;1173;
+senador;1;2803104;_PMDB1;Francisco Guimarães Rollemberg;PMDB;935;S
+senador;1;2803104;_PMDB2;João de Seixas Dória;PMDB;878;
+senador;1;2803104;_PT1;Luiz Alberto dos Santos;PT;229;
+senador;1;2803203;_PFL1;Lourival Baptista;PFL;3741;S
+senador;1;2803203;_PFL2;Antônio Fernandes Viana de Assis;PFL;3329;
+senador;1;2803203;_PMDB1;Francisco Guimarães Rollemberg;PMDB;2695;S
+senador;1;2803203;_PMDB2;João de Seixas Dória;PMDB;2610;
+senador;1;2803203;_PT1;Luiz Alberto dos Santos;PT;653;
+senador;1;2803302;_PFL1;Lourival Baptista;PFL;1788;S
+senador;1;2803302;_PFL2;Antônio Fernandes Viana de Assis;PFL;1919;
+senador;1;2803302;_PMDB1;Francisco Guimarães Rollemberg;PMDB;2395;S
+senador;1;2803302;_PMDB2;João de Seixas Dória;PMDB;2201;
+senador;1;2803302;_PT1;Luiz Alberto dos Santos;PT;489;
+senador;1;2803401;_PFL1;Lourival Baptista;PFL;1256;S
+senador;1;2803401;_PFL2;Antônio Fernandes Viana de Assis;PFL;1362;
+senador;1;2803401;_PMDB1;Francisco Guimarães Rollemberg;PMDB;1477;S
+senador;1;2803401;_PMDB2;João de Seixas Dória;PMDB;1368;
+senador;1;2803401;_PT1;Luiz Alberto dos Santos;PT;320;
+senador;1;2803500;_PFL1;Lourival Baptista;PFL;11921;S
+senador;1;2803500;_PFL2;Antônio Fernandes Viana de Assis;PFL;10692;
+senador;1;2803500;_PMDB1;Francisco Guimarães Rollemberg;PMDB;8554;S
+senador;1;2803500;_PMDB2;João de Seixas Dória;PMDB;7254;
+senador;1;2803500;_PT1;Luiz Alberto dos Santos;PT;1955;
+senador;1;2803609;_PFL1;Lourival Baptista;PFL;2033;S
+senador;1;2803609;_PFL2;Antônio Fernandes Viana de Assis;PFL;2077;
+senador;1;2803609;_PMDB1;Francisco Guimarães Rollemberg;PMDB;3711;S
+senador;1;2803609;_PMDB2;João de Seixas Dória;PMDB;2660;
+senador;1;2803609;_PT1;Luiz Alberto dos Santos;PT;534;
+senador;1;2803708;_PFL1;Lourival Baptista;PFL;1342;S
+senador;1;2803708;_PFL2;Antônio Fernandes Viana de Assis;PFL;1202;
+senador;1;2803708;_PMDB1;Francisco Guimarães Rollemberg;PMDB;845;S
+senador;1;2803708;_PMDB2;João de Seixas Dória;PMDB;749;
+senador;1;2803708;_PT1;Luiz Alberto dos Santos;PT;112;
+senador;1;2803807;_PFL1;Lourival Baptista;PFL;648;S
+senador;1;2803807;_PFL2;Antônio Fernandes Viana de Assis;PFL;692;
+senador;1;2803807;_PMDB1;Francisco Guimarães Rollemberg;PMDB;560;S
+senador;1;2803807;_PMDB2;João de Seixas Dória;PMDB;516;
+senador;1;2803807;_PT1;Luiz Alberto dos Santos;PT;88;
+senador;1;2803906;_PFL1;Lourival Baptista;PFL;1853;S
+senador;1;2803906;_PFL2;Antônio Fernandes Viana de Assis;PFL;1796;
+senador;1;2803906;_PMDB1;Francisco Guimarães Rollemberg;PMDB;2048;S
+senador;1;2803906;_PMDB2;João de Seixas Dória;PMDB;1826;
+senador;1;2803906;_PT1;Luiz Alberto dos Santos;PT;181;
+senador;1;2804003;_PFL1;Lourival Baptista;PFL;2300;S
+senador;1;2804003;_PFL2;Antônio Fernandes Viana de Assis;PFL;2279;
+senador;1;2804003;_PMDB1;Francisco Guimarães Rollemberg;PMDB;2420;S
+senador;1;2804003;_PMDB2;João de Seixas Dória;PMDB;2015;
+senador;1;2804003;_PT1;Luiz Alberto dos Santos;PT;517;
+senador;1;2804201;_PFL1;Lourival Baptista;PFL;1667;S
+senador;1;2804201;_PFL2;Antônio Fernandes Viana de Assis;PFL;1655;
+senador;1;2804201;_PMDB1;Francisco Guimarães Rollemberg;PMDB;1255;S
+senador;1;2804201;_PMDB2;João de Seixas Dória;PMDB;989;
+senador;1;2804201;_PT1;Luiz Alberto dos Santos;PT;234;
+senador;1;2804102;_PFL1;Lourival Baptista;PFL;880;S
+senador;1;2804102;_PFL2;Antônio Fernandes Viana de Assis;PFL;869;
+senador;1;2804102;_PMDB1;Francisco Guimarães Rollemberg;PMDB;1918;S
+senador;1;2804102;_PMDB2;João de Seixas Dória;PMDB;1657;
+senador;1;2804102;_PT1;Luiz Alberto dos Santos;PT;244;
+senador;1;2804300;_PFL1;Lourival Baptista;PFL;1220;S
+senador;1;2804300;_PFL2;Antônio Fernandes Viana de Assis;PFL;1273;
+senador;1;2804300;_PMDB1;Francisco Guimarães Rollemberg;PMDB;1032;S
+senador;1;2804300;_PMDB2;João de Seixas Dória;PMDB;907;
+senador;1;2804300;_PT1;Luiz Alberto dos Santos;PT;142;
+senador;1;2804409;_PFL1;Lourival Baptista;PFL;2596;S
+senador;1;2804409;_PFL2;Antônio Fernandes Viana de Assis;PFL;2581;
+senador;1;2804409;_PMDB1;Francisco Guimarães Rollemberg;PMDB;3802;S
+senador;1;2804409;_PMDB2;João de Seixas Dória;PMDB;3722;
+senador;1;2804409;_PT1;Luiz Alberto dos Santos;PT;510;
+senador;1;2804458;_PFL1;Lourival Baptista;PFL;1789;S
+senador;1;2804458;_PFL2;Antônio Fernandes Viana de Assis;PFL;1784;
+senador;1;2804458;_PMDB1;Francisco Guimarães Rollemberg;PMDB;1030;S
+senador;1;2804458;_PMDB2;João de Seixas Dória;PMDB;906;
+senador;1;2804458;_PT1;Luiz Alberto dos Santos;PT;151;
+senador;1;2804607;_PFL1;Lourival Baptista;PFL;3475;S
+senador;1;2804607;_PFL2;Antônio Fernandes Viana de Assis;PFL;3365;
+senador;1;2804607;_PMDB1;Francisco Guimarães Rollemberg;PMDB;3095;S
+senador;1;2804607;_PMDB2;João de Seixas Dória;PMDB;2670;
+senador;1;2804607;_PT1;Luiz Alberto dos Santos;PT;517;
+senador;1;2804508;_PFL1;Lourival Baptista;PFL;3666;S
+senador;1;2804508;_PFL2;Antônio Fernandes Viana de Assis;PFL;2496;
+senador;1;2804508;_PMDB1;Francisco Guimarães Rollemberg;PMDB;4031;S
+senador;1;2804508;_PMDB2;João de Seixas Dória;PMDB;2328;
+senador;1;2804508;_PT1;Luiz Alberto dos Santos;PT;574;
+senador;1;2804706;_PFL1;Lourival Baptista;PFL;1265;S
+senador;1;2804706;_PFL2;Antônio Fernandes Viana de Assis;PFL;1274;
+senador;1;2804706;_PMDB1;Francisco Guimarães Rollemberg;PMDB;589;S
+senador;1;2804706;_PMDB2;João de Seixas Dória;PMDB;551;
+senador;1;2804706;_PT1;Luiz Alberto dos Santos;PT;113;
+senador;1;2804805;_PFL1;Lourival Baptista;PFL;2150;S
+senador;1;2804805;_PFL2;Antônio Fernandes Viana de Assis;PFL;2100;
+senador;1;2804805;_PMDB1;Francisco Guimarães Rollemberg;PMDB;2549;S
+senador;1;2804805;_PMDB2;João de Seixas Dória;PMDB;2059;
+senador;1;2804805;_PT1;Luiz Alberto dos Santos;PT;548;
+senador;1;2804904;_PFL1;Lourival Baptista;PFL;1324;S
+senador;1;2804904;_PFL2;Antônio Fernandes Viana de Assis;PFL;1479;
+senador;1;2804904;_PMDB1;Francisco Guimarães Rollemberg;PMDB;1218;S
+senador;1;2804904;_PMDB2;João de Seixas Dória;PMDB;1092;
+senador;1;2804904;_PT1;Luiz Alberto dos Santos;PT;233;
+senador;1;2805000;_PFL1;Lourival Baptista;PFL;1004;S
+senador;1;2805000;_PFL2;Antônio Fernandes Viana de Assis;PFL;968;
+senador;1;2805000;_PMDB1;Francisco Guimarães Rollemberg;PMDB;146;S
+senador;1;2805000;_PMDB2;João de Seixas Dória;PMDB;129;
+senador;1;2805000;_PT1;Luiz Alberto dos Santos;PT;55;
+senador;1;2805109;_PFL1;Lourival Baptista;PFL;1716;S
+senador;1;2805109;_PFL2;Antônio Fernandes Viana de Assis;PFL;1450;
+senador;1;2805109;_PMDB1;Francisco Guimarães Rollemberg;PMDB;845;S
+senador;1;2805109;_PMDB2;João de Seixas Dória;PMDB;796;
+senador;1;2805109;_PT1;Luiz Alberto dos Santos;PT;185;
+senador;1;2805208;_PFL1;Lourival Baptista;PFL;1830;S
+senador;1;2805208;_PFL2;Antônio Fernandes Viana de Assis;PFL;1839;
+senador;1;2805208;_PMDB1;Francisco Guimarães Rollemberg;PMDB;363;S
+senador;1;2805208;_PMDB2;João de Seixas Dória;PMDB;285;
+senador;1;2805208;_PT1;Luiz Alberto dos Santos;PT;87;
+senador;1;2805307;_PFL1;Lourival Baptista;PFL;790;S
+senador;1;2805307;_PFL2;Antônio Fernandes Viana de Assis;PFL;788;
+senador;1;2805307;_PMDB1;Francisco Guimarães Rollemberg;PMDB;596;S
+senador;1;2805307;_PMDB2;João de Seixas Dória;PMDB;563;
+senador;1;2805307;_PT1;Luiz Alberto dos Santos;PT;120;
+senador;1;2805406;_PFL1;Lourival Baptista;PFL;2416;S
+senador;1;2805406;_PFL2;Antônio Fernandes Viana de Assis;PFL;2483;
+senador;1;2805406;_PMDB1;Francisco Guimarães Rollemberg;PMDB;1966;S
+senador;1;2805406;_PMDB2;João de Seixas Dória;PMDB;1572;
+senador;1;2805406;_PT1;Luiz Alberto dos Santos;PT;422;
+senador;1;2805505;_PFL1;Lourival Baptista;PFL;5738;S
+senador;1;2805505;_PFL2;Antônio Fernandes Viana de Assis;PFL;5882;
+senador;1;2805505;_PMDB1;Francisco Guimarães Rollemberg;PMDB;1580;S
+senador;1;2805505;_PMDB2;João de Seixas Dória;PMDB;1354;
+senador;1;2805505;_PT1;Luiz Alberto dos Santos;PT;274;
+senador;1;2805604;_PFL1;Lourival Baptista;PFL;3370;S
+senador;1;2805604;_PFL2;Antônio Fernandes Viana de Assis;PFL;2394;
+senador;1;2805604;_PMDB1;Francisco Guimarães Rollemberg;PMDB;4327;S
+senador;1;2805604;_PMDB2;João de Seixas Dória;PMDB;2206;
+senador;1;2805604;_PT1;Luiz Alberto dos Santos;PT;752;
+senador;1;2805703;_PFL1;Lourival Baptista;PFL;4189;S
+senador;1;2805703;_PFL2;Antônio Fernandes Viana de Assis;PFL;4236;
+senador;1;2805703;_PMDB1;Francisco Guimarães Rollemberg;PMDB;3951;S
+senador;1;2805703;_PMDB2;João de Seixas Dória;PMDB;3707;
+senador;1;2805703;_PT1;Luiz Alberto dos Santos;PT;912;
+senador;1;2805802;_PFL1;Lourival Baptista;PFL;2273;S
+senador;1;2805802;_PFL2;Antônio Fernandes Viana de Assis;PFL;1984;
+senador;1;2805802;_PMDB1;Francisco Guimarães Rollemberg;PMDB;3448;S
+senador;1;2805802;_PMDB2;João de Seixas Dória;PMDB;2895;
+senador;1;2805802;_PT1;Luiz Alberto dos Santos;PT;601;
+senador;1;2805901;_PFL1;Lourival Baptista;PFL;1349;S
+senador;1;2805901;_PFL2;Antônio Fernandes Viana de Assis;PFL;1291;
+senador;1;2805901;_PMDB1;Francisco Guimarães Rollemberg;PMDB;2099;S
+senador;1;2805901;_PMDB2;João de Seixas Dória;PMDB;1596;
+senador;1;2805901;_PT1;Luiz Alberto dos Santos;PT;332;
+senador;1;2806008;_PFL1;Lourival Baptista;PFL;3424;S
+senador;1;2806008;_PFL2;Antônio Fernandes Viana de Assis;PFL;3375;
+senador;1;2806008;_PMDB1;Francisco Guimarães Rollemberg;PMDB;1283;S
+senador;1;2806008;_PMDB2;João de Seixas Dória;PMDB;1045;
+senador;1;2806008;_PT1;Luiz Alberto dos Santos;PT;303;
+senador;1;2806107;_PFL1;Lourival Baptista;PFL;813;S
+senador;1;2806107;_PFL2;Antônio Fernandes Viana de Assis;PFL;857;
+senador;1;2806107;_PMDB1;Francisco Guimarães Rollemberg;PMDB;1370;S
+senador;1;2806107;_PMDB2;João de Seixas Dória;PMDB;1118;
+senador;1;2806107;_PT1;Luiz Alberto dos Santos;PT;242;
+senador;1;2806206;_PFL1;Lourival Baptista;PFL;3165;S
+senador;1;2806206;_PFL2;Antônio Fernandes Viana de Assis;PFL;2263;
+senador;1;2806206;_PMDB1;Francisco Guimarães Rollemberg;PMDB;1841;S
+senador;1;2806206;_PMDB2;João de Seixas Dória;PMDB;1604;
+senador;1;2806206;_PT1;Luiz Alberto dos Santos;PT;381;
+senador;1;2806602;_PFL1;Lourival Baptista;PFL;1314;S
+senador;1;2806602;_PFL2;Antônio Fernandes Viana de Assis;PFL;1222;
+senador;1;2806602;_PMDB1;Francisco Guimarães Rollemberg;PMDB;2247;S
+senador;1;2806602;_PMDB2;João de Seixas Dória;PMDB;2001;
+senador;1;2806602;_PT1;Luiz Alberto dos Santos;PT;329;
+senador;1;2806305;_PFL1;Lourival Baptista;PFL;1504;S
+senador;1;2806305;_PFL2;Antônio Fernandes Viana de Assis;PFL;1486;
+senador;1;2806305;_PMDB1;Francisco Guimarães Rollemberg;PMDB;836;S
+senador;1;2806305;_PMDB2;João de Seixas Dória;PMDB;758;
+senador;1;2806305;_PT1;Luiz Alberto dos Santos;PT;169;
+senador;1;2806503;_PFL1;Lourival Baptista;PFL;872;S
+senador;1;2806503;_PFL2;Antônio Fernandes Viana de Assis;PFL;849;
+senador;1;2806503;_PMDB1;Francisco Guimarães Rollemberg;PMDB;441;S
+senador;1;2806503;_PMDB2;João de Seixas Dória;PMDB;298;
+senador;1;2806503;_PT1;Luiz Alberto dos Santos;PT;82;
+senador;1;2806701;_PFL1;Lourival Baptista;PFL;4519;S
+senador;1;2806701;_PFL2;Antônio Fernandes Viana de Assis;PFL;3794;
+senador;1;2806701;_PMDB1;Francisco Guimarães Rollemberg;PMDB;5797;S
+senador;1;2806701;_PMDB2;João de Seixas Dória;PMDB;5086;
+senador;1;2806701;_PT1;Luiz Alberto dos Santos;PT;1313;
+senador;1;2806800;_PFL1;Lourival Baptista;PFL;1582;S
+senador;1;2806800;_PFL2;Antônio Fernandes Viana de Assis;PFL;1655;
+senador;1;2806800;_PMDB1;Francisco Guimarães Rollemberg;PMDB;668;S
+senador;1;2806800;_PMDB2;João de Seixas Dória;PMDB;512;
+senador;1;2806800;_PT1;Luiz Alberto dos Santos;PT;97;
+senador;1;2806909;_PFL1;Lourival Baptista;PFL;592;S
+senador;1;2806909;_PFL2;Antônio Fernandes Viana de Assis;PFL;594;
+senador;1;2806909;_PMDB1;Francisco Guimarães Rollemberg;PMDB;487;S
+senador;1;2806909;_PMDB2;João de Seixas Dória;PMDB;461;
+senador;1;2806909;_PT1;Luiz Alberto dos Santos;PT;59;
+senador;1;2807006;_PFL1;Lourival Baptista;PFL;905;S
+senador;1;2807006;_PFL2;Antônio Fernandes Viana de Assis;PFL;904;
+senador;1;2807006;_PMDB1;Francisco Guimarães Rollemberg;PMDB;538;S
+senador;1;2807006;_PMDB2;João de Seixas Dória;PMDB;473;
+senador;1;2807006;_PT1;Luiz Alberto dos Santos;PT;88;
+senador;1;2807105;_PFL1;Lourival Baptista;PFL;9081;S
+senador;1;2807105;_PFL2;Antônio Fernandes Viana de Assis;PFL;9038;
+senador;1;2807105;_PMDB1;Francisco Guimarães Rollemberg;PMDB;4420;S
+senador;1;2807105;_PMDB2;João de Seixas Dória;PMDB;3894;
+senador;1;2807105;_PT1;Luiz Alberto dos Santos;PT;748;
+senador;1;2807204;_PFL1;Lourival Baptista;PFL;1053;S
+senador;1;2807204;_PFL2;Antônio Fernandes Viana de Assis;PFL;1005;
+senador;1;2807204;_PMDB1;Francisco Guimarães Rollemberg;PMDB;1274;S
+senador;1;2807204;_PMDB2;João de Seixas Dória;PMDB;1150;
+senador;1;2807204;_PT1;Luiz Alberto dos Santos;PT;223;
+senador;1;2807303;_PFL1;Lourival Baptista;PFL;620;S
+senador;1;2807303;_PFL2;Antônio Fernandes Viana de Assis;PFL;567;
+senador;1;2807303;_PMDB1;Francisco Guimarães Rollemberg;PMDB;514;S
+senador;1;2807303;_PMDB2;João de Seixas Dória;PMDB;502;
+senador;1;2807303;_PT1;Luiz Alberto dos Santos;PT;51;
+senador;1;2807402;_PFL1;Lourival Baptista;PFL;10454;S
+senador;1;2807402;_PFL2;Antônio Fernandes Viana de Assis;PFL;10494;
+senador;1;2807402;_PMDB1;Francisco Guimarães Rollemberg;PMDB;4861;S
+senador;1;2807402;_PMDB2;João de Seixas Dória;PMDB;4108;
+senador;1;2807402;_PT1;Luiz Alberto dos Santos;PT;842;
+senador;1;2807501;_PFL1;Lourival Baptista;PFL;2392;S
+senador;1;2807501;_PFL2;Antônio Fernandes Viana de Assis;PFL;2565;
+senador;1;2807501;_PMDB1;Francisco Guimarães Rollemberg;PMDB;1189;S
+senador;1;2807501;_PMDB2;João de Seixas Dória;PMDB;862;
+senador;1;2807501;_PT1;Luiz Alberto dos Santos;PT;195;
+senador;1;2807600;_PFL1;Lourival Baptista;PFL;2792;S
+senador;1;2807600;_PFL2;Antônio Fernandes Viana de Assis;PFL;2274;
+senador;1;2807600;_PMDB1;Francisco Guimarães Rollemberg;PMDB;1751;S
+senador;1;2807600;_PMDB2;João de Seixas Dória;PMDB;1582;
+senador;1;2807600;_PT1;Luiz Alberto dos Santos;PT;312;
