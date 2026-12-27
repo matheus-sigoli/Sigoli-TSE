@@ -27,7 +27,7 @@ import { definirAnoCores, definirCoresEscolhidas, SEM_ELEICAO, SO_TOTAL, TRACO_F
 import { capitalDoEstado, capitalDoPais } from '@/lib/capitais';
 import { montarCsv } from '@/lib/exportar';
 import { caixaGeo } from '@/lib/projecao';
-import { ELEICOES, cidadeHistorica, fonteDoAno, soEstados, temCargo, temLocais, temPaginaUf, temZonas, zonasDeOutroAno } from '@/lib/anos';
+import { ELEICOES, cidadeHistorica, cidadesDataCross, fonteDoAno, soEstados, temCargo, temLocais, temPaginaUf, temZonas, zonasDeOutroAno } from '@/lib/anos';
 import Filtros from './Filtros';
 import { Alcas, useLarguras } from './Colunas';
 import Painel, { textoVitorias } from './Painel';
@@ -107,7 +107,10 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
   // ano sem zonas: só municípios, sem visão da cidade (1994: zonas só no Presidente, nas 17 UFs da votação por seção)
   const comZonasAno = temZonas(ano, cargoSlug, abr) || soCidadeHist;
   const comZonas = comZonasAno && !(soCidadeHist && !cidadeHist);
-  const cid = abr !== 'br' && abr !== 'exterior' && !composta && comZonasAno ? (cidadeHist ? cidadeHist.ibge : soCidadeHist ? null : params.get('cid') ?? cidadeUnica) : null;
+  const cid0 = abr !== 'br' && abr !== 'exterior' && !composta && comZonasAno ? (cidadeHist ? cidadeHist.ibge : soCidadeHist ? null : params.get('cid') ?? cidadeUnica) : null;
+  // 1996 (ADR 0111): só as cidades que o DataCross tem por zona ou local abrem na visão da cidade
+  const listaDC = cidadesDataCross(ano, cargoSlug, turno);
+  const cid = cid0 && listaDC && !listaDC.includes(cid0) ? null : cid0;
   const nivelUrl = lerNivel(params.get('nivel'), abr, !!cid, !cid && comZonas, !cid && comZonas && !!(reg || cidsParam));
   // ano sem locais (1998): a cidade abre por zonas (sem locais, sem bairros)
   // eleição municipal: no estado só há municípios (zonas, bairros e locais ficam na visão da cidade, arquivo da cidade)
