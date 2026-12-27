@@ -233,7 +233,9 @@ function Filtros(p: Props) {
           <p className="marca-sub dica-nivel" style={{ marginTop: 6 }}>
             {p.cidade && historica ? (p.nivel === 'zonas'
               ? `Zonas eleitorais de ${p.ano}${historica.uf === 'gb' ? ' (a Guanabara era só a cidade do Rio)' : ''}. Clique numa zona para ver o resultado e o que ela reunia.`
-              : `Distritos e subdistritos de ${p.ano}, desenhados com os distritos atuais do IBGE (os que caem no mesmo distrito aparecem somados). Clique numa área para ver o resultado.`)
+              : p.ano <= 1961
+                ? `Distritos e subdistritos de ${p.ano}, na malha da época (acervo, Politicando o Brasil). Clique numa área para ver o resultado.`
+                : `Distritos e subdistritos de ${p.ano}, desenhados com os distritos atuais do IBGE (os que caem no mesmo distrito aparecem somados). Clique numa área para ver o resultado.`)
               : p.cidade ? DICA_CIDADE[p.nivel]
               : comRegiao && p.nivel === 'locais' ? `Todos os locais de votação ${p.cidadesEscolhidas ? 'das cidades escolhidas' : 'da região'} num mapa só. Clique num local para ver o resultado dele.`
               : comRegiao && p.nivel === 'bairros' ? `Os bairros ${p.cidadesEscolhidas ? 'das cidades escolhidas' : 'da região'} num mapa só. Escolha um ou mais bairros (shift + clique soma) para ver só os locais de votação deles.`
