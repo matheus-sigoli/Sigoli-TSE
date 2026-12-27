@@ -262,7 +262,7 @@ export const ELEICOES: Eleicao[] = [
   },
   {
     ano: 1947, titulo: 'Eleições 1947', datas: '19 de janeiro',
-    cargos: 'Governador (por município: AL, BA, MG, PE, PR, RS, SC e SP, MG, PE e SC por zona eleitoral, RS por junta apuradora, AL por grupo de municípios; só o total do estado, da Wikipedia: AM, CE, ES, GO, MA, MT, PA, PI, RJ, RN e SE) e Senador (PE, por zona eleitoral); Paraíba: Governador, Vice-Governador, Senador (TRE-PB, por município); Senador dos demais estados: só o total do estado (FGV CPDOC)', disponivel: true, rota: '/1947/mg/governador', semLocais: true, semZonas: true,
+    cargos: 'Governador (por município: AL, BA, CE, MG, PE, PR, RS, SC e SP, MG, PE e SC por zona eleitoral, RS por junta apuradora, AL por grupo de municípios; só o total do estado, da Wikipedia: AM, ES, GO, MA, MT, PA, PI, RJ, RN e SE) e Senador (PE, por zona eleitoral); Paraíba: Governador, Vice-Governador, Senador (TRE-PB, por município); Senador dos demais estados: só o total do estado (FGV CPDOC)', disponivel: true, rota: '/1947/mg/governador', semLocais: true, semZonas: true,
     soCargos: ['governador', 'vice-governador', 'senador'],
     fonte: 'TRE-MG, TRE-PE e TRE-SC (por zona eleitoral), TRE-BA, Diário Oficial de Alagoas e acervo Sigoli.TSE (por município; SP: jornais O Estado de S. Paulo e Jornal de Notícias), NUPERGS/UFRGS (RS, por junta apuradora); FGV CPDOC, Banco de dados eleitorais do Brasil (org. Jairo Nicolau, digitado dos Dados Estatísticos do TSE; totais dos estados)',
   },
