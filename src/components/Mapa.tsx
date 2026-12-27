@@ -395,9 +395,11 @@ function Mapa({ chave, malha: malhaOrig, fundo: fundoOrig = null, pontos: pontos
   }, [menuAjustes]);
   const [aviso, setAvisoBruto] = useState<string | null>(null);
   const setAviso = useCallback((t: string) => { setAvisoBruto(t); setTimeout(() => setAvisoBruto(null), 4000); }, []);
-  const montarSvg = useCallback((): { svg: string; w: number; h: number } | null => {
-    const visiveis = recortar ? areas.filter((a) => destaque!.has(a.id)) : areas;
-    const c = caixaDe(recortar ? destaque : null);
+  // so: só estas áreas (as selecionadas no mapa), enquadradas e recortadas como a região
+  const montarSvg = useCallback((so?: Set<string>): { svg: string; w: number; h: number } | null => {
+    const corte: Set<string> | null = so?.size ? so : recortar ? destaque! : null;
+    const visiveis = corte ? areas.filter((a) => corte.has(a.id)) : areas;
+    const c = caixaDe(corte);
     if (!c || !visiveis.length) return null;
     const w = c[2] - c[0], h = c[3] - c[1];
     const folga = Math.max(w, h) * 0.02;
@@ -409,20 +411,21 @@ function Mapa({ chave, malha: malhaOrig, fundo: fundoOrig = null, pontos: pontos
     const partes: string[] = [];
     partes.push(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="${(c[0] - folga).toFixed(2)} ${(c[1] - folga).toFixed(2)} ${(w + 2 * folga).toFixed(2)} ${(h + 2 * folga).toFixed(2)}" width="${Math.round(LARGURA_ARQUIVO * (w + 2 * folga) / larg)}" height="${Math.round(LARGURA_ARQUIVO * (h + 2 * folga) / larg)}">`);
     partes.push(`<title>${esc(nomeArquivo)}</title>`);
-    if (recortar) partes.push(`<defs><clipPath id="regiao"><path d="${dRegiao}"/></clipPath></defs>`);
-    if (fundoD && !recortar) partes.push(`<path d="${fundoD}" fill="${!areas.length && circulos.length ? SEM_DADOS : 'none'}" stroke="${semContornoFundo ? 'none' : BORDA_MUNICIPIO}" stroke-width="${tracoArea}"/>`);
+    const dCorte = so?.size ? visiveis.map((a) => a.d).join('') : dRegiao;
+    if (corte) partes.push(`<defs><clipPath id="regiao"><path d="${dCorte}"/></clipPath></defs>`);
+    if (fundoD && !corte) partes.push(`<path d="${fundoD}" fill="${!areas.length && circulos.length ? SEM_DADOS : 'none'}" stroke="${semContornoFundo ? 'none' : BORDA_MUNICIPIO}" stroke-width="${tracoArea}"/>`);
     partes.push(`<g fill-rule="evenodd" stroke="${BORDA_MUNICIPIO}" stroke-width="${tracoArea.toFixed(4)}" stroke-linejoin="round">`);
     for (const a of visiveis) {
-      const op = destaque && !destaque.has(a.id) ? ' fill-opacity="0.28"' : '';
+      const op = !so?.size && destaque && !destaque.has(a.id) ? ' fill-opacity="0.28"' : '';
       partes.push(`<path id="a${esc(a.id)}" d="${a.d}" fill="${cores?.get(a.id) ?? SEM_DADOS}"${op}/>`);
     }
     partes.push('</g>');
-    if (linhas && !semDivisas) partes.push(`<path d="${linhas}" fill="none" stroke="${BORDA_MUNICIPIO}" stroke-width="${(TRACO_DIVISA * px).toFixed(4)}" stroke-linejoin="round"${recortar ? ' clip-path="url(#regiao)"' : ''}/>`);
+    if (linhas && !semDivisas) partes.push(`<path d="${linhas}" fill="none" stroke="${BORDA_MUNICIPIO}" stroke-width="${(TRACO_DIVISA * px).toFixed(4)}" stroke-linejoin="round"${corte ? ' clip-path="url(#regiao)"' : ''}/>`);
     if (circulos.length) {
       const k = kBase.current || 1;
       partes.push(`<g stroke="${BORDA_MUNICIPIO}" stroke-width="${tracoArea.toFixed(4)}" fill-opacity="0.88">`);
       for (const p of circulos) {
-        if (recortar && !destaque!.has(p.id)) continue;
+        if (corte && !corte.has(p.id)) continue;
         partes.push(`<circle cx="${p.cx.toFixed(2)}" cy="${p.cy.toFixed(2)}" r="${(Math.max(2.5, Math.min(24, 0.045 * Math.sqrt(p.e))) / k).toFixed(3)}" fill="${cores?.get(p.id) ?? SEM_DADOS}"/>`);
       }
       partes.push('</g>');
@@ -435,21 +438,23 @@ function Mapa({ chave, malha: malhaOrig, fundo: fundoOrig = null, pontos: pontos
     // só quando chega um pedido novo
   }, [pedidoSlide]);
 
+  const sufixo = useRef('');
   const salvar = (blob: Blob, ext: string) => {
     const url = URL.createObjectURL(blob);
     const link = document.createElement('a');
     link.href = url;
-    link.download = `${nomeArquivo}.${ext}`;
+    link.download = `${nomeArquivo}${sufixo.current}.${ext}`;
     document.body.appendChild(link);
     link.click();
     link.remove();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
   };
-  const baixar = useCallback((formato: 'svg' | 'png') => {
+  const baixar = useCallback((formato: 'svg' | 'png', soSelecao = false) => {
     setMenuBaixar(false);
-    const m = montarSvg();
+    const m = montarSvg(soSelecao ? new Set(selecionados) : undefined);
     if (!m) return;
     const blobSvg = new Blob([m.svg], { type: 'image/svg+xml' });
+    sufixo.current = soSelecao ? '-selecao' : '';
     if (formato === 'svg') { salvar(blobSvg, 'svg'); return; }
     const url = URL.createObjectURL(blobSvg);
     const img = new Image();
@@ -464,7 +469,7 @@ function Mapa({ chave, malha: malhaOrig, fundo: fundoOrig = null, pontos: pontos
     };
     img.onerror = () => URL.revokeObjectURL(url);
     img.src = url;
-  }, [montarSvg]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [montarSvg, selecionados]); // eslint-disable-line react-hooks/exhaustive-deps
 
   // bordas fixas na tela (vector-effect: non-scaling-stroke): 0,8 px entre municípios e nas divisas, 0,05 px entre locais
   const z = vista.k / (kBase.current || 1);
@@ -577,6 +582,12 @@ function Mapa({ chave, malha: malhaOrig, fundo: fundoOrig = null, pontos: pontos
         <div className="mapa-baixar" role="menu" aria-label="Baixar o mapa">
           <button type="button" role="menuitem" onClick={() => baixar('svg')}><strong>SVG</strong><span>vetor, para editar</span></button>
           <button type="button" role="menuitem" onClick={() => baixar('png')}><strong>PNG</strong><span>imagem, {LARGURA_ARQUIVO * ESCALA_PNG} px</span></button>
+          {selecionados && selecionados.length > 1 ? (
+            <>
+              <button type="button" role="menuitem" onClick={() => baixar('svg', true)}><strong>Só a seleção (SVG)</strong><span>as {selecionados.length} áreas selecionadas, sem o resto do mapa</span></button>
+              <button type="button" role="menuitem" onClick={() => baixar('png', true)}><strong>Só a seleção (PNG)</strong><span>as {selecionados.length} áreas selecionadas, sem o resto do mapa</span></button>
+            </>
+          ) : null}
           {aoSlide ? (
             <button type="button" role="menuitem" onClick={() => { setMenuBaixar(false); aoSlide(montarSvg()); }}><strong>Slide</strong><span>apresentação 1920 × 1080, com o mapa no meio</span></button>
           ) : null}
