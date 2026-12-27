@@ -16,7 +16,7 @@ for ANO in $ANOS; do
   rm -rf public/data/$ANO/{governador,vice-governador,senador}
   for c in presidente vice-presidente; do for f in public/data/$ANO/$c/1/[a-z][a-z].json; do
     case "$(basename "$f")" in br.json|estados.json) ;; *) [ -f "$f" ] && rm -f "$f" ;; esac; done; done
-  if ls data/tre/$ANO/*-ryden.csv >/dev/null 2>&1; then
+  if ls data/tre/$ANO/*.csv >/dev/null 2>&1; then
     python3 scripts/tre.py --ano "$ANO"
     python3 scripts/dobrar-malha.py --ano "$ANO"
   fi
@@ -30,7 +30,7 @@ for ANO in $ANOS; do
     [ -d "public/data/$ANO/$c" ] && node scripts/resumo-br.mjs --ano "$ANO" --cargo "$c" --turno 1
   done
   python3 scripts/estados.py --ano "$ANO"
-  if [[ "$MUNICIPAIS" == *" $ANO "* ]]; then node scripts/malha-historica.mjs --ano "$ANO"; fi
+  if [[ "$MUNICIPAIS" == *" $ANO "* ]]; then node scripts/malha-historica.mjs --ano "$ANO" || echo "malha histórica de $ANO: mantida (sem o acervo das malhas aqui)"; fi
   python3 scripts/estados-malha.py --anos "$ANO"
   python3 scripts/juntos.py --ano "$ANO"
   node scripts/pintam.mjs --ano "$ANO"
