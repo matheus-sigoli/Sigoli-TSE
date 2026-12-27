@@ -158,9 +158,9 @@ export const ELEICOES: Eleicao[] = [
   },
   {
     ano: 1986, titulo: 'Eleições 1986', datas: '15 de novembro',
-    cargos: 'Governador (por município: BA, CE, ES, MA, MG, MS, MT, PB, PE, RJ, RS, SE e SP; só o total do estado, da Wikipedia: AC, AL, AM, GO, PA, PI, PR, RN, RO e SC), Senador (CE, MS, PB, PE e RS) e Deputados (CE e RS); São Paulo: Senador também por zona eleitoral (35 zonas na capital)', disponivel: true, rota: '/1986/sp/governador', semLocais: true,
+    cargos: 'Governador (por município: BA, CE, ES, MA, MG, MS, MT, PB, PE, RJ, RS, SE e SP; só o total do estado, da Wikipedia: AC, AL, AM, GO, PA, PI, PR, RN, RO e SC), Senador (CE, MS, PB, PE e RS) e Deputados (CE e RS); São Paulo: Senador também por zona eleitoral (35 zonas na capital); Distrito Federal: Senador por zona eleitoral (11 zonas, votos por partido)', disponivel: true, rota: '/1986/sp/governador', semLocais: true,
     // zonas só no Senador de São Paulo (35 zonas na capital, malha de 1985–1992; ADR 0105)
-    zonasSo: { cargos: ['senador'], ufs: ['sp'] }, zonasDe: 'zonas da capital da malha de 1985 a 1992 do acervo (Politicando o Brasil); fora dela, cada município com o número da sua zona', soCargos: ['governador', 'senador', 'deputado-federal', 'deputado-estadual'],
+    zonasSo: { cargos: ['senador'], ufs: ['sp', 'df'] }, zonasDe: 'SP: zonas da capital da malha de 1985 a 1992 do acervo (Politicando o Brasil), fora dela cada município; DF: as 11 zonas do desenho de 1990 (EleData-BR, traçado estimado)', soCargos: ['governador', 'senador', 'deputado-federal', 'deputado-estadual'],
     fonte: 'Acervo Sigoli.TSE e TREs (por município)',
   },
   {
