@@ -979,7 +979,9 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
             cores={coresMapa}
             selecionado={abr === 'exterior' && mun ? paisDe(mun) : mun}
             selecionados={multi ? (abr === 'exterior' ? [...new Set(selecao.map(paisDe))] : comJuntos(selecao)) : mun && juntosCom.has(mun) ? comJuntos([mun]) : undefined}
-            semContornoFundo={nivel === 'bairros' && !!cid}
+            // malha da época (SVG do acervo, ADR 0099/0100) ajustada ao contorno do IBGE: o contorno de hoje não bate e
+            // aparecia como uma linha por cima da cidade; fica só a malha da época
+            semContornoFundo={(nivel === 'bairros' || (!!cidadeHist && cid === cidadeHist.ibge)) && !!cid}
             destaque={exteriorRegiao?.paises ?? municipiosRegiao}
             mundo={abr === 'exterior'}
             aoSelecionar={aoSelecionar}
