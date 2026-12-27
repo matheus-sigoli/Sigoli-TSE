@@ -150,7 +150,8 @@ export const ELEICOES: Eleicao[] = [
   },
   {
     ano: 1989, titulo: 'Eleição Presidencial 1989', datas: '15 de novembro e 17 de dezembro',
-    cargos: 'Presidente', disponivel: true, rota: '/1989/br/presidente?t=2', semLocais: true, semZonas: true, soCargos: ['presidente'],
+    cargos: 'Presidente (Distrito Federal também por zona eleitoral, nos dois turnos)', disponivel: true, rota: '/1989/br/presidente?t=2', semLocais: true, soCargos: ['presidente'],
+    zonasSo: { cargos: ['presidente'], ufs: ['df'] }, zonasDe: 'as 11 zonas do desenho de 1990 (EleData-BR, traçado estimado)',
     fonte: 'Geografia do Voto (IpeaData com correções), conferido com o TSE por UF',
   },
   {
