@@ -610,7 +610,7 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
     return {
       ano: String(ano),
       turno: cargo.turnos.includes(2) && ano >= 1989 ? (turno === 2 ? 'Segundo turno' : 'Primeiro turno') : '',
-      pais: 'br', local: nomeRecorte, tipo: cargo.slug === 'presidente' ? 'Eleições presidenciais' : `Eleições para ${cargo.nome.toLowerCase()}`,
+      pais: 'br', cargo: cargoSlug, local: nomeRecorte, tipo: cargo.slug === 'presidente' ? 'Eleições presidenciais' : `Eleições para ${cargo.nome.toLowerCase()}`,
       arquivo: `sigoli-${ano}-${cargoSlug}${turno === 2 ? '-2turno' : ''}-${cid ?? abr}`,
       cands: ls.map((l) => {
         const v = l.vices?.find((x) => x.tipo === 'v');
