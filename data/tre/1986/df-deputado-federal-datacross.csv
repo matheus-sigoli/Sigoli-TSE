@@ -1,0 +1,16 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+deputado-federal;1;5300108;_27400;PFL;PFL;158182;
+deputado-federal;1;5300108;_16000;PSB;PSB;10911;
+deputado-federal;1;5300108;_26700;PT;PT;49609;
+deputado-federal;1;5300108;_13900;PTB;PTB;8769;
+deputado-federal;1;5300108;_28800;PND;PND;3605;
+deputado-federal;1;5300108;_29500;PCN;PCN;2952;
+deputado-federal;1;5300108;_30000;PDS / PPB / PN / PRP;PDS / PPB / PN / PRP;16107;
+deputado-federal;1;5300108;_30100;PDC / PL / PMB;PDC / PL / PMB;21263;
+deputado-federal;1;5300108;_30200;PMC / PSC / PMN;PMC / PSC / PMN;41342;
+deputado-federal;1;5300108;_30300;PMDB / PCB / PS / PCdoB;PMDB / PCB / PS / PCdoB;219126;
+deputado-federal;1;5300108;_30400;PDT / PJ;PDT / PJ;60711;
+deputado-federal;1;5300108;#brancos;;;56553;
+deputado-federal;1;5300108;#nulos;;;41234;
+deputado-federal;1;5300108;#comparecimento;;;690364;
+deputado-federal;1;5300108;#eleitorado;;;732780;
