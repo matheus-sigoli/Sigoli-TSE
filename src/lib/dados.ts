@@ -302,6 +302,10 @@ function buscarBairros(ano: number, uf: string): Promise<Bairros> {
   }
   return p;
 }
+/** Área urbana de cada município (ADR 0107): setores urbanos do Censo 2022 juntados por município, do DataCross */
+export const useUrbano = (uf: string | null) =>
+  useArquivo<GeoJSON.FeatureCollection>(uf ? () => buscar<Topology>(`/geo/urbano/${uf}.json`).then((t) => toGeoJSON(t, 'urbano')) : null, `urbano:${uf}`);
+
 export const useBairros = (ano: number, uf: string | null) =>
   useArquivo<Bairros>(uf ? () => buscarBairros(ano, uf) : null, `bairros:${ano}:${uf ?? '-'}`);
 

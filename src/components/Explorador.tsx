@@ -18,7 +18,7 @@ import {
   type ArquivoResultado, type CargoSlug, type Turno,
 } from '@/lib/dominio';
 import { pct, titulo, votos } from '@/lib/formato';
-import {
+import { useUrbano,
   ArquivoAusente, lerNivel, naRegiao, useMalhaEstados, NOME_TIPO_REGIAO, nomeRegioesPais, regioesDoPais, continentesDe, continenteDe, nomeLista, useBairros, useLocais, useMalha, useMalhaCidade, useMalhaRegiao, useMunicipios, useRegioes, useResultado,
   type Local, type Nivel, type NivelArquivo,
 } from '@/lib/dados';
@@ -86,6 +86,8 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
   const foco = lerFoco(params.get('foco'));
   // ?cor=eleitores: o mapa pintado pela quantidade de eleitores (mais escuro = mais eleitores), não pelo vencedor
   const mapaEleitores = params.get('cor') === 'eleitores';
+  // só a área urbana dos municípios (ADR 0107)
+  const soUrbano = params.get('urb') === '1';
   // bairros sem local de votação juntos do vizinho com resultado (?unir=1, ADR 0089)
   const unirBairros = params.get('unir') === '1';
   // candidatos impugnados com os votos contados nos válidos (?impugnados=1, ADR 0088)
@@ -349,7 +351,16 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
     const z = malhaZonas.dados, r = resultadoBruto.dados?.mun as Record<string, { t?: number[] }> | undefined;
     return z && r ? completarZonas(z, r) : z;
   }, [malhaZonas.dados, resultadoBruto.dados]);
+  const podeUrbano = !porEstado && !cid && nivel === 'municipios' && abr.length === 2 && abr !== 'br' && !regiaoNivel;
+  const urbano = useUrbano(soUrbano && podeUrbano ? abr : null);
+  // com «só a área urbana»: as áreas pintadas são as manchas urbanas (id = município); os municípios ficam de fundo
+  const malhaUrbana = useMemo(() => {
+    if (!urbano.dados || !malhaEstado) return null;
+    const ids = new Set(malhaEstado.municipios.features.map((f) => String(f.id)));
+    return { municipios: { type: 'FeatureCollection' as const, features: urbano.dados.features.filter((f) => ids.has(String(f.id))) }, linhas: { type: 'FeatureCollection' as const, features: [] }, bbox: malhaEstado.bbox };
+  }, [urbano.dados, malhaEstado]);
   const malha = porEstado ? { dados: malhaEstados.dados, carregando: malhaEstados.carregando }
+    : malhaUrbana && soUrbano && podeUrbano ? { dados: malhaUrbana, carregando: false }
     : malhaLocais
       ? { dados: malhaLocais.dados?.malha ?? null, carregando: malhaLocais.carregando || (regiaoNivel && !cidadesRegiao) }
       : !cid && nivel === 'zonas' && abr !== 'br' && abr !== 'exterior' ? { dados: malhaZonasCheia, carregando: malhaZonas.carregando }
@@ -978,6 +989,8 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
         contarImpugnados={contarImp}
         aoAlternarImpugnados={contarImp || temImpugnados(resultadoBruto.dados) ? () => atualizarBusca({ impugnados: contarImp ? null : '1' }) : undefined}
         aoAlternarUnir={nivel === 'bairros' && (cid || regiaoBairros) ? () => atualizarBusca({ unir: unirBairros ? null : '1' }) : undefined}
+        soUrbano={soUrbano}
+        aoAlternarUrbano={podeUrbano ? () => atualizarBusca({ urb: soUrbano ? null : '1' }) : undefined}
         aoAlternarEleitores={resultado.dados && !resultado.dados.resumo ? () => atualizarBusca({ cor: mapaEleitores ? null : 'eleitores', foco: null }) : undefined}
         aoAlternarSoma={abr !== 'br' ? () => setModoSoma((x) => !x) : undefined}
         aoFecharCidade={cidadeUnica ? undefined : () => atualizarBusca({ cid: null, nivel: null, mun: cid, bai: null, foco: null })}
@@ -990,7 +1003,7 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
             chave={chaveMapa}
             malha={malha.dados}
             // no nível Locais as áreas do Atlas cobrem a cidade inteira: sem o contorno do município por baixo
-            fundo={regiaoNivel ? malhaRegiao.dados?.fundo ?? null : cid && (!(nivel === 'locais' && !malhaCidade.dados?.pontos.features.length) || bairrosFiltro) ? malhaCidade.dados?.fundo ?? null : null}
+            fundo={malhaUrbana && soUrbano && podeUrbano ? malhaEstado?.municipios ?? null : regiaoNivel ? malhaRegiao.dados?.fundo ?? null : cid && (!(nivel === 'locais' && !malhaCidade.dados?.pontos.features.length) || bairrosFiltro) ? malhaCidade.dados?.fundo ?? null : null}
             pontos={malhaLocais ? malhaLocais.dados?.pontos ?? null : null}
             cores={coresMapa}
             selecionado={abr === 'exterior' && mun ? paisDe(mun) : mun}
@@ -1028,6 +1041,7 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
         ) : <p className="creditos-mapa">
           Malha: {porEstado && ano < 2002 ? 'limites estaduais da época (acervo Sigoli.TSE)' : ano < 1950 && ano !== 1945 ? `municipal de ${ano < 1872 ? 1872 : 1940} (acervo Sigoli.TSE, municípios da época)` : 'IBGE'}{porEstado && ano < 2002 ? '' : ano < 1950 && ano !== 1945 ? '' : cid && nivel === 'bairros' ? (comDistritos ? ' (distritos e subdistritos: Censo 2022)' : ' (bairros: Censo 2022)') : ano <= 1986 && ano >= 1945 ? ' (histórica, municípios da época)' : ano >= 1988 && ano <= 1990 ? ' 1991 (histórica, municípios da época)' : ' 2025'} · Resultados: {(resultado.dados && !resultado.dados.resumo && resultado.dados.fonte) || fonteDoAno(ano) || 'TSE'}
           {porEstado ? ' · Mapa por estado (resultado de cada estado inteiro)' : ''}
+          {malhaUrbana && soUrbano && podeUrbano ? ' · Área urbana: setores urbanos do Censo 2022 (IBGE), via DataCross' : ''}
           {nivel === 'zonas' ? (ano === 1990 || ano === 1989 || ano === 1986 ? ` · Zonas: ${zonasDeOutroAno(ano)}` : ` · Áreas das zonas aproximadas pelos locais de votação${zonasDeOutroAno(ano) ? ` (${zonasDeOutroAno(ano)})` : ''}`) : ''}
           {cid && nivel === 'bairros' && !comDistritos ? ' · Círculos: bairros do cadastro do TSE, sem área no IBGE' : ''}
           {(cid || regiaoLocais) && nivel === 'locais'
