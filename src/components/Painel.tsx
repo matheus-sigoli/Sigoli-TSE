@@ -197,7 +197,7 @@ function Painel(p: Props) {
           <p className="subtitulo">
             Total do {cargo.federal ? 'Brasil' : 'estado'}: resultado final oficial{arquivo.oficial.fonte ? ` (${arquivo.oficial.fonte.split(',')[0]})` : ''}.{' '}
             {arquivo.oficial.municipios ? <>O mapa tem {arquivo.oficial.municipios} {/zona eleitoral/.test(arquivo.fonte ?? '') ? 'municípios com resultado (por zona eleitoral)' : 'municípios com resultado por município'}.</>
-              : 'Ainda não há o resultado por município: o mapa pinta o estado inteiro com o vencedor.'}
+              : 'Ainda não há o resultado por município: o mapa deixa o estado em cinza (no mapa do Brasil por estado, ele aparece com a cor do vencedor).'}
           </p>
         ) : null}
         {p.nota ? <p className="subtitulo nota-municipio">{p.nota}</p> : null}

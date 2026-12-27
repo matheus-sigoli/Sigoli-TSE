@@ -24,14 +24,18 @@ for (const turno of opt('turno') ? [Number(opt('turno'))] : [1, 2]) {
   const topo = JSON.parse(readFileSync(malhas.includes('br.json') ? `public/geo/${ano}/br.json` : 'public/geo/br.json', 'utf8'));
   const lista = topo.objects.municipios.geometries.map((g) => ({ ibge: String(g.id), uf: g.properties?.uf ?? '' }));
   const daEpoca = (m) => (m.ibge === '3304557' && ano < 1960 ? 'df' : m.uf === 'ms' && ano < 1979 ? 'mt' : m.uf === 'to' && ano < 1988 ? 'go' : m.uf);
+  // e a lista desses estados (`soTotal`): no mapa por município eles ficam em cinza, sem a cor do vencedor
+  const soTotal = [];
   if (!cargo.startsWith('deputado')) for (const a of arqs) {
     const c = a.total?.c ?? [];
     if (Object.keys(a.mun ?? {}).length || !c.some((x) => x > 0)) continue;
+    soTotal.push(a.abr);
     const w = c.indexOf(Math.max(...c)), soma = c.reduce((x, y) => x + y, 0);
     let p = r.partidos.indexOf(a.cands[w].partido);
     if (p < 0) { r.partidos.push(a.cands[w].partido); p = r.partidos.length - 1; }
     for (const m of lista) if (daEpoca(m) === a.abr) r.mun[m.ibge] = [p, Math.round((1000 * c[w]) / soma), a.cands[w].nome];
   }
+  if (soTotal.length) r.soTotal = soTotal.sort();
   writeFileSync(`${dir}/br.json`, JSON.stringify(r));
   console.log(`${dir}/br.json: ${ufs.length} UFs, ${Object.keys(r.mun).length} municípios`);
 }

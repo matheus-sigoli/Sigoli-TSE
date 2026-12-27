@@ -23,7 +23,7 @@ import { useUrbano,
   type Local, type Nivel, type NivelArquivo,
 } from '@/lib/dados';
 import { agruparLocais, calcularVisao, CODIGO_UF, ufDoIbge, type Foco } from '@/lib/resultados';
-import { definirAnoCores, definirCoresEscolhidas, SEM_ELEICAO, TRACO_FINO } from '@/lib/cores';
+import { definirAnoCores, definirCoresEscolhidas, SEM_ELEICAO, SO_TOTAL, TRACO_FINO } from '@/lib/cores';
 import { capitalDoEstado, capitalDoPais } from '@/lib/capitais';
 import { montarCsv } from '@/lib/exportar';
 import { caixaGeo } from '@/lib/projecao';
@@ -582,10 +582,18 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
   const coresMapa = useMemo(() => {
     let c = eleitoresMapa?.cores ?? visao?.cores ?? null;
     const corEstado = visao?.corEstado;
-    if (c && corEstado && !c.size) c = new Map<string, string>((malha.dados?.municipios.features ?? []).map((f) => [String(f.id), corEstado]));
-    if (!c || (!juntoDe.size && !semEleicao)) return c;
+    // estado só com o total: no mapa por município, cinza (a cor do vencedor fica no mapa por estado)
+    if (c && corEstado && !c.size) c = new Map<string, string>((malha.dados?.municipios.features ?? []).map((f) => [String(f.id), SO_TOTAL]));
+    const soTotal = !porEstado && resultado.dados?.resumo ? resultado.dados.soTotal : undefined;
+    if (!c || (!juntoDe.size && !semEleicao && !soTotal?.length)) return c;
     const n = new Map(c);
     for (const [i, z] of juntoDe) { const cor = c.get(z); if (cor) n.set(i, cor); }
+    if (soTotal?.length) {
+      const so = new Set(soTotal);
+      const daEpoca = (id: string, uf: string) =>
+        id === '3304557' && ano < 1960 ? 'df' : uf === 'ms' && ano < 1979 ? 'mt' : uf === 'to' && ano < 1988 ? 'go' : uf;
+      for (const f of malha.dados?.municipios.features ?? []) if (so.has(daEpoca(String(f.id), String(f.properties?.uf ?? '')))) n.set(String(f.id), SO_TOTAL);
+    }
     if (semEleicao) {
       // UF da época: o MS era do MT (até 1979), o TO de Goiás (até 1988) e a cidade do Rio, o Distrito Federal (até 1960)
       const daEpoca = (id: string, uf: string) =>
@@ -598,7 +606,7 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
       }
     }
     return n;
-  }, [visao, eleitoresMapa, juntoDe, semEleicao, malha.dados, porEstado, ano]);
+  }, [visao, eleitoresMapa, juntoDe, semEleicao, malha.dados, porEstado, ano, resultado.dados]);
   // ---- contador de vitórias (ADR 0024): em quantas unidades do mapa cada concorrente venceu, contando como o mapa pinta
   // (quem votou junto conta com o resultado da sede). A capital (do estado; no Brasil, a do país) vem à parte. Unidade sem
   // resultado deixa o mapa parcial: o painel avisa que a contagem pode mudar.

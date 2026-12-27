@@ -15,6 +15,8 @@ export const BORDA_MUNICIPIO = paleta.mapa.borda_municipio; // #FFFFFF
 /** contorno das divisões menores (locais, seções, distritos, freguesias, radios), em px na tela (regra do Matheus) */
 export const TRACO_FINO = 0.05;
 export const SEM_DADOS = '#BDBDBD'; // sem informação
+/** estado só com o total do estado (sem o resultado por município): cinza no mapa por município */
+export const SO_TOTAL = '#BDBDBD';
 export const SEM_ELEICAO = '#000000'; // estado sem eleição naquele ano (mapa do Brasil, Governador)
 export const NEUTRO: Faixas = paleta.neutro;
 
