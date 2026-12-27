@@ -142,7 +142,8 @@
 "sp"
 ],
 "1902/presidente": [
-"pe"
+"pe",
+"se"
 ],
 "1902/senador": [
 "rj"
@@ -153,7 +154,8 @@
 "se"
 ],
 "1902/vice-presidente": [
-"pe"
+"pe",
+"se"
 ],
 "1903/governador": [
 "pe",
@@ -196,6 +198,9 @@
 "rn",
 "sc"
 ],
+"1906/presidente": [
+"pr"
+],
 "1906/senador": [
 "al"
 ],
@@ -204,6 +209,9 @@
 "mg",
 "rj",
 "sc"
+],
+"1906/vice-presidente": [
+"pr"
 ],
 "1907/governador": [
 "pe",
@@ -242,6 +250,12 @@
 "1910/governador": [
 "mg",
 "rj",
+"sc"
+],
+"1910/presidente": [
+"mt",
+"pr",
+"rs",
 "sc"
 ],
 "1910/vice-governador": [
@@ -386,11 +400,20 @@
 "sc",
 "se"
 ],
+"1918/presidente": [
+"pr"
+],
+"1918/senador": [
+"pr"
+],
 "1918/vice-governador": [
 "al",
 "mg",
 "rj",
 "sc"
+],
+"1918/vice-presidente": [
+"pr"
 ],
 "1919/governador": [
 "pe",
@@ -429,8 +452,25 @@
 "rs",
 "se"
 ],
+"1922/presidente": [
+"am",
+"ba",
+"ce",
+"mg",
+"pr",
+"rj",
+"sp"
+],
 "1922/vice-governador": [
 "mg"
+],
+"1922/vice-presidente": [
+"am",
+"ba",
+"ce",
+"mg",
+"rj",
+"sp"
 ],
 "1923/governador": [
 "ba",
@@ -484,9 +524,17 @@
 "sc",
 "se"
 ],
+"1926/presidente": [
+"pe",
+"pr"
+],
 "1926/vice-governador": [
 "mg",
 "sc"
+],
+"1926/vice-presidente": [
+"pe",
+"pr"
 ],
 "1927/governador": [
 "ba",
@@ -531,7 +579,13 @@
 "sc",
 "se"
 ],
+"1930/senador": [
+"mg"
+],
 "1930/vice-governador": [
+"mg"
+],
+"1930/vice-presidente": [
 "mg"
 ]
 }

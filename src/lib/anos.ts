@@ -303,7 +303,7 @@ export const ELEICOES: Eleicao[] = [
   },
   {
     ano: 1930, titulo: 'Eleição Presidencial de 1930', datas: '1º de março',
-    cargos: 'Presidente e Vice-Presidente (por estado); Governador (Presidente do estado) (BA, MG, PE, SC e SE), Vice (MG); só o total do estado onde não diz «por município»', disponivel: true, rota: '/1930/br/presidente?det=uf',
+    cargos: 'Presidente e Vice-Presidente (por estado); Governador (Presidente do estado) (BA, MG, PE, SC e SE), Vice (MG); só o total do estado onde não diz «por município»; DataCross: Vice-Presidente e Senador (MG) por município', disponivel: true, rota: '/1930/br/presidente?det=uf',
     soCargos: ['presidente', 'vice-presidente', 'governador', 'vice-governador'], semLocais: true, semZonas: true,
     fonte: 'Planilha "Eleições Presidenciais por Estado (1881-1930)" do acervo Sigoli.TSE, compilada por Ryden_BR (votos por estado); Planilhas de Ryden_BR: "Eleições estaduais conhecidas Republica Velha" (Governador, Vice e Senador: o resultado oficial dos legislativos ou o último conhecido, por estado) e as apurações por município ligadas a ela',
   },
@@ -315,19 +315,19 @@ export const ELEICOES: Eleicao[] = [
   },
   {
     ano: 1928, titulo: 'Eleições estaduais de 1928', datas: '',
-    cargos: 'Governador (Presidente do estado) (AL, CE, ES, PA, PB e PI; por município: ES e PI), Vice (AL, ES e PB; por município: ES); só o total do estado onde não diz «por município»', disponivel: true, rota: '/1928/es/governador',
+    cargos: 'Governador (Presidente do estado) (AL, CE, ES, PA, PB e PI; por município: ES e PI), Vice (AL, ES e PB; por município: ES); só o total do estado onde não diz «por município»; DataCross: Governador e Vice (AL) por município', disponivel: true, rota: '/1928/es/governador',
     soCargos: ['governador', 'vice-governador'], semLocais: true, semZonas: true,
     fonte: 'Planilhas de Ryden_BR: "Eleições estaduais conhecidas Republica Velha" (Governador, Vice e Senador: o resultado oficial dos legislativos ou o último conhecido, por estado) e as apurações por município ligadas a ela',
   },
   {
     ano: 1927, titulo: 'Eleições estaduais de 1927', datas: '',
-    cargos: 'Governador (Presidente do estado) (BA, PR, RJ, RN, RS, SE e SP), Vice (PR, RJ, RN, RS e SP); só o total do estado onde não diz «por município»', disponivel: true, rota: '/1927/br/governador?det=uf',
+    cargos: 'Governador (Presidente do estado) (BA, PR, RJ, RN, RS, SE e SP), Vice (PR, RJ, RN, RS e SP); só o total do estado onde não diz «por município»; DataCross: Governador (RN) por município', disponivel: true, rota: '/1927/br/governador?det=uf',
     soCargos: ['governador', 'vice-governador'], semLocais: true, semZonas: true,
     fonte: 'Planilhas de Ryden_BR: "Eleições estaduais conhecidas Republica Velha" (Governador, Vice e Senador: o resultado oficial dos legislativos ou o último conhecido, por estado) e as apurações por município ligadas a ela',
   },
   {
     ano: 1926, titulo: 'Eleição Presidencial de 1926', datas: '1º de março',
-    cargos: 'Presidente e Vice-Presidente (por estado); Governador (Presidente do estado) (MG, PE, SC e SE), Vice (MG e SC); só o total do estado onde não diz «por município»', disponivel: true, rota: '/1926/br/presidente?det=uf',
+    cargos: 'Presidente e Vice-Presidente (por estado); Governador (Presidente do estado) (MG, PE, SC e SE), Vice (MG e SC); só o total do estado onde não diz «por município»; DataCross: Presidente e Vice (PE, PR) por município', disponivel: true, rota: '/1926/br/presidente?det=uf',
     soCargos: ['presidente', 'vice-presidente', 'governador', 'vice-governador'], semLocais: true, semZonas: true,
     fonte: 'Planilha "Eleições Presidenciais por Estado (1881-1930)" do acervo Sigoli.TSE, compilada por Ryden_BR (votos por estado); Planilhas de Ryden_BR: "Eleições estaduais conhecidas Republica Velha" (Governador, Vice e Senador: o resultado oficial dos legislativos ou o último conhecido, por estado) e as apurações por município ligadas a ela',
   },
@@ -351,7 +351,7 @@ export const ELEICOES: Eleicao[] = [
   },
   {
     ano: 1922, titulo: 'Eleição Presidencial de 1922', datas: '1º de março',
-    cargos: 'Presidente e Vice-Presidente (por estado); Governador (Presidente do estado) (MG, PE, RS e SE; por município: MG e RS), Vice (MG; por município: MG); só o total do estado onde não diz «por município»', disponivel: true, rota: '/1922/br/presidente?det=uf',
+    cargos: 'Presidente e Vice-Presidente (por estado); Governador (Presidente do estado) (MG, PE, RS e SE; por município: MG e RS), Vice (MG; por município: MG); só o total do estado onde não diz «por município»; DataCross: Presidente (AM, BA, CE, MG, PR, RJ, SP) e Vice (AM, BA, CE, MG, RJ, SP) por município', disponivel: true, rota: '/1922/br/presidente?det=uf',
     soCargos: ['presidente', 'vice-presidente', 'governador', 'vice-governador'], semLocais: true, semZonas: true,
     fonte: 'Planilha "Eleições Presidenciais por Estado (1881-1930)" do acervo Sigoli.TSE, compilada por Ryden_BR (votos por estado); Planilhas de Ryden_BR: "Eleições estaduais conhecidas Republica Velha" (Governador, Vice e Senador: o resultado oficial dos legislativos ou o último conhecido, por estado) e as apurações por município ligadas a ela',
   },
@@ -375,7 +375,7 @@ export const ELEICOES: Eleicao[] = [
   },
   {
     ano: 1918, titulo: 'Eleição Presidencial de 1918', datas: '1º de março',
-    cargos: 'Presidente e Vice-Presidente (por estado); Governador (Presidente do estado) (AL, MG, RJ, SC e SE; por município: AL), Vice (AL, MG, RJ e SC; por município: AL); só o total do estado onde não diz «por município»', disponivel: true, rota: '/1918/br/presidente?det=uf',
+    cargos: 'Presidente e Vice-Presidente (por estado); Governador (Presidente do estado) (AL, MG, RJ, SC e SE; por município: AL), Vice (AL, MG, RJ e SC; por município: AL); só o total do estado onde não diz «por município»; DataCross: Presidente, Vice e Senador (PR) por município', disponivel: true, rota: '/1918/br/presidente?det=uf',
     soCargos: ['presidente', 'vice-presidente', 'governador', 'vice-governador'], semLocais: true, semZonas: true,
     fonte: 'Planilha "Eleições Presidenciais por Estado (1881-1930)" do acervo Sigoli.TSE, compilada por Ryden_BR (votos por estado); Planilhas de Ryden_BR: "Eleições estaduais conhecidas Republica Velha" (Governador, Vice e Senador: o resultado oficial dos legislativos ou o último conhecido, por estado) e as apurações por município ligadas a ela',
   },
@@ -393,7 +393,7 @@ export const ELEICOES: Eleicao[] = [
   },
   {
     ano: 1915, titulo: 'Eleições estaduais de 1915', datas: '',
-    cargos: 'Governador (Presidente do estado) (AL, MT, PE e PR), Vice (AL e MT), Senador (AL, AM, BA, CE, Distrito Federal, ES, GO, MA, MG, MT, PA, PB, PE, PI, PR, RJ, RN, RS, SC, SE e SP; por município: CE e PE); só o total do estado onde não diz «por município»', disponivel: true, rota: '/1915/br/governador?det=uf',
+    cargos: 'Governador (Presidente do estado) (AL, MT, PE e PR), Vice (AL e MT), Senador (AL, AM, BA, CE, Distrito Federal, ES, GO, MA, MG, MT, PA, PB, PE, PI, PR, RJ, RN, RS, SC, SE e SP; por município: CE e PE); só o total do estado onde não diz «por município»; DataCross: Governador e Vice (AL) por município', disponivel: true, rota: '/1915/br/governador?det=uf',
     soCargos: ['governador', 'vice-governador', 'senador'], semLocais: true, semZonas: true,
     fonte: 'Planilhas de Ryden_BR: "Eleições estaduais conhecidas Republica Velha" (Governador, Vice e Senador: o resultado oficial dos legislativos ou o último conhecido, por estado) e as apurações por município ligadas a ela',
   },
@@ -423,7 +423,7 @@ export const ELEICOES: Eleicao[] = [
   },
   {
     ano: 1910, titulo: 'Eleição Presidencial de 1910', datas: '1º de março',
-    cargos: 'Presidente e Vice-Presidente (por estado); Governador (Presidente do estado) (MG, RJ e SC; por município: MG e RJ), Vice (MG, RJ e SC; por município: MG e RJ); só o total do estado onde não diz «por município»', disponivel: true, rota: '/1910/br/presidente?det=uf',
+    cargos: 'Presidente e Vice-Presidente (por estado); Governador (Presidente do estado) (MG, RJ e SC; por município: MG e RJ), Vice (MG, RJ e SC; por município: MG e RJ); só o total do estado onde não diz «por município»; DataCross: Presidente (MT, PR, RS, SC) por município', disponivel: true, rota: '/1910/br/presidente?det=uf',
     soCargos: ['presidente', 'vice-presidente', 'governador', 'vice-governador'], semLocais: true, semZonas: true,
     fonte: 'Planilha "Eleições Presidenciais por Estado (1881-1930)" do acervo Sigoli.TSE, compilada por Ryden_BR (votos por estado); Planilhas de Ryden_BR: "Eleições estaduais conhecidas Republica Velha" (Governador, Vice e Senador: o resultado oficial dos legislativos ou o último conhecido, por estado) e as apurações por município ligadas a ela',
   },
@@ -447,7 +447,7 @@ export const ELEICOES: Eleicao[] = [
   },
   {
     ano: 1906, titulo: 'Eleição Presidencial de 1906', datas: '1º de março',
-    cargos: 'Presidente e Vice-Presidente (por estado); Governador (Presidente do estado) (AL, MG, RJ, RN e SC), Vice (AL, MG, RJ e SC), Senador (AL; por município: AL); só o total do estado onde não diz «por município»', disponivel: true, rota: '/1906/br/presidente?det=uf',
+    cargos: 'Presidente e Vice-Presidente (por estado); Governador (Presidente do estado) (AL, MG, RJ, RN e SC), Vice (AL, MG, RJ e SC), Senador (AL; por município: AL); só o total do estado onde não diz «por município»; DataCross: Presidente e Vice (PR) por município', disponivel: true, rota: '/1906/br/presidente?det=uf',
     soCargos: ['presidente', 'vice-presidente', 'governador', 'vice-governador', 'senador'], semLocais: true, semZonas: true,
     fonte: 'Planilha "Eleições Presidenciais por Estado (1881-1930)" do acervo Sigoli.TSE, compilada por Ryden_BR (votos por estado); Planilhas de Ryden_BR: "Eleições estaduais conhecidas Republica Velha" (Governador, Vice e Senador: o resultado oficial dos legislativos ou o último conhecido, por estado) e as apurações por município ligadas a ela',
   },
@@ -471,7 +471,7 @@ export const ELEICOES: Eleicao[] = [
   },
   {
     ano: 1902, titulo: 'Eleição Presidencial de 1902', datas: '1º de março',
-    cargos: 'Presidente e Vice-Presidente (por estado; por município: PE); Governador (Presidente do estado) (MG, RS, SC, SE e SP; por município: MG e SP), Vice (MG, SC e SE; por município: MG), Senador (RJ); só o total do estado onde não diz «por município»', disponivel: true, rota: '/1902/br/presidente?det=uf',
+    cargos: 'Presidente e Vice-Presidente (por estado; por município: PE); Governador (Presidente do estado) (MG, RS, SC, SE e SP; por município: MG e SP), Vice (MG, SC e SE; por município: MG), Senador (RJ); só o total do estado onde não diz «por município»; DataCross: Presidente e Vice (SE) por município', disponivel: true, rota: '/1902/br/presidente?det=uf',
     soCargos: ['presidente', 'vice-presidente', 'governador', 'vice-governador', 'senador'], semLocais: true, semZonas: true,
     fonte: 'Planilha "Eleições Presidenciais por Estado (1881-1930)" do acervo Sigoli.TSE, compilada por Ryden_BR (votos por estado); Planilhas de Ryden_BR: "Eleições estaduais conhecidas Republica Velha" (Governador, Vice e Senador: o resultado oficial dos legislativos ou o último conhecido, por estado) e as apurações por município ligadas a ela',
   },
