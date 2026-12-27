@@ -7,6 +7,11 @@ const zonasDataCross = (ano: number): RegraZonas[] => {
   const r = (ZONAS_DC as unknown as Record<string, unknown>)[String(ano)];
   return Array.isArray(r) ? (r as RegraZonas[]) : [];
 };
+/** Prefeitos antigos por município do DataCross (ADR 0112): o ano tem o arquivo do estado (ou o resumo do Brasil) */
+export const prefeitosDataCross = (ano: number, abr: string) => {
+  const r = (ZONAS_DC as unknown as { prefeitos?: Record<string, Record<string, string[]>> }).prefeitos?.[String(ano)];
+  return !!r && (abr === 'br' || Object.values(r).some((ufs) => ufs.includes(abr)));
+};
 /** cidades com a visão da cidade do DataCross num ano municipal sem zonas no TSE (1996, ADR 0111): `null` = sem lista */
 export const cidadesDataCross = (ano: number, cargo: string, turno: number): string[] | null => {
   const r = (ZONAS_DC as unknown as { cidades?: Record<string, Record<string, string[]>> }).cidades?.[String(ano)];
@@ -150,7 +155,7 @@ export const ELEICOES: Eleicao[] = [
   },
   {
     ano: 1992, titulo: 'Eleição Municipal de 1992 em São Paulo e no Rio de Janeiro', datas: '3 de outubro e 15 de novembro',
-    cargos: 'Prefeito de São Paulo e do Rio de Janeiro, 1º e 2º turno, por zona eleitoral (zonas da época)', disponivel: true,
+    cargos: 'Prefeito de São Paulo e do Rio de Janeiro, 1º e 2º turno, por zona eleitoral (zonas da época); DataCross: Prefeito por município (PB e SC)', disponivel: true,
     rota: '/1992/sp/prefeito', soCargos: ['prefeito'], semLocais: true, cidadeMunicipal: [{ ...SAO_PAULO, niveis: ['zonas'] }, { ...RIO, niveis: ['zonas'] }],
     fonte: `${FONTE_SP}; dados por zona: Informações Eleitorais, SEADE/SP; Rio de Janeiro: ${FONTE_RJ}`,
   },
@@ -172,13 +177,13 @@ export const ELEICOES: Eleicao[] = [
   },
   {
     ano: 1989, titulo: 'Eleição Presidencial 1989', datas: '15 de novembro e 17 de dezembro',
-    cargos: 'Presidente (Distrito Federal também por zona eleitoral, nos dois turnos)', disponivel: true, rota: '/1989/br/presidente?t=2', semLocais: true, soCargos: ['presidente'],
+    cargos: 'Presidente (Distrito Federal também por zona eleitoral, nos dois turnos); DataCross: Prefeito por município (SC (os municípios criados em 1988 e 1989))', disponivel: true, rota: '/1989/br/presidente?t=2', semLocais: true, soCargos: ['presidente', 'prefeito'],
     zonasSo: { cargos: ['presidente'], ufs: ['df'] }, zonasDe: 'as 11 zonas do desenho de 1990 (EleData-BR, traçado estimado)',
     fonte: 'Geografia do Voto (IpeaData com correções), conferido com o TSE por UF',
   },
   {
     ano: 1988, titulo: 'Eleições de 1988', datas: '15 de novembro',
-    cargos: 'Governador do Tocantins (primeira eleição do estado, criado pela Constituição de 1988) e Prefeito de São Paulo e do Rio de Janeiro (por zona eleitoral, zonas da época; no Rio, por zona só o resultado parcial dos cinco primeiros)', disponivel: true, rota: '/1988/to/governador',
+    cargos: 'Governador do Tocantins (primeira eleição do estado, criado pela Constituição de 1988) e Prefeito de São Paulo e do Rio de Janeiro (por zona eleitoral, zonas da época; no Rio, por zona só o resultado parcial dos cinco primeiros); DataCross: Prefeito por município (CE, PB, SC)', disponivel: true, rota: '/1988/to/governador',
     semLocais: true, semZonas: true, soCargos: ['governador', 'prefeito'], cidadeMunicipal: [{ ...SAO_PAULO, niveis: ['zonas'] }, { ...RIO, niveis: ['zonas'] }],
     fonte: `Acervo Sigoli.TSE (votos válidos por município); Prefeito: ${FONTE_SP} e ${FONTE_RJ}`,
   },
@@ -191,13 +196,13 @@ export const ELEICOES: Eleicao[] = [
   },
   {
     ano: 1985, titulo: 'Eleição Municipal de 1985 em São Paulo e no Rio de Janeiro', datas: '15 de novembro',
-    cargos: 'Prefeito de São Paulo, por zona eleitoral (zonas da época) e por distrito/subdistrito de 1985 (casados com os distritos atuais do IBGE); Prefeito do Rio de Janeiro, por zona eleitoral (zonas da época)', disponivel: true,
+    cargos: 'Prefeito de São Paulo, por zona eleitoral (zonas da época) e por distrito/subdistrito de 1985 (casados com os distritos atuais do IBGE); Prefeito do Rio de Janeiro, por zona eleitoral (zonas da época); DataCross: Prefeito por município (SC (os municípios novos))', disponivel: true,
     rota: '/1985/sp/prefeito', soCargos: ['prefeito'], semLocais: true, cidadeMunicipal: [{ ...SAO_PAULO, niveis: ['zonas', 'bairros'] }, { ...RIO, niveis: ['zonas'] }],
     fonte: `${FONTE_SP}; dados por zona e distrito: Informações Eleitorais, SEADE/SP; Rio de Janeiro: ${FONTE_RJ}`,
   },
   {
     ano: 1982, titulo: 'Eleições 1982', datas: '15 de novembro',
-    cargos: 'Governador e Senador (PB); DataCross: Senador (CE, ES, MA, MS, PE, PR, RS, SP) por município; DataCross: Deputado Federal (CE, MS, PB, PE, PR, RS) e Deputado Estadual (CE, MS, PB, PE, PR) por município, votos por partido', disponivel: true, rota: '/1982/br/governador', semLocais: true, semZonas: true, soCargos: ['governador', 'senador', 'deputado-federal', 'deputado-estadual'],
+    cargos: 'Governador e Senador (PB); DataCross: Senador (CE, ES, MA, MS, PE, PR, RS, SP) por município; DataCross: Deputado Federal (CE, MS, PB, PE, PR, RS) e Deputado Estadual (CE, MS, PB, PE, PR) por município, votos por partido; DataCross: Prefeito por município (MS, PB, SC, SP)', disponivel: true, rota: '/1982/br/governador', semLocais: true, semZonas: true, soCargos: ['governador', 'senador', 'deputado-federal', 'deputado-estadual', 'prefeito'],
     fonte: 'Acervo Sigoli.TSE e TRE-PB (por município) e TSE, Dados Estatísticos de 1982 (total de cada estado)',
   },
   {
@@ -205,6 +210,13 @@ export const ELEICOES: Eleicao[] = [
     cargos: 'Senador (CE, MT, PB, PE, RS e SP; PE por partido) e Deputados (CE e RS); DataCross: Senador (ES, MA, PR) por município; DataCross: Deputado Federal (ES, MA, PB, PR) e Deputado Estadual (ES, MA, PB, PR) por município, votos por partido', disponivel: true, rota: '/1978/sp/senador', semLocais: true, semZonas: true,
     soCargos: ['senador', 'deputado-federal', 'deputado-estadual'],
     fonte: 'Acervo Sigoli.TSE, TRE-CE, TRE-PB, TRE-PE e TRE-RS (por município)',
+  },
+  {
+    ano: 1976, titulo: 'Eleições Municipais de 1976', datas: '15 de novembro',
+    cargos: 'Prefeito por município: Ceará (TRE-CE), Paraíba (TRE-PB) e São Paulo (Fundação Seade), do DataCross',
+    disponivel: true, rota: '/1976/sp/prefeito', semLocais: true, semZonas: true,
+    soCargos: ['prefeito'],
+    fonte: 'DataCross (datacross-br.pages.dev, de @datacross_br e @mroctoz): Fundação Seade, TRE-PB e TRE-CE',
   },
   {
     ano: 1974, titulo: 'Eleições 1974', datas: '15 de novembro',
@@ -219,9 +231,23 @@ export const ELEICOES: Eleicao[] = [
     fonte: 'TRE-RS e TRE-PR (por município)',
   },
   {
+    ano: 1969, titulo: 'Eleições Municipais de 1969 na Paraíba', datas: '',
+    cargos: 'Prefeito por município, só na Paraíba (TRE-PB, do DataCross; em 1968 e 1969 cada município votou num dos dois anos)',
+    disponivel: true, rota: '/1969/pb/prefeito', semLocais: true, semZonas: true,
+    soCargos: ['prefeito'],
+    fonte: 'DataCross (datacross-br.pages.dev, de @datacross_br e @mroctoz): TRE-PB',
+  },
+  {
+    ano: 1968, titulo: 'Eleições Municipais de 1968 na Paraíba', datas: '',
+    cargos: 'Prefeito por município, só na Paraíba (TRE-PB, do DataCross; em 1968 e 1969 cada município votou num dos dois anos)',
+    disponivel: true, rota: '/1968/pb/prefeito', semLocais: true, semZonas: true,
+    soCargos: ['prefeito'],
+    fonte: 'DataCross (datacross-br.pages.dev, de @datacross_br e @mroctoz): TRE-PB',
+  },
+  {
     ano: 1966, titulo: 'Eleições 1966', datas: '15 de novembro',
-    cargos: 'Senador (CE, PR e RS), Deputado Federal (CE e RS) e Deputado Estadual (CE); Paraíba: Senador (TRE-PB, por município); DataCross: Senador (ES, PE) por município; DataCross: Deputado Federal (ES, PB, PE, PR) e Deputado Estadual (ES, PB, PE, PR) por município, votos por partido', disponivel: true, rota: '/1966/ce/senador', semLocais: true, semZonas: true,
-    soCargos: ['senador', 'deputado-federal', 'deputado-estadual'],
+    cargos: 'Senador (CE, PR e RS), Deputado Federal (CE e RS) e Deputado Estadual (CE); Paraíba: Senador (TRE-PB, por município); DataCross: Senador (ES, PE) por município; DataCross: Deputado Federal (ES, PB, PE, PR) e Deputado Estadual (ES, PB, PE, PR) por município, votos por partido; DataCross: Prefeito por município (CE)', disponivel: true, rota: '/1966/ce/senador', semLocais: true, semZonas: true,
+    soCargos: ['senador', 'deputado-federal', 'deputado-estadual', 'prefeito'],
     fonte: 'TRE-RS, TRE-CE e TRE-PR (por município)',
   },
   {
@@ -231,16 +257,23 @@ export const ELEICOES: Eleicao[] = [
     fonte: `TRE-MG, TRE-SC e planilhas do acervo (por município); Guanabara: ${FONTE_RJ}`,
   },
   {
+    ano: 1964, titulo: 'Eleições Municipais de 1964 na Paraíba', datas: '',
+    cargos: 'Prefeito por município, só na Paraíba (TRE-PB, do DataCross)',
+    disponivel: true, rota: '/1964/pb/prefeito', semLocais: true, semZonas: true,
+    soCargos: ['prefeito'],
+    fonte: 'DataCross (datacross-br.pages.dev, de @datacross_br e @mroctoz): TRE-PB',
+  },
+  {
     ano: 1963, titulo: 'Referendo de 1963', datas: '6 de janeiro',
-    cargos: 'Referendo do parlamentarismo («Aprova o ato adicional que instituiu o parlamentarismo?»): o Não venceu e o presidencialismo voltou; por município em 22 estados e territórios (Pernambuco sem cerca de 10% dos votos, Piauí sem 2%), São Paulo e Maranhão só com o total do estado',
+    cargos: 'Referendo do parlamentarismo («Aprova o ato adicional que instituiu o parlamentarismo?»): o Não venceu e o presidencialismo voltou; por município em 22 estados e territórios (Pernambuco sem cerca de 10% dos votos, Piauí sem 2%), São Paulo e Maranhão só com o total do estado; DataCross: Prefeito por município (PB)',
     disponivel: true, rota: '/1963/br/sistema', semLocais: true, semZonas: true,
-    soCargos: ['sistema'],
+    soCargos: ['sistema', 'prefeito'],
     fonte: 'DataCross (datacross-br.pages.dev, de @datacross_br e @mroctoz): TSE, Seção de Arquivo: Referendo de 1963; por município, boletins do TSE e dos TREs, em planilha de pesquisador',
   },
   {
     ano: 1962, titulo: 'Eleições 1962', datas: '7 de outubro',
-    cargos: 'Governador e Senador (ES, PE e RS; PE por zona eleitoral) Vice-Governador (CE, só o total do estado; Guanabara por zona eleitoral) e Deputados (RS); Paraíba: Senador (TRE-PB, por município); Sergipe: Governador (por município); Governador só com o total do estado, da Wikipedia: AC, AM, BA, CE, PI, RJ e SP; Senador e Vice-Governador dos demais estados: só o total do estado (FGV CPDOC); DataCross: Vice-governador (PE) por município; DataCross: Deputado Federal (ES, PB, PR) e Deputado Estadual (ES, PB, PR) por município, votos por partido; DataCross: Senador (PR, SC) por município', disponivel: true, rota: '/1962/pe/governador', semLocais: true, semZonas: true,
-    soCargos: ['governador', 'vice-governador', 'senador', 'deputado-federal', 'deputado-estadual'],
+    cargos: 'Governador e Senador (ES, PE e RS; PE por zona eleitoral) Vice-Governador (CE, só o total do estado; Guanabara por zona eleitoral) e Deputados (RS); Paraíba: Senador (TRE-PB, por município); Sergipe: Governador (por município); Governador só com o total do estado, da Wikipedia: AC, AM, BA, CE, PI, RJ e SP; Senador e Vice-Governador dos demais estados: só o total do estado (FGV CPDOC); DataCross: Vice-governador (PE) por município; DataCross: Deputado Federal (ES, PB, PR) e Deputado Estadual (ES, PB, PR) por município, votos por partido; DataCross: Senador (PR, SC) por município; DataCross: Prefeito por município (CE)', disponivel: true, rota: '/1962/pe/governador', semLocais: true, semZonas: true,
+    soCargos: ['governador', 'vice-governador', 'senador', 'deputado-federal', 'deputado-estadual', 'prefeito'],
     cidadeMunicipal: [{ ...GUANABARA, niveis: ['zonas'], cargos: ['vice-governador'] }],
     fonte: 'TRE-RS e TRE-ES (por município) e TRE-PE, Relatório Final das Eleições de 1962 (por zona eleitoral); Guanabara (Vice-Governador por zona): planilha "Rio de Janeiro - Municipal + Guanabara - Governo" do acervo (créditos: Politicando o Brasil); FGV CPDOC, Banco de dados eleitorais do Brasil (org. Jairo Nicolau, digitado dos Dados Estatísticos do TSE; totais dos estados)',
   },
@@ -257,9 +290,16 @@ export const ELEICOES: Eleicao[] = [
     fonte: 'Acervo Sigoli.TSE (mapas de apuração de Presidente e Vice por município), TRE-MG, TRE-PR e TRE-SC (por município); total do Brasil pelo IBGE; FGV CPDOC, Banco de dados eleitorais do Brasil (org. Jairo Nicolau, digitado dos Dados Estatísticos do TSE; totais dos estados)',
   },
   {
+    ano: 1959, titulo: 'Eleições Municipais de 1959 na Paraíba', datas: '',
+    cargos: 'Prefeito por município, só na Paraíba (TRE-PB, do DataCross)',
+    disponivel: true, rota: '/1959/pb/prefeito', semLocais: true, semZonas: true,
+    soCargos: ['prefeito'],
+    fonte: 'DataCross (datacross-br.pages.dev, de @datacross_br e @mroctoz): TRE-PB',
+  },
+  {
     ano: 1958, titulo: 'Eleições 1958', datas: '3 de outubro',
-    cargos: 'Governador (BA, CE, RS e SP; AM, ES, GO, PE, PI, RJ e SE só o total do estado, da Wikipedia), Senador (BA, CE, PE e RS; PE por zona eleitoral) Vice-Governador (BA, CE e PE; PE por zona eleitoral; SP só o total) e Deputados (RS); Paraíba: Senador (TRE-PB, por município); Senador e Vice-Governador dos demais estados: só o total do estado (FGV CPDOC); DataCross: Senador (PR, SC) por município; DataCross: Deputado Federal (PB, PE, SC) e Deputado Estadual (PB, PE) por município, votos por partido', disponivel: true, rota: '/1958/ba/governador', semLocais: true, semZonas: true,
-    soCargos: ['governador', 'vice-governador', 'senador', 'deputado-federal', 'deputado-estadual'],
+    cargos: 'Governador (BA, CE, RS e SP; AM, ES, GO, PE, PI, RJ e SE só o total do estado, da Wikipedia), Senador (BA, CE, PE e RS; PE por zona eleitoral) Vice-Governador (BA, CE e PE; PE por zona eleitoral; SP só o total) e Deputados (RS); Paraíba: Senador (TRE-PB, por município); Senador e Vice-Governador dos demais estados: só o total do estado (FGV CPDOC); DataCross: Senador (PR, SC) por município; DataCross: Deputado Federal (PB, PE, SC) e Deputado Estadual (PB, PE) por município, votos por partido; DataCross: Prefeito por município (CE)', disponivel: true, rota: '/1958/ba/governador', semLocais: true, semZonas: true,
+    soCargos: ['governador', 'vice-governador', 'senador', 'deputado-federal', 'deputado-estadual', 'prefeito'],
     fonte: 'TRE-RS, TRE-BA, TRE-CE, TRE-PE e acervo Sigoli.TSE (por município); FGV CPDOC, Banco de dados eleitorais do Brasil (org. Jairo Nicolau, digitado dos Dados Estatísticos do TSE; totais dos estados)',
   },
   {
@@ -270,7 +310,7 @@ export const ELEICOES: Eleicao[] = [
   },
   {
     ano: 1955, titulo: 'Eleições 1955', datas: '3 de outubro',
-    cargos: 'Prefeito e Vice-Prefeito de São Paulo (eleição suplementar de 22 de maio, por zona eleitoral e subdistrito da época); Presidente e Vice-Presidente (todo o Brasil) e Governador (AL, MG, MT, PR e SC; MG por zona eleitoral; MA, PA e RN só o total do estado, da Wikipedia) e Vice-Governador (MG e MT; MG por zona eleitoral, MT por junta apuradora; SC só o total do estado, da Wikipedia); Paraíba: Governador, Vice-Governador (TRE-PB, por município); Vice-Governador dos demais estados: só o total do estado (FGV CPDOC)', disponivel: true, rota: '/1955/br/presidente', semLocais: true, semZonas: true,
+    cargos: 'Prefeito e Vice-Prefeito de São Paulo (eleição suplementar de 22 de maio, por zona eleitoral e subdistrito da época); Presidente e Vice-Presidente (todo o Brasil) e Governador (AL, MG, MT, PR e SC; MG por zona eleitoral; MA, PA e RN só o total do estado, da Wikipedia) e Vice-Governador (MG e MT; MG por zona eleitoral, MT por junta apuradora; SC só o total do estado, da Wikipedia); Paraíba: Governador, Vice-Governador (TRE-PB, por município); Vice-Governador dos demais estados: só o total do estado (FGV CPDOC); DataCross: Prefeito por município (PB)', disponivel: true, rota: '/1955/br/presidente', semLocais: true, semZonas: true,
     soCargos: ['presidente', 'vice-presidente', 'governador', 'vice-governador', 'prefeito', 'vice-prefeito'],
     cidadeMunicipal: [{ ...SAO_PAULO, niveis: ['zonas', 'bairros'] }],
     fonte: 'Acervo Sigoli.TSE (banco de dados de Presidente e Vice por município), TRE-MG (por zona eleitoral), TRE-PR e TRE-SC (por município); FGV CPDOC, Banco de dados eleitorais do Brasil (org. Jairo Nicolau, digitado dos Dados Estatísticos do TSE; totais dos estados)',
@@ -288,6 +328,13 @@ export const ELEICOES: Eleicao[] = [
     fonte: `${FONTE_SP}; votos por distrito: livro "Voto é Memória"`,
   },
   {
+    ano: 1951, titulo: 'Eleições Municipais de 1951 na Paraíba', datas: '',
+    cargos: 'Prefeito por município, só na Paraíba (TRE-PB, do DataCross)',
+    disponivel: true, rota: '/1951/pb/prefeito', semLocais: true, semZonas: true,
+    soCargos: ['prefeito'],
+    fonte: 'DataCross (datacross-br.pages.dev, de @datacross_br e @mroctoz): TRE-PB',
+  },
+  {
     ano: 1950, titulo: 'Eleições 1950', datas: '3 de outubro',
     cargos: 'Presidente e Vice-Presidente (por enquanto AL, AM, AP, CE, ES, MA, MG, MT, PB, PE, PR, RJ, RN, RS, SC, SE e o Distrito Federal; MG por zona eleitoral), Governador (por município: AL, BA, CE, MA, MG, RS e SC, MG por zona eleitoral, RS por junta apuradora; só o total do estado, da Wikipedia: AM, ES, GO, MT, PA, PE, PI, PR, RJ, RN, SE e SP) e Senador (CE, RS e SC) e Vice-Governador (CE e MG; MG por zona eleitoral); Paraíba: Governador, Vice-Governador, Senador (TRE-PB, por município); Senador e Vice-Governador dos demais estados: só o total do estado (FGV CPDOC); DataCross: Governador (ES, PE), Senador (ES, PE), Vice-governador (ES) por município; DataCross: Deputado Federal (PB, PE, RS) e Deputado Estadual (PB, PE, RS) por município, votos por partido', disponivel: true, rota: '/1950/br/presidente', semLocais: true, semZonas: true,
     soCargos: ['presidente', 'vice-presidente', 'governador', 'vice-governador', 'senador', 'deputado-federal', 'deputado-estadual'],
@@ -295,8 +342,8 @@ export const ELEICOES: Eleicao[] = [
   },
   {
     ano: 1947, titulo: 'Eleições 1947', datas: '19 de janeiro',
-    cargos: 'Governador (por município: AL, BA, CE, MG, PE, PR, RS, SC e SP, MG, PE e SC por zona eleitoral, RS por junta apuradora, AL por grupo de municípios; só o total do estado, da Wikipedia: AM, ES, GO, MA, MT, PA, PI, RJ, RN e SE) e Senador (PE, por zona eleitoral); Paraíba: Governador, Vice-Governador, Senador (TRE-PB, por município); Senador dos demais estados: só o total do estado (FGV CPDOC); DataCross: Senador (SC) por município; DataCross: Deputado Federal (SC) e Deputado Estadual (PB, PE, RS, SC) por município, votos por partido', disponivel: true, rota: '/1947/mg/governador', semLocais: true, semZonas: true,
-    soCargos: ['governador', 'vice-governador', 'senador', 'deputado-federal', 'deputado-estadual'],
+    cargos: 'Governador (por município: AL, BA, CE, MG, PE, PR, RS, SC e SP, MG, PE e SC por zona eleitoral, RS por junta apuradora, AL por grupo de municípios; só o total do estado, da Wikipedia: AM, ES, GO, MA, MT, PA, PI, RJ, RN e SE) e Senador (PE, por zona eleitoral); Paraíba: Governador, Vice-Governador, Senador (TRE-PB, por município); Senador dos demais estados: só o total do estado (FGV CPDOC); DataCross: Senador (SC) por município; DataCross: Deputado Federal (SC) e Deputado Estadual (PB, PE, RS, SC) por município, votos por partido; DataCross: Prefeito por município (CE, PB)', disponivel: true, rota: '/1947/mg/governador', semLocais: true, semZonas: true,
+    soCargos: ['governador', 'vice-governador', 'senador', 'deputado-federal', 'deputado-estadual', 'prefeito'],
     fonte: 'TRE-MG, TRE-PE e TRE-SC (por zona eleitoral), TRE-BA, Diário Oficial de Alagoas e acervo Sigoli.TSE (por município; SP: jornais O Estado de S. Paulo e Jornal de Notícias), NUPERGS/UFRGS (RS, por junta apuradora); FGV CPDOC, Banco de dados eleitorais do Brasil (org. Jairo Nicolau, digitado dos Dados Estatísticos do TSE; totais dos estados)',
   },
   {

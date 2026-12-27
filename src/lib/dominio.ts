@@ -51,7 +51,7 @@ export const CARGOS: Cargo[] = [
 /** cidades com 2º turno de Prefeito, por ano e UF (public/data/{ano}/segundo-turno.json, scripts/municipal-tse.mjs) */
 export const SEGUNDO_TURNO_PREFEITO: Record<number, Record<string, string[]>> = { 2024: SEGUNDO_TURNO_2024, 2012: SEGUNDO_TURNO_2012, 2016: SEGUNDO_TURNO_2016, 2020: SEGUNDO_TURNO_2020, 2008: SEGUNDO_TURNO_2008, 2004: SEGUNDO_TURNO_2004, 2000: SEGUNDO_TURNO_2000,
   // São Paulo, 1992 (ADR 0099): Maluf e Suplicy; Rio de Janeiro, 1992 (ADR 0100); 1996: as 31 cidades, do DataCross (ADR 0111): Cesar Maia e Benedita, Conde e Cabral
-  1992: { sp: ['3550308'], rj: ['3304557'] }, 1996: SEGUNDO_TURNO_1996 };
+  1992: { sp: ['3550308'], rj: ['3304557'], sc: ['4205407'] }, 1996: SEGUNDO_TURNO_1996 };
 
 export const cargoPorSlug = (s: string) => CARGOS.find((c) => c.slug === s);
 
@@ -223,6 +223,8 @@ export interface ArquivoResumo {
   juntos?: Record<string, string>;
   /** estados só com o total (sem municípios): no mapa por município ficam em cinza (scripts/resumo-br.mjs) */
   soTotal?: string[];
+  /** fonte própria do resumo (prefeitos antigos do DataCross, ADR 0112) */
+  fonte?: string;
 }
 
 export type Arquivo = ArquivoResultado | ArquivoResumo;
