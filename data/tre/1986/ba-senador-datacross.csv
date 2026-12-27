@@ -1,0 +1,3295 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+senador;1;2900108;_26500;Félix de Almeida Mendonça;PDS;1686;
+senador;1;2900108;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1524;S
+senador;1;2900108;_26601;Jutahy Borges Magalhães;PMDB;1459;S
+senador;1;2900108;_26700;Geracina Aguiar Pinto;PT;59;
+senador;1;2900108;_26701;Roque Aras;PT;32;
+senador;1;2900108;_16000;Hélio França Rodrigues;PSB;54;
+senador;1;2900108;_27400;Antônio Lomanto Júnior;PFL;1647;
+senador;1;2900108;_27600;Getúlio da Rocha Santana;PMB;54;
+senador;1;2900108;#comparecimento;;;4508;
+senador;1;2900207;_26500;Félix de Almeida Mendonça;PDS;2913;
+senador;1;2900207;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;462;S
+senador;1;2900207;_26601;Jutahy Borges Magalhães;PMDB;397;S
+senador;1;2900207;_26700;Geracina Aguiar Pinto;PT;84;
+senador;1;2900207;_26701;Roque Aras;PT;74;
+senador;1;2900207;_16000;Hélio França Rodrigues;PSB;44;
+senador;1;2900207;_27400;Antônio Lomanto Júnior;PFL;2756;
+senador;1;2900207;_27600;Getúlio da Rocha Santana;PMB;167;
+senador;1;2900207;#comparecimento;;;4515;
+senador;1;2900306;_26500;Félix de Almeida Mendonça;PDS;1001;
+senador;1;2900306;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2777;S
+senador;1;2900306;_26601;Jutahy Borges Magalhães;PMDB;2618;S
+senador;1;2900306;_26700;Geracina Aguiar Pinto;PT;177;
+senador;1;2900306;_26701;Roque Aras;PT;94;
+senador;1;2900306;_16000;Hélio França Rodrigues;PSB;123;
+senador;1;2900306;_27400;Antônio Lomanto Júnior;PFL;1076;
+senador;1;2900306;_27600;Getúlio da Rocha Santana;PMB;116;
+senador;1;2900306;#comparecimento;;;5229;
+senador;1;2900405;_26500;Félix de Almeida Mendonça;PDS;749;
+senador;1;2900405;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2068;S
+senador;1;2900405;_26601;Jutahy Borges Magalhães;PMDB;1917;S
+senador;1;2900405;_26700;Geracina Aguiar Pinto;PT;120;
+senador;1;2900405;_26701;Roque Aras;PT;151;
+senador;1;2900405;_16000;Hélio França Rodrigues;PSB;136;
+senador;1;2900405;_27400;Antônio Lomanto Júnior;PFL;920;
+senador;1;2900405;_27600;Getúlio da Rocha Santana;PMB;108;
+senador;1;2900405;#comparecimento;;;5120;
+senador;1;2900504;_26500;Félix de Almeida Mendonça;PDS;1749;
+senador;1;2900504;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1433;S
+senador;1;2900504;_26601;Jutahy Borges Magalhães;PMDB;1375;S
+senador;1;2900504;_26700;Geracina Aguiar Pinto;PT;56;
+senador;1;2900504;_26701;Roque Aras;PT;42;
+senador;1;2900504;_16000;Hélio França Rodrigues;PSB;47;
+senador;1;2900504;_27400;Antônio Lomanto Júnior;PFL;1618;
+senador;1;2900504;_27600;Getúlio da Rocha Santana;PMB;70;
+senador;1;2900504;#comparecimento;;;4154;
+senador;1;2900603;_26500;Félix de Almeida Mendonça;PDS;1106;
+senador;1;2900603;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1341;S
+senador;1;2900603;_26601;Jutahy Borges Magalhães;PMDB;1256;S
+senador;1;2900603;_26700;Geracina Aguiar Pinto;PT;103;
+senador;1;2900603;_26701;Roque Aras;PT;65;
+senador;1;2900603;_16000;Hélio França Rodrigues;PSB;77;
+senador;1;2900603;_27400;Antônio Lomanto Júnior;PFL;1221;
+senador;1;2900603;_27600;Getúlio da Rocha Santana;PMB;99;
+senador;1;2900603;#comparecimento;;;3825;
+senador;1;2900702;_26500;Félix de Almeida Mendonça;PDS;4154;
+senador;1;2900702;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;30454;S
+senador;1;2900702;_26601;Jutahy Borges Magalhães;PMDB;27173;S
+senador;1;2900702;_26700;Geracina Aguiar Pinto;PT;2493;
+senador;1;2900702;_26701;Roque Aras;PT;1709;
+senador;1;2900702;_16000;Hélio França Rodrigues;PSB;1200;
+senador;1;2900702;_27400;Antônio Lomanto Júnior;PFL;6204;
+senador;1;2900702;_27600;Getúlio da Rocha Santana;PMB;805;
+senador;1;2900702;#comparecimento;;;50284;
+senador;1;2900801;_26500;Félix de Almeida Mendonça;PDS;562;
+senador;1;2900801;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2412;S
+senador;1;2900801;_26601;Jutahy Borges Magalhães;PMDB;2314;S
+senador;1;2900801;_26700;Geracina Aguiar Pinto;PT;145;
+senador;1;2900801;_26701;Roque Aras;PT;105;
+senador;1;2900801;_16000;Hélio França Rodrigues;PSB;230;
+senador;1;2900801;_27400;Antônio Lomanto Júnior;PFL;815;
+senador;1;2900801;_27600;Getúlio da Rocha Santana;PMB;115;
+senador;1;2900801;#comparecimento;;;4814;
+senador;1;2900900;_26500;Félix de Almeida Mendonça;PDS;817;
+senador;1;2900900;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1585;S
+senador;1;2900900;_26601;Jutahy Borges Magalhães;PMDB;1577;S
+senador;1;2900900;_26700;Geracina Aguiar Pinto;PT;105;
+senador;1;2900900;_26701;Roque Aras;PT;66;
+senador;1;2900900;_16000;Hélio França Rodrigues;PSB;114;
+senador;1;2900900;_27400;Antônio Lomanto Júnior;PFL;918;
+senador;1;2900900;_27600;Getúlio da Rocha Santana;PMB;100;
+senador;1;2900900;#comparecimento;;;3673;
+senador;1;2901007;_26500;Félix de Almeida Mendonça;PDS;1534;
+senador;1;2901007;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;7049;S
+senador;1;2901007;_26601;Jutahy Borges Magalhães;PMDB;6739;S
+senador;1;2901007;_26700;Geracina Aguiar Pinto;PT;315;
+senador;1;2901007;_26701;Roque Aras;PT;190;
+senador;1;2901007;_16000;Hélio França Rodrigues;PSB;293;
+senador;1;2901007;_27400;Antônio Lomanto Júnior;PFL;1958;
+senador;1;2901007;_27600;Getúlio da Rocha Santana;PMB;215;
+senador;1;2901007;#comparecimento;;;12433;
+senador;1;2901106;_26500;Félix de Almeida Mendonça;PDS;1454;
+senador;1;2901106;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;4957;S
+senador;1;2901106;_26601;Jutahy Borges Magalhães;PMDB;4724;S
+senador;1;2901106;_26700;Geracina Aguiar Pinto;PT;401;
+senador;1;2901106;_26701;Roque Aras;PT;321;
+senador;1;2901106;_16000;Hélio França Rodrigues;PSB;197;
+senador;1;2901106;_27400;Antônio Lomanto Júnior;PFL;1859;
+senador;1;2901106;_27600;Getúlio da Rocha Santana;PMB;201;
+senador;1;2901106;#comparecimento;;;9719;
+senador;1;2901155;_26500;Félix de Almeida Mendonça;PDS;2987;
+senador;1;2901155;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2153;S
+senador;1;2901155;_26601;Jutahy Borges Magalhães;PMDB;2136;S
+senador;1;2901155;_26700;Geracina Aguiar Pinto;PT;200;
+senador;1;2901155;_26701;Roque Aras;PT;132;
+senador;1;2901155;_16000;Hélio França Rodrigues;PSB;118;
+senador;1;2901155;_27400;Antônio Lomanto Júnior;PFL;2922;
+senador;1;2901155;_27600;Getúlio da Rocha Santana;PMB;222;
+senador;1;2901155;#comparecimento;;;7127;
+senador;1;2901205;_26500;Félix de Almeida Mendonça;PDS;4659;
+senador;1;2901205;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;3124;S
+senador;1;2901205;_26601;Jutahy Borges Magalhães;PMDB;3126;S
+senador;1;2901205;_26700;Geracina Aguiar Pinto;PT;289;
+senador;1;2901205;_26701;Roque Aras;PT;284;
+senador;1;2901205;_16000;Hélio França Rodrigues;PSB;221;
+senador;1;2901205;_27400;Antônio Lomanto Júnior;PFL;4567;
+senador;1;2901205;_27600;Getúlio da Rocha Santana;PMB;375;
+senador;1;2901205;#comparecimento;;;13420;
+senador;1;2901304;_26500;Félix de Almeida Mendonça;PDS;2257;
+senador;1;2901304;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1762;S
+senador;1;2901304;_26601;Jutahy Borges Magalhães;PMDB;1661;S
+senador;1;2901304;_26700;Geracina Aguiar Pinto;PT;295;
+senador;1;2901304;_26701;Roque Aras;PT;247;
+senador;1;2901304;_16000;Hélio França Rodrigues;PSB;127;
+senador;1;2901304;_27400;Antônio Lomanto Júnior;PFL;2245;
+senador;1;2901304;_27600;Getúlio da Rocha Santana;PMB;189;
+senador;1;2901304;#comparecimento;;;6971;
+senador;1;2901403;_26500;Félix de Almeida Mendonça;PDS;2204;
+senador;1;2901403;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1626;S
+senador;1;2901403;_26601;Jutahy Borges Magalhães;PMDB;1611;S
+senador;1;2901403;_26700;Geracina Aguiar Pinto;PT;151;
+senador;1;2901403;_26701;Roque Aras;PT;75;
+senador;1;2901403;_16000;Hélio França Rodrigues;PSB;86;
+senador;1;2901403;_27400;Antônio Lomanto Júnior;PFL;2181;
+senador;1;2901403;_27600;Getúlio da Rocha Santana;PMB;136;
+senador;1;2901403;#comparecimento;;;5169;
+senador;1;2901502;_26500;Félix de Almeida Mendonça;PDS;1766;
+senador;1;2901502;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2189;S
+senador;1;2901502;_26601;Jutahy Borges Magalhães;PMDB;2074;S
+senador;1;2901502;_26700;Geracina Aguiar Pinto;PT;167;
+senador;1;2901502;_26701;Roque Aras;PT;141;
+senador;1;2901502;_16000;Hélio França Rodrigues;PSB;119;
+senador;1;2901502;_27400;Antônio Lomanto Júnior;PFL;1851;
+senador;1;2901502;_27600;Getúlio da Rocha Santana;PMB;114;
+senador;1;2901502;#comparecimento;;;5932;
+senador;1;2901601;_26500;Félix de Almeida Mendonça;PDS;3650;
+senador;1;2901601;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;4546;S
+senador;1;2901601;_26601;Jutahy Borges Magalhães;PMDB;4572;S
+senador;1;2901601;_26700;Geracina Aguiar Pinto;PT;260;
+senador;1;2901601;_26701;Roque Aras;PT;182;
+senador;1;2901601;_16000;Hélio França Rodrigues;PSB;275;
+senador;1;2901601;_27400;Antônio Lomanto Júnior;PFL;3643;
+senador;1;2901601;_27600;Getúlio da Rocha Santana;PMB;249;
+senador;1;2901601;#comparecimento;;;10866;
+senador;1;2901700;_26500;Félix de Almeida Mendonça;PDS;1435;
+senador;1;2901700;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1884;S
+senador;1;2901700;_26601;Jutahy Borges Magalhães;PMDB;1812;S
+senador;1;2901700;_26700;Geracina Aguiar Pinto;PT;205;
+senador;1;2901700;_26701;Roque Aras;PT;107;
+senador;1;2901700;_16000;Hélio França Rodrigues;PSB;101;
+senador;1;2901700;_27400;Antônio Lomanto Júnior;PFL;1336;
+senador;1;2901700;_27600;Getúlio da Rocha Santana;PMB;101;
+senador;1;2901700;#comparecimento;;;4887;
+senador;1;2901809;_26500;Félix de Almeida Mendonça;PDS;1066;
+senador;1;2901809;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1777;S
+senador;1;2901809;_26601;Jutahy Borges Magalhães;PMDB;1740;S
+senador;1;2901809;_26700;Geracina Aguiar Pinto;PT;72;
+senador;1;2901809;_26701;Roque Aras;PT;55;
+senador;1;2901809;_16000;Hélio França Rodrigues;PSB;66;
+senador;1;2901809;_27400;Antônio Lomanto Júnior;PFL;1171;
+senador;1;2901809;_27600;Getúlio da Rocha Santana;PMB;60;
+senador;1;2901809;#comparecimento;;;3996;
+senador;1;2901908;_26500;Félix de Almeida Mendonça;PDS;1016;
+senador;1;2901908;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2271;S
+senador;1;2901908;_26601;Jutahy Borges Magalhães;PMDB;2092;S
+senador;1;2901908;_26700;Geracina Aguiar Pinto;PT;188;
+senador;1;2901908;_26701;Roque Aras;PT;124;
+senador;1;2901908;_16000;Hélio França Rodrigues;PSB;137;
+senador;1;2901908;_27400;Antônio Lomanto Júnior;PFL;1068;
+senador;1;2901908;_27600;Getúlio da Rocha Santana;PMB;137;
+senador;1;2901908;#comparecimento;;;5619;
+senador;1;2902005;_26500;Félix de Almeida Mendonça;PDS;2202;
+senador;1;2902005;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1279;S
+senador;1;2902005;_26601;Jutahy Borges Magalhães;PMDB;1244;S
+senador;1;2902005;_26700;Geracina Aguiar Pinto;PT;132;
+senador;1;2902005;_26701;Roque Aras;PT;89;
+senador;1;2902005;_16000;Hélio França Rodrigues;PSB;95;
+senador;1;2902005;_27400;Antônio Lomanto Júnior;PFL;2160;
+senador;1;2902005;_27600;Getúlio da Rocha Santana;PMB;176;
+senador;1;2902005;#comparecimento;;;5425;
+senador;1;2902104;_26500;Félix de Almeida Mendonça;PDS;2416;
+senador;1;2902104;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;5498;S
+senador;1;2902104;_26601;Jutahy Borges Magalhães;PMDB;4826;S
+senador;1;2902104;_26700;Geracina Aguiar Pinto;PT;337;
+senador;1;2902104;_26701;Roque Aras;PT;313;
+senador;1;2902104;_16000;Hélio França Rodrigues;PSB;413;
+senador;1;2902104;_27400;Antônio Lomanto Júnior;PFL;2580;
+senador;1;2902104;_27600;Getúlio da Rocha Santana;PMB;316;
+senador;1;2902104;#comparecimento;;;12870;
+senador;1;2902203;_26500;Félix de Almeida Mendonça;PDS;676;
+senador;1;2902203;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1958;S
+senador;1;2902203;_26601;Jutahy Borges Magalhães;PMDB;1857;S
+senador;1;2902203;_26700;Geracina Aguiar Pinto;PT;135;
+senador;1;2902203;_26701;Roque Aras;PT;110;
+senador;1;2902203;_16000;Hélio França Rodrigues;PSB;112;
+senador;1;2902203;_27400;Antônio Lomanto Júnior;PFL;774;
+senador;1;2902203;_27600;Getúlio da Rocha Santana;PMB;103;
+senador;1;2902203;#comparecimento;;;4185;
+senador;1;2902252;_26500;Félix de Almeida Mendonça;PDS;1010;
+senador;1;2902252;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2613;S
+senador;1;2902252;_26601;Jutahy Borges Magalhães;PMDB;2570;S
+senador;1;2902252;_26700;Geracina Aguiar Pinto;PT;147;
+senador;1;2902252;_26701;Roque Aras;PT;86;
+senador;1;2902252;_16000;Hélio França Rodrigues;PSB;117;
+senador;1;2902252;_27400;Antônio Lomanto Júnior;PFL;1246;
+senador;1;2902252;_27600;Getúlio da Rocha Santana;PMB;127;
+senador;1;2902252;#comparecimento;;;6209;
+senador;1;2902302;_26500;Félix de Almeida Mendonça;PDS;640;
+senador;1;2902302;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1098;S
+senador;1;2902302;_26601;Jutahy Borges Magalhães;PMDB;1034;S
+senador;1;2902302;_26700;Geracina Aguiar Pinto;PT;101;
+senador;1;2902302;_26701;Roque Aras;PT;44;
+senador;1;2902302;_16000;Hélio França Rodrigues;PSB;66;
+senador;1;2902302;_27400;Antônio Lomanto Júnior;PFL;672;
+senador;1;2902302;_27600;Getúlio da Rocha Santana;PMB;65;
+senador;1;2902302;#comparecimento;;;2896;
+senador;1;2902401;_26500;Félix de Almeida Mendonça;PDS;820;
+senador;1;2902401;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;3003;S
+senador;1;2902401;_26601;Jutahy Borges Magalhães;PMDB;2957;S
+senador;1;2902401;_26700;Geracina Aguiar Pinto;PT;184;
+senador;1;2902401;_26701;Roque Aras;PT;95;
+senador;1;2902401;_16000;Hélio França Rodrigues;PSB;128;
+senador;1;2902401;_27400;Antônio Lomanto Júnior;PFL;1005;
+senador;1;2902401;_27600;Getúlio da Rocha Santana;PMB;128;
+senador;1;2902401;#comparecimento;;;6438;
+senador;1;2902500;_26500;Félix de Almeida Mendonça;PDS;2247;
+senador;1;2902500;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1619;S
+senador;1;2902500;_26601;Jutahy Borges Magalhães;PMDB;1574;S
+senador;1;2902500;_26700;Geracina Aguiar Pinto;PT;95;
+senador;1;2902500;_26701;Roque Aras;PT;76;
+senador;1;2902500;_16000;Hélio França Rodrigues;PSB;86;
+senador;1;2902500;_27400;Antônio Lomanto Júnior;PFL;2167;
+senador;1;2902500;_27600;Getúlio da Rocha Santana;PMB;130;
+senador;1;2902500;#comparecimento;;;4844;
+senador;1;2902609;_26500;Félix de Almeida Mendonça;PDS;2627;
+senador;1;2902609;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2538;S
+senador;1;2902609;_26601;Jutahy Borges Magalhães;PMDB;2197;S
+senador;1;2902609;_26700;Geracina Aguiar Pinto;PT;374;
+senador;1;2902609;_26701;Roque Aras;PT;274;
+senador;1;2902609;_16000;Hélio França Rodrigues;PSB;194;
+senador;1;2902609;_27400;Antônio Lomanto Júnior;PFL;2663;
+senador;1;2902609;_27600;Getúlio da Rocha Santana;PMB;280;
+senador;1;2902609;#comparecimento;;;8765;
+senador;1;2902708;_26500;Félix de Almeida Mendonça;PDS;3029;
+senador;1;2902708;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;4990;S
+senador;1;2902708;_26601;Jutahy Borges Magalhães;PMDB;4825;S
+senador;1;2902708;_26700;Geracina Aguiar Pinto;PT;400;
+senador;1;2902708;_26701;Roque Aras;PT;283;
+senador;1;2902708;_16000;Hélio França Rodrigues;PSB;257;
+senador;1;2902708;_27400;Antônio Lomanto Júnior;PFL;3126;
+senador;1;2902708;_27600;Getúlio da Rocha Santana;PMB;326;
+senador;1;2902708;#comparecimento;;;11532;
+senador;1;2902807;_26500;Félix de Almeida Mendonça;PDS;2171;
+senador;1;2902807;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2015;S
+senador;1;2902807;_26601;Jutahy Borges Magalhães;PMDB;1969;S
+senador;1;2902807;_26700;Geracina Aguiar Pinto;PT;142;
+senador;1;2902807;_26701;Roque Aras;PT;66;
+senador;1;2902807;_16000;Hélio França Rodrigues;PSB;84;
+senador;1;2902807;_27400;Antônio Lomanto Júnior;PFL;2178;
+senador;1;2902807;_27600;Getúlio da Rocha Santana;PMB;121;
+senador;1;2902807;#comparecimento;;;5742;
+senador;1;2902906;_26500;Félix de Almeida Mendonça;PDS;1756;
+senador;1;2902906;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;3633;S
+senador;1;2902906;_26601;Jutahy Borges Magalhães;PMDB;3492;S
+senador;1;2902906;_26700;Geracina Aguiar Pinto;PT;212;
+senador;1;2902906;_26701;Roque Aras;PT;178;
+senador;1;2902906;_16000;Hélio França Rodrigues;PSB;254;
+senador;1;2902906;_27400;Antônio Lomanto Júnior;PFL;1900;
+senador;1;2902906;_27600;Getúlio da Rocha Santana;PMB;242;
+senador;1;2902906;#comparecimento;;;8719;
+senador;1;2903003;_26500;Félix de Almeida Mendonça;PDS;2198;
+senador;1;2903003;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2059;S
+senador;1;2903003;_26601;Jutahy Borges Magalhães;PMDB;1927;S
+senador;1;2903003;_26700;Geracina Aguiar Pinto;PT;142;
+senador;1;2903003;_26701;Roque Aras;PT;64;
+senador;1;2903003;_16000;Hélio França Rodrigues;PSB;71;
+senador;1;2903003;_27400;Antônio Lomanto Júnior;PFL;2154;
+senador;1;2903003;_27600;Getúlio da Rocha Santana;PMB;109;
+senador;1;2903003;#comparecimento;;;5819;
+senador;1;2903102;_26500;Félix de Almeida Mendonça;PDS;916;
+senador;1;2903102;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1463;S
+senador;1;2903102;_26601;Jutahy Borges Magalhães;PMDB;1457;S
+senador;1;2903102;_26700;Geracina Aguiar Pinto;PT;89;
+senador;1;2903102;_26701;Roque Aras;PT;74;
+senador;1;2903102;_16000;Hélio França Rodrigues;PSB;114;
+senador;1;2903102;_27400;Antônio Lomanto Júnior;PFL;1004;
+senador;1;2903102;_27600;Getúlio da Rocha Santana;PMB;96;
+senador;1;2903102;#comparecimento;;;3749;
+senador;1;2903201;_26500;Félix de Almeida Mendonça;PDS;3458;
+senador;1;2903201;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;13766;S
+senador;1;2903201;_26601;Jutahy Borges Magalhães;PMDB;12850;S
+senador;1;2903201;_26700;Geracina Aguiar Pinto;PT;901;
+senador;1;2903201;_26701;Roque Aras;PT;615;
+senador;1;2903201;_16000;Hélio França Rodrigues;PSB;544;
+senador;1;2903201;_27400;Antônio Lomanto Júnior;PFL;4536;
+senador;1;2903201;_27600;Getúlio da Rocha Santana;PMB;490;
+senador;1;2903201;#comparecimento;;;24513;
+senador;1;2903235;_26500;Félix de Almeida Mendonça;PDS;2489;
+senador;1;2903235;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;720;S
+senador;1;2903235;_26601;Jutahy Borges Magalhães;PMDB;694;S
+senador;1;2903235;_26700;Geracina Aguiar Pinto;PT;89;
+senador;1;2903235;_26701;Roque Aras;PT;54;
+senador;1;2903235;_16000;Hélio França Rodrigues;PSB;35;
+senador;1;2903235;_27400;Antônio Lomanto Júnior;PFL;2338;
+senador;1;2903235;_27600;Getúlio da Rocha Santana;PMB;107;
+senador;1;2903235;#comparecimento;;;4488;
+senador;1;2903300;_26500;Félix de Almeida Mendonça;PDS;1156;
+senador;1;2903300;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1250;S
+senador;1;2903300;_26601;Jutahy Borges Magalhães;PMDB;1236;S
+senador;1;2903300;_26700;Geracina Aguiar Pinto;PT;120;
+senador;1;2903300;_26701;Roque Aras;PT;154;
+senador;1;2903300;_16000;Hélio França Rodrigues;PSB;86;
+senador;1;2903300;_27400;Antônio Lomanto Júnior;PFL;1259;
+senador;1;2903300;_27600;Getúlio da Rocha Santana;PMB;113;
+senador;1;2903300;#comparecimento;;;4329;
+senador;1;2903409;_26500;Félix de Almeida Mendonça;PDS;1387;
+senador;1;2903409;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;3662;S
+senador;1;2903409;_26601;Jutahy Borges Magalhães;PMDB;3527;S
+senador;1;2903409;_26700;Geracina Aguiar Pinto;PT;215;
+senador;1;2903409;_26701;Roque Aras;PT;154;
+senador;1;2903409;_16000;Hélio França Rodrigues;PSB;248;
+senador;1;2903409;_27400;Antônio Lomanto Júnior;PFL;1981;
+senador;1;2903409;_27600;Getúlio da Rocha Santana;PMB;188;
+senador;1;2903409;#comparecimento;;;8217;
+senador;1;2903508;_26500;Félix de Almeida Mendonça;PDS;3198;
+senador;1;2903508;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2692;S
+senador;1;2903508;_26601;Jutahy Borges Magalhães;PMDB;2650;S
+senador;1;2903508;_26700;Geracina Aguiar Pinto;PT;146;
+senador;1;2903508;_26701;Roque Aras;PT;92;
+senador;1;2903508;_16000;Hélio França Rodrigues;PSB;122;
+senador;1;2903508;_27400;Antônio Lomanto Júnior;PFL;3016;
+senador;1;2903508;_27600;Getúlio da Rocha Santana;PMB;214;
+senador;1;2903508;#comparecimento;;;8194;
+senador;1;2903607;_26500;Félix de Almeida Mendonça;PDS;1915;
+senador;1;2903607;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1390;S
+senador;1;2903607;_26601;Jutahy Borges Magalhães;PMDB;1289;S
+senador;1;2903607;_26700;Geracina Aguiar Pinto;PT;124;
+senador;1;2903607;_26701;Roque Aras;PT;89;
+senador;1;2903607;_16000;Hélio França Rodrigues;PSB;93;
+senador;1;2903607;_27400;Antônio Lomanto Júnior;PFL;1985;
+senador;1;2903607;_27600;Getúlio da Rocha Santana;PMB;120;
+senador;1;2903607;#comparecimento;;;5255;
+senador;1;2903706;_26500;Félix de Almeida Mendonça;PDS;1768;
+senador;1;2903706;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2589;S
+senador;1;2903706;_26601;Jutahy Borges Magalhães;PMDB;2481;S
+senador;1;2903706;_26700;Geracina Aguiar Pinto;PT;195;
+senador;1;2903706;_26701;Roque Aras;PT;122;
+senador;1;2903706;_16000;Hélio França Rodrigues;PSB;172;
+senador;1;2903706;_27400;Antônio Lomanto Júnior;PFL;1657;
+senador;1;2903706;_27600;Getúlio da Rocha Santana;PMB;196;
+senador;1;2903706;#comparecimento;;;8090;
+senador;1;2903805;_26500;Félix de Almeida Mendonça;PDS;1673;
+senador;1;2903805;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2028;S
+senador;1;2903805;_26601;Jutahy Borges Magalhães;PMDB;2024;S
+senador;1;2903805;_26700;Geracina Aguiar Pinto;PT;152;
+senador;1;2903805;_26701;Roque Aras;PT;113;
+senador;1;2903805;_16000;Hélio França Rodrigues;PSB;113;
+senador;1;2903805;_27400;Antônio Lomanto Júnior;PFL;1644;
+senador;1;2903805;_27600;Getúlio da Rocha Santana;PMB;167;
+senador;1;2903805;#comparecimento;;;5976;
+senador;1;2903904;_26500;Félix de Almeida Mendonça;PDS;5162;
+senador;1;2903904;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;14609;S
+senador;1;2903904;_26601;Jutahy Borges Magalhães;PMDB;14022;S
+senador;1;2903904;_26700;Geracina Aguiar Pinto;PT;866;
+senador;1;2903904;_26701;Roque Aras;PT;742;
+senador;1;2903904;_16000;Hélio França Rodrigues;PSB;657;
+senador;1;2903904;_27400;Antônio Lomanto Júnior;PFL;5905;
+senador;1;2903904;_27600;Getúlio da Rocha Santana;PMB;739;
+senador;1;2903904;#comparecimento;;;29746;
+senador;1;2904001;_26500;Félix de Almeida Mendonça;PDS;1694;
+senador;1;2904001;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1077;S
+senador;1;2904001;_26601;Jutahy Borges Magalhães;PMDB;1054;S
+senador;1;2904001;_26700;Geracina Aguiar Pinto;PT;71;
+senador;1;2904001;_26701;Roque Aras;PT;49;
+senador;1;2904001;_16000;Hélio França Rodrigues;PSB;38;
+senador;1;2904001;_27400;Antônio Lomanto Júnior;PFL;1640;
+senador;1;2904001;_27600;Getúlio da Rocha Santana;PMB;86;
+senador;1;2904001;#comparecimento;;;3860;
+senador;1;2904100;_26500;Félix de Almeida Mendonça;PDS;3311;
+senador;1;2904100;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;3464;S
+senador;1;2904100;_26601;Jutahy Borges Magalhães;PMDB;3405;S
+senador;1;2904100;_26700;Geracina Aguiar Pinto;PT;251;
+senador;1;2904100;_26701;Roque Aras;PT;161;
+senador;1;2904100;_16000;Hélio França Rodrigues;PSB;215;
+senador;1;2904100;_27400;Antônio Lomanto Júnior;PFL;3349;
+senador;1;2904100;_27600;Getúlio da Rocha Santana;PMB;192;
+senador;1;2904100;#comparecimento;;;8669;
+senador;1;2904209;_26500;Félix de Almeida Mendonça;PDS;4627;
+senador;1;2904209;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1224;S
+senador;1;2904209;_26601;Jutahy Borges Magalhães;PMDB;1171;S
+senador;1;2904209;_26700;Geracina Aguiar Pinto;PT;155;
+senador;1;2904209;_26701;Roque Aras;PT;95;
+senador;1;2904209;_16000;Hélio França Rodrigues;PSB;86;
+senador;1;2904209;_27400;Antônio Lomanto Júnior;PFL;4372;
+senador;1;2904209;_27600;Getúlio da Rocha Santana;PMB;227;
+senador;1;2904209;#comparecimento;;;7686;
+senador;1;2904308;_26500;Félix de Almeida Mendonça;PDS;1352;
+senador;1;2904308;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1700;S
+senador;1;2904308;_26601;Jutahy Borges Magalhães;PMDB;1647;S
+senador;1;2904308;_26700;Geracina Aguiar Pinto;PT;142;
+senador;1;2904308;_26701;Roque Aras;PT;80;
+senador;1;2904308;_16000;Hélio França Rodrigues;PSB;95;
+senador;1;2904308;_27400;Antônio Lomanto Júnior;PFL;1403;
+senador;1;2904308;_27600;Getúlio da Rocha Santana;PMB;130;
+senador;1;2904308;#comparecimento;;;4617;
+senador;1;2904407;_26500;Félix de Almeida Mendonça;PDS;2507;
+senador;1;2904407;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1313;S
+senador;1;2904407;_26601;Jutahy Borges Magalhães;PMDB;1249;S
+senador;1;2904407;_26700;Geracina Aguiar Pinto;PT;125;
+senador;1;2904407;_26701;Roque Aras;PT;81;
+senador;1;2904407;_16000;Hélio França Rodrigues;PSB;49;
+senador;1;2904407;_27400;Antônio Lomanto Júnior;PFL;2355;
+senador;1;2904407;_27600;Getúlio da Rocha Santana;PMB;115;
+senador;1;2904407;#comparecimento;;;4849;
+senador;1;2904506;_26500;Félix de Almeida Mendonça;PDS;2318;
+senador;1;2904506;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1749;S
+senador;1;2904506;_26601;Jutahy Borges Magalhães;PMDB;1717;S
+senador;1;2904506;_26700;Geracina Aguiar Pinto;PT;197;
+senador;1;2904506;_26701;Roque Aras;PT;169;
+senador;1;2904506;_16000;Hélio França Rodrigues;PSB;83;
+senador;1;2904506;_27400;Antônio Lomanto Júnior;PFL;2335;
+senador;1;2904506;_27600;Getúlio da Rocha Santana;PMB;137;
+senador;1;2904506;#comparecimento;;;5471;
+senador;1;2904605;_26500;Félix de Almeida Mendonça;PDS;6434;
+senador;1;2904605;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;11232;S
+senador;1;2904605;_26601;Jutahy Borges Magalhães;PMDB;11030;S
+senador;1;2904605;_26700;Geracina Aguiar Pinto;PT;531;
+senador;1;2904605;_26701;Roque Aras;PT;263;
+senador;1;2904605;_16000;Hélio França Rodrigues;PSB;373;
+senador;1;2904605;_27400;Antônio Lomanto Júnior;PFL;6822;
+senador;1;2904605;_27600;Getúlio da Rocha Santana;PMB;431;
+senador;1;2904605;#comparecimento;;;23630;
+senador;1;2904704;_26500;Félix de Almeida Mendonça;PDS;2449;
+senador;1;2904704;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;4877;S
+senador;1;2904704;_26601;Jutahy Borges Magalhães;PMDB;4665;S
+senador;1;2904704;_26700;Geracina Aguiar Pinto;PT;386;
+senador;1;2904704;_26701;Roque Aras;PT;249;
+senador;1;2904704;_16000;Hélio França Rodrigues;PSB;224;
+senador;1;2904704;_27400;Antônio Lomanto Júnior;PFL;2711;
+senador;1;2904704;_27600;Getúlio da Rocha Santana;PMB;243;
+senador;1;2904704;#comparecimento;;;11177;
+senador;1;2904753;_26500;Félix de Almeida Mendonça;PDS;1257;
+senador;1;2904753;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1559;S
+senador;1;2904753;_26601;Jutahy Borges Magalhães;PMDB;1511;S
+senador;1;2904753;_26700;Geracina Aguiar Pinto;PT;132;
+senador;1;2904753;_26701;Roque Aras;PT;90;
+senador;1;2904753;_16000;Hélio França Rodrigues;PSB;127;
+senador;1;2904753;_27400;Antônio Lomanto Júnior;PFL;1292;
+senador;1;2904753;_27600;Getúlio da Rocha Santana;PMB;158;
+senador;1;2904753;#comparecimento;;;4209;
+senador;1;2904803;_26500;Félix de Almeida Mendonça;PDS;1276;
+senador;1;2904803;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1570;S
+senador;1;2904803;_26601;Jutahy Borges Magalhães;PMDB;1488;S
+senador;1;2904803;_26700;Geracina Aguiar Pinto;PT;122;
+senador;1;2904803;_26701;Roque Aras;PT;70;
+senador;1;2904803;_16000;Hélio França Rodrigues;PSB;121;
+senador;1;2904803;_27400;Antônio Lomanto Júnior;PFL;1233;
+senador;1;2904803;_27600;Getúlio da Rocha Santana;PMB;115;
+senador;1;2904803;#comparecimento;;;4348;
+senador;1;2904902;_26500;Félix de Almeida Mendonça;PDS;2441;
+senador;1;2904902;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;5592;S
+senador;1;2904902;_26601;Jutahy Borges Magalhães;PMDB;5269;S
+senador;1;2904902;_26700;Geracina Aguiar Pinto;PT;605;
+senador;1;2904902;_26701;Roque Aras;PT;397;
+senador;1;2904902;_16000;Hélio França Rodrigues;PSB;259;
+senador;1;2904902;_27400;Antônio Lomanto Júnior;PFL;2714;
+senador;1;2904902;_27600;Getúlio da Rocha Santana;PMB;266;
+senador;1;2904902;#comparecimento;;;11922;
+senador;1;2905008;_26500;Félix de Almeida Mendonça;PDS;3124;
+senador;1;2905008;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;3044;S
+senador;1;2905008;_26601;Jutahy Borges Magalhães;PMDB;2852;S
+senador;1;2905008;_26700;Geracina Aguiar Pinto;PT;279;
+senador;1;2905008;_26701;Roque Aras;PT;223;
+senador;1;2905008;_16000;Hélio França Rodrigues;PSB;147;
+senador;1;2905008;_27400;Antônio Lomanto Júnior;PFL;3097;
+senador;1;2905008;_27600;Getúlio da Rocha Santana;PMB;206;
+senador;1;2905008;#comparecimento;;;8481;
+senador;1;2905107;_26500;Félix de Almeida Mendonça;PDS;1868;
+senador;1;2905107;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1381;S
+senador;1;2905107;_26601;Jutahy Borges Magalhães;PMDB;1322;S
+senador;1;2905107;_26700;Geracina Aguiar Pinto;PT;153;
+senador;1;2905107;_26701;Roque Aras;PT;113;
+senador;1;2905107;_16000;Hélio França Rodrigues;PSB;89;
+senador;1;2905107;_27400;Antônio Lomanto Júnior;PFL;1878;
+senador;1;2905107;_27600;Getúlio da Rocha Santana;PMB;158;
+senador;1;2905107;#comparecimento;;;5107;
+senador;1;2905206;_26500;Félix de Almeida Mendonça;PDS;7070;
+senador;1;2905206;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;8011;S
+senador;1;2905206;_26601;Jutahy Borges Magalhães;PMDB;7499;S
+senador;1;2905206;_26700;Geracina Aguiar Pinto;PT;1226;
+senador;1;2905206;_26701;Roque Aras;PT;449;
+senador;1;2905206;_16000;Hélio França Rodrigues;PSB;367;
+senador;1;2905206;_27400;Antônio Lomanto Júnior;PFL;7000;
+senador;1;2905206;_27600;Getúlio da Rocha Santana;PMB;485;
+senador;1;2905206;#comparecimento;;;22164;
+senador;1;2905305;_26500;Félix de Almeida Mendonça;PDS;2633;
+senador;1;2905305;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2377;S
+senador;1;2905305;_26601;Jutahy Borges Magalhães;PMDB;2268;S
+senador;1;2905305;_26700;Geracina Aguiar Pinto;PT;211;
+senador;1;2905305;_26701;Roque Aras;PT;145;
+senador;1;2905305;_16000;Hélio França Rodrigues;PSB;177;
+senador;1;2905305;_27400;Antônio Lomanto Júnior;PFL;2738;
+senador;1;2905305;_27600;Getúlio da Rocha Santana;PMB;197;
+senador;1;2905305;#comparecimento;;;8348;
+senador;1;2905404;_26500;Félix de Almeida Mendonça;PDS;1323;
+senador;1;2905404;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1107;S
+senador;1;2905404;_26601;Jutahy Borges Magalhães;PMDB;1062;S
+senador;1;2905404;_26700;Geracina Aguiar Pinto;PT;85;
+senador;1;2905404;_26701;Roque Aras;PT;71;
+senador;1;2905404;_16000;Hélio França Rodrigues;PSB;48;
+senador;1;2905404;_27400;Antônio Lomanto Júnior;PFL;1290;
+senador;1;2905404;_27600;Getúlio da Rocha Santana;PMB;71;
+senador;1;2905404;#comparecimento;;;3921;
+senador;1;2905503;_26500;Félix de Almeida Mendonça;PDS;2635;
+senador;1;2905503;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2158;S
+senador;1;2905503;_26601;Jutahy Borges Magalhães;PMDB;2093;S
+senador;1;2905503;_26700;Geracina Aguiar Pinto;PT;171;
+senador;1;2905503;_26701;Roque Aras;PT;112;
+senador;1;2905503;_16000;Hélio França Rodrigues;PSB;119;
+senador;1;2905503;_27400;Antônio Lomanto Júnior;PFL;2605;
+senador;1;2905503;_27600;Getúlio da Rocha Santana;PMB;214;
+senador;1;2905503;#comparecimento;;;6804;
+senador;1;2905602;_26500;Félix de Almeida Mendonça;PDS;4809;
+senador;1;2905602;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;7504;S
+senador;1;2905602;_26601;Jutahy Borges Magalhães;PMDB;7253;S
+senador;1;2905602;_26700;Geracina Aguiar Pinto;PT;628;
+senador;1;2905602;_26701;Roque Aras;PT;530;
+senador;1;2905602;_16000;Hélio França Rodrigues;PSB;484;
+senador;1;2905602;_27400;Antônio Lomanto Júnior;PFL;5200;
+senador;1;2905602;_27600;Getúlio da Rocha Santana;PMB;535;
+senador;1;2905602;#comparecimento;;;18406;
+senador;1;2905701;_26500;Félix de Almeida Mendonça;PDS;6944;
+senador;1;2905701;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;16710;S
+senador;1;2905701;_26601;Jutahy Borges Magalhães;PMDB;15111;S
+senador;1;2905701;_26700;Geracina Aguiar Pinto;PT;1922;
+senador;1;2905701;_26701;Roque Aras;PT;1250;
+senador;1;2905701;_16000;Hélio França Rodrigues;PSB;647;
+senador;1;2905701;_27400;Antônio Lomanto Júnior;PFL;8793;
+senador;1;2905701;_27600;Getúlio da Rocha Santana;PMB;833;
+senador;1;2905701;#comparecimento;;;40483;
+senador;1;2905800;_26500;Félix de Almeida Mendonça;PDS;2255;
+senador;1;2905800;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;5384;S
+senador;1;2905800;_26601;Jutahy Borges Magalhães;PMDB;5138;S
+senador;1;2905800;_26700;Geracina Aguiar Pinto;PT;508;
+senador;1;2905800;_26701;Roque Aras;PT;387;
+senador;1;2905800;_16000;Hélio França Rodrigues;PSB;339;
+senador;1;2905800;_27400;Antônio Lomanto Júnior;PFL;2575;
+senador;1;2905800;_27600;Getúlio da Rocha Santana;PMB;356;
+senador;1;2905800;#comparecimento;;;13091;
+senador;1;2905909;_26500;Félix de Almeida Mendonça;PDS;1881;
+senador;1;2905909;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2721;S
+senador;1;2905909;_26601;Jutahy Borges Magalhães;PMDB;2648;S
+senador;1;2905909;_26700;Geracina Aguiar Pinto;PT;1676;
+senador;1;2905909;_26701;Roque Aras;PT;1376;
+senador;1;2905909;_16000;Hélio França Rodrigues;PSB;237;
+senador;1;2905909;_27400;Antônio Lomanto Júnior;PFL;1696;
+senador;1;2905909;_27600;Getúlio da Rocha Santana;PMB;291;
+senador;1;2905909;#comparecimento;;;8215;
+senador;1;2906006;_26500;Félix de Almeida Mendonça;PDS;9566;
+senador;1;2906006;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;9646;S
+senador;1;2906006;_26601;Jutahy Borges Magalhães;PMDB;9276;S
+senador;1;2906006;_26700;Geracina Aguiar Pinto;PT;653;
+senador;1;2906006;_26701;Roque Aras;PT;531;
+senador;1;2906006;_16000;Hélio França Rodrigues;PSB;453;
+senador;1;2906006;_27400;Antônio Lomanto Júnior;PFL;9729;
+senador;1;2906006;_27600;Getúlio da Rocha Santana;PMB;658;
+senador;1;2906006;#comparecimento;;;27653;
+senador;1;2906105;_26500;Félix de Almeida Mendonça;PDS;2029;
+senador;1;2906105;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;944;S
+senador;1;2906105;_26601;Jutahy Borges Magalhães;PMDB;913;S
+senador;1;2906105;_26700;Geracina Aguiar Pinto;PT;228;
+senador;1;2906105;_26701;Roque Aras;PT;46;
+senador;1;2906105;_16000;Hélio França Rodrigues;PSB;81;
+senador;1;2906105;_27400;Antônio Lomanto Júnior;PFL;1914;
+senador;1;2906105;_27600;Getúlio da Rocha Santana;PMB;162;
+senador;1;2906105;#comparecimento;;;4259;
+senador;1;2906204;_26500;Félix de Almeida Mendonça;PDS;3544;
+senador;1;2906204;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1475;S
+senador;1;2906204;_26601;Jutahy Borges Magalhães;PMDB;1383;S
+senador;1;2906204;_26700;Geracina Aguiar Pinto;PT;132;
+senador;1;2906204;_26701;Roque Aras;PT;70;
+senador;1;2906204;_16000;Hélio França Rodrigues;PSB;63;
+senador;1;2906204;_27400;Antônio Lomanto Júnior;PFL;3252;
+senador;1;2906204;_27600;Getúlio da Rocha Santana;PMB;142;
+senador;1;2906204;#comparecimento;;;7093;
+senador;1;2906303;_26500;Félix de Almeida Mendonça;PDS;4552;
+senador;1;2906303;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;3079;S
+senador;1;2906303;_26601;Jutahy Borges Magalhães;PMDB;3108;S
+senador;1;2906303;_26700;Geracina Aguiar Pinto;PT;315;
+senador;1;2906303;_26701;Roque Aras;PT;250;
+senador;1;2906303;_16000;Hélio França Rodrigues;PSB;187;
+senador;1;2906303;_27400;Antônio Lomanto Júnior;PFL;4874;
+senador;1;2906303;_27600;Getúlio da Rocha Santana;PMB;242;
+senador;1;2906303;#comparecimento;;;11577;
+senador;1;2906402;_26500;Félix de Almeida Mendonça;PDS;2004;
+senador;1;2906402;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1303;S
+senador;1;2906402;_26601;Jutahy Borges Magalhães;PMDB;1284;S
+senador;1;2906402;_26700;Geracina Aguiar Pinto;PT;87;
+senador;1;2906402;_26701;Roque Aras;PT;103;
+senador;1;2906402;_16000;Hélio França Rodrigues;PSB;69;
+senador;1;2906402;_27400;Antônio Lomanto Júnior;PFL;1982;
+senador;1;2906402;_27600;Getúlio da Rocha Santana;PMB;112;
+senador;1;2906402;#comparecimento;;;4550;
+senador;1;2906501;_26500;Félix de Almeida Mendonça;PDS;2748;
+senador;1;2906501;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;13398;S
+senador;1;2906501;_26601;Jutahy Borges Magalhães;PMDB;12777;S
+senador;1;2906501;_26700;Geracina Aguiar Pinto;PT;924;
+senador;1;2906501;_26701;Roque Aras;PT;987;
+senador;1;2906501;_16000;Hélio França Rodrigues;PSB;394;
+senador;1;2906501;_27400;Antônio Lomanto Júnior;PFL;4292;
+senador;1;2906501;_27600;Getúlio da Rocha Santana;PMB;444;
+senador;1;2906501;#comparecimento;;;27927;
+senador;1;2906600;_26500;Félix de Almeida Mendonça;PDS;2084;
+senador;1;2906600;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2228;S
+senador;1;2906600;_26601;Jutahy Borges Magalhães;PMDB;2133;S
+senador;1;2906600;_26700;Geracina Aguiar Pinto;PT;224;
+senador;1;2906600;_26701;Roque Aras;PT;118;
+senador;1;2906600;_16000;Hélio França Rodrigues;PSB;114;
+senador;1;2906600;_27400;Antônio Lomanto Júnior;PFL;1955;
+senador;1;2906600;_27600;Getúlio da Rocha Santana;PMB;208;
+senador;1;2906600;#comparecimento;;;6840;
+senador;1;2906709;_26500;Félix de Almeida Mendonça;PDS;2252;
+senador;1;2906709;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;3583;S
+senador;1;2906709;_26601;Jutahy Borges Magalhães;PMDB;3546;S
+senador;1;2906709;_26700;Geracina Aguiar Pinto;PT;214;
+senador;1;2906709;_26701;Roque Aras;PT;112;
+senador;1;2906709;_16000;Hélio França Rodrigues;PSB;217;
+senador;1;2906709;_27400;Antônio Lomanto Júnior;PFL;2352;
+senador;1;2906709;_27600;Getúlio da Rocha Santana;PMB;260;
+senador;1;2906709;#comparecimento;;;8839;
+senador;1;2906808;_26500;Félix de Almeida Mendonça;PDS;4347;
+senador;1;2906808;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;3158;S
+senador;1;2906808;_26601;Jutahy Borges Magalhães;PMDB;3035;S
+senador;1;2906808;_26700;Geracina Aguiar Pinto;PT;310;
+senador;1;2906808;_26701;Roque Aras;PT;248;
+senador;1;2906808;_16000;Hélio França Rodrigues;PSB;150;
+senador;1;2906808;_27400;Antônio Lomanto Júnior;PFL;4317;
+senador;1;2906808;_27600;Getúlio da Rocha Santana;PMB;249;
+senador;1;2906808;#comparecimento;;;10083;
+senador;1;2906824;_26500;Félix de Almeida Mendonça;PDS;2193;
+senador;1;2906824;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;942;S
+senador;1;2906824;_26601;Jutahy Borges Magalhães;PMDB;857;S
+senador;1;2906824;_26700;Geracina Aguiar Pinto;PT;114;
+senador;1;2906824;_26701;Roque Aras;PT;100;
+senador;1;2906824;_16000;Hélio França Rodrigues;PSB;45;
+senador;1;2906824;_27400;Antônio Lomanto Júnior;PFL;2032;
+senador;1;2906824;_27600;Getúlio da Rocha Santana;PMB;133;
+senador;1;2906824;#comparecimento;;;4469;
+senador;1;2906857;_26500;Félix de Almeida Mendonça;PDS;1922;
+senador;1;2906857;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;849;S
+senador;1;2906857;_26601;Jutahy Borges Magalhães;PMDB;848;S
+senador;1;2906857;_26700;Geracina Aguiar Pinto;PT;84;
+senador;1;2906857;_26701;Roque Aras;PT;81;
+senador;1;2906857;_16000;Hélio França Rodrigues;PSB;55;
+senador;1;2906857;_27400;Antônio Lomanto Júnior;PFL;1973;
+senador;1;2906857;_27600;Getúlio da Rocha Santana;PMB;84;
+senador;1;2906857;#comparecimento;;;4736;
+senador;1;2906873;_26500;Félix de Almeida Mendonça;PDS;3355;
+senador;1;2906873;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;4230;S
+senador;1;2906873;_26601;Jutahy Borges Magalhães;PMDB;4135;S
+senador;1;2906873;_26700;Geracina Aguiar Pinto;PT;327;
+senador;1;2906873;_26701;Roque Aras;PT;266;
+senador;1;2906873;_16000;Hélio França Rodrigues;PSB;222;
+senador;1;2906873;_27400;Antônio Lomanto Júnior;PFL;3620;
+senador;1;2906873;_27600;Getúlio da Rocha Santana;PMB;329;
+senador;1;2906873;#comparecimento;;;11451;
+senador;1;2906907;_26500;Félix de Almeida Mendonça;PDS;1339;
+senador;1;2906907;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2602;S
+senador;1;2906907;_26601;Jutahy Borges Magalhães;PMDB;2643;S
+senador;1;2906907;_26700;Geracina Aguiar Pinto;PT;300;
+senador;1;2906907;_26701;Roque Aras;PT;150;
+senador;1;2906907;_16000;Hélio França Rodrigues;PSB;215;
+senador;1;2906907;_27400;Antônio Lomanto Júnior;PFL;1616;
+senador;1;2906907;_27600;Getúlio da Rocha Santana;PMB;231;
+senador;1;2906907;#comparecimento;;;6965;
+senador;1;2907004;_26500;Félix de Almeida Mendonça;PDS;608;
+senador;1;2907004;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1587;S
+senador;1;2907004;_26601;Jutahy Borges Magalhães;PMDB;1431;S
+senador;1;2907004;_26700;Geracina Aguiar Pinto;PT;94;
+senador;1;2907004;_26701;Roque Aras;PT;66;
+senador;1;2907004;_16000;Hélio França Rodrigues;PSB;94;
+senador;1;2907004;_27400;Antônio Lomanto Júnior;PFL;645;
+senador;1;2907004;_27600;Getúlio da Rocha Santana;PMB;79;
+senador;1;2907004;#comparecimento;;;3372;
+senador;1;2907103;_26500;Félix de Almeida Mendonça;PDS;2379;
+senador;1;2907103;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;4179;S
+senador;1;2907103;_26601;Jutahy Borges Magalhães;PMDB;3846;S
+senador;1;2907103;_26700;Geracina Aguiar Pinto;PT;694;
+senador;1;2907103;_26701;Roque Aras;PT;460;
+senador;1;2907103;_16000;Hélio França Rodrigues;PSB;169;
+senador;1;2907103;_27400;Antônio Lomanto Júnior;PFL;2549;
+senador;1;2907103;_27600;Getúlio da Rocha Santana;PMB;280;
+senador;1;2907103;#comparecimento;;;9993;
+senador;1;2907202;_26500;Félix de Almeida Mendonça;PDS;3697;
+senador;1;2907202;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;9993;S
+senador;1;2907202;_26601;Jutahy Borges Magalhães;PMDB;9884;S
+senador;1;2907202;_26700;Geracina Aguiar Pinto;PT;616;
+senador;1;2907202;_26701;Roque Aras;PT;440;
+senador;1;2907202;_16000;Hélio França Rodrigues;PSB;422;
+senador;1;2907202;_27400;Antônio Lomanto Júnior;PFL;4178;
+senador;1;2907202;_27600;Getúlio da Rocha Santana;PMB;466;
+senador;1;2907202;#comparecimento;;;19143;
+senador;1;2907301;_26500;Félix de Almeida Mendonça;PDS;1669;
+senador;1;2907301;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;6138;S
+senador;1;2907301;_26601;Jutahy Borges Magalhães;PMDB;6037;S
+senador;1;2907301;_26700;Geracina Aguiar Pinto;PT;377;
+senador;1;2907301;_26701;Roque Aras;PT;316;
+senador;1;2907301;_16000;Hélio França Rodrigues;PSB;301;
+senador;1;2907301;_27400;Antônio Lomanto Júnior;PFL;2066;
+senador;1;2907301;_27600;Getúlio da Rocha Santana;PMB;258;
+senador;1;2907301;#comparecimento;;;12281;
+senador;1;2907400;_26500;Félix de Almeida Mendonça;PDS;534;
+senador;1;2907400;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;786;S
+senador;1;2907400;_26601;Jutahy Borges Magalhães;PMDB;760;S
+senador;1;2907400;_26700;Geracina Aguiar Pinto;PT;41;
+senador;1;2907400;_26701;Roque Aras;PT;38;
+senador;1;2907400;_16000;Hélio França Rodrigues;PSB;51;
+senador;1;2907400;_27400;Antônio Lomanto Júnior;PFL;517;
+senador;1;2907400;_27600;Getúlio da Rocha Santana;PMB;65;
+senador;1;2907400;#comparecimento;;;1895;
+senador;1;2907509;_26500;Félix de Almeida Mendonça;PDS;1628;
+senador;1;2907509;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;10840;S
+senador;1;2907509;_26601;Jutahy Borges Magalhães;PMDB;9979;S
+senador;1;2907509;_26700;Geracina Aguiar Pinto;PT;671;
+senador;1;2907509;_26701;Roque Aras;PT;356;
+senador;1;2907509;_16000;Hélio França Rodrigues;PSB;383;
+senador;1;2907509;_27400;Antônio Lomanto Júnior;PFL;2523;
+senador;1;2907509;_27600;Getúlio da Rocha Santana;PMB;352;
+senador;1;2907509;#comparecimento;;;18392;
+senador;1;2907608;_26500;Félix de Almeida Mendonça;PDS;2551;
+senador;1;2907608;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;3871;S
+senador;1;2907608;_26601;Jutahy Borges Magalhães;PMDB;3669;S
+senador;1;2907608;_26700;Geracina Aguiar Pinto;PT;353;
+senador;1;2907608;_26701;Roque Aras;PT;170;
+senador;1;2907608;_16000;Hélio França Rodrigues;PSB;157;
+senador;1;2907608;_27400;Antônio Lomanto Júnior;PFL;2652;
+senador;1;2907608;_27600;Getúlio da Rocha Santana;PMB;200;
+senador;1;2907608;#comparecimento;;;8696;
+senador;1;2907707;_26500;Félix de Almeida Mendonça;PDS;2483;
+senador;1;2907707;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1483;S
+senador;1;2907707;_26601;Jutahy Borges Magalhães;PMDB;1410;S
+senador;1;2907707;_26700;Geracina Aguiar Pinto;PT;114;
+senador;1;2907707;_26701;Roque Aras;PT;92;
+senador;1;2907707;_16000;Hélio França Rodrigues;PSB;101;
+senador;1;2907707;_27400;Antônio Lomanto Júnior;PFL;2464;
+senador;1;2907707;_27600;Getúlio da Rocha Santana;PMB;161;
+senador;1;2907707;#comparecimento;;;5175;
+senador;1;2907806;_26500;Félix de Almeida Mendonça;PDS;4666;
+senador;1;2907806;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;4143;S
+senador;1;2907806;_26601;Jutahy Borges Magalhães;PMDB;3760;S
+senador;1;2907806;_26700;Geracina Aguiar Pinto;PT;494;
+senador;1;2907806;_26701;Roque Aras;PT;395;
+senador;1;2907806;_16000;Hélio França Rodrigues;PSB;293;
+senador;1;2907806;_27400;Antônio Lomanto Júnior;PFL;4546;
+senador;1;2907806;_27600;Getúlio da Rocha Santana;PMB;385;
+senador;1;2907806;#comparecimento;;;12650;
+senador;1;2907905;_26500;Félix de Almeida Mendonça;PDS;2281;
+senador;1;2907905;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;3203;S
+senador;1;2907905;_26601;Jutahy Borges Magalhães;PMDB;1648;S
+senador;1;2907905;_26700;Geracina Aguiar Pinto;PT;214;
+senador;1;2907905;_26701;Roque Aras;PT;156;
+senador;1;2907905;_16000;Hélio França Rodrigues;PSB;143;
+senador;1;2907905;_27400;Antônio Lomanto Júnior;PFL;920;
+senador;1;2907905;_27600;Getúlio da Rocha Santana;PMB;117;
+senador;1;2907905;#comparecimento;;;5694;
+senador;1;2908002;_26500;Félix de Almeida Mendonça;PDS;2877;
+senador;1;2908002;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;5801;S
+senador;1;2908002;_26601;Jutahy Borges Magalhães;PMDB;5580;S
+senador;1;2908002;_26700;Geracina Aguiar Pinto;PT;455;
+senador;1;2908002;_26701;Roque Aras;PT;221;
+senador;1;2908002;_16000;Hélio França Rodrigues;PSB;304;
+senador;1;2908002;_27400;Antônio Lomanto Júnior;PFL;3418;
+senador;1;2908002;_27600;Getúlio da Rocha Santana;PMB;347;
+senador;1;2908002;#comparecimento;;;12391;
+senador;1;2908101;_26500;Félix de Almeida Mendonça;PDS;2193;
+senador;1;2908101;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2285;S
+senador;1;2908101;_26601;Jutahy Borges Magalhães;PMDB;2169;S
+senador;1;2908101;_26700;Geracina Aguiar Pinto;PT;186;
+senador;1;2908101;_26701;Roque Aras;PT;146;
+senador;1;2908101;_16000;Hélio França Rodrigues;PSB;125;
+senador;1;2908101;_27400;Antônio Lomanto Júnior;PFL;2168;
+senador;1;2908101;_27600;Getúlio da Rocha Santana;PMB;161;
+senador;1;2908101;#comparecimento;;;6191;
+senador;1;2908200;_26500;Félix de Almeida Mendonça;PDS;1631;
+senador;1;2908200;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2690;S
+senador;1;2908200;_26601;Jutahy Borges Magalhães;PMDB;2484;S
+senador;1;2908200;_26700;Geracina Aguiar Pinto;PT;205;
+senador;1;2908200;_26701;Roque Aras;PT;212;
+senador;1;2908200;_16000;Hélio França Rodrigues;PSB;115;
+senador;1;2908200;_27400;Antônio Lomanto Júnior;PFL;1725;
+senador;1;2908200;_27600;Getúlio da Rocha Santana;PMB;159;
+senador;1;2908200;#comparecimento;;;6738;
+senador;1;2908309;_26500;Félix de Almeida Mendonça;PDS;3210;
+senador;1;2908309;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2772;S
+senador;1;2908309;_26601;Jutahy Borges Magalhães;PMDB;2629;S
+senador;1;2908309;_26700;Geracina Aguiar Pinto;PT;270;
+senador;1;2908309;_26701;Roque Aras;PT;214;
+senador;1;2908309;_16000;Hélio França Rodrigues;PSB;141;
+senador;1;2908309;_27400;Antônio Lomanto Júnior;PFL;2995;
+senador;1;2908309;_27600;Getúlio da Rocha Santana;PMB;235;
+senador;1;2908309;#comparecimento;;;9496;
+senador;1;2908408;_26500;Félix de Almeida Mendonça;PDS;8547;
+senador;1;2908408;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;8412;S
+senador;1;2908408;_26601;Jutahy Borges Magalhães;PMDB;8126;S
+senador;1;2908408;_26700;Geracina Aguiar Pinto;PT;477;
+senador;1;2908408;_26701;Roque Aras;PT;418;
+senador;1;2908408;_16000;Hélio França Rodrigues;PSB;352;
+senador;1;2908408;_27400;Antônio Lomanto Júnior;PFL;8640;
+senador;1;2908408;_27600;Getúlio da Rocha Santana;PMB;457;
+senador;1;2908408;#comparecimento;;;24069;
+senador;1;2908507;_26500;Félix de Almeida Mendonça;PDS;1508;
+senador;1;2908507;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;5212;S
+senador;1;2908507;_26601;Jutahy Borges Magalhães;PMDB;5057;S
+senador;1;2908507;_26700;Geracina Aguiar Pinto;PT;273;
+senador;1;2908507;_26701;Roque Aras;PT;188;
+senador;1;2908507;_16000;Hélio França Rodrigues;PSB;194;
+senador;1;2908507;_27400;Antônio Lomanto Júnior;PFL;1921;
+senador;1;2908507;_27600;Getúlio da Rocha Santana;PMB;184;
+senador;1;2908507;#comparecimento;;;10002;
+senador;1;2908606;_26500;Félix de Almeida Mendonça;PDS;1401;
+senador;1;2908606;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2546;S
+senador;1;2908606;_26601;Jutahy Borges Magalhães;PMDB;2297;S
+senador;1;2908606;_26700;Geracina Aguiar Pinto;PT;146;
+senador;1;2908606;_26701;Roque Aras;PT;102;
+senador;1;2908606;_16000;Hélio França Rodrigues;PSB;119;
+senador;1;2908606;_27400;Antônio Lomanto Júnior;PFL;1470;
+senador;1;2908606;_27600;Getúlio da Rocha Santana;PMB;111;
+senador;1;2908606;#comparecimento;;;6211;
+senador;1;2908705;_26500;Félix de Almeida Mendonça;PDS;3526;
+senador;1;2908705;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2692;S
+senador;1;2908705;_26601;Jutahy Borges Magalhães;PMDB;2594;S
+senador;1;2908705;_26700;Geracina Aguiar Pinto;PT;174;
+senador;1;2908705;_26701;Roque Aras;PT;124;
+senador;1;2908705;_16000;Hélio França Rodrigues;PSB;203;
+senador;1;2908705;_27400;Antônio Lomanto Júnior;PFL;3474;
+senador;1;2908705;_27600;Getúlio da Rocha Santana;PMB;225;
+senador;1;2908705;#comparecimento;;;7726;
+senador;1;2908804;_26500;Félix de Almeida Mendonça;PDS;876;
+senador;1;2908804;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;762;S
+senador;1;2908804;_26601;Jutahy Borges Magalhães;PMDB;743;S
+senador;1;2908804;_26700;Geracina Aguiar Pinto;PT;71;
+senador;1;2908804;_26701;Roque Aras;PT;55;
+senador;1;2908804;_16000;Hélio França Rodrigues;PSB;41;
+senador;1;2908804;_27400;Antônio Lomanto Júnior;PFL;901;
+senador;1;2908804;_27600;Getúlio da Rocha Santana;PMB;53;
+senador;1;2908804;#comparecimento;;;2322;
+senador;1;2908903;_26500;Félix de Almeida Mendonça;PDS;3586;
+senador;1;2908903;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2849;S
+senador;1;2908903;_26601;Jutahy Borges Magalhães;PMDB;2667;S
+senador;1;2908903;_26700;Geracina Aguiar Pinto;PT;231;
+senador;1;2908903;_26701;Roque Aras;PT;163;
+senador;1;2908903;_16000;Hélio França Rodrigues;PSB;189;
+senador;1;2908903;_27400;Antônio Lomanto Júnior;PFL;3485;
+senador;1;2908903;_27600;Getúlio da Rocha Santana;PMB;306;
+senador;1;2908903;#comparecimento;;;9293;
+senador;1;2909000;_26500;Félix de Almeida Mendonça;PDS;1474;
+senador;1;2909000;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1168;S
+senador;1;2909000;_26601;Jutahy Borges Magalhães;PMDB;1163;S
+senador;1;2909000;_26700;Geracina Aguiar Pinto;PT;88;
+senador;1;2909000;_26701;Roque Aras;PT;82;
+senador;1;2909000;_16000;Hélio França Rodrigues;PSB;91;
+senador;1;2909000;_27400;Antônio Lomanto Júnior;PFL;1369;
+senador;1;2909000;_27600;Getúlio da Rocha Santana;PMB;104;
+senador;1;2909000;#comparecimento;;;3573;
+senador;1;2909109;_26500;Félix de Almeida Mendonça;PDS;2975;
+senador;1;2909109;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2372;S
+senador;1;2909109;_26601;Jutahy Borges Magalhães;PMDB;2207;S
+senador;1;2909109;_26700;Geracina Aguiar Pinto;PT;399;
+senador;1;2909109;_26701;Roque Aras;PT;279;
+senador;1;2909109;_16000;Hélio França Rodrigues;PSB;154;
+senador;1;2909109;_27400;Antônio Lomanto Júnior;PFL;3023;
+senador;1;2909109;_27600;Getúlio da Rocha Santana;PMB;215;
+senador;1;2909109;#comparecimento;;;7772;
+senador;1;2909208;_26500;Félix de Almeida Mendonça;PDS;2035;
+senador;1;2909208;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1190;S
+senador;1;2909208;_26601;Jutahy Borges Magalhães;PMDB;1048;S
+senador;1;2909208;_26700;Geracina Aguiar Pinto;PT;166;
+senador;1;2909208;_26701;Roque Aras;PT;116;
+senador;1;2909208;_16000;Hélio França Rodrigues;PSB;111;
+senador;1;2909208;_27400;Antônio Lomanto Júnior;PFL;1857;
+senador;1;2909208;_27600;Getúlio da Rocha Santana;PMB;213;
+senador;1;2909208;#comparecimento;;;4337;
+senador;1;2909307;_26500;Félix de Almeida Mendonça;PDS;2750;
+senador;1;2909307;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;4096;S
+senador;1;2909307;_26601;Jutahy Borges Magalhães;PMDB;3254;S
+senador;1;2909307;_26700;Geracina Aguiar Pinto;PT;440;
+senador;1;2909307;_26701;Roque Aras;PT;320;
+senador;1;2909307;_16000;Hélio França Rodrigues;PSB;230;
+senador;1;2909307;_27400;Antônio Lomanto Júnior;PFL;2887;
+senador;1;2909307;_27600;Getúlio da Rocha Santana;PMB;303;
+senador;1;2909307;#comparecimento;;;11011;
+senador;1;2909406;_26500;Félix de Almeida Mendonça;PDS;2136;
+senador;1;2909406;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;991;S
+senador;1;2909406;_26601;Jutahy Borges Magalhães;PMDB;1000;S
+senador;1;2909406;_26700;Geracina Aguiar Pinto;PT;149;
+senador;1;2909406;_26701;Roque Aras;PT;184;
+senador;1;2909406;_16000;Hélio França Rodrigues;PSB;89;
+senador;1;2909406;_27400;Antônio Lomanto Júnior;PFL;1852;
+senador;1;2909406;_27600;Getúlio da Rocha Santana;PMB;208;
+senador;1;2909406;#comparecimento;;;4956;
+senador;1;2909505;_26500;Félix de Almeida Mendonça;PDS;700;
+senador;1;2909505;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;739;S
+senador;1;2909505;_26601;Jutahy Borges Magalhães;PMDB;714;S
+senador;1;2909505;_26700;Geracina Aguiar Pinto;PT;51;
+senador;1;2909505;_26701;Roque Aras;PT;47;
+senador;1;2909505;_16000;Hélio França Rodrigues;PSB;52;
+senador;1;2909505;_27400;Antônio Lomanto Júnior;PFL;697;
+senador;1;2909505;_27600;Getúlio da Rocha Santana;PMB;69;
+senador;1;2909505;#comparecimento;;;2706;
+senador;1;2909604;_26500;Félix de Almeida Mendonça;PDS;895;
+senador;1;2909604;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2555;S
+senador;1;2909604;_26601;Jutahy Borges Magalhães;PMDB;2499;S
+senador;1;2909604;_26700;Geracina Aguiar Pinto;PT;179;
+senador;1;2909604;_26701;Roque Aras;PT;205;
+senador;1;2909604;_16000;Hélio França Rodrigues;PSB;128;
+senador;1;2909604;_27400;Antônio Lomanto Júnior;PFL;1007;
+senador;1;2909604;_27600;Getúlio da Rocha Santana;PMB;117;
+senador;1;2909604;#comparecimento;;;5088;
+senador;1;2909703;_26500;Félix de Almeida Mendonça;PDS;2068;
+senador;1;2909703;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1506;S
+senador;1;2909703;_26601;Jutahy Borges Magalhães;PMDB;1478;S
+senador;1;2909703;_26700;Geracina Aguiar Pinto;PT;117;
+senador;1;2909703;_26701;Roque Aras;PT;92;
+senador;1;2909703;_16000;Hélio França Rodrigues;PSB;123;
+senador;1;2909703;_27400;Antônio Lomanto Júnior;PFL;1922;
+senador;1;2909703;_27600;Getúlio da Rocha Santana;PMB;168;
+senador;1;2909703;#comparecimento;;;4891;
+senador;1;2909802;_26500;Félix de Almeida Mendonça;PDS;2972;
+senador;1;2909802;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;11121;S
+senador;1;2909802;_26601;Jutahy Borges Magalhães;PMDB;10563;S
+senador;1;2909802;_26700;Geracina Aguiar Pinto;PT;716;
+senador;1;2909802;_26701;Roque Aras;PT;572;
+senador;1;2909802;_16000;Hélio França Rodrigues;PSB;339;
+senador;1;2909802;_27400;Antônio Lomanto Júnior;PFL;3838;
+senador;1;2909802;_27600;Getúlio da Rocha Santana;PMB;330;
+senador;1;2909802;#comparecimento;;;20144;
+senador;1;2909901;_26500;Félix de Almeida Mendonça;PDS;3283;
+senador;1;2909901;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;3080;S
+senador;1;2909901;_26601;Jutahy Borges Magalhães;PMDB;2973;S
+senador;1;2909901;_26700;Geracina Aguiar Pinto;PT;302;
+senador;1;2909901;_26701;Roque Aras;PT;234;
+senador;1;2909901;_16000;Hélio França Rodrigues;PSB;189;
+senador;1;2909901;_27400;Antônio Lomanto Júnior;PFL;3317;
+senador;1;2909901;_27600;Getúlio da Rocha Santana;PMB;321;
+senador;1;2909901;#comparecimento;;;9820;
+senador;1;2910008;_26500;Félix de Almeida Mendonça;PDS;1097;
+senador;1;2910008;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2205;S
+senador;1;2910008;_26601;Jutahy Borges Magalhães;PMDB;2151;S
+senador;1;2910008;_26700;Geracina Aguiar Pinto;PT;137;
+senador;1;2910008;_26701;Roque Aras;PT;107;
+senador;1;2910008;_16000;Hélio França Rodrigues;PSB;174;
+senador;1;2910008;_27400;Antônio Lomanto Júnior;PFL;1202;
+senador;1;2910008;_27600;Getúlio da Rocha Santana;PMB;162;
+senador;1;2910008;#comparecimento;;;5416;
+senador;1;2910057;_26500;Félix de Almeida Mendonça;PDS;1917;
+senador;1;2910057;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;4526;S
+senador;1;2910057;_26601;Jutahy Borges Magalhães;PMDB;4037;S
+senador;1;2910057;_26700;Geracina Aguiar Pinto;PT;482;
+senador;1;2910057;_26701;Roque Aras;PT;317;
+senador;1;2910057;_16000;Hélio França Rodrigues;PSB;154;
+senador;1;2910057;_27400;Antônio Lomanto Júnior;PFL;2315;
+senador;1;2910057;_27600;Getúlio da Rocha Santana;PMB;170;
+senador;1;2910057;#comparecimento;;;9687;
+senador;1;2910107;_26500;Félix de Almeida Mendonça;PDS;2209;
+senador;1;2910107;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1390;S
+senador;1;2910107;_26601;Jutahy Borges Magalhães;PMDB;1358;S
+senador;1;2910107;_26700;Geracina Aguiar Pinto;PT;111;
+senador;1;2910107;_26701;Roque Aras;PT;69;
+senador;1;2910107;_16000;Hélio França Rodrigues;PSB;78;
+senador;1;2910107;_27400;Antônio Lomanto Júnior;PFL;2154;
+senador;1;2910107;_27600;Getúlio da Rocha Santana;PMB;144;
+senador;1;2910107;#comparecimento;;;4616;
+senador;1;2910206;_26500;Félix de Almeida Mendonça;PDS;1311;
+senador;1;2910206;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;768;S
+senador;1;2910206;_26601;Jutahy Borges Magalhães;PMDB;731;S
+senador;1;2910206;_26700;Geracina Aguiar Pinto;PT;65;
+senador;1;2910206;_26701;Roque Aras;PT;58;
+senador;1;2910206;_16000;Hélio França Rodrigues;PSB;46;
+senador;1;2910206;_27400;Antônio Lomanto Júnior;PFL;1225;
+senador;1;2910206;_27600;Getúlio da Rocha Santana;PMB;82;
+senador;1;2910206;#comparecimento;;;2947;
+senador;1;2910305;_26500;Félix de Almeida Mendonça;PDS;1929;
+senador;1;2910305;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;924;S
+senador;1;2910305;_26601;Jutahy Borges Magalhães;PMDB;1071;S
+senador;1;2910305;_26700;Geracina Aguiar Pinto;PT;90;
+senador;1;2910305;_26701;Roque Aras;PT;55;
+senador;1;2910305;_16000;Hélio França Rodrigues;PSB;55;
+senador;1;2910305;_27400;Antônio Lomanto Júnior;PFL;1902;
+senador;1;2910305;_27600;Getúlio da Rocha Santana;PMB;110;
+senador;1;2910305;#comparecimento;;;4438;
+senador;1;2910404;_26500;Félix de Almeida Mendonça;PDS;2471;
+senador;1;2910404;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2757;S
+senador;1;2910404;_26601;Jutahy Borges Magalhães;PMDB;2697;S
+senador;1;2910404;_26700;Geracina Aguiar Pinto;PT;323;
+senador;1;2910404;_26701;Roque Aras;PT;211;
+senador;1;2910404;_16000;Hélio França Rodrigues;PSB;193;
+senador;1;2910404;_27400;Antônio Lomanto Júnior;PFL;2399;
+senador;1;2910404;_27600;Getúlio da Rocha Santana;PMB;216;
+senador;1;2910404;#comparecimento;;;9889;
+senador;1;2910503;_26500;Félix de Almeida Mendonça;PDS;758;
+senador;1;2910503;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;7482;S
+senador;1;2910503;_26601;Jutahy Borges Magalhães;PMDB;6306;S
+senador;1;2910503;_26700;Geracina Aguiar Pinto;PT;442;
+senador;1;2910503;_26701;Roque Aras;PT;316;
+senador;1;2910503;_16000;Hélio França Rodrigues;PSB;338;
+senador;1;2910503;_27400;Antônio Lomanto Júnior;PFL;1322;
+senador;1;2910503;_27600;Getúlio da Rocha Santana;PMB;285;
+senador;1;2910503;#comparecimento;;;12528;
+senador;1;2910602;_26500;Félix de Almeida Mendonça;PDS;1462;
+senador;1;2910602;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;3967;S
+senador;1;2910602;_26601;Jutahy Borges Magalhães;PMDB;3453;S
+senador;1;2910602;_26700;Geracina Aguiar Pinto;PT;497;
+senador;1;2910602;_26701;Roque Aras;PT;281;
+senador;1;2910602;_16000;Hélio França Rodrigues;PSB;191;
+senador;1;2910602;_27400;Antônio Lomanto Júnior;PFL;1625;
+senador;1;2910602;_27600;Getúlio da Rocha Santana;PMB;221;
+senador;1;2910602;#comparecimento;;;8711;
+senador;1;2910701;_26500;Félix de Almeida Mendonça;PDS;6846;
+senador;1;2910701;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;5576;S
+senador;1;2910701;_26601;Jutahy Borges Magalhães;PMDB;5018;S
+senador;1;2910701;_26700;Geracina Aguiar Pinto;PT;545;
+senador;1;2910701;_26701;Roque Aras;PT;499;
+senador;1;2910701;_16000;Hélio França Rodrigues;PSB;360;
+senador;1;2910701;_27400;Antônio Lomanto Júnior;PFL;6373;
+senador;1;2910701;_27600;Getúlio da Rocha Santana;PMB;553;
+senador;1;2910701;#comparecimento;;;18916;
+senador;1;2910750;_26500;Félix de Almeida Mendonça;PDS;2770;
+senador;1;2910750;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1871;S
+senador;1;2910750;_26601;Jutahy Borges Magalhães;PMDB;1863;S
+senador;1;2910750;_26700;Geracina Aguiar Pinto;PT;189;
+senador;1;2910750;_26701;Roque Aras;PT;116;
+senador;1;2910750;_16000;Hélio França Rodrigues;PSB;151;
+senador;1;2910750;_27400;Antônio Lomanto Júnior;PFL;2711;
+senador;1;2910750;_27600;Getúlio da Rocha Santana;PMB;224;
+senador;1;2910750;#comparecimento;;;6230;
+senador;1;2910800;_26500;Félix de Almeida Mendonça;PDS;35896;
+senador;1;2910800;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;60898;S
+senador;1;2910800;_26601;Jutahy Borges Magalhães;PMDB;56516;S
+senador;1;2910800;_26700;Geracina Aguiar Pinto;PT;5725;
+senador;1;2910800;_26701;Roque Aras;PT;8366;
+senador;1;2910800;_16000;Hélio França Rodrigues;PSB;2030;
+senador;1;2910800;_27400;Antônio Lomanto Júnior;PFL;42409;
+senador;1;2910800;_27600;Getúlio da Rocha Santana;PMB;2097;
+senador;1;2910800;#comparecimento;;;141643;
+senador;1;2910859;_26500;Félix de Almeida Mendonça;PDS;1721;
+senador;1;2910859;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1231;S
+senador;1;2910859;_26601;Jutahy Borges Magalhães;PMDB;1121;S
+senador;1;2910859;_26700;Geracina Aguiar Pinto;PT;101;
+senador;1;2910859;_26701;Roque Aras;PT;84;
+senador;1;2910859;_16000;Hélio França Rodrigues;PSB;49;
+senador;1;2910859;_27400;Antônio Lomanto Júnior;PFL;1848;
+senador;1;2910859;_27600;Getúlio da Rocha Santana;PMB;77;
+senador;1;2910859;#comparecimento;;;4759;
+senador;1;2910909;_26500;Félix de Almeida Mendonça;PDS;1120;
+senador;1;2910909;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;910;S
+senador;1;2910909;_26601;Jutahy Borges Magalhães;PMDB;888;S
+senador;1;2910909;_26700;Geracina Aguiar Pinto;PT;72;
+senador;1;2910909;_26701;Roque Aras;PT;52;
+senador;1;2910909;_16000;Hélio França Rodrigues;PSB;54;
+senador;1;2910909;_27400;Antônio Lomanto Júnior;PFL;1105;
+senador;1;2910909;_27600;Getúlio da Rocha Santana;PMB;85;
+senador;1;2910909;#comparecimento;;;2952;
+senador;1;2911006;_26500;Félix de Almeida Mendonça;PDS;1436;
+senador;1;2911006;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;3382;S
+senador;1;2911006;_26601;Jutahy Borges Magalhães;PMDB;3277;S
+senador;1;2911006;_26700;Geracina Aguiar Pinto;PT;244;
+senador;1;2911006;_26701;Roque Aras;PT;138;
+senador;1;2911006;_16000;Hélio França Rodrigues;PSB;187;
+senador;1;2911006;_27400;Antônio Lomanto Júnior;PFL;1692;
+senador;1;2911006;_27600;Getúlio da Rocha Santana;PMB;168;
+senador;1;2911006;#comparecimento;;;7024;
+senador;1;2911105;_26500;Félix de Almeida Mendonça;PDS;1919;
+senador;1;2911105;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1239;S
+senador;1;2911105;_26601;Jutahy Borges Magalhães;PMDB;1115;S
+senador;1;2911105;_26700;Geracina Aguiar Pinto;PT;190;
+senador;1;2911105;_26701;Roque Aras;PT;213;
+senador;1;2911105;_16000;Hélio França Rodrigues;PSB;128;
+senador;1;2911105;_27400;Antônio Lomanto Júnior;PFL;1913;
+senador;1;2911105;_27600;Getúlio da Rocha Santana;PMB;176;
+senador;1;2911105;#comparecimento;;;4906;
+senador;1;2911204;_26500;Félix de Almeida Mendonça;PDS;2876;
+senador;1;2911204;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;7456;S
+senador;1;2911204;_26601;Jutahy Borges Magalhães;PMDB;7191;S
+senador;1;2911204;_26700;Geracina Aguiar Pinto;PT;466;
+senador;1;2911204;_26701;Roque Aras;PT;362;
+senador;1;2911204;_16000;Hélio França Rodrigues;PSB;365;
+senador;1;2911204;_27400;Antônio Lomanto Júnior;PFL;3200;
+senador;1;2911204;_27600;Getúlio da Rocha Santana;PMB;336;
+senador;1;2911204;#comparecimento;;;15111;
+senador;1;2911253;_26500;Félix de Almeida Mendonça;PDS;1048;
+senador;1;2911253;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;948;S
+senador;1;2911253;_26601;Jutahy Borges Magalhães;PMDB;906;S
+senador;1;2911253;_26700;Geracina Aguiar Pinto;PT;65;
+senador;1;2911253;_26701;Roque Aras;PT;49;
+senador;1;2911253;_16000;Hélio França Rodrigues;PSB;58;
+senador;1;2911253;_27400;Antônio Lomanto Júnior;PFL;1067;
+senador;1;2911253;_27600;Getúlio da Rocha Santana;PMB;81;
+senador;1;2911253;#comparecimento;;;2950;
+senador;1;2911303;_26500;Félix de Almeida Mendonça;PDS;1880;
+senador;1;2911303;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1230;S
+senador;1;2911303;_26601;Jutahy Borges Magalhães;PMDB;1199;S
+senador;1;2911303;_26700;Geracina Aguiar Pinto;PT;90;
+senador;1;2911303;_26701;Roque Aras;PT;65;
+senador;1;2911303;_16000;Hélio França Rodrigues;PSB;75;
+senador;1;2911303;_27400;Antônio Lomanto Júnior;PFL;1875;
+senador;1;2911303;_27600;Getúlio da Rocha Santana;PMB;118;
+senador;1;2911303;#comparecimento;;;4232;
+senador;1;2911402;_26500;Félix de Almeida Mendonça;PDS;2128;
+senador;1;2911402;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1296;S
+senador;1;2911402;_26601;Jutahy Borges Magalhães;PMDB;1097;S
+senador;1;2911402;_26700;Geracina Aguiar Pinto;PT;396;
+senador;1;2911402;_26701;Roque Aras;PT;347;
+senador;1;2911402;_16000;Hélio França Rodrigues;PSB;67;
+senador;1;2911402;_27400;Antônio Lomanto Júnior;PFL;2182;
+senador;1;2911402;_27600;Getúlio da Rocha Santana;PMB;137;
+senador;1;2911402;#comparecimento;;;5298;
+senador;1;2911501;_26500;Félix de Almeida Mendonça;PDS;691;
+senador;1;2911501;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1424;S
+senador;1;2911501;_26601;Jutahy Borges Magalhães;PMDB;1433;S
+senador;1;2911501;_26700;Geracina Aguiar Pinto;PT;109;
+senador;1;2911501;_26701;Roque Aras;PT;82;
+senador;1;2911501;_16000;Hélio França Rodrigues;PSB;76;
+senador;1;2911501;_27400;Antônio Lomanto Júnior;PFL;799;
+senador;1;2911501;_27600;Getúlio da Rocha Santana;PMB;83;
+senador;1;2911501;#comparecimento;;;3619;
+senador;1;2911600;_26500;Félix de Almeida Mendonça;PDS;2250;
+senador;1;2911600;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2502;S
+senador;1;2911600;_26601;Jutahy Borges Magalhães;PMDB;2442;S
+senador;1;2911600;_26700;Geracina Aguiar Pinto;PT;229;
+senador;1;2911600;_26701;Roque Aras;PT;178;
+senador;1;2911600;_16000;Hélio França Rodrigues;PSB;122;
+senador;1;2911600;_27400;Antônio Lomanto Júnior;PFL;2295;
+senador;1;2911600;_27600;Getúlio da Rocha Santana;PMB;179;
+senador;1;2911600;#comparecimento;;;7990;
+senador;1;2911659;_26500;Félix de Almeida Mendonça;PDS;1724;
+senador;1;2911659;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;463;S
+senador;1;2911659;_26601;Jutahy Borges Magalhães;PMDB;430;S
+senador;1;2911659;_26700;Geracina Aguiar Pinto;PT;95;
+senador;1;2911659;_26701;Roque Aras;PT;77;
+senador;1;2911659;_16000;Hélio França Rodrigues;PSB;40;
+senador;1;2911659;_27400;Antônio Lomanto Júnior;PFL;1662;
+senador;1;2911659;_27600;Getúlio da Rocha Santana;PMB;95;
+senador;1;2911659;#comparecimento;;;3414;
+senador;1;2911709;_26500;Félix de Almeida Mendonça;PDS;5592;
+senador;1;2911709;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;13110;S
+senador;1;2911709;_26601;Jutahy Borges Magalhães;PMDB;12675;S
+senador;1;2911709;_26700;Geracina Aguiar Pinto;PT;780;
+senador;1;2911709;_26701;Roque Aras;PT;442;
+senador;1;2911709;_16000;Hélio França Rodrigues;PSB;456;
+senador;1;2911709;_27400;Antônio Lomanto Júnior;PFL;5873;
+senador;1;2911709;_27600;Getúlio da Rocha Santana;PMB;537;
+senador;1;2911709;#comparecimento;;;26660;
+senador;1;2911808;_26500;Félix de Almeida Mendonça;PDS;1725;
+senador;1;2911808;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;4360;S
+senador;1;2911808;_26601;Jutahy Borges Magalhães;PMDB;4121;S
+senador;1;2911808;_26700;Geracina Aguiar Pinto;PT;391;
+senador;1;2911808;_26701;Roque Aras;PT;213;
+senador;1;2911808;_16000;Hélio França Rodrigues;PSB;346;
+senador;1;2911808;_27400;Antônio Lomanto Júnior;PFL;2019;
+senador;1;2911808;_27600;Getúlio da Rocha Santana;PMB;303;
+senador;1;2911808;#comparecimento;;;10505;
+senador;1;2911857;_26500;Félix de Almeida Mendonça;PDS;1213;
+senador;1;2911857;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2309;S
+senador;1;2911857;_26601;Jutahy Borges Magalhães;PMDB;2370;S
+senador;1;2911857;_26700;Geracina Aguiar Pinto;PT;86;
+senador;1;2911857;_26701;Roque Aras;PT;62;
+senador;1;2911857;_16000;Hélio França Rodrigues;PSB;94;
+senador;1;2911857;_27400;Antônio Lomanto Júnior;PFL;1235;
+senador;1;2911857;_27600;Getúlio da Rocha Santana;PMB;111;
+senador;1;2911857;#comparecimento;;;4622;
+senador;1;2911907;_26500;Félix de Almeida Mendonça;PDS;1627;
+senador;1;2911907;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;4631;S
+senador;1;2911907;_26601;Jutahy Borges Magalhães;PMDB;4492;S
+senador;1;2911907;_26700;Geracina Aguiar Pinto;PT;251;
+senador;1;2911907;_26701;Roque Aras;PT;188;
+senador;1;2911907;_16000;Hélio França Rodrigues;PSB;177;
+senador;1;2911907;_27400;Antônio Lomanto Júnior;PFL;1829;
+senador;1;2911907;_27600;Getúlio da Rocha Santana;PMB;209;
+senador;1;2911907;#comparecimento;;;9054;
+senador;1;2912004;_26500;Félix de Almeida Mendonça;PDS;2826;
+senador;1;2912004;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;471;S
+senador;1;2912004;_26601;Jutahy Borges Magalhães;PMDB;429;S
+senador;1;2912004;_26700;Geracina Aguiar Pinto;PT;82;
+senador;1;2912004;_26701;Roque Aras;PT;42;
+senador;1;2912004;_16000;Hélio França Rodrigues;PSB;30;
+senador;1;2912004;_27400;Antônio Lomanto Júnior;PFL;2713;
+senador;1;2912004;_27600;Getúlio da Rocha Santana;PMB;99;
+senador;1;2912004;#comparecimento;;;4322;
+senador;1;2912103;_26500;Félix de Almeida Mendonça;PDS;2538;
+senador;1;2912103;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;7082;S
+senador;1;2912103;_26601;Jutahy Borges Magalhães;PMDB;6673;S
+senador;1;2912103;_26700;Geracina Aguiar Pinto;PT;512;
+senador;1;2912103;_26701;Roque Aras;PT;276;
+senador;1;2912103;_16000;Hélio França Rodrigues;PSB;289;
+senador;1;2912103;_27400;Antônio Lomanto Júnior;PFL;2968;
+senador;1;2912103;_27600;Getúlio da Rocha Santana;PMB;280;
+senador;1;2912103;#comparecimento;;;13706;
+senador;1;2912202;_26500;Félix de Almeida Mendonça;PDS;610;
+senador;1;2912202;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1293;S
+senador;1;2912202;_26601;Jutahy Borges Magalhães;PMDB;1237;S
+senador;1;2912202;_26700;Geracina Aguiar Pinto;PT;79;
+senador;1;2912202;_26701;Roque Aras;PT;53;
+senador;1;2912202;_16000;Hélio França Rodrigues;PSB;57;
+senador;1;2912202;_27400;Antônio Lomanto Júnior;PFL;661;
+senador;1;2912202;_27600;Getúlio da Rocha Santana;PMB;61;
+senador;1;2912202;#comparecimento;;;2663;
+senador;1;2912301;_26500;Félix de Almeida Mendonça;PDS;1013;
+senador;1;2912301;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2546;S
+senador;1;2912301;_26601;Jutahy Borges Magalhães;PMDB;2364;S
+senador;1;2912301;_26700;Geracina Aguiar Pinto;PT;401;
+senador;1;2912301;_26701;Roque Aras;PT;186;
+senador;1;2912301;_16000;Hélio França Rodrigues;PSB;127;
+senador;1;2912301;_27400;Antônio Lomanto Júnior;PFL;1232;
+senador;1;2912301;_27600;Getúlio da Rocha Santana;PMB;142;
+senador;1;2912301;#comparecimento;;;6148;
+senador;1;2912400;_26500;Félix de Almeida Mendonça;PDS;2788;
+senador;1;2912400;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1871;S
+senador;1;2912400;_26601;Jutahy Borges Magalhães;PMDB;1822;S
+senador;1;2912400;_26700;Geracina Aguiar Pinto;PT;108;
+senador;1;2912400;_26701;Roque Aras;PT;72;
+senador;1;2912400;_16000;Hélio França Rodrigues;PSB;77;
+senador;1;2912400;_27400;Antônio Lomanto Júnior;PFL;2778;
+senador;1;2912400;_27600;Getúlio da Rocha Santana;PMB;143;
+senador;1;2912400;#comparecimento;;;6200;
+senador;1;2912509;_26500;Félix de Almeida Mendonça;PDS;1715;
+senador;1;2912509;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1333;S
+senador;1;2912509;_26601;Jutahy Borges Magalhães;PMDB;1261;S
+senador;1;2912509;_26700;Geracina Aguiar Pinto;PT;74;
+senador;1;2912509;_26701;Roque Aras;PT;56;
+senador;1;2912509;_16000;Hélio França Rodrigues;PSB;109;
+senador;1;2912509;_27400;Antônio Lomanto Júnior;PFL;1686;
+senador;1;2912509;_27600;Getúlio da Rocha Santana;PMB;126;
+senador;1;2912509;#comparecimento;;;4691;
+senador;1;2912608;_26500;Félix de Almeida Mendonça;PDS;656;
+senador;1;2912608;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;598;S
+senador;1;2912608;_26601;Jutahy Borges Magalhães;PMDB;569;S
+senador;1;2912608;_26700;Geracina Aguiar Pinto;PT;73;
+senador;1;2912608;_26701;Roque Aras;PT;41;
+senador;1;2912608;_16000;Hélio França Rodrigues;PSB;34;
+senador;1;2912608;_27400;Antônio Lomanto Júnior;PFL;667;
+senador;1;2912608;_27600;Getúlio da Rocha Santana;PMB;54;
+senador;1;2912608;#comparecimento;;;2133;
+senador;1;2912707;_26500;Félix de Almeida Mendonça;PDS;1329;
+senador;1;2912707;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;3543;S
+senador;1;2912707;_26601;Jutahy Borges Magalhães;PMDB;3448;S
+senador;1;2912707;_26700;Geracina Aguiar Pinto;PT;248;
+senador;1;2912707;_26701;Roque Aras;PT;165;
+senador;1;2912707;_16000;Hélio França Rodrigues;PSB;191;
+senador;1;2912707;_27400;Antônio Lomanto Júnior;PFL;1607;
+senador;1;2912707;_27600;Getúlio da Rocha Santana;PMB;193;
+senador;1;2912707;#comparecimento;;;8420;
+senador;1;2912806;_26500;Félix de Almeida Mendonça;PDS;1096;
+senador;1;2912806;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1754;S
+senador;1;2912806;_26601;Jutahy Borges Magalhães;PMDB;1725;S
+senador;1;2912806;_26700;Geracina Aguiar Pinto;PT;140;
+senador;1;2912806;_26701;Roque Aras;PT;49;
+senador;1;2912806;_16000;Hélio França Rodrigues;PSB;124;
+senador;1;2912806;_27400;Antônio Lomanto Júnior;PFL;1214;
+senador;1;2912806;_27600;Getúlio da Rocha Santana;PMB;109;
+senador;1;2912806;#comparecimento;;;4261;
+senador;1;2912905;_26500;Félix de Almeida Mendonça;PDS;1903;
+senador;1;2912905;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;4065;S
+senador;1;2912905;_26601;Jutahy Borges Magalhães;PMDB;3831;S
+senador;1;2912905;_26700;Geracina Aguiar Pinto;PT;252;
+senador;1;2912905;_26701;Roque Aras;PT;189;
+senador;1;2912905;_16000;Hélio França Rodrigues;PSB;220;
+senador;1;2912905;_27400;Antônio Lomanto Júnior;PFL;2269;
+senador;1;2912905;_27600;Getúlio da Rocha Santana;PMB;224;
+senador;1;2912905;#comparecimento;;;9322;
+senador;1;2913002;_26500;Félix de Almeida Mendonça;PDS;3052;
+senador;1;2913002;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2359;S
+senador;1;2913002;_26601;Jutahy Borges Magalhães;PMDB;2308;S
+senador;1;2913002;_26700;Geracina Aguiar Pinto;PT;137;
+senador;1;2913002;_26701;Roque Aras;PT;127;
+senador;1;2913002;_16000;Hélio França Rodrigues;PSB;101;
+senador;1;2913002;_27400;Antônio Lomanto Júnior;PFL;3014;
+senador;1;2913002;_27600;Getúlio da Rocha Santana;PMB;180;
+senador;1;2913002;#comparecimento;;;8489;
+senador;1;2913101;_26500;Félix de Almeida Mendonça;PDS;3635;
+senador;1;2913101;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2431;S
+senador;1;2913101;_26601;Jutahy Borges Magalhães;PMDB;2312;S
+senador;1;2913101;_26700;Geracina Aguiar Pinto;PT;183;
+senador;1;2913101;_26701;Roque Aras;PT;106;
+senador;1;2913101;_16000;Hélio França Rodrigues;PSB;91;
+senador;1;2913101;_27400;Antônio Lomanto Júnior;PFL;3509;
+senador;1;2913101;_27600;Getúlio da Rocha Santana;PMB;163;
+senador;1;2913101;#comparecimento;;;7587;
+senador;1;2913200;_26500;Félix de Almeida Mendonça;PDS;1408;
+senador;1;2913200;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;4928;S
+senador;1;2913200;_26601;Jutahy Borges Magalhães;PMDB;4779;S
+senador;1;2913200;_26700;Geracina Aguiar Pinto;PT;369;
+senador;1;2913200;_26701;Roque Aras;PT;196;
+senador;1;2913200;_16000;Hélio França Rodrigues;PSB;235;
+senador;1;2913200;_27400;Antônio Lomanto Júnior;PFL;1662;
+senador;1;2913200;_27600;Getúlio da Rocha Santana;PMB;238;
+senador;1;2913200;#comparecimento;;;9693;
+senador;1;2913309;_26500;Félix de Almeida Mendonça;PDS;1255;
+senador;1;2913309;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;991;S
+senador;1;2913309;_26601;Jutahy Borges Magalhães;PMDB;976;S
+senador;1;2913309;_26700;Geracina Aguiar Pinto;PT;61;
+senador;1;2913309;_26701;Roque Aras;PT;38;
+senador;1;2913309;_16000;Hélio França Rodrigues;PSB;39;
+senador;1;2913309;_27400;Antônio Lomanto Júnior;PFL;1287;
+senador;1;2913309;_27600;Getúlio da Rocha Santana;PMB;42;
+senador;1;2913309;#comparecimento;;;2881;
+senador;1;2913408;_26500;Félix de Almeida Mendonça;PDS;1492;
+senador;1;2913408;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;3195;S
+senador;1;2913408;_26601;Jutahy Borges Magalhães;PMDB;3031;S
+senador;1;2913408;_26700;Geracina Aguiar Pinto;PT;184;
+senador;1;2913408;_26701;Roque Aras;PT;94;
+senador;1;2913408;_16000;Hélio França Rodrigues;PSB;144;
+senador;1;2913408;_27400;Antônio Lomanto Júnior;PFL;1463;
+senador;1;2913408;_27600;Getúlio da Rocha Santana;PMB;134;
+senador;1;2913408;#comparecimento;;;6340;
+senador;1;2913507;_26500;Félix de Almeida Mendonça;PDS;3611;
+senador;1;2913507;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;3127;S
+senador;1;2913507;_26601;Jutahy Borges Magalhães;PMDB;2964;S
+senador;1;2913507;_26700;Geracina Aguiar Pinto;PT;292;
+senador;1;2913507;_26701;Roque Aras;PT;180;
+senador;1;2913507;_16000;Hélio França Rodrigues;PSB;196;
+senador;1;2913507;_27400;Antônio Lomanto Júnior;PFL;3447;
+senador;1;2913507;_27600;Getúlio da Rocha Santana;PMB;252;
+senador;1;2913507;#comparecimento;;;10594;
+senador;1;2913606;_26500;Félix de Almeida Mendonça;PDS;7380;
+senador;1;2913606;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;32627;S
+senador;1;2913606;_26601;Jutahy Borges Magalhães;PMDB;30143;S
+senador;1;2913606;_26700;Geracina Aguiar Pinto;PT;3346;
+senador;1;2913606;_26701;Roque Aras;PT;1669;
+senador;1;2913606;_16000;Hélio França Rodrigues;PSB;1475;
+senador;1;2913606;_27400;Antônio Lomanto Júnior;PFL;11835;
+senador;1;2913606;_27600;Getúlio da Rocha Santana;PMB;1046;
+senador;1;2913606;#comparecimento;;;61546;
+senador;1;2913705;_26500;Félix de Almeida Mendonça;PDS;1814;
+senador;1;2913705;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;5547;S
+senador;1;2913705;_26601;Jutahy Borges Magalhães;PMDB;5263;S
+senador;1;2913705;_26700;Geracina Aguiar Pinto;PT;439;
+senador;1;2913705;_26701;Roque Aras;PT;313;
+senador;1;2913705;_16000;Hélio França Rodrigues;PSB;405;
+senador;1;2913705;_27400;Antônio Lomanto Júnior;PFL;2162;
+senador;1;2913705;_27600;Getúlio da Rocha Santana;PMB;300;
+senador;1;2913705;#comparecimento;;;11645;
+senador;1;2913804;_26500;Félix de Almeida Mendonça;PDS;2792;
+senador;1;2913804;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2632;S
+senador;1;2913804;_26601;Jutahy Borges Magalhães;PMDB;2525;S
+senador;1;2913804;_26700;Geracina Aguiar Pinto;PT;146;
+senador;1;2913804;_26701;Roque Aras;PT;188;
+senador;1;2913804;_16000;Hélio França Rodrigues;PSB;147;
+senador;1;2913804;_27400;Antônio Lomanto Júnior;PFL;2805;
+senador;1;2913804;_27600;Getúlio da Rocha Santana;PMB;171;
+senador;1;2913804;#comparecimento;;;7719;
+senador;1;2913903;_26500;Félix de Almeida Mendonça;PDS;3971;
+senador;1;2913903;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;9664;S
+senador;1;2913903;_26601;Jutahy Borges Magalhães;PMDB;9278;S
+senador;1;2913903;_26700;Geracina Aguiar Pinto;PT;502;
+senador;1;2913903;_26701;Roque Aras;PT;384;
+senador;1;2913903;_16000;Hélio França Rodrigues;PSB;375;
+senador;1;2913903;_27400;Antônio Lomanto Júnior;PFL;4727;
+senador;1;2913903;_27600;Getúlio da Rocha Santana;PMB;332;
+senador;1;2913903;#comparecimento;;;18996;
+senador;1;2914000;_26500;Félix de Almeida Mendonça;PDS;4380;
+senador;1;2914000;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;7510;S
+senador;1;2914000;_26601;Jutahy Borges Magalhães;PMDB;6504;S
+senador;1;2914000;_26700;Geracina Aguiar Pinto;PT;1559;
+senador;1;2914000;_26701;Roque Aras;PT;1019;
+senador;1;2914000;_16000;Hélio França Rodrigues;PSB;447;
+senador;1;2914000;_27400;Antônio Lomanto Júnior;PFL;4627;
+senador;1;2914000;_27600;Getúlio da Rocha Santana;PMB;540;
+senador;1;2914000;#comparecimento;;;22710;
+senador;1;2914109;_26500;Félix de Almeida Mendonça;PDS;1285;
+senador;1;2914109;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1175;S
+senador;1;2914109;_26601;Jutahy Borges Magalhães;PMDB;1150;S
+senador;1;2914109;_26700;Geracina Aguiar Pinto;PT;48;
+senador;1;2914109;_26701;Roque Aras;PT;55;
+senador;1;2914109;_16000;Hélio França Rodrigues;PSB;36;
+senador;1;2914109;_27400;Antônio Lomanto Júnior;PFL;1248;
+senador;1;2914109;_27600;Getúlio da Rocha Santana;PMB;49;
+senador;1;2914109;#comparecimento;;;3505;
+senador;1;2914208;_26500;Félix de Almeida Mendonça;PDS;837;
+senador;1;2914208;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1258;S
+senador;1;2914208;_26601;Jutahy Borges Magalhães;PMDB;1177;S
+senador;1;2914208;_26700;Geracina Aguiar Pinto;PT;93;
+senador;1;2914208;_26701;Roque Aras;PT;125;
+senador;1;2914208;_16000;Hélio França Rodrigues;PSB;111;
+senador;1;2914208;_27400;Antônio Lomanto Júnior;PFL;868;
+senador;1;2914208;_27600;Getúlio da Rocha Santana;PMB;113;
+senador;1;2914208;#comparecimento;;;3637;
+senador;1;2914307;_26500;Félix de Almeida Mendonça;PDS;1438;
+senador;1;2914307;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1682;S
+senador;1;2914307;_26601;Jutahy Borges Magalhães;PMDB;1616;S
+senador;1;2914307;_26700;Geracina Aguiar Pinto;PT;78;
+senador;1;2914307;_26701;Roque Aras;PT;75;
+senador;1;2914307;_16000;Hélio França Rodrigues;PSB;70;
+senador;1;2914307;_27400;Antônio Lomanto Júnior;PFL;1462;
+senador;1;2914307;_27600;Getúlio da Rocha Santana;PMB;83;
+senador;1;2914307;#comparecimento;;;4153;
+senador;1;2914406;_26500;Félix de Almeida Mendonça;PDS;2524;
+senador;1;2914406;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1326;S
+senador;1;2914406;_26601;Jutahy Borges Magalhães;PMDB;1299;S
+senador;1;2914406;_26700;Geracina Aguiar Pinto;PT;96;
+senador;1;2914406;_26701;Roque Aras;PT;63;
+senador;1;2914406;_16000;Hélio França Rodrigues;PSB;61;
+senador;1;2914406;_27400;Antônio Lomanto Júnior;PFL;2449;
+senador;1;2914406;_27600;Getúlio da Rocha Santana;PMB;111;
+senador;1;2914406;#comparecimento;;;5389;
+senador;1;2914505;_26500;Félix de Almeida Mendonça;PDS;1347;
+senador;1;2914505;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;3964;S
+senador;1;2914505;_26601;Jutahy Borges Magalhães;PMDB;3638;S
+senador;1;2914505;_26700;Geracina Aguiar Pinto;PT;262;
+senador;1;2914505;_26701;Roque Aras;PT;180;
+senador;1;2914505;_16000;Hélio França Rodrigues;PSB;199;
+senador;1;2914505;_27400;Antônio Lomanto Júnior;PFL;1770;
+senador;1;2914505;_27600;Getúlio da Rocha Santana;PMB;176;
+senador;1;2914505;#comparecimento;;;9328;
+senador;1;2914604;_26500;Félix de Almeida Mendonça;PDS;3652;
+senador;1;2914604;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;8855;S
+senador;1;2914604;_26601;Jutahy Borges Magalhães;PMDB;8167;S
+senador;1;2914604;_26700;Geracina Aguiar Pinto;PT;780;
+senador;1;2914604;_26701;Roque Aras;PT;406;
+senador;1;2914604;_16000;Hélio França Rodrigues;PSB;321;
+senador;1;2914604;_27400;Antônio Lomanto Júnior;PFL;3792;
+senador;1;2914604;_27600;Getúlio da Rocha Santana;PMB;370;
+senador;1;2914604;#comparecimento;;;17074;
+senador;1;2914703;_26500;Félix de Almeida Mendonça;PDS;4256;
+senador;1;2914703;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;10153;S
+senador;1;2914703;_26601;Jutahy Borges Magalhães;PMDB;9394;S
+senador;1;2914703;_26700;Geracina Aguiar Pinto;PT;618;
+senador;1;2914703;_26701;Roque Aras;PT;480;
+senador;1;2914703;_16000;Hélio França Rodrigues;PSB;466;
+senador;1;2914703;_27400;Antônio Lomanto Júnior;PFL;4940;
+senador;1;2914703;_27600;Getúlio da Rocha Santana;PMB;444;
+senador;1;2914703;#comparecimento;;;20991;
+senador;1;2914802;_26500;Félix de Almeida Mendonça;PDS;10693;
+senador;1;2914802;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;43832;S
+senador;1;2914802;_26601;Jutahy Borges Magalhães;PMDB;40483;S
+senador;1;2914802;_26700;Geracina Aguiar Pinto;PT;3238;
+senador;1;2914802;_26701;Roque Aras;PT;1726;
+senador;1;2914802;_16000;Hélio França Rodrigues;PSB;1124;
+senador;1;2914802;_27400;Antônio Lomanto Júnior;PFL;12302;
+senador;1;2914802;_27600;Getúlio da Rocha Santana;PMB;1077;
+senador;1;2914802;#comparecimento;;;75643;
+senador;1;2914901;_26500;Félix de Almeida Mendonça;PDS;751;
+senador;1;2914901;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1443;S
+senador;1;2914901;_26601;Jutahy Borges Magalhães;PMDB;1413;S
+senador;1;2914901;_26700;Geracina Aguiar Pinto;PT;125;
+senador;1;2914901;_26701;Roque Aras;PT;95;
+senador;1;2914901;_16000;Hélio França Rodrigues;PSB;106;
+senador;1;2914901;_27400;Antônio Lomanto Júnior;PFL;896;
+senador;1;2914901;_27600;Getúlio da Rocha Santana;PMB;80;
+senador;1;2914901;#comparecimento;;;3977;
+senador;1;2915007;_26500;Félix de Almeida Mendonça;PDS;870;
+senador;1;2915007;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1722;S
+senador;1;2915007;_26601;Jutahy Borges Magalhães;PMDB;1639;S
+senador;1;2915007;_26700;Geracina Aguiar Pinto;PT;202;
+senador;1;2915007;_26701;Roque Aras;PT;204;
+senador;1;2915007;_16000;Hélio França Rodrigues;PSB;87;
+senador;1;2915007;_27400;Antônio Lomanto Júnior;PFL;951;
+senador;1;2915007;_27600;Getúlio da Rocha Santana;PMB;110;
+senador;1;2915007;#comparecimento;;;4563;
+senador;1;2915106;_26500;Félix de Almeida Mendonça;PDS;1471;
+senador;1;2915106;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2918;S
+senador;1;2915106;_26601;Jutahy Borges Magalhães;PMDB;2836;S
+senador;1;2915106;_26700;Geracina Aguiar Pinto;PT;215;
+senador;1;2915106;_26701;Roque Aras;PT;131;
+senador;1;2915106;_16000;Hélio França Rodrigues;PSB;188;
+senador;1;2915106;_27400;Antônio Lomanto Júnior;PFL;1767;
+senador;1;2915106;_27600;Getúlio da Rocha Santana;PMB;192;
+senador;1;2915106;#comparecimento;;;7089;
+senador;1;2915205;_26500;Félix de Almeida Mendonça;PDS;1894;
+senador;1;2915205;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;3060;S
+senador;1;2915205;_26601;Jutahy Borges Magalhães;PMDB;2961;S
+senador;1;2915205;_26700;Geracina Aguiar Pinto;PT;208;
+senador;1;2915205;_26701;Roque Aras;PT;120;
+senador;1;2915205;_16000;Hélio França Rodrigues;PSB;168;
+senador;1;2915205;_27400;Antônio Lomanto Júnior;PFL;2088;
+senador;1;2915205;_27600;Getúlio da Rocha Santana;PMB;168;
+senador;1;2915205;#comparecimento;;;7263;
+senador;1;2915304;_26500;Félix de Almeida Mendonça;PDS;819;
+senador;1;2915304;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1201;S
+senador;1;2915304;_26601;Jutahy Borges Magalhães;PMDB;1181;S
+senador;1;2915304;_26700;Geracina Aguiar Pinto;PT;68;
+senador;1;2915304;_26701;Roque Aras;PT;52;
+senador;1;2915304;_16000;Hélio França Rodrigues;PSB;84;
+senador;1;2915304;_27400;Antônio Lomanto Júnior;PFL;799;
+senador;1;2915304;_27600;Getúlio da Rocha Santana;PMB;80;
+senador;1;2915304;#comparecimento;;;3002;
+senador;1;2915403;_26500;Félix de Almeida Mendonça;PDS;921;
+senador;1;2915403;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1601;S
+senador;1;2915403;_26601;Jutahy Borges Magalhães;PMDB;1550;S
+senador;1;2915403;_26700;Geracina Aguiar Pinto;PT;100;
+senador;1;2915403;_26701;Roque Aras;PT;59;
+senador;1;2915403;_16000;Hélio França Rodrigues;PSB;80;
+senador;1;2915403;_27400;Antônio Lomanto Júnior;PFL;980;
+senador;1;2915403;_27600;Getúlio da Rocha Santana;PMB;90;
+senador;1;2915403;#comparecimento;;;3816;
+senador;1;2915502;_26500;Félix de Almeida Mendonça;PDS;2330;
+senador;1;2915502;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;5028;S
+senador;1;2915502;_26601;Jutahy Borges Magalhães;PMDB;4753;S
+senador;1;2915502;_26700;Geracina Aguiar Pinto;PT;427;
+senador;1;2915502;_26701;Roque Aras;PT;268;
+senador;1;2915502;_16000;Hélio França Rodrigues;PSB;261;
+senador;1;2915502;_27400;Antônio Lomanto Júnior;PFL;2660;
+senador;1;2915502;_27600;Getúlio da Rocha Santana;PMB;251;
+senador;1;2915502;#comparecimento;;;10924;
+senador;1;2915601;_26500;Félix de Almeida Mendonça;PDS;3149;
+senador;1;2915601;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;17193;S
+senador;1;2915601;_26601;Jutahy Borges Magalhães;PMDB;16349;S
+senador;1;2915601;_26700;Geracina Aguiar Pinto;PT;1082;
+senador;1;2915601;_26701;Roque Aras;PT;647;
+senador;1;2915601;_16000;Hélio França Rodrigues;PSB;997;
+senador;1;2915601;_27400;Antônio Lomanto Júnior;PFL;4453;
+senador;1;2915601;_27600;Getúlio da Rocha Santana;PMB;868;
+senador;1;2915601;#comparecimento;;;32463;
+senador;1;2915700;_26500;Félix de Almeida Mendonça;PDS;685;
+senador;1;2915700;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1753;S
+senador;1;2915700;_26601;Jutahy Borges Magalhães;PMDB;1683;S
+senador;1;2915700;_26700;Geracina Aguiar Pinto;PT;103;
+senador;1;2915700;_26701;Roque Aras;PT;72;
+senador;1;2915700;_16000;Hélio França Rodrigues;PSB;68;
+senador;1;2915700;_27400;Antônio Lomanto Júnior;PFL;760;
+senador;1;2915700;_27600;Getúlio da Rocha Santana;PMB;64;
+senador;1;2915700;#comparecimento;;;3652;
+senador;1;2915809;_26500;Félix de Almeida Mendonça;PDS;1882;
+senador;1;2915809;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;4322;S
+senador;1;2915809;_26601;Jutahy Borges Magalhães;PMDB;4129;S
+senador;1;2915809;_26700;Geracina Aguiar Pinto;PT;377;
+senador;1;2915809;_26701;Roque Aras;PT;202;
+senador;1;2915809;_16000;Hélio França Rodrigues;PSB;281;
+senador;1;2915809;_27400;Antônio Lomanto Júnior;PFL;1948;
+senador;1;2915809;_27600;Getúlio da Rocha Santana;PMB;277;
+senador;1;2915809;#comparecimento;;;10609;
+senador;1;2915908;_26500;Félix de Almeida Mendonça;PDS;631;
+senador;1;2915908;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;722;S
+senador;1;2915908;_26601;Jutahy Borges Magalhães;PMDB;676;S
+senador;1;2915908;_26700;Geracina Aguiar Pinto;PT;36;
+senador;1;2915908;_26701;Roque Aras;PT;40;
+senador;1;2915908;_16000;Hélio França Rodrigues;PSB;57;
+senador;1;2915908;_27400;Antônio Lomanto Júnior;PFL;647;
+senador;1;2915908;_27600;Getúlio da Rocha Santana;PMB;51;
+senador;1;2915908;#comparecimento;;;1986;
+senador;1;2916005;_26500;Félix de Almeida Mendonça;PDS;3226;
+senador;1;2916005;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;3283;S
+senador;1;2916005;_26601;Jutahy Borges Magalhães;PMDB;3106;S
+senador;1;2916005;_26700;Geracina Aguiar Pinto;PT;1484;
+senador;1;2916005;_26701;Roque Aras;PT;969;
+senador;1;2916005;_16000;Hélio França Rodrigues;PSB;338;
+senador;1;2916005;_27400;Antônio Lomanto Júnior;PFL;3215;
+senador;1;2916005;_27600;Getúlio da Rocha Santana;PMB;404;
+senador;1;2916005;#comparecimento;;;10629;
+senador;1;2916104;_26500;Félix de Almeida Mendonça;PDS;904;
+senador;1;2916104;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2995;S
+senador;1;2916104;_26601;Jutahy Borges Magalhães;PMDB;2371;S
+senador;1;2916104;_26700;Geracina Aguiar Pinto;PT;327;
+senador;1;2916104;_26701;Roque Aras;PT;282;
+senador;1;2916104;_16000;Hélio França Rodrigues;PSB;82;
+senador;1;2916104;_27400;Antônio Lomanto Júnior;PFL;1090;
+senador;1;2916104;_27600;Getúlio da Rocha Santana;PMB;89;
+senador;1;2916104;#comparecimento;;;5754;
+senador;1;2916203;_26500;Félix de Almeida Mendonça;PDS;1522;
+senador;1;2916203;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2411;S
+senador;1;2916203;_26601;Jutahy Borges Magalhães;PMDB;2269;S
+senador;1;2916203;_26700;Geracina Aguiar Pinto;PT;189;
+senador;1;2916203;_26701;Roque Aras;PT;114;
+senador;1;2916203;_16000;Hélio França Rodrigues;PSB;131;
+senador;1;2916203;_27400;Antônio Lomanto Júnior;PFL;1552;
+senador;1;2916203;_27600;Getúlio da Rocha Santana;PMB;151;
+senador;1;2916203;#comparecimento;;;6266;
+senador;1;2916302;_26500;Félix de Almeida Mendonça;PDS;1029;
+senador;1;2916302;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1900;S
+senador;1;2916302;_26601;Jutahy Borges Magalhães;PMDB;1845;S
+senador;1;2916302;_26700;Geracina Aguiar Pinto;PT;162;
+senador;1;2916302;_26701;Roque Aras;PT;99;
+senador;1;2916302;_16000;Hélio França Rodrigues;PSB;144;
+senador;1;2916302;_27400;Antônio Lomanto Júnior;PFL;1161;
+senador;1;2916302;_27600;Getúlio da Rocha Santana;PMB;159;
+senador;1;2916302;#comparecimento;;;5251;
+senador;1;2916401;_26500;Félix de Almeida Mendonça;PDS;3996;
+senador;1;2916401;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;13666;S
+senador;1;2916401;_26601;Jutahy Borges Magalhães;PMDB;12880;S
+senador;1;2916401;_26700;Geracina Aguiar Pinto;PT;1117;
+senador;1;2916401;_26701;Roque Aras;PT;520;
+senador;1;2916401;_16000;Hélio França Rodrigues;PSB;559;
+senador;1;2916401;_27400;Antônio Lomanto Júnior;PFL;4720;
+senador;1;2916401;_27600;Getúlio da Rocha Santana;PMB;550;
+senador;1;2916401;#comparecimento;;;24571;
+senador;1;2916500;_26500;Félix de Almeida Mendonça;PDS;3551;
+senador;1;2916500;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2622;S
+senador;1;2916500;_26601;Jutahy Borges Magalhães;PMDB;2513;S
+senador;1;2916500;_26700;Geracina Aguiar Pinto;PT;215;
+senador;1;2916500;_26701;Roque Aras;PT;201;
+senador;1;2916500;_16000;Hélio França Rodrigues;PSB;188;
+senador;1;2916500;_27400;Antônio Lomanto Júnior;PFL;2750;
+senador;1;2916500;_27600;Getúlio da Rocha Santana;PMB;179;
+senador;1;2916500;#comparecimento;;;8320;
+senador;1;2916609;_26500;Félix de Almeida Mendonça;PDS;1411;
+senador;1;2916609;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1796;S
+senador;1;2916609;_26601;Jutahy Borges Magalhães;PMDB;1761;S
+senador;1;2916609;_26700;Geracina Aguiar Pinto;PT;109;
+senador;1;2916609;_26701;Roque Aras;PT;67;
+senador;1;2916609;_16000;Hélio França Rodrigues;PSB;118;
+senador;1;2916609;_27400;Antônio Lomanto Júnior;PFL;1492;
+senador;1;2916609;_27600;Getúlio da Rocha Santana;PMB;111;
+senador;1;2916609;#comparecimento;;;4483;
+senador;1;2916708;_26500;Félix de Almeida Mendonça;PDS;331;
+senador;1;2916708;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1796;S
+senador;1;2916708;_26601;Jutahy Borges Magalhães;PMDB;1749;S
+senador;1;2916708;_26700;Geracina Aguiar Pinto;PT;109;
+senador;1;2916708;_26701;Roque Aras;PT;61;
+senador;1;2916708;_16000;Hélio França Rodrigues;PSB;107;
+senador;1;2916708;_27400;Antônio Lomanto Júnior;PFL;513;
+senador;1;2916708;_27600;Getúlio da Rocha Santana;PMB;84;
+senador;1;2916708;#comparecimento;;;3893;
+senador;1;2916807;_26500;Félix de Almeida Mendonça;PDS;2552;
+senador;1;2916807;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;3139;S
+senador;1;2916807;_26601;Jutahy Borges Magalhães;PMDB;3177;S
+senador;1;2916807;_26700;Geracina Aguiar Pinto;PT;179;
+senador;1;2916807;_26701;Roque Aras;PT;134;
+senador;1;2916807;_16000;Hélio França Rodrigues;PSB;157;
+senador;1;2916807;_27400;Antônio Lomanto Júnior;PFL;2451;
+senador;1;2916807;_27600;Getúlio da Rocha Santana;PMB;184;
+senador;1;2916807;#comparecimento;;;8008;
+senador;1;2916906;_26500;Félix de Almeida Mendonça;PDS;2368;
+senador;1;2916906;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1867;S
+senador;1;2916906;_26601;Jutahy Borges Magalhães;PMDB;1845;S
+senador;1;2916906;_26700;Geracina Aguiar Pinto;PT;178;
+senador;1;2916906;_26701;Roque Aras;PT;106;
+senador;1;2916906;_16000;Hélio França Rodrigues;PSB;93;
+senador;1;2916906;_27400;Antônio Lomanto Júnior;PFL;2320;
+senador;1;2916906;_27600;Getúlio da Rocha Santana;PMB;132;
+senador;1;2916906;#comparecimento;;;6482;
+senador;1;2917003;_26500;Félix de Almeida Mendonça;PDS;3360;
+senador;1;2917003;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;4319;S
+senador;1;2917003;_26601;Jutahy Borges Magalhães;PMDB;4010;S
+senador;1;2917003;_26700;Geracina Aguiar Pinto;PT;845;
+senador;1;2917003;_26701;Roque Aras;PT;764;
+senador;1;2917003;_16000;Hélio França Rodrigues;PSB;219;
+senador;1;2917003;_27400;Antônio Lomanto Júnior;PFL;3518;
+senador;1;2917003;_27600;Getúlio da Rocha Santana;PMB;298;
+senador;1;2917003;#comparecimento;;;14158;
+senador;1;2917102;_26500;Félix de Almeida Mendonça;PDS;2679;
+senador;1;2917102;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;4786;S
+senador;1;2917102;_26601;Jutahy Borges Magalhães;PMDB;4511;S
+senador;1;2917102;_26700;Geracina Aguiar Pinto;PT;443;
+senador;1;2917102;_26701;Roque Aras;PT;192;
+senador;1;2917102;_16000;Hélio França Rodrigues;PSB;212;
+senador;1;2917102;_27400;Antônio Lomanto Júnior;PFL;2912;
+senador;1;2917102;_27600;Getúlio da Rocha Santana;PMB;251;
+senador;1;2917102;#comparecimento;;;10352;
+senador;1;2917201;_26500;Félix de Almeida Mendonça;PDS;3272;
+senador;1;2917201;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1193;S
+senador;1;2917201;_26601;Jutahy Borges Magalhães;PMDB;1150;S
+senador;1;2917201;_26700;Geracina Aguiar Pinto;PT;255;
+senador;1;2917201;_26701;Roque Aras;PT;135;
+senador;1;2917201;_16000;Hélio França Rodrigues;PSB;134;
+senador;1;2917201;_27400;Antônio Lomanto Júnior;PFL;3092;
+senador;1;2917201;_27600;Getúlio da Rocha Santana;PMB;272;
+senador;1;2917201;#comparecimento;;;6715;
+senador;1;2917300;_26500;Félix de Almeida Mendonça;PDS;1833;
+senador;1;2917300;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;4033;S
+senador;1;2917300;_26601;Jutahy Borges Magalhães;PMDB;3752;S
+senador;1;2917300;_26700;Geracina Aguiar Pinto;PT;598;
+senador;1;2917300;_26701;Roque Aras;PT;370;
+senador;1;2917300;_16000;Hélio França Rodrigues;PSB;238;
+senador;1;2917300;_27400;Antônio Lomanto Júnior;PFL;2175;
+senador;1;2917300;_27600;Getúlio da Rocha Santana;PMB;255;
+senador;1;2917300;#comparecimento;;;11186;
+senador;1;2917359;_26500;Félix de Almeida Mendonça;PDS;986;
+senador;1;2917359;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1039;S
+senador;1;2917359;_26601;Jutahy Borges Magalhães;PMDB;942;S
+senador;1;2917359;_26700;Geracina Aguiar Pinto;PT;96;
+senador;1;2917359;_26701;Roque Aras;PT;82;
+senador;1;2917359;_16000;Hélio França Rodrigues;PSB;53;
+senador;1;2917359;_27400;Antônio Lomanto Júnior;PFL;988;
+senador;1;2917359;_27600;Getúlio da Rocha Santana;PMB;122;
+senador;1;2917359;#comparecimento;;;3215;
+senador;1;2917409;_26500;Félix de Almeida Mendonça;PDS;2444;
+senador;1;2917409;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2179;S
+senador;1;2917409;_26601;Jutahy Borges Magalhães;PMDB;2103;S
+senador;1;2917409;_26700;Geracina Aguiar Pinto;PT;107;
+senador;1;2917409;_26701;Roque Aras;PT;72;
+senador;1;2917409;_16000;Hélio França Rodrigues;PSB;93;
+senador;1;2917409;_27400;Antônio Lomanto Júnior;PFL;2413;
+senador;1;2917409;_27600;Getúlio da Rocha Santana;PMB;134;
+senador;1;2917409;#comparecimento;;;6092;
+senador;1;2917508;_26500;Félix de Almeida Mendonça;PDS;8510;
+senador;1;2917508;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;13670;S
+senador;1;2917508;_26601;Jutahy Borges Magalhães;PMDB;12950;S
+senador;1;2917508;_26700;Geracina Aguiar Pinto;PT;1352;
+senador;1;2917508;_26701;Roque Aras;PT;960;
+senador;1;2917508;_16000;Hélio França Rodrigues;PSB;528;
+senador;1;2917508;_27400;Antônio Lomanto Júnior;PFL;8934;
+senador;1;2917508;_27600;Getúlio da Rocha Santana;PMB;668;
+senador;1;2917508;#comparecimento;;;32123;
+senador;1;2917607;_26500;Félix de Almeida Mendonça;PDS;2924;
+senador;1;2917607;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;7172;S
+senador;1;2917607;_26601;Jutahy Borges Magalhães;PMDB;7005;S
+senador;1;2917607;_26700;Geracina Aguiar Pinto;PT;524;
+senador;1;2917607;_26701;Roque Aras;PT;320;
+senador;1;2917607;_16000;Hélio França Rodrigues;PSB;313;
+senador;1;2917607;_27400;Antônio Lomanto Júnior;PFL;3425;
+senador;1;2917607;_27600;Getúlio da Rocha Santana;PMB;332;
+senador;1;2917607;#comparecimento;;;15729;
+senador;1;2917706;_26500;Félix de Almeida Mendonça;PDS;3694;
+senador;1;2917706;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;4821;S
+senador;1;2917706;_26601;Jutahy Borges Magalhães;PMDB;4558;S
+senador;1;2917706;_26700;Geracina Aguiar Pinto;PT;720;
+senador;1;2917706;_26701;Roque Aras;PT;543;
+senador;1;2917706;_16000;Hélio França Rodrigues;PSB;248;
+senador;1;2917706;_27400;Antônio Lomanto Júnior;PFL;4015;
+senador;1;2917706;_27600;Getúlio da Rocha Santana;PMB;343;
+senador;1;2917706;#comparecimento;;;13171;
+senador;1;2917805;_26500;Félix de Almeida Mendonça;PDS;488;
+senador;1;2917805;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1636;S
+senador;1;2917805;_26601;Jutahy Borges Magalhães;PMDB;1503;S
+senador;1;2917805;_26700;Geracina Aguiar Pinto;PT;149;
+senador;1;2917805;_26701;Roque Aras;PT;111;
+senador;1;2917805;_16000;Hélio França Rodrigues;PSB;98;
+senador;1;2917805;_27400;Antônio Lomanto Júnior;PFL;631;
+senador;1;2917805;_27600;Getúlio da Rocha Santana;PMB;98;
+senador;1;2917805;#comparecimento;;;4298;
+senador;1;2917904;_26500;Félix de Almeida Mendonça;PDS;645;
+senador;1;2917904;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1032;S
+senador;1;2917904;_26601;Jutahy Borges Magalhães;PMDB;756;S
+senador;1;2917904;_26700;Geracina Aguiar Pinto;PT;91;
+senador;1;2917904;_26701;Roque Aras;PT;124;
+senador;1;2917904;_16000;Hélio França Rodrigues;PSB;80;
+senador;1;2917904;_27400;Antônio Lomanto Júnior;PFL;661;
+senador;1;2917904;_27600;Getúlio da Rocha Santana;PMB;90;
+senador;1;2917904;#comparecimento;;;2545;
+senador;1;2918001;_26500;Félix de Almeida Mendonça;PDS;5604;
+senador;1;2918001;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;31776;S
+senador;1;2918001;_26601;Jutahy Borges Magalhães;PMDB;29322;S
+senador;1;2918001;_26700;Geracina Aguiar Pinto;PT;3560;
+senador;1;2918001;_26701;Roque Aras;PT;943;
+senador;1;2918001;_16000;Hélio França Rodrigues;PSB;1015;
+senador;1;2918001;_27400;Antônio Lomanto Júnior;PFL;8075;
+senador;1;2918001;_27600;Getúlio da Rocha Santana;PMB;866;
+senador;1;2918001;#comparecimento;;;52805;
+senador;1;2918100;_26500;Félix de Almeida Mendonça;PDS;3585;
+senador;1;2918100;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;5914;S
+senador;1;2918100;_26601;Jutahy Borges Magalhães;PMDB;5646;S
+senador;1;2918100;_26700;Geracina Aguiar Pinto;PT;454;
+senador;1;2918100;_26701;Roque Aras;PT;303;
+senador;1;2918100;_16000;Hélio França Rodrigues;PSB;345;
+senador;1;2918100;_27400;Antônio Lomanto Júnior;PFL;3765;
+senador;1;2918100;_27600;Getúlio da Rocha Santana;PMB;379;
+senador;1;2918100;#comparecimento;;;13593;
+senador;1;2918209;_26500;Félix de Almeida Mendonça;PDS;572;
+senador;1;2918209;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2088;S
+senador;1;2918209;_26601;Jutahy Borges Magalhães;PMDB;2034;S
+senador;1;2918209;_26700;Geracina Aguiar Pinto;PT;100;
+senador;1;2918209;_26701;Roque Aras;PT;84;
+senador;1;2918209;_16000;Hélio França Rodrigues;PSB;130;
+senador;1;2918209;_27400;Antônio Lomanto Júnior;PFL;749;
+senador;1;2918209;_27600;Getúlio da Rocha Santana;PMB;76;
+senador;1;2918209;#comparecimento;;;4722;
+senador;1;2918308;_26500;Félix de Almeida Mendonça;PDS;1010;
+senador;1;2918308;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;4088;S
+senador;1;2918308;_26601;Jutahy Borges Magalhães;PMDB;3947;S
+senador;1;2918308;_26700;Geracina Aguiar Pinto;PT;233;
+senador;1;2918308;_26701;Roque Aras;PT;137;
+senador;1;2918308;_16000;Hélio França Rodrigues;PSB;248;
+senador;1;2918308;_27400;Antônio Lomanto Júnior;PFL;1319;
+senador;1;2918308;_27600;Getúlio da Rocha Santana;PMB;193;
+senador;1;2918308;#comparecimento;;;7516;
+senador;1;2918357;_26500;Félix de Almeida Mendonça;PDS;4069;
+senador;1;2918357;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2701;S
+senador;1;2918357;_26601;Jutahy Borges Magalhães;PMDB;2719;S
+senador;1;2918357;_26700;Geracina Aguiar Pinto;PT;225;
+senador;1;2918357;_26701;Roque Aras;PT;151;
+senador;1;2918357;_16000;Hélio França Rodrigues;PSB;142;
+senador;1;2918357;_27400;Antônio Lomanto Júnior;PFL;4034;
+senador;1;2918357;_27600;Getúlio da Rocha Santana;PMB;274;
+senador;1;2918357;#comparecimento;;;9378;
+senador;1;2918407;_26500;Félix de Almeida Mendonça;PDS;10444;
+senador;1;2918407;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;23435;S
+senador;1;2918407;_26601;Jutahy Borges Magalhães;PMDB;22065;S
+senador;1;2918407;_26700;Geracina Aguiar Pinto;PT;2271;
+senador;1;2918407;_26701;Roque Aras;PT;2095;
+senador;1;2918407;_16000;Hélio França Rodrigues;PSB;1071;
+senador;1;2918407;_27400;Antônio Lomanto Júnior;PFL;13389;
+senador;1;2918407;_27600;Getúlio da Rocha Santana;PMB;1279;
+senador;1;2918407;#comparecimento;;;53551;
+senador;1;2918506;_26500;Félix de Almeida Mendonça;PDS;1866;
+senador;1;2918506;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2734;S
+senador;1;2918506;_26601;Jutahy Borges Magalhães;PMDB;2600;S
+senador;1;2918506;_26700;Geracina Aguiar Pinto;PT;183;
+senador;1;2918506;_26701;Roque Aras;PT;120;
+senador;1;2918506;_16000;Hélio França Rodrigues;PSB;120;
+senador;1;2918506;_27400;Antônio Lomanto Júnior;PFL;1939;
+senador;1;2918506;_27600;Getúlio da Rocha Santana;PMB;162;
+senador;1;2918506;#comparecimento;;;6713;
+senador;1;2918555;_26500;Félix de Almeida Mendonça;PDS;837;
+senador;1;2918555;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1711;S
+senador;1;2918555;_26601;Jutahy Borges Magalhães;PMDB;1646;S
+senador;1;2918555;_26700;Geracina Aguiar Pinto;PT;118;
+senador;1;2918555;_26701;Roque Aras;PT;95;
+senador;1;2918555;_16000;Hélio França Rodrigues;PSB;80;
+senador;1;2918555;_27400;Antônio Lomanto Júnior;PFL;900;
+senador;1;2918555;_27600;Getúlio da Rocha Santana;PMB;86;
+senador;1;2918555;#comparecimento;;;3712;
+senador;1;2918605;_26500;Félix de Almeida Mendonça;PDS;1758;
+senador;1;2918605;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1488;S
+senador;1;2918605;_26601;Jutahy Borges Magalhães;PMDB;1496;S
+senador;1;2918605;_26700;Geracina Aguiar Pinto;PT;59;
+senador;1;2918605;_26701;Roque Aras;PT;40;
+senador;1;2918605;_16000;Hélio França Rodrigues;PSB;52;
+senador;1;2918605;_27400;Antônio Lomanto Júnior;PFL;1714;
+senador;1;2918605;_27600;Getúlio da Rocha Santana;PMB;70;
+senador;1;2918605;#comparecimento;;;4018;
+senador;1;2918704;_26500;Félix de Almeida Mendonça;PDS;575;
+senador;1;2918704;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;918;S
+senador;1;2918704;_26601;Jutahy Borges Magalhães;PMDB;762;S
+senador;1;2918704;_26700;Geracina Aguiar Pinto;PT;306;
+senador;1;2918704;_26701;Roque Aras;PT;48;
+senador;1;2918704;_16000;Hélio França Rodrigues;PSB;48;
+senador;1;2918704;_27400;Antônio Lomanto Júnior;PFL;691;
+senador;1;2918704;_27600;Getúlio da Rocha Santana;PMB;41;
+senador;1;2918704;#comparecimento;;;2637;
+senador;1;2918803;_26500;Félix de Almeida Mendonça;PDS;2684;
+senador;1;2918803;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2396;S
+senador;1;2918803;_26601;Jutahy Borges Magalhães;PMDB;2357;S
+senador;1;2918803;_26700;Geracina Aguiar Pinto;PT;182;
+senador;1;2918803;_26701;Roque Aras;PT;118;
+senador;1;2918803;_16000;Hélio França Rodrigues;PSB;129;
+senador;1;2918803;_27400;Antônio Lomanto Júnior;PFL;2641;
+senador;1;2918803;_27600;Getúlio da Rocha Santana;PMB;181;
+senador;1;2918803;#comparecimento;;;7273;
+senador;1;2918902;_26500;Félix de Almeida Mendonça;PDS;1143;
+senador;1;2918902;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1070;S
+senador;1;2918902;_26601;Jutahy Borges Magalhães;PMDB;1056;S
+senador;1;2918902;_26700;Geracina Aguiar Pinto;PT;68;
+senador;1;2918902;_26701;Roque Aras;PT;50;
+senador;1;2918902;_16000;Hélio França Rodrigues;PSB;69;
+senador;1;2918902;_27400;Antônio Lomanto Júnior;PFL;1069;
+senador;1;2918902;_27600;Getúlio da Rocha Santana;PMB;84;
+senador;1;2918902;#comparecimento;;;2941;
+senador;1;2919009;_26500;Félix de Almeida Mendonça;PDS;879;
+senador;1;2919009;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;764;S
+senador;1;2919009;_26601;Jutahy Borges Magalhães;PMDB;724;S
+senador;1;2919009;_26700;Geracina Aguiar Pinto;PT;60;
+senador;1;2919009;_26701;Roque Aras;PT;46;
+senador;1;2919009;_16000;Hélio França Rodrigues;PSB;70;
+senador;1;2919009;_27400;Antônio Lomanto Júnior;PFL;817;
+senador;1;2919009;_27600;Getúlio da Rocha Santana;PMB;65;
+senador;1;2919009;#comparecimento;;;2570;
+senador;1;2919108;_26500;Félix de Almeida Mendonça;PDS;381;
+senador;1;2919108;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1275;S
+senador;1;2919108;_26601;Jutahy Borges Magalhães;PMDB;1174;S
+senador;1;2919108;_26700;Geracina Aguiar Pinto;PT;75;
+senador;1;2919108;_26701;Roque Aras;PT;124;
+senador;1;2919108;_16000;Hélio França Rodrigues;PSB;83;
+senador;1;2919108;_27400;Antônio Lomanto Júnior;PFL;527;
+senador;1;2919108;_27600;Getúlio da Rocha Santana;PMB;76;
+senador;1;2919108;#comparecimento;;;3159;
+senador;1;2919157;_26500;Félix de Almeida Mendonça;PDS;3273;
+senador;1;2919157;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;3712;S
+senador;1;2919157;_26601;Jutahy Borges Magalhães;PMDB;3547;S
+senador;1;2919157;_26700;Geracina Aguiar Pinto;PT;296;
+senador;1;2919157;_26701;Roque Aras;PT;160;
+senador;1;2919157;_16000;Hélio França Rodrigues;PSB;153;
+senador;1;2919157;_27400;Antônio Lomanto Júnior;PFL;3317;
+senador;1;2919157;_27600;Getúlio da Rocha Santana;PMB;231;
+senador;1;2919157;#comparecimento;;;9745;
+senador;1;2919207;_26500;Félix de Almeida Mendonça;PDS;2219;
+senador;1;2919207;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;13106;S
+senador;1;2919207;_26601;Jutahy Borges Magalhães;PMDB;11857;S
+senador;1;2919207;_26700;Geracina Aguiar Pinto;PT;1126;
+senador;1;2919207;_26701;Roque Aras;PT;604;
+senador;1;2919207;_16000;Hélio França Rodrigues;PSB;367;
+senador;1;2919207;_27400;Antônio Lomanto Júnior;PFL;3523;
+senador;1;2919207;_27600;Getúlio da Rocha Santana;PMB;403;
+senador;1;2919207;#comparecimento;;;23159;
+senador;1;2919306;_26500;Félix de Almeida Mendonça;PDS;431;
+senador;1;2919306;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1305;S
+senador;1;2919306;_26601;Jutahy Borges Magalhães;PMDB;1220;S
+senador;1;2919306;_26700;Geracina Aguiar Pinto;PT;99;
+senador;1;2919306;_26701;Roque Aras;PT;61;
+senador;1;2919306;_16000;Hélio França Rodrigues;PSB;60;
+senador;1;2919306;_27400;Antônio Lomanto Júnior;PFL;462;
+senador;1;2919306;_27600;Getúlio da Rocha Santana;PMB;42;
+senador;1;2919306;#comparecimento;;;2668;
+senador;1;2919405;_26500;Félix de Almeida Mendonça;PDS;1553;
+senador;1;2919405;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2192;S
+senador;1;2919405;_26601;Jutahy Borges Magalhães;PMDB;2097;S
+senador;1;2919405;_26700;Geracina Aguiar Pinto;PT;147;
+senador;1;2919405;_26701;Roque Aras;PT;123;
+senador;1;2919405;_16000;Hélio França Rodrigues;PSB;92;
+senador;1;2919405;_27400;Antônio Lomanto Júnior;PFL;1617;
+senador;1;2919405;_27600;Getúlio da Rocha Santana;PMB;141;
+senador;1;2919405;#comparecimento;;;5535;
+senador;1;2919504;_26500;Félix de Almeida Mendonça;PDS;4265;
+senador;1;2919504;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;5696;S
+senador;1;2919504;_26601;Jutahy Borges Magalhães;PMDB;5594;S
+senador;1;2919504;_26700;Geracina Aguiar Pinto;PT;318;
+senador;1;2919504;_26701;Roque Aras;PT;184;
+senador;1;2919504;_16000;Hélio França Rodrigues;PSB;276;
+senador;1;2919504;_27400;Antônio Lomanto Júnior;PFL;4246;
+senador;1;2919504;_27600;Getúlio da Rocha Santana;PMB;334;
+senador;1;2919504;#comparecimento;;;13578;
+senador;1;2919603;_26500;Félix de Almeida Mendonça;PDS;1346;
+senador;1;2919603;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1511;S
+senador;1;2919603;_26601;Jutahy Borges Magalhães;PMDB;1395;S
+senador;1;2919603;_26700;Geracina Aguiar Pinto;PT;164;
+senador;1;2919603;_26701;Roque Aras;PT;106;
+senador;1;2919603;_16000;Hélio França Rodrigues;PSB;108;
+senador;1;2919603;_27400;Antônio Lomanto Júnior;PFL;1431;
+senador;1;2919603;_27600;Getúlio da Rocha Santana;PMB;141;
+senador;1;2919603;#comparecimento;;;5117;
+senador;1;2919702;_26500;Félix de Almeida Mendonça;PDS;2512;
+senador;1;2919702;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2507;S
+senador;1;2919702;_26601;Jutahy Borges Magalhães;PMDB;2475;S
+senador;1;2919702;_26700;Geracina Aguiar Pinto;PT;160;
+senador;1;2919702;_26701;Roque Aras;PT;114;
+senador;1;2919702;_16000;Hélio França Rodrigues;PSB;141;
+senador;1;2919702;_27400;Antônio Lomanto Júnior;PFL;2381;
+senador;1;2919702;_27600;Getúlio da Rocha Santana;PMB;143;
+senador;1;2919702;#comparecimento;;;7939;
+senador;1;2919801;_26500;Félix de Almeida Mendonça;PDS;6385;
+senador;1;2919801;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;5415;S
+senador;1;2919801;_26601;Jutahy Borges Magalhães;PMDB;5318;S
+senador;1;2919801;_26700;Geracina Aguiar Pinto;PT;301;
+senador;1;2919801;_26701;Roque Aras;PT;212;
+senador;1;2919801;_16000;Hélio França Rodrigues;PSB;257;
+senador;1;2919801;_27400;Antônio Lomanto Júnior;PFL;6160;
+senador;1;2919801;_27600;Getúlio da Rocha Santana;PMB;315;
+senador;1;2919801;#comparecimento;;;15567;
+senador;1;2919900;_26500;Félix de Almeida Mendonça;PDS;2179;
+senador;1;2919900;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1615;S
+senador;1;2919900;_26601;Jutahy Borges Magalhães;PMDB;414;S
+senador;1;2919900;_26700;Geracina Aguiar Pinto;PT;85;
+senador;1;2919900;_26701;Roque Aras;PT;105;
+senador;1;2919900;_16000;Hélio França Rodrigues;PSB;55;
+senador;1;2919900;_27400;Antônio Lomanto Júnior;PFL;905;
+senador;1;2919900;_27600;Getúlio da Rocha Santana;PMB;96;
+senador;1;2919900;#comparecimento;;;3430;
+senador;1;2919959;_26500;Félix de Almeida Mendonça;PDS;1105;
+senador;1;2919959;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;756;S
+senador;1;2919959;_26601;Jutahy Borges Magalhães;PMDB;777;S
+senador;1;2919959;_26700;Geracina Aguiar Pinto;PT;77;
+senador;1;2919959;_26701;Roque Aras;PT;58;
+senador;1;2919959;_16000;Hélio França Rodrigues;PSB;74;
+senador;1;2919959;_27400;Antônio Lomanto Júnior;PFL;1040;
+senador;1;2919959;_27600;Getúlio da Rocha Santana;PMB;95;
+senador;1;2919959;#comparecimento;;;3035;
+senador;1;2920007;_26500;Félix de Almeida Mendonça;PDS;1507;
+senador;1;2920007;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;908;S
+senador;1;2920007;_26601;Jutahy Borges Magalhães;PMDB;888;S
+senador;1;2920007;_26700;Geracina Aguiar Pinto;PT;103;
+senador;1;2920007;_26701;Roque Aras;PT;69;
+senador;1;2920007;_16000;Hélio França Rodrigues;PSB;87;
+senador;1;2920007;_27400;Antônio Lomanto Júnior;PFL;1453;
+senador;1;2920007;_27600;Getúlio da Rocha Santana;PMB;119;
+senador;1;2920007;#comparecimento;;;3702;
+senador;1;2920106;_26500;Félix de Almeida Mendonça;PDS;2160;
+senador;1;2920106;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;3654;S
+senador;1;2920106;_26601;Jutahy Borges Magalhães;PMDB;3407;S
+senador;1;2920106;_26700;Geracina Aguiar Pinto;PT;271;
+senador;1;2920106;_26701;Roque Aras;PT;218;
+senador;1;2920106;_16000;Hélio França Rodrigues;PSB;182;
+senador;1;2920106;_27400;Antônio Lomanto Júnior;PFL;2323;
+senador;1;2920106;_27600;Getúlio da Rocha Santana;PMB;181;
+senador;1;2920106;#comparecimento;;;8728;
+senador;1;2920205;_26500;Félix de Almeida Mendonça;PDS;1194;
+senador;1;2920205;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;3730;S
+senador;1;2920205;_26601;Jutahy Borges Magalhães;PMDB;3601;S
+senador;1;2920205;_26700;Geracina Aguiar Pinto;PT;204;
+senador;1;2920205;_26701;Roque Aras;PT;140;
+senador;1;2920205;_16000;Hélio França Rodrigues;PSB;201;
+senador;1;2920205;_27400;Antônio Lomanto Júnior;PFL;1424;
+senador;1;2920205;_27600;Getúlio da Rocha Santana;PMB;169;
+senador;1;2920205;#comparecimento;;;7893;
+senador;1;2920304;_26500;Félix de Almeida Mendonça;PDS;1386;
+senador;1;2920304;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;636;S
+senador;1;2920304;_26601;Jutahy Borges Magalhães;PMDB;643;S
+senador;1;2920304;_26700;Geracina Aguiar Pinto;PT;50;
+senador;1;2920304;_26701;Roque Aras;PT;52;
+senador;1;2920304;_16000;Hélio França Rodrigues;PSB;47;
+senador;1;2920304;_27400;Antônio Lomanto Júnior;PFL;1226;
+senador;1;2920304;_27600;Getúlio da Rocha Santana;PMB;101;
+senador;1;2920304;#comparecimento;;;3094;
+senador;1;2920403;_26500;Félix de Almeida Mendonça;PDS;1650;
+senador;1;2920403;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2203;S
+senador;1;2920403;_26601;Jutahy Borges Magalhães;PMDB;2135;S
+senador;1;2920403;_26700;Geracina Aguiar Pinto;PT;171;
+senador;1;2920403;_26701;Roque Aras;PT;116;
+senador;1;2920403;_16000;Hélio França Rodrigues;PSB;137;
+senador;1;2920403;_27400;Antônio Lomanto Júnior;PFL;1708;
+senador;1;2920403;_27600;Getúlio da Rocha Santana;PMB;155;
+senador;1;2920403;#comparecimento;;;6930;
+senador;1;2920452;_26500;Félix de Almeida Mendonça;PDS;384;
+senador;1;2920452;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;756;S
+senador;1;2920452;_26601;Jutahy Borges Magalhães;PMDB;731;S
+senador;1;2920452;_26700;Geracina Aguiar Pinto;PT;96;
+senador;1;2920452;_26701;Roque Aras;PT;69;
+senador;1;2920452;_16000;Hélio França Rodrigues;PSB;34;
+senador;1;2920452;_27400;Antônio Lomanto Júnior;PFL;435;
+senador;1;2920452;_27600;Getúlio da Rocha Santana;PMB;47;
+senador;1;2920452;#comparecimento;;;1880;
+senador;1;2920502;_26500;Félix de Almeida Mendonça;PDS;1478;
+senador;1;2920502;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;4742;S
+senador;1;2920502;_26601;Jutahy Borges Magalhães;PMDB;4534;S
+senador;1;2920502;_26700;Geracina Aguiar Pinto;PT;348;
+senador;1;2920502;_26701;Roque Aras;PT;222;
+senador;1;2920502;_16000;Hélio França Rodrigues;PSB;236;
+senador;1;2920502;_27400;Antônio Lomanto Júnior;PFL;1714;
+senador;1;2920502;_27600;Getúlio da Rocha Santana;PMB;242;
+senador;1;2920502;#comparecimento;;;10712;
+senador;1;2920601;_26500;Félix de Almeida Mendonça;PDS;2816;
+senador;1;2920601;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;6924;S
+senador;1;2920601;_26601;Jutahy Borges Magalhães;PMDB;6483;S
+senador;1;2920601;_26700;Geracina Aguiar Pinto;PT;511;
+senador;1;2920601;_26701;Roque Aras;PT;330;
+senador;1;2920601;_16000;Hélio França Rodrigues;PSB;335;
+senador;1;2920601;_27400;Antônio Lomanto Júnior;PFL;3581;
+senador;1;2920601;_27600;Getúlio da Rocha Santana;PMB;309;
+senador;1;2920601;#comparecimento;;;17206;
+senador;1;2920700;_26500;Félix de Almeida Mendonça;PDS;754;
+senador;1;2920700;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1742;S
+senador;1;2920700;_26601;Jutahy Borges Magalhães;PMDB;1691;S
+senador;1;2920700;_26700;Geracina Aguiar Pinto;PT;159;
+senador;1;2920700;_26701;Roque Aras;PT;99;
+senador;1;2920700;_16000;Hélio França Rodrigues;PSB;139;
+senador;1;2920700;_27400;Antônio Lomanto Júnior;PFL;903;
+senador;1;2920700;_27600;Getúlio da Rocha Santana;PMB;112;
+senador;1;2920700;#comparecimento;;;4592;
+senador;1;2920809;_26500;Félix de Almeida Mendonça;PDS;576;
+senador;1;2920809;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1367;S
+senador;1;2920809;_26601;Jutahy Borges Magalhães;PMDB;1271;S
+senador;1;2920809;_26700;Geracina Aguiar Pinto;PT;91;
+senador;1;2920809;_26701;Roque Aras;PT;80;
+senador;1;2920809;_16000;Hélio França Rodrigues;PSB;72;
+senador;1;2920809;_27400;Antônio Lomanto Júnior;PFL;652;
+senador;1;2920809;_27600;Getúlio da Rocha Santana;PMB;93;
+senador;1;2920809;#comparecimento;;;3392;
+senador;1;2920908;_26500;Félix de Almeida Mendonça;PDS;1783;
+senador;1;2920908;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2973;S
+senador;1;2920908;_26601;Jutahy Borges Magalhães;PMDB;2939;S
+senador;1;2920908;_26700;Geracina Aguiar Pinto;PT;249;
+senador;1;2920908;_26701;Roque Aras;PT;209;
+senador;1;2920908;_16000;Hélio França Rodrigues;PSB;244;
+senador;1;2920908;_27400;Antônio Lomanto Júnior;PFL;2005;
+senador;1;2920908;_27600;Getúlio da Rocha Santana;PMB;223;
+senador;1;2920908;#comparecimento;;;7861;
+senador;1;2921005;_26500;Félix de Almeida Mendonça;PDS;1681;
+senador;1;2921005;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;6194;S
+senador;1;2921005;_26601;Jutahy Borges Magalhães;PMDB;5586;S
+senador;1;2921005;_26700;Geracina Aguiar Pinto;PT;649;
+senador;1;2921005;_26701;Roque Aras;PT;447;
+senador;1;2921005;_16000;Hélio França Rodrigues;PSB;415;
+senador;1;2921005;_27400;Antônio Lomanto Júnior;PFL;2282;
+senador;1;2921005;_27600;Getúlio da Rocha Santana;PMB;303;
+senador;1;2921005;#comparecimento;;;13372;
+senador;1;2921104;_26500;Félix de Almeida Mendonça;PDS;3414;
+senador;1;2921104;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;5640;S
+senador;1;2921104;_26601;Jutahy Borges Magalhães;PMDB;5356;S
+senador;1;2921104;_26700;Geracina Aguiar Pinto;PT;413;
+senador;1;2921104;_26701;Roque Aras;PT;180;
+senador;1;2921104;_16000;Hélio França Rodrigues;PSB;388;
+senador;1;2921104;_27400;Antônio Lomanto Júnior;PFL;3606;
+senador;1;2921104;_27600;Getúlio da Rocha Santana;PMB;333;
+senador;1;2921104;#comparecimento;;;12299;
+senador;1;2921203;_26500;Félix de Almeida Mendonça;PDS;4164;
+senador;1;2921203;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;3379;S
+senador;1;2921203;_26601;Jutahy Borges Magalhães;PMDB;3206;S
+senador;1;2921203;_26700;Geracina Aguiar Pinto;PT;284;
+senador;1;2921203;_26701;Roque Aras;PT;183;
+senador;1;2921203;_16000;Hélio França Rodrigues;PSB;158;
+senador;1;2921203;_27400;Antônio Lomanto Júnior;PFL;4093;
+senador;1;2921203;_27600;Getúlio da Rocha Santana;PMB;237;
+senador;1;2921203;#comparecimento;;;11240;
+senador;1;2921302;_26500;Félix de Almeida Mendonça;PDS;1902;
+senador;1;2921302;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1146;S
+senador;1;2921302;_26601;Jutahy Borges Magalhães;PMDB;1098;S
+senador;1;2921302;_26700;Geracina Aguiar Pinto;PT;112;
+senador;1;2921302;_26701;Roque Aras;PT;88;
+senador;1;2921302;_16000;Hélio França Rodrigues;PSB;93;
+senador;1;2921302;_27400;Antônio Lomanto Júnior;PFL;1807;
+senador;1;2921302;_27600;Getúlio da Rocha Santana;PMB;131;
+senador;1;2921302;#comparecimento;;;4747;
+senador;1;2921401;_26500;Félix de Almeida Mendonça;PDS;2430;
+senador;1;2921401;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1078;S
+senador;1;2921401;_26601;Jutahy Borges Magalhães;PMDB;1042;S
+senador;1;2921401;_26700;Geracina Aguiar Pinto;PT;144;
+senador;1;2921401;_26701;Roque Aras;PT;126;
+senador;1;2921401;_16000;Hélio França Rodrigues;PSB;105;
+senador;1;2921401;_27400;Antônio Lomanto Júnior;PFL;2275;
+senador;1;2921401;_27600;Getúlio da Rocha Santana;PMB;191;
+senador;1;2921401;#comparecimento;;;5874;
+senador;1;2921500;_26500;Félix de Almeida Mendonça;PDS;4327;
+senador;1;2921500;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;6266;S
+senador;1;2921500;_26601;Jutahy Borges Magalhães;PMDB;6205;S
+senador;1;2921500;_26700;Geracina Aguiar Pinto;PT;440;
+senador;1;2921500;_26701;Roque Aras;PT;398;
+senador;1;2921500;_16000;Hélio França Rodrigues;PSB;423;
+senador;1;2921500;_27400;Antônio Lomanto Júnior;PFL;4567;
+senador;1;2921500;_27600;Getúlio da Rocha Santana;PMB;456;
+senador;1;2921500;#comparecimento;;;15727;
+senador;1;2921609;_26500;Félix de Almeida Mendonça;PDS;799;
+senador;1;2921609;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1813;S
+senador;1;2921609;_26601;Jutahy Borges Magalhães;PMDB;1805;S
+senador;1;2921609;_26700;Geracina Aguiar Pinto;PT;120;
+senador;1;2921609;_26701;Roque Aras;PT;71;
+senador;1;2921609;_16000;Hélio França Rodrigues;PSB;80;
+senador;1;2921609;_27400;Antônio Lomanto Júnior;PFL;932;
+senador;1;2921609;_27600;Getúlio da Rocha Santana;PMB;86;
+senador;1;2921609;#comparecimento;;;3668;
+senador;1;2921708;_26500;Félix de Almeida Mendonça;PDS;4249;
+senador;1;2921708;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;3978;S
+senador;1;2921708;_26601;Jutahy Borges Magalhães;PMDB;3598;S
+senador;1;2921708;_26700;Geracina Aguiar Pinto;PT;320;
+senador;1;2921708;_26701;Roque Aras;PT;243;
+senador;1;2921708;_16000;Hélio França Rodrigues;PSB;176;
+senador;1;2921708;_27400;Antônio Lomanto Júnior;PFL;4446;
+senador;1;2921708;_27600;Getúlio da Rocha Santana;PMB;310;
+senador;1;2921708;#comparecimento;;;13277;
+senador;1;2921807;_26500;Félix de Almeida Mendonça;PDS;1936;
+senador;1;2921807;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1747;S
+senador;1;2921807;_26601;Jutahy Borges Magalhães;PMDB;1697;S
+senador;1;2921807;_26700;Geracina Aguiar Pinto;PT;112;
+senador;1;2921807;_26701;Roque Aras;PT;91;
+senador;1;2921807;_16000;Hélio França Rodrigues;PSB;109;
+senador;1;2921807;_27400;Antônio Lomanto Júnior;PFL;1934;
+senador;1;2921807;_27600;Getúlio da Rocha Santana;PMB;102;
+senador;1;2921807;#comparecimento;;;5281;
+senador;1;2921906;_26500;Félix de Almeida Mendonça;PDS;1379;
+senador;1;2921906;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;810;S
+senador;1;2921906;_26601;Jutahy Borges Magalhães;PMDB;792;S
+senador;1;2921906;_26700;Geracina Aguiar Pinto;PT;50;
+senador;1;2921906;_26701;Roque Aras;PT;49;
+senador;1;2921906;_16000;Hélio França Rodrigues;PSB;41;
+senador;1;2921906;_27400;Antônio Lomanto Júnior;PFL;1321;
+senador;1;2921906;_27600;Getúlio da Rocha Santana;PMB;70;
+senador;1;2921906;#comparecimento;;;2897;
+senador;1;2922003;_26500;Félix de Almeida Mendonça;PDS;1917;
+senador;1;2922003;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2137;S
+senador;1;2922003;_26601;Jutahy Borges Magalhães;PMDB;2121;S
+senador;1;2922003;_26700;Geracina Aguiar Pinto;PT;217;
+senador;1;2922003;_26701;Roque Aras;PT;127;
+senador;1;2922003;_16000;Hélio França Rodrigues;PSB;215;
+senador;1;2922003;_27400;Antônio Lomanto Júnior;PFL;1889;
+senador;1;2922003;_27600;Getúlio da Rocha Santana;PMB;239;
+senador;1;2922003;#comparecimento;;;7603;
+senador;1;2922102;_26500;Félix de Almeida Mendonça;PDS;3478;
+senador;1;2922102;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;4181;S
+senador;1;2922102;_26601;Jutahy Borges Magalhães;PMDB;4006;S
+senador;1;2922102;_26700;Geracina Aguiar Pinto;PT;260;
+senador;1;2922102;_26701;Roque Aras;PT;175;
+senador;1;2922102;_16000;Hélio França Rodrigues;PSB;195;
+senador;1;2922102;_27400;Antônio Lomanto Júnior;PFL;3432;
+senador;1;2922102;_27600;Getúlio da Rocha Santana;PMB;232;
+senador;1;2922102;#comparecimento;;;10627;
+senador;1;2922201;_26500;Félix de Almeida Mendonça;PDS;1270;
+senador;1;2922201;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1505;S
+senador;1;2922201;_26601;Jutahy Borges Magalhães;PMDB;1437;S
+senador;1;2922201;_26700;Geracina Aguiar Pinto;PT;113;
+senador;1;2922201;_26701;Roque Aras;PT;80;
+senador;1;2922201;_16000;Hélio França Rodrigues;PSB;92;
+senador;1;2922201;_27400;Antônio Lomanto Júnior;PFL;1234;
+senador;1;2922201;_27600;Getúlio da Rocha Santana;PMB;100;
+senador;1;2922201;#comparecimento;;;4629;
+senador;1;2922300;_26500;Félix de Almeida Mendonça;PDS;2985;
+senador;1;2922300;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;6746;S
+senador;1;2922300;_26601;Jutahy Borges Magalhães;PMDB;6322;S
+senador;1;2922300;_26700;Geracina Aguiar Pinto;PT;445;
+senador;1;2922300;_26701;Roque Aras;PT;401;
+senador;1;2922300;_16000;Hélio França Rodrigues;PSB;271;
+senador;1;2922300;_27400;Antônio Lomanto Júnior;PFL;3290;
+senador;1;2922300;_27600;Getúlio da Rocha Santana;PMB;266;
+senador;1;2922300;#comparecimento;;;14122;
+senador;1;2922409;_26500;Félix de Almeida Mendonça;PDS;2795;
+senador;1;2922409;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;3250;S
+senador;1;2922409;_26601;Jutahy Borges Magalhães;PMDB;3125;S
+senador;1;2922409;_26700;Geracina Aguiar Pinto;PT;255;
+senador;1;2922409;_26701;Roque Aras;PT;161;
+senador;1;2922409;_16000;Hélio França Rodrigues;PSB;189;
+senador;1;2922409;_27400;Antônio Lomanto Júnior;PFL;2829;
+senador;1;2922409;_27600;Getúlio da Rocha Santana;PMB;241;
+senador;1;2922409;#comparecimento;;;8941;
+senador;1;2922508;_26500;Félix de Almeida Mendonça;PDS;2287;
+senador;1;2922508;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;5654;S
+senador;1;2922508;_26601;Jutahy Borges Magalhães;PMDB;5175;S
+senador;1;2922508;_26700;Geracina Aguiar Pinto;PT;443;
+senador;1;2922508;_26701;Roque Aras;PT;235;
+senador;1;2922508;_16000;Hélio França Rodrigues;PSB;275;
+senador;1;2922508;_27400;Antônio Lomanto Júnior;PFL;2563;
+senador;1;2922508;_27600;Getúlio da Rocha Santana;PMB;227;
+senador;1;2922508;#comparecimento;;;12189;
+senador;1;2922607;_26500;Félix de Almeida Mendonça;PDS;870;
+senador;1;2922607;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1135;S
+senador;1;2922607;_26601;Jutahy Borges Magalhães;PMDB;1121;S
+senador;1;2922607;_26700;Geracina Aguiar Pinto;PT;104;
+senador;1;2922607;_26701;Roque Aras;PT;47;
+senador;1;2922607;_16000;Hélio França Rodrigues;PSB;60;
+senador;1;2922607;_27400;Antônio Lomanto Júnior;PFL;895;
+senador;1;2922607;_27600;Getúlio da Rocha Santana;PMB;74;
+senador;1;2922607;#comparecimento;;;3335;
+senador;1;2922656;_26500;Félix de Almeida Mendonça;PDS;1108;
+senador;1;2922656;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;525;S
+senador;1;2922656;_26601;Jutahy Borges Magalhães;PMDB;517;S
+senador;1;2922656;_26700;Geracina Aguiar Pinto;PT;61;
+senador;1;2922656;_26701;Roque Aras;PT;57;
+senador;1;2922656;_16000;Hélio França Rodrigues;PSB;41;
+senador;1;2922656;_27400;Antônio Lomanto Júnior;PFL;1048;
+senador;1;2922656;_27600;Getúlio da Rocha Santana;PMB;77;
+senador;1;2922656;#comparecimento;;;2791;
+senador;1;2922706;_26500;Félix de Almeida Mendonça;PDS;2135;
+senador;1;2922706;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2015;S
+senador;1;2922706;_26601;Jutahy Borges Magalhães;PMDB;1917;S
+senador;1;2922706;_26700;Geracina Aguiar Pinto;PT;301;
+senador;1;2922706;_26701;Roque Aras;PT;187;
+senador;1;2922706;_16000;Hélio França Rodrigues;PSB;151;
+senador;1;2922706;_27400;Antônio Lomanto Júnior;PFL;2120;
+senador;1;2922706;_27600;Getúlio da Rocha Santana;PMB;211;
+senador;1;2922706;#comparecimento;;;6341;
+senador;1;2922805;_26500;Félix de Almeida Mendonça;PDS;417;
+senador;1;2922805;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1040;S
+senador;1;2922805;_26601;Jutahy Borges Magalhães;PMDB;1014;S
+senador;1;2922805;_26700;Geracina Aguiar Pinto;PT;69;
+senador;1;2922805;_26701;Roque Aras;PT;59;
+senador;1;2922805;_16000;Hélio França Rodrigues;PSB;71;
+senador;1;2922805;_27400;Antônio Lomanto Júnior;PFL;516;
+senador;1;2922805;_27600;Getúlio da Rocha Santana;PMB;68;
+senador;1;2922805;#comparecimento;;;2443;
+senador;1;2922904;_26500;Félix de Almeida Mendonça;PDS;2865;
+senador;1;2922904;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;4015;S
+senador;1;2922904;_26601;Jutahy Borges Magalhães;PMDB;3730;S
+senador;1;2922904;_26700;Geracina Aguiar Pinto;PT;268;
+senador;1;2922904;_26701;Roque Aras;PT;237;
+senador;1;2922904;_16000;Hélio França Rodrigues;PSB;217;
+senador;1;2922904;_27400;Antônio Lomanto Júnior;PFL;2907;
+senador;1;2922904;_27600;Getúlio da Rocha Santana;PMB;261;
+senador;1;2922904;#comparecimento;;;9196;
+senador;1;2923001;_26500;Félix de Almeida Mendonça;PDS;912;
+senador;1;2923001;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;4191;S
+senador;1;2923001;_26601;Jutahy Borges Magalhães;PMDB;4054;S
+senador;1;2923001;_26700;Geracina Aguiar Pinto;PT;330;
+senador;1;2923001;_26701;Roque Aras;PT;191;
+senador;1;2923001;_16000;Hélio França Rodrigues;PSB;380;
+senador;1;2923001;_27400;Antônio Lomanto Júnior;PFL;1389;
+senador;1;2923001;_27600;Getúlio da Rocha Santana;PMB;248;
+senador;1;2923001;#comparecimento;;;9337;
+senador;1;2923100;_26500;Félix de Almeida Mendonça;PDS;2232;
+senador;1;2923100;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;4195;S
+senador;1;2923100;_26601;Jutahy Borges Magalhães;PMDB;4025;S
+senador;1;2923100;_26700;Geracina Aguiar Pinto;PT;255;
+senador;1;2923100;_26701;Roque Aras;PT;222;
+senador;1;2923100;_16000;Hélio França Rodrigues;PSB;200;
+senador;1;2923100;_27400;Antônio Lomanto Júnior;PFL;2266;
+senador;1;2923100;_27600;Getúlio da Rocha Santana;PMB;172;
+senador;1;2923100;#comparecimento;;;8890;
+senador;1;2923209;_26500;Félix de Almeida Mendonça;PDS;3360;
+senador;1;2923209;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2525;S
+senador;1;2923209;_26601;Jutahy Borges Magalhães;PMDB;2456;S
+senador;1;2923209;_26700;Geracina Aguiar Pinto;PT;264;
+senador;1;2923209;_26701;Roque Aras;PT;168;
+senador;1;2923209;_16000;Hélio França Rodrigues;PSB;120;
+senador;1;2923209;_27400;Antônio Lomanto Júnior;PFL;3219;
+senador;1;2923209;_27600;Getúlio da Rocha Santana;PMB;189;
+senador;1;2923209;#comparecimento;;;8568;
+senador;1;2923308;_26500;Félix de Almeida Mendonça;PDS;1114;
+senador;1;2923308;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1013;S
+senador;1;2923308;_26601;Jutahy Borges Magalhães;PMDB;936;S
+senador;1;2923308;_26700;Geracina Aguiar Pinto;PT;115;
+senador;1;2923308;_26701;Roque Aras;PT;112;
+senador;1;2923308;_16000;Hélio França Rodrigues;PSB;64;
+senador;1;2923308;_27400;Antônio Lomanto Júnior;PFL;1026;
+senador;1;2923308;_27600;Getúlio da Rocha Santana;PMB;124;
+senador;1;2923308;#comparecimento;;;3730;
+senador;1;2923407;_26500;Félix de Almeida Mendonça;PDS;3625;
+senador;1;2923407;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1796;S
+senador;1;2923407;_26601;Jutahy Borges Magalhães;PMDB;1775;S
+senador;1;2923407;_26700;Geracina Aguiar Pinto;PT;178;
+senador;1;2923407;_26701;Roque Aras;PT;128;
+senador;1;2923407;_16000;Hélio França Rodrigues;PSB;141;
+senador;1;2923407;_27400;Antônio Lomanto Júnior;PFL;3433;
+senador;1;2923407;_27600;Getúlio da Rocha Santana;PMB;286;
+senador;1;2923407;#comparecimento;;;7754;
+senador;1;2923506;_26500;Félix de Almeida Mendonça;PDS;1358;
+senador;1;2923506;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;913;S
+senador;1;2923506;_26601;Jutahy Borges Magalhães;PMDB;901;S
+senador;1;2923506;_26700;Geracina Aguiar Pinto;PT;64;
+senador;1;2923506;_26701;Roque Aras;PT;50;
+senador;1;2923506;_16000;Hélio França Rodrigues;PSB;39;
+senador;1;2923506;_27400;Antônio Lomanto Júnior;PFL;1306;
+senador;1;2923506;_27600;Getúlio da Rocha Santana;PMB;61;
+senador;1;2923506;#comparecimento;;;3474;
+senador;1;2923605;_26500;Félix de Almeida Mendonça;PDS;3107;
+senador;1;2923605;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2341;S
+senador;1;2923605;_26601;Jutahy Borges Magalhães;PMDB;2259;S
+senador;1;2923605;_26700;Geracina Aguiar Pinto;PT;129;
+senador;1;2923605;_26701;Roque Aras;PT;78;
+senador;1;2923605;_16000;Hélio França Rodrigues;PSB;88;
+senador;1;2923605;_27400;Antônio Lomanto Júnior;PFL;3036;
+senador;1;2923605;_27600;Getúlio da Rocha Santana;PMB;111;
+senador;1;2923605;#comparecimento;;;7515;
+senador;1;2923704;_26500;Félix de Almeida Mendonça;PDS;2853;
+senador;1;2923704;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2897;S
+senador;1;2923704;_26601;Jutahy Borges Magalhães;PMDB;3132;S
+senador;1;2923704;_26700;Geracina Aguiar Pinto;PT;311;
+senador;1;2923704;_26701;Roque Aras;PT;274;
+senador;1;2923704;_16000;Hélio França Rodrigues;PSB;178;
+senador;1;2923704;_27400;Antônio Lomanto Júnior;PFL;3590;
+senador;1;2923704;_27600;Getúlio da Rocha Santana;PMB;259;
+senador;1;2923704;#comparecimento;;;9440;
+senador;1;2923803;_26500;Félix de Almeida Mendonça;PDS;6378;
+senador;1;2923803;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;3761;S
+senador;1;2923803;_26601;Jutahy Borges Magalhães;PMDB;3206;S
+senador;1;2923803;_26700;Geracina Aguiar Pinto;PT;337;
+senador;1;2923803;_26701;Roque Aras;PT;239;
+senador;1;2923803;_16000;Hélio França Rodrigues;PSB;280;
+senador;1;2923803;_27400;Antônio Lomanto Júnior;PFL;6398;
+senador;1;2923803;_27600;Getúlio da Rocha Santana;PMB;432;
+senador;1;2923803;#comparecimento;;;13544;
+senador;1;2923902;_26500;Félix de Almeida Mendonça;PDS;1345;
+senador;1;2923902;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;3292;S
+senador;1;2923902;_26601;Jutahy Borges Magalhães;PMDB;3231;S
+senador;1;2923902;_26700;Geracina Aguiar Pinto;PT;240;
+senador;1;2923902;_26701;Roque Aras;PT;152;
+senador;1;2923902;_16000;Hélio França Rodrigues;PSB;182;
+senador;1;2923902;_27400;Antônio Lomanto Júnior;PFL;1548;
+senador;1;2923902;_27600;Getúlio da Rocha Santana;PMB;188;
+senador;1;2923902;#comparecimento;;;6714;
+senador;1;2924009;_26500;Félix de Almeida Mendonça;PDS;5562;
+senador;1;2924009;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;14061;S
+senador;1;2924009;_26601;Jutahy Borges Magalhães;PMDB;12753;S
+senador;1;2924009;_26700;Geracina Aguiar Pinto;PT;2902;
+senador;1;2924009;_26701;Roque Aras;PT;2316;
+senador;1;2924009;_16000;Hélio França Rodrigues;PSB;414;
+senador;1;2924009;_27400;Antônio Lomanto Júnior;PFL;6703;
+senador;1;2924009;_27600;Getúlio da Rocha Santana;PMB;539;
+senador;1;2924009;#comparecimento;;;30761;
+senador;1;2924058;_26500;Félix de Almeida Mendonça;PDS;2782;
+senador;1;2924058;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1585;S
+senador;1;2924058;_26601;Jutahy Borges Magalhães;PMDB;1561;S
+senador;1;2924058;_26700;Geracina Aguiar Pinto;PT;122;
+senador;1;2924058;_26701;Roque Aras;PT;95;
+senador;1;2924058;_16000;Hélio França Rodrigues;PSB;88;
+senador;1;2924058;_27400;Antônio Lomanto Júnior;PFL;2802;
+senador;1;2924058;_27600;Getúlio da Rocha Santana;PMB;141;
+senador;1;2924058;#comparecimento;;;5626;
+senador;1;2924108;_26500;Félix de Almeida Mendonça;PDS;997;
+senador;1;2924108;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1669;S
+senador;1;2924108;_26601;Jutahy Borges Magalhães;PMDB;1536;S
+senador;1;2924108;_26700;Geracina Aguiar Pinto;PT;99;
+senador;1;2924108;_26701;Roque Aras;PT;77;
+senador;1;2924108;_16000;Hélio França Rodrigues;PSB;79;
+senador;1;2924108;_27400;Antônio Lomanto Júnior;PFL;966;
+senador;1;2924108;_27600;Getúlio da Rocha Santana;PMB;74;
+senador;1;2924108;#comparecimento;;;4132;
+senador;1;2924207;_26500;Félix de Almeida Mendonça;PDS;1372;
+senador;1;2924207;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;593;S
+senador;1;2924207;_26601;Jutahy Borges Magalhães;PMDB;677;S
+senador;1;2924207;_26700;Geracina Aguiar Pinto;PT;86;
+senador;1;2924207;_26701;Roque Aras;PT;85;
+senador;1;2924207;_16000;Hélio França Rodrigues;PSB;92;
+senador;1;2924207;_27400;Antônio Lomanto Júnior;PFL;1293;
+senador;1;2924207;_27600;Getúlio da Rocha Santana;PMB;140;
+senador;1;2924207;#comparecimento;;;3291;
+senador;1;2924306;_26500;Félix de Almeida Mendonça;PDS;4101;
+senador;1;2924306;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1484;S
+senador;1;2924306;_26601;Jutahy Borges Magalhães;PMDB;1388;S
+senador;1;2924306;_26700;Geracina Aguiar Pinto;PT;140;
+senador;1;2924306;_26701;Roque Aras;PT;124;
+senador;1;2924306;_16000;Hélio França Rodrigues;PSB;113;
+senador;1;2924306;_27400;Antônio Lomanto Júnior;PFL;3754;
+senador;1;2924306;_27600;Getúlio da Rocha Santana;PMB;311;
+senador;1;2924306;#comparecimento;;;7499;
+senador;1;2924405;_26500;Félix de Almeida Mendonça;PDS;3132;
+senador;1;2924405;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;3149;S
+senador;1;2924405;_26601;Jutahy Borges Magalhães;PMDB;3072;S
+senador;1;2924405;_26700;Geracina Aguiar Pinto;PT;566;
+senador;1;2924405;_26701;Roque Aras;PT;408;
+senador;1;2924405;_16000;Hélio França Rodrigues;PSB;248;
+senador;1;2924405;_27400;Antônio Lomanto Júnior;PFL;3098;
+senador;1;2924405;_27600;Getúlio da Rocha Santana;PMB;331;
+senador;1;2924405;#comparecimento;;;9475;
+senador;1;2924504;_26500;Félix de Almeida Mendonça;PDS;1652;
+senador;1;2924504;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2467;S
+senador;1;2924504;_26601;Jutahy Borges Magalhães;PMDB;2335;S
+senador;1;2924504;_26700;Geracina Aguiar Pinto;PT;127;
+senador;1;2924504;_26701;Roque Aras;PT;85;
+senador;1;2924504;_16000;Hélio França Rodrigues;PSB;93;
+senador;1;2924504;_27400;Antônio Lomanto Júnior;PFL;1590;
+senador;1;2924504;_27600;Getúlio da Rocha Santana;PMB;129;
+senador;1;2924504;#comparecimento;;;6044;
+senador;1;2924603;_26500;Félix de Almeida Mendonça;PDS;2254;
+senador;1;2924603;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2042;S
+senador;1;2924603;_26601;Jutahy Borges Magalhães;PMDB;1876;S
+senador;1;2924603;_26700;Geracina Aguiar Pinto;PT;181;
+senador;1;2924603;_26701;Roque Aras;PT;133;
+senador;1;2924603;_16000;Hélio França Rodrigues;PSB;63;
+senador;1;2924603;_27400;Antônio Lomanto Júnior;PFL;2420;
+senador;1;2924603;_27600;Getúlio da Rocha Santana;PMB;108;
+senador;1;2924603;#comparecimento;;;6346;
+senador;1;2924652;_26500;Félix de Almeida Mendonça;PDS;940;
+senador;1;2924652;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1133;S
+senador;1;2924652;_26601;Jutahy Borges Magalhães;PMDB;983;S
+senador;1;2924652;_26700;Geracina Aguiar Pinto;PT;329;
+senador;1;2924652;_26701;Roque Aras;PT;225;
+senador;1;2924652;_16000;Hélio França Rodrigues;PSB;99;
+senador;1;2924652;_27400;Antônio Lomanto Júnior;PFL;1024;
+senador;1;2924652;_27600;Getúlio da Rocha Santana;PMB;113;
+senador;1;2924652;#comparecimento;;;4143;
+senador;1;2924702;_26500;Félix de Almeida Mendonça;PDS;1321;
+senador;1;2924702;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;854;S
+senador;1;2924702;_26601;Jutahy Borges Magalhães;PMDB;846;S
+senador;1;2924702;_26700;Geracina Aguiar Pinto;PT;96;
+senador;1;2924702;_26701;Roque Aras;PT;89;
+senador;1;2924702;_16000;Hélio França Rodrigues;PSB;87;
+senador;1;2924702;_27400;Antônio Lomanto Júnior;PFL;1223;
+senador;1;2924702;_27600;Getúlio da Rocha Santana;PMB;106;
+senador;1;2924702;#comparecimento;;;3722;
+senador;1;2924801;_26500;Félix de Almeida Mendonça;PDS;3321;
+senador;1;2924801;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2190;S
+senador;1;2924801;_26601;Jutahy Borges Magalhães;PMDB;2106;S
+senador;1;2924801;_26700;Geracina Aguiar Pinto;PT;211;
+senador;1;2924801;_26701;Roque Aras;PT;158;
+senador;1;2924801;_16000;Hélio França Rodrigues;PSB;110;
+senador;1;2924801;_27400;Antônio Lomanto Júnior;PFL;3265;
+senador;1;2924801;_27600;Getúlio da Rocha Santana;PMB;188;
+senador;1;2924801;#comparecimento;;;7360;
+senador;1;2924900;_26500;Félix de Almeida Mendonça;PDS;1211;
+senador;1;2924900;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1090;S
+senador;1;2924900;_26601;Jutahy Borges Magalhães;PMDB;1068;S
+senador;1;2924900;_26700;Geracina Aguiar Pinto;PT;92;
+senador;1;2924900;_26701;Roque Aras;PT;75;
+senador;1;2924900;_16000;Hélio França Rodrigues;PSB;68;
+senador;1;2924900;_27400;Antônio Lomanto Júnior;PFL;1159;
+senador;1;2924900;_27600;Getúlio da Rocha Santana;PMB;99;
+senador;1;2924900;#comparecimento;;;4305;
+senador;1;2925006;_26500;Félix de Almeida Mendonça;PDS;2048;
+senador;1;2925006;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2760;S
+senador;1;2925006;_26601;Jutahy Borges Magalhães;PMDB;2752;S
+senador;1;2925006;_26700;Geracina Aguiar Pinto;PT;176;
+senador;1;2925006;_26701;Roque Aras;PT;154;
+senador;1;2925006;_16000;Hélio França Rodrigues;PSB;162;
+senador;1;2925006;_27400;Antônio Lomanto Júnior;PFL;2144;
+senador;1;2925006;_27600;Getúlio da Rocha Santana;PMB;196;
+senador;1;2925006;#comparecimento;;;7004;
+senador;1;2925105;_26500;Félix de Almeida Mendonça;PDS;2314;
+senador;1;2925105;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;8002;S
+senador;1;2925105;_26601;Jutahy Borges Magalhães;PMDB;7465;S
+senador;1;2925105;_26700;Geracina Aguiar Pinto;PT;930;
+senador;1;2925105;_26701;Roque Aras;PT;577;
+senador;1;2925105;_16000;Hélio França Rodrigues;PSB;331;
+senador;1;2925105;_27400;Antônio Lomanto Júnior;PFL;2775;
+senador;1;2925105;_27600;Getúlio da Rocha Santana;PMB;398;
+senador;1;2925105;#comparecimento;;;16517;
+senador;1;2925204;_26500;Félix de Almeida Mendonça;PDS;1808;
+senador;1;2925204;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;5442;S
+senador;1;2925204;_26601;Jutahy Borges Magalhães;PMDB;5002;S
+senador;1;2925204;_26700;Geracina Aguiar Pinto;PT;470;
+senador;1;2925204;_26701;Roque Aras;PT;326;
+senador;1;2925204;_16000;Hélio França Rodrigues;PSB;228;
+senador;1;2925204;_27400;Antônio Lomanto Júnior;PFL;2250;
+senador;1;2925204;_27600;Getúlio da Rocha Santana;PMB;232;
+senador;1;2925204;#comparecimento;;;12083;
+senador;1;2925303;_26500;Félix de Almeida Mendonça;PDS;4193;
+senador;1;2925303;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;9035;S
+senador;1;2925303;_26601;Jutahy Borges Magalhães;PMDB;8816;S
+senador;1;2925303;_26700;Geracina Aguiar Pinto;PT;816;
+senador;1;2925303;_26701;Roque Aras;PT;538;
+senador;1;2925303;_16000;Hélio França Rodrigues;PSB;602;
+senador;1;2925303;_27400;Antônio Lomanto Júnior;PFL;5027;
+senador;1;2925303;_27600;Getúlio da Rocha Santana;PMB;520;
+senador;1;2925303;#comparecimento;;;20378;
+senador;1;2925402;_26500;Félix de Almeida Mendonça;PDS;1794;
+senador;1;2925402;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1309;S
+senador;1;2925402;_26601;Jutahy Borges Magalhães;PMDB;1284;S
+senador;1;2925402;_26700;Geracina Aguiar Pinto;PT;158;
+senador;1;2925402;_26701;Roque Aras;PT;108;
+senador;1;2925402;_16000;Hélio França Rodrigues;PSB;91;
+senador;1;2925402;_27400;Antônio Lomanto Júnior;PFL;1747;
+senador;1;2925402;_27600;Getúlio da Rocha Santana;PMB;139;
+senador;1;2925402;#comparecimento;;;4639;
+senador;1;2925501;_26500;Félix de Almeida Mendonça;PDS;2402;
+senador;1;2925501;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;3994;S
+senador;1;2925501;_26601;Jutahy Borges Magalhães;PMDB;3861;S
+senador;1;2925501;_26700;Geracina Aguiar Pinto;PT;411;
+senador;1;2925501;_26701;Roque Aras;PT;281;
+senador;1;2925501;_16000;Hélio França Rodrigues;PSB;303;
+senador;1;2925501;_27400;Antônio Lomanto Júnior;PFL;2706;
+senador;1;2925501;_27600;Getúlio da Rocha Santana;PMB;269;
+senador;1;2925501;#comparecimento;;;10659;
+senador;1;2925600;_26500;Félix de Almeida Mendonça;PDS;3261;
+senador;1;2925600;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2083;S
+senador;1;2925600;_26601;Jutahy Borges Magalhães;PMDB;1880;S
+senador;1;2925600;_26700;Geracina Aguiar Pinto;PT;167;
+senador;1;2925600;_26701;Roque Aras;PT;83;
+senador;1;2925600;_16000;Hélio França Rodrigues;PSB;88;
+senador;1;2925600;_27400;Antônio Lomanto Júnior;PFL;3076;
+senador;1;2925600;_27600;Getúlio da Rocha Santana;PMB;128;
+senador;1;2925600;#comparecimento;;;6517;
+senador;1;2925709;_26500;Félix de Almeida Mendonça;PDS;1811;
+senador;1;2925709;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1000;S
+senador;1;2925709;_26601;Jutahy Borges Magalhães;PMDB;1007;S
+senador;1;2925709;_26700;Geracina Aguiar Pinto;PT;80;
+senador;1;2925709;_26701;Roque Aras;PT;67;
+senador;1;2925709;_16000;Hélio França Rodrigues;PSB;65;
+senador;1;2925709;_27400;Antônio Lomanto Júnior;PFL;1663;
+senador;1;2925709;_27600;Getúlio da Rocha Santana;PMB;112;
+senador;1;2925709;#comparecimento;;;4055;
+senador;1;2925808;_26500;Félix de Almeida Mendonça;PDS;2992;
+senador;1;2925808;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2813;S
+senador;1;2925808;_26601;Jutahy Borges Magalhães;PMDB;2567;S
+senador;1;2925808;_26700;Geracina Aguiar Pinto;PT;472;
+senador;1;2925808;_26701;Roque Aras;PT;444;
+senador;1;2925808;_16000;Hélio França Rodrigues;PSB;203;
+senador;1;2925808;_27400;Antônio Lomanto Júnior;PFL;3159;
+senador;1;2925808;_27600;Getúlio da Rocha Santana;PMB;257;
+senador;1;2925808;#comparecimento;;;9147;
+senador;1;2925907;_26500;Félix de Almeida Mendonça;PDS;4248;
+senador;1;2925907;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2341;S
+senador;1;2925907;_26601;Jutahy Borges Magalhães;PMDB;2244;S
+senador;1;2925907;_26700;Geracina Aguiar Pinto;PT;156;
+senador;1;2925907;_26701;Roque Aras;PT;133;
+senador;1;2925907;_16000;Hélio França Rodrigues;PSB;130;
+senador;1;2925907;_27400;Antônio Lomanto Júnior;PFL;4090;
+senador;1;2925907;_27600;Getúlio da Rocha Santana;PMB;213;
+senador;1;2925907;#comparecimento;;;8933;
+senador;1;2925956;_26500;Félix de Almeida Mendonça;PDS;2656;
+senador;1;2925956;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2767;S
+senador;1;2925956;_26601;Jutahy Borges Magalhães;PMDB;2763;S
+senador;1;2925956;_26700;Geracina Aguiar Pinto;PT;242;
+senador;1;2925956;_26701;Roque Aras;PT;156;
+senador;1;2925956;_16000;Hélio França Rodrigues;PSB;191;
+senador;1;2925956;_27400;Antônio Lomanto Júnior;PFL;2711;
+senador;1;2925956;_27600;Getúlio da Rocha Santana;PMB;253;
+senador;1;2925956;#comparecimento;;;8972;
+senador;1;2926004;_26500;Félix de Almeida Mendonça;PDS;4359;
+senador;1;2926004;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;5959;S
+senador;1;2926004;_26601;Jutahy Borges Magalhães;PMDB;5860;S
+senador;1;2926004;_26700;Geracina Aguiar Pinto;PT;450;
+senador;1;2926004;_26701;Roque Aras;PT;355;
+senador;1;2926004;_16000;Hélio França Rodrigues;PSB;383;
+senador;1;2926004;_27400;Antônio Lomanto Júnior;PFL;4446;
+senador;1;2926004;_27600;Getúlio da Rocha Santana;PMB;403;
+senador;1;2926004;#comparecimento;;;13799;
+senador;1;2926103;_26500;Félix de Almeida Mendonça;PDS;2272;
+senador;1;2926103;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1957;S
+senador;1;2926103;_26601;Jutahy Borges Magalhães;PMDB;1724;S
+senador;1;2926103;_26700;Geracina Aguiar Pinto;PT;128;
+senador;1;2926103;_26701;Roque Aras;PT;84;
+senador;1;2926103;_16000;Hélio França Rodrigues;PSB;91;
+senador;1;2926103;_27400;Antônio Lomanto Júnior;PFL;2392;
+senador;1;2926103;_27600;Getúlio da Rocha Santana;PMB;142;
+senador;1;2926103;#comparecimento;;;6100;
+senador;1;2926202;_26500;Félix de Almeida Mendonça;PDS;2669;
+senador;1;2926202;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;3449;S
+senador;1;2926202;_26601;Jutahy Borges Magalhães;PMDB;3321;S
+senador;1;2926202;_26700;Geracina Aguiar Pinto;PT;242;
+senador;1;2926202;_26701;Roque Aras;PT;139;
+senador;1;2926202;_16000;Hélio França Rodrigues;PSB;246;
+senador;1;2926202;_27400;Antônio Lomanto Júnior;PFL;2552;
+senador;1;2926202;_27600;Getúlio da Rocha Santana;PMB;257;
+senador;1;2926202;#comparecimento;;;8963;
+senador;1;2926301;_26500;Félix de Almeida Mendonça;PDS;4580;
+senador;1;2926301;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;6249;S
+senador;1;2926301;_26601;Jutahy Borges Magalhães;PMDB;6298;S
+senador;1;2926301;_26700;Geracina Aguiar Pinto;PT;337;
+senador;1;2926301;_26701;Roque Aras;PT;310;
+senador;1;2926301;_16000;Hélio França Rodrigues;PSB;267;
+senador;1;2926301;_27400;Antônio Lomanto Júnior;PFL;5607;
+senador;1;2926301;_27600;Getúlio da Rocha Santana;PMB;329;
+senador;1;2926301;#comparecimento;;;16070;
+senador;1;2926400;_26500;Félix de Almeida Mendonça;PDS;2486;
+senador;1;2926400;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;7010;S
+senador;1;2926400;_26601;Jutahy Borges Magalhães;PMDB;6829;S
+senador;1;2926400;_26700;Geracina Aguiar Pinto;PT;468;
+senador;1;2926400;_26701;Roque Aras;PT;358;
+senador;1;2926400;_16000;Hélio França Rodrigues;PSB;418;
+senador;1;2926400;_27400;Antônio Lomanto Júnior;PFL;2812;
+senador;1;2926400;_27600;Getúlio da Rocha Santana;PMB;388;
+senador;1;2926400;#comparecimento;;;14496;
+senador;1;2926509;_26500;Félix de Almeida Mendonça;PDS;2266;
+senador;1;2926509;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1478;S
+senador;1;2926509;_26601;Jutahy Borges Magalhães;PMDB;1344;S
+senador;1;2926509;_26700;Geracina Aguiar Pinto;PT;143;
+senador;1;2926509;_26701;Roque Aras;PT;92;
+senador;1;2926509;_16000;Hélio França Rodrigues;PSB;112;
+senador;1;2926509;_27400;Antônio Lomanto Júnior;PFL;2158;
+senador;1;2926509;_27600;Getúlio da Rocha Santana;PMB;203;
+senador;1;2926509;#comparecimento;;;4860;
+senador;1;2926608;_26500;Félix de Almeida Mendonça;PDS;7323;
+senador;1;2926608;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;8639;S
+senador;1;2926608;_26601;Jutahy Borges Magalhães;PMDB;6107;S
+senador;1;2926608;_26700;Geracina Aguiar Pinto;PT;597;
+senador;1;2926608;_26701;Roque Aras;PT;480;
+senador;1;2926608;_16000;Hélio França Rodrigues;PSB;490;
+senador;1;2926608;_27400;Antônio Lomanto Júnior;PFL;5673;
+senador;1;2926608;_27600;Getúlio da Rocha Santana;PMB;472;
+senador;1;2926608;#comparecimento;;;20952;
+senador;1;2926707;_26500;Félix de Almeida Mendonça;PDS;3152;
+senador;1;2926707;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2207;S
+senador;1;2926707;_26601;Jutahy Borges Magalhães;PMDB;2145;S
+senador;1;2926707;_26700;Geracina Aguiar Pinto;PT;120;
+senador;1;2926707;_26701;Roque Aras;PT;76;
+senador;1;2926707;_16000;Hélio França Rodrigues;PSB;89;
+senador;1;2926707;_27400;Antônio Lomanto Júnior;PFL;3041;
+senador;1;2926707;_27600;Getúlio da Rocha Santana;PMB;159;
+senador;1;2926707;#comparecimento;;;6756;
+senador;1;2926806;_26500;Félix de Almeida Mendonça;PDS;2436;
+senador;1;2926806;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1591;S
+senador;1;2926806;_26601;Jutahy Borges Magalhães;PMDB;1583;S
+senador;1;2926806;_26700;Geracina Aguiar Pinto;PT;148;
+senador;1;2926806;_26701;Roque Aras;PT;102;
+senador;1;2926806;_16000;Hélio França Rodrigues;PSB;139;
+senador;1;2926806;_27400;Antônio Lomanto Júnior;PFL;2304;
+senador;1;2926806;_27600;Getúlio da Rocha Santana;PMB;201;
+senador;1;2926806;#comparecimento;;;6031;
+senador;1;2926905;_26500;Félix de Almeida Mendonça;PDS;1860;
+senador;1;2926905;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1530;S
+senador;1;2926905;_26601;Jutahy Borges Magalhães;PMDB;1538;S
+senador;1;2926905;_26700;Geracina Aguiar Pinto;PT;136;
+senador;1;2926905;_26701;Roque Aras;PT;70;
+senador;1;2926905;_16000;Hélio França Rodrigues;PSB;89;
+senador;1;2926905;_27400;Antônio Lomanto Júnior;PFL;1836;
+senador;1;2926905;_27600;Getúlio da Rocha Santana;PMB;135;
+senador;1;2926905;#comparecimento;;;5099;
+senador;1;2927002;_26500;Félix de Almeida Mendonça;PDS;1661;
+senador;1;2927002;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;4519;S
+senador;1;2927002;_26601;Jutahy Borges Magalhães;PMDB;4265;S
+senador;1;2927002;_26700;Geracina Aguiar Pinto;PT;273;
+senador;1;2927002;_26701;Roque Aras;PT;227;
+senador;1;2927002;_16000;Hélio França Rodrigues;PSB;224;
+senador;1;2927002;_27400;Antônio Lomanto Júnior;PFL;1956;
+senador;1;2927002;_27600;Getúlio da Rocha Santana;PMB;223;
+senador;1;2927002;#comparecimento;;;9188;
+senador;1;2927101;_26500;Félix de Almeida Mendonça;PDS;642;
+senador;1;2927101;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;917;S
+senador;1;2927101;_26601;Jutahy Borges Magalhães;PMDB;829;S
+senador;1;2927101;_26700;Geracina Aguiar Pinto;PT;85;
+senador;1;2927101;_26701;Roque Aras;PT;85;
+senador;1;2927101;_16000;Hélio França Rodrigues;PSB;39;
+senador;1;2927101;_27400;Antônio Lomanto Júnior;PFL;654;
+senador;1;2927101;_27600;Getúlio da Rocha Santana;PMB;39;
+senador;1;2927101;#comparecimento;;;2075;
+senador;1;2927200;_26500;Félix de Almeida Mendonça;PDS;2928;
+senador;1;2927200;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;4961;S
+senador;1;2927200;_26601;Jutahy Borges Magalhães;PMDB;4583;S
+senador;1;2927200;_26700;Geracina Aguiar Pinto;PT;495;
+senador;1;2927200;_26701;Roque Aras;PT;260;
+senador;1;2927200;_16000;Hélio França Rodrigues;PSB;293;
+senador;1;2927200;_27400;Antônio Lomanto Júnior;PFL;2980;
+senador;1;2927200;_27600;Getúlio da Rocha Santana;PMB;312;
+senador;1;2927200;#comparecimento;;;12629;
+senador;1;2927309;_26500;Félix de Almeida Mendonça;PDS;796;
+senador;1;2927309;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1773;S
+senador;1;2927309;_26601;Jutahy Borges Magalhães;PMDB;1711;S
+senador;1;2927309;_26700;Geracina Aguiar Pinto;PT;91;
+senador;1;2927309;_26701;Roque Aras;PT;60;
+senador;1;2927309;_16000;Hélio França Rodrigues;PSB;58;
+senador;1;2927309;_27400;Antônio Lomanto Júnior;PFL;938;
+senador;1;2927309;_27600;Getúlio da Rocha Santana;PMB;69;
+senador;1;2927309;#comparecimento;;;3838;
+senador;1;2927408;_26500;Félix de Almeida Mendonça;PDS;86642;
+senador;1;2927408;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;494795;S
+senador;1;2927408;_26601;Jutahy Borges Magalhães;PMDB;429901;S
+senador;1;2927408;_26700;Geracina Aguiar Pinto;PT;80091;
+senador;1;2927408;_26701;Roque Aras;PT;40081;
+senador;1;2927408;_16000;Hélio França Rodrigues;PSB;17826;
+senador;1;2927408;_27400;Antônio Lomanto Júnior;PFL;129543;
+senador;1;2927408;_27600;Getúlio da Rocha Santana;PMB;11840;
+senador;1;2927408;#comparecimento;;;845325;
+senador;1;2927507;_26500;Félix de Almeida Mendonça;PDS;2915;
+senador;1;2927507;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;3045;S
+senador;1;2927507;_26601;Jutahy Borges Magalhães;PMDB;2961;S
+senador;1;2927507;_26700;Geracina Aguiar Pinto;PT;269;
+senador;1;2927507;_26701;Roque Aras;PT;271;
+senador;1;2927507;_16000;Hélio França Rodrigues;PSB;166;
+senador;1;2927507;_27400;Antônio Lomanto Júnior;PFL;2991;
+senador;1;2927507;_27600;Getúlio da Rocha Santana;PMB;252;
+senador;1;2927507;#comparecimento;;;9313;
+senador;1;2927606;_26500;Félix de Almeida Mendonça;PDS;1463;
+senador;1;2927606;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1334;S
+senador;1;2927606;_26601;Jutahy Borges Magalhães;PMDB;1257;S
+senador;1;2927606;_26700;Geracina Aguiar Pinto;PT;150;
+senador;1;2927606;_26701;Roque Aras;PT;112;
+senador;1;2927606;_16000;Hélio França Rodrigues;PSB;94;
+senador;1;2927606;_27400;Antônio Lomanto Júnior;PFL;1398;
+senador;1;2927606;_27600;Getúlio da Rocha Santana;PMB;181;
+senador;1;2927606;#comparecimento;;;4300;
+senador;1;2927705;_26500;Félix de Almeida Mendonça;PDS;4135;
+senador;1;2927705;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;9262;S
+senador;1;2927705;_26601;Jutahy Borges Magalhães;PMDB;8866;S
+senador;1;2927705;_26700;Geracina Aguiar Pinto;PT;891;
+senador;1;2927705;_26701;Roque Aras;PT;452;
+senador;1;2927705;_16000;Hélio França Rodrigues;PSB;658;
+senador;1;2927705;_27400;Antônio Lomanto Júnior;PFL;5035;
+senador;1;2927705;_27600;Getúlio da Rocha Santana;PMB;548;
+senador;1;2927705;#comparecimento;;;20693;
+senador;1;2927804;_26500;Félix de Almeida Mendonça;PDS;449;
+senador;1;2927804;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;929;S
+senador;1;2927804;_26601;Jutahy Borges Magalhães;PMDB;879;S
+senador;1;2927804;_26700;Geracina Aguiar Pinto;PT;62;
+senador;1;2927804;_26701;Roque Aras;PT;57;
+senador;1;2927804;_16000;Hélio França Rodrigues;PSB;56;
+senador;1;2927804;_27400;Antônio Lomanto Júnior;PFL;515;
+senador;1;2927804;_27600;Getúlio da Rocha Santana;PMB;60;
+senador;1;2927804;#comparecimento;;;2160;
+senador;1;2927903;_26500;Félix de Almeida Mendonça;PDS;767;
+senador;1;2927903;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2154;S
+senador;1;2927903;_26601;Jutahy Borges Magalhães;PMDB;2074;S
+senador;1;2927903;_26700;Geracina Aguiar Pinto;PT;165;
+senador;1;2927903;_26701;Roque Aras;PT;119;
+senador;1;2927903;_16000;Hélio França Rodrigues;PSB;160;
+senador;1;2927903;_27400;Antônio Lomanto Júnior;PFL;930;
+senador;1;2927903;_27600;Getúlio da Rocha Santana;PMB;129;
+senador;1;2927903;#comparecimento;;;5164;
+senador;1;2928000;_26500;Félix de Almeida Mendonça;PDS;3378;
+senador;1;2928000;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;5409;S
+senador;1;2928000;_26601;Jutahy Borges Magalhães;PMDB;5209;S
+senador;1;2928000;_26700;Geracina Aguiar Pinto;PT;305;
+senador;1;2928000;_26701;Roque Aras;PT;207;
+senador;1;2928000;_16000;Hélio França Rodrigues;PSB;215;
+senador;1;2928000;_27400;Antônio Lomanto Júnior;PFL;3633;
+senador;1;2928000;_27600;Getúlio da Rocha Santana;PMB;249;
+senador;1;2928000;#comparecimento;;;12423;
+senador;1;2928059;_26500;Félix de Almeida Mendonça;PDS;762;
+senador;1;2928059;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2392;S
+senador;1;2928059;_26601;Jutahy Borges Magalhães;PMDB;1895;S
+senador;1;2928059;_26700;Geracina Aguiar Pinto;PT;168;
+senador;1;2928059;_26701;Roque Aras;PT;240;
+senador;1;2928059;_16000;Hélio França Rodrigues;PSB;111;
+senador;1;2928059;_27400;Antônio Lomanto Júnior;PFL;987;
+senador;1;2928059;_27600;Getúlio da Rocha Santana;PMB;123;
+senador;1;2928059;#comparecimento;;;5105;
+senador;1;2928109;_26500;Félix de Almeida Mendonça;PDS;5958;
+senador;1;2928109;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;6247;S
+senador;1;2928109;_26601;Jutahy Borges Magalhães;PMDB;5814;S
+senador;1;2928109;_26700;Geracina Aguiar Pinto;PT;753;
+senador;1;2928109;_26701;Roque Aras;PT;522;
+senador;1;2928109;_16000;Hélio França Rodrigues;PSB;364;
+senador;1;2928109;_27400;Antônio Lomanto Júnior;PFL;6142;
+senador;1;2928109;_27600;Getúlio da Rocha Santana;PMB;558;
+senador;1;2928109;#comparecimento;;;17890;
+senador;1;2928208;_26500;Félix de Almeida Mendonça;PDS;3545;
+senador;1;2928208;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;4440;S
+senador;1;2928208;_26601;Jutahy Borges Magalhães;PMDB;4314;S
+senador;1;2928208;_26700;Geracina Aguiar Pinto;PT;405;
+senador;1;2928208;_26701;Roque Aras;PT;279;
+senador;1;2928208;_16000;Hélio França Rodrigues;PSB;262;
+senador;1;2928208;_27400;Antônio Lomanto Júnior;PFL;3573;
+senador;1;2928208;_27600;Getúlio da Rocha Santana;PMB;309;
+senador;1;2928208;#comparecimento;;;11459;
+senador;1;2928307;_26500;Félix de Almeida Mendonça;PDS;1268;
+senador;1;2928307;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1752;S
+senador;1;2928307;_26601;Jutahy Borges Magalhães;PMDB;1712;S
+senador;1;2928307;_26700;Geracina Aguiar Pinto;PT;102;
+senador;1;2928307;_26701;Roque Aras;PT;83;
+senador;1;2928307;_16000;Hélio França Rodrigues;PSB;71;
+senador;1;2928307;_27400;Antônio Lomanto Júnior;PFL;1254;
+senador;1;2928307;_27600;Getúlio da Rocha Santana;PMB;85;
+senador;1;2928307;#comparecimento;;;4545;
+senador;1;2928406;_26500;Félix de Almeida Mendonça;PDS;1150;
+senador;1;2928406;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;3266;S
+senador;1;2928406;_26601;Jutahy Borges Magalhães;PMDB;3015;S
+senador;1;2928406;_26700;Geracina Aguiar Pinto;PT;357;
+senador;1;2928406;_26701;Roque Aras;PT;340;
+senador;1;2928406;_16000;Hélio França Rodrigues;PSB;172;
+senador;1;2928406;_27400;Antônio Lomanto Júnior;PFL;1382;
+senador;1;2928406;_27600;Getúlio da Rocha Santana;PMB;185;
+senador;1;2928406;#comparecimento;;;7621;
+senador;1;2928505;_26500;Félix de Almeida Mendonça;PDS;2138;
+senador;1;2928505;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;3156;S
+senador;1;2928505;_26601;Jutahy Borges Magalhães;PMDB;3057;S
+senador;1;2928505;_26700;Geracina Aguiar Pinto;PT;207;
+senador;1;2928505;_26701;Roque Aras;PT;167;
+senador;1;2928505;_16000;Hélio França Rodrigues;PSB;192;
+senador;1;2928505;_27400;Antônio Lomanto Júnior;PFL;2299;
+senador;1;2928505;_27600;Getúlio da Rocha Santana;PMB;220;
+senador;1;2928505;#comparecimento;;;8583;
+senador;1;2928604;_26500;Félix de Almeida Mendonça;PDS;4124;
+senador;1;2928604;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;14483;S
+senador;1;2928604;_26601;Jutahy Borges Magalhães;PMDB;13588;S
+senador;1;2928604;_26700;Geracina Aguiar Pinto;PT;1413;
+senador;1;2928604;_26701;Roque Aras;PT;836;
+senador;1;2928604;_16000;Hélio França Rodrigues;PSB;487;
+senador;1;2928604;_27400;Antônio Lomanto Júnior;PFL;5899;
+senador;1;2928604;_27600;Getúlio da Rocha Santana;PMB;514;
+senador;1;2928604;#comparecimento;;;28742;
+senador;1;2928703;_26500;Félix de Almeida Mendonça;PDS;5949;
+senador;1;2928703;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;14979;S
+senador;1;2928703;_26601;Jutahy Borges Magalhães;PMDB;14373;S
+senador;1;2928703;_26700;Geracina Aguiar Pinto;PT;1149;
+senador;1;2928703;_26701;Roque Aras;PT;613;
+senador;1;2928703;_16000;Hélio França Rodrigues;PSB;531;
+senador;1;2928703;_27400;Antônio Lomanto Júnior;PFL;6560;
+senador;1;2928703;_27600;Getúlio da Rocha Santana;PMB;517;
+senador;1;2928703;#comparecimento;;;29676;
+senador;1;2928802;_26500;Félix de Almeida Mendonça;PDS;3496;
+senador;1;2928802;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;6072;S
+senador;1;2928802;_26601;Jutahy Borges Magalhães;PMDB;5756;S
+senador;1;2928802;_26700;Geracina Aguiar Pinto;PT;364;
+senador;1;2928802;_26701;Roque Aras;PT;316;
+senador;1;2928802;_16000;Hélio França Rodrigues;PSB;251;
+senador;1;2928802;_27400;Antônio Lomanto Júnior;PFL;3586;
+senador;1;2928802;_27600;Getúlio da Rocha Santana;PMB;295;
+senador;1;2928802;#comparecimento;;;14876;
+senador;1;2928901;_26500;Félix de Almeida Mendonça;PDS;1820;
+senador;1;2928901;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2257;S
+senador;1;2928901;_26601;Jutahy Borges Magalhães;PMDB;2087;S
+senador;1;2928901;_26700;Geracina Aguiar Pinto;PT;152;
+senador;1;2928901;_26701;Roque Aras;PT;111;
+senador;1;2928901;_16000;Hélio França Rodrigues;PSB;138;
+senador;1;2928901;_27400;Antônio Lomanto Júnior;PFL;1765;
+senador;1;2928901;_27600;Getúlio da Rocha Santana;PMB;242;
+senador;1;2928901;#comparecimento;;;6182;
+senador;1;2929008;_26500;Félix de Almeida Mendonça;PDS;1733;
+senador;1;2929008;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2727;S
+senador;1;2929008;_26601;Jutahy Borges Magalhães;PMDB;2586;S
+senador;1;2929008;_26700;Geracina Aguiar Pinto;PT;229;
+senador;1;2929008;_26701;Roque Aras;PT;158;
+senador;1;2929008;_16000;Hélio França Rodrigues;PSB;144;
+senador;1;2929008;_27400;Antônio Lomanto Júnior;PFL;1861;
+senador;1;2929008;_27600;Getúlio da Rocha Santana;PMB;129;
+senador;1;2929008;#comparecimento;;;6379;
+senador;1;2929107;_26500;Félix de Almeida Mendonça;PDS;2826;
+senador;1;2929107;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;3320;S
+senador;1;2929107;_26601;Jutahy Borges Magalhães;PMDB;3193;S
+senador;1;2929107;_26700;Geracina Aguiar Pinto;PT;213;
+senador;1;2929107;_26701;Roque Aras;PT;133;
+senador;1;2929107;_16000;Hélio França Rodrigues;PSB;175;
+senador;1;2929107;_27400;Antônio Lomanto Júnior;PFL;2836;
+senador;1;2929107;_27600;Getúlio da Rocha Santana;PMB;198;
+senador;1;2929107;#comparecimento;;;10703;
+senador;1;2929206;_26500;Félix de Almeida Mendonça;PDS;1400;
+senador;1;2929206;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;5380;S
+senador;1;2929206;_26601;Jutahy Borges Magalhães;PMDB;5148;S
+senador;1;2929206;_26700;Geracina Aguiar Pinto;PT;423;
+senador;1;2929206;_26701;Roque Aras;PT;283;
+senador;1;2929206;_16000;Hélio França Rodrigues;PSB;234;
+senador;1;2929206;_27400;Antônio Lomanto Júnior;PFL;1870;
+senador;1;2929206;_27600;Getúlio da Rocha Santana;PMB;188;
+senador;1;2929206;#comparecimento;;;10474;
+senador;1;2929255;_26500;Félix de Almeida Mendonça;PDS;2639;
+senador;1;2929255;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2369;S
+senador;1;2929255;_26601;Jutahy Borges Magalhães;PMDB;2248;S
+senador;1;2929255;_26700;Geracina Aguiar Pinto;PT;239;
+senador;1;2929255;_26701;Roque Aras;PT;135;
+senador;1;2929255;_16000;Hélio França Rodrigues;PSB;99;
+senador;1;2929255;_27400;Antônio Lomanto Júnior;PFL;2665;
+senador;1;2929255;_27600;Getúlio da Rocha Santana;PMB;204;
+senador;1;2929255;#comparecimento;;;6942;
+senador;1;2929305;_26500;Félix de Almeida Mendonça;PDS;2964;
+senador;1;2929305;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;5447;S
+senador;1;2929305;_26601;Jutahy Borges Magalhães;PMDB;5203;S
+senador;1;2929305;_26700;Geracina Aguiar Pinto;PT;374;
+senador;1;2929305;_26701;Roque Aras;PT;372;
+senador;1;2929305;_16000;Hélio França Rodrigues;PSB;390;
+senador;1;2929305;_27400;Antônio Lomanto Júnior;PFL;3322;
+senador;1;2929305;_27600;Getúlio da Rocha Santana;PMB;284;
+senador;1;2929305;#comparecimento;;;12748;
+senador;1;2929404;_26500;Félix de Almeida Mendonça;PDS;1571;
+senador;1;2929404;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1615;S
+senador;1;2929404;_26601;Jutahy Borges Magalhães;PMDB;1586;S
+senador;1;2929404;_26700;Geracina Aguiar Pinto;PT;139;
+senador;1;2929404;_26701;Roque Aras;PT;96;
+senador;1;2929404;_16000;Hélio França Rodrigues;PSB;105;
+senador;1;2929404;_27400;Antônio Lomanto Júnior;PFL;1592;
+senador;1;2929404;_27600;Getúlio da Rocha Santana;PMB;102;
+senador;1;2929404;#comparecimento;;;4486;
+senador;1;2929503;_26500;Félix de Almeida Mendonça;PDS;1255;
+senador;1;2929503;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;9932;S
+senador;1;2929503;_26601;Jutahy Borges Magalhães;PMDB;9089;S
+senador;1;2929503;_26700;Geracina Aguiar Pinto;PT;765;
+senador;1;2929503;_26701;Roque Aras;PT;566;
+senador;1;2929503;_16000;Hélio França Rodrigues;PSB;450;
+senador;1;2929503;_27400;Antônio Lomanto Júnior;PFL;2091;
+senador;1;2929503;_27600;Getúlio da Rocha Santana;PMB;358;
+senador;1;2929503;#comparecimento;;;17056;
+senador;1;2929602;_26500;Félix de Almeida Mendonça;PDS;2441;
+senador;1;2929602;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2509;S
+senador;1;2929602;_26601;Jutahy Borges Magalhães;PMDB;2476;S
+senador;1;2929602;_26700;Geracina Aguiar Pinto;PT;169;
+senador;1;2929602;_26701;Roque Aras;PT;128;
+senador;1;2929602;_16000;Hélio França Rodrigues;PSB;131;
+senador;1;2929602;_27400;Antônio Lomanto Júnior;PFL;2518;
+senador;1;2929602;_27600;Getúlio da Rocha Santana;PMB;171;
+senador;1;2929602;#comparecimento;;;7940;
+senador;1;2929701;_26500;Félix de Almeida Mendonça;PDS;1637;
+senador;1;2929701;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2215;S
+senador;1;2929701;_26601;Jutahy Borges Magalhães;PMDB;2106;S
+senador;1;2929701;_26700;Geracina Aguiar Pinto;PT;148;
+senador;1;2929701;_26701;Roque Aras;PT;147;
+senador;1;2929701;_16000;Hélio França Rodrigues;PSB;173;
+senador;1;2929701;_27400;Antônio Lomanto Júnior;PFL;1718;
+senador;1;2929701;_27600;Getúlio da Rocha Santana;PMB;177;
+senador;1;2929701;#comparecimento;;;5387;
+senador;1;2929800;_26500;Félix de Almeida Mendonça;PDS;2535;
+senador;1;2929800;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1830;S
+senador;1;2929800;_26601;Jutahy Borges Magalhães;PMDB;1824;S
+senador;1;2929800;_26700;Geracina Aguiar Pinto;PT;111;
+senador;1;2929800;_26701;Roque Aras;PT;94;
+senador;1;2929800;_16000;Hélio França Rodrigues;PSB;94;
+senador;1;2929800;_27400;Antônio Lomanto Júnior;PFL;2528;
+senador;1;2929800;_27600;Getúlio da Rocha Santana;PMB;112;
+senador;1;2929800;#comparecimento;;;5808;
+senador;1;2929909;_26500;Félix de Almeida Mendonça;PDS;2810;
+senador;1;2929909;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;4860;S
+senador;1;2929909;_26601;Jutahy Borges Magalhães;PMDB;4759;S
+senador;1;2929909;_26700;Geracina Aguiar Pinto;PT;207;
+senador;1;2929909;_26701;Roque Aras;PT;144;
+senador;1;2929909;_16000;Hélio França Rodrigues;PSB;145;
+senador;1;2929909;_27400;Antônio Lomanto Júnior;PFL;2941;
+senador;1;2929909;_27600;Getúlio da Rocha Santana;PMB;149;
+senador;1;2929909;#comparecimento;;;10042;
+senador;1;2930006;_26500;Félix de Almeida Mendonça;PDS;1270;
+senador;1;2930006;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1226;S
+senador;1;2930006;_26601;Jutahy Borges Magalhães;PMDB;1220;S
+senador;1;2930006;_26700;Geracina Aguiar Pinto;PT;74;
+senador;1;2930006;_26701;Roque Aras;PT;42;
+senador;1;2930006;_16000;Hélio França Rodrigues;PSB;47;
+senador;1;2930006;_27400;Antônio Lomanto Júnior;PFL;1187;
+senador;1;2930006;_27600;Getúlio da Rocha Santana;PMB;91;
+senador;1;2930006;#comparecimento;;;3315;
+senador;1;2930105;_26500;Félix de Almeida Mendonça;PDS;8111;
+senador;1;2930105;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;14354;S
+senador;1;2930105;_26601;Jutahy Borges Magalhães;PMDB;12705;S
+senador;1;2930105;_26700;Geracina Aguiar Pinto;PT;1133;
+senador;1;2930105;_26701;Roque Aras;PT;1128;
+senador;1;2930105;_16000;Hélio França Rodrigues;PSB;523;
+senador;1;2930105;_27400;Antônio Lomanto Júnior;PFL;9358;
+senador;1;2930105;_27600;Getúlio da Rocha Santana;PMB;690;
+senador;1;2930105;#comparecimento;;;31745;
+senador;1;2930204;_26500;Félix de Almeida Mendonça;PDS;3966;
+senador;1;2930204;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;4153;S
+senador;1;2930204;_26601;Jutahy Borges Magalhães;PMDB;3986;S
+senador;1;2930204;_26700;Geracina Aguiar Pinto;PT;309;
+senador;1;2930204;_26701;Roque Aras;PT;210;
+senador;1;2930204;_16000;Hélio França Rodrigues;PSB;215;
+senador;1;2930204;_27400;Antônio Lomanto Júnior;PFL;3973;
+senador;1;2930204;_27600;Getúlio da Rocha Santana;PMB;304;
+senador;1;2930204;#comparecimento;;;10729;
+senador;1;2930303;_26500;Félix de Almeida Mendonça;PDS;3262;
+senador;1;2930303;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2281;S
+senador;1;2930303;_26601;Jutahy Borges Magalhães;PMDB;2174;S
+senador;1;2930303;_26700;Geracina Aguiar Pinto;PT;143;
+senador;1;2930303;_26701;Roque Aras;PT;92;
+senador;1;2930303;_16000;Hélio França Rodrigues;PSB;122;
+senador;1;2930303;_27400;Antônio Lomanto Júnior;PFL;3142;
+senador;1;2930303;_27600;Getúlio da Rocha Santana;PMB;245;
+senador;1;2930303;#comparecimento;;;7419;
+senador;1;2930402;_26500;Félix de Almeida Mendonça;PDS;2555;
+senador;1;2930402;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;4188;S
+senador;1;2930402;_26601;Jutahy Borges Magalhães;PMDB;4058;S
+senador;1;2930402;_26700;Geracina Aguiar Pinto;PT;271;
+senador;1;2930402;_26701;Roque Aras;PT;249;
+senador;1;2930402;_16000;Hélio França Rodrigues;PSB;266;
+senador;1;2930402;_27400;Antônio Lomanto Júnior;PFL;2784;
+senador;1;2930402;_27600;Getúlio da Rocha Santana;PMB;237;
+senador;1;2930402;#comparecimento;;;10265;
+senador;1;2930501;_26500;Félix de Almeida Mendonça;PDS;8129;
+senador;1;2930501;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;10939;S
+senador;1;2930501;_26601;Jutahy Borges Magalhães;PMDB;9652;S
+senador;1;2930501;_26700;Geracina Aguiar Pinto;PT;916;
+senador;1;2930501;_26701;Roque Aras;PT;714;
+senador;1;2930501;_16000;Hélio França Rodrigues;PSB;485;
+senador;1;2930501;_27400;Antônio Lomanto Júnior;PFL;8764;
+senador;1;2930501;_27600;Getúlio da Rocha Santana;PMB;598;
+senador;1;2930501;#comparecimento;;;28473;
+senador;1;2930600;_26500;Félix de Almeida Mendonça;PDS;5142;
+senador;1;2930600;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2134;S
+senador;1;2930600;_26601;Jutahy Borges Magalhães;PMDB;2030;S
+senador;1;2930600;_26700;Geracina Aguiar Pinto;PT;449;
+senador;1;2930600;_26701;Roque Aras;PT;289;
+senador;1;2930600;_16000;Hélio França Rodrigues;PSB;115;
+senador;1;2930600;_27400;Antônio Lomanto Júnior;PFL;5077;
+senador;1;2930600;_27600;Getúlio da Rocha Santana;PMB;274;
+senador;1;2930600;#comparecimento;;;9867;
+senador;1;2930709;_26500;Félix de Almeida Mendonça;PDS;2674;
+senador;1;2930709;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;15709;S
+senador;1;2930709;_26601;Jutahy Borges Magalhães;PMDB;14452;S
+senador;1;2930709;_26700;Geracina Aguiar Pinto;PT;1157;
+senador;1;2930709;_26701;Roque Aras;PT;763;
+senador;1;2930709;_16000;Hélio França Rodrigues;PSB;406;
+senador;1;2930709;_27400;Antônio Lomanto Júnior;PFL;4325;
+senador;1;2930709;_27600;Getúlio da Rocha Santana;PMB;547;
+senador;1;2930709;#comparecimento;;;29061;
+senador;1;2930808;_26500;Félix de Almeida Mendonça;PDS;2295;
+senador;1;2930808;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1364;S
+senador;1;2930808;_26601;Jutahy Borges Magalhães;PMDB;1371;S
+senador;1;2930808;_26700;Geracina Aguiar Pinto;PT;67;
+senador;1;2930808;_26701;Roque Aras;PT;42;
+senador;1;2930808;_16000;Hélio França Rodrigues;PSB;47;
+senador;1;2930808;_27400;Antônio Lomanto Júnior;PFL;2241;
+senador;1;2930808;_27600;Getúlio da Rocha Santana;PMB;94;
+senador;1;2930808;#comparecimento;;;4478;
+senador;1;2930907;_26500;Félix de Almeida Mendonça;PDS;1673;
+senador;1;2930907;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1325;S
+senador;1;2930907;_26601;Jutahy Borges Magalhães;PMDB;1224;S
+senador;1;2930907;_26700;Geracina Aguiar Pinto;PT;194;
+senador;1;2930907;_26701;Roque Aras;PT;113;
+senador;1;2930907;_16000;Hélio França Rodrigues;PSB;63;
+senador;1;2930907;_27400;Antônio Lomanto Júnior;PFL;1604;
+senador;1;2930907;_27600;Getúlio da Rocha Santana;PMB;145;
+senador;1;2930907;#comparecimento;;;4177;
+senador;1;2931004;_26500;Félix de Almeida Mendonça;PDS;1365;
+senador;1;2931004;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;3840;S
+senador;1;2931004;_26601;Jutahy Borges Magalhães;PMDB;3517;S
+senador;1;2931004;_26700;Geracina Aguiar Pinto;PT;530;
+senador;1;2931004;_26701;Roque Aras;PT;183;
+senador;1;2931004;_16000;Hélio França Rodrigues;PSB;253;
+senador;1;2931004;_27400;Antônio Lomanto Júnior;PFL;1645;
+senador;1;2931004;_27600;Getúlio da Rocha Santana;PMB;203;
+senador;1;2931004;#comparecimento;;;8081;
+senador;1;2931053;_26500;Félix de Almeida Mendonça;PDS;2415;
+senador;1;2931053;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;774;S
+senador;1;2931053;_26601;Jutahy Borges Magalhães;PMDB;774;S
+senador;1;2931053;_26700;Geracina Aguiar Pinto;PT;83;
+senador;1;2931053;_26701;Roque Aras;PT;42;
+senador;1;2931053;_16000;Hélio França Rodrigues;PSB;42;
+senador;1;2931053;_27400;Antônio Lomanto Júnior;PFL;2281;
+senador;1;2931053;_27600;Getúlio da Rocha Santana;PMB;119;
+senador;1;2931053;#comparecimento;;;4352;
+senador;1;2931103;_26500;Félix de Almeida Mendonça;PDS;2313;
+senador;1;2931103;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1707;S
+senador;1;2931103;_26601;Jutahy Borges Magalhães;PMDB;1577;S
+senador;1;2931103;_26700;Geracina Aguiar Pinto;PT;151;
+senador;1;2931103;_26701;Roque Aras;PT;182;
+senador;1;2931103;_16000;Hélio França Rodrigues;PSB;94;
+senador;1;2931103;_27400;Antônio Lomanto Júnior;PFL;2313;
+senador;1;2931103;_27600;Getúlio da Rocha Santana;PMB;135;
+senador;1;2931103;#comparecimento;;;5800;
+senador;1;2931202;_26500;Félix de Almeida Mendonça;PDS;979;
+senador;1;2931202;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2619;S
+senador;1;2931202;_26601;Jutahy Borges Magalhães;PMDB;2610;S
+senador;1;2931202;_26700;Geracina Aguiar Pinto;PT;145;
+senador;1;2931202;_26701;Roque Aras;PT;93;
+senador;1;2931202;_16000;Hélio França Rodrigues;PSB;142;
+senador;1;2931202;_27400;Antônio Lomanto Júnior;PFL;1119;
+senador;1;2931202;_27600;Getúlio da Rocha Santana;PMB;142;
+senador;1;2931202;#comparecimento;;;6113;
+senador;1;2931301;_26500;Félix de Almeida Mendonça;PDS;1184;
+senador;1;2931301;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1692;S
+senador;1;2931301;_26601;Jutahy Borges Magalhães;PMDB;1638;S
+senador;1;2931301;_26700;Geracina Aguiar Pinto;PT;114;
+senador;1;2931301;_26701;Roque Aras;PT;86;
+senador;1;2931301;_16000;Hélio França Rodrigues;PSB;109;
+senador;1;2931301;_27400;Antônio Lomanto Júnior;PFL;1182;
+senador;1;2931301;_27600;Getúlio da Rocha Santana;PMB;122;
+senador;1;2931301;#comparecimento;;;4036;
+senador;1;2931350;_26500;Félix de Almeida Mendonça;PDS;8435;
+senador;1;2931350;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;13399;S
+senador;1;2931350;_26601;Jutahy Borges Magalhães;PMDB;13011;S
+senador;1;2931350;_26700;Geracina Aguiar Pinto;PT;1132;
+senador;1;2931350;_26701;Roque Aras;PT;707;
+senador;1;2931350;_16000;Hélio França Rodrigues;PSB;927;
+senador;1;2931350;_27400;Antônio Lomanto Júnior;PFL;9407;
+senador;1;2931350;_27600;Getúlio da Rocha Santana;PMB;902;
+senador;1;2931350;#comparecimento;;;32488;
+senador;1;2931400;_26500;Félix de Almeida Mendonça;PDS;931;
+senador;1;2931400;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1813;S
+senador;1;2931400;_26601;Jutahy Borges Magalhães;PMDB;1701;S
+senador;1;2931400;_26700;Geracina Aguiar Pinto;PT;156;
+senador;1;2931400;_26701;Roque Aras;PT;132;
+senador;1;2931400;_16000;Hélio França Rodrigues;PSB;87;
+senador;1;2931400;_27400;Antônio Lomanto Júnior;PFL;1045;
+senador;1;2931400;_27600;Getúlio da Rocha Santana;PMB;102;
+senador;1;2931400;#comparecimento;;;4306;
+senador;1;2931509;_26500;Félix de Almeida Mendonça;PDS;825;
+senador;1;2931509;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;3514;S
+senador;1;2931509;_26601;Jutahy Borges Magalhães;PMDB;2777;S
+senador;1;2931509;_26700;Geracina Aguiar Pinto;PT;218;
+senador;1;2931509;_26701;Roque Aras;PT;208;
+senador;1;2931509;_16000;Hélio França Rodrigues;PSB;161;
+senador;1;2931509;_27400;Antônio Lomanto Júnior;PFL;1663;
+senador;1;2931509;_27600;Getúlio da Rocha Santana;PMB;191;
+senador;1;2931509;#comparecimento;;;7292;
+senador;1;2931608;_26500;Félix de Almeida Mendonça;PDS;732;
+senador;1;2931608;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1675;S
+senador;1;2931608;_26601;Jutahy Borges Magalhães;PMDB;1582;S
+senador;1;2931608;_26700;Geracina Aguiar Pinto;PT;71;
+senador;1;2931608;_26701;Roque Aras;PT;57;
+senador;1;2931608;_16000;Hélio França Rodrigues;PSB;83;
+senador;1;2931608;_27400;Antônio Lomanto Júnior;PFL;810;
+senador;1;2931608;_27600;Getúlio da Rocha Santana;PMB;57;
+senador;1;2931608;#comparecimento;;;4226;
+senador;1;2931707;_26500;Félix de Almeida Mendonça;PDS;1219;
+senador;1;2931707;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2171;S
+senador;1;2931707;_26601;Jutahy Borges Magalhães;PMDB;2165;S
+senador;1;2931707;_26700;Geracina Aguiar Pinto;PT;140;
+senador;1;2931707;_26701;Roque Aras;PT;118;
+senador;1;2931707;_16000;Hélio França Rodrigues;PSB;130;
+senador;1;2931707;_27400;Antônio Lomanto Júnior;PFL;1415;
+senador;1;2931707;_27600;Getúlio da Rocha Santana;PMB;108;
+senador;1;2931707;#comparecimento;;;5688;
+senador;1;2931806;_26500;Félix de Almeida Mendonça;PDS;3626;
+senador;1;2931806;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2172;S
+senador;1;2931806;_26601;Jutahy Borges Magalhães;PMDB;2197;S
+senador;1;2931806;_26700;Geracina Aguiar Pinto;PT;278;
+senador;1;2931806;_26701;Roque Aras;PT;258;
+senador;1;2931806;_16000;Hélio França Rodrigues;PSB;268;
+senador;1;2931806;_27400;Antônio Lomanto Júnior;PFL;3376;
+senador;1;2931806;_27600;Getúlio da Rocha Santana;PMB;426;
+senador;1;2931806;#comparecimento;;;9808;
+senador;1;2931905;_26500;Félix de Almeida Mendonça;PDS;6923;
+senador;1;2931905;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;5168;S
+senador;1;2931905;_26601;Jutahy Borges Magalhães;PMDB;4895;S
+senador;1;2931905;_26700;Geracina Aguiar Pinto;PT;404;
+senador;1;2931905;_26701;Roque Aras;PT;322;
+senador;1;2931905;_16000;Hélio França Rodrigues;PSB;262;
+senador;1;2931905;_27400;Antônio Lomanto Júnior;PFL;6748;
+senador;1;2931905;_27600;Getúlio da Rocha Santana;PMB;458;
+senador;1;2931905;#comparecimento;;;15741;
+senador;1;2932002;_26500;Félix de Almeida Mendonça;PDS;4148;
+senador;1;2932002;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;3943;S
+senador;1;2932002;_26601;Jutahy Borges Magalhães;PMDB;3767;S
+senador;1;2932002;_26700;Geracina Aguiar Pinto;PT;316;
+senador;1;2932002;_26701;Roque Aras;PT;260;
+senador;1;2932002;_16000;Hélio França Rodrigues;PSB;205;
+senador;1;2932002;_27400;Antônio Lomanto Júnior;PFL;4123;
+senador;1;2932002;_27600;Getúlio da Rocha Santana;PMB;311;
+senador;1;2932002;#comparecimento;;;10817;
+senador;1;2932101;_26500;Félix de Almeida Mendonça;PDS;2662;
+senador;1;2932101;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2317;S
+senador;1;2932101;_26601;Jutahy Borges Magalhães;PMDB;2247;S
+senador;1;2932101;_26700;Geracina Aguiar Pinto;PT;185;
+senador;1;2932101;_26701;Roque Aras;PT;120;
+senador;1;2932101;_16000;Hélio França Rodrigues;PSB;125;
+senador;1;2932101;_27400;Antônio Lomanto Júnior;PFL;2689;
+senador;1;2932101;_27600;Getúlio da Rocha Santana;PMB;150;
+senador;1;2932101;#comparecimento;;;8307;
+senador;1;2932200;_26500;Félix de Almeida Mendonça;PDS;1812;
+senador;1;2932200;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;4133;S
+senador;1;2932200;_26601;Jutahy Borges Magalhães;PMDB;3944;S
+senador;1;2932200;_26700;Geracina Aguiar Pinto;PT;319;
+senador;1;2932200;_26701;Roque Aras;PT;184;
+senador;1;2932200;_16000;Hélio França Rodrigues;PSB;170;
+senador;1;2932200;_27400;Antônio Lomanto Júnior;PFL;2105;
+senador;1;2932200;_27600;Getúlio da Rocha Santana;PMB;192;
+senador;1;2932200;#comparecimento;;;9288;
+senador;1;2932309;_26500;Félix de Almeida Mendonça;PDS;2260;
+senador;1;2932309;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;5758;S
+senador;1;2932309;_26601;Jutahy Borges Magalhães;PMDB;5639;S
+senador;1;2932309;_26700;Geracina Aguiar Pinto;PT;441;
+senador;1;2932309;_26701;Roque Aras;PT;227;
+senador;1;2932309;_16000;Hélio França Rodrigues;PSB;333;
+senador;1;2932309;_27400;Antônio Lomanto Júnior;PFL;2733;
+senador;1;2932309;_27600;Getúlio da Rocha Santana;PMB;278;
+senador;1;2932309;#comparecimento;;;11737;
+senador;1;2932408;_26500;Félix de Almeida Mendonça;PDS;1609;
+senador;1;2932408;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;3174;S
+senador;1;2932408;_26601;Jutahy Borges Magalhães;PMDB;2983;S
+senador;1;2932408;_26700;Geracina Aguiar Pinto;PT;177;
+senador;1;2932408;_26701;Roque Aras;PT;89;
+senador;1;2932408;_16000;Hélio França Rodrigues;PSB;96;
+senador;1;2932408;_27400;Antônio Lomanto Júnior;PFL;1633;
+senador;1;2932408;_27600;Getúlio da Rocha Santana;PMB;60;
+senador;1;2932408;#comparecimento;;;6069;
+senador;1;2932507;_26500;Félix de Almeida Mendonça;PDS;1142;
+senador;1;2932507;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;3387;S
+senador;1;2932507;_26601;Jutahy Borges Magalhães;PMDB;3209;S
+senador;1;2932507;_26700;Geracina Aguiar Pinto;PT;244;
+senador;1;2932507;_26701;Roque Aras;PT;166;
+senador;1;2932507;_16000;Hélio França Rodrigues;PSB;321;
+senador;1;2932507;_27400;Antônio Lomanto Júnior;PFL;1552;
+senador;1;2932507;_27600;Getúlio da Rocha Santana;PMB;218;
+senador;1;2932507;#comparecimento;;;7365;
+senador;1;2932606;_26500;Félix de Almeida Mendonça;PDS;1469;
+senador;1;2932606;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;2056;S
+senador;1;2932606;_26601;Jutahy Borges Magalhães;PMDB;1948;S
+senador;1;2932606;_26700;Geracina Aguiar Pinto;PT;156;
+senador;1;2932606;_26701;Roque Aras;PT;116;
+senador;1;2932606;_16000;Hélio França Rodrigues;PSB;111;
+senador;1;2932606;_27400;Antônio Lomanto Júnior;PFL;1469;
+senador;1;2932606;_27600;Getúlio da Rocha Santana;PMB;161;
+senador;1;2932606;#comparecimento;;;6259;
+senador;1;2932705;_26500;Félix de Almeida Mendonça;PDS;1457;
+senador;1;2932705;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;5303;S
+senador;1;2932705;_26601;Jutahy Borges Magalhães;PMDB;5119;S
+senador;1;2932705;_26700;Geracina Aguiar Pinto;PT;471;
+senador;1;2932705;_26701;Roque Aras;PT;242;
+senador;1;2932705;_16000;Hélio França Rodrigues;PSB;280;
+senador;1;2932705;_27400;Antônio Lomanto Júnior;PFL;2027;
+senador;1;2932705;_27600;Getúlio da Rocha Santana;PMB;275;
+senador;1;2932705;#comparecimento;;;11434;
+senador;1;2932804;_26500;Félix de Almeida Mendonça;PDS;1607;
+senador;1;2932804;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;3064;S
+senador;1;2932804;_26601;Jutahy Borges Magalhães;PMDB;2870;S
+senador;1;2932804;_26700;Geracina Aguiar Pinto;PT;243;
+senador;1;2932804;_26701;Roque Aras;PT;208;
+senador;1;2932804;_16000;Hélio França Rodrigues;PSB;162;
+senador;1;2932804;_27400;Antônio Lomanto Júnior;PFL;1688;
+senador;1;2932804;_27600;Getúlio da Rocha Santana;PMB;170;
+senador;1;2932804;#comparecimento;;;7468;
+senador;1;2932903;_26500;Félix de Almeida Mendonça;PDS;5089;
+senador;1;2932903;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;13537;S
+senador;1;2932903;_26601;Jutahy Borges Magalhães;PMDB;13185;S
+senador;1;2932903;_26700;Geracina Aguiar Pinto;PT;687;
+senador;1;2932903;_26701;Roque Aras;PT;432;
+senador;1;2932903;_16000;Hélio França Rodrigues;PSB;545;
+senador;1;2932903;_27400;Antônio Lomanto Júnior;PFL;5770;
+senador;1;2932903;_27600;Getúlio da Rocha Santana;PMB;417;
+senador;1;2932903;#comparecimento;;;29666;
+senador;1;2933000;_26500;Félix de Almeida Mendonça;PDS;3500;
+senador;1;2933000;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;4775;S
+senador;1;2933000;_26601;Jutahy Borges Magalhães;PMDB;4560;S
+senador;1;2933000;_26700;Geracina Aguiar Pinto;PT;274;
+senador;1;2933000;_26701;Roque Aras;PT;189;
+senador;1;2933000;_16000;Hélio França Rodrigues;PSB;182;
+senador;1;2933000;_27400;Antônio Lomanto Júnior;PFL;3815;
+senador;1;2933000;_27600;Getúlio da Rocha Santana;PMB;226;
+senador;1;2933000;#comparecimento;;;11956;
+senador;1;2933059;_26500;Félix de Almeida Mendonça;PDS;1449;
+senador;1;2933059;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1727;S
+senador;1;2933059;_26601;Jutahy Borges Magalhães;PMDB;1605;S
+senador;1;2933059;_26700;Geracina Aguiar Pinto;PT;125;
+senador;1;2933059;_26701;Roque Aras;PT;87;
+senador;1;2933059;_16000;Hélio França Rodrigues;PSB;104;
+senador;1;2933059;_27400;Antônio Lomanto Júnior;PFL;1510;
+senador;1;2933059;_27600;Getúlio da Rocha Santana;PMB;158;
+senador;1;2933059;#comparecimento;;;5069;
+senador;1;2933109;_26500;Félix de Almeida Mendonça;PDS;2571;
+senador;1;2933109;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1057;S
+senador;1;2933109;_26601;Jutahy Borges Magalhães;PMDB;1033;S
+senador;1;2933109;_26700;Geracina Aguiar Pinto;PT;131;
+senador;1;2933109;_26701;Roque Aras;PT;124;
+senador;1;2933109;_16000;Hélio França Rodrigues;PSB;68;
+senador;1;2933109;_27400;Antônio Lomanto Júnior;PFL;2518;
+senador;1;2933109;_27600;Getúlio da Rocha Santana;PMB;144;
+senador;1;2933109;#comparecimento;;;5395;
+senador;1;2933158;_26500;Félix de Almeida Mendonça;PDS;2466;
+senador;1;2933158;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1793;S
+senador;1;2933158;_26601;Jutahy Borges Magalhães;PMDB;1737;S
+senador;1;2933158;_26700;Geracina Aguiar Pinto;PT;180;
+senador;1;2933158;_26701;Roque Aras;PT;95;
+senador;1;2933158;_16000;Hélio França Rodrigues;PSB;84;
+senador;1;2933158;_27400;Antônio Lomanto Júnior;PFL;2362;
+senador;1;2933158;_27600;Getúlio da Rocha Santana;PMB;145;
+senador;1;2933158;#comparecimento;;;5627;
+senador;1;2933208;_26500;Félix de Almeida Mendonça;PDS;2259;
+senador;1;2933208;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;4388;S
+senador;1;2933208;_26601;Jutahy Borges Magalhães;PMDB;4128;S
+senador;1;2933208;_26700;Geracina Aguiar Pinto;PT;407;
+senador;1;2933208;_26701;Roque Aras;PT;192;
+senador;1;2933208;_16000;Hélio França Rodrigues;PSB;156;
+senador;1;2933208;_27400;Antônio Lomanto Júnior;PFL;2574;
+senador;1;2933208;_27600;Getúlio da Rocha Santana;PMB;169;
+senador;1;2933208;#comparecimento;;;10122;
+senador;1;2933307;_26500;Félix de Almeida Mendonça;PDS;13235;
+senador;1;2933307;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;45079;S
+senador;1;2933307;_26601;Jutahy Borges Magalhães;PMDB;43407;S
+senador;1;2933307;_26700;Geracina Aguiar Pinto;PT;3194;
+senador;1;2933307;_26701;Roque Aras;PT;1786;
+senador;1;2933307;_16000;Hélio França Rodrigues;PSB;1525;
+senador;1;2933307;_27400;Antônio Lomanto Júnior;PFL;16189;
+senador;1;2933307;_27600;Getúlio da Rocha Santana;PMB;1460;
+senador;1;2933307;#comparecimento;;;84385;
+senador;1;2933406;_26500;Félix de Almeida Mendonça;PDS;897;
+senador;1;2933406;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1056;S
+senador;1;2933406;_26601;Jutahy Borges Magalhães;PMDB;1013;S
+senador;1;2933406;_26700;Geracina Aguiar Pinto;PT;80;
+senador;1;2933406;_26701;Roque Aras;PT;47;
+senador;1;2933406;_16000;Hélio França Rodrigues;PSB;51;
+senador;1;2933406;_27400;Antônio Lomanto Júnior;PFL;905;
+senador;1;2933406;_27600;Getúlio da Rocha Santana;PMB;57;
+senador;1;2933406;#comparecimento;;;2674;
+senador;1;2933455;_26500;Félix de Almeida Mendonça;PDS;1078;
+senador;1;2933455;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;1783;S
+senador;1;2933455;_26601;Jutahy Borges Magalhães;PMDB;2298;S
+senador;1;2933455;_26700;Geracina Aguiar Pinto;PT;146;
+senador;1;2933455;_26701;Roque Aras;PT;126;
+senador;1;2933455;_16000;Hélio França Rodrigues;PSB;103;
+senador;1;2933455;_27400;Antônio Lomanto Júnior;PFL;1153;
+senador;1;2933455;_27600;Getúlio da Rocha Santana;PMB;136;
+senador;1;2933455;#comparecimento;;;5210;
+senador;1;2933505;_26500;Félix de Almeida Mendonça;PDS;1236;
+senador;1;2933505;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;3297;S
+senador;1;2933505;_26601;Jutahy Borges Magalhães;PMDB;3216;S
+senador;1;2933505;_26700;Geracina Aguiar Pinto;PT;169;
+senador;1;2933505;_26701;Roque Aras;PT;141;
+senador;1;2933505;_16000;Hélio França Rodrigues;PSB;190;
+senador;1;2933505;_27400;Antônio Lomanto Júnior;PFL;1400;
+senador;1;2933505;_27600;Getúlio da Rocha Santana;PMB;150;
+senador;1;2933505;#comparecimento;;;7113;
+senador;1;2933604;_26500;Félix de Almeida Mendonça;PDS;1374;
+senador;1;2933604;_26600;Joaquim Ruy Paolilo Bacelar;PMDB;11707;S
+senador;1;2933604;_26601;Jutahy Borges Magalhães;PMDB;11161;S
+senador;1;2933604;_26700;Geracina Aguiar Pinto;PT;717;
+senador;1;2933604;_26701;Roque Aras;PT;533;
+senador;1;2933604;_16000;Hélio França Rodrigues;PSB;527;
+senador;1;2933604;_27400;Antônio Lomanto Júnior;PFL;1877;
+senador;1;2933604;_27600;Getúlio da Rocha Santana;PMB;488;
+senador;1;2933604;#comparecimento;;;19042;

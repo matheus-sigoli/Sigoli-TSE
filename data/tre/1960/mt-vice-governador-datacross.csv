@@ -1,0 +1,143 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+vice-governador;1;5100300;_15000;Cícero de Castro Faria;PSP;475;
+vice-governador;1;5100300;_14000;José Garcia Neto;UDN;414;S
+vice-governador;1;5100300;#brancos;;;120;
+vice-governador;1;5100300;#nulos;;;21;
+vice-governador;1;5100300;#comparecimento;;;1030;
+vice-governador;1;5100300;#eleitorado;;;1739;
+vice-governador;1;5100409;_15000;Cícero de Castro Faria;PSP;296;
+vice-governador;1;5100409;_14000;José Garcia Neto;UDN;893;S
+vice-governador;1;5100409;#brancos;;;82;
+vice-governador;1;5100409;#nulos;;;20;
+vice-governador;1;5100409;#comparecimento;;;1291;
+vice-governador;1;5100409;#eleitorado;;;1873;
+vice-governador;1;5100508;_15000;Cícero de Castro Faria;PSP;882;
+vice-governador;1;5100508;_14000;José Garcia Neto;UDN;713;S
+vice-governador;1;5100508;#brancos;;;211;
+vice-governador;1;5100508;#nulos;;;16;
+vice-governador;1;5100508;#comparecimento;;;1822;
+vice-governador;1;5100508;#eleitorado;;;2352;
+vice-governador;1;5101308;_15000;Cícero de Castro Faria;PSP;353;
+vice-governador;1;5101308;_14000;José Garcia Neto;UDN;428;S
+vice-governador;1;5101308;#brancos;;;54;
+vice-governador;1;5101308;#nulos;;;30;
+vice-governador;1;5101308;#comparecimento;;;865;
+vice-governador;1;5101308;#eleitorado;;;1120;
+vice-governador;1;5101704;_15000;Cícero de Castro Faria;PSP;170;
+vice-governador;1;5101704;_14000;José Garcia Neto;UDN;292;S
+vice-governador;1;5101704;#brancos;;;128;
+vice-governador;1;5101704;#nulos;;;8;
+vice-governador;1;5101704;#comparecimento;;;598;
+vice-governador;1;5101704;#eleitorado;;;747;
+vice-governador;1;5101803;_15000;Cícero de Castro Faria;PSP;331;
+vice-governador;1;5101803;_14000;José Garcia Neto;UDN;597;S
+vice-governador;1;5101803;#brancos;;;159;
+vice-governador;1;5101803;#nulos;;;36;
+vice-governador;1;5101803;#comparecimento;;;1123;
+vice-governador;1;5101803;#eleitorado;;;2356;
+vice-governador;1;5102504;_15000;Cícero de Castro Faria;PSP;905;
+vice-governador;1;5102504;_14000;José Garcia Neto;UDN;1075;S
+vice-governador;1;5102504;#brancos;;;357;
+vice-governador;1;5102504;#nulos;;;33;
+vice-governador;1;5102504;#comparecimento;;;2371;
+vice-governador;1;5102504;#eleitorado;;;3085;
+vice-governador;1;5103403;_15000;Cícero de Castro Faria;PSP;8153;
+vice-governador;1;5103403;_14000;José Garcia Neto;UDN;9482;S
+vice-governador;1;5103403;#brancos;;;1190;
+vice-governador;1;5103403;#nulos;;;331;
+vice-governador;1;5103403;#comparecimento;;;19156;
+vice-governador;1;5103403;#eleitorado;;;23626;
+vice-governador;1;5103502;_15000;Cícero de Castro Faria;PSP;171;
+vice-governador;1;5103502;_14000;José Garcia Neto;UDN;219;S
+vice-governador;1;5103502;#brancos;;;35;
+vice-governador;1;5103502;#nulos;;;0;
+vice-governador;1;5103502;#comparecimento;;;425;
+vice-governador;1;5103502;#eleitorado;;;588;
+vice-governador;1;5103601;_15000;Cícero de Castro Faria;PSP;316;
+vice-governador;1;5103601;_14000;José Garcia Neto;UDN;619;S
+vice-governador;1;5103601;#brancos;;;219;
+vice-governador;1;5103601;#nulos;;;12;
+vice-governador;1;5103601;#comparecimento;;;1166;
+vice-governador;1;5104203;_15000;Cícero de Castro Faria;PSP;866;
+vice-governador;1;5104203;_14000;José Garcia Neto;UDN;956;S
+vice-governador;1;5104203;#brancos;;;239;
+vice-governador;1;5104203;#nulos;;;38;
+vice-governador;1;5104203;#comparecimento;;;2099;
+vice-governador;1;5104203;#eleitorado;;;2638;
+vice-governador;1;5104609;_15000;Cícero de Castro Faria;PSP;219;
+vice-governador;1;5104609;_14000;José Garcia Neto;UDN;225;S
+vice-governador;1;5104609;#brancos;;;56;
+vice-governador;1;5104609;#nulos;;;7;
+vice-governador;1;5104609;#comparecimento;;;507;
+vice-governador;1;5104609;#eleitorado;;;532;
+vice-governador;1;5105507;_15000;Cícero de Castro Faria;PSP;60;
+vice-governador;1;5105507;_14000;José Garcia Neto;UDN;84;S
+vice-governador;1;5105507;#brancos;;;20;
+vice-governador;1;5105507;#nulos;;;3;
+vice-governador;1;5105507;#comparecimento;;;166;
+vice-governador;1;5105507;#eleitorado;;;174;
+vice-governador;1;5106000;_15000;Cícero de Castro Faria;PSP;387;
+vice-governador;1;5106000;_14000;José Garcia Neto;UDN;356;S
+vice-governador;1;5106000;#brancos;;;91;
+vice-governador;1;5106000;#nulos;;;6;
+vice-governador;1;5106000;#comparecimento;;;840;
+vice-governador;1;5106000;#eleitorado;;;1177;
+vice-governador;1;5106109;_15000;Cícero de Castro Faria;PSP;907;
+vice-governador;1;5106109;_14000;José Garcia Neto;UDN;1428;S
+vice-governador;1;5106109;#brancos;;;160;
+vice-governador;1;5106109;#nulos;;;59;
+vice-governador;1;5106109;#comparecimento;;;2554;
+vice-governador;1;5106109;#eleitorado;;;3271;
+vice-governador;1;5106505;_15000;Cícero de Castro Faria;PSP;1203;
+vice-governador;1;5106505;_14000;José Garcia Neto;UDN;931;S
+vice-governador;1;5106505;#brancos;;;389;
+vice-governador;1;5106505;#nulos;;;28;
+vice-governador;1;5106505;#comparecimento;;;2551;
+vice-governador;1;5106505;#eleitorado;;;3526;
+vice-governador;1;5106703;_15000;Cícero de Castro Faria;PSP;233;
+vice-governador;1;5106703;_14000;José Garcia Neto;UDN;407;S
+vice-governador;1;5106703;#brancos;;;60;
+vice-governador;1;5106703;#nulos;;;25;
+vice-governador;1;5106703;#comparecimento;;;725;
+vice-governador;1;5106703;#eleitorado;;;750;
+vice-governador;1;5107008;_15000;Cícero de Castro Faria;PSP;1521;
+vice-governador;1;5107008;_14000;José Garcia Neto;UDN;2214;S
+vice-governador;1;5107008;#brancos;;;523;
+vice-governador;1;5107008;#nulos;;;68;
+vice-governador;1;5107008;#comparecimento;;;4326;
+vice-governador;1;5107602;_15000;Cícero de Castro Faria;PSP;1736;
+vice-governador;1;5107602;_14000;José Garcia Neto;UDN;1560;S
+vice-governador;1;5107602;#brancos;;;556;
+vice-governador;1;5107602;#nulos;;;60;
+vice-governador;1;5107602;#comparecimento;;;3912;
+vice-governador;1;5107602;#eleitorado;;;5027;
+vice-governador;1;5107701;_15000;Cícero de Castro Faria;PSP;1058;
+vice-governador;1;5107701;_14000;José Garcia Neto;UDN;778;S
+vice-governador;1;5107701;#brancos;;;223;
+vice-governador;1;5107701;#nulos;;;29;
+vice-governador;1;5107701;#comparecimento;;;2088;
+vice-governador;1;5107701;#eleitorado;;;2631;
+vice-governador;1;5107800;_15000;Cícero de Castro Faria;PSP;889;
+vice-governador;1;5107800;_14000;José Garcia Neto;UDN;1392;S
+vice-governador;1;5107800;#brancos;;;337;
+vice-governador;1;5107800;#nulos;;;47;
+vice-governador;1;5107800;#comparecimento;;;2665;
+vice-governador;1;5107800;#eleitorado;;;3778;
+vice-governador;1;5108105;_15000;Cícero de Castro Faria;PSP;526;
+vice-governador;1;5108105;_14000;José Garcia Neto;UDN;555;S
+vice-governador;1;5108105;#brancos;;;134;
+vice-governador;1;5108105;#nulos;;;20;
+vice-governador;1;5108105;#comparecimento;;;1235;
+vice-governador;1;5108105;#eleitorado;;;1587;
+vice-governador;1;5108204;_15000;Cícero de Castro Faria;PSP;392;
+vice-governador;1;5108204;_14000;José Garcia Neto;UDN;296;S
+vice-governador;1;5108204;#brancos;;;34;
+vice-governador;1;5108204;#nulos;;;23;
+vice-governador;1;5108204;#comparecimento;;;745;
+vice-governador;1;5108204;#eleitorado;;;1093;
+vice-governador;1;5108402;_15000;Cícero de Castro Faria;PSP;1359;
+vice-governador;1;5108402;_14000;José Garcia Neto;UDN;1403;S
+vice-governador;1;5108402;#brancos;;;317;
+vice-governador;1;5108402;#nulos;;;71;
+vice-governador;1;5108402;#comparecimento;;;3150;
+vice-governador;1;5108402;#eleitorado;;;3988;

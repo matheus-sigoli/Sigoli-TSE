@@ -1,0 +1,521 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+senador;1;2100105;_26300;Henrique de La Roque Almeida;ARENA;0;S
+senador;1;2100105;#brancos;;;0;
+senador;1;2100105;#nulos;;;624;
+senador;1;2100105;#comparecimento;;;624;
+senador;1;2100204;_26300;Henrique de La Roque Almeida;ARENA;805;S
+senador;1;2100204;#brancos;;;212;
+senador;1;2100204;#nulos;;;161;
+senador;1;2100204;#comparecimento;;;1178;
+senador;1;2100303;_26300;Henrique de La Roque Almeida;ARENA;705;S
+senador;1;2100303;#brancos;;;186;
+senador;1;2100303;#nulos;;;5;
+senador;1;2100303;#comparecimento;;;896;
+senador;1;2100402;_26300;Henrique de La Roque Almeida;ARENA;727;S
+senador;1;2100402;#brancos;;;162;
+senador;1;2100402;#nulos;;;483;
+senador;1;2100402;#comparecimento;;;1372;
+senador;1;2100501;_26300;Henrique de La Roque Almeida;ARENA;729;S
+senador;1;2100501;#brancos;;;245;
+senador;1;2100501;#nulos;;;16;
+senador;1;2100501;#comparecimento;;;990;
+senador;1;2100600;_26300;Henrique de La Roque Almeida;ARENA;1123;S
+senador;1;2100600;#brancos;;;430;
+senador;1;2100600;#nulos;;;12;
+senador;1;2100600;#comparecimento;;;1565;
+senador;1;2100709;_26300;Henrique de La Roque Almeida;ARENA;1651;S
+senador;1;2100709;#brancos;;;907;
+senador;1;2100709;#nulos;;;14;
+senador;1;2100709;#comparecimento;;;2572;
+senador;1;2100808;_26300;Henrique de La Roque Almeida;ARENA;1592;S
+senador;1;2100808;#brancos;;;359;
+senador;1;2100808;#nulos;;;5;
+senador;1;2100808;#comparecimento;;;1956;
+senador;1;2100907;_26300;Henrique de La Roque Almeida;ARENA;2681;S
+senador;1;2100907;#brancos;;;3769;
+senador;1;2100907;#nulos;;;58;
+senador;1;2100907;#comparecimento;;;6508;
+senador;1;2101004;_26300;Henrique de La Roque Almeida;ARENA;2316;S
+senador;1;2101004;#brancos;;;1021;
+senador;1;2101004;#nulos;;;23;
+senador;1;2101004;#comparecimento;;;3360;
+senador;1;2101103;_26300;Henrique de La Roque Almeida;ARENA;1164;S
+senador;1;2101103;#brancos;;;468;
+senador;1;2101103;#nulos;;;3;
+senador;1;2101103;#comparecimento;;;1635;
+senador;1;2101202;_26300;Henrique de La Roque Almeida;ARENA;5582;S
+senador;1;2101202;#brancos;;;4303;
+senador;1;2101202;#nulos;;;3;
+senador;1;2101202;#comparecimento;;;9888;
+senador;1;2101301;_26300;Henrique de La Roque Almeida;ARENA;1097;S
+senador;1;2101301;#brancos;;;255;
+senador;1;2101301;#nulos;;;22;
+senador;1;2101301;#comparecimento;;;1374;
+senador;1;2101400;_26300;Henrique de La Roque Almeida;ARENA;2216;S
+senador;1;2101400;#brancos;;;1307;
+senador;1;2101400;#nulos;;;31;
+senador;1;2101400;#comparecimento;;;3554;
+senador;1;2101509;_26300;Henrique de La Roque Almeida;ARENA;1529;S
+senador;1;2101509;#brancos;;;586;
+senador;1;2101509;#nulos;;;13;
+senador;1;2101509;#comparecimento;;;2128;
+senador;1;2101608;_26300;Henrique de La Roque Almeida;ARENA;4783;S
+senador;1;2101608;#brancos;;;1013;
+senador;1;2101608;#nulos;;;3;
+senador;1;2101608;#comparecimento;;;5799;
+senador;1;2101707;_26300;Henrique de La Roque Almeida;ARENA;2564;S
+senador;1;2101707;#brancos;;;682;
+senador;1;2101707;#nulos;;;22;
+senador;1;2101707;#comparecimento;;;3268;
+senador;1;2101806;_26300;Henrique de La Roque Almeida;ARENA;856;S
+senador;1;2101806;#brancos;;;121;
+senador;1;2101806;#nulos;;;5;
+senador;1;2101806;#comparecimento;;;982;
+senador;1;2101905;_26300;Henrique de La Roque Almeida;ARENA;2035;S
+senador;1;2101905;#brancos;;;608;
+senador;1;2101905;#nulos;;;2;
+senador;1;2101905;#comparecimento;;;2645;
+senador;1;2102002;_26300;Henrique de La Roque Almeida;ARENA;2109;S
+senador;1;2102002;#brancos;;;1038;
+senador;1;2102002;#nulos;;;61;
+senador;1;2102002;#comparecimento;;;3208;
+senador;1;2102101;_26300;Henrique de La Roque Almeida;ARENA;2746;S
+senador;1;2102101;#brancos;;;1393;
+senador;1;2102101;#nulos;;;5;
+senador;1;2102101;#comparecimento;;;4144;
+senador;1;2102200;_26300;Henrique de La Roque Almeida;ARENA;2537;S
+senador;1;2102200;#brancos;;;1147;
+senador;1;2102200;#nulos;;;13;
+senador;1;2102200;#comparecimento;;;3697;
+senador;1;2102309;_26300;Henrique de La Roque Almeida;ARENA;1362;S
+senador;1;2102309;#brancos;;;423;
+senador;1;2102309;#nulos;;;12;
+senador;1;2102309;#comparecimento;;;1797;
+senador;1;2102408;_26300;Henrique de La Roque Almeida;ARENA;1364;S
+senador;1;2102408;#brancos;;;467;
+senador;1;2102408;#nulos;;;10;
+senador;1;2102408;#comparecimento;;;1841;
+senador;1;2102507;_26300;Henrique de La Roque Almeida;ARENA;1342;S
+senador;1;2102507;#brancos;;;418;
+senador;1;2102507;#nulos;;;14;
+senador;1;2102507;#comparecimento;;;1774;
+senador;1;2102606;_26300;Henrique de La Roque Almeida;ARENA;1289;S
+senador;1;2102606;#brancos;;;227;
+senador;1;2102606;#nulos;;;2;
+senador;1;2102606;#comparecimento;;;1518;
+senador;1;2102705;_26300;Henrique de La Roque Almeida;ARENA;1144;S
+senador;1;2102705;#brancos;;;726;
+senador;1;2102705;#nulos;;;10;
+senador;1;2102705;#comparecimento;;;1880;
+senador;1;2102804;_26300;Henrique de La Roque Almeida;ARENA;4493;S
+senador;1;2102804;#brancos;;;2193;
+senador;1;2102804;#nulos;;;23;
+senador;1;2102804;#comparecimento;;;6709;
+senador;1;2102903;_26300;Henrique de La Roque Almeida;ARENA;1200;S
+senador;1;2102903;#brancos;;;431;
+senador;1;2102903;#nulos;;;8;
+senador;1;2102903;#comparecimento;;;1639;
+senador;1;2103000;_26300;Henrique de La Roque Almeida;ARENA;5985;S
+senador;1;2103000;#brancos;;;4460;
+senador;1;2103000;#nulos;;;191;
+senador;1;2103000;#comparecimento;;;10636;
+senador;1;2103109;_26300;Henrique de La Roque Almeida;ARENA;1574;S
+senador;1;2103109;#brancos;;;446;
+senador;1;2103109;#nulos;;;4;
+senador;1;2103109;#comparecimento;;;2024;
+senador;1;2103208;_26300;Henrique de La Roque Almeida;ARENA;4701;S
+senador;1;2103208;#brancos;;;1533;
+senador;1;2103208;#nulos;;;29;
+senador;1;2103208;#comparecimento;;;6263;
+senador;1;2103307;_26300;Henrique de La Roque Almeida;ARENA;3902;S
+senador;1;2103307;#brancos;;;3166;
+senador;1;2103307;#nulos;;;163;
+senador;1;2103307;#comparecimento;;;7231;
+senador;1;2103406;_26300;Henrique de La Roque Almeida;ARENA;1605;S
+senador;1;2103406;#brancos;;;411;
+senador;1;2103406;#nulos;;;8;
+senador;1;2103406;#comparecimento;;;2024;
+senador;1;2103505;_26300;Henrique de La Roque Almeida;ARENA;2721;S
+senador;1;2103505;#brancos;;;1296;
+senador;1;2103505;#nulos;;;4;
+senador;1;2103505;#comparecimento;;;4021;
+senador;1;2103604;_26300;Henrique de La Roque Almeida;ARENA;2897;S
+senador;1;2103604;#brancos;;;2876;
+senador;1;2103604;#nulos;;;119;
+senador;1;2103604;#comparecimento;;;5892;
+senador;1;2103703;_26300;Henrique de La Roque Almeida;ARENA;2424;S
+senador;1;2103703;#brancos;;;916;
+senador;1;2103703;#nulos;;;28;
+senador;1;2103703;#comparecimento;;;3368;
+senador;1;2103802;_26300;Henrique de La Roque Almeida;ARENA;1969;S
+senador;1;2103802;#brancos;;;1366;
+senador;1;2103802;#nulos;;;8;
+senador;1;2103802;#comparecimento;;;3343;
+senador;1;2103901;_26300;Henrique de La Roque Almeida;ARENA;955;S
+senador;1;2103901;#brancos;;;158;
+senador;1;2103901;#nulos;;;1;
+senador;1;2103901;#comparecimento;;;1114;
+senador;1;2104008;_26300;Henrique de La Roque Almeida;ARENA;1898;S
+senador;1;2104008;#brancos;;;828;
+senador;1;2104008;#nulos;;;1;
+senador;1;2104008;#comparecimento;;;2727;
+senador;1;2104107;_26300;Henrique de La Roque Almeida;ARENA;615;S
+senador;1;2104107;#brancos;;;150;
+senador;1;2104107;#nulos;;;5;
+senador;1;2104107;#comparecimento;;;770;
+senador;1;2104206;_26300;Henrique de La Roque Almeida;ARENA;1270;S
+senador;1;2104206;#brancos;;;211;
+senador;1;2104206;#nulos;;;0;
+senador;1;2104206;#comparecimento;;;1481;
+senador;1;2104305;_26300;Henrique de La Roque Almeida;ARENA;675;S
+senador;1;2104305;#brancos;;;77;
+senador;1;2104305;#nulos;;;3;
+senador;1;2104305;#comparecimento;;;755;
+senador;1;2104404;_26300;Henrique de La Roque Almeida;ARENA;1835;S
+senador;1;2104404;#brancos;;;478;
+senador;1;2104404;#nulos;;;1;
+senador;1;2104404;#comparecimento;;;2314;
+senador;1;2104503;_26300;Henrique de La Roque Almeida;ARENA;1198;S
+senador;1;2104503;#brancos;;;328;
+senador;1;2104503;#nulos;;;56;
+senador;1;2104503;#comparecimento;;;1582;
+senador;1;2104602;_26300;Henrique de La Roque Almeida;ARENA;1013;S
+senador;1;2104602;#brancos;;;395;
+senador;1;2104602;#nulos;;;1;
+senador;1;2104602;#comparecimento;;;1409;
+senador;1;2104701;_26300;Henrique de La Roque Almeida;ARENA;1042;S
+senador;1;2104701;#brancos;;;171;
+senador;1;2104701;#nulos;;;0;
+senador;1;2104701;#comparecimento;;;1213;
+senador;1;2104800;_26300;Henrique de La Roque Almeida;ARENA;2602;S
+senador;1;2104800;#brancos;;;1207;
+senador;1;2104800;#nulos;;;34;
+senador;1;2104800;#comparecimento;;;3843;
+senador;1;2104909;_26300;Henrique de La Roque Almeida;ARENA;1775;S
+senador;1;2104909;#brancos;;;633;
+senador;1;2104909;#nulos;;;4;
+senador;1;2104909;#comparecimento;;;2412;
+senador;1;2105005;_26300;Henrique de La Roque Almeida;ARENA;2229;S
+senador;1;2105005;#brancos;;;867;
+senador;1;2105005;#nulos;;;5;
+senador;1;2105005;#comparecimento;;;3101;
+senador;1;2105104;_26300;Henrique de La Roque Almeida;ARENA;1593;S
+senador;1;2105104;#brancos;;;534;
+senador;1;2105104;#nulos;;;9;
+senador;1;2105104;#comparecimento;;;2136;
+senador;1;2105203;_26300;Henrique de La Roque Almeida;ARENA;1477;S
+senador;1;2105203;#brancos;;;544;
+senador;1;2105203;#nulos;;;4;
+senador;1;2105203;#comparecimento;;;2025;
+senador;1;2105302;_26300;Henrique de La Roque Almeida;ARENA;7638;S
+senador;1;2105302;#brancos;;;5722;
+senador;1;2105302;#nulos;;;211;
+senador;1;2105302;#comparecimento;;;13571;
+senador;1;2105401;_26300;Henrique de La Roque Almeida;ARENA;3530;S
+senador;1;2105401;#brancos;;;2070;
+senador;1;2105401;#nulos;;;47;
+senador;1;2105401;#comparecimento;;;5647;
+senador;1;2105500;_26300;Henrique de La Roque Almeida;ARENA;2370;S
+senador;1;2105500;#brancos;;;1920;
+senador;1;2105500;#nulos;;;5;
+senador;1;2105500;#comparecimento;;;4295;
+senador;1;2105609;_26300;Henrique de La Roque Almeida;ARENA;1248;S
+senador;1;2105609;#brancos;;;417;
+senador;1;2105609;#nulos;;;1;
+senador;1;2105609;#comparecimento;;;1666;
+senador;1;2105708;_26300;Henrique de La Roque Almeida;ARENA;1457;S
+senador;1;2105708;#brancos;;;416;
+senador;1;2105708;#nulos;;;0;
+senador;1;2105708;#comparecimento;;;1873;
+senador;1;2105807;_26300;Henrique de La Roque Almeida;ARENA;1463;S
+senador;1;2105807;#brancos;;;348;
+senador;1;2105807;#nulos;;;31;
+senador;1;2105807;#comparecimento;;;1842;
+senador;1;2105906;_26300;Henrique de La Roque Almeida;ARENA;603;S
+senador;1;2105906;#brancos;;;234;
+senador;1;2105906;#nulos;;;0;
+senador;1;2105906;#comparecimento;;;837;
+senador;1;2106003;_26300;Henrique de La Roque Almeida;ARENA;1283;S
+senador;1;2106003;#brancos;;;454;
+senador;1;2106003;#nulos;;;4;
+senador;1;2106003;#comparecimento;;;1741;
+senador;1;2106102;_26300;Henrique de La Roque Almeida;ARENA;812;S
+senador;1;2106102;#brancos;;;158;
+senador;1;2106102;#nulos;;;6;
+senador;1;2106102;#comparecimento;;;976;
+senador;1;2106201;_26300;Henrique de La Roque Almeida;ARENA;316;S
+senador;1;2106201;#brancos;;;71;
+senador;1;2106201;#nulos;;;3;
+senador;1;2106201;#comparecimento;;;390;
+senador;1;2106300;_26300;Henrique de La Roque Almeida;ARENA;973;S
+senador;1;2106300;#brancos;;;275;
+senador;1;2106300;#nulos;;;0;
+senador;1;2106300;#comparecimento;;;1248;
+senador;1;2106409;_26300;Henrique de La Roque Almeida;ARENA;1229;S
+senador;1;2106409;#brancos;;;245;
+senador;1;2106409;#nulos;;;1;
+senador;1;2106409;#comparecimento;;;1475;
+senador;1;2106508;_26300;Henrique de La Roque Almeida;ARENA;1738;S
+senador;1;2106508;#brancos;;;1121;
+senador;1;2106508;#nulos;;;4;
+senador;1;2106508;#comparecimento;;;2863;
+senador;1;2106607;_26300;Henrique de La Roque Almeida;ARENA;1530;S
+senador;1;2106607;#brancos;;;151;
+senador;1;2106607;#nulos;;;0;
+senador;1;2106607;#comparecimento;;;1681;
+senador;1;2106706;_26300;Henrique de La Roque Almeida;ARENA;1163;S
+senador;1;2106706;#brancos;;;284;
+senador;1;2106706;#nulos;;;0;
+senador;1;2106706;#comparecimento;;;1447;
+senador;1;2106805;_26300;Henrique de La Roque Almeida;ARENA;1452;S
+senador;1;2106805;#brancos;;;568;
+senador;1;2106805;#nulos;;;4;
+senador;1;2106805;#comparecimento;;;2024;
+senador;1;2106904;_26300;Henrique de La Roque Almeida;ARENA;3771;S
+senador;1;2106904;#brancos;;;1747;
+senador;1;2106904;#nulos;;;285;
+senador;1;2106904;#comparecimento;;;5803;
+senador;1;2107001;_26300;Henrique de La Roque Almeida;ARENA;1177;S
+senador;1;2107001;#brancos;;;802;
+senador;1;2107001;#nulos;;;2;
+senador;1;2107001;#comparecimento;;;1981;
+senador;1;2107100;_26300;Henrique de La Roque Almeida;ARENA;1601;S
+senador;1;2107100;#brancos;;;406;
+senador;1;2107100;#nulos;;;122;
+senador;1;2107100;#comparecimento;;;2129;
+senador;1;2107209;_26300;Henrique de La Roque Almeida;ARENA;555;S
+senador;1;2107209;#brancos;;;232;
+senador;1;2107209;#nulos;;;5;
+senador;1;2107209;#comparecimento;;;792;
+senador;1;2107308;_26300;Henrique de La Roque Almeida;ARENA;961;S
+senador;1;2107308;#brancos;;;257;
+senador;1;2107308;#nulos;;;10;
+senador;1;2107308;#comparecimento;;;1228;
+senador;1;2107407;_26300;Henrique de La Roque Almeida;ARENA;2053;S
+senador;1;2107407;#brancos;;;699;
+senador;1;2107407;#nulos;;;97;
+senador;1;2107407;#comparecimento;;;2849;
+senador;1;2107506;_26300;Henrique de La Roque Almeida;ARENA;1663;S
+senador;1;2107506;#brancos;;;1096;
+senador;1;2107506;#nulos;;;15;
+senador;1;2107506;#comparecimento;;;2774;
+senador;1;2107605;_26300;Henrique de La Roque Almeida;ARENA;682;S
+senador;1;2107605;#brancos;;;577;
+senador;1;2107605;#nulos;;;3;
+senador;1;2107605;#comparecimento;;;1262;
+senador;1;2107704;_26300;Henrique de La Roque Almeida;ARENA;1905;S
+senador;1;2107704;#brancos;;;517;
+senador;1;2107704;#nulos;;;3;
+senador;1;2107704;#comparecimento;;;2425;
+senador;1;2107803;_26300;Henrique de La Roque Almeida;ARENA;1480;S
+senador;1;2107803;#brancos;;;800;
+senador;1;2107803;#nulos;;;2;
+senador;1;2107803;#comparecimento;;;2282;
+senador;1;2107902;_26300;Henrique de La Roque Almeida;ARENA;2909;S
+senador;1;2107902;#brancos;;;867;
+senador;1;2107902;#nulos;;;20;
+senador;1;2107902;#comparecimento;;;3796;
+senador;1;2108009;_26300;Henrique de La Roque Almeida;ARENA;1747;S
+senador;1;2108009;#brancos;;;1252;
+senador;1;2108009;#nulos;;;2;
+senador;1;2108009;#comparecimento;;;3001;
+senador;1;2108108;_26300;Henrique de La Roque Almeida;ARENA;861;S
+senador;1;2108108;#brancos;;;270;
+senador;1;2108108;#nulos;;;0;
+senador;1;2108108;#comparecimento;;;1131;
+senador;1;2108207;_26300;Henrique de La Roque Almeida;ARENA;4486;S
+senador;1;2108207;#brancos;;;1900;
+senador;1;2108207;#nulos;;;33;
+senador;1;2108207;#comparecimento;;;6419;
+senador;1;2108306;_26300;Henrique de La Roque Almeida;ARENA;2629;S
+senador;1;2108306;#brancos;;;1140;
+senador;1;2108306;#nulos;;;29;
+senador;1;2108306;#comparecimento;;;3798;
+senador;1;2108405;_26300;Henrique de La Roque Almeida;ARENA;1027;S
+senador;1;2108405;#brancos;;;1040;
+senador;1;2108405;#nulos;;;6;
+senador;1;2108405;#comparecimento;;;2073;
+senador;1;2108504;_26300;Henrique de La Roque Almeida;ARENA;3753;S
+senador;1;2108504;#brancos;;;1760;
+senador;1;2108504;#nulos;;;17;
+senador;1;2108504;#comparecimento;;;5530;
+senador;1;2108603;_26300;Henrique de La Roque Almeida;ARENA;4827;S
+senador;1;2108603;#brancos;;;2179;
+senador;1;2108603;#nulos;;;41;
+senador;1;2108603;#comparecimento;;;7047;
+senador;1;2108702;_26300;Henrique de La Roque Almeida;ARENA;1973;S
+senador;1;2108702;#brancos;;;1109;
+senador;1;2108702;#nulos;;;2;
+senador;1;2108702;#comparecimento;;;3084;
+senador;1;2108801;_26300;Henrique de La Roque Almeida;ARENA;623;S
+senador;1;2108801;#brancos;;;225;
+senador;1;2108801;#nulos;;;10;
+senador;1;2108801;#comparecimento;;;858;
+senador;1;2108900;_26300;Henrique de La Roque Almeida;ARENA;2272;S
+senador;1;2108900;#brancos;;;855;
+senador;1;2108900;#nulos;;;34;
+senador;1;2108900;#comparecimento;;;3161;
+senador;1;2109007;_26300;Henrique de La Roque Almeida;ARENA;2450;S
+senador;1;2109007;#brancos;;;510;
+senador;1;2109007;#nulos;;;4;
+senador;1;2109007;#comparecimento;;;2964;
+senador;1;2109106;_26300;Henrique de La Roque Almeida;ARENA;3586;S
+senador;1;2109106;#brancos;;;1653;
+senador;1;2109106;#nulos;;;26;
+senador;1;2109106;#comparecimento;;;5265;
+senador;1;2109205;_26300;Henrique de La Roque Almeida;ARENA;15;S
+senador;1;2109205;#brancos;;;6;
+senador;1;2109205;#nulos;;;857;
+senador;1;2109205;#comparecimento;;;878;
+senador;1;2109304;_26300;Henrique de La Roque Almeida;ARENA;534;S
+senador;1;2109304;#brancos;;;318;
+senador;1;2109304;#nulos;;;0;
+senador;1;2109304;#comparecimento;;;852;
+senador;1;2109403;_26300;Henrique de La Roque Almeida;ARENA;1193;S
+senador;1;2109403;#brancos;;;1560;
+senador;1;2109403;#nulos;;;6;
+senador;1;2109403;#comparecimento;;;2759;
+senador;1;2109502;_26300;Henrique de La Roque Almeida;ARENA;1595;S
+senador;1;2109502;#brancos;;;667;
+senador;1;2109502;#nulos;;;18;
+senador;1;2109502;#comparecimento;;;2280;
+senador;1;2109601;_26300;Henrique de La Roque Almeida;ARENA;3991;S
+senador;1;2109601;#brancos;;;1487;
+senador;1;2109601;#nulos;;;28;
+senador;1;2109601;#comparecimento;;;5506;
+senador;1;2109700;_26300;Henrique de La Roque Almeida;ARENA;402;S
+senador;1;2109700;#brancos;;;119;
+senador;1;2109700;#nulos;;;12;
+senador;1;2109700;#comparecimento;;;533;
+senador;1;2109809;_26300;Henrique de La Roque Almeida;ARENA;1303;S
+senador;1;2109809;#brancos;;;677;
+senador;1;2109809;#nulos;;;8;
+senador;1;2109809;#comparecimento;;;1988;
+senador;1;2109908;_26300;Henrique de La Roque Almeida;ARENA;4266;S
+senador;1;2109908;#brancos;;;2256;
+senador;1;2109908;#nulos;;;42;
+senador;1;2109908;#comparecimento;;;6564;
+senador;1;2110005;_26300;Henrique de La Roque Almeida;ARENA;3045;S
+senador;1;2110005;#brancos;;;1257;
+senador;1;2110005;#nulos;;;35;
+senador;1;2110005;#comparecimento;;;4337;
+senador;1;2110104;_26300;Henrique de La Roque Almeida;ARENA;918;S
+senador;1;2110104;#brancos;;;219;
+senador;1;2110104;#nulos;;;2;
+senador;1;2110104;#comparecimento;;;1139;
+senador;1;2110203;_26300;Henrique de La Roque Almeida;ARENA;990;S
+senador;1;2110203;#brancos;;;331;
+senador;1;2110203;#nulos;;;7;
+senador;1;2110203;#comparecimento;;;1328;
+senador;1;2110302;_26300;Henrique de La Roque Almeida;ARENA;2608;S
+senador;1;2110302;#brancos;;;920;
+senador;1;2110302;#nulos;;;0;
+senador;1;2110302;#comparecimento;;;3528;
+senador;1;2110401;_26300;Henrique de La Roque Almeida;ARENA;665;S
+senador;1;2110401;#brancos;;;615;
+senador;1;2110401;#nulos;;;6;
+senador;1;2110401;#comparecimento;;;1286;
+senador;1;2110500;_26300;Henrique de La Roque Almeida;ARENA;1784;S
+senador;1;2110500;#brancos;;;2583;
+senador;1;2110500;#nulos;;;51;
+senador;1;2110500;#comparecimento;;;4418;
+senador;1;2110609;_26300;Henrique de La Roque Almeida;ARENA;1165;S
+senador;1;2110609;#brancos;;;1135;
+senador;1;2110609;#nulos;;;6;
+senador;1;2110609;#comparecimento;;;2306;
+senador;1;2110708;_26300;Henrique de La Roque Almeida;ARENA;2238;S
+senador;1;2110708;#brancos;;;864;
+senador;1;2110708;#nulos;;;6;
+senador;1;2110708;#comparecimento;;;3108;
+senador;1;2110807;_26300;Henrique de La Roque Almeida;ARENA;899;S
+senador;1;2110807;#brancos;;;155;
+senador;1;2110807;#nulos;;;6;
+senador;1;2110807;#comparecimento;;;1060;
+senador;1;2110906;_26300;Henrique de La Roque Almeida;ARENA;1104;S
+senador;1;2110906;#brancos;;;408;
+senador;1;2110906;#nulos;;;8;
+senador;1;2110906;#comparecimento;;;1520;
+senador;1;2111003;_26300;Henrique de La Roque Almeida;ARENA;2771;S
+senador;1;2111003;#brancos;;;1347;
+senador;1;2111003;#nulos;;;18;
+senador;1;2111003;#comparecimento;;;4136;
+senador;1;2111102;_26300;Henrique de La Roque Almeida;ARENA;3249;S
+senador;1;2111102;#brancos;;;1187;
+senador;1;2111102;#nulos;;;14;
+senador;1;2111102;#comparecimento;;;4450;
+senador;1;2111201;_26300;Henrique de La Roque Almeida;ARENA;4077;S
+senador;1;2111201;#brancos;;;2299;
+senador;1;2111201;#nulos;;;84;
+senador;1;2111201;#comparecimento;;;6460;
+senador;1;2111300;_26300;Henrique de La Roque Almeida;ARENA;40849;S
+senador;1;2111300;#brancos;;;40528;
+senador;1;2111300;#nulos;;;1835;
+senador;1;2111300;#comparecimento;;;83212;
+senador;1;2111409;_26300;Henrique de La Roque Almeida;ARENA;2071;S
+senador;1;2111409;#brancos;;;1296;
+senador;1;2111409;#nulos;;;0;
+senador;1;2111409;#comparecimento;;;3367;
+senador;1;2111508;_26300;Henrique de La Roque Almeida;ARENA;1069;S
+senador;1;2111508;#brancos;;;651;
+senador;1;2111508;#nulos;;;1;
+senador;1;2111508;#comparecimento;;;1721;
+senador;1;2111607;_26300;Henrique de La Roque Almeida;ARENA;1163;S
+senador;1;2111607;#brancos;;;262;
+senador;1;2111607;#nulos;;;7;
+senador;1;2111607;#comparecimento;;;1432;
+senador;1;2111706;_26300;Henrique de La Roque Almeida;ARENA;1344;S
+senador;1;2111706;#brancos;;;942;
+senador;1;2111706;#nulos;;;5;
+senador;1;2111706;#comparecimento;;;2291;
+senador;1;2111805;_26300;Henrique de La Roque Almeida;ARENA;942;S
+senador;1;2111805;#brancos;;;370;
+senador;1;2111805;#nulos;;;19;
+senador;1;2111805;#comparecimento;;;1331;
+senador;1;2111904;_26300;Henrique de La Roque Almeida;ARENA;961;S
+senador;1;2111904;#brancos;;;403;
+senador;1;2111904;#nulos;;;1;
+senador;1;2111904;#comparecimento;;;1365;
+senador;1;2112001;_26300;Henrique de La Roque Almeida;ARENA;379;S
+senador;1;2112001;#brancos;;;82;
+senador;1;2112001;#nulos;;;3;
+senador;1;2112001;#comparecimento;;;464;
+senador;1;2112100;_26300;Henrique de La Roque Almeida;ARENA;698;S
+senador;1;2112100;#brancos;;;212;
+senador;1;2112100;#nulos;;;1;
+senador;1;2112100;#comparecimento;;;911;
+senador;1;2112209;_26300;Henrique de La Roque Almeida;ARENA;5261;S
+senador;1;2112209;#brancos;;;1887;
+senador;1;2112209;#nulos;;;40;
+senador;1;2112209;#comparecimento;;;7188;
+senador;1;2112308;_26300;Henrique de La Roque Almeida;ARENA;2455;S
+senador;1;2112308;#brancos;;;954;
+senador;1;2112308;#nulos;;;45;
+senador;1;2112308;#comparecimento;;;3454;
+senador;1;2112407;_26300;Henrique de La Roque Almeida;ARENA;1133;S
+senador;1;2112407;#brancos;;;518;
+senador;1;2112407;#nulos;;;4;
+senador;1;2112407;#comparecimento;;;1655;
+senador;1;2112506;_26300;Henrique de La Roque Almeida;ARENA;2154;S
+senador;1;2112506;#brancos;;;1961;
+senador;1;2112506;#nulos;;;7;
+senador;1;2112506;#comparecimento;;;4122;
+senador;1;2112605;_26300;Henrique de La Roque Almeida;ARENA;1608;S
+senador;1;2112605;#brancos;;;494;
+senador;1;2112605;#nulos;;;72;
+senador;1;2112605;#comparecimento;;;2174;
+senador;1;2112704;_26300;Henrique de La Roque Almeida;ARENA;2972;S
+senador;1;2112704;#brancos;;;1127;
+senador;1;2112704;#nulos;;;11;
+senador;1;2112704;#comparecimento;;;4110;
+senador;1;2112803;_26300;Henrique de La Roque Almeida;ARENA;3988;S
+senador;1;2112803;#brancos;;;2429;
+senador;1;2112803;#nulos;;;23;
+senador;1;2112803;#comparecimento;;;6440;
+senador;1;2112902;_26300;Henrique de La Roque Almeida;ARENA;3110;S
+senador;1;2112902;#brancos;;;1738;
+senador;1;2112902;#nulos;;;78;
+senador;1;2112902;#comparecimento;;;4926;
+senador;1;2113009;_26300;Henrique de La Roque Almeida;ARENA;3016;S
+senador;1;2113009;#brancos;;;1365;
+senador;1;2113009;#nulos;;;169;
+senador;1;2113009;#comparecimento;;;4550;

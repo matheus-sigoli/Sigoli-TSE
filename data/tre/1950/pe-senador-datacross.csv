@@ -1,0 +1,451 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+senador;1;2600104;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;981;
+senador;1;2600104;_13600;Apolonio Jorge de Farias Sales;PSD;825;S
+senador;1;2600104;#brancos;;;139;
+senador;1;2600104;#nulos;;;82;
+senador;1;2600104;#comparecimento;;;2027;
+senador;1;2600302;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;777;
+senador;1;2600302;_13600;Apolonio Jorge de Farias Sales;PSD;790;S
+senador;1;2600302;#brancos;;;102;
+senador;1;2600302;#nulos;;;35;
+senador;1;2600302;#comparecimento;;;1704;
+senador;1;2600401;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;839;
+senador;1;2600401;_13600;Apolonio Jorge de Farias Sales;PSD;1504;S
+senador;1;2600401;#brancos;;;333;
+senador;1;2600401;#nulos;;;34;
+senador;1;2600401;#comparecimento;;;2710;
+senador;1;2600500;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;1130;
+senador;1;2600500;_13600;Apolonio Jorge de Farias Sales;PSD;1974;S
+senador;1;2600500;#brancos;;;121;
+senador;1;2600500;#nulos;;;23;
+senador;1;2600500;#comparecimento;;;3248;
+senador;1;2600609;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;1023;
+senador;1;2600609;_13600;Apolonio Jorge de Farias Sales;PSD;629;S
+senador;1;2600609;#brancos;;;65;
+senador;1;2600609;#nulos;;;1;
+senador;1;2600609;#comparecimento;;;1718;
+senador;1;2600708;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;760;
+senador;1;2600708;_13600;Apolonio Jorge de Farias Sales;PSD;721;S
+senador;1;2600708;#brancos;;;116;
+senador;1;2600708;#nulos;;;19;
+senador;1;2600708;#comparecimento;;;1616;
+senador;1;2600807;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;1057;
+senador;1;2600807;_13600;Apolonio Jorge de Farias Sales;PSD;1629;S
+senador;1;2600807;#brancos;;;127;
+senador;1;2600807;#nulos;;;46;
+senador;1;2600807;#comparecimento;;;2859;
+senador;1;2600906;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;933;
+senador;1;2600906;_13600;Apolonio Jorge de Farias Sales;PSD;1164;S
+senador;1;2600906;#brancos;;;111;
+senador;1;2600906;#nulos;;;59;
+senador;1;2600906;#comparecimento;;;2267;
+senador;1;2601003;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;1040;
+senador;1;2601003;_13600;Apolonio Jorge de Farias Sales;PSD;970;S
+senador;1;2601003;#brancos;;;58;
+senador;1;2601003;#nulos;;;4;
+senador;1;2601003;#comparecimento;;;2072;
+senador;1;2601102;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;1501;
+senador;1;2601102;_13600;Apolonio Jorge de Farias Sales;PSD;1765;S
+senador;1;2601102;#brancos;;;175;
+senador;1;2601102;#nulos;;;62;
+senador;1;2601102;#comparecimento;;;3503;
+senador;1;2601201;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;1385;
+senador;1;2601201;_13600;Apolonio Jorge de Farias Sales;PSD;1542;S
+senador;1;2601201;#brancos;;;283;
+senador;1;2601201;#nulos;;;4;
+senador;1;2601201;#comparecimento;;;3214;
+senador;1;2601409;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;2527;
+senador;1;2601409;_13600;Apolonio Jorge de Farias Sales;PSD;1350;S
+senador;1;2601409;#brancos;;;253;
+senador;1;2601409;#nulos;;;0;
+senador;1;2601409;#comparecimento;;;4130;
+senador;1;2601607;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;764;
+senador;1;2601607;_13600;Apolonio Jorge de Farias Sales;PSD;1185;S
+senador;1;2601607;#brancos;;;59;
+senador;1;2601607;#nulos;;;25;
+senador;1;2601607;#comparecimento;;;2033;
+senador;1;2601706;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;1851;
+senador;1;2601706;_13600;Apolonio Jorge de Farias Sales;PSD;1534;S
+senador;1;2601706;#brancos;;;420;
+senador;1;2601706;#nulos;;;1;
+senador;1;2601706;#comparecimento;;;3806;
+senador;1;2601904;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;2203;
+senador;1;2601904;_13600;Apolonio Jorge de Farias Sales;PSD;3129;S
+senador;1;2601904;#brancos;;;222;
+senador;1;2601904;#nulos;;;117;
+senador;1;2601904;#comparecimento;;;5671;
+senador;1;2602001;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;1505;
+senador;1;2602001;_13600;Apolonio Jorge de Farias Sales;PSD;1600;S
+senador;1;2602001;#brancos;;;62;
+senador;1;2602001;#nulos;;;50;
+senador;1;2602001;#comparecimento;;;3217;
+senador;1;2602100;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;2181;
+senador;1;2602100;_13600;Apolonio Jorge de Farias Sales;PSD;2492;S
+senador;1;2602100;#brancos;;;121;
+senador;1;2602100;#nulos;;;15;
+senador;1;2602100;#comparecimento;;;4809;
+senador;1;2602209;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;2433;
+senador;1;2602209;_13600;Apolonio Jorge de Farias Sales;PSD;414;S
+senador;1;2602209;#brancos;;;166;
+senador;1;2602209;#nulos;;;43;
+senador;1;2602209;#comparecimento;;;3056;
+senador;1;2602308;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;1164;
+senador;1;2602308;_13600;Apolonio Jorge de Farias Sales;PSD;1491;S
+senador;1;2602308;#brancos;;;181;
+senador;1;2602308;#nulos;;;8;
+senador;1;2602308;#comparecimento;;;2844;
+senador;1;2602605;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;1885;
+senador;1;2602605;_13600;Apolonio Jorge de Farias Sales;PSD;1476;S
+senador;1;2602605;#brancos;;;303;
+senador;1;2602605;#nulos;;;22;
+senador;1;2602605;#comparecimento;;;3686;
+senador;1;2602803;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;1235;
+senador;1;2602803;_13600;Apolonio Jorge de Farias Sales;PSD;1727;S
+senador;1;2602803;#brancos;;;103;
+senador;1;2602803;#nulos;;;2;
+senador;1;2602803;#comparecimento;;;3067;
+senador;1;2602902;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;805;
+senador;1;2602902;_13600;Apolonio Jorge de Farias Sales;PSD;1865;S
+senador;1;2602902;#brancos;;;225;
+senador;1;2602902;#nulos;;;21;
+senador;1;2602902;#comparecimento;;;2916;
+senador;1;2603009;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;612;
+senador;1;2603009;_13600;Apolonio Jorge de Farias Sales;PSD;584;S
+senador;1;2603009;#brancos;;;37;
+senador;1;2603009;#nulos;;;30;
+senador;1;2603009;#comparecimento;;;1263;
+senador;1;2603702;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;777;
+senador;1;2603702;_13600;Apolonio Jorge de Farias Sales;PSD;1116;S
+senador;1;2603702;#brancos;;;91;
+senador;1;2603702;#nulos;;;4;
+senador;1;2603702;#comparecimento;;;1988;
+senador;1;2604007;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;1534;
+senador;1;2604007;_13600;Apolonio Jorge de Farias Sales;PSD;2464;S
+senador;1;2604007;#brancos;;;235;
+senador;1;2604007;#nulos;;;69;
+senador;1;2604007;#comparecimento;;;4302;
+senador;1;2604106;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;7618;
+senador;1;2604106;_13600;Apolonio Jorge de Farias Sales;PSD;7621;S
+senador;1;2604106;#brancos;;;756;
+senador;1;2604106;#nulos;;;103;
+senador;1;2604106;#comparecimento;;;16098;
+senador;1;2604205;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;1593;
+senador;1;2604205;_13600;Apolonio Jorge de Farias Sales;PSD;2000;S
+senador;1;2604205;#brancos;;;715;
+senador;1;2604205;#nulos;;;49;
+senador;1;2604205;#comparecimento;;;4357;
+senador;1;2604700;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;1606;
+senador;1;2604700;_13600;Apolonio Jorge de Farias Sales;PSD;1326;S
+senador;1;2604700;#brancos;;;171;
+senador;1;2604700;#nulos;;;20;
+senador;1;2604700;#comparecimento;;;3123;
+senador;1;2605103;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;1617;
+senador;1;2605103;_13600;Apolonio Jorge de Farias Sales;PSD;1257;S
+senador;1;2605103;#brancos;;;110;
+senador;1;2605103;#nulos;;;216;
+senador;1;2605103;#comparecimento;;;3200;
+senador;1;2605202;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;1431;
+senador;1;2605202;_13600;Apolonio Jorge de Farias Sales;PSD;1523;S
+senador;1;2605202;#brancos;;;136;
+senador;1;2605202;#nulos;;;59;
+senador;1;2605202;#comparecimento;;;3149;
+senador;1;2605301;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;1547;
+senador;1;2605301;_13600;Apolonio Jorge de Farias Sales;PSD;1248;S
+senador;1;2605301;#brancos;;;78;
+senador;1;2605301;#nulos;;;2;
+senador;1;2605301;#comparecimento;;;2875;
+senador;1;2605608;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;1934;
+senador;1;2605608;_13600;Apolonio Jorge de Farias Sales;PSD;2671;S
+senador;1;2605608;#brancos;;;214;
+senador;1;2605608;#nulos;;;37;
+senador;1;2605608;#comparecimento;;;4856;
+senador;1;2605707;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;2037;
+senador;1;2605707;_13600;Apolonio Jorge de Farias Sales;PSD;2285;S
+senador;1;2605707;#brancos;;;150;
+senador;1;2605707;#nulos;;;144;
+senador;1;2605707;#comparecimento;;;4616;
+senador;1;2605905;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;766;
+senador;1;2605905;_13600;Apolonio Jorge de Farias Sales;PSD;602;S
+senador;1;2605905;#brancos;;;128;
+senador;1;2605905;#nulos;;;21;
+senador;1;2605905;#comparecimento;;;1517;
+senador;1;2606002;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;3274;
+senador;1;2606002;_13600;Apolonio Jorge de Farias Sales;PSD;5851;S
+senador;1;2606002;#brancos;;;600;
+senador;1;2606002;#nulos;;;69;
+senador;1;2606002;#comparecimento;;;9794;
+senador;1;2606101;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;1324;
+senador;1;2606101;_13600;Apolonio Jorge de Farias Sales;PSD;421;S
+senador;1;2606101;#brancos;;;45;
+senador;1;2606101;#nulos;;;5;
+senador;1;2606101;#comparecimento;;;1795;
+senador;1;2606200;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;2964;
+senador;1;2606200;_13600;Apolonio Jorge de Farias Sales;PSD;2175;S
+senador;1;2606200;#brancos;;;372;
+senador;1;2606200;#nulos;;;39;
+senador;1;2606200;#comparecimento;;;5550;
+senador;1;2606408;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;2281;
+senador;1;2606408;_13600;Apolonio Jorge de Farias Sales;PSD;1978;S
+senador;1;2606408;#brancos;;;282;
+senador;1;2606408;#nulos;;;60;
+senador;1;2606408;#comparecimento;;;4601;
+senador;1;2606804;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;1400;
+senador;1;2606804;_13600;Apolonio Jorge de Farias Sales;PSD;1810;S
+senador;1;2606804;#brancos;;;163;
+senador;1;2606804;#nulos;;;40;
+senador;1;2606804;#comparecimento;;;3413;
+senador;1;2607000;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;1506;
+senador;1;2607000;_13600;Apolonio Jorge de Farias Sales;PSD;660;S
+senador;1;2607000;#brancos;;;85;
+senador;1;2607000;#nulos;;;22;
+senador;1;2607000;#comparecimento;;;2273;
+senador;1;2607208;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;672;
+senador;1;2607208;_13600;Apolonio Jorge de Farias Sales;PSD;700;S
+senador;1;2607208;#brancos;;;73;
+senador;1;2607208;#nulos;;;152;
+senador;1;2607208;#comparecimento;;;1597;
+senador;1;2607653;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;879;
+senador;1;2607653;_13600;Apolonio Jorge de Farias Sales;PSD;1673;S
+senador;1;2607653;#brancos;;;314;
+senador;1;2607653;#nulos;;;7;
+senador;1;2607653;#comparecimento;;;2873;
+senador;1;2607901;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;2534;
+senador;1;2607901;_13600;Apolonio Jorge de Farias Sales;PSD;2524;S
+senador;1;2607901;#brancos;;;407;
+senador;1;2607901;#nulos;;;75;
+senador;1;2607901;#comparecimento;;;5540;
+senador;1;2608107;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;959;
+senador;1;2608107;_13600;Apolonio Jorge de Farias Sales;PSD;562;S
+senador;1;2608107;#brancos;;;77;
+senador;1;2608107;#nulos;;;33;
+senador;1;2608107;#comparecimento;;;1631;
+senador;1;2608404;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;1062;
+senador;1;2608404;_13600;Apolonio Jorge de Farias Sales;PSD;107;S
+senador;1;2608404;#brancos;;;54;
+senador;1;2608404;#nulos;;;0;
+senador;1;2608404;#comparecimento;;;1223;
+senador;1;2608701;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;1626;
+senador;1;2608701;_13600;Apolonio Jorge de Farias Sales;PSD;63;S
+senador;1;2608701;#brancos;;;48;
+senador;1;2608701;#nulos;;;4;
+senador;1;2608701;#comparecimento;;;1741;
+senador;1;2608800;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;415;
+senador;1;2608800;_13600;Apolonio Jorge de Farias Sales;PSD;720;S
+senador;1;2608800;#brancos;;;88;
+senador;1;2608800;#nulos;;;6;
+senador;1;2608800;#comparecimento;;;1229;
+senador;1;2608909;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;711;
+senador;1;2608909;_13600;Apolonio Jorge de Farias Sales;PSD;7385;S
+senador;1;2608909;#brancos;;;196;
+senador;1;2608909;#nulos;;;88;
+senador;1;2608909;#comparecimento;;;8380;
+senador;1;2609006;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;1108;
+senador;1;2609006;_13600;Apolonio Jorge de Farias Sales;PSD;1185;S
+senador;1;2609006;#brancos;;;77;
+senador;1;2609006;#nulos;;;5;
+senador;1;2609006;#comparecimento;;;2375;
+senador;1;2609204;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;270;
+senador;1;2609204;_13600;Apolonio Jorge de Farias Sales;PSD;875;S
+senador;1;2609204;#brancos;;;199;
+senador;1;2609204;#nulos;;;10;
+senador;1;2609204;#comparecimento;;;1354;
+senador;1;2609402;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;1780;
+senador;1;2609402;_13600;Apolonio Jorge de Farias Sales;PSD;1005;S
+senador;1;2609402;#brancos;;;146;
+senador;1;2609402;#nulos;;;38;
+senador;1;2609402;#comparecimento;;;2969;
+senador;1;2609501;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;1104;
+senador;1;2609501;_13600;Apolonio Jorge de Farias Sales;PSD;1973;S
+senador;1;2609501;#brancos;;;224;
+senador;1;2609501;#nulos;;;81;
+senador;1;2609501;#comparecimento;;;3382;
+senador;1;2609600;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;3112;
+senador;1;2609600;_13600;Apolonio Jorge de Farias Sales;PSD;4897;S
+senador;1;2609600;#brancos;;;1124;
+senador;1;2609600;#nulos;;;33;
+senador;1;2609600;#comparecimento;;;9166;
+senador;1;2609709;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;1286;
+senador;1;2609709;_13600;Apolonio Jorge de Farias Sales;PSD;692;S
+senador;1;2609709;#brancos;;;69;
+senador;1;2609709;#nulos;;;15;
+senador;1;2609709;#comparecimento;;;2062;
+senador;1;2609907;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;2220;
+senador;1;2609907;_13600;Apolonio Jorge de Farias Sales;PSD;3014;S
+senador;1;2609907;#brancos;;;0;
+senador;1;2609907;#nulos;;;97;
+senador;1;2609907;#comparecimento;;;5331;
+senador;1;2610004;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;1046;
+senador;1;2610004;_13600;Apolonio Jorge de Farias Sales;PSD;1564;S
+senador;1;2610004;#brancos;;;225;
+senador;1;2610004;#nulos;;;36;
+senador;1;2610004;#comparecimento;;;2871;
+senador;1;2610103;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;458;
+senador;1;2610103;_13600;Apolonio Jorge de Farias Sales;PSD;384;S
+senador;1;2610103;#brancos;;;17;
+senador;1;2610103;#nulos;;;2;
+senador;1;2610103;#comparecimento;;;861;
+senador;1;2610202;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;1068;
+senador;1;2610202;_13600;Apolonio Jorge de Farias Sales;PSD;1331;S
+senador;1;2610202;#brancos;;;74;
+senador;1;2610202;#nulos;;;15;
+senador;1;2610202;#comparecimento;;;2488;
+senador;1;2610400;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;876;
+senador;1;2610400;_13600;Apolonio Jorge de Farias Sales;PSD;1195;S
+senador;1;2610400;#brancos;;;51;
+senador;1;2610400;#nulos;;;14;
+senador;1;2610400;#comparecimento;;;2136;
+senador;1;2610608;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;1032;
+senador;1;2610608;_13600;Apolonio Jorge de Farias Sales;PSD;1577;S
+senador;1;2610608;#brancos;;;171;
+senador;1;2610608;#nulos;;;8;
+senador;1;2610608;#comparecimento;;;2788;
+senador;1;2610707;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;1274;
+senador;1;2610707;_13600;Apolonio Jorge de Farias Sales;PSD;4577;S
+senador;1;2610707;#brancos;;;381;
+senador;1;2610707;#nulos;;;168;
+senador;1;2610707;#comparecimento;;;6400;
+senador;1;2610806;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;1541;
+senador;1;2610806;_13600;Apolonio Jorge de Farias Sales;PSD;978;S
+senador;1;2610806;#brancos;;;80;
+senador;1;2610806;#nulos;;;21;
+senador;1;2610806;#comparecimento;;;2620;
+senador;1;2610905;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;1851;
+senador;1;2610905;_13600;Apolonio Jorge de Farias Sales;PSD;2472;S
+senador;1;2610905;#brancos;;;401;
+senador;1;2610905;#nulos;;;59;
+senador;1;2610905;#comparecimento;;;4783;
+senador;1;2611002;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;1277;
+senador;1;2611002;_13600;Apolonio Jorge de Farias Sales;PSD;1120;S
+senador;1;2611002;#brancos;;;67;
+senador;1;2611002;#nulos;;;83;
+senador;1;2611002;#comparecimento;;;2547;
+senador;1;2611101;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;2966;
+senador;1;2611101;_13600;Apolonio Jorge de Farias Sales;PSD;3059;S
+senador;1;2611101;#brancos;;;210;
+senador;1;2611101;#nulos;;;9;
+senador;1;2611101;#comparecimento;;;6244;
+senador;1;2611507;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;1242;
+senador;1;2611507;_13600;Apolonio Jorge de Farias Sales;PSD;611;S
+senador;1;2611507;#brancos;;;134;
+senador;1;2611507;#nulos;;;52;
+senador;1;2611507;#comparecimento;;;2039;
+senador;1;2611606;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;37405;
+senador;1;2611606;_13600;Apolonio Jorge de Farias Sales;PSD;42710;S
+senador;1;2611606;#brancos;;;8650;
+senador;1;2611606;#nulos;;;2816;
+senador;1;2611606;#comparecimento;;;91581;
+senador;1;2611804;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;1107;
+senador;1;2611804;_13600;Apolonio Jorge de Farias Sales;PSD;833;S
+senador;1;2611804;#brancos;;;157;
+senador;1;2611804;#nulos;;;0;
+senador;1;2611804;#comparecimento;;;2097;
+senador;1;2611903;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;1279;
+senador;1;2611903;_13600;Apolonio Jorge de Farias Sales;PSD;804;S
+senador;1;2611903;#brancos;;;143;
+senador;1;2611903;#nulos;;;52;
+senador;1;2611903;#comparecimento;;;2278;
+senador;1;2612208;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;1053;
+senador;1;2612208;_13600;Apolonio Jorge de Farias Sales;PSD;1745;S
+senador;1;2612208;#brancos;;;129;
+senador;1;2612208;#nulos;;;30;
+senador;1;2612208;#comparecimento;;;2957;
+senador;1;2612406;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;576;
+senador;1;2612406;_13600;Apolonio Jorge de Farias Sales;PSD;597;S
+senador;1;2612406;#brancos;;;111;
+senador;1;2612406;#nulos;;;10;
+senador;1;2612406;#comparecimento;;;1294;
+senador;1;2612604;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;179;
+senador;1;2612604;_13600;Apolonio Jorge de Farias Sales;PSD;1036;S
+senador;1;2612604;#brancos;;;38;
+senador;1;2612604;#nulos;;;2;
+senador;1;2612604;#comparecimento;;;1255;
+senador;1;2613008;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;2283;
+senador;1;2613008;_13600;Apolonio Jorge de Farias Sales;PSD;1927;S
+senador;1;2613008;#brancos;;;249;
+senador;1;2613008;#nulos;;;68;
+senador;1;2613008;#comparecimento;;;4527;
+senador;1;2613107;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;1697;
+senador;1;2613107;_13600;Apolonio Jorge de Farias Sales;PSD;668;S
+senador;1;2613107;#brancos;;;153;
+senador;1;2613107;#nulos;;;27;
+senador;1;2613107;#comparecimento;;;2545;
+senador;1;2613305;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;1065;
+senador;1;2613305;_13600;Apolonio Jorge de Farias Sales;PSD;1525;S
+senador;1;2613305;#brancos;;;77;
+senador;1;2613305;#nulos;;;7;
+senador;1;2613305;#comparecimento;;;2674;
+senador;1;2613503;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;1198;
+senador;1;2613503;_13600;Apolonio Jorge de Farias Sales;PSD;1788;S
+senador;1;2613503;#brancos;;;87;
+senador;1;2613503;#nulos;;;0;
+senador;1;2613503;#comparecimento;;;3073;
+senador;1;2613602;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;4162;
+senador;1;2613602;_13600;Apolonio Jorge de Farias Sales;PSD;3817;S
+senador;1;2613602;#brancos;;;249;
+senador;1;2613602;#nulos;;;51;
+senador;1;2613602;#comparecimento;;;8279;
+senador;1;2613701;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;712;
+senador;1;2613701;_13600;Apolonio Jorge de Farias Sales;PSD;2044;S
+senador;1;2613701;#brancos;;;216;
+senador;1;2613701;#nulos;;;196;
+senador;1;2613701;#comparecimento;;;3168;
+senador;1;2613909;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;1691;
+senador;1;2613909;_13600;Apolonio Jorge de Farias Sales;PSD;3362;S
+senador;1;2613909;#brancos;;;221;
+senador;1;2613909;#nulos;;;76;
+senador;1;2613909;#comparecimento;;;5350;
+senador;1;2614006;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;632;
+senador;1;2614006;_13600;Apolonio Jorge de Farias Sales;PSD;2201;S
+senador;1;2614006;#brancos;;;102;
+senador;1;2614006;#nulos;;;5;
+senador;1;2614006;#comparecimento;;;2940;
+senador;1;2614105;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;2084;
+senador;1;2614105;_13600;Apolonio Jorge de Farias Sales;PSD;2324;S
+senador;1;2614105;#brancos;;;328;
+senador;1;2614105;#nulos;;;96;
+senador;1;2614105;#comparecimento;;;4832;
+senador;1;2614204;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;615;
+senador;1;2614204;_13600;Apolonio Jorge de Farias Sales;PSD;660;S
+senador;1;2614204;#brancos;;;78;
+senador;1;2614204;#nulos;;;12;
+senador;1;2614204;#comparecimento;;;1365;
+senador;1;2614501;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;2720;
+senador;1;2614501;_13600;Apolonio Jorge de Farias Sales;PSD;2014;S
+senador;1;2614501;#brancos;;;180;
+senador;1;2614501;#nulos;;;19;
+senador;1;2614501;#comparecimento;;;4933;
+senador;1;2614600;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;1208;
+senador;1;2614600;_13600;Apolonio Jorge de Farias Sales;PSD;1792;S
+senador;1;2614600;#brancos;;;115;
+senador;1;2614600;#nulos;;;64;
+senador;1;2614600;#comparecimento;;;3179;
+senador;1;2615003;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;1481;
+senador;1;2615003;_13600;Apolonio Jorge de Farias Sales;PSD;1769;S
+senador;1;2615003;#brancos;;;6;
+senador;1;2615003;#nulos;;;131;
+senador;1;2615003;#comparecimento;;;3387;
+senador;1;2615300;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;2504;
+senador;1;2615300;_13600;Apolonio Jorge de Farias Sales;PSD;995;S
+senador;1;2615300;#brancos;;;371;
+senador;1;2615300;#nulos;;;26;
+senador;1;2615300;#comparecimento;;;3896;
+senador;1;2615706;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;1767;
+senador;1;2615706;_13600;Apolonio Jorge de Farias Sales;PSD;1687;S
+senador;1;2615706;#brancos;;;169;
+senador;1;2615706;#nulos;;;4;
+senador;1;2615706;#comparecimento;;;3627;
+senador;1;2616209;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;1637;
+senador;1;2616209;_13600;Apolonio Jorge de Farias Sales;PSD;2199;S
+senador;1;2616209;#brancos;;;79;
+senador;1;2616209;#nulos;;;73;
+senador;1;2616209;#comparecimento;;;3988;
+senador;1;2616308;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;1609;
+senador;1;2616308;_13600;Apolonio Jorge de Farias Sales;PSD;977;S
+senador;1;2616308;#brancos;;;70;
+senador;1;2616308;#nulos;;;5;
+senador;1;2616308;#comparecimento;;;2661;
+senador;1;2616407;_14700;Oswaldo Cavalcanti da Costa Lima;S/P;3448;
+senador;1;2616407;_13600;Apolonio Jorge de Farias Sales;PSD;3767;S
+senador;1;2616407;#brancos;;;466;
+senador;1;2616407;#nulos;;;167;
+senador;1;2616407;#comparecimento;;;7848;

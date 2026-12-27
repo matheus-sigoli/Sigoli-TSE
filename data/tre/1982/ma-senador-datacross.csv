@@ -1,0 +1,1189 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+senador;1;2100055;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2100055;_26500;João Castelo Ribeiro Gonçalves;PDS;5157;S
+senador;1;2100055;_26501;Luís Fernando Freire;PDS;37;
+senador;1;2100055;_26600;João Mota de Queiroz;PMDB;1349;
+senador;1;2100055;_26700;Oliveiros Pereira Santiago;PT;7;
+senador;1;2100055;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2100055;#brancos;;;767;
+senador;1;2100055;#nulos;;;130;
+senador;1;2100055;#comparecimento;;;7447;
+senador;1;2100105;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2100105;_26500;João Castelo Ribeiro Gonçalves;PDS;618;S
+senador;1;2100105;_26501;Luís Fernando Freire;PDS;0;
+senador;1;2100105;_26600;João Mota de Queiroz;PMDB;347;
+senador;1;2100105;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2100105;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2100105;#brancos;;;75;
+senador;1;2100105;#nulos;;;32;
+senador;1;2100105;#comparecimento;;;1072;
+senador;1;2100204;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2100204;_26500;João Castelo Ribeiro Gonçalves;PDS;1975;S
+senador;1;2100204;_26501;Luís Fernando Freire;PDS;4;
+senador;1;2100204;_26600;João Mota de Queiroz;PMDB;51;
+senador;1;2100204;_26700;Oliveiros Pereira Santiago;PT;404;
+senador;1;2100204;_26800;Maria Clay Moreira Lima Lago;PDT;69;
+senador;1;2100204;#brancos;;;611;
+senador;1;2100204;#nulos;;;250;
+senador;1;2100204;#comparecimento;;;3364;
+senador;1;2100303;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2100303;_26500;João Castelo Ribeiro Gonçalves;PDS;768;S
+senador;1;2100303;_26501;Luís Fernando Freire;PDS;1282;
+senador;1;2100303;_26600;João Mota de Queiroz;PMDB;17;
+senador;1;2100303;_26700;Oliveiros Pereira Santiago;PT;87;
+senador;1;2100303;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2100303;#brancos;;;280;
+senador;1;2100303;#nulos;;;105;
+senador;1;2100303;#comparecimento;;;2539;
+senador;1;2100402;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2100402;_26500;João Castelo Ribeiro Gonçalves;PDS;3046;S
+senador;1;2100402;_26501;Luís Fernando Freire;PDS;35;
+senador;1;2100402;_26600;João Mota de Queiroz;PMDB;14;
+senador;1;2100402;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2100402;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2100402;#brancos;;;210;
+senador;1;2100402;#nulos;;;46;
+senador;1;2100402;#comparecimento;;;3351;
+senador;1;2100501;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2100501;_26500;João Castelo Ribeiro Gonçalves;PDS;1146;S
+senador;1;2100501;_26501;Luís Fernando Freire;PDS;602;
+senador;1;2100501;_26600;João Mota de Queiroz;PMDB;36;
+senador;1;2100501;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2100501;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2100501;#brancos;;;384;
+senador;1;2100501;#nulos;;;53;
+senador;1;2100501;#comparecimento;;;2221;
+senador;1;2100600;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2100600;_26500;João Castelo Ribeiro Gonçalves;PDS;3611;S
+senador;1;2100600;_26501;Luís Fernando Freire;PDS;6;
+senador;1;2100600;_26600;João Mota de Queiroz;PMDB;74;
+senador;1;2100600;_26700;Oliveiros Pereira Santiago;PT;2;
+senador;1;2100600;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2100600;#brancos;;;555;
+senador;1;2100600;#nulos;;;72;
+senador;1;2100600;#comparecimento;;;4320;
+senador;1;2100709;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2100709;_26500;João Castelo Ribeiro Gonçalves;PDS;3818;S
+senador;1;2100709;_26501;Luís Fernando Freire;PDS;34;
+senador;1;2100709;_26600;João Mota de Queiroz;PMDB;37;
+senador;1;2100709;_26700;Oliveiros Pereira Santiago;PT;1;
+senador;1;2100709;_26800;Maria Clay Moreira Lima Lago;PDT;2;
+senador;1;2100709;#brancos;;;843;
+senador;1;2100709;#nulos;;;50;
+senador;1;2100709;#comparecimento;;;4785;
+senador;1;2100808;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2100808;_26500;João Castelo Ribeiro Gonçalves;PDS;1312;S
+senador;1;2100808;_26501;Luís Fernando Freire;PDS;6;
+senador;1;2100808;_26600;João Mota de Queiroz;PMDB;645;
+senador;1;2100808;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2100808;_26800;Maria Clay Moreira Lima Lago;PDT;1;
+senador;1;2100808;#brancos;;;298;
+senador;1;2100808;#nulos;;;316;
+senador;1;2100808;#comparecimento;;;2578;
+senador;1;2100907;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2100907;_26500;João Castelo Ribeiro Gonçalves;PDS;8765;S
+senador;1;2100907;_26501;Luís Fernando Freire;PDS;769;
+senador;1;2100907;_26600;João Mota de Queiroz;PMDB;76;
+senador;1;2100907;_26700;Oliveiros Pereira Santiago;PT;512;
+senador;1;2100907;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2100907;#brancos;;;593;
+senador;1;2100907;#nulos;;;174;
+senador;1;2100907;#comparecimento;;;10889;
+senador;1;2101004;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2101004;_26500;João Castelo Ribeiro Gonçalves;PDS;4671;S
+senador;1;2101004;_26501;Luís Fernando Freire;PDS;57;
+senador;1;2101004;_26600;João Mota de Queiroz;PMDB;1682;
+senador;1;2101004;_26700;Oliveiros Pereira Santiago;PT;1;
+senador;1;2101004;_26800;Maria Clay Moreira Lima Lago;PDT;55;
+senador;1;2101004;#brancos;;;1399;
+senador;1;2101004;#nulos;;;65;
+senador;1;2101004;#comparecimento;;;7930;
+senador;1;2101103;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2101103;_26500;João Castelo Ribeiro Gonçalves;PDS;1381;S
+senador;1;2101103;_26501;Luís Fernando Freire;PDS;0;
+senador;1;2101103;_26600;João Mota de Queiroz;PMDB;473;
+senador;1;2101103;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2101103;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2101103;#brancos;;;573;
+senador;1;2101103;#nulos;;;120;
+senador;1;2101103;#comparecimento;;;2547;
+senador;1;2101202;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2101202;_26500;João Castelo Ribeiro Gonçalves;PDS;10611;S
+senador;1;2101202;_26501;Luís Fernando Freire;PDS;441;
+senador;1;2101202;_26600;João Mota de Queiroz;PMDB;11264;
+senador;1;2101202;_26700;Oliveiros Pereira Santiago;PT;6;
+senador;1;2101202;_26800;Maria Clay Moreira Lima Lago;PDT;37;
+senador;1;2101202;#brancos;;;1456;
+senador;1;2101202;#nulos;;;920;
+senador;1;2101202;#comparecimento;;;24735;
+senador;1;2101301;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2101301;_26500;João Castelo Ribeiro Gonçalves;PDS;3885;S
+senador;1;2101301;_26501;Luís Fernando Freire;PDS;7;
+senador;1;2101301;_26600;João Mota de Queiroz;PMDB;90;
+senador;1;2101301;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2101301;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2101301;#brancos;;;283;
+senador;1;2101301;#nulos;;;68;
+senador;1;2101301;#comparecimento;;;4333;
+senador;1;2101400;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2101400;_26500;João Castelo Ribeiro Gonçalves;PDS;6658;S
+senador;1;2101400;_26501;Luís Fernando Freire;PDS;157;
+senador;1;2101400;_26600;João Mota de Queiroz;PMDB;395;
+senador;1;2101400;_26700;Oliveiros Pereira Santiago;PT;6;
+senador;1;2101400;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2101400;#brancos;;;1296;
+senador;1;2101400;#nulos;;;205;
+senador;1;2101400;#comparecimento;;;8717;
+senador;1;2101509;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2101509;_26500;João Castelo Ribeiro Gonçalves;PDS;2554;S
+senador;1;2101509;_26501;Luís Fernando Freire;PDS;441;
+senador;1;2101509;_26600;João Mota de Queiroz;PMDB;16;
+senador;1;2101509;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2101509;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2101509;#brancos;;;729;
+senador;1;2101509;#nulos;;;112;
+senador;1;2101509;#comparecimento;;;3852;
+senador;1;2101608;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2101608;_26500;João Castelo Ribeiro Gonçalves;PDS;10256;S
+senador;1;2101608;_26501;Luís Fernando Freire;PDS;338;
+senador;1;2101608;_26600;João Mota de Queiroz;PMDB;4907;
+senador;1;2101608;_26700;Oliveiros Pereira Santiago;PT;1;
+senador;1;2101608;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2101608;#brancos;;;1569;
+senador;1;2101608;#nulos;;;515;
+senador;1;2101608;#comparecimento;;;17586;
+senador;1;2101707;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2101707;_26500;João Castelo Ribeiro Gonçalves;PDS;3755;S
+senador;1;2101707;_26501;Luís Fernando Freire;PDS;8;
+senador;1;2101707;_26600;João Mota de Queiroz;PMDB;1;
+senador;1;2101707;_26700;Oliveiros Pereira Santiago;PT;1;
+senador;1;2101707;_26800;Maria Clay Moreira Lima Lago;PDT;3114;
+senador;1;2101707;#brancos;;;328;
+senador;1;2101707;#nulos;;;199;
+senador;1;2101707;#comparecimento;;;7406;
+senador;1;2101806;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2101806;_26500;João Castelo Ribeiro Gonçalves;PDS;1578;S
+senador;1;2101806;_26501;Luís Fernando Freire;PDS;8;
+senador;1;2101806;_26600;João Mota de Queiroz;PMDB;2;
+senador;1;2101806;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2101806;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2101806;#brancos;;;86;
+senador;1;2101806;#nulos;;;13;
+senador;1;2101806;#comparecimento;;;1687;
+senador;1;2101905;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2101905;_26500;João Castelo Ribeiro Gonçalves;PDS;2996;S
+senador;1;2101905;_26501;Luís Fernando Freire;PDS;3;
+senador;1;2101905;_26600;João Mota de Queiroz;PMDB;134;
+senador;1;2101905;_26700;Oliveiros Pereira Santiago;PT;1;
+senador;1;2101905;_26800;Maria Clay Moreira Lima Lago;PDT;2105;
+senador;1;2101905;#brancos;;;855;
+senador;1;2101905;#nulos;;;231;
+senador;1;2101905;#comparecimento;;;6325;
+senador;1;2102002;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2102002;_26500;João Castelo Ribeiro Gonçalves;PDS;6727;S
+senador;1;2102002;_26501;Luís Fernando Freire;PDS;134;
+senador;1;2102002;_26600;João Mota de Queiroz;PMDB;609;
+senador;1;2102002;_26700;Oliveiros Pereira Santiago;PT;1;
+senador;1;2102002;_26800;Maria Clay Moreira Lima Lago;PDT;21;
+senador;1;2102002;#brancos;;;2764;
+senador;1;2102002;#nulos;;;729;
+senador;1;2102002;#comparecimento;;;10985;
+senador;1;2102101;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2102101;_26500;João Castelo Ribeiro Gonçalves;PDS;4528;S
+senador;1;2102101;_26501;Luís Fernando Freire;PDS;129;
+senador;1;2102101;_26600;João Mota de Queiroz;PMDB;104;
+senador;1;2102101;_26700;Oliveiros Pereira Santiago;PT;47;
+senador;1;2102101;_26800;Maria Clay Moreira Lima Lago;PDT;63;
+senador;1;2102101;#brancos;;;845;
+senador;1;2102101;#nulos;;;442;
+senador;1;2102101;#comparecimento;;;6158;
+senador;1;2102200;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2102200;_26500;João Castelo Ribeiro Gonçalves;PDS;2056;S
+senador;1;2102200;_26501;Luís Fernando Freire;PDS;2373;
+senador;1;2102200;_26600;João Mota de Queiroz;PMDB;34;
+senador;1;2102200;_26700;Oliveiros Pereira Santiago;PT;6;
+senador;1;2102200;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2102200;#brancos;;;644;
+senador;1;2102200;#nulos;;;343;
+senador;1;2102200;#comparecimento;;;5456;
+senador;1;2102309;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2102309;_26500;João Castelo Ribeiro Gonçalves;PDS;5841;S
+senador;1;2102309;_26501;Luís Fernando Freire;PDS;173;
+senador;1;2102309;_26600;João Mota de Queiroz;PMDB;2;
+senador;1;2102309;_26700;Oliveiros Pereira Santiago;PT;2;
+senador;1;2102309;_26800;Maria Clay Moreira Lima Lago;PDT;3;
+senador;1;2102309;#brancos;;;481;
+senador;1;2102309;#nulos;;;227;
+senador;1;2102309;#comparecimento;;;6729;
+senador;1;2102408;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2102408;_26500;João Castelo Ribeiro Gonçalves;PDS;1876;S
+senador;1;2102408;_26501;Luís Fernando Freire;PDS;1;
+senador;1;2102408;_26600;João Mota de Queiroz;PMDB;44;
+senador;1;2102408;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2102408;_26800;Maria Clay Moreira Lima Lago;PDT;12;
+senador;1;2102408;#brancos;;;664;
+senador;1;2102408;#nulos;;;60;
+senador;1;2102408;#comparecimento;;;2657;
+senador;1;2102507;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2102507;_26500;João Castelo Ribeiro Gonçalves;PDS;4227;S
+senador;1;2102507;_26501;Luís Fernando Freire;PDS;38;
+senador;1;2102507;_26600;João Mota de Queiroz;PMDB;9;
+senador;1;2102507;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2102507;_26800;Maria Clay Moreira Lima Lago;PDT;1;
+senador;1;2102507;#brancos;;;704;
+senador;1;2102507;#nulos;;;127;
+senador;1;2102507;#comparecimento;;;5106;
+senador;1;2102606;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2102606;_26500;João Castelo Ribeiro Gonçalves;PDS;4002;S
+senador;1;2102606;_26501;Luís Fernando Freire;PDS;11;
+senador;1;2102606;_26600;João Mota de Queiroz;PMDB;100;
+senador;1;2102606;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2102606;_26800;Maria Clay Moreira Lima Lago;PDT;93;
+senador;1;2102606;#brancos;;;618;
+senador;1;2102606;#nulos;;;278;
+senador;1;2102606;#comparecimento;;;5102;
+senador;1;2102705;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2102705;_26500;João Castelo Ribeiro Gonçalves;PDS;2021;S
+senador;1;2102705;_26501;Luís Fernando Freire;PDS;17;
+senador;1;2102705;_26600;João Mota de Queiroz;PMDB;23;
+senador;1;2102705;_26700;Oliveiros Pereira Santiago;PT;18;
+senador;1;2102705;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2102705;#brancos;;;520;
+senador;1;2102705;#nulos;;;56;
+senador;1;2102705;#comparecimento;;;2655;
+senador;1;2102804;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2102804;_26500;João Castelo Ribeiro Gonçalves;PDS;1669;S
+senador;1;2102804;_26501;Luís Fernando Freire;PDS;2979;
+senador;1;2102804;_26600;João Mota de Queiroz;PMDB;791;
+senador;1;2102804;_26700;Oliveiros Pereira Santiago;PT;1;
+senador;1;2102804;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2102804;#brancos;;;746;
+senador;1;2102804;#nulos;;;99;
+senador;1;2102804;#comparecimento;;;6285;
+senador;1;2102903;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2102903;_26500;João Castelo Ribeiro Gonçalves;PDS;1682;S
+senador;1;2102903;_26501;Luís Fernando Freire;PDS;2;
+senador;1;2102903;_26600;João Mota de Queiroz;PMDB;1677;
+senador;1;2102903;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2102903;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2102903;#brancos;;;314;
+senador;1;2102903;#nulos;;;419;
+senador;1;2102903;#comparecimento;;;4094;
+senador;1;2103000;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2103000;_26500;João Castelo Ribeiro Gonçalves;PDS;11451;S
+senador;1;2103000;_26501;Luís Fernando Freire;PDS;5670;
+senador;1;2103000;_26600;João Mota de Queiroz;PMDB;2213;
+senador;1;2103000;_26700;Oliveiros Pereira Santiago;PT;489;
+senador;1;2103000;_26800;Maria Clay Moreira Lima Lago;PDT;13;
+senador;1;2103000;#brancos;;;2725;
+senador;1;2103000;#nulos;;;1448;
+senador;1;2103000;#comparecimento;;;24009;
+senador;1;2103109;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2103109;_26500;João Castelo Ribeiro Gonçalves;PDS;3352;S
+senador;1;2103109;_26501;Luís Fernando Freire;PDS;10;
+senador;1;2103109;_26600;João Mota de Queiroz;PMDB;7;
+senador;1;2103109;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2103109;_26800;Maria Clay Moreira Lima Lago;PDT;3;
+senador;1;2103109;#brancos;;;574;
+senador;1;2103109;#nulos;;;29;
+senador;1;2103109;#comparecimento;;;3975;
+senador;1;2103208;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2103208;_26500;João Castelo Ribeiro Gonçalves;PDS;9407;S
+senador;1;2103208;_26501;Luís Fernando Freire;PDS;107;
+senador;1;2103208;_26600;João Mota de Queiroz;PMDB;72;
+senador;1;2103208;_26700;Oliveiros Pereira Santiago;PT;62;
+senador;1;2103208;_26800;Maria Clay Moreira Lima Lago;PDT;176;
+senador;1;2103208;#brancos;;;1879;
+senador;1;2103208;#nulos;;;207;
+senador;1;2103208;#comparecimento;;;11910;
+senador;1;2103307;_13900;Manoel de Vera Cruz R. Marques;PTB;1;
+senador;1;2103307;_26500;João Castelo Ribeiro Gonçalves;PDS;11325;S
+senador;1;2103307;_26501;Luís Fernando Freire;PDS;437;
+senador;1;2103307;_26600;João Mota de Queiroz;PMDB;2295;
+senador;1;2103307;_26700;Oliveiros Pereira Santiago;PT;6;
+senador;1;2103307;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2103307;#brancos;;;3219;
+senador;1;2103307;#nulos;;;880;
+senador;1;2103307;#comparecimento;;;18163;
+senador;1;2103406;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2103406;_26500;João Castelo Ribeiro Gonçalves;PDS;4279;S
+senador;1;2103406;_26501;Luís Fernando Freire;PDS;74;
+senador;1;2103406;_26600;João Mota de Queiroz;PMDB;1733;
+senador;1;2103406;_26700;Oliveiros Pereira Santiago;PT;24;
+senador;1;2103406;_26800;Maria Clay Moreira Lima Lago;PDT;1;
+senador;1;2103406;#brancos;;;833;
+senador;1;2103406;#nulos;;;180;
+senador;1;2103406;#comparecimento;;;7124;
+senador;1;2103505;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2103505;_26500;João Castelo Ribeiro Gonçalves;PDS;6840;S
+senador;1;2103505;_26501;Luís Fernando Freire;PDS;63;
+senador;1;2103505;_26600;João Mota de Queiroz;PMDB;251;
+senador;1;2103505;_26700;Oliveiros Pereira Santiago;PT;1;
+senador;1;2103505;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2103505;#brancos;;;450;
+senador;1;2103505;#nulos;;;73;
+senador;1;2103505;#comparecimento;;;7678;
+senador;1;2103604;_13900;Manoel de Vera Cruz R. Marques;PTB;1;
+senador;1;2103604;_26500;João Castelo Ribeiro Gonçalves;PDS;6891;S
+senador;1;2103604;_26501;Luís Fernando Freire;PDS;59;
+senador;1;2103604;_26600;João Mota de Queiroz;PMDB;6153;
+senador;1;2103604;_26700;Oliveiros Pereira Santiago;PT;67;
+senador;1;2103604;_26800;Maria Clay Moreira Lima Lago;PDT;5;
+senador;1;2103604;#brancos;;;1903;
+senador;1;2103604;#nulos;;;683;
+senador;1;2103604;#comparecimento;;;15762;
+senador;1;2103703;_13900;Manoel de Vera Cruz R. Marques;PTB;1;
+senador;1;2103703;_26500;João Castelo Ribeiro Gonçalves;PDS;6339;S
+senador;1;2103703;_26501;Luís Fernando Freire;PDS;9;
+senador;1;2103703;_26600;João Mota de Queiroz;PMDB;329;
+senador;1;2103703;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2103703;_26800;Maria Clay Moreira Lima Lago;PDT;28;
+senador;1;2103703;#brancos;;;2085;
+senador;1;2103703;#nulos;;;411;
+senador;1;2103703;#comparecimento;;;9202;
+senador;1;2103802;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2103802;_26500;João Castelo Ribeiro Gonçalves;PDS;3390;S
+senador;1;2103802;_26501;Luís Fernando Freire;PDS;2065;
+senador;1;2103802;_26600;João Mota de Queiroz;PMDB;0;
+senador;1;2103802;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2103802;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2103802;#brancos;;;524;
+senador;1;2103802;#nulos;;;319;
+senador;1;2103802;#comparecimento;;;6298;
+senador;1;2103901;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2103901;_26500;João Castelo Ribeiro Gonçalves;PDS;866;S
+senador;1;2103901;_26501;Luís Fernando Freire;PDS;832;
+senador;1;2103901;_26600;João Mota de Queiroz;PMDB;12;
+senador;1;2103901;_26700;Oliveiros Pereira Santiago;PT;111;
+senador;1;2103901;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2103901;#brancos;;;248;
+senador;1;2103901;#nulos;;;55;
+senador;1;2103901;#comparecimento;;;2124;
+senador;1;2104008;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2104008;_26500;João Castelo Ribeiro Gonçalves;PDS;4863;S
+senador;1;2104008;_26501;Luís Fernando Freire;PDS;18;
+senador;1;2104008;_26600;João Mota de Queiroz;PMDB;2880;
+senador;1;2104008;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2104008;_26800;Maria Clay Moreira Lima Lago;PDT;1;
+senador;1;2104008;#brancos;;;617;
+senador;1;2104008;#nulos;;;259;
+senador;1;2104008;#comparecimento;;;8638;
+senador;1;2104057;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2104057;_26500;João Castelo Ribeiro Gonçalves;PDS;710;S
+senador;1;2104057;_26501;Luís Fernando Freire;PDS;936;
+senador;1;2104057;_26600;João Mota de Queiroz;PMDB;1128;
+senador;1;2104057;_26700;Oliveiros Pereira Santiago;PT;3;
+senador;1;2104057;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2104057;#brancos;;;247;
+senador;1;2104057;#nulos;;;62;
+senador;1;2104057;#comparecimento;;;3086;
+senador;1;2104107;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2104107;_26500;João Castelo Ribeiro Gonçalves;PDS;1028;S
+senador;1;2104107;_26501;Luís Fernando Freire;PDS;1114;
+senador;1;2104107;_26600;João Mota de Queiroz;PMDB;488;
+senador;1;2104107;_26700;Oliveiros Pereira Santiago;PT;3;
+senador;1;2104107;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2104107;#brancos;;;140;
+senador;1;2104107;#nulos;;;260;
+senador;1;2104107;#comparecimento;;;3033;
+senador;1;2104206;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2104206;_26500;João Castelo Ribeiro Gonçalves;PDS;2311;S
+senador;1;2104206;_26501;Luís Fernando Freire;PDS;1486;
+senador;1;2104206;_26600;João Mota de Queiroz;PMDB;0;
+senador;1;2104206;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2104206;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2104206;#brancos;;;167;
+senador;1;2104206;#nulos;;;60;
+senador;1;2104206;#comparecimento;;;4024;
+senador;1;2104305;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2104305;_26500;João Castelo Ribeiro Gonçalves;PDS;1461;S
+senador;1;2104305;_26501;Luís Fernando Freire;PDS;8;
+senador;1;2104305;_26600;João Mota de Queiroz;PMDB;1405;
+senador;1;2104305;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2104305;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2104305;#brancos;;;188;
+senador;1;2104305;#nulos;;;112;
+senador;1;2104305;#comparecimento;;;3174;
+senador;1;2104404;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2104404;_26500;João Castelo Ribeiro Gonçalves;PDS;4892;S
+senador;1;2104404;_26501;Luís Fernando Freire;PDS;107;
+senador;1;2104404;_26600;João Mota de Queiroz;PMDB;9;
+senador;1;2104404;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2104404;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2104404;#brancos;;;285;
+senador;1;2104404;#nulos;;;120;
+senador;1;2104404;#comparecimento;;;5413;
+senador;1;2104503;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2104503;_26500;João Castelo Ribeiro Gonçalves;PDS;3388;S
+senador;1;2104503;_26501;Luís Fernando Freire;PDS;160;
+senador;1;2104503;_26600;João Mota de Queiroz;PMDB;6;
+senador;1;2104503;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2104503;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2104503;#brancos;;;468;
+senador;1;2104503;#nulos;;;94;
+senador;1;2104503;#comparecimento;;;4116;
+senador;1;2104602;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2104602;_26500;João Castelo Ribeiro Gonçalves;PDS;4331;S
+senador;1;2104602;_26501;Luís Fernando Freire;PDS;293;
+senador;1;2104602;_26600;João Mota de Queiroz;PMDB;4;
+senador;1;2104602;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2104602;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2104602;#brancos;;;439;
+senador;1;2104602;#nulos;;;66;
+senador;1;2104602;#comparecimento;;;5133;
+senador;1;2104701;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2104701;_26500;João Castelo Ribeiro Gonçalves;PDS;2414;S
+senador;1;2104701;_26501;Luís Fernando Freire;PDS;6;
+senador;1;2104701;_26600;João Mota de Queiroz;PMDB;0;
+senador;1;2104701;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2104701;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2104701;#brancos;;;101;
+senador;1;2104701;#nulos;;;32;
+senador;1;2104701;#comparecimento;;;2553;
+senador;1;2104800;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2104800;_26500;João Castelo Ribeiro Gonçalves;PDS;10665;S
+senador;1;2104800;_26501;Luís Fernando Freire;PDS;1030;
+senador;1;2104800;_26600;João Mota de Queiroz;PMDB;439;
+senador;1;2104800;_26700;Oliveiros Pereira Santiago;PT;1;
+senador;1;2104800;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2104800;#brancos;;;2206;
+senador;1;2104800;#nulos;;;402;
+senador;1;2104800;#comparecimento;;;14743;
+senador;1;2104909;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2104909;_26500;João Castelo Ribeiro Gonçalves;PDS;2152;S
+senador;1;2104909;_26501;Luís Fernando Freire;PDS;13;
+senador;1;2104909;_26600;João Mota de Queiroz;PMDB;52;
+senador;1;2104909;_26700;Oliveiros Pereira Santiago;PT;6;
+senador;1;2104909;_26800;Maria Clay Moreira Lima Lago;PDT;436;
+senador;1;2104909;#brancos;;;688;
+senador;1;2104909;#nulos;;;119;
+senador;1;2104909;#comparecimento;;;3466;
+senador;1;2105005;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2105005;_26500;João Castelo Ribeiro Gonçalves;PDS;3392;S
+senador;1;2105005;_26501;Luís Fernando Freire;PDS;8;
+senador;1;2105005;_26600;João Mota de Queiroz;PMDB;3;
+senador;1;2105005;_26700;Oliveiros Pereira Santiago;PT;2;
+senador;1;2105005;_26800;Maria Clay Moreira Lima Lago;PDT;1;
+senador;1;2105005;#brancos;;;1173;
+senador;1;2105005;#nulos;;;24;
+senador;1;2105005;#comparecimento;;;4603;
+senador;1;2105104;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2105104;_26500;João Castelo Ribeiro Gonçalves;PDS;2485;S
+senador;1;2105104;_26501;Luís Fernando Freire;PDS;213;
+senador;1;2105104;_26600;João Mota de Queiroz;PMDB;12;
+senador;1;2105104;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2105104;_26800;Maria Clay Moreira Lima Lago;PDT;614;
+senador;1;2105104;#brancos;;;1007;
+senador;1;2105104;#nulos;;;182;
+senador;1;2105104;#comparecimento;;;4513;
+senador;1;2105203;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2105203;_26500;João Castelo Ribeiro Gonçalves;PDS;3401;S
+senador;1;2105203;_26501;Luís Fernando Freire;PDS;23;
+senador;1;2105203;_26600;João Mota de Queiroz;PMDB;151;
+senador;1;2105203;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2105203;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2105203;#brancos;;;893;
+senador;1;2105203;#nulos;;;101;
+senador;1;2105203;#comparecimento;;;4569;
+senador;1;2105302;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2105302;_26500;João Castelo Ribeiro Gonçalves;PDS;21094;S
+senador;1;2105302;_26501;Luís Fernando Freire;PDS;339;
+senador;1;2105302;_26600;João Mota de Queiroz;PMDB;20318;
+senador;1;2105302;_26700;Oliveiros Pereira Santiago;PT;785;
+senador;1;2105302;_26800;Maria Clay Moreira Lima Lago;PDT;1;
+senador;1;2105302;#brancos;;;4997;
+senador;1;2105302;#nulos;;;1212;
+senador;1;2105302;#comparecimento;;;48746;
+senador;1;2105401;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2105401;_26500;João Castelo Ribeiro Gonçalves;PDS;7010;S
+senador;1;2105401;_26501;Luís Fernando Freire;PDS;1092;
+senador;1;2105401;_26600;João Mota de Queiroz;PMDB;476;
+senador;1;2105401;_26700;Oliveiros Pereira Santiago;PT;109;
+senador;1;2105401;_26800;Maria Clay Moreira Lima Lago;PDT;28;
+senador;1;2105401;#brancos;;;2073;
+senador;1;2105401;#nulos;;;139;
+senador;1;2105401;#comparecimento;;;10927;
+senador;1;2105500;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2105500;_26500;João Castelo Ribeiro Gonçalves;PDS;7888;S
+senador;1;2105500;_26501;Luís Fernando Freire;PDS;614;
+senador;1;2105500;_26600;João Mota de Queiroz;PMDB;571;
+senador;1;2105500;_26700;Oliveiros Pereira Santiago;PT;621;
+senador;1;2105500;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2105500;#brancos;;;1464;
+senador;1;2105500;#nulos;;;151;
+senador;1;2105500;#comparecimento;;;11309;
+senador;1;2105609;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2105609;_26500;João Castelo Ribeiro Gonçalves;PDS;2862;S
+senador;1;2105609;_26501;Luís Fernando Freire;PDS;536;
+senador;1;2105609;_26600;João Mota de Queiroz;PMDB;1;
+senador;1;2105609;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2105609;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2105609;#brancos;;;212;
+senador;1;2105609;#nulos;;;46;
+senador;1;2105609;#comparecimento;;;3657;
+senador;1;2105708;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2105708;_26500;João Castelo Ribeiro Gonçalves;PDS;6318;S
+senador;1;2105708;_26501;Luís Fernando Freire;PDS;104;
+senador;1;2105708;_26600;João Mota de Queiroz;PMDB;156;
+senador;1;2105708;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2105708;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2105708;#brancos;;;779;
+senador;1;2105708;#nulos;;;76;
+senador;1;2105708;#comparecimento;;;7433;
+senador;1;2105807;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2105807;_26500;João Castelo Ribeiro Gonçalves;PDS;4641;S
+senador;1;2105807;_26501;Luís Fernando Freire;PDS;37;
+senador;1;2105807;_26600;João Mota de Queiroz;PMDB;191;
+senador;1;2105807;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2105807;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2105807;#brancos;;;682;
+senador;1;2105807;#nulos;;;119;
+senador;1;2105807;#comparecimento;;;5670;
+senador;1;2105906;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2105906;_26500;João Castelo Ribeiro Gonçalves;PDS;2819;S
+senador;1;2105906;_26501;Luís Fernando Freire;PDS;24;
+senador;1;2105906;_26600;João Mota de Queiroz;PMDB;64;
+senador;1;2105906;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2105906;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2105906;#brancos;;;531;
+senador;1;2105906;#nulos;;;71;
+senador;1;2105906;#comparecimento;;;3509;
+senador;1;2106003;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2106003;_26500;João Castelo Ribeiro Gonçalves;PDS;2740;S
+senador;1;2106003;_26501;Luís Fernando Freire;PDS;126;
+senador;1;2106003;_26600;João Mota de Queiroz;PMDB;138;
+senador;1;2106003;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2106003;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2106003;#brancos;;;1405;
+senador;1;2106003;#nulos;;;72;
+senador;1;2106003;#comparecimento;;;4481;
+senador;1;2106102;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2106102;_26500;João Castelo Ribeiro Gonçalves;PDS;2455;S
+senador;1;2106102;_26501;Luís Fernando Freire;PDS;52;
+senador;1;2106102;_26600;João Mota de Queiroz;PMDB;0;
+senador;1;2106102;_26700;Oliveiros Pereira Santiago;PT;1;
+senador;1;2106102;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2106102;#brancos;;;183;
+senador;1;2106102;#nulos;;;14;
+senador;1;2106102;#comparecimento;;;2705;
+senador;1;2106201;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2106201;_26500;João Castelo Ribeiro Gonçalves;PDS;1249;S
+senador;1;2106201;_26501;Luís Fernando Freire;PDS;25;
+senador;1;2106201;_26600;João Mota de Queiroz;PMDB;0;
+senador;1;2106201;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2106201;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2106201;#brancos;;;194;
+senador;1;2106201;#nulos;;;208;
+senador;1;2106201;#comparecimento;;;1676;
+senador;1;2106300;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2106300;_26500;João Castelo Ribeiro Gonçalves;PDS;2617;S
+senador;1;2106300;_26501;Luís Fernando Freire;PDS;55;
+senador;1;2106300;_26600;João Mota de Queiroz;PMDB;7;
+senador;1;2106300;_26700;Oliveiros Pereira Santiago;PT;1;
+senador;1;2106300;_26800;Maria Clay Moreira Lima Lago;PDT;2;
+senador;1;2106300;#brancos;;;188;
+senador;1;2106300;#nulos;;;29;
+senador;1;2106300;#comparecimento;;;2899;
+senador;1;2106409;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2106409;_26500;João Castelo Ribeiro Gonçalves;PDS;1376;S
+senador;1;2106409;_26501;Luís Fernando Freire;PDS;1285;
+senador;1;2106409;_26600;João Mota de Queiroz;PMDB;129;
+senador;1;2106409;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2106409;_26800;Maria Clay Moreira Lima Lago;PDT;3;
+senador;1;2106409;#brancos;;;287;
+senador;1;2106409;#nulos;;;44;
+senador;1;2106409;#comparecimento;;;3124;
+senador;1;2106508;_13900;Manoel de Vera Cruz R. Marques;PTB;1;
+senador;1;2106508;_26500;João Castelo Ribeiro Gonçalves;PDS;4344;S
+senador;1;2106508;_26501;Luís Fernando Freire;PDS;42;
+senador;1;2106508;_26600;João Mota de Queiroz;PMDB;11;
+senador;1;2106508;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2106508;_26800;Maria Clay Moreira Lima Lago;PDT;95;
+senador;1;2106508;#brancos;;;1802;
+senador;1;2106508;#nulos;;;123;
+senador;1;2106508;#comparecimento;;;6418;
+senador;1;2106607;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2106607;_26500;João Castelo Ribeiro Gonçalves;PDS;1258;S
+senador;1;2106607;_26501;Luís Fernando Freire;PDS;1305;
+senador;1;2106607;_26600;João Mota de Queiroz;PMDB;1;
+senador;1;2106607;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2106607;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2106607;#brancos;;;162;
+senador;1;2106607;#nulos;;;51;
+senador;1;2106607;#comparecimento;;;2777;
+senador;1;2106706;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2106706;_26500;João Castelo Ribeiro Gonçalves;PDS;3748;S
+senador;1;2106706;_26501;Luís Fernando Freire;PDS;17;
+senador;1;2106706;_26600;João Mota de Queiroz;PMDB;1;
+senador;1;2106706;_26700;Oliveiros Pereira Santiago;PT;1;
+senador;1;2106706;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2106706;#brancos;;;361;
+senador;1;2106706;#nulos;;;29;
+senador;1;2106706;#comparecimento;;;4157;
+senador;1;2106805;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2106805;_26500;João Castelo Ribeiro Gonçalves;PDS;3262;S
+senador;1;2106805;_26501;Luís Fernando Freire;PDS;31;
+senador;1;2106805;_26600;João Mota de Queiroz;PMDB;43;
+senador;1;2106805;_26700;Oliveiros Pereira Santiago;PT;1;
+senador;1;2106805;_26800;Maria Clay Moreira Lima Lago;PDT;2;
+senador;1;2106805;#brancos;;;923;
+senador;1;2106805;#nulos;;;57;
+senador;1;2106805;#comparecimento;;;4319;
+senador;1;2106904;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2106904;_26500;João Castelo Ribeiro Gonçalves;PDS;6210;S
+senador;1;2106904;_26501;Luís Fernando Freire;PDS;214;
+senador;1;2106904;_26600;João Mota de Queiroz;PMDB;1285;
+senador;1;2106904;_26700;Oliveiros Pereira Santiago;PT;1;
+senador;1;2106904;_26800;Maria Clay Moreira Lima Lago;PDT;37;
+senador;1;2106904;#brancos;;;3120;
+senador;1;2106904;#nulos;;;434;
+senador;1;2106904;#comparecimento;;;11301;
+senador;1;2107001;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2107001;_26500;João Castelo Ribeiro Gonçalves;PDS;2465;S
+senador;1;2107001;_26501;Luís Fernando Freire;PDS;14;
+senador;1;2107001;_26600;João Mota de Queiroz;PMDB;1587;
+senador;1;2107001;_26700;Oliveiros Pereira Santiago;PT;60;
+senador;1;2107001;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2107001;#brancos;;;452;
+senador;1;2107001;#nulos;;;90;
+senador;1;2107001;#comparecimento;;;4668;
+senador;1;2107100;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2107100;_26500;João Castelo Ribeiro Gonçalves;PDS;3272;S
+senador;1;2107100;_26501;Luís Fernando Freire;PDS;229;
+senador;1;2107100;_26600;João Mota de Queiroz;PMDB;9;
+senador;1;2107100;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2107100;_26800;Maria Clay Moreira Lima Lago;PDT;46;
+senador;1;2107100;#brancos;;;521;
+senador;1;2107100;#nulos;;;183;
+senador;1;2107100;#comparecimento;;;4260;
+senador;1;2107209;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2107209;_26500;João Castelo Ribeiro Gonçalves;PDS;937;S
+senador;1;2107209;_26501;Luís Fernando Freire;PDS;7;
+senador;1;2107209;_26600;João Mota de Queiroz;PMDB;338;
+senador;1;2107209;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2107209;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2107209;#brancos;;;179;
+senador;1;2107209;#nulos;;;27;
+senador;1;2107209;#comparecimento;;;1488;
+senador;1;2107308;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2107308;_26500;João Castelo Ribeiro Gonçalves;PDS;1502;S
+senador;1;2107308;_26501;Luís Fernando Freire;PDS;67;
+senador;1;2107308;_26600;João Mota de Queiroz;PMDB;1;
+senador;1;2107308;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2107308;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2107308;#brancos;;;139;
+senador;1;2107308;#nulos;;;64;
+senador;1;2107308;#comparecimento;;;1773;
+senador;1;2107407;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2107407;_26500;João Castelo Ribeiro Gonçalves;PDS;3217;S
+senador;1;2107407;_26501;Luís Fernando Freire;PDS;105;
+senador;1;2107407;_26600;João Mota de Queiroz;PMDB;137;
+senador;1;2107407;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2107407;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2107407;#brancos;;;900;
+senador;1;2107407;#nulos;;;118;
+senador;1;2107407;#comparecimento;;;4477;
+senador;1;2107506;_13900;Manoel de Vera Cruz R. Marques;PTB;2;
+senador;1;2107506;_26500;João Castelo Ribeiro Gonçalves;PDS;2851;S
+senador;1;2107506;_26501;Luís Fernando Freire;PDS;265;
+senador;1;2107506;_26600;João Mota de Queiroz;PMDB;354;
+senador;1;2107506;_26700;Oliveiros Pereira Santiago;PT;18;
+senador;1;2107506;_26800;Maria Clay Moreira Lima Lago;PDT;70;
+senador;1;2107506;#brancos;;;1236;
+senador;1;2107506;#nulos;;;801;
+senador;1;2107506;#comparecimento;;;5597;
+senador;1;2107605;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2107605;_26500;João Castelo Ribeiro Gonçalves;PDS;1404;S
+senador;1;2107605;_26501;Luís Fernando Freire;PDS;13;
+senador;1;2107605;_26600;João Mota de Queiroz;PMDB;1561;
+senador;1;2107605;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2107605;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2107605;#brancos;;;249;
+senador;1;2107605;#nulos;;;120;
+senador;1;2107605;#comparecimento;;;3347;
+senador;1;2107704;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2107704;_26500;João Castelo Ribeiro Gonçalves;PDS;3725;S
+senador;1;2107704;_26501;Luís Fernando Freire;PDS;1406;
+senador;1;2107704;_26600;João Mota de Queiroz;PMDB;5;
+senador;1;2107704;_26700;Oliveiros Pereira Santiago;PT;42;
+senador;1;2107704;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2107704;#brancos;;;211;
+senador;1;2107704;#nulos;;;51;
+senador;1;2107704;#comparecimento;;;5440;
+senador;1;2107803;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2107803;_26500;João Castelo Ribeiro Gonçalves;PDS;4734;S
+senador;1;2107803;_26501;Luís Fernando Freire;PDS;539;
+senador;1;2107803;_26600;João Mota de Queiroz;PMDB;7;
+senador;1;2107803;_26700;Oliveiros Pereira Santiago;PT;5;
+senador;1;2107803;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2107803;#brancos;;;417;
+senador;1;2107803;#nulos;;;76;
+senador;1;2107803;#comparecimento;;;5778;
+senador;1;2107902;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2107902;_26500;João Castelo Ribeiro Gonçalves;PDS;7138;S
+senador;1;2107902;_26501;Luís Fernando Freire;PDS;78;
+senador;1;2107902;_26600;João Mota de Queiroz;PMDB;3;
+senador;1;2107902;_26700;Oliveiros Pereira Santiago;PT;1;
+senador;1;2107902;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2107902;#brancos;;;869;
+senador;1;2107902;#nulos;;;106;
+senador;1;2107902;#comparecimento;;;8195;
+senador;1;2108009;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2108009;_26500;João Castelo Ribeiro Gonçalves;PDS;2255;S
+senador;1;2108009;_26501;Luís Fernando Freire;PDS;1079;
+senador;1;2108009;_26600;João Mota de Queiroz;PMDB;5;
+senador;1;2108009;_26700;Oliveiros Pereira Santiago;PT;1;
+senador;1;2108009;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2108009;#brancos;;;286;
+senador;1;2108009;#nulos;;;46;
+senador;1;2108009;#comparecimento;;;3672;
+senador;1;2108108;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2108108;_26500;João Castelo Ribeiro Gonçalves;PDS;1169;S
+senador;1;2108108;_26501;Luís Fernando Freire;PDS;1268;
+senador;1;2108108;_26600;João Mota de Queiroz;PMDB;1252;
+senador;1;2108108;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2108108;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2108108;#brancos;;;273;
+senador;1;2108108;#nulos;;;122;
+senador;1;2108108;#comparecimento;;;4084;
+senador;1;2108207;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2108207;_26500;João Castelo Ribeiro Gonçalves;PDS;9385;S
+senador;1;2108207;_26501;Luís Fernando Freire;PDS;237;
+senador;1;2108207;_26600;João Mota de Queiroz;PMDB;821;
+senador;1;2108207;_26700;Oliveiros Pereira Santiago;PT;5;
+senador;1;2108207;_26800;Maria Clay Moreira Lima Lago;PDT;4;
+senador;1;2108207;#brancos;;;2436;
+senador;1;2108207;#nulos;;;277;
+senador;1;2108207;#comparecimento;;;13165;
+senador;1;2108306;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2108306;_26500;João Castelo Ribeiro Gonçalves;PDS;5187;S
+senador;1;2108306;_26501;Luís Fernando Freire;PDS;173;
+senador;1;2108306;_26600;João Mota de Queiroz;PMDB;145;
+senador;1;2108306;_26700;Oliveiros Pereira Santiago;PT;2;
+senador;1;2108306;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2108306;#brancos;;;900;
+senador;1;2108306;#nulos;;;325;
+senador;1;2108306;#comparecimento;;;6732;
+senador;1;2108405;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2108405;_26500;João Castelo Ribeiro Gonçalves;PDS;1501;S
+senador;1;2108405;_26501;Luís Fernando Freire;PDS;2;
+senador;1;2108405;_26600;João Mota de Queiroz;PMDB;1379;
+senador;1;2108405;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2108405;_26800;Maria Clay Moreira Lima Lago;PDT;2;
+senador;1;2108405;#brancos;;;455;
+senador;1;2108405;#nulos;;;320;
+senador;1;2108405;#comparecimento;;;3659;
+senador;1;2108504;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2108504;_26500;João Castelo Ribeiro Gonçalves;PDS;6370;S
+senador;1;2108504;_26501;Luís Fernando Freire;PDS;967;
+senador;1;2108504;_26600;João Mota de Queiroz;PMDB;254;
+senador;1;2108504;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2108504;_26800;Maria Clay Moreira Lima Lago;PDT;8;
+senador;1;2108504;#brancos;;;2137;
+senador;1;2108504;#nulos;;;205;
+senador;1;2108504;#comparecimento;;;9941;
+senador;1;2108603;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2108603;_26500;João Castelo Ribeiro Gonçalves;PDS;12373;S
+senador;1;2108603;_26501;Luís Fernando Freire;PDS;235;
+senador;1;2108603;_26600;João Mota de Queiroz;PMDB;396;
+senador;1;2108603;_26700;Oliveiros Pereira Santiago;PT;3;
+senador;1;2108603;_26800;Maria Clay Moreira Lima Lago;PDT;316;
+senador;1;2108603;#brancos;;;2278;
+senador;1;2108603;#nulos;;;373;
+senador;1;2108603;#comparecimento;;;15974;
+senador;1;2108702;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2108702;_26500;João Castelo Ribeiro Gonçalves;PDS;2499;S
+senador;1;2108702;_26501;Luís Fernando Freire;PDS;7;
+senador;1;2108702;_26600;João Mota de Queiroz;PMDB;1698;
+senador;1;2108702;_26700;Oliveiros Pereira Santiago;PT;1;
+senador;1;2108702;_26800;Maria Clay Moreira Lima Lago;PDT;2;
+senador;1;2108702;#brancos;;;279;
+senador;1;2108702;#nulos;;;99;
+senador;1;2108702;#comparecimento;;;4585;
+senador;1;2108801;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2108801;_26500;João Castelo Ribeiro Gonçalves;PDS;2734;S
+senador;1;2108801;_26501;Luís Fernando Freire;PDS;31;
+senador;1;2108801;_26600;João Mota de Queiroz;PMDB;21;
+senador;1;2108801;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2108801;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2108801;#brancos;;;465;
+senador;1;2108801;#nulos;;;136;
+senador;1;2108801;#comparecimento;;;3387;
+senador;1;2108900;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2108900;_26500;João Castelo Ribeiro Gonçalves;PDS;4799;S
+senador;1;2108900;_26501;Luís Fernando Freire;PDS;14;
+senador;1;2108900;_26600;João Mota de Queiroz;PMDB;306;
+senador;1;2108900;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2108900;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2108900;#brancos;;;1092;
+senador;1;2108900;#nulos;;;110;
+senador;1;2108900;#comparecimento;;;6321;
+senador;1;2109007;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2109007;_26500;João Castelo Ribeiro Gonçalves;PDS;4092;S
+senador;1;2109007;_26501;Luís Fernando Freire;PDS;109;
+senador;1;2109007;_26600;João Mota de Queiroz;PMDB;2165;
+senador;1;2109007;_26700;Oliveiros Pereira Santiago;PT;2;
+senador;1;2109007;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2109007;#brancos;;;538;
+senador;1;2109007;#nulos;;;147;
+senador;1;2109007;#comparecimento;;;7053;
+senador;1;2109106;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2109106;_26500;João Castelo Ribeiro Gonçalves;PDS;10270;S
+senador;1;2109106;_26501;Luís Fernando Freire;PDS;138;
+senador;1;2109106;_26600;João Mota de Queiroz;PMDB;8;
+senador;1;2109106;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2109106;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2109106;#brancos;;;664;
+senador;1;2109106;#nulos;;;137;
+senador;1;2109106;#comparecimento;;;11217;
+senador;1;2109205;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2109205;_26500;João Castelo Ribeiro Gonçalves;PDS;1107;S
+senador;1;2109205;_26501;Luís Fernando Freire;PDS;161;
+senador;1;2109205;_26600;João Mota de Queiroz;PMDB;9;
+senador;1;2109205;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2109205;_26800;Maria Clay Moreira Lima Lago;PDT;2;
+senador;1;2109205;#brancos;;;197;
+senador;1;2109205;#nulos;;;289;
+senador;1;2109205;#comparecimento;;;1765;
+senador;1;2109304;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2109304;_26500;João Castelo Ribeiro Gonçalves;PDS;1504;S
+senador;1;2109304;_26501;Luís Fernando Freire;PDS;24;
+senador;1;2109304;_26600;João Mota de Queiroz;PMDB;11;
+senador;1;2109304;_26700;Oliveiros Pereira Santiago;PT;1;
+senador;1;2109304;_26800;Maria Clay Moreira Lima Lago;PDT;1;
+senador;1;2109304;#brancos;;;318;
+senador;1;2109304;#nulos;;;19;
+senador;1;2109304;#comparecimento;;;1878;
+senador;1;2109403;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2109403;_26500;João Castelo Ribeiro Gonçalves;PDS;4366;S
+senador;1;2109403;_26501;Luís Fernando Freire;PDS;17;
+senador;1;2109403;_26600;João Mota de Queiroz;PMDB;34;
+senador;1;2109403;_26700;Oliveiros Pereira Santiago;PT;2;
+senador;1;2109403;_26800;Maria Clay Moreira Lima Lago;PDT;5;
+senador;1;2109403;#brancos;;;1042;
+senador;1;2109403;#nulos;;;112;
+senador;1;2109403;#comparecimento;;;5578;
+senador;1;2109502;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2109502;_26500;João Castelo Ribeiro Gonçalves;PDS;1407;S
+senador;1;2109502;_26501;Luís Fernando Freire;PDS;1;
+senador;1;2109502;_26600;João Mota de Queiroz;PMDB;3077;
+senador;1;2109502;_26700;Oliveiros Pereira Santiago;PT;336;
+senador;1;2109502;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2109502;#brancos;;;593;
+senador;1;2109502;#nulos;;;261;
+senador;1;2109502;#comparecimento;;;5675;
+senador;1;2109601;_13900;Manoel de Vera Cruz R. Marques;PTB;3;
+senador;1;2109601;_26500;João Castelo Ribeiro Gonçalves;PDS;5942;S
+senador;1;2109601;_26501;Luís Fernando Freire;PDS;136;
+senador;1;2109601;_26600;João Mota de Queiroz;PMDB;1248;
+senador;1;2109601;_26700;Oliveiros Pereira Santiago;PT;10;
+senador;1;2109601;_26800;Maria Clay Moreira Lima Lago;PDT;318;
+senador;1;2109601;#brancos;;;1910;
+senador;1;2109601;#nulos;;;418;
+senador;1;2109601;#comparecimento;;;9985;
+senador;1;2109700;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2109700;_26500;João Castelo Ribeiro Gonçalves;PDS;1166;S
+senador;1;2109700;_26501;Luís Fernando Freire;PDS;90;
+senador;1;2109700;_26600;João Mota de Queiroz;PMDB;0;
+senador;1;2109700;_26700;Oliveiros Pereira Santiago;PT;3;
+senador;1;2109700;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2109700;#brancos;;;91;
+senador;1;2109700;#nulos;;;28;
+senador;1;2109700;#comparecimento;;;1378;
+senador;1;2109809;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2109809;_26500;João Castelo Ribeiro Gonçalves;PDS;4494;S
+senador;1;2109809;_26501;Luís Fernando Freire;PDS;27;
+senador;1;2109809;_26600;João Mota de Queiroz;PMDB;228;
+senador;1;2109809;_26700;Oliveiros Pereira Santiago;PT;3;
+senador;1;2109809;_26800;Maria Clay Moreira Lima Lago;PDT;45;
+senador;1;2109809;#brancos;;;2233;
+senador;1;2109809;#nulos;;;193;
+senador;1;2109809;#comparecimento;;;7223;
+senador;1;2109908;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2109908;_26500;João Castelo Ribeiro Gonçalves;PDS;14740;S
+senador;1;2109908;_26501;Luís Fernando Freire;PDS;293;
+senador;1;2109908;_26600;João Mota de Queiroz;PMDB;1815;
+senador;1;2109908;_26700;Oliveiros Pereira Santiago;PT;4;
+senador;1;2109908;_26800;Maria Clay Moreira Lima Lago;PDT;81;
+senador;1;2109908;#brancos;;;2333;
+senador;1;2109908;#nulos;;;528;
+senador;1;2109908;#comparecimento;;;19794;
+senador;1;2110005;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2110005;_26500;João Castelo Ribeiro Gonçalves;PDS;9063;S
+senador;1;2110005;_26501;Luís Fernando Freire;PDS;155;
+senador;1;2110005;_26600;João Mota de Queiroz;PMDB;3559;
+senador;1;2110005;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2110005;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2110005;#brancos;;;1972;
+senador;1;2110005;#nulos;;;472;
+senador;1;2110005;#comparecimento;;;15221;
+senador;1;2110104;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2110104;_26500;João Castelo Ribeiro Gonçalves;PDS;1002;S
+senador;1;2110104;_26501;Luís Fernando Freire;PDS;1;
+senador;1;2110104;_26600;João Mota de Queiroz;PMDB;29;
+senador;1;2110104;_26700;Oliveiros Pereira Santiago;PT;1456;
+senador;1;2110104;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2110104;#brancos;;;109;
+senador;1;2110104;#nulos;;;34;
+senador;1;2110104;#comparecimento;;;2631;
+senador;1;2110203;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2110203;_26500;João Castelo Ribeiro Gonçalves;PDS;2923;S
+senador;1;2110203;_26501;Luís Fernando Freire;PDS;157;
+senador;1;2110203;_26600;João Mota de Queiroz;PMDB;79;
+senador;1;2110203;_26700;Oliveiros Pereira Santiago;PT;58;
+senador;1;2110203;_26800;Maria Clay Moreira Lima Lago;PDT;31;
+senador;1;2110203;#brancos;;;613;
+senador;1;2110203;#nulos;;;183;
+senador;1;2110203;#comparecimento;;;4044;
+senador;1;2110302;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2110302;_26500;João Castelo Ribeiro Gonçalves;PDS;5038;S
+senador;1;2110302;_26501;Luís Fernando Freire;PDS;94;
+senador;1;2110302;_26600;João Mota de Queiroz;PMDB;50;
+senador;1;2110302;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2110302;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2110302;#brancos;;;1131;
+senador;1;2110302;#nulos;;;224;
+senador;1;2110302;#comparecimento;;;6537;
+senador;1;2110401;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2110401;_26500;João Castelo Ribeiro Gonçalves;PDS;2283;S
+senador;1;2110401;_26501;Luís Fernando Freire;PDS;238;
+senador;1;2110401;_26600;João Mota de Queiroz;PMDB;19;
+senador;1;2110401;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2110401;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2110401;#brancos;;;300;
+senador;1;2110401;#nulos;;;50;
+senador;1;2110401;#comparecimento;;;2890;
+senador;1;2110500;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2110500;_26500;João Castelo Ribeiro Gonçalves;PDS;3331;S
+senador;1;2110500;_26501;Luís Fernando Freire;PDS;11;
+senador;1;2110500;_26600;João Mota de Queiroz;PMDB;3613;
+senador;1;2110500;_26700;Oliveiros Pereira Santiago;PT;3;
+senador;1;2110500;_26800;Maria Clay Moreira Lima Lago;PDT;2;
+senador;1;2110500;#brancos;;;518;
+senador;1;2110500;#nulos;;;378;
+senador;1;2110500;#comparecimento;;;7856;
+senador;1;2110609;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2110609;_26500;João Castelo Ribeiro Gonçalves;PDS;4576;S
+senador;1;2110609;_26501;Luís Fernando Freire;PDS;176;
+senador;1;2110609;_26600;João Mota de Queiroz;PMDB;40;
+senador;1;2110609;_26700;Oliveiros Pereira Santiago;PT;1;
+senador;1;2110609;_26800;Maria Clay Moreira Lima Lago;PDT;3;
+senador;1;2110609;#brancos;;;319;
+senador;1;2110609;#nulos;;;100;
+senador;1;2110609;#comparecimento;;;5215;
+senador;1;2110708;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2110708;_26500;João Castelo Ribeiro Gonçalves;PDS;4684;S
+senador;1;2110708;_26501;Luís Fernando Freire;PDS;17;
+senador;1;2110708;_26600;João Mota de Queiroz;PMDB;3805;
+senador;1;2110708;_26700;Oliveiros Pereira Santiago;PT;1;
+senador;1;2110708;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2110708;#brancos;;;250;
+senador;1;2110708;#nulos;;;260;
+senador;1;2110708;#comparecimento;;;9017;
+senador;1;2110807;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2110807;_26500;João Castelo Ribeiro Gonçalves;PDS;1852;S
+senador;1;2110807;_26501;Luís Fernando Freire;PDS;36;
+senador;1;2110807;_26600;João Mota de Queiroz;PMDB;0;
+senador;1;2110807;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2110807;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2110807;#brancos;;;78;
+senador;1;2110807;#nulos;;;10;
+senador;1;2110807;#comparecimento;;;1976;
+senador;1;2110906;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2110906;_26500;João Castelo Ribeiro Gonçalves;PDS;2592;S
+senador;1;2110906;_26501;Luís Fernando Freire;PDS;27;
+senador;1;2110906;_26600;João Mota de Queiroz;PMDB;0;
+senador;1;2110906;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2110906;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2110906;#brancos;;;323;
+senador;1;2110906;#nulos;;;36;
+senador;1;2110906;#comparecimento;;;2978;
+senador;1;2111003;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2111003;_26500;João Castelo Ribeiro Gonçalves;PDS;4997;S
+senador;1;2111003;_26501;Luís Fernando Freire;PDS;80;
+senador;1;2111003;_26600;João Mota de Queiroz;PMDB;80;
+senador;1;2111003;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2111003;_26800;Maria Clay Moreira Lima Lago;PDT;64;
+senador;1;2111003;#brancos;;;1539;
+senador;1;2111003;#nulos;;;233;
+senador;1;2111003;#comparecimento;;;6993;
+senador;1;2111102;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2111102;_26500;João Castelo Ribeiro Gonçalves;PDS;3671;S
+senador;1;2111102;_26501;Luís Fernando Freire;PDS;1743;
+senador;1;2111102;_26600;João Mota de Queiroz;PMDB;39;
+senador;1;2111102;_26700;Oliveiros Pereira Santiago;PT;7;
+senador;1;2111102;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2111102;#brancos;;;994;
+senador;1;2111102;#nulos;;;215;
+senador;1;2111102;#comparecimento;;;6669;
+senador;1;2111201;_13900;Manoel de Vera Cruz R. Marques;PTB;3;
+senador;1;2111201;_26500;João Castelo Ribeiro Gonçalves;PDS;6964;S
+senador;1;2111201;_26501;Luís Fernando Freire;PDS;93;
+senador;1;2111201;_26600;João Mota de Queiroz;PMDB;1435;
+senador;1;2111201;_26700;Oliveiros Pereira Santiago;PT;9;
+senador;1;2111201;_26800;Maria Clay Moreira Lima Lago;PDT;349;
+senador;1;2111201;#brancos;;;2031;
+senador;1;2111201;#nulos;;;1141;
+senador;1;2111201;#comparecimento;;;12025;
+senador;1;2111300;_13900;Manoel de Vera Cruz R. Marques;PTB;512;
+senador;1;2111300;_26500;João Castelo Ribeiro Gonçalves;PDS;59576;S
+senador;1;2111300;_26501;Luís Fernando Freire;PDS;1922;
+senador;1;2111300;_26600;João Mota de Queiroz;PMDB;59095;
+senador;1;2111300;_26700;Oliveiros Pereira Santiago;PT;2468;
+senador;1;2111300;_26800;Maria Clay Moreira Lima Lago;PDT;3312;
+senador;1;2111300;#brancos;;;16419;
+senador;1;2111300;#nulos;;;6650;
+senador;1;2111300;#comparecimento;;;149954;
+senador;1;2111409;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2111409;_26500;João Castelo Ribeiro Gonçalves;PDS;4741;S
+senador;1;2111409;_26501;Luís Fernando Freire;PDS;64;
+senador;1;2111409;_26600;João Mota de Queiroz;PMDB;406;
+senador;1;2111409;_26700;Oliveiros Pereira Santiago;PT;3;
+senador;1;2111409;_26800;Maria Clay Moreira Lima Lago;PDT;2;
+senador;1;2111409;#brancos;;;2657;
+senador;1;2111409;#nulos;;;107;
+senador;1;2111409;#comparecimento;;;7980;
+senador;1;2111508;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2111508;_26500;João Castelo Ribeiro Gonçalves;PDS;3571;S
+senador;1;2111508;_26501;Luís Fernando Freire;PDS;1091;
+senador;1;2111508;_26600;João Mota de Queiroz;PMDB;1573;
+senador;1;2111508;_26700;Oliveiros Pereira Santiago;PT;21;
+senador;1;2111508;_26800;Maria Clay Moreira Lima Lago;PDT;67;
+senador;1;2111508;#brancos;;;950;
+senador;1;2111508;#nulos;;;272;
+senador;1;2111508;#comparecimento;;;7545;
+senador;1;2111607;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2111607;_26500;João Castelo Ribeiro Gonçalves;PDS;2631;S
+senador;1;2111607;_26501;Luís Fernando Freire;PDS;71;
+senador;1;2111607;_26600;João Mota de Queiroz;PMDB;34;
+senador;1;2111607;_26700;Oliveiros Pereira Santiago;PT;378;
+senador;1;2111607;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2111607;#brancos;;;554;
+senador;1;2111607;#nulos;;;25;
+senador;1;2111607;#comparecimento;;;3693;
+senador;1;2111706;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2111706;_26500;João Castelo Ribeiro Gonçalves;PDS;2400;S
+senador;1;2111706;_26501;Luís Fernando Freire;PDS;80;
+senador;1;2111706;_26600;João Mota de Queiroz;PMDB;164;
+senador;1;2111706;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2111706;_26800;Maria Clay Moreira Lima Lago;PDT;78;
+senador;1;2111706;#brancos;;;791;
+senador;1;2111706;#nulos;;;147;
+senador;1;2111706;#comparecimento;;;3660;
+senador;1;2111805;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2111805;_26500;João Castelo Ribeiro Gonçalves;PDS;3116;S
+senador;1;2111805;_26501;Luís Fernando Freire;PDS;6;
+senador;1;2111805;_26600;João Mota de Queiroz;PMDB;9;
+senador;1;2111805;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2111805;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2111805;#brancos;;;398;
+senador;1;2111805;#nulos;;;58;
+senador;1;2111805;#comparecimento;;;3587;
+senador;1;2111904;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2111904;_26500;João Castelo Ribeiro Gonçalves;PDS;2311;S
+senador;1;2111904;_26501;Luís Fernando Freire;PDS;92;
+senador;1;2111904;_26600;João Mota de Queiroz;PMDB;0;
+senador;1;2111904;_26700;Oliveiros Pereira Santiago;PT;1;
+senador;1;2111904;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2111904;#brancos;;;187;
+senador;1;2111904;#nulos;;;44;
+senador;1;2111904;#comparecimento;;;2635;
+senador;1;2112001;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2112001;_26500;João Castelo Ribeiro Gonçalves;PDS;570;S
+senador;1;2112001;_26501;Luís Fernando Freire;PDS;569;
+senador;1;2112001;_26600;João Mota de Queiroz;PMDB;11;
+senador;1;2112001;_26700;Oliveiros Pereira Santiago;PT;1;
+senador;1;2112001;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2112001;#brancos;;;453;
+senador;1;2112001;#nulos;;;15;
+senador;1;2112001;#comparecimento;;;1619;
+senador;1;2112100;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2112100;_26500;João Castelo Ribeiro Gonçalves;PDS;2602;S
+senador;1;2112100;_26501;Luís Fernando Freire;PDS;10;
+senador;1;2112100;_26600;João Mota de Queiroz;PMDB;1443;
+senador;1;2112100;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2112100;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2112100;#brancos;;;368;
+senador;1;2112100;#nulos;;;96;
+senador;1;2112100;#comparecimento;;;4519;
+senador;1;2112209;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2112209;_26500;João Castelo Ribeiro Gonçalves;PDS;7871;S
+senador;1;2112209;_26501;Luís Fernando Freire;PDS;9766;
+senador;1;2112209;_26600;João Mota de Queiroz;PMDB;569;
+senador;1;2112209;_26700;Oliveiros Pereira Santiago;PT;32;
+senador;1;2112209;_26800;Maria Clay Moreira Lima Lago;PDT;165;
+senador;1;2112209;#brancos;;;1812;
+senador;1;2112209;#nulos;;;502;
+senador;1;2112209;#comparecimento;;;20717;
+senador;1;2112308;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2112308;_26500;João Castelo Ribeiro Gonçalves;PDS;7830;S
+senador;1;2112308;_26501;Luís Fernando Freire;PDS;2304;
+senador;1;2112308;_26600;João Mota de Queiroz;PMDB;9;
+senador;1;2112308;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2112308;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2112308;#brancos;;;600;
+senador;1;2112308;#nulos;;;129;
+senador;1;2112308;#comparecimento;;;10872;
+senador;1;2112407;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2112407;_26500;João Castelo Ribeiro Gonçalves;PDS;6350;S
+senador;1;2112407;_26501;Luís Fernando Freire;PDS;29;
+senador;1;2112407;_26600;João Mota de Queiroz;PMDB;2382;
+senador;1;2112407;_26700;Oliveiros Pereira Santiago;PT;2;
+senador;1;2112407;_26800;Maria Clay Moreira Lima Lago;PDT;1;
+senador;1;2112407;#brancos;;;2043;
+senador;1;2112407;#nulos;;;328;
+senador;1;2112407;#comparecimento;;;11135;
+senador;1;2112506;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2112506;_26500;João Castelo Ribeiro Gonçalves;PDS;7296;S
+senador;1;2112506;_26501;Luís Fernando Freire;PDS;189;
+senador;1;2112506;_26600;João Mota de Queiroz;PMDB;93;
+senador;1;2112506;_26700;Oliveiros Pereira Santiago;PT;12;
+senador;1;2112506;_26800;Maria Clay Moreira Lima Lago;PDT;2;
+senador;1;2112506;#brancos;;;957;
+senador;1;2112506;#nulos;;;136;
+senador;1;2112506;#comparecimento;;;8685;
+senador;1;2112605;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2112605;_26500;João Castelo Ribeiro Gonçalves;PDS;2529;S
+senador;1;2112605;_26501;Luís Fernando Freire;PDS;3;
+senador;1;2112605;_26600;João Mota de Queiroz;PMDB;1087;
+senador;1;2112605;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2112605;_26800;Maria Clay Moreira Lima Lago;PDT;139;
+senador;1;2112605;#brancos;;;313;
+senador;1;2112605;#nulos;;;104;
+senador;1;2112605;#comparecimento;;;4175;
+senador;1;2112704;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2112704;_26500;João Castelo Ribeiro Gonçalves;PDS;5802;S
+senador;1;2112704;_26501;Luís Fernando Freire;PDS;57;
+senador;1;2112704;_26600;João Mota de Queiroz;PMDB;85;
+senador;1;2112704;_26700;Oliveiros Pereira Santiago;PT;8;
+senador;1;2112704;_26800;Maria Clay Moreira Lima Lago;PDT;76;
+senador;1;2112704;#brancos;;;844;
+senador;1;2112704;#nulos;;;99;
+senador;1;2112704;#comparecimento;;;6971;
+senador;1;2112803;_13900;Manoel de Vera Cruz R. Marques;PTB;1;
+senador;1;2112803;_26500;João Castelo Ribeiro Gonçalves;PDS;8673;S
+senador;1;2112803;_26501;Luís Fernando Freire;PDS;198;
+senador;1;2112803;_26600;João Mota de Queiroz;PMDB;1278;
+senador;1;2112803;_26700;Oliveiros Pereira Santiago;PT;6;
+senador;1;2112803;_26800;Maria Clay Moreira Lima Lago;PDT;12;
+senador;1;2112803;#brancos;;;2541;
+senador;1;2112803;#nulos;;;326;
+senador;1;2112803;#comparecimento;;;13035;
+senador;1;2112902;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2112902;_26500;João Castelo Ribeiro Gonçalves;PDS;7001;S
+senador;1;2112902;_26501;Luís Fernando Freire;PDS;98;
+senador;1;2112902;_26600;João Mota de Queiroz;PMDB;1741;
+senador;1;2112902;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2112902;_26800;Maria Clay Moreira Lima Lago;PDT;135;
+senador;1;2112902;#brancos;;;1876;
+senador;1;2112902;#nulos;;;530;
+senador;1;2112902;#comparecimento;;;11381;
+senador;1;2113009;_13900;Manoel de Vera Cruz R. Marques;PTB;0;
+senador;1;2113009;_26500;João Castelo Ribeiro Gonçalves;PDS;4573;S
+senador;1;2113009;_26501;Luís Fernando Freire;PDS;1526;
+senador;1;2113009;_26600;João Mota de Queiroz;PMDB;456;
+senador;1;2113009;_26700;Oliveiros Pereira Santiago;PT;0;
+senador;1;2113009;_26800;Maria Clay Moreira Lima Lago;PDT;0;
+senador;1;2113009;#brancos;;;921;
+senador;1;2113009;#nulos;;;124;
+senador;1;2113009;#comparecimento;;;7600;

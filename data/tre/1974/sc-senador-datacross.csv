@@ -1,0 +1,1183 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+senador;1;4200101;_26300;Ivo Silveira;ARENA;2117;
+senador;1;4200101;_26400;Evelásio Vieira;MDB;1982;S
+senador;1;4200101;#brancos;;;510;
+senador;1;4200101;#nulos;;;209;
+senador;1;4200101;#comparecimento;;;4818;
+senador;1;4200101;#eleitorado;;;6085;
+senador;1;4200200;_26300;Ivo Silveira;ARENA;1138;
+senador;1;4200200;_26400;Evelásio Vieira;MDB;1005;S
+senador;1;4200200;#brancos;;;275;
+senador;1;4200200;#nulos;;;172;
+senador;1;4200200;#comparecimento;;;2590;
+senador;1;4200200;#eleitorado;;;2789;
+senador;1;4200309;_26300;Ivo Silveira;ARENA;1087;
+senador;1;4200309;_26400;Evelásio Vieira;MDB;731;S
+senador;1;4200309;#brancos;;;142;
+senador;1;4200309;#nulos;;;79;
+senador;1;4200309;#comparecimento;;;2039;
+senador;1;4200309;#eleitorado;;;2337;
+senador;1;4200408;_26300;Ivo Silveira;ARENA;1173;
+senador;1;4200408;_26400;Evelásio Vieira;MDB;1044;S
+senador;1;4200408;#brancos;;;237;
+senador;1;4200408;#nulos;;;110;
+senador;1;4200408;#comparecimento;;;2564;
+senador;1;4200408;#eleitorado;;;3215;
+senador;1;4200507;_26300;Ivo Silveira;ARENA;1049;
+senador;1;4200507;_26400;Evelásio Vieira;MDB;1118;S
+senador;1;4200507;#brancos;;;172;
+senador;1;4200507;#nulos;;;71;
+senador;1;4200507;#comparecimento;;;2410;
+senador;1;4200507;#eleitorado;;;2730;
+senador;1;4200606;_26300;Ivo Silveira;ARENA;1315;
+senador;1;4200606;_26400;Evelásio Vieira;MDB;580;S
+senador;1;4200606;#brancos;;;232;
+senador;1;4200606;#nulos;;;111;
+senador;1;4200606;#comparecimento;;;2238;
+senador;1;4200606;#eleitorado;;;2428;
+senador;1;4200705;_26300;Ivo Silveira;ARENA;1677;
+senador;1;4200705;_26400;Evelásio Vieira;MDB;1415;S
+senador;1;4200705;#brancos;;;218;
+senador;1;4200705;#nulos;;;132;
+senador;1;4200705;#comparecimento;;;3442;
+senador;1;4200705;#eleitorado;;;3906;
+senador;1;4200804;_26300;Ivo Silveira;ARENA;1009;
+senador;1;4200804;_26400;Evelásio Vieira;MDB;810;S
+senador;1;4200804;#brancos;;;167;
+senador;1;4200804;#nulos;;;100;
+senador;1;4200804;#comparecimento;;;2086;
+senador;1;4200804;#eleitorado;;;2301;
+senador;1;4200903;_26300;Ivo Silveira;ARENA;1026;
+senador;1;4200903;_26400;Evelásio Vieira;MDB;1475;S
+senador;1;4200903;#brancos;;;150;
+senador;1;4200903;#nulos;;;169;
+senador;1;4200903;#comparecimento;;;2820;
+senador;1;4200903;#eleitorado;;;3099;
+senador;1;4201000;_26300;Ivo Silveira;ARENA;2614;
+senador;1;4201000;_26400;Evelásio Vieira;MDB;2902;S
+senador;1;4201000;#brancos;;;349;
+senador;1;4201000;#nulos;;;140;
+senador;1;4201000;#comparecimento;;;6005;
+senador;1;4201000;#eleitorado;;;7260;
+senador;1;4201109;_26300;Ivo Silveira;ARENA;1032;
+senador;1;4201109;_26400;Evelásio Vieira;MDB;235;S
+senador;1;4201109;#brancos;;;79;
+senador;1;4201109;#nulos;;;51;
+senador;1;4201109;#comparecimento;;;1397;
+senador;1;4201109;#eleitorado;;;1745;
+senador;1;4201208;_26300;Ivo Silveira;ARENA;1312;
+senador;1;4201208;_26400;Evelásio Vieira;MDB;674;S
+senador;1;4201208;#brancos;;;198;
+senador;1;4201208;#nulos;;;112;
+senador;1;4201208;#comparecimento;;;2296;
+senador;1;4201208;#eleitorado;;;2656;
+senador;1;4201307;_26300;Ivo Silveira;ARENA;1205;
+senador;1;4201307;_26400;Evelásio Vieira;MDB;1467;S
+senador;1;4201307;#brancos;;;245;
+senador;1;4201307;#nulos;;;246;
+senador;1;4201307;#comparecimento;;;3163;
+senador;1;4201307;#eleitorado;;;3755;
+senador;1;4201406;_26300;Ivo Silveira;ARENA;4493;
+senador;1;4201406;_26400;Evelásio Vieira;MDB;4753;S
+senador;1;4201406;#brancos;;;828;
+senador;1;4201406;#nulos;;;272;
+senador;1;4201406;#comparecimento;;;10346;
+senador;1;4201406;#eleitorado;;;12078;
+senador;1;4201505;_26300;Ivo Silveira;ARENA;1564;
+senador;1;4201505;_26400;Evelásio Vieira;MDB;674;S
+senador;1;4201505;#brancos;;;179;
+senador;1;4201505;#nulos;;;36;
+senador;1;4201505;#comparecimento;;;2453;
+senador;1;4201505;#eleitorado;;;3260;
+senador;1;4201604;_26300;Ivo Silveira;ARENA;666;
+senador;1;4201604;_26400;Evelásio Vieira;MDB;256;S
+senador;1;4201604;#brancos;;;58;
+senador;1;4201604;#nulos;;;33;
+senador;1;4201604;#comparecimento;;;1013;
+senador;1;4201604;#eleitorado;;;1175;
+senador;1;4201703;_26300;Ivo Silveira;ARENA;910;
+senador;1;4201703;_26400;Evelásio Vieira;MDB;848;S
+senador;1;4201703;#brancos;;;121;
+senador;1;4201703;#nulos;;;76;
+senador;1;4201703;#comparecimento;;;1955;
+senador;1;4201703;#eleitorado;;;2191;
+senador;1;4201802;_26300;Ivo Silveira;ARENA;687;
+senador;1;4201802;_26400;Evelásio Vieira;MDB;631;S
+senador;1;4201802;#brancos;;;114;
+senador;1;4201802;#nulos;;;87;
+senador;1;4201802;#comparecimento;;;1519;
+senador;1;4201802;#eleitorado;;;1724;
+senador;1;4201901;_26300;Ivo Silveira;ARENA;999;
+senador;1;4201901;_26400;Evelásio Vieira;MDB;884;S
+senador;1;4201901;#brancos;;;224;
+senador;1;4201901;#nulos;;;136;
+senador;1;4201901;#comparecimento;;;2243;
+senador;1;4201901;#eleitorado;;;2445;
+senador;1;4202008;_26300;Ivo Silveira;ARENA;1712;
+senador;1;4202008;_26400;Evelásio Vieira;MDB;2858;S
+senador;1;4202008;#brancos;;;355;
+senador;1;4202008;#nulos;;;385;
+senador;1;4202008;#comparecimento;;;5310;
+senador;1;4202008;#eleitorado;;;6107;
+senador;1;4202107;_26300;Ivo Silveira;ARENA;1646;
+senador;1;4202107;_26400;Evelásio Vieira;MDB;1487;S
+senador;1;4202107;#brancos;;;274;
+senador;1;4202107;#nulos;;;176;
+senador;1;4202107;#comparecimento;;;3583;
+senador;1;4202107;#eleitorado;;;4256;
+senador;1;4202206;_26300;Ivo Silveira;ARENA;2345;
+senador;1;4202206;_26400;Evelásio Vieira;MDB;2613;S
+senador;1;4202206;#brancos;;;310;
+senador;1;4202206;#nulos;;;113;
+senador;1;4202206;#comparecimento;;;5381;
+senador;1;4202206;#eleitorado;;;5913;
+senador;1;4202305;_26300;Ivo Silveira;ARENA;2557;
+senador;1;4202305;_26400;Evelásio Vieira;MDB;1866;S
+senador;1;4202305;#brancos;;;750;
+senador;1;4202305;#nulos;;;614;
+senador;1;4202305;#comparecimento;;;5787;
+senador;1;4202305;#eleitorado;;;6765;
+senador;1;4202404;_26300;Ivo Silveira;ARENA;13556;
+senador;1;4202404;_26400;Evelásio Vieira;MDB;32707;S
+senador;1;4202404;#brancos;;;1856;
+senador;1;4202404;#nulos;;;1838;
+senador;1;4202404;#comparecimento;;;49957;
+senador;1;4202404;#eleitorado;;;54459;
+senador;1;4202503;_26300;Ivo Silveira;ARENA;1134;
+senador;1;4202503;_26400;Evelásio Vieira;MDB;801;S
+senador;1;4202503;#brancos;;;174;
+senador;1;4202503;#nulos;;;91;
+senador;1;4202503;#comparecimento;;;2200;
+senador;1;4202503;#eleitorado;;;2623;
+senador;1;4202602;_26300;Ivo Silveira;ARENA;2374;
+senador;1;4202602;_26400;Evelásio Vieira;MDB;621;S
+senador;1;4202602;#brancos;;;222;
+senador;1;4202602;#nulos;;;137;
+senador;1;4202602;#comparecimento;;;3354;
+senador;1;4202602;#eleitorado;;;4072;
+senador;1;4202701;_26300;Ivo Silveira;ARENA;904;
+senador;1;4202701;_26400;Evelásio Vieira;MDB;517;S
+senador;1;4202701;#brancos;;;84;
+senador;1;4202701;#nulos;;;46;
+senador;1;4202701;#comparecimento;;;1551;
+senador;1;4202701;#eleitorado;;;1689;
+senador;1;4202800;_26300;Ivo Silveira;ARENA;2501;
+senador;1;4202800;_26400;Evelásio Vieira;MDB;2107;S
+senador;1;4202800;#brancos;;;329;
+senador;1;4202800;#nulos;;;187;
+senador;1;4202800;#comparecimento;;;5124;
+senador;1;4202800;#eleitorado;;;6119;
+senador;1;4202909;_26300;Ivo Silveira;ARENA;6195;
+senador;1;4202909;_26400;Evelásio Vieira;MDB;9569;S
+senador;1;4202909;#brancos;;;771;
+senador;1;4202909;#nulos;;;556;
+senador;1;4202909;#comparecimento;;;17091;
+senador;1;4202909;#eleitorado;;;18766;
+senador;1;4203006;_26300;Ivo Silveira;ARENA;3823;
+senador;1;4203006;_26400;Evelásio Vieira;MDB;5800;S
+senador;1;4203006;#brancos;;;1029;
+senador;1;4203006;#nulos;;;672;
+senador;1;4203006;#comparecimento;;;11324;
+senador;1;4203006;#eleitorado;;;13322;
+senador;1;4203105;_26300;Ivo Silveira;ARENA;1083;
+senador;1;4203105;_26400;Evelásio Vieira;MDB;944;S
+senador;1;4203105;#brancos;;;64;
+senador;1;4203105;#nulos;;;53;
+senador;1;4203105;#comparecimento;;;2144;
+senador;1;4203105;#eleitorado;;;2329;
+senador;1;4203204;_26300;Ivo Silveira;ARENA;1700;
+senador;1;4203204;_26400;Evelásio Vieira;MDB;1878;S
+senador;1;4203204;#brancos;;;362;
+senador;1;4203204;#nulos;;;270;
+senador;1;4203204;#comparecimento;;;4210;
+senador;1;4203204;#eleitorado;;;4870;
+senador;1;4203303;_26300;Ivo Silveira;ARENA;1305;
+senador;1;4203303;_26400;Evelásio Vieira;MDB;1288;S
+senador;1;4203303;#brancos;;;205;
+senador;1;4203303;#nulos;;;130;
+senador;1;4203303;#comparecimento;;;2928;
+senador;1;4203303;#eleitorado;;;3205;
+senador;1;4203402;_26300;Ivo Silveira;ARENA;1664;
+senador;1;4203402;_26400;Evelásio Vieira;MDB;1491;S
+senador;1;4203402;#brancos;;;586;
+senador;1;4203402;#nulos;;;121;
+senador;1;4203402;#comparecimento;;;3862;
+senador;1;4203402;#eleitorado;;;4875;
+senador;1;4203501;_26300;Ivo Silveira;ARENA;1611;
+senador;1;4203501;_26400;Evelásio Vieira;MDB;2611;S
+senador;1;4203501;#brancos;;;562;
+senador;1;4203501;#nulos;;;268;
+senador;1;4203501;#comparecimento;;;5052;
+senador;1;4203501;#eleitorado;;;5840;
+senador;1;4203600;_26300;Ivo Silveira;ARENA;4817;
+senador;1;4203600;_26400;Evelásio Vieira;MDB;7673;S
+senador;1;4203600;#brancos;;;1017;
+senador;1;4203600;#nulos;;;382;
+senador;1;4203600;#comparecimento;;;13889;
+senador;1;4203600;#eleitorado;;;16272;
+senador;1;4203709;_26300;Ivo Silveira;ARENA;1305;
+senador;1;4203709;_26400;Evelásio Vieira;MDB;902;S
+senador;1;4203709;#brancos;;;223;
+senador;1;4203709;#nulos;;;126;
+senador;1;4203709;#comparecimento;;;2556;
+senador;1;4203709;#eleitorado;;;3121;
+senador;1;4203808;_26300;Ivo Silveira;ARENA;4771;
+senador;1;4203808;_26400;Evelásio Vieira;MDB;6752;S
+senador;1;4203808;#brancos;;;1236;
+senador;1;4203808;#nulos;;;550;
+senador;1;4203808;#comparecimento;;;13309;
+senador;1;4203808;#eleitorado;;;14684;
+senador;1;4203907;_26300;Ivo Silveira;ARENA;1528;
+senador;1;4203907;_26400;Evelásio Vieira;MDB;1555;S
+senador;1;4203907;#brancos;;;222;
+senador;1;4203907;#nulos;;;99;
+senador;1;4203907;#comparecimento;;;3404;
+senador;1;4203907;#eleitorado;;;3914;
+senador;1;4204004;_26300;Ivo Silveira;ARENA;1527;
+senador;1;4204004;_26400;Evelásio Vieira;MDB;1332;S
+senador;1;4204004;#brancos;;;268;
+senador;1;4204004;#nulos;;;128;
+senador;1;4204004;#comparecimento;;;3255;
+senador;1;4204004;#eleitorado;;;3846;
+senador;1;4204103;_26300;Ivo Silveira;ARENA;1370;
+senador;1;4204103;_26400;Evelásio Vieira;MDB;1818;S
+senador;1;4204103;#brancos;;;103;
+senador;1;4204103;#nulos;;;51;
+senador;1;4204103;#comparecimento;;;3342;
+senador;1;4204103;#eleitorado;;;3694;
+senador;1;4204202;_26300;Ivo Silveira;ARENA;9095;
+senador;1;4204202;_26400;Evelásio Vieira;MDB;9526;S
+senador;1;4204202;#brancos;;;1579;
+senador;1;4204202;#nulos;;;865;
+senador;1;4204202;#comparecimento;;;21065;
+senador;1;4204202;#eleitorado;;;23579;
+senador;1;4204301;_26300;Ivo Silveira;ARENA;9353;
+senador;1;4204301;_26400;Evelásio Vieira;MDB;9513;S
+senador;1;4204301;#brancos;;;1051;
+senador;1;4204301;#nulos;;;485;
+senador;1;4204301;#comparecimento;;;20402;
+senador;1;4204301;#eleitorado;;;22668;
+senador;1;4204400;_26300;Ivo Silveira;ARENA;2250;
+senador;1;4204400;_26400;Evelásio Vieira;MDB;2488;S
+senador;1;4204400;#brancos;;;366;
+senador;1;4204400;#nulos;;;201;
+senador;1;4204400;#comparecimento;;;5305;
+senador;1;4204400;#eleitorado;;;5839;
+senador;1;4204509;_26300;Ivo Silveira;ARENA;2011;
+senador;1;4204509;_26400;Evelásio Vieira;MDB;1571;S
+senador;1;4204509;#brancos;;;254;
+senador;1;4204509;#nulos;;;234;
+senador;1;4204509;#comparecimento;;;4070;
+senador;1;4204509;#eleitorado;;;4416;
+senador;1;4204608;_26300;Ivo Silveira;ARENA;11790;
+senador;1;4204608;_26400;Evelásio Vieira;MDB;18355;S
+senador;1;4204608;#brancos;;;2082;
+senador;1;4204608;#nulos;;;1298;
+senador;1;4204608;#comparecimento;;;33525;
+senador;1;4204608;#eleitorado;;;38025;
+senador;1;4204707;_26300;Ivo Silveira;ARENA;1637;
+senador;1;4204707;_26400;Evelásio Vieira;MDB;2992;S
+senador;1;4204707;#brancos;;;318;
+senador;1;4204707;#nulos;;;150;
+senador;1;4204707;#comparecimento;;;5097;
+senador;1;4204707;#eleitorado;;;5853;
+senador;1;4204806;_26300;Ivo Silveira;ARENA;5453;
+senador;1;4204806;_26400;Evelásio Vieira;MDB;5606;S
+senador;1;4204806;#brancos;;;1242;
+senador;1;4204806;#nulos;;;558;
+senador;1;4204806;#comparecimento;;;12859;
+senador;1;4204806;#eleitorado;;;16223;
+senador;1;4204905;_26300;Ivo Silveira;ARENA;1614;
+senador;1;4204905;_26400;Evelásio Vieira;MDB;2170;S
+senador;1;4204905;#brancos;;;376;
+senador;1;4204905;#nulos;;;138;
+senador;1;4204905;#comparecimento;;;4298;
+senador;1;4204905;#eleitorado;;;4669;
+senador;1;4205001;_26300;Ivo Silveira;ARENA;1444;
+senador;1;4205001;_26400;Evelásio Vieira;MDB;1488;S
+senador;1;4205001;#brancos;;;247;
+senador;1;4205001;#nulos;;;203;
+senador;1;4205001;#comparecimento;;;3382;
+senador;1;4205001;#eleitorado;;;3942;
+senador;1;4205100;_26300;Ivo Silveira;ARENA;748;
+senador;1;4205100;_26400;Evelásio Vieira;MDB;786;S
+senador;1;4205100;#brancos;;;102;
+senador;1;4205100;#nulos;;;81;
+senador;1;4205100;#comparecimento;;;1717;
+senador;1;4205100;#eleitorado;;;1933;
+senador;1;4205209;_26300;Ivo Silveira;ARENA;850;
+senador;1;4205209;_26400;Evelásio Vieira;MDB;1065;S
+senador;1;4205209;#brancos;;;140;
+senador;1;4205209;#nulos;;;90;
+senador;1;4205209;#comparecimento;;;2145;
+senador;1;4205209;#eleitorado;;;2565;
+senador;1;4205308;_26300;Ivo Silveira;ARENA;1021;
+senador;1;4205308;_26400;Evelásio Vieira;MDB;931;S
+senador;1;4205308;#brancos;;;166;
+senador;1;4205308;#nulos;;;113;
+senador;1;4205308;#comparecimento;;;2231;
+senador;1;4205308;#eleitorado;;;2663;
+senador;1;4205407;_26300;Ivo Silveira;ARENA;18086;
+senador;1;4205407;_26400;Evelásio Vieira;MDB;27469;S
+senador;1;4205407;#brancos;;;7033;
+senador;1;4205407;#nulos;;;5466;
+senador;1;4205407;#comparecimento;;;58054;
+senador;1;4205407;#eleitorado;;;65697;
+senador;1;4205506;_26300;Ivo Silveira;ARENA;1158;
+senador;1;4205506;_26400;Evelásio Vieira;MDB;1595;S
+senador;1;4205506;#brancos;;;259;
+senador;1;4205506;#nulos;;;147;
+senador;1;4205506;#comparecimento;;;3159;
+senador;1;4205506;#eleitorado;;;4168;
+senador;1;4205605;_26300;Ivo Silveira;ARENA;1053;
+senador;1;4205605;_26400;Evelásio Vieira;MDB;914;S
+senador;1;4205605;#brancos;;;187;
+senador;1;4205605;#nulos;;;72;
+senador;1;4205605;#comparecimento;;;2226;
+senador;1;4205605;#eleitorado;;;2780;
+senador;1;4205704;_26300;Ivo Silveira;ARENA;1220;
+senador;1;4205704;_26400;Evelásio Vieira;MDB;538;S
+senador;1;4205704;#brancos;;;156;
+senador;1;4205704;#nulos;;;80;
+senador;1;4205704;#comparecimento;;;1994;
+senador;1;4205704;#eleitorado;;;2411;
+senador;1;4205803;_26300;Ivo Silveira;ARENA;1085;
+senador;1;4205803;_26400;Evelásio Vieira;MDB;779;S
+senador;1;4205803;#brancos;;;213;
+senador;1;4205803;#nulos;;;204;
+senador;1;4205803;#comparecimento;;;2281;
+senador;1;4205803;#eleitorado;;;2899;
+senador;1;4205902;_26300;Ivo Silveira;ARENA;3314;
+senador;1;4205902;_26400;Evelásio Vieira;MDB;4335;S
+senador;1;4205902;#brancos;;;288;
+senador;1;4205902;#nulos;;;280;
+senador;1;4205902;#comparecimento;;;8217;
+senador;1;4205902;#eleitorado;;;8873;
+senador;1;4206009;_26300;Ivo Silveira;ARENA;1418;
+senador;1;4206009;_26400;Evelásio Vieira;MDB;252;S
+senador;1;4206009;#brancos;;;211;
+senador;1;4206009;#nulos;;;141;
+senador;1;4206009;#comparecimento;;;2022;
+senador;1;4206009;#eleitorado;;;2362;
+senador;1;4206108;_26300;Ivo Silveira;ARENA;1263;
+senador;1;4206108;_26400;Evelásio Vieira;MDB;835;S
+senador;1;4206108;#brancos;;;97;
+senador;1;4206108;#nulos;;;35;
+senador;1;4206108;#comparecimento;;;2230;
+senador;1;4206108;#eleitorado;;;2585;
+senador;1;4206207;_26300;Ivo Silveira;ARENA;1809;
+senador;1;4206207;_26400;Evelásio Vieira;MDB;882;S
+senador;1;4206207;#brancos;;;193;
+senador;1;4206207;#nulos;;;123;
+senador;1;4206207;#comparecimento;;;3007;
+senador;1;4206207;#eleitorado;;;3859;
+senador;1;4206306;_26300;Ivo Silveira;ARENA;1313;
+senador;1;4206306;_26400;Evelásio Vieira;MDB;1342;S
+senador;1;4206306;#brancos;;;133;
+senador;1;4206306;#nulos;;;108;
+senador;1;4206306;#comparecimento;;;2896;
+senador;1;4206306;#eleitorado;;;3048;
+senador;1;4206405;_26300;Ivo Silveira;ARENA;1756;
+senador;1;4206405;_26400;Evelásio Vieira;MDB;1572;S
+senador;1;4206405;#brancos;;;328;
+senador;1;4206405;#nulos;;;113;
+senador;1;4206405;#comparecimento;;;3769;
+senador;1;4206405;#eleitorado;;;4124;
+senador;1;4206504;_26300;Ivo Silveira;ARENA;2408;
+senador;1;4206504;_26400;Evelásio Vieira;MDB;1345;S
+senador;1;4206504;#brancos;;;183;
+senador;1;4206504;#nulos;;;164;
+senador;1;4206504;#comparecimento;;;4100;
+senador;1;4206504;#eleitorado;;;4510;
+senador;1;4206603;_26300;Ivo Silveira;ARENA;755;
+senador;1;4206603;_26400;Evelásio Vieira;MDB;677;S
+senador;1;4206603;#brancos;;;129;
+senador;1;4206603;#nulos;;;66;
+senador;1;4206603;#comparecimento;;;1627;
+senador;1;4206603;#eleitorado;;;1835;
+senador;1;4206702;_26300;Ivo Silveira;ARENA;2015;
+senador;1;4206702;_26400;Evelásio Vieira;MDB;2445;S
+senador;1;4206702;#brancos;;;557;
+senador;1;4206702;#nulos;;;298;
+senador;1;4206702;#comparecimento;;;5315;
+senador;1;4206702;#eleitorado;;;6472;
+senador;1;4206801;_26300;Ivo Silveira;ARENA;628;
+senador;1;4206801;_26400;Evelásio Vieira;MDB;921;S
+senador;1;4206801;#brancos;;;131;
+senador;1;4206801;#nulos;;;50;
+senador;1;4206801;#comparecimento;;;1730;
+senador;1;4206801;#eleitorado;;;2178;
+senador;1;4206900;_26300;Ivo Silveira;ARENA;3707;
+senador;1;4206900;_26400;Evelásio Vieira;MDB;4197;S
+senador;1;4206900;#brancos;;;566;
+senador;1;4206900;#nulos;;;288;
+senador;1;4206900;#comparecimento;;;8758;
+senador;1;4206900;#eleitorado;;;9827;
+senador;1;4207007;_26300;Ivo Silveira;ARENA;2753;
+senador;1;4207007;_26400;Evelásio Vieira;MDB;3629;S
+senador;1;4207007;#brancos;;;534;
+senador;1;4207007;#nulos;;;277;
+senador;1;4207007;#comparecimento;;;7193;
+senador;1;4207007;#eleitorado;;;7995;
+senador;1;4207106;_26300;Ivo Silveira;ARENA;1323;
+senador;1;4207106;_26400;Evelásio Vieira;MDB;1574;S
+senador;1;4207106;#brancos;;;217;
+senador;1;4207106;#nulos;;;187;
+senador;1;4207106;#comparecimento;;;3301;
+senador;1;4207106;#eleitorado;;;3839;
+senador;1;4207205;_26300;Ivo Silveira;ARENA;4626;
+senador;1;4207205;_26400;Evelásio Vieira;MDB;1210;S
+senador;1;4207205;#brancos;;;908;
+senador;1;4207205;#nulos;;;365;
+senador;1;4207205;#comparecimento;;;7109;
+senador;1;4207205;#eleitorado;;;8832;
+senador;1;4207304;_26300;Ivo Silveira;ARENA;2426;
+senador;1;4207304;_26400;Evelásio Vieira;MDB;3490;S
+senador;1;4207304;#brancos;;;690;
+senador;1;4207304;#nulos;;;383;
+senador;1;4207304;#comparecimento;;;6989;
+senador;1;4207304;#eleitorado;;;8295;
+senador;1;4207403;_26300;Ivo Silveira;ARENA;713;
+senador;1;4207403;_26400;Evelásio Vieira;MDB;443;S
+senador;1;4207403;#brancos;;;70;
+senador;1;4207403;#nulos;;;57;
+senador;1;4207403;#comparecimento;;;1283;
+senador;1;4207403;#eleitorado;;;1468;
+senador;1;4207502;_26300;Ivo Silveira;ARENA;3909;
+senador;1;4207502;_26400;Evelásio Vieira;MDB;5204;S
+senador;1;4207502;#brancos;;;451;
+senador;1;4207502;#nulos;;;411;
+senador;1;4207502;#comparecimento;;;9975;
+senador;1;4207502;#eleitorado;;;10937;
+senador;1;4207601;_26300;Ivo Silveira;ARENA;724;
+senador;1;4207601;_26400;Evelásio Vieira;MDB;1153;S
+senador;1;4207601;#brancos;;;74;
+senador;1;4207601;#nulos;;;41;
+senador;1;4207601;#comparecimento;;;1992;
+senador;1;4207601;#eleitorado;;;2182;
+senador;1;4207700;_26300;Ivo Silveira;ARENA;1184;
+senador;1;4207700;_26400;Evelásio Vieira;MDB;1046;S
+senador;1;4207700;#brancos;;;127;
+senador;1;4207700;#nulos;;;82;
+senador;1;4207700;#comparecimento;;;2439;
+senador;1;4207700;#eleitorado;;;2812;
+senador;1;4207809;_26300;Ivo Silveira;ARENA;748;
+senador;1;4207809;_26400;Evelásio Vieira;MDB;1071;S
+senador;1;4207809;#brancos;;;111;
+senador;1;4207809;#nulos;;;63;
+senador;1;4207809;#comparecimento;;;1993;
+senador;1;4207809;#eleitorado;;;2395;
+senador;1;4207908;_26300;Ivo Silveira;ARENA;1048;
+senador;1;4207908;_26400;Evelásio Vieira;MDB;1072;S
+senador;1;4207908;#brancos;;;259;
+senador;1;4207908;#nulos;;;169;
+senador;1;4207908;#comparecimento;;;2548;
+senador;1;4207908;#eleitorado;;;2933;
+senador;1;4208005;_26300;Ivo Silveira;ARENA;1139;
+senador;1;4208005;_26400;Evelásio Vieira;MDB;1280;S
+senador;1;4208005;#brancos;;;78;
+senador;1;4208005;#nulos;;;45;
+senador;1;4208005;#comparecimento;;;2542;
+senador;1;4208005;#eleitorado;;;2732;
+senador;1;4208104;_26300;Ivo Silveira;ARENA;4069;
+senador;1;4208104;_26400;Evelásio Vieira;MDB;2563;S
+senador;1;4208104;#brancos;;;679;
+senador;1;4208104;#nulos;;;427;
+senador;1;4208104;#comparecimento;;;7738;
+senador;1;4208104;#eleitorado;;;8803;
+senador;1;4208203;_26300;Ivo Silveira;ARENA;8543;
+senador;1;4208203;_26400;Evelásio Vieira;MDB;13332;S
+senador;1;4208203;#brancos;;;2036;
+senador;1;4208203;#nulos;;;1748;
+senador;1;4208203;#comparecimento;;;25659;
+senador;1;4208203;#eleitorado;;;30923;
+senador;1;4208302;_26300;Ivo Silveira;ARENA;922;
+senador;1;4208302;_26400;Evelásio Vieira;MDB;417;S
+senador;1;4208302;#brancos;;;153;
+senador;1;4208302;#nulos;;;107;
+senador;1;4208302;#comparecimento;;;1599;
+senador;1;4208302;#eleitorado;;;1764;
+senador;1;4208401;_26300;Ivo Silveira;ARENA;4203;
+senador;1;4208401;_26400;Evelásio Vieira;MDB;3181;S
+senador;1;4208401;#brancos;;;561;
+senador;1;4208401;#nulos;;;274;
+senador;1;4208401;#comparecimento;;;8219;
+senador;1;4208401;#eleitorado;;;8948;
+senador;1;4208500;_26300;Ivo Silveira;ARENA;3058;
+senador;1;4208500;_26400;Evelásio Vieira;MDB;2162;S
+senador;1;4208500;#brancos;;;476;
+senador;1;4208500;#nulos;;;283;
+senador;1;4208500;#comparecimento;;;5979;
+senador;1;4208500;#eleitorado;;;6661;
+senador;1;4208609;_26300;Ivo Silveira;ARENA;737;
+senador;1;4208609;_26400;Evelásio Vieira;MDB;820;S
+senador;1;4208609;#brancos;;;68;
+senador;1;4208609;#nulos;;;24;
+senador;1;4208609;#comparecimento;;;1649;
+senador;1;4208609;#eleitorado;;;2028;
+senador;1;4208708;_26300;Ivo Silveira;ARENA;1763;
+senador;1;4208708;_26400;Evelásio Vieira;MDB;2148;S
+senador;1;4208708;#brancos;;;450;
+senador;1;4208708;#nulos;;;127;
+senador;1;4208708;#comparecimento;;;4488;
+senador;1;4208708;#eleitorado;;;4964;
+senador;1;4208807;_26300;Ivo Silveira;ARENA;2999;
+senador;1;4208807;_26400;Evelásio Vieira;MDB;1691;S
+senador;1;4208807;#brancos;;;306;
+senador;1;4208807;#nulos;;;141;
+senador;1;4208807;#comparecimento;;;5137;
+senador;1;4208807;#eleitorado;;;6581;
+senador;1;4208906;_26300;Ivo Silveira;ARENA;6998;
+senador;1;4208906;_26400;Evelásio Vieira;MDB;7646;S
+senador;1;4208906;#brancos;;;1054;
+senador;1;4208906;#nulos;;;696;
+senador;1;4208906;#comparecimento;;;16394;
+senador;1;4208906;#eleitorado;;;17507;
+senador;1;4209003;_26300;Ivo Silveira;ARENA;2843;
+senador;1;4209003;_26400;Evelásio Vieira;MDB;5059;S
+senador;1;4209003;#brancos;;;774;
+senador;1;4209003;#nulos;;;372;
+senador;1;4209003;#comparecimento;;;9048;
+senador;1;4209003;#eleitorado;;;11043;
+senador;1;4209102;_26300;Ivo Silveira;ARENA;23540;
+senador;1;4209102;_26400;Evelásio Vieira;MDB;27778;S
+senador;1;4209102;#brancos;;;5385;
+senador;1;4209102;#nulos;;;6544;
+senador;1;4209102;#comparecimento;;;63247;
+senador;1;4209102;#eleitorado;;;71877;
+senador;1;4209201;_26300;Ivo Silveira;ARENA;372;
+senador;1;4209201;_26400;Evelásio Vieira;MDB;455;S
+senador;1;4209201;#brancos;;;82;
+senador;1;4209201;#nulos;;;31;
+senador;1;4209201;#comparecimento;;;940;
+senador;1;4209201;#eleitorado;;;1033;
+senador;1;4209300;_26300;Ivo Silveira;ARENA;16063;
+senador;1;4209300;_26400;Evelásio Vieira;MDB;27801;S
+senador;1;4209300;#brancos;;;3349;
+senador;1;4209300;#nulos;;;1803;
+senador;1;4209300;#comparecimento;;;49016;
+senador;1;4209300;#eleitorado;;;62284;
+senador;1;4209409;_26300;Ivo Silveira;ARENA;5828;
+senador;1;4209409;_26400;Evelásio Vieira;MDB;5930;S
+senador;1;4209409;#brancos;;;1545;
+senador;1;4209409;#nulos;;;763;
+senador;1;4209409;#comparecimento;;;14066;
+senador;1;4209409;#eleitorado;;;16923;
+senador;1;4209508;_26300;Ivo Silveira;ARENA;1021;
+senador;1;4209508;_26400;Evelásio Vieira;MDB;757;S
+senador;1;4209508;#brancos;;;87;
+senador;1;4209508;#nulos;;;58;
+senador;1;4209508;#comparecimento;;;1923;
+senador;1;4209508;#eleitorado;;;2180;
+senador;1;4209607;_26300;Ivo Silveira;ARENA;2246;
+senador;1;4209607;_26400;Evelásio Vieira;MDB;2258;S
+senador;1;4209607;#brancos;;;213;
+senador;1;4209607;#nulos;;;107;
+senador;1;4209607;#comparecimento;;;4824;
+senador;1;4209607;#eleitorado;;;5882;
+senador;1;4209706;_26300;Ivo Silveira;ARENA;1027;
+senador;1;4209706;_26400;Evelásio Vieira;MDB;1349;S
+senador;1;4209706;#brancos;;;310;
+senador;1;4209706;#nulos;;;118;
+senador;1;4209706;#comparecimento;;;2804;
+senador;1;4209706;#eleitorado;;;3765;
+senador;1;4209805;_26300;Ivo Silveira;ARENA;594;
+senador;1;4209805;_26400;Evelásio Vieira;MDB;596;S
+senador;1;4209805;#brancos;;;80;
+senador;1;4209805;#nulos;;;33;
+senador;1;4209805;#comparecimento;;;1303;
+senador;1;4209805;#eleitorado;;;1687;
+senador;1;4209904;_26300;Ivo Silveira;ARENA;1084;
+senador;1;4209904;_26400;Evelásio Vieira;MDB;1503;S
+senador;1;4209904;#brancos;;;256;
+senador;1;4209904;#nulos;;;154;
+senador;1;4209904;#comparecimento;;;2997;
+senador;1;4209904;#eleitorado;;;3427;
+senador;1;4210001;_26300;Ivo Silveira;ARENA;1335;
+senador;1;4210001;_26400;Evelásio Vieira;MDB;1547;S
+senador;1;4210001;#brancos;;;169;
+senador;1;4210001;#nulos;;;110;
+senador;1;4210001;#comparecimento;;;3161;
+senador;1;4210001;#eleitorado;;;3633;
+senador;1;4210100;_26300;Ivo Silveira;ARENA;5620;
+senador;1;4210100;_26400;Evelásio Vieira;MDB;6529;S
+senador;1;4210100;#brancos;;;955;
+senador;1;4210100;#nulos;;;853;
+senador;1;4210100;#comparecimento;;;13957;
+senador;1;4210100;#eleitorado;;;15560;
+senador;1;4210209;_26300;Ivo Silveira;ARENA;964;
+senador;1;4210209;_26400;Evelásio Vieira;MDB;637;S
+senador;1;4210209;#brancos;;;102;
+senador;1;4210209;#nulos;;;69;
+senador;1;4210209;#comparecimento;;;1772;
+senador;1;4210209;#eleitorado;;;2262;
+senador;1;4210308;_26300;Ivo Silveira;ARENA;857;
+senador;1;4210308;_26400;Evelásio Vieira;MDB;800;S
+senador;1;4210308;#brancos;;;192;
+senador;1;4210308;#nulos;;;87;
+senador;1;4210308;#comparecimento;;;1936;
+senador;1;4210308;#eleitorado;;;2151;
+senador;1;4210407;_26300;Ivo Silveira;ARENA;779;
+senador;1;4210407;_26400;Evelásio Vieira;MDB;667;S
+senador;1;4210407;#brancos;;;232;
+senador;1;4210407;#nulos;;;51;
+senador;1;4210407;#comparecimento;;;1729;
+senador;1;4210407;#eleitorado;;;2049;
+senador;1;4210506;_26300;Ivo Silveira;ARENA;2666;
+senador;1;4210506;_26400;Evelásio Vieira;MDB;2886;S
+senador;1;4210506;#brancos;;;421;
+senador;1;4210506;#nulos;;;140;
+senador;1;4210506;#comparecimento;;;6113;
+senador;1;4210506;#eleitorado;;;7167;
+senador;1;4210605;_26300;Ivo Silveira;ARENA;2310;
+senador;1;4210605;_26400;Evelásio Vieira;MDB;2501;S
+senador;1;4210605;#brancos;;;204;
+senador;1;4210605;#nulos;;;155;
+senador;1;4210605;#comparecimento;;;5170;
+senador;1;4210605;#eleitorado;;;5669;
+senador;1;4210704;_26300;Ivo Silveira;ARENA;984;
+senador;1;4210704;_26400;Evelásio Vieira;MDB;543;S
+senador;1;4210704;#brancos;;;179;
+senador;1;4210704;#nulos;;;91;
+senador;1;4210704;#comparecimento;;;1797;
+senador;1;4210704;#eleitorado;;;2203;
+senador;1;4210803;_26300;Ivo Silveira;ARENA;2087;
+senador;1;4210803;_26400;Evelásio Vieira;MDB;1340;S
+senador;1;4210803;#brancos;;;284;
+senador;1;4210803;#nulos;;;122;
+senador;1;4210803;#comparecimento;;;3833;
+senador;1;4210803;#eleitorado;;;4200;
+senador;1;4210902;_26300;Ivo Silveira;ARENA;1452;
+senador;1;4210902;_26400;Evelásio Vieira;MDB;2205;S
+senador;1;4210902;#brancos;;;285;
+senador;1;4210902;#nulos;;;107;
+senador;1;4210902;#comparecimento;;;4049;
+senador;1;4210902;#eleitorado;;;4542;
+senador;1;4211009;_26300;Ivo Silveira;ARENA;3353;
+senador;1;4211009;_26400;Evelásio Vieira;MDB;3454;S
+senador;1;4211009;#brancos;;;369;
+senador;1;4211009;#nulos;;;182;
+senador;1;4211009;#comparecimento;;;7358;
+senador;1;4211009;#eleitorado;;;8098;
+senador;1;4211108;_26300;Ivo Silveira;ARENA;791;
+senador;1;4211108;_26400;Evelásio Vieira;MDB;1041;S
+senador;1;4211108;#brancos;;;281;
+senador;1;4211108;#nulos;;;187;
+senador;1;4211108;#comparecimento;;;2300;
+senador;1;4211108;#eleitorado;;;3034;
+senador;1;4211207;_26300;Ivo Silveira;ARENA;1087;
+senador;1;4211207;_26400;Evelásio Vieira;MDB;890;S
+senador;1;4211207;#brancos;;;211;
+senador;1;4211207;#nulos;;;100;
+senador;1;4211207;#comparecimento;;;2288;
+senador;1;4211207;#eleitorado;;;2528;
+senador;1;4211306;_26300;Ivo Silveira;ARENA;1361;
+senador;1;4211306;_26400;Evelásio Vieira;MDB;1960;S
+senador;1;4211306;#brancos;;;386;
+senador;1;4211306;#nulos;;;361;
+senador;1;4211306;#comparecimento;;;4068;
+senador;1;4211306;#eleitorado;;;4938;
+senador;1;4211405;_26300;Ivo Silveira;ARENA;599;
+senador;1;4211405;_26400;Evelásio Vieira;MDB;411;S
+senador;1;4211405;#brancos;;;38;
+senador;1;4211405;#nulos;;;17;
+senador;1;4211405;#comparecimento;;;1065;
+senador;1;4211405;#eleitorado;;;1179;
+senador;1;4211504;_26300;Ivo Silveira;ARENA;2011;
+senador;1;4211504;_26400;Evelásio Vieira;MDB;1373;S
+senador;1;4211504;#brancos;;;285;
+senador;1;4211504;#nulos;;;192;
+senador;1;4211504;#comparecimento;;;3861;
+senador;1;4211504;#eleitorado;;;4540;
+senador;1;4211603;_26300;Ivo Silveira;ARENA;2058;
+senador;1;4211603;_26400;Evelásio Vieira;MDB;1097;S
+senador;1;4211603;#brancos;;;226;
+senador;1;4211603;#nulos;;;89;
+senador;1;4211603;#comparecimento;;;3470;
+senador;1;4211603;#eleitorado;;;3881;
+senador;1;4211702;_26300;Ivo Silveira;ARENA;3602;
+senador;1;4211702;_26400;Evelásio Vieira;MDB;1927;S
+senador;1;4211702;#brancos;;;365;
+senador;1;4211702;#nulos;;;177;
+senador;1;4211702;#comparecimento;;;6071;
+senador;1;4211702;#eleitorado;;;6874;
+senador;1;4211801;_26300;Ivo Silveira;ARENA;1440;
+senador;1;4211801;_26400;Evelásio Vieira;MDB;741;S
+senador;1;4211801;#brancos;;;110;
+senador;1;4211801;#nulos;;;72;
+senador;1;4211801;#comparecimento;;;2363;
+senador;1;4211801;#eleitorado;;;2642;
+senador;1;4211900;_26300;Ivo Silveira;ARENA;3220;
+senador;1;4211900;_26400;Evelásio Vieira;MDB;3507;S
+senador;1;4211900;#brancos;;;599;
+senador;1;4211900;#nulos;;;578;
+senador;1;4211900;#comparecimento;;;7904;
+senador;1;4211900;#eleitorado;;;8880;
+senador;1;4212007;_26300;Ivo Silveira;ARENA;658;
+senador;1;4212007;_26400;Evelásio Vieira;MDB;875;S
+senador;1;4212007;#brancos;;;134;
+senador;1;4212007;#nulos;;;92;
+senador;1;4212007;#comparecimento;;;1759;
+senador;1;4212007;#eleitorado;;;2060;
+senador;1;4212106;_26300;Ivo Silveira;ARENA;2649;
+senador;1;4212106;_26400;Evelásio Vieira;MDB;3216;S
+senador;1;4212106;#brancos;;;275;
+senador;1;4212106;#nulos;;;131;
+senador;1;4212106;#comparecimento;;;6271;
+senador;1;4212106;#eleitorado;;;6830;
+senador;1;4212205;_26300;Ivo Silveira;ARENA;1194;
+senador;1;4212205;_26400;Evelásio Vieira;MDB;1493;S
+senador;1;4212205;#brancos;;;407;
+senador;1;4212205;#nulos;;;232;
+senador;1;4212205;#comparecimento;;;3326;
+senador;1;4212205;#eleitorado;;;4120;
+senador;1;4212304;_26300;Ivo Silveira;ARENA;1028;
+senador;1;4212304;_26400;Evelásio Vieira;MDB;697;S
+senador;1;4212304;#brancos;;;179;
+senador;1;4212304;#nulos;;;152;
+senador;1;4212304;#comparecimento;;;2056;
+senador;1;4212304;#eleitorado;;;2464;
+senador;1;4212403;_26300;Ivo Silveira;ARENA;963;
+senador;1;4212403;_26400;Evelásio Vieira;MDB;1088;S
+senador;1;4212403;#brancos;;;167;
+senador;1;4212403;#nulos;;;78;
+senador;1;4212403;#comparecimento;;;2296;
+senador;1;4212403;#eleitorado;;;2788;
+senador;1;4212502;_26300;Ivo Silveira;ARENA;1154;
+senador;1;4212502;_26400;Evelásio Vieira;MDB;977;S
+senador;1;4212502;#brancos;;;247;
+senador;1;4212502;#nulos;;;208;
+senador;1;4212502;#comparecimento;;;2586;
+senador;1;4212502;#eleitorado;;;3387;
+senador;1;4212601;_26300;Ivo Silveira;ARENA;402;
+senador;1;4212601;_26400;Evelásio Vieira;MDB;665;S
+senador;1;4212601;#brancos;;;31;
+senador;1;4212601;#nulos;;;13;
+senador;1;4212601;#comparecimento;;;1111;
+senador;1;4212601;#eleitorado;;;1370;
+senador;1;4212700;_26300;Ivo Silveira;ARENA;1318;
+senador;1;4212700;_26400;Evelásio Vieira;MDB;1167;S
+senador;1;4212700;#brancos;;;186;
+senador;1;4212700;#nulos;;;121;
+senador;1;4212700;#comparecimento;;;2792;
+senador;1;4212700;#eleitorado;;;3179;
+senador;1;4212809;_26300;Ivo Silveira;ARENA;756;
+senador;1;4212809;_26400;Evelásio Vieira;MDB;825;S
+senador;1;4212809;#brancos;;;117;
+senador;1;4212809;#nulos;;;92;
+senador;1;4212809;#comparecimento;;;1790;
+senador;1;4212809;#eleitorado;;;2225;
+senador;1;4212908;_26300;Ivo Silveira;ARENA;1570;
+senador;1;4212908;_26400;Evelásio Vieira;MDB;1395;S
+senador;1;4212908;#brancos;;;187;
+senador;1;4212908;#nulos;;;89;
+senador;1;4212908;#comparecimento;;;3241;
+senador;1;4212908;#eleitorado;;;3791;
+senador;1;4213005;_26300;Ivo Silveira;ARENA;343;
+senador;1;4213005;_26400;Evelásio Vieira;MDB;343;S
+senador;1;4213005;#brancos;;;42;
+senador;1;4213005;#nulos;;;32;
+senador;1;4213005;#comparecimento;;;760;
+senador;1;4213005;#eleitorado;;;903;
+senador;1;4213104;_26300;Ivo Silveira;ARENA;1068;
+senador;1;4213104;_26400;Evelásio Vieira;MDB;654;S
+senador;1;4213104;#brancos;;;109;
+senador;1;4213104;#nulos;;;61;
+senador;1;4213104;#comparecimento;;;1892;
+senador;1;4213104;#eleitorado;;;2145;
+senador;1;4213203;_26300;Ivo Silveira;ARENA;2110;
+senador;1;4213203;_26400;Evelásio Vieira;MDB;3887;S
+senador;1;4213203;#brancos;;;308;
+senador;1;4213203;#nulos;;;190;
+senador;1;4213203;#comparecimento;;;6495;
+senador;1;4213203;#eleitorado;;;6764;
+senador;1;4213302;_26300;Ivo Silveira;ARENA;860;
+senador;1;4213302;_26400;Evelásio Vieira;MDB;808;S
+senador;1;4213302;#brancos;;;124;
+senador;1;4213302;#nulos;;;95;
+senador;1;4213302;#comparecimento;;;1887;
+senador;1;4213302;#eleitorado;;;2462;
+senador;1;4213401;_26300;Ivo Silveira;ARENA;1380;
+senador;1;4213401;_26400;Evelásio Vieira;MDB;1523;S
+senador;1;4213401;#brancos;;;299;
+senador;1;4213401;#nulos;;;196;
+senador;1;4213401;#comparecimento;;;3398;
+senador;1;4213401;#eleitorado;;;3975;
+senador;1;4213500;_26300;Ivo Silveira;ARENA;1370;
+senador;1;4213500;_26400;Evelásio Vieira;MDB;461;S
+senador;1;4213500;#brancos;;;235;
+senador;1;4213500;#nulos;;;168;
+senador;1;4213500;#comparecimento;;;2234;
+senador;1;4213500;#eleitorado;;;2906;
+senador;1;4213609;_26300;Ivo Silveira;ARENA;3307;
+senador;1;4213609;_26400;Evelásio Vieira;MDB;3674;S
+senador;1;4213609;#brancos;;;631;
+senador;1;4213609;#nulos;;;586;
+senador;1;4213609;#comparecimento;;;8198;
+senador;1;4213609;#eleitorado;;;9983;
+senador;1;4213708;_26300;Ivo Silveira;ARENA;1600;
+senador;1;4213708;_26400;Evelásio Vieira;MDB;1742;S
+senador;1;4213708;#brancos;;;235;
+senador;1;4213708;#nulos;;;176;
+senador;1;4213708;#comparecimento;;;3753;
+senador;1;4213708;#eleitorado;;;4284;
+senador;1;4213807;_26300;Ivo Silveira;ARENA;1715;
+senador;1;4213807;_26400;Evelásio Vieira;MDB;516;S
+senador;1;4213807;#brancos;;;250;
+senador;1;4213807;#nulos;;;80;
+senador;1;4213807;#comparecimento;;;2561;
+senador;1;4213807;#eleitorado;;;3373;
+senador;1;4213906;_26300;Ivo Silveira;ARENA;455;
+senador;1;4213906;_26400;Evelásio Vieira;MDB;247;S
+senador;1;4213906;#brancos;;;27;
+senador;1;4213906;#nulos;;;3;
+senador;1;4213906;#comparecimento;;;732;
+senador;1;4213906;#eleitorado;;;915;
+senador;1;4214003;_26300;Ivo Silveira;ARENA;1672;
+senador;1;4214003;_26400;Evelásio Vieira;MDB;2243;S
+senador;1;4214003;#brancos;;;313;
+senador;1;4214003;#nulos;;;140;
+senador;1;4214003;#comparecimento;;;4368;
+senador;1;4214003;#eleitorado;;;4888;
+senador;1;4214102;_26300;Ivo Silveira;ARENA;603;
+senador;1;4214102;_26400;Evelásio Vieira;MDB;783;S
+senador;1;4214102;#brancos;;;42;
+senador;1;4214102;#nulos;;;42;
+senador;1;4214102;#comparecimento;;;1470;
+senador;1;4214102;#eleitorado;;;1716;
+senador;1;4214201;_26300;Ivo Silveira;ARENA;2032;
+senador;1;4214201;_26400;Evelásio Vieira;MDB;2421;S
+senador;1;4214201;#brancos;;;390;
+senador;1;4214201;#nulos;;;153;
+senador;1;4214201;#comparecimento;;;4996;
+senador;1;4214201;#eleitorado;;;5726;
+senador;1;4214300;_26300;Ivo Silveira;ARENA;497;
+senador;1;4214300;_26400;Evelásio Vieira;MDB;328;S
+senador;1;4214300;#brancos;;;49;
+senador;1;4214300;#nulos;;;58;
+senador;1;4214300;#comparecimento;;;932;
+senador;1;4214300;#eleitorado;;;1138;
+senador;1;4214409;_26300;Ivo Silveira;ARENA;1025;
+senador;1;4214409;_26400;Evelásio Vieira;MDB;953;S
+senador;1;4214409;#brancos;;;149;
+senador;1;4214409;#nulos;;;75;
+senador;1;4214409;#comparecimento;;;2202;
+senador;1;4214409;#eleitorado;;;2556;
+senador;1;4214508;_26300;Ivo Silveira;ARENA;947;
+senador;1;4214508;_26400;Evelásio Vieira;MDB;856;S
+senador;1;4214508;#brancos;;;122;
+senador;1;4214508;#nulos;;;74;
+senador;1;4214508;#comparecimento;;;1999;
+senador;1;4214508;#eleitorado;;;2254;
+senador;1;4214607;_26300;Ivo Silveira;ARENA;1425;
+senador;1;4214607;_26400;Evelásio Vieira;MDB;1675;S
+senador;1;4214607;#brancos;;;213;
+senador;1;4214607;#nulos;;;176;
+senador;1;4214607;#comparecimento;;;3489;
+senador;1;4214607;#eleitorado;;;4028;
+senador;1;4214706;_26300;Ivo Silveira;ARENA;1491;
+senador;1;4214706;_26400;Evelásio Vieira;MDB;2700;S
+senador;1;4214706;#brancos;;;139;
+senador;1;4214706;#nulos;;;107;
+senador;1;4214706;#comparecimento;;;4437;
+senador;1;4214706;#eleitorado;;;4879;
+senador;1;4214805;_26300;Ivo Silveira;ARENA;5227;
+senador;1;4214805;_26400;Evelásio Vieira;MDB;6542;S
+senador;1;4214805;#brancos;;;866;
+senador;1;4214805;#nulos;;;648;
+senador;1;4214805;#comparecimento;;;13283;
+senador;1;4214805;#eleitorado;;;15426;
+senador;1;4214904;_26300;Ivo Silveira;ARENA;1295;
+senador;1;4214904;_26400;Evelásio Vieira;MDB;327;S
+senador;1;4214904;#brancos;;;74;
+senador;1;4214904;#nulos;;;38;
+senador;1;4214904;#comparecimento;;;1734;
+senador;1;4214904;#eleitorado;;;1995;
+senador;1;4215000;_26300;Ivo Silveira;ARENA;2076;
+senador;1;4215000;_26400;Evelásio Vieira;MDB;3295;S
+senador;1;4215000;#brancos;;;436;
+senador;1;4215000;#nulos;;;333;
+senador;1;4215000;#comparecimento;;;6140;
+senador;1;4215000;#eleitorado;;;6516;
+senador;1;4215109;_26300;Ivo Silveira;ARENA;1388;
+senador;1;4215109;_26400;Evelásio Vieira;MDB;1584;S
+senador;1;4215109;#brancos;;;217;
+senador;1;4215109;#nulos;;;139;
+senador;1;4215109;#comparecimento;;;3328;
+senador;1;4215109;#eleitorado;;;3667;
+senador;1;4215208;_26300;Ivo Silveira;ARENA;733;
+senador;1;4215208;_26400;Evelásio Vieira;MDB;980;S
+senador;1;4215208;#brancos;;;115;
+senador;1;4215208;#nulos;;;41;
+senador;1;4215208;#comparecimento;;;1869;
+senador;1;4215208;#eleitorado;;;2073;
+senador;1;4215307;_26300;Ivo Silveira;ARENA;1117;
+senador;1;4215307;_26400;Evelásio Vieira;MDB;794;S
+senador;1;4215307;#brancos;;;126;
+senador;1;4215307;#nulos;;;79;
+senador;1;4215307;#comparecimento;;;2116;
+senador;1;4215307;#eleitorado;;;2322;
+senador;1;4215406;_26300;Ivo Silveira;ARENA;627;
+senador;1;4215406;_26400;Evelásio Vieira;MDB;332;S
+senador;1;4215406;#brancos;;;44;
+senador;1;4215406;#nulos;;;18;
+senador;1;4215406;#comparecimento;;;1021;
+senador;1;4215406;#eleitorado;;;1251;
+senador;1;4215505;_26300;Ivo Silveira;ARENA;1360;
+senador;1;4215505;_26400;Evelásio Vieira;MDB;2086;S
+senador;1;4215505;#brancos;;;413;
+senador;1;4215505;#nulos;;;200;
+senador;1;4215505;#comparecimento;;;4059;
+senador;1;4215505;#eleitorado;;;5764;
+senador;1;4215604;_26300;Ivo Silveira;ARENA;647;
+senador;1;4215604;_26400;Evelásio Vieira;MDB;65;S
+senador;1;4215604;#brancos;;;39;
+senador;1;4215604;#nulos;;;16;
+senador;1;4215604;#comparecimento;;;767;
+senador;1;4215604;#eleitorado;;;881;
+senador;1;4215703;_26300;Ivo Silveira;ARENA;1897;
+senador;1;4215703;_26400;Evelásio Vieira;MDB;1532;S
+senador;1;4215703;#brancos;;;341;
+senador;1;4215703;#nulos;;;235;
+senador;1;4215703;#comparecimento;;;4005;
+senador;1;4215703;#eleitorado;;;4604;
+senador;1;4215802;_26300;Ivo Silveira;ARENA;4369;
+senador;1;4215802;_26400;Evelásio Vieira;MDB;3538;S
+senador;1;4215802;#brancos;;;747;
+senador;1;4215802;#nulos;;;551;
+senador;1;4215802;#comparecimento;;;9205;
+senador;1;4215802;#eleitorado;;;9763;
+senador;1;4215901;_26300;Ivo Silveira;ARENA;851;
+senador;1;4215901;_26400;Evelásio Vieira;MDB;473;S
+senador;1;4215901;#brancos;;;115;
+senador;1;4215901;#nulos;;;90;
+senador;1;4215901;#comparecimento;;;1529;
+senador;1;4215901;#eleitorado;;;1726;
+senador;1;4216008;_26300;Ivo Silveira;ARENA;2153;
+senador;1;4216008;_26400;Evelásio Vieira;MDB;2057;S
+senador;1;4216008;#brancos;;;216;
+senador;1;4216008;#nulos;;;110;
+senador;1;4216008;#comparecimento;;;4536;
+senador;1;4216008;#eleitorado;;;4989;
+senador;1;4216107;_26300;Ivo Silveira;ARENA;1813;
+senador;1;4216107;_26400;Evelásio Vieira;MDB;1162;S
+senador;1;4216107;#brancos;;;292;
+senador;1;4216107;#nulos;;;115;
+senador;1;4216107;#comparecimento;;;3382;
+senador;1;4216107;#eleitorado;;;3973;
+senador;1;4216206;_26300;Ivo Silveira;ARENA;2775;
+senador;1;4216206;_26400;Evelásio Vieira;MDB;3482;S
+senador;1;4216206;#brancos;;;655;
+senador;1;4216206;#nulos;;;577;
+senador;1;4216206;#comparecimento;;;7489;
+senador;1;4216206;#eleitorado;;;8873;
+senador;1;4216305;_26300;Ivo Silveira;ARENA;1801;
+senador;1;4216305;_26400;Evelásio Vieira;MDB;1809;S
+senador;1;4216305;#brancos;;;343;
+senador;1;4216305;#nulos;;;201;
+senador;1;4216305;#comparecimento;;;4154;
+senador;1;4216305;#eleitorado;;;4966;
+senador;1;4216404;_26300;Ivo Silveira;ARENA;1936;
+senador;1;4216404;_26400;Evelásio Vieira;MDB;459;S
+senador;1;4216404;#brancos;;;289;
+senador;1;4216404;#nulos;;;86;
+senador;1;4216404;#comparecimento;;;2770;
+senador;1;4216404;#eleitorado;;;3515;
+senador;1;4216503;_26300;Ivo Silveira;ARENA;5068;
+senador;1;4216503;_26400;Evelásio Vieira;MDB;4602;S
+senador;1;4216503;#brancos;;;729;
+senador;1;4216503;#nulos;;;321;
+senador;1;4216503;#comparecimento;;;10720;
+senador;1;4216503;#eleitorado;;;12594;
+senador;1;4216602;_26300;Ivo Silveira;ARENA;4298;
+senador;1;4216602;_26400;Evelásio Vieira;MDB;6524;S
+senador;1;4216602;#brancos;;;1487;
+senador;1;4216602;#nulos;;;1688;
+senador;1;4216602;#comparecimento;;;13997;
+senador;1;4216602;#eleitorado;;;15491;
+senador;1;4216701;_26300;Ivo Silveira;ARENA;2476;
+senador;1;4216701;_26400;Evelásio Vieira;MDB;2059;S
+senador;1;4216701;#brancos;;;514;
+senador;1;4216701;#nulos;;;261;
+senador;1;4216701;#comparecimento;;;5310;
+senador;1;4216701;#eleitorado;;;5836;
+senador;1;4216800;_26300;Ivo Silveira;ARENA;2350;
+senador;1;4216800;_26400;Evelásio Vieira;MDB;2324;S
+senador;1;4216800;#brancos;;;302;
+senador;1;4216800;#nulos;;;126;
+senador;1;4216800;#comparecimento;;;5102;
+senador;1;4216800;#eleitorado;;;5947;
+senador;1;4216909;_26300;Ivo Silveira;ARENA;2537;
+senador;1;4216909;_26400;Evelásio Vieira;MDB;2744;S
+senador;1;4216909;#brancos;;;688;
+senador;1;4216909;#nulos;;;342;
+senador;1;4216909;#comparecimento;;;6311;
+senador;1;4216909;#eleitorado;;;7300;
+senador;1;4217006;_26300;Ivo Silveira;ARENA;981;
+senador;1;4217006;_26400;Evelásio Vieira;MDB;574;S
+senador;1;4217006;#brancos;;;89;
+senador;1;4217006;#nulos;;;57;
+senador;1;4217006;#comparecimento;;;1701;
+senador;1;4217006;#eleitorado;;;2089;
+senador;1;4217105;_26300;Ivo Silveira;ARENA;1120;
+senador;1;4217105;_26400;Evelásio Vieira;MDB;239;S
+senador;1;4217105;#brancos;;;89;
+senador;1;4217105;#nulos;;;34;
+senador;1;4217105;#comparecimento;;;1482;
+senador;1;4217105;#eleitorado;;;1818;
+senador;1;4217204;_26300;Ivo Silveira;ARENA;4066;
+senador;1;4217204;_26400;Evelásio Vieira;MDB;4843;S
+senador;1;4217204;#brancos;;;691;
+senador;1;4217204;#nulos;;;327;
+senador;1;4217204;#comparecimento;;;9927;
+senador;1;4217204;#eleitorado;;;11314;
+senador;1;4217303;_26300;Ivo Silveira;ARENA;1569;
+senador;1;4217303;_26400;Evelásio Vieira;MDB;1284;S
+senador;1;4217303;#brancos;;;178;
+senador;1;4217303;#nulos;;;103;
+senador;1;4217303;#comparecimento;;;3134;
+senador;1;4217303;#eleitorado;;;3458;
+senador;1;4217402;_26300;Ivo Silveira;ARENA;951;
+senador;1;4217402;_26400;Evelásio Vieira;MDB;557;S
+senador;1;4217402;#brancos;;;94;
+senador;1;4217402;#nulos;;;59;
+senador;1;4217402;#comparecimento;;;1661;
+senador;1;4217402;#eleitorado;;;1735;
+senador;1;4217501;_26300;Ivo Silveira;ARENA;2276;
+senador;1;4217501;_26400;Evelásio Vieira;MDB;2555;S
+senador;1;4217501;#brancos;;;203;
+senador;1;4217501;#nulos;;;80;
+senador;1;4217501;#comparecimento;;;5114;
+senador;1;4217501;#eleitorado;;;5541;
+senador;1;4217600;_26300;Ivo Silveira;ARENA;2274;
+senador;1;4217600;_26400;Evelásio Vieira;MDB;1721;S
+senador;1;4217600;#brancos;;;272;
+senador;1;4217600;#nulos;;;182;
+senador;1;4217600;#comparecimento;;;4449;
+senador;1;4217600;#eleitorado;;;5196;
+senador;1;4217709;_26300;Ivo Silveira;ARENA;3754;
+senador;1;4217709;_26400;Evelásio Vieira;MDB;2339;S
+senador;1;4217709;#brancos;;;493;
+senador;1;4217709;#nulos;;;157;
+senador;1;4217709;#comparecimento;;;6743;
+senador;1;4217709;#eleitorado;;;8363;
+senador;1;4217808;_26300;Ivo Silveira;ARENA;3649;
+senador;1;4217808;_26400;Evelásio Vieira;MDB;2671;S
+senador;1;4217808;#brancos;;;695;
+senador;1;4217808;#nulos;;;367;
+senador;1;4217808;#comparecimento;;;7382;
+senador;1;4217808;#eleitorado;;;8151;
+senador;1;4217907;_26300;Ivo Silveira;ARENA;1564;
+senador;1;4217907;_26400;Evelásio Vieira;MDB;3047;S
+senador;1;4217907;#brancos;;;205;
+senador;1;4217907;#nulos;;;120;
+senador;1;4217907;#comparecimento;;;4936;
+senador;1;4217907;#eleitorado;;;6061;
+senador;1;4218004;_26300;Ivo Silveira;ARENA;2442;
+senador;1;4218004;_26400;Evelásio Vieira;MDB;2186;S
+senador;1;4218004;#brancos;;;475;
+senador;1;4218004;#nulos;;;243;
+senador;1;4218004;#comparecimento;;;5346;
+senador;1;4218004;#eleitorado;;;6491;
+senador;1;4218103;_26300;Ivo Silveira;ARENA;778;
+senador;1;4218103;_26400;Evelásio Vieira;MDB;1129;S
+senador;1;4218103;#brancos;;;93;
+senador;1;4218103;#nulos;;;38;
+senador;1;4218103;#comparecimento;;;2038;
+senador;1;4218103;#eleitorado;;;2285;
+senador;1;4218202;_26300;Ivo Silveira;ARENA;2580;
+senador;1;4218202;_26400;Evelásio Vieira;MDB;3514;S
+senador;1;4218202;#brancos;;;475;
+senador;1;4218202;#nulos;;;317;
+senador;1;4218202;#comparecimento;;;6886;
+senador;1;4218202;#eleitorado;;;7489;
+senador;1;4218301;_26300;Ivo Silveira;ARENA;977;
+senador;1;4218301;_26400;Evelásio Vieira;MDB;1027;S
+senador;1;4218301;#brancos;;;220;
+senador;1;4218301;#nulos;;;161;
+senador;1;4218301;#comparecimento;;;2385;
+senador;1;4218301;#eleitorado;;;2674;
+senador;1;4218400;_26300;Ivo Silveira;ARENA;1710;
+senador;1;4218400;_26400;Evelásio Vieira;MDB;912;S
+senador;1;4218400;#brancos;;;300;
+senador;1;4218400;#nulos;;;94;
+senador;1;4218400;#comparecimento;;;3016;
+senador;1;4218400;#eleitorado;;;3723;
+senador;1;4218509;_26300;Ivo Silveira;ARENA;692;
+senador;1;4218509;_26400;Evelásio Vieira;MDB;568;S
+senador;1;4218509;#brancos;;;87;
+senador;1;4218509;#nulos;;;31;
+senador;1;4218509;#comparecimento;;;1378;
+senador;1;4218509;#eleitorado;;;1646;
+senador;1;4218608;_26300;Ivo Silveira;ARENA;1247;
+senador;1;4218608;_26400;Evelásio Vieira;MDB;1555;S
+senador;1;4218608;#brancos;;;304;
+senador;1;4218608;#nulos;;;222;
+senador;1;4218608;#comparecimento;;;3328;
+senador;1;4218608;#eleitorado;;;3728;
+senador;1;4218707;_26300;Ivo Silveira;ARENA;8662;
+senador;1;4218707;_26400;Evelásio Vieira;MDB;14190;S
+senador;1;4218707;#brancos;;;1433;
+senador;1;4218707;#nulos;;;1003;
+senador;1;4218707;#comparecimento;;;25288;
+senador;1;4218707;#eleitorado;;;31304;
+senador;1;4218806;_26300;Ivo Silveira;ARENA;2029;
+senador;1;4218806;_26400;Evelásio Vieira;MDB;1775;S
+senador;1;4218806;#brancos;;;268;
+senador;1;4218806;#nulos;;;127;
+senador;1;4218806;#comparecimento;;;4199;
+senador;1;4218806;#eleitorado;;;4689;
+senador;1;4218905;_26300;Ivo Silveira;ARENA;2837;
+senador;1;4218905;_26400;Evelásio Vieira;MDB;1245;S
+senador;1;4218905;#brancos;;;433;
+senador;1;4218905;#nulos;;;218;
+senador;1;4218905;#comparecimento;;;4733;
+senador;1;4218905;#eleitorado;;;5714;
+senador;1;4219002;_26300;Ivo Silveira;ARENA;2959;
+senador;1;4219002;_26400;Evelásio Vieira;MDB;3373;S
+senador;1;4219002;#brancos;;;646;
+senador;1;4219002;#nulos;;;338;
+senador;1;4219002;#comparecimento;;;7316;
+senador;1;4219002;#eleitorado;;;8123;
+senador;1;4219101;_26300;Ivo Silveira;ARENA;497;
+senador;1;4219101;_26400;Evelásio Vieira;MDB;214;S
+senador;1;4219101;#brancos;;;29;
+senador;1;4219101;#nulos;;;23;
+senador;1;4219101;#comparecimento;;;763;
+senador;1;4219101;#eleitorado;;;907;
+senador;1;4219200;_26300;Ivo Silveira;ARENA;1662;
+senador;1;4219200;_26400;Evelásio Vieira;MDB;1205;S
+senador;1;4219200;#brancos;;;194;
+senador;1;4219200;#nulos;;;143;
+senador;1;4219200;#comparecimento;;;3204;
+senador;1;4219200;#eleitorado;;;3610;
+senador;1;4219309;_26300;Ivo Silveira;ARENA;2998;
+senador;1;4219309;_26400;Evelásio Vieira;MDB;4352;S
+senador;1;4219309;#brancos;;;708;
+senador;1;4219309;#nulos;;;426;
+senador;1;4219309;#comparecimento;;;8484;
+senador;1;4219309;#eleitorado;;;10075;
+senador;1;4219408;_26300;Ivo Silveira;ARENA;623;
+senador;1;4219408;_26400;Evelásio Vieira;MDB;697;S
+senador;1;4219408;#brancos;;;83;
+senador;1;4219408;#nulos;;;53;
+senador;1;4219408;#comparecimento;;;1456;
+senador;1;4219408;#eleitorado;;;1735;
+senador;1;4219507;_26300;Ivo Silveira;ARENA;4798;
+senador;1;4219507;_26400;Evelásio Vieira;MDB;3238;S
+senador;1;4219507;#brancos;;;579;
+senador;1;4219507;#nulos;;;318;
+senador;1;4219507;#comparecimento;;;8933;
+senador;1;4219507;#eleitorado;;;11112;
+senador;1;4219606;_26300;Ivo Silveira;ARENA;943;
+senador;1;4219606;_26400;Evelásio Vieira;MDB;708;S
+senador;1;4219606;#brancos;;;65;
+senador;1;4219606;#nulos;;;37;
+senador;1;4219606;#comparecimento;;;1753;
+senador;1;4219606;#eleitorado;;;1952;
+senador;1;4219705;_26300;Ivo Silveira;ARENA;2514;
+senador;1;4219705;_26400;Evelásio Vieira;MDB;3115;S
+senador;1;4219705;#brancos;;;867;
+senador;1;4219705;#nulos;;;413;
+senador;1;4219705;#comparecimento;;;6909;
+senador;1;4219705;#eleitorado;;;8436;

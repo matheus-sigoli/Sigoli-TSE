@@ -1,0 +1,487 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+senador;1;4100103;_13900;Abdon de Souza Naves;PTB;623;S
+senador;1;4100103;_13600;José Munhoz de Melo;PSD;239;
+senador;1;4100103;_14000;Francisco de Paula Soares Neto;UDN;81;
+senador;1;4100400;_13900;Abdon de Souza Naves;PTB;1097;S
+senador;1;4100400;_13600;José Munhoz de Melo;PSD;852;
+senador;1;4100400;_14000;Francisco de Paula Soares Neto;UDN;238;
+senador;1;4100608;_13900;Abdon de Souza Naves;PTB;1904;S
+senador;1;4100608;_13600;José Munhoz de Melo;PSD;964;
+senador;1;4100608;_14000;Francisco de Paula Soares Neto;UDN;180;
+senador;1;4100806;_13900;Abdon de Souza Naves;PTB;805;S
+senador;1;4100806;_13600;José Munhoz de Melo;PSD;589;
+senador;1;4100806;_14000;Francisco de Paula Soares Neto;UDN;59;
+senador;1;4101101;_13900;Abdon de Souza Naves;PTB;1044;S
+senador;1;4101101;_13600;José Munhoz de Melo;PSD;1263;
+senador;1;4101101;_14000;Francisco de Paula Soares Neto;UDN;236;
+senador;1;4101200;_13900;Abdon de Souza Naves;PTB;1538;S
+senador;1;4101200;_13600;José Munhoz de Melo;PSD;562;
+senador;1;4101200;_14000;Francisco de Paula Soares Neto;UDN;213;
+senador;1;4101408;_13900;Abdon de Souza Naves;PTB;4918;S
+senador;1;4101408;_13600;José Munhoz de Melo;PSD;2661;
+senador;1;4101408;_14000;Francisco de Paula Soares Neto;UDN;918;
+senador;1;4101507;_13900;Abdon de Souza Naves;PTB;2868;S
+senador;1;4101507;_13600;José Munhoz de Melo;PSD;2780;
+senador;1;4101507;_14000;Francisco de Paula Soares Neto;UDN;680;
+senador;1;4101606;_13900;Abdon de Souza Naves;PTB;572;S
+senador;1;4101606;_13600;José Munhoz de Melo;PSD;500;
+senador;1;4101606;_14000;Francisco de Paula Soares Neto;UDN;72;
+senador;1;4101705;_13900;Abdon de Souza Naves;PTB;810;S
+senador;1;4101705;_13600;José Munhoz de Melo;PSD;671;
+senador;1;4101705;_14000;Francisco de Paula Soares Neto;UDN;140;
+senador;1;4101804;_13900;Abdon de Souza Naves;PTB;1461;S
+senador;1;4101804;_13600;José Munhoz de Melo;PSD;731;
+senador;1;4101804;_14000;Francisco de Paula Soares Neto;UDN;301;
+senador;1;4101903;_13900;Abdon de Souza Naves;PTB;1616;S
+senador;1;4101903;_13600;José Munhoz de Melo;PSD;942;
+senador;1;4101903;_14000;Francisco de Paula Soares Neto;UDN;105;
+senador;1;4102109;_13900;Abdon de Souza Naves;PTB;2055;S
+senador;1;4102109;_13600;José Munhoz de Melo;PSD;1120;
+senador;1;4102109;_14000;Francisco de Paula Soares Neto;UDN;414;
+senador;1;4102406;_13900;Abdon de Souza Naves;PTB;2094;S
+senador;1;4102406;_13600;José Munhoz de Melo;PSD;1510;
+senador;1;4102406;_14000;Francisco de Paula Soares Neto;UDN;407;
+senador;1;4102604;_13900;Abdon de Souza Naves;PTB;805;S
+senador;1;4102604;_13600;José Munhoz de Melo;PSD;475;
+senador;1;4102604;_14000;Francisco de Paula Soares Neto;UDN;47;
+senador;1;4102802;_13900;Abdon de Souza Naves;PTB;1648;S
+senador;1;4102802;_13600;José Munhoz de Melo;PSD;1115;
+senador;1;4102802;_14000;Francisco de Paula Soares Neto;UDN;83;
+senador;1;4102901;_13900;Abdon de Souza Naves;PTB;561;S
+senador;1;4102901;_13600;José Munhoz de Melo;PSD;647;
+senador;1;4102901;_14000;Francisco de Paula Soares Neto;UDN;31;
+senador;1;4103107;_13900;Abdon de Souza Naves;PTB;1033;S
+senador;1;4103107;_13600;José Munhoz de Melo;PSD;2167;
+senador;1;4103107;_14000;Francisco de Paula Soares Neto;UDN;117;
+senador;1;4103206;_13900;Abdon de Souza Naves;PTB;993;S
+senador;1;4103206;_13600;José Munhoz de Melo;PSD;483;
+senador;1;4103206;_14000;Francisco de Paula Soares Neto;UDN;151;
+senador;1;4103305;_13900;Abdon de Souza Naves;PTB;920;S
+senador;1;4103305;_13600;José Munhoz de Melo;PSD;454;
+senador;1;4103305;_14000;Francisco de Paula Soares Neto;UDN;134;
+senador;1;4103404;_13900;Abdon de Souza Naves;PTB;305;S
+senador;1;4103404;_13600;José Munhoz de Melo;PSD;183;
+senador;1;4103404;_14000;Francisco de Paula Soares Neto;UDN;12;
+senador;1;4103503;_13900;Abdon de Souza Naves;PTB;581;S
+senador;1;4103503;_13600;José Munhoz de Melo;PSD;170;
+senador;1;4103503;_14000;Francisco de Paula Soares Neto;UDN;170;
+senador;1;4103602;_13900;Abdon de Souza Naves;PTB;3307;S
+senador;1;4103602;_13600;José Munhoz de Melo;PSD;1100;
+senador;1;4103602;_14000;Francisco de Paula Soares Neto;UDN;725;
+senador;1;4103701;_13900;Abdon de Souza Naves;PTB;1854;S
+senador;1;4103701;_13600;José Munhoz de Melo;PSD;1162;
+senador;1;4103701;_14000;Francisco de Paula Soares Neto;UDN;943;
+senador;1;4104006;_13900;Abdon de Souza Naves;PTB;565;S
+senador;1;4104006;_13600;José Munhoz de Melo;PSD;411;
+senador;1;4104006;_14000;Francisco de Paula Soares Neto;UDN;164;
+senador;1;4104204;_13900;Abdon de Souza Naves;PTB;2153;S
+senador;1;4104204;_13600;José Munhoz de Melo;PSD;2029;
+senador;1;4104204;_14000;Francisco de Paula Soares Neto;UDN;537;
+senador;1;4104303;_13900;Abdon de Souza Naves;PTB;5433;S
+senador;1;4104303;_13600;José Munhoz de Melo;PSD;4258;
+senador;1;4104303;_14000;Francisco de Paula Soares Neto;UDN;609;
+senador;1;4104402;_13900;Abdon de Souza Naves;PTB;312;S
+senador;1;4104402;_13600;José Munhoz de Melo;PSD;782;
+senador;1;4104402;_14000;Francisco de Paula Soares Neto;UDN;75;
+senador;1;4104501;_13900;Abdon de Souza Naves;PTB;1029;S
+senador;1;4104501;_13600;José Munhoz de Melo;PSD;557;
+senador;1;4104501;_14000;Francisco de Paula Soares Neto;UDN;209;
+senador;1;4104709;_13900;Abdon de Souza Naves;PTB;724;S
+senador;1;4104709;_13600;José Munhoz de Melo;PSD;781;
+senador;1;4104709;_14000;Francisco de Paula Soares Neto;UDN;428;
+senador;1;4104808;_13900;Abdon de Souza Naves;PTB;2571;S
+senador;1;4104808;_13600;José Munhoz de Melo;PSD;1193;
+senador;1;4104808;_14000;Francisco de Paula Soares Neto;UDN;55;
+senador;1;4104907;_13900;Abdon de Souza Naves;PTB;2763;S
+senador;1;4104907;_13600;José Munhoz de Melo;PSD;1278;
+senador;1;4104907;_14000;Francisco de Paula Soares Neto;UDN;581;
+senador;1;4105102;_13900;Abdon de Souza Naves;PTB;1087;S
+senador;1;4105102;_13600;José Munhoz de Melo;PSD;882;
+senador;1;4105102;_14000;Francisco de Paula Soares Neto;UDN;178;
+senador;1;4105201;_13900;Abdon de Souza Naves;PTB;515;S
+senador;1;4105201;_13600;José Munhoz de Melo;PSD;791;
+senador;1;4105201;_14000;Francisco de Paula Soares Neto;UDN;40;
+senador;1;4105409;_13900;Abdon de Souza Naves;PTB;917;S
+senador;1;4105409;_13600;José Munhoz de Melo;PSD;468;
+senador;1;4105409;_14000;Francisco de Paula Soares Neto;UDN;191;
+senador;1;4105508;_13900;Abdon de Souza Naves;PTB;1115;S
+senador;1;4105508;_13600;José Munhoz de Melo;PSD;840;
+senador;1;4105508;_14000;Francisco de Paula Soares Neto;UDN;281;
+senador;1;4105706;_13900;Abdon de Souza Naves;PTB;1853;S
+senador;1;4105706;_13600;José Munhoz de Melo;PSD;1792;
+senador;1;4105706;_14000;Francisco de Paula Soares Neto;UDN;103;
+senador;1;4105805;_13900;Abdon de Souza Naves;PTB;993;S
+senador;1;4105805;_13600;José Munhoz de Melo;PSD;680;
+senador;1;4105805;_14000;Francisco de Paula Soares Neto;UDN;395;
+senador;1;4105904;_13900;Abdon de Souza Naves;PTB;1204;S
+senador;1;4105904;_13600;José Munhoz de Melo;PSD;1153;
+senador;1;4105904;_14000;Francisco de Paula Soares Neto;UDN;148;
+senador;1;4106001;_13900;Abdon de Souza Naves;PTB;727;S
+senador;1;4106001;_13600;José Munhoz de Melo;PSD;457;
+senador;1;4106001;_14000;Francisco de Paula Soares Neto;UDN;29;
+senador;1;4106209;_13900;Abdon de Souza Naves;PTB;457;S
+senador;1;4106209;_13600;José Munhoz de Melo;PSD;742;
+senador;1;4106209;_14000;Francisco de Paula Soares Neto;UDN;690;
+senador;1;4106407;_13900;Abdon de Souza Naves;PTB;3207;S
+senador;1;4106407;_13600;José Munhoz de Melo;PSD;2594;
+senador;1;4106407;_14000;Francisco de Paula Soares Neto;UDN;786;
+senador;1;4106506;_13900;Abdon de Souza Naves;PTB;1212;S
+senador;1;4106506;_13600;José Munhoz de Melo;PSD;364;
+senador;1;4106506;_14000;Francisco de Paula Soares Neto;UDN;123;
+senador;1;4106605;_13900;Abdon de Souza Naves;PTB;3798;S
+senador;1;4106605;_13600;José Munhoz de Melo;PSD;1517;
+senador;1;4106605;_14000;Francisco de Paula Soares Neto;UDN;343;
+senador;1;4106704;_13900;Abdon de Souza Naves;PTB;323;S
+senador;1;4106704;_13600;José Munhoz de Melo;PSD;196;
+senador;1;4106704;_14000;Francisco de Paula Soares Neto;UDN;30;
+senador;1;4106803;_13900;Abdon de Souza Naves;PTB;686;S
+senador;1;4106803;_13600;José Munhoz de Melo;PSD;919;
+senador;1;4106803;_14000;Francisco de Paula Soares Neto;UDN;38;
+senador;1;4106902;_13900;Abdon de Souza Naves;PTB;45004;S
+senador;1;4106902;_13600;José Munhoz de Melo;PSD;22627;
+senador;1;4106902;_14000;Francisco de Paula Soares Neto;UDN;19368;
+senador;1;4107009;_13900;Abdon de Souza Naves;PTB;1073;S
+senador;1;4107009;_13600;José Munhoz de Melo;PSD;677;
+senador;1;4107009;_14000;Francisco de Paula Soares Neto;UDN;99;
+senador;1;4107504;_13900;Abdon de Souza Naves;PTB;592;S
+senador;1;4107504;_13600;José Munhoz de Melo;PSD;644;
+senador;1;4107504;_14000;Francisco de Paula Soares Neto;UDN;65;
+senador;1;4107603;_13900;Abdon de Souza Naves;PTB;1099;S
+senador;1;4107603;_13600;José Munhoz de Melo;PSD;483;
+senador;1;4107603;_14000;Francisco de Paula Soares Neto;UDN;50;
+senador;1;4107801;_13900;Abdon de Souza Naves;PTB;723;S
+senador;1;4107801;_13600;José Munhoz de Melo;PSD;373;
+senador;1;4107801;_14000;Francisco de Paula Soares Neto;UDN;65;
+senador;1;4108007;_13900;Abdon de Souza Naves;PTB;1063;S
+senador;1;4108007;_13600;José Munhoz de Melo;PSD;661;
+senador;1;4108007;_14000;Francisco de Paula Soares Neto;UDN;79;
+senador;1;4108304;_13900;Abdon de Souza Naves;PTB;1724;S
+senador;1;4108304;_13600;José Munhoz de Melo;PSD;769;
+senador;1;4108304;_14000;Francisco de Paula Soares Neto;UDN;126;
+senador;1;4108403;_13900;Abdon de Souza Naves;PTB;3399;S
+senador;1;4108403;_13600;José Munhoz de Melo;PSD;929;
+senador;1;4108403;_14000;Francisco de Paula Soares Neto;UDN;793;
+senador;1;4108601;_13900;Abdon de Souza Naves;PTB;1648;S
+senador;1;4108601;_13600;José Munhoz de Melo;PSD;783;
+senador;1;4108601;_14000;Francisco de Paula Soares Neto;UDN;80;
+senador;1;4108809;_13900;Abdon de Souza Naves;PTB;1335;S
+senador;1;4108809;_13600;José Munhoz de Melo;PSD;942;
+senador;1;4108809;_14000;Francisco de Paula Soares Neto;UDN;112;
+senador;1;4109203;_13900;Abdon de Souza Naves;PTB;776;S
+senador;1;4109203;_13600;José Munhoz de Melo;PSD;1015;
+senador;1;4109203;_14000;Francisco de Paula Soares Neto;UDN;57;
+senador;1;4109302;_13900;Abdon de Souza Naves;PTB;1184;S
+senador;1;4109302;_13600;José Munhoz de Melo;PSD;530;
+senador;1;4109302;_14000;Francisco de Paula Soares Neto;UDN;25;
+senador;1;4109401;_13900;Abdon de Souza Naves;PTB;5852;S
+senador;1;4109401;_13600;José Munhoz de Melo;PSD;3605;
+senador;1;4109401;_14000;Francisco de Paula Soares Neto;UDN;1026;
+senador;1;4109500;_13900;Abdon de Souza Naves;PTB;362;S
+senador;1;4109500;_13600;José Munhoz de Melo;PSD;219;
+senador;1;4109500;_14000;Francisco de Paula Soares Neto;UDN;20;
+senador;1;4109609;_13900;Abdon de Souza Naves;PTB;326;S
+senador;1;4109609;_13600;José Munhoz de Melo;PSD;585;
+senador;1;4109609;_14000;Francisco de Paula Soares Neto;UDN;89;
+senador;1;4109708;_13900;Abdon de Souza Naves;PTB;1404;S
+senador;1;4109708;_13600;José Munhoz de Melo;PSD;1170;
+senador;1;4109708;_14000;Francisco de Paula Soares Neto;UDN;493;
+senador;1;4109807;_13900;Abdon de Souza Naves;PTB;1520;S
+senador;1;4109807;_13600;José Munhoz de Melo;PSD;1136;
+senador;1;4109807;_14000;Francisco de Paula Soares Neto;UDN;710;
+senador;1;4110003;_13900;Abdon de Souza Naves;PTB;814;S
+senador;1;4110003;_13600;José Munhoz de Melo;PSD;786;
+senador;1;4110003;_14000;Francisco de Paula Soares Neto;UDN;82;
+senador;1;4110102;_13900;Abdon de Souza Naves;PTB;1747;S
+senador;1;4110102;_13600;José Munhoz de Melo;PSD;928;
+senador;1;4110102;_14000;Francisco de Paula Soares Neto;UDN;104;
+senador;1;4110508;_13900;Abdon de Souza Naves;PTB;1508;S
+senador;1;4110508;_13600;José Munhoz de Melo;PSD;1167;
+senador;1;4110508;_14000;Francisco de Paula Soares Neto;UDN;191;
+senador;1;4110706;_13900;Abdon de Souza Naves;PTB;3485;S
+senador;1;4110706;_13600;José Munhoz de Melo;PSD;1876;
+senador;1;4110706;_14000;Francisco de Paula Soares Neto;UDN;401;
+senador;1;4110904;_13900;Abdon de Souza Naves;PTB;541;S
+senador;1;4110904;_13600;José Munhoz de Melo;PSD;470;
+senador;1;4110904;_14000;Francisco de Paula Soares Neto;UDN;71;
+senador;1;4111001;_13900;Abdon de Souza Naves;PTB;772;S
+senador;1;4111001;_13600;José Munhoz de Melo;PSD;555;
+senador;1;4111001;_14000;Francisco de Paula Soares Neto;UDN;62;
+senador;1;4111704;_13900;Abdon de Souza Naves;PTB;491;S
+senador;1;4111704;_13600;José Munhoz de Melo;PSD;337;
+senador;1;4111704;_14000;Francisco de Paula Soares Neto;UDN;36;
+senador;1;4111803;_13900;Abdon de Souza Naves;PTB;3809;S
+senador;1;4111803;_13600;José Munhoz de Melo;PSD;1482;
+senador;1;4111803;_14000;Francisco de Paula Soares Neto;UDN;672;
+senador;1;4111902;_13900;Abdon de Souza Naves;PTB;1417;S
+senador;1;4111902;_13600;José Munhoz de Melo;PSD;699;
+senador;1;4111902;_14000;Francisco de Paula Soares Neto;UDN;240;
+senador;1;4112009;_13900;Abdon de Souza Naves;PTB;1071;S
+senador;1;4112009;_13600;José Munhoz de Melo;PSD;773;
+senador;1;4112009;_14000;Francisco de Paula Soares Neto;UDN;261;
+senador;1;4112108;_13900;Abdon de Souza Naves;PTB;1919;S
+senador;1;4112108;_13600;José Munhoz de Melo;PSD;1054;
+senador;1;4112108;_14000;Francisco de Paula Soares Neto;UDN;330;
+senador;1;4112306;_13900;Abdon de Souza Naves;PTB;253;S
+senador;1;4112306;_13600;José Munhoz de Melo;PSD;402;
+senador;1;4112306;_14000;Francisco de Paula Soares Neto;UDN;46;
+senador;1;4112702;_13900;Abdon de Souza Naves;PTB;981;S
+senador;1;4112702;_13600;José Munhoz de Melo;PSD;974;
+senador;1;4112702;_14000;Francisco de Paula Soares Neto;UDN;83;
+senador;1;4112801;_13900;Abdon de Souza Naves;PTB;1301;S
+senador;1;4112801;_13600;José Munhoz de Melo;PSD;901;
+senador;1;4112801;_14000;Francisco de Paula Soares Neto;UDN;117;
+senador;1;4112900;_13900;Abdon de Souza Naves;PTB;444;S
+senador;1;4112900;_13600;José Munhoz de Melo;PSD;390;
+senador;1;4112900;_14000;Francisco de Paula Soares Neto;UDN;165;
+senador;1;4113007;_13900;Abdon de Souza Naves;PTB;318;S
+senador;1;4113007;_13600;José Munhoz de Melo;PSD;138;
+senador;1;4113007;_14000;Francisco de Paula Soares Neto;UDN;117;
+senador;1;4113205;_13900;Abdon de Souza Naves;PTB;1583;S
+senador;1;4113205;_13600;José Munhoz de Melo;PSD;1761;
+senador;1;4113205;_14000;Francisco de Paula Soares Neto;UDN;830;
+senador;1;4113304;_13900;Abdon de Souza Naves;PTB;1897;S
+senador;1;4113304;_13600;José Munhoz de Melo;PSD;1550;
+senador;1;4113304;_14000;Francisco de Paula Soares Neto;UDN;166;
+senador;1;4113403;_13900;Abdon de Souza Naves;PTB;637;S
+senador;1;4113403;_13600;José Munhoz de Melo;PSD;489;
+senador;1;4113403;_14000;Francisco de Paula Soares Neto;UDN;235;
+senador;1;4113502;_13900;Abdon de Souza Naves;PTB;1219;S
+senador;1;4113502;_13600;José Munhoz de Melo;PSD;653;
+senador;1;4113502;_14000;Francisco de Paula Soares Neto;UDN;99;
+senador;1;4113601;_13900;Abdon de Souza Naves;PTB;410;S
+senador;1;4113601;_13600;José Munhoz de Melo;PSD;251;
+senador;1;4113601;_14000;Francisco de Paula Soares Neto;UDN;17;
+senador;1;4113700;_13900;Abdon de Souza Naves;PTB;11412;S
+senador;1;4113700;_13600;José Munhoz de Melo;PSD;5929;
+senador;1;4113700;_14000;Francisco de Paula Soares Neto;UDN;2362;
+senador;1;4113809;_13900;Abdon de Souza Naves;PTB;795;S
+senador;1;4113809;_13600;José Munhoz de Melo;PSD;404;
+senador;1;4113809;_14000;Francisco de Paula Soares Neto;UDN;121;
+senador;1;4113908;_13900;Abdon de Souza Naves;PTB;1230;S
+senador;1;4113908;_13600;José Munhoz de Melo;PSD;477;
+senador;1;4113908;_14000;Francisco de Paula Soares Neto;UDN;146;
+senador;1;4114104;_13900;Abdon de Souza Naves;PTB;1058;S
+senador;1;4114104;_13600;José Munhoz de Melo;PSD;902;
+senador;1;4114104;_14000;Francisco de Paula Soares Neto;UDN;57;
+senador;1;4114203;_13900;Abdon de Souza Naves;PTB;2660;S
+senador;1;4114203;_13600;José Munhoz de Melo;PSD;773;
+senador;1;4114203;_14000;Francisco de Paula Soares Neto;UDN;513;
+senador;1;4114401;_13900;Abdon de Souza Naves;PTB;431;S
+senador;1;4114401;_13600;José Munhoz de Melo;PSD;238;
+senador;1;4114401;_14000;Francisco de Paula Soares Neto;UDN;436;
+senador;1;4114500;_13900;Abdon de Souza Naves;PTB;1845;S
+senador;1;4114500;_13600;José Munhoz de Melo;PSD;979;
+senador;1;4114500;_14000;Francisco de Paula Soares Neto;UDN;246;
+senador;1;4114807;_13900;Abdon de Souza Naves;PTB;2597;S
+senador;1;4114807;_13600;José Munhoz de Melo;PSD;1761;
+senador;1;4114807;_14000;Francisco de Paula Soares Neto;UDN;553;
+senador;1;4114906;_13900;Abdon de Souza Naves;PTB;1119;S
+senador;1;4114906;_13600;José Munhoz de Melo;PSD;788;
+senador;1;4114906;_14000;Francisco de Paula Soares Neto;UDN;30;
+senador;1;4115200;_13900;Abdon de Souza Naves;PTB;6557;S
+senador;1;4115200;_13600;José Munhoz de Melo;PSD;3912;
+senador;1;4115200;_14000;Francisco de Paula Soares Neto;UDN;1253;
+senador;1;4116208;_13900;Abdon de Souza Naves;PTB;1456;S
+senador;1;4116208;_13600;José Munhoz de Melo;PSD;937;
+senador;1;4116208;_14000;Francisco de Paula Soares Neto;UDN;127;
+senador;1;4116307;_13900;Abdon de Souza Naves;PTB;372;S
+senador;1;4116307;_13600;José Munhoz de Melo;PSD;524;
+senador;1;4116307;_14000;Francisco de Paula Soares Neto;UDN;28;
+senador;1;4116901;_13900;Abdon de Souza Naves;PTB;3017;S
+senador;1;4116901;_13600;José Munhoz de Melo;PSD;2251;
+senador;1;4116901;_14000;Francisco de Paula Soares Neto;UDN;261;
+senador;1;4117008;_13900;Abdon de Souza Naves;PTB;693;S
+senador;1;4117008;_13600;José Munhoz de Melo;PSD;679;
+senador;1;4117008;_14000;Francisco de Paula Soares Neto;UDN;20;
+senador;1;4117107;_13900;Abdon de Souza Naves;PTB;862;S
+senador;1;4117107;_13600;José Munhoz de Melo;PSD;788;
+senador;1;4117107;_14000;Francisco de Paula Soares Neto;UDN;145;
+senador;1;4117305;_13900;Abdon de Souza Naves;PTB;713;S
+senador;1;4117305;_13600;José Munhoz de Melo;PSD;901;
+senador;1;4117305;_14000;Francisco de Paula Soares Neto;UDN;68;
+senador;1;4117602;_13900;Abdon de Souza Naves;PTB;1935;S
+senador;1;4117602;_13600;José Munhoz de Melo;PSD;1023;
+senador;1;4117602;_14000;Francisco de Paula Soares Neto;UDN;236;
+senador;1;4117701;_13900;Abdon de Souza Naves;PTB;1754;S
+senador;1;4117701;_13600;José Munhoz de Melo;PSD;1373;
+senador;1;4117701;_14000;Francisco de Paula Soares Neto;UDN;272;
+senador;1;4118006;_13900;Abdon de Souza Naves;PTB;1244;S
+senador;1;4118006;_13600;José Munhoz de Melo;PSD;485;
+senador;1;4118006;_14000;Francisco de Paula Soares Neto;UDN;87;
+senador;1;4118105;_13900;Abdon de Souza Naves;PTB;749;S
+senador;1;4118105;_13600;José Munhoz de Melo;PSD;685;
+senador;1;4118105;_14000;Francisco de Paula Soares Neto;UDN;52;
+senador;1;4118204;_13900;Abdon de Souza Naves;PTB;3770;S
+senador;1;4118204;_13600;José Munhoz de Melo;PSD;1750;
+senador;1;4118204;_14000;Francisco de Paula Soares Neto;UDN;695;
+senador;1;4118402;_13900;Abdon de Souza Naves;PTB;4519;S
+senador;1;4118402;_13600;José Munhoz de Melo;PSD;2340;
+senador;1;4118402;_14000;Francisco de Paula Soares Neto;UDN;437;
+senador;1;4118501;_13900;Abdon de Souza Naves;PTB;2389;S
+senador;1;4118501;_13600;José Munhoz de Melo;PSD;1365;
+senador;1;4118501;_14000;Francisco de Paula Soares Neto;UDN;515;
+senador;1;4118709;_13900;Abdon de Souza Naves;PTB;571;S
+senador;1;4118709;_13600;José Munhoz de Melo;PSD;175;
+senador;1;4118709;_14000;Francisco de Paula Soares Neto;UDN;103;
+senador;1;4118808;_13900;Abdon de Souza Naves;PTB;1068;S
+senador;1;4118808;_13600;José Munhoz de Melo;PSD;716;
+senador;1;4118808;_14000;Francisco de Paula Soares Neto;UDN;127;
+senador;1;4119202;_13900;Abdon de Souza Naves;PTB;489;S
+senador;1;4119202;_13600;José Munhoz de Melo;PSD;294;
+senador;1;4119202;_14000;Francisco de Paula Soares Neto;UDN;34;
+senador;1;4119400;_13900;Abdon de Souza Naves;PTB;1112;S
+senador;1;4119400;_13600;José Munhoz de Melo;PSD;1295;
+senador;1;4119400;_14000;Francisco de Paula Soares Neto;UDN;217;
+senador;1;4119509;_13900;Abdon de Souza Naves;PTB;1117;S
+senador;1;4119509;_13600;José Munhoz de Melo;PSD;370;
+senador;1;4119509;_14000;Francisco de Paula Soares Neto;UDN;615;
+senador;1;4119608;_13900;Abdon de Souza Naves;PTB;1987;S
+senador;1;4119608;_13600;José Munhoz de Melo;PSD;842;
+senador;1;4119608;_14000;Francisco de Paula Soares Neto;UDN;963;
+senador;1;4119905;_13900;Abdon de Souza Naves;PTB;9365;S
+senador;1;4119905;_13600;José Munhoz de Melo;PSD;4826;
+senador;1;4119905;_14000;Francisco de Paula Soares Neto;UDN;1965;
+senador;1;4120002;_13900;Abdon de Souza Naves;PTB;1698;S
+senador;1;4120002;_13600;José Munhoz de Melo;PSD;353;
+senador;1;4120002;_14000;Francisco de Paula Soares Neto;UDN;58;
+senador;1;4120101;_13900;Abdon de Souza Naves;PTB;471;S
+senador;1;4120101;_13600;José Munhoz de Melo;PSD;591;
+senador;1;4120101;_14000;Francisco de Paula Soares Neto;UDN;123;
+senador;1;4120507;_13900;Abdon de Souza Naves;PTB;1550;S
+senador;1;4120507;_13600;José Munhoz de Melo;PSD;1497;
+senador;1;4120507;_14000;Francisco de Paula Soares Neto;UDN;104;
+senador;1;4120606;_13900;Abdon de Souza Naves;PTB;1717;S
+senador;1;4120606;_13600;José Munhoz de Melo;PSD;1945;
+senador;1;4120606;_14000;Francisco de Paula Soares Neto;UDN;640;
+senador;1;4120705;_13900;Abdon de Souza Naves;PTB;260;S
+senador;1;4120705;_13600;José Munhoz de Melo;PSD;570;
+senador;1;4120705;_14000;Francisco de Paula Soares Neto;UDN;99;
+senador;1;4121000;_13900;Abdon de Souza Naves;PTB;384;S
+senador;1;4121000;_13600;José Munhoz de Melo;PSD;166;
+senador;1;4121000;_14000;Francisco de Paula Soares Neto;UDN;38;
+senador;1;4121505;_13900;Abdon de Souza Naves;PTB;826;S
+senador;1;4121505;_13600;José Munhoz de Melo;PSD;964;
+senador;1;4121505;_14000;Francisco de Paula Soares Neto;UDN;290;
+senador;1;4121703;_13900;Abdon de Souza Naves;PTB;1068;S
+senador;1;4121703;_13600;José Munhoz de Melo;PSD;648;
+senador;1;4121703;_14000;Francisco de Paula Soares Neto;UDN;45;
+senador;1;4121802;_13900;Abdon de Souza Naves;PTB;1638;S
+senador;1;4121802;_13600;José Munhoz de Melo;PSD;1553;
+senador;1;4121802;_14000;Francisco de Paula Soares Neto;UDN;102;
+senador;1;4121901;_13900;Abdon de Souza Naves;PTB;850;S
+senador;1;4121901;_13600;José Munhoz de Melo;PSD;861;
+senador;1;4121901;_14000;Francisco de Paula Soares Neto;UDN;402;
+senador;1;4122008;_13900;Abdon de Souza Naves;PTB;966;S
+senador;1;4122008;_13600;José Munhoz de Melo;PSD;625;
+senador;1;4122008;_14000;Francisco de Paula Soares Neto;UDN;216;
+senador;1;4122206;_13900;Abdon de Souza Naves;PTB;1101;S
+senador;1;4122206;_13600;José Munhoz de Melo;PSD;937;
+senador;1;4122206;_14000;Francisco de Paula Soares Neto;UDN;83;
+senador;1;4122305;_13900;Abdon de Souza Naves;PTB;2236;S
+senador;1;4122305;_13600;José Munhoz de Melo;PSD;2047;
+senador;1;4122305;_14000;Francisco de Paula Soares Neto;UDN;448;
+senador;1;4122404;_13900;Abdon de Souza Naves;PTB;3445;S
+senador;1;4122404;_13600;José Munhoz de Melo;PSD;2197;
+senador;1;4122404;_14000;Francisco de Paula Soares Neto;UDN;440;
+senador;1;4122602;_13900;Abdon de Souza Naves;PTB;1527;S
+senador;1;4122602;_13600;José Munhoz de Melo;PSD;722;
+senador;1;4122602;_14000;Francisco de Paula Soares Neto;UDN;192;
+senador;1;4122701;_13900;Abdon de Souza Naves;PTB;589;S
+senador;1;4122701;_13600;José Munhoz de Melo;PSD;722;
+senador;1;4122701;_14000;Francisco de Paula Soares Neto;UDN;69;
+senador;1;4123105;_13900;Abdon de Souza Naves;PTB;434;S
+senador;1;4123105;_13600;José Munhoz de Melo;PSD;430;
+senador;1;4123105;_14000;Francisco de Paula Soares Neto;UDN;33;
+senador;1;4123303;_13900;Abdon de Souza Naves;PTB;258;S
+senador;1;4123303;_13600;José Munhoz de Melo;PSD;178;
+senador;1;4123303;_14000;Francisco de Paula Soares Neto;UDN;30;
+senador;1;4123402;_13900;Abdon de Souza Naves;PTB;588;S
+senador;1;4123402;_13600;José Munhoz de Melo;PSD;448;
+senador;1;4123402;_14000;Francisco de Paula Soares Neto;UDN;32;
+senador;1;4123709;_13900;Abdon de Souza Naves;PTB;683;S
+senador;1;4123709;_13600;José Munhoz de Melo;PSD;509;
+senador;1;4123709;_14000;Francisco de Paula Soares Neto;UDN;64;
+senador;1;4123907;_13900;Abdon de Souza Naves;PTB;1909;S
+senador;1;4123907;_13600;José Munhoz de Melo;PSD;993;
+senador;1;4123907;_14000;Francisco de Paula Soares Neto;UDN;164;
+senador;1;4124103;_13900;Abdon de Souza Naves;PTB;2430;S
+senador;1;4124103;_13600;José Munhoz de Melo;PSD;1406;
+senador;1;4124103;_14000;Francisco de Paula Soares Neto;UDN;250;
+senador;1;4124400;_13900;Abdon de Souza Naves;PTB;1149;S
+senador;1;4124400;_13600;José Munhoz de Melo;PSD;387;
+senador;1;4124400;_14000;Francisco de Paula Soares Neto;UDN;299;
+senador;1;4124509;_13900;Abdon de Souza Naves;PTB;663;S
+senador;1;4124509;_13600;José Munhoz de Melo;PSD;313;
+senador;1;4124509;_14000;Francisco de Paula Soares Neto;UDN;46;
+senador;1;4124608;_13900;Abdon de Souza Naves;PTB;146;S
+senador;1;4124608;_13600;José Munhoz de Melo;PSD;45;
+senador;1;4124608;_14000;Francisco de Paula Soares Neto;UDN;8;
+senador;1;4124707;_13900;Abdon de Souza Naves;PTB;1574;S
+senador;1;4124707;_13600;José Munhoz de Melo;PSD;599;
+senador;1;4124707;_14000;Francisco de Paula Soares Neto;UDN;96;
+senador;1;4124905;_13900;Abdon de Souza Naves;PTB;887;S
+senador;1;4124905;_13600;José Munhoz de Melo;PSD;746;
+senador;1;4124905;_14000;Francisco de Paula Soares Neto;UDN;145;
+senador;1;4125100;_13900;Abdon de Souza Naves;PTB;874;S
+senador;1;4125100;_13600;José Munhoz de Melo;PSD;463;
+senador;1;4125100;_14000;Francisco de Paula Soares Neto;UDN;94;
+senador;1;4125308;_13900;Abdon de Souza Naves;PTB;434;S
+senador;1;4125308;_13600;José Munhoz de Melo;PSD;301;
+senador;1;4125308;_14000;Francisco de Paula Soares Neto;UDN;66;
+senador;1;4125506;_13900;Abdon de Souza Naves;PTB;2129;S
+senador;1;4125506;_13600;José Munhoz de Melo;PSD;1876;
+senador;1;4125506;_14000;Francisco de Paula Soares Neto;UDN;1103;
+senador;1;4125605;_13900;Abdon de Souza Naves;PTB;1204;S
+senador;1;4125605;_13600;José Munhoz de Melo;PSD;1322;
+senador;1;4125605;_14000;Francisco de Paula Soares Neto;UDN;294;
+senador;1;4125803;_13900;Abdon de Souza Naves;PTB;392;S
+senador;1;4125803;_13600;José Munhoz de Melo;PSD;316;
+senador;1;4125803;_14000;Francisco de Paula Soares Neto;UDN;48;
+senador;1;4126009;_13900;Abdon de Souza Naves;PTB;698;S
+senador;1;4126009;_13600;José Munhoz de Melo;PSD;621;
+senador;1;4126009;_14000;Francisco de Paula Soares Neto;UDN;63;
+senador;1;4126306;_13900;Abdon de Souza Naves;PTB;637;S
+senador;1;4126306;_13600;José Munhoz de Melo;PSD;458;
+senador;1;4126306;_14000;Francisco de Paula Soares Neto;UDN;67;
+senador;1;4126405;_13900;Abdon de Souza Naves;PTB;939;S
+senador;1;4126405;_13600;José Munhoz de Melo;PSD;657;
+senador;1;4126405;_14000;Francisco de Paula Soares Neto;UDN;92;
+senador;1;4126504;_13900;Abdon de Souza Naves;PTB;2076;S
+senador;1;4126504;_13600;José Munhoz de Melo;PSD;2271;
+senador;1;4126504;_14000;Francisco de Paula Soares Neto;UDN;210;
+senador;1;4126603;_13900;Abdon de Souza Naves;PTB;1222;S
+senador;1;4126603;_13600;José Munhoz de Melo;PSD;1394;
+senador;1;4126603;_14000;Francisco de Paula Soares Neto;UDN;111;
+senador;1;4126702;_13900;Abdon de Souza Naves;PTB;535;S
+senador;1;4126702;_13600;José Munhoz de Melo;PSD;152;
+senador;1;4126702;_14000;Francisco de Paula Soares Neto;UDN;26;
+senador;1;4127007;_13900;Abdon de Souza Naves;PTB;1028;S
+senador;1;4127007;_13600;José Munhoz de Melo;PSD;362;
+senador;1;4127007;_14000;Francisco de Paula Soares Neto;UDN;53;
+senador;1;4127205;_13900;Abdon de Souza Naves;PTB;1043;S
+senador;1;4127205;_13600;José Munhoz de Melo;PSD;317;
+senador;1;4127205;_14000;Francisco de Paula Soares Neto;UDN;204;
+senador;1;4127304;_13900;Abdon de Souza Naves;PTB;557;S
+senador;1;4127304;_13600;José Munhoz de Melo;PSD;473;
+senador;1;4127304;_14000;Francisco de Paula Soares Neto;UDN;50;
+senador;1;4127502;_13900;Abdon de Souza Naves;PTB;3155;S
+senador;1;4127502;_13600;José Munhoz de Melo;PSD;1764;
+senador;1;4127502;_14000;Francisco de Paula Soares Neto;UDN;311;
+senador;1;4127601;_13900;Abdon de Souza Naves;PTB;394;S
+senador;1;4127601;_13600;José Munhoz de Melo;PSD;859;
+senador;1;4127601;_14000;Francisco de Paula Soares Neto;UDN;364;
+senador;1;4127700;_13900;Abdon de Souza Naves;PTB;1573;S
+senador;1;4127700;_13600;José Munhoz de Melo;PSD;1235;
+senador;1;4127700;_14000;Francisco de Paula Soares Neto;UDN;124;
+senador;1;4127809;_13900;Abdon de Souza Naves;PTB;1120;S
+senador;1;4127809;_13600;José Munhoz de Melo;PSD;1112;
+senador;1;4127809;_14000;Francisco de Paula Soares Neto;UDN;182;
+senador;1;4128203;_13900;Abdon de Souza Naves;PTB;3436;S
+senador;1;4128203;_13600;José Munhoz de Melo;PSD;1609;
+senador;1;4128203;_14000;Francisco de Paula Soares Neto;UDN;932;
+senador;1;4128401;_13900;Abdon de Souza Naves;PTB;2323;S
+senador;1;4128401;_13600;José Munhoz de Melo;PSD;1111;
+senador;1;4128401;_14000;Francisco de Paula Soares Neto;UDN;362;
+senador;1;4128500;_13900;Abdon de Souza Naves;PTB;741;S
+senador;1;4128500;_13600;José Munhoz de Melo;PSD;664;
+senador;1;4128500;_14000;Francisco de Paula Soares Neto;UDN;433;

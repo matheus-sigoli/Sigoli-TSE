@@ -1,0 +1,667 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+vice-governador;1;2600104;_14701;Manoel Cesar de Moraes Rêgo;S/P;947;
+vice-governador;1;2600104;_14702;Alcides Teixeira;S/P;270;
+vice-governador;1;2600104;_14700;Paulo Pessoa Guerra;S/P;983;S
+vice-governador;1;2600104;#brancos;;;663;
+vice-governador;1;2600104;#nulos;;;485;
+vice-governador;1;2600104;#comparecimento;;;3348;
+vice-governador;1;2600302;_14701;Manoel Cesar de Moraes Rêgo;S/P;299;
+vice-governador;1;2600302;_14702;Alcides Teixeira;S/P;479;
+vice-governador;1;2600302;_14700;Paulo Pessoa Guerra;S/P;276;S
+vice-governador;1;2600302;#brancos;;;1048;
+vice-governador;1;2600302;#nulos;;;133;
+vice-governador;1;2600302;#comparecimento;;;2235;
+vice-governador;1;2600401;_14701;Manoel Cesar de Moraes Rêgo;S/P;516;
+vice-governador;1;2600401;_14702;Alcides Teixeira;S/P;937;
+vice-governador;1;2600401;_14700;Paulo Pessoa Guerra;S/P;588;S
+vice-governador;1;2600401;#brancos;;;516;
+vice-governador;1;2600401;#nulos;;;161;
+vice-governador;1;2600401;#comparecimento;;;2718;
+vice-governador;1;2600500;_14701;Manoel Cesar de Moraes Rêgo;S/P;654;
+vice-governador;1;2600500;_14702;Alcides Teixeira;S/P;101;
+vice-governador;1;2600500;_14700;Paulo Pessoa Guerra;S/P;706;S
+vice-governador;1;2600500;#brancos;;;565;
+vice-governador;1;2600500;#nulos;;;59;
+vice-governador;1;2600500;#comparecimento;;;2085;
+vice-governador;1;2600609;_14701;Manoel Cesar de Moraes Rêgo;S/P;979;
+vice-governador;1;2600609;_14702;Alcides Teixeira;S/P;105;
+vice-governador;1;2600609;_14700;Paulo Pessoa Guerra;S/P;847;S
+vice-governador;1;2600609;#brancos;;;365;
+vice-governador;1;2600609;#nulos;;;107;
+vice-governador;1;2600609;#comparecimento;;;2403;
+vice-governador;1;2600708;_14701;Manoel Cesar de Moraes Rêgo;S/P;327;
+vice-governador;1;2600708;_14702;Alcides Teixeira;S/P;792;
+vice-governador;1;2600708;_14700;Paulo Pessoa Guerra;S/P;1125;S
+vice-governador;1;2600708;#brancos;;;751;
+vice-governador;1;2600708;#nulos;;;135;
+vice-governador;1;2600708;#comparecimento;;;3130;
+vice-governador;1;2600807;_14701;Manoel Cesar de Moraes Rêgo;S/P;1439;
+vice-governador;1;2600807;_14702;Alcides Teixeira;S/P;140;
+vice-governador;1;2600807;_14700;Paulo Pessoa Guerra;S/P;1156;S
+vice-governador;1;2600807;#brancos;;;484;
+vice-governador;1;2600807;#nulos;;;220;
+vice-governador;1;2600807;#comparecimento;;;3439;
+vice-governador;1;2600906;_14701;Manoel Cesar de Moraes Rêgo;S/P;517;
+vice-governador;1;2600906;_14702;Alcides Teixeira;S/P;466;
+vice-governador;1;2600906;_14700;Paulo Pessoa Guerra;S/P;728;S
+vice-governador;1;2600906;#brancos;;;477;
+vice-governador;1;2600906;#nulos;;;132;
+vice-governador;1;2600906;#comparecimento;;;2320;
+vice-governador;1;2601003;_14701;Manoel Cesar de Moraes Rêgo;S/P;663;
+vice-governador;1;2601003;_14702;Alcides Teixeira;S/P;149;
+vice-governador;1;2601003;_14700;Paulo Pessoa Guerra;S/P;838;S
+vice-governador;1;2601003;#brancos;;;472;
+vice-governador;1;2601003;#nulos;;;92;
+vice-governador;1;2601003;#comparecimento;;;2214;
+vice-governador;1;2601102;_14701;Manoel Cesar de Moraes Rêgo;S/P;2736;
+vice-governador;1;2601102;_14702;Alcides Teixeira;S/P;150;
+vice-governador;1;2601102;_14700;Paulo Pessoa Guerra;S/P;1344;S
+vice-governador;1;2601102;#brancos;;;897;
+vice-governador;1;2601102;#nulos;;;248;
+vice-governador;1;2601102;#comparecimento;;;5375;
+vice-governador;1;2601201;_14701;Manoel Cesar de Moraes Rêgo;S/P;1819;
+vice-governador;1;2601201;_14702;Alcides Teixeira;S/P;766;
+vice-governador;1;2601201;_14700;Paulo Pessoa Guerra;S/P;2196;S
+vice-governador;1;2601201;#brancos;;;1282;
+vice-governador;1;2601201;#nulos;;;176;
+vice-governador;1;2601201;#comparecimento;;;6239;
+vice-governador;1;2601409;_14701;Manoel Cesar de Moraes Rêgo;S/P;595;
+vice-governador;1;2601409;_14702;Alcides Teixeira;S/P;937;
+vice-governador;1;2601409;_14700;Paulo Pessoa Guerra;S/P;1324;S
+vice-governador;1;2601409;#brancos;;;720;
+vice-governador;1;2601409;#nulos;;;101;
+vice-governador;1;2601409;#comparecimento;;;3677;
+vice-governador;1;2601508;_14701;Manoel Cesar de Moraes Rêgo;S/P;560;
+vice-governador;1;2601508;_14702;Alcides Teixeira;S/P;162;
+vice-governador;1;2601508;_14700;Paulo Pessoa Guerra;S/P;245;S
+vice-governador;1;2601508;#brancos;;;368;
+vice-governador;1;2601508;#nulos;;;73;
+vice-governador;1;2601508;#comparecimento;;;1408;
+vice-governador;1;2601607;_14701;Manoel Cesar de Moraes Rêgo;S/P;485;
+vice-governador;1;2601607;_14702;Alcides Teixeira;S/P;194;
+vice-governador;1;2601607;_14700;Paulo Pessoa Guerra;S/P;1458;S
+vice-governador;1;2601607;#brancos;;;541;
+vice-governador;1;2601607;#nulos;;;87;
+vice-governador;1;2601607;#comparecimento;;;2765;
+vice-governador;1;2601706;_14701;Manoel Cesar de Moraes Rêgo;S/P;1659;
+vice-governador;1;2601706;_14702;Alcides Teixeira;S/P;319;
+vice-governador;1;2601706;_14700;Paulo Pessoa Guerra;S/P;1507;S
+vice-governador;1;2601706;#brancos;;;1355;
+vice-governador;1;2601706;#nulos;;;244;
+vice-governador;1;2601706;#comparecimento;;;5084;
+vice-governador;1;2601805;_14701;Manoel Cesar de Moraes Rêgo;S/P;334;
+vice-governador;1;2601805;_14702;Alcides Teixeira;S/P;76;
+vice-governador;1;2601805;_14700;Paulo Pessoa Guerra;S/P;433;S
+vice-governador;1;2601805;#brancos;;;438;
+vice-governador;1;2601805;#nulos;;;36;
+vice-governador;1;2601805;#comparecimento;;;1317;
+vice-governador;1;2601904;_14701;Manoel Cesar de Moraes Rêgo;S/P;1596;
+vice-governador;1;2601904;_14702;Alcides Teixeira;S/P;544;
+vice-governador;1;2601904;_14700;Paulo Pessoa Guerra;S/P;2054;S
+vice-governador;1;2601904;#brancos;;;1454;
+vice-governador;1;2601904;#nulos;;;246;
+vice-governador;1;2601904;#comparecimento;;;5894;
+vice-governador;1;2602001;_14701;Manoel Cesar de Moraes Rêgo;S/P;1354;
+vice-governador;1;2602001;_14702;Alcides Teixeira;S/P;57;
+vice-governador;1;2602001;_14700;Paulo Pessoa Guerra;S/P;1568;S
+vice-governador;1;2602001;#brancos;;;599;
+vice-governador;1;2602001;#nulos;;;218;
+vice-governador;1;2602001;#comparecimento;;;3796;
+vice-governador;1;2602100;_14701;Manoel Cesar de Moraes Rêgo;S/P;1857;
+vice-governador;1;2602100;_14702;Alcides Teixeira;S/P;338;
+vice-governador;1;2602100;_14700;Paulo Pessoa Guerra;S/P;1731;S
+vice-governador;1;2602100;#brancos;;;1853;
+vice-governador;1;2602100;#nulos;;;168;
+vice-governador;1;2602100;#comparecimento;;;5947;
+vice-governador;1;2602209;_14701;Manoel Cesar de Moraes Rêgo;S/P;667;
+vice-governador;1;2602209;_14702;Alcides Teixeira;S/P;475;
+vice-governador;1;2602209;_14700;Paulo Pessoa Guerra;S/P;1756;S
+vice-governador;1;2602209;#brancos;;;703;
+vice-governador;1;2602209;#nulos;;;145;
+vice-governador;1;2602209;#comparecimento;;;3746;
+vice-governador;1;2602308;_14701;Manoel Cesar de Moraes Rêgo;S/P;1080;
+vice-governador;1;2602308;_14702;Alcides Teixeira;S/P;179;
+vice-governador;1;2602308;_14700;Paulo Pessoa Guerra;S/P;1585;S
+vice-governador;1;2602308;#brancos;;;927;
+vice-governador;1;2602308;#nulos;;;138;
+vice-governador;1;2602308;#comparecimento;;;3909;
+vice-governador;1;2602605;_14701;Manoel Cesar de Moraes Rêgo;S/P;820;
+vice-governador;1;2602605;_14702;Alcides Teixeira;S/P;62;
+vice-governador;1;2602605;_14700;Paulo Pessoa Guerra;S/P;1306;S
+vice-governador;1;2602605;#brancos;;;364;
+vice-governador;1;2602605;#nulos;;;271;
+vice-governador;1;2602605;#comparecimento;;;2823;
+vice-governador;1;2602803;_14701;Manoel Cesar de Moraes Rêgo;S/P;816;
+vice-governador;1;2602803;_14702;Alcides Teixeira;S/P;231;
+vice-governador;1;2602803;_14700;Paulo Pessoa Guerra;S/P;1012;S
+vice-governador;1;2602803;#brancos;;;1154;
+vice-governador;1;2602803;#nulos;;;186;
+vice-governador;1;2602803;#comparecimento;;;3399;
+vice-governador;1;2602902;_14701;Manoel Cesar de Moraes Rêgo;S/P;829;
+vice-governador;1;2602902;_14702;Alcides Teixeira;S/P;1601;
+vice-governador;1;2602902;_14700;Paulo Pessoa Guerra;S/P;1584;S
+vice-governador;1;2602902;#brancos;;;979;
+vice-governador;1;2602902;#nulos;;;268;
+vice-governador;1;2602902;#comparecimento;;;5261;
+vice-governador;1;2603009;_14701;Manoel Cesar de Moraes Rêgo;S/P;716;
+vice-governador;1;2603009;_14702;Alcides Teixeira;S/P;185;
+vice-governador;1;2603009;_14700;Paulo Pessoa Guerra;S/P;1392;S
+vice-governador;1;2603009;#brancos;;;557;
+vice-governador;1;2603009;#nulos;;;83;
+vice-governador;1;2603009;#comparecimento;;;2933;
+vice-governador;1;2603108;_14701;Manoel Cesar de Moraes Rêgo;S/P;762;
+vice-governador;1;2603108;_14702;Alcides Teixeira;S/P;121;
+vice-governador;1;2603108;_14700;Paulo Pessoa Guerra;S/P;483;S
+vice-governador;1;2603108;#brancos;;;347;
+vice-governador;1;2603108;#nulos;;;96;
+vice-governador;1;2603108;#comparecimento;;;1809;
+vice-governador;1;2603504;_14701;Manoel Cesar de Moraes Rêgo;S/P;663;
+vice-governador;1;2603504;_14702;Alcides Teixeira;S/P;86;
+vice-governador;1;2603504;_14700;Paulo Pessoa Guerra;S/P;398;S
+vice-governador;1;2603504;#brancos;;;239;
+vice-governador;1;2603504;#nulos;;;57;
+vice-governador;1;2603504;#comparecimento;;;1443;
+vice-governador;1;2603702;_14701;Manoel Cesar de Moraes Rêgo;S/P;708;
+vice-governador;1;2603702;_14702;Alcides Teixeira;S/P;286;
+vice-governador;1;2603702;_14700;Paulo Pessoa Guerra;S/P;1185;S
+vice-governador;1;2603702;#brancos;;;715;
+vice-governador;1;2603702;#nulos;;;130;
+vice-governador;1;2603702;#comparecimento;;;3024;
+vice-governador;1;2603900;_14701;Manoel Cesar de Moraes Rêgo;S/P;1044;
+vice-governador;1;2603900;_14702;Alcides Teixeira;S/P;109;
+vice-governador;1;2603900;_14700;Paulo Pessoa Guerra;S/P;514;S
+vice-governador;1;2603900;#brancos;;;474;
+vice-governador;1;2603900;#nulos;;;122;
+vice-governador;1;2603900;#comparecimento;;;2263;
+vice-governador;1;2604007;_14701;Manoel Cesar de Moraes Rêgo;S/P;989;
+vice-governador;1;2604007;_14702;Alcides Teixeira;S/P;1129;
+vice-governador;1;2604007;_14700;Paulo Pessoa Guerra;S/P;1689;S
+vice-governador;1;2604007;#brancos;;;526;
+vice-governador;1;2604007;#nulos;;;208;
+vice-governador;1;2604007;#comparecimento;;;4541;
+vice-governador;1;2604106;_14701;Manoel Cesar de Moraes Rêgo;S/P;6192;
+vice-governador;1;2604106;_14702;Alcides Teixeira;S/P;2846;
+vice-governador;1;2604106;_14700;Paulo Pessoa Guerra;S/P;5056;S
+vice-governador;1;2604106;#brancos;;;3611;
+vice-governador;1;2604106;#nulos;;;462;
+vice-governador;1;2604106;#comparecimento;;;18167;
+vice-governador;1;2604205;_14701;Manoel Cesar de Moraes Rêgo;S/P;1183;
+vice-governador;1;2604205;_14702;Alcides Teixeira;S/P;751;
+vice-governador;1;2604205;_14700;Paulo Pessoa Guerra;S/P;611;S
+vice-governador;1;2604205;#brancos;;;486;
+vice-governador;1;2604205;#nulos;;;107;
+vice-governador;1;2604205;#comparecimento;;;3138;
+vice-governador;1;2604700;_14701;Manoel Cesar de Moraes Rêgo;S/P;531;
+vice-governador;1;2604700;_14702;Alcides Teixeira;S/P;94;
+vice-governador;1;2604700;_14700;Paulo Pessoa Guerra;S/P;515;S
+vice-governador;1;2604700;#brancos;;;513;
+vice-governador;1;2604700;#nulos;;;79;
+vice-governador;1;2604700;#comparecimento;;;1732;
+vice-governador;1;2604809;_14701;Manoel Cesar de Moraes Rêgo;S/P;176;
+vice-governador;1;2604809;_14702;Alcides Teixeira;S/P;142;
+vice-governador;1;2604809;_14700;Paulo Pessoa Guerra;S/P;575;S
+vice-governador;1;2604809;#brancos;;;265;
+vice-governador;1;2604809;#nulos;;;61;
+vice-governador;1;2604809;#comparecimento;;;1219;
+vice-governador;1;2605004;_14701;Manoel Cesar de Moraes Rêgo;S/P;613;
+vice-governador;1;2605004;_14702;Alcides Teixeira;S/P;63;
+vice-governador;1;2605004;_14700;Paulo Pessoa Guerra;S/P;608;S
+vice-governador;1;2605004;#brancos;;;158;
+vice-governador;1;2605004;#nulos;;;65;
+vice-governador;1;2605004;#comparecimento;;;1507;
+vice-governador;1;2605103;_14701;Manoel Cesar de Moraes Rêgo;S/P;841;
+vice-governador;1;2605103;_14702;Alcides Teixeira;S/P;177;
+vice-governador;1;2605103;_14700;Paulo Pessoa Guerra;S/P;977;S
+vice-governador;1;2605103;#brancos;;;683;
+vice-governador;1;2605103;#nulos;;;109;
+vice-governador;1;2605103;#comparecimento;;;2787;
+vice-governador;1;2605202;_14701;Manoel Cesar de Moraes Rêgo;S/P;1144;
+vice-governador;1;2605202;_14702;Alcides Teixeira;S/P;1371;
+vice-governador;1;2605202;_14700;Paulo Pessoa Guerra;S/P;1320;S
+vice-governador;1;2605202;#brancos;;;700;
+vice-governador;1;2605202;#nulos;;;261;
+vice-governador;1;2605202;#comparecimento;;;4796;
+vice-governador;1;2605301;_14701;Manoel Cesar de Moraes Rêgo;S/P;1005;
+vice-governador;1;2605301;_14702;Alcides Teixeira;S/P;107;
+vice-governador;1;2605301;_14700;Paulo Pessoa Guerra;S/P;1163;S
+vice-governador;1;2605301;#brancos;;;619;
+vice-governador;1;2605301;#nulos;;;182;
+vice-governador;1;2605301;#comparecimento;;;3076;
+vice-governador;1;2605608;_14701;Manoel Cesar de Moraes Rêgo;S/P;403;
+vice-governador;1;2605608;_14702;Alcides Teixeira;S/P;293;
+vice-governador;1;2605608;_14700;Paulo Pessoa Guerra;S/P;1642;S
+vice-governador;1;2605608;#brancos;;;1100;
+vice-governador;1;2605608;#nulos;;;83;
+vice-governador;1;2605608;#comparecimento;;;3521;
+vice-governador;1;2605707;_14701;Manoel Cesar de Moraes Rêgo;S/P;945;
+vice-governador;1;2605707;_14702;Alcides Teixeira;S/P;358;
+vice-governador;1;2605707;_14700;Paulo Pessoa Guerra;S/P;3158;S
+vice-governador;1;2605707;#brancos;;;953;
+vice-governador;1;2605707;#nulos;;;270;
+vice-governador;1;2605707;#comparecimento;;;5684;
+vice-governador;1;2605905;_14701;Manoel Cesar de Moraes Rêgo;S/P;212;
+vice-governador;1;2605905;_14702;Alcides Teixeira;S/P;437;
+vice-governador;1;2605905;_14700;Paulo Pessoa Guerra;S/P;517;S
+vice-governador;1;2605905;#brancos;;;391;
+vice-governador;1;2605905;#nulos;;;65;
+vice-governador;1;2605905;#comparecimento;;;1622;
+vice-governador;1;2606002;_14701;Manoel Cesar de Moraes Rêgo;S/P;4691;
+vice-governador;1;2606002;_14702;Alcides Teixeira;S/P;2326;
+vice-governador;1;2606002;_14700;Paulo Pessoa Guerra;S/P;3796;S
+vice-governador;1;2606002;#brancos;;;3918;
+vice-governador;1;2606002;#nulos;;;605;
+vice-governador;1;2606002;#comparecimento;;;15336;
+vice-governador;1;2606101;_14701;Manoel Cesar de Moraes Rêgo;S/P;1073;
+vice-governador;1;2606101;_14702;Alcides Teixeira;S/P;378;
+vice-governador;1;2606101;_14700;Paulo Pessoa Guerra;S/P;1139;S
+vice-governador;1;2606101;#brancos;;;463;
+vice-governador;1;2606101;#nulos;;;146;
+vice-governador;1;2606101;#comparecimento;;;3199;
+vice-governador;1;2606200;_14701;Manoel Cesar de Moraes Rêgo;S/P;966;
+vice-governador;1;2606200;_14702;Alcides Teixeira;S/P;2513;
+vice-governador;1;2606200;_14700;Paulo Pessoa Guerra;S/P;2534;S
+vice-governador;1;2606200;#brancos;;;1860;
+vice-governador;1;2606200;#nulos;;;254;
+vice-governador;1;2606200;#comparecimento;;;8127;
+vice-governador;1;2606408;_14701;Manoel Cesar de Moraes Rêgo;S/P;1286;
+vice-governador;1;2606408;_14702;Alcides Teixeira;S/P;930;
+vice-governador;1;2606408;_14700;Paulo Pessoa Guerra;S/P;888;S
+vice-governador;1;2606408;#brancos;;;1127;
+vice-governador;1;2606408;#nulos;;;128;
+vice-governador;1;2606408;#comparecimento;;;4359;
+vice-governador;1;2606804;_14701;Manoel Cesar de Moraes Rêgo;S/P;399;
+vice-governador;1;2606804;_14702;Alcides Teixeira;S/P;822;
+vice-governador;1;2606804;_14700;Paulo Pessoa Guerra;S/P;2926;S
+vice-governador;1;2606804;#brancos;;;545;
+vice-governador;1;2606804;#nulos;;;280;
+vice-governador;1;2606804;#comparecimento;;;4972;
+vice-governador;1;2607000;_14701;Manoel Cesar de Moraes Rêgo;S/P;938;
+vice-governador;1;2607000;_14702;Alcides Teixeira;S/P;112;
+vice-governador;1;2607000;_14700;Paulo Pessoa Guerra;S/P;1029;S
+vice-governador;1;2607000;#brancos;;;413;
+vice-governador;1;2607000;#nulos;;;679;
+vice-governador;1;2607000;#comparecimento;;;3171;
+vice-governador;1;2607208;_14701;Manoel Cesar de Moraes Rêgo;S/P;524;
+vice-governador;1;2607208;_14702;Alcides Teixeira;S/P;783;
+vice-governador;1;2607208;_14700;Paulo Pessoa Guerra;S/P;426;S
+vice-governador;1;2607208;#brancos;;;470;
+vice-governador;1;2607208;#nulos;;;150;
+vice-governador;1;2607208;#comparecimento;;;2353;
+vice-governador;1;2607307;_14701;Manoel Cesar de Moraes Rêgo;S/P;611;
+vice-governador;1;2607307;_14702;Alcides Teixeira;S/P;47;
+vice-governador;1;2607307;_14700;Paulo Pessoa Guerra;S/P;932;S
+vice-governador;1;2607307;#brancos;;;414;
+vice-governador;1;2607307;#nulos;;;162;
+vice-governador;1;2607307;#comparecimento;;;2166;
+vice-governador;1;2607505;_14701;Manoel Cesar de Moraes Rêgo;S/P;313;
+vice-governador;1;2607505;_14702;Alcides Teixeira;S/P;21;
+vice-governador;1;2607505;_14700;Paulo Pessoa Guerra;S/P;229;S
+vice-governador;1;2607505;#brancos;;;337;
+vice-governador;1;2607505;#nulos;;;21;
+vice-governador;1;2607505;#comparecimento;;;921;
+vice-governador;1;2607653;_14701;Manoel Cesar de Moraes Rêgo;S/P;500;
+vice-governador;1;2607653;_14702;Alcides Teixeira;S/P;540;
+vice-governador;1;2607653;_14700;Paulo Pessoa Guerra;S/P;1403;S
+vice-governador;1;2607653;#brancos;;;577;
+vice-governador;1;2607653;#nulos;;;260;
+vice-governador;1;2607653;#comparecimento;;;3280;
+vice-governador;1;2607703;_14701;Manoel Cesar de Moraes Rêgo;S/P;1095;
+vice-governador;1;2607703;_14702;Alcides Teixeira;S/P;105;
+vice-governador;1;2607703;_14700;Paulo Pessoa Guerra;S/P;1592;S
+vice-governador;1;2607703;#brancos;;;999;
+vice-governador;1;2607703;#nulos;;;98;
+vice-governador;1;2607703;#comparecimento;;;3889;
+vice-governador;1;2607901;_14701;Manoel Cesar de Moraes Rêgo;S/P;1893;
+vice-governador;1;2607901;_14702;Alcides Teixeira;S/P;4105;
+vice-governador;1;2607901;_14700;Paulo Pessoa Guerra;S/P;5033;S
+vice-governador;1;2607901;#brancos;;;2107;
+vice-governador;1;2607901;#nulos;;;570;
+vice-governador;1;2607901;#comparecimento;;;13708;
+vice-governador;1;2608008;_14701;Manoel Cesar de Moraes Rêgo;S/P;368;
+vice-governador;1;2608008;_14702;Alcides Teixeira;S/P;30;
+vice-governador;1;2608008;_14700;Paulo Pessoa Guerra;S/P;489;S
+vice-governador;1;2608008;#brancos;;;245;
+vice-governador;1;2608008;#nulos;;;30;
+vice-governador;1;2608008;#comparecimento;;;1162;
+vice-governador;1;2608107;_14701;Manoel Cesar de Moraes Rêgo;S/P;1589;
+vice-governador;1;2608107;_14702;Alcides Teixeira;S/P;389;
+vice-governador;1;2608107;_14700;Paulo Pessoa Guerra;S/P;1782;S
+vice-governador;1;2608107;#brancos;;;352;
+vice-governador;1;2608107;#nulos;;;478;
+vice-governador;1;2608107;#comparecimento;;;4590;
+vice-governador;1;2608206;_14701;Manoel Cesar de Moraes Rêgo;S/P;180;
+vice-governador;1;2608206;_14702;Alcides Teixeira;S/P;225;
+vice-governador;1;2608206;_14700;Paulo Pessoa Guerra;S/P;598;S
+vice-governador;1;2608206;#brancos;;;236;
+vice-governador;1;2608206;#nulos;;;74;
+vice-governador;1;2608206;#comparecimento;;;1313;
+vice-governador;1;2608404;_14701;Manoel Cesar de Moraes Rêgo;S/P;1036;
+vice-governador;1;2608404;_14702;Alcides Teixeira;S/P;53;
+vice-governador;1;2608404;_14700;Paulo Pessoa Guerra;S/P;769;S
+vice-governador;1;2608404;#brancos;;;213;
+vice-governador;1;2608404;#nulos;;;104;
+vice-governador;1;2608404;#comparecimento;;;2175;
+vice-governador;1;2608701;_14701;Manoel Cesar de Moraes Rêgo;S/P;161;
+vice-governador;1;2608701;_14702;Alcides Teixeira;S/P;165;
+vice-governador;1;2608701;_14700;Paulo Pessoa Guerra;S/P;729;S
+vice-governador;1;2608701;#brancos;;;378;
+vice-governador;1;2608701;#nulos;;;83;
+vice-governador;1;2608701;#comparecimento;;;1516;
+vice-governador;1;2608800;_14701;Manoel Cesar de Moraes Rêgo;S/P;433;
+vice-governador;1;2608800;_14702;Alcides Teixeira;S/P;249;
+vice-governador;1;2608800;_14700;Paulo Pessoa Guerra;S/P;954;S
+vice-governador;1;2608800;#brancos;;;939;
+vice-governador;1;2608800;#nulos;;;58;
+vice-governador;1;2608800;#comparecimento;;;2633;
+vice-governador;1;2608909;_14701;Manoel Cesar de Moraes Rêgo;S/P;3080;
+vice-governador;1;2608909;_14702;Alcides Teixeira;S/P;2495;
+vice-governador;1;2608909;_14700;Paulo Pessoa Guerra;S/P;4814;S
+vice-governador;1;2608909;#brancos;;;2283;
+vice-governador;1;2608909;#nulos;;;668;
+vice-governador;1;2608909;#comparecimento;;;13340;
+vice-governador;1;2609006;_14701;Manoel Cesar de Moraes Rêgo;S/P;415;
+vice-governador;1;2609006;_14702;Alcides Teixeira;S/P;147;
+vice-governador;1;2609006;_14700;Paulo Pessoa Guerra;S/P;666;S
+vice-governador;1;2609006;#brancos;;;347;
+vice-governador;1;2609006;#nulos;;;494;
+vice-governador;1;2609006;#comparecimento;;;2069;
+vice-governador;1;2609204;_14701;Manoel Cesar de Moraes Rêgo;S/P;448;
+vice-governador;1;2609204;_14702;Alcides Teixeira;S/P;413;
+vice-governador;1;2609204;_14700;Paulo Pessoa Guerra;S/P;126;S
+vice-governador;1;2609204;#brancos;;;290;
+vice-governador;1;2609204;#nulos;;;57;
+vice-governador;1;2609204;#comparecimento;;;1334;
+vice-governador;1;2609402;_14701;Manoel Cesar de Moraes Rêgo;S/P;1144;
+vice-governador;1;2609402;_14702;Alcides Teixeira;S/P;1935;
+vice-governador;1;2609402;_14700;Paulo Pessoa Guerra;S/P;2203;S
+vice-governador;1;2609402;#brancos;;;1249;
+vice-governador;1;2609402;#nulos;;;257;
+vice-governador;1;2609402;#comparecimento;;;6788;
+vice-governador;1;2609501;_14701;Manoel Cesar de Moraes Rêgo;S/P;908;
+vice-governador;1;2609501;_14702;Alcides Teixeira;S/P;555;
+vice-governador;1;2609501;_14700;Paulo Pessoa Guerra;S/P;2127;S
+vice-governador;1;2609501;#brancos;;;511;
+vice-governador;1;2609501;#nulos;;;249;
+vice-governador;1;2609501;#comparecimento;;;4350;
+vice-governador;1;2609600;_14701;Manoel Cesar de Moraes Rêgo;S/P;3173;
+vice-governador;1;2609600;_14702;Alcides Teixeira;S/P;5079;
+vice-governador;1;2609600;_14700;Paulo Pessoa Guerra;S/P;6493;S
+vice-governador;1;2609600;#brancos;;;1587;
+vice-governador;1;2609600;#nulos;;;741;
+vice-governador;1;2609600;#comparecimento;;;17073;
+vice-governador;1;2609709;_14701;Manoel Cesar de Moraes Rêgo;S/P;980;
+vice-governador;1;2609709;_14702;Alcides Teixeira;S/P;188;
+vice-governador;1;2609709;_14700;Paulo Pessoa Guerra;S/P;823;S
+vice-governador;1;2609709;#brancos;;;476;
+vice-governador;1;2609709;#nulos;;;109;
+vice-governador;1;2609709;#comparecimento;;;2576;
+vice-governador;1;2609907;_14701;Manoel Cesar de Moraes Rêgo;S/P;2611;
+vice-governador;1;2609907;_14702;Alcides Teixeira;S/P;106;
+vice-governador;1;2609907;_14700;Paulo Pessoa Guerra;S/P;1886;S
+vice-governador;1;2609907;#brancos;;;667;
+vice-governador;1;2609907;#nulos;;;276;
+vice-governador;1;2609907;#comparecimento;;;5546;
+vice-governador;1;2610004;_14701;Manoel Cesar de Moraes Rêgo;S/P;934;
+vice-governador;1;2610004;_14702;Alcides Teixeira;S/P;904;
+vice-governador;1;2610004;_14700;Paulo Pessoa Guerra;S/P;1694;S
+vice-governador;1;2610004;#brancos;;;685;
+vice-governador;1;2610004;#nulos;;;182;
+vice-governador;1;2610004;#comparecimento;;;4399;
+vice-governador;1;2610103;_14701;Manoel Cesar de Moraes Rêgo;S/P;362;
+vice-governador;1;2610103;_14702;Alcides Teixeira;S/P;54;
+vice-governador;1;2610103;_14700;Paulo Pessoa Guerra;S/P;395;S
+vice-governador;1;2610103;#brancos;;;258;
+vice-governador;1;2610103;#nulos;;;48;
+vice-governador;1;2610103;#comparecimento;;;1117;
+vice-governador;1;2610202;_14701;Manoel Cesar de Moraes Rêgo;S/P;675;
+vice-governador;1;2610202;_14702;Alcides Teixeira;S/P;65;
+vice-governador;1;2610202;_14700;Paulo Pessoa Guerra;S/P;682;S
+vice-governador;1;2610202;#brancos;;;242;
+vice-governador;1;2610202;#nulos;;;71;
+vice-governador;1;2610202;#comparecimento;;;1735;
+vice-governador;1;2610400;_14701;Manoel Cesar de Moraes Rêgo;S/P;662;
+vice-governador;1;2610400;_14702;Alcides Teixeira;S/P;45;
+vice-governador;1;2610400;_14700;Paulo Pessoa Guerra;S/P;1036;S
+vice-governador;1;2610400;#brancos;;;335;
+vice-governador;1;2610400;#nulos;;;91;
+vice-governador;1;2610400;#comparecimento;;;2169;
+vice-governador;1;2610608;_14701;Manoel Cesar de Moraes Rêgo;S/P;699;
+vice-governador;1;2610608;_14702;Alcides Teixeira;S/P;644;
+vice-governador;1;2610608;_14700;Paulo Pessoa Guerra;S/P;1915;S
+vice-governador;1;2610608;#brancos;;;540;
+vice-governador;1;2610608;#nulos;;;220;
+vice-governador;1;2610608;#comparecimento;;;4018;
+vice-governador;1;2610707;_14701;Manoel Cesar de Moraes Rêgo;S/P;662;
+vice-governador;1;2610707;_14702;Alcides Teixeira;S/P;3820;
+vice-governador;1;2610707;_14700;Paulo Pessoa Guerra;S/P;2446;S
+vice-governador;1;2610707;#brancos;;;1502;
+vice-governador;1;2610707;#nulos;;;170;
+vice-governador;1;2610707;#comparecimento;;;8600;
+vice-governador;1;2610806;_14701;Manoel Cesar de Moraes Rêgo;S/P;1287;
+vice-governador;1;2610806;_14702;Alcides Teixeira;S/P;115;
+vice-governador;1;2610806;_14700;Paulo Pessoa Guerra;S/P;1234;S
+vice-governador;1;2610806;#brancos;;;784;
+vice-governador;1;2610806;#nulos;;;139;
+vice-governador;1;2610806;#comparecimento;;;3559;
+vice-governador;1;2610905;_14701;Manoel Cesar de Moraes Rêgo;S/P;1416;
+vice-governador;1;2610905;_14702;Alcides Teixeira;S/P;1959;
+vice-governador;1;2610905;_14700;Paulo Pessoa Guerra;S/P;1046;S
+vice-governador;1;2610905;#brancos;;;1583;
+vice-governador;1;2610905;#nulos;;;143;
+vice-governador;1;2610905;#comparecimento;;;6147;
+vice-governador;1;2611002;_14701;Manoel Cesar de Moraes Rêgo;S/P;596;
+vice-governador;1;2611002;_14702;Alcides Teixeira;S/P;167;
+vice-governador;1;2611002;_14700;Paulo Pessoa Guerra;S/P;1041;S
+vice-governador;1;2611002;#brancos;;;492;
+vice-governador;1;2611002;#nulos;;;93;
+vice-governador;1;2611002;#comparecimento;;;2389;
+vice-governador;1;2611101;_14701;Manoel Cesar de Moraes Rêgo;S/P;552;
+vice-governador;1;2611101;_14702;Alcides Teixeira;S/P;260;
+vice-governador;1;2611101;_14700;Paulo Pessoa Guerra;S/P;4788;S
+vice-governador;1;2611101;#brancos;;;1245;
+vice-governador;1;2611101;#nulos;;;205;
+vice-governador;1;2611101;#comparecimento;;;7050;
+vice-governador;1;2611200;_14701;Manoel Cesar de Moraes Rêgo;S/P;390;
+vice-governador;1;2611200;_14702;Alcides Teixeira;S/P;90;
+vice-governador;1;2611200;_14700;Paulo Pessoa Guerra;S/P;577;S
+vice-governador;1;2611200;#brancos;;;352;
+vice-governador;1;2611200;#nulos;;;30;
+vice-governador;1;2611200;#comparecimento;;;1439;
+vice-governador;1;2611507;_14701;Manoel Cesar de Moraes Rêgo;S/P;711;
+vice-governador;1;2611507;_14702;Alcides Teixeira;S/P;303;
+vice-governador;1;2611507;_14700;Paulo Pessoa Guerra;S/P;473;S
+vice-governador;1;2611507;#brancos;;;419;
+vice-governador;1;2611507;#nulos;;;101;
+vice-governador;1;2611507;#comparecimento;;;2007;
+vice-governador;1;2611606;_14701;Manoel Cesar de Moraes Rêgo;S/P;38439;
+vice-governador;1;2611606;_14702;Alcides Teixeira;S/P;43734;
+vice-governador;1;2611606;_14700;Paulo Pessoa Guerra;S/P;74017;S
+vice-governador;1;2611606;#brancos;;;16259;
+vice-governador;1;2611606;#nulos;;;5239;
+vice-governador;1;2611606;#comparecimento;;;177688;
+vice-governador;1;2611705;_14701;Manoel Cesar de Moraes Rêgo;S/P;788;
+vice-governador;1;2611705;_14702;Alcides Teixeira;S/P;56;
+vice-governador;1;2611705;_14700;Paulo Pessoa Guerra;S/P;680;S
+vice-governador;1;2611705;#brancos;;;262;
+vice-governador;1;2611705;#nulos;;;71;
+vice-governador;1;2611705;#comparecimento;;;1857;
+vice-governador;1;2611804;_14701;Manoel Cesar de Moraes Rêgo;S/P;479;
+vice-governador;1;2611804;_14702;Alcides Teixeira;S/P;977;
+vice-governador;1;2611804;_14700;Paulo Pessoa Guerra;S/P;643;S
+vice-governador;1;2611804;#brancos;;;778;
+vice-governador;1;2611804;#nulos;;;85;
+vice-governador;1;2611804;#comparecimento;;;2962;
+vice-governador;1;2611903;_14701;Manoel Cesar de Moraes Rêgo;S/P;799;
+vice-governador;1;2611903;_14702;Alcides Teixeira;S/P;1029;
+vice-governador;1;2611903;_14700;Paulo Pessoa Guerra;S/P;410;S
+vice-governador;1;2611903;#brancos;;;1096;
+vice-governador;1;2611903;#nulos;;;121;
+vice-governador;1;2611903;#comparecimento;;;3455;
+vice-governador;1;2612208;_14701;Manoel Cesar de Moraes Rêgo;S/P;1017;
+vice-governador;1;2612208;_14702;Alcides Teixeira;S/P;225;
+vice-governador;1;2612208;_14700;Paulo Pessoa Guerra;S/P;801;S
+vice-governador;1;2612208;#brancos;;;923;
+vice-governador;1;2612208;#nulos;;;91;
+vice-governador;1;2612208;#comparecimento;;;3057;
+vice-governador;1;2612406;_14701;Manoel Cesar de Moraes Rêgo;S/P;645;
+vice-governador;1;2612406;_14702;Alcides Teixeira;S/P;120;
+vice-governador;1;2612406;_14700;Paulo Pessoa Guerra;S/P;469;S
+vice-governador;1;2612406;#brancos;;;237;
+vice-governador;1;2612406;#nulos;;;59;
+vice-governador;1;2612406;#comparecimento;;;1530;
+vice-governador;1;2612505;_14701;Manoel Cesar de Moraes Rêgo;S/P;762;
+vice-governador;1;2612505;_14702;Alcides Teixeira;S/P;93;
+vice-governador;1;2612505;_14700;Paulo Pessoa Guerra;S/P;1225;S
+vice-governador;1;2612505;#brancos;;;427;
+vice-governador;1;2612505;#nulos;;;71;
+vice-governador;1;2612505;#comparecimento;;;2578;
+vice-governador;1;2612604;_14701;Manoel Cesar de Moraes Rêgo;S/P;399;
+vice-governador;1;2612604;_14702;Alcides Teixeira;S/P;49;
+vice-governador;1;2612604;_14700;Paulo Pessoa Guerra;S/P;1102;S
+vice-governador;1;2612604;#brancos;;;388;
+vice-governador;1;2612604;#nulos;;;54;
+vice-governador;1;2612604;#comparecimento;;;1992;
+vice-governador;1;2613008;_14701;Manoel Cesar de Moraes Rêgo;S/P;1347;
+vice-governador;1;2613008;_14702;Alcides Teixeira;S/P;214;
+vice-governador;1;2613008;_14700;Paulo Pessoa Guerra;S/P;1392;S
+vice-governador;1;2613008;#brancos;;;981;
+vice-governador;1;2613008;#nulos;;;199;
+vice-governador;1;2613008;#comparecimento;;;4133;
+vice-governador;1;2613107;_14701;Manoel Cesar de Moraes Rêgo;S/P;918;
+vice-governador;1;2613107;_14702;Alcides Teixeira;S/P;246;
+vice-governador;1;2613107;_14700;Paulo Pessoa Guerra;S/P;1332;S
+vice-governador;1;2613107;#brancos;;;940;
+vice-governador;1;2613107;#nulos;;;141;
+vice-governador;1;2613107;#comparecimento;;;3577;
+vice-governador;1;2613305;_14701;Manoel Cesar de Moraes Rêgo;S/P;770;
+vice-governador;1;2613305;_14702;Alcides Teixeira;S/P;69;
+vice-governador;1;2613305;_14700;Paulo Pessoa Guerra;S/P;732;S
+vice-governador;1;2613305;#brancos;;;419;
+vice-governador;1;2613305;#nulos;;;73;
+vice-governador;1;2613305;#comparecimento;;;2063;
+vice-governador;1;2613503;_14701;Manoel Cesar de Moraes Rêgo;S/P;1141;
+vice-governador;1;2613503;_14702;Alcides Teixeira;S/P;167;
+vice-governador;1;2613503;_14700;Paulo Pessoa Guerra;S/P;1714;S
+vice-governador;1;2613503;#brancos;;;642;
+vice-governador;1;2613503;#nulos;;;162;
+vice-governador;1;2613503;#comparecimento;;;3826;
+vice-governador;1;2613602;_14701;Manoel Cesar de Moraes Rêgo;S/P;1621;
+vice-governador;1;2613602;_14702;Alcides Teixeira;S/P;154;
+vice-governador;1;2613602;_14700;Paulo Pessoa Guerra;S/P;1761;S
+vice-governador;1;2613602;#brancos;;;1694;
+vice-governador;1;2613602;#nulos;;;138;
+vice-governador;1;2613602;#comparecimento;;;5368;
+vice-governador;1;2613701;_14701;Manoel Cesar de Moraes Rêgo;S/P;1192;
+vice-governador;1;2613701;_14702;Alcides Teixeira;S/P;1526;
+vice-governador;1;2613701;_14700;Paulo Pessoa Guerra;S/P;3233;S
+vice-governador;1;2613701;#brancos;;;918;
+vice-governador;1;2613701;#nulos;;;260;
+vice-governador;1;2613701;#comparecimento;;;7129;
+vice-governador;1;2613800;_14701;Manoel Cesar de Moraes Rêgo;S/P;394;
+vice-governador;1;2613800;_14702;Alcides Teixeira;S/P;113;
+vice-governador;1;2613800;_14700;Paulo Pessoa Guerra;S/P;421;S
+vice-governador;1;2613800;#brancos;;;245;
+vice-governador;1;2613800;#nulos;;;66;
+vice-governador;1;2613800;#comparecimento;;;1239;
+vice-governador;1;2613909;_14701;Manoel Cesar de Moraes Rêgo;S/P;1487;
+vice-governador;1;2613909;_14702;Alcides Teixeira;S/P;604;
+vice-governador;1;2613909;_14700;Paulo Pessoa Guerra;S/P;3908;S
+vice-governador;1;2613909;#brancos;;;1579;
+vice-governador;1;2613909;#nulos;;;314;
+vice-governador;1;2613909;#comparecimento;;;7892;
+vice-governador;1;2614006;_14701;Manoel Cesar de Moraes Rêgo;S/P;2308;
+vice-governador;1;2614006;_14702;Alcides Teixeira;S/P;185;
+vice-governador;1;2614006;_14700;Paulo Pessoa Guerra;S/P;378;S
+vice-governador;1;2614006;#brancos;;;946;
+vice-governador;1;2614006;#nulos;;;123;
+vice-governador;1;2614006;#comparecimento;;;3940;
+vice-governador;1;2614105;_14701;Manoel Cesar de Moraes Rêgo;S/P;1579;
+vice-governador;1;2614105;_14702;Alcides Teixeira;S/P;329;
+vice-governador;1;2614105;_14700;Paulo Pessoa Guerra;S/P;1507;S
+vice-governador;1;2614105;#brancos;;;957;
+vice-governador;1;2614105;#nulos;;;161;
+vice-governador;1;2614105;#comparecimento;;;4533;
+vice-governador;1;2614204;_14701;Manoel Cesar de Moraes Rêgo;S/P;570;
+vice-governador;1;2614204;_14702;Alcides Teixeira;S/P;478;
+vice-governador;1;2614204;_14700;Paulo Pessoa Guerra;S/P;422;S
+vice-governador;1;2614204;#brancos;;;454;
+vice-governador;1;2614204;#nulos;;;110;
+vice-governador;1;2614204;#comparecimento;;;2034;
+vice-governador;1;2614501;_14701;Manoel Cesar de Moraes Rêgo;S/P;1990;
+vice-governador;1;2614501;_14702;Alcides Teixeira;S/P;1146;
+vice-governador;1;2614501;_14700;Paulo Pessoa Guerra;S/P;1404;S
+vice-governador;1;2614501;#brancos;;;1402;
+vice-governador;1;2614501;#nulos;;;193;
+vice-governador;1;2614501;#comparecimento;;;6135;
+vice-governador;1;2614600;_14701;Manoel Cesar de Moraes Rêgo;S/P;825;
+vice-governador;1;2614600;_14702;Alcides Teixeira;S/P;119;
+vice-governador;1;2614600;_14700;Paulo Pessoa Guerra;S/P;935;S
+vice-governador;1;2614600;#brancos;;;709;
+vice-governador;1;2614600;#nulos;;;165;
+vice-governador;1;2614600;#comparecimento;;;2753;
+vice-governador;1;2614808;_14701;Manoel Cesar de Moraes Rêgo;S/P;521;
+vice-governador;1;2614808;_14702;Alcides Teixeira;S/P;83;
+vice-governador;1;2614808;_14700;Paulo Pessoa Guerra;S/P;1029;S
+vice-governador;1;2614808;#brancos;;;285;
+vice-governador;1;2614808;#nulos;;;111;
+vice-governador;1;2614808;#comparecimento;;;2029;
+vice-governador;1;2615003;_14701;Manoel Cesar de Moraes Rêgo;S/P;460;
+vice-governador;1;2615003;_14702;Alcides Teixeira;S/P;186;
+vice-governador;1;2615003;_14700;Paulo Pessoa Guerra;S/P;658;S
+vice-governador;1;2615003;#brancos;;;611;
+vice-governador;1;2615003;#nulos;;;48;
+vice-governador;1;2615003;#comparecimento;;;1963;
+vice-governador;1;2615201;_14701;Manoel Cesar de Moraes Rêgo;S/P;244;
+vice-governador;1;2615201;_14702;Alcides Teixeira;S/P;34;
+vice-governador;1;2615201;_14700;Paulo Pessoa Guerra;S/P;614;S
+vice-governador;1;2615201;#brancos;;;53;
+vice-governador;1;2615201;#nulos;;;166;
+vice-governador;1;2615201;#comparecimento;;;1111;
+vice-governador;1;2615300;_14701;Manoel Cesar de Moraes Rêgo;S/P;734;
+vice-governador;1;2615300;_14702;Alcides Teixeira;S/P;961;
+vice-governador;1;2615300;_14700;Paulo Pessoa Guerra;S/P;3528;S
+vice-governador;1;2615300;#brancos;;;636;
+vice-governador;1;2615300;#nulos;;;168;
+vice-governador;1;2615300;#comparecimento;;;6027;
+vice-governador;1;2615409;_14701;Manoel Cesar de Moraes Rêgo;S/P;574;
+vice-governador;1;2615409;_14702;Alcides Teixeira;S/P;103;
+vice-governador;1;2615409;_14700;Paulo Pessoa Guerra;S/P;199;S
+vice-governador;1;2615409;#brancos;;;586;
+vice-governador;1;2615409;#nulos;;;0;
+vice-governador;1;2615409;#comparecimento;;;1462;
+vice-governador;1;2615706;_14701;Manoel Cesar de Moraes Rêgo;S/P;1183;
+vice-governador;1;2615706;_14702;Alcides Teixeira;S/P;214;
+vice-governador;1;2615706;_14700;Paulo Pessoa Guerra;S/P;720;S
+vice-governador;1;2615706;#brancos;;;944;
+vice-governador;1;2615706;#nulos;;;92;
+vice-governador;1;2615706;#comparecimento;;;3153;
+vice-governador;1;2615904;_14701;Manoel Cesar de Moraes Rêgo;S/P;601;
+vice-governador;1;2615904;_14702;Alcides Teixeira;S/P;78;
+vice-governador;1;2615904;_14700;Paulo Pessoa Guerra;S/P;664;S
+vice-governador;1;2615904;#brancos;;;509;
+vice-governador;1;2615904;#nulos;;;217;
+vice-governador;1;2615904;#comparecimento;;;2069;
+vice-governador;1;2616100;_14701;Manoel Cesar de Moraes Rêgo;S/P;263;
+vice-governador;1;2616100;_14702;Alcides Teixeira;S/P;27;
+vice-governador;1;2616100;_14700;Paulo Pessoa Guerra;S/P;159;S
+vice-governador;1;2616100;#brancos;;;570;
+vice-governador;1;2616100;#nulos;;;30;
+vice-governador;1;2616100;#comparecimento;;;1049;
+vice-governador;1;2616209;_14701;Manoel Cesar de Moraes Rêgo;S/P;1312;
+vice-governador;1;2616209;_14702;Alcides Teixeira;S/P;406;
+vice-governador;1;2616209;_14700;Paulo Pessoa Guerra;S/P;1403;S
+vice-governador;1;2616209;#brancos;;;825;
+vice-governador;1;2616209;#nulos;;;171;
+vice-governador;1;2616209;#comparecimento;;;4117;
+vice-governador;1;2616308;_14701;Manoel Cesar de Moraes Rêgo;S/P;642;
+vice-governador;1;2616308;_14702;Alcides Teixeira;S/P;389;
+vice-governador;1;2616308;_14700;Paulo Pessoa Guerra;S/P;829;S
+vice-governador;1;2616308;#brancos;;;349;
+vice-governador;1;2616308;#nulos;;;104;
+vice-governador;1;2616308;#comparecimento;;;2313;
+vice-governador;1;2616407;_14701;Manoel Cesar de Moraes Rêgo;S/P;2157;
+vice-governador;1;2616407;_14702;Alcides Teixeira;S/P;2119;
+vice-governador;1;2616407;_14700;Paulo Pessoa Guerra;S/P;2116;S
+vice-governador;1;2616407;#brancos;;;1307;
+vice-governador;1;2616407;#nulos;;;329;
+vice-governador;1;2616407;#comparecimento;;;8028;

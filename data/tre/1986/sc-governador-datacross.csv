@@ -1,0 +1,1394 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+governador;1;4200101;_26500;Amilcar Gazaniga;PDS;1047;
+governador;1;4200101;_26600;Pedro Ivo Figueiredo de Campos;PMDB;3518;S
+governador;1;4200101;_26700;Raul Guenther;PT;311;
+governador;1;4200101;_26800;Acacio Bernardes;PDT;45;
+governador;1;4200101;_27400;Vilson Pedro Kleinubing;PFL;1739;
+governador;1;4200101;#brancos;;;1188;
+governador;1;4200101;#nulos;;;183;
+governador;1;4200200;_26500;Amilcar Gazaniga;PDS;598;
+governador;1;4200200;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1336;S
+governador;1;4200200;_26700;Raul Guenther;PT;22;
+governador;1;4200200;_26800;Acacio Bernardes;PDT;8;
+governador;1;4200200;_27400;Vilson Pedro Kleinubing;PFL;1013;
+governador;1;4200200;#brancos;;;571;
+governador;1;4200200;#nulos;;;124;
+governador;1;4200309;_26500;Amilcar Gazaniga;PDS;560;
+governador;1;4200309;_26600;Pedro Ivo Figueiredo de Campos;PMDB;867;S
+governador;1;4200309;_26700;Raul Guenther;PT;25;
+governador;1;4200309;_26800;Acacio Bernardes;PDT;8;
+governador;1;4200309;_27400;Vilson Pedro Kleinubing;PFL;653;
+governador;1;4200309;#brancos;;;341;
+governador;1;4200309;#nulos;;;78;
+governador;1;4200408;_26500;Amilcar Gazaniga;PDS;570;
+governador;1;4200408;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1639;S
+governador;1;4200408;_26700;Raul Guenther;PT;37;
+governador;1;4200408;_26800;Acacio Bernardes;PDT;19;
+governador;1;4200408;_27400;Vilson Pedro Kleinubing;PFL;699;
+governador;1;4200408;#brancos;;;537;
+governador;1;4200408;#nulos;;;60;
+governador;1;4200507;_26500;Amilcar Gazaniga;PDS;680;
+governador;1;4200507;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1353;S
+governador;1;4200507;_26700;Raul Guenther;PT;116;
+governador;1;4200507;_26800;Acacio Bernardes;PDT;18;
+governador;1;4200507;_27400;Vilson Pedro Kleinubing;PFL;661;
+governador;1;4200507;#brancos;;;538;
+governador;1;4200507;#nulos;;;61;
+governador;1;4200606;_26500;Amilcar Gazaniga;PDS;791;
+governador;1;4200606;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1112;S
+governador;1;4200606;_26700;Raul Guenther;PT;11;
+governador;1;4200606;_26800;Acacio Bernardes;PDT;10;
+governador;1;4200606;_27400;Vilson Pedro Kleinubing;PFL;482;
+governador;1;4200606;#brancos;;;363;
+governador;1;4200606;#nulos;;;86;
+governador;1;4200705;_26500;Amilcar Gazaniga;PDS;2062;
+governador;1;4200705;_26600;Pedro Ivo Figueiredo de Campos;PMDB;2045;S
+governador;1;4200705;_26700;Raul Guenther;PT;19;
+governador;1;4200705;_26800;Acacio Bernardes;PDT;8;
+governador;1;4200705;_27400;Vilson Pedro Kleinubing;PFL;425;
+governador;1;4200705;#brancos;;;575;
+governador;1;4200705;#nulos;;;60;
+governador;1;4200804;_26500;Amilcar Gazaniga;PDS;406;
+governador;1;4200804;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1750;S
+governador;1;4200804;_26700;Raul Guenther;PT;462;
+governador;1;4200804;_26800;Acacio Bernardes;PDT;35;
+governador;1;4200804;_27400;Vilson Pedro Kleinubing;PFL;995;
+governador;1;4200804;#brancos;;;1099;
+governador;1;4200804;#nulos;;;256;
+governador;1;4200903;_26500;Amilcar Gazaniga;PDS;1640;
+governador;1;4200903;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1154;S
+governador;1;4200903;_26700;Raul Guenther;PT;12;
+governador;1;4200903;_26800;Acacio Bernardes;PDT;9;
+governador;1;4200903;_27400;Vilson Pedro Kleinubing;PFL;525;
+governador;1;4200903;#brancos;;;481;
+governador;1;4200903;#nulos;;;74;
+governador;1;4201000;_26500;Amilcar Gazaniga;PDS;1877;
+governador;1;4201000;_26600;Pedro Ivo Figueiredo de Campos;PMDB;3823;S
+governador;1;4201000;_26700;Raul Guenther;PT;41;
+governador;1;4201000;_26800;Acacio Bernardes;PDT;18;
+governador;1;4201000;_27400;Vilson Pedro Kleinubing;PFL;1240;
+governador;1;4201000;#brancos;;;1103;
+governador;1;4201000;#nulos;;;111;
+governador;1;4201109;_26500;Amilcar Gazaniga;PDS;751;
+governador;1;4201109;_26600;Pedro Ivo Figueiredo de Campos;PMDB;788;S
+governador;1;4201109;_26700;Raul Guenther;PT;13;
+governador;1;4201109;_26800;Acacio Bernardes;PDT;2;
+governador;1;4201109;_27400;Vilson Pedro Kleinubing;PFL;368;
+governador;1;4201109;#brancos;;;181;
+governador;1;4201109;#nulos;;;36;
+governador;1;4201208;_26500;Amilcar Gazaniga;PDS;1359;
+governador;1;4201208;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1061;S
+governador;1;4201208;_26700;Raul Guenther;PT;16;
+governador;1;4201208;_26800;Acacio Bernardes;PDT;3;
+governador;1;4201208;_27400;Vilson Pedro Kleinubing;PFL;552;
+governador;1;4201208;#brancos;;;296;
+governador;1;4201208;#nulos;;;36;
+governador;1;4201307;_26500;Amilcar Gazaniga;PDS;200;
+governador;1;4201307;_26600;Pedro Ivo Figueiredo de Campos;PMDB;2428;S
+governador;1;4201307;_26700;Raul Guenther;PT;125;
+governador;1;4201307;_26800;Acacio Bernardes;PDT;15;
+governador;1;4201307;_27400;Vilson Pedro Kleinubing;PFL;1530;
+governador;1;4201307;#brancos;;;807;
+governador;1;4201307;#nulos;;;164;
+governador;1;4201406;_26500;Amilcar Gazaniga;PDS;4093;
+governador;1;4201406;_26600;Pedro Ivo Figueiredo de Campos;PMDB;8950;S
+governador;1;4201406;_26700;Raul Guenther;PT;469;
+governador;1;4201406;_26800;Acacio Bernardes;PDT;124;
+governador;1;4201406;_27400;Vilson Pedro Kleinubing;PFL;4973;
+governador;1;4201406;#brancos;;;3645;
+governador;1;4201406;#nulos;;;607;
+governador;1;4201505;_26500;Amilcar Gazaniga;PDS;441;
+governador;1;4201505;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1596;S
+governador;1;4201505;_26700;Raul Guenther;PT;11;
+governador;1;4201505;_26800;Acacio Bernardes;PDT;7;
+governador;1;4201505;_27400;Vilson Pedro Kleinubing;PFL;899;
+governador;1;4201505;#brancos;;;507;
+governador;1;4201505;#nulos;;;51;
+governador;1;4201604;_26500;Amilcar Gazaniga;PDS;163;
+governador;1;4201604;_26600;Pedro Ivo Figueiredo de Campos;PMDB;462;S
+governador;1;4201604;_26700;Raul Guenther;PT;12;
+governador;1;4201604;_26800;Acacio Bernardes;PDT;2;
+governador;1;4201604;_27400;Vilson Pedro Kleinubing;PFL;978;
+governador;1;4201604;#brancos;;;155;
+governador;1;4201604;#nulos;;;52;
+governador;1;4201703;_26500;Amilcar Gazaniga;PDS;138;
+governador;1;4201703;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1550;S
+governador;1;4201703;_26700;Raul Guenther;PT;8;
+governador;1;4201703;_26800;Acacio Bernardes;PDT;4;
+governador;1;4201703;_27400;Vilson Pedro Kleinubing;PFL;874;
+governador;1;4201703;#brancos;;;418;
+governador;1;4201703;#nulos;;;73;
+governador;1;4201802;_26500;Amilcar Gazaniga;PDS;497;
+governador;1;4201802;_26600;Pedro Ivo Figueiredo de Campos;PMDB;961;S
+governador;1;4201802;_26700;Raul Guenther;PT;5;
+governador;1;4201802;_26800;Acacio Bernardes;PDT;11;
+governador;1;4201802;_27400;Vilson Pedro Kleinubing;PFL;343;
+governador;1;4201802;#brancos;;;253;
+governador;1;4201802;#nulos;;;39;
+governador;1;4201901;_26500;Amilcar Gazaniga;PDS;470;
+governador;1;4201901;_26600;Pedro Ivo Figueiredo de Campos;PMDB;810;S
+governador;1;4201901;_26700;Raul Guenther;PT;146;
+governador;1;4201901;_26800;Acacio Bernardes;PDT;5;
+governador;1;4201901;_27400;Vilson Pedro Kleinubing;PFL;1023;
+governador;1;4201901;#brancos;;;376;
+governador;1;4201901;#nulos;;;91;
+governador;1;4202008;_26500;Amilcar Gazaniga;PDS;2269;
+governador;1;4202008;_26600;Pedro Ivo Figueiredo de Campos;PMDB;6278;S
+governador;1;4202008;_26700;Raul Guenther;PT;242;
+governador;1;4202008;_26800;Acacio Bernardes;PDT;143;
+governador;1;4202008;_27400;Vilson Pedro Kleinubing;PFL;5332;
+governador;1;4202008;#brancos;;;2508;
+governador;1;4202008;#nulos;;;614;
+governador;1;4202107;_26500;Amilcar Gazaniga;PDS;755;
+governador;1;4202107;_26600;Pedro Ivo Figueiredo de Campos;PMDB;2362;S
+governador;1;4202107;_26700;Raul Guenther;PT;39;
+governador;1;4202107;_26800;Acacio Bernardes;PDT;17;
+governador;1;4202107;_27400;Vilson Pedro Kleinubing;PFL;1804;
+governador;1;4202107;#brancos;;;1229;
+governador;1;4202107;#nulos;;;119;
+governador;1;4202206;_26500;Amilcar Gazaniga;PDS;1416;
+governador;1;4202206;_26600;Pedro Ivo Figueiredo de Campos;PMDB;2371;S
+governador;1;4202206;_26700;Raul Guenther;PT;39;
+governador;1;4202206;_26800;Acacio Bernardes;PDT;12;
+governador;1;4202206;_27400;Vilson Pedro Kleinubing;PFL;1426;
+governador;1;4202206;#brancos;;;798;
+governador;1;4202206;#nulos;;;132;
+governador;1;4202305;_26500;Amilcar Gazaniga;PDS;2215;
+governador;1;4202305;_26600;Pedro Ivo Figueiredo de Campos;PMDB;4780;S
+governador;1;4202305;_26700;Raul Guenther;PT;156;
+governador;1;4202305;_26800;Acacio Bernardes;PDT;59;
+governador;1;4202305;_27400;Vilson Pedro Kleinubing;PFL;3609;
+governador;1;4202305;#brancos;;;2393;
+governador;1;4202305;#nulos;;;540;
+governador;1;4202404;_26500;Amilcar Gazaniga;PDS;9358;
+governador;1;4202404;_26600;Pedro Ivo Figueiredo de Campos;PMDB;32814;S
+governador;1;4202404;_26700;Raul Guenther;PT;1643;
+governador;1;4202404;_26800;Acacio Bernardes;PDT;1450;
+governador;1;4202404;_27400;Vilson Pedro Kleinubing;PFL;40231;
+governador;1;4202404;#brancos;;;15142;
+governador;1;4202404;#nulos;;;7665;
+governador;1;4202503;_26500;Amilcar Gazaniga;PDS;806;
+governador;1;4202503;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1200;S
+governador;1;4202503;_26700;Raul Guenther;PT;10;
+governador;1;4202503;_26800;Acacio Bernardes;PDT;19;
+governador;1;4202503;_27400;Vilson Pedro Kleinubing;PFL;171;
+governador;1;4202503;#brancos;;;490;
+governador;1;4202503;#nulos;;;45;
+governador;1;4202602;_26500;Amilcar Gazaniga;PDS;1293;
+governador;1;4202602;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1965;S
+governador;1;4202602;_26700;Raul Guenther;PT;17;
+governador;1;4202602;_26800;Acacio Bernardes;PDT;10;
+governador;1;4202602;_27400;Vilson Pedro Kleinubing;PFL;511;
+governador;1;4202602;#brancos;;;688;
+governador;1;4202602;#nulos;;;58;
+governador;1;4202701;_26500;Amilcar Gazaniga;PDS;484;
+governador;1;4202701;_26600;Pedro Ivo Figueiredo de Campos;PMDB;884;S
+governador;1;4202701;_26700;Raul Guenther;PT;15;
+governador;1;4202701;_26800;Acacio Bernardes;PDT;4;
+governador;1;4202701;_27400;Vilson Pedro Kleinubing;PFL;750;
+governador;1;4202701;#brancos;;;312;
+governador;1;4202701;#nulos;;;65;
+governador;1;4202800;_26500;Amilcar Gazaniga;PDS;1141;
+governador;1;4202800;_26600;Pedro Ivo Figueiredo de Campos;PMDB;3669;S
+governador;1;4202800;_26700;Raul Guenther;PT;41;
+governador;1;4202800;_26800;Acacio Bernardes;PDT;17;
+governador;1;4202800;_27400;Vilson Pedro Kleinubing;PFL;2372;
+governador;1;4202800;#brancos;;;907;
+governador;1;4202800;#nulos;;;256;
+governador;1;4202909;_26500;Amilcar Gazaniga;PDS;2089;
+governador;1;4202909;_26600;Pedro Ivo Figueiredo de Campos;PMDB;11349;S
+governador;1;4202909;_26700;Raul Guenther;PT;639;
+governador;1;4202909;_26800;Acacio Bernardes;PDT;220;
+governador;1;4202909;_27400;Vilson Pedro Kleinubing;PFL;8103;
+governador;1;4202909;#brancos;;;4725;
+governador;1;4202909;#nulos;;;1432;
+governador;1;4203006;_26500;Amilcar Gazaniga;PDS;955;
+governador;1;4203006;_26600;Pedro Ivo Figueiredo de Campos;PMDB;10571;S
+governador;1;4203006;_26700;Raul Guenther;PT;591;
+governador;1;4203006;_26800;Acacio Bernardes;PDT;201;
+governador;1;4203006;_27400;Vilson Pedro Kleinubing;PFL;8158;
+governador;1;4203006;#brancos;;;4521;
+governador;1;4203006;#nulos;;;747;
+governador;1;4203105;_26500;Amilcar Gazaniga;PDS;446;
+governador;1;4203105;_26600;Pedro Ivo Figueiredo de Campos;PMDB;2065;S
+governador;1;4203105;_26700;Raul Guenther;PT;148;
+governador;1;4203105;_26800;Acacio Bernardes;PDT;17;
+governador;1;4203105;_27400;Vilson Pedro Kleinubing;PFL;551;
+governador;1;4203105;#brancos;;;587;
+governador;1;4203105;#nulos;;;87;
+governador;1;4203204;_26500;Amilcar Gazaniga;PDS;993;
+governador;1;4203204;_26600;Pedro Ivo Figueiredo de Campos;PMDB;3908;S
+governador;1;4203204;_26700;Raul Guenther;PT;55;
+governador;1;4203204;_26800;Acacio Bernardes;PDT;46;
+governador;1;4203204;_27400;Vilson Pedro Kleinubing;PFL;2160;
+governador;1;4203204;#brancos;;;1563;
+governador;1;4203204;#nulos;;;279;
+governador;1;4203303;_26500;Amilcar Gazaniga;PDS;906;
+governador;1;4203303;_26600;Pedro Ivo Figueiredo de Campos;PMDB;2086;S
+governador;1;4203303;_26700;Raul Guenther;PT;31;
+governador;1;4203303;_26800;Acacio Bernardes;PDT;10;
+governador;1;4203303;_27400;Vilson Pedro Kleinubing;PFL;1044;
+governador;1;4203303;#brancos;;;932;
+governador;1;4203303;#nulos;;;94;
+governador;1;4203402;_26500;Amilcar Gazaniga;PDS;1345;
+governador;1;4203402;_26600;Pedro Ivo Figueiredo de Campos;PMDB;2526;S
+governador;1;4203402;_26700;Raul Guenther;PT;69;
+governador;1;4203402;_26800;Acacio Bernardes;PDT;32;
+governador;1;4203402;_27400;Vilson Pedro Kleinubing;PFL;1190;
+governador;1;4203402;#brancos;;;1594;
+governador;1;4203402;#nulos;;;145;
+governador;1;4203501;_26500;Amilcar Gazaniga;PDS;1407;
+governador;1;4203501;_26600;Pedro Ivo Figueiredo de Campos;PMDB;4577;S
+governador;1;4203501;_26700;Raul Guenther;PT;706;
+governador;1;4203501;_26800;Acacio Bernardes;PDT;302;
+governador;1;4203501;_27400;Vilson Pedro Kleinubing;PFL;2907;
+governador;1;4203501;#brancos;;;3056;
+governador;1;4203501;#nulos;;;454;
+governador;1;4203600;_26500;Amilcar Gazaniga;PDS;4593;
+governador;1;4203600;_26600;Pedro Ivo Figueiredo de Campos;PMDB;9910;S
+governador;1;4203600;_26700;Raul Guenther;PT;132;
+governador;1;4203600;_26800;Acacio Bernardes;PDT;91;
+governador;1;4203600;_27400;Vilson Pedro Kleinubing;PFL;3941;
+governador;1;4203600;#brancos;;;4382;
+governador;1;4203600;#nulos;;;349;
+governador;1;4203709;_26500;Amilcar Gazaniga;PDS;244;
+governador;1;4203709;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1692;S
+governador;1;4203709;_26700;Raul Guenther;PT;49;
+governador;1;4203709;_26800;Acacio Bernardes;PDT;14;
+governador;1;4203709;_27400;Vilson Pedro Kleinubing;PFL;1094;
+governador;1;4203709;#brancos;;;743;
+governador;1;4203709;#nulos;;;114;
+governador;1;4203808;_26500;Amilcar Gazaniga;PDS;3061;
+governador;1;4203808;_26600;Pedro Ivo Figueiredo de Campos;PMDB;10056;S
+governador;1;4203808;_26700;Raul Guenther;PT;168;
+governador;1;4203808;_26800;Acacio Bernardes;PDT;67;
+governador;1;4203808;_27400;Vilson Pedro Kleinubing;PFL;7609;
+governador;1;4203808;#brancos;;;5130;
+governador;1;4203808;#nulos;;;835;
+governador;1;4203907;_26500;Amilcar Gazaniga;PDS;512;
+governador;1;4203907;_26600;Pedro Ivo Figueiredo de Campos;PMDB;3215;S
+governador;1;4203907;_26700;Raul Guenther;PT;43;
+governador;1;4203907;_26800;Acacio Bernardes;PDT;31;
+governador;1;4203907;_27400;Vilson Pedro Kleinubing;PFL;2013;
+governador;1;4203907;#brancos;;;1067;
+governador;1;4203907;#nulos;;;142;
+governador;1;4204004;_26500;Amilcar Gazaniga;PDS;1312;
+governador;1;4204004;_26600;Pedro Ivo Figueiredo de Campos;PMDB;3172;S
+governador;1;4204004;_26700;Raul Guenther;PT;24;
+governador;1;4204004;_26800;Acacio Bernardes;PDT;21;
+governador;1;4204004;_27400;Vilson Pedro Kleinubing;PFL;987;
+governador;1;4204004;#brancos;;;988;
+governador;1;4204004;#nulos;;;100;
+governador;1;4204103;_26500;Amilcar Gazaniga;PDS;1032;
+governador;1;4204103;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1912;S
+governador;1;4204103;_26700;Raul Guenther;PT;342;
+governador;1;4204103;_26800;Acacio Bernardes;PDT;26;
+governador;1;4204103;_27400;Vilson Pedro Kleinubing;PFL;578;
+governador;1;4204103;#brancos;;;702;
+governador;1;4204103;#nulos;;;102;
+governador;1;4204202;_26500;Amilcar Gazaniga;PDS;5054;
+governador;1;4204202;_26600;Pedro Ivo Figueiredo de Campos;PMDB;18636;S
+governador;1;4204202;_26700;Raul Guenther;PT;2319;
+governador;1;4204202;_26800;Acacio Bernardes;PDT;338;
+governador;1;4204202;_27400;Vilson Pedro Kleinubing;PFL;15174;
+governador;1;4204202;#brancos;;;8106;
+governador;1;4204202;#nulos;;;1448;
+governador;1;4204301;_26500;Amilcar Gazaniga;PDS;2953;
+governador;1;4204301;_26600;Pedro Ivo Figueiredo de Campos;PMDB;13703;S
+governador;1;4204301;_26700;Raul Guenther;PT;912;
+governador;1;4204301;_26800;Acacio Bernardes;PDT;116;
+governador;1;4204301;_27400;Vilson Pedro Kleinubing;PFL;11030;
+governador;1;4204301;#brancos;;;5711;
+governador;1;4204301;#nulos;;;1418;
+governador;1;4204400;_26500;Amilcar Gazaniga;PDS;2316;
+governador;1;4204400;_26600;Pedro Ivo Figueiredo de Campos;PMDB;3390;S
+governador;1;4204400;_26700;Raul Guenther;PT;971;
+governador;1;4204400;_26800;Acacio Bernardes;PDT;33;
+governador;1;4204400;_27400;Vilson Pedro Kleinubing;PFL;1022;
+governador;1;4204400;#brancos;;;1464;
+governador;1;4204400;#nulos;;;317;
+governador;1;4204509;_26500;Amilcar Gazaniga;PDS;996;
+governador;1;4204509;_26600;Pedro Ivo Figueiredo de Campos;PMDB;2151;S
+governador;1;4204509;_26700;Raul Guenther;PT;34;
+governador;1;4204509;_26800;Acacio Bernardes;PDT;23;
+governador;1;4204509;_27400;Vilson Pedro Kleinubing;PFL;1234;
+governador;1;4204509;#brancos;;;887;
+governador;1;4204509;#nulos;;;153;
+governador;1;4204558;_26500;Amilcar Gazaniga;PDS;883;
+governador;1;4204558;_26600;Pedro Ivo Figueiredo de Campos;PMDB;3463;S
+governador;1;4204558;_26700;Raul Guenther;PT;42;
+governador;1;4204558;_26800;Acacio Bernardes;PDT;39;
+governador;1;4204558;_27400;Vilson Pedro Kleinubing;PFL;818;
+governador;1;4204558;#brancos;;;969;
+governador;1;4204558;#nulos;;;98;
+governador;1;4204608;_26500;Amilcar Gazaniga;PDS;6538;
+governador;1;4204608;_26600;Pedro Ivo Figueiredo de Campos;PMDB;30793;S
+governador;1;4204608;_26700;Raul Guenther;PT;1955;
+governador;1;4204608;_26800;Acacio Bernardes;PDT;794;
+governador;1;4204608;_27400;Vilson Pedro Kleinubing;PFL;22699;
+governador;1;4204608;#brancos;;;11988;
+governador;1;4204608;#nulos;;;2738;
+governador;1;4204707;_26500;Amilcar Gazaniga;PDS;1215;
+governador;1;4204707;_26600;Pedro Ivo Figueiredo de Campos;PMDB;3868;S
+governador;1;4204707;_26700;Raul Guenther;PT;140;
+governador;1;4204707;_26800;Acacio Bernardes;PDT;31;
+governador;1;4204707;_27400;Vilson Pedro Kleinubing;PFL;2409;
+governador;1;4204707;#brancos;;;1304;
+governador;1;4204707;#nulos;;;176;
+governador;1;4204806;_26500;Amilcar Gazaniga;PDS;1014;
+governador;1;4204806;_26600;Pedro Ivo Figueiredo de Campos;PMDB;7716;S
+governador;1;4204806;_26700;Raul Guenther;PT;374;
+governador;1;4204806;_26800;Acacio Bernardes;PDT;88;
+governador;1;4204806;_27400;Vilson Pedro Kleinubing;PFL;7265;
+governador;1;4204806;#brancos;;;4391;
+governador;1;4204806;#nulos;;;495;
+governador;1;4204905;_26500;Amilcar Gazaniga;PDS;707;
+governador;1;4204905;_26600;Pedro Ivo Figueiredo de Campos;PMDB;2593;S
+governador;1;4204905;_26700;Raul Guenther;PT;1232;
+governador;1;4204905;_26800;Acacio Bernardes;PDT;56;
+governador;1;4204905;_27400;Vilson Pedro Kleinubing;PFL;2163;
+governador;1;4204905;#brancos;;;1439;
+governador;1;4204905;#nulos;;;382;
+governador;1;4205001;_26500;Amilcar Gazaniga;PDS;1813;
+governador;1;4205001;_26600;Pedro Ivo Figueiredo de Campos;PMDB;3336;S
+governador;1;4205001;_26700;Raul Guenther;PT;312;
+governador;1;4205001;_26800;Acacio Bernardes;PDT;116;
+governador;1;4205001;_27400;Vilson Pedro Kleinubing;PFL;814;
+governador;1;4205001;#brancos;;;1418;
+governador;1;4205001;#nulos;;;320;
+governador;1;4205100;_26500;Amilcar Gazaniga;PDS;333;
+governador;1;4205100;_26600;Pedro Ivo Figueiredo de Campos;PMDB;612;S
+governador;1;4205100;_26700;Raul Guenther;PT;14;
+governador;1;4205100;_26800;Acacio Bernardes;PDT;10;
+governador;1;4205100;_27400;Vilson Pedro Kleinubing;PFL;657;
+governador;1;4205100;#brancos;;;265;
+governador;1;4205100;#nulos;;;63;
+governador;1;4205209;_26500;Amilcar Gazaniga;PDS;973;
+governador;1;4205209;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1008;S
+governador;1;4205209;_26700;Raul Guenther;PT;10;
+governador;1;4205209;_26800;Acacio Bernardes;PDT;5;
+governador;1;4205209;_27400;Vilson Pedro Kleinubing;PFL;344;
+governador;1;4205209;#brancos;;;538;
+governador;1;4205209;#nulos;;;39;
+governador;1;4205308;_26500;Amilcar Gazaniga;PDS;720;
+governador;1;4205308;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1938;S
+governador;1;4205308;_26700;Raul Guenther;PT;104;
+governador;1;4205308;_26800;Acacio Bernardes;PDT;17;
+governador;1;4205308;_27400;Vilson Pedro Kleinubing;PFL;689;
+governador;1;4205308;#brancos;;;944;
+governador;1;4205308;#nulos;;;114;
+governador;1;4205407;_26500;Amilcar Gazaniga;PDS;18294;
+governador;1;4205407;_26600;Pedro Ivo Figueiredo de Campos;PMDB;51771;S
+governador;1;4205407;_26700;Raul Guenther;PT;6810;
+governador;1;4205407;_26800;Acacio Bernardes;PDT;801;
+governador;1;4205407;_27400;Vilson Pedro Kleinubing;PFL;34400;
+governador;1;4205407;#brancos;;;16891;
+governador;1;4205407;#nulos;;;7689;
+governador;1;4205506;_26500;Amilcar Gazaniga;PDS;1109;
+governador;1;4205506;_26600;Pedro Ivo Figueiredo de Campos;PMDB;5197;S
+governador;1;4205506;_26700;Raul Guenther;PT;128;
+governador;1;4205506;_26800;Acacio Bernardes;PDT;93;
+governador;1;4205506;_27400;Vilson Pedro Kleinubing;PFL;2177;
+governador;1;4205506;#brancos;;;2216;
+governador;1;4205506;#nulos;;;231;
+governador;1;4205605;_26500;Amilcar Gazaniga;PDS;1382;
+governador;1;4205605;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1654;S
+governador;1;4205605;_26700;Raul Guenther;PT;192;
+governador;1;4205605;_26800;Acacio Bernardes;PDT;17;
+governador;1;4205605;_27400;Vilson Pedro Kleinubing;PFL;273;
+governador;1;4205605;#brancos;;;591;
+governador;1;4205605;#nulos;;;61;
+governador;1;4205704;_26500;Amilcar Gazaniga;PDS;1376;
+governador;1;4205704;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1726;S
+governador;1;4205704;_26700;Raul Guenther;PT;43;
+governador;1;4205704;_26800;Acacio Bernardes;PDT;24;
+governador;1;4205704;_27400;Vilson Pedro Kleinubing;PFL;731;
+governador;1;4205704;#brancos;;;691;
+governador;1;4205704;#nulos;;;116;
+governador;1;4205803;_26500;Amilcar Gazaniga;PDS;503;
+governador;1;4205803;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1991;S
+governador;1;4205803;_26700;Raul Guenther;PT;46;
+governador;1;4205803;_26800;Acacio Bernardes;PDT;16;
+governador;1;4205803;_27400;Vilson Pedro Kleinubing;PFL;1240;
+governador;1;4205803;#brancos;;;910;
+governador;1;4205803;#nulos;;;110;
+governador;1;4205902;_26500;Amilcar Gazaniga;PDS;2452;
+governador;1;4205902;_26600;Pedro Ivo Figueiredo de Campos;PMDB;5586;S
+governador;1;4205902;_26700;Raul Guenther;PT;258;
+governador;1;4205902;_26800;Acacio Bernardes;PDT;115;
+governador;1;4205902;_27400;Vilson Pedro Kleinubing;PFL;4741;
+governador;1;4205902;#brancos;;;2270;
+governador;1;4205902;#nulos;;;801;
+governador;1;4206009;_26500;Amilcar Gazaniga;PDS;711;
+governador;1;4206009;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1137;S
+governador;1;4206009;_26700;Raul Guenther;PT;37;
+governador;1;4206009;_26800;Acacio Bernardes;PDT;6;
+governador;1;4206009;_27400;Vilson Pedro Kleinubing;PFL;1908;
+governador;1;4206009;#brancos;;;925;
+governador;1;4206009;#nulos;;;223;
+governador;1;4206108;_26500;Amilcar Gazaniga;PDS;840;
+governador;1;4206108;_26600;Pedro Ivo Figueiredo de Campos;PMDB;843;S
+governador;1;4206108;_26700;Raul Guenther;PT;19;
+governador;1;4206108;_26800;Acacio Bernardes;PDT;6;
+governador;1;4206108;_27400;Vilson Pedro Kleinubing;PFL;1059;
+governador;1;4206108;#brancos;;;378;
+governador;1;4206108;#nulos;;;65;
+governador;1;4206207;_26500;Amilcar Gazaniga;PDS;1153;
+governador;1;4206207;_26600;Pedro Ivo Figueiredo de Campos;PMDB;2178;S
+governador;1;4206207;_26700;Raul Guenther;PT;26;
+governador;1;4206207;_26800;Acacio Bernardes;PDT;17;
+governador;1;4206207;_27400;Vilson Pedro Kleinubing;PFL;743;
+governador;1;4206207;#brancos;;;706;
+governador;1;4206207;#nulos;;;88;
+governador;1;4206306;_26500;Amilcar Gazaniga;PDS;712;
+governador;1;4206306;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1887;S
+governador;1;4206306;_26700;Raul Guenther;PT;74;
+governador;1;4206306;_26800;Acacio Bernardes;PDT;41;
+governador;1;4206306;_27400;Vilson Pedro Kleinubing;PFL;1087;
+governador;1;4206306;#brancos;;;700;
+governador;1;4206306;#nulos;;;286;
+governador;1;4206405;_26500;Amilcar Gazaniga;PDS;996;
+governador;1;4206405;_26600;Pedro Ivo Figueiredo de Campos;PMDB;2296;S
+governador;1;4206405;_26700;Raul Guenther;PT;655;
+governador;1;4206405;_26800;Acacio Bernardes;PDT;99;
+governador;1;4206405;_27400;Vilson Pedro Kleinubing;PFL;1285;
+governador;1;4206405;#brancos;;;1179;
+governador;1;4206405;#nulos;;;320;
+governador;1;4206504;_26500;Amilcar Gazaniga;PDS;692;
+governador;1;4206504;_26600;Pedro Ivo Figueiredo de Campos;PMDB;3103;S
+governador;1;4206504;_26700;Raul Guenther;PT;106;
+governador;1;4206504;_26800;Acacio Bernardes;PDT;28;
+governador;1;4206504;_27400;Vilson Pedro Kleinubing;PFL;2250;
+governador;1;4206504;#brancos;;;1420;
+governador;1;4206504;#nulos;;;183;
+governador;1;4206603;_26500;Amilcar Gazaniga;PDS;1083;
+governador;1;4206603;_26600;Pedro Ivo Figueiredo de Campos;PMDB;682;S
+governador;1;4206603;_26700;Raul Guenther;PT;157;
+governador;1;4206603;_26800;Acacio Bernardes;PDT;7;
+governador;1;4206603;_27400;Vilson Pedro Kleinubing;PFL;244;
+governador;1;4206603;#brancos;;;515;
+governador;1;4206603;#nulos;;;59;
+governador;1;4206702;_26500;Amilcar Gazaniga;PDS;543;
+governador;1;4206702;_26600;Pedro Ivo Figueiredo de Campos;PMDB;4238;S
+governador;1;4206702;_26700;Raul Guenther;PT;110;
+governador;1;4206702;_26800;Acacio Bernardes;PDT;19;
+governador;1;4206702;_27400;Vilson Pedro Kleinubing;PFL;2497;
+governador;1;4206702;#brancos;;;1195;
+governador;1;4206702;#nulos;;;178;
+governador;1;4206801;_26500;Amilcar Gazaniga;PDS;642;
+governador;1;4206801;_26600;Pedro Ivo Figueiredo de Campos;PMDB;949;S
+governador;1;4206801;_26700;Raul Guenther;PT;8;
+governador;1;4206801;_26800;Acacio Bernardes;PDT;2;
+governador;1;4206801;_27400;Vilson Pedro Kleinubing;PFL;452;
+governador;1;4206801;#brancos;;;234;
+governador;1;4206801;#nulos;;;19;
+governador;1;4206900;_26500;Amilcar Gazaniga;PDS;1650;
+governador;1;4206900;_26600;Pedro Ivo Figueiredo de Campos;PMDB;4099;S
+governador;1;4206900;_26700;Raul Guenther;PT;98;
+governador;1;4206900;_26800;Acacio Bernardes;PDT;49;
+governador;1;4206900;_27400;Vilson Pedro Kleinubing;PFL;4490;
+governador;1;4206900;#brancos;;;2067;
+governador;1;4206900;#nulos;;;504;
+governador;1;4207007;_26500;Amilcar Gazaniga;PDS;2688;
+governador;1;4207007;_26600;Pedro Ivo Figueiredo de Campos;PMDB;6441;S
+governador;1;4207007;_26700;Raul Guenther;PT;157;
+governador;1;4207007;_26800;Acacio Bernardes;PDT;152;
+governador;1;4207007;_27400;Vilson Pedro Kleinubing;PFL;2972;
+governador;1;4207007;#brancos;;;2636;
+governador;1;4207007;#nulos;;;586;
+governador;1;4207106;_26500;Amilcar Gazaniga;PDS;675;
+governador;1;4207106;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1463;S
+governador;1;4207106;_26700;Raul Guenther;PT;33;
+governador;1;4207106;_26800;Acacio Bernardes;PDT;24;
+governador;1;4207106;_27400;Vilson Pedro Kleinubing;PFL;1468;
+governador;1;4207106;#brancos;;;527;
+governador;1;4207106;#nulos;;;142;
+governador;1;4207205;_26500;Amilcar Gazaniga;PDS;4343;
+governador;1;4207205;_26600;Pedro Ivo Figueiredo de Campos;PMDB;2734;S
+governador;1;4207205;_26700;Raul Guenther;PT;45;
+governador;1;4207205;_26800;Acacio Bernardes;PDT;35;
+governador;1;4207205;_27400;Vilson Pedro Kleinubing;PFL;637;
+governador;1;4207205;#brancos;;;1569;
+governador;1;4207205;#nulos;;;272;
+governador;1;4207304;_26500;Amilcar Gazaniga;PDS;1369;
+governador;1;4207304;_26600;Pedro Ivo Figueiredo de Campos;PMDB;7049;S
+governador;1;4207304;_26700;Raul Guenther;PT;153;
+governador;1;4207304;_26800;Acacio Bernardes;PDT;71;
+governador;1;4207304;_27400;Vilson Pedro Kleinubing;PFL;4681;
+governador;1;4207304;#brancos;;;2312;
+governador;1;4207304;#nulos;;;441;
+governador;1;4207403;_26500;Amilcar Gazaniga;PDS;837;
+governador;1;4207403;_26600;Pedro Ivo Figueiredo de Campos;PMDB;648;S
+governador;1;4207403;_26700;Raul Guenther;PT;3;
+governador;1;4207403;_26800;Acacio Bernardes;PDT;6;
+governador;1;4207403;_27400;Vilson Pedro Kleinubing;PFL;462;
+governador;1;4207403;#brancos;;;264;
+governador;1;4207403;#nulos;;;40;
+governador;1;4207502;_26500;Amilcar Gazaniga;PDS;1077;
+governador;1;4207502;_26600;Pedro Ivo Figueiredo de Campos;PMDB;6637;S
+governador;1;4207502;_26700;Raul Guenther;PT;127;
+governador;1;4207502;_26800;Acacio Bernardes;PDT;66;
+governador;1;4207502;_27400;Vilson Pedro Kleinubing;PFL;6483;
+governador;1;4207502;#brancos;;;3445;
+governador;1;4207502;#nulos;;;564;
+governador;1;4207601;_26500;Amilcar Gazaniga;PDS;393;
+governador;1;4207601;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1150;S
+governador;1;4207601;_26700;Raul Guenther;PT;16;
+governador;1;4207601;_26800;Acacio Bernardes;PDT;61;
+governador;1;4207601;_27400;Vilson Pedro Kleinubing;PFL;749;
+governador;1;4207601;#brancos;;;325;
+governador;1;4207601;#nulos;;;54;
+governador;1;4207700;_26500;Amilcar Gazaniga;PDS;874;
+governador;1;4207700;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1141;S
+governador;1;4207700;_26700;Raul Guenther;PT;266;
+governador;1;4207700;_26800;Acacio Bernardes;PDT;20;
+governador;1;4207700;_27400;Vilson Pedro Kleinubing;PFL;860;
+governador;1;4207700;#brancos;;;493;
+governador;1;4207700;#nulos;;;63;
+governador;1;4207809;_26500;Amilcar Gazaniga;PDS;693;
+governador;1;4207809;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1378;S
+governador;1;4207809;_26700;Raul Guenther;PT;63;
+governador;1;4207809;_26800;Acacio Bernardes;PDT;17;
+governador;1;4207809;_27400;Vilson Pedro Kleinubing;PFL;560;
+governador;1;4207809;#brancos;;;586;
+governador;1;4207809;#nulos;;;52;
+governador;1;4207908;_26500;Amilcar Gazaniga;PDS;1273;
+governador;1;4207908;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1345;S
+governador;1;4207908;_26700;Raul Guenther;PT;29;
+governador;1;4207908;_26800;Acacio Bernardes;PDT;18;
+governador;1;4207908;_27400;Vilson Pedro Kleinubing;PFL;807;
+governador;1;4207908;#brancos;;;871;
+governador;1;4207908;#nulos;;;140;
+governador;1;4208005;_26500;Amilcar Gazaniga;PDS;722;
+governador;1;4208005;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1865;S
+governador;1;4208005;_26700;Raul Guenther;PT;118;
+governador;1;4208005;_26800;Acacio Bernardes;PDT;34;
+governador;1;4208005;_27400;Vilson Pedro Kleinubing;PFL;602;
+governador;1;4208005;#brancos;;;504;
+governador;1;4208005;#nulos;;;75;
+governador;1;4208104;_26500;Amilcar Gazaniga;PDS;2672;
+governador;1;4208104;_26600;Pedro Ivo Figueiredo de Campos;PMDB;5571;S
+governador;1;4208104;_26700;Raul Guenther;PT;37;
+governador;1;4208104;_26800;Acacio Bernardes;PDT;41;
+governador;1;4208104;_27400;Vilson Pedro Kleinubing;PFL;1302;
+governador;1;4208104;#brancos;;;2129;
+governador;1;4208104;#nulos;;;272;
+governador;1;4208203;_26500;Amilcar Gazaniga;PDS;11015;
+governador;1;4208203;_26600;Pedro Ivo Figueiredo de Campos;PMDB;21252;S
+governador;1;4208203;_26700;Raul Guenther;PT;1102;
+governador;1;4208203;_26800;Acacio Bernardes;PDT;290;
+governador;1;4208203;_27400;Vilson Pedro Kleinubing;PFL;13290;
+governador;1;4208203;#brancos;;;8109;
+governador;1;4208203;#nulos;;;2248;
+governador;1;4208302;_26500;Amilcar Gazaniga;PDS;588;
+governador;1;4208302;_26600;Pedro Ivo Figueiredo de Campos;PMDB;2066;S
+governador;1;4208302;_26700;Raul Guenther;PT;29;
+governador;1;4208302;_26800;Acacio Bernardes;PDT;115;
+governador;1;4208302;_27400;Vilson Pedro Kleinubing;PFL;1076;
+governador;1;4208302;#brancos;;;690;
+governador;1;4208302;#nulos;;;157;
+governador;1;4208401;_26500;Amilcar Gazaniga;PDS;1228;
+governador;1;4208401;_26600;Pedro Ivo Figueiredo de Campos;PMDB;5860;S
+governador;1;4208401;_26700;Raul Guenther;PT;1349;
+governador;1;4208401;_26800;Acacio Bernardes;PDT;50;
+governador;1;4208401;_27400;Vilson Pedro Kleinubing;PFL;3159;
+governador;1;4208401;#brancos;;;1807;
+governador;1;4208401;#nulos;;;207;
+governador;1;4208500;_26500;Amilcar Gazaniga;PDS;3304;
+governador;1;4208500;_26600;Pedro Ivo Figueiredo de Campos;PMDB;4058;S
+governador;1;4208500;_26700;Raul Guenther;PT;54;
+governador;1;4208500;_26800;Acacio Bernardes;PDT;29;
+governador;1;4208500;_27400;Vilson Pedro Kleinubing;PFL;2006;
+governador;1;4208500;#brancos;;;1502;
+governador;1;4208500;#nulos;;;187;
+governador;1;4208609;_26500;Amilcar Gazaniga;PDS;433;
+governador;1;4208609;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1245;S
+governador;1;4208609;_26700;Raul Guenther;PT;10;
+governador;1;4208609;_26800;Acacio Bernardes;PDT;13;
+governador;1;4208609;_27400;Vilson Pedro Kleinubing;PFL;465;
+governador;1;4208609;#brancos;;;393;
+governador;1;4208609;#nulos;;;36;
+governador;1;4208708;_26500;Amilcar Gazaniga;PDS;1176;
+governador;1;4208708;_26600;Pedro Ivo Figueiredo de Campos;PMDB;3529;S
+governador;1;4208708;_26700;Raul Guenther;PT;72;
+governador;1;4208708;_26800;Acacio Bernardes;PDT;26;
+governador;1;4208708;_27400;Vilson Pedro Kleinubing;PFL;806;
+governador;1;4208708;#brancos;;;1237;
+governador;1;4208708;#nulos;;;212;
+governador;1;4208807;_26500;Amilcar Gazaniga;PDS;2244;
+governador;1;4208807;_26600;Pedro Ivo Figueiredo de Campos;PMDB;3667;S
+governador;1;4208807;_26700;Raul Guenther;PT;67;
+governador;1;4208807;_26800;Acacio Bernardes;PDT;22;
+governador;1;4208807;_27400;Vilson Pedro Kleinubing;PFL;1475;
+governador;1;4208807;#brancos;;;1469;
+governador;1;4208807;#nulos;;;187;
+governador;1;4208906;_26500;Amilcar Gazaniga;PDS;2567;
+governador;1;4208906;_26600;Pedro Ivo Figueiredo de Campos;PMDB;15486;S
+governador;1;4208906;_26700;Raul Guenther;PT;299;
+governador;1;4208906;_26800;Acacio Bernardes;PDT;116;
+governador;1;4208906;_27400;Vilson Pedro Kleinubing;PFL;10398;
+governador;1;4208906;#brancos;;;5544;
+governador;1;4208906;#nulos;;;1072;
+governador;1;4209003;_26500;Amilcar Gazaniga;PDS;1518;
+governador;1;4209003;_26600;Pedro Ivo Figueiredo de Campos;PMDB;6733;S
+governador;1;4209003;_26700;Raul Guenther;PT;119;
+governador;1;4209003;_26800;Acacio Bernardes;PDT;69;
+governador;1;4209003;_27400;Vilson Pedro Kleinubing;PFL;4593;
+governador;1;4209003;#brancos;;;1972;
+governador;1;4209003;#nulos;;;315;
+governador;1;4209102;_26500;Amilcar Gazaniga;PDS;7151;
+governador;1;4209102;_26600;Pedro Ivo Figueiredo de Campos;PMDB;74773;S
+governador;1;4209102;_26700;Raul Guenther;PT;3153;
+governador;1;4209102;_26800;Acacio Bernardes;PDT;406;
+governador;1;4209102;_27400;Vilson Pedro Kleinubing;PFL;35544;
+governador;1;4209102;#brancos;;;26582;
+governador;1;4209102;#nulos;;;6704;
+governador;1;4209201;_26500;Amilcar Gazaniga;PDS;322;
+governador;1;4209201;_26600;Pedro Ivo Figueiredo de Campos;PMDB;526;S
+governador;1;4209201;_26700;Raul Guenther;PT;11;
+governador;1;4209201;_26800;Acacio Bernardes;PDT;0;
+governador;1;4209201;_27400;Vilson Pedro Kleinubing;PFL;241;
+governador;1;4209201;#brancos;;;168;
+governador;1;4209201;#nulos;;;22;
+governador;1;4209300;_26500;Amilcar Gazaniga;PDS;8115;
+governador;1;4209300;_26600;Pedro Ivo Figueiredo de Campos;PMDB;27816;S
+governador;1;4209300;_26700;Raul Guenther;PT;878;
+governador;1;4209300;_26800;Acacio Bernardes;PDT;290;
+governador;1;4209300;_27400;Vilson Pedro Kleinubing;PFL;19929;
+governador;1;4209300;#brancos;;;12458;
+governador;1;4209300;#nulos;;;2035;
+governador;1;4209409;_26500;Amilcar Gazaniga;PDS;2879;
+governador;1;4209409;_26600;Pedro Ivo Figueiredo de Campos;PMDB;9170;S
+governador;1;4209409;_26700;Raul Guenther;PT;279;
+governador;1;4209409;_26800;Acacio Bernardes;PDT;157;
+governador;1;4209409;_27400;Vilson Pedro Kleinubing;PFL;5268;
+governador;1;4209409;#brancos;;;4090;
+governador;1;4209409;#nulos;;;1017;
+governador;1;4209508;_26500;Amilcar Gazaniga;PDS;994;
+governador;1;4209508;_26600;Pedro Ivo Figueiredo de Campos;PMDB;982;S
+governador;1;4209508;_26700;Raul Guenther;PT;25;
+governador;1;4209508;_26800;Acacio Bernardes;PDT;4;
+governador;1;4209508;_27400;Vilson Pedro Kleinubing;PFL;397;
+governador;1;4209508;#brancos;;;196;
+governador;1;4209508;#nulos;;;32;
+governador;1;4209607;_26500;Amilcar Gazaniga;PDS;812;
+governador;1;4209607;_26600;Pedro Ivo Figueiredo de Campos;PMDB;3990;S
+governador;1;4209607;_26700;Raul Guenther;PT;80;
+governador;1;4209607;_26800;Acacio Bernardes;PDT;49;
+governador;1;4209607;_27400;Vilson Pedro Kleinubing;PFL;1448;
+governador;1;4209607;#brancos;;;1131;
+governador;1;4209607;#nulos;;;148;
+governador;1;4209706;_26500;Amilcar Gazaniga;PDS;835;
+governador;1;4209706;_26600;Pedro Ivo Figueiredo de Campos;PMDB;2007;S
+governador;1;4209706;_26700;Raul Guenther;PT;56;
+governador;1;4209706;_26800;Acacio Bernardes;PDT;17;
+governador;1;4209706;_27400;Vilson Pedro Kleinubing;PFL;740;
+governador;1;4209706;#brancos;;;1035;
+governador;1;4209706;#nulos;;;83;
+governador;1;4209805;_26500;Amilcar Gazaniga;PDS;1018;
+governador;1;4209805;_26600;Pedro Ivo Figueiredo de Campos;PMDB;687;S
+governador;1;4209805;_26700;Raul Guenther;PT;8;
+governador;1;4209805;_26800;Acacio Bernardes;PDT;6;
+governador;1;4209805;_27400;Vilson Pedro Kleinubing;PFL;260;
+governador;1;4209805;#brancos;;;262;
+governador;1;4209805;#nulos;;;42;
+governador;1;4209904;_26500;Amilcar Gazaniga;PDS;558;
+governador;1;4209904;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1729;S
+governador;1;4209904;_26700;Raul Guenther;PT;21;
+governador;1;4209904;_26800;Acacio Bernardes;PDT;7;
+governador;1;4209904;_27400;Vilson Pedro Kleinubing;PFL;1219;
+governador;1;4209904;#brancos;;;521;
+governador;1;4209904;#nulos;;;134;
+governador;1;4210001;_26500;Amilcar Gazaniga;PDS;1169;
+governador;1;4210001;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1478;S
+governador;1;4210001;_26700;Raul Guenther;PT;23;
+governador;1;4210001;_26800;Acacio Bernardes;PDT;8;
+governador;1;4210001;_27400;Vilson Pedro Kleinubing;PFL;767;
+governador;1;4210001;#brancos;;;266;
+governador;1;4210001;#nulos;;;44;
+governador;1;4210100;_26500;Amilcar Gazaniga;PDS;1702;
+governador;1;4210100;_26600;Pedro Ivo Figueiredo de Campos;PMDB;9648;S
+governador;1;4210100;_26700;Raul Guenther;PT;360;
+governador;1;4210100;_26800;Acacio Bernardes;PDT;81;
+governador;1;4210100;_27400;Vilson Pedro Kleinubing;PFL;6720;
+governador;1;4210100;#brancos;;;4683;
+governador;1;4210100;#nulos;;;611;
+governador;1;4210209;_26500;Amilcar Gazaniga;PDS;1065;
+governador;1;4210209;_26600;Pedro Ivo Figueiredo de Campos;PMDB;812;S
+governador;1;4210209;_26700;Raul Guenther;PT;3;
+governador;1;4210209;_26800;Acacio Bernardes;PDT;13;
+governador;1;4210209;_27400;Vilson Pedro Kleinubing;PFL;182;
+governador;1;4210209;#brancos;;;269;
+governador;1;4210209;#nulos;;;17;
+governador;1;4210308;_26500;Amilcar Gazaniga;PDS;407;
+governador;1;4210308;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1241;S
+governador;1;4210308;_26700;Raul Guenther;PT;21;
+governador;1;4210308;_26800;Acacio Bernardes;PDT;5;
+governador;1;4210308;_27400;Vilson Pedro Kleinubing;PFL;872;
+governador;1;4210308;#brancos;;;835;
+governador;1;4210308;#nulos;;;77;
+governador;1;4210407;_26500;Amilcar Gazaniga;PDS;680;
+governador;1;4210407;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1204;S
+governador;1;4210407;_26700;Raul Guenther;PT;37;
+governador;1;4210407;_26800;Acacio Bernardes;PDT;15;
+governador;1;4210407;_27400;Vilson Pedro Kleinubing;PFL;411;
+governador;1;4210407;#brancos;;;399;
+governador;1;4210407;#nulos;;;85;
+governador;1;4210506;_26500;Amilcar Gazaniga;PDS;1096;
+governador;1;4210506;_26600;Pedro Ivo Figueiredo de Campos;PMDB;5705;S
+governador;1;4210506;_26700;Raul Guenther;PT;179;
+governador;1;4210506;_26800;Acacio Bernardes;PDT;65;
+governador;1;4210506;_27400;Vilson Pedro Kleinubing;PFL;2980;
+governador;1;4210506;#brancos;;;1639;
+governador;1;4210506;#nulos;;;301;
+governador;1;4210605;_26500;Amilcar Gazaniga;PDS;686;
+governador;1;4210605;_26600;Pedro Ivo Figueiredo de Campos;PMDB;2370;S
+governador;1;4210605;_26700;Raul Guenther;PT;30;
+governador;1;4210605;_26800;Acacio Bernardes;PDT;17;
+governador;1;4210605;_27400;Vilson Pedro Kleinubing;PFL;2094;
+governador;1;4210605;#brancos;;;960;
+governador;1;4210605;#nulos;;;155;
+governador;1;4210704;_26500;Amilcar Gazaniga;PDS;637;
+governador;1;4210704;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1056;S
+governador;1;4210704;_26700;Raul Guenther;PT;176;
+governador;1;4210704;_26800;Acacio Bernardes;PDT;11;
+governador;1;4210704;_27400;Vilson Pedro Kleinubing;PFL;145;
+governador;1;4210704;#brancos;;;493;
+governador;1;4210704;#nulos;;;55;
+governador;1;4210803;_26500;Amilcar Gazaniga;PDS;1463;
+governador;1;4210803;_26600;Pedro Ivo Figueiredo de Campos;PMDB;2122;S
+governador;1;4210803;_26700;Raul Guenther;PT;55;
+governador;1;4210803;_26800;Acacio Bernardes;PDT;28;
+governador;1;4210803;_27400;Vilson Pedro Kleinubing;PFL;1005;
+governador;1;4210803;#brancos;;;859;
+governador;1;4210803;#nulos;;;131;
+governador;1;4210902;_26500;Amilcar Gazaniga;PDS;945;
+governador;1;4210902;_26600;Pedro Ivo Figueiredo de Campos;PMDB;3073;S
+governador;1;4210902;_26700;Raul Guenther;PT;117;
+governador;1;4210902;_26800;Acacio Bernardes;PDT;42;
+governador;1;4210902;_27400;Vilson Pedro Kleinubing;PFL;1767;
+governador;1;4210902;#brancos;;;993;
+governador;1;4210902;#nulos;;;268;
+governador;1;4211009;_26500;Amilcar Gazaniga;PDS;2803;
+governador;1;4211009;_26600;Pedro Ivo Figueiredo de Campos;PMDB;4310;S
+governador;1;4211009;_26700;Raul Guenther;PT;1234;
+governador;1;4211009;_26800;Acacio Bernardes;PDT;132;
+governador;1;4211009;_27400;Vilson Pedro Kleinubing;PFL;2291;
+governador;1;4211009;#brancos;;;1619;
+governador;1;4211009;#nulos;;;311;
+governador;1;4211108;_26500;Amilcar Gazaniga;PDS;381;
+governador;1;4211108;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1930;S
+governador;1;4211108;_26700;Raul Guenther;PT;19;
+governador;1;4211108;_26800;Acacio Bernardes;PDT;16;
+governador;1;4211108;_27400;Vilson Pedro Kleinubing;PFL;767;
+governador;1;4211108;#brancos;;;1032;
+governador;1;4211108;#nulos;;;132;
+governador;1;4211207;_26500;Amilcar Gazaniga;PDS;350;
+governador;1;4211207;_26600;Pedro Ivo Figueiredo de Campos;PMDB;2694;S
+governador;1;4211207;_26700;Raul Guenther;PT;48;
+governador;1;4211207;_26800;Acacio Bernardes;PDT;22;
+governador;1;4211207;_27400;Vilson Pedro Kleinubing;PFL;1308;
+governador;1;4211207;#brancos;;;1144;
+governador;1;4211207;#nulos;;;373;
+governador;1;4211306;_26500;Amilcar Gazaniga;PDS;1687;
+governador;1;4211306;_26600;Pedro Ivo Figueiredo de Campos;PMDB;3879;S
+governador;1;4211306;_26700;Raul Guenther;PT;110;
+governador;1;4211306;_26800;Acacio Bernardes;PDT;33;
+governador;1;4211306;_27400;Vilson Pedro Kleinubing;PFL;1802;
+governador;1;4211306;#brancos;;;1609;
+governador;1;4211306;#nulos;;;340;
+governador;1;4211405;_26500;Amilcar Gazaniga;PDS;531;
+governador;1;4211405;_26600;Pedro Ivo Figueiredo de Campos;PMDB;716;S
+governador;1;4211405;_26700;Raul Guenther;PT;89;
+governador;1;4211405;_26800;Acacio Bernardes;PDT;15;
+governador;1;4211405;_27400;Vilson Pedro Kleinubing;PFL;191;
+governador;1;4211405;#brancos;;;128;
+governador;1;4211405;#nulos;;;23;
+governador;1;4211504;_26500;Amilcar Gazaniga;PDS;1026;
+governador;1;4211504;_26600;Pedro Ivo Figueiredo de Campos;PMDB;2564;S
+governador;1;4211504;_26700;Raul Guenther;PT;43;
+governador;1;4211504;_26800;Acacio Bernardes;PDT;17;
+governador;1;4211504;_27400;Vilson Pedro Kleinubing;PFL;839;
+governador;1;4211504;#brancos;;;620;
+governador;1;4211504;#nulos;;;138;
+governador;1;4211603;_26500;Amilcar Gazaniga;PDS;621;
+governador;1;4211603;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1672;S
+governador;1;4211603;_26700;Raul Guenther;PT;10;
+governador;1;4211603;_26800;Acacio Bernardes;PDT;9;
+governador;1;4211603;_27400;Vilson Pedro Kleinubing;PFL;2286;
+governador;1;4211603;#brancos;;;572;
+governador;1;4211603;#nulos;;;137;
+governador;1;4211702;_26500;Amilcar Gazaniga;PDS;1151;
+governador;1;4211702;_26600;Pedro Ivo Figueiredo de Campos;PMDB;4817;S
+governador;1;4211702;_26700;Raul Guenther;PT;68;
+governador;1;4211702;_26800;Acacio Bernardes;PDT;22;
+governador;1;4211702;_27400;Vilson Pedro Kleinubing;PFL;2127;
+governador;1;4211702;#brancos;;;1414;
+governador;1;4211702;#nulos;;;213;
+governador;1;4211751;_26500;Amilcar Gazaniga;PDS;2454;
+governador;1;4211751;_26600;Pedro Ivo Figueiredo de Campos;PMDB;3390;S
+governador;1;4211751;_26700;Raul Guenther;PT;72;
+governador;1;4211751;_26800;Acacio Bernardes;PDT;19;
+governador;1;4211751;_27400;Vilson Pedro Kleinubing;PFL;1030;
+governador;1;4211751;#brancos;;;1184;
+governador;1;4211751;#nulos;;;123;
+governador;1;4211801;_26500;Amilcar Gazaniga;PDS;544;
+governador;1;4211801;_26600;Pedro Ivo Figueiredo de Campos;PMDB;2036;S
+governador;1;4211801;_26700;Raul Guenther;PT;16;
+governador;1;4211801;_26800;Acacio Bernardes;PDT;13;
+governador;1;4211801;_27400;Vilson Pedro Kleinubing;PFL;695;
+governador;1;4211801;#brancos;;;329;
+governador;1;4211801;#nulos;;;51;
+governador;1;4211900;_26500;Amilcar Gazaniga;PDS;3336;
+governador;1;4211900;_26600;Pedro Ivo Figueiredo de Campos;PMDB;10872;S
+governador;1;4211900;_26700;Raul Guenther;PT;352;
+governador;1;4211900;_26800;Acacio Bernardes;PDT;77;
+governador;1;4211900;_27400;Vilson Pedro Kleinubing;PFL;4703;
+governador;1;4211900;#brancos;;;4612;
+governador;1;4211900;#nulos;;;928;
+governador;1;4212007;_26500;Amilcar Gazaniga;PDS;316;
+governador;1;4212007;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1709;S
+governador;1;4212007;_26700;Raul Guenther;PT;240;
+governador;1;4212007;_26800;Acacio Bernardes;PDT;90;
+governador;1;4212007;_27400;Vilson Pedro Kleinubing;PFL;677;
+governador;1;4212007;#brancos;;;683;
+governador;1;4212007;#nulos;;;164;
+governador;1;4212106;_26500;Amilcar Gazaniga;PDS;2552;
+governador;1;4212106;_26600;Pedro Ivo Figueiredo de Campos;PMDB;3647;S
+governador;1;4212106;_26700;Raul Guenther;PT;387;
+governador;1;4212106;_26800;Acacio Bernardes;PDT;52;
+governador;1;4212106;_27400;Vilson Pedro Kleinubing;PFL;1830;
+governador;1;4212106;#brancos;;;1371;
+governador;1;4212106;#nulos;;;216;
+governador;1;4212205;_26500;Amilcar Gazaniga;PDS;1109;
+governador;1;4212205;_26600;Pedro Ivo Figueiredo de Campos;PMDB;3191;S
+governador;1;4212205;_26700;Raul Guenther;PT;274;
+governador;1;4212205;_26800;Acacio Bernardes;PDT;17;
+governador;1;4212205;_27400;Vilson Pedro Kleinubing;PFL;1408;
+governador;1;4212205;#brancos;;;1496;
+governador;1;4212205;#nulos;;;212;
+governador;1;4212304;_26500;Amilcar Gazaniga;PDS;945;
+governador;1;4212304;_26600;Pedro Ivo Figueiredo de Campos;PMDB;921;S
+governador;1;4212304;_26700;Raul Guenther;PT;26;
+governador;1;4212304;_26800;Acacio Bernardes;PDT;12;
+governador;1;4212304;_27400;Vilson Pedro Kleinubing;PFL;711;
+governador;1;4212304;#brancos;;;644;
+governador;1;4212304;#nulos;;;80;
+governador;1;4212403;_26500;Amilcar Gazaniga;PDS;305;
+governador;1;4212403;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1628;S
+governador;1;4212403;_26700;Raul Guenther;PT;19;
+governador;1;4212403;_26800;Acacio Bernardes;PDT;5;
+governador;1;4212403;_27400;Vilson Pedro Kleinubing;PFL;529;
+governador;1;4212403;#brancos;;;493;
+governador;1;4212403;#nulos;;;64;
+governador;1;4212502;_26500;Amilcar Gazaniga;PDS;892;
+governador;1;4212502;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1528;S
+governador;1;4212502;_26700;Raul Guenther;PT;30;
+governador;1;4212502;_26800;Acacio Bernardes;PDT;21;
+governador;1;4212502;_27400;Vilson Pedro Kleinubing;PFL;1540;
+governador;1;4212502;#brancos;;;945;
+governador;1;4212502;#nulos;;;175;
+governador;1;4212601;_26500;Amilcar Gazaniga;PDS;409;
+governador;1;4212601;_26600;Pedro Ivo Figueiredo de Campos;PMDB;655;S
+governador;1;4212601;_26700;Raul Guenther;PT;7;
+governador;1;4212601;_26800;Acacio Bernardes;PDT;1;
+governador;1;4212601;_27400;Vilson Pedro Kleinubing;PFL;527;
+governador;1;4212601;#brancos;;;167;
+governador;1;4212601;#nulos;;;15;
+governador;1;4212700;_26500;Amilcar Gazaniga;PDS;1271;
+governador;1;4212700;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1106;S
+governador;1;4212700;_26700;Raul Guenther;PT;9;
+governador;1;4212700;_26800;Acacio Bernardes;PDT;8;
+governador;1;4212700;_27400;Vilson Pedro Kleinubing;PFL;859;
+governador;1;4212700;#brancos;;;552;
+governador;1;4212700;#nulos;;;75;
+governador;1;4212809;_26500;Amilcar Gazaniga;PDS;426;
+governador;1;4212809;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1572;S
+governador;1;4212809;_26700;Raul Guenther;PT;18;
+governador;1;4212809;_26800;Acacio Bernardes;PDT;6;
+governador;1;4212809;_27400;Vilson Pedro Kleinubing;PFL;1162;
+governador;1;4212809;#brancos;;;626;
+governador;1;4212809;#nulos;;;102;
+governador;1;4212908;_26500;Amilcar Gazaniga;PDS;1070;
+governador;1;4212908;_26600;Pedro Ivo Figueiredo de Campos;PMDB;2274;S
+governador;1;4212908;_26700;Raul Guenther;PT;412;
+governador;1;4212908;_26800;Acacio Bernardes;PDT;78;
+governador;1;4212908;_27400;Vilson Pedro Kleinubing;PFL;1104;
+governador;1;4212908;#brancos;;;774;
+governador;1;4212908;#nulos;;;121;
+governador;1;4213005;_26500;Amilcar Gazaniga;PDS;241;
+governador;1;4213005;_26600;Pedro Ivo Figueiredo de Campos;PMDB;426;S
+governador;1;4213005;_26700;Raul Guenther;PT;3;
+governador;1;4213005;_26800;Acacio Bernardes;PDT;5;
+governador;1;4213005;_27400;Vilson Pedro Kleinubing;PFL;438;
+governador;1;4213005;#brancos;;;123;
+governador;1;4213005;#nulos;;;19;
+governador;1;4213104;_26500;Amilcar Gazaniga;PDS;355;
+governador;1;4213104;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1345;S
+governador;1;4213104;_26700;Raul Guenther;PT;10;
+governador;1;4213104;_26800;Acacio Bernardes;PDT;11;
+governador;1;4213104;_27400;Vilson Pedro Kleinubing;PFL;679;
+governador;1;4213104;#brancos;;;373;
+governador;1;4213104;#nulos;;;49;
+governador;1;4213203;_26500;Amilcar Gazaniga;PDS;951;
+governador;1;4213203;_26600;Pedro Ivo Figueiredo de Campos;PMDB;3109;S
+governador;1;4213203;_26700;Raul Guenther;PT;56;
+governador;1;4213203;_26800;Acacio Bernardes;PDT;78;
+governador;1;4213203;_27400;Vilson Pedro Kleinubing;PFL;3846;
+governador;1;4213203;#brancos;;;1357;
+governador;1;4213203;#nulos;;;535;
+governador;1;4213302;_26500;Amilcar Gazaniga;PDS;371;
+governador;1;4213302;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1051;S
+governador;1;4213302;_26700;Raul Guenther;PT;27;
+governador;1;4213302;_26800;Acacio Bernardes;PDT;5;
+governador;1;4213302;_27400;Vilson Pedro Kleinubing;PFL;561;
+governador;1;4213302;#brancos;;;497;
+governador;1;4213302;#nulos;;;40;
+governador;1;4213401;_26500;Amilcar Gazaniga;PDS;1079;
+governador;1;4213401;_26600;Pedro Ivo Figueiredo de Campos;PMDB;2851;S
+governador;1;4213401;_26700;Raul Guenther;PT;57;
+governador;1;4213401;_26800;Acacio Bernardes;PDT;32;
+governador;1;4213401;_27400;Vilson Pedro Kleinubing;PFL;967;
+governador;1;4213401;#brancos;;;1188;
+governador;1;4213401;#nulos;;;117;
+governador;1;4213500;_26500;Amilcar Gazaniga;PDS;834;
+governador;1;4213500;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1761;S
+governador;1;4213500;_26700;Raul Guenther;PT;25;
+governador;1;4213500;_26800;Acacio Bernardes;PDT;19;
+governador;1;4213500;_27400;Vilson Pedro Kleinubing;PFL;865;
+governador;1;4213500;#brancos;;;814;
+governador;1;4213500;#nulos;;;176;
+governador;1;4213609;_26500;Amilcar Gazaniga;PDS;1408;
+governador;1;4213609;_26600;Pedro Ivo Figueiredo de Campos;PMDB;7185;S
+governador;1;4213609;_26700;Raul Guenther;PT;143;
+governador;1;4213609;_26800;Acacio Bernardes;PDT;137;
+governador;1;4213609;_27400;Vilson Pedro Kleinubing;PFL;3037;
+governador;1;4213609;#brancos;;;3022;
+governador;1;4213609;#nulos;;;374;
+governador;1;4213708;_26500;Amilcar Gazaniga;PDS;1432;
+governador;1;4213708;_26600;Pedro Ivo Figueiredo de Campos;PMDB;2425;S
+governador;1;4213708;_26700;Raul Guenther;PT;32;
+governador;1;4213708;_26800;Acacio Bernardes;PDT;26;
+governador;1;4213708;_27400;Vilson Pedro Kleinubing;PFL;1375;
+governador;1;4213708;#brancos;;;967;
+governador;1;4213708;#nulos;;;111;
+governador;1;4213807;_26500;Amilcar Gazaniga;PDS;887;
+governador;1;4213807;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1871;S
+governador;1;4213807;_26700;Raul Guenther;PT;61;
+governador;1;4213807;_26800;Acacio Bernardes;PDT;18;
+governador;1;4213807;_27400;Vilson Pedro Kleinubing;PFL;767;
+governador;1;4213807;#brancos;;;612;
+governador;1;4213807;#nulos;;;87;
+governador;1;4213906;_26500;Amilcar Gazaniga;PDS;430;
+governador;1;4213906;_26600;Pedro Ivo Figueiredo de Campos;PMDB;413;S
+governador;1;4213906;_26700;Raul Guenther;PT;4;
+governador;1;4213906;_26800;Acacio Bernardes;PDT;1;
+governador;1;4213906;_27400;Vilson Pedro Kleinubing;PFL;156;
+governador;1;4213906;#brancos;;;114;
+governador;1;4213906;#nulos;;;10;
+governador;1;4214003;_26500;Amilcar Gazaniga;PDS;616;
+governador;1;4214003;_26600;Pedro Ivo Figueiredo de Campos;PMDB;2863;S
+governador;1;4214003;_26700;Raul Guenther;PT;41;
+governador;1;4214003;_26800;Acacio Bernardes;PDT;33;
+governador;1;4214003;_27400;Vilson Pedro Kleinubing;PFL;1838;
+governador;1;4214003;#brancos;;;779;
+governador;1;4214003;#nulos;;;202;
+governador;1;4214102;_26500;Amilcar Gazaniga;PDS;747;
+governador;1;4214102;_26600;Pedro Ivo Figueiredo de Campos;PMDB;676;S
+governador;1;4214102;_26700;Raul Guenther;PT;7;
+governador;1;4214102;_26800;Acacio Bernardes;PDT;2;
+governador;1;4214102;_27400;Vilson Pedro Kleinubing;PFL;164;
+governador;1;4214102;#brancos;;;135;
+governador;1;4214102;#nulos;;;18;
+governador;1;4214201;_26500;Amilcar Gazaniga;PDS;1534;
+governador;1;4214201;_26600;Pedro Ivo Figueiredo de Campos;PMDB;3946;S
+governador;1;4214201;_26700;Raul Guenther;PT;1437;
+governador;1;4214201;_26800;Acacio Bernardes;PDT;37;
+governador;1;4214201;_27400;Vilson Pedro Kleinubing;PFL;1562;
+governador;1;4214201;#brancos;;;1833;
+governador;1;4214201;#nulos;;;227;
+governador;1;4214300;_26500;Amilcar Gazaniga;PDS;597;
+governador;1;4214300;_26600;Pedro Ivo Figueiredo de Campos;PMDB;393;S
+governador;1;4214300;_26700;Raul Guenther;PT;4;
+governador;1;4214300;_26800;Acacio Bernardes;PDT;2;
+governador;1;4214300;_27400;Vilson Pedro Kleinubing;PFL;232;
+governador;1;4214300;#brancos;;;126;
+governador;1;4214300;#nulos;;;28;
+governador;1;4214409;_26500;Amilcar Gazaniga;PDS;231;
+governador;1;4214409;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1232;S
+governador;1;4214409;_26700;Raul Guenther;PT;13;
+governador;1;4214409;_26800;Acacio Bernardes;PDT;5;
+governador;1;4214409;_27400;Vilson Pedro Kleinubing;PFL;953;
+governador;1;4214409;#brancos;;;397;
+governador;1;4214409;#nulos;;;59;
+governador;1;4214508;_26500;Amilcar Gazaniga;PDS;675;
+governador;1;4214508;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1129;S
+governador;1;4214508;_26700;Raul Guenther;PT;28;
+governador;1;4214508;_26800;Acacio Bernardes;PDT;7;
+governador;1;4214508;_27400;Vilson Pedro Kleinubing;PFL;1032;
+governador;1;4214508;#brancos;;;651;
+governador;1;4214508;#nulos;;;78;
+governador;1;4214607;_26500;Amilcar Gazaniga;PDS;505;
+governador;1;4214607;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1882;S
+governador;1;4214607;_26700;Raul Guenther;PT;45;
+governador;1;4214607;_26800;Acacio Bernardes;PDT;10;
+governador;1;4214607;_27400;Vilson Pedro Kleinubing;PFL;1198;
+governador;1;4214607;#brancos;;;410;
+governador;1;4214607;#nulos;;;137;
+governador;1;4214706;_26500;Amilcar Gazaniga;PDS;544;
+governador;1;4214706;_26600;Pedro Ivo Figueiredo de Campos;PMDB;2409;S
+governador;1;4214706;_26700;Raul Guenther;PT;26;
+governador;1;4214706;_26800;Acacio Bernardes;PDT;26;
+governador;1;4214706;_27400;Vilson Pedro Kleinubing;PFL;1530;
+governador;1;4214706;#brancos;;;620;
+governador;1;4214706;#nulos;;;106;
+governador;1;4214805;_26500;Amilcar Gazaniga;PDS;3176;
+governador;1;4214805;_26600;Pedro Ivo Figueiredo de Campos;PMDB;9056;S
+governador;1;4214805;_26700;Raul Guenther;PT;413;
+governador;1;4214805;_26800;Acacio Bernardes;PDT;147;
+governador;1;4214805;_27400;Vilson Pedro Kleinubing;PFL;7194;
+governador;1;4214805;#brancos;;;3189;
+governador;1;4214805;#nulos;;;971;
+governador;1;4214904;_26500;Amilcar Gazaniga;PDS;1105;
+governador;1;4214904;_26600;Pedro Ivo Figueiredo de Campos;PMDB;635;S
+governador;1;4214904;_26700;Raul Guenther;PT;8;
+governador;1;4214904;_26800;Acacio Bernardes;PDT;8;
+governador;1;4214904;_27400;Vilson Pedro Kleinubing;PFL;536;
+governador;1;4214904;#brancos;;;228;
+governador;1;4214904;#nulos;;;46;
+governador;1;4215000;_26500;Amilcar Gazaniga;PDS;407;
+governador;1;4215000;_26600;Pedro Ivo Figueiredo de Campos;PMDB;5552;S
+governador;1;4215000;_26700;Raul Guenther;PT;40;
+governador;1;4215000;_26800;Acacio Bernardes;PDT;36;
+governador;1;4215000;_27400;Vilson Pedro Kleinubing;PFL;4613;
+governador;1;4215000;#brancos;;;2472;
+governador;1;4215000;#nulos;;;387;
+governador;1;4215109;_26500;Amilcar Gazaniga;PDS;374;
+governador;1;4215109;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1829;S
+governador;1;4215109;_26700;Raul Guenther;PT;39;
+governador;1;4215109;_26800;Acacio Bernardes;PDT;11;
+governador;1;4215109;_27400;Vilson Pedro Kleinubing;PFL;1761;
+governador;1;4215109;#brancos;;;897;
+governador;1;4215109;#nulos;;;132;
+governador;1;4215208;_26500;Amilcar Gazaniga;PDS;476;
+governador;1;4215208;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1896;S
+governador;1;4215208;_26700;Raul Guenther;PT;218;
+governador;1;4215208;_26800;Acacio Bernardes;PDT;34;
+governador;1;4215208;_27400;Vilson Pedro Kleinubing;PFL;1003;
+governador;1;4215208;#brancos;;;774;
+governador;1;4215208;#nulos;;;247;
+governador;1;4215307;_26500;Amilcar Gazaniga;PDS;1110;
+governador;1;4215307;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1249;S
+governador;1;4215307;_26700;Raul Guenther;PT;41;
+governador;1;4215307;_26800;Acacio Bernardes;PDT;6;
+governador;1;4215307;_27400;Vilson Pedro Kleinubing;PFL;564;
+governador;1;4215307;#brancos;;;498;
+governador;1;4215307;#nulos;;;63;
+governador;1;4215406;_26500;Amilcar Gazaniga;PDS;340;
+governador;1;4215406;_26600;Pedro Ivo Figueiredo de Campos;PMDB;822;S
+governador;1;4215406;_26700;Raul Guenther;PT;6;
+governador;1;4215406;_26800;Acacio Bernardes;PDT;3;
+governador;1;4215406;_27400;Vilson Pedro Kleinubing;PFL;519;
+governador;1;4215406;#brancos;;;152;
+governador;1;4215406;#nulos;;;11;
+governador;1;4215505;_26500;Amilcar Gazaniga;PDS;1188;
+governador;1;4215505;_26600;Pedro Ivo Figueiredo de Campos;PMDB;3607;S
+governador;1;4215505;_26700;Raul Guenther;PT;30;
+governador;1;4215505;_26800;Acacio Bernardes;PDT;29;
+governador;1;4215505;_27400;Vilson Pedro Kleinubing;PFL;903;
+governador;1;4215505;#brancos;;;1476;
+governador;1;4215505;#nulos;;;137;
+governador;1;4215604;_26500;Amilcar Gazaniga;PDS;608;
+governador;1;4215604;_26600;Pedro Ivo Figueiredo de Campos;PMDB;313;S
+governador;1;4215604;_26700;Raul Guenther;PT;2;
+governador;1;4215604;_26800;Acacio Bernardes;PDT;0;
+governador;1;4215604;_27400;Vilson Pedro Kleinubing;PFL;141;
+governador;1;4215604;#brancos;;;127;
+governador;1;4215604;#nulos;;;16;
+governador;1;4215703;_26500;Amilcar Gazaniga;PDS;924;
+governador;1;4215703;_26600;Pedro Ivo Figueiredo de Campos;PMDB;3390;S
+governador;1;4215703;_26700;Raul Guenther;PT;73;
+governador;1;4215703;_26800;Acacio Bernardes;PDT;9;
+governador;1;4215703;_27400;Vilson Pedro Kleinubing;PFL;1668;
+governador;1;4215703;#brancos;;;806;
+governador;1;4215703;#nulos;;;188;
+governador;1;4215802;_26500;Amilcar Gazaniga;PDS;705;
+governador;1;4215802;_26600;Pedro Ivo Figueiredo de Campos;PMDB;9923;S
+governador;1;4215802;_26700;Raul Guenther;PT;136;
+governador;1;4215802;_26800;Acacio Bernardes;PDT;46;
+governador;1;4215802;_27400;Vilson Pedro Kleinubing;PFL;8488;
+governador;1;4215802;#brancos;;;4148;
+governador;1;4215802;#nulos;;;671;
+governador;1;4215901;_26500;Amilcar Gazaniga;PDS;609;
+governador;1;4215901;_26600;Pedro Ivo Figueiredo de Campos;PMDB;497;S
+governador;1;4215901;_26700;Raul Guenther;PT;9;
+governador;1;4215901;_26800;Acacio Bernardes;PDT;2;
+governador;1;4215901;_27400;Vilson Pedro Kleinubing;PFL;642;
+governador;1;4215901;#brancos;;;250;
+governador;1;4215901;#nulos;;;43;
+governador;1;4216008;_26500;Amilcar Gazaniga;PDS;1514;
+governador;1;4216008;_26600;Pedro Ivo Figueiredo de Campos;PMDB;2227;S
+governador;1;4216008;_26700;Raul Guenther;PT;84;
+governador;1;4216008;_26800;Acacio Bernardes;PDT;22;
+governador;1;4216008;_27400;Vilson Pedro Kleinubing;PFL;1886;
+governador;1;4216008;#brancos;;;900;
+governador;1;4216008;#nulos;;;91;
+governador;1;4216107;_26500;Amilcar Gazaniga;PDS;1500;
+governador;1;4216107;_26600;Pedro Ivo Figueiredo de Campos;PMDB;2556;S
+governador;1;4216107;_26700;Raul Guenther;PT;707;
+governador;1;4216107;_26800;Acacio Bernardes;PDT;36;
+governador;1;4216107;_27400;Vilson Pedro Kleinubing;PFL;1043;
+governador;1;4216107;#brancos;;;1081;
+governador;1;4216107;#nulos;;;178;
+governador;1;4216206;_26500;Amilcar Gazaniga;PDS;1017;
+governador;1;4216206;_26600;Pedro Ivo Figueiredo de Campos;PMDB;6359;S
+governador;1;4216206;_26700;Raul Guenther;PT;80;
+governador;1;4216206;_26800;Acacio Bernardes;PDT;27;
+governador;1;4216206;_27400;Vilson Pedro Kleinubing;PFL;2574;
+governador;1;4216206;#brancos;;;1850;
+governador;1;4216206;#nulos;;;376;
+governador;1;4216305;_26500;Amilcar Gazaniga;PDS;2066;
+governador;1;4216305;_26600;Pedro Ivo Figueiredo de Campos;PMDB;2712;S
+governador;1;4216305;_26700;Raul Guenther;PT;47;
+governador;1;4216305;_26800;Acacio Bernardes;PDT;46;
+governador;1;4216305;_27400;Vilson Pedro Kleinubing;PFL;1163;
+governador;1;4216305;#brancos;;;914;
+governador;1;4216305;#nulos;;;124;
+governador;1;4216404;_26500;Amilcar Gazaniga;PDS;1641;
+governador;1;4216404;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1791;S
+governador;1;4216404;_26700;Raul Guenther;PT;30;
+governador;1;4216404;_26800;Acacio Bernardes;PDT;18;
+governador;1;4216404;_27400;Vilson Pedro Kleinubing;PFL;217;
+governador;1;4216404;#brancos;;;617;
+governador;1;4216404;#nulos;;;55;
+governador;1;4216503;_26500;Amilcar Gazaniga;PDS;2766;
+governador;1;4216503;_26600;Pedro Ivo Figueiredo de Campos;PMDB;6636;S
+governador;1;4216503;_26700;Raul Guenther;PT;63;
+governador;1;4216503;_26800;Acacio Bernardes;PDT;65;
+governador;1;4216503;_27400;Vilson Pedro Kleinubing;PFL;2021;
+governador;1;4216503;#brancos;;;2468;
+governador;1;4216503;#nulos;;;246;
+governador;1;4216602;_26500;Amilcar Gazaniga;PDS;5260;
+governador;1;4216602;_26600;Pedro Ivo Figueiredo de Campos;PMDB;19020;S
+governador;1;4216602;_26700;Raul Guenther;PT;1223;
+governador;1;4216602;_26800;Acacio Bernardes;PDT;195;
+governador;1;4216602;_27400;Vilson Pedro Kleinubing;PFL;14107;
+governador;1;4216602;#brancos;;;8022;
+governador;1;4216602;#nulos;;;2659;
+governador;1;4216701;_26500;Amilcar Gazaniga;PDS;2418;
+governador;1;4216701;_26600;Pedro Ivo Figueiredo de Campos;PMDB;3119;S
+governador;1;4216701;_26700;Raul Guenther;PT;545;
+governador;1;4216701;_26800;Acacio Bernardes;PDT;55;
+governador;1;4216701;_27400;Vilson Pedro Kleinubing;PFL;992;
+governador;1;4216701;#brancos;;;2073;
+governador;1;4216701;#nulos;;;389;
+governador;1;4216800;_26500;Amilcar Gazaniga;PDS;1163;
+governador;1;4216800;_26600;Pedro Ivo Figueiredo de Campos;PMDB;3111;S
+governador;1;4216800;_26700;Raul Guenther;PT;64;
+governador;1;4216800;_26800;Acacio Bernardes;PDT;25;
+governador;1;4216800;_27400;Vilson Pedro Kleinubing;PFL;614;
+governador;1;4216800;#brancos;;;902;
+governador;1;4216800;#nulos;;;106;
+governador;1;4216909;_26500;Amilcar Gazaniga;PDS;4248;
+governador;1;4216909;_26600;Pedro Ivo Figueiredo de Campos;PMDB;3288;S
+governador;1;4216909;_26700;Raul Guenther;PT;622;
+governador;1;4216909;_26800;Acacio Bernardes;PDT;65;
+governador;1;4216909;_27400;Vilson Pedro Kleinubing;PFL;1584;
+governador;1;4216909;#brancos;;;2331;
+governador;1;4216909;#nulos;;;303;
+governador;1;4217006;_26500;Amilcar Gazaniga;PDS;556;
+governador;1;4217006;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1099;S
+governador;1;4217006;_26700;Raul Guenther;PT;20;
+governador;1;4217006;_26800;Acacio Bernardes;PDT;5;
+governador;1;4217006;_27400;Vilson Pedro Kleinubing;PFL;944;
+governador;1;4217006;#brancos;;;277;
+governador;1;4217006;#nulos;;;37;
+governador;1;4217105;_26500;Amilcar Gazaniga;PDS;419;
+governador;1;4217105;_26600;Pedro Ivo Figueiredo de Campos;PMDB;327;S
+governador;1;4217105;_26700;Raul Guenther;PT;8;
+governador;1;4217105;_26800;Acacio Bernardes;PDT;4;
+governador;1;4217105;_27400;Vilson Pedro Kleinubing;PFL;1121;
+governador;1;4217105;#brancos;;;166;
+governador;1;4217105;#nulos;;;50;
+governador;1;4217204;_26500;Amilcar Gazaniga;PDS;2389;
+governador;1;4217204;_26600;Pedro Ivo Figueiredo de Campos;PMDB;7382;S
+governador;1;4217204;_26700;Raul Guenther;PT;1524;
+governador;1;4217204;_26800;Acacio Bernardes;PDT;249;
+governador;1;4217204;_27400;Vilson Pedro Kleinubing;PFL;5044;
+governador;1;4217204;#brancos;;;3831;
+governador;1;4217204;#nulos;;;995;
+governador;1;4217303;_26500;Amilcar Gazaniga;PDS;1272;
+governador;1;4217303;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1527;S
+governador;1;4217303;_26700;Raul Guenther;PT;582;
+governador;1;4217303;_26800;Acacio Bernardes;PDT;108;
+governador;1;4217303;_27400;Vilson Pedro Kleinubing;PFL;814;
+governador;1;4217303;#brancos;;;615;
+governador;1;4217303;#nulos;;;53;
+governador;1;4217402;_26500;Amilcar Gazaniga;PDS;920;
+governador;1;4217402;_26600;Pedro Ivo Figueiredo de Campos;PMDB;645;S
+governador;1;4217402;_26700;Raul Guenther;PT;8;
+governador;1;4217402;_26800;Acacio Bernardes;PDT;6;
+governador;1;4217402;_27400;Vilson Pedro Kleinubing;PFL;626;
+governador;1;4217402;#brancos;;;464;
+governador;1;4217402;#nulos;;;49;
+governador;1;4217501;_26500;Amilcar Gazaniga;PDS;2561;
+governador;1;4217501;_26600;Pedro Ivo Figueiredo de Campos;PMDB;3327;S
+governador;1;4217501;_26700;Raul Guenther;PT;183;
+governador;1;4217501;_26800;Acacio Bernardes;PDT;76;
+governador;1;4217501;_27400;Vilson Pedro Kleinubing;PFL;1370;
+governador;1;4217501;#brancos;;;1307;
+governador;1;4217501;#nulos;;;138;
+governador;1;4217600;_26500;Amilcar Gazaniga;PDS;907;
+governador;1;4217600;_26600;Pedro Ivo Figueiredo de Campos;PMDB;3470;S
+governador;1;4217600;_26700;Raul Guenther;PT;151;
+governador;1;4217600;_26800;Acacio Bernardes;PDT;33;
+governador;1;4217600;_27400;Vilson Pedro Kleinubing;PFL;1524;
+governador;1;4217600;#brancos;;;1066;
+governador;1;4217600;#nulos;;;339;
+governador;1;4217709;_26500;Amilcar Gazaniga;PDS;1748;
+governador;1;4217709;_26600;Pedro Ivo Figueiredo de Campos;PMDB;6238;S
+governador;1;4217709;_26700;Raul Guenther;PT;343;
+governador;1;4217709;_26800;Acacio Bernardes;PDT;71;
+governador;1;4217709;_27400;Vilson Pedro Kleinubing;PFL;3023;
+governador;1;4217709;#brancos;;;2140;
+governador;1;4217709;#nulos;;;290;
+governador;1;4217808;_26500;Amilcar Gazaniga;PDS;794;
+governador;1;4217808;_26600;Pedro Ivo Figueiredo de Campos;PMDB;3918;S
+governador;1;4217808;_26700;Raul Guenther;PT;204;
+governador;1;4217808;_26800;Acacio Bernardes;PDT;45;
+governador;1;4217808;_27400;Vilson Pedro Kleinubing;PFL;3544;
+governador;1;4217808;#brancos;;;1759;
+governador;1;4217808;#nulos;;;315;
+governador;1;4217907;_26500;Amilcar Gazaniga;PDS;334;
+governador;1;4217907;_26600;Pedro Ivo Figueiredo de Campos;PMDB;3180;S
+governador;1;4217907;_26700;Raul Guenther;PT;18;
+governador;1;4217907;_26800;Acacio Bernardes;PDT;28;
+governador;1;4217907;_27400;Vilson Pedro Kleinubing;PFL;2002;
+governador;1;4217907;#brancos;;;815;
+governador;1;4217907;#nulos;;;92;
+governador;1;4218004;_26500;Amilcar Gazaniga;PDS;813;
+governador;1;4218004;_26600;Pedro Ivo Figueiredo de Campos;PMDB;4795;S
+governador;1;4218004;_26700;Raul Guenther;PT;104;
+governador;1;4218004;_26800;Acacio Bernardes;PDT;58;
+governador;1;4218004;_27400;Vilson Pedro Kleinubing;PFL;1883;
+governador;1;4218004;#brancos;;;1719;
+governador;1;4218004;#nulos;;;355;
+governador;1;4218103;_26500;Amilcar Gazaniga;PDS;1248;
+governador;1;4218103;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1562;S
+governador;1;4218103;_26700;Raul Guenther;PT;20;
+governador;1;4218103;_26800;Acacio Bernardes;PDT;9;
+governador;1;4218103;_27400;Vilson Pedro Kleinubing;PFL;203;
+governador;1;4218103;#brancos;;;523;
+governador;1;4218103;#nulos;;;50;
+governador;1;4218202;_26500;Amilcar Gazaniga;PDS;920;
+governador;1;4218202;_26600;Pedro Ivo Figueiredo de Campos;PMDB;4467;S
+governador;1;4218202;_26700;Raul Guenther;PT;94;
+governador;1;4218202;_26800;Acacio Bernardes;PDT;32;
+governador;1;4218202;_27400;Vilson Pedro Kleinubing;PFL;5074;
+governador;1;4218202;#brancos;;;1566;
+governador;1;4218202;#nulos;;;525;
+governador;1;4218301;_26500;Amilcar Gazaniga;PDS;984;
+governador;1;4218301;_26600;Pedro Ivo Figueiredo de Campos;PMDB;2988;S
+governador;1;4218301;_26700;Raul Guenther;PT;67;
+governador;1;4218301;_26800;Acacio Bernardes;PDT;22;
+governador;1;4218301;_27400;Vilson Pedro Kleinubing;PFL;1331;
+governador;1;4218301;#brancos;;;1401;
+governador;1;4218301;#nulos;;;207;
+governador;1;4218400;_26500;Amilcar Gazaniga;PDS;955;
+governador;1;4218400;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1061;S
+governador;1;4218400;_26700;Raul Guenther;PT;26;
+governador;1;4218400;_26800;Acacio Bernardes;PDT;13;
+governador;1;4218400;_27400;Vilson Pedro Kleinubing;PFL;801;
+governador;1;4218400;#brancos;;;638;
+governador;1;4218400;#nulos;;;83;
+governador;1;4218509;_26500;Amilcar Gazaniga;PDS;808;
+governador;1;4218509;_26600;Pedro Ivo Figueiredo de Campos;PMDB;698;S
+governador;1;4218509;_26700;Raul Guenther;PT;2;
+governador;1;4218509;_26800;Acacio Bernardes;PDT;4;
+governador;1;4218509;_27400;Vilson Pedro Kleinubing;PFL;301;
+governador;1;4218509;#brancos;;;196;
+governador;1;4218509;#nulos;;;17;
+governador;1;4218608;_26500;Amilcar Gazaniga;PDS;216;
+governador;1;4218608;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1428;S
+governador;1;4218608;_26700;Raul Guenther;PT;18;
+governador;1;4218608;_26800;Acacio Bernardes;PDT;9;
+governador;1;4218608;_27400;Vilson Pedro Kleinubing;PFL;2167;
+governador;1;4218608;#brancos;;;564;
+governador;1;4218608;#nulos;;;106;
+governador;1;4218707;_26500;Amilcar Gazaniga;PDS;5244;
+governador;1;4218707;_26600;Pedro Ivo Figueiredo de Campos;PMDB;20882;S
+governador;1;4218707;_26700;Raul Guenther;PT;855;
+governador;1;4218707;_26800;Acacio Bernardes;PDT;175;
+governador;1;4218707;_27400;Vilson Pedro Kleinubing;PFL;13028;
+governador;1;4218707;#brancos;;;7443;
+governador;1;4218707;#nulos;;;1469;
+governador;1;4218806;_26500;Amilcar Gazaniga;PDS;1314;
+governador;1;4218806;_26600;Pedro Ivo Figueiredo de Campos;PMDB;2949;S
+governador;1;4218806;_26700;Raul Guenther;PT;50;
+governador;1;4218806;_26800;Acacio Bernardes;PDT;35;
+governador;1;4218806;_27400;Vilson Pedro Kleinubing;PFL;1382;
+governador;1;4218806;#brancos;;;1090;
+governador;1;4218806;#nulos;;;179;
+governador;1;4218905;_26500;Amilcar Gazaniga;PDS;2109;
+governador;1;4218905;_26600;Pedro Ivo Figueiredo de Campos;PMDB;2275;S
+governador;1;4218905;_26700;Raul Guenther;PT;42;
+governador;1;4218905;_26800;Acacio Bernardes;PDT;17;
+governador;1;4218905;_27400;Vilson Pedro Kleinubing;PFL;1061;
+governador;1;4218905;#brancos;;;849;
+governador;1;4218905;#nulos;;;104;
+governador;1;4219002;_26500;Amilcar Gazaniga;PDS;1626;
+governador;1;4219002;_26600;Pedro Ivo Figueiredo de Campos;PMDB;7606;S
+governador;1;4219002;_26700;Raul Guenther;PT;198;
+governador;1;4219002;_26800;Acacio Bernardes;PDT;51;
+governador;1;4219002;_27400;Vilson Pedro Kleinubing;PFL;3054;
+governador;1;4219002;#brancos;;;2198;
+governador;1;4219002;#nulos;;;727;
+governador;1;4219101;_26500;Amilcar Gazaniga;PDS;560;
+governador;1;4219101;_26600;Pedro Ivo Figueiredo de Campos;PMDB;337;S
+governador;1;4219101;_26700;Raul Guenther;PT;6;
+governador;1;4219101;_26800;Acacio Bernardes;PDT;4;
+governador;1;4219101;_27400;Vilson Pedro Kleinubing;PFL;135;
+governador;1;4219101;#brancos;;;177;
+governador;1;4219101;#nulos;;;13;
+governador;1;4219200;_26500;Amilcar Gazaniga;PDS;1583;
+governador;1;4219200;_26600;Pedro Ivo Figueiredo de Campos;PMDB;940;S
+governador;1;4219200;_26700;Raul Guenther;PT;26;
+governador;1;4219200;_26800;Acacio Bernardes;PDT;14;
+governador;1;4219200;_27400;Vilson Pedro Kleinubing;PFL;1004;
+governador;1;4219200;#brancos;;;431;
+governador;1;4219200;#nulos;;;70;
+governador;1;4219309;_26500;Amilcar Gazaniga;PDS;434;
+governador;1;4219309;_26600;Pedro Ivo Figueiredo de Campos;PMDB;9035;S
+governador;1;4219309;_26700;Raul Guenther;PT;119;
+governador;1;4219309;_26800;Acacio Bernardes;PDT;90;
+governador;1;4219309;_27400;Vilson Pedro Kleinubing;PFL;6337;
+governador;1;4219309;#brancos;;;1796;
+governador;1;4219309;#nulos;;;366;
+governador;1;4219408;_26500;Amilcar Gazaniga;PDS;376;
+governador;1;4219408;_26600;Pedro Ivo Figueiredo de Campos;PMDB;714;S
+governador;1;4219408;_26700;Raul Guenther;PT;10;
+governador;1;4219408;_26800;Acacio Bernardes;PDT;5;
+governador;1;4219408;_27400;Vilson Pedro Kleinubing;PFL;599;
+governador;1;4219408;#brancos;;;166;
+governador;1;4219408;#nulos;;;64;
+governador;1;4219507;_26500;Amilcar Gazaniga;PDS;2382;
+governador;1;4219507;_26600;Pedro Ivo Figueiredo de Campos;PMDB;7288;S
+governador;1;4219507;_26700;Raul Guenther;PT;1117;
+governador;1;4219507;_26800;Acacio Bernardes;PDT;93;
+governador;1;4219507;_27400;Vilson Pedro Kleinubing;PFL;3073;
+governador;1;4219507;#brancos;;;3561;
+governador;1;4219507;#nulos;;;355;
+governador;1;4219606;_26500;Amilcar Gazaniga;PDS;427;
+governador;1;4219606;_26600;Pedro Ivo Figueiredo de Campos;PMDB;1068;S
+governador;1;4219606;_26700;Raul Guenther;PT;100;
+governador;1;4219606;_26800;Acacio Bernardes;PDT;7;
+governador;1;4219606;_27400;Vilson Pedro Kleinubing;PFL;652;
+governador;1;4219606;#brancos;;;292;
+governador;1;4219606;#nulos;;;33;
+governador;1;4219705;_26500;Amilcar Gazaniga;PDS;1721;
+governador;1;4219705;_26600;Pedro Ivo Figueiredo de Campos;PMDB;6726;S
+governador;1;4219705;_26700;Raul Guenther;PT;356;
+governador;1;4219705;_26800;Acacio Bernardes;PDT;76;
+governador;1;4219705;_27400;Vilson Pedro Kleinubing;PFL;2259;
+governador;1;4219705;#brancos;;;2393;
+governador;1;4219705;#nulos;;;257;

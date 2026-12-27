@@ -1,0 +1,126 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+senador;1;3200102;_14700;Carlos Fernando Monteiro Lindenberg;S/P;2541;S
+senador;1;3200102;_14701;Asdrubal Soares Parra;S/P;1010;
+senador;1;3200102;#brancos;;;380;
+senador;1;3200102;#nulos;;;78;
+senador;1;3200102;#comparecimento;;;4009;
+senador;1;3200201;_14700;Carlos Fernando Monteiro Lindenberg;S/P;4524;S
+senador;1;3200201;_14701;Asdrubal Soares Parra;S/P;2845;
+senador;1;3200201;#brancos;;;827;
+senador;1;3200201;#nulos;;;448;
+senador;1;3200201;#comparecimento;;;8644;
+senador;1;3200300;_14700;Carlos Fernando Monteiro Lindenberg;S/P;2128;S
+senador;1;3200300;_14701;Asdrubal Soares Parra;S/P;1657;
+senador;1;3200300;#brancos;;;152;
+senador;1;3200300;#nulos;;;10;
+senador;1;3200300;#comparecimento;;;3947;
+senador;1;3200409;_14700;Carlos Fernando Monteiro Lindenberg;S/P;799;S
+senador;1;3200409;_14701;Asdrubal Soares Parra;S/P;715;
+senador;1;3200409;#brancos;;;40;
+senador;1;3200409;#nulos;;;22;
+senador;1;3200409;#comparecimento;;;1576;
+senador;1;3200607;_14700;Carlos Fernando Monteiro Lindenberg;S/P;701;S
+senador;1;3200607;_14701;Asdrubal Soares Parra;S/P;1232;
+senador;1;3200607;#brancos;;;106;
+senador;1;3200607;#nulos;;;232;
+senador;1;3200607;#comparecimento;;;2271;
+senador;1;3200805;_14700;Carlos Fernando Monteiro Lindenberg;S/P;1410;S
+senador;1;3200805;_14701;Asdrubal Soares Parra;S/P;821;
+senador;1;3200805;#brancos;;;98;
+senador;1;3200805;#nulos;;;6;
+senador;1;3200805;#comparecimento;;;2335;
+senador;1;3200904;_14700;Carlos Fernando Monteiro Lindenberg;S/P;767;S
+senador;1;3200904;_14701;Asdrubal Soares Parra;S/P;784;
+senador;1;3200904;#brancos;;;488;
+senador;1;3200904;#nulos;;;44;
+senador;1;3200904;#comparecimento;;;2083;
+senador;1;3201209;_14700;Carlos Fernando Monteiro Lindenberg;S/P;5994;S
+senador;1;3201209;_14701;Asdrubal Soares Parra;S/P;4612;
+senador;1;3201209;#brancos;;;1181;
+senador;1;3201209;#nulos;;;25;
+senador;1;3201209;#comparecimento;;;11812;
+senador;1;3201407;_14700;Carlos Fernando Monteiro Lindenberg;S/P;1936;S
+senador;1;3201407;_14701;Asdrubal Soares Parra;S/P;2057;
+senador;1;3201407;#brancos;;;1;
+senador;1;3201407;#nulos;;;453;
+senador;1;3201407;#comparecimento;;;4447;
+senador;1;3201506;_14700;Carlos Fernando Monteiro Lindenberg;S/P;3640;S
+senador;1;3201506;_14701;Asdrubal Soares Parra;S/P;4261;
+senador;1;3201506;#brancos;;;1757;
+senador;1;3201506;#nulos;;;527;
+senador;1;3201506;#comparecimento;;;10185;
+senador;1;3201902;_14700;Carlos Fernando Monteiro Lindenberg;S/P;1786;S
+senador;1;3201902;_14701;Asdrubal Soares Parra;S/P;1674;
+senador;1;3201902;#brancos;;;143;
+senador;1;3201902;#nulos;;;22;
+senador;1;3201902;#comparecimento;;;3625;
+senador;1;3202306;_14700;Carlos Fernando Monteiro Lindenberg;S/P;3062;S
+senador;1;3202306;_14701;Asdrubal Soares Parra;S/P;1214;
+senador;1;3202306;#brancos;;;602;
+senador;1;3202306;#nulos;;;35;
+senador;1;3202306;#comparecimento;;;4913;
+senador;1;3202405;_14700;Carlos Fernando Monteiro Lindenberg;S/P;1106;S
+senador;1;3202405;_14701;Asdrubal Soares Parra;S/P;805;
+senador;1;3202405;#brancos;;;151;
+senador;1;3202405;#nulos;;;23;
+senador;1;3202405;#comparecimento;;;2085;
+senador;1;3202504;_14700;Carlos Fernando Monteiro Lindenberg;S/P;2417;S
+senador;1;3202504;_14701;Asdrubal Soares Parra;S/P;1633;
+senador;1;3202504;#brancos;;;130;
+senador;1;3202504;#nulos;;;100;
+senador;1;3202504;#comparecimento;;;4280;
+senador;1;3202702;_14700;Carlos Fernando Monteiro Lindenberg;S/P;1840;S
+senador;1;3202702;_14701;Asdrubal Soares Parra;S/P;827;
+senador;1;3202702;#brancos;;;212;
+senador;1;3202702;#nulos;;;39;
+senador;1;3202702;#comparecimento;;;2918;
+senador;1;3202801;_14700;Carlos Fernando Monteiro Lindenberg;S/P;1403;S
+senador;1;3202801;_14701;Asdrubal Soares Parra;S/P;640;
+senador;1;3202801;#brancos;;;327;
+senador;1;3202801;#nulos;;;26;
+senador;1;3202801;#comparecimento;;;2396;
+senador;1;3203007;_14700;Carlos Fernando Monteiro Lindenberg;S/P;1731;S
+senador;1;3203007;_14701;Asdrubal Soares Parra;S/P;1236;
+senador;1;3203007;#brancos;;;158;
+senador;1;3203007;#nulos;;;182;
+senador;1;3203007;#comparecimento;;;3307;
+senador;1;3203205;_14700;Carlos Fernando Monteiro Lindenberg;S/P;1220;S
+senador;1;3203205;_14701;Asdrubal Soares Parra;S/P;942;
+senador;1;3203205;#brancos;;;103;
+senador;1;3203205;#nulos;;;50;
+senador;1;3203205;#comparecimento;;;2315;
+senador;1;3203403;_14700;Carlos Fernando Monteiro Lindenberg;S/P;6372;S
+senador;1;3203403;_14701;Asdrubal Soares Parra;S/P;2286;
+senador;1;3203403;#brancos;;;992;
+senador;1;3203403;#nulos;;;95;
+senador;1;3203403;#comparecimento;;;9745;
+senador;1;3203700;_14700;Carlos Fernando Monteiro Lindenberg;S/P;1230;S
+senador;1;3203700;_14701;Asdrubal Soares Parra;S/P;910;
+senador;1;3203700;#brancos;;;158;
+senador;1;3203700;#nulos;;;59;
+senador;1;3203700;#comparecimento;;;2357;
+senador;1;3204500;_14700;Carlos Fernando Monteiro Lindenberg;S/P;1516;S
+senador;1;3204500;_14701;Asdrubal Soares Parra;S/P;339;
+senador;1;3204500;#brancos;;;209;
+senador;1;3204500;#nulos;;;6;
+senador;1;3204500;#comparecimento;;;2070;
+senador;1;3204609;_14700;Carlos Fernando Monteiro Lindenberg;S/P;1012;S
+senador;1;3204609;_14701;Asdrubal Soares Parra;S/P;1181;
+senador;1;3204609;#brancos;;;907;
+senador;1;3204609;#nulos;;;5;
+senador;1;3204609;#comparecimento;;;3105;
+senador;1;3204807;_14700;Carlos Fernando Monteiro Lindenberg;S/P;1354;S
+senador;1;3204807;_14701;Asdrubal Soares Parra;S/P;1847;
+senador;1;3204807;#brancos;;;170;
+senador;1;3204807;#nulos;;;17;
+senador;1;3204807;#comparecimento;;;3388;
+senador;1;3204906;_14700;Carlos Fernando Monteiro Lindenberg;S/P;2972;S
+senador;1;3204906;_14701;Asdrubal Soares Parra;S/P;2831;
+senador;1;3204906;#brancos;;;352;
+senador;1;3204906;#nulos;;;276;
+senador;1;3204906;#comparecimento;;;6431;
+senador;1;3205309;_14700;Carlos Fernando Monteiro Lindenberg;S/P;13034;S
+senador;1;3205309;_14701;Asdrubal Soares Parra;S/P;8888;
+senador;1;3205309;#brancos;;;3019;
+senador;1;3205309;#nulos;;;1380;
+senador;1;3205309;#comparecimento;;;26321;

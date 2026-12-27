@@ -1,0 +1,273 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+senador;1;4201406;_14000;Adolfo Konder;UDN;2418;
+senador;1;4201406;_13600;Francisco Benjamin Gallotti;PSD;2645;S
+senador;1;4201406;_13601;Lucio Corrêa;PSD;2645;S
+senador;1;4201406;_14001;João Bayer Filho;UDN;2343;
+senador;1;4201406;_13800;José Vieira da Rosa;PRP;123;
+senador;1;4201406;_13801;Eugenio A. de M. Monteiro de Barros;PRP;102;
+senador;1;4201406;#comparecimento;;;5325;
+senador;1;4201406;#eleitorado;;;7325;
+senador;1;4202305;_14000;Adolfo Konder;UDN;1076;
+senador;1;4202305;_13600;Francisco Benjamin Gallotti;PSD;1183;S
+senador;1;4202305;_13601;Lucio Corrêa;PSD;1183;S
+senador;1;4202305;_14001;João Bayer Filho;UDN;1098;
+senador;1;4202305;_13800;José Vieira da Rosa;PRP;3;
+senador;1;4202305;_13801;Eugenio A. de M. Monteiro de Barros;PRP;3;
+senador;1;4202305;#comparecimento;;;2325;
+senador;1;4202305;#eleitorado;;;3332;
+senador;1;4202404;_14000;Adolfo Konder;UDN;4853;
+senador;1;4202404;_13600;Francisco Benjamin Gallotti;PSD;3805;S
+senador;1;4202404;_13601;Lucio Corrêa;PSD;3804;S
+senador;1;4202404;_14001;João Bayer Filho;UDN;4701;
+senador;1;4202404;_13800;José Vieira da Rosa;PRP;514;
+senador;1;4202404;_13801;Eugenio A. de M. Monteiro de Barros;PRP;544;
+senador;1;4202404;#comparecimento;;;10052;
+senador;1;4202404;#eleitorado;;;14888;
+senador;1;4202602;_14000;Adolfo Konder;UDN;1363;
+senador;1;4202602;_13600;Francisco Benjamin Gallotti;PSD;1576;S
+senador;1;4202602;_13601;Lucio Corrêa;PSD;1576;S
+senador;1;4202602;_14001;João Bayer Filho;UDN;1371;
+senador;1;4202602;_13800;José Vieira da Rosa;PRP;62;
+senador;1;4202602;_13801;Eugenio A. de M. Monteiro de Barros;PRP;55;
+senador;1;4202602;#comparecimento;;;3324;
+senador;1;4202602;#eleitorado;;;4795;
+senador;1;4202909;_14000;Adolfo Konder;UDN;996;
+senador;1;4202909;_13600;Francisco Benjamin Gallotti;PSD;2205;S
+senador;1;4202909;_13601;Lucio Corrêa;PSD;2202;S
+senador;1;4202909;_14001;João Bayer Filho;UDN;1032;
+senador;1;4202909;_13800;José Vieira da Rosa;PRP;332;
+senador;1;4202909;_13801;Eugenio A. de M. Monteiro de Barros;PRP;323;
+senador;1;4202909;#comparecimento;;;4110;
+senador;1;4202909;#eleitorado;;;5489;
+senador;1;4203006;_14000;Adolfo Konder;UDN;3433;
+senador;1;4203006;_13600;Francisco Benjamin Gallotti;PSD;2311;S
+senador;1;4203006;_13601;Lucio Corrêa;PSD;2312;S
+senador;1;4203006;_14001;João Bayer Filho;UDN;3233;
+senador;1;4203006;_13800;José Vieira da Rosa;PRP;37;
+senador;1;4203006;_13801;Eugenio A. de M. Monteiro de Barros;PRP;28;
+senador;1;4203006;#comparecimento;;;6669;
+senador;1;4203006;#eleitorado;;;9453;
+senador;1;4203600;_14000;Adolfo Konder;UDN;2410;
+senador;1;4203600;_13600;Francisco Benjamin Gallotti;PSD;3059;S
+senador;1;4203600;_13601;Lucio Corrêa;PSD;3059;S
+senador;1;4203600;_14001;João Bayer Filho;UDN;2429;
+senador;1;4203600;_13800;José Vieira da Rosa;PRP;5;
+senador;1;4203600;_13801;Eugenio A. de M. Monteiro de Barros;PRP;0;
+senador;1;4203600;#comparecimento;;;5894;
+senador;1;4203600;#eleitorado;;;8296;
+senador;1;4203808;_14000;Adolfo Konder;UDN;2131;
+senador;1;4203808;_13600;Francisco Benjamin Gallotti;PSD;2447;S
+senador;1;4203808;_13601;Lucio Corrêa;PSD;2449;S
+senador;1;4203808;_14001;João Bayer Filho;UDN;2037;
+senador;1;4203808;_13800;José Vieira da Rosa;PRP;8;
+senador;1;4203808;_13801;Eugenio A. de M. Monteiro de Barros;PRP;7;
+senador;1;4203808;#comparecimento;;;5214;
+senador;1;4203808;#eleitorado;;;7362;
+senador;1;4204202;_14000;Adolfo Konder;UDN;1850;
+senador;1;4204202;_13600;Francisco Benjamin Gallotti;PSD;3234;S
+senador;1;4204202;_13601;Lucio Corrêa;PSD;3266;S
+senador;1;4204202;_14001;João Bayer Filho;UDN;1554;
+senador;1;4204202;_13800;José Vieira da Rosa;PRP;0;
+senador;1;4204202;_13801;Eugenio A. de M. Monteiro de Barros;PRP;0;
+senador;1;4204202;#comparecimento;;;5720;
+senador;1;4204202;#eleitorado;;;9196;
+senador;1;4204301;_14000;Adolfo Konder;UDN;2823;
+senador;1;4204301;_13600;Francisco Benjamin Gallotti;PSD;2006;S
+senador;1;4204301;_13601;Lucio Corrêa;PSD;2006;S
+senador;1;4204301;_14001;João Bayer Filho;UDN;2904;
+senador;1;4204301;_13800;José Vieira da Rosa;PRP;4;
+senador;1;4204301;_13801;Eugenio A. de M. Monteiro de Barros;PRP;0;
+senador;1;4204301;#comparecimento;;;5223;
+senador;1;4204301;#eleitorado;;;7246;
+senador;1;4204608;_14000;Adolfo Konder;UDN;1119;
+senador;1;4204608;_13600;Francisco Benjamin Gallotti;PSD;2621;S
+senador;1;4204608;_13601;Lucio Corrêa;PSD;2621;S
+senador;1;4204608;_14001;João Bayer Filho;UDN;1129;
+senador;1;4204608;_13800;José Vieira da Rosa;PRP;58;
+senador;1;4204608;_13801;Eugenio A. de M. Monteiro de Barros;PRP;57;
+senador;1;4204608;#comparecimento;;;4062;
+senador;1;4204608;#eleitorado;;;5917;
+senador;1;4204806;_14000;Adolfo Konder;UDN;644;
+senador;1;4204806;_13600;Francisco Benjamin Gallotti;PSD;1692;S
+senador;1;4204806;_13601;Lucio Corrêa;PSD;1692;S
+senador;1;4204806;_14001;João Bayer Filho;UDN;906;
+senador;1;4204806;_13800;José Vieira da Rosa;PRP;24;
+senador;1;4204806;_13801;Eugenio A. de M. Monteiro de Barros;PRP;0;
+senador;1;4204806;#comparecimento;;;2859;
+senador;1;4204806;#eleitorado;;;4014;
+senador;1;4205407;_14000;Adolfo Konder;UDN;6001;
+senador;1;4205407;_13600;Francisco Benjamin Gallotti;PSD;6764;S
+senador;1;4205407;_13601;Lucio Corrêa;PSD;6718;S
+senador;1;4205407;_14001;João Bayer Filho;UDN;5972;
+senador;1;4205407;_13800;José Vieira da Rosa;PRP;101;
+senador;1;4205407;_13801;Eugenio A. de M. Monteiro de Barros;PRP;99;
+senador;1;4205407;#comparecimento;;;13796;
+senador;1;4205407;#eleitorado;;;17548;
+senador;1;4206900;_14000;Adolfo Konder;UDN;1654;
+senador;1;4206900;_13600;Francisco Benjamin Gallotti;PSD;1164;S
+senador;1;4206900;_13601;Lucio Corrêa;PSD;1164;S
+senador;1;4206900;_14001;João Bayer Filho;UDN;1641;
+senador;1;4206900;_13800;José Vieira da Rosa;PRP;23;
+senador;1;4206900;_13801;Eugenio A. de M. Monteiro de Barros;PRP;1;
+senador;1;4206900;#comparecimento;;;2980;
+senador;1;4206900;#eleitorado;;;4321;
+senador;1;4207502;_14000;Adolfo Konder;UDN;3182;
+senador;1;4207502;_13600;Francisco Benjamin Gallotti;PSD;2451;S
+senador;1;4207502;_13601;Lucio Corrêa;PSD;2451;S
+senador;1;4207502;_14001;João Bayer Filho;UDN;3207;
+senador;1;4207502;_13800;José Vieira da Rosa;PRP;10;
+senador;1;4207502;_13801;Eugenio A. de M. Monteiro de Barros;PRP;3;
+senador;1;4207502;#comparecimento;;;5790;
+senador;1;4207502;#eleitorado;;;7846;
+senador;1;4208203;_14000;Adolfo Konder;UDN;4569;
+senador;1;4208203;_13600;Francisco Benjamin Gallotti;PSD;4742;S
+senador;1;4208203;_13601;Lucio Corrêa;PSD;4734;S
+senador;1;4208203;_14001;João Bayer Filho;UDN;4596;
+senador;1;4208203;_13800;José Vieira da Rosa;PRP;257;
+senador;1;4208203;_13801;Eugenio A. de M. Monteiro de Barros;PRP;264;
+senador;1;4208203;#comparecimento;;;10131;
+senador;1;4208203;#eleitorado;;;12388;
+senador;1;4208906;_14000;Adolfo Konder;UDN;2809;
+senador;1;4208906;_13600;Francisco Benjamin Gallotti;PSD;1452;S
+senador;1;4208906;_13601;Lucio Corrêa;PSD;1458;S
+senador;1;4208906;_14001;João Bayer Filho;UDN;2765;
+senador;1;4208906;_13800;José Vieira da Rosa;PRP;700;
+senador;1;4208906;_13801;Eugenio A. de M. Monteiro de Barros;PRP;692;
+senador;1;4208906;#comparecimento;;;5116;
+senador;1;4208906;#eleitorado;;;6997;
+senador;1;4209003;_14000;Adolfo Konder;UDN;2543;
+senador;1;4209003;_13600;Francisco Benjamin Gallotti;PSD;2418;S
+senador;1;4209003;_13601;Lucio Corrêa;PSD;2418;S
+senador;1;4209003;_14001;João Bayer Filho;UDN;2547;
+senador;1;4209003;_13800;José Vieira da Rosa;PRP;0;
+senador;1;4209003;_13801;Eugenio A. de M. Monteiro de Barros;PRP;0;
+senador;1;4209003;#comparecimento;;;5177;
+senador;1;4209003;#eleitorado;;;6829;
+senador;1;4209102;_14000;Adolfo Konder;UDN;5319;
+senador;1;4209102;_13600;Francisco Benjamin Gallotti;PSD;2899;S
+senador;1;4209102;_13601;Lucio Corrêa;PSD;2875;S
+senador;1;4209102;_14001;João Bayer Filho;UDN;5298;
+senador;1;4209102;_13800;José Vieira da Rosa;PRP;242;
+senador;1;4209102;_13801;Eugenio A. de M. Monteiro de Barros;PRP;237;
+senador;1;4209102;#comparecimento;;;8915;
+senador;1;4209102;#eleitorado;;;11578;
+senador;1;4209300;_14000;Adolfo Konder;UDN;1064;
+senador;1;4209300;_13600;Francisco Benjamin Gallotti;PSD;5820;S
+senador;1;4209300;_13601;Lucio Corrêa;PSD;5820;S
+senador;1;4209300;_14001;João Bayer Filho;UDN;1246;
+senador;1;4209300;_13800;José Vieira da Rosa;PRP;48;
+senador;1;4209300;_13801;Eugenio A. de M. Monteiro de Barros;PRP;41;
+senador;1;4209300;#comparecimento;;;7775;
+senador;1;4209300;#eleitorado;;;13719;
+senador;1;4209409;_14000;Adolfo Konder;UDN;1439;
+senador;1;4209409;_13600;Francisco Benjamin Gallotti;PSD;4362;S
+senador;1;4209409;_13601;Lucio Corrêa;PSD;4179;S
+senador;1;4209409;_14001;João Bayer Filho;UDN;1362;
+senador;1;4209409;_13800;José Vieira da Rosa;PRP;109;
+senador;1;4209409;_13801;Eugenio A. de M. Monteiro de Barros;PRP;104;
+senador;1;4209409;#comparecimento;;;6630;
+senador;1;4209409;#eleitorado;;;8877;
+senador;1;4210100;_14000;Adolfo Konder;UDN;1615;
+senador;1;4210100;_13600;Francisco Benjamin Gallotti;PSD;3863;S
+senador;1;4210100;_13601;Lucio Corrêa;PSD;3864;S
+senador;1;4210100;_14001;João Bayer Filho;UDN;1527;
+senador;1;4210100;_13800;José Vieira da Rosa;PRP;80;
+senador;1;4210100;_13801;Eugenio A. de M. Monteiro de Barros;PRP;1;
+senador;1;4210100;#comparecimento;;;6066;
+senador;1;4210100;#eleitorado;;;8220;
+senador;1;4211702;_14000;Adolfo Konder;UDN;544;
+senador;1;4211702;_13600;Francisco Benjamin Gallotti;PSD;2470;S
+senador;1;4211702;_13601;Lucio Corrêa;PSD;2470;S
+senador;1;4211702;_14001;João Bayer Filho;UDN;549;
+senador;1;4211702;_13800;José Vieira da Rosa;PRP;92;
+senador;1;4211702;_13801;Eugenio A. de M. Monteiro de Barros;PRP;87;
+senador;1;4211702;#comparecimento;;;3601;
+senador;1;4211702;#eleitorado;;;4393;
+senador;1;4211900;_14000;Adolfo Konder;UDN;2007;
+senador;1;4211900;_13600;Francisco Benjamin Gallotti;PSD;2690;S
+senador;1;4211900;_13601;Lucio Corrêa;PSD;2681;S
+senador;1;4211900;_14001;João Bayer Filho;UDN;2021;
+senador;1;4211900;_13800;José Vieira da Rosa;PRP;23;
+senador;1;4211900;_13801;Eugenio A. de M. Monteiro de Barros;PRP;20;
+senador;1;4211900;#comparecimento;;;5017;
+senador;1;4211900;#eleitorado;;;6616;
+senador;1;4213609;_14000;Adolfo Konder;UDN;1676;
+senador;1;4213609;_13600;Francisco Benjamin Gallotti;PSD;1515;S
+senador;1;4213609;_13601;Lucio Corrêa;PSD;1544;S
+senador;1;4213609;_14001;João Bayer Filho;UDN;1627;
+senador;1;4213609;_13800;José Vieira da Rosa;PRP;15;
+senador;1;4213609;_13801;Eugenio A. de M. Monteiro de Barros;PRP;0;
+senador;1;4213609;#comparecimento;;;3549;
+senador;1;4213609;#eleitorado;;;4725;
+senador;1;4214805;_14000;Adolfo Konder;UDN;3041;
+senador;1;4214805;_13600;Francisco Benjamin Gallotti;PSD;2946;S
+senador;1;4214805;_13601;Lucio Corrêa;PSD;2919;S
+senador;1;4214805;_14001;João Bayer Filho;UDN;2982;
+senador;1;4214805;_13800;José Vieira da Rosa;PRP;476;
+senador;1;4214805;_13801;Eugenio A. de M. Monteiro de Barros;PRP;474;
+senador;1;4214805;#comparecimento;;;6991;
+senador;1;4214805;#eleitorado;;;11319;
+senador;1;4215802;_14000;Adolfo Konder;UDN;1839;
+senador;1;4215802;_13600;Francisco Benjamin Gallotti;PSD;1630;S
+senador;1;4215802;_13601;Lucio Corrêa;PSD;1559;S
+senador;1;4215802;_14001;João Bayer Filho;UDN;1840;
+senador;1;4215802;_13800;José Vieira da Rosa;PRP;14;
+senador;1;4215802;_13801;Eugenio A. de M. Monteiro de Barros;PRP;18;
+senador;1;4215802;#comparecimento;;;3764;
+senador;1;4215802;#eleitorado;;;4821;
+senador;1;4216206;_14000;Adolfo Konder;UDN;1888;
+senador;1;4216206;_13600;Francisco Benjamin Gallotti;PSD;2148;S
+senador;1;4216206;_13601;Lucio Corrêa;PSD;2168;S
+senador;1;4216206;_14001;João Bayer Filho;UDN;1921;
+senador;1;4216206;_13800;José Vieira da Rosa;PRP;55;
+senador;1;4216206;_13801;Eugenio A. de M. Monteiro de Barros;PRP;49;
+senador;1;4216206;#comparecimento;;;4623;
+senador;1;4216206;#eleitorado;;;5911;
+senador;1;4216503;_14000;Adolfo Konder;UDN;1040;
+senador;1;4216503;_13600;Francisco Benjamin Gallotti;PSD;2065;S
+senador;1;4216503;_13601;Lucio Corrêa;PSD;2065;S
+senador;1;4216503;_14001;João Bayer Filho;UDN;1041;
+senador;1;4216503;_13800;José Vieira da Rosa;PRP;3;
+senador;1;4216503;_13801;Eugenio A. de M. Monteiro de Barros;PRP;1;
+senador;1;4216503;#comparecimento;;;3242;
+senador;1;4216503;#eleitorado;;;4564;
+senador;1;4216602;_14000;Adolfo Konder;UDN;1220;
+senador;1;4216602;_13600;Francisco Benjamin Gallotti;PSD;1806;S
+senador;1;4216602;_13601;Lucio Corrêa;PSD;1806;S
+senador;1;4216602;_14001;João Bayer Filho;UDN;1235;
+senador;1;4216602;_13800;José Vieira da Rosa;PRP;24;
+senador;1;4216602;_13801;Eugenio A. de M. Monteiro de Barros;PRP;22;
+senador;1;4216602;#comparecimento;;;3184;
+senador;1;4216602;#eleitorado;;;4326;
+senador;1;4218004;_14000;Adolfo Konder;UDN;2190;
+senador;1;4218004;_13600;Francisco Benjamin Gallotti;PSD;3663;S
+senador;1;4218004;_13601;Lucio Corrêa;PSD;3650;S
+senador;1;4218004;_14001;João Bayer Filho;UDN;2308;
+senador;1;4218004;_13800;José Vieira da Rosa;PRP;39;
+senador;1;4218004;_13801;Eugenio A. de M. Monteiro de Barros;PRP;22;
+senador;1;4218004;#comparecimento;;;6176;
+senador;1;4218004;#eleitorado;;;8271;
+senador;1;4218202;_14000;Adolfo Konder;UDN;1547;
+senador;1;4218202;_13600;Francisco Benjamin Gallotti;PSD;1445;S
+senador;1;4218202;_13601;Lucio Corrêa;PSD;1445;S
+senador;1;4218202;_14001;João Bayer Filho;UDN;1537;
+senador;1;4218202;_13800;José Vieira da Rosa;PRP;0;
+senador;1;4218202;_13801;Eugenio A. de M. Monteiro de Barros;PRP;0;
+senador;1;4218202;#comparecimento;;;3064;
+senador;1;4218202;#eleitorado;;;3858;
+senador;1;4218707;_14000;Adolfo Konder;UDN;1723;
+senador;1;4218707;_13600;Francisco Benjamin Gallotti;PSD;4631;S
+senador;1;4218707;_13601;Lucio Corrêa;PSD;4631;S
+senador;1;4218707;_14001;João Bayer Filho;UDN;1763;
+senador;1;4218707;_13800;José Vieira da Rosa;PRP;90;
+senador;1;4218707;_13801;Eugenio A. de M. Monteiro de Barros;PRP;87;
+senador;1;4218707;#comparecimento;;;7139;
+senador;1;4218707;#eleitorado;;;10860;
+senador;1;4219002;_14000;Adolfo Konder;UDN;854;
+senador;1;4219002;_13600;Francisco Benjamin Gallotti;PSD;1560;S
+senador;1;4219002;_13601;Lucio Corrêa;PSD;1560;S
+senador;1;4219002;_14001;João Bayer Filho;UDN;854;
+senador;1;4219002;_13800;José Vieira da Rosa;PRP;142;
+senador;1;4219002;_13801;Eugenio A. de M. Monteiro de Barros;PRP;143;
+senador;1;4219002;#comparecimento;;;2799;
+senador;1;4219002;#eleitorado;;;3985;

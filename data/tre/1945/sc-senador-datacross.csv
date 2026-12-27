@@ -1,0 +1,364 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+senador;1;4201406;_13701;Alvaro Soares Ventura;PCB;0;
+senador;1;4201406;_14000;Adolfo Konder;UDN;1803;
+senador;1;4201406;_13700;Luiz Carlos Prestes;PCB;15;
+senador;1;4201406;_13601;Ivo D'aquino Fonseca;PSD;4254;S
+senador;1;4201406;_13600;Nereu de Oliveira Ramos;PSD;4249;S
+senador;1;4201406;_13602;Aristiliano Laureano Ramos;PSD;1805;
+senador;1;4201406;_13900;Getúlio Dornelles Vargas;PTB;15;
+senador;1;4201406;#brancos;;;637;
+senador;1;4201406;#nulos;;;16;
+senador;1;4201406;#comparecimento;;;6413;
+senador;1;4201406;#eleitorado;;;7253;
+senador;1;4202305;_13701;Alvaro Soares Ventura;PCB;17;
+senador;1;4202305;_14000;Adolfo Konder;UDN;1118;
+senador;1;4202305;_13700;Luiz Carlos Prestes;PCB;17;
+senador;1;4202305;_13601;Ivo D'aquino Fonseca;PSD;1150;S
+senador;1;4202305;_13600;Nereu de Oliveira Ramos;PSD;1151;S
+senador;1;4202305;_13602;Aristiliano Laureano Ramos;PSD;1117;
+senador;1;4202305;_13900;Getúlio Dornelles Vargas;PTB;0;
+senador;1;4202305;#brancos;;;0;
+senador;1;4202305;#nulos;;;37;
+senador;1;4202305;#comparecimento;;;2942;
+senador;1;4202305;#eleitorado;;;3401;
+senador;1;4202404;_13701;Alvaro Soares Ventura;PCB;47;
+senador;1;4202404;_14000;Adolfo Konder;UDN;7443;
+senador;1;4202404;_13700;Luiz Carlos Prestes;PCB;47;
+senador;1;4202404;_13601;Ivo D'aquino Fonseca;PSD;2017;S
+senador;1;4202404;_13600;Nereu de Oliveira Ramos;PSD;2009;S
+senador;1;4202404;_13602;Aristiliano Laureano Ramos;PSD;7433;
+senador;1;4202404;_13900;Getúlio Dornelles Vargas;PTB;14;
+senador;1;4202404;#brancos;;;1771;
+senador;1;4202404;#nulos;;;17;
+senador;1;4202404;#comparecimento;;;12809;
+senador;1;4202404;#eleitorado;;;15215;
+senador;1;4202602;_13701;Alvaro Soares Ventura;PCB;1;
+senador;1;4202602;_14000;Adolfo Konder;UDN;1669;
+senador;1;4202602;_13700;Luiz Carlos Prestes;PCB;0;
+senador;1;4202602;_13601;Ivo D'aquino Fonseca;PSD;2021;S
+senador;1;4202602;_13600;Nereu de Oliveira Ramos;PSD;2021;S
+senador;1;4202602;_13602;Aristiliano Laureano Ramos;PSD;1669;
+senador;1;4202602;_13900;Getúlio Dornelles Vargas;PTB;1;
+senador;1;4202602;#brancos;;;80;
+senador;1;4202602;#nulos;;;13;
+senador;1;4202602;#comparecimento;;;3995;
+senador;1;4202602;#eleitorado;;;4729;
+senador;1;4202909;_13701;Alvaro Soares Ventura;PCB;14;
+senador;1;4202909;_14000;Adolfo Konder;UDN;1097;
+senador;1;4202909;_13700;Luiz Carlos Prestes;PCB;14;
+senador;1;4202909;_13601;Ivo D'aquino Fonseca;PSD;3368;S
+senador;1;4202909;_13600;Nereu de Oliveira Ramos;PSD;3371;S
+senador;1;4202909;_13602;Aristiliano Laureano Ramos;PSD;1094;
+senador;1;4202909;_13900;Getúlio Dornelles Vargas;PTB;0;
+senador;1;4202909;#brancos;;;454;
+senador;1;4202909;#nulos;;;1;
+senador;1;4202909;#comparecimento;;;4946;
+senador;1;4202909;#eleitorado;;;5428;
+senador;1;4203006;_13701;Alvaro Soares Ventura;PCB;41;
+senador;1;4203006;_14000;Adolfo Konder;UDN;1959;
+senador;1;4203006;_13700;Luiz Carlos Prestes;PCB;42;
+senador;1;4203006;_13601;Ivo D'aquino Fonseca;PSD;4279;S
+senador;1;4203006;_13600;Nereu de Oliveira Ramos;PSD;3534;S
+senador;1;4203006;_13602;Aristiliano Laureano Ramos;PSD;1961;
+senador;1;4203006;_13900;Getúlio Dornelles Vargas;PTB;1073;
+senador;1;4203006;#brancos;;;614;
+senador;1;4203006;#nulos;;;85;
+senador;1;4203006;#comparecimento;;;8271;
+senador;1;4203006;#eleitorado;;;9465;
+senador;1;4203600;_13701;Alvaro Soares Ventura;PCB;3;
+senador;1;4203600;_14000;Adolfo Konder;UDN;1602;
+senador;1;4203600;_13700;Luiz Carlos Prestes;PCB;6;
+senador;1;4203600;_13601;Ivo D'aquino Fonseca;PSD;4653;S
+senador;1;4203600;_13600;Nereu de Oliveira Ramos;PSD;4652;S
+senador;1;4203600;_13602;Aristiliano Laureano Ramos;PSD;1601;
+senador;1;4203600;_13900;Getúlio Dornelles Vargas;PTB;18;
+senador;1;4203600;#brancos;;;0;
+senador;1;4203600;#nulos;;;0;
+senador;1;4203600;#comparecimento;;;6650;
+senador;1;4203600;#eleitorado;;;7964;
+senador;1;4203808;_13701;Alvaro Soares Ventura;PCB;22;
+senador;1;4203808;_14000;Adolfo Konder;UDN;1504;
+senador;1;4203808;_13700;Luiz Carlos Prestes;PCB;26;
+senador;1;4203808;_13601;Ivo D'aquino Fonseca;PSD;4230;S
+senador;1;4203808;_13600;Nereu de Oliveira Ramos;PSD;4242;S
+senador;1;4203808;_13602;Aristiliano Laureano Ramos;PSD;1496;
+senador;1;4203808;_13900;Getúlio Dornelles Vargas;PTB;11;
+senador;1;4203808;#brancos;;;1043;
+senador;1;4203808;#nulos;;;98;
+senador;1;4203808;#comparecimento;;;6344;
+senador;1;4203808;#eleitorado;;;7079;
+senador;1;4204301;_13701;Alvaro Soares Ventura;PCB;18;
+senador;1;4204301;_14000;Adolfo Konder;UDN;794;
+senador;1;4204301;_13700;Luiz Carlos Prestes;PCB;18;
+senador;1;4204301;_13601;Ivo D'aquino Fonseca;PSD;5437;S
+senador;1;4204301;_13600;Nereu de Oliveira Ramos;PSD;5435;S
+senador;1;4204301;_13602;Aristiliano Laureano Ramos;PSD;794;
+senador;1;4204301;_13900;Getúlio Dornelles Vargas;PTB;8;
+senador;1;4204301;#brancos;;;198;
+senador;1;4204301;#nulos;;;0;
+senador;1;4204301;#comparecimento;;;6349;
+senador;1;4204301;#eleitorado;;;7346;
+senador;1;4204608;_13701;Alvaro Soares Ventura;PCB;49;
+senador;1;4204608;_14000;Adolfo Konder;UDN;836;
+senador;1;4204608;_13700;Luiz Carlos Prestes;PCB;60;
+senador;1;4204608;_13601;Ivo D'aquino Fonseca;PSD;3553;S
+senador;1;4204608;_13600;Nereu de Oliveira Ramos;PSD;3554;S
+senador;1;4204608;_13602;Aristiliano Laureano Ramos;PSD;836;
+senador;1;4204608;_13900;Getúlio Dornelles Vargas;PTB;13;
+senador;1;4204608;#brancos;;;245;
+senador;1;4204608;#nulos;;;0;
+senador;1;4204608;#comparecimento;;;4839;
+senador;1;4204608;#eleitorado;;;5689;
+senador;1;4204806;_13701;Alvaro Soares Ventura;PCB;8;
+senador;1;4204806;_14000;Adolfo Konder;UDN;1203;
+senador;1;4204806;_13700;Luiz Carlos Prestes;PCB;8;
+senador;1;4204806;_13601;Ivo D'aquino Fonseca;PSD;2089;S
+senador;1;4204806;_13600;Nereu de Oliveira Ramos;PSD;2087;S
+senador;1;4204806;_13602;Aristiliano Laureano Ramos;PSD;1203;
+senador;1;4204806;_13900;Getúlio Dornelles Vargas;PTB;45;
+senador;1;4204806;#brancos;;;135;
+senador;1;4204806;#nulos;;;0;
+senador;1;4204806;#comparecimento;;;3513;
+senador;1;4204806;#eleitorado;;;4008;
+senador;1;4205407;_13701;Alvaro Soares Ventura;PCB;765;
+senador;1;4205407;_14000;Adolfo Konder;UDN;5480;
+senador;1;4205407;_13700;Luiz Carlos Prestes;PCB;781;
+senador;1;4205407;_13601;Ivo D'aquino Fonseca;PSD;8098;S
+senador;1;4205407;_13600;Nereu de Oliveira Ramos;PSD;8177;S
+senador;1;4205407;_13602;Aristiliano Laureano Ramos;PSD;5495;
+senador;1;4205407;_13900;Getúlio Dornelles Vargas;PTB;25;
+senador;1;4205407;#brancos;;;250;
+senador;1;4205407;#nulos;;;87;
+senador;1;4205407;#comparecimento;;;14901;
+senador;1;4205407;#eleitorado;;;16662;
+senador;1;4206900;_13701;Alvaro Soares Ventura;PCB;0;
+senador;1;4206900;_14000;Adolfo Konder;UDN;1676;
+senador;1;4206900;_13700;Luiz Carlos Prestes;PCB;2;
+senador;1;4206900;_13601;Ivo D'aquino Fonseca;PSD;1568;S
+senador;1;4206900;_13600;Nereu de Oliveira Ramos;PSD;1571;S
+senador;1;4206900;_13602;Aristiliano Laureano Ramos;PSD;1675;
+senador;1;4206900;_13900;Getúlio Dornelles Vargas;PTB;6;
+senador;1;4206900;#brancos;;;277;
+senador;1;4206900;#nulos;;;3;
+senador;1;4206900;#comparecimento;;;3940;
+senador;1;4206900;#eleitorado;;;4326;
+senador;1;4207502;_13701;Alvaro Soares Ventura;PCB;0;
+senador;1;4207502;_14000;Adolfo Konder;UDN;4561;
+senador;1;4207502;_13700;Luiz Carlos Prestes;PCB;0;
+senador;1;4207502;_13601;Ivo D'aquino Fonseca;PSD;1345;S
+senador;1;4207502;_13600;Nereu de Oliveira Ramos;PSD;1346;S
+senador;1;4207502;_13602;Aristiliano Laureano Ramos;PSD;4562;
+senador;1;4207502;_13900;Getúlio Dornelles Vargas;PTB;0;
+senador;1;4207502;#brancos;;;755;
+senador;1;4207502;#nulos;;;17;
+senador;1;4207502;#comparecimento;;;7086;
+senador;1;4207502;#eleitorado;;;7795;
+senador;1;4208203;_13701;Alvaro Soares Ventura;PCB;117;
+senador;1;4208203;_14000;Adolfo Konder;UDN;4965;
+senador;1;4208203;_13700;Luiz Carlos Prestes;PCB;121;
+senador;1;4208203;_13601;Ivo D'aquino Fonseca;PSD;5059;S
+senador;1;4208203;_13600;Nereu de Oliveira Ramos;PSD;5058;S
+senador;1;4208203;_13602;Aristiliano Laureano Ramos;PSD;4969;
+senador;1;4208203;_13900;Getúlio Dornelles Vargas;PTB;11;
+senador;1;4208203;#brancos;;;189;
+senador;1;4208203;#nulos;;;41;
+senador;1;4208203;#comparecimento;;;10629;
+senador;1;4208203;#eleitorado;;;12000;
+senador;1;4208906;_13701;Alvaro Soares Ventura;PCB;8;
+senador;1;4208906;_14000;Adolfo Konder;UDN;1849;
+senador;1;4208906;_13700;Luiz Carlos Prestes;PCB;10;
+senador;1;4208906;_13601;Ivo D'aquino Fonseca;PSD;1795;S
+senador;1;4208906;_13600;Nereu de Oliveira Ramos;PSD;1825;S
+senador;1;4208906;_13602;Aristiliano Laureano Ramos;PSD;1834;
+senador;1;4208906;_13900;Getúlio Dornelles Vargas;PTB;144;
+senador;1;4208906;#brancos;;;2253;
+senador;1;4208906;#nulos;;;35;
+senador;1;4208906;#comparecimento;;;6283;
+senador;1;4208906;#eleitorado;;;6926;
+senador;1;4209003;_13701;Alvaro Soares Ventura;PCB;6;
+senador;1;4209003;_14000;Adolfo Konder;UDN;1738;
+senador;1;4209003;_13700;Luiz Carlos Prestes;PCB;6;
+senador;1;4209003;_13601;Ivo D'aquino Fonseca;PSD;3860;S
+senador;1;4209003;_13600;Nereu de Oliveira Ramos;PSD;3859;S
+senador;1;4209003;_13602;Aristiliano Laureano Ramos;PSD;1738;
+senador;1;4209003;_13900;Getúlio Dornelles Vargas;PTB;3;
+senador;1;4209003;#brancos;;;251;
+senador;1;4209003;#nulos;;;44;
+senador;1;4209003;#comparecimento;;;5871;
+senador;1;4209003;#eleitorado;;;6902;
+senador;1;4209102;_13701;Alvaro Soares Ventura;PCB;132;
+senador;1;4209102;_14000;Adolfo Konder;UDN;3042;
+senador;1;4209102;_13700;Luiz Carlos Prestes;PCB;137;
+senador;1;4209102;_13601;Ivo D'aquino Fonseca;PSD;1350;S
+senador;1;4209102;_13600;Nereu de Oliveira Ramos;PSD;1401;S
+senador;1;4209102;_13602;Aristiliano Laureano Ramos;PSD;3001;
+senador;1;4209102;_13900;Getúlio Dornelles Vargas;PTB;5347;
+senador;1;4209102;#brancos;;;514;
+senador;1;4209102;#nulos;;;57;
+senador;1;4209102;#comparecimento;;;10513;
+senador;1;4209102;#eleitorado;;;11962;
+senador;1;4209300;_13701;Alvaro Soares Ventura;PCB;27;
+senador;1;4209300;_14000;Adolfo Konder;UDN;3611;
+senador;1;4209300;_13700;Luiz Carlos Prestes;PCB;0;
+senador;1;4209300;_13601;Ivo D'aquino Fonseca;PSD;6620;S
+senador;1;4209300;_13600;Nereu de Oliveira Ramos;PSD;6629;S
+senador;1;4209300;_13602;Aristiliano Laureano Ramos;PSD;3642;
+senador;1;4209300;_13900;Getúlio Dornelles Vargas;PTB;27;
+senador;1;4209300;#brancos;;;307;
+senador;1;4209300;#nulos;;;154;
+senador;1;4209300;#comparecimento;;;10869;
+senador;1;4209300;#eleitorado;;;13606;
+senador;1;4209409;_13701;Alvaro Soares Ventura;PCB;32;
+senador;1;4209409;_14000;Adolfo Konder;UDN;2084;
+senador;1;4209409;_13700;Luiz Carlos Prestes;PCB;175;
+senador;1;4209409;_13601;Ivo D'aquino Fonseca;PSD;4396;S
+senador;1;4209409;_13600;Nereu de Oliveira Ramos;PSD;4415;S
+senador;1;4209409;_13602;Aristiliano Laureano Ramos;PSD;2089;
+senador;1;4209409;_13900;Getúlio Dornelles Vargas;PTB;261;
+senador;1;4209409;#brancos;;;319;
+senador;1;4209409;#nulos;;;101;
+senador;1;4209409;#comparecimento;;;7859;
+senador;1;4209409;#eleitorado;;;8890;
+senador;1;4210100;_13701;Alvaro Soares Ventura;PCB;29;
+senador;1;4210100;_14000;Adolfo Konder;UDN;1111;
+senador;1;4210100;_13700;Luiz Carlos Prestes;PCB;29;
+senador;1;4210100;_13601;Ivo D'aquino Fonseca;PSD;5322;S
+senador;1;4210100;_13600;Nereu de Oliveira Ramos;PSD;5432;S
+senador;1;4210100;_13602;Aristiliano Laureano Ramos;PSD;1222;
+senador;1;4210100;_13900;Getúlio Dornelles Vargas;PTB;72;
+senador;1;4210100;#brancos;;;632;
+senador;1;4210100;#nulos;;;0;
+senador;1;4210100;#comparecimento;;;7498;
+senador;1;4210100;#eleitorado;;;8040;
+senador;1;4211702;_13701;Alvaro Soares Ventura;PCB;0;
+senador;1;4211702;_14000;Adolfo Konder;UDN;394;
+senador;1;4211702;_13700;Luiz Carlos Prestes;PCB;0;
+senador;1;4211702;_13601;Ivo D'aquino Fonseca;PSD;3113;S
+senador;1;4211702;_13600;Nereu de Oliveira Ramos;PSD;3113;S
+senador;1;4211702;_13602;Aristiliano Laureano Ramos;PSD;394;
+senador;1;4211702;_13900;Getúlio Dornelles Vargas;PTB;77;
+senador;1;4211702;#brancos;;;0;
+senador;1;4211702;#nulos;;;0;
+senador;1;4211702;#comparecimento;;;4104;
+senador;1;4211702;#eleitorado;;;4425;
+senador;1;4211900;_13701;Alvaro Soares Ventura;PCB;10;
+senador;1;4211900;_14000;Adolfo Konder;UDN;2185;
+senador;1;4211900;_13700;Luiz Carlos Prestes;PCB;10;
+senador;1;4211900;_13601;Ivo D'aquino Fonseca;PSD;3002;S
+senador;1;4211900;_13600;Nereu de Oliveira Ramos;PSD;3002;S
+senador;1;4211900;_13602;Aristiliano Laureano Ramos;PSD;2185;
+senador;1;4211900;_13900;Getúlio Dornelles Vargas;PTB;3;
+senador;1;4211900;#brancos;;;79;
+senador;1;4211900;#nulos;;;16;
+senador;1;4211900;#comparecimento;;;5749;
+senador;1;4211900;#eleitorado;;;6420;
+senador;1;4213609;_13701;Alvaro Soares Ventura;PCB;5;
+senador;1;4213609;_14000;Adolfo Konder;UDN;887;
+senador;1;4213609;_13700;Luiz Carlos Prestes;PCB;33;
+senador;1;4213609;_13601;Ivo D'aquino Fonseca;PSD;1981;S
+senador;1;4213609;_13600;Nereu de Oliveira Ramos;PSD;2596;S
+senador;1;4213609;_13602;Aristiliano Laureano Ramos;PSD;887;
+senador;1;4213609;_13900;Getúlio Dornelles Vargas;PTB;1201;
+senador;1;4213609;#brancos;;;209;
+senador;1;4213609;#nulos;;;161;
+senador;1;4213609;#comparecimento;;;4327;
+senador;1;4213609;#eleitorado;;;4691;
+senador;1;4214805;_13701;Alvaro Soares Ventura;PCB;5;
+senador;1;4214805;_14000;Adolfo Konder;UDN;4592;
+senador;1;4214805;_13700;Luiz Carlos Prestes;PCB;5;
+senador;1;4214805;_13601;Ivo D'aquino Fonseca;PSD;3139;S
+senador;1;4214805;_13600;Nereu de Oliveira Ramos;PSD;3143;S
+senador;1;4214805;_13602;Aristiliano Laureano Ramos;PSD;4592;
+senador;1;4214805;_13900;Getúlio Dornelles Vargas;PTB;8;
+senador;1;4214805;#brancos;;;989;
+senador;1;4214805;#nulos;;;0;
+senador;1;4214805;#comparecimento;;;9673;
+senador;1;4214805;#eleitorado;;;11613;
+senador;1;4215802;_13701;Alvaro Soares Ventura;PCB;0;
+senador;1;4215802;_14000;Adolfo Konder;UDN;1261;
+senador;1;4215802;_13700;Luiz Carlos Prestes;PCB;0;
+senador;1;4215802;_13601;Ivo D'aquino Fonseca;PSD;1778;S
+senador;1;4215802;_13600;Nereu de Oliveira Ramos;PSD;1785;S
+senador;1;4215802;_13602;Aristiliano Laureano Ramos;PSD;1258;
+senador;1;4215802;_13900;Getúlio Dornelles Vargas;PTB;1062;
+senador;1;4215802;#brancos;;;0;
+senador;1;4215802;#nulos;;;0;
+senador;1;4215802;#comparecimento;;;4404;
+senador;1;4215802;#eleitorado;;;4859;
+senador;1;4216206;_13701;Alvaro Soares Ventura;PCB;200;
+senador;1;4216206;_14000;Adolfo Konder;UDN;1423;
+senador;1;4216206;_13700;Luiz Carlos Prestes;PCB;204;
+senador;1;4216206;_13601;Ivo D'aquino Fonseca;PSD;2752;S
+senador;1;4216206;_13600;Nereu de Oliveira Ramos;PSD;2756;S
+senador;1;4216206;_13602;Aristiliano Laureano Ramos;PSD;1427;
+senador;1;4216206;_13900;Getúlio Dornelles Vargas;PTB;603;
+senador;1;4216206;#brancos;;;82;
+senador;1;4216206;#nulos;;;19;
+senador;1;4216206;#comparecimento;;;5388;
+senador;1;4216206;#eleitorado;;;5840;
+senador;1;4216503;_13701;Alvaro Soares Ventura;PCB;9;
+senador;1;4216503;_14000;Adolfo Konder;UDN;1682;
+senador;1;4216503;_13700;Luiz Carlos Prestes;PCB;9;
+senador;1;4216503;_13601;Ivo D'aquino Fonseca;PSD;1799;S
+senador;1;4216503;_13600;Nereu de Oliveira Ramos;PSD;1799;S
+senador;1;4216503;_13602;Aristiliano Laureano Ramos;PSD;1683;
+senador;1;4216503;_13900;Getúlio Dornelles Vargas;PTB;0;
+senador;1;4216503;#brancos;;;1;
+senador;1;4216503;#nulos;;;0;
+senador;1;4216503;#comparecimento;;;3925;
+senador;1;4216503;#eleitorado;;;4569;
+senador;1;4216602;_13701;Alvaro Soares Ventura;PCB;24;
+senador;1;4216602;_14000;Adolfo Konder;UDN;1325;
+senador;1;4216602;_13700;Luiz Carlos Prestes;PCB;24;
+senador;1;4216602;_13601;Ivo D'aquino Fonseca;PSD;2289;S
+senador;1;4216602;_13600;Nereu de Oliveira Ramos;PSD;2293;S
+senador;1;4216602;_13602;Aristiliano Laureano Ramos;PSD;1324;
+senador;1;4216602;_13900;Getúlio Dornelles Vargas;PTB;0;
+senador;1;4216602;#brancos;;;67;
+senador;1;4216602;#nulos;;;0;
+senador;1;4216602;#comparecimento;;;3914;
+senador;1;4216602;#eleitorado;;;4308;
+senador;1;4218004;_13701;Alvaro Soares Ventura;PCB;6;
+senador;1;4218004;_14000;Adolfo Konder;UDN;1984;
+senador;1;4218004;_13700;Luiz Carlos Prestes;PCB;6;
+senador;1;4218004;_13601;Ivo D'aquino Fonseca;PSD;4911;S
+senador;1;4218004;_13600;Nereu de Oliveira Ramos;PSD;4911;S
+senador;1;4218004;_13602;Aristiliano Laureano Ramos;PSD;1984;
+senador;1;4218004;_13900;Getúlio Dornelles Vargas;PTB;0;
+senador;1;4218004;#brancos;;;138;
+senador;1;4218004;#nulos;;;99;
+senador;1;4218004;#comparecimento;;;7148;
+senador;1;4218004;#eleitorado;;;8258;
+senador;1;4218202;_13701;Alvaro Soares Ventura;PCB;0;
+senador;1;4218202;_14000;Adolfo Konder;UDN;2008;
+senador;1;4218202;_13700;Luiz Carlos Prestes;PCB;0;
+senador;1;4218202;_13601;Ivo D'aquino Fonseca;PSD;1143;S
+senador;1;4218202;_13600;Nereu de Oliveira Ramos;PSD;1143;S
+senador;1;4218202;_13602;Aristiliano Laureano Ramos;PSD;2008;
+senador;1;4218202;_13900;Getúlio Dornelles Vargas;PTB;0;
+senador;1;4218202;#brancos;;;339;
+senador;1;4218202;#nulos;;;12;
+senador;1;4218202;#comparecimento;;;3516;
+senador;1;4218202;#eleitorado;;;3791;
+senador;1;4218707;_13701;Alvaro Soares Ventura;PCB;10;
+senador;1;4218707;_14000;Adolfo Konder;UDN;1552;
+senador;1;4218707;_13700;Luiz Carlos Prestes;PCB;46;
+senador;1;4218707;_13601;Ivo D'aquino Fonseca;PSD;6015;S
+senador;1;4218707;_13600;Nereu de Oliveira Ramos;PSD;6019;S
+senador;1;4218707;_13602;Aristiliano Laureano Ramos;PSD;1555;
+senador;1;4218707;_13900;Getúlio Dornelles Vargas;PTB;19;
+senador;1;4218707;#brancos;;;65;
+senador;1;4218707;#nulos;;;164;
+senador;1;4218707;#comparecimento;;;8739;
+senador;1;4218707;#eleitorado;;;10646;
+senador;1;4219002;_13701;Alvaro Soares Ventura;PCB;33;
+senador;1;4219002;_14000;Adolfo Konder;UDN;687;
+senador;1;4219002;_13700;Luiz Carlos Prestes;PCB;44;
+senador;1;4219002;_13601;Ivo D'aquino Fonseca;PSD;2162;S
+senador;1;4219002;_13600;Nereu de Oliveira Ramos;PSD;2162;S
+senador;1;4219002;_13602;Aristiliano Laureano Ramos;PSD;687;
+senador;1;4219002;_13900;Getúlio Dornelles Vargas;PTB;318;
+senador;1;4219002;#brancos;;;117;
+senador;1;4219002;#nulos;;;28;
+senador;1;4219002;#comparecimento;;;3410;
+senador;1;4219002;#eleitorado;;;3980;

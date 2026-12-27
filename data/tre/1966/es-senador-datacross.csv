@@ -1,0 +1,319 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+senador;1;3200102;_26400;Solon Borges Marques;MDB;3149;
+senador;1;3200102;_26300;Carlos Fernando Monteiro Lindenberg;ARENA;2340;S
+senador;1;3200102;_26301;Jefferson de Aguiar;ARENA;1366;
+senador;1;3200102;#brancos;;;572;
+senador;1;3200102;#nulos;;;746;
+senador;1;3200102;#comparecimento;;;8173;
+senador;1;3200201;_26400;Solon Borges Marques;MDB;3269;
+senador;1;3200201;_26300;Carlos Fernando Monteiro Lindenberg;ARENA;2041;S
+senador;1;3200201;_26301;Jefferson de Aguiar;ARENA;1465;
+senador;1;3200201;#brancos;;;677;
+senador;1;3200201;#nulos;;;786;
+senador;1;3200201;#comparecimento;;;8238;
+senador;1;3200300;_26400;Solon Borges Marques;MDB;1462;
+senador;1;3200300;_26300;Carlos Fernando Monteiro Lindenberg;ARENA;678;S
+senador;1;3200300;_26301;Jefferson de Aguiar;ARENA;293;
+senador;1;3200300;#brancos;;;203;
+senador;1;3200300;#nulos;;;153;
+senador;1;3200300;#comparecimento;;;2789;
+senador;1;3200409;_26400;Solon Borges Marques;MDB;731;
+senador;1;3200409;_26300;Carlos Fernando Monteiro Lindenberg;ARENA;1011;S
+senador;1;3200409;_26301;Jefferson de Aguiar;ARENA;319;
+senador;1;3200409;#brancos;;;200;
+senador;1;3200409;#nulos;;;196;
+senador;1;3200409;#comparecimento;;;2457;
+senador;1;3200508;_26400;Solon Borges Marques;MDB;621;
+senador;1;3200508;_26300;Carlos Fernando Monteiro Lindenberg;ARENA;337;S
+senador;1;3200508;_26301;Jefferson de Aguiar;ARENA;354;
+senador;1;3200508;#brancos;;;110;
+senador;1;3200508;#nulos;;;104;
+senador;1;3200508;#comparecimento;;;1526;
+senador;1;3200607;_26400;Solon Borges Marques;MDB;1321;
+senador;1;3200607;_26300;Carlos Fernando Monteiro Lindenberg;ARENA;1191;S
+senador;1;3200607;_26301;Jefferson de Aguiar;ARENA;411;
+senador;1;3200607;#brancos;;;248;
+senador;1;3200607;#nulos;;;316;
+senador;1;3200607;#comparecimento;;;3487;
+senador;1;3200706;_26400;Solon Borges Marques;MDB;238;
+senador;1;3200706;_26300;Carlos Fernando Monteiro Lindenberg;ARENA;629;S
+senador;1;3200706;_26301;Jefferson de Aguiar;ARENA;212;
+senador;1;3200706;#brancos;;;93;
+senador;1;3200706;#nulos;;;122;
+senador;1;3200706;#comparecimento;;;1294;
+senador;1;3200805;_26400;Solon Borges Marques;MDB;1562;
+senador;1;3200805;_26300;Carlos Fernando Monteiro Lindenberg;ARENA;2326;S
+senador;1;3200805;_26301;Jefferson de Aguiar;ARENA;595;
+senador;1;3200805;#brancos;;;511;
+senador;1;3200805;#nulos;;;472;
+senador;1;3200805;#comparecimento;;;5466;
+senador;1;3200904;_26400;Solon Borges Marques;MDB;2790;
+senador;1;3200904;_26300;Carlos Fernando Monteiro Lindenberg;ARENA;3659;S
+senador;1;3200904;_26301;Jefferson de Aguiar;ARENA;756;
+senador;1;3200904;#brancos;;;860;
+senador;1;3200904;#nulos;;;711;
+senador;1;3200904;#comparecimento;;;8776;
+senador;1;3201001;_26400;Solon Borges Marques;MDB;303;
+senador;1;3201001;_26300;Carlos Fernando Monteiro Lindenberg;ARENA;98;S
+senador;1;3201001;_26301;Jefferson de Aguiar;ARENA;179;
+senador;1;3201001;#brancos;;;54;
+senador;1;3201001;#nulos;;;114;
+senador;1;3201001;#comparecimento;;;748;
+senador;1;3201100;_26400;Solon Borges Marques;MDB;578;
+senador;1;3201100;_26300;Carlos Fernando Monteiro Lindenberg;ARENA;333;S
+senador;1;3201100;_26301;Jefferson de Aguiar;ARENA;305;
+senador;1;3201100;#brancos;;;93;
+senador;1;3201100;#nulos;;;83;
+senador;1;3201100;#comparecimento;;;1392;
+senador;1;3201209;_26400;Solon Borges Marques;MDB;8284;
+senador;1;3201209;_26300;Carlos Fernando Monteiro Lindenberg;ARENA;5470;S
+senador;1;3201209;_26301;Jefferson de Aguiar;ARENA;3148;
+senador;1;3201209;#brancos;;;1296;
+senador;1;3201209;#nulos;;;1118;
+senador;1;3201209;#comparecimento;;;19316;
+senador;1;3201308;_26400;Solon Borges Marques;MDB;7963;
+senador;1;3201308;_26300;Carlos Fernando Monteiro Lindenberg;ARENA;2094;S
+senador;1;3201308;_26301;Jefferson de Aguiar;ARENA;929;
+senador;1;3201308;#brancos;;;1220;
+senador;1;3201308;#nulos;;;917;
+senador;1;3201308;#comparecimento;;;13123;
+senador;1;3201407;_26400;Solon Borges Marques;MDB;1151;
+senador;1;3201407;_26300;Carlos Fernando Monteiro Lindenberg;ARENA;1158;S
+senador;1;3201407;_26301;Jefferson de Aguiar;ARENA;2499;
+senador;1;3201407;#brancos;;;496;
+senador;1;3201407;#nulos;;;465;
+senador;1;3201407;#comparecimento;;;5769;
+senador;1;3201506;_26400;Solon Borges Marques;MDB;5904;
+senador;1;3201506;_26300;Carlos Fernando Monteiro Lindenberg;ARENA;4115;S
+senador;1;3201506;_26301;Jefferson de Aguiar;ARENA;4764;
+senador;1;3201506;#brancos;;;1223;
+senador;1;3201506;#nulos;;;869;
+senador;1;3201506;#comparecimento;;;16875;
+senador;1;3201605;_26400;Solon Borges Marques;MDB;647;
+senador;1;3201605;_26300;Carlos Fernando Monteiro Lindenberg;ARENA;1214;S
+senador;1;3201605;_26301;Jefferson de Aguiar;ARENA;875;
+senador;1;3201605;#brancos;;;297;
+senador;1;3201605;#nulos;;;174;
+senador;1;3201605;#comparecimento;;;3207;
+senador;1;3201704;_26400;Solon Borges Marques;MDB;450;
+senador;1;3201704;_26300;Carlos Fernando Monteiro Lindenberg;ARENA;463;S
+senador;1;3201704;_26301;Jefferson de Aguiar;ARENA;1329;
+senador;1;3201704;#brancos;;;189;
+senador;1;3201704;#nulos;;;167;
+senador;1;3201704;#comparecimento;;;2598;
+senador;1;3201803;_26400;Solon Borges Marques;MDB;324;
+senador;1;3201803;_26300;Carlos Fernando Monteiro Lindenberg;ARENA;76;S
+senador;1;3201803;_26301;Jefferson de Aguiar;ARENA;153;
+senador;1;3201803;#brancos;;;49;
+senador;1;3201803;#nulos;;;79;
+senador;1;3201803;#comparecimento;;;681;
+senador;1;3201902;_26400;Solon Borges Marques;MDB;1509;
+senador;1;3201902;_26300;Carlos Fernando Monteiro Lindenberg;ARENA;527;S
+senador;1;3201902;_26301;Jefferson de Aguiar;ARENA;2843;
+senador;1;3201902;#brancos;;;379;
+senador;1;3201902;#nulos;;;277;
+senador;1;3201902;#comparecimento;;;5535;
+senador;1;3202009;_26400;Solon Borges Marques;MDB;472;
+senador;1;3202009;_26300;Carlos Fernando Monteiro Lindenberg;ARENA;172;S
+senador;1;3202009;_26301;Jefferson de Aguiar;ARENA;133;
+senador;1;3202009;#brancos;;;79;
+senador;1;3202009;#nulos;;;100;
+senador;1;3202009;#comparecimento;;;956;
+senador;1;3202108;_26400;Solon Borges Marques;MDB;2045;
+senador;1;3202108;_26300;Carlos Fernando Monteiro Lindenberg;ARENA;1393;S
+senador;1;3202108;_26301;Jefferson de Aguiar;ARENA;906;
+senador;1;3202108;#brancos;;;383;
+senador;1;3202108;#nulos;;;358;
+senador;1;3202108;#comparecimento;;;5085;
+senador;1;3202207;_26400;Solon Borges Marques;MDB;945;
+senador;1;3202207;_26300;Carlos Fernando Monteiro Lindenberg;ARENA;1187;S
+senador;1;3202207;_26301;Jefferson de Aguiar;ARENA;213;
+senador;1;3202207;#brancos;;;126;
+senador;1;3202207;#nulos;;;243;
+senador;1;3202207;#comparecimento;;;2714;
+senador;1;3202306;_26400;Solon Borges Marques;MDB;1684;
+senador;1;3202306;_26300;Carlos Fernando Monteiro Lindenberg;ARENA;616;S
+senador;1;3202306;_26301;Jefferson de Aguiar;ARENA;719;
+senador;1;3202306;#brancos;;;352;
+senador;1;3202306;#nulos;;;423;
+senador;1;3202306;#comparecimento;;;3794;
+senador;1;3202405;_26400;Solon Borges Marques;MDB;2586;
+senador;1;3202405;_26300;Carlos Fernando Monteiro Lindenberg;ARENA;962;S
+senador;1;3202405;_26301;Jefferson de Aguiar;ARENA;753;
+senador;1;3202405;#brancos;;;354;
+senador;1;3202405;#nulos;;;421;
+senador;1;3202405;#comparecimento;;;5076;
+senador;1;3202504;_26400;Solon Borges Marques;MDB;997;
+senador;1;3202504;_26300;Carlos Fernando Monteiro Lindenberg;ARENA;2246;S
+senador;1;3202504;_26301;Jefferson de Aguiar;ARENA;314;
+senador;1;3202504;#brancos;;;428;
+senador;1;3202504;#nulos;;;515;
+senador;1;3202504;#comparecimento;;;4500;
+senador;1;3202603;_26400;Solon Borges Marques;MDB;616;
+senador;1;3202603;_26300;Carlos Fernando Monteiro Lindenberg;ARENA;1023;S
+senador;1;3202603;_26301;Jefferson de Aguiar;ARENA;305;
+senador;1;3202603;#brancos;;;193;
+senador;1;3202603;#nulos;;;133;
+senador;1;3202603;#comparecimento;;;2270;
+senador;1;3202702;_26400;Solon Borges Marques;MDB;1314;
+senador;1;3202702;_26300;Carlos Fernando Monteiro Lindenberg;ARENA;870;S
+senador;1;3202702;_26301;Jefferson de Aguiar;ARENA;837;
+senador;1;3202702;#brancos;;;164;
+senador;1;3202702;#nulos;;;144;
+senador;1;3202702;#comparecimento;;;3329;
+senador;1;3202801;_26400;Solon Borges Marques;MDB;1378;
+senador;1;3202801;_26300;Carlos Fernando Monteiro Lindenberg;ARENA;1014;S
+senador;1;3202801;_26301;Jefferson de Aguiar;ARENA;857;
+senador;1;3202801;#brancos;;;351;
+senador;1;3202801;#nulos;;;403;
+senador;1;3202801;#comparecimento;;;4003;
+senador;1;3202900;_26400;Solon Borges Marques;MDB;658;
+senador;1;3202900;_26300;Carlos Fernando Monteiro Lindenberg;ARENA;641;S
+senador;1;3202900;_26301;Jefferson de Aguiar;ARENA;490;
+senador;1;3202900;#brancos;;;154;
+senador;1;3202900;#nulos;;;148;
+senador;1;3202900;#comparecimento;;;2091;
+senador;1;3203007;_26400;Solon Borges Marques;MDB;2360;
+senador;1;3203007;_26300;Carlos Fernando Monteiro Lindenberg;ARENA;1132;S
+senador;1;3203007;_26301;Jefferson de Aguiar;ARENA;1279;
+senador;1;3203007;#brancos;;;547;
+senador;1;3203007;#nulos;;;748;
+senador;1;3203007;#comparecimento;;;6066;
+senador;1;3203106;_26400;Solon Borges Marques;MDB;564;
+senador;1;3203106;_26300;Carlos Fernando Monteiro Lindenberg;ARENA;583;S
+senador;1;3203106;_26301;Jefferson de Aguiar;ARENA;285;
+senador;1;3203106;#brancos;;;123;
+senador;1;3203106;#nulos;;;110;
+senador;1;3203106;#comparecimento;;;1665;
+senador;1;3203205;_26400;Solon Borges Marques;MDB;3874;
+senador;1;3203205;_26300;Carlos Fernando Monteiro Lindenberg;ARENA;4314;S
+senador;1;3203205;_26301;Jefferson de Aguiar;ARENA;775;
+senador;1;3203205;#brancos;;;931;
+senador;1;3203205;#nulos;;;708;
+senador;1;3203205;#comparecimento;;;10602;
+senador;1;3203304;_26400;Solon Borges Marques;MDB;488;
+senador;1;3203304;_26300;Carlos Fernando Monteiro Lindenberg;ARENA;1065;S
+senador;1;3203304;_26301;Jefferson de Aguiar;ARENA;550;
+senador;1;3203304;#brancos;;;196;
+senador;1;3203304;#nulos;;;122;
+senador;1;3203304;#comparecimento;;;2421;
+senador;1;3203403;_26400;Solon Borges Marques;MDB;1875;
+senador;1;3203403;_26300;Carlos Fernando Monteiro Lindenberg;ARENA;1198;S
+senador;1;3203403;_26301;Jefferson de Aguiar;ARENA;1809;
+senador;1;3203403;#brancos;;;438;
+senador;1;3203403;#nulos;;;544;
+senador;1;3203403;#comparecimento;;;5864;
+senador;1;3203502;_26400;Solon Borges Marques;MDB;1088;
+senador;1;3203502;_26300;Carlos Fernando Monteiro Lindenberg;ARENA;553;S
+senador;1;3203502;_26301;Jefferson de Aguiar;ARENA;469;
+senador;1;3203502;#brancos;;;290;
+senador;1;3203502;#nulos;;;123;
+senador;1;3203502;#comparecimento;;;2523;
+senador;1;3203601;_26400;Solon Borges Marques;MDB;662;
+senador;1;3203601;_26300;Carlos Fernando Monteiro Lindenberg;ARENA;1285;S
+senador;1;3203601;_26301;Jefferson de Aguiar;ARENA;375;
+senador;1;3203601;#brancos;;;353;
+senador;1;3203601;#nulos;;;148;
+senador;1;3203601;#comparecimento;;;2823;
+senador;1;3203700;_26400;Solon Borges Marques;MDB;829;
+senador;1;3203700;_26300;Carlos Fernando Monteiro Lindenberg;ARENA;1350;S
+senador;1;3203700;_26301;Jefferson de Aguiar;ARENA;736;
+senador;1;3203700;#brancos;;;354;
+senador;1;3203700;#nulos;;;339;
+senador;1;3203700;#comparecimento;;;3608;
+senador;1;3203809;_26400;Solon Borges Marques;MDB;1758;
+senador;1;3203809;_26300;Carlos Fernando Monteiro Lindenberg;ARENA;1038;S
+senador;1;3203809;_26301;Jefferson de Aguiar;ARENA;764;
+senador;1;3203809;#brancos;;;285;
+senador;1;3203809;#nulos;;;402;
+senador;1;3203809;#comparecimento;;;4247;
+senador;1;3203908;_26400;Solon Borges Marques;MDB;993;
+senador;1;3203908;_26300;Carlos Fernando Monteiro Lindenberg;ARENA;1844;S
+senador;1;3203908;_26301;Jefferson de Aguiar;ARENA;1748;
+senador;1;3203908;#brancos;;;546;
+senador;1;3203908;#nulos;;;406;
+senador;1;3203908;#comparecimento;;;5537;
+senador;1;3204005;_26400;Solon Borges Marques;MDB;1470;
+senador;1;3204005;_26300;Carlos Fernando Monteiro Lindenberg;ARENA;1150;S
+senador;1;3204005;_26301;Jefferson de Aguiar;ARENA;835;
+senador;1;3204005;#brancos;;;396;
+senador;1;3204005;#nulos;;;356;
+senador;1;3204005;#comparecimento;;;4207;
+senador;1;3204104;_26400;Solon Borges Marques;MDB;640;
+senador;1;3204104;_26300;Carlos Fernando Monteiro Lindenberg;ARENA;582;S
+senador;1;3204104;_26301;Jefferson de Aguiar;ARENA;492;
+senador;1;3204104;#brancos;;;294;
+senador;1;3204104;#nulos;;;100;
+senador;1;3204104;#comparecimento;;;2108;
+senador;1;3204203;_26400;Solon Borges Marques;MDB;240;
+senador;1;3204203;_26300;Carlos Fernando Monteiro Lindenberg;ARENA;260;S
+senador;1;3204203;_26301;Jefferson de Aguiar;ARENA;137;
+senador;1;3204203;#brancos;;;78;
+senador;1;3204203;#nulos;;;52;
+senador;1;3204203;#comparecimento;;;767;
+senador;1;3204302;_26400;Solon Borges Marques;MDB;431;
+senador;1;3204302;_26300;Carlos Fernando Monteiro Lindenberg;ARENA;353;S
+senador;1;3204302;_26301;Jefferson de Aguiar;ARENA;171;
+senador;1;3204302;#brancos;;;66;
+senador;1;3204302;#nulos;;;112;
+senador;1;3204302;#comparecimento;;;1133;
+senador;1;3204401;_26400;Solon Borges Marques;MDB;802;
+senador;1;3204401;_26300;Carlos Fernando Monteiro Lindenberg;ARENA;885;S
+senador;1;3204401;_26301;Jefferson de Aguiar;ARENA;718;
+senador;1;3204401;#brancos;;;160;
+senador;1;3204401;#nulos;;;151;
+senador;1;3204401;#comparecimento;;;2716;
+senador;1;3204500;_26400;Solon Borges Marques;MDB;1214;
+senador;1;3204500;_26300;Carlos Fernando Monteiro Lindenberg;ARENA;1726;S
+senador;1;3204500;_26301;Jefferson de Aguiar;ARENA;128;
+senador;1;3204500;#brancos;;;244;
+senador;1;3204500;#nulos;;;304;
+senador;1;3204500;#comparecimento;;;3616;
+senador;1;3204609;_26400;Solon Borges Marques;MDB;1827;
+senador;1;3204609;_26300;Carlos Fernando Monteiro Lindenberg;ARENA;1648;S
+senador;1;3204609;_26301;Jefferson de Aguiar;ARENA;677;
+senador;1;3204609;#brancos;;;424;
+senador;1;3204609;#nulos;;;292;
+senador;1;3204609;#comparecimento;;;4868;
+senador;1;3204708;_26400;Solon Borges Marques;MDB;1195;
+senador;1;3204708;_26300;Carlos Fernando Monteiro Lindenberg;ARENA;2011;S
+senador;1;3204708;_26301;Jefferson de Aguiar;ARENA;577;
+senador;1;3204708;#brancos;;;279;
+senador;1;3204708;#nulos;;;207;
+senador;1;3204708;#comparecimento;;;4269;
+senador;1;3204807;_26400;Solon Borges Marques;MDB;560;
+senador;1;3204807;_26300;Carlos Fernando Monteiro Lindenberg;ARENA;908;S
+senador;1;3204807;_26301;Jefferson de Aguiar;ARENA;468;
+senador;1;3204807;#brancos;;;261;
+senador;1;3204807;#nulos;;;197;
+senador;1;3204807;#comparecimento;;;2394;
+senador;1;3204906;_26400;Solon Borges Marques;MDB;1756;
+senador;1;3204906;_26300;Carlos Fernando Monteiro Lindenberg;ARENA;1275;S
+senador;1;3204906;_26301;Jefferson de Aguiar;ARENA;530;
+senador;1;3204906;#brancos;;;478;
+senador;1;3204906;#nulos;;;416;
+senador;1;3204906;#comparecimento;;;4455;
+senador;1;3205002;_26400;Solon Borges Marques;MDB;2093;
+senador;1;3205002;_26300;Carlos Fernando Monteiro Lindenberg;ARENA;801;S
+senador;1;3205002;_26301;Jefferson de Aguiar;ARENA;202;
+senador;1;3205002;#brancos;;;285;
+senador;1;3205002;#nulos;;;467;
+senador;1;3205002;#comparecimento;;;3848;
+senador;1;3205101;_26400;Solon Borges Marques;MDB;588;
+senador;1;3205101;_26300;Carlos Fernando Monteiro Lindenberg;ARENA;336;S
+senador;1;3205101;_26301;Jefferson de Aguiar;ARENA;311;
+senador;1;3205101;#brancos;;;149;
+senador;1;3205101;#nulos;;;178;
+senador;1;3205101;#comparecimento;;;1562;
+senador;1;3205200;_26400;Solon Borges Marques;MDB;12987;
+senador;1;3205200;_26300;Carlos Fernando Monteiro Lindenberg;ARENA;3283;S
+senador;1;3205200;_26301;Jefferson de Aguiar;ARENA;1959;
+senador;1;3205200;#brancos;;;1380;
+senador;1;3205200;#nulos;;;1486;
+senador;1;3205200;#comparecimento;;;21095;
+senador;1;3205309;_26400;Solon Borges Marques;MDB;20862;
+senador;1;3205309;_26300;Carlos Fernando Monteiro Lindenberg;ARENA;4015;S
+senador;1;3205309;_26301;Jefferson de Aguiar;ARENA;2346;
+senador;1;3205309;#brancos;;;3051;
+senador;1;3205309;#nulos;;;2577;
+senador;1;3205309;#comparecimento;;;32851;
