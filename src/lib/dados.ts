@@ -403,7 +403,7 @@ type DescArea = { base: 'distritos' | 'zonas-1994' | 'propria'; a: Record<string
 type DescCidade = { zonas?: DescArea; bairros?: DescArea };
 
 const cidadesCache = new Map<string, Promise<MalhaCidade>>();
-function buscarMalhaCidade(ano: number, ufPedida: string, ibge: string, nivel: 'zonas' | 'bairros' | 'locais'): Promise<MalhaCidade> {
+export function buscarMalhaCidade(ano: number, ufPedida: string, ibge: string, nivel: 'zonas' | 'bairros' | 'locais'): Promise<MalhaCidade> {
   // vários estados juntos: a cidade é do estado dela; a Guanabara (UF extinta, ADR 0100): a cidade do Rio, na malha do RJ
   const uf = ehComposta(ufPedida) || ufPedida in UFS_EXTINTAS ? ufDoIbge(ibge) : ufPedida;
   const k = `${ano}:${uf}:${ibge}:${nivel}`;

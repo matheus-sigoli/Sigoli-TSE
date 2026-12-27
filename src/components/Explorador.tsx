@@ -33,6 +33,7 @@ import { Alcas, useLarguras } from './Colunas';
 import Painel, { textoVitorias } from './Painel';
 import GeradorSlide, { normalizarChave, pastaLogo, type DadosSlide } from './GeradorSlide';
 import Carregando from './Carregando';
+import MapaWiki, { type CandidataWiki } from './MapaWiki';
 
 // O mapa (SVG, ADR 0010) só entra no navegador: depende do tamanho da janela.
 const Mapa = dynamic(() => import('./Mapa'), { ssr: false, loading: () => <div className="mapa-canvas" /> });
@@ -591,6 +592,16 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
   // (quem votou junto conta com o resultado da sede). A capital (do estado; no Brasil, a do país) vem à parte. Unidade sem
   // resultado deixa o mapa parcial: o painel avisa que a contagem pode mudar.
   // slide 1920 × 1080 (ADR 0067): o resultado do recorte, os dois primeiros em destaque
+  const [wiki, setWiki] = useState<{ svg: string; w: number; h: number } | null>(null);
+  // cidades para o mapa da Wikipédia: as do estado, da maior para a menor (eleitorado; sem ele, comparecimento)
+  const cidadesWiki = useMemo((): CandidataWiki[] => {
+    const a = resultado.dados;
+    if (!wiki || !a || a.resumo) return [];
+    const feats = new Map((malha.dados?.municipios.features ?? []).map((f) => [String(f.id), f]));
+    return Object.entries(a.mun).filter(([id]) => /^\d{7}$/.test(id))
+      .map(([id, r]) => ({ ibge: id, nome: titulo(indiceMunicipios.porIbge.get(id)?.nome ?? id), eleitorado: r.t[0] || r.t[1], cor: coresMapa?.get(id) ?? '#BDBDBD', contorno: feats.get(id) }))
+      .sort((x, y) => y.eleitorado - x.eleitorado);
+  }, [wiki, resultado.dados, malha.dados, indiceMunicipios, coresMapa]);
   const [slide, setSlide] = useState<{ dados: DadosSlide; mapa: { svg: string; w: number; h: number } | null } | null>(null);
   const dadosSlide = (): DadosSlide => {
     const a = resultado.dados as ArquivoResultado;
@@ -995,6 +1006,7 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
             nomeArquivo={`sigoli-${ano}-${cargoSlug}${turno === 2 ? '-2turno' : ''}-${cid ?? abr}${porEstado ? '-estados' : ''}${nivel !== 'municipios' ? `-${nivel}` : ''}${reg ? `-${reg.replace(/,/g, '-')}` : ''}`}
             descrever={descreverFeicao}
             aoExportar={resultado.dados && !resultado.dados.resumo ? exportar : undefined}
+            aoWiki={abr.length === 2 && abr !== 'br' && !cid && nivel === 'municipios' && !porEstado && !mapaEleitores && resultado.dados && !resultado.dados.resumo && resultado.dados.tipo === 'maj' ? setWiki : undefined}
             aoSlide={visao && resultado.dados && !resultado.dados.resumo && resultado.dados.tipo === 'maj' && visao.candidatos.length ? (m) => setSlide({ mapa: m, dados: dadosSlide() }) : undefined}
             tracoArea={regiaoLocais || regiaoBairros ? TRACO_FINO : undefined}
           />
@@ -1026,6 +1038,11 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
             : ''}
         </p>}
       </main>
+      {wiki && cidadesWiki.length ? (
+        <MapaWiki ano={ano} cargo={cargoSlug} turno={turno} uf={abr} daltonico={daltonico} estado={wiki} cidades={cidadesWiki}
+          totalCores={resultadoEstado.dados && !resultadoEstado.dados.resumo ? { c: resultadoEstado.dados.total.c, p: resultadoEstado.dados.total.p, pintam: resultadoEstado.dados.pintam } : undefined}
+          nomeArquivo={`sigoli-${ano}-${cargoSlug}${turno === 2 ? '-2turno' : ''}-${abr}`} aoFechar={() => setWiki(null)} />
+      ) : null}
       {slide ? <GeradorSlide dados={slide.dados} mapa={slide.mapa} aoFechar={() => setSlide(null)} /> : null}
       <Painel
         ano={ano}

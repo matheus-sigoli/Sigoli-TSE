@@ -57,6 +57,8 @@ interface Props {
   ilhas?: { padrao: ModoIlhas; escopo: string };
   /** montar um slide 1920×1080 com o mapa da tela (ADR 0067) */
   aoSlide?: (mapa: { svg: string; w: number; h: number } | null) => void;
+  /** mapa para a Wikipédia (ADR 0106): o estado com as maiores cidades em detalhe */
+  aoWiki?: (mapa: { svg: string; w: number; h: number }) => void;
   /** pedido de slide de fora do mapa (botão da suposição): cada valor novo, maior que zero, chama aoSlide */
   pedidoSlide?: number;
   /** borda entre as áreas, em px (padrão 0,5; locais do estado ou da região: 0,2, com as cidades a 1 px) */
@@ -79,7 +81,7 @@ const margens = () =>
 const reduzirMovimento = () =>
   typeof window !== 'undefined' && window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
 
-function Mapa({ chave, malha: malhaOrig, fundo: fundoOrig = null, pontos: pontosOrig = null, cores, selecionado, selecionados, destaque, mundo, semContornoFundo = false, aoSelecionar, aoAbrir, descrever, nomeArquivo = 'sigoli-mapa', aoExportar, aoSlide, pedidoSlide = 0, ilhas = { padrao: 'real', escopo: 'outros' }, tracoArea: tracoAreaPx = TRACO_MUNICIPIO }: Props) {
+function Mapa({ chave, malha: malhaOrig, fundo: fundoOrig = null, pontos: pontosOrig = null, cores, selecionado, selecionados, destaque, mundo, semContornoFundo = false, aoSelecionar, aoAbrir, descrever, nomeArquivo = 'sigoli-mapa', aoExportar, aoSlide, aoWiki, pedidoSlide = 0, ilhas = { padrao: 'real', escopo: 'outros' }, tracoArea: tracoAreaPx = TRACO_MUNICIPIO }: Props) {
   const raiz = useRef<HTMLDivElement>(null);
   const svg = useRef<SVGSVGElement>(null);
   const [tam, setTam] = useState({ w: 0, h: 0 });
@@ -593,6 +595,9 @@ function Mapa({ chave, malha: malhaOrig, fundo: fundoOrig = null, pontos: pontos
           ) : null}
           {aoSlide ? (
             <button type="button" role="menuitem" onClick={() => { setMenuBaixar(false); const m = montarSvg(); if (m) { guardarMapaMenor({ ...m, rotulo: nomeArquivo }); setAviso('Mapa guardado: abra o slide de outro nível que ele aparece pequeno ao lado'); } }}><strong>Guardar como mapa menor</strong><span>para o slide: o mapa grande fica com o nível que estiver na tela</span></button>
+          ) : null}
+          {aoWiki ? (
+            <button type="button" role="menuitem" onClick={() => { setMenuBaixar(false); const m = montarSvg(); if (m) aoWiki(m); }}><strong>Mapa para a Wikipédia</strong><span>o estado com as maiores cidades em detalhe</span></button>
           ) : null}
           {aoExportar ? (
             <button type="button" role="menuitem" onClick={() => { setMenuBaixar(false); aoExportar(); }}><strong>Planilha (CSV)</strong><span>resultados por unidade e candidato</span></button>
