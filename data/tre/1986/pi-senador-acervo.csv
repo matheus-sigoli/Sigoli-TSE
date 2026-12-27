@@ -1,0 +1,929 @@
+cargo;turno;ibge;numero;nome;partido;votos;eleito
+senador;1;2200103;_CIRO;Ciro;;1208;
+senador;1;2200103;_HUGO;Hugo Napoleão;PFL;1272;S
+senador;1;2200103;_MEIRELES;Meireles;;52;
+senador;1;2200103;_LUSTOSA;Lustosa;;43;
+senador;1;2200103;_CHAGAS;Chagas Rodrigues;PMDB;799;S
+senador;1;2200103;_HELVIDIO;Helvídio;;786;
+senador;1;2200103;#brancos;;;836;
+senador;1;2200103;#nulos;;;92;
+senador;1;2200202;_CIRO;Ciro;;2676;
+senador;1;2200202;_HUGO;Hugo Napoleão;PFL;2843;S
+senador;1;2200202;_MEIRELES;Meireles;;145;
+senador;1;2200202;_LUSTOSA;Lustosa;;137;
+senador;1;2200202;_CHAGAS;Chagas Rodrigues;PMDB;2445;S
+senador;1;2200202;_HELVIDIO;Helvídio;;2363;
+senador;1;2200202;#brancos;;;1274;
+senador;1;2200202;#nulos;;;251;
+senador;1;2200251;_CIRO;Ciro;;829;
+senador;1;2200251;_HUGO;Hugo Napoleão;PFL;831;S
+senador;1;2200251;_MEIRELES;Meireles;;41;
+senador;1;2200251;_LUSTOSA;Lustosa;;36;
+senador;1;2200251;_CHAGAS;Chagas Rodrigues;PMDB;1569;S
+senador;1;2200251;_HELVIDIO;Helvídio;;1611;
+senador;1;2200251;#brancos;;;1011;
+senador;1;2200251;#nulos;;;78;
+senador;1;2200301;_CIRO;Ciro;;4031;
+senador;1;2200301;_HUGO;Hugo Napoleão;PFL;4072;S
+senador;1;2200301;_MEIRELES;Meireles;;148;
+senador;1;2200301;_LUSTOSA;Lustosa;;117;
+senador;1;2200301;_CHAGAS;Chagas Rodrigues;PMDB;3051;S
+senador;1;2200301;_HELVIDIO;Helvídio;;3030;
+senador;1;2200301;#brancos;;;2303;
+senador;1;2200301;#nulos;;;240;
+senador;1;2200400;_CIRO;Ciro;;5870;
+senador;1;2200400;_HUGO;Hugo Napoleão;PFL;6320;S
+senador;1;2200400;_MEIRELES;Meireles;;1055;
+senador;1;2200400;_LUSTOSA;Lustosa;;969;
+senador;1;2200400;_CHAGAS;Chagas Rodrigues;PMDB;7836;S
+senador;1;2200400;_HELVIDIO;Helvídio;;7556;
+senador;1;2200400;#brancos;;;7135;
+senador;1;2200400;#nulos;;;717;
+senador;1;2200509;_CIRO;Ciro;;3768;
+senador;1;2200509;_HUGO;Hugo Napoleão;PFL;4034;S
+senador;1;2200509;_MEIRELES;Meireles;;235;
+senador;1;2200509;_LUSTOSA;Lustosa;;186;
+senador;1;2200509;_CHAGAS;Chagas Rodrigues;PMDB;2269;S
+senador;1;2200509;_HELVIDIO;Helvídio;;2091;
+senador;1;2200509;#brancos;;;2545;
+senador;1;2200509;#nulos;;;350;
+senador;1;2200608;_CIRO;Ciro;;1898;
+senador;1;2200608;_HUGO;Hugo Napoleão;PFL;2061;S
+senador;1;2200608;_MEIRELES;Meireles;;55;
+senador;1;2200608;_LUSTOSA;Lustosa;;43;
+senador;1;2200608;_CHAGAS;Chagas Rodrigues;PMDB;1502;S
+senador;1;2200608;_HELVIDIO;Helvídio;;1377;
+senador;1;2200608;#brancos;;;567;
+senador;1;2200608;#nulos;;;145;
+senador;1;2200707;_CIRO;Ciro;;1497;
+senador;1;2200707;_HUGO;Hugo Napoleão;PFL;1502;S
+senador;1;2200707;_MEIRELES;Meireles;;58;
+senador;1;2200707;_LUSTOSA;Lustosa;;60;
+senador;1;2200707;_CHAGAS;Chagas Rodrigues;PMDB;1813;S
+senador;1;2200707;_HELVIDIO;Helvídio;;1817;
+senador;1;2200707;#brancos;;;1283;
+senador;1;2200707;#nulos;;;154;
+senador;1;2200806;_CIRO;Ciro;;1236;
+senador;1;2200806;_HUGO;Hugo Napoleão;PFL;1220;S
+senador;1;2200806;_MEIRELES;Meireles;;17;
+senador;1;2200806;_LUSTOSA;Lustosa;;24;
+senador;1;2200806;_CHAGAS;Chagas Rodrigues;PMDB;507;S
+senador;1;2200806;_HELVIDIO;Helvídio;;502;
+senador;1;2200806;#brancos;;;457;
+senador;1;2200806;#nulos;;;29;
+senador;1;2200905;_CIRO;Ciro;;1940;
+senador;1;2200905;_HUGO;Hugo Napoleão;PFL;2105;S
+senador;1;2200905;_MEIRELES;Meireles;;76;
+senador;1;2200905;_LUSTOSA;Lustosa;;64;
+senador;1;2200905;_CHAGAS;Chagas Rodrigues;PMDB;1310;S
+senador;1;2200905;_HELVIDIO;Helvídio;;1249;
+senador;1;2200905;#brancos;;;1710;
+senador;1;2200905;#nulos;;;304;
+senador;1;2201002;_CIRO;Ciro;;1501;
+senador;1;2201002;_HUGO;Hugo Napoleão;PFL;1506;S
+senador;1;2201002;_MEIRELES;Meireles;;45;
+senador;1;2201002;_LUSTOSA;Lustosa;;36;
+senador;1;2201002;_CHAGAS;Chagas Rodrigues;PMDB;383;S
+senador;1;2201002;_HELVIDIO;Helvídio;;398;
+senador;1;2201002;#brancos;;;747;
+senador;1;2201002;#nulos;;;138;
+senador;1;2201101;_CIRO;Ciro;;1231;
+senador;1;2201101;_HUGO;Hugo Napoleão;PFL;1213;S
+senador;1;2201101;_MEIRELES;Meireles;;87;
+senador;1;2201101;_LUSTOSA;Lustosa;;97;
+senador;1;2201101;_CHAGAS;Chagas Rodrigues;PMDB;2306;S
+senador;1;2201101;_HELVIDIO;Helvídio;;2314;
+senador;1;2201101;#brancos;;;1911;
+senador;1;2201101;#nulos;;;231;
+senador;1;2201200;_CIRO;Ciro;;5036;
+senador;1;2201200;_HUGO;Hugo Napoleão;PFL;5141;S
+senador;1;2201200;_MEIRELES;Meireles;;1189;
+senador;1;2201200;_LUSTOSA;Lustosa;;1174;
+senador;1;2201200;_CHAGAS;Chagas Rodrigues;PMDB;9230;S
+senador;1;2201200;_HELVIDIO;Helvídio;;8934;
+senador;1;2201200;#brancos;;;6693;
+senador;1;2201200;#nulos;;;477;
+senador;1;2201309;_CIRO;Ciro;;595;
+senador;1;2201309;_HUGO;Hugo Napoleão;PFL;587;S
+senador;1;2201309;_MEIRELES;Meireles;;19;
+senador;1;2201309;_LUSTOSA;Lustosa;;13;
+senador;1;2201309;_CHAGAS;Chagas Rodrigues;PMDB;528;S
+senador;1;2201309;_HELVIDIO;Helvídio;;546;
+senador;1;2201309;#brancos;;;506;
+senador;1;2201309;#nulos;;;464;
+senador;1;2201408;_CIRO;Ciro;;2376;
+senador;1;2201408;_HUGO;Hugo Napoleão;PFL;2599;S
+senador;1;2201408;_MEIRELES;Meireles;;93;
+senador;1;2201408;_LUSTOSA;Lustosa;;71;
+senador;1;2201408;_CHAGAS;Chagas Rodrigues;PMDB;1147;S
+senador;1;2201408;_HELVIDIO;Helvídio;;1180;
+senador;1;2201408;#brancos;;;1268;
+senador;1;2201408;#nulos;;;210;
+senador;1;2201507;_CIRO;Ciro;;2864;
+senador;1;2201507;_HUGO;Hugo Napoleão;PFL;3045;S
+senador;1;2201507;_MEIRELES;Meireles;;185;
+senador;1;2201507;_LUSTOSA;Lustosa;;191;
+senador;1;2201507;_CHAGAS;Chagas Rodrigues;PMDB;4054;S
+senador;1;2201507;_HELVIDIO;Helvídio;;3906;
+senador;1;2201507;#brancos;;;2816;
+senador;1;2201507;#nulos;;;529;
+senador;1;2201606;_CIRO;Ciro;;2686;
+senador;1;2201606;_HUGO;Hugo Napoleão;PFL;2950;S
+senador;1;2201606;_MEIRELES;Meireles;;88;
+senador;1;2201606;_LUSTOSA;Lustosa;;80;
+senador;1;2201606;_CHAGAS;Chagas Rodrigues;PMDB;1592;S
+senador;1;2201606;_HELVIDIO;Helvídio;;1711;
+senador;1;2201606;#brancos;;;2166;
+senador;1;2201606;#nulos;;;253;
+senador;1;2201705;_CIRO;Ciro;;2438;
+senador;1;2201705;_HUGO;Hugo Napoleão;PFL;2486;S
+senador;1;2201705;_MEIRELES;Meireles;;59;
+senador;1;2201705;_LUSTOSA;Lustosa;;37;
+senador;1;2201705;_CHAGAS;Chagas Rodrigues;PMDB;590;S
+senador;1;2201705;_HELVIDIO;Helvídio;;606;
+senador;1;2201705;#brancos;;;970;
+senador;1;2201705;#nulos;;;108;
+senador;1;2201804;_CIRO;Ciro;;1269;
+senador;1;2201804;_HUGO;Hugo Napoleão;PFL;1326;S
+senador;1;2201804;_MEIRELES;Meireles;;74;
+senador;1;2201804;_LUSTOSA;Lustosa;;52;
+senador;1;2201804;_CHAGAS;Chagas Rodrigues;PMDB;1287;S
+senador;1;2201804;_HELVIDIO;Helvídio;;1367;
+senador;1;2201804;#brancos;;;689;
+senador;1;2201804;#nulos;;;66;
+senador;1;2201903;_CIRO;Ciro;;2650;
+senador;1;2201903;_HUGO;Hugo Napoleão;PFL;2684;S
+senador;1;2201903;_MEIRELES;Meireles;;131;
+senador;1;2201903;_LUSTOSA;Lustosa;;162;
+senador;1;2201903;_CHAGAS;Chagas Rodrigues;PMDB;2526;S
+senador;1;2201903;_HELVIDIO;Helvídio;;2609;
+senador;1;2201903;#brancos;;;3856;
+senador;1;2201903;#nulos;;;332;
+senador;1;2202000;_CIRO;Ciro;;6124;
+senador;1;2202000;_HUGO;Hugo Napoleão;PFL;6404;S
+senador;1;2202000;_MEIRELES;Meireles;;362;
+senador;1;2202000;_LUSTOSA;Lustosa;;328;
+senador;1;2202000;_CHAGAS;Chagas Rodrigues;PMDB;6180;S
+senador;1;2202000;_HELVIDIO;Helvídio;;3716;
+senador;1;2202000;#brancos;;;6138;
+senador;1;2202000;#nulos;;;976;
+senador;1;2202109;_CIRO;Ciro;;1587;
+senador;1;2202109;_HUGO;Hugo Napoleão;PFL;1596;S
+senador;1;2202109;_MEIRELES;Meireles;;32;
+senador;1;2202109;_LUSTOSA;Lustosa;;20;
+senador;1;2202109;_CHAGAS;Chagas Rodrigues;PMDB;554;S
+senador;1;2202109;_HELVIDIO;Helvídio;;577;
+senador;1;2202109;#brancos;;;704;
+senador;1;2202109;#nulos;;;78;
+senador;1;2202208;_CIRO;Ciro;;13728;
+senador;1;2202208;_HUGO;Hugo Napoleão;PFL;14781;S
+senador;1;2202208;_MEIRELES;Meireles;;1736;
+senador;1;2202208;_LUSTOSA;Lustosa;;1541;
+senador;1;2202208;_CHAGAS;Chagas Rodrigues;PMDB;8777;S
+senador;1;2202208;_HELVIDIO;Helvídio;;8024;
+senador;1;2202208;#brancos;;;9283;
+senador;1;2202208;#nulos;;;2502;
+senador;1;2202307;_CIRO;Ciro;;4473;
+senador;1;2202307;_HUGO;Hugo Napoleão;PFL;4426;S
+senador;1;2202307;_MEIRELES;Meireles;;111;
+senador;1;2202307;_LUSTOSA;Lustosa;;107;
+senador;1;2202307;_CHAGAS;Chagas Rodrigues;PMDB;4874;S
+senador;1;2202307;_HELVIDIO;Helvídio;;4901;
+senador;1;2202307;#brancos;;;3428;
+senador;1;2202307;#nulos;;;594;
+senador;1;2202406;_CIRO;Ciro;;2316;
+senador;1;2202406;_HUGO;Hugo Napoleão;PFL;2313;S
+senador;1;2202406;_MEIRELES;Meireles;;164;
+senador;1;2202406;_LUSTOSA;Lustosa;;133;
+senador;1;2202406;_CHAGAS;Chagas Rodrigues;PMDB;1271;S
+senador;1;2202406;_HELVIDIO;Helvídio;;1232;
+senador;1;2202406;#brancos;;;1599;
+senador;1;2202406;#nulos;;;196;
+senador;1;2202505;_CIRO;Ciro;;1545;
+senador;1;2202505;_HUGO;Hugo Napoleão;PFL;1513;S
+senador;1;2202505;_MEIRELES;Meireles;;56;
+senador;1;2202505;_LUSTOSA;Lustosa;;67;
+senador;1;2202505;_CHAGAS;Chagas Rodrigues;PMDB;1938;S
+senador;1;2202505;_HELVIDIO;Helvídio;;1959;
+senador;1;2202505;#brancos;;;892;
+senador;1;2202505;#nulos;;;138;
+senador;1;2202604;_CIRO;Ciro;;5830;
+senador;1;2202604;_HUGO;Hugo Napoleão;PFL;5881;S
+senador;1;2202604;_MEIRELES;Meireles;;233;
+senador;1;2202604;_LUSTOSA;Lustosa;;177;
+senador;1;2202604;_CHAGAS;Chagas Rodrigues;PMDB;3950;S
+senador;1;2202604;_HELVIDIO;Helvídio;;3954;
+senador;1;2202604;#brancos;;;3917;
+senador;1;2202604;#nulos;;;420;
+senador;1;2202703;_CIRO;Ciro;;3440;
+senador;1;2202703;_HUGO;Hugo Napoleão;PFL;3471;S
+senador;1;2202703;_MEIRELES;Meireles;;204;
+senador;1;2202703;_LUSTOSA;Lustosa;;169;
+senador;1;2202703;_CHAGAS;Chagas Rodrigues;PMDB;5033;S
+senador;1;2202703;_HELVIDIO;Helvídio;;4974;
+senador;1;2202703;#brancos;;;3598;
+senador;1;2202703;#nulos;;;453;
+senador;1;2202802;_CIRO;Ciro;;1752;
+senador;1;2202802;_HUGO;Hugo Napoleão;PFL;1741;S
+senador;1;2202802;_MEIRELES;Meireles;;58;
+senador;1;2202802;_LUSTOSA;Lustosa;;55;
+senador;1;2202802;_CHAGAS;Chagas Rodrigues;PMDB;1291;S
+senador;1;2202802;_HELVIDIO;Helvídio;;1309;
+senador;1;2202802;#brancos;;;1080;
+senador;1;2202802;#nulos;;;188;
+senador;1;2202901;_CIRO;Ciro;;3795;
+senador;1;2202901;_HUGO;Hugo Napoleão;PFL;3835;S
+senador;1;2202901;_MEIRELES;Meireles;;97;
+senador;1;2202901;_LUSTOSA;Lustosa;;126;
+senador;1;2202901;_CHAGAS;Chagas Rodrigues;PMDB;3964;S
+senador;1;2202901;_HELVIDIO;Helvídio;;3957;
+senador;1;2202901;#brancos;;;4196;
+senador;1;2202901;#nulos;;;218;
+senador;1;2203008;_CIRO;Ciro;;1105;
+senador;1;2203008;_HUGO;Hugo Napoleão;PFL;1102;S
+senador;1;2203008;_MEIRELES;Meireles;;29;
+senador;1;2203008;_LUSTOSA;Lustosa;;24;
+senador;1;2203008;_CHAGAS;Chagas Rodrigues;PMDB;738;S
+senador;1;2203008;_HELVIDIO;Helvídio;;755;
+senador;1;2203008;#brancos;;;734;
+senador;1;2203008;#nulos;;;37;
+senador;1;2203107;_CIRO;Ciro;;1722;
+senador;1;2203107;_HUGO;Hugo Napoleão;PFL;1744;S
+senador;1;2203107;_MEIRELES;Meireles;;93;
+senador;1;2203107;_LUSTOSA;Lustosa;;78;
+senador;1;2203107;_CHAGAS;Chagas Rodrigues;PMDB;1475;S
+senador;1;2203107;_HELVIDIO;Helvídio;;1492;
+senador;1;2203107;#brancos;;;1718;
+senador;1;2203107;#nulos;;;202;
+senador;1;2203206;_CIRO;Ciro;;1526;
+senador;1;2203206;_HUGO;Hugo Napoleão;PFL;1551;S
+senador;1;2203206;_MEIRELES;Meireles;;48;
+senador;1;2203206;_LUSTOSA;Lustosa;;47;
+senador;1;2203206;_CHAGAS;Chagas Rodrigues;PMDB;2477;S
+senador;1;2203206;_HELVIDIO;Helvídio;;2493;
+senador;1;2203206;#brancos;;;1527;
+senador;1;2203206;#nulos;;;201;
+senador;1;2203305;_CIRO;Ciro;;1933;
+senador;1;2203305;_HUGO;Hugo Napoleão;PFL;2028;S
+senador;1;2203305;_MEIRELES;Meireles;;122;
+senador;1;2203305;_LUSTOSA;Lustosa;;106;
+senador;1;2203305;_CHAGAS;Chagas Rodrigues;PMDB;2548;S
+senador;1;2203305;_HELVIDIO;Helvídio;;2438;
+senador;1;2203305;#brancos;;;1687;
+senador;1;2203305;#nulos;;;340;
+senador;1;2203354;_CIRO;Ciro;;2084;
+senador;1;2203354;_HUGO;Hugo Napoleão;PFL;2126;S
+senador;1;2203354;_MEIRELES;Meireles;;53;
+senador;1;2203354;_LUSTOSA;Lustosa;;41;
+senador;1;2203354;_CHAGAS;Chagas Rodrigues;PMDB;1832;S
+senador;1;2203354;_HELVIDIO;Helvídio;;1825;
+senador;1;2203354;#brancos;;;1419;
+senador;1;2203354;#nulos;;;144;
+senador;1;2203404;_CIRO;Ciro;;822;
+senador;1;2203404;_HUGO;Hugo Napoleão;PFL;906;S
+senador;1;2203404;_MEIRELES;Meireles;;54;
+senador;1;2203404;_LUSTOSA;Lustosa;;58;
+senador;1;2203404;_CHAGAS;Chagas Rodrigues;PMDB;1614;S
+senador;1;2203404;_HELVIDIO;Helvídio;;1565;
+senador;1;2203404;#brancos;;;933;
+senador;1;2203404;#nulos;;;142;
+senador;1;2203420;_CIRO;Ciro;;1088;
+senador;1;2203420;_HUGO;Hugo Napoleão;PFL;1128;S
+senador;1;2203420;_MEIRELES;Meireles;;35;
+senador;1;2203420;_LUSTOSA;Lustosa;;31;
+senador;1;2203420;_CHAGAS;Chagas Rodrigues;PMDB;507;S
+senador;1;2203420;_HELVIDIO;Helvídio;;501;
+senador;1;2203420;#brancos;;;578;
+senador;1;2203420;#nulos;;;144;
+senador;1;2203503;_CIRO;Ciro;;4633;
+senador;1;2203503;_HUGO;Hugo Napoleão;PFL;4684;S
+senador;1;2203503;_MEIRELES;Meireles;;126;
+senador;1;2203503;_LUSTOSA;Lustosa;;101;
+senador;1;2203503;_CHAGAS;Chagas Rodrigues;PMDB;2096;S
+senador;1;2203503;_HELVIDIO;Helvídio;;1977;
+senador;1;2203503;#brancos;;;2295;
+senador;1;2203503;#nulos;;;292;
+senador;1;2203602;_CIRO;Ciro;;1378;
+senador;1;2203602;_HUGO;Hugo Napoleão;PFL;1359;S
+senador;1;2203602;_MEIRELES;Meireles;;40;
+senador;1;2203602;_LUSTOSA;Lustosa;;40;
+senador;1;2203602;_CHAGAS;Chagas Rodrigues;PMDB;1218;S
+senador;1;2203602;_HELVIDIO;Helvídio;;1212;
+senador;1;2203602;#brancos;;;831;
+senador;1;2203602;#nulos;;;208;
+senador;1;2203701;_CIRO;Ciro;;5073;
+senador;1;2203701;_HUGO;Hugo Napoleão;PFL;5328;S
+senador;1;2203701;_MEIRELES;Meireles;;1824;
+senador;1;2203701;_LUSTOSA;Lustosa;;1698;
+senador;1;2203701;_CHAGAS;Chagas Rodrigues;PMDB;3665;S
+senador;1;2203701;_HELVIDIO;Helvídio;;3519;
+senador;1;2203701;#brancos;;;4275;
+senador;1;2203701;#nulos;;;820;
+senador;1;2203800;_CIRO;Ciro;;962;
+senador;1;2203800;_HUGO;Hugo Napoleão;PFL;970;S
+senador;1;2203800;_MEIRELES;Meireles;;25;
+senador;1;2203800;_LUSTOSA;Lustosa;;14;
+senador;1;2203800;_CHAGAS;Chagas Rodrigues;PMDB;747;S
+senador;1;2203800;_HELVIDIO;Helvídio;;748;
+senador;1;2203800;#brancos;;;448;
+senador;1;2203800;#nulos;;;58;
+senador;1;2203909;_CIRO;Ciro;;5865;
+senador;1;2203909;_HUGO;Hugo Napoleão;PFL;7102;S
+senador;1;2203909;_MEIRELES;Meireles;;417;
+senador;1;2203909;_LUSTOSA;Lustosa;;365;
+senador;1;2203909;_CHAGAS;Chagas Rodrigues;PMDB;8762;S
+senador;1;2203909;_HELVIDIO;Helvídio;;8287;
+senador;1;2203909;#brancos;;;5114;
+senador;1;2203909;#nulos;;;918;
+senador;1;2204006;_CIRO;Ciro;;1299;
+senador;1;2204006;_HUGO;Hugo Napoleão;PFL;1309;S
+senador;1;2204006;_MEIRELES;Meireles;;44;
+senador;1;2204006;_LUSTOSA;Lustosa;;33;
+senador;1;2204006;_CHAGAS;Chagas Rodrigues;PMDB;1167;S
+senador;1;2204006;_HELVIDIO;Helvídio;;1151;
+senador;1;2204006;#brancos;;;1135;
+senador;1;2204006;#nulos;;;70;
+senador;1;2204105;_CIRO;Ciro;;1300;
+senador;1;2204105;_HUGO;Hugo Napoleão;PFL;1310;S
+senador;1;2204105;_MEIRELES;Meireles;;36;
+senador;1;2204105;_LUSTOSA;Lustosa;;24;
+senador;1;2204105;_CHAGAS;Chagas Rodrigues;PMDB;662;S
+senador;1;2204105;_HELVIDIO;Helvídio;;656;
+senador;1;2204105;#brancos;;;678;
+senador;1;2204105;#nulos;;;56;
+senador;1;2204204;_CIRO;Ciro;;1447;
+senador;1;2204204;_HUGO;Hugo Napoleão;PFL;1455;S
+senador;1;2204204;_MEIRELES;Meireles;;221;
+senador;1;2204204;_LUSTOSA;Lustosa;;197;
+senador;1;2204204;_CHAGAS;Chagas Rodrigues;PMDB;1082;S
+senador;1;2204204;_HELVIDIO;Helvídio;;1095;
+senador;1;2204204;#brancos;;;641;
+senador;1;2204204;#nulos;;;74;
+senador;1;2204303;_CIRO;Ciro;;3064;
+senador;1;2204303;_HUGO;Hugo Napoleão;PFL;3179;S
+senador;1;2204303;_MEIRELES;Meireles;;127;
+senador;1;2204303;_LUSTOSA;Lustosa;;107;
+senador;1;2204303;_CHAGAS;Chagas Rodrigues;PMDB;3425;S
+senador;1;2204303;_HELVIDIO;Helvídio;;3498;
+senador;1;2204303;#brancos;;;2471;
+senador;1;2204303;#nulos;;;313;
+senador;1;2204402;_CIRO;Ciro;;898;
+senador;1;2204402;_HUGO;Hugo Napoleão;PFL;950;S
+senador;1;2204402;_MEIRELES;Meireles;;70;
+senador;1;2204402;_LUSTOSA;Lustosa;;60;
+senador;1;2204402;_CHAGAS;Chagas Rodrigues;PMDB;1509;S
+senador;1;2204402;_HELVIDIO;Helvídio;;1519;
+senador;1;2204402;#brancos;;;1806;
+senador;1;2204402;#nulos;;;196;
+senador;1;2204501;_CIRO;Ciro;;1679;
+senador;1;2204501;_HUGO;Hugo Napoleão;PFL;1747;S
+senador;1;2204501;_MEIRELES;Meireles;;85;
+senador;1;2204501;_LUSTOSA;Lustosa;;74;
+senador;1;2204501;_CHAGAS;Chagas Rodrigues;PMDB;1654;S
+senador;1;2204501;_HELVIDIO;Helvídio;;1629;
+senador;1;2204501;#brancos;;;807;
+senador;1;2204501;#nulos;;;215;
+senador;1;2204600;_CIRO;Ciro;;1053;
+senador;1;2204600;_HUGO;Hugo Napoleão;PFL;1073;S
+senador;1;2204600;_MEIRELES;Meireles;;19;
+senador;1;2204600;_LUSTOSA;Lustosa;;14;
+senador;1;2204600;_CHAGAS;Chagas Rodrigues;PMDB;784;S
+senador;1;2204600;_HELVIDIO;Helvídio;;764;
+senador;1;2204600;#brancos;;;330;
+senador;1;2204600;#nulos;;;85;
+senador;1;2204709;_CIRO;Ciro;;2644;
+senador;1;2204709;_HUGO;Hugo Napoleão;PFL;2741;S
+senador;1;2204709;_MEIRELES;Meireles;;76;
+senador;1;2204709;_LUSTOSA;Lustosa;;66;
+senador;1;2204709;_CHAGAS;Chagas Rodrigues;PMDB;2267;S
+senador;1;2204709;_HELVIDIO;Helvídio;;2257;
+senador;1;2204709;#brancos;;;1573;
+senador;1;2204709;#nulos;;;328;
+senador;1;2204808;_CIRO;Ciro;;2224;
+senador;1;2204808;_HUGO;Hugo Napoleão;PFL;2263;S
+senador;1;2204808;_MEIRELES;Meireles;;66;
+senador;1;2204808;_LUSTOSA;Lustosa;;44;
+senador;1;2204808;_CHAGAS;Chagas Rodrigues;PMDB;416;S
+senador;1;2204808;_HELVIDIO;Helvídio;;475;
+senador;1;2204808;#brancos;;;1094;
+senador;1;2204808;#nulos;;;126;
+senador;1;2204907;_CIRO;Ciro;;1649;
+senador;1;2204907;_HUGO;Hugo Napoleão;PFL;1625;S
+senador;1;2204907;_MEIRELES;Meireles;;58;
+senador;1;2204907;_LUSTOSA;Lustosa;;54;
+senador;1;2204907;_CHAGAS;Chagas Rodrigues;PMDB;964;S
+senador;1;2204907;_HELVIDIO;Helvídio;;969;
+senador;1;2204907;#brancos;;;1049;
+senador;1;2204907;#nulos;;;176;
+senador;1;2205003;_CIRO;Ciro;;3926;
+senador;1;2205003;_HUGO;Hugo Napoleão;PFL;4007;S
+senador;1;2205003;_MEIRELES;Meireles;;285;
+senador;1;2205003;_LUSTOSA;Lustosa;;224;
+senador;1;2205003;_CHAGAS;Chagas Rodrigues;PMDB;917;S
+senador;1;2205003;_HELVIDIO;Helvídio;;1293;
+senador;1;2205003;#brancos;;;3570;
+senador;1;2205003;#nulos;;;386;
+senador;1;2205102;_CIRO;Ciro;;2383;
+senador;1;2205102;_HUGO;Hugo Napoleão;PFL;2415;S
+senador;1;2205102;_MEIRELES;Meireles;;58;
+senador;1;2205102;_LUSTOSA;Lustosa;;51;
+senador;1;2205102;_CHAGAS;Chagas Rodrigues;PMDB;1998;S
+senador;1;2205102;_HELVIDIO;Helvídio;;1968;
+senador;1;2205102;#brancos;;;1150;
+senador;1;2205102;#nulos;;;159;
+senador;1;2205201;_CIRO;Ciro;;4571;
+senador;1;2205201;_HUGO;Hugo Napoleão;PFL;4588;S
+senador;1;2205201;_MEIRELES;Meireles;;199;
+senador;1;2205201;_LUSTOSA;Lustosa;;153;
+senador;1;2205201;_CHAGAS;Chagas Rodrigues;PMDB;4392;S
+senador;1;2205201;_HELVIDIO;Helvídio;;4403;
+senador;1;2205201;#brancos;;;4257;
+senador;1;2205201;#nulos;;;927;
+senador;1;2205300;_CIRO;Ciro;;1543;
+senador;1;2205300;_HUGO;Hugo Napoleão;PFL;1735;S
+senador;1;2205300;_MEIRELES;Meireles;;64;
+senador;1;2205300;_LUSTOSA;Lustosa;;61;
+senador;1;2205300;_CHAGAS;Chagas Rodrigues;PMDB;1220;S
+senador;1;2205300;_HELVIDIO;Helvídio;;1074;
+senador;1;2205300;#brancos;;;1129;
+senador;1;2205300;#nulos;;;162;
+senador;1;2205409;_CIRO;Ciro;;2030;
+senador;1;2205409;_HUGO;Hugo Napoleão;PFL;2104;S
+senador;1;2205409;_MEIRELES;Meireles;;80;
+senador;1;2205409;_LUSTOSA;Lustosa;;66;
+senador;1;2205409;_CHAGAS;Chagas Rodrigues;PMDB;1526;S
+senador;1;2205409;_HELVIDIO;Helvídio;;1447;
+senador;1;2205409;#brancos;;;1660;
+senador;1;2205409;#nulos;;;295;
+senador;1;2205508;_CIRO;Ciro;;5238;
+senador;1;2205508;_HUGO;Hugo Napoleão;PFL;5375;S
+senador;1;2205508;_MEIRELES;Meireles;;180;
+senador;1;2205508;_LUSTOSA;Lustosa;;150;
+senador;1;2205508;_CHAGAS;Chagas Rodrigues;PMDB;5027;S
+senador;1;2205508;_HELVIDIO;Helvídio;;4831;
+senador;1;2205508;#brancos;;;3609;
+senador;1;2205508;#nulos;;;504;
+senador;1;2205607;_CIRO;Ciro;;1875;
+senador;1;2205607;_HUGO;Hugo Napoleão;PFL;1868;S
+senador;1;2205607;_MEIRELES;Meireles;;26;
+senador;1;2205607;_LUSTOSA;Lustosa;;9;
+senador;1;2205607;_CHAGAS;Chagas Rodrigues;PMDB;590;S
+senador;1;2205607;_HELVIDIO;Helvídio;;589;
+senador;1;2205607;#brancos;;;263;
+senador;1;2205607;#nulos;;;40;
+senador;1;2205706;_CIRO;Ciro;;2300;
+senador;1;2205706;_HUGO;Hugo Napoleão;PFL;2748;S
+senador;1;2205706;_MEIRELES;Meireles;;153;
+senador;1;2205706;_LUSTOSA;Lustosa;;191;
+senador;1;2205706;_CHAGAS;Chagas Rodrigues;PMDB;6278;S
+senador;1;2205706;_HELVIDIO;Helvídio;;5918;
+senador;1;2205706;#brancos;;;4365;
+senador;1;2205706;#nulos;;;881;
+senador;1;2205805;_CIRO;Ciro;;6635;
+senador;1;2205805;_HUGO;Hugo Napoleão;PFL;6690;S
+senador;1;2205805;_MEIRELES;Meireles;;254;
+senador;1;2205805;_LUSTOSA;Lustosa;;208;
+senador;1;2205805;_CHAGAS;Chagas Rodrigues;PMDB;4385;S
+senador;1;2205805;_HELVIDIO;Helvídio;;4354;
+senador;1;2205805;#brancos;;;3848;
+senador;1;2205805;#nulos;;;434;
+senador;1;2205904;_CIRO;Ciro;;1395;
+senador;1;2205904;_HUGO;Hugo Napoleão;PFL;1361;S
+senador;1;2205904;_MEIRELES;Meireles;;29;
+senador;1;2205904;_LUSTOSA;Lustosa;;24;
+senador;1;2205904;_CHAGAS;Chagas Rodrigues;PMDB;654;S
+senador;1;2205904;_HELVIDIO;Helvídio;;640;
+senador;1;2205904;#brancos;;;597;
+senador;1;2205904;#nulos;;;78;
+senador;1;2206001;_CIRO;Ciro;;1608;
+senador;1;2206001;_HUGO;Hugo Napoleão;PFL;1620;S
+senador;1;2206001;_MEIRELES;Meireles;;42;
+senador;1;2206001;_LUSTOSA;Lustosa;;14;
+senador;1;2206001;_CHAGAS;Chagas Rodrigues;PMDB;436;S
+senador;1;2206001;_HELVIDIO;Helvídio;;418;
+senador;1;2206001;#brancos;;;324;
+senador;1;2206001;#nulos;;;96;
+senador;1;2206100;_CIRO;Ciro;;3959;
+senador;1;2206100;_HUGO;Hugo Napoleão;PFL;4042;S
+senador;1;2206100;_MEIRELES;Meireles;;208;
+senador;1;2206100;_LUSTOSA;Lustosa;;174;
+senador;1;2206100;_CHAGAS;Chagas Rodrigues;PMDB;1139;S
+senador;1;2206100;_HELVIDIO;Helvídio;;1083;
+senador;1;2206100;#brancos;;;2531;
+senador;1;2206100;#nulos;;;274;
+senador;1;2206209;_CIRO;Ciro;;4830;
+senador;1;2206209;_HUGO;Hugo Napoleão;PFL;4966;S
+senador;1;2206209;_MEIRELES;Meireles;;264;
+senador;1;2206209;_LUSTOSA;Lustosa;;228;
+senador;1;2206209;_CHAGAS;Chagas Rodrigues;PMDB;3725;S
+senador;1;2206209;_HELVIDIO;Helvídio;;3735;
+senador;1;2206209;#brancos;;;4095;
+senador;1;2206209;#nulos;;;433;
+senador;1;2206308;_CIRO;Ciro;;212;
+senador;1;2206308;_HUGO;Hugo Napoleão;PFL;202;S
+senador;1;2206308;_MEIRELES;Meireles;;9;
+senador;1;2206308;_LUSTOSA;Lustosa;;9;
+senador;1;2206308;_CHAGAS;Chagas Rodrigues;PMDB;499;S
+senador;1;2206308;_HELVIDIO;Helvídio;;514;
+senador;1;2206308;#brancos;;;237;
+senador;1;2206308;#nulos;;;26;
+senador;1;2206407;_CIRO;Ciro;;1914;
+senador;1;2206407;_HUGO;Hugo Napoleão;PFL;1973;S
+senador;1;2206407;_MEIRELES;Meireles;;77;
+senador;1;2206407;_LUSTOSA;Lustosa;;65;
+senador;1;2206407;_CHAGAS;Chagas Rodrigues;PMDB;2406;S
+senador;1;2206407;_HELVIDIO;Helvídio;;2296;
+senador;1;2206407;#brancos;;;1303;
+senador;1;2206407;#nulos;;;208;
+senador;1;2206506;_CIRO;Ciro;;1492;
+senador;1;2206506;_HUGO;Hugo Napoleão;PFL;1532;S
+senador;1;2206506;_MEIRELES;Meireles;;65;
+senador;1;2206506;_LUSTOSA;Lustosa;;52;
+senador;1;2206506;_CHAGAS;Chagas Rodrigues;PMDB;1573;S
+senador;1;2206506;_HELVIDIO;Helvídio;;1579;
+senador;1;2206506;#brancos;;;1151;
+senador;1;2206506;#nulos;;;180;
+senador;1;2206605;_CIRO;Ciro;;2391;
+senador;1;2206605;_HUGO;Hugo Napoleão;PFL;2404;S
+senador;1;2206605;_MEIRELES;Meireles;;57;
+senador;1;2206605;_LUSTOSA;Lustosa;;42;
+senador;1;2206605;_CHAGAS;Chagas Rodrigues;PMDB;768;S
+senador;1;2206605;_HELVIDIO;Helvídio;;816;
+senador;1;2206605;#brancos;;;1187;
+senador;1;2206605;#nulos;;;185;
+senador;1;2206704;_CIRO;Ciro;;2333;
+senador;1;2206704;_HUGO;Hugo Napoleão;PFL;2349;S
+senador;1;2206704;_MEIRELES;Meireles;;53;
+senador;1;2206704;_LUSTOSA;Lustosa;;28;
+senador;1;2206704;_CHAGAS;Chagas Rodrigues;PMDB;428;S
+senador;1;2206704;_HELVIDIO;Helvídio;;433;
+senador;1;2206704;#brancos;;;646;
+senador;1;2206704;#nulos;;;486;
+senador;1;2206803;_CIRO;Ciro;;986;
+senador;1;2206803;_HUGO;Hugo Napoleão;PFL;1257;S
+senador;1;2206803;_MEIRELES;Meireles;;430;
+senador;1;2206803;_LUSTOSA;Lustosa;;385;
+senador;1;2206803;_CHAGAS;Chagas Rodrigues;PMDB;1091;S
+senador;1;2206803;_HELVIDIO;Helvídio;;877;
+senador;1;2206803;#brancos;;;1237;
+senador;1;2206803;#nulos;;;99;
+senador;1;2206902;_CIRO;Ciro;;2214;
+senador;1;2206902;_HUGO;Hugo Napoleão;PFL;2228;S
+senador;1;2206902;_MEIRELES;Meireles;;88;
+senador;1;2206902;_LUSTOSA;Lustosa;;78;
+senador;1;2206902;_CHAGAS;Chagas Rodrigues;PMDB;282;S
+senador;1;2206902;_HELVIDIO;Helvídio;;291;
+senador;1;2206902;#brancos;;;1412;
+senador;1;2206902;#nulos;;;427;
+senador;1;2207009;_CIRO;Ciro;;7024;
+senador;1;2207009;_HUGO;Hugo Napoleão;PFL;7056;S
+senador;1;2207009;_MEIRELES;Meireles;;329;
+senador;1;2207009;_LUSTOSA;Lustosa;;288;
+senador;1;2207009;_CHAGAS;Chagas Rodrigues;PMDB;9982;S
+senador;1;2207009;_HELVIDIO;Helvídio;;10048;
+senador;1;2207009;#brancos;;;5581;
+senador;1;2207009;#nulos;;;1008;
+senador;1;2207306;_CIRO;Ciro;;1495;
+senador;1;2207306;_HUGO;Hugo Napoleão;PFL;1479;S
+senador;1;2207306;_MEIRELES;Meireles;;33;
+senador;1;2207306;_LUSTOSA;Lustosa;;18;
+senador;1;2207306;_CHAGAS;Chagas Rodrigues;PMDB;305;S
+senador;1;2207306;_HELVIDIO;Helvídio;;331;
+senador;1;2207306;#brancos;;;693;
+senador;1;2207306;#nulos;;;46;
+senador;1;2207207;_CIRO;Ciro;;3995;
+senador;1;2207207;_HUGO;Hugo Napoleão;PFL;3907;S
+senador;1;2207207;_MEIRELES;Meireles;;118;
+senador;1;2207207;_LUSTOSA;Lustosa;;91;
+senador;1;2207207;_CHAGAS;Chagas Rodrigues;PMDB;2819;S
+senador;1;2207207;_HELVIDIO;Helvídio;;2960;
+senador;1;2207207;#brancos;;;2346;
+senador;1;2207207;#nulos;;;680;
+senador;1;2207405;_CIRO;Ciro;;1036;
+senador;1;2207405;_HUGO;Hugo Napoleão;PFL;1029;S
+senador;1;2207405;_MEIRELES;Meireles;;30;
+senador;1;2207405;_LUSTOSA;Lustosa;;25;
+senador;1;2207405;_CHAGAS;Chagas Rodrigues;PMDB;502;S
+senador;1;2207405;_HELVIDIO;Helvídio;;495;
+senador;1;2207405;#brancos;;;581;
+senador;1;2207405;#nulos;;;90;
+senador;1;2207504;_CIRO;Ciro;;2802;
+senador;1;2207504;_HUGO;Hugo Napoleão;PFL;2937;S
+senador;1;2207504;_MEIRELES;Meireles;;126;
+senador;1;2207504;_LUSTOSA;Lustosa;;97;
+senador;1;2207504;_CHAGAS;Chagas Rodrigues;PMDB;2614;S
+senador;1;2207504;_HELVIDIO;Helvídio;;2555;
+senador;1;2207504;#brancos;;;2274;
+senador;1;2207504;#nulos;;;177;
+senador;1;2207702;_CIRO;Ciro;;9844;
+senador;1;2207702;_HUGO;Hugo Napoleão;PFL;14803;S
+senador;1;2207702;_MEIRELES;Meireles;;1082;
+senador;1;2207702;_LUSTOSA;Lustosa;;1096;
+senador;1;2207702;_CHAGAS;Chagas Rodrigues;PMDB;24076;S
+senador;1;2207702;_HELVIDIO;Helvídio;;18918;
+senador;1;2207702;#brancos;;;12283;
+senador;1;2207702;#nulos;;;2930;
+senador;1;2207801;_CIRO;Ciro;;4088;
+senador;1;2207801;_HUGO;Hugo Napoleão;PFL;4391;S
+senador;1;2207801;_MEIRELES;Meireles;;628;
+senador;1;2207801;_LUSTOSA;Lustosa;;629;
+senador;1;2207801;_CHAGAS;Chagas Rodrigues;PMDB;5658;S
+senador;1;2207801;_HELVIDIO;Helvídio;;5981;
+senador;1;2207801;#brancos;;;7207;
+senador;1;2207801;#nulos;;;1278;
+senador;1;2207603;_CIRO;Ciro;;1852;
+senador;1;2207603;_HUGO;Hugo Napoleão;PFL;1819;S
+senador;1;2207603;_MEIRELES;Meireles;;55;
+senador;1;2207603;_LUSTOSA;Lustosa;;56;
+senador;1;2207603;_CHAGAS;Chagas Rodrigues;PMDB;1228;S
+senador;1;2207603;_HELVIDIO;Helvídio;;1241;
+senador;1;2207603;#brancos;;;1554;
+senador;1;2207603;#nulos;;;721;
+senador;1;2207900;_CIRO;Ciro;;8253;
+senador;1;2207900;_HUGO;Hugo Napoleão;PFL;10567;S
+senador;1;2207900;_MEIRELES;Meireles;;257;
+senador;1;2207900;_LUSTOSA;Lustosa;;180;
+senador;1;2207900;_CHAGAS;Chagas Rodrigues;PMDB;2797;S
+senador;1;2207900;_HELVIDIO;Helvídio;;2767;
+senador;1;2207900;#brancos;;;7418;
+senador;1;2207900;#nulos;;;1145;
+senador;1;2208007;_CIRO;Ciro;;12420;
+senador;1;2208007;_HUGO;Hugo Napoleão;PFL;14238;S
+senador;1;2208007;_MEIRELES;Meireles;;802;
+senador;1;2208007;_LUSTOSA;Lustosa;;694;
+senador;1;2208007;_CHAGAS;Chagas Rodrigues;PMDB;13213;S
+senador;1;2208007;_HELVIDIO;Helvídio;;14248;
+senador;1;2208007;#brancos;;;11263;
+senador;1;2208007;#nulos;;;2510;
+senador;1;2208106;_CIRO;Ciro;;2311;
+senador;1;2208106;_HUGO;Hugo Napoleão;PFL;2277;S
+senador;1;2208106;_MEIRELES;Meireles;;190;
+senador;1;2208106;_LUSTOSA;Lustosa;;177;
+senador;1;2208106;_CHAGAS;Chagas Rodrigues;PMDB;1244;S
+senador;1;2208106;_HELVIDIO;Helvídio;;1231;
+senador;1;2208106;#brancos;;;996;
+senador;1;2208106;#nulos;;;206;
+senador;1;2208205;_CIRO;Ciro;;779;
+senador;1;2208205;_HUGO;Hugo Napoleão;PFL;811;S
+senador;1;2208205;_MEIRELES;Meireles;;155;
+senador;1;2208205;_LUSTOSA;Lustosa;;169;
+senador;1;2208205;_CHAGAS;Chagas Rodrigues;PMDB;4364;S
+senador;1;2208205;_HELVIDIO;Helvídio;;4397;
+senador;1;2208205;#brancos;;;1183;
+senador;1;2208205;#nulos;;;144;
+senador;1;2208304;_CIRO;Ciro;;5079;
+senador;1;2208304;_HUGO;Hugo Napoleão;PFL;4841;S
+senador;1;2208304;_MEIRELES;Meireles;;135;
+senador;1;2208304;_LUSTOSA;Lustosa;;143;
+senador;1;2208304;_CHAGAS;Chagas Rodrigues;PMDB;7543;S
+senador;1;2208304;_HELVIDIO;Helvídio;;7801;
+senador;1;2208304;#brancos;;;3030;
+senador;1;2208304;#nulos;;;402;
+senador;1;2208403;_CIRO;Ciro;;9285;
+senador;1;2208403;_HUGO;Hugo Napoleão;PFL;9890;S
+senador;1;2208403;_MEIRELES;Meireles;;612;
+senador;1;2208403;_LUSTOSA;Lustosa;;555;
+senador;1;2208403;_CHAGAS;Chagas Rodrigues;PMDB;12237;S
+senador;1;2208403;_HELVIDIO;Helvídio;;11885;
+senador;1;2208403;#brancos;;;6958;
+senador;1;2208403;#nulos;;;1182;
+senador;1;2208502;_CIRO;Ciro;;571;
+senador;1;2208502;_HUGO;Hugo Napoleão;PFL;2130;S
+senador;1;2208502;_MEIRELES;Meireles;;322;
+senador;1;2208502;_LUSTOSA;Lustosa;;299;
+senador;1;2208502;_CHAGAS;Chagas Rodrigues;PMDB;1785;S
+senador;1;2208502;_HELVIDIO;Helvídio;;3119;
+senador;1;2208502;#brancos;;;2589;
+senador;1;2208502;#nulos;;;257;
+senador;1;2208601;_CIRO;Ciro;;1296;
+senador;1;2208601;_HUGO;Hugo Napoleão;PFL;1294;S
+senador;1;2208601;_MEIRELES;Meireles;;17;
+senador;1;2208601;_LUSTOSA;Lustosa;;5;
+senador;1;2208601;_CHAGAS;Chagas Rodrigues;PMDB;145;S
+senador;1;2208601;_HELVIDIO;Helvídio;;147;
+senador;1;2208601;#brancos;;;220;
+senador;1;2208601;#nulos;;;32;
+senador;1;2208700;_CIRO;Ciro;;1917;
+senador;1;2208700;_HUGO;Hugo Napoleão;PFL;1907;S
+senador;1;2208700;_MEIRELES;Meireles;;30;
+senador;1;2208700;_LUSTOSA;Lustosa;;17;
+senador;1;2208700;_CHAGAS;Chagas Rodrigues;PMDB;350;S
+senador;1;2208700;_HELVIDIO;Helvídio;;379;
+senador;1;2208700;#brancos;;;865;
+senador;1;2208700;#nulos;;;97;
+senador;1;2208809;_CIRO;Ciro;;5578;
+senador;1;2208809;_HUGO;Hugo Napoleão;PFL;5693;S
+senador;1;2208809;_MEIRELES;Meireles;;131;
+senador;1;2208809;_LUSTOSA;Lustosa;;112;
+senador;1;2208809;_CHAGAS;Chagas Rodrigues;PMDB;2672;S
+senador;1;2208809;_HELVIDIO;Helvídio;;2595;
+senador;1;2208809;#brancos;;;2005;
+senador;1;2208809;#nulos;;;342;
+senador;1;2208908;_CIRO;Ciro;;1994;
+senador;1;2208908;_HUGO;Hugo Napoleão;PFL;2009;S
+senador;1;2208908;_MEIRELES;Meireles;;52;
+senador;1;2208908;_LUSTOSA;Lustosa;;45;
+senador;1;2208908;_CHAGAS;Chagas Rodrigues;PMDB;1874;S
+senador;1;2208908;_HELVIDIO;Helvídio;;1912;
+senador;1;2208908;#brancos;;;1699;
+senador;1;2208908;#nulos;;;99;
+senador;1;2209005;_CIRO;Ciro;;1971;
+senador;1;2209005;_HUGO;Hugo Napoleão;PFL;1926;S
+senador;1;2209005;_MEIRELES;Meireles;;36;
+senador;1;2209005;_LUSTOSA;Lustosa;;31;
+senador;1;2209005;_CHAGAS;Chagas Rodrigues;PMDB;1457;S
+senador;1;2209005;_HELVIDIO;Helvídio;;1463;
+senador;1;2209005;#brancos;;;988;
+senador;1;2209005;#nulos;;;132;
+senador;1;2209104;_CIRO;Ciro;;1966;
+senador;1;2209104;_HUGO;Hugo Napoleão;PFL;2079;S
+senador;1;2209104;_MEIRELES;Meireles;;78;
+senador;1;2209104;_LUSTOSA;Lustosa;;61;
+senador;1;2209104;_CHAGAS;Chagas Rodrigues;PMDB;1383;S
+senador;1;2209104;_HELVIDIO;Helvídio;;1502;
+senador;1;2209104;#brancos;;;1429;
+senador;1;2209104;#nulos;;;176;
+senador;1;2209203;_CIRO;Ciro;;876;
+senador;1;2209203;_HUGO;Hugo Napoleão;PFL;862;S
+senador;1;2209203;_MEIRELES;Meireles;;25;
+senador;1;2209203;_LUSTOSA;Lustosa;;15;
+senador;1;2209203;_CHAGAS;Chagas Rodrigues;PMDB;1053;S
+senador;1;2209203;_HELVIDIO;Helvídio;;1057;
+senador;1;2209203;#brancos;;;702;
+senador;1;2209203;#nulos;;;56;
+senador;1;2209302;_CIRO;Ciro;;1064;
+senador;1;2209302;_HUGO;Hugo Napoleão;PFL;1078;S
+senador;1;2209302;_MEIRELES;Meireles;;36;
+senador;1;2209302;_LUSTOSA;Lustosa;;26;
+senador;1;2209302;_CHAGAS;Chagas Rodrigues;PMDB;325;S
+senador;1;2209302;_HELVIDIO;Helvídio;;312;
+senador;1;2209302;#brancos;;;693;
+senador;1;2209302;#nulos;;;78;
+senador;1;2209401;_CIRO;Ciro;;1573;
+senador;1;2209401;_HUGO;Hugo Napoleão;PFL;1596;S
+senador;1;2209401;_MEIRELES;Meireles;;37;
+senador;1;2209401;_LUSTOSA;Lustosa;;25;
+senador;1;2209401;_CHAGAS;Chagas Rodrigues;PMDB;506;S
+senador;1;2209401;_HELVIDIO;Helvídio;;554;
+senador;1;2209401;#brancos;;;307;
+senador;1;2209401;#nulos;;;60;
+senador;1;2209500;_CIRO;Ciro;;1833;
+senador;1;2209500;_HUGO;Hugo Napoleão;PFL;1814;S
+senador;1;2209500;_MEIRELES;Meireles;;37;
+senador;1;2209500;_LUSTOSA;Lustosa;;22;
+senador;1;2209500;_CHAGAS;Chagas Rodrigues;PMDB;166;S
+senador;1;2209500;_HELVIDIO;Helvídio;;199;
+senador;1;2209500;#brancos;;;735;
+senador;1;2209500;#nulos;;;138;
+senador;1;2209609;_CIRO;Ciro;;2358;
+senador;1;2209609;_HUGO;Hugo Napoleão;PFL;2404;S
+senador;1;2209609;_MEIRELES;Meireles;;57;
+senador;1;2209609;_LUSTOSA;Lustosa;;32;
+senador;1;2209609;_CHAGAS;Chagas Rodrigues;PMDB;687;S
+senador;1;2209609;_HELVIDIO;Helvídio;;636;
+senador;1;2209609;#brancos;;;933;
+senador;1;2209609;#nulos;;;99;
+senador;1;2209708;_CIRO;Ciro;;1916;
+senador;1;2209708;_HUGO;Hugo Napoleão;PFL;1879;S
+senador;1;2209708;_MEIRELES;Meireles;;29;
+senador;1;2209708;_LUSTOSA;Lustosa;;19;
+senador;1;2209708;_CHAGAS;Chagas Rodrigues;PMDB;789;S
+senador;1;2209708;_HELVIDIO;Helvídio;;792;
+senador;1;2209708;#brancos;;;674;
+senador;1;2209708;#nulos;;;64;
+senador;1;2209807;_CIRO;Ciro;;1367;
+senador;1;2209807;_HUGO;Hugo Napoleão;PFL;1381;S
+senador;1;2209807;_MEIRELES;Meireles;;19;
+senador;1;2209807;_LUSTOSA;Lustosa;;11;
+senador;1;2209807;_CHAGAS;Chagas Rodrigues;PMDB;917;S
+senador;1;2209807;_HELVIDIO;Helvídio;;888;
+senador;1;2209807;#brancos;;;267;
+senador;1;2209807;#nulos;;;58;
+senador;1;2210003;_CIRO;Ciro;;3509;
+senador;1;2210003;_HUGO;Hugo Napoleão;PFL;4423;S
+senador;1;2210003;_MEIRELES;Meireles;;251;
+senador;1;2210003;_LUSTOSA;Lustosa;;254;
+senador;1;2210003;_CHAGAS;Chagas Rodrigues;PMDB;7720;S
+senador;1;2210003;_HELVIDIO;Helvídio;;8630;
+senador;1;2210003;#brancos;;;5622;
+senador;1;2210003;#nulos;;;703;
+senador;1;2209906;_CIRO;Ciro;;1803;
+senador;1;2209906;_HUGO;Hugo Napoleão;PFL;1811;S
+senador;1;2209906;_MEIRELES;Meireles;;54;
+senador;1;2209906;_LUSTOSA;Lustosa;;36;
+senador;1;2209906;_CHAGAS;Chagas Rodrigues;PMDB;930;S
+senador;1;2209906;_HELVIDIO;Helvídio;;889;
+senador;1;2209906;#brancos;;;949;
+senador;1;2209906;#nulos;;;80;
+senador;1;2210102;_CIRO;Ciro;;1389;
+senador;1;2210102;_HUGO;Hugo Napoleão;PFL;1367;S
+senador;1;2210102;_MEIRELES;Meireles;;23;
+senador;1;2210102;_LUSTOSA;Lustosa;;26;
+senador;1;2210102;_CHAGAS;Chagas Rodrigues;PMDB;516;S
+senador;1;2210102;_HELVIDIO;Helvídio;;537;
+senador;1;2210102;#brancos;;;383;
+senador;1;2210102;#nulos;;;383;
+senador;1;2210201;_CIRO;Ciro;;1098;
+senador;1;2210201;_HUGO;Hugo Napoleão;PFL;1038;S
+senador;1;2210201;_MEIRELES;Meireles;;28;
+senador;1;2210201;_LUSTOSA;Lustosa;;32;
+senador;1;2210201;_CHAGAS;Chagas Rodrigues;PMDB;1521;S
+senador;1;2210201;_HELVIDIO;Helvídio;;1529;
+senador;1;2210201;#brancos;;;724;
+senador;1;2210201;#nulos;;;126;
+senador;1;2210300;_CIRO;Ciro;;1961;
+senador;1;2210300;_HUGO;Hugo Napoleão;PFL;1984;S
+senador;1;2210300;_MEIRELES;Meireles;;51;
+senador;1;2210300;_LUSTOSA;Lustosa;;49;
+senador;1;2210300;_CHAGAS;Chagas Rodrigues;PMDB;1850;S
+senador;1;2210300;_HELVIDIO;Helvídio;;1879;
+senador;1;2210300;#brancos;;;907;
+senador;1;2210300;#nulos;;;121;
+senador;1;2210409;_CIRO;Ciro;;4043;
+senador;1;2210409;_HUGO;Hugo Napoleão;PFL;3987;S
+senador;1;2210409;_MEIRELES;Meireles;;95;
+senador;1;2210409;_LUSTOSA;Lustosa;;73;
+senador;1;2210409;_CHAGAS;Chagas Rodrigues;PMDB;3674;S
+senador;1;2210409;_HELVIDIO;Helvídio;;3561;
+senador;1;2210409;#brancos;;;2885;
+senador;1;2210409;#nulos;;;794;
+senador;1;2210508;_CIRO;Ciro;;3274;
+senador;1;2210508;_HUGO;Hugo Napoleão;PFL;3517;S
+senador;1;2210508;_MEIRELES;Meireles;;128;
+senador;1;2210508;_LUSTOSA;Lustosa;;65;
+senador;1;2210508;_CHAGAS;Chagas Rodrigues;PMDB;1737;S
+senador;1;2210508;_HELVIDIO;Helvídio;;1643;
+senador;1;2210508;#brancos;;;1212;
+senador;1;2210508;#nulos;;;198;
+senador;1;2210607;_CIRO;Ciro;;8428;
+senador;1;2210607;_HUGO;Hugo Napoleão;PFL;8605;S
+senador;1;2210607;_MEIRELES;Meireles;;346;
+senador;1;2210607;_LUSTOSA;Lustosa;;323;
+senador;1;2210607;_CHAGAS;Chagas Rodrigues;PMDB;8080;S
+senador;1;2210607;_HELVIDIO;Helvídio;;8063;
+senador;1;2210607;#brancos;;;6380;
+senador;1;2210607;#nulos;;;851;
+senador;1;2210706;_CIRO;Ciro;;4809;
+senador;1;2210706;_HUGO;Hugo Napoleão;PFL;4752;S
+senador;1;2210706;_MEIRELES;Meireles;;325;
+senador;1;2210706;_LUSTOSA;Lustosa;;273;
+senador;1;2210706;_CHAGAS;Chagas Rodrigues;PMDB;2224;S
+senador;1;2210706;_HELVIDIO;Helvídio;;2224;
+senador;1;2210706;#brancos;;;3241;
+senador;1;2210706;#nulos;;;430;
+senador;1;2210805;_CIRO;Ciro;;2359;
+senador;1;2210805;_HUGO;Hugo Napoleão;PFL;2468;S
+senador;1;2210805;_MEIRELES;Meireles;;84;
+senador;1;2210805;_LUSTOSA;Lustosa;;67;
+senador;1;2210805;_CHAGAS;Chagas Rodrigues;PMDB;2526;S
+senador;1;2210805;_HELVIDIO;Helvídio;;2503;
+senador;1;2210805;#brancos;;;1870;
+senador;1;2210805;#nulos;;;267;
+senador;1;2210904;_CIRO;Ciro;;1408;
+senador;1;2210904;_HUGO;Hugo Napoleão;PFL;1460;S
+senador;1;2210904;_MEIRELES;Meireles;;27;
+senador;1;2210904;_LUSTOSA;Lustosa;;17;
+senador;1;2210904;_CHAGAS;Chagas Rodrigues;PMDB;343;S
+senador;1;2210904;_HELVIDIO;Helvídio;;358;
+senador;1;2210904;#brancos;;;601;
+senador;1;2210904;#nulos;;;88;
+senador;1;2211001;_CIRO;Ciro;;54756;
+senador;1;2211001;_HUGO;Hugo Napoleão;PFL;71142;S
+senador;1;2211001;_MEIRELES;Meireles;;7123;
+senador;1;2211001;_LUSTOSA;Lustosa;;6049;
+senador;1;2211001;_CHAGAS;Chagas Rodrigues;PMDB;105873;S
+senador;1;2211001;_HELVIDIO;Helvídio;;90483;
+senador;1;2211001;#brancos;;;49205;
+senador;1;2211001;#nulos;;;12907;
+senador;1;2211100;_CIRO;Ciro;;6521;
+senador;1;2211100;_HUGO;Hugo Napoleão;PFL;6720;S
+senador;1;2211100;_MEIRELES;Meireles;;569;
+senador;1;2211100;_LUSTOSA;Lustosa;;533;
+senador;1;2211100;_CHAGAS;Chagas Rodrigues;PMDB;6447;S
+senador;1;2211100;_HELVIDIO;Helvídio;;6300;
+senador;1;2211100;#brancos;;;6495;
+senador;1;2211100;#nulos;;;671;
+senador;1;2211209;_CIRO;Ciro;;2567;
+senador;1;2211209;_HUGO;Hugo Napoleão;PFL;2627;S
+senador;1;2211209;_MEIRELES;Meireles;;65;
+senador;1;2211209;_LUSTOSA;Lustosa;;52;
+senador;1;2211209;_CHAGAS;Chagas Rodrigues;PMDB;2393;S
+senador;1;2211209;_HELVIDIO;Helvídio;;2397;
+senador;1;2211209;#brancos;;;2571;
+senador;1;2211209;#nulos;;;106;
+senador;1;2211308;_CIRO;Ciro;;4608;
+senador;1;2211308;_HUGO;Hugo Napoleão;PFL;4850;S
+senador;1;2211308;_MEIRELES;Meireles;;126;
+senador;1;2211308;_LUSTOSA;Lustosa;;169;
+senador;1;2211308;_CHAGAS;Chagas Rodrigues;PMDB;2824;S
+senador;1;2211308;_HELVIDIO;Helvídio;;2779;
+senador;1;2211308;#brancos;;;2465;
+senador;1;2211308;#nulos;;;1339;
+senador;1;2211407;_CIRO;Ciro;;2509;
+senador;1;2211407;_HUGO;Hugo Napoleão;PFL;2550;S
+senador;1;2211407;_MEIRELES;Meireles;;74;
+senador;1;2211407;_LUSTOSA;Lustosa;;54;
+senador;1;2211407;_CHAGAS;Chagas Rodrigues;PMDB;462;S
+senador;1;2211407;_HELVIDIO;Helvídio;;501;
+senador;1;2211407;#brancos;;;910;
+senador;1;2211407;#nulos;;;122;
