@@ -7,6 +7,12 @@ const zonasDataCross = (ano: number): RegraZonas[] => {
   const r = (ZONAS_DC as unknown as Record<string, unknown>)[String(ano)];
   return Array.isArray(r) ? (r as RegraZonas[]) : [];
 };
+/** cidades com a visão da cidade do DataCross num ano municipal sem zonas no TSE (1996, ADR 0111): `null` = sem lista */
+export const cidadesDataCross = (ano: number, cargo: string, turno: number): string[] | null => {
+  const r = (ZONAS_DC as unknown as { cidades?: Record<string, Record<string, string[]>> }).cidades?.[String(ano)];
+  if (!r) return null;
+  return r[turno > 1 ? `${cargo}-${turno}` : cargo] ?? [];
+};
 /** locais de votação do DataCross (ADR 0110; scripts/datacross-locais.py): por ano, cargo e UF, as cidades com locais */
 const locaisDataCross = (ano: number, cargo?: string, abr?: string, ibge?: string | null) => {
   const r = (ZONAS_DC as unknown as { locais?: Record<string, Record<string, Record<string, string[]>>> }).locais?.[String(ano)];
@@ -129,7 +135,7 @@ export const ELEICOES: Eleicao[] = [
   },
   {
     ano: 1996, titulo: 'Eleições Municipais 1996', datas: '3 de outubro e 15 de novembro',
-    cargos: 'Prefeito e Vereador, por município (o TSE não publica o voto por seção de 1996: sem zonas nem locais); Prefeito: o 2º turno e os votos dos candidatos das cidades que o TSE traz sem eles (entre elas São Paulo e o Rio no 1º turno) vêm do DataCross',
+    cargos: 'Prefeito e Vereador, por município (o TSE não publica o voto por seção de 1996); Prefeito por zona, bairro e local de votação, do DataCross, em 201 cidades: a Grande São Paulo (CEM/USP), 161 de Santa Catarina (TRE-SC) e Natal (local de 1998, estimado); Prefeito: o 2º turno e os votos dos candidatos das cidades que o TSE traz sem eles (entre elas São Paulo e o Rio no 1º turno) vêm do DataCross',
     disponivel: true, rota: '/1996/sp/prefeito', soCargos: ['prefeito', 'vereador'], semLocais: true, semZonas: true,
     fonte: 'TSE, dados abertos (votação por município e zona de 1996); DataCross (datacross-br.pages.dev, de @datacross_br e @mroctoz): 2º turno de Prefeito e as cidades sem os votos dos candidatos no TSE',
   },

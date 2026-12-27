@@ -75,4 +75,5 @@ for uf, cidades in sorted(por_uf.items()):
     print(f'{uf}: {len(mun)} cidades no 2º turno')
 resumo['bancadas'] = sorted(bancadas.items(), key=lambda x: -x[1])
 json.dump(resumo, open(f'{pasta}/br.json', 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
-json.dump(segundo, open(os.path.join(RAIZ, 'public/data/1996/segundo-turno.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
+for destino in ('public/data/1996/segundo-turno.json', 'src/lib/segundo-turno-prefeito-1996.json'):
+    json.dump(segundo, open(os.path.join(RAIZ, destino), 'w'), ensure_ascii=False, separators=(',', ':'))
