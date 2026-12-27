@@ -38,7 +38,12 @@ const RUSSIA = /^\/(data|geo)\/ru\//;
 const ANO1998 = /^\/(data|geo)\/1998\//;
 /** República Velha, 1889–1930 (ADR 0098): uns mil arquivos, no Worker de 2012 */
 const REPUBLICA_VELHA = /^\/(data|geo)\/(18(89|9\d)|19([0-2]\d|30))\//;
-const urlDe = (url: string) => (FRANCA.test(url) ? baseMunicipal('/data/2000/') + url : RUSSIA.test(url) ? baseMunicipal('/data/2004/') + url : ANO1998.test(url) ? baseMunicipal('/data/2008/') + url : REPUBLICA_VELHA.test(url) ? baseMunicipal('/data/2012/') + url : MUNICIPAL.test(url) ? baseMunicipal(url) + url : url.startsWith('/data/') || url.startsWith('/geo/') ? BASE_DADOS + url : url);
+/** menos arquivos no Worker de dados (ADR 0103): áreas dos locais de votação (≈5,6 mil arquivos) no Worker de 2000,
+ * bairros do IBGE (≈2,6 mil) no de 2004 e as eleições dos outros países (≈2,3 mil) no de 2008 */
+const LOCAIS_AREAS = /^\/geo\/locais-areas\//;
+const BAIRROS_IBGE = /^\/geo\/bairros\//;
+const OUTROS_PAISES = /^\/(data|geo)\/(es|ar|us|co|cl|pe|mx|pt|jp|bo|de|uy|uk|cr|py)\//;
+const urlDe = (url: string) => (FRANCA.test(url) || LOCAIS_AREAS.test(url) ? baseMunicipal('/data/2000/') + url : RUSSIA.test(url) || BAIRROS_IBGE.test(url) ? baseMunicipal('/data/2004/') + url : ANO1998.test(url) || OUTROS_PAISES.test(url) ? baseMunicipal('/data/2008/') + url : REPUBLICA_VELHA.test(url) ? baseMunicipal('/data/2012/') + url : MUNICIPAL.test(url) ? baseMunicipal(url) + url : url.startsWith('/data/') || url.startsWith('/geo/') ? BASE_DADOS + url : url);
 
 export function buscar<T>(url: string): Promise<T> {
   let p = cache.get(url) as Promise<T> | undefined;
