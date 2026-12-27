@@ -266,8 +266,10 @@ export const ELEICOES: Eleicao[] = [
   },
   {
     ano: 1945, titulo: 'Eleição Presidencial de 1945', datas: '2 de dezembro',
-    cargos: 'Presidente (por estado, inclui os territórios de 1943–1946; por município só a Paraíba, TRE-PB) e Senador (Paraíba, por município); Senador dos demais estados: só o total do estado (FGV CPDOC)', disponivel: true, rota: '/1945/br/presidente?det=uf',
+    cargos: 'Presidente (por estado, inclui os territórios de 1943–1946; por município só a Paraíba, TRE-PB; cidade de São Paulo por subdistrito) e Senador (Paraíba, por município); Senador dos demais estados: só o total do estado (FGV CPDOC)', disponivel: true, rota: '/1945/br/presidente?det=uf',
     soCargos: ['presidente', 'senador'], semLocais: true, semZonas: true,
+    // Presidente na cidade de São Paulo por subdistrito (ADR 0104): só abre a cidade ao clicar nela no mapa do estado
+    cidadeMunicipal: [{ ...SAO_PAULO, niveis: ['bairros'], cargos: ['presidente'] }],
     fonte: 'Planilha "Eleições Presidenciais por Estado (1881-1930)" do acervo Sigoli.TSE (votos por estado) e TRE-PB, Sistema de Histórico de Eleições (Paraíba por município); FGV CPDOC, Banco de dados eleitorais do Brasil (org. Jairo Nicolau, digitado dos Dados Estatísticos do TSE; totais dos estados)',
   },
   {
@@ -541,6 +543,9 @@ export const temZonas = (ano: number, cargo?: string, abr?: string) => {
   const hs = cargo ? cidadesHistoricas(ano, cargo) : [];
   if (hs.length && (MUNICIPAIS.includes(cargo!) || !abr || hs.some((h) => h.uf === abr))) {
     const h = abr ? hs.find((x) => x.uf === abr) : hs[0];
+    // cargo não municipal num estado que existe (1945, Presidente em São Paulo, ADR 0104): sem zonas no estado; a cidade
+    // abre pelo clique (Explorador)
+    if (h && !MUNICIPAIS.includes(cargo!) && h.uf !== 'gb') return false;
     return !!h && h.niveis.length > 0;
   }
   if (e?.zonasSo) return (!cargo || e.zonasSo.cargos.includes(cargo)) && (!abr || e.zonasSo.ufs.includes(abr));

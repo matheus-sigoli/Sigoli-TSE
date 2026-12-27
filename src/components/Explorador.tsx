@@ -96,11 +96,15 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
   // eleição antiga de uma cidade só (ADR 0099, São Paulo 1953–1992; ADR 0100, Rio 1985–1996 e Guanabara 1962/1965):
   // abre direto nela, nos níveis da fonte
   const historica = cidadeHistorica(ano, cargoSlug, abr);
-  const cidadeHist = historica && historica.niveis.length && abr === historica.uf ? historica : null;
-  const cidadeUnica = CIDADE_UNICA[abr] ?? cidadeHist?.ibge ?? null;
+  // cargo não municipal num estado que existe (1945, Presidente em São Paulo, ADR 0104): o estado abre normal e só a
+  // cidade tem o detalhe da época, ao clicar nela
+  const soCidadeHist = !!historica && !cargo.municipal && !(historica.uf in UFS_EXTINTAS);
+  const cidadeHist = historica && historica.niveis.length && abr === historica.uf && (!soCidadeHist || params.get('cid') === historica.ibge) ? historica : null;
+  const cidadeUnica = CIDADE_UNICA[abr] ?? (soCidadeHist ? null : cidadeHist?.ibge) ?? null;
   // ano sem zonas: só municípios, sem visão da cidade (1994: zonas só no Presidente, nas 17 UFs da votação por seção)
-  const comZonas = temZonas(ano, cargoSlug, abr);
-  const cid = abr !== 'br' && abr !== 'exterior' && !composta && comZonas ? (cidadeHist ? cidadeHist.ibge : params.get('cid') ?? cidadeUnica) : null;
+  const comZonasAno = temZonas(ano, cargoSlug, abr) || soCidadeHist;
+  const comZonas = comZonasAno && !(soCidadeHist && !cidadeHist);
+  const cid = abr !== 'br' && abr !== 'exterior' && !composta && comZonasAno ? (cidadeHist ? cidadeHist.ibge : soCidadeHist ? null : params.get('cid') ?? cidadeUnica) : null;
   const nivelUrl = lerNivel(params.get('nivel'), abr, !!cid, !cid && comZonas, !cid && comZonas && !!(reg || cidsParam));
   // ano sem locais (1998): a cidade abre por zonas (sem locais, sem bairros)
   // eleição municipal: no estado só há municípios (zonas, bairros e locais ficam na visão da cidade, arquivo da cidade)
@@ -826,10 +830,11 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
   // duplo clique num município (estado, sem zonas) abre a visão da cidade
   const aoAbrir = useCallback(
     (id: string) => {
-      if (cid || abr === 'br' || abr === 'exterior' || nivel !== 'municipios' || !comZonas) return;
+      if (cid || abr === 'br' || abr === 'exterior' || nivel !== 'municipios') return;
+      if (!comZonas && !(soCidadeHist && historica && id === historica.ibge)) return;
       abrirCidade(id);
     },
-    [cid, abr, nivel, abrirCidade, comZonas],
+    [cid, abr, nivel, abrirCidade, comZonas, soCidadeHist, historica],
   );
 
   const descreverFeicao = useCallback(
@@ -1033,7 +1038,7 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
           : !mun && !multi && cidadeHist && resultado.dados && !resultado.dados.resumo ? (resultado.dados as { aviso?: string }).aviso ?? null : null}
         nivel={nivelArquivo === 'municipios' ? 'municipios' : nivel}
         locais={locaisDaUnidade}
-        aoAbrirCidade={cidadeSelecionada && comZonas ? () => abrirCidade(cidadeSelecionada) : undefined}
+        aoAbrirCidade={cidadeSelecionada && (comZonas || (soCidadeHist && cidadeSelecionada === historica?.ibge)) ? () => abrirCidade(cidadeSelecionada) : undefined}
         acoesSelecao={acoesSelecao}
         aoEscolherLocal={(cid || regiaoBairros) && nivel !== 'locais' ? (id) => atualizarBusca({ nivel: 'locais', mun: id }) : undefined}
         trilha={trilha}

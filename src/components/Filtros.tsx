@@ -211,7 +211,7 @@ function Filtros(p: Props) {
         </div>
       ) : null}
 
-      {p.abr !== 'br' && p.abr !== 'exterior' && temZonas(p.ano, p.cargo.slug, p.abr) ? (
+      {p.abr !== 'br' && p.abr !== 'exterior' && (temZonas(p.ano, p.cargo.slug, p.abr) || (p.cidade && historica)) ? (
         <div className="campo campo-nivel">
           {p.cidade ? (
             <div className="cidade-aberta">
