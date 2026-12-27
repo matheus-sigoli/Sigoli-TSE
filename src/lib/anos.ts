@@ -220,7 +220,7 @@ export const ELEICOES: Eleicao[] = [
   },
   {
     ano: 1965, titulo: 'Eleições 1965', datas: '3 de outubro',
-    cargos: 'Prefeito e Vice-Prefeito de São Paulo (só o total da cidade, TRE-SP); Governador (por município: AL, MA, MG, MT, RN e SC; Guanabara por zona eleitoral; só o total do estado, da Wikipedia: GO, PA e PR); Paraíba: Governador (TRE-PB, por município)', disponivel: true, rota: '/1965/mg/governador', semLocais: true, semZonas: true,
+    cargos: 'Prefeito e Vice-Prefeito de São Paulo (só o total da cidade, TRE-SP); Governador (por município: AL, MA, MG, MT, RN e SC; Guanabara por zona eleitoral; só o total do estado, da Wikipedia: GO, PA e PR); Paraíba: Governador (TRE-PB, por município); DataCross: Governador (PR) por município', disponivel: true, rota: '/1965/mg/governador', semLocais: true, semZonas: true,
     soCargos: ['governador', 'prefeito', 'vice-prefeito'], cidadeMunicipal: [{ ...SAO_PAULO, niveis: [] }, { ...GUANABARA, niveis: ['zonas'], cargos: ['governador'] }],
     fonte: `TRE-MG, TRE-SC e planilhas do acervo (por município); Guanabara: ${FONTE_RJ}`,
   },
@@ -233,7 +233,7 @@ export const ELEICOES: Eleicao[] = [
   },
   {
     ano: 1962, titulo: 'Eleições 1962', datas: '7 de outubro',
-    cargos: 'Governador e Senador (ES, PE e RS; PE por zona eleitoral) Vice-Governador (CE, só o total do estado; Guanabara por zona eleitoral) e Deputados (RS); Paraíba: Senador (TRE-PB, por município); Sergipe: Governador (por município); Governador só com o total do estado, da Wikipedia: AC, AM, BA, CE, PI, RJ e SP; Senador e Vice-Governador dos demais estados: só o total do estado (FGV CPDOC); DataCross: Vice-governador (PE) por município; DataCross: Deputado Federal (ES, PB, PR) e Deputado Estadual (ES, PB, PR) por município, votos por partido', disponivel: true, rota: '/1962/pe/governador', semLocais: true, semZonas: true,
+    cargos: 'Governador e Senador (ES, PE e RS; PE por zona eleitoral) Vice-Governador (CE, só o total do estado; Guanabara por zona eleitoral) e Deputados (RS); Paraíba: Senador (TRE-PB, por município); Sergipe: Governador (por município); Governador só com o total do estado, da Wikipedia: AC, AM, BA, CE, PI, RJ e SP; Senador e Vice-Governador dos demais estados: só o total do estado (FGV CPDOC); DataCross: Vice-governador (PE) por município; DataCross: Deputado Federal (ES, PB, PR) e Deputado Estadual (ES, PB, PR) por município, votos por partido; DataCross: Senador (PR, SC) por município', disponivel: true, rota: '/1962/pe/governador', semLocais: true, semZonas: true,
     soCargos: ['governador', 'vice-governador', 'senador', 'deputado-federal', 'deputado-estadual'],
     cidadeMunicipal: [{ ...GUANABARA, niveis: ['zonas'], cargos: ['vice-governador'] }],
     fonte: 'TRE-RS e TRE-ES (por município) e TRE-PE, Relatório Final das Eleições de 1962 (por zona eleitoral); Guanabara (Vice-Governador por zona): planilha "Rio de Janeiro - Municipal + Guanabara - Governo" do acervo (créditos: Politicando o Brasil); FGV CPDOC, Banco de dados eleitorais do Brasil (org. Jairo Nicolau, digitado dos Dados Estatísticos do TSE; totais dos estados)',
