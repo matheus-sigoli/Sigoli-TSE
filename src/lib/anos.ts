@@ -209,6 +209,13 @@ export const ELEICOES: Eleicao[] = [
     fonte: `TRE-MG, TRE-SC e planilhas do acervo (por município); Guanabara: ${FONTE_RJ}`,
   },
   {
+    ano: 1963, titulo: 'Referendo de 1963', datas: '6 de janeiro',
+    cargos: 'Referendo do parlamentarismo («Aprova o ato adicional que instituiu o parlamentarismo?»): o Não venceu e o presidencialismo voltou; por município em 22 estados e territórios (Pernambuco sem cerca de 10% dos votos, Piauí sem 2%), São Paulo e Maranhão só com o total do estado',
+    disponivel: true, rota: '/1963/br/sistema', semLocais: true, semZonas: true,
+    soCargos: ['sistema'],
+    fonte: 'DataCross (datacross-br.pages.dev, de @datacross_br e @mroctoz): TSE, Seção de Arquivo: Referendo de 1963; por município, boletins do TSE e dos TREs, em planilha de pesquisador',
+  },
+  {
     ano: 1962, titulo: 'Eleições 1962', datas: '7 de outubro',
     cargos: 'Governador e Senador (ES, PE e RS; PE por zona eleitoral) Vice-Governador (CE, só o total do estado; Guanabara por zona eleitoral) e Deputados (RS); Paraíba: Senador (TRE-PB, por município); Sergipe: Governador (por município); Governador só com o total do estado, da Wikipedia: AC, AM, BA, CE, PI, RJ e SP; Senador e Vice-Governador dos demais estados: só o total do estado (FGV CPDOC); DataCross: Vice-governador (PE) por município', disponivel: true, rota: '/1962/pe/governador', semLocais: true, semZonas: true,
     soCargos: ['governador', 'vice-governador', 'senador', 'deputado-federal', 'deputado-estadual'],
