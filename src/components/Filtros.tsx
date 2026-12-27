@@ -56,6 +56,8 @@ interface Props {
   /** mapa pintado pela quantidade de eleitores (mais escuro = mais eleitores) */
   mapaEleitores?: boolean;
   aoAlternarEleitores?: () => void;
+  soUrbano?: boolean;
+  aoAlternarUrbano?: () => void;
   /** bairros sem local de votação juntos do vizinho com resultado (ADR 0089) */
   unirBairros?: boolean;
   aoAlternarUnir?: () => void;
@@ -310,6 +312,13 @@ function Filtros(p: Props) {
           classe="busca-municipio"
           aoEscolher={p.aoEscolherExterior}
         />
+      ) : null}
+
+      {p.aoAlternarUrbano ? (
+        <label className="campo soma-varios">
+          <input type="checkbox" checked={!!p.soUrbano} onChange={p.aoAlternarUrbano} />
+          <span>Só a área urbana <small>pinta só a mancha urbana de cada município (setores urbanos do Censo 2022 do IBGE, via DataCross); o resto do município fica em branco</small></span>
+        </label>
       ) : null}
 
       {p.aoAlternarEleitores ? (
