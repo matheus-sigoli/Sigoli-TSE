@@ -128,10 +128,10 @@ export const ELEICOES: Eleicao[] = [
     zonasDe: 'locais de 1998 nos endereços de 2002',
   },
   {
-    ano: 1996, titulo: 'Eleição Municipal de 1996 no Rio de Janeiro', datas: '3 de outubro e 15 de novembro',
-    cargos: 'Prefeito do Rio de Janeiro, 1º e 2º turno (só o total da cidade: por zona eleitoral a fonte só traz porcentagens)', disponivel: true,
-    rota: '/1996/rj/prefeito', soCargos: ['prefeito'], semLocais: true, semZonas: true, cidadeMunicipal: [{ ...RIO, niveis: [] }],
-    fonte: FONTE_RJ,
+    ano: 1996, titulo: 'Eleições Municipais 1996', datas: '3 de outubro e 15 de novembro',
+    cargos: 'Prefeito e Vereador, por município (o TSE não publica o voto por seção de 1996: sem zonas nem locais); Prefeito: o 2º turno e os votos dos candidatos das cidades que o TSE traz sem eles (entre elas São Paulo e o Rio no 1º turno) vêm do DataCross',
+    disponivel: true, rota: '/1996/sp/prefeito', soCargos: ['prefeito', 'vereador'], semLocais: true, semZonas: true,
+    fonte: 'TSE, dados abertos (votação por município e zona de 1996); DataCross (datacross-br.pages.dev, de @datacross_br e @mroctoz): 2º turno de Prefeito e as cidades sem os votos dos candidatos no TSE',
   },
   {
     ano: 1994, titulo: 'Eleições Gerais 1994', datas: '3 de outubro e 15 de novembro',
