@@ -1,0 +1,394 @@
+{
+ "1910": [
+  {
+   "cargos": [
+    "presidente"
+   ],
+   "ufs": [
+    "sp"
+   ]
+  },
+  {
+   "cargos": [
+    "vice-presidente"
+   ],
+   "ufs": [
+    "sp"
+   ]
+  }
+ ],
+ "1919": [
+  {
+   "cargos": [
+    "presidente"
+   ],
+   "ufs": [
+    "sp"
+   ]
+  }
+ ],
+ "1922": [
+  {
+   "cargos": [
+    "presidente"
+   ],
+   "ufs": [
+    "df",
+    "sp"
+   ]
+  },
+  {
+   "cargos": [
+    "vice-presidente"
+   ],
+   "ufs": [
+    "df",
+    "sp"
+   ]
+  }
+ ],
+ "1945": [
+  {
+   "cargos": [
+    "presidente"
+   ],
+   "ufs": [
+    "es"
+   ]
+  }
+ ],
+ "1950": [
+  {
+   "cargos": [
+    "governador"
+   ],
+   "ufs": [
+    "ce",
+    "pe"
+   ]
+  },
+  {
+   "cargos": [
+    "presidente"
+   ],
+   "ufs": [
+    "ce",
+    "pr"
+   ]
+  },
+  {
+   "cargos": [
+    "senador"
+   ],
+   "ufs": [
+    "ce",
+    "pe"
+   ]
+  },
+  {
+   "cargos": [
+    "vice-governador"
+   ],
+   "ufs": [
+    "ce"
+   ]
+  },
+  {
+   "cargos": [
+    "vice-presidente"
+   ],
+   "ufs": [
+    "ce",
+    "pr"
+   ]
+  }
+ ],
+ "1954": [
+  {
+   "cargos": [
+    "governador"
+   ],
+   "ufs": [
+    "ce"
+   ]
+  },
+  {
+   "cargos": [
+    "senador"
+   ],
+   "ufs": [
+    "ce"
+   ]
+  },
+  {
+   "cargos": [
+    "vice-governador"
+   ],
+   "ufs": [
+    "ce"
+   ]
+  }
+ ],
+ "1955": [
+  {
+   "cargos": [
+    "governador"
+   ],
+   "ufs": [
+    "pr"
+   ]
+  },
+  {
+   "cargos": [
+    "presidente"
+   ],
+   "ufs": [
+    "am",
+    "ba",
+    "ce",
+    "df",
+    "go",
+    "pa",
+    "pb",
+    "pi",
+    "pr",
+    "rn",
+    "rs"
+   ]
+  },
+  {
+   "cargos": [
+    "vice-presidente"
+   ],
+   "ufs": [
+    "am",
+    "ba",
+    "ce",
+    "df",
+    "go",
+    "pa",
+    "pb",
+    "pi",
+    "pr",
+    "rn",
+    "rs"
+   ]
+  }
+ ],
+ "1958": [
+  {
+   "cargos": [
+    "governador"
+   ],
+   "ufs": [
+    "ce"
+   ]
+  },
+  {
+   "cargos": [
+    "senador"
+   ],
+   "ufs": [
+    "ce",
+    "pe",
+    "pr"
+   ]
+  },
+  {
+   "cargos": [
+    "vice-governador"
+   ],
+   "ufs": [
+    "ce",
+    "pe"
+   ]
+  }
+ ],
+ "1960": [
+  {
+   "cargos": [
+    "governador"
+   ],
+   "ufs": [
+    "pr"
+   ]
+  },
+  {
+   "cargos": [
+    "presidente"
+   ],
+   "ufs": [
+    "al",
+    "am",
+    "ba",
+    "ce",
+    "go",
+    "mg",
+    "pb",
+    "pi",
+    "pr",
+    "rn",
+    "se"
+   ]
+  },
+  {
+   "cargos": [
+    "vice-presidente"
+   ],
+   "ufs": [
+    "al",
+    "am",
+    "ba",
+    "ce",
+    "go",
+    "mg",
+    "pb",
+    "pi",
+    "pr",
+    "rn",
+    "se"
+   ]
+  }
+ ],
+ "1962": [
+  {
+   "cargos": [
+    "senador"
+   ],
+   "ufs": [
+    "pr"
+   ]
+  },
+  {
+   "cargos": [
+    "vice-governador"
+   ],
+   "ufs": [
+    "pe"
+   ]
+  }
+ ],
+ "1965": [
+  {
+   "cargos": [
+    "governador"
+   ],
+   "ufs": [
+    "gb",
+    "pr"
+   ]
+  }
+ ],
+ "1966": [
+  {
+   "cargos": [
+    "senador"
+   ],
+   "ufs": [
+    "pr"
+   ]
+  }
+ ],
+ "1970": [
+  {
+   "cargos": [
+    "senador"
+   ],
+   "ufs": [
+    "pr"
+   ]
+  }
+ ],
+ "1974": [
+  {
+   "cargos": [
+    "senador"
+   ],
+   "ufs": [
+    "sp"
+   ]
+  }
+ ],
+ "1978": [
+  {
+   "cargos": [
+    "senador"
+   ],
+   "ufs": [
+    "sp"
+   ]
+  }
+ ],
+ "1982": [
+  {
+   "cargos": [
+    "governador"
+   ],
+   "ufs": [
+    "rj",
+    "sp"
+   ]
+  },
+  {
+   "cargos": [
+    "senador"
+   ],
+   "ufs": [
+    "rj",
+    "sp"
+   ]
+  }
+ ],
+ "1986": [
+  {
+   "cargos": [
+    "governador"
+   ],
+   "ufs": [
+    "ba",
+    "pr"
+   ]
+  },
+  {
+   "cargos": [
+    "senador"
+   ],
+   "ufs": [
+    "ba"
+   ]
+  }
+ ],
+ "1989": [
+  {
+   "cargos": [
+    "presidente"
+   ],
+   "ufs": [
+    "sp"
+   ]
+  }
+ ],
+ "1990": [
+  {
+   "cargos": [
+    "governador"
+   ],
+   "ufs": [
+    "ce",
+    "pa",
+    "rj",
+    "sp"
+   ]
+  },
+  {
+   "cargos": [
+    "senador"
+   ],
+   "ufs": [
+    "ce",
+    "rj",
+    "sp"
+   ]
+  }
+ ]
+}

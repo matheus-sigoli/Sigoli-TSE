@@ -1,4 +1,10 @@
 import PAGINAS_RV from './republica-velha-paginas.json';
+import ZONAS_DC from './zonas-datacross.json';
+
+type RegraZonas = { cargos: string[]; ufs: string[] };
+/** zonas antigas do DataCross (ADR 0109; scripts/datacross-zonas.py): por ano, os cargos e UFs com zonas */
+const zonasDataCross = (ano: number): RegraZonas[] => (ZONAS_DC as Record<string, RegraZonas[]>)[String(ano)] ?? [];
+const ZONAS_DC_TEXTO = 'zonas das capitais e grandes cidades: DataCross (datacross-br.pages.dev, de @datacross_br e @mroctoz), traçado presumido onde não há mapa da época; as outras cidades, inteiras';
 
 /**
  * Eleições do Sigoli.TSE. Para publicar um ano novo: gerar os dados em public/data/{ano}/,
@@ -561,6 +567,8 @@ export const temZonas = (ano: number, cargo?: string, abr?: string) => {
     if (h && !MUNICIPAIS.includes(cargo!) && h.uf !== 'gb') return false;
     return !!h && h.niveis.length > 0;
   }
+  const casa = (regras: RegraZonas[]) => regras.some((r) => (!cargo || r.cargos.includes(cargo)) && (!abr || r.ufs.includes(abr)));
+  if (casa(zonasDataCross(ano))) return true;
   if (e?.zonasSo) {
     const regras = Array.isArray(e.zonasSo) ? e.zonasSo : [e.zonasSo];
     return regras.some((r) => (!cargo || r.cargos.includes(cargo)) && (!abr || r.ufs.includes(abr)));
@@ -594,6 +602,10 @@ export const soEstados = (ano: number) => !!ELEICOES.find((e) => e.ano === ano)?
 
 /** fonte dos resultados do ano, quando não é o TSE por município */
 /** de que ano são os limites das zonas, quando não são do próprio ano (1994: de 1998) */
-export const zonasDeOutroAno = (ano: number) => ELEICOES.find((e) => e.ano === ano)?.zonasDe ?? null;
+export const zonasDeOutroAno = (ano: number) => {
+  const proprio = ELEICOES.find((e) => e.ano === ano)?.zonasDe;
+  if (!zonasDataCross(ano).length) return proprio ?? null;
+  return proprio ? `${proprio}; ${ZONAS_DC_TEXTO}` : ZONAS_DC_TEXTO;
+};
 
 export const fonteDoAno = (ano: number) => ELEICOES.find((e) => e.ano === ano)?.fonte ?? null;
