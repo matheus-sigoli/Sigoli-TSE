@@ -43,6 +43,10 @@ interface Props {
   /** várias unidades somadas (shift + clique): todas ganham o contorno de seleção */
   selecionados?: string[];
   destaque: Set<string> | null;
+  /** só a área urbana da cidade aberta (ADR 0116): recorta áreas, linhas e pontos nela e enquadra nela */
+  recorte?: GeoJSON.Geometry | null;
+  /** começa mostrando só o destaque (as cidades separadas, ?cids=) */
+  soRegiaoInicial?: boolean;
   mundo: boolean;
   /** somar = shift + clique: põe ou tira a unidade da soma */
   aoSelecionar: (id: string | null, somar?: boolean) => void;
@@ -81,7 +85,7 @@ const margens = () =>
 const reduzirMovimento = () =>
   typeof window !== 'undefined' && window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
 
-function Mapa({ chave, malha: malhaOrig, fundo: fundoOrig = null, pontos: pontosOrig = null, cores, selecionado, selecionados, destaque, mundo, semContornoFundo = false, aoSelecionar, aoAbrir, descrever, nomeArquivo = 'sigoli-mapa', aoExportar, aoSlide, aoWiki, pedidoSlide = 0, ilhas = { padrao: 'real', escopo: 'outros' }, tracoArea: tracoAreaPx = TRACO_MUNICIPIO }: Props) {
+function Mapa({ chave, malha: malhaOrig, fundo: fundoOrig = null, pontos: pontosOrig = null, cores, selecionado, selecionados, destaque, recorte = null, soRegiaoInicial = false, mundo, semContornoFundo = false, aoSelecionar, aoAbrir, descrever, nomeArquivo = 'sigoli-mapa', aoExportar, aoSlide, aoWiki, pedidoSlide = 0, ilhas = { padrao: 'real', escopo: 'outros' }, tracoArea: tracoAreaPx = TRACO_MUNICIPIO }: Props) {
   const raiz = useRef<HTMLDivElement>(null);
   const svg = useRef<SVGSVGElement>(null);
   const [tam, setTam] = useState({ w: 0, h: 0 });
@@ -91,7 +95,9 @@ function Mapa({ chave, malha: malhaOrig, fundo: fundoOrig = null, pontos: pontos
   const [hover, setHover] = useState<string | null>(null);
   const [dica, setDica] = useState<{ x: number; y: number; titulo: string; linha: string } | null>(null);
   // com uma região escolhida: esconder o resto do mapa (em vez de deixá-lo apagado), também no SVG baixado
-  const [soRegiao, setSoRegiao] = useState(false);
+  const [soRegiao, setSoRegiao] = useState(soRegiaoInicial);
+  // cidades separadas pelo usuário (?cids= no nível dos municípios): já abre só com elas
+  useEffect(() => { if (soRegiaoInicial) setSoRegiao(true); }, [soRegiaoInicial, chave]);
   const recortar = soRegiao && !!destaque;
   // esconder as divisas (a malha dos estados por cima das áreas), para ler melhor as áreas pequenas
   const [semDivisas, setSemDivisas] = useState(false);
@@ -209,6 +215,8 @@ function Mapa({ chave, malha: malhaOrig, fundo: fundoOrig = null, pontos: pontos
     [tam, irPara],
   );
 
+  const dRecorte = useMemo(() => (recorte ? caminho(recorte, proj) : ''), [recorte, proj]);
+  const caixaRecorte = useCallback((): Caixa | null => { if (!recorte) return null; const c = caixa(recorte, proj); return Number.isFinite(c[0]) ? c : null; }, [recorte, proj]);
   // zoom mínimo/máximo relativos ao enquadramento inicial
   const kBase = useRef(1);
   useEffect(() => {
@@ -218,10 +226,11 @@ function Mapa({ chave, malha: malhaOrig, fundo: fundoOrig = null, pontos: pontos
     const m = margens();
     kBase.current = Math.min((tam.w - m.l - m.r) / (c[2] - c[0]), (tam.h - m.t - m.b) / (c[3] - c[1]));
     // com uma região já escolhida (link aberto com ?reg=), começa nela
+    const cu = caixaRecorte();
     const cr = destaque ? caixaDe(destaque) : null;
-    if (cr) enquadrar(cr, false, 16); else enquadrar(c, false);
+    if (cu) enquadrar(cu, false, 16); else if (cr) enquadrar(cr, false, 16); else enquadrar(c, false);
     setHover(null); setDica(null);
-  }, [chave, tam.w > 0, mundo, modoIlhas]);
+  }, [chave, tam.w > 0, mundo, modoIlhas, dRecorte]);
 
   // quadro mudou de tamanho (barra lateral arrastada, janela, tela cheia)
   const tamAnterior = useRef(tam);
@@ -235,8 +244,9 @@ function Mapa({ chave, malha: malhaOrig, fundo: fundoOrig = null, pontos: pontos
       kBase.current = Math.min((tam.w - m.l - m.r) / (c[2] - c[0]), (tam.h - m.t - m.b) / (c[3] - c[1]));
     }
     if (!mexeu.current) {
+      const cu = caixaRecorte();
       const cr = destaque ? caixaDe(destaque) : null;
-      if (cr) enquadrar(cr, false, 16); else enquadrar(c, false);
+      if (cu) enquadrar(cu, false, 16); else if (cr) enquadrar(cr, false, 16); else enquadrar(c, false);
     } else {
       const v = vistaRef.current;
       setVista({ ...v, x: v.x + (tam.w - a.w) / 2, y: v.y + (tam.h - a.h) / 2 });
@@ -401,7 +411,7 @@ function Mapa({ chave, malha: malhaOrig, fundo: fundoOrig = null, pontos: pontos
   const montarSvg = useCallback((so?: Set<string>): { svg: string; w: number; h: number } | null => {
     const corte: Set<string> | null = so?.size ? so : recortar ? destaque! : null;
     const visiveis = corte ? areas.filter((a) => corte.has(a.id)) : areas;
-    const c = caixaDe(corte);
+    const c = (!corte && caixaRecorte()) || caixaDe(corte);
     if (!c || !visiveis.length) return null;
     const w = c[2] - c[0], h = c[3] - c[1];
     const folga = Math.max(w, h) * 0.02;
@@ -415,8 +425,10 @@ function Mapa({ chave, malha: malhaOrig, fundo: fundoOrig = null, pontos: pontos
     partes.push(`<title>${esc(nomeArquivo)}</title>`);
     const dCorte = so?.size ? visiveis.map((a) => a.d).join('') : dRegiao;
     if (corte) partes.push(`<defs><clipPath id="regiao"><path d="${dCorte}"/></clipPath></defs>`);
-    if (fundoD && !corte) partes.push(`<path d="${fundoD}" fill="${!areas.length && circulos.length ? SEM_DADOS : 'none'}" stroke="${semContornoFundo ? 'none' : BORDA_MUNICIPIO}" stroke-width="${tracoArea}"/>`);
-    partes.push(`<g fill-rule="evenodd" stroke="${BORDA_MUNICIPIO}" stroke-width="${tracoArea.toFixed(4)}" stroke-linejoin="round">`);
+    const urb = !corte && dRecorte;
+    if (urb) partes.push(`<defs><clipPath id="urbano"><path d="${dRecorte}"/></clipPath></defs>`, `<path d="${dRecorte}" fill="none" stroke="${BORDA_MUNICIPIO}" stroke-width="${tracoArea}"/>`);
+    if (fundoD && !corte && !urb) partes.push(`<path d="${fundoD}" fill="${!areas.length && circulos.length ? SEM_DADOS : 'none'}" stroke="${semContornoFundo ? 'none' : BORDA_MUNICIPIO}" stroke-width="${tracoArea}"/>`);
+    partes.push(`<g fill-rule="evenodd" stroke="${BORDA_MUNICIPIO}" stroke-width="${tracoArea.toFixed(4)}" stroke-linejoin="round"${urb ? ' clip-path="url(#urbano)"' : ''}>`);
     for (const a of visiveis) {
       const op = !so?.size && destaque && !destaque.has(a.id) ? ' fill-opacity="0.28"' : '';
       partes.push(`<path id="a${esc(a.id)}" d="${a.d}" fill="${cores?.get(a.id) ?? SEM_DADOS}"${op}/>`);
@@ -425,7 +437,7 @@ function Mapa({ chave, malha: malhaOrig, fundo: fundoOrig = null, pontos: pontos
     if (linhas && !semDivisas) partes.push(`<path d="${linhas}" fill="none" stroke="${BORDA_MUNICIPIO}" stroke-width="${(TRACO_DIVISA * px).toFixed(4)}" stroke-linejoin="round"${corte ? ' clip-path="url(#regiao)"' : ''}/>`);
     if (circulos.length) {
       const k = kBase.current || 1;
-      partes.push(`<g stroke="${BORDA_MUNICIPIO}" stroke-width="${tracoArea.toFixed(4)}" fill-opacity="0.88">`);
+      partes.push(`<g stroke="${BORDA_MUNICIPIO}" stroke-width="${tracoArea.toFixed(4)}" fill-opacity="0.88"${urb ? ' clip-path="url(#urbano)"' : ''}>`);
       for (const p of circulos) {
         if (corte && !corte.has(p.id)) continue;
         partes.push(`<circle cx="${p.cx.toFixed(2)}" cy="${p.cy.toFixed(2)}" r="${(Math.max(2.5, Math.min(24, 0.045 * Math.sqrt(p.e))) / k).toFixed(3)}" fill="${cores?.get(p.id) ?? SEM_DADOS}"/>`);
@@ -434,7 +446,7 @@ function Mapa({ chave, malha: malhaOrig, fundo: fundoOrig = null, pontos: pontos
     }
     partes.push('</svg>');
     return { svg: partes.join('\n'), w: Math.round(LARGURA_ARQUIVO * (w + 2 * folga) / larg), h: Math.round(LARGURA_ARQUIVO * (h + 2 * folga) / larg) };
-  }, [areas, linhas, circulos, cores, destaque, recortar, dRegiao, caixaDe, fundoD, semContornoFundo, nomeArquivo, tracoAreaPx, tracoUsuario, semDivisas]);
+  }, [areas, linhas, circulos, cores, destaque, recortar, dRegiao, dRecorte, caixaRecorte, caixaDe, fundoD, semContornoFundo, nomeArquivo, tracoAreaPx, tracoUsuario, semDivisas]);
   useEffect(() => {
     if (pedidoSlide > 0 && aoSlide) aoSlide(montarSvg());
     // só quando chega um pedido novo
@@ -506,13 +518,15 @@ function Mapa({ chave, malha: malhaOrig, fundo: fundoOrig = null, pontos: pontos
       >
         <g transform={`translate(${vista.x},${vista.y}) scale(${vista.k})`}>
           {recortar ? <defs><clipPath id="mapa-regiao"><path d={dRegiao} /></clipPath></defs> : null}
-          {fundoD && !recortar ? <path className={`mapa-fundo${semContornoFundo ? ' sem-contorno' : ''}${!areas.length && circulos.length ? ' sob-pontos' : ''}`} d={fundoD} /> : null}
-          <g className="mapa-areas" fillRule="evenodd" stroke={BORDA_MUNICIPIO} strokeWidth={traco} strokeOpacity={areas.length > 2000 ? 0.75 : 0.95}>
+          {dRecorte ? <defs><clipPath id="mapa-recorte"><path d={dRecorte} /></clipPath></defs> : null}
+          {dRecorte ? <path className="mapa-fundo" d={dRecorte} /> : null}
+          {fundoD && !recortar && !dRecorte ? <path className={`mapa-fundo${semContornoFundo ? ' sem-contorno' : ''}${!areas.length && circulos.length ? ' sob-pontos' : ''}`} d={fundoD} /> : null}
+          <g className="mapa-areas" clipPath={dRecorte ? 'url(#mapa-recorte)' : undefined} fillRule="evenodd" stroke={BORDA_MUNICIPIO} strokeWidth={traco} strokeOpacity={areas.length > 2000 ? 0.75 : 0.95}>
             {camadaAreas}
           </g>
-          {linhas && !semDivisas ? <path className="mapa-linhas" d={linhas} stroke={BORDA_MUNICIPIO} strokeWidth={TRACO_DIVISA} clipPath={recortar ? 'url(#mapa-regiao)' : undefined} /> : null}
+          {linhas && !semDivisas ? <path className="mapa-linhas" d={linhas} stroke={BORDA_MUNICIPIO} strokeWidth={TRACO_DIVISA} clipPath={recortar ? 'url(#mapa-regiao)' : dRecorte ? 'url(#mapa-recorte)' : undefined} /> : null}
           {circulos.length ? (
-            <g className="mapa-pontos" stroke={BORDA_MUNICIPIO} strokeWidth={traco}>
+            <g className="mapa-pontos" clipPath={dRecorte ? 'url(#mapa-recorte)' : undefined} stroke={BORDA_MUNICIPIO} strokeWidth={traco}>
               {circulos.filter((c) => !recortar || destaque!.has(c.id)).map((c) => (
                 <circle
                   key={c.id}

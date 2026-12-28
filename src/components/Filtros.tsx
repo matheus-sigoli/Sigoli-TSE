@@ -59,6 +59,8 @@ interface Props {
   mapaEleitores?: boolean;
   aoAlternarEleitores?: () => void;
   soUrbano?: boolean;
+  /** a opção vale para a cidade aberta (destaca a área urbana dela) */
+  urbanoCidade?: boolean;
   aoAlternarUrbano?: () => void;
   /** bairros sem local de votação juntos do vizinho com resultado (ADR 0089) */
   unirBairros?: boolean;
@@ -319,7 +321,9 @@ function Filtros(p: Props) {
       {p.aoAlternarUrbano ? (
         <label className="campo soma-varios">
           <input type="checkbox" checked={!!p.soUrbano} onChange={p.aoAlternarUrbano} />
-          <span>Só a área urbana <small>pinta só a mancha urbana de cada município (setores urbanos do Censo 2022 do IBGE, via DataCross); o resto do município fica em branco</small></span>
+          <span>Só a área urbana {p.urbanoCidade
+            ? <small>mostra só a parte urbana da cidade (setores urbanos do Censo 2022 do IBGE, via DataCross), sem a zona rural; o painel continua somando a cidade inteira</small>
+            : <small>pinta só a mancha urbana de cada município (setores urbanos do Censo 2022 do IBGE, via DataCross); o resto do município fica em branco</small>}</span>
         </label>
       ) : null}
 

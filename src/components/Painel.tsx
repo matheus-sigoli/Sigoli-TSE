@@ -281,7 +281,7 @@ function Painel(p: Props) {
               ainda sem resultado. A contagem de vitórias pode mudar com mais informações.
             </p>
           ) : null}
-          <ListaComLogos
+          <ListaComLogos presidente={cargo.slug === 'presidente'}
             ano={p.ano}
             vitorias={p.vitorias}
             semLegenda={!!(arquivo && !arquivo.resumo && arquivo.semLegenda)}
@@ -371,9 +371,10 @@ const iniciais = (l: Linha) => {
 };
 
 /** a lista com a logo do partido no lugar do círculo com o número (ADR 0096) */
-function ListaComLogos({ ano, ...props }: { ano: number } & React.ComponentProps<typeof Lista>) {
-  const itens = props.linhas.map((l) => ({ nome: l.nome, partido: l.partido, logo: pastaLogo(l.partido), logoCol: l.coligacao ? normalizarChave(l.coligacao) : undefined }));
-  const urls = useLogos('br', ano, itens, `${ano}|${props.linhas.map((l) => `${l.nome}/${l.partido}/${l.coligacao ?? ''}`).join(';')}`);
+function ListaComLogos({ ano, presidente, ...props }: { ano: number; presidente?: boolean } & React.ComponentProps<typeof Lista>) {
+  // logo da coligação só para Presidente; nos outros cargos vale a do partido do candidato
+  const itens = props.linhas.map((l) => ({ nome: l.nome, partido: l.partido, logo: pastaLogo(l.partido), logoCol: presidente && l.coligacao ? normalizarChave(l.coligacao) : undefined }));
+  const urls = useLogos('br', ano, itens, `${ano}|${presidente ? 1 : 0}|${props.linhas.map((l) => `${l.nome}/${l.partido}/${l.coligacao ?? ''}`).join(';')}`);
   const logos: Record<string, string> = {};
   props.linhas.forEach((l, i) => { if (urls[i]) logos[l.chave] = urls[i]!; });
   return <Lista {...props} logos={logos} />;
