@@ -129,6 +129,10 @@ async function urlMalha(abr: string, ano: number) {
 export type Malha = { municipios: GeoJSON.FeatureCollection; linhas: GeoJSON.FeatureCollection; bbox: [number, number, number, number] };
 
 const malhas = new Map<string, Promise<Malha>>();
+/** não são municípios: as lagoas Mirim e dos Patos (RS), que o IBGE desenha como «área operacional»; saem do mapa (ADR 0114) */
+export const LAGOAS = new Set(['4300001', '4300002']);
+const semLagoas = (fc: GeoJSON.FeatureCollection): GeoJSON.FeatureCollection =>
+  ({ ...fc, features: fc.features.filter((f) => !LAGOAS.has(String(f.id ?? (f.properties as { id?: string } | null)?.id))) });
 const MALHA_DA_EXTINTA: Record<string, string> = { gb: 'rj' };
 export function buscarMalha(abr: string, ano = 2026): Promise<Malha> {
   // UF extinta (a Guanabara, ADR 0100): a malha do estado de hoje que a contém
@@ -146,7 +150,7 @@ export function buscarMalha(abr: string, ano = 2026): Promise<Malha> {
       const nomes = Object.keys(topo.objects);
       const area = nomes.includes('municipios') ? 'municipios' : nomes[0];
       const linha = nomes.find((n) => n !== area);
-      const municipios = toGeoJSON(topo, area);
+      const municipios = abr === 'rs' || abr === 'br' ? semLagoas(toGeoJSON(topo, area)) : toGeoJSON(topo, area);
       if (abr === 'exterior') desembrulharAntimeridiano(municipios);
       return {
         municipios,

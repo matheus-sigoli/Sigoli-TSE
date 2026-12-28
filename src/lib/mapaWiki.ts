@@ -31,7 +31,9 @@ function desenhar(fundo: GeoJSON.Feature[], areas: GeoJSON.Feature[], cor: (id: 
   const [x0, y0, x1, y1] = c!;
   const w = x1 - x0, h = y1 - y0, folga = Math.max(w, h) * 0.02;
   const partes = [`<svg xmlns="http://www.w3.org/2000/svg" viewBox="${(x0 - folga).toFixed(1)} ${(y0 - folga).toFixed(1)} ${(w + 2 * folga).toFixed(1)} ${(h + 2 * folga).toFixed(1)}">`];
-  for (const f of fundo) partes.push(`<path d="${caminho(f.geometry, p)}" fill="${SEM_DADOS}" stroke="${BORDA_MUNICIPIO}" stroke-width="${traco}"/>`);
+  // a cidade por baixo só com o contorno: o que as áreas não cobrem (lagoas, represas, mar entre ilhas) fica vazio, como
+  // no mapa do site, e não cinza (ADR 0114)
+  for (const f of fundo) partes.push(`<path d="${caminho(f.geometry, p)}" fill="none" stroke="${BORDA_MUNICIPIO}" stroke-width="${traco}"/>`);
   partes.push(`<g fill-rule="evenodd" stroke="${BORDA_MUNICIPIO}" stroke-width="${traco}" stroke-linejoin="round">`);
   for (const f of areas) partes.push(`<path d="${caminho(f.geometry, p)}" fill="${cor(String(f.id))}"/>`);
   partes.push('</g></svg>');
