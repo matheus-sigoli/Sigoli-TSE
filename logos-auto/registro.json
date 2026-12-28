@@ -371,18 +371,35 @@
  "co|Oxygen Green Party": {
   "arquivos": [
    {
-    "arquivo": "Colombia/Oxígeno Verde.png",
+    "arquivo": "Colombia/Oxygen Green Party.png",
     "ate": null,
     "commons": "Verde Oxigeno.png",
     "de": null
    }
   ],
-  "sigla": "Oxígeno Verde",
+  "sigla": "Oxygen Green Party",
   "tentado": true
  },
  "co|Yes Colombia": {
   "arquivos": [],
   "sigla": "Yes Colombia",
+  "tentado": true
+ },
+ "co|es:Archivo:Bandera del Partido Conservador Colombiano.svg": {
+  "arquivos": [],
+  "sigla": "20px",
+  "tentado": true
+ },
+ "co|es:Ciudadanos - Partido de la Ciudadanía": {
+  "arquivos": [
+   {
+    "arquivo": "Colombia/Ciudadanos.png",
+    "ate": null,
+    "commons": "Logo de Ciudadanos (2023).svg",
+    "de": null
+   }
+  ],
+  "sigla": "Ciudadanos",
   "tentado": true
  },
  "co|es:Creemos Colombia": {
@@ -419,6 +436,28 @@
    }
   ],
   "sigla": "Compromiso Ciudadano",
+  "tentado": true
+ },
+ "co|es:Partido  Revolucionario Institucional": {
+  "arquivos": [
+   {
+    "arquivo": "Colombia/Partido  Revolucionario Institucional.png",
+    "ate": null,
+    "commons": "PRI logo (Mexico).svg",
+    "de": null
+   }
+  ],
+  "sigla": "Partido  Revolucionario Institucional",
+  "tentado": true
+ },
+ "co|es:Partido Popular": {
+  "arquivos": [],
+  "sigla": "PP",
+  "tentado": true
+ },
+ "co|es:Profesor universitario": {
+  "arquivos": [],
+  "sigla": "Profesor universitario",
   "tentado": true
  },
  "cr|Costa Rican Renewal Party": {
@@ -586,6 +625,30 @@
   "sigla": "Divers droite",
   "tentado": true
  },
+ "fr|Federation of the Democratic and Socialist Left": {
+  "arquivos": [
+   {
+    "arquivo": "Franca/Federation of the Democratic and Socialist Left.png",
+    "ate": null,
+    "commons": "LogoFGDS.png",
+    "de": null
+   }
+  ],
+  "sigla": "Federation of the Democratic and Socialist Left",
+  "tentado": true
+ },
+ "fr|Independent Republicans": {
+  "arquivos": [
+   {
+    "arquivo": "Franca/Independent Republicans.png",
+    "ate": null,
+    "commons": "Independent Republicans France.png",
+    "de": null
+   }
+  ],
+  "sigla": "Independent Republicans",
+  "tentado": true
+ },
  "fr|Left Front (France)": {
   "arquivos": [
    {
@@ -613,13 +676,13 @@
  "fr|Party of New Forces": {
   "arquivos": [
    {
-    "arquivo": "Franca/PFN.png",
+    "arquivo": "Franca/Party of New Forces.png",
     "ate": null,
     "commons": "Parti des forces nouvelles.svg",
     "de": null
    }
   ],
-  "sigla": "PFN",
+  "sigla": "Party of New Forces",
   "tentado": true
  },
  "fr|Unified Socialist Party (France)": {
@@ -632,6 +695,18 @@
    }
   ],
   "sigla": "PSU",
+  "tentado": true
+ },
+ "fr|Workers' Struggle": {
+  "arquivos": [
+   {
+    "arquivo": "Franca/Workers' Struggle.png",
+    "ate": null,
+    "commons": "Logo Lutte Ouvrière.svg",
+    "de": null
+   }
+  ],
+  "sigla": "Workers' Struggle",
   "tentado": true
  },
  "fr|fr:Les Verts (France)": {
@@ -1028,16 +1103,45 @@
   "sigla": "PSP",
   "tentado": true
  },
+ "pt|Independent{{Collapsible list": {
+  "arquivos": [],
+  "sigla": "Independent{{Collapsible list",
+  "tentado": true
+ },
+ "pt|Left Bloc (Portugal)": {
+  "arquivos": [
+   {
+    "arquivo": "Portugal/Left Bloc.png",
+    "ate": null,
+    "commons": "LeftBloc.svg",
+    "de": null
+   }
+  ],
+  "sigla": "Left Bloc (Portugal)",
+  "tentado": true
+ },
+ "pt|Portuguese Labour Party": {
+  "arquivos": [
+   {
+    "arquivo": "Portugal/Portuguese Labour Party.png",
+    "ate": null,
+    "commons": "Partido Trabalhista Português.png",
+    "de": null
+   }
+  ],
+  "sigla": "Portuguese Labour Party",
+  "tentado": true
+ },
  "pt|React, Include, Recycle": {
   "arquivos": [
    {
-    "arquivo": "Portugal/RIR.png",
+    "arquivo": "Portugal/React, Include, Recycle.png",
     "ate": null,
     "commons": "Reagir Incluir Reciclar Flag.png",
     "de": null
    }
   ],
-  "sigla": "RIR",
+  "sigla": "React, Include, Recycle",
   "tentado": true
  },
  "pt|pt:PCTP/MRPP": {
@@ -1052,6 +1156,18 @@
   "sigla": "PCTP/MRPP",
   "tentado": true
  },
+ "pt|pt:Partido Socialista (Portugal)": {
+  "arquivos": [
+   {
+    "arquivo": "Portugal/Partido Socialista.png",
+    "ate": null,
+    "commons": "PS Logo (Text version).png",
+    "de": null
+   }
+  ],
+  "sigla": "Partido Socialista",
+  "tentado": true
+ },
  "pt|pt:Partido Trabalhista Português": {
   "arquivos": [
    {
@@ -1062,6 +1178,23 @@
    }
   ],
   "sigla": "PTP",
+  "tentado": true
+ },
+ "pt|pt:Partido da Democracia Cristã": {
+  "arquivos": [
+   {
+    "arquivo": "Portugal/Partido da Democracia Cristã.png",
+    "ate": null,
+    "commons": "Símbolo do Partido da Democracia Cristã.png",
+    "de": null
+   }
+  ],
+  "sigla": "Partido da Democracia Cristã",
+  "tentado": true
+ },
+ "pt|pt:Político sem partido": {
+  "arquivos": [],
+  "sigla": "Independente",
   "tentado": true
  },
  "py|Avanza País (Paraguay)": {
@@ -1079,6 +1212,285 @@
    }
   ],
   "sigla": "PDC",
+  "tentado": true
+ },
+ "us|American Independent Party": {
+  "arquivos": [
+   {
+    "arquivo": "EUA/American Independent Party.png",
+    "ate": null,
+    "commons": "American Independent Party Logo.png",
+    "de": null
+   }
+  ],
+  "sigla": "American Independent",
+  "tentado": true
+ },
+ "us|Anti-Masonic Party": {
+  "arquivos": [],
+  "sigla": "Anti-Masonic Party",
+  "tentado": true
+ },
+ "us|Bull Moose Party": {
+  "arquivos": [
+   {
+    "arquivo": "EUA/Progressive.png",
+    "ate": null,
+    "commons": "Progressive Moose walking (fictional design).png",
+    "de": null
+   }
+  ],
+  "sigla": "Progressive",
+  "tentado": true
+ },
+ "us|Constitutional Union Party (United States)": {
+  "arquivos": [
+   {
+    "arquivo": "EUA/Constitutional Union Party.png",
+    "ate": null,
+    "commons": "John Bell and Edward Everett, Constitutional Union Party.jpg",
+    "de": null
+   }
+  ],
+  "sigla": "Constitutional Union Party (United States)",
+  "tentado": true
+ },
+ "us|Democratic Party (United States)": {
+  "arquivos": [
+   {
+    "arquivo": "EUA/Democratic/Democratic.png",
+    "ate": null,
+    "commons": "US Democratic Party 2025 logo (positive).svg",
+    "de": null
+   },
+   {
+    "arquivo": "EUA/Democratic/Democratic.png",
+    "ate": null,
+    "commons": "Democratic Party (United States) logo (traditional).svg",
+    "de": null
+   }
+  ],
+  "sigla": "Democratic",
+  "tentado": true
+ },
+ "us|Democratic-Republican Party": {
+  "arquivos": [
+   {
+    "arquivo": "EUA/Democratic-Republican Party.png",
+    "ate": null,
+    "commons": "Tricolour Cockade.svg",
+    "de": null
+   }
+  ],
+  "sigla": "Democratic-Republican Party",
+  "tentado": true
+ },
+ "us|Dixiecrat": {
+  "arquivos": [
+   {
+    "arquivo": "EUA/Dixiecrat.png",
+    "ate": null,
+    "commons": "States' Rights Democratic Party (Dixiecrat) Logo.svg",
+    "de": null
+   }
+  ],
+  "sigla": "States' Rights Democratic",
+  "tentado": true
+ },
+ "us|Free Soil Party": {
+  "arquivos": [
+   {
+    "arquivo": "EUA/Free Soil Party.png",
+    "ate": null,
+    "commons": "Free Soil campaign banner.jpg",
+    "de": null
+   }
+  ],
+  "sigla": "Free Soil Party",
+  "tentado": true
+ },
+ "us|Independent (United States)": {
+  "arquivos": [],
+  "sigla": "Independent",
+  "tentado": true
+ },
+ "us|Know Nothing": {
+  "arquivos": [
+   {
+    "arquivo": "EUA/American.png",
+    "ate": null,
+    "commons": "Citizen Know Nothing.jpg",
+    "de": null
+   }
+  ],
+  "sigla": "American",
+  "tentado": true
+ },
+ "us|Liberal Republican Party (United States)": {
+  "arquivos": [
+   {
+    "arquivo": "EUA/Liberal Republican Party.png",
+    "ate": null,
+    "commons": "Greeley-Brown-1872.jpg",
+    "de": null
+   }
+  ],
+  "sigla": "Liberal Republican Party (United States)",
+  "tentado": true
+ },
+ "us|Libertarian Party (United States)": {
+  "arquivos": [
+   {
+    "arquivo": "EUA/Libertarian.png",
+    "ate": null,
+    "commons": "Libertarian Disc.svg",
+    "de": null
+   }
+  ],
+  "sigla": "Libertarian",
+  "tentado": true
+ },
+ "us|National Democratic Party (United States)": {
+  "arquivos": [
+   {
+    "arquivo": "EUA/National Democratic Party.png",
+    "ate": null,
+    "commons": "PalmerBuckner1896button.png",
+    "de": null
+   }
+  ],
+  "sigla": "National Democratic",
+  "tentado": true
+ },
+ "us|National Republican Party": {
+  "arquivos": [],
+  "sigla": "National Republican Party",
+  "tentado": true
+ },
+ "us|Northern Democratic Party": {
+  "arquivos": [],
+  "sigla": "Northern Democratic",
+  "tentado": true
+ },
+ "us|Nullifier Party": {
+  "arquivos": [],
+  "sigla": "State Rights and Free Trade",
+  "tentado": true
+ },
+ "us|Populist Party (United States)": {
+  "arquivos": [
+   {
+    "arquivo": "EUA/People's.png",
+    "ate": null,
+    "commons": "People's Party logo.svg",
+    "de": null
+   }
+  ],
+  "sigla": "People's",
+  "tentado": true
+ },
+ "us|Progressive Party (United States, 1924–1927)": {
+  "arquivos": [],
+  "sigla": "Progressive Party (United States, 1924–1927)",
+  "tentado": true
+ },
+ "us|Progressive Party (United States, 1948–1955)": {
+  "arquivos": [],
+  "sigla": "Progressive",
+  "tentado": true
+ },
+ "us|Prohibition Party": {
+  "arquivos": [
+   {
+    "arquivo": "EUA/Prohibition.png",
+    "ate": null,
+    "commons": "Prohibition Party logo.svg",
+    "de": null
+   }
+  ],
+  "sigla": "Prohibition",
+  "tentado": true
+ },
+ "us|Reform Party of the United States of America": {
+  "arquivos": [
+   {
+    "arquivo": "EUA/Reform Party of the United States of America.png",
+    "ate": null,
+    "commons": "Reform Party USA Logo.png",
+    "de": null
+   }
+  ],
+  "sigla": "Reform Party of the United States of America",
+  "tentado": true
+ },
+ "us|Republican Party (United States)": {
+  "arquivos": [
+   {
+    "arquivo": "EUA/Republican/Republican.png",
+    "ate": null,
+    "commons": "GOP logo.svg",
+    "de": null
+   },
+   {
+    "arquivo": "EUA/Republican/Republican.png",
+    "ate": null,
+    "commons": "Republican Disc 2.png",
+    "de": null
+   },
+   {
+    "arquivo": "EUA/Republican/Republican.png",
+    "ate": null,
+    "commons": "Republican Disc.svg",
+    "de": null
+   },
+   {
+    "arquivo": "EUA/Republican/Republican.png",
+    "ate": null,
+    "commons": "Republican Party Disc (alternate).svg",
+    "de": null
+   },
+   {
+    "arquivo": "EUA/Republican/Republican.png",
+    "ate": null,
+    "commons": "Republican Party (United States) logo (traditional).svg",
+    "de": null
+   }
+  ],
+  "sigla": "Republican",
+  "tentado": true
+ },
+ "us|Socialist Party of America": {
+  "arquivos": [
+   {
+    "arquivo": "EUA/Socialist Party of America.png",
+    "ate": null,
+    "commons": "Socialist Party of America Logo.png",
+    "de": null
+   }
+  ],
+  "sigla": "Socialist Party of America",
+  "tentado": true
+ },
+ "us|Southern Democrats": {
+  "arquivos": [],
+  "sigla": "Southern Democratic",
+  "tentado": true
+ },
+ "us|Union Party (United States)": {
+  "arquivos": [],
+  "sigla": "Union",
+  "tentado": true
+ },
+ "us|Whig Party (United States)": {
+  "arquivos": [
+   {
+    "arquivo": "EUA/Whig Party.png",
+    "ate": null,
+    "commons": "1848whigbanner.jpg",
+    "de": null
+   }
+  ],
+  "sigla": "Whig Party (United States)",
   "tentado": true
  },
  "uy|Independent Party (Uruguay)": {
