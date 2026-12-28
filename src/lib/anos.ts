@@ -189,9 +189,9 @@ export const ELEICOES: Eleicao[] = [
   },
   {
     ano: 1986, titulo: 'Eleições 1986', datas: '15 de novembro',
-    cargos: 'Governador (por município: BA, CE, ES, MA, MG, MS, MT, PB, PE, RJ, RS, SE e SP; só o total do estado, da Wikipedia: AC, AL, AM, GO, PA, PI, PR, RN, RO e SC), Senador (por município: CE, ES, MA, MG, MS, PB, PE, PI, PR, RJ, RS, SC, SE e SP; no RJ, votos por partido) e Deputados (CE e RS); São Paulo: Senador também por zona eleitoral (35 zonas na capital); Distrito Federal: Senador por zona eleitoral (11 zonas, votos por partido); DataCross: Governador (PR, SC), Senador (BA) por município; DataCross: Deputado Federal (DF, ES, MS, PB, PE, SC) e Deputado Estadual (ES, MS, PB, PE, SC) por município, votos por partido', disponivel: true, rota: '/1986/sp/governador', semLocais: true,
+    cargos: 'Governador (por município: BA, CE, ES, MA, MG, MS, MT, PB, PE, RJ, RS, SE e SP; só o total do estado, da Wikipedia: AC, AL, AM, GO, PA, PI, PR, RN, RO e SC), Senador (por município: CE, ES, MA, MG, MS, PB, PE, PI, PR, RJ, RS, SC, SE e SP; no RJ, votos por partido) e Deputados (CE e RS); São Paulo: Governador e Senador também por zona eleitoral (35 zonas na capital; Governador: Fundação Seade); Distrito Federal: Senador por zona eleitoral (11 zonas, votos por partido); DataCross: Governador (PR, SC), Senador (BA) por município; DataCross: Deputado Federal (DF, ES, MS, PB, PE, SC) e Deputado Estadual (ES, MS, PB, PE, SC) por município, votos por partido', disponivel: true, rota: '/1986/sp/governador', semLocais: true,
     // zonas só no Senador de São Paulo (35 zonas na capital, malha de 1985–1992; ADR 0105)
-    zonasSo: { cargos: ['senador'], ufs: ['sp', 'df'] }, zonasDe: 'SP: zonas da capital da malha de 1985 a 1992 do acervo (Politicando o Brasil), fora dela cada município; DF: as 11 zonas do desenho de 1990 (EleData-BR, traçado estimado)', soCargos: ['governador', 'senador', 'deputado-federal', 'deputado-estadual'],
+    zonasSo: [{ cargos: ['senador'], ufs: ['sp', 'df'] }, { cargos: ['governador'], ufs: ['sp'] }], zonasDe: 'SP: zonas da capital da malha de 1985 a 1992 do acervo (Politicando o Brasil), fora dela cada município; DF: as 11 zonas do desenho de 1990 (EleData-BR, traçado estimado)', soCargos: ['governador', 'senador', 'deputado-federal', 'deputado-estadual'],
     fonte: 'Acervo Sigoli.TSE e TREs (por município)',
   },
   {
@@ -202,13 +202,17 @@ export const ELEICOES: Eleicao[] = [
   },
   {
     ano: 1982, titulo: 'Eleições 1982', datas: '15 de novembro',
-    cargos: 'Governador e Senador (PB); DataCross: Senador (CE, ES, MA, MS, PE, PR, RS, SP) por município; DataCross: Deputado Federal (CE, MS, PB, PE, PR, RS) e Deputado Estadual (CE, MS, PB, PE, PR) por município, votos por partido; DataCross: Prefeito por município (MS, PB, SC, SP)', disponivel: true, rota: '/1982/br/governador', semLocais: true, semZonas: true, soCargos: ['governador', 'senador', 'deputado-federal', 'deputado-estadual', 'prefeito'],
+    cargos: 'Governador e Senador (PB); DataCross: Senador (CE, ES, MA, MS, PE, PR, RS, SP) por município; DataCross: Deputado Federal (CE, MS, PB, PE, PR, RS) e Deputado Estadual (CE, MS, PB, PE, PR) por município, votos por partido; DataCross: Prefeito por município (MS, PB, SC, SP); cidade de São Paulo: Governador e Senador por zona e distrito (Fundação Seade)', disponivel: true, rota: '/1982/br/governador', semLocais: true, semZonas: true, soCargos: ['governador', 'senador', 'deputado-federal', 'deputado-estadual', 'prefeito'],
+    // cidade de São Paulo por zona e distrito, Fundação Seade (ADR 0115): abre ao clicar na capital
+    cidadeMunicipal: [{ ...SAO_PAULO, niveis: ['zonas', 'bairros'], cargos: ['governador', 'senador'] }],
     fonte: 'Acervo Sigoli.TSE e TRE-PB (por município) e TSE, Dados Estatísticos de 1982 (total de cada estado)',
   },
   {
     ano: 1978, titulo: 'Eleições 1978', datas: '15 de novembro',
-    cargos: 'Senador (CE, MT, PB, PE, RS e SP; PE por partido) e Deputados (CE e RS); DataCross: Senador (ES, MA, PR) por município; DataCross: Deputado Federal (ES, MA, PB, PR) e Deputado Estadual (ES, MA, PB, PR) por município, votos por partido', disponivel: true, rota: '/1978/sp/senador', semLocais: true, semZonas: true,
+    cargos: 'Senador (CE, MT, PB, PE, RS e SP; PE por partido) e Deputados (CE e RS); DataCross: Senador (ES, MA, PR) por município; DataCross: Deputado Federal (ES, MA, PB, PR) e Deputado Estadual (ES, MA, PB, PR) por município, votos por partido; cidade de São Paulo: Senador por zona e distrito (Fundação Seade)', disponivel: true, rota: '/1978/sp/senador', semLocais: true, semZonas: true,
     soCargos: ['senador', 'deputado-federal', 'deputado-estadual'],
+    // cidade de São Paulo por zona e distrito, Fundação Seade (ADR 0115): abre ao clicar na capital
+    cidadeMunicipal: [{ ...SAO_PAULO, niveis: ['zonas', 'bairros'], cargos: ['senador'] }],
     fonte: 'Acervo Sigoli.TSE, TRE-CE, TRE-PB, TRE-PE e TRE-RS (por município)',
   },
   {
@@ -220,8 +224,10 @@ export const ELEICOES: Eleicao[] = [
   },
   {
     ano: 1974, titulo: 'Eleições 1974', datas: '15 de novembro',
-    cargos: 'Senador (CE, MT, RS e SP; MT por partido) e Deputados (RS); Paraíba: Senador (TRE-PB, por município); DataCross: Senador (ES, MA, PE, SC) por município; DataCross: Deputado Federal (CE, ES, MA, PB, PE, PR, SC) e Deputado Estadual (CE, ES, MA, PB, PE, PR) por município, votos por partido', disponivel: true, rota: '/1974/sp/senador', semLocais: true, semZonas: true,
+    cargos: 'Senador (CE, MT, RS e SP; MT por partido) e Deputados (RS); Paraíba: Senador (TRE-PB, por município); DataCross: Senador (ES, MA, PE, SC) por município; DataCross: Deputado Federal (CE, ES, MA, PB, PE, PR, SC) e Deputado Estadual (CE, ES, MA, PB, PE, PR) por município, votos por partido; cidade de São Paulo: Senador por zona e distrito (Fundação Seade)', disponivel: true, rota: '/1974/sp/senador', semLocais: true, semZonas: true,
     soCargos: ['senador', 'deputado-federal', 'deputado-estadual'],
+    // cidade de São Paulo por zona e distrito, Fundação Seade (ADR 0115): abre ao clicar na capital
+    cidadeMunicipal: [{ ...SAO_PAULO, niveis: ['zonas', 'bairros'], cargos: ['senador'] }],
     fonte: 'TRE-RS, TRE-CE, TRE-MT e acervo Sigoli.TSE (por município)',
   },
   {
@@ -627,9 +633,13 @@ export const temZonas = (ano: number, cargo?: string, abr?: string) => {
     const h = abr ? hs.find((x) => x.uf === abr) : hs[0];
     // cargo não municipal num estado que existe (1945, Presidente em São Paulo, ADR 0104): sem zonas no estado; a cidade
     // abre pelo clique (Explorador)
-    if (h && !MUNICIPAIS.includes(cargo!) && h.uf !== 'gb') return false;
+    // (ADR 0115: se o ano tiver zonas do estado para o cargo, elas valem; a cidade abre pelo clique)
+    if (h && !MUNICIPAIS.includes(cargo!) && h.uf !== 'gb') return temZonasEstado(e, ano, cargo, abr);
     return !!h && h.niveis.length > 0;
   }
+  return temZonasEstado(e, ano, cargo, abr);
+};
+const temZonasEstado = (e: Eleicao | undefined, ano: number, cargo?: string, abr?: string) => {
   const casa = (regras: RegraZonas[]) => regras.some((r) => (!cargo || r.cargos.includes(cargo)) && (!abr || r.ufs.includes(abr)));
   if (casa(zonasDataCross(ano))) return true;
   if (e?.zonasSo) {

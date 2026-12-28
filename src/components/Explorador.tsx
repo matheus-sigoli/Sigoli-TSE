@@ -105,8 +105,10 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
   const cidadeHist = historica && historica.niveis.length && abr === historica.uf && (!soCidadeHist || params.get('cid') === historica.ibge) ? historica : null;
   const cidadeUnica = CIDADE_UNICA[abr] ?? (soCidadeHist ? null : cidadeHist?.ibge) ?? null;
   // ano sem zonas: só municípios, sem visão da cidade (1994: zonas só no Presidente, nas 17 UFs da votação por seção)
-  const comZonasAno = temZonas(ano, cargoSlug, abr) || soCidadeHist;
-  const comZonas = comZonasAno && !(soCidadeHist && !cidadeHist);
+  const zonasEstado = temZonas(ano, cargoSlug, abr);
+  const comZonasAno = zonasEstado || soCidadeHist;
+  // zonas do estado no mesmo cargo (1974–1982, São Paulo, ADR 0115): continuam no estado; a capital abre a cidade da época
+  const comZonas = zonasEstado || (soCidadeHist && !!cidadeHist);
   const cid0 = abr !== 'br' && abr !== 'exterior' && !composta && comZonasAno ? (cidadeHist ? cidadeHist.ibge : soCidadeHist ? null : params.get('cid') ?? cidadeUnica) : null;
   // 1996 (ADR 0111): só as cidades que o DataCross tem por zona ou local abrem na visão da cidade
   const listaDC = cidadesDataCross(ano, cargoSlug, turno);
@@ -865,6 +867,8 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
     (id: string) => {
       if (cid || abr === 'br' || abr === 'exterior' || nivel !== 'municipios') return;
       if (!comZonas && !(soCidadeHist && historica && id === historica.ibge)) return;
+      // só a cidade da época abre (as outras não têm o arquivo da cidade nesse cargo)
+      if (soCidadeHist && historica && id !== historica.ibge) return;
       abrirCidade(id);
     },
     [cid, abr, nivel, abrirCidade, comZonas, soCidadeHist, historica],
@@ -1081,7 +1085,7 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
           : !mun && !multi && cidadeHist && resultado.dados && !resultado.dados.resumo ? (resultado.dados as { aviso?: string }).aviso ?? null : null}
         nivel={nivelArquivo === 'municipios' ? 'municipios' : nivel}
         locais={locaisDaUnidade}
-        aoAbrirCidade={cidadeSelecionada && (comZonas || (soCidadeHist && cidadeSelecionada === historica?.ibge)) ? () => abrirCidade(cidadeSelecionada) : undefined}
+        aoAbrirCidade={cidadeSelecionada && (soCidadeHist ? cidadeSelecionada === historica?.ibge : comZonas) ? () => abrirCidade(cidadeSelecionada) : undefined}
         acoesSelecao={acoesSelecao}
         aoEscolherLocal={(cid || regiaoBairros) && nivel !== 'locais' ? (id) => atualizarBusca({ nivel: 'locais', mun: id }) : undefined}
         trilha={trilha}
