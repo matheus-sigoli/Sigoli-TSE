@@ -357,7 +357,10 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
     return z && r ? completarZonas(z, r) : z;
   }, [malhaZonas.dados, resultadoBruto.dados]);
   const podeUrbano = !porEstado && !cid && nivel === 'municipios' && abr.length === 2 && abr !== 'br' && !regiaoNivel;
-  const urbano = useUrbano(soUrbano && podeUrbano ? abr : null);
+  // na cidade aberta (ADR 0116): a mancha urbana dela recorta o mapa (zonas, bairros ou locais), sem a zona rural
+  const podeUrbanoCidadeUf = !!cid && abr.length === 2 && abr !== 'br' && abr !== 'exterior';
+  const urbano = useUrbano((soUrbano && podeUrbano) || podeUrbanoCidadeUf ? abr : null);
+  const urbanoDaCidade = useMemo(() => (podeUrbanoCidadeUf && urbano.dados ? urbano.dados.features.find((f) => String(f.id) === cid)?.geometry ?? null : null), [podeUrbanoCidadeUf, urbano.dados, cid]);
   // com «só a área urbana»: as áreas pintadas são as manchas urbanas (id = município); os municípios ficam de fundo
   const malhaUrbana = useMemo(() => {
     if (!urbano.dados || !malhaEstado) return null;
@@ -617,13 +620,14 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
   // resultado deixa o mapa parcial: o painel avisa que a contagem pode mudar.
   // slide 1920 × 1080 (ADR 0067): o resultado do recorte, os dois primeiros em destaque
   const [wiki, setWiki] = useState<{ svg: string; w: number; h: number } | null>(null);
-  // cidades para o mapa da Wikipédia: as do estado, da maior para a menor (eleitorado; sem ele, comparecimento)
+  // cidades para o mapa da Wikipédia: as do estado, da maior para a menor (eleitorado; sem ele, comparecimento; nos
+  // mapas antigos, que só têm os votos válidos, os válidos ou a soma dos votos)
   const cidadesWiki = useMemo((): CandidataWiki[] => {
     const a = resultado.dados;
     if (!wiki || !a || a.resumo) return [];
     const feats = new Map((malha.dados?.municipios.features ?? []).map((f) => [String(f.id), f]));
     return Object.entries(a.mun).filter(([id]) => /^\d{7}$/.test(id))
-      .map(([id, r]) => ({ ibge: id, nome: titulo(indiceMunicipios.porIbge.get(id)?.nome ?? id), eleitorado: r.t[0] || r.t[1], cor: coresMapa?.get(id) ?? '#BDBDBD', contorno: feats.get(id) }))
+      .map(([id, r]) => ({ ibge: id, nome: titulo(indiceMunicipios.porIbge.get(id)?.nome ?? id), eleitorado: r.t[0] || r.t[1] || r.t[3] || (Array.isArray(r.c) ? r.c.reduce((x: number, v: number, i: number) => x + (a.municipal && r.c.length !== a.cands.length ? (i % 2 ? v : 0) : v), 0) : 0), cor: coresMapa?.get(id) ?? '#BDBDBD', contorno: feats.get(id) }))
       .sort((x, y) => y.eleitorado - x.eleitorado);
   }, [wiki, resultado.dados, malha.dados, indiceMunicipios, coresMapa]);
   const [slide, setSlide] = useState<{ dados: DadosSlide; mapa: { svg: string; w: number; h: number } | null } | null>(null);
@@ -639,7 +643,7 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
       cands: ls.map((l) => {
         const v = l.vices?.find((x) => x.tipo === 'v');
         return {
-          nome: titulo(l.nome), partido: l.partido, logo: pastaLogo(l.partido), logoCol: l.coligacao ? normalizarChave(l.coligacao) : undefined, pct: l.pct, votos: l.votos, cor: l.faixas['50'],
+          nome: titulo(l.nome), partido: l.partido, logo: pastaLogo(l.partido), logoCol: cargo.slug === 'presidente' && l.coligacao ? normalizarChave(l.coligacao) : undefined, pct: l.pct, votos: l.votos, cor: l.faixas['50'],
           vice: v ? `Vice: ${titulo(v.nome)}${v.partido ? ` (${v.partido})` : ''}` : undefined,
           vitorias: vitorias ? textoVitorias(vitorias, l.chave)?.replace(/^./, (x) => x.toUpperCase()) ?? undefined : undefined,
           coligacao: l.coligacao ? titulo(l.coligacao) : undefined, composicao: l.composicao ? formatarComposicao(l.composicao, l.partido, v?.partido) : undefined,
@@ -937,6 +941,12 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
   // só os locais de votação deles; filtro por bairro ligado → voltar a todos os locais
   const acoesSelecao = useMemo(() => {
     const a: { rotulo: string; detalhe?: string; acao: () => void }[] = [];
+    // várias cidades somadas → separá-las do estado (só elas no mapa, somadas no painel); vale em qualquer ano, também
+    // nos mapas antigos sem zonas nem locais (ex.: o ABC paulista)
+    if (!cid && nivel === 'municipios' && multi && abr !== 'br' && abr !== 'exterior') {
+      const cids = selecao.join(',');
+      a.push({ rotulo: `Separar estas ${selecao.length} cidades do estado`, detalhe: 'o mapa só com elas, somadas no painel', acao: () => atualizarBusca({ cids, reg: null, mun: null, bai: null, foco: null, nivel: null }) });
+    }
     if (cargo.municipal || abr === 'br' || abr === 'exterior' || !comZonas || !temLocais(ano, cargo.slug, abr)) return a;
     if (!cid && nivel === 'municipios' && multi) {
       const cids = selecao.join(',');
@@ -1006,7 +1016,8 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
         aoAlternarImpugnados={contarImp || temImpugnados(resultadoBruto.dados) ? () => atualizarBusca({ impugnados: contarImp ? null : '1' }) : undefined}
         aoAlternarUnir={nivel === 'bairros' && (cid || regiaoBairros) ? () => atualizarBusca({ unir: unirBairros ? null : '1' }) : undefined}
         soUrbano={soUrbano}
-        aoAlternarUrbano={podeUrbano ? () => atualizarBusca({ urb: soUrbano ? null : '1' }) : undefined}
+        urbanoCidade={!!urbanoDaCidade}
+        aoAlternarUrbano={podeUrbano || urbanoDaCidade ? () => atualizarBusca({ urb: soUrbano ? null : '1' }) : undefined}
         aoAlternarEleitores={resultado.dados && !resultado.dados.resumo ? () => atualizarBusca({ cor: mapaEleitores ? null : 'eleitores', foco: null }) : undefined}
         aoAlternarSoma={abr !== 'br' ? () => setModoSoma((x) => !x) : undefined}
         aoFecharCidade={cidadeUnica ? undefined : () => atualizarBusca({ cid: null, nivel: null, mun: cid, bai: null, foco: null })}
@@ -1028,6 +1039,8 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
             // aparecia como uma linha por cima da cidade; fica só a malha da época
             semContornoFundo={(nivel === 'bairros' || (!!cidadeHist && cid === cidadeHist.ibge)) && !!cid}
             destaque={exteriorRegiao?.paises ?? municipiosRegiao}
+            recorte={soUrbano && urbanoDaCidade ? urbanoDaCidade : null}
+            soRegiaoInicial={!!cidadesEscolhidas && nivel === 'municipios' && !cid}
             mundo={abr === 'exterior'}
             aoSelecionar={aoSelecionar}
             aoAbrir={aoAbrir}
@@ -1057,7 +1070,7 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
         ) : <p className="creditos-mapa">
           Malha: {porEstado && ano < 2002 ? 'limites estaduais da época (acervo Sigoli.TSE)' : ano < 1950 && ano !== 1945 ? `municipal de ${ano < 1872 ? 1872 : 1940} (acervo Sigoli.TSE, municípios da época)` : 'IBGE'}{porEstado && ano < 2002 ? '' : ano < 1950 && ano !== 1945 ? '' : cid && nivel === 'bairros' ? (comDistritos ? ' (distritos e subdistritos: Censo 2022)' : ' (bairros: Censo 2022)') : ano <= 1986 && ano >= 1945 ? ' (histórica, municípios da época)' : ano >= 1988 && ano <= 1990 ? ' 1991 (histórica, municípios da época)' : ' 2025'} · Resultados: {(resultado.dados && (!resultado.dados.resumo || resultado.dados.municipal) && resultado.dados.fonte) || fonteDoAno(ano) || 'TSE'}
           {porEstado ? ' · Mapa por estado (resultado de cada estado inteiro)' : ''}
-          {malhaUrbana && soUrbano && podeUrbano ? ' · Área urbana: setores urbanos do Censo 2022 (IBGE), via DataCross' : ''}
+          {(malhaUrbana && soUrbano && podeUrbano) || (soUrbano && urbanoDaCidade) ? ' · Área urbana: setores urbanos do Censo 2022 (IBGE), via DataCross' : ''}
           {nivel === 'zonas' ? (ano <= 1990 ? (zonasDeOutroAno(ano) ? ` · Zonas: ${zonasDeOutroAno(ano)}` : '') : ` · Áreas das zonas aproximadas pelos locais de votação${zonasDeOutroAno(ano) ? ` (${zonasDeOutroAno(ano)})` : ''}`) : ''}
           {cid && nivel === 'bairros' && !comDistritos ? ' · Círculos: bairros do cadastro do TSE, sem área no IBGE' : ''}
           {(cid || regiaoLocais) && nivel === 'locais'
