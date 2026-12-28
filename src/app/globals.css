@@ -833,6 +833,7 @@ html.arrastando-coluna, html.arrastando-coluna * { cursor: col-resize !important
 /* mapa para a Wikipédia (ADR 0106) */
 .wiki-previa { display: grid; place-items: center; min-height: 240px; background: #fff; border-radius: 6px; padding: 8px; }
 .wiki-previa img { max-width: 100%; max-height: 60dvh; height: auto; }
+.wiki-legenda { width: 100%; font: 12px/1.4 ui-monospace, monospace; background: var(--fundo-2, #1f2226); color: inherit; border: 1px solid #444; border-radius: 6px; padding: 8px; resize: vertical; margin-bottom: 8px; }
 .wiki-previa p { color: #555; }
 .wiki-quantas { display: flex; align-items: center; gap: 10px; }
 .wiki-botoes { display: flex; gap: 10px; justify-content: flex-end; flex-wrap: wrap; }
