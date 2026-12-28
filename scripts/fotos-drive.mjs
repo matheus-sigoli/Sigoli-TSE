@@ -15,6 +15,13 @@ const EXT = /\.(png|jpe?g|webp|avif|gif|bmp)$/i;
 const cfg = JSON.parse(fs.readFileSync(CFG, 'utf8'));
 
 const slug = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+// subpasta de estado («Governador - São Paulo»): a sigla da UF, para a foto valer só nesse estado
+const UFS = { ac: 'Acre', al: 'Alagoas', ap: 'Amapá', am: 'Amazonas', ba: 'Bahia', ce: 'Ceará', df: 'Distrito Federal', es: 'Espírito Santo',
+  go: 'Goiás', ma: 'Maranhão', mt: 'Mato Grosso', ms: 'Mato Grosso do Sul', mg: 'Minas Gerais', pa: 'Pará', pb: 'Paraíba', pr: 'Paraná',
+  pe: 'Pernambuco', pi: 'Piauí', rj: 'Rio de Janeiro', rn: 'Rio Grande do Norte', rs: 'Rio Grande do Sul', ro: 'Rondônia', rr: 'Roraima',
+  sc: 'Santa Catarina', sp: 'São Paulo', se: 'Sergipe', to: 'Tocantins', gb: 'Guanabara' };
+const POR_NOME = Object.entries(UFS).map(([k, v]) => [slug(v), k]).sort((a, b) => b[0].length - a[0].length);
+const ufDaPasta = (nome) => { const s = slug(nome); return POR_NOME.find(([n]) => s === n || s.endsWith(`-${n}`))?.[1]; };
 const decodificar = (s) => s.replace(/&amp;/g, '&').replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n));
 
 async function pegar(url, tentativas = 4) {
@@ -44,7 +51,7 @@ async function listarTudo(raiz) {
   async function andar(id, caminho, fundo) {
     for (const e of await listar(id)) {
       if (e.pasta) { if (fundo < 3) await andar(e.id, [...caminho, e.nome], fundo + 1); }
-      else if (EXT.test(e.nome)) arquivos.push({ id: e.id, arquivo: e.nome, pasta: caminho[0] ?? '' });
+      else if (EXT.test(e.nome)) arquivos.push({ id: e.id, arquivo: e.nome, pasta: caminho[0] ?? '', uf: caminho.slice(1).map(ufDaPasta).find(Boolean) });
     }
   }
   await andar(raiz, [], 0);
@@ -65,7 +72,7 @@ const indice = [], feitos = new Set();
 for (const f of comAno) {
   const base = f.arquivo.replace(EXT, '').trim();
   const pasta = slug(f.pasta || 'outros') || 'outros';
-  const rel = `${pasta}/${slug(base)}.webp`;
+  const rel = f.uf ? `${pasta}/${f.uf}/${slug(base)}.webp` : `${pasta}/${slug(base)}.webp`;
   if (feitos.has(rel)) { console.log(`repetido, fica o primeiro: ${f.arquivo}`); continue; }
   try {
     const buf = Buffer.from(await (await pegar(`https://drive.google.com/uc?export=download&id=${f.id}`)).arrayBuffer());
@@ -76,16 +83,20 @@ for (const f of comAno) {
     fs.mkdirSync(path.dirname(destino), { recursive: true });
     if (!fs.existsSync(destino) || !fs.readFileSync(destino).equals(webp)) fs.writeFileSync(destino, webp);
     feitos.add(rel);
-    indice.push({ arquivo: base, cargo: pasta, src: `/fotos/${rel}` });
+    indice.push({ arquivo: base, cargo: pasta, ...(f.uf ? { uf: f.uf } : {}), src: `/fotos/${rel}` });
   } catch (e) { console.log(`erro em ${f.arquivo}: ${e.message}`); }
 }
 if (!indice.length) { console.error('nenhuma foto baixada; nada muda'); process.exit(1); }
 
 // apaga as fotos que saíram do Drive
-for (const dir of fs.existsSync(SAIDA) ? fs.readdirSync(SAIDA, { withFileTypes: true }) : []) {
-  if (!dir.isDirectory()) continue;
-  for (const a of fs.readdirSync(path.join(SAIDA, dir.name))) if (!feitos.has(`${dir.name}/${a}`)) fs.rmSync(path.join(SAIDA, dir.name, a));
+function limpar(rel) {
+  for (const e of fs.readdirSync(path.join(SAIDA, rel), { withFileTypes: true })) {
+    const r = `${rel}/${e.name}`;
+    if (e.isDirectory()) { limpar(r); if (!fs.readdirSync(path.join(SAIDA, r)).length) fs.rmdirSync(path.join(SAIDA, r)); }
+    else if (!feitos.has(r)) fs.rmSync(path.join(SAIDA, r));
+  }
 }
+for (const dir of fs.existsSync(SAIDA) ? fs.readdirSync(SAIDA, { withFileTypes: true }) : []) if (dir.isDirectory()) limpar(dir.name);
 indice.sort((a, b) => a.cargo.localeCompare(b.cargo) || a.arquivo.localeCompare(b.arquivo, 'pt'));
 fs.writeFileSync(path.join(SAIDA, 'fotos.json'), JSON.stringify({ v: 1, fotos: indice }));
 console.log(`${indice.length} fotos em ${SAIDA}`);

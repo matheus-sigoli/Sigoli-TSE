@@ -5,7 +5,15 @@
  * navegador pede licença de novo a cada visita); nos outros, escolhe-se a pasta a cada vez. */
 
 /** cargo: a subpasta da foto («Presidente», «Governador», «Vice-Presidente»…), em slug; sem subpasta, vale para todos */
-export interface ArquivoFoto { arquivo: string; tokens: string[]; ano: number | null; cargo?: string; abrir: () => Promise<File> }
+export interface ArquivoFoto { arquivo: string; tokens: string[]; ano: number | null; cargo?: string; uf?: string; abrir: () => Promise<File> }
+/** subpasta de estado («Governador - São Paulo», «São Paulo»): a sigla da UF */
+const UF_NOME: Record<string, string> = Object.fromEntries(Object.entries({
+  ac: 'Acre', al: 'Alagoas', ap: 'Amapá', am: 'Amazonas', ba: 'Bahia', ce: 'Ceará', df: 'Distrito Federal', es: 'Espírito Santo',
+  go: 'Goiás', ma: 'Maranhão', mt: 'Mato Grosso', ms: 'Mato Grosso do Sul', mg: 'Minas Gerais', pa: 'Pará', pb: 'Paraíba',
+  pr: 'Paraná', pe: 'Pernambuco', pi: 'Piauí', rj: 'Rio de Janeiro', rn: 'Rio Grande do Norte', rs: 'Rio Grande do Sul',
+  ro: 'Rondônia', rr: 'Roraima', sc: 'Santa Catarina', sp: 'São Paulo', se: 'Sergipe', to: 'Tocantins', gb: 'Guanabara',
+}).map(([k, v]) => [v.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-'), k]));
+export const ufDaPasta = (pasta?: string) => { if (!pasta) return undefined; const s = slugCargo(pasta); const k = Object.keys(UF_NOME).sort((a, b) => b.length - a.length).find((n) => s === n || s.endsWith(`-${n}`)); return k ? UF_NOME[k] : undefined; };
 
 export const slugCargo = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const CARGOS_PASTA = new Set(['presidente', 'vice-presidente', 'governador', 'vice-governador', 'senador', 'prefeito', 'vice-prefeito', 'deputado-federal', 'deputado-estadual']);
@@ -15,25 +23,25 @@ const cargoDaPasta = (pasta?: string) => { const c = pasta ? slugCargo(pasta) : 
 const EXT = /\.(png|jpe?g|webp|avif|gif|bmp)$/i;
 export const normalizar = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toUpperCase().replace(/[^A-Z0-9]+/g, ' ').trim();
 
-function ler(arquivo: string, abrir: () => Promise<File>, pasta?: string): ArquivoFoto | null {
+function ler(arquivo: string, abrir: () => Promise<File>, pasta?: string, uf?: string): ArquivoFoto | null {
   if (!EXT.test(arquivo)) return null;
   const base = normalizar(arquivo.replace(EXT, ''));
   const m = base.match(/\b(1[89]\d\d|20\d\d)\b(?!.*\b(1[89]\d\d|20\d\d)\b)/);
   const ano = m ? Number(m[1]) : null;
   const tokens = (m ? base.replace(m[0], ' ') : base).split(' ').filter((t) => t && !/^\d+$/.test(t));
-  return tokens.length ? { arquivo, tokens, ano, cargo: cargoDaPasta(pasta), abrir } : null;
+  return tokens.length ? { arquivo, tokens, ano, cargo: cargoDaPasta(pasta), uf, abrir } : null;
 }
 
 /** lista da pasta escolhida pelo <input webkitdirectory> */
-export const daLista = (files: FileList | File[]) => [...files].map((f) => ler(f.name, async () => f, (f as File & { webkitRelativePath?: string }).webkitRelativePath?.split('/').slice(1, -1).find((p) => cargoDaPasta(p)))).filter((x): x is ArquivoFoto => !!x);
+export const daLista = (files: FileList | File[]) => [...files].map((f) => { const partes = (f as File & { webkitRelativePath?: string }).webkitRelativePath?.split('/').slice(1, -1) ?? []; return ler(f.name, async () => f, partes.find((p) => cargoDaPasta(p)), partes.map(ufDaPasta).find(Boolean)); }).filter((x): x is ArquivoFoto => !!x);
 
 type Pasta = FileSystemDirectoryHandle & { values(): AsyncIterable<FileSystemHandle>; queryPermission?(o: object): Promise<string>; requestPermission?(o: object): Promise<string> };
 /** lista da pasta aberta pelo seletor do Chrome/Edge (com as subpastas: «Lula/Lula 2022.png») */
-export async function daPasta(p: Pasta, fundo = 0, cargo?: string): Promise<ArquivoFoto[]> {
+export async function daPasta(p: Pasta, fundo = 0, cargo?: string, uf?: string): Promise<ArquivoFoto[]> {
   const out: ArquivoFoto[] = [];
   for await (const h of p.values()) {
-    if (h.kind === 'file') { const f = h as FileSystemFileHandle; const x = ler(f.name, () => f.getFile(), cargo); if (x) out.push(x); }
-    else if (fundo < 3) out.push(...(await daPasta(h as Pasta, fundo + 1, cargoDaPasta(h.name) ?? cargo)));
+    if (h.kind === 'file') { const f = h as FileSystemFileHandle; const x = ler(f.name, () => f.getFile(), cargo, uf); if (x) out.push(x); }
+    else if (fundo < 3) out.push(...(await daPasta(h as Pasta, fundo + 1, cargoDaPasta(h.name) ?? cargo, ufDaPasta(h.name) ?? uf)));
   }
   return out;
 }
@@ -42,11 +50,13 @@ export async function daPasta(p: Pasta, fundo = 0, cargo?: string): Promise<Arqu
  * SILVA»); entre as do mesmo nome, a do ano da eleição, senão a mais recente antes dele, senão a mais próxima depois.
  * Com o cargo do slide, a foto de outra subpasta de cargo não entra (a de presidente não vai para governador e
  * vice-versa); foto fora de subpasta de cargo vale para todos, mas perde para a da subpasta certa. */
-export function acharFoto(lista: ArquivoFoto[], nomes: string[], ano: number, cargo?: string): ArquivoFoto | null {
+export function acharFoto(lista: ArquivoFoto[], nomes: string[], ano: number, cargo?: string, uf?: string): ArquivoFoto | null {
   const cands = nomes.map((n) => normalizar(n).split(' ').filter(Boolean)).filter((t) => t.length);
   let melhor: { f: ArquivoFoto; p: number } | null = null;
   for (const f of lista) {
     if (cargo && f.cargo && f.cargo !== cargo) continue;
+    // foto de subpasta de estado: só no estado dela
+    if (uf && f.uf && f.uf !== uf) continue;
     let casa = 0;
     for (const t of cands) {
       const dentro = f.tokens.every((x) => t.includes(x)), contem = t.every((x) => f.tokens.includes(x));
@@ -54,7 +64,7 @@ export function acharFoto(lista: ArquivoFoto[], nomes: string[], ano: number, ca
     }
     if (!casa) continue;
     const dist = f.ano === null ? 500 : f.ano === ano ? 0 : f.ano < ano ? ano - f.ano : 1000 + f.ano - ano;
-    const p = casa * 10000 - dist + (cargo && f.cargo === cargo ? 5000 : 0);
+    const p = casa * 10000 - dist + (cargo && f.cargo === cargo ? 5000 : 0) + (uf && f.uf === uf ? 2000 : 0);
     if (!melhor || p > melhor.p) melhor = { f, p };
   }
   return melhor?.f ?? null;
@@ -65,8 +75,8 @@ let acervo: Promise<ArquivoFoto[]> | null = null;
 export function daAcervo(): Promise<ArquivoFoto[]> {
   acervo ??= fetch('/fotos/fotos.json')
     .then((r) => (r.ok ? r.json() : { fotos: [] }))
-    .then((j: { fotos: { arquivo: string; src: string; cargo?: string }[] }) => j.fotos
-      .map((f) => ler(`${f.arquivo}.webp`, async () => new File([await (await fetch(f.src)).blob()], `${f.arquivo}.webp`, { type: 'image/webp' }), f.cargo))
+    .then((j: { fotos: { arquivo: string; src: string; cargo?: string; uf?: string }[] }) => j.fotos
+      .map((f) => ler(`${f.arquivo}.webp`, async () => new File([await (await fetch(f.src)).blob()], `${f.arquivo}.webp`, { type: 'image/webp' }), f.cargo, f.uf))
       .filter((x): x is ArquivoFoto => !!x))
     .catch(() => []);
   return acervo;
