@@ -18,7 +18,7 @@ import {
   type ArquivoResultado, type CargoSlug, type Turno,
 } from '@/lib/dominio';
 import { pct, titulo, votos } from '@/lib/formato';
-import { useUrbano,
+import { buscar, urlResultadoNivel, useUrbano,
   ArquivoAusente, lerNivel, naRegiao, useMalhaEstados, NOME_TIPO_REGIAO, nomeRegioesPais, regioesDoPais, continentesDe, continenteDe, nomeLista, useBairros, useLocais, useMalha, useMalhaCidade, useMalhaRegiao, useMunicipios, useRegioes, useResultado,
   type Local, type Nivel, type NivelArquivo,
 } from '@/lib/dados';
@@ -34,6 +34,7 @@ import Painel, { textoVitorias } from './Painel';
 import GeradorSlide, { normalizarChave, pastaLogo, type DadosSlide } from './GeradorSlide';
 import Carregando from './Carregando';
 import MapaWiki, { type CandidataWiki } from './MapaWiki';
+import { legendaWiki, type LegendaTurno } from '@/lib/legendaWiki';
 
 // O mapa (SVG, ADR 0010) só entra no navegador: depende do tamanho da janela.
 const Mapa = dynamic(() => import('./Mapa'), { ssr: false, loading: () => <div className="mapa-canvas" /> });
@@ -630,6 +631,30 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
       .map(([id, r]) => ({ ibge: id, nome: titulo(indiceMunicipios.porIbge.get(id)?.nome ?? id), eleitorado: r.t[0] || r.t[1] || r.t[3] || (Array.isArray(r.c) ? r.c.reduce((x: number, v: number, i: number) => x + (a.municipal && r.c.length !== a.cands.length ? (i % 2 ? v : 0) : v), 0) : 0), cor: coresMapa?.get(id) ?? '#BDBDBD', contorno: feats.get(id) }))
       .sort((x, y) => y.eleitorado - x.eleitorado);
   }, [wiki, resultado.dados, malha.dados, indiceMunicipios, coresMapa]);
+  // legenda do mapa da Wikipédia (ADR 0117): este turno pela visão da tela; o outro turno (se houver no estado), do arquivo
+  const [legendaOutro, setLegendaOutro] = useState<LegendaTurno | null>(null);
+  const doisTurnosWiki = !!wiki && cargo.turnos.includes(2) && turnoDisponivel(cargo, abr, 2, ano);
+  useEffect(() => {
+    setLegendaOutro(null);
+    if (!wiki || !doisTurnosWiki) return;
+    const outro: Turno = turno === 2 ? 1 : 2;
+    let vivo = true;
+    buscar<ArquivoResultado>(urlResultadoNivel(ano, cargoSlug, outro, abr, 'municipios')).then((arq) => {
+      if (!vivo || !arq || arq.resumo || !Object.keys(arq.mun).length) return;
+      definirAnoCores(ano);
+      const v = calcularVisao(arq, { abr, municipios: null, ano }, { daltonico, foco: null, focoSoVitorias: false, municipios: municipios.dados ?? undefined, totalCores: { c: arq.total.c, p: arq.total.p, pintam: arq.pintam } });
+      setLegendaOutro({ turno: outro, visao: v, arquivo: `sigoli-${ano}-${cargoSlug}${outro === 2 ? '-2turno' : ''}-${abr}-wikipedia.svg` });
+    }).catch(() => {});
+    return () => { vivo = false; };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [wiki, doisTurnosWiki, ano, cargoSlug, abr, turno, daltonico]);
+  const textoLegendaWiki = useMemo(() => {
+    if (!wiki || !visao || !visao.vencedores) return '';
+    const PREP: Record<string, string> = { ba: 'na', pb: 'na', al: 'em', go: 'em', mg: 'em', pe: 'em', ro: 'em', rr: 'em', sc: 'em', sp: 'em', se: 'em' };
+    const local = `${PREP[abr] ?? 'no'} ${nomeAbrangencia(abr)}`;
+    const atual: LegendaTurno = { turno, visao, arquivo: `sigoli-${ano}-${cargoSlug}${turno === 2 ? '-2turno' : ''}-${abr}-wikipedia.svg` };
+    return legendaWiki(legendaOutro ? [atual, legendaOutro] : [atual], { cargo: cargo.nome, local, ano, doisTurnos: cargo.turnos.includes(2) });
+  }, [wiki, visao, legendaOutro, abr, turno, ano, cargoSlug, cargo]);
   const [slide, setSlide] = useState<{ dados: DadosSlide; mapa: { svg: string; w: number; h: number } | null } | null>(null);
   const dadosSlide = (): DadosSlide => {
     const a = resultado.dados as ArquivoResultado;
@@ -1084,7 +1109,7 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
       {wiki && cidadesWiki.length ? (
         <MapaWiki ano={ano} cargo={cargoSlug} turno={turno} uf={abr} daltonico={daltonico} estado={wiki} cidades={cidadesWiki}
           totalCores={resultadoEstado.dados && !resultadoEstado.dados.resumo ? { c: resultadoEstado.dados.total.c, p: resultadoEstado.dados.total.p, pintam: resultadoEstado.dados.pintam } : undefined}
-          nomeArquivo={`sigoli-${ano}-${cargoSlug}${turno === 2 ? '-2turno' : ''}-${abr}`} aoFechar={() => setWiki(null)} />
+          nomeArquivo={`sigoli-${ano}-${cargoSlug}${turno === 2 ? '-2turno' : ''}-${abr}`} legenda={textoLegendaWiki} aoFechar={() => setWiki(null)} />
       ) : null}
       {slide ? <GeradorSlide dados={slide.dados} mapa={slide.mapa} aoFechar={() => setSlide(null)} /> : null}
       <Painel

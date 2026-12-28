@@ -15,10 +15,13 @@ interface Props {
   cidades: CandidataWiki[];
   totalCores?: { c: number[]; p: number[]; pintam?: { c: number[]; p: number[] } };
   nomeArquivo: string;
+  /** legenda em wikicódigo (ADR 0117) */
+  legenda?: string;
   aoFechar: () => void;
 }
 
-export default function MapaWiki({ ano, cargo, turno, uf, daltonico, estado, cidades, totalCores, nomeArquivo, aoFechar }: Props) {
+export default function MapaWiki({ ano, cargo, turno, uf, daltonico, estado, cidades, totalCores, nomeArquivo, legenda, aoFechar }: Props) {
+  const [copiada, setCopiada] = useState(false);
   const [quantas, setQuantas] = useState(Math.min(3, cidades.length));
   const [escolhidas, setEscolhidas] = useState<string[]>(() => cidades.slice(0, 3).map((c) => c.ibge));
   const [prontas, setProntas] = useState<Map<string, CidadeWiki>>(new Map());
@@ -110,6 +113,14 @@ export default function MapaWiki({ ano, cargo, turno, uf, daltonico, estado, cid
               })}
               <p className="slide-dica">Cada cidade sai com o detalhe mais fino que o site tiver dela: locais de votação, bairros ou zonas eleitorais; sem nenhum, a cidade inteira.</p>
             </fieldset>
+            {legenda ? (
+              <fieldset className="slide-menor">
+                <legend>Legenda para a Wikipédia</legend>
+                <textarea className="wiki-legenda" readOnly rows={10} value={legenda} onFocus={(e) => e.currentTarget.select()} />
+                <button type="button" className="slide-baixar" onClick={() => navigator.clipboard?.writeText(legenda).then(() => { setCopiada(true); setTimeout(() => setCopiada(false), 2000); })}>{copiada ? 'Copiada' : 'Copiar a legenda'}</button>
+                <p className="slide-dica">{legenda.startsWith('{{Switcher') ? 'Com os dois turnos ({{Switcher}}): baixe também o mapa do outro turno (troque o turno e abra este quadro de novo); os nomes dos arquivos já estão no texto.' : 'Cores, faixas de porcentagem e quantos municípios cada candidato venceu em cada faixa, como o mapa pinta.'}</p>
+              </fieldset>
+            ) : null}
             <div className="wiki-botoes">
               <button type="button" className="slide-baixar" disabled={!final} onClick={() => baixar('svg')}>Baixar SVG (para a Wikipédia)</button>
               <button type="button" className="slide-baixar" disabled={!final} onClick={() => baixar('png')}>Baixar PNG</button>
