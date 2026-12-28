@@ -452,12 +452,15 @@ function lerSecaoSemCadastro(E, f, c) {
   if (turno === 1 && !secoesContadas.has(chave)) { secoesContadas.add(chave); l.eleitorado += num(f[c.QT_APTOS]); }
 }
 const localEmprestado = new Map();
+const ufEmprestado = new Map(); // chave da seção -> UF (para a UF que o detalhe do ano não traz)
 if (LOCAL_DE) {
   await lerCsvDoZip(join(CACHE, `detalhe_votacao_secao_${LOCAL_DE}.zip`), (n) => /_[A-Z]{2}\.csv$/i.test(n) && !/_(ZZ|VT)\.csv$/i.test(n), (f, c) => {
     const cargo = num(f[c.CD_CARGO]);
     const deMunicipal = LOCAL_DE % 4 === 0;
     if (!new RegExp(`^\\d{2}/10/${LOCAL_DE}$`).test(String(f[c.DT_ELEICAO]).trim()) || (deMunicipal ? cargo !== 11 && cargo !== 13 : cargo !== 1 && cargo !== 3) || num(f[c.NR_TURNO]) !== 1) return;
-    localEmprestado.set(`${pad5(f[c.CD_MUNICIPIO])}-${num(f[c.NR_ZONA])}-${num(f[c.NR_SECAO])}`, num(f[c.NR_LOCAL_VOTACAO]));
+    const k = `${pad5(f[c.CD_MUNICIPIO])}-${num(f[c.NR_ZONA])}-${num(f[c.NR_SECAO])}`;
+    localEmprestado.set(k, num(f[c.NR_LOCAL_VOTACAO]));
+    ufEmprestado.set(k, String(f[c.SG_UF]).toLowerCase());
   });
   console.log(`seções de ${LOCAL_DE} com local: ${localEmprestado.size}`);
 }
@@ -466,6 +469,21 @@ if (SEM_CADASTRO) {
     const E = estados.get(String(f[c.SG_UF]).toLowerCase());
     if (E) lerSecaoSemCadastro(E, f, c);
   });
+  // UF que o detalhe do ano não traz (1998: o DF): as seções vêm do ano emprestado; a mesma seção (zona e número) na
+  // votação do ano cai no local dela; sem os aptos da seção (o detalhe é que os traz)
+  if (LOCAL_DE) for (const E of estados.values()) {
+    if (E.locais.size) continue;
+    let n = 0;
+    for (const [k, nr] of localEmprestado) {
+      if (ufEmprestado.get(k) !== E.uf) continue;
+      const [mun, zona] = k.split('-');
+      const id = `${mun}-${num(zona)}-${nr}`;
+      E.secaoLocal.set(`1|${k}`, id); E.secaoLocal.set(`2|${k}`, id);
+      if (!E.locais.has(id)) E.locais.set(id, { id, mun, ibge: ibgeDe.get(mun) ?? '', zona: num(zona), nr, nome: '', bairro: '', lon: null, lat: null, eleitorado: 0 });
+      n++;
+    }
+    if (n) console.log(`${E.uf}: sem seções no detalhe de ${ANO}; ${n} seções de ${LOCAL_DE} em ${E.locais.size} locais`);
+  }
   // nome, bairro e ponto: o local com o mesmo código no cadastro mais próximo (2010, depois 2014…)
   for (const E of estados.values()) {
     const conta = { codigo: 0, sem: 0 };
