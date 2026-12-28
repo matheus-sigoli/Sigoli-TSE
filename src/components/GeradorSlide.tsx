@@ -45,6 +45,8 @@ export interface DadosSlide {
   pais?: string;
   /** cargo da eleição (slug): as fotos do acervo e da pasta só vêm da subpasta desse cargo (ou de fora de subpasta) */
   cargo?: string;
+  /** UF do recorte: a foto de uma subpasta de estado («Governador - São Paulo») só vale para ele */
+  uf?: string;
   /** eleição legislativa: o slide abre no modelo das cadeiras (ADR 0082) */
   legislativo?: boolean;
   /** data da eleição («28/05/2023»), o subtítulo do modelo legislativo */
@@ -633,7 +635,7 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
     for (const i of indicesFoto) {
       const k = `c${i}`, atual = fotosRef.current[k];
       if (atual && !atual.auto) continue; // escolhida à mão: fica
-      const f = acharFoto(listaFotos, [cands[i]?.nome ?? '', dados.cands[i]?.nome ?? ''], Number(ano) || Number(dados.ano) || 0, dados.cargo);
+      const f = acharFoto(listaFotos, [cands[i]?.nome ?? '', dados.cands[i]?.nome ?? ''], Number(ano) || Number(dados.ano) || 0, dados.cargo, dados.uf);
       if (!f || atual?.auto === f.arquivo) continue;
       f.abrir().then((arq) => carregarImagem(URL.createObjectURL(arq))).then((im) => {
         if (vivo && im) setFotos((x) => (x[k] && !x[k].auto ? x : { ...x, [k]: { orig: im, semFundo: null, usarSemFundo: false, z: 1, dx: 0, dy: 0, auto: f.arquivo } }));

@@ -12,3 +12,9 @@ Com a pasta do computador (ADR 0092), cada pessoa precisava ter as fotos. O Math
 
 ## Consequências
 As fotos passam a ser públicas no site (escolha do Matheus). 105 fotos ocupam ~5 MB no worker do site.
+
+## Atualização (dezembro de 2026): subpastas de estado
+Dentro da pasta do cargo, uma subpasta com o nome do estado («Governador - São Paulo», «São Paulo») marca a UF: o arquivo
+vai para `public/fotos/<cargo>/<uf>/` e o índice ganha `uf`. No slide, a foto de um estado só entra no recorte desse
+estado (e ganha das sem estado), para não trocar homônimos de estados diferentes. O workflow roda todo dia (09:17 UTC):
+basta pôr as fotos no Drive.
