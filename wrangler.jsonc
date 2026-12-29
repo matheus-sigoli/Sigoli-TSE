@@ -7,7 +7,13 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "sigoli-tse",
   "compatibility_date": "2026-11-01",
+  // ADR 0122: um Worker só para /api/* (visitas e o Durable Object do painel administrativo); o resto continua só arquivos
+  "main": "cloudflare/site-worker.js",
+  "durable_objects": { "bindings": [{ "name": "PAINEL", "class_name": "Painel" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Painel"] }],
   "assets": {
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"],
     "directory": "./out",
     "not_found_handling": "404-page",
     "html_handling": "auto-trailing-slash"
