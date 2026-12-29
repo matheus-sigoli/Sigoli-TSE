@@ -96,7 +96,8 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
   const focoSoVitorias = params.get('fv') === '1';
   // visão da cidade (duplo clique num município): ?cid={ibge}&nivel=zonas|bairros|locais
   // o DF é um município só (Brasília): abre direto na visão da cidade, com as zonas do DF.svg (ADR 0013)
-  const CIDADE_UNICA: Record<string, string> = { df: '5300108' };
+  // UF de uma cidade só: o DF (Brasília; até 1959, a cidade do Rio) e a Guanabara (a cidade do Rio, 1960–1974; ADR 0119)
+  const CIDADE_UNICA: Record<string, string> = { df: ano < 1960 ? '3304557' : '5300108', gb: '3304557' };
   // eleição antiga de uma cidade só (ADR 0099, São Paulo 1953–1992; ADR 0100, Rio 1985–1996 e Guanabara 1962/1965):
   // abre direto nela, nos níveis da fonte
   const historica = cidadeHistorica(ano, cargoSlug, abr);

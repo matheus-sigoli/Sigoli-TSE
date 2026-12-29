@@ -1,3 +1,5 @@
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { Suspense } from 'react';
@@ -18,7 +20,8 @@ export function generateStaticParams(): Params[] {
   // (Guanabara) só no ano e cargo da cidade dela
   const daCidade = (ano: string, c: (typeof CARGOS)[number], a: string) => {
     const hs = cidadesHistoricas(Number(ano), c.slug);
-    if (a in UFS_EXTINTAS) return hs.some((h) => h.uf === a);
+    // a Guanabara também nos cargos que têm o arquivo dela (a cidade do Rio separada do estado, ADR 0119)
+    if (a in UFS_EXTINTAS) return hs.some((h) => h.uf === a) || existsSync(join(process.cwd(), 'public/data', ano, c.slug, '1', `${a}.json`));
     // Prefeitos antigos do DataCross (ADR 0112): também os estados e o Brasil que têm o arquivo do ano
     return !c.municipal || !hs.length || hs.some((h) => h.uf === a) || (c.slug === 'prefeito' && prefeitosDataCross(Number(ano), a));
   };
