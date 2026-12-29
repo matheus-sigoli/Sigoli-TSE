@@ -1,20 +1,13 @@
-# Lista as eleições suplementares nos arquivos do TSE; só imprime.
+# Procura os arquivos por seção das eleições suplementares; só imprime.
 name: Suplementares (listar)
 on:
   push:
     branches: [suplementares-listar]
-    paths: [.github/workflows/suplementares-listar.yml, scripts/suplementares-listar.mjs]
+    paths: [.github/workflows/suplementares-listar.yml, scripts/suplementares-listar.sh]
 jobs:
   listar:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
-    strategy:
-      fail-fast: false
-      matrix:
-        anos: ['1994 1998 2002 2006', '2010 2014', '2018 2022', '2000 2004 2008', '2012 2016', '2020 2024']
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with: { node-version: 22 }
-      - run: npm install --no-audit --no-fund
-      - run: node --max-old-space-size=6000 scripts/suplementares-listar.mjs ${{ matrix.anos }}
+      - run: bash scripts/suplementares-listar.sh
