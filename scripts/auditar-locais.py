@@ -2,7 +2,7 @@
 """Sigoli.TSE — auditoria dos locais de votação (ADR 0124): em cada ano, cargo, turno e cidade, quantos locais do cadastro
 (public/geo/{ano}/locais) ficaram sem resultado e quantos resultados caíram em locais que o cadastro não tem, e os locais
 "inchados" (mais votos do que eleitores no cadastro: votos de outros locais somados num só, como o 2º turno de Curitiba
-em 2016). Grava data/auditoria-locais.csv (uma linha por cidade com problema) e imprime o resumo por ano.
+em 2016). Grava data/auditoria-locais.csv (uma linha por cidade com problema) e data/auditoria-locais-resumo.csv e imprime o resumo por ano.
 
 Uso: python3 scripts/auditar-locais.py [ano ...]
 """
@@ -80,6 +80,9 @@ os.makedirs('data', exist_ok=True)
 with open('data/auditoria-locais.csv', 'w', newline='') as f:
     w = csv.DictWriter(f, fieldnames=list(out[0].keys()) if out else ['ano'], delimiter=';')
     w.writeheader(); w.writerows(sorted(out, key=lambda r: (r['ano'], r['cargo'], r['turno'], -r['pct_sem'])))
-for (ano, cargo, turno), k in sorted(porAno.items()):
-    print(f'{ano} {cargo} {turno}º: {k["cidades"]} cidades, {k["com_problema"]} com problema')
+with open('data/auditoria-locais-resumo.csv', 'w', newline='') as f:
+    w = csv.writer(f, delimiter=';'); w.writerow(['ano', 'cargo', 'turno', 'cidades', 'com_problema'])
+    for (ano, cargo, turno), k in sorted(porAno.items()):
+        w.writerow([ano, cargo, turno, k['cidades'], k['com_problema']])
+        print(f'{ano} {cargo} {turno}º: {k["cidades"]} cidades, {k["com_problema"]} com problema')
 print(f'{len(out)} linhas em data/auditoria-locais.csv')

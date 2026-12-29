@@ -11,6 +11,7 @@ import { unirVazios } from '@/lib/unirVazios';
 import { contarImpugnados, temImpugnados } from '@/lib/contarImpugnados';
 import dynamic from 'next/dynamic';
 import { SEM_ELEICAO_GOVERNADOR } from '@/lib/semEleicao';
+import { SEM_ELEICAO_MUNICIPAL } from '@/lib/semEleicaoMunicipal';
 import { usePathname, useRouter, useSearchParams } from 'next/navigation';
 import { useCallback, useEffect, useMemo, useState, useTransition } from 'react';
 import {
@@ -571,6 +572,9 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
     const l = SEM_ELEICAO_GOVERNADOR[`${ano}-${turno}`];
     return l?.length ? new Set(l) : null;
   }, [abr, cargoSlug, ano, turno]);
+  // Prefeito e Vereador (ADR 0125): município que não teve eleição no ano (o DF, Fernando de Noronha, prefeito nomeado,
+  // eleição noutro ano...) fica em preto, com o motivo na dica; não é "sem resultado"
+  const semEleicaoMun = useMemo(() => (cargo.municipal && !porEstado ? SEM_ELEICAO_MUNICIPAL[String(ano)] ?? null : null), [cargo.municipal, porEstado, ano]);
   // mapa por eleitores: 7 faixas pelos quantis do eleitorado das unidades na tela (sem eleitorado, o comparecimento)
   const eleitoresMapa = useMemo(() => {
     const a = resultado.dados;
@@ -600,7 +604,7 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
     // estado só com o total: no mapa por município, cinza (a cor do vencedor fica no mapa por estado)
     if (c && corEstado && !c.size) c = new Map<string, string>((malha.dados?.municipios.features ?? []).map((f) => [String(f.id), SO_TOTAL]));
     const soTotal = !porEstado && resultado.dados?.resumo ? resultado.dados.soTotal : undefined;
-    if (!c || (!juntoDe.size && !semEleicao && !soTotal?.length)) return c;
+    if (!c || (!juntoDe.size && !semEleicao && !semEleicaoMun && !soTotal?.length)) return c;
     const n = new Map(c);
     for (const [i, z] of juntoDe) { const cor = c.get(z); if (cor) n.set(i, cor); }
     if (soTotal?.length) {
@@ -620,8 +624,12 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
         if (semEleicao.has(uf)) n.set(id, SEM_ELEICAO);
       }
     }
+    if (semEleicaoMun && nivel === 'municipios') {
+      const mun = resultado.dados?.mun as Record<string, { t?: number[] }> | undefined;
+      for (const id of Object.keys(semEleicaoMun)) if (!(mun?.[id]?.t?.[1])) n.set(id, SEM_ELEICAO);
+    }
     return n;
-  }, [visao, eleitoresMapa, juntoDe, semEleicao, malha.dados, porEstado, ano, resultado.dados]);
+  }, [visao, eleitoresMapa, juntoDe, semEleicao, semEleicaoMun, malha.dados, porEstado, ano, resultado.dados, nivel]);
   // ---- contador de vitórias (ADR 0024): em quantas unidades do mapa cada concorrente venceu, contando como o mapa pinta
   // (quem votou junto conta com o resultado da sede). A capital (do estado; no Brasil, a do país) vem à parte. Unidade sem
   // resultado deixa o mapa parcial: o painel avisa que a contagem pode mudar.
@@ -944,6 +952,7 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
         const quem = r[2] ? `${titulo(r[2])} (${arq.partidos[r[0]]})` : arq.partidos[r[0]];
         return { titulo: nome, linha: `${quem} · ${r[1] < 0 ? (r[1] === -1 ? 'a fonte só traz o vencedor' : `entre ${-r[1]}% e ${-r[1] + 9}% (a fonte só traz o vencedor)`) : pct(r[1] / 1000)}` };
       }
+      if (semEleicaoMun?.[id] && !(arq.mun[id] as { t?: number[] } | undefined)?.t?.[1]) return { titulo: nome, linha: `Sem eleição neste ano: ${semEleicaoMun[id]}` };
       const sede = juntoDe.get(id);
       if (sede && arq.mun[sede]) return { titulo: nome, linha: `Votos junto com ${nomeMunicipio(sede)}: ${linhaVencedor(arq, [arq.mun[sede]])}` };
       const regs = abr === 'exterior' ? (indiceMunicipios.porPais.get(id)?.cidades ?? []).map((c) => arq.mun[c]).filter(Boolean) : [arq.mun[id]].filter(Boolean);
@@ -952,7 +961,7 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
       return { titulo: nome, linha: linhaVencedor(arq, regs) + dica };
     },
     // eslint-disable-next-line react-hooks/exhaustive-deps
-    [resultado.dados, abr, indiceMunicipios, nivelArquivo, bairros.dados, locais.dados, regiaoLocais, regiaoBairros, juntoDe, porEstado, nomeEstado, zonasPorCidade],
+    [resultado.dados, abr, indiceMunicipios, nivelArquivo, bairros.dados, locais.dados, regiaoLocais, regiaoBairros, juntoDe, porEstado, nomeEstado, zonasPorCidade, semEleicaoMun],
   );
 
   const mudarNivel = useCallback(
