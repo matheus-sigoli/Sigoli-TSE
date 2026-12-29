@@ -628,7 +628,7 @@ export const cidadeHistorica = (ano: number, cargo?: string, abr?: string) =>
   cidadesHistoricas(ano, cargo).find((h) => !abr || h.uf === abr) ?? null;
 
 /** o ano tem locais de votação (visão Locais na cidade) */
-export const temLocais = (ano: number, cargo?: string, abr?: string, ibge?: string | null) => { if (locaisDataCross(ano, cargo, abr, ibge)) return true; const e = ELEICOES.find((x) => x.ano === ano); return !e?.semLocais && !(cargo && e?.semLocaisCargos?.includes(cargo)); };
+export const temLocais = (ano: number, cargo?: string, abr?: string, ibge?: string | null) => { if (cargo && suplementar(ano, cargo)?.semLocais) return false; if (locaisDataCross(ano, cargo, abr, ibge)) return true; const e = ELEICOES.find((x) => x.ano === ano); return !e?.semLocais && !(cargo && e?.semLocaisCargos?.includes(cargo)); };
 
 /** o ano tem as zonas eleitorais (visão Zonas e a visão da cidade) */
 export const temZonas = (ano: number, cargo?: string, abr?: string) => {

@@ -30,8 +30,9 @@ jobs:
         run: |
           node --max-old-space-size=10000 scripts/ano-tse.mjs --ano 2017 --suplementar --arquivos 2014 --baixar
           node --max-old-space-size=10000 scripts/ano-tse.mjs --ano 2018 --suplementar --arquivos 2014 --baixar
-          node --max-old-space-size=10000 scripts/suplementar-secoes.mjs --ano 2017 --uf am --arquivos 2014 --geo 2018 --baixar
-          node --max-old-space-size=10000 scripts/suplementar-secoes.mjs --ano 2018 --uf to --arquivos 2014 --geo 2018 --baixar
+          # o TSE não publica a votação por seção destas duas: zonas pela votação por município e zona (sem bairros e locais)
+          node --max-old-space-size=10000 scripts/ano-tse.mjs --ano 2017 --suplementar --arquivos 2014 --zonas
+          node --max-old-space-size=10000 scripts/ano-tse.mjs --ano 2018 --suplementar --arquivos 2014 --zonas
           rm -rf .cache/dadosabertos
       - name: Senador de Mato Grosso 2020 (arquivos de 2018)
         run: |

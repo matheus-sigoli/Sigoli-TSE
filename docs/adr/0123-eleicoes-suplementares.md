@@ -18,5 +18,11 @@ Roraima (21 de junho de 2026).
   (município, zona e número); o rodapé do mapa diz isso. Local que não está no cadastro conta na zona, mas fica sem ponto.
 - Workflow "Dados das eleições suplementares" (.github/workflows/dados-suplementares.yml).
 
+- O TSE não publica a votação por seção do AM 2017 e do TO 2018 (nem nos arquivos de 2014, nem em arquivos de 2017):
+  essas duas ficam com municípios e zonas (`ano-tse.mjs --suplementar --zonas`, pela votação por município e zona),
+  sem bairros e locais (`semLocais`).
+- RR 2026: o mais votado (Arthur Henrique, PL) está com os votos "Anulado sub judice" nos arquivos do TSE; fica como os
+  outros impugnados do site (fora dos válidos, somado quando o usuário pede).
+
 ## Fora, por ora
 As suplementares municipais (Prefeito), centenas por ciclo, cada uma numa cidade e numa data.
