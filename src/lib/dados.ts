@@ -111,8 +111,11 @@ export const urlResultado = (ano: number, cargo: CargoSlug, turno: Turno, abr: s
   `/data/${ano}/${cargo}/${turno}/${abr === 'exterior' ? 'zz' : abr}.json`;
 
 /** Presidente (e o Vice-Presidente eleito à parte, até 1960) usa um arquivo nacional único também na visão por UF. */
+/** anos em que o br.json do Presidente é só o resumo (vencedor por município): no estado, o arquivo do estado (ADR 0119) */
+const PRESIDENTE_RESUMO = new Set([1950, 1955, 1960]);
 export const urlResultadoParaTela = (ano: number, cargo: CargoSlug, turno: Turno, abr: string) =>
-  (cargo === 'presidente' || cargo === 'vice-presidente' || cargo === 'regente') && abr !== 'exterior' ? urlResultado(ano, cargo, turno, 'br') : urlResultado(ano, cargo, turno, abr);
+  (cargo === 'presidente' || cargo === 'vice-presidente' || cargo === 'regente') && abr !== 'exterior' && !(abr !== 'br' && PRESIDENTE_RESUMO.has(ano))
+    ? urlResultado(ano, cargo, turno, 'br') : urlResultado(ano, cargo, turno, abr);
 
 const arquivoMalha = (abr: string) => (abr === 'br' ? 'br.json' : abr === 'exterior' ? 'mundo.json' : `uf/${abr}.json`);
 /**
@@ -133,10 +136,48 @@ const malhas = new Map<string, Promise<Malha>>();
 export const LAGOAS = new Set(['4300001', '4300002']);
 const semLagoas = (fc: GeoJSON.FeatureCollection): GeoJSON.FeatureCollection =>
   ({ ...fc, features: fc.features.filter((f) => !LAGOAS.has(String(f.id ?? (f.properties as { id?: string } | null)?.id))) });
-const MALHA_DA_EXTINTA: Record<string, string> = { gb: 'rj' };
+const RIO = '3304557';
+const caixaFC = (fc: GeoJSON.FeatureCollection): [number, number, number, number] => {
+  const c: [number, number, number, number] = [Infinity, Infinity, -Infinity, -Infinity];
+  const ver = (x: unknown): void => {
+    if (Array.isArray(x) && typeof x[0] === 'number') { const [lo, la] = x as number[]; c[0] = Math.min(c[0], lo); c[1] = Math.min(c[1], la); c[2] = Math.max(c[2], lo); c[3] = Math.max(c[3], la); }
+    else if (Array.isArray(x)) x.forEach(ver);
+  };
+  for (const f of fc.features) ver((f.geometry as GeoJSON.Polygon | null)?.coordinates);
+  return c;
+};
+/** a cidade do Rio antes da fusão (1975): até 1959 era o Distrito Federal; de 1960 a 1974, a Guanabara (ADR 0119) */
+export const rioSeparado = (abr: string, ano: number) => ano < 1975 && (abr === 'gb' || (abr === 'df' && ano < 1960));
 export function buscarMalha(abr: string, ano = 2026): Promise<Malha> {
-  // UF extinta (a Guanabara, ADR 0100): a malha do estado de hoje que a contém
-  if (abr in UFS_EXTINTAS) return buscarMalha(MALHA_DA_EXTINTA[abr], ano);
+  // a Guanabara (1960–1974) e o Distrito Federal até 1959: só a cidade do Rio, tirada da malha do estado do Rio (ADR 0119)
+  if (rioSeparado(abr, ano) || abr in UFS_EXTINTAS) {
+    const k = `${ano}:${abr}:rio`;
+    let p = malhas.get(k);
+    if (!p) {
+      p = buscarMalha('rj', 2026).then((m) => {
+        const municipios = { ...m.municipios, features: m.municipios.features.filter((f) => String(f.id) === RIO) };
+        return { municipios, linhas: { type: 'FeatureCollection' as const, features: [] }, bbox: caixaFC(municipios) };
+      });
+      malhas.set(k, p);
+    }
+    return p;
+  }
+  // o estado do Rio antes da fusão: sem a cidade do Rio, que era outra UF
+  if (abr === 'rj' && ano < 1975) {
+    const k = `${ano}:rj:sem-rio`;
+    let p = malhas.get(k);
+    if (!p) {
+      p = buscarMalhaCrua('rj', ano).then((m) => {
+        const municipios = { ...m.municipios, features: m.municipios.features.filter((f) => String(f.id) !== RIO) };
+        return { ...m, municipios, bbox: caixaFC(municipios) };
+      });
+      malhas.set(k, p);
+    }
+    return p;
+  }
+  return buscarMalhaCrua(abr, ano);
+}
+function buscarMalhaCrua(abr: string, ano: number): Promise<Malha> {
   const k = `${ano}:${abr}`;
   let p = malhas.get(k);
   if (!p && ehComposta(abr)) {
@@ -223,7 +264,10 @@ export const useResultado = (ano: number, cargo: CargoSlug, turno: Turno, abr: s
     return useArquivo<Arquivo>(() => (urls.length === 1 ? buscar<Arquivo>(urls[0])
       : Promise.all(urls.map((u) => buscar<ArquivoResultado>(u))).then(juntarArquivos)), urls.join('|')); // eslint-disable-line react-hooks/rules-of-hooks
   }
-  return useArquivo<Arquivo>(() => buscar<Arquivo>(url), url); // eslint-disable-line react-hooks/rules-of-hooks
+  // Presidente nos anos de resumo: sem o arquivo do estado, o nacional (ADR 0119)
+  const reserva = nivel === 'municipios' && url !== urlResultado(ano, cargo, turno, 'br') && (cargo === 'presidente' || cargo === 'vice-presidente') && PRESIDENTE_RESUMO.has(ano)
+    ? urlResultado(ano, cargo, turno, 'br') : null;
+  return useArquivo<Arquivo>(() => (reserva ? buscar<Arquivo>(url).catch(() => buscar<Arquivo>(reserva)) : buscar<Arquivo>(url)), url); // eslint-disable-line react-hooks/rules-of-hooks
 };
 
 /** Áreas das zonas eleitorais da UF, com as divisas dos municípios por cima. */
