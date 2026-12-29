@@ -3,7 +3,6 @@ import { Archivo } from 'next/font/google';
 import './globals.css';
 import Doacao from '@/components/Doacao';
 import Tradutor from '@/components/Tradutor';
-import Visitas from '@/components/Visitas';
 
 const archivo = Archivo({
   subsets: ['latin'],
@@ -39,7 +38,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <head>
         <script dangerouslySetInnerHTML={{ __html: preferencias }} />
       </head>
-      <body>{children}<Doacao /><Tradutor /><Visitas /></body>
+      <body>{children}<Doacao /><Tradutor /></body>
     </html>
   );
 }
