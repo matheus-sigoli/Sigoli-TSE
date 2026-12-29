@@ -7,10 +7,11 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "sigoli-tse",
   "compatibility_date": "2026-11-01",
-  // ADR 0122 (desfeito): o contador de visitas e o painel saíram; este passo apaga o Durable Object (migração v2) e o
-  // próximo tira o "main", voltando a só arquivos estáticos
+  // ADR 0122 (desfeito): o contador de visitas saiu. A Cloudflare não deixou apagar a classe do Durable Object
+  // ("Cannot apply --delete-class migration ... without also removing the binding", erro 10061, 29/12/2026), então a
+  // classe Painel fica no código, vazia e sem binding: não é usada nem cobrada por uso
   "main": "cloudflare/site-worker.js",
-  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Painel"] }, { "tag": "v2", "deleted_classes": ["Painel"] }],
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Painel"] }],
   "assets": {
     "binding": "ASSETS",
     "directory": "./out",
