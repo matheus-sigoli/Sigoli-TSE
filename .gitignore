@@ -19,3 +19,4 @@ dist-dados/
 dist-municipal/
 __pycache__/
 admin/cobertura.json
+data/auditoria-locais.csv

@@ -1,0 +1,59 @@
+# Refaz zonas, bairros e locais de votação dos anos com cadastro de locais (2010+) depois de uma mudança no
+# scripts/zonas-locais.mjs (ADR 0124: o local vem da própria votação por seção). Roda no push deste arquivo ou pela aba
+# Actions; .github/locais-refazer tem os anos (um por linha). 2026 tem o próprio workflow (Dados de zonas e locais).
+name: Locais de votação (refazer anos)
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/locais-refazer.yml
+      - .github/locais-refazer
+permissions:
+  contents: write
+jobs:
+  anos:
+    runs-on: ubuntu-latest
+    outputs:
+      anos: ${{ steps.l.outputs.anos }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: l
+        run: echo "anos=$(grep -E '^[0-9]{4}$' .github/locais-refazer | jq -R . | jq -sc .)" >> $GITHUB_OUTPUT
+  refazer:
+    needs: anos
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        ano: ${{ fromJson(needs.anos.outputs.anos) }}
+    concurrency:
+      group: locais-refazer-${{ matrix.ano }}
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-audit --no-fund
+      - name: Zonas, bairros e locais de votação
+        run: node --max-old-space-size=14000 scripts/zonas-locais.mjs --ano ${{ matrix.ano }} --baixar
+      - name: Simplificar as bordas das zonas
+        run: node scripts/simplificar-topo.mjs --tol 0.0006 public/geo/${{ matrix.ano }}/zonas/*.json public/geo/${{ matrix.ano }}/zonas-cidade/*.json
+      - name: Áreas dos locais (Atlas 2026)
+        run: node scripts/areas-ano.mjs --ano ${{ matrix.ano }}
+      - name: Quem pinta o mapa (eleições gerais)
+        run: if [ $(( ${{ matrix.ano }} % 4 )) -eq 2 ]; then node scripts/pintam.mjs --ano ${{ matrix.ano }}; fi
+      - name: Auditoria dos locais
+        run: python3 scripts/auditar-locais.py ${{ matrix.ano }} | tail -8
+      - name: Gravar no branch
+        run: |
+          rm -f data/auditoria-locais.csv
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A public/data/${{ matrix.ano }} public/geo/${{ matrix.ano }}
+          if git diff --cached --quiet; then echo "Nada mudou."; exit 0; fi
+          git commit --author="Matheus Sigoli <224589668+matheus-sigoli@users.noreply.github.com>" -m "Dados: locais de votação de ${{ matrix.ano }} refeitos (ADR 0124) (gerado pelo GitHub Actions)"
+          for i in 1 2 3 4 5; do git pull --rebase && git push && break; sleep 20; done
