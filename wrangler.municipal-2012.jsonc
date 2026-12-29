@@ -3,7 +3,7 @@
 // Worker (src/lib/dados.ts troca sigoli-tse-municipal por sigoli-tse-municipal-2012). O build da Cloudflare roda
 // "ANO_MUNICIPAL=2012 npm run build:municipal-ano".
 // Também serve a República Velha (1889–1930, ADR 0098). O gatilho do build só olha public/*/2012: quando os anos da
-// República Velha mudam, mexer neste arquivo faz o Worker ser refeito (última vez: DataCross, dezembro de 2026).
+// República Velha mudam, mexer neste arquivo faz o Worker ser refeito (última vez: mapa parcial de 1910 e 1930, dezembro de 2026).
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "sigoli-tse-municipal-2012",
