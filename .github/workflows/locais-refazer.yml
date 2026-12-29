@@ -38,6 +38,8 @@ jobs:
         with:
           node-version: 22
       - run: npm install --no-audit --no-fund
+      - name: Resultados por município (eleição municipal; zonas-locais lê a base completa em .cache/municipal)
+        run: if [ $(( ${{ matrix.ano }} % 4 )) -eq 0 ]; then node --max-old-space-size=12000 scripts/municipal-tse.mjs --ano ${{ matrix.ano }} --baixar; fi
       - name: Zonas, bairros e locais de votação
         run: node --max-old-space-size=14000 scripts/zonas-locais.mjs --ano ${{ matrix.ano }} --baixar
       - name: Simplificar as bordas das zonas
