@@ -1,0 +1,573 @@
+cod_seade,municipio,marin_1986,afif_1990
+1,Adamantina,2365,3099
+2,Adolfo,235,674
+3,Aguaí,2628,2865
+4,Águas da Prata,693,1021
+5,Águas de Lindóia,1062,1571
+6,Águas de São Pedro,269,353
+7,Agudos,2241,2402
+8,Alfredo Marcondes,388,557
+9,Altair,210,665
+10,Altinópolis,1285,1751
+11,Alto Alegre,1050,478
+12,Álvares Florence,848,1007
+13,Álvares Machado,980,1446
+14,Álvaro de Carvalho,379,432
+15,Alvinlândia,219,249
+16,Americana,7878,13983
+17,Américo Brasiliense,765,2538
+18,Américo de Campos,1106,1455
+19,Amparo,4915,4473
+20,Analândia,279,316
+21,Andradina,3693,6591
+22,Angatuba,1453,2413
+23,Anhembi,457,418
+24,Anhumas,342,423
+25,Aparecida,3461,3122
+26,Aparecida d'Oeste,811,549
+27,Apiaí,1968,2055
+28,Araçatuba,9157,14566
+29,Araçoiaba da Serra,1508,1746
+30,Aramina,397,904
+31,Arandu,540,449
+32,Araraquara,7437,16399
+33,Araras,5672,6084
+34,Arealva,926,984
+35,Areias,457,406
+36,Areiópolis,601,1197
+37,Ariranha,981,1071
+38,Artur Nogueira,2327,4156
+39,Arujá,3112,2959
+40,Assis,6323,7920
+41,Atibaia,7121,8356
+42,Auriflama,1971,1426
+43,Avaí,362,609
+44,Avanhandava,947,728
+45,Avaré,4426,7200
+46,Bady Bassitt,880,648
+47,Balbinos,107,308
+48,Bálsamo,877,655
+49,Bananal,1808,727
+50,Barão de Antonina,251,385
+51,Barbosa,645,687
+52,Bariri,1868,2629
+53,Barra Bonita,2176,2395
+54,Barra do Turvo,418,804
+55,Barretos,5336,10838
+56,Barrinha,609,1944
+57,Barueri,7188,12208
+58,Bastos,943,2253
+59,Batatais,3622,4780
+60,Bauru,15048,24587
+61,Bebedouro,3854,7000
+62,Bento de Abreu,286,246
+63,Bernardino de Campos,730,1000
+64,Bilac,1144,489
+65,Birigui,4476,7680
+66,Biritiba-Mirim,1669,1553
+67,Boa Esperança do Sul,838,1180
+68,Bocaina,470,1123
+69,Bofete,751,857
+70,Boituva,2149,2337
+71,Bom Jesus dos Perdões,1128,1071
+72,Borá,106,272
+73,Boracéia,508,325
+74,Borborema,1019,1995
+75,Botucatu,5792,7424
+76,Bragança Paulista,9633,9949
+77,Braúna,685,511
+78,Brodósqui,1122,1593
+79,Brotas,1442,1608
+80,Buri,1629,946
+81,Buritama,1691,1477
+82,Buritizal,441,473
+83,Cabrália Paulista,558,413
+84,Cabreúva,1305,2121
+85,Caçapava,5026,4259
+86,Cachoeira Paulista,1929,2422
+87,Caconde,1464,1859
+88,Cafelândia,1419,2089
+89,Caiabu,450,669
+90,Caieiras,3309,2604
+91,Caiuá,299,414
+92,Cajamar,2328,4200
+93,Cajobi,981,1586
+94,Cajuru,1499,2280
+95,Campinas,39916,84171
+96,Campo Limpo Paulista,2762,3272
+97,Campos do Jordão,3464,3529
+98,Campos Novos Paulista,442,322
+99,Cananéia,923,589
+100,Cândido Mota,2141,2892
+101,Cândido Rodrigues,371,203
+102,Capão Bonito,3867,4402
+103,Capela do Alto,1068,1673
+104,Capivari,2567,3599
+105,Caraguatatuba,3729,3916
+106,Carapicuíba,16946,13967
+107,Cardoso,1349,1367
+108,Casa Branca,1574,2942
+109,Cássia dos Coqueiros,308,482
+110,Castilho,939,1023
+111,Catanduva,7576,8193
+112,Catiguá,522,779
+113,Cedral,580,687
+114,Cerqueira César,1435,1903
+115,Cerquilho,1841,2461
+116,Césario Lange,1531,1247
+117,Charqueada,770,1798
+118,Chavantes,846,1105
+119,Clementina,763,346
+120,Colina,1309,1816
+121,Colômbia,364,624
+122,Conchal,1626,1884
+123,Conchas,1337,1979
+124,Cordeirópolis,1485,1514
+125,Coroados,635,490
+126,Coronel Macedo,1211,732
+127,Corumbataí,376,605
+128,Cosmópolis,1934,2638
+129,Cosmorama,971,1122
+130,Cotia,6257,7599
+131,Cravinhos,1557,1636
+132,Cristais Paulista,131,756
+133,Cruzália,906,1144
+134,Cruzeiro,4921,7356
+135,Cubatão,5140,5059
+136,Cunha,1918,2519
+137,Descalvado,2315,2314
+138,Diadema,17701,15915
+139,Divinolândia,788,1499
+140,Dobrada,523,754
+141,Dois Córregos,1339,2060
+142,Dolcinópolis,687,348
+143,Dourado,518,1281
+144,Dracena,2744,3876
+145,Duartina,949,1241
+146,Dumont,345,501
+147,Echaporã,745,599
+148,Eldorado,835,804
+149,Elias Fausto,772,1917
+150,Embu,8431,10030
+151,Embu-Guaçu,3329,2241
+152,Estrela d'Oeste,1007,1067
+153,Estrela do Norte,438,333
+154,Fartura,1312,1468
+155,Fernandópolis,3366,6432
+156,Fernando Prestes,896,496
+157,Ferraz de Vasconcelos,5363,4822
+158,Flora Rica,196,440
+159,Floreal,538,799
+160,Flórida Paulista,784,1261
+161,Florínea,410,462
+162,Franca,5523,25281
+163,Francisco Morato,4184,3847
+164,Franco da Rocha,6059,4876
+165,Gabriel Monteiro,443,259
+166,Gália,660,1300
+167,Garça,2290,4133
+168,Gastão Vidigal,657,337
+169,General Salgado,1454,1478
+170,Getulina,688,918
+171,Glicério,566,791
+172,Guaiçara,523,600
+173,Guaimbê,521,441
+174,Guaíra,1329,4355
+175,Guapiaçu,1010,1040
+176,Guapiara,727,1793
+177,Guará,1500,2121
+178,Guaraçaí,950,988
+179,Guaraci,595,1533
+180,Guarani d'Oeste,802,791
+181,Guarantã,432,840
+182,Guararapes,1862,3471
+183,Guararema,2344,1476
+184,Guaratinguetá,6597,7781
+185,Guareí,1182,1151
+186,Guariba,1159,2516
+187,Guarujá,14527,14067
+188,Guarulhos,47181,48912
+189,Guzolândia,420,474
+190,Herculândia,663,902
+191,Iacanga,630,1039
+192,Iacri,472,919
+193,Ibaté,1336,1740
+194,Ibirá,942,1220
+195,Ibirarema,796,602
+196,Ibitinga,2739,5168
+197,Ibiúna,3766,4222
+198,Icém,980,736
+199,Iepê,661,891
+200,Igaraçu do Tietê,810,1601
+201,Igarapava,2283,4102
+202,Igaratá,1068,543
+203,Iguape,3674,2588
+204,Ilhabela,1224,887
+205,Indaiatuba,6838,12886
+206,Indiana,529,702
+207,Indiaporã,690,634
+208,Inúbia Paulista,424,748
+209,Ipauçu,748,1244
+210,Iperó,845,840
+211,Ipeúna,482,303
+212,Iporanga,427,179
+213,Ipuã,485,1624
+214,Iracemápolis,1296,1898
+215,Irapuã,627,738
+216,Irapuru,659,941
+217,Itaberá,1425,1881
+218,Itaí,1402,1664
+219,Itajobi,2005,2306
+220,Itaju,256,336
+221,Itanhaém,3413,3272
+222,Itapecerica da Serra,6293,6003
+223,Itapetininga,8916,9512
+224,Itapeva,5833,8244
+225,Itapevi,7249,5852
+226,Itapira,4061,7338
+227,Itápolis,2207,4292
+228,Itaporanga,1959,1273
+229,Itapuí,623,799
+230,Itapura,366,285
+231,Itaquaquecetuba,7548,8470
+232,Itararé,2987,4298
+233,Itariri,1134,805
+234,Itatiba,5186,4944
+235,Itatinga,1117,1781
+236,Itirapina,996,970
+237,Itirapuã,390,633
+238,Itobi,774,523
+239,Itu,8755,11874
+240,Itupeva,750,1606
+241,Ituverava,1858,4868
+242,Jaborandi,798,470
+243,Jaboticabal,3899,5074
+244,Jacareí,12555,12029
+245,Jaci,343,320
+246,Jacupiranga,2003,2355
+247,Jaguariúna,1480,3960
+248,Jales,4297,4491
+249,Jambeiro,493,410
+250,Jandira,3286,4558
+251,Jardinópolis,1819,1961
+252,Jarinu,1140,967
+253,Jaú,6608,9617
+254,Jeriquara,167,538
+255,Joanópolis,1393,657
+256,João Ramalho,476,188
+257,José Bonifácio,2117,2812
+258,Júlio Mesquita,421,733
+259,Jundiaí,15962,22936
+260,Junqueirópolis,1647,1883
+261,Juquiá,1448,1427
+262,Juquitiba,1515,1782
+263,Lagoinha,1499,415
+264,Laranjal Paulista,1860,2829
+265,Lavínia,715,556
+266,Lavrinhas,339,780
+267,Leme,4824,5611
+268,Lençois Paulista,3663,5459
+269,Limeira,16104,19082
+270,Lindóia,504,718
+271,Lins,3771,5838
+272,Lorena,5964,7703
+273,Louveira,1322,2170
+274,Lucélia,1862,1735
+275,Lucianópolis,349,404
+276,Luís Antônio,260,378
+277,Luiziânia,517,742
+278,Lupércio,211,681
+279,Lutécia,395,497
+280,Macatuba,1114,1517
+281,Macaubal,645,1285
+282,Macedônia,596,433
+283,Magda,464,624
+284,Mairinque,3111,3293
+285,Mairiporã,3881,3679
+286,Manduri,778,922
+287,Marabá Paulista,624,421
+288,Maracaí,1332,2283
+289,Mariápolis,1088,316
+290,Marília,9468,14430
+291,Marinopólis,251,381
+292,Martinópolis,2830,2322
+293,Matão,2688,7476
+294,Mauá,12140,14090
+295,Mendonça,744,780
+296,Meridiano,258,579
+297,Miguelópolis,1446,2645
+298,Mineiros do Tietê,787,1122
+299,Miracatu,1734,1044
+300,Mira Estrela,361,429
+301,Mirandópolis,2222,3015
+302,Mirante do Paranapanema,2509,1307
+303,Mirassol,2402,4341
+304,Mirassolândia,336,612
+305,Mococa,2957,4692
+306,Mogi das Cruzes,22297,18900
+307,Mogi-Guaçu,5764,12412
+308,Mogi-Mirim,5385,5951
+309,Mombuca,321,583
+310,Monções,524,274
+311,Mongaguá,1879,1373
+312,Monte Alegre do Sul,681,944
+313,Monte Alto,3536,3482
+314,Monte Aprazível,2167,1386
+315,Monte Azul Paulista,1347,2370
+316,Monte Castelo,538,707
+317,Monteiro Lobato,414,455
+318,Monte Mor,1471,2761
+319,Morro Agudo,1687,1574
+320,Morungaba,1232,1135
+321,Murutinga do Sul,580,364
+322,Narandiba,484,428
+323,Natividade da Serra,1357,698
+324,Nazaré Paulista,1436,1189
+325,Neves Paulista,1138,792
+326,Nhandeara,1468,1383
+327,Nipoã,347,439
+328,Nova Aliança,528,453
+329,Nova Europa,635,1039
+330,Nova Granada,1310,1925
+331,Nova Guataporanga,287,329
+332,Nova Independência,219,206
+333,Nova Luzitânia,352,346
+334,Nova Odessa,1612,3346
+335,Novo Horizonte,1937,3284
+336,Nuporanga,467,524
+337,Ocauçu,818,352
+338,Óleo,551,371
+339,Olímpia,3264,4200
+340,Onda Verde,251,417
+341,Oriente,496,664
+342,Orindiúva,582,367
+343,Orlândia,2279,4764
+344,Osasco,40505,33967
+345,Oscar Bressane,586,328
+346,Osvaldo Cruz,1807,2686
+347,Ourinhos,4926,6608
+348,Ouro Verde,464,770
+349,Pacaembu,1557,1355
+350,Palestina,1694,1704
+351,Palmares Paulista,595,833
+352,Palmeira d'Oeste,823,1333
+353,Palmital,1706,1902
+354,Panorama,606,1010
+355,Paraguaçu Paulista,3248,3158
+356,Paraibuna,2494,1662
+357,Paraíso,523,506
+358,Paranapanema,1470,1386
+359,Paranapuã,668,625
+360,Parapuã,772,1397
+361,Pardinho,338,783
+362,Pariquera-Açu,1180,1324
+363,Patrocínio Paulista,505,1766
+364,Paulicéia,466,387
+365,Paulínia,2243,3580
+366,Paulo de Faria,606,1251
+367,Pederneiras,2031,3570
+368,Pedra Bela,485,431
+369,Pedranopólis,496,552
+370,Pedregulho,415,3312
+371,Pedreira,2409,2762
+372,Pedro de Toledo,836,462
+373,Penápolis,3779,3948
+374,Pereira Barreto,3777,4974
+375,Pereiras,563,542
+376,Peruíbe,2308,2110
+377,Piacatu,544,539
+378,Piedade,3771,3527
+379,Pilar do Sul,2011,1935
+380,Pindamonhangaba,5259,7448
+381,Pindorama,800,1368
+382,Espírito Santo do Pinhal,3280,3483
+383,Pinhalzinho,878,1008
+384,Piquerobi,327,384
+385,Piquete,1233,1946
+386,Piracaia,1717,1583
+387,Piracicaba,14192,30915
+388,Piraju,2121,2875
+389,Pirajuí,1585,2242
+390,Pirangi,684,1345
+391,Pirapora do Bom Jesus,822,557
+392,Pirapozinho,1573,2593
+393,Pirassununga,4453,6251
+394,Piratininga,1083,1454
+395,Pitangueiras,1262,2983
+396,Planalto,865,840
+397,Platina,450,307
+398,Poá,4926,4965
+399,Poloni,531,501
+400,Pompéia,1311,1829
+401,Pongaí,422,508
+402,Pontal,1381,2141
+403,Pontes Gestal,396,384
+404,Populina,770,607
+405,Porangaba,1062,1014
+406,Porto Feliz,3579,5773
+407,Porto Ferreira,2325,3572
+408,Potirendaba,1037,1288
+409,Pradópolis,692,781
+410,Praia Grande,13374,6272
+411,Presidente Alves,343,370
+412,Presidente Bernardes,1531,1751
+413,Presidente Epitácio,1715,3030
+414,Presidente Prudente,12943,15436
+415,Presidente Venceslau,2726,4936
+416,Promissão,2615,3609
+417,Quatá,864,1147
+418,Queiroz,404,216
+419,Queluz,1356,1605
+420,Quintana,400,555
+421,Rafard,883,1586
+422,Rancharia,1740,2630
+423,Redenção da Serra,1103,498
+424,Regente Feijó,906,1372
+425,Reginópolis,474,706
+426,Registro,3356,4368
+427,Restinga,233,755
+428,Ribeira,1391,876
+429,Ribeirão Bonito,556,1362
+430,Ribeirão Branco,1958,1564
+431,Ribeirão Corrente,346,582
+432,Ribeirão do Sul,459,385
+433,Ribeirão Pires,4807,4448
+434,Ribeirão Preto,21942,32650
+435,Riversul,1261,1338
+436,Rifaina,201,714
+437,Rincão,636,1152
+438,Rinópolis,1073,1188
+439,Rio Claro,12593,12485
+440,Rio das Pedras,1689,2579
+441,Rio Grande da Serra,1354,1726
+442,Riolândia,1088,1159
+443,Roseira,466,570
+444,Rubiácea,310,263
+445,Rubinéia,328,303
+446,Sabino,503,537
+447,Sagres,359,255
+448,Sales,369,578
+449,Sales Oliveira,367,839
+450,Salesópolis,1810,1303
+451,Salmourão,587,468
+452,Salto,5754,6548
+453,Salto de Pirapora,1396,2295
+454,Salto Grande,1069,708
+455,Sandovalina,548,490
+456,Santa Adélia,1131,1607
+457,Santa Albertina,1364,654
+458,Santa Bárbara d'Oeste,5794,12142
+459,Águas de Santa Bárbara,959,557
+460,Santa Branca,1494,930
+461,Santa Clara d'Oeste,398,286
+462,Santa Cruz da Conceição,470,276
+463,Santa Cruz das Palmeiras,1306,3098
+464,Santa Cruz do Rio Pardo,3578,4569
+465,Santa Ernestina,373,782
+466,Santa Fé do Sul,1849,3028
+467,Santa Gertrudes,998,1450
+468,Santa Isabel,4043,2524
+469,Santa Lúcia,253,703
+470,Santa Maria da Serra,459,786
+471,Santa Mercedes,417,243
+472,Santa Rita d'Oeste,543,360
+473,Santa Rita do Passa Quatro,2219,2858
+474,Santa Rosa do Viterbo,1272,2293
+475,Santana da Ponte Pensa,445,387
+476,Santana de Parnaíba,1580,1995
+477,Santo Anastácio,1597,2099
+478,Santo André,38782,35357
+479,Santo Antônio da Alegria,826,945
+480,Santo Antônio do Jardim,660,894
+481,Santo Antônio do Pinhal,678,591
+482,Santo Antônio de Posse,818,1829
+483,Santo Expedito,573,632
+484,Santópolis do Aguapeí,465,385
+485,Santos,30370,25556
+486,São Bento do Sapucaí,937,937
+487,São Bernardo do Campo,32041,29956
+488,São Caetano do Sul,13835,10204
+489,São Carlos,8099,12881
+490,São Francisco,552,540
+491,São João da Boa Vista,4740,9452
+492,São João das Duas Pontes,243,419
+493,São João do Pau D'Alho,591,470
+494,São Joaquim da Barra,1854,3690
+495,São José do Barreiro,596,327
+496,São José da Bela Vista,353,700
+497,São José do Rio Pardo,3158,3431
+498,São José do Rio Preto,16736,30178
+499,São José dos Campos,28527,25734
+500,São Luis do Paraitinga,2375,890
+501,São Manuel,2432,4317
+502,São Miguel Arcanjo,2623,2801
+503,São Paulo,740533,591442
+504,São Pedro,1179,1766
+505,São Pedro do Turvo,667,897
+506,São Roque,5476,5227
+507,São Sebastião,1950,2442
+508,São Sebastião da Grama,750,928
+509,São Simão,1264,862
+510,São Vicente,16810,13328
+511,Sarapuí,873,633
+512,Sarutaiá,383,320
+513,Sebastianópolis do Sul,568,611
+514,Serra Azul,498,764
+515,Serra Negra,2159,3168
+516,Serrana,986,2951
+517,Sertãozinho,5568,5250
+518,Sete Barras,1114,1195
+519,Severínia,1063,1095
+520,Silveiras,601,500
+521,Socorro,2478,4377
+522,Sorocaba,23461,29484
+523,Sud Menucci,660,943
+524,Sumaré,5864,16981
+525,Suzano,11965,10665
+526,Tabapuã,1066,1964
+527,Tabatinga,1049,1587
+528,Taboão da Serra,9616,9164
+529,Taciba,538,636
+530,Taguaí,1461,568
+531,Taiaçu,386,577
+532,Taiúva,581,742
+533,Tambaú,1158,2390
+534,Tanabi,2729,2871
+535,Tapiraí,720,599
+536,Tapiratiba,995,1036
+537,Taquaritinga,2772,4166
+538,Taquarituba,1782,2578
+539,Tarabaí,651,625
+540,Tatuí,5374,10822
+541,Taubaté,13325,15631
+542,Tejupá,961,940
+543,Teodoro Sampaio,2854,2712
+544,Terra Roxa,685,890
+545,Tietê,2037,3002
+546,Timburi,369,328
+547,Torrinha,1011,924
+548,Tremembé,1720,1861
+549,Três Fronteiras,1083,948
+550,Tupã,3763,7186
+551,Tupi Paulista,1221,1355
+552,Turiúba,548,445
+553,Turmalina,684,388
+554,Ubatuba,3420,3427
+555,Ubirajara,716,446
+556,Uchoa,541,1712
+557,União Paulista,255,201
+558,Urânia,1599,1140
+559,Uru,217,164
+560,Urupês,897,1101
+561,Valentim Gentil,665,829
+562,Valinhos,4048,9230
+563,Valparaíso,1280,2642
+564,Vargem Grande do Sul,1980,3561
+565,Várzea Paulista,2614,5366
+566,Vera Cruz,942,1223
+567,Vinhedo,2217,3584
+568,Viradouro,1317,1656
+569,Vista Alegre do Alto,530,559
+570,Votorantim,3567,6061
+571,Votuporanga,5168,7486
+572,Vargem Grande Paulista,1340,2106
