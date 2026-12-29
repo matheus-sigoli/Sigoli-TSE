@@ -14,7 +14,7 @@ Roraima (21 de junho de 2026).
   linhas da data da suplementar; não mexe no municipios.json, no meta.json nem no resumo do ano).
 - Zona, zona da cidade, bairro e local: `scripts/suplementar-secoes.mjs` soma a votação por seção (aptos e local de
   cada seção do detalhe por seção). Os locais, os bairros e as áreas das zonas são os do cadastro mais próximo que o
-  site já tem (`geo`: 2018 para AM 2017 e TO 2018, 2022 para MT 2020, 2026 para RR), casados pelo código do local
+  site já tem (`geo`: 2014 para AM 2017, cujas zonas são as de 2014; 2018 para TO 2018; 2022 para MT 2020; 2026 para RR), casados pelo código do local
   (município, zona e número); o rodapé do mapa diz isso. Local que não está no cadastro conta na zona, mas fica sem ponto.
 - Workflow "Dados das eleições suplementares" (.github/workflows/dados-suplementares.yml).
 

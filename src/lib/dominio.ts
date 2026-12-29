@@ -57,7 +57,7 @@ export const CARGOS: Cargo[] = [
  * semLocais: o TSE não publica a votação por seção (AM 2017, TO 2018): só municípios e zonas.
  */
 export const SUPLEMENTARES: Record<number, Partial<Record<CargoSlug, { uf: string; turnos: Turno[]; datas: string; geo: number; semLocais?: boolean }>>> = {
-  2017: { 'governador-suplementar': { uf: 'am', turnos: [1, 2], datas: '6 e 27 de agosto de 2017', geo: 2018, semLocais: true } },
+  2017: { 'governador-suplementar': { uf: 'am', turnos: [1, 2], datas: '6 e 27 de agosto de 2017', geo: 2014, semLocais: true } },
   2018: { 'governador-suplementar': { uf: 'to', turnos: [1, 2], datas: '3 e 24 de junho de 2018', geo: 2018, semLocais: true } },
   2020: { 'senador-suplementar': { uf: 'mt', turnos: [1], datas: '15 de novembro de 2020', geo: 2022 } },
   2026: { 'governador-suplementar': { uf: 'rr', turnos: [1], datas: '21 de junho de 2026', geo: 2026 } },
