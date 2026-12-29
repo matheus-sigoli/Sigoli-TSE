@@ -8,7 +8,7 @@ import SEGUNDO_TURNO_2004 from './segundo-turno-prefeito-2004.json';
 import SEGUNDO_TURNO_2000 from './segundo-turno-prefeito-2000.json';
 import SEGUNDO_TURNO_1996 from './segundo-turno-prefeito-1996.json';
 
-export type CargoSlug = 'presidente' | 'vice-presidente' | 'governador' | 'vice-governador' | 'senador' | 'deputado-federal' | 'deputado-estadual' | 'prefeito' | 'vice-prefeito' | 'vereador' | 'forma' | 'sistema' | 'camara' | 'regente';
+export type CargoSlug = 'presidente' | 'vice-presidente' | 'governador' | 'vice-governador' | 'senador' | 'deputado-federal' | 'deputado-estadual' | 'prefeito' | 'vice-prefeito' | 'vereador' | 'forma' | 'sistema' | 'camara' | 'regente' | 'governador-suplementar' | 'senador-suplementar';
 export type Turno = 1 | 2;
 export type TipoCargo = 'maj' | 'prop';
 
@@ -46,7 +46,25 @@ export const CARGOS: Cargo[] = [
   // Império, 1835: eleição do Regente (Regência Una), votos por colégio eleitoral
   { slug: 'regente', nome: 'Regente do Império', curto: 'Regente', tipo: 'maj', turnos: [1], federal: true },
   { slug: 'camara', nome: 'Câmara dos Deputados (votos por partido)', curto: 'Câmara dos Deputados', tipo: 'maj', turnos: [1], federal: true, plebiscito: true },
+  // eleições suplementares (ADR 0123): mandato cassado, nova eleição fora da data ordinária, só na UF (SUPLEMENTARES)
+  { slug: 'governador-suplementar', nome: 'Governador (eleição suplementar)', curto: 'Governador (suplementar)', tipo: 'maj', turnos: [1, 2], federal: false },
+  { slug: 'senador-suplementar', nome: 'Senador (eleição suplementar)', curto: 'Senador (suplementar)', tipo: 'maj', turnos: [1], federal: false },
 ];
+
+/**
+ * Eleições suplementares de Governador e Senador nos arquivos do TSE (ADR 0123), pelo ano da eleição: a UF, os turnos,
+ * as datas e de que ano são os locais de votação, os bairros e as áreas das zonas usados (o cadastro mais próximo no site).
+ */
+export const SUPLEMENTARES: Record<number, Partial<Record<CargoSlug, { uf: string; turnos: Turno[]; datas: string; geo: number }>>> = {
+  2017: { 'governador-suplementar': { uf: 'am', turnos: [1, 2], datas: '6 e 27 de agosto de 2017', geo: 2018 } },
+  2018: { 'governador-suplementar': { uf: 'to', turnos: [1, 2], datas: '3 e 24 de junho de 2018', geo: 2018 } },
+  2020: { 'senador-suplementar': { uf: 'mt', turnos: [1], datas: '15 de novembro de 2020', geo: 2022 } },
+  2026: { 'governador-suplementar': { uf: 'rr', turnos: [1], datas: '21 de junho de 2026', geo: 2026 } },
+};
+export const ehSuplementar = (cargo: string) => cargo.endsWith('-suplementar');
+export const suplementar = (ano: number, cargo: string) => SUPLEMENTARES[ano]?.[cargo as CargoSlug] ?? null;
+/** ano do cadastro de locais, bairros e zonas usado na página (a suplementar usa o de outro ano) */
+export const anoGeoDe = (ano: number, cargo: string) => suplementar(ano, cargo)?.geo ?? ano;
 
 /** cidades com 2º turno de Prefeito, por ano e UF (public/data/{ano}/segundo-turno.json, scripts/municipal-tse.mjs) */
 export const SEGUNDO_TURNO_PREFEITO: Record<number, Record<string, string[]>> = { 2024: SEGUNDO_TURNO_2024, 2012: SEGUNDO_TURNO_2012, 2016: SEGUNDO_TURNO_2016, 2020: SEGUNDO_TURNO_2020, 2008: SEGUNDO_TURNO_2008, 2004: SEGUNDO_TURNO_2004, 2000: SEGUNDO_TURNO_2000,
@@ -97,6 +115,7 @@ export const abrangenciaValida = (abr: string, cargo: Cargo) =>
 
 export const turnoDisponivel = (cargo: Cargo, abr: string, turno: Turno, ano = 2026, cid?: string | null) => {
   if (!cargo.turnos.includes(turno)) return false;
+  if (ehSuplementar(cargo.slug)) return !!suplementar(ano, cargo.slug)?.turnos.includes(turno);
   if (turno === 2 && cargo.slug === 'prefeito') {
     const porUf = SEGUNDO_TURNO_PREFEITO[ano] ?? {};
     if (abr === 'br') return Object.keys(porUf).length > 0;

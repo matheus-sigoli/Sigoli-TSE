@@ -1,0 +1,53 @@
+# Eleições suplementares de Governador e Senador (ADR 0123): por município, zona, bairro e local de votação.
+name: Dados das eleições suplementares
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/dados-suplementares.yml
+      - scripts/suplementar-secoes.mjs
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dados-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  suplementares:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-audit --no-fund
+      # ano, UF, arquivos (eleição geral do mandato), ano do cadastro de locais já no site
+      - name: Amazonas 2017 e Tocantins 2018 (arquivos de 2014)
+        run: |
+          node --max-old-space-size=10000 scripts/ano-tse.mjs --ano 2017 --suplementar --arquivos 2014 --baixar
+          node --max-old-space-size=10000 scripts/ano-tse.mjs --ano 2018 --suplementar --arquivos 2014 --baixar
+          node --max-old-space-size=10000 scripts/suplementar-secoes.mjs --ano 2017 --uf am --arquivos 2014 --geo 2018 --baixar
+          node --max-old-space-size=10000 scripts/suplementar-secoes.mjs --ano 2018 --uf to --arquivos 2014 --geo 2018 --baixar
+          rm -rf .cache/dadosabertos
+      - name: Senador de Mato Grosso 2020 (arquivos de 2018)
+        run: |
+          node --max-old-space-size=10000 scripts/ano-tse.mjs --ano 2020 --suplementar --arquivos 2018 --baixar
+          node --max-old-space-size=10000 scripts/suplementar-secoes.mjs --ano 2020 --uf mt --arquivos 2018 --geo 2022 --baixar
+          rm -rf .cache/dadosabertos
+      - name: Governador de Roraima 2026 (arquivos de 2022)
+        run: |
+          node --max-old-space-size=10000 scripts/ano-tse.mjs --ano 2026 --suplementar --arquivos 2022 --baixar
+          node --max-old-space-size=10000 scripts/suplementar-secoes.mjs --ano 2026 --uf rr --arquivos 2022 --geo 2026 --baixar
+      - name: Gravar no branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A public/data/2017 public/data/2018/governador-suplementar public/data/2020/senador-suplementar public/data/2026/governador-suplementar
+          if git diff --cached --quiet; then echo "Nada mudou."; exit 0; fi
+          git commit --author="Matheus Sigoli <224589668+matheus-sigoli@users.noreply.github.com>" -m "Dados: eleições suplementares (gerado pelo GitHub Actions)"
+          git pull --rebase
+          git push

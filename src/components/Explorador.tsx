@@ -14,7 +14,7 @@ import { SEM_ELEICAO_GOVERNADOR } from '@/lib/semEleicao';
 import { usePathname, useRouter, useSearchParams } from 'next/navigation';
 import { useCallback, useEffect, useMemo, useState, useTransition } from 'react';
 import {
-  UFS_EXTINTAS, abrangenciaValida, cargoPorSlug, nomeAbrangencia, rotaDe, turnoDisponivel,
+  UFS_EXTINTAS, abrangenciaValida, anoGeoDe, cargoPorSlug, ehSuplementar, nomeAbrangencia, rotaDe, suplementar, turnoDisponivel,
   type ArquivoResultado, type CargoSlug, type Turno,
 } from '@/lib/dominio';
 import { pct, titulo, votos } from '@/lib/formato';
@@ -27,7 +27,7 @@ import { definirAnoCores, definirCoresEscolhidas, SEM_ELEICAO, SO_TOTAL, TRACO_F
 import { capitalDoEstado, capitalDoPais } from '@/lib/capitais';
 import { montarCsv } from '@/lib/exportar';
 import { caixaGeo } from '@/lib/projecao';
-import { ELEICOES, cidadeHistorica, cidadesDataCross, fonteDoAno, soEstados, temCargo, temLocais, temPaginaUf, temZonas, zonasDeOutroAno } from '@/lib/anos';
+import { ELEICOES, abrDaPagina, cidadeHistorica, cidadesDataCross, fonteDoAno, soEstados, temCargo, temLocais, temPaginaUf, temZonas, zonasDeOutroAno } from '@/lib/anos';
 import Filtros from './Filtros';
 import { Alcas, useLarguras } from './Colunas';
 import Painel, { textoVitorias } from './Painel';
@@ -56,6 +56,8 @@ const ESCALA_ELEITORES = ['#f2f0f7', '#dadaeb', '#bcbddc', '#9e9ac8', '#807dba',
 
 export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { ano: number; abr: string; cargo: CargoSlug }) {
   const cargo = cargoPorSlug(cargoSlug)!;
+  // eleição suplementar (ADR 0123): locais, bairros e áreas das zonas do cadastro de outro ano
+  const anoGeo = anoGeoDe(ano, cargoSlug);
   const router = useRouter();
   const caminho = usePathname();
   const params = useSearchParams();
@@ -196,7 +198,8 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
       for (const [k, v] of Object.entries(extra)) p.set(k, v);
       const q = p.toString();
       // República Velha (ADR 0098): estado sem página do cargo no ano (sem eleição ou sem resultado): o Brasil
-      if (!temPaginaUf(ano, novoCargo, novaAbr)) novaAbr = 'br';
+      // eleição suplementar (ADR 0123): só a UF dela
+      if (!temPaginaUf(ano, novoCargo, novaAbr)) novaAbr = ehSuplementar(novoCargo) ? abrDaPagina(ano, novoCargo, novaAbr) : 'br';
       iniciarTransicao(() => router.push(`${rotaDe(novaAbr, novoCargo, ano)}${q ? `?${q}` : ''}`, { scroll: false }));
     },
     [cargoSlug, turno, router, nivel, cid, ano],
@@ -206,7 +209,7 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
       const destino = cargoPorSlug(c)!;
       const hDestino = destino.municipal ? (cidadeHistorica(ano, c, abr) ?? cidadeHistorica(ano, c)) : null;
       // UF extinta (Guanabara): só o cargo da cidade dela; os outros vão para o Brasil
-      const a = hDestino ? hDestino.uf : (abr === 'exterior' && c !== 'presidente') || composta || (abr in UFS_EXTINTAS && !cidadeHistorica(ano, c, abr)) ? 'br' : abr;
+      const a = ehSuplementar(c) ? abrDaPagina(ano, c, abr) : hDestino ? hDestino.uf : (abr === 'exterior' && c !== 'presidente') || composta || (abr in UFS_EXTINTAS && !cidadeHistorica(ano, c, abr)) ? 'br' : abr;
       const p = new URLSearchParams();
       if (composta) p.set('ufs', ufsJuntos.join(','));
       if (turno === 2 && turnoDisponivel(destino, a, 2, ano)) p.set('t', '2');
@@ -246,7 +249,7 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
       }
       // 1998 não tem Presidente: vai para Governador (no Brasil, São Paulo); 1989 só tem Presidente
       // República Velha (ADR 0098): o estado sem eleição do cargo naquele ano não tem página: o Brasil
-      if (temCargo(outro, cargoSlug) && abr !== 'br' && !temPaginaUf(outro, cargoSlug, abr)) return rotaDe('br', cargoSlug, outro);
+      if (temCargo(outro, cargoSlug) && abr !== 'br' && !temPaginaUf(outro, cargoSlug, abr)) return ehSuplementar(cargoSlug) ? rotaDe(abrDaPagina(outro, cargoSlug, abr), cargoSlug, outro) : rotaDe('br', cargoSlug, outro);
       if (!temCargo(outro, cargoSlug)) {
         if (temCargo(outro, 'presidente')) return `${rotaDe(abr, 'presidente', outro)}${q ? `?${q}` : ''}`;
         // anos só com outro cargo (1978: Senador; 1982: Governador): o primeiro cargo do ano, na mesma abrangência
@@ -255,6 +258,8 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
           const destino = cargoPorSlug(so)!;
           const hSo = destino.municipal ? (cidadeHistorica(outro, so, abr) ?? cidadeHistorica(outro, so)) : null;
           if (hSo) return `${rotaDe(hSo.uf, so as CargoSlug, outro)}${hSo.niveis.length ? `?cid=${hSo.ibge}` : ''}`;
+          // eleição suplementar (ADR 0123): a UF dela
+          if (ehSuplementar(so)) return rotaDe(abrDaPagina(outro, so, abr), so as CargoSlug, outro) + (suplementar(outro, so)?.turnos.includes(2) ? '?t=2' : '');
           // eleição municipal: a mesma cidade continua aberta (o DF não tem eleição municipal: vai para o Brasil)
           const a = abr === 'exterior' || !abrangenciaValida(abr, destino) ? 'br' : abr;
           const q2 = destino.municipal && cid && a === abr && cid !== cidadeUnica ? `?cid=${cid}${nivel !== 'municipios' ? `&nivel=${nivel}` : ''}` : '';
@@ -282,8 +287,8 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
   // arquivo do mapa do estado: a ordem das cores sai dele, para cada candidato ter a mesma cor em todos os níveis
   // (eleição municipal: na cidade, os candidatos são só os dela; a ordem das cores sai do arquivo da cidade)
   const resultadoEstado = useResultado(ano, cargoSlug, turno, abr, daCidade && cid ? nivelArquivo : 'municipios', daCidade ? cid : null);
-  const malhaUf = useMalha(ano, abr, 'municipios');
-  const malhaZonas = useMalha(ano, !cid && nivel === 'zonas' && abr !== 'br' && abr !== 'exterior' ? abr : '', 'zonas');
+  const malhaUf = useMalha(anoGeo, abr, 'municipios');
+  const malhaZonas = useMalha(anoGeo, !cid && nivel === 'zonas' && abr !== 'br' && abr !== 'exterior' ? abr : '', 'zonas');
   const malhaEstados = useMalhaEstados(ano, porEstado);
   // nome da UF na época (Território do Guaporé, Município Neutro…), da própria malha dos estados
   const nomeEstado = useCallback(
@@ -293,7 +298,7 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
     },
     [malhaEstados.dados],
   );
-  const malhaCidade = useMalhaCidade(ano, cid ? abr : null, cid, cid ? (nivel as 'zonas' | 'bairros' | 'locais') : 'bairros');
+  const malhaCidade = useMalhaCidade(anoGeo, cid ? abr : null, cid, cid ? (nivel as 'zonas' | 'bairros' | 'locais') : 'bairros');
   // mapa dos municípios de um estado: sem a linha externa (contorno do estado)
   const malhaEstado = useMemo(
     () => (malhaUf.dados && abr !== 'br' && abr !== 'exterior' && nivel === 'municipios'
@@ -326,12 +331,12 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
     return ids.length ? ids.sort() : null;
   }, [reg, cid, regioes.dados, malhaUf.dados, abr, nivel, porEstado, malhaEstados.dados, regiaoLocais, cidadesEscolhidas]);
   const chaveRegiao = cidsParam ? `c:${cidsParam}` : reg || 'estado';
-  const malhaRegiao = useMalhaRegiao(ano, regiaoNivel ? abr : null, chaveRegiao, regiaoNivel ? cidadesRegiao : null, regiaoBairros ? 'bairros' : 'locais');
+  const malhaRegiao = useMalhaRegiao(anoGeo, regiaoNivel ? abr : null, chaveRegiao, regiaoNivel ? cidadesRegiao : null, regiaoBairros ? 'bairros' : 'locais');
   // a visão por locais ou bairros (cidade ou região) usa a mesma malha montada: áreas, círculos e fundo
   const malhaLocaisBruta = cid ? malhaCidade : regiaoNivel ? malhaRegiao : null;
   // eleição municipal antiga (ADR 0099): sem cadastro de bairros e locais do ano; as unidades e os nomes vêm do arquivo
-  const bairros = useBairros(ano, (cid || regiaoNivel) && !cidadeHist ? abr : null);
-  const locais = useLocais(ano, (nivel === 'zonas' || cid || regiaoNivel) && !cidadeHist ? abr : null);
+  const bairros = useBairros(anoGeo, (cid || regiaoNivel) && !cidadeHist ? abr : null);
+  const locais = useLocais(anoGeo, (nivel === 'zonas' || cid || regiaoNivel) && !cidadeHist ? abr : null);
   // locais de votação dos bairros escolhidos (?bai=): ids dos locais, na cidade aberta ou nas cidades da região
   const locaisDosBairros = useMemo(() => {
     if (!bairrosFiltro || nivel !== 'locais' || !locais.dados) return null;
@@ -1096,6 +1101,7 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
         ) : <p className="creditos-mapa">
           Malha: {porEstado && ano < 2002 ? 'limites estaduais da época (acervo Sigoli.TSE)' : ano < 1950 && ano !== 1945 ? `municipal de ${ano < 1872 ? 1872 : 1940} (acervo Sigoli.TSE, municípios da época)` : 'IBGE'}{porEstado && ano < 2002 ? '' : ano < 1950 && ano !== 1945 ? '' : cid && nivel === 'bairros' ? (comDistritos ? ' (distritos e subdistritos: Censo 2022)' : ' (bairros: Censo 2022)') : ano <= 1986 && ano >= 1945 ? ' (histórica, municípios da época)' : ano >= 1988 && ano <= 1990 ? ' 1991 (histórica, municípios da época)' : ' 2025'} · Resultados: {(resultado.dados && (!resultado.dados.resumo || resultado.dados.municipal) && resultado.dados.fonte) || fonteDoAno(ano) || 'TSE'}
           {porEstado ? ' · Mapa por estado (resultado de cada estado inteiro)' : ''}
+          {suplementar(ano, cargoSlug) ? ` · Eleição suplementar (${suplementar(ano, cargoSlug)!.datas})${anoGeo !== ano && nivel !== 'municipios' ? `; locais, bairros e zonas do cadastro de ${anoGeo}, casados pelo código do local` : ''}` : ''}
           {(malhaUrbana && soUrbano && podeUrbano) || (soUrbano && urbanoDaCidade) ? ' · Área urbana: setores urbanos do Censo 2022 (IBGE), via DataCross' : ''}
           {nivel === 'zonas' ? (ano <= 1990 ? (zonasDeOutroAno(ano) ? ` · Zonas: ${zonasDeOutroAno(ano)}` : '') : ` · Áreas das zonas aproximadas pelos locais de votação${zonasDeOutroAno(ano) ? ` (${zonasDeOutroAno(ano)})` : ''}`) : ''}
           {cid && nivel === 'bairros' && !comDistritos ? ' · Círculos: bairros do cadastro do TSE, sem área no IBGE' : ''}

@@ -14,8 +14,12 @@
  *   municipios.json, {cargo}/{turno}/{uf}.json, presidente/{turno}/br.json e zz.json, {cargo}/{turno}/br.json (resumo)
  *
  * Uso: node scripts/ano-tse.mjs --ano 2022 [--baixar]
+ *
+ * Eleição suplementar (ADR 0123): --ano 2017 --suplementar --arquivos 2014 lê os arquivos de 2014 (que trazem as
+ * suplementares do mandato) e fica só com as eleições de 2017; Governador e Senador viram governador-suplementar e
+ * senador-suplementar, gravados em public/data/2017/ sem mexer no municipios.json, no meta.json e no resumo do ano.
  */
-import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { CARGOS, ehEleito, montarArquivo, montarResumoBrasil, votoValido } from './lib/nucleo.mjs';
 import { CDN, baixar, lerCsvDoZip, num, pad5, texto } from './lib/dadosabertos.mjs';
@@ -23,14 +27,17 @@ import { normalizar } from './lib/texto.mjs';
 
 const argv = process.argv.slice(2);
 const ANO = Number(argv[argv.indexOf('--ano') + 1]);
-if (!argv.includes('--ano') || !ANO || ANO === 2026) throw new Error('uso: node scripts/ano-tse.mjs --ano 2022 [--baixar]');
+const SUPL = argv.includes('--suplementar');
+/** ano dos arquivos do TSE (na suplementar, o da eleição geral do mandato) */
+const FONTE = argv.includes('--arquivos') ? Number(argv[argv.indexOf('--arquivos') + 1]) : ANO;
+if (!argv.includes('--ano') || !ANO || (ANO === 2026 && !SUPL)) throw new Error('uso: node scripts/ano-tse.mjs --ano 2022 [--baixar]');
 const CACHE = '.cache/dadosabertos';
 const SAIDA = `public/data/${ANO}`;
 const ARQ = {
-  cand: ['votacao_candidato_munzona', `votacao_candidato_munzona_${ANO}.zip`],
-  part: ['votacao_partido_munzona', `votacao_partido_munzona_${ANO}.zip`],
-  det: ['detalhe_votacao_munzona', `detalhe_votacao_munzona_${ANO}.zip`],
-  cons: ['consulta_cand', `consulta_cand_${ANO}.zip`],
+  cand: ['votacao_candidato_munzona', `votacao_candidato_munzona_${FONTE}.zip`],
+  part: ['votacao_partido_munzona', `votacao_partido_munzona_${FONTE}.zip`],
+  det: ['detalhe_votacao_munzona', `detalhe_votacao_munzona_${FONTE}.zip`],
+  cons: ['consulta_cand', `consulta_cand_${FONTE}.zip`],
 };
 const zip = (k) => join(CACHE, ARQ[k][1]);
 if (argv.includes('--baixar')) for (const k of Object.keys(ARQ)) await baixar(`${CDN}/${ARQ[k][0]}/${ARQ[k][1]}`, zip(k));
@@ -39,14 +46,18 @@ if (argv.includes('--baixar')) for (const k of Object.keys(ARQ)) await baixar(`$
  * Só a eleição geral de outubro do ano. Os arquivos de um ano trazem também as eleições suplementares do mesmo
  * mandato (ex.: no de 2014, governador do AM em 2017 e do TO em 2018; no de 2018, senador do MT em 2020).
  */
-const ordinaria = (dt) => new RegExp(`^\\d{2}/${ANO === 1994 ? "1[01]" : "10"}/${ANO}$`).test(String(dt).trim()); // 1994: 2º turno em 15/11
+const ordinaria = SUPL ? (dt) => String(dt).trim().endsWith(`/${ANO}`)
+  : (dt) => new RegExp(`^\\d{2}/${ANO === 1994 ? "1[01]" : "10"}/${ANO}$`).test(String(dt).trim()); // 1994: 2º turno em 15/11
 
 /** entradas por UF (e BR); o _BRASIL repete tudo */
 const porUf = (n) => /_[A-Z]{2}\.csv$/i.test(n);
 
 // código TSE do cargo → slug (8 = deputado distrital, no DF)
-const SLUG = { 1: 'presidente', 3: 'governador', 5: 'senador', 6: 'deputado-federal', 7: 'deputado-estadual', 8: 'deputado-estadual' };
+const SLUG = SUPL ? { 3: 'governador-suplementar', 5: 'senador-suplementar' }
+  : { 1: 'presidente', 3: 'governador', 5: 'senador', 6: 'deputado-federal', 7: 'deputado-estadual', 8: 'deputado-estadual' };
 const CARGO = Object.fromEntries(CARGOS.map((c) => [c.slug, c]));
+CARGO['governador-suplementar'] = { ...CARGO.governador, slug: 'governador-suplementar', nome: 'Governador (eleição suplementar)' };
+CARGO['senador-suplementar'] = { ...CARGO.senador, slug: 'senador-suplementar', nome: 'Senador (eleição suplementar)' };
 
 const SITUACAO = {
   'ELEITO': 'Eleito', 'ELEITO POR QP': 'Eleito por QP', 'ELEITO POR MÉDIA': 'Eleito por média', 'ELEITO POR MEDIA': 'Eleito por média',
@@ -190,14 +201,14 @@ for (const g of grupos.values()) for (const k of g.cands.values()) {
 }
 // 2b) UF sem votação por candidato (1998: não há o arquivo do DF): soma a votação por seção da UF, com os dados do
 // candidato do cadastro (situação do turno, coligação)
-{
+if (!SUPL) {
   const comCand = new Set([...grupos.values()].map((g) => g.uf));
   const faltam = [];
   await lerCsvDoZip(zip('det'), porUf, (f, c) => { const uf = String(f[c.SG_UF]).toLowerCase(); if (uf !== 'br' && uf !== 'zz' && uf !== 'vt' && SLUG[num(f[c.CD_CARGO])] && SLUG[num(f[c.CD_CARGO])] !== 'presidente' && !comCand.has(uf) && !faltam.includes(uf)) faltam.push(uf); });
   const porPartido = new Map();
   for (const uf of faltam) {
-    const z = join(CACHE, `votacao_secao_${ANO}_${uf.toUpperCase()}.zip`);
-    await baixar(`${CDN}/votacao_secao/votacao_secao_${ANO}_${uf.toUpperCase()}.zip`, z);
+    const z = join(CACHE, `votacao_secao_${FONTE}_${uf.toUpperCase()}.zip`);
+    await baixar(`${CDN}/votacao_secao/votacao_secao_${FONTE}_${uf.toUpperCase()}.zip`, z);
     let linhas = 0;
     await lerCsv(z, (n) => /\.csv$/i.test(n), (f, c) => {
       if (!ordinaria(f[c.DT_ELEICAO])) return;
@@ -283,8 +294,8 @@ console.log(`candidatos lidos: ${grupos.size} cargos/turnos/UFs`);
     pedir(g, k);
   }
   for (const [uf, alvos] of alvo) {
-    const z = join(CACHE, `votacao_secao_${ANO}_${uf.toUpperCase()}.zip`);
-    await baixar(`${CDN}/votacao_secao/votacao_secao_${ANO}_${uf.toUpperCase()}.zip`, z);
+    const z = join(CACHE, `votacao_secao_${FONTE}_${uf.toUpperCase()}.zip`);
+    await baixar(`${CDN}/votacao_secao/votacao_secao_${FONTE}_${uf.toUpperCase()}.zip`, z);
     await lerCsv(z, (n) => /\.csv$/i.test(n), (f, c) => {
       if (!ordinaria(f[c.DT_ELEICAO])) return;
       const a = alvos.get(`${SLUG[num(f[c.CD_CARGO])]}|${num(f[c.NR_TURNO])}|${num(f[c.NR_VOTAVEL])}`);
@@ -405,7 +416,7 @@ const exterior = [...cidadesExterior].sort((a, b) => a[1].localeCompare(b[1], 'p
   if (!p) console.warn(`cidade do exterior sem país em data/exterior/cidades-pais.csv: ${tse} ${nome}`);
   return { tse, ibge: '', nome, uf: 'zz', ...(p ?? {}) };
 });
-gravar('municipios.json', [...mun2026.filter((m) => m.uf !== 'zz'), ...exterior]);
+if (!SUPL || !existsSync(join(SAIDA, 'municipios.json'))) gravar('municipios.json', [...mun2026.filter((m) => m.uf !== 'zz'), ...exterior]);
 console.log(`municipios.json: ${mun2026.filter((m) => m.uf !== 'zz').length} + ${exterior.length} no exterior`);
 
 const ordem = [...grupos.values()].sort((a, b) => a.slug.localeCompare(b.slug) || a.turno - b.turno || a.uf.localeCompare(b.uf));
@@ -457,7 +468,7 @@ for (const slug of [...new Set(ordem.map((g) => g.slug))]) {
       arquivos.push(arq);
       console.log(`${slug}/${turno}/${g.uf}.json  ${n.regs.size} mun  ${gravar(`${slug}/${turno}/${g.uf}.json`, arq)} KB`);
     }
-    gravar(`${slug}/${turno}/br.json`, montarResumoBrasil(cargo, turno, arquivos));
+    if (!SUPL) gravar(`${slug}/${turno}/br.json`, montarResumoBrasil(cargo, turno, arquivos));
   }
 }
-gravar('meta.json', { geradoEm: new Date().toISOString(), fonte: `${CDN} (${Object.values(ARQ).map((a) => a[1]).join(', ')})` });
+if (!SUPL) gravar('meta.json', { geradoEm: new Date().toISOString(), fonte: `${CDN} (${Object.values(ARQ).map((a) => a[1]).join(', ')})` });

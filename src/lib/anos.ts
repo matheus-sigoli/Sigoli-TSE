@@ -1,5 +1,6 @@
 import PAGINAS_RV from './republica-velha-paginas.json';
 import ZONAS_DC from './zonas-datacross.json';
+import { ehSuplementar, suplementar } from './dominio';
 
 type RegraZonas = { cargos: string[]; ufs: string[] };
 /** zonas antigas do DataCross (ADR 0109; scripts/datacross-zonas.py): por ano, os cargos e UFs com zonas */
@@ -96,6 +97,11 @@ export const ELEICOES: Eleicao[] = [
   {
     ano: 2018, titulo: 'Eleições Gerais 2018', datas: '7 e 28 de outubro',
     cargos: 'Presidente, Governador, Senador, Deputados', disponivel: true, rota: '/2018/br/presidente?t=2',
+  },
+  {
+    // eleição suplementar (ADR 0123): o Governador do Amazonas, depois da cassação da chapa eleita em 2014
+    ano: 2017, titulo: 'Eleição Suplementar 2017', datas: '6 e 27 de agosto',
+    cargos: 'Governador do Amazonas (suplementar)', disponivel: true, rota: '/2017/am/governador-suplementar?t=2', soCargos: ['governador-suplementar'],
   },
   {
     ano: 2016, titulo: 'Eleições Municipais 2016', datas: '2 e 30 de outubro',
@@ -654,6 +660,8 @@ export const temPresidente = (ano: number) => !ELEICOES.find((e) => e.ano === an
 
 /** o ano tem o cargo (1998 sem Presidente; 1989 só Presidente) */
 export const temCargo = (ano: number, cargo: string) => {
+  // eleição suplementar (ADR 0123): só nos anos que têm uma (e só na UF dela, temPaginaUf)
+  if (ehSuplementar(cargo)) return !!suplementar(ano, cargo);
   // o vice-presidente só tinha eleição própria até 1960; depois é eleito com o presidente
   if (cargo === 'vice-presidente' && ano > 1960) return false;
   const e = ELEICOES.find((x) => x.ano === ano);
@@ -668,7 +676,10 @@ export const temCargo = (ano: number, cargo: string) => {
 /** República Velha (1889–1930, ADR 0098): página de UF só onde o cargo tem arquivo no ano (o resultado por município ou o
  *  total do estado); a lista sai de scripts/republica-velha-paginas.py. Os outros anos: todas as UFs. */
 export const temPaginaUf = (ano: number, cargo: string, abr: string) =>
-  abr === 'br' || ano < 1889 || ano > 1930 || !!(PAGINAS_RV as Record<string, string[]>)[`${ano}/${cargo}`]?.includes(abr);
+  ehSuplementar(cargo) ? suplementar(ano, cargo)?.uf === abr : abr === 'br' || ano < 1889 || ano > 1930 || !!(PAGINAS_RV as Record<string, string[]>)[`${ano}/${cargo}`]?.includes(abr);
+
+/** a UF da página do cargo: a da eleição suplementar (ADR 0123), se for uma; senão, a pedida */
+export const abrDaPagina = (ano: number, cargo: string, abr: string) => (ehSuplementar(cargo) ? suplementar(ano, cargo)?.uf ?? abr : abr);
 
 /** o ano só tem resultado por estado */
 export const soEstados = (ano: number) => !!ELEICOES.find((e) => e.ano === ano)?.soEstados;
