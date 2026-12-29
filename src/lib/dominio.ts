@@ -150,6 +150,10 @@ export interface RegistroMunicipio {
   c: number[];
   /** Proporcional: votos por partido (nominais + legenda). */
   p?: number[];
+  /** mapa parcial (ADR 0121): a fonte só traz as porcentagens ('pct': c em centésimos de ponto, sem votos) ou só o
+   *  vencedor ('v': c = 1 no vencedor); f = faixa do vencedor (50 = 50% a 59%), quando a fonte a traz */
+  q?: 'pct' | 'v';
+  f?: number;
 }
 
 export interface ArquivoResultado {

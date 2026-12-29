@@ -937,7 +937,7 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
         const r = arq.mun[id];
         if (!r) return { titulo: nome, linha: 'Sem dados' };
         const quem = r[2] ? `${titulo(r[2])} (${arq.partidos[r[0]]})` : arq.partidos[r[0]];
-        return { titulo: nome, linha: `${quem} · ${pct(r[1] / 1000)}` };
+        return { titulo: nome, linha: `${quem} · ${r[1] < 0 ? (r[1] === -1 ? 'a fonte só traz o vencedor' : `entre ${-r[1]}% e ${-r[1] + 9}% (a fonte só traz o vencedor)`) : pct(r[1] / 1000)}` };
       }
       const sede = juntoDe.get(id);
       if (sede && arq.mun[sede]) return { titulo: nome, linha: `Votos junto com ${nomeMunicipio(sede)}: ${linhaVencedor(arq, [arq.mun[sede]])}` };
@@ -1162,7 +1162,16 @@ function linhaVencedor(arq: ArquivoResultado, regs: ArquivoResultado['mun'][stri
   const n = prop ? arq.partidos.length : arq.cands.length;
   const soma = new Array(n).fill(0);
   let validos = 0;
+  // mapa parcial (ADR 0121): a fonte só traz as porcentagens ou só o vencedor
+  if (regs.length === 1 && regs[0].q) {
+    const r = regs[0];
+    const iv = r.c.reduce((m, v, i) => (v > r.c[m] ? i : m), 0);
+    const quem = arq.cands[iv].nome === arq.cands[iv].partido ? arq.cands[iv].partido : `${titulo(arq.cands[iv].nome)} (${arq.cands[iv].partido})`;
+    if (r.q === 'pct') return `${quem} · ${pct(r.c[iv] / (r.t[3] || 1))} · a fonte só traz as porcentagens`;
+    return `${quem} · ${r.f ? `entre ${r.f}% e ${r.f + 9}%` : 'venceu'} · a fonte só traz o vencedor`;
+  }
   for (const r of regs) {
+    if (r.q) continue;
     validos += r.t[3];
     (prop ? r.p! : r.c).forEach((v, i) => (soma[i] += v));
   }
