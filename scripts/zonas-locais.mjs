@@ -403,13 +403,15 @@ function gravarCidades(E, chaveCargo, a, gravar) {
 }
 
 const estados = new Map(UFS.map((uf) => [uf, novaUf(uf)]));
-/** O local da seção (ADR 0124): o da própria votação por seção, onde o voto foi dado; o cadastro (ou o detalhe) só
- * quando a linha não traz o local. No 2º turno de 2016 o cadastro do TSE traz os locais de Curitiba renumerados (1.637
+/** O local da seção (ADR 0124): o da própria votação por seção, onde o voto foi dado, quando o cadastro conhece esse
+ * local; senão o local que o cadastro (ou o detalhe) dá para a seção. No 2º turno de 2016 o cadastro do TSE traz os locais de Curitiba renumerados (1.637
  * seções): pelo cadastro, os votos de vários locais caíam num só e um terço dos locais ficava sem resultado. */
 function localDaLinha(E, f, c, chaveSecao, mun, zona) {
   const nr = c.NR_LOCAL_VOTACAO !== undefined && !LOCAL_DE ? num(f[c.NR_LOCAL_VOTACAO]) : 0;
-  if (nr > 0) return `${mun}-${zona}-${nr}`;
-  return E.secaoLocal.get(chaveSecao) ?? `${mun}-${zona}-${nr}`;
+  const daLinha = `${mun}-${zona}-${nr}`;
+  // o local da linha, se o cadastro o conhece (tem nome e ponto); senão o do cadastro para a seção, que tem
+  if (nr > 0 && E.locais.has(daLinha)) return daLinha;
+  return E.secaoLocal.get(chaveSecao) ?? daLinha;
 }
 
 // 1) cadastro de locais e seções de cada UF

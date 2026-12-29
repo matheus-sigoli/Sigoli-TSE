@@ -7,14 +7,17 @@ No mapa de Curitiba de 2016 (Prefeito, 2º turno), 145 dos 449 locais ficavam se
 414 locais nos dois turnos. O `scripts/zonas-locais.mjs` punha o voto no local do cadastro.
 
 ## Decisão
-- O voto vai para o local que a própria linha da votação por seção traz (`NR_LOCAL_VOTACAO`); o cadastro (ou o
-  detalhe) só quando a linha não traz o local (2000 e anos sem a coluna). Os aptos de cada seção continuam do cadastro.
+- O voto vai para o local que a própria linha da votação por seção traz (`NR_LOCAL_VOTACAO`), quando o cadastro conhece
+  esse local (tem nome e ponto); senão para o local que o cadastro (ou o detalhe) dá para a seção — também em 2000 e nos
+  anos sem a coluna. Os aptos de cada seção continuam do cadastro. (A primeira versão punha sempre o local da linha e,
+  em 2014, mandava votos para locais fora do cadastro, sem ponto no mapa.)
 - Local que só aparece no cadastro do 2º turno e não recebeu voto não entra no cadastro de pontos do site.
 - `scripts/auditar-locais.py` confere todos os anos, cargos, turnos e cidades: locais do cadastro sem resultado (mais de
   10%), resultados fora do cadastro e locais inchados (comparecimento acima de 1,5 vez o eleitorado do cadastro). Grava
   `data/auditoria-locais.csv` (fora do git), lido pelo painel administrativo (artefato interno).
-- Workflow "Locais de votação (refazer anos)" refaz 2010 a 2024 (os anos com cadastro); 2026 roda no workflow
-  "Dados de zonas e locais", que dispara com a mudança do script.
+- Workflow "Locais de votação (refazer anos)" refaz 2010 a 2024 (os anos com cadastro); nos anos municipais roda antes o
+  `municipal-tse.mjs`, porque o `zonas-locais.mjs` lê a base completa em `.cache/municipal`. 2026 fica para o workflow
+  "Dados de zonas e locais" (hoje parado no 403 do TSE em corrigir-anulados).
 
 ## Ainda sem resultado depois disso
 Locais cujas seções foram todas agregadas a uma seção de outro local (o voto conta no local da seção principal) e
