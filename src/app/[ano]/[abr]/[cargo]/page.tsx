@@ -5,7 +5,7 @@ import { notFound } from 'next/navigation';
 import { Suspense } from 'react';
 import Explorador from '@/components/Explorador';
 import { ELEICOES, cidadesHistoricas, prefeitosDataCross, soEstados, temCargo, temPaginaUf } from '@/lib/anos';
-import { CARGOS, UFS, UFS_EXTINTAS, abrangenciaValida, cargoPorSlug, nomeAbrangencia, type CargoSlug } from '@/lib/dominio';
+import { CARGOS, UFS, UFS_EXTINTAS, abrangenciaValida, cargoPorSlug, ehSuplementar, nomeAbrangencia, type CargoSlug } from '@/lib/dominio';
 
 type Params = { ano: string; abr: string; cargo: string };
 
@@ -25,7 +25,7 @@ export function generateStaticParams(): Params[] {
     // Prefeitos antigos do DataCross (ADR 0112): também os estados e o Brasil que têm o arquivo do ano
     return !c.municipal || !hs.length || hs.some((h) => h.uf === a) || (c.slug === 'prefeito' && prefeitosDataCross(Number(ano), a));
   };
-  return ANOS.flatMap((ano) => CARGOS.filter((c) => temCargo(Number(ano), c.slug)).flatMap((c) => abrs.filter((a) => abrangenciaValida(a, c) && (a === 'br' || (!soEstados(Number(ano)) && temPaginaUf(Number(ano), c.slug, a))) && daCidade(ano, c, a)).map((abr) => ({ ano, abr, cargo: c.slug }))));
+  return ANOS.flatMap((ano) => CARGOS.filter((c) => temCargo(Number(ano), c.slug)).flatMap((c) => abrs.filter((a) => abrangenciaValida(a, c) && (a === 'br' ? !ehSuplementar(c.slug) : !soEstados(Number(ano)) && temPaginaUf(Number(ano), c.slug, a)) && daCidade(ano, c, a)).map((abr) => ({ ano, abr, cargo: c.slug }))));
 }
 
 export async function generateMetadata({ params }: { params: Promise<Params> }): Promise<Metadata> {
@@ -43,7 +43,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
 export default async function Pagina({ params }: { params: Promise<Params> }) {
   const { ano, abr, cargo } = await params;
   const c = cargoPorSlug(cargo);
-  if (!ANOS.includes(ano) || !c || !abrangenciaValida(abr, c) || !temCargo(Number(ano), c.slug)) notFound();
+  if (!ANOS.includes(ano) || !c || !abrangenciaValida(abr, c) || !temCargo(Number(ano), c.slug) || (ehSuplementar(c.slug) && !temPaginaUf(Number(ano), c.slug, abr))) notFound();
   return (
     <Suspense>
       <Explorador key={ano} ano={Number(ano)} abr={abr} cargo={cargo as CargoSlug} />

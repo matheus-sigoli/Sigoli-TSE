@@ -4,7 +4,7 @@ import { memo, useDeferredValue, useEffect, useId, useMemo, useRef, useState } f
 import { FAIXAS_LEGENDA, type Faixas } from '@/lib/cores';
 import type { Local, Malha, Nivel, Regioes, TipoRegiao } from '@/lib/dados';
 import { CONTINENTES, REGIOES_PAIS, continentesDe, regioesDoPais } from '@/lib/dados';
-import { UFS, UFS_EXTINTAS, abrangenciaValida, type Cargo, type Municipio } from '@/lib/dominio';
+import { UFS, UFS_EXTINTAS, abrangenciaValida, suplementar, type Cargo, type Municipio } from '@/lib/dominio';
 import type { Linha } from '@/lib/resultados';
 import { semAcento, titulo } from '@/lib/formato';
 import { ELEICOES, cidadeHistorica, cidadesHistoricas, temLocais, temZonas } from '@/lib/anos';
@@ -161,8 +161,10 @@ function Filtros(p: Props) {
   // eleição antiga de uma cidade (ADR 0099, 0100): só os níveis da fonte; "Bairros" são os distritos da época
   const historica = cidadeHistorica(p.ano, p.cargo.slug, p.abr);
   // cargo municipal: só os estados das cidades do ano; UF extinta (Guanabara) com cidade no ano e cargo: entra na lista
-  const ufsHistoricas = cidadesHistoricas(p.ano, p.cargo.slug).map((h) => h.uf);
-  const soUfsHistoricas = p.cargo.municipal && ufsHistoricas.length > 0;
+  // eleição suplementar (ADR 0123): só a UF dela, como as cidades das eleições municipais antigas
+  const sup = suplementar(p.ano, p.cargo.slug);
+  const ufsHistoricas = sup ? [sup.uf] : cidadesHistoricas(p.ano, p.cargo.slug).map((h) => h.uf);
+  const soUfsHistoricas = (p.cargo.municipal || !!sup) && ufsHistoricas.length > 0;
   const extintas = Object.entries(UFS_EXTINTAS).filter(([uf]) => ufsHistoricas.includes(uf));
   const niveis = p.cidade && historica ? NIVEIS_CIDADE.filter((x) => (historica.niveis as Nivel[]).includes(x.n)).map((x) => (x.n === 'bairros' ? { ...x, rotulo: 'Distritos' } : x))
     : p.cidade ? NIVEIS_CIDADE.filter((x) => x.n === 'zonas' || temLocais(p.ano, p.cargo.slug, p.abr, p.cidadeIbge)) : p.cargo.municipal ? [] : temLocais(p.ano, p.cargo.slug, p.abr) ? (comRegiao ? NIVEIS_REGIAO_BAIRROS : NIVEIS_REGIAO) : NIVEIS_ESTADO;
