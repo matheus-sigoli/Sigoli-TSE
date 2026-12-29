@@ -288,7 +288,7 @@ export const FUSOES = [
   { uf: 'mt', novo: '5106240', origem: '5107925', ateAno: 1996 }, // Nova Ubiratã ← Sorriso
   { uf: 'mt', novo: '5106265', origem: '5104104', ateAno: 1996 }, // Novo Mundo ← Guarantã do Norte
   { uf: 'mt', novo: '5107578', origem: '5101407', ateAno: 1996 }, // Rondolândia ← Aripuanã
-  { uf: 'mt', novo: '5107743', origem: '5107354', ateAno: 1996 }, // Santa Cruz do Xingu ← São José do Xingu
+  { uf: 'mt', novo: '5107743', origem: '5107354', ateAno: 1998 }, // Santa Cruz do Xingu ← São José do Xingu
   { uf: 'mt', novo: '5107792', origem: '5106281', ateAno: 1996 }, // Santo Antônio do Leste ← Novo São Joaquim
   { uf: 'mt', novo: '5107875', origem: '5102637', ateAno: 1996 }, // Sapezal ← Campo Novo do Parecis
   { uf: 'mt', novo: '5108303', origem: '5103056', ateAno: 1996 }, // União do Sul ← Cláudia
@@ -472,8 +472,8 @@ export const FUSOES = [
   { uf: 'rs', novo: '4301636', origem: '4305454', ateAno: 1996 }, // Balneário Pinhal ← Cidreira
   { uf: 'rs', novo: '4301875', origem: '4322400', ateAno: 1996 }, // Barra do Quaraí ← Uruguaiana
   { uf: 'rs', novo: '4302055', origem: '4319703', ateAno: 1996 }, // Benjamin Constant do Sul ← São Valentim
-  { uf: 'rs', novo: '4302220', origem: '4306106', ateAno: 1996 }, // Boa Vista do Cadeado ← Cruz Alta
-  { uf: 'rs', novo: '4302238', origem: '4306106', ateAno: 1996 }, // Boa Vista do Incra ← Cruz Alta
+  { uf: 'rs', novo: '4302220', origem: '4306106', ateAno: 1998 }, // Boa Vista do Cadeado ← Cruz Alta
+  { uf: 'rs', novo: '4302238', origem: '4306106', ateAno: 1998 }, // Boa Vista do Incra ← Cruz Alta
   { uf: 'rs', novo: '4302253', origem: '4308607', ateAno: 1996 }, // Boa Vista do Sul ← Garibaldi
   { uf: 'rs', novo: '4304671', origem: '4313656', ateAno: 1996 }, // Capivari do Sul ← Palmares do Sul
   { uf: 'rs', novo: '4304713', origem: '4317608', ateAno: 1996 }, // Caraá ← Santo Antônio da Patrulha
@@ -500,7 +500,7 @@ export const FUSOES = [
   { uf: 'rs', novo: '4313334', origem: '4300208', ateAno: 1996 }, // Nova Ramada ← Ajuricaba
   { uf: 'rs', novo: '4313391', origem: '4303004', ateAno: 1996 }, // Novo Cabrais ← Cachoeira do Sul
   { uf: 'rs', novo: '4314068', origem: '4320701', ateAno: 1996 }, // Passa Sete ← Sobradinho
-  { uf: 'rs', novo: '4315958', origem: '4318903', ateAno: 1996 }, // Rolador ← São Luiz Gonzaga
+  { uf: 'rs', novo: '4315958', origem: '4318903', ateAno: 1998 }, // Rolador ← São Luiz Gonzaga
   { uf: 'rs', novo: '4320321', origem: '4309001', ateAno: 1996 }, // Senador Salgado Filho ← Giruá
   { uf: 'rs', novo: '4320578', origem: '4309506', ateAno: 1996 }, // Sete de Setembro ← Guarani das Missões
   { uf: 'rs', novo: '4320859', origem: '4321303', ateAno: 1996 }, // Tabaí ← Taquari

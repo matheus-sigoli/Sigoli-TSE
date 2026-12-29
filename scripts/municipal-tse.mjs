@@ -45,7 +45,9 @@ if (argv.includes('--baixar')) for (const k of Object.keys(ARQ)) await baixar(`$
 
 /** só a eleição ordinária de outubro (os arquivos trazem as suplementares do mandato) */
 // 2020: eleição adiada para novembro (15 e 29/11) pela pandemia
-const ordinaria = (dt) => new RegExp(`^\\d{2}/${ANO === 2020 ? "1[01]" : "10"}/${ANO}$`).test(String(dt).trim());
+const ordinaria = (dt) => new RegExp(`^\\d{2}/${ANO === 2020 ? "1[01]" : "10"}/${ANO}$`).test(String(dt).trim())
+  // 2020: Macapá votou em 6 e 20 de dezembro (adiada pelo apagão no Amapá; ADR 0125)
+  || (ANO === 2020 && /^(06|20)\/12\/2020$/.test(String(dt).trim()));
 const porUf = (n) => /_[A-Z]{2}\.csv$/i.test(n) && !/_BR\.csv$/i.test(n);
 const SLUG = { 11: 'prefeito', 13: 'vereador' };
 const CARGO = Object.fromEntries(CARGOS_MUNICIPAIS.map((c) => [c.slug, c]));

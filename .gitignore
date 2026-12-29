@@ -18,5 +18,6 @@ data/malhas-historicas/_saida/
 dist-dados/
 dist-municipal/
 __pycache__/
-admin/cobertura.json
+admin/
 data/auditoria-locais.csv
+data/auditoria-locais-resumo.csv
