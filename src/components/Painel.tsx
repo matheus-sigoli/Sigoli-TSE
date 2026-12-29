@@ -2,7 +2,8 @@
 import { formatarComposicao } from '@/lib/coligacao';
 import ForaDaSoma, { BotaoDesmarcar } from './ForaDaSoma';
 import Link from 'next/link';
-import { memo, useCallback, useEffect, useRef, useState } from 'react';
+import { memo, useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { acharFoto, daAcervo, type ArquivoFoto } from '@/lib/pastaFotos';
 import { textoSobre, type Faixas } from '@/lib/cores';
 import { IconeCor, SeletorCor } from './SeletorCor';
 import { preCarregar, urlResultadoNivel, type Local, type Nivel } from '@/lib/dados';
@@ -281,7 +282,7 @@ function Painel(p: Props) {
               ainda sem resultado. A contagem de vitórias pode mudar com mais informações.
             </p>
           ) : null}
-          <ListaComLogos presidente={cargo.slug === 'presidente'}
+          <ListaComLogos cargoFoto={cargo.slug} ufFoto={abr} presidente={cargo.slug === 'presidente'}
             ano={p.ano}
             vitorias={p.vitorias}
             semLegenda={!!(arquivo && !arquivo.resumo && arquivo.semLegenda)}
@@ -371,16 +372,34 @@ const iniciais = (l: Linha) => {
 };
 
 /** a lista com a logo do partido no lugar do círculo com o número (ADR 0096) */
-function ListaComLogos({ ano, presidente, ...props }: { ano: number; presidente?: boolean } & React.ComponentProps<typeof Lista>) {
+/** fotos do acervo (ADR 0120): a foto do candidato no painel, quando o banco de fotos tem a dele (do ano e cargo; no
+ * estado, a da subpasta do estado) */
+function useFotos(linhas: Linha[], ano: number, cargo?: string, uf?: string) {
+  const [lista, setLista] = useState<ArquivoFoto[] | null>(null);
+  useEffect(() => { let vivo = true; daAcervo().then((l) => { if (vivo) setLista(l); }); return () => { vivo = false; }; }, []);
+  return useMemo(() => {
+    const out: Record<string, string> = {};
+    if (!lista?.length || !cargo) return out;
+    for (const l of linhas) {
+      if (!l.chave.startsWith('c') || l.nome === l.partido) continue;
+      const f = acharFoto(lista, [l.nome], ano, cargo, uf && uf.length === 2 && uf !== 'br' ? uf : undefined);
+      if (f?.src && (f.cargo ?? cargo) === cargo) out[l.chave] = f.src;
+    }
+    return out;
+  }, [lista, linhas, ano, cargo, uf]);
+}
+
+function ListaComLogos({ ano, presidente, cargoFoto, ufFoto, ...props }: { ano: number; presidente?: boolean; cargoFoto?: string; ufFoto?: string } & React.ComponentProps<typeof Lista>) {
+  const fotos = useFotos(props.linhas, ano, cargoFoto, ufFoto);
   // logo da coligação só para Presidente; nos outros cargos vale a do partido do candidato
   const itens = props.linhas.map((l) => ({ nome: l.nome, partido: l.partido, logo: pastaLogo(l.partido), logoCol: presidente && l.coligacao ? normalizarChave(l.coligacao) : undefined }));
   const urls = useLogos('br', ano, itens, `${ano}|${presidente ? 1 : 0}|${props.linhas.map((l) => `${l.nome}/${l.partido}/${l.coligacao ?? ''}`).join(';')}`);
   const logos: Record<string, string> = {};
   props.linhas.forEach((l, i) => { if (urls[i]) logos[l.chave] = urls[i]!; });
-  return <Lista {...props} logos={logos} />;
+  return <Lista {...props} logos={logos} fotos={fotos} />;
 }
 
-const Lista = memo(function Lista({ logos, linhas, focoChave, aoFocar, mostrarSelos, semLegenda, aoTrocarCor, rotuloEleito = 'Eleito', vitorias, aoDesmarcar }: {
+const Lista = memo(function Lista({ logos, fotos, linhas, focoChave, aoFocar, mostrarSelos, semLegenda, aoTrocarCor, rotuloEleito = 'Eleito', vitorias, aoDesmarcar }: {
   linhas: Linha[];
   /** tira o candidato da soma (ADR 0066) */
   aoDesmarcar?: (l: Linha) => void;
@@ -395,6 +414,8 @@ const Lista = memo(function Lista({ logos, linhas, focoChave, aoFocar, mostrarSe
   mostrarSelos: boolean;
   /** chave da linha → URL da logo do partido */
   logos?: Record<string, string>;
+  /** chave da linha → URL da foto do candidato (acervo) */
+  fotos?: Record<string, string>;
 }) {
   return (
     <ul className="lista">
@@ -404,7 +425,16 @@ const Lista = memo(function Lista({ logos, linhas, focoChave, aoFocar, mostrarSe
         return (
           <li key={l.chave}>
             <button className="linha" aria-pressed={focoChave === l.chave} onClick={() => aoFocar(l.chave)}>
-              {logos?.[l.chave] ? (
+              {fotos?.[l.chave] ? (
+                <span className="avatar-foto" style={{ '--cor': cor } as React.CSSProperties} title={l.numero ? `${l.partido} · número ${l.numero}` : l.partido}>
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img className="avatar-foto-img" src={fotos[l.chave]} alt={titulo(l.nome)} loading="lazy" />
+                  {logos?.[l.chave] ? (
+                    // eslint-disable-next-line @next/next/no-img-element
+                    <img className="avatar-foto-logo" src={logos[l.chave]} alt={l.partido} loading="lazy" />
+                  ) : null}
+                </span>
+              ) : logos?.[l.chave] ? (
                 <span className="avatar avatar-logo" style={{ '--cor': cor } as React.CSSProperties} title={l.numero ? `${l.partido} · número ${l.numero}` : l.partido}>
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img src={logos[l.chave]} alt={l.partido} loading="lazy" />
