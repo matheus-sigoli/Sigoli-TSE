@@ -236,7 +236,7 @@ function somarLinha(E, f, c) {
   const zona = num(f[c.NR_ZONA]);
   const secao = num(f[c.NR_SECAO]);
   const chaveSecao = `${turno}|${mun}-${zona}-${secao}`;
-  const localId = E.secaoLocal.get(chaveSecao) ?? `${mun}-${zona}-${num(f[c.NR_LOCAL_VOTACAO])}`;
+  const localId = localDaLinha(E, f, c, chaveSecao, mun, zona);
   const votavel = num(f[c.NR_VOTAVEL]);
   const votos = num(f[c.QT_VOTOS]);
   const bairroId = E.bairroDoLocal.get(localId) ?? `${ibgeDe.get(mun) ?? mun}-t-sem-bairro`;
@@ -309,7 +309,7 @@ function somarLinhaMunicipal(E, f, c) {
   const zona = num(f[c.NR_ZONA]);
   const secao = num(f[c.NR_SECAO]);
   const chaveSecao = `${turno}|${mun}-${zona}-${secao}`;
-  const localId = E.secaoLocal.get(chaveSecao) ?? `${mun}-${zona}-${num(f[c.NR_LOCAL_VOTACAO])}`;
+  const localId = localDaLinha(E, f, c, chaveSecao, mun, zona);
   const votavel = num(f[c.NR_VOTAVEL]);
   const votos = num(f[c.QT_VOTOS]);
   const ibgeMun = ibgeDe.get(mun) ?? mun;
@@ -401,6 +401,14 @@ function gravarCidades(E, chaveCargo, a, gravar) {
 }
 
 const estados = new Map(UFS.map((uf) => [uf, novaUf(uf)]));
+/** O local da seção (ADR 0124): o da própria votação por seção, onde o voto foi dado; o cadastro (ou o detalhe) só
+ * quando a linha não traz o local. No 2º turno de 2016 o cadastro do TSE traz os locais de Curitiba renumerados (1.637
+ * seções): pelo cadastro, os votos de vários locais caíam num só e um terço dos locais ficava sem resultado. */
+function localDaLinha(E, f, c, chaveSecao, mun, zona) {
+  const nr = c.NR_LOCAL_VOTACAO !== undefined && !LOCAL_DE ? num(f[c.NR_LOCAL_VOTACAO]) : 0;
+  if (nr > 0) return `${mun}-${zona}-${nr}`;
+  return E.secaoLocal.get(chaveSecao) ?? `${mun}-${zona}-${nr}`;
+}
 
 // 1) cadastro de locais e seções de cada UF
 function lerLocal(E, f, c) {
@@ -420,7 +428,7 @@ function lerLocal(E, f, c) {
   if (turno !== 1 && E.locais.has(id)) return;
   let l = E.locais.get(id);
   if (!l) {
-    l = { id, mun, ibge: ibgeDe.get(mun) ?? '', zona, nr, nome: f[c.NM_LOCAL_VOTACAO], bairro: f[c.NM_BAIRRO], lon: coord(f[c.NR_LONGITUDE]), lat: coord(f[c.NR_LATITUDE]), eleitorado: 0 };
+    l = { id, mun, ibge: ibgeDe.get(mun) ?? '', zona, nr, nome: f[c.NM_LOCAL_VOTACAO], bairro: f[c.NM_BAIRRO], lon: coord(f[c.NR_LONGITUDE]), lat: coord(f[c.NR_LATITUDE]), eleitorado: 0, so2: turno !== 1 };
     E.locais.set(id, l);
   }
   if (turno === 1) l.eleitorado += num(f[c.QT_ELEITOR_SECAO]);
@@ -622,7 +630,15 @@ for (const E of estados.values()) {
     }
   }
 
-  // cadastro dos locais (pontos)
+  // cadastro dos locais (pontos). Local que só aparece no cadastro do 2º turno e não recebeu voto (a numeração do
+  // cadastro do 2º turno pode não ser a da votação, ADR 0124) não entra: seria um ponto sem resultado
+  const votados = new Set();
+  for (const a of E.acc.values()) for (const id of (a.locais?.keys?.() ?? [])) votados.add(id);
+  const fantasmas = [...E.locais.values()].filter((l) => l.so2 && !votados.has(l.id));
+  if (fantasmas.length && votados.size) {
+    for (const l of fantasmas) E.locais.delete(l.id);
+    console.log(`${uf}: ${fantasmas.length} locais só do cadastro do 2º turno, sem voto, ficam fora`);
+  }
   const lista = [...E.locais.values()].sort((x, y) => x.id.localeCompare(y.id));
   mkdirSync(GEO('locais'), { recursive: true });
   writeFileSync(`${GEO('locais')}/${uf}.json`, JSON.stringify({
