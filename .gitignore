@@ -18,3 +18,4 @@ data/malhas-historicas/_saida/
 dist-dados/
 dist-municipal/
 __pycache__/
+admin/cobertura.json
