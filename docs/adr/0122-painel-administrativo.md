@@ -10,3 +10,6 @@
   Access manda. Abas: visitas (por dia, páginas, países), mapas (cobertura por ano, cargo, turno e UF: completo, parcial,
   só o total; zonas, bairros, locais, cidades detalhadas) e log (cada entrada e aba aberta, com o e-mail).
 - **Cobertura**: `scripts/cobertura.py` gera `admin/cobertura.json` (fora do git), que vai junto no deploy do painel.
+- O painel confere o token do Access (`Cf-Access-Jwt-Assertion`: assinatura com as chaves da equipe, público, emissor e
+  validade), não só o cabeçalho de e-mail, que pode ser forjado por quem chama o endereço direto. Sem os segredos
+  `ACCESS_TEAM` e `ACCESS_AUD`, ninguém entra. Deploy pelo Workers Builds (build: `python3 scripts/cobertura.py`).

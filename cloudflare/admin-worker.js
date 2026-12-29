@@ -1,17 +1,45 @@
 // Painel administrativo do Sigoli.TSE (ADR 0122). Worker próprio (sigoli-tse-admin), com o endereço inteiro atrás do
-// Cloudflare Access: só os e-mails da política do Access entram. Por segurança, este código também confere o e-mail que o
-// Access manda (Cf-Access-Authenticated-User-Email) contra o segredo ADMIN_EMAILS (fora do repositório).
+// Cloudflare Access: só os e-mails da política do Access entram. Por segurança, este código também confere o token do
+// Access (assinatura, público e validade) e o e-mail dele contra o segredo ADMIN_EMAILS (fora do repositório).
 // Lê as visitas e o log no Durable Object do Worker do site (sigoli-tse) e a cobertura dos mapas (admin/cobertura.json,
 // gerado por scripts/cobertura.py).
 import cobertura from '../admin/cobertura.json';
 
 const permitidos = (env) => String(env.ADMIN_EMAILS || '').toLowerCase().split(/[,;\s]+/).filter(Boolean);
+
+// Confere o token do Access (Cf-Access-Jwt-Assertion): assinatura RS256 com as chaves públicas da equipe do Zero Trust,
+// público (AUD da aplicação), emissor e validade. Sem ACCESS_TEAM e ACCESS_AUD (segredos do Worker), ninguém entra:
+// o cabeçalho de e-mail sozinho pode ser forjado por quem chama o endereço direto.
+const b64url = (s) => Uint8Array.from(atob(s.replace(/-/g, '+').replace(/_/g, '/') + '='.repeat((4 - (s.length % 4)) % 4)), (c) => c.charCodeAt(0));
+let chaves = null, chavesEm = 0;
+async function emailDoToken(req, env) {
+  const token = req.headers.get('cf-access-jwt-assertion');
+  const time = String(env.ACCESS_TEAM || '').replace(/^https?:\/\//, '').replace(/\/.*$/, '');
+  if (!token || !time || !env.ACCESS_AUD) return null;
+  const emissor = `https://${time.includes('.') ? time : `${time}.cloudflareaccess.com`}`;
+  const [h, p, sig] = token.split('.');
+  if (!h || !p || !sig) return null;
+  const cab = JSON.parse(new TextDecoder().decode(b64url(h)));
+  if (cab.alg !== 'RS256') return null;
+  if (!chaves || Date.now() - chavesEm > 3600e3) {
+    chaves = (await (await fetch(`${emissor}/cdn-cgi/access/certs`)).json()).keys ?? [];
+    chavesEm = Date.now();
+  }
+  const jwk = chaves.find((k) => k.kid === cab.kid);
+  if (!jwk) return null;
+  const chave = await crypto.subtle.importKey('jwk', jwk, { name: 'RSASSA-PKCS1-v1_5', hash: 'SHA-256' }, false, ['verify']);
+  if (!(await crypto.subtle.verify('RSASSA-PKCS1-v1_5', chave, b64url(sig), new TextEncoder().encode(`${h}.${p}`)))) return null;
+  const dados = JSON.parse(new TextDecoder().decode(b64url(p)));
+  const aud = Array.isArray(dados.aud) ? dados.aud : [dados.aud];
+  if (!aud.includes(env.ACCESS_AUD) || dados.iss !== emissor || !(dados.exp * 1000 > Date.now())) return null;
+  return String(dados.email || '').toLowerCase() || null;
+}
 const json = (o, s = 200) => new Response(JSON.stringify(o), { status: s, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } });
 
 export default {
   async fetch(req, env) {
-    const email = (req.headers.get('cf-access-authenticated-user-email') || '').toLowerCase();
-    if (!email || !req.headers.get('cf-access-jwt-assertion') || !permitidos(env).includes(email))
+    const email = await emailDoToken(req, env).catch(() => null);
+    if (!email || !permitidos(env).includes(email))
       return new Response('Acesso restrito ao painel administrativo do Sigoli.TSE.', { status: 403, headers: { 'content-type': 'text/plain; charset=utf-8' } });
     const url = new URL(req.url);
     const painel = env.PAINEL.get(env.PAINEL.idFromName('sigoli-tse'));
