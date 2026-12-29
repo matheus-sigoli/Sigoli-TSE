@@ -5,7 +5,7 @@
  * navegador pede licença de novo a cada visita); nos outros, escolhe-se a pasta a cada vez. */
 
 /** cargo: a subpasta da foto («Presidente», «Governador», «Vice-Presidente»…), em slug; sem subpasta, vale para todos */
-export interface ArquivoFoto { arquivo: string; tokens: string[]; ano: number | null; cargo?: string; uf?: string; abrir: () => Promise<File> }
+export interface ArquivoFoto { arquivo: string; tokens: string[]; ano: number | null; cargo?: string; uf?: string; abrir: () => Promise<File>; /** endereço da foto no site (acervo) */ src?: string }
 /** subpasta de estado («Governador - São Paulo», «São Paulo»): a sigla da UF */
 const UF_NOME: Record<string, string> = Object.fromEntries(Object.entries({
   ac: 'Acre', al: 'Alagoas', ap: 'Amapá', am: 'Amazonas', ba: 'Bahia', ce: 'Ceará', df: 'Distrito Federal', es: 'Espírito Santo',
@@ -76,7 +76,7 @@ export function daAcervo(): Promise<ArquivoFoto[]> {
   acervo ??= fetch('/fotos/fotos.json')
     .then((r) => (r.ok ? r.json() : { fotos: [] }))
     .then((j: { fotos: { arquivo: string; src: string; cargo?: string; uf?: string }[] }) => j.fotos
-      .map((f) => ler(`${f.arquivo}.webp`, async () => new File([await (await fetch(f.src)).blob()], `${f.arquivo}.webp`, { type: 'image/webp' }), f.cargo, f.uf))
+      .map((f) => { const x = ler(`${f.arquivo}.webp`, async () => new File([await (await fetch(f.src)).blob()], `${f.arquivo}.webp`, { type: 'image/webp' }), f.cargo, f.uf); return x ? { ...x, src: f.src } as ArquivoFoto : null; })
       .filter((x): x is ArquivoFoto => !!x))
     .catch(() => []);
   return acervo;
