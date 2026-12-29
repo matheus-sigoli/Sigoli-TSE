@@ -3,8 +3,8 @@
 ## Histórico
 Em 29/12/2026 o site ganhou um contador de visitas (Durable Object no Worker do site) e um Worker próprio para o painel,
 atrás do Cloudflare Access. No mesmo dia o usuário preferiu não depender de nada da Cloudflare além dos arquivos
-estáticos: o contador e o Worker do painel saíram (a migração v2 apaga o Durable Object `Painel`; depois o `main` sai
-do wrangler.jsonc).
+estáticos: o contador e o Worker do painel saíram. A Cloudflare recusou apagar a classe do Durable Object (erro 10061),
+então `Painel` fica no `cloudflare/site-worker.js` como classe vazia, sem binding e sem uso.
 
 ## Decisão
 O painel administrativo é um artefato interno (privado, no claude.ai), não uma página do site. Ele lê:
