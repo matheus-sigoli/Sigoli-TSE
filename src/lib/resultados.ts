@@ -73,6 +73,8 @@ export interface Visao {
   bancadas?: [string, number][];
   /** quem venceu cada unidade da tela com voto (chave da linha: c:i ou p:i; 'empate'), para o contador de vitórias (ADR 0024) */
   vencedores?: Map<string, string>;
+  /** mapa parcial (ADR 0121): unidades em que a fonte só traz as porcentagens ou só o vencedor */
+  parciais?: { pct: number; v: number; soVencedor: Set<string> };
 }
 
 const zero = (): Totais => [0, 0, 0, 0, 0, 0];
@@ -130,7 +132,7 @@ function visaoCompleta(
     votosP = new Array(arq.partidos.length).fill(0);
     for (const k of chavesRecorte) {
       const r = arq.mun[k];
-      if (!r) continue;
+      if (!r || r.q) continue; // mapa parcial: só porcentagem ou só o vencedor, sem votos para somar (ADR 0121)
       somaT(totais, r.t);
       if (prop) {
         for (let i = 0; i < r.c.length; i += 2) votosC[r.c[i]] += r.c[i + 1];
@@ -203,6 +205,13 @@ function visaoCompleta(
   const corDe = (r: (typeof arq.mun)[string]) => {
     const v = r.t[3];
     if (!v) return SEM_DADOS;
+    if (r.q === 'v') {
+      // só o vencedor: a cor-base dele (ou a faixa que a fonte dá); com foco, só onde ele venceu
+      const iv = r.c.findIndex((x) => x > 0);
+      if (iv < 0) return SEM_DADOS;
+      if (foco && (foco.tipo !== 'c' || foco.idx !== iv)) return foco.tipo === 'c' && focoSoVitorias ? NEUTRO['30'] : NEUTRO['10'];
+      return r.f ? corDaFaixa(coresC[iv], r.f / 100) : coresC[iv]['50'];
+    }
     if (foco) {
       const votos = foco.tipo === 'p'
         ? (r.p?.[foco.idx] ?? 0)
@@ -259,7 +268,16 @@ function visaoCompleta(
   }
 
   const lideres = (prop ? partidos : candidatos).slice(0, prop ? 6 : 4);
+  // mapa parcial (ADR 0121)
+  let parciais: Visao['parciais'];
+  for (const k of chavesTela) {
+    const q = arq.mun[k]?.q;
+    if (!q) continue;
+    parciais ??= { pct: 0, v: 0, soVencedor: new Set() };
+    if (q === 'pct') parciais.pct++; else { parciais.v++; if (!arq.mun[k].f) parciais.soVencedor.add(k); }
+  }
   return {
+    parciais,
     tipo: arq.tipo,
     totais,
     candidatos,
@@ -287,7 +305,8 @@ function visaoResumo(arq: ArquivoResumo, recorte: Recorte, daltonico: boolean): 
   const cores = new Map<string, string>();
   for (const [ibge, [p, pct]] of Object.entries(arq.mun)) {
     if (recorte.municipios && !recorte.municipios.has(ibge)) continue;
-    cores.set(ibge, corDaFaixa(faixas[p], pct / 1000));
+    // mapa parcial (ADR 0121): negativo = só o vencedor (-1) ou a faixa dele (-50 = 50% a 59%)
+    cores.set(ibge, pct < 0 ? (pct === -1 ? faixas[p]['50'] : corDaFaixa(faixas[p], -pct / 100)) : corDaFaixa(faixas[p], pct / 1000));
   }
   return {
     tipo: 'resumo',

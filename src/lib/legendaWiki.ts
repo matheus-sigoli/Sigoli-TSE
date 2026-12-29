@@ -7,7 +7,7 @@ import type { Visao } from './resultados';
 export interface LegendaTurno { turno: number; visao: Visao; arquivo: string }
 
 const titulo = (s: string) => s.toLowerCase().replace(/(^|[\s(/-])(\p{L})/gu, (_, a, b) => a + b.toUpperCase()).replace(/\b(De|Da|Do|Das|Dos|E)\b/g, (m) => m.toLowerCase());
-const rotuloFaixa = (k: number) => (k >= 100 ? '100%' : k <= 10 ? 'Menos de 20%' : `${k}% - ${k + 9}%`);
+const rotuloFaixa = (k: number) => (k < 0 ? 'Vencedor, sem a porcentagem' : k >= 100 ? '100%' : k <= 10 ? 'Menos de 20%' : `${k}% - ${k + 9}%`);
 
 interface Bloco { nome: string; partido: string; total: number; faixas: { cor: string; k: number; n: number }[] }
 
@@ -22,7 +22,9 @@ export function blocosDaLegenda(v: Visao): { blocos: Bloco[]; total: number; emp
     const cor = v.cores.get(id);
     if (!cor) continue;
     const m = conta.get(quem) ?? new Map<string, number>();
-    m.set(cor.toUpperCase(), (m.get(cor.toUpperCase()) ?? 0) + 1);
+    // mapa parcial (ADR 0121): onde a fonte só traz o vencedor, a cor-base dele vale «sem a porcentagem»
+    const chave = v.parciais?.soVencedor.has(id) ? `${cor.toUpperCase()}|v` : cor.toUpperCase();
+    m.set(chave, (m.get(chave) ?? 0) + 1);
     conta.set(quem, m);
   }
   const blocos: Bloco[] = [];
@@ -30,7 +32,7 @@ export function blocosDaLegenda(v: Visao): { blocos: Bloco[]; total: number; emp
     const l = porChave.get(chave);
     if (!l) continue;
     const kDe = new Map(Object.entries(l.faixas).map(([k, c]) => [c.toUpperCase(), Number(k)]));
-    const faixas = [...cores].map(([cor, n]) => ({ cor, k: kDe.get(cor) ?? 0, n })).filter((f) => f.k).sort((a, b) => a.k - b.k);
+    const faixas = [...cores].map(([c, n]) => { const [cor, so] = c.split('|'); return { cor, k: so ? -1 : kDe.get(cor) ?? 0, n }; }).filter((f) => f.k).sort((a, b) => a.k - b.k);
     blocos.push({ nome: titulo(l.nome), partido: l.partido, total: faixas.reduce((s, f) => s + f.n, 0), faixas });
   }
   blocos.sort((a, b) => b.total - a.total);

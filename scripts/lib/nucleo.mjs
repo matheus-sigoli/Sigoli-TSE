@@ -256,7 +256,8 @@ export function montarResumoBrasil(cargo, turno, arquivosUf) {
       if (!w) continue;
       const partido = a.tipo === 'prop' ? a.partidos[w.idx].sg : a.cands[w.idx].partido;
       const nome = a.tipo === 'prop' ? '' : a.cands[w.idx].nome;
-      mun[ibge] = [sigla(partido), Math.round(w.pct * 1000), nome];
+      // mapa parcial (ADR 0121): só o vencedor → -1 (ou -faixa, quando a fonte dá a faixa da porcentagem)
+      mun[ibge] = [sigla(partido), reg.q === 'v' ? -(reg.f || 1) : Math.round(w.pct * 1000), nome];
     }
   }
   return { v: 1, cargo: cargo.slug, turno, abr: 'br', tipo: cargo.tipo, resumo: true, partidos: legenda, total: { t }, eleitos, mun };

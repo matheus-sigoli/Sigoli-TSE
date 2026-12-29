@@ -198,6 +198,7 @@ function Painel(p: Props) {
           <p className="subtitulo">
             Total do {cargo.federal ? 'Brasil' : 'estado'}: resultado final oficial{arquivo.oficial.fonte ? ` (${arquivo.oficial.fonte.split(',')[0]})` : ''}.{' '}
             {arquivo.oficial.municipios ? <>O mapa tem {arquivo.oficial.municipios} {/zona eleitoral/.test(arquivo.fonte ?? '') ? 'municípios com resultado (por zona eleitoral)' : 'municípios com resultado por município'}.</>
+              : Object.keys(arquivo.mun).length ? 'Por município, o mapa é parcial (veja o aviso abaixo).'
               : 'Ainda não há o resultado por município: o mapa deixa o estado em cinza (no mapa do Brasil por estado, ele aparece com a cor do vencedor).'}
           </p>
         ) : null}
@@ -280,6 +281,14 @@ function Painel(p: Props) {
             <p className="aviso-parcial" role="note">
               <strong>Votação localizada parcial:</strong> {votos(p.vitorias.semDado)} de {votos(p.vitorias.total)} {p.vitorias.unidade[1]} do mapa
               ainda sem resultado. A contagem de vitórias pode mudar com mais informações.
+            </p>
+          ) : null}
+          {visao.parciais ? (
+            <p className="aviso-parcial" role="note">
+              <strong>Mapa parcial:</strong>{' '}
+              {[visao.parciais.v ? `em ${votos(visao.parciais.v)} municípios a fonte só traz o vencedor${visao.parciais.soVencedor.size < visao.parciais.v ? ' (em parte deles, com a faixa da porcentagem)' : ' (pintados na cor-base dele)'}` : '',
+                visao.parciais.pct ? `em ${votos(visao.parciais.pct)}, só as porcentagens` : ''].filter(Boolean).join('; ')}.
+              {' '}Esses municípios não entram nas somas; o total é o da fonte do estado.
             </p>
           ) : null}
           <ListaComLogos cargoFoto={cargo.slug} ufFoto={abr} presidente={cargo.slug === 'presidente'}
