@@ -11,7 +11,7 @@ import { unirVazios } from '@/lib/unirVazios';
 import { contarImpugnados, temImpugnados } from '@/lib/contarImpugnados';
 import dynamic from 'next/dynamic';
 import { SEM_ELEICAO_GOVERNADOR } from '@/lib/semEleicao';
-import { SEM_ELEICAO_MUNICIPAL } from '@/lib/semEleicaoMunicipal';
+import { semEleicaoMunicipal } from '@/lib/semEleicaoMunicipal';
 import { usePathname, useRouter, useSearchParams } from 'next/navigation';
 import { useCallback, useEffect, useMemo, useState, useTransition } from 'react';
 import {
@@ -574,7 +574,7 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
   }, [abr, cargoSlug, ano, turno]);
   // Prefeito e Vereador (ADR 0125): município que não teve eleição no ano (o DF, Fernando de Noronha, prefeito nomeado,
   // eleição noutro ano...) fica em preto, com o motivo na dica; não é "sem resultado"
-  const semEleicaoMun = useMemo(() => (cargo.municipal && !porEstado ? SEM_ELEICAO_MUNICIPAL[String(ano)] ?? null : null), [cargo.municipal, porEstado, ano]);
+  const semEleicaoMun = useMemo(() => (cargo.municipal && !porEstado ? semEleicaoMunicipal(ano) : null), [cargo.municipal, porEstado, ano]);
   // mapa por eleitores: 7 faixas pelos quantis do eleitorado das unidades na tela (sem eleitorado, o comparecimento)
   const eleitoresMapa = useMemo(() => {
     const a = resultado.dados;

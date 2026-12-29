@@ -19,11 +19,16 @@ with open('data/sem-eleicao-municipal.csv', encoding='utf-8') as f:
         ib = r['ibge'].strip()
         if len(ib) != 7 or not ib.isdigit(): continue
         por[r['ano'].strip()][ib] = r['motivo'].strip()
-saida = {a: dict(sorted(v.items())) for a, v in sorted(por.items())}
+# os motivos se repetem muito: uma lista de motivos e, por ano, município → índice do motivo
+motivos = sorted({m for v in por.values() for m in v.values()})
+idx = {m: i for i, m in enumerate(motivos)}
+anos = {a: {ib: idx[m] for ib, m in sorted(v.items())} for a, v in sorted(por.items())}
 with open('src/lib/semEleicaoMunicipal.ts', 'w', encoding='utf-8') as f:
     f.write('// gerado por scripts/sem-eleicao-municipal.py (data/sem-eleicao-municipal.csv, ADR 0125): por ano, os municípios que\n')
     f.write('// não tiveram eleição de Prefeito e Vereador, com o motivo; no mapa ficam em preto\n')
-    f.write('export const SEM_ELEICAO_MUNICIPAL: Record<string, Record<string, string>> = ')
-    f.write(json.dumps(saida, ensure_ascii=False))
-    f.write(';\n')
-print({a: len(v) for a, v in saida.items()})
+    f.write('const MOTIVOS: string[] = ' + json.dumps(motivos, ensure_ascii=False) + ';\n')
+    f.write('const ANOS: Record<string, Record<string, number>> = ' + json.dumps(anos, ensure_ascii=False, separators=(',', ':')) + ';\n')
+    f.write('/** município → motivo, dos que não tiveram eleição municipal no ano */\n')
+    f.write('export const semEleicaoMunicipal = (ano: number): Record<string, string> | null => {\n')
+    f.write('  const a = ANOS[String(ano)];\n  return a ? Object.fromEntries(Object.entries(a).map(([ib, i]) => [ib, MOTIVOS[i]])) : null;\n};\n')
+print({a: len(v) for a, v in anos.items()}, len(motivos), 'motivos')
