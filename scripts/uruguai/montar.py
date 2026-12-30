@@ -187,9 +187,11 @@ C = lambda nome, lema: cand(0, lema, nome)
 L = lambda lema: cand(0, lema)
 wiki('2009-2v', 2009, '29/11/2009', '2009-0.html', 12, [C('José Mujica', 'Frente Amplio'), C('Luis Alberto Lacalle', 'Partido Nacional')])
 wiki('2009', 2009, '25/10/2009', '2009-0.html', 10, [C('José Mujica', 'Frente Amplio'), C('Luis Alberto Lacalle', 'Partido Nacional'), C('Pedro Bordaberry', 'Partido Colorado')])
-wiki('2004', 2004, '31/10/2004', '2004-0.html', 6, [C('Tabaré Vázquez', 'Encuentro Progresista-Frente Amplio'), C('Jorge Larrañaga', 'Partido Nacional'), C('Guillermo Stirling', 'Partido Colorado')])
+# 1º turno completo (todos os lemas) vem de scripts/uruguai/enciclopedia.py
+# wiki('2004', 2004, '31/10/2004', '2004-0.html', 6, [C('Tabaré Vázquez', 'Encuentro Progresista-Frente Amplio'), C('Jorge Larrañaga', 'Partido Nacional'), C('Guillermo Stirling', 'Partido Colorado')])
 wiki('1999-2v', 1999, '28/11/1999', '1999-0.html', 9, [C('Jorge Batlle', 'Partido Colorado'), C('Tabaré Vázquez', 'Encuentro Progresista-Frente Amplio')])
-wiki('1999', 1999, '31/10/1999', '1999-0.html', 7, [C('Tabaré Vázquez', 'Encuentro Progresista-Frente Amplio'), C('Jorge Batlle', 'Partido Colorado'), C('Luis Alberto Lacalle', 'Partido Nacional')])
+# 1º turno completo (todos os lemas) vem de scripts/uruguai/enciclopedia.py
+# wiki('1999', 1999, '31/10/1999', '1999-0.html', 7, [C('Tabaré Vázquez', 'Encuentro Progresista-Frente Amplio'), C('Jorge Batlle', 'Partido Colorado'), C('Luis Alberto Lacalle', 'Partido Nacional')])
 wiki('1989', 1989, '26/11/1989', '1989-0.html', 6, [L('Partido Nacional'), L('Partido Colorado'), L('Frente Amplio'), L('Nuevo Espacio'), L('Partido Verde Eto-Ecologista'),
                                                       L('Movimiento Justiciero'), L('Partido de los Trabajadores'), L('Convergencia Socialista')], extras=True)
 wiki('1984', 1984, '25/11/1984', '1984-0.html', 6, [L('Partido Colorado'), L('Partido Nacional'), L('Frente Amplio'), L('Unión Cívica'), L('Partido de los Trabajadores'),

@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation';
 import { Suspense } from 'react';
 import ExploradorSimples from '@/components/ExploradorSimples';
 import { PAIS_URUGUAI } from '@/lib/uruguai';
+import { cargoDe } from '@/lib/simples';
 
 type Params = { eleicao: string };
 export const dynamicParams = false;
@@ -17,8 +18,8 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const e = PAIS_URUGUAI.eleicoes.find((x) => x.slug === eleicao);
   if (!e) return {};
   return {
-    title: `Presidente ${e.ano}${e.turno === 2 ? ' (2º turno)' : ''} — Uruguai (${e.data})`,
-    description: `Resultado da eleição presidencial do Uruguai de ${e.data} por departamento e série eleitoral.`,
+    title: `${cargoDe(PAIS_URUGUAI, e).titulo.replace(/ \(.*$/, '')} ${e.ano}${e.turno === 2 ? ' (2º turno)' : ''} — Uruguai (${e.data})`,
+    description: e.cargo === 'consejo' ? `Resultado da eleição do Conselho Nacional de Governo do Uruguai de ${e.data} por departamento.` : `Resultado da eleição presidencial do Uruguai de ${e.data} por departamento e série eleitoral.`,
     alternates: { canonical: `/uruguai/${e.slug}` },
   };
 }
