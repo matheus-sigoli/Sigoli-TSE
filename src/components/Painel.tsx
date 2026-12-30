@@ -477,7 +477,7 @@ const Lista = memo(function Lista({ logos, fotos, linhas, focoChave, aoFocar, mo
                 {vitorias && textoVitorias(vitorias, l.chave) ? <span className="linha-meta linha-vitorias">{textoVitorias(vitorias, l.chave)}</span> : null}
                 {l.coligacao ? (
                   <span className="linha-meta linha-col" title={l.composicao}>
-                    {`Coligação ${titulo(l.coligacao)}${l.composicao ? ` (${formatarComposicao(l.composicao, l.partido, l.vices?.find((v) => v.tipo === 'v')?.partido)})` : ''}`}
+                    {`${/^coliga[cç][aã]o\b/i.test(l.coligacao.trim()) ? '' : 'Coligação '}${titulo(l.coligacao)}${l.composicao ? ` (${formatarComposicao(l.composicao, l.partido, l.vices?.find((v) => v.tipo === 'v')?.partido)})` : ''}`}
                   </span>
                 ) : null}
               </span>

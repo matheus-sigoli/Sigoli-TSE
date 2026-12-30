@@ -2,8 +2,9 @@
 // próprio de arquivos estáticos, com CORS para o site: cada ano municipal tem ≈11 mil arquivos e o limite é de 20 mil por
 // Worker (src/lib/dados.ts troca sigoli-tse-municipal por sigoli-tse-municipal-2012). O build da Cloudflare roda
 // "ANO_MUNICIPAL=2012 npm run build:municipal-ano".
-// Também serve a República Velha (1889–1930, ADR 0098). O gatilho do build só olha public/*/2012: quando os anos da
-// República Velha mudam, mexer neste arquivo faz o Worker ser refeito (última vez: mapa parcial de 1910 e 1930, dezembro de 2026).
+// Também serve a República Velha (1889–1930, ADR 0098). Desde 30/12/2026 o gatilho do build também olha public/data/18*,
+// public/data/19*, public/geo/18* e public/geo/19*; antes só olhava public/*/2012, e a malha da época (#178) e MG 1930 (#181,
+// #182) não tinham chegado ao ar. Mexer neste arquivo também refaz o Worker.
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "sigoli-tse-municipal-2012",

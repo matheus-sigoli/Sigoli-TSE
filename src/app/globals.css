@@ -211,7 +211,10 @@ button, a, select, input { touch-action: manipulation; -webkit-tap-highlight-col
 /* foto do candidato (ADR 0120): quadrada, fundo branco, contorno da cor dele, a logo do partido menor embaixo */
 .avatar-foto { --cor: #888; position: relative; width: 48px; height: 48px; flex: none; border-radius: 6px; background: #fff; box-shadow: 0 0 0 3px var(--cor); margin-bottom: 8px; }
 .avatar-foto-img { width: 100%; height: 100%; object-fit: cover; object-position: center top; border-radius: 6px; display: block; }
-.avatar-foto-logo { position: absolute; left: 50%; bottom: -12px; transform: translateX(-50%); width: 22px; height: 22px; border-radius: 50%; background: #fff; object-fit: contain; box-shadow: 0 0 0 2px var(--cor); }
+.avatar-foto-logo { position: absolute; left: -9px; bottom: -11px; width: 26px; height: 26px; object-fit: contain; object-position: left bottom;
+  /* contorno que segue o desenho da logo (não um círculo): sombras sem desfoque em volta do recorte transparente */
+  filter: drop-shadow(1.5px 0 0 #fff) drop-shadow(-1.5px 0 0 #fff) drop-shadow(0 1.5px 0 #fff) drop-shadow(0 -1.5px 0 #fff)
+    drop-shadow(1px 0 0 var(--cor)) drop-shadow(-1px 0 0 var(--cor)) drop-shadow(0 1px 0 var(--cor)) drop-shadow(0 -1px 0 var(--cor)); }
 .avatar[data-digitos='3'] { font-size: 0.9375rem; }
 .avatar[data-digitos='4'] { font-size: 0.8125rem; font-variation-settings: 'wdth' 62; }
 .avatar[data-digitos='5'] { font-size: 0.6875rem; font-variation-settings: 'wdth' 58; }
