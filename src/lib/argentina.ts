@@ -25,6 +25,8 @@ export interface EleicaoAR {
   amba?: boolean;
   /** circuitos no país todo, por província (DINE por mesa + desenhos de 2021; ADR 0041) */
   circ?: boolean;
+  /** circuitos só destas províncias (mapa do acervo, 2003–2015; ADR 0132); sem = todas */
+  circProvs?: string[];
 }
 
 export const ELEICOES_AR: EleicaoAR[] = [
@@ -33,13 +35,13 @@ export const ELEICOES_AR: EleicaoAR[] = [
   { slug: '2023-paso', ano: 2023, tipo: 'paso', data: '13/08/2023', aba: 'PASO', periodo: 'Desde 2003', amba: true },
   { slug: '2019', ano: 2019, tipo: 'presidente', data: '27/10/2019', aba: '1º turno', periodo: 'Desde 2003', amba: true, circ: true },
   { slug: '2019-paso', ano: 2019, tipo: 'paso', data: '11/08/2019', aba: 'PASO', periodo: 'Desde 2003', circ: true },
-  { slug: '2015', ano: 2015, tipo: 'presidente', data: '25/10/2015', aba: '1º turno', periodo: 'Desde 2003', amba: true },
-  { slug: '2015-2t', ano: 2015, tipo: 'segundo', data: '22/11/2015', aba: '2º turno', periodo: 'Desde 2003', amba: true },
+  { slug: '2015', ano: 2015, tipo: 'presidente', data: '25/10/2015', aba: '1º turno', periodo: 'Desde 2003', amba: true, circ: true, circProvs: ['02', '06', '10', '18', '22', '26', '30', '38', '42', '50', '66', '70', '78', '82', '86', '90'] },
+  { slug: '2015-2t', ano: 2015, tipo: 'segundo', data: '22/11/2015', aba: '2º turno', periodo: 'Desde 2003', amba: true, circ: true, circProvs: ['02', '06', '10', '18', '22', '26', '30', '38', '42', '50', '66', '70', '78', '82', '86', '90'] },
   { slug: '2015-paso', ano: 2015, tipo: 'paso', data: '09/08/2015', aba: 'PASO', periodo: 'Desde 2003' },
-  { slug: '2011', ano: 2011, tipo: 'presidente', data: '23/10/2011', aba: '1º turno', periodo: 'Desde 2003', amba: true },
+  { slug: '2011', ano: 2011, tipo: 'presidente', data: '23/10/2011', aba: '1º turno', periodo: 'Desde 2003', amba: true, circ: true, circProvs: ['02', '06', '10', '18', '22', '26', '30', '38', '42', '50', '66', '70', '78', '82', '86', '90'] },
   { slug: '2011-paso', ano: 2011, tipo: 'paso', data: '14/08/2011', aba: 'PASO', periodo: 'Desde 2003' },
-  { slug: '2007', ano: 2007, tipo: 'presidente', data: '28/10/2007', aba: '1º turno', periodo: 'Desde 2003', amba: true },
-  { slug: '2003', ano: 2003, tipo: 'presidente', data: '27/04/2003', aba: '1º turno', periodo: 'Desde 2003', amba: true },
+  { slug: '2007', ano: 2007, tipo: 'presidente', data: '28/10/2007', aba: '1º turno', periodo: 'Desde 2003', amba: true, circ: true, circProvs: ['06', '10', '18', '22', '26', '30', '38', '42', '50', '66', '70', '78', '82', '86'] },
+  { slug: '2003', ano: 2003, tipo: 'presidente', data: '27/04/2003', aba: '1º turno', periodo: 'Desde 2003', amba: true, circ: true, circProvs: ['06', '10', '18', '22', '30', '38', '42', '50', '62', '66', '70', '74', '78', '82', '86', '94'] },
   { slug: '1999', ano: 1999, tipo: 'presidente', data: '24/10/1999', aba: '1º turno', periodo: '1983–1999' },
   { slug: '1995', ano: 1995, tipo: 'presidente', data: '14/05/1995', aba: '1º turno', periodo: '1983–1999' },
   { slug: '1989', ano: 1989, tipo: 'presidente', data: '14/05/1989', aba: 'Presidente', periodo: '1983–1999' },

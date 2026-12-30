@@ -47,9 +47,10 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
   // circuitos no país todo: uma província por vez (DINE por mesa + desenhos de 2021; ADR 0041)
   // ou várias províncias juntas: Argentina com ?so=06,14&nivel=circuitos
   const soCirc = params.get('so');
+  const temCirc = (p: string) => !el.circProvs || el.circProvs.includes(p);
   const provsCirc = !el.circ || nivelUrl !== 'circuitos' ? []
-    : onde.tipo === 'prov' ? [onde.cod]
-      : soCirc && soCirc.split(',').every((x) => x.length === 2) ? soCirc.split(',').filter((x) => PROVINCIAS_AR[x]).sort() : [];
+    : onde.tipo === 'prov' ? (temCirc(onde.cod) ? [onde.cod] : [])
+      : soCirc && soCirc.split(',').every((x) => x.length === 2) ? soCirc.split(',').filter((x) => PROVINCIAS_AR[x] && temCirc(x)).sort() : [];
   const circPais = provsCirc.length > 0;
   const nivel: 'departamentos' | 'provincias' | 'circuitos' | 'radios' = nivelUrl === 'provincias' || soProv ? 'provincias'
     : circPais ? 'circuitos'
@@ -293,7 +294,7 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
           </select>
           {onde.tipo === 'ar' && el.circ ? (
             <SeletorEstados rotulo="Várias províncias juntas" nivelFino="circuito"
-              itens={Object.entries(PROVINCIAS_AR).map(([k, p]) => [k, p[0]] as [string, string])}
+              itens={Object.entries(PROVINCIAS_AR).filter(([k]) => temCirc(k)).map(([k, p]) => [k, p[0]] as [string, string])}
               valor={circPais ? new Set(provsCirc) : null}
               aoAplicar={(ids) => atualizar({ so: ids ? ids.join(',') : null, sel: null, dep: null, nivel: ids ? 'circuitos' : null })} />
           ) : null}
@@ -305,8 +306,8 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
             <button aria-pressed={nivel === 'provincias'} disabled={onde.tipo === 'prov'} onClick={() => atualizar({ nivel: 'provincias', dep: null })}>Províncias</button>
             {el.circ ? (
               <button
-                aria-pressed={circPais} disabled={onde.tipo !== 'prov' && !circPais}
-                title={onde.tipo !== 'prov' && !circPais ? 'Escolha uma província em "Onde" (ou várias em "Várias províncias juntas") para ver os circuitos' : undefined}
+                aria-pressed={circPais} disabled={(onde.tipo !== 'prov' && !circPais) || (onde.tipo === 'prov' && !temCirc(onde.cod))}
+                title={onde.tipo === 'prov' && !temCirc(onde.cod) ? 'Nesta eleição não há os circuitos desta província' : onde.tipo !== 'prov' && !circPais ? 'Escolha uma província em "Onde" (ou várias em "Várias províncias juntas") para ver os circuitos' : undefined}
                 onClick={() => atualizar({ nivel: 'circuitos', dep: null, so: null })}
               >Circuitos</button>
             ) : null}
@@ -327,7 +328,7 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
             {nivel === 'radios'
               ? 'Grande Buenos Aires por radio censal: estimativa do 257arg (votos de cada circuito repartidos pelas escolas e pelos radios ao redor), não resultado observado. Shift + clique soma vários.'
               : circPais
-              ? 'Por circuito eleitoral: resultado oficial da DINE (escrutínio provisório, mesa por mesa) somado por circuito. Shift + clique soma vários.'
+              ? (el.circProvs ? 'Por circuito eleitoral: mapa do acervo Sigoli.TSE (resultado oficial somado por circuito), só nas províncias que ele traz. Shift + clique soma vários.' : 'Por circuito eleitoral: resultado oficial da DINE (escrutínio provisório, mesa por mesa) somado por circuito. Shift + clique soma vários.')
               : nivel === 'circuitos'
               ? 'Grande Buenos Aires por circuito eleitoral: resultado oficial somado por circuito. Shift + clique soma vários.'
               : nivel === 'provincias'
@@ -373,7 +374,7 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
         {carregando && !erro ? <Carregando texto={`Carregando a eleição de ${el.data}…`} /> : null}
         <p className="creditos-mapa">
           {circPais
-            ? <>Circuitos de 2021: <a href="https://github.com/tartagalensis/circuitos_electorales_AR" target="_blank" rel="noreferrer">tartagalensis/circuitos_electorales_AR</a> (CC BY 4.0) · Resultados: DINE, escrutínio provisório por mesa</>
+            ? <>Circuitos de 2021: <a href="https://github.com/tartagalensis/circuitos_electorales_AR" target="_blank" rel="noreferrer">tartagalensis/circuitos_electorales_AR</a> (CC BY 4.0) · Resultados: {el.circProvs ? 'mapa «Argentina 2003 a 2023 por circuito» do acervo Sigoli.TSE' : 'DINE, escrutínio provisório por mesa'}</>
             : amba
             ? <>Radios censais {ambaArq.dados?.censo ?? ''}: Rodríguez (CEUR-CONICET), CC BY 2.5 AR · Circuitos e estimativa por radio: <a href="https://github.com/azha2005/257arg" target="_blank" rel="noreferrer">257arg</a> (DINE, PolAr de Andy Tow) · CC BY 4.0</>
             : 'Malha: IGN (via geoBoundaries) e departamentos históricos de Rodríguez e De Grande (CEUR-CONICET) · Resultados: 257arg'}
@@ -394,7 +395,7 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
         linhas={linhas}
         vitorias={selecao.length ? null : vitorias}
         unidade={rotNivel[nivel]}
-        nota={circPais ? 'Por circuito eleitoral: resultado oficial da DINE (escrutínio provisório, mesa por mesa) somado por circuito. Desenhos de 2021: circuitos criados depois foram somados ao circuito de origem; circuitos sem desenho ficam fora do mapa, mas os votos seguem no total da província.' : nivel === 'radios' ? 'Por radio censal: estimativa do 257arg, não resultado observado. Os votos de cada circuito foram repartidos entre as escolas de votação e delas entre os radios ao redor (peso 1/distância²); só a soma por circuito e por partido é exata.' : nivel === 'circuitos' ? 'Por circuito eleitoral: resultado oficial (DINE; PolAr até 2009) somado por circuito, Grande Buenos Aires.' : null}
+        nota={circPais && el.circProvs ? 'Por circuito eleitoral: mapa «Argentina 2003 a 2023 por circuito» do acervo Sigoli.TSE, com os votos de cada candidato (sem eleitores, brancos e nulos por circuito). Onde o mapa só tem o total do departamento, a área fica em cinza; o total da província é o oficial.' : circPais ? 'Por circuito eleitoral: resultado oficial da DINE (escrutínio provisório, mesa por mesa) somado por circuito. Desenhos de 2021: circuitos criados depois foram somados ao circuito de origem; circuitos sem desenho ficam fora do mapa, mas os votos seguem no total da província.' : nivel === 'radios' ? 'Por radio censal: estimativa do 257arg, não resultado observado. Os votos de cada circuito foram repartidos entre as escolas de votação e delas entre os radios ao redor (peso 1/distância²); só a soma por circuito e por partido é exata.' : nivel === 'circuitos' ? 'Por circuito eleitoral: resultado oficial (DINE; PolAr até 2009) somado por circuito, Grande Buenos Aires.' : null}
         foco={foco}
         focoSoVitorias={focoSoVitorias}
         aoFocar={(i) => atualizar({ foco: i === null || i === foco ? null : String(i) })}
