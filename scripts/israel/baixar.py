@@ -58,15 +58,29 @@ for pk in [] if os.listdir(f'{OUT}/dic') else ('data-dictionary-person', 'data-d
         if r.get('datastore_active') and any(w in r['name'] for w in ('יישובים', 'רשויות', 'מחוזות', 'נפות', 'מוניציפ')):
             datastore(r['id'], f'dic/{pk}-{r["id"][:8]}')
 
-# OpenStreetMap: limites (Israel + Judeia e Samaria), com geometria
-q = '''[out:json][timeout:900];
-(relation["boundary"="administrative"]["admin_level"~"^(4|5|6|7|8)$"](29.3,34.2,33.4,35.95););
-out geom;'''
-b = pegar('https://overpass-api.de/api/interpreter', urllib.parse.urlencode({'data': q}).encode())
-if b: open(f'{OUT}/osm-limites.json', 'wb').write(b)
-q2 = '''[out:json][timeout:600];
-(node["place"~"^(city|town|village|hamlet|isolated_dwelling|locality|neighbourhood)$"](29.3,34.2,33.4,35.95););
-out;'''
-b = pegar('https://overpass-api.de/api/interpreter', urllib.parse.urlencode({'data': q2}).encode())
-if b: open(f'{OUT}/osm-lugares.json', 'wb').write(b)
+# OpenStreetMap (Overpass, por IPv4 com curl: o runner não tem rota IPv6)
+import subprocess
+UA = 'Sigoli.TSE (github.com/matheus-sigoli/Sigoli-TSE) baixar.py'
+def overpass(q, dest):
+    for srv in ('https://overpass-api.de/api/interpreter', 'https://overpass.kumi.systems/api/interpreter', 'https://maps.mail.ru/osm/tools/overpass/api/interpreter'):
+        r = subprocess.run(['curl', '-4', '-sS', '-f', '--max-time', '1200', '-A', UA, '--data-urlencode', 'data=' + q, '-o', dest, srv])
+        print('overpass', srv, r.returncode, os.path.getsize(dest) if os.path.exists(dest) else 0, file=log, flush=True)
+        if r.returncode == 0 and os.path.getsize(dest) > 1000: return
+        time.sleep(30)
+if not os.path.exists(f'{OUT}/osm-limites.json.gz'):
+    overpass('[out:json][timeout:1100];(relation["boundary"="administrative"]["admin_level"~"^(4|5|6|7|8)$"](29.3,34.2,33.4,35.95););out geom;', f'{OUT}/osm-limites.json')
+if not os.path.exists(f'{OUT}/osm-lugares.json.gz'):
+    overpass('[out:json][timeout:600];(node["place"~"^(city|town|village|hamlet|isolated_dwelling|locality)$"](29.3,34.2,33.4,35.95););out;', f'{OUT}/osm-lugares.json')
+
+# Comissão Central de Eleições: anexo do memorando de resultados (letras, nomes das listas e votos), 16ª–26ª
+os.makedirs(f'{OUT}/memorando', exist_ok=True)
+URLS = {25: ['https://www.gov.il/BlobFolder/generalpage/appendixtomemorandum/ar/results_Appendix_to_the_memorandum.pdf'],
+        26: ['https://www.gov.il/BlobFolder/generalpage/mandates/he/results_Appendix_to_the_memorandum_26th%20Knesset%20Elections.pdf']}
+for k in range(16, 25):
+    URLS[k] = [f'https://www.gov.il/BlobFolder/dynamiccollectorresultitem/memorandum-knesset{k}/he/archive_knesset{k}_memorandum-apdx{k}.pdf',
+               f'https://www.gov.il/BlobFolder/dynamiccollectorresultitem/memorandum-knesset{k}/he/archive_knesset{k}_memorandum{k}.pdf']
+for k, us in URLS.items():
+    for u in us:
+        r = subprocess.run(['curl', '-4', '-sS', '-f', '-L', '--max-time', '300', '-A', UA, '-o', f'{OUT}/memorando/{k}-{os.path.basename(u)[:60]}', u])
+        print('memorando', k, r.returncode, u, file=log, flush=True)
 print('fim', file=log)
