@@ -31,7 +31,7 @@ import { caixaGeo } from '@/lib/projecao';
 import { ELEICOES, abrDaPagina, cidadeHistorica, cidadesDataCross, fonteDoAno, soEstados, temCargo, temLocais, temPaginaUf, temZonas, zonasDeOutroAno } from '@/lib/anos';
 import Filtros from './Filtros';
 import { Alcas, useLarguras } from './Colunas';
-import Painel, { textoVitorias } from './Painel';
+import Painel, { malhaRV, textoVitorias } from './Painel';
 import GeradorSlide, { normalizarChave, pastaLogo, type DadosSlide } from './GeradorSlide';
 import Carregando from './Carregando';
 import MapaWiki, { type CandidataWiki } from './MapaWiki';
@@ -1108,7 +1108,7 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
             Malha: IBGE ({(resultado.dados as { malha?: string } | null)?.malha ?? 'distritos do Censo 2022'}) · Resultados: {(resultado.dados && (!resultado.dados.resumo || resultado.dados.municipal) && resultado.dados.fonte) || fonteDoAno(ano)}
           </p>
         ) : <p className="creditos-mapa">
-          Malha: {porEstado && ano < 2002 ? 'limites estaduais da época (acervo Sigoli.TSE)' : ano < 1950 && ano !== 1945 ? `municipal de ${ano < 1872 ? 1872 : 1940} (acervo Sigoli.TSE, municípios da época)` : 'IBGE'}{porEstado && ano < 2002 ? '' : ano < 1950 && ano !== 1945 ? '' : cid && nivel === 'bairros' ? (comDistritos ? ' (distritos e subdistritos: Censo 2022)' : ' (bairros: Censo 2022)') : ano <= 1986 && ano >= 1945 ? ' (histórica, municípios da época)' : ano >= 1988 && ano <= 1990 ? ' 1991 (histórica, municípios da época)' : ' 2025'} · Resultados: {(resultado.dados && (!resultado.dados.resumo || resultado.dados.municipal) && resultado.dados.fonte) || fonteDoAno(ano) || 'TSE'}
+          Malha: {porEstado && ano < 2002 ? 'limites estaduais da época (acervo Sigoli.TSE)' : ano < 1950 && ano !== 1945 ? `municipal de ${ano < 1872 ? 1872 : ano >= 1889 && ano <= 1930 ? malhaRV(ano) : 1940} (acervo Sigoli.TSE, municípios da época)` : 'IBGE'}{porEstado && ano < 2002 ? '' : ano < 1950 && ano !== 1945 ? '' : cid && nivel === 'bairros' ? (comDistritos ? ' (distritos e subdistritos: Censo 2022)' : ' (bairros: Censo 2022)') : ano <= 1986 && ano >= 1945 ? ' (histórica, municípios da época)' : ano >= 1988 && ano <= 1990 ? ' 1991 (histórica, municípios da época)' : ' 2025'} · Resultados: {(resultado.dados && (!resultado.dados.resumo || resultado.dados.municipal) && resultado.dados.fonte) || fonteDoAno(ano) || 'TSE'}
           {porEstado ? ' · Mapa por estado (resultado de cada estado inteiro)' : ''}
           {suplementar(ano, cargoSlug) ? ` · Eleição suplementar (${suplementar(ano, cargoSlug)!.datas})${anoGeo !== ano && nivel !== 'municipios' ? `; ${suplementar(ano, cargoSlug)!.semLocais ? `áreas das zonas de ${anoGeo}; o TSE não publica a votação por seção desta eleição (sem bairros e locais)` : `locais, bairros e zonas do cadastro de ${anoGeo}, casados pelo código do local`}` : ''}` : ''}
           {(malhaUrbana && soUrbano && podeUrbano) || (soUrbano && urbanoDaCidade) ? ' · Área urbana: setores urbanos do Censo 2022 (IBGE), via DataCross' : ''}
