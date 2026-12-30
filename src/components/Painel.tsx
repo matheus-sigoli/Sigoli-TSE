@@ -438,10 +438,6 @@ const Lista = memo(function Lista({ logos, fotos, linhas, focoChave, aoFocar, mo
                 <span className="avatar-foto" style={{ '--cor': cor } as React.CSSProperties} title={l.numero ? `${l.partido} · número ${l.numero}` : l.partido}>
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img className="avatar-foto-img" src={fotos[l.chave]} alt={titulo(l.nome)} loading="lazy" />
-                  {logos?.[l.chave] ? (
-                    // eslint-disable-next-line @next/next/no-img-element
-                    <img className="avatar-foto-logo" src={logos[l.chave]} alt={l.partido} loading="lazy" />
-                  ) : null}
                 </span>
               ) : logos?.[l.chave] ? (
                 <span className="avatar avatar-logo" style={{ '--cor': cor } as React.CSSProperties} title={l.numero ? `${l.partido} · número ${l.numero}` : l.partido}>
