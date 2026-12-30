@@ -16,3 +16,15 @@ Pedido: o mapa do Uruguai com todos os mapas possíveis, a partir dos dados aber
 ## Consequências
 - Séries "?ZZ" (sem lugar fixo) ficam só no total do departamento: 1,3–1,5% dos votos.
 - 1994 e eleições anteriores a 1984 não têm tabela de votos por departamento na Wikipedia.
+
+## Atualização — Enciclopedia Electoral Uruguaya (acervo)
+- Fonte nova: «Enciclopedia Electoral Uruguaya 1900-2010» (Instituto Factum), PDF do acervo (pasta Resultado). O PDF fica fora
+  do git; `scripts/uruguai/enciclopedia.py` lê o texto dele (`pdftotext -layout`) e acha cada tabela pela data e pelo título.
+- Eleições novas, por departamento e por lema: 1922, 1926, 1930, 1938, 1942, 1946, 1950, 1966, 1971 e 1994 (presidente) e
+  1954, 1958 e 1962 (Consejo Nacional de Gobierno, o Executivo colegiado). 1926: a tabela por departamento é a do Consejo
+  Nacional de Administración, com os mesmos totais por lema da presidencial.
+- 1999 e 2004 (1º turno) passam a ter todos os lemas (antes só os três primeiros, da Wikipedia).
+- Sem brancos/anulados nessas tabelas (ficam 0, sem dado). Onde os departamentos não somam o total impresso, o total do país é
+  o da enciclopédia (o script lista cada diferença). 1999, Rivera, Partido Nacional: 24.418 (Wikipedia) no lugar de 20.425,
+  que não fecha a coluna. 1954: a enciclopédia data a eleição de 24 e 26/11; a data usada é 28/11/1954 (domingo).
+- 2009 (1º turno) continua da Wikipedia: a enciclopédia só traz as internas e o balotaje desse ano.
