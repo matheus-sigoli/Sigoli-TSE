@@ -1,0 +1,22 @@
+# Israel: fontes das eleições para o Knesset (data.gov.il e OpenStreetMap) → ramo il-fontes.
+name: Israel fontes
+on:
+  push:
+    branches: [il-baixar]
+    paths: [.github/workflows/il-fontes.yml, scripts/israel/baixar.py]
+permissions:
+  contents: write
+jobs:
+  baixar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          git fetch -q origin il-fontes && mkdir -p data && git --work-tree=data checkout origin/il-fontes -- il && git reset -q && gunzip -f data/il/_ckan.json.gz || true; ls -R data/il | head
+      - run: timeout 110m python3 -u scripts/israel/baixar.py || true
+      - run: |
+          tail -60 data/il/_log.txt; (gzip -9 data/il/*.json data/il/*/*.json 2>/dev/null; true) || true; du -sh data/il; find data/il -size +95M -delete
+          cd data && git init -q && git config user.name "github-actions[bot]" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -q -b il-fontes && git add il && git commit -qm "Israel fontes [skip ci]"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" il-fontes

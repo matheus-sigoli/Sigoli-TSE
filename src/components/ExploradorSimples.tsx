@@ -34,11 +34,12 @@ import GeradorSlide, { pastaLogo, type DadosSlide } from './GeradorSlide';
 import { useForaDaSoma, zerarLinha, zerarRegistros } from '@/lib/foraDaSoma';
 import ForaDaSoma, { BotaoDesmarcar } from './ForaDaSoma';
 import { PAIS_JAPAO } from '@/lib/japao';
+import { PAIS_ISRAEL } from '@/lib/israel';
 import { PAIS_REINOUNIDO } from '@/lib/reinounido';
 import { PAIS_ALEMANHA } from '@/lib/alemanha';
 
 const VAZIO = { type: 'FeatureCollection' as const, features: [] };
-const PAISES = { chile: PAIS_CHILE, peru: PAIS_PERU, uruguai: PAIS_URUGUAI, franca: PAIS_FRANCA, colombia: PAIS_COLOMBIA, bolivia: PAIS_BOLIVIA, paraguai: PAIS_PARAGUAI, costarica: PAIS_COSTARICA, japao: PAIS_JAPAO, reinounido: PAIS_REINOUNIDO, alemanha: PAIS_ALEMANHA, russia: PAIS_RUSSIA };
+const PAISES = { chile: PAIS_CHILE, peru: PAIS_PERU, uruguai: PAIS_URUGUAI, franca: PAIS_FRANCA, colombia: PAIS_COLOMBIA, bolivia: PAIS_BOLIVIA, paraguai: PAIS_PARAGUAI, costarica: PAIS_COSTARICA, japao: PAIS_JAPAO, reinounido: PAIS_REINOUNIDO, alemanha: PAIS_ALEMANHA, russia: PAIS_RUSSIA, israel: PAIS_ISRAEL };
 
 export default function ExploradorSimples({ pais: idPais, eleicao: slug }: { pais: PaisSimples['id']; eleicao: string }) {
   const base: PaisSimples = PAISES[idPais];
