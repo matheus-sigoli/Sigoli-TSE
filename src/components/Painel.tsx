@@ -56,6 +56,8 @@ interface Props {
   fora: Set<string>;
   aoDesmarcar: (id: string) => void;
   aoLimparFora: () => void;
+  /** duas versões do mapa (ADR 0128) */
+  cenario?: { rotulos: [string, string]; nota: string; atual: 1 | 2; aoMudar: (n: 1 | 2) => void } | null;
 }
 
 const POR_PAGINA = 40;
@@ -203,6 +205,16 @@ function Painel(p: Props) {
           </p>
         ) : null}
         {p.nota ? <p className="subtitulo nota-municipio">{p.nota}</p> : null}
+        {p.cenario ? (
+          <>
+            <div className="segmentado" role="group" aria-label="Versão do mapa">
+              {([1, 2] as const).map((n) => (
+                <button key={n} aria-pressed={p.cenario!.atual === n} onClick={() => p.cenario!.aoMudar(n)}>{p.cenario!.rotulos[n - 1]}</button>
+              ))}
+            </div>
+            <p className="subtitulo">{p.cenario.nota}</p>
+          </>
+        ) : null}
         {cargo.turnos.length > 1 && p.ano >= 1989 ? (
           <div className="segmentado" role="group" aria-label="Turno">
             {([1, 2] as Turno[]).map((n) => (
