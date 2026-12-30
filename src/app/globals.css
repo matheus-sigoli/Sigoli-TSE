@@ -653,6 +653,7 @@ html.arrastando-coluna, html.arrastando-coluna * { cursor: col-resize !important
 .sim-x { border: 0; background: none; color: var(--muted); font-size: 18px; cursor: pointer; padding: 0 4px; }
 .sim-x:disabled { opacity: 0.3; cursor: default; }
 .sim-pct { font-size: var(--fs-1); color: var(--muted); display: flex; gap: 4px; align-items: center; }
+.sim-transf-nome { flex-basis: 100%; font-size: var(--fs-1); }
 .sim-deslizante { display: block; margin-top: 8px; font-size: var(--fs-1); color: var(--muted); }
 .sim-deslizante input { width: 100%; }
 .sim-progresso { height: 6px; border-radius: 3px; background: var(--surface-2); overflow: hidden; margin: 8px 0 4px; }

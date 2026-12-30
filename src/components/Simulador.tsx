@@ -22,7 +22,7 @@ import { ufDoIbge } from '@/lib/resultados';
 import paleta from '@config/paleta-partidos.json';
 import {
   GRANDES_REGIOES, LADOS, UFS_SIGLA, apuradoAte, cenarioParaTexto, escopoBR, inclinacaoZonas, parteApurada, projetar, textoParaCenario,
-  type AjusteSim, type Cenario, type RetiradaSim, type UnidadeSim,
+  type AjusteSim, type Cenario, type RetiradaSim, type UnidadeSim, transfPadrao,
 } from '@/lib/simulador';
 
 const Mapa = dynamic(() => import('./Mapa'), { ssr: false, loading: () => <div className="mapa-canvas" /> });
@@ -366,6 +366,7 @@ export default function Simulador() {
         <EditorGeografia cen={cen} mudar={mudar} refGeo={refGeo} />
         <EditorAjustes cen={cen} mudar={mudar} ambito={ambito} br={br} regioes={regioes} />
         <EditorRetiradas cen={cen} mudar={mudar} />
+        <EditorSegundo cen={cen} mudar={mudar} />
 
         <div className="campo">
           <label className="campo-rotulo" htmlFor={ids.vel}>Apuração</label>
@@ -399,7 +400,8 @@ export default function Simulador() {
 
       {slide ? <GeradorSlide dados={slide.dados} mapa={slide.mapa} aoFechar={() => setSlide(null)} /> : null}
       <Placar cen={cen} apurado={apurado} final={final} faixas={faixas} t={t} erro={erroArq} total={unidades.length}
-        unidade={unidadeRot} regra={regraSim} segundoTurno={segundoSim} vagas={vagasSim}
+        unidade={unidadeRot} regra={regraSim} segundoTurno={segundoSim || !!cen.segundo} vagas={vagasSim}
+        aoSimularSegundo={(a, b) => { mudar((c) => ({ ...c, segundo: { a, b, transf: c.cands.map((_, i) => i).filter((i) => i !== a && i !== b).map((i) => transfPadrao(c, i, a, b)) } })); setT(0); setRodando(true); }}
         rodapeBase={cen.modo === 'real'
           ? (br ? `Parte dos votos reais de ${nomeCargo(cargo)} em ${cen.ano}${cen.turno === 2 ? ' (2º turno)' : ''}${ondeTxt} em cada ${unidadeRot[0]} (TSE)` : `Parte dos votos reais de ${b?.nome ?? ''} (${eleicaoPais?.rotulo ?? ''}) em cada ${unidadeRot[0]}`)
           : `Candidatos inventados, espalhados pelo eleitorado real (${br ? `2022, TSE${ondeTxt}` : b?.eleitoradoDe ?? ''}) com a geografia eleitoral e a variação escolhida entre ${unidadeRot[1]}`}
@@ -463,7 +465,7 @@ function EditorIncluidos({ cen, mudar, regioes, br, legenda }: { cen: Cenario; m
   const tirar = (i: number) => mudar((x) => ({
     ...x, cands: x.cands.filter((_, k) => k !== i),
     ajustes: x.ajustes.filter((a) => a.cand !== i).map((a) => ({ ...a, cand: a.cand > i ? a.cand - 1 : a.cand })),
-    retiradas: x.retiradas.filter((r) => r.cand !== i && r.para !== i).map((r) => ({ ...r, cand: r.cand > i ? r.cand - 1 : r.cand, para: r.para !== null && r.para > i ? r.para - 1 : r.para })),
+    retiradas: x.retiradas.filter((r) => r.cand !== i && r.para !== i).map((r) => ({ ...r, cand: r.cand > i ? r.cand - 1 : r.cand, para: r.para !== null && r.para > i ? r.para - 1 : r.para })), segundo: undefined,
   }));
   return (
     <div style={{ marginTop: 10 }}>
@@ -541,7 +543,7 @@ function EditorCandidatos({ cen, mudar, unidades, br, eleitoradoDe, temEleitorad
                 onClick={() => mudar((x) => ({
                   ...x, cands: x.cands.filter((_, k) => k !== i), base: x.base.filter((_, k) => k !== i),
                   ajustes: x.ajustes.filter((a) => a.cand !== i).map((a) => ({ ...a, cand: a.cand > i ? a.cand - 1 : a.cand })),
-                  retiradas: x.retiradas.filter((r) => r.cand !== i && r.para !== i).map((r) => ({ ...r, cand: r.cand > i ? r.cand - 1 : r.cand, para: r.para !== null && r.para > i ? r.para - 1 : r.para })),
+                  retiradas: x.retiradas.filter((r) => r.cand !== i && r.para !== i).map((r) => ({ ...r, cand: r.cand > i ? r.cand - 1 : r.cand, para: r.para !== null && r.para > i ? r.para - 1 : r.para })), segundo: undefined,
                 }))}>×</button>
             </div>
           );
@@ -667,9 +669,50 @@ function EditorRetiradas({ cen, mudar }: { cen: Cenario; mudar: Mudar }) {
   );
 }
 
-function Placar({ cen, apurado, final, faixas, t, erro, total, unidade, regra, segundoTurno, rodapeBase, refGeo, vagas = 1 }: {
+/** 2º turno simulado (ADR 0130): os dois finalistas e para onde vão os eleitores de cada eliminado */
+function EditorSegundo({ cen, mudar }: { cen: Cenario; mudar: Mudar }) {
+  const seg = cen.segundo;
+  if (!seg || cen.cands.length < 2) return null;
+  const nome = (i: number) => cen.cands[i]?.nome || '—';
+  const elim = cen.cands.map((_, i) => i).filter((i) => i !== seg.a && i !== seg.b);
+  const trocar = (d: Partial<{ a: number; b: number }>) => mudar((c) => {
+    const a = d.a ?? seg.a, b = d.b ?? seg.b;
+    return { ...c, segundo: { a, b, transf: c.cands.map((_, i) => i).filter((i) => i !== a && i !== b).map((i) => seg.transf.find((q) => q.cand === i && a === seg.a && b === seg.b) ?? transfPadrao(c, i, a, b)) } };
+  });
+  const setT = (i: number, d: Partial<{ a: number; b: number }>) => mudar((c) => ({ ...c, segundo: { ...seg, transf: elim.map((k) => { const q = seg.transf.find((x) => x.cand === k) ?? transfPadrao(c, k, seg.a, seg.b); return k === i ? { ...q, ...d } : q; }) } }));
+  return (
+    <div className="campo">
+      <span className="campo-rotulo">2º turno</span>
+      <div className="sim-linha">
+        <select className="select sim-sel" value={seg.a} aria-label="1º finalista" onChange={(e) => trocar({ a: Number(e.target.value) })}>
+          {cen.cands.map((c, k) => (k === seg.b ? null : <option key={k} value={k}>{c.nome}</option>))}
+        </select>
+        <span>×</span>
+        <select className="select sim-sel" value={seg.b} aria-label="2º finalista" onChange={(e) => trocar({ b: Number(e.target.value) })}>
+          {cen.cands.map((c, k) => (k === seg.a ? null : <option key={k} value={k}>{c.nome}</option>))}
+        </select>
+      </div>
+      {elim.map((i) => {
+        const q = seg.transf.find((x) => x.cand === i) ?? transfPadrao(cen, i, seg.a, seg.b);
+        return (
+          <div key={i} className="sim-linha sim-linha-quebra">
+            <span className="sim-transf-nome">Eleitores de {nome(i)}</span>
+            <label className="sim-pct"><input className="sim-num" type="number" min={0} max={100} value={q.a} onChange={(e) => setT(i, { a: Math.max(0, Math.min(100, Number(e.target.value))) })} /> % {nome(seg.a)}</label>
+            <label className="sim-pct"><input className="sim-num" type="number" min={0} max={100} value={q.b} onChange={(e) => setT(i, { b: Math.max(0, Math.min(100, Number(e.target.value))) })} /> % {nome(seg.b)}</label>
+            <small>{`${Math.max(0, 100 - q.a - q.b)}% branco, nulo ou não vota`}</small>
+          </div>
+        );
+      })}
+      <button type="button" className="botao-pequeno" onClick={() => mudar((c) => { const { segundo: _s, ...r } = c; void _s; return r; })}>Voltar ao 1º turno</button>
+      <p className="marca-sub dica-nivel">Em cada área, os eleitores de quem ficou de fora se dividem entre os finalistas pelos % acima; quem votou num finalista no 1º turno repete o voto.</p>
+    </div>
+  );
+}
+
+function Placar({ cen, apurado, final, faixas, t, erro, total, unidade, regra, segundoTurno, rodapeBase, refGeo, vagas = 1, aoSimularSegundo }: {
   cen: Cenario; apurado: ReturnType<typeof apuradoAte> | null; final: ReturnType<typeof apuradoAte> | null; faixas: Faixas[]; t: number; erro: string | null; total: number;
   unidade: [string, string]; regra: string; segundoTurno: boolean; rodapeBase: string; refGeo: string; vagas?: number;
+  aoSimularSegundo?: (a: number, b: number) => void;
 }) {
   const val = apurado?.validos || 0;
   const linhas = apurado ? cen.cands.map((c, i) => ({ i, c, v: apurado.votos[i] ?? 0, cor: faixas[i]?.['50'] ?? NEUTRO['50'] })).sort((x, y) => y.v - x.v) : [];
@@ -689,7 +732,11 @@ function Placar({ cen, apurado, final, faixas, t, erro, total, unidade, regra, s
           <p className="sim-veredito">
             {venceu && vagas > 1 && fl[1] ? <>Eleitos: <strong>{fl[0].c.nome}</strong> ({pct(fl[0].v / fval, 2)}) e <strong>{fl[1].c.nome}</strong> ({pct(fl[1].v / fval, 2)})</>
               : venceu ? <>{regra === 'lista' ? 'Mais votado' : 'Eleito'}: <strong>{fl[0].c.nome}</strong> ({pct(fl[0].v / fval, 2)})</> : <>2º turno: <strong>{fl[0].c.nome}</strong> × <strong>{fl[1].c.nome}</strong></>}
+            {cen.segundo ? <><br /><small>Simulação de 2º turno</small></> : null}
           </p>
+        ) : null}
+        {fim && !venceu && aoSimularSegundo ? (
+          <button type="button" className="botao-pequeno" onClick={() => aoSimularSegundo(cen.cands.indexOf(fl[0].c), cen.cands.indexOf(fl[1].c))}>Simular o 2º turno</button>
         ) : null}
       </header>
       {erro ? <div className="aviso" role="alert"><p>{erro}</p></div> : null}
@@ -700,7 +747,7 @@ function Placar({ cen, apurado, final, faixas, t, erro, total, unidade, regra, s
         </dl>
       ) : null}
       <ul className="lista">
-        {linhas.map((l) => {
+        {linhas.filter((l) => !cen.segundo || l.i === cen.segundo.a || l.i === cen.segundo.b).map((l) => {
           const pc = val ? l.v / val : 0;
           const ini = l.c.nome.split(' ').filter((x) => x.length > 2).map((x) => x[0]).join('').slice(0, 2).toUpperCase() || l.c.nome.slice(0, 2).toUpperCase();
           return (

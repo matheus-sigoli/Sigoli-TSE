@@ -49,6 +49,34 @@ export interface Cenario {
   pais?: string; eleicao?: string;
   /** força da geografia eleitoral (0 a 1); sem = 0,5 */
   geografia?: number;
+  /** 2º turno simulado (ADR 0130): os dois finalistas e, para cada eliminado, o % dos eleitores dele que vota em cada
+   *  finalista (o resto vota branco, nulo ou não vai votar) */
+  segundo?: SegundoSim;
+}
+export interface SegundoSim { a: number; b: number; transf: TransfSim[] }
+export interface TransfSim { cand: number; a: number; b: number }
+
+/** % padrão dos eleitores de um eliminado para cada finalista: mais para o do lado mais perto (geografia eleitoral) */
+export function transfPadrao(c: Cenario, i: number, a: number, b: number): TransfSim {
+  const l = (k: number) => c.cands[k]?.lado ?? 0;
+  const da = Math.abs(l(i) - l(a)), db = Math.abs(l(i) - l(b));
+  if (Math.abs(da - db) < 0.01) return { cand: i, a: 35, b: 35 };
+  return da < db ? { cand: i, a: 55, b: 15 } : { cand: i, a: 15, b: 55 };
+}
+
+/** 2º turno: fatias dos dois finalistas na unidade e a parte dos válidos do 1º turno que continua válida */
+export function aplicarSegundo(seg: SegundoSim, s: number[]): { s: number[]; fica: number } {
+  let va = s[seg.a] ?? 0, vb = s[seg.b] ?? 0;
+  s.forEach((x, i) => {
+    if (i === seg.a || i === seg.b || !x) return;
+    const t = seg.transf.find((q) => q.cand === i);
+    const ta = Math.max(0, Math.min(100, t?.a ?? 0)), tb = Math.max(0, Math.min(100 - ta, t?.b ?? 0));
+    va += x * ta / 100; vb += x * tb / 100;
+  });
+  const fica = va + vb;
+  const r = new Array<number>(s.length).fill(0);
+  if (fica > 0) { r[seg.a] = va / fica; r[seg.b] = vb / fica; }
+  return { s: r, fica };
 }
 
 /** quanto a geografia mexe: com força 1, um candidato de direita numa área 20 pontos mais à direita que o país tem a
@@ -155,9 +183,13 @@ export function projetar(c: Cenario, unidades: UnidadeSim[]): Projecao {
     }
   }
   unidades.forEach((u, k) => {
-    const s = fatias(c, u, ruidos[k], cal);
+    let s = fatias(c, u, ruidos[k], cal);
     const comp = comps[k];
-    const val = vals[k];
+    let val = vals[k];
+    if (c.segundo && c.segundo.a !== c.segundo.b && c.segundo.a < n && c.segundo.b < n) {
+      const r = aplicarSegundo(c.segundo, s);
+      s = r.s; val = Math.round(val * r.fica);
+    }
     comparecimento.push(comp);
     validos.push(val);
     eleitorado.push(u.eleitorado);
