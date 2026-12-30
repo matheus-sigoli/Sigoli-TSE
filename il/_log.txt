@@ -1,0 +1,68 @@
+ok 617761 https://data.gov.il/api/3/action/datastore_search?resource_id=b392b8ee-ba45-4ea0-bfed-f03a1a36e99c&limit=20000&offset=0
+ok 7094786 https://data.gov.il/api/3/action/datastore_search?resource_id=cc223336-07bc-485d-b160-62df92967c0a&limit=20000&offset=0
+ok 614070 https://data.gov.il/api/3/action/datastore_search?resource_id=9921a347-8466-4ef4-81f9-22523c5c4632&limit=20000&offset=0
+ok 7279765 https://data.gov.il/api/3/action/datastore_search?resource_id=419be3b0-fd30-455a-afc0-034ec36be990&limit=20000&offset=0
+ok 518519 https://data.gov.il/api/3/action/datastore_search?resource_id=3dc36e20-25d6-4496-ba6a-71d9bc917349&limit=20000&offset=0
+ok 5421858 https://data.gov.il/api/3/action/datastore_search?resource_id=3b9e911a-2e90-4587-b209-84171664056b&limit=20000&offset=0
+ok 542340 https://data.gov.il/api/3/action/datastore_search?resource_id=bd22cd14-138c-4917-931a-ef628c2a5a30&limit=20000&offset=0
+ok 5490963 https://data.gov.il/api/3/action/datastore_search?resource_id=22f3a195-3a79-436c-be23-cb606bc7b398&limit=20000&offset=0
+ok 634595 https://data.gov.il/api/3/action/datastore_search?resource_id=1a1c7b2b-e819-4ba9-b159-d68e3566c58b&limit=20000&offset=0
+ok 5847580 https://data.gov.il/api/3/action/datastore_search?resource_id=f79f9ba5-fe12-4b90-96cc-916f1b7c1c34&limit=20000&offset=0
+ok 524108 https://data.gov.il/api/3/action/datastore_search?resource_id=929b50c6-f455-4be2-b438-ec6af01421f2&limit=20000&offset=0
+ok 4806706 https://data.gov.il/api/3/action/datastore_search?resource_id=c3db5581-f48d-45fc-b221-e7635e940c41&limit=20000&offset=0
+ok 617778 https://data.gov.il/api/3/action/datastore_search?resource_id=c20cdcef-4d42-4241-a41b-6ca7ae51002d&limit=20000&offset=0
+ok 5494146 https://data.gov.il/api/3/action/datastore_search?resource_id=432d3185-545a-41d9-8c72-d10ee515919c&limit=20000&offset=0
+ok 4558274 https://data.gov.il/api/3/action/datastore_search?resource_id=840edb33-90ac-4176-8ad9-4cdcb8e5caa5&limit=20000&offset=0
+ok 3520003 https://data.gov.il/api/3/action/datastore_search?resource_id=70f8bc93-8d98-4c20-ad7c-768af713f1c5&limit=20000&offset=0
+ok 3267803 https://data.gov.il/api/3/action/datastore_search?resource_id=498b48e9-5af6-474d-b7a4-5ac1e21d3a08&limit=20000&offset=0
+ok 445305 https://data.gov.il/api/3/action/datastore_search?resource_id=9b17a3f4-8819-48cd-89db-22bea727fc3e&limit=20000&offset=0
+ok 32424 https://data.gov.il/api/3/action/datastore_search?resource_id=b13e55b8-7bac-4d7b-9d20-ee56e10ab411&limit=20000&offset=0
+ok 1239 https://data.gov.il/api/3/action/datastore_search?resource_id=6a7d110e-c376-48a6-a8f4-fb5bafa24665&limit=20000&offset=0
+ok 1527 https://data.gov.il/api/3/action/datastore_search?resource_id=82758a33-4296-499e-b7dd-6f248a9c0c5d&limit=20000&offset=0
+ok 2355 https://data.gov.il/api/3/action/datastore_search?resource_id=c64b23e7-cf47-47cf-ae4f-8a2c187d11c1&limit=20000&offset=0
+ok 445305 https://data.gov.il/api/3/action/datastore_search?resource_id=0728b1d3-5869-4870-9a5e-e979afbb1a59&limit=20000&offset=0
+ok 1527 https://data.gov.il/api/3/action/datastore_search?resource_id=a8535dda-da4b-43ab-bd02-3419b564f195&limit=20000&offset=0
+ok 32424 https://data.gov.il/api/3/action/datastore_search?resource_id=ae3fcec2-578d-4ad6-932c-86b46cc90ab0&limit=20000&offset=0
+ok 36910 https://data.gov.il/api/3/action/datastore_search?resource_id=425b2521-b811-47de-89ce-eee64588ee3c&limit=20000&offset=0
+ok 67630 https://data.gov.il/api/3/action/datastore_search?resource_id=c4916937-f5d3-4295-a22e-88a1af5cde6a&limit=20000&offset=0
+FALHOU 0 https://overpass-api.de/api/interpreter HTTP Error 406: Not Acceptable
+FALHOU 1 https://overpass-api.de/api/interpreter HTTP Error 406: Not Acceptable
+FALHOU 2 https://overpass-api.de/api/interpreter HTTP Error 406: Not Acceptable
+FALHOU 3 https://overpass-api.de/api/interpreter HTTP Error 406: Not Acceptable
+FALHOU 0 https://overpass-api.de/api/interpreter HTTP Error 406: Not Acceptable
+FALHOU 1 https://overpass-api.de/api/interpreter HTTP Error 406: Not Acceptable
+FALHOU 2 https://overpass-api.de/api/interpreter HTTP Error 406: Not Acceptable
+FALHOU 3 https://overpass-api.de/api/interpreter HTTP Error 406: Not Acceptable
+fim
+FALHOU 0 https://overpass-api.de/api/interpreter <urlopen error [Errno 101] Network is unreachable>
+FALHOU 1 https://overpass-api.de/api/interpreter <urlopen error [Errno 101] Network is unreachable>
+FALHOU 2 https://overpass-api.de/api/interpreter <urlopen error [Errno 101] Network is unreachable>
+FALHOU 3 https://overpass-api.de/api/interpreter <urlopen error [Errno 101] Network is unreachable>
+FALHOU 0 https://overpass-api.de/api/interpreter <urlopen error [Errno 101] Network is unreachable>
+FALHOU 1 https://overpass-api.de/api/interpreter <urlopen error [Errno 101] Network is unreachable>
+FALHOU 2 https://overpass-api.de/api/interpreter <urlopen error [Errno 101] Network is unreachable>
+FALHOU 3 https://overpass-api.de/api/interpreter <urlopen error [Errno 101] Network is unreachable>
+fim
+overpass https://overpass-api.de/api/interpreter 0 27977657
+overpass https://overpass-api.de/api/interpreter 0 1783881
+memorando 25 0 https://www.gov.il/BlobFolder/generalpage/appendixtomemorandum/ar/results_Appendix_to_the_memorandum.pdf
+memorando 26 0 https://www.gov.il/BlobFolder/generalpage/mandates/he/results_Appendix_to_the_memorandum_26th%20Knesset%20Elections.pdf
+memorando 16 0 https://www.gov.il/BlobFolder/dynamiccollectorresultitem/memorandum-knesset16/he/archive_knesset16_memorandum-apdx16.pdf
+memorando 16 0 https://www.gov.il/BlobFolder/dynamiccollectorresultitem/memorandum-knesset16/he/archive_knesset16_memorandum16.pdf
+memorando 17 0 https://www.gov.il/BlobFolder/dynamiccollectorresultitem/memorandum-knesset17/he/archive_knesset17_memorandum-apdx17.pdf
+memorando 17 0 https://www.gov.il/BlobFolder/dynamiccollectorresultitem/memorandum-knesset17/he/archive_knesset17_memorandum17.pdf
+memorando 18 0 https://www.gov.il/BlobFolder/dynamiccollectorresultitem/memorandum-knesset18/he/archive_knesset18_memorandum-apdx18.pdf
+memorando 18 0 https://www.gov.il/BlobFolder/dynamiccollectorresultitem/memorandum-knesset18/he/archive_knesset18_memorandum18.pdf
+memorando 19 0 https://www.gov.il/BlobFolder/dynamiccollectorresultitem/memorandum-knesset19/he/archive_knesset19_memorandum-apdx19.pdf
+memorando 19 0 https://www.gov.il/BlobFolder/dynamiccollectorresultitem/memorandum-knesset19/he/archive_knesset19_memorandum19.pdf
+memorando 20 0 https://www.gov.il/BlobFolder/dynamiccollectorresultitem/memorandum-knesset20/he/archive_knesset20_memorandum-apdx20.pdf
+memorando 20 0 https://www.gov.il/BlobFolder/dynamiccollectorresultitem/memorandum-knesset20/he/archive_knesset20_memorandum20.pdf
+memorando 21 0 https://www.gov.il/BlobFolder/dynamiccollectorresultitem/memorandum-knesset21/he/archive_knesset21_memorandum-apdx21.pdf
+memorando 21 0 https://www.gov.il/BlobFolder/dynamiccollectorresultitem/memorandum-knesset21/he/archive_knesset21_memorandum21.pdf
+memorando 22 0 https://www.gov.il/BlobFolder/dynamiccollectorresultitem/memorandum-knesset22/he/archive_knesset22_memorandum-apdx22.pdf
+memorando 22 0 https://www.gov.il/BlobFolder/dynamiccollectorresultitem/memorandum-knesset22/he/archive_knesset22_memorandum22.pdf
+memorando 23 0 https://www.gov.il/BlobFolder/dynamiccollectorresultitem/memorandum-knesset23/he/archive_knesset23_memorandum-apdx23.pdf
+memorando 23 0 https://www.gov.il/BlobFolder/dynamiccollectorresultitem/memorandum-knesset23/he/archive_knesset23_memorandum23.pdf
+memorando 24 0 https://www.gov.il/BlobFolder/dynamiccollectorresultitem/memorandum-knesset24/he/archive_knesset24_memorandum-apdx24.pdf
+memorando 24 22 https://www.gov.il/BlobFolder/dynamiccollectorresultitem/memorandum-knesset24/he/archive_knesset24_memorandum24.pdf
+fim
