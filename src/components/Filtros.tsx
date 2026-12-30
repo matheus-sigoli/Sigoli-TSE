@@ -57,6 +57,10 @@ interface Props {
   aoAlternarSoma?: () => void;
   /** mapa pintado pela quantidade de eleitores (mais escuro = mais eleitores) */
   mapaEleitores?: boolean;
+  /** só o vencedor, sem degradê (ADR 0129) */
+  soVencedor?: boolean;
+  mapaParcial?: boolean;
+  aoAlternarVencedor?: () => void;
   aoAlternarEleitores?: () => void;
   soUrbano?: boolean;
   /** a opção vale para a cidade aberta (destaca a área urbana dela) */
@@ -326,6 +330,15 @@ function Filtros(p: Props) {
           <span>Só a área urbana {p.urbanoCidade
             ? <small>mostra só a parte urbana da cidade (setores urbanos do Censo 2022 do IBGE, via DataCross), sem a zona rural; o painel continua somando a cidade inteira</small>
             : <small>pinta só a mancha urbana de cada município (setores urbanos do Censo 2022 do IBGE, via DataCross); o resto do município fica em branco</small>}</span>
+        </label>
+      ) : null}
+
+      {p.aoAlternarVencedor ? (
+        <label className="campo soma-varios">
+          <input type="checkbox" checked={!!p.soVencedor} onChange={p.aoAlternarVencedor} />
+          <span>Só o vencedor <small>{p.mapaParcial
+            ? 'cor cheia de quem venceu, sem o degradê da porcentagem: deixa iguais os lugares com e sem a porcentagem (este mapa é parcial)'
+            : 'cor cheia de quem venceu em cada lugar, sem o degradê da porcentagem'}</small></span>
         </label>
       ) : null}
 

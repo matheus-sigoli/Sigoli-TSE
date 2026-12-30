@@ -99,16 +99,18 @@ export function calcularVisao(
     focoSoVitorias?: boolean;
     /** totais do arquivo que o mapa do estado usa (mesma lista de candidatos): define a ordem das cores */
     totalCores?: { c: number[]; p: number[]; pintam?: { c: number[]; p: number[] } };
+    /** só o vencedor (ADR 0129): cada unidade com a cor cheia do vencedor, sem o degradê da porcentagem */
+    soVencedor?: boolean;
   },
 ): Visao {
-  if (arq.resumo) return visaoResumo(arq, recorte, opcoes.daltonico);
+  if (arq.resumo) return visaoResumo(arq, recorte, opcoes.daltonico, opcoes.soVencedor);
   return visaoCompleta(arq, recorte, opcoes);
 }
 
 function visaoCompleta(
   arq: ArquivoResultado,
   recorte: Recorte,
-  { daltonico, foco, municipios, totalCores, focoSoVitorias }: { daltonico: boolean; foco: Foco; municipios?: Municipio[]; focoSoVitorias?: boolean; totalCores?: { c: number[]; p: number[]; pintam?: { c: number[]; p: number[] } } },
+  { daltonico, foco, municipios, totalCores, focoSoVitorias, soVencedor }: { daltonico: boolean; foco: Foco; municipios?: Municipio[]; focoSoVitorias?: boolean; soVencedor?: boolean; totalCores?: { c: number[]; p: number[]; pintam?: { c: number[]; p: number[] } } },
 ): Visao {
   const prop = arq.tipo === 'prop';
   const chavesTela = chavesDaAbrangencia(arq, recorte.abr, recorte.ano);
@@ -210,7 +212,7 @@ function visaoCompleta(
       const iv = r.c.findIndex((x) => x > 0);
       if (iv < 0) return SEM_DADOS;
       if (foco && (foco.tipo !== 'c' || foco.idx !== iv)) return foco.tipo === 'c' && focoSoVitorias ? NEUTRO['30'] : NEUTRO['10'];
-      return r.f ? corDaFaixa(coresC[iv], r.f / 100) : coresC[iv]['50'];
+      return r.f && !soVencedor ? corDaFaixa(coresC[iv], r.f / 100) : coresC[iv]['50'];
     }
     if (foco) {
       const votos = foco.tipo === 'p'
@@ -218,7 +220,8 @@ function visaoCompleta(
         : prop ? votosEsparso(r.c, foco.idx) : r.c[foco.idx];
       const faixas = foco.tipo === 'p' ? coresP[foco.idx] : coresC[foco.idx];
       // onde outro venceu: cinza médio, que não se confunde com os tons claros do degradê
-      if (focoSoVitorias && !(votos > 0 && venceu(r, foco, votos))) return NEUTRO['30'];
+      if ((focoSoVitorias || soVencedor) && !(votos > 0 && venceu(r, foco, votos))) return NEUTRO['30'];
+      if (soVencedor) return faixas['50'];
       return votos > 0 ? corDaFaixa(faixas, votos / v) : NEUTRO['10'];
     }
     const lista = prop ? r.p! : r.c;
@@ -228,6 +231,7 @@ function visaoCompleta(
       if (lista[i] > max) { max = lista[i]; idx = i; }
     }
     if (idx < 0) return SEM_DADOS;
+    if (soVencedor) return (prop ? coresP[idx] : coresC[idx])['50'];
     return corDaFaixa(prop ? coresP[idx] : coresC[idx], max / v);
   };
 
@@ -295,7 +299,7 @@ function votosEsparso(c: number[], idx: number) {
   return 0;
 }
 
-function visaoResumo(arq: ArquivoResumo, recorte: Recorte, daltonico: boolean): Visao {
+function visaoResumo(arq: ArquivoResumo, recorte: Recorte, daltonico: boolean, soVencedor = false): Visao {
   // ordena partidos pela quantidade de municípios vencidos
   const vitorias = new Array(arq.partidos.length).fill(0);
   for (const m of Object.values(arq.mun)) vitorias[m[0]]++;
@@ -306,7 +310,7 @@ function visaoResumo(arq: ArquivoResumo, recorte: Recorte, daltonico: boolean): 
   for (const [ibge, [p, pct]] of Object.entries(arq.mun)) {
     if (recorte.municipios && !recorte.municipios.has(ibge)) continue;
     // mapa parcial (ADR 0121): negativo = só o vencedor (-1) ou a faixa dele (-50 = 50% a 59%)
-    cores.set(ibge, pct < 0 ? (pct === -1 ? faixas[p]['50'] : corDaFaixa(faixas[p], -pct / 100)) : corDaFaixa(faixas[p], pct / 1000));
+    cores.set(ibge, soVencedor ? faixas[p]['50'] : pct < 0 ? (pct === -1 ? faixas[p]['50'] : corDaFaixa(faixas[p], -pct / 100)) : corDaFaixa(faixas[p], pct / 1000));
   }
   return {
     tipo: 'resumo',

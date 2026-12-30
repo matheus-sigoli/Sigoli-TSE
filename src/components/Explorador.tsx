@@ -91,6 +91,8 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
   const foco = lerFoco(params.get('foco'));
   // ?cor=eleitores: o mapa pintado pela quantidade de eleitores (mais escuro = mais eleitores), não pelo vencedor
   const mapaEleitores = params.get('cor') === 'eleitores';
+  // só o vencedor (ADR 0129): cor cheia, sem degradê; junta mapas com e sem a porcentagem
+  const soVencedor = params.get('cor') === 'vencedor';
   // só a área urbana dos municípios (ADR 0107)
   const soUrbano = params.get('urb') === '1';
   // bairros sem local de votação juntos do vizinho com resultado (?unir=1, ADR 0089)
@@ -526,11 +528,11 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
     const totalCores = base && !base.resumo ? { c: base.total.c, p: base.total.p, pintam: base.pintam } : undefined;
     definirAnoCores(ano);
     definirCoresEscolhidas(coresEscolhidas);
-    const v = calcularVisao(arq, { abr, municipios: recorteMunicipios, ano }, { daltonico, foco: focoValido, focoSoVitorias, municipios: municipios.dados ?? undefined, totalCores });
+    const v = calcularVisao(arq, { abr, municipios: recorteMunicipios, ano }, { daltonico, foco: focoValido, focoSoVitorias, soVencedor, municipios: municipios.dados ?? undefined, totalCores });
     // por estado, com grandes regiões escolhidas: a lista de eleitos só das UFs delas
     if (porEstado && v.eleitosPorUf && recorteMunicipios) v.eleitosPorUf = Object.fromEntries(Object.entries(v.eleitosPorUf).filter(([uf]) => recorteMunicipios.has(uf)));
     return v;
-  }, [resultado.dados, resultadoEstado.dados, gruposAreas, abr, recorteMunicipios, daltonico, foco, focoSoVitorias, municipios.dados, ano, coresEscolhidas, porEstado]);
+  }, [resultado.dados, resultadoEstado.dados, gruposAreas, abr, recorteMunicipios, daltonico, foco, focoSoVitorias, municipios.dados, ano, coresEscolhidas, porEstado, soVencedor]);
 
   // ---- nomes
   // nomes das zonas e distritos da época (eleição municipal antiga, ADR 0099)
@@ -1056,6 +1058,9 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
         aoEscolherExterior={(id) => aoSelecionar(id)}
         modoSoma={modoSoma}
         mapaEleitores={mapaEleitores}
+        soVencedor={soVencedor}
+        mapaParcial={!!visao?.parciais}
+        aoAlternarVencedor={resultado.dados ? () => atualizarBusca({ cor: soVencedor ? null : 'vencedor' }) : undefined}
         unirBairros={unirBairros}
         contarImpugnados={contarImp}
         aoAlternarImpugnados={contarImp || temImpugnados(resultadoBruto.dados) ? () => atualizarBusca({ impugnados: contarImp ? null : '1' }) : undefined}
