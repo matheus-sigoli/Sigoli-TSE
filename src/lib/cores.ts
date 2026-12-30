@@ -176,6 +176,8 @@ export const chavePartido = (sigla: string) => {
   if (anoCores < 1945 && (ANTIGOS_FAIXAS[`${k}RV`] || ANTIGOS_BASE[`${k}RV`])) return `${k}RV`;
   if (anoCores < 1950 && k === 'PAN') return 'PANRV';
   // República de 1946 (até 1965): partidos da época com a paleta própria (POPULISTA_FAIXAS, acima)
+  // a ED (Esquerda Democrática, 1945–1949) é o partido que virou o PSB: as mesmas cores
+  if (anoCores < 1966 && k === 'ED') return 'PSB45';
   if (anoCores < 1966 && POPULISTA_BASE[`${k}45`]) return `${k}45`;
   if (k === 'PSD' && anoCores < 2011) return 'PSD41';
   // 1989: PP, PPB e PMB eram outros partidos (sem relação com os de hoje); o PCB de 1989 é o que virou PPS e Cidadania

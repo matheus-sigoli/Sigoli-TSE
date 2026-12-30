@@ -32,7 +32,9 @@ export async function acharLogos(pais: string, anoTxt: string | number, itens: I
   const doPais = m[pais] ?? {};
   const ano = parseInt(String(anoTxt), 10) || 9999;
   const filDoAno = fil[pais]?.[String(ano)] ?? {};
-  const achar = (x?: string) => (x ? doPais[x] ?? doPais[normalizarChave(x)] : undefined);
+  // ED (Esquerda Democrática, 1945–1949) é o partido que virou o PSB: a mesma logo, com o nome ED
+  const mesmo = (x: string) => (pais === 'br' && ano < 1966 && normalizarChave(x) === 'ED' ? 'PSB' : x);
+  const achar = (x?: string) => (x ? doPais[mesmo(x)] ?? doPais[normalizarChave(mesmo(x))] : undefined);
   return itens.map((c) => {
     // filiação do candidato na eleição (ADR 0079): quando a chave é o nome da pessoa, vale a logo do partido dela
     const f = filDoAno[normalizarChave(c.logo ?? '')] ?? filDoAno[normalizarChave(c.nome)] ?? filDoAno[normalizarChave(c.partido ?? '')];

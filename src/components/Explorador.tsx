@@ -19,6 +19,7 @@ import {
   type ArquivoResultado, type CargoSlug, type Turno,
 } from '@/lib/dominio';
 import { pct, titulo, votos } from '@/lib/formato';
+import { cenarioDe } from '@/lib/cenarios';
 import { buscar, urlResultadoNivel, useUrbano,
   ArquivoAusente, lerNivel, naRegiao, useMalhaEstados, NOME_TIPO_REGIAO, nomeRegioesPais, regioesDoPais, continentesDe, continenteDe, nomeLista, useBairros, useLocais, useMalha, useMalhaCidade, useMalhaRegiao, useMunicipios, useRegioes, useResultado,
   type Local, type Nivel, type NivelArquivo,
@@ -281,10 +282,14 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
   const resultadoBruto = useResultado(ano, cargoSlug, turno, abr, nivelArquivo, daCidade ? cid : null);
   // candidatos desmarcados (ADR 0066, majoritário): saem da soma e do mapa; as cores seguem o arquivo do estado, intacto
   const fds = useForaDaSoma<string>(`${ano}:${cargoSlug}:${turno}:${abr}:${cid ?? ''}`);
+  // duas versões do mapa (ADR 0128): a segunda (?cen=2) tira um candidato de partido incerto
+  const cenario = cenarioDe(ano, cargoSlug, abr);
+  const cen2 = !!cenario && params.get('cen') === '2';
+  const fora = useMemo(() => (cen2 ? new Set([...fds.fora, cenario!.tirar]) : fds.fora), [cen2, cenario, fds.fora]);
   const resultado = useMemo(() => {
     const dados = contarImp ? contarImpugnados(resultadoBruto.dados) : resultadoBruto.dados;
-    return fds.fora.size ? { ...resultadoBruto, dados: tirarCandidatosBR(dados, fds.fora) } : dados === resultadoBruto.dados ? resultadoBruto : { ...resultadoBruto, dados };
-  }, [resultadoBruto, fds.fora, contarImp]);
+    return fora.size ? { ...resultadoBruto, dados: tirarCandidatosBR(dados, fora) } : dados === resultadoBruto.dados ? resultadoBruto : { ...resultadoBruto, dados };
+  }, [resultadoBruto, fora, contarImp]);
   // arquivo do mapa do estado: a ordem das cores sai dele, para cada candidato ter a mesma cor em todos os níveis
   // (eleição municipal: na cidade, os candidatos são só os dela; a ordem das cores sai do arquivo da cidade)
   const resultadoEstado = useResultado(ano, cargoSlug, turno, abr, daCidade && cid ? nivelArquivo : 'municipios', daCidade ? cid : null);
@@ -672,8 +677,8 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
   const [slide, setSlide] = useState<{ dados: DadosSlide; mapa: { svg: string; w: number; h: number } | null } | null>(null);
   const dadosSlide = (): DadosSlide => {
     const a = resultado.dados as ArquivoResultado;
-    const fora = (chave: string) => { const c = a.cands[Number(chave.slice(2))]; return !c || fds.fora.has(c.id) || !!c.anulado; };
-    const ls = visao!.candidatos.filter((l) => !fora(l.chave) && l.votos > 0);
+    const tirado = (chave: string) => { const c = a.cands[Number(chave.slice(2))]; return !c || fora.has(c.id) || !!c.anulado; };
+    const ls = visao!.candidatos.filter((l) => !tirado(l.chave) && l.votos > 0);
     return {
       ano: String(ano),
       turno: cargo.turnos.includes(2) && ano >= 1989 ? (turno === 2 ? 'Segundo turno' : 'Primeiro turno') : '',
@@ -1159,14 +1164,15 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
         coresEscolhidas={daltonico ? null : coresEscolhidas}
         aoEscolherCor={escolherCor}
         aoRestaurarCores={restaurarCores}
-        fora={fds.fora}
+        fora={fora}
         aoDesmarcar={(id) => {
           const a = resultado.dados;
           const i = a && !a.resumo ? a.cands.findIndex((c) => c.id === id) : -1;
           if (i >= 0 && params.get('foco') === `c:${i}`) atualizarBusca({ foco: null });
-          fds.alternar(id);
+          if (cen2 && id === cenario!.tirar) atualizarBusca({ cen: null }); else fds.alternar(id);
         }}
-        aoLimparFora={fds.limpar}
+        aoLimparFora={() => { fds.limpar(); if (cen2) atualizarBusca({ cen: null }); }}
+        cenario={cenario ? { rotulos: cenario.rotulos, nota: cenario.nota, atual: cen2 ? 2 : 1, aoMudar: (n) => atualizarBusca({ cen: n === 2 ? '2' : null, foco: null }) } : null}
       />
     </div>
   );
