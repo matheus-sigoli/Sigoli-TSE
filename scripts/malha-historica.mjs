@@ -324,7 +324,9 @@ for (const arq of [...ufs.map((u) => `uf/${u.uf}.json`), 'br.json']) {
 }
 for (const [uf, txt] of Object.entries(manterAntigo)) writeFileSync(join(OUT_DIR, 'uf', `${uf}.json`), txt);
 const destino = `public/geo/${ANO}`;
-rmSync(destino, { recursive: true, force: true });
+// troca só a malha municipal (uf/ e br.json); o resto da pasta do ano (zonas-cidade, cidade, estados.json...) fica
+rmSync(join(destino, 'uf'), { recursive: true, force: true });
+rmSync(join(destino, 'br.json'), { force: true });
 cpSync(OUT_DIR, destino, { recursive: true });
 // República Velha (ADR 0098): só as UFs com resultado por município ganham a malha da UF (as outras só têm o total do
 // estado e nem página de UF); o br.json leva todas
