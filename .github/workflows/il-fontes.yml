@@ -13,7 +13,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          git fetch -q origin il-fontes && git show origin/il-fontes:il/_ckan.json > /tmp/ckan.json && mkdir -p data/il && cp /tmp/ckan.json data/il/_ckan.json || true
+          git fetch -q origin il-fontes && mkdir -p data && git --work-tree=data checkout origin/il-fontes -- il && git reset -q && gunzip -f data/il/_ckan.json.gz || true; ls -R data/il | head
       - run: timeout 110m python3 -u scripts/israel/baixar.py || true
       - run: |
           tail -60 data/il/_log.txt; gzip -9 data/il/*.json data/il/*/*.json || true; du -sh data/il; find data/il -size +95M -delete

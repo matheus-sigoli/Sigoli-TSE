@@ -5,7 +5,7 @@ Israel: baixa as fontes públicas das eleições para o Knesset (roda no GitHub 
   Central de Eleições (conjunto votes-knesset: por localidade 19ª–25ª, por urna 16ª–25ª) e os dicionários de localidades,
   autoridades locais e distritos.
 - OpenStreetMap (Overpass): limites administrativos de Israel e da Judeia e Samaria (níveis 4, 5, 6, 8).
-Saída em data/il/. Sem User-Agent falso. Uso: python3 scripts/israel/baixar.py
+Saída em data/il/. User-Agent: o do projeto (o Overpass recusa o padrão do Python). Uso: python3 scripts/israel/baixar.py
 """
 import json, os, time, urllib.parse, urllib.request
 
@@ -17,7 +17,7 @@ log = open(f'{OUT}/_log.txt', 'a', encoding='utf8')
 def pegar(url, dados=None):
     for t in range(4):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, data=dados), timeout=600) as r:
+            with urllib.request.urlopen(urllib.request.Request(url, data=dados, headers={'User-Agent': 'Sigoli.TSE (github.com/matheus-sigoli/Sigoli-TSE) baixar.py'}), timeout=600) as r:
                 b = r.read()
             print('ok', len(b), url[:160], file=log, flush=True)
             return b
@@ -48,19 +48,19 @@ if not P:
         b = pegar('https://data.gov.il/api/3/action/package_search?' + urllib.parse.urlencode({'q': q, 'rows': 50}))
         for p in json.loads(b)['result']['results'] if b else []: P[p['name']] = p
 os.makedirs(f'{OUT}/votos', exist_ok=True)
-for r in P['votes-knesset']['resources']:
+for r in ([] if os.path.exists(f'{OUT}/votos/25-ishuv.json.gz') else P['votes-knesset']['resources']):
     import re
     k = re.search(r'ה-(\d+)', r['name']).group(1); tipo = 'ishuv' if 'ישוב' in r['name'] else 'kalpi'
     datastore(r['id'], f'votos/{k}-{tipo}')
 os.makedirs(f'{OUT}/dic', exist_ok=True)
-for pk in ('data-dictionary-person', 'data-doctionary-business', 'dictionaries', 'municipal-authorities'):
+for pk in [] if os.listdir(f'{OUT}/dic') else ('data-dictionary-person', 'data-doctionary-business', 'dictionaries', 'municipal-authorities'):
     for r in P.get(pk, {}).get('resources', []):
         if r.get('datastore_active') and any(w in r['name'] for w in ('יישובים', 'רשויות', 'מחוזות', 'נפות', 'מוניציפ')):
             datastore(r['id'], f'dic/{pk}-{r["id"][:8]}')
 
 # OpenStreetMap: limites (Israel + Judeia e Samaria), com geometria
 q = '''[out:json][timeout:900];
-(relation["boundary"="administrative"]["admin_level"~"^(4|5|6|8)$"](29.3,34.2,33.4,35.95););
+(relation["boundary"="administrative"]["admin_level"~"^(4|5|6|7|8)$"](29.3,34.2,33.4,35.95););
 out geom;'''
 b = pegar('https://overpass-api.de/api/interpreter', urllib.parse.urlencode({'data': q}).encode())
 if b: open(f'{OUT}/osm-limites.json', 'wb').write(b)
