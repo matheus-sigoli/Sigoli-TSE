@@ -1,0 +1,29 @@
+# CEM-USP (Centro de Estudos da Metrópole, CC BY 4.0): zonas, distritos e locais de votação (RMSP, estado de SP, regiões
+# metropolitanas e Brasil) → ramo cem-fontes. O container do Claude não alcança o site do CEM; o runner sim.
+name: CEM fontes
+on:
+  push:
+    branches: [cem-baixar]
+    paths: [.github/workflows/cem-fontes.yml, scripts/cem/lista.txt]
+permissions:
+  contents: write
+jobs:
+  baixar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p cem
+          while read -r nome url; do
+            [ -z "$nome" ] && continue
+            curl -4 -sS -f -L --max-time 900 -A 'Sigoli.TSE (github.com/matheus-sigoli/Sigoli-TSE)' -o "cem/$nome" "https://centrodametropole.fflch.usp.br$url" && echo "ok $(stat -c%s cem/$nome) $nome" || echo "FALHOU $nome"
+            sleep 2
+          done < scripts/cem/lista.txt
+          du -sh cem
+          # arquivos > 95 MB não cabem no git: partir em pedaços
+          for f in cem/*.zip; do s=$(stat -c%s "$f"); if [ "$s" -gt 95000000 ]; then split -b 90m -d "$f" "$f.parte"; rm "$f"; echo "partido $f"; fi; done
+      - run: |
+          cd cem && git init -q && git config user.name "github-actions[bot]" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -q -b cem-fontes && git add . && git commit -qm "CEM fontes [skip ci]"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" cem-fontes

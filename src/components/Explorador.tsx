@@ -1112,7 +1112,7 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
           {porEstado ? ' · Mapa por estado (resultado de cada estado inteiro)' : ''}
           {suplementar(ano, cargoSlug) ? ` · Eleição suplementar (${suplementar(ano, cargoSlug)!.datas})${anoGeo !== ano && nivel !== 'municipios' ? `; ${suplementar(ano, cargoSlug)!.semLocais ? `áreas das zonas de ${anoGeo}; o TSE não publica a votação por seção desta eleição (sem bairros e locais)` : `locais, bairros e zonas do cadastro de ${anoGeo}, casados pelo código do local`}` : ''}` : ''}
           {(malhaUrbana && soUrbano && podeUrbano) || (soUrbano && urbanoDaCidade) ? ' · Área urbana: setores urbanos do Censo 2022 (IBGE), via DataCross' : ''}
-          {nivel === 'zonas' ? (ano <= 1990 ? (zonasDeOutroAno(ano) ? ` · Zonas: ${zonasDeOutroAno(ano)}` : '') : ` · Áreas das zonas aproximadas pelos locais de votação${zonasDeOutroAno(ano) ? ` (${zonasDeOutroAno(ano)})` : ''}`) : ''}
+          {nivel === 'zonas' ? (ano <= 1990 ? (zonasDeOutroAno(ano) ? ` · Zonas: ${zonasDeOutroAno(ano)}` : '') : abr === 'sp' && (ano === 2018 || ano === 2020) ? ' · Zonas: Centro de Estudos da Metrópole (CEM-USP, CC BY 4.0)' : abr === 'sp' && ano >= 1994 && ano <= 2024 && ano !== 2022 && ano % 2 === 0 ? ' · Zonas da Grande São Paulo: Centro de Estudos da Metrópole (CEM-USP, CC BY 4.0); no resto do estado, aproximadas pelos locais de votação' : ` · Áreas das zonas aproximadas pelos locais de votação${zonasDeOutroAno(ano) ? ` (${zonasDeOutroAno(ano)})` : ''}`) : ''}
           {cid && nivel === 'bairros' && !comDistritos ? ' · Círculos: bairros do cadastro do TSE, sem área no IBGE' : ''}
           {(cid || regiaoLocais) && nivel === 'locais'
             ? [
