@@ -36,3 +36,11 @@ Presidente e o Vice por estado (1894–1930).
   municípios.
 - 1891 (indireta, pelo Congresso), o Vice suplementar de 1922 e a apuração oposicionista de 1910 não entraram.
 - As malhas do acervo (`data/malhas-historicas/BR*/`) ficam fora do Git: para refazer, rodar `malha-municipal-acervo.py` com os .zip.
+
+## Atualização (30/12/2026): malha do ano em todos os anos com resultado por município
+`data/malhas-historicas/anos.json` passa a cobrir todos os anos de 1889 a 1930 (até 1905 a malha de 1900, até 1915 a
+de 1911, até 1928 a de 1920 e 1929–1930 a de 1933, do acervo). Antes, 1926, 1927 e 1930 e vários estados de anos que já
+tinham malha (ex.: 1922 na BA, CE, AM, PR, RJ e SP) apareciam na malha atual: os votos foram somados nos municípios da
+época (`dobrar-malha.py`) e as malhas do ano refeitas (`malha-historica.mjs`). As legendas da malha seguem o ano.
+RN 1930 (Presidente e Vice) por município: recorte de jornal «RN 1930» do acervo (`data/tre/1930/rn-*-acervo.csv`);
+somas 17.516 × 470 e 17.519 × 469, as do recorte (o total do estado continua o do Congresso).

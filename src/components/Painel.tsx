@@ -577,14 +577,15 @@ function ResumoMunicipal({ ano, visao, cargo, turno }: { ano: number; visao: Vis
   );
 }
 
+/** a malha municipal do acervo de cada ano da República Velha (como data/malhas-historicas/anos.json) */
+export const malhaRV = (a: number) => (a <= 1905 ? '1900' : a <= 1915 ? '1911' : a <= 1928 ? '1920' : '1933');
+
 /** anos com a malha histórica do IBGE (scripts/malha-historica.mjs): escolhida por UF entre as de 1950 a 1985 */
 const MALHA_HISTORICA: Record<number, string> = {
   1945: '1950',
   1835: '1872',
-  // República Velha (ADR 0098): malhas do acervo de 1900, 1911 e 1920
-  ...Object.fromEntries([1892, 1897, 1898, 1902, 1904].map((a) => [a, '1900'])),
-  ...Object.fromEntries([1906, 1908, 1910, 1912, 1915].map((a) => [a, '1911'])),
-  ...Object.fromEntries([1916, 1918, 1920, 1921, 1922, 1928].map((a) => [a, '1920'])),
+  // República Velha (ADR 0098): malhas do acervo de 1900, 1911, 1920 e 1933 (data/malhas-historicas/anos.json)
+  ...Object.fromEntries(Array.from({ length: 42 }, (_, i) => 1889 + i).map((a) => [a, malhaRV(a)])),
   1947: '1940', 1950: '1950', 1954: '1950', 1955: '1955', 1958: '1960', 1960: '1960', 1965: '1960 e 1970', 1962: '1960', 1966: '1970', 1970: '1970', 1974: '1975', 1978: '1975', 1982: '1980 e 1985', 1986: '1985',
   1988: '1991', 1989: '1991', 1990: '1991', // do acervo (ADR 0097): a mais próxima que há; municípios criados depois da eleição voltam à origem
 };
