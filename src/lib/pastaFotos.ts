@@ -48,21 +48,24 @@ export async function daPasta(p: Pasta, fundo = 0, cargo?: string, uf?: string):
 
 /** a foto do candidato: o nome do arquivo tem de caber no nome dele (ou o contrário: «LULA» em «LUIZ INÁCIO LULA DA
  * SILVA»); entre as do mesmo nome, a do ano da eleição, senão a mais recente antes dele, senão a mais próxima depois.
- * Com o cargo do slide, a foto de outra subpasta de cargo não entra (a de presidente não vai para governador e
- * vice-versa); foto fora de subpasta de cargo vale para todos, mas perde para a da subpasta certa. */
+ * Separação por estado, não por cargo (ADR 0138): a foto de uma subpasta de estado só vale nesse estado; a foto de outro
+ * cargo (Milton Campos de Vice-Presidente no Governo de Minas; o governador que depois foi senador) também vale, mas só
+ * com o nome do arquivo (nome e sobrenome) inteiro no do candidato, e perde para a da subpasta do cargo certo. */
 export function acharFoto(lista: ArquivoFoto[], nomes: string[], ano: number, cargo?: string, uf?: string): ArquivoFoto | null {
   const cands = nomes.map((n) => normalizar(n).split(' ').filter(Boolean)).filter((t) => t.length);
   let melhor: { f: ArquivoFoto; p: number } | null = null;
   for (const f of lista) {
-    if (cargo && f.cargo && f.cargo !== cargo) continue;
     // foto de subpasta de estado: só no estado dela
     if (uf && f.uf && f.uf !== uf) continue;
-    let casa = 0;
+    const outroCargo = !!(cargo && f.cargo && f.cargo !== cargo);
+    let casa = 0, inteiro = false;
     for (const t of cands) {
       const dentro = f.tokens.every((x) => t.includes(x)), contem = t.every((x) => f.tokens.includes(x));
       if (dentro && contem) casa = Math.max(casa, 3); else if (dentro || contem) casa = Math.max(casa, 2);
+      // «Milton Campos» em «MILTON SOARES CAMPOS»: nome e sobrenome do arquivo inteiros no nome do candidato
+      if (dentro && f.tokens.length >= 2) inteiro = true;
     }
-    if (!casa) continue;
+    if (!casa || (outroCargo && !inteiro)) continue;
     const dist = f.ano === null ? 500 : f.ano === ano ? 0 : f.ano < ano ? ano - f.ano : 1000 + f.ano - ano;
     const p = casa * 10000 - dist + (cargo && f.cargo === cargo ? 5000 : 0) + (uf && f.uf === uf ? 2000 : 0);
     if (!melhor || p > melhor.p) melhor = { f, p };

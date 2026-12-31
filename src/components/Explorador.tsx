@@ -25,6 +25,7 @@ import { buscar, urlResultadoNivel, useArquivo, useUrbano,
   type Local, type Nivel, type NivelArquivo,
 } from '@/lib/dados';
 import { agruparLocais, calcularVisao, CODIGO_UF, ufDoIbge, type Foco } from '@/lib/resultados';
+import type { Titular } from './Painel';
 import { definirAnoCores, definirCoresEscolhidas, NEUTRO, SEM_ELEICAO, SO_TOTAL, TRACO_FINO } from '@/lib/cores';
 import { capitalDoEstado, capitalDoPais } from '@/lib/capitais';
 import { montarCsv } from '@/lib/exportar';
@@ -525,6 +526,10 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
   const estadosNac = useArquivo<ArquivoResultado | ArquivoResumo>(nacResumo ? () => buscar<ArquivoResultado | ArquivoResumo>(urlResultadoNivel(ano, cargoSlug, turno, 'br', 'estados')) : null, `nac:${ano}:${cargoSlug}:${turno}:${nacResumo}`);
   const nac = nacResumo && estadosNac.dados && !estadosNac.dados.resumo ? estadosNac.dados : null;
   const arquivoPainel = nac ?? resultado.dados;
+  // titular do cargo na eleição (ADR 0138): public/data/{ano}/titulares.json
+  const titularesAno = useArquivo<Record<string, Record<string, Titular[]>>>(() => buscar<Record<string, Record<string, Titular[]>>>(`/data/${ano}/titulares.json`).catch(() => ({})), `titulares:${ano}`);
+  const ondeTitular = cargoSlug === 'presidente' ? 'br' : cargoSlug === 'prefeito' ? (cid ?? (mun && !multi ? mun : null)) : abr.length === 2 && abr !== 'br' ? abr : null;
+  const titulares = ondeTitular ? titularesAno.dados?.[cargoSlug]?.[ondeTitular] ?? null : null;
 
   const visao = useMemo(() => {
     if (!resultado.dados) return null;
@@ -1206,6 +1211,7 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
           if (cen2 && id === cenario!.tirar) atualizarBusca({ cen: null }); else fds.alternar(id);
         }}
         aoLimparFora={() => { fds.limpar(); if (cen2) atualizarBusca({ cen: null }); }}
+        titulares={turno === 1 || cargoSlug !== 'senador' ? titulares : null}
         cenario={cenario ? { rotulos: cenario.rotulos, nota: cenario.nota, atual: cen2 ? 2 : 1, aoMudar: (n) => atualizarBusca({ cen: n === 2 ? '2' : null, foco: null }) } : null}
       />
     </div>

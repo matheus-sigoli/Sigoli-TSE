@@ -3,7 +3,7 @@ import { formatarComposicao } from '@/lib/coligacao';
 import ForaDaSoma, { BotaoDesmarcar } from './ForaDaSoma';
 import Link from 'next/link';
 import { memo, useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { acharFoto, daAcervo, type ArquivoFoto } from '@/lib/pastaFotos';
+import { acharFoto, daAcervo, normalizar, type ArquivoFoto } from '@/lib/pastaFotos';
 import { textoSobre, type Faixas } from '@/lib/cores';
 import { IconeCor, SeletorCor } from './SeletorCor';
 import { preCarregar, urlResultadoNivel, type Local, type Nivel } from '@/lib/dados';
@@ -56,6 +56,8 @@ interface Props {
   fora: Set<string>;
   aoDesmarcar: (id: string) => void;
   aoLimparFora: () => void;
+  /** quem ocupava o cargo na eleição (ADR 0138) */
+  titulares?: Titular[] | null;
   /** duas versões do mapa (ADR 0128) */
   cenario?: { rotulos: [string, string]; nota: string; atual: 1 | 2; aoMudar: (n: 1 | 2) => void } | null;
 }
@@ -205,6 +207,7 @@ function Painel(p: Props) {
           </p>
         ) : null}
         {p.nota ? <p className="subtitulo nota-municipio">{p.nota}</p> : null}
+        {p.titulares?.length ? <LinhaTitular titulares={p.titulares} ano={p.ano} cargo={cargo.slug} uf={p.abr} candidatos={visao?.candidatos ?? []} /> : null}
         {p.cenario ? (
           <>
             <div className="segmentado" role="group" aria-label="Versão do mapa">
@@ -385,6 +388,36 @@ function Painel(p: Props) {
   );
 }
 
+export interface Titular { nome: string; partido?: string; eleito_em?: number; nota?: string }
+/** o candidato é o titular? (nomes em formatos diferentes: «FERNANDO HENRIQUE» e «FERNANDO HENRIQUE CARDOSO») */
+const mesmaPessoa = (a: string, b: string) => {
+  const x = normalizar(a).split(' ').filter((t) => t.length > 2), y = normalizar(b).split(' ').filter((t) => t.length > 2);
+  return x.length > 1 && y.length > 1 && (x.every((t) => y.includes(t)) || y.every((t) => x.includes(t)));
+};
+/** «Titular: foto, nome (partido), eleito em…» e quem disputa a reeleição (ADR 0138) */
+function LinhaTitular({ titulares, ano, cargo, uf, candidatos }: { titulares: Titular[]; ano: number; cargo: string; uf?: string; candidatos: Linha[] }) {
+  const [lista, setLista] = useState<ArquivoFoto[] | null>(null);
+  useEffect(() => { let vivo = true; daAcervo().then((l) => { if (vivo) setLista(l); }); return () => { vivo = false; }; }, []);
+  return (
+    <div className="titulares">
+      <span className="titulares-rotulo">{titulares.length > 1 ? 'Titulares' : 'Titular'}{cargo === 'senador' ? ' das vagas' : ''}:</span>
+      {titulares.map((t) => {
+        const f = lista ? acharFoto(lista, [t.nome], ano, cargo, uf && uf.length === 2 && uf !== 'br' ? uf : undefined) : null;
+        const disputa = candidatos.some((l) => l.chave.startsWith('c') && mesmaPessoa(l.nome, t.nome));
+        return (
+          <span key={t.nome} className="titular" title={t.nota}>
+            {f?.src ? <img className="titular-foto" src={f.src} alt="" /> : null}
+            <span>
+              <strong>{titulo(t.nome)}</strong>{t.partido ? ` (${t.partido})` : ''}
+              <small>{t.nota ? ` · ${t.nota}` : t.eleito_em ? ` · eleito em ${t.eleito_em}` : ''}{disputa ? ' · disputa a reeleição' : ''}</small>
+            </span>
+          </span>
+        );
+      })}
+    </div>
+  );
+}
+
 const ROTULO_VICE: Record<string, string> = { v: 'Vice', s1: '1º suplente', s2: '2º suplente' };
 
 /** Reserva do avatar quando não há número (ex.: resumo nacional por partido): sigla ou iniciais. */
@@ -406,7 +439,7 @@ function useFotos(linhas: Linha[], ano: number, cargo?: string, uf?: string) {
     for (const l of linhas) {
       if (!l.chave.startsWith('c') || l.nome === l.partido) continue;
       const f = acharFoto(lista, [l.nome], ano, cargo, uf && uf.length === 2 && uf !== 'br' ? uf : undefined);
-      if (f?.src && (f.cargo ?? cargo) === cargo) out[l.chave] = f.src;
+      if (f?.src) out[l.chave] = f.src;
     }
     return out;
   }, [lista, linhas, ano, cargo, uf]);
