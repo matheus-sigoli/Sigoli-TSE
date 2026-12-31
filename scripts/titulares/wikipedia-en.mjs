@@ -5,10 +5,17 @@ const UA = 'Sigoli.TSE (github.com/matheus-sigoli/Sigoli-TSE)';
 const SAIDA = 'data/titulares-wikidata';
 const UFS = { ac: 'Acre', al: 'Alagoas', ap: 'Amapá', am: 'Amazonas', ba: 'Bahia', ce: 'Ceará', df: 'the Federal District (Brazil)', es: 'Espírito Santo', go: 'Goiás', gb: 'Guanabara', ma: 'Maranhão', mt: 'Mato Grosso', ms: 'Mato Grosso do Sul', mg: 'Minas Gerais', pa: 'Pará', pb: 'Paraíba', pr: 'Paraná', pe: 'Pernambuco', pi: 'Piauí', rj: 'Rio de Janeiro (state)', rn: 'Rio Grande do Norte', rs: 'Rio Grande do Sul', ro: 'Rondônia', rr: 'Roraima', sc: 'Santa Catarina', sp: 'São Paulo (state)', se: 'Sergipe', to: 'Tocantins' };
 const api = async (params) => {
-  const r = await fetch(`https://en.wikipedia.org/w/api.php?${new URLSearchParams({ format: 'json', formatversion: '2', ...params })}`, { headers: { 'User-Agent': UA } });
-  return r.ok ? r.json() : null;
+  // devagar e com novas tentativas: a API limita quem pede rápido demais
+  for (let t = 0; t < 5; t++) {
+    await new Promise((s) => setTimeout(s, 3000 + 10000 * t));
+    const r = await fetch(`https://en.wikipedia.org/w/api.php?${new URLSearchParams({ format: 'json', formatversion: '2', maxlag: '5', ...params })}`, { headers: { 'User-Agent': UA, 'Api-User-Agent': UA } });
+    if (r.ok) { const j = await r.json(); if (!j.error || j.error.code === 'missingtitle') return j; console.log('erro', j.error.code); }
+    else console.log('HTTP', r.status);
+  }
+  return null;
 };
 for (const [uf, nome] of Object.entries(UFS)) {
+  if (fs.existsSync(`${SAIDA}/en-${uf}.html`)) continue;
   let titulo = null;
   for (const t of [`List of governors of ${nome}`, `List of governors of ${nome.replace(/ \(.*\)$/, '')}`, `Governor of ${nome.replace(/ \(.*\)$/, '')}`]) {
     const j = await api({ action: 'parse', page: t, prop: 'text', redirects: '1' });
