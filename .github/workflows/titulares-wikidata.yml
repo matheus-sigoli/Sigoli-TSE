@@ -1,7 +1,10 @@
-# Titulares de fato (ADR 0139): mandatos de presidente, governador e senador no Wikidata, gravados no ramo
-# titulares-fontes (aplicados com scripts/titulares/aplicar.py). Roda no push do ramo titulares-baixar.
+# Titulares de fato (ADR 0139): mandatos de presidente, governador e senador no Wikidata e nas listas de governadores
+# da Wikipédia (inglês, alemão, espanhol, francês, italiano), gravados no ramo titulares-fontes. No main (todo mês e
+# à mão), também aplica: data/titulares/mandatos.json → data/titulares-automaticos.csv → public/data/{ano}/titulares.json.
 name: Titulares do Wikidata
 on:
+  schedule:
+    - cron: '41 7 3 * *'
   push:
     branches: [titulares-baixar]
   workflow_dispatch:
@@ -10,7 +13,7 @@ permissions:
 jobs:
   titulares:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
         with:
@@ -22,7 +25,25 @@ jobs:
       - run: node scripts/titulares/wikipedia-en.mjs
       - name: Gravar no ramo titulares-fontes
         run: |
-          mkdir /tmp/t && cp data/titulares-wikidata/* /tmp/t/ && cd /tmp/t
+          rm -rf /tmp/t && mkdir /tmp/t && cp data/titulares-wikidata/* /tmp/t/ && cd /tmp/t
           git init -q && git checkout -q -b titulares-fontes && git add .
           git -c user.name="Matheus Sigoli" -c user.email="224589668+matheus-sigoli@users.noreply.github.com" commit -qm "Titulares do Wikidata [skip ci]"
           git push -q --force "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" titulares-fontes
+      - name: Aplicar no site
+        if: github.ref_name == 'main'
+        run: |
+          pip install -q beautifulsoup4
+          python3 scripts/titulares/montar.py data/titulares-wikidata
+          SEM_AUTO=1 python3 scripts/titulares.py > /dev/null
+          python3 scripts/titulares/aplicar.py
+          python3 scripts/titulares.py > /dev/null
+          git config user.name "Matheus Sigoli"
+          git config user.email "224589668+matheus-sigoli@users.noreply.github.com"
+          git add data/titulares data/titulares-automaticos.csv public/data
+          if git diff --cached --quiet; then echo "nada mudou"; exit 0; fi
+          git commit -qm "Titulares (Wikidata e Wikipédia)"
+          for i in 1 2 3 4 5; do
+            git push -q origin HEAD:main && exit 0
+            sleep $((i * 10)); git pull -q --rebase origin main
+          done
+          exit 1
