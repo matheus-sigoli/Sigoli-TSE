@@ -71,7 +71,9 @@ export function acharFoto(lista: ArquivoFoto[], nomes: string[], ano: number, ca
       if (dentro && f.tokens.length >= 2 && f.tokens[0] === t[0] && naOrdem(f.tokens, t) && !t.some((x) => SUFIXOS.has(x) && !f.tokens.includes(x))) inteiro = true;
     }
     // foto de outro cargo: só com o nome inteiro e de até 30 anos de distância (homônimos de outra época)
-    if (!casa || (outroCargo && (!inteiro || (f.ano !== null && Math.abs(f.ano - ano) > 30)))) continue;
+    // mais de 30 anos de distância é outra pessoa com o mesmo nome (Israel Pinheiro de 1965 e o de 1998; «Gabriel» de 2026
+    // e Gabriel Passos de 1950)
+    if (!casa || (f.ano !== null && Math.abs(f.ano - ano) > 30) || (outroCargo && !inteiro)) continue;
     const dist = f.ano === null ? 500 : f.ano === ano ? 0 : f.ano < ano ? ano - f.ano : 1000 + f.ano - ano;
     // a do cargo certo (ou sem cargo) sempre ganha da de outro cargo
     const p = (outroCargo ? 0 : 100000) + casa * 10000 - dist + (uf && f.uf === uf ? 2000 : 0);
