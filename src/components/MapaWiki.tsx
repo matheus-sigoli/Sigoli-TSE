@@ -18,9 +18,11 @@ interface Props {
   /** legenda em wikicódigo (ADR 0117) */
   legenda?: string;
   aoFechar: () => void;
+  /** abre o gerador de slide com este mapa (ADR 0134) */
+  aoSlide?: (mapa: { svg: string; w: number; h: number }) => void;
 }
 
-export default function MapaWiki({ ano, cargo, turno, uf, daltonico, estado, cidades, totalCores, nomeArquivo, legenda, aoFechar }: Props) {
+export default function MapaWiki({ ano, cargo, turno, uf, daltonico, estado, cidades, totalCores, nomeArquivo, legenda, aoFechar, aoSlide }: Props) {
   const [copiada, setCopiada] = useState(false);
   const [quantas, setQuantas] = useState(Math.min(3, cidades.length));
   const [escolhidas, setEscolhidas] = useState<string[]>(() => cidades.slice(0, 3).map((c) => c.ibge));
@@ -124,6 +126,7 @@ export default function MapaWiki({ ano, cargo, turno, uf, daltonico, estado, cid
             <div className="wiki-botoes">
               <button type="button" className="slide-baixar" disabled={!final} onClick={() => baixar('svg')}>Baixar SVG (para a Wikipédia)</button>
               <button type="button" className="slide-baixar" disabled={!final} onClick={() => baixar('png')}>Baixar PNG</button>
+              {aoSlide ? <button type="button" className="slide-baixar" disabled={!final} onClick={() => final && aoSlide({ svg: final.svg, w: final.w, h: final.h })}>Gerar slide com este mapa</button> : null}
             </div>
           </div>
         </div>

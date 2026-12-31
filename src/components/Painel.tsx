@@ -342,6 +342,8 @@ function Painel(p: Props) {
               Mostrar mais {Math.min(POR_PAGINA, (abaAtiva === 'partidos' && prop ? visao.partidos : visao.candidatos).length - limite)}
             </button>
           ) : null}
+          {/* Presidente nos anos de resumo (ADR 0134): depois dos candidatos, o vencedor de cada estado */}
+          {visao.eleitosPorUf ? <Resumo ano={p.ano} visao={visao} cargo={cargo} turno={turno} /> : null}
         </>
       ) : null}
 
