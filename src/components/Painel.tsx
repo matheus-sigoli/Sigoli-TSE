@@ -388,7 +388,7 @@ function Painel(p: Props) {
   );
 }
 
-export interface Titular { nome: string; partido?: string; eleito_em?: number; nota?: string }
+export interface Titular { nome: string; partido?: string; eleito_em?: number; nota?: string; fonte?: string }
 /** o candidato é o titular? (nomes em formatos diferentes: «FERNANDO HENRIQUE» e «FERNANDO HENRIQUE CARDOSO») */
 const mesmaPessoa = (a: string, b: string) => {
   const x = normalizar(a).split(' ').filter((t) => t.length > 2), y = normalizar(b).split(' ').filter((t) => t.length > 2);
@@ -405,7 +405,7 @@ function LinhaTitular({ titulares, ano, cargo, uf, candidatos }: { titulares: Ti
         const f = lista ? acharFoto(lista, [t.nome], ano, cargo, uf && uf.length === 2 && uf !== 'br' ? uf : undefined) : null;
         const disputa = candidatos.some((l) => l.chave.startsWith('c') && mesmaPessoa(l.nome, t.nome));
         return (
-          <span key={t.nome} className="titular" title={t.nota}>
+          <span key={t.nome} className="titular" title={t.fonte ? `Fonte: ${t.fonte}` : undefined}>
             {f?.src ? <img className="titular-foto" src={f.src} alt="" /> : null}
             <span>
               <strong>{titulo(t.nome)}</strong>{t.partido ? ` (${t.partido})` : ''}

@@ -36,8 +36,14 @@ def eleitos(ano, cargo):
         for x in l: x.pop('_t', None)
     return out
 subs = {}
+# automáticos (ADR 0139: Wikipédia em inglês e Wikidata, scripts/titulares/aplicar.py) e, por cima, os manuais
+auto = {}
+arq = os.path.join(RAIZ, 'data/titulares-automaticos.csv')
+for r in csv.DictReader(open(arq, encoding='utf8')) if os.path.exists(arq) and not os.environ.get('SEM_AUTO') else []:
+    auto.setdefault((int(r['ano']), r['cargo'], r['onde']), []).append({'nome': r['nome'], 'partido': r['partido'], 'nota': r['nota'], 'fonte': r['fonte'], 'substitui': r.get('substitui') or ''})
 for r in csv.DictReader(open(os.path.join(RAIZ, 'data/titulares-substituicoes.csv'), encoding='utf8')):
     subs.setdefault((int(r['ano']), r['cargo'], r['onde']), []).append({'nome': r['nome'], 'partido': r['partido'], 'nota': r['nota']})
+for velho in glob.glob(os.path.join(D, '*', 'titulares.json')): os.remove(velho)  # recria todos
 por_ano = {}
 for cargo, (mn, mx) in MANDATO.items():
     lista = anos(cargo); cache = {}
@@ -49,6 +55,13 @@ for cargo, (mn, mx) in MANDATO.items():
         for a in sorted(ant, reverse=True):
             cache.setdefault(a, eleitos(a, cargo))
             for k, v in cache[a].items(): tit.setdefault(k, v)
+        for (sa, sc, onde), v in auto.items():
+            if sa != ano or sc != cargo: continue
+            for x in v:
+                novo = {k: x[k] for k in ('nome', 'partido', 'nota', 'fonte') if x.get(k)}
+                if x['substitui']:  # senado: troca só aquela vaga
+                    tit[onde] = [novo if y['nome'] == x['substitui'] else y for y in tit.get(onde, [])]
+                else: tit[onde] = [novo]
         for (sa, sc, onde), v in subs.items():
             if sa == ano and sc == cargo: tit[onde] = v
         if tit: por_ano.setdefault(ano, {})[cargo] = tit

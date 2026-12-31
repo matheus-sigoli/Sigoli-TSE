@@ -21,3 +21,4 @@ __pycache__/
 admin/
 data/auditoria-locais.csv
 data/auditoria-locais-resumo.csv
+data/titulares-wikidata/
