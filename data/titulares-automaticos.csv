@@ -26,7 +26,6 @@ ano,cargo,onde,nome,partido,nota,fonte,substitui
 1908,governador,pr,Alencar Guimarães,PRP,assumiu em fevereiro de 1908 no lugar de Joaquim Monteiro,Wikipédia (de)
 1909,governador,mg,Júlio Bueno Brandão,PRM,"interino, assumiu em outubro de 1908 no lugar de João Pinheiro",Wikipédia (en)
 1910,governador,mg,Venceslau Brás,PRM,assumiu em abril de 1909 no lugar de Júlio Bueno Brandão,Wikipédia (en)
-1910,presidente,br,Nilo Peçanha,,assumiu em junho de 1909 com a morte de Afonso Pena,Wikidata
 1912,governador,ce,Antônio Frederico de Carvalho Mota,,assumiu em janeiro de 1912 no lugar de Antônio Nogueira Accioli,Wikipédia (en)
 1912,governador,pb,João Lopes Machado,,no cargo desde outubro de 1908,Wikidata
 1913,governador,rn,Alberto Maranhão,PR Fed-RN,eleito em 1907,Sigoli.TSE
@@ -36,7 +35,6 @@ ano,cargo,onde,nome,partido,nota,fonte,substitui
 1918,governador,rj,Agnelo Collet,PRF,assumiu em junho de 1917 no lugar de Francisco Guimarães,Wikipédia (en)
 1919,governador,rn,Joaquim Ferreira Chaves,PR Fed-RN,eleito em 1913,Sigoli.TSE
 1921,governador,al,Manuel Capitolino da Rocha Carvalho,,assumiu em março de 1921 quando José Fernandes de Barros Lima deixou o cargo para disputar o governo,Wikipédia (en)
-1922,presidente,br,Epitácio Pessoa,PR-PB,eleito em 1919,Sigoli.TSE
 1923,governador,rj,Aurelino Leal,,assumiu em janeiro de 1923 no lugar de Raul Fernandes,Wikipédia (en)
 1924,governador,ce,Ildefonso Albano,,assumiu em julho de 1923 no lugar de Justiniano de Serpa,Wikipédia (en)
 1924,governador,mg,Raul Soares,PRM,eleito em 1922,Sigoli.TSE
@@ -92,21 +90,16 @@ ano,cargo,onde,nome,partido,nota,fonte,substitui
 1982,governador,rs,José Amaral de Souza,,no cargo desde março de 1979,Wikipédia (en)
 1982,governador,sc,Henrique Córdova,,no cargo desde maio de 1982,Wikipédia (it)
 1982,governador,sp,José Maria Marin,PDS,no cargo desde maio de 1982,Wikipédia (en)
-1986,governador,ac,Iolanda Fleming,PMDB,assumiu em março de 1986 no lugar de Nabor Júnior,Wikipédia (en)
-1986,governador,al,José de Medeiros Tavares,PDS,assumiu em maio de 1986 no lugar de Divaldo Suruagy,Wikipédia (en)
 1986,governador,es,José Moraes,PMDB,assumiu em maio de 1986 quando Gerson Camata deixou o cargo para disputar o Senado,Wikipédia (en)
 1986,governador,go,Onofre Quinan,PMDB,assumiu em fevereiro de 1986 no lugar de Iris Rezende,Wikipédia (de)
 1986,governador,mg,Hélio Garcia,MDB,assumiu em agosto de 1984 no lugar de Tancredo Neves,Wikipédia (en)
 1986,governador,ms,Ramez Tebet,PMDB,assumiu em março de 1986 quando Wilson Barbosa Martins deixou o cargo para disputar o Senado,Wikipédia (en)
 1986,governador,mt,Wilmar Peres de Faria,PDS,assumiu em maio de 1986 no lugar de Júlio Campos,Wikipédia (de)
 1986,governador,pb,Milton Bezerra Cabral,PDS,assumiu em abril de 1986 no lugar de Rivando Bezerra Cavalcanti,Wikipédia (de)
-1986,governador,pe,Gustavo Krause,PFL,assumiu em maio de 1986 quando Roberto Magalhães deixou o cargo para disputar o Senado,Wikipédia (de)
 1986,governador,pi,Bona Medeiros,PFL,assumiu em maio de 1986 quando Hugo Napoleão do Rego Neto deixou o cargo para disputar o Senado,Wikipédia (de)
 1986,governador,pr,João Elísio Ferraz de Campos,PMDB,assumiu em maio de 1986 quando José Richa deixou o cargo para disputar o Senado,Wikipédia (de)
 1986,governador,rn,Radir Pereira de Araujo,PDS,assumiu em maio de 1986 no lugar de José Agripino Maia,Wikipédia (en)
 1986,governador,ro,Ângelo Angelin,,no cargo desde maio de 1985,Wikipédia (en)
-1990,governador,ac,Édison Simão Cadaxo,PMDB,assumiu em março de 1989 no lugar de Flaviano Melo,Wikipédia (en)
-1990,governador,al,Moacir Andrade,PMDB,assumiu em maio de 1989 no lugar de Fernando Collor,Wikipédia (en)
 1990,governador,am,Vivaldo Frota,PFL,assumiu em abril de 1990 no lugar de Amazonino Mendes,Wikipédia (en)
 1990,governador,ba,Nilo Moraes Coelho,PMDB,assumiu em maio de 1989 no lugar de Waldir Pires,Wikipédia (de)
 1990,governador,ma,João Alberto de Souza,PFL,assumiu em abril de 1990 quando Epitácio Cafeteira deixou o cargo para disputar o Senado,Wikipédia (en)
@@ -116,7 +109,6 @@ ano,cargo,onde,nome,partido,nota,fonte,substitui
 1990,governador,rs,Synval Guazzelli,PMDB,assumiu em abril de 1990 quando Pedro Simon deixou o cargo para disputar o Senado,Wikipédia (en)
 1990,governador,sc,Casildo Maldaner,PMDB,assumiu em fevereiro de 1990 no lugar de Pedro Ivo Campos,Wikipédia (it)
 1990,governador,to,José Wilson Siqueira Campos,PDC,eleito em 1988,Sigoli.TSE
-1994,governador,ac,Romildo Magalhães da Silva,PDS,assumiu em maio de 1992 no lugar de Edmundo Pinto,Wikidata
 1994,governador,ba,Antônio Imbassahy,PFL,assumiu em maio de 1994 no lugar de Ruy Trindade,Wikipédia (de)
 1994,governador,ce,Francisco de Barros,,assumiu em setembro de 1994 no lugar de Ciro Gomes,Wikipédia (en)
 1994,governador,go,Agenor Rodrigues de Rezende,PMDB,assumiu em abril de 1994 quando Iris Rezende deixou o cargo para disputar o Senado,Wikipédia (de)
@@ -127,11 +119,9 @@ ano,cargo,onde,nome,partido,nota,fonte,substitui
 1994,governador,pr,Mário Pereira,PMDB,assumiu em abril de 1994 quando Roberto Requião deixou o cargo para disputar o Senado,Wikipédia (de)
 1994,governador,rj,Nilo Batista,PDT,assumiu em abril de 1994 quando Leonel Brizola deixou o cargo para disputar a Presidência,Wikipédia (en)
 1994,governador,rn,Vivaldo Costa,PL,assumiu em abril de 1994 quando José Agripino Maia deixou o cargo para disputar o Senado,Wikipédia (en)
-1998,governador,al,Manoel Gomes de Barros,,assumiu em julho de 1997 no lugar de Divaldo Suruagy,Wikipédia (en)
 1998,governador,go,Naphtali Alves de Souza,PMDB,assumiu em abril de 1998 quando Maguito Vilela deixou o cargo para disputar o Senado,Wikipédia (de)
 1998,governador,pb,José Maranhão,PMDB,assumiu em setembro de 1995 no lugar de Antônio Mariz,Wikipédia (de)
 1998,governador,to,Raimundo Nonato Pires dos Santos,PFL,assumiu em abril de 1998 quando José Wilson Siqueira Campos deixou o cargo para disputar o governo,Wikipédia (en)
-2002,governador,ap,Dalva de Souza Figueiredo,PT,assumiu em abril de 2002 no lugar de João Capiberibe,Wikipédia (en)
 2002,governador,ba,Otto Alencar,PFL,assumiu em abril de 2002 quando César Borges deixou o cargo para disputar o Senado,Wikipédia (de)
 2002,governador,ce,Beni Veras,,assumiu em abril de 2002 no lugar de Tasso Jereissati,Wikipédia (en)
 2002,governador,ma,José Reinaldo Tavares,PFL,assumiu em abril de 2002 quando Roseana Sarney deixou o cargo para disputar o Senado,Wikipédia (en)
@@ -143,7 +133,6 @@ ano,cargo,onde,nome,partido,nota,fonte,substitui
 2002,governador,sp,Geraldo Alckmin,PSDB,assumiu em março de 2001 no lugar de Mário Covas,Wikipédia (en)
 2002,senador,pa,Fernando de Castro Ribeiro,PMDB,assumiu em outubro de 2001 com a renúncia de Jader Fontenelle Barbalho,Wikidata,JADER FONTENELLE BARBALHO
 2002,senador,rj,Ernani de Souza Coelho,PT,assumiu em dezembro de 1998 a vaga de Benedita Souza da Silva,Wikidata,BENEDITA SOUZA DA SILVA
-2006,governador,al,Luís Abílio de Sousa Neto,PSB,assumiu em março de 2006 quando Ronaldo Lessa deixou o cargo para disputar o Senado,Wikipédia (en)
 2006,governador,go,Alcides Rodrigues,PP,assumiu em março de 2006 quando Marconi Perillo deixou o cargo para disputar o Senado,Wikipédia (de)
 2006,governador,pe,José Mendonça Filho,PFL,assumiu em março de 2006 no lugar de Jarbas Vasconcelos,Wikipédia (de)
 2006,governador,pr,Hermas Brandão,PSDB,assumiu em setembro de 2006 no lugar de Roberto Requião,Wikipédia (de)
@@ -154,7 +143,6 @@ ano,cargo,onde,nome,partido,nota,fonte,substitui
 2006,senador,es,Joao Baptista da Motta,PSDB,assumiu em janeiro de 2001 a vaga de Paulo Hartung,Wikidata,PAULO HARTUNG
 2006,senador,mg,Aelton José de Freitas,PMDB,assumiu em dezembro de 2002 a vaga de José Alencar,Wikidata,JOSÉ ALENCAR
 2010,governador,am,Omar Aziz,PSD,assumiu em março de 2010 quando Eduardo Braga deixou o cargo para disputar o Senado,Wikipédia (en)
-2010,governador,ap,Pedro Paulo Dias de Carvalho,PP,assumiu em abril de 2010 no lugar de Waldez Góes,Wikipédia (en)
 2010,governador,ma,Roseana Sarney,PMDB,assumiu em abril de 2009 no lugar de Jackson Lago,Wikipédia (en)
 2010,governador,mg,Antônio Anastasia,PSDB,assumiu em março de 2010 quando Aécio Neves deixou o cargo para disputar o Senado,Wikipédia (en)
 2010,governador,mt,Silval Barbosa,PMDB,assumiu em março de 2010 quando Blairo Maggi deixou o cargo para disputar o Senado,Wikipédia (de)
@@ -187,7 +175,6 @@ ano,cargo,onde,nome,partido,nota,fonte,substitui
 2018,senador,mg,José Perrella de Oliveira Costa,,assumiu em julho de 2011 com a morte de Itamar Franco,Wikidata,ITAMAR FRANCO
 2018,senador,mt,Cidinho,,assumiu em maio de 2016 a vaga de Blairo Maggi,Wikidata,BLAIRO MAGGI
 2018,senador,pi,Regina Sousa,PT,assumiu em janeiro de 2015 a vaga de Wellington Dias,Wikidata,WELLINGTON DIAS
-2022,governador,al,Paulo Dantas,MDB,assumiu em maio de 2022 no lugar de Klever Rêgo Loureiro,Wikipédia (en)
 2022,governador,ce,Izolda Cela,,assumiu em abril de 2022 no lugar de Camilo Santana,Wikipédia (en)
 2022,governador,ma,Carlos Brandão,PSB,assumiu em abril de 2022 quando Flávio Dino deixou o cargo para disputar o Senado,Wikipédia (en)
 2022,governador,rj,Cláudio Castro,PSC,assumiu em abril de 2021 no lugar de Wilson Witzel,Wikipédia (en)
