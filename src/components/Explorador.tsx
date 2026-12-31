@@ -719,6 +719,8 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
       turno: cargo.turnos.includes(2) && ano >= 1989 ? (turno === 2 ? 'Segundo turno' : 'Primeiro turno') : '',
       pais: 'br', cargo: cargoSlug, uf: abr.length === 2 && abr !== 'br' ? abr : undefined, local: nomeRecorte, tipo: cargo.slug === 'presidente' ? 'Eleições presidenciais' : `Eleições para ${cargo.nome.toLowerCase()}`,
       arquivo: `sigoli-${ano}-${cargoSlug}${turno === 2 ? '-2turno' : ''}-${cid ?? abr}`,
+      // titular (ADR 0138): no Senado, só quando há uma vaga só
+      titular: titulares?.length === 1 ? { nome: titulares[0].nome, partido: titulares[0].partido } : undefined,
       cands: ls.map((l) => {
         const v = l.vices?.find((x) => x.tipo === 'v');
         return {
