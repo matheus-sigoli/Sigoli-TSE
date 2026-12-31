@@ -1,6 +1,6 @@
 // Fotos dos candidatos a partir da pasta pública do Google Drive (ADR 0093).
 // Lê a pasta compartilhada por link (raiz em data/fotos-drive.json), percorre as subpastas («Presidente», …),
-// baixa cada imagem «Nome Ano.png», reduz para WebP (mantém a transparência) e grava em public/fotos/<subpasta>/,
+// baixa cada imagem «Nome Ano.png», reduz para WebP (mantém a transparência) e grava em public/fotos/<uf ou brasil>/,
 // com o índice public/fotos/fotos.json que o gerador de slides usa para pôr a foto de cada candidato sozinho.
 // Sem chave de API: a listagem vem da visualização incorporada da pasta (embeddedfolderview) e, se ela falhar,
 // da lista guardada em data/fotos-drive.json (atualizada pelo Claude com o conector do Drive).
@@ -77,9 +77,14 @@ for (const f of comAno) {
   const base = f.arquivo.replace(EXT, '').trim();
   // lista guardada antiga: «pasta» era só o 1º nível (o cargo)
   const cargo = f.cargo ?? (f.caminho ? undefined : cargoDaPasta(f.pasta || ''));
-  const pasta = f.caminho ? (f.pasta || 'outros') : `${slug(f.pasta || 'outros') || 'outros'}${f.uf ? `/${f.uf}` : ''}`;
-  const rel = `${pasta}/${slug(base)}.webp`;
-  if (feitos.has(rel)) { console.log(`repetido, fica o primeiro: ${f.arquivo}`); continue; }
+  // separadas por estado (ADR 0142): /fotos/{uf}/… para as das pastas de estado, /fotos/brasil/… para as nacionais
+  // (Presidente, Vice-Presidente); a mesma pessoa no mesmo ano em duas pastas de cargo do estado vira uma foto só
+  const rel = `${f.uf ?? 'brasil'}/${slug(base)}.webp`;
+  if (feitos.has(rel)) {
+    const ja = indice.find((x) => x.src === `/fotos/${rel}`);
+    if (ja && ja.cargo !== cargo) delete ja.cargo; // vale para os dois cargos
+    console.log(`repetido, fica o primeiro: ${f.arquivo}`); continue;
+  }
   try {
     const buf = Buffer.from(await (await pegar(`https://drive.google.com/uc?export=download&id=${f.id}`)).arrayBuffer());
     const img = sharp(buf).rotate();
