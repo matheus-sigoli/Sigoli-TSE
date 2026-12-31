@@ -16,16 +16,16 @@ import { usePathname, useRouter, useSearchParams } from 'next/navigation';
 import { useCallback, useEffect, useMemo, useState, useTransition } from 'react';
 import {
   UFS_EXTINTAS, abrangenciaValida, anoGeoDe, cargoPorSlug, ehSuplementar, nomeAbrangencia, rotaDe, suplementar, turnoDisponivel,
-  type ArquivoResultado, type CargoSlug, type Turno,
+  type ArquivoResultado, type ArquivoResumo, type CargoSlug, type Turno,
 } from '@/lib/dominio';
 import { pct, titulo, votos } from '@/lib/formato';
 import { cenarioDe } from '@/lib/cenarios';
-import { buscar, urlResultadoNivel, useUrbano,
+import { buscar, urlResultadoNivel, useArquivo, useUrbano,
   ArquivoAusente, lerNivel, naRegiao, useMalhaEstados, NOME_TIPO_REGIAO, nomeRegioesPais, regioesDoPais, continentesDe, continenteDe, nomeLista, useBairros, useLocais, useMalha, useMalhaCidade, useMalhaRegiao, useMunicipios, useRegioes, useResultado,
   type Local, type Nivel, type NivelArquivo,
 } from '@/lib/dados';
 import { agruparLocais, calcularVisao, CODIGO_UF, ufDoIbge, type Foco } from '@/lib/resultados';
-import { definirAnoCores, definirCoresEscolhidas, SEM_ELEICAO, SO_TOTAL, TRACO_FINO } from '@/lib/cores';
+import { definirAnoCores, definirCoresEscolhidas, NEUTRO, SEM_ELEICAO, SO_TOTAL, TRACO_FINO } from '@/lib/cores';
 import { capitalDoEstado, capitalDoPais } from '@/lib/capitais';
 import { montarCsv } from '@/lib/exportar';
 import { caixaGeo } from '@/lib/projecao';
@@ -519,8 +519,36 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
     for (const [area, inc] of gruposAreas) if (inc.includes(mun)) return atualizarBusca({ mun: area });
   }, [nivel, mun, gruposAreas, atualizarBusca]);
 
+  // Presidente e Vice nos anos de resumo (1950–1960, ADR 0134): o mapa continua o do resumo por município, mas o painel
+  // mostra os candidatos (foto, %, votos, vitórias) pelo resultado nacional, a soma dos estados (estados.json)
+  const nacResumo = abr === 'br' && !porEstado && !cid && (cargoSlug === 'presidente' || cargoSlug === 'vice-presidente') && !!resultado.dados?.resumo;
+  const estadosNac = useArquivo<ArquivoResultado | ArquivoResumo>(nacResumo ? () => buscar<ArquivoResultado | ArquivoResumo>(urlResultadoNivel(ano, cargoSlug, turno, 'br', 'estados')) : null, `nac:${ano}:${cargoSlug}:${turno}:${nacResumo}`);
+  const nac = nacResumo && estadosNac.dados && !estadosNac.dados.resumo ? estadosNac.dados : null;
+  const arquivoPainel = nac ?? resultado.dados;
+
   const visao = useMemo(() => {
     if (!resultado.dados) return null;
+    if (nac && resultado.dados.resumo) {
+      definirAnoCores(ano);
+      definirCoresEscolhidas(coresEscolhidas);
+      const r = resultado.dados;
+      const focoNac = foco && foco.tipo === 'c' && foco.idx < nac.cands.length ? foco : null;
+      const vNac = calcularVisao(nac, { abr: 'br', municipios: null, ano }, { daltonico, foco: null, municipios: municipios.dados ?? undefined });
+      const v = calcularVisao(r, { abr, municipios: recorteMunicipios, ano }, { daltonico, foco: null, soVencedor, municipios: municipios.dados ?? undefined });
+      const idxDo = (partido: string) => nac.cands.findIndex((c: { partido: string }) => c.partido === partido);
+      const vencedores = new Map<string, string>();
+      for (const [k, x] of Object.entries(r.mun)) {
+        const i = idxDo(r.partidos[(x as unknown as number[])[0]]);
+        if (i >= 0) vencedores.set(k, `c:${i}`);
+      }
+      let cores = v.cores;
+      if (focoNac) {
+        // concorrente escolhido: os municípios em que ele venceu, na cor do mapa; o resto em cinza
+        cores = new Map(v.cores);
+        for (const k of cores.keys()) if (vencedores.has(k) && vencedores.get(k) !== `c:${focoNac.idx}`) cores.set(k, NEUTRO['30']);
+      }
+      return { ...vNac, cores, legenda: v.legenda, parciais: v.parciais, corEstado: v.corEstado, vencedores, eleitosPorUf: v.eleitosPorUf };
+    }
     // o foco aponta para índices do arquivo atual; ignora se não couber
     const arq = !resultado.dados.resumo && gruposAreas.size ? agruparLocais(resultado.dados, gruposAreas) : resultado.dados;
     const focoValido = foco && !arq.resumo && (foco.tipo === 'c' ? foco.idx < arq.cands.length : foco.idx < arq.partidos.length) ? foco : null;
@@ -532,7 +560,7 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
     // por estado, com grandes regiões escolhidas: a lista de eleitos só das UFs delas
     if (porEstado && v.eleitosPorUf && recorteMunicipios) v.eleitosPorUf = Object.fromEntries(Object.entries(v.eleitosPorUf).filter(([uf]) => recorteMunicipios.has(uf)));
     return v;
-  }, [resultado.dados, resultadoEstado.dados, gruposAreas, abr, recorteMunicipios, daltonico, foco, focoSoVitorias, municipios.dados, ano, coresEscolhidas, porEstado, soVencedor]);
+  }, [resultado.dados, resultadoEstado.dados, gruposAreas, abr, recorteMunicipios, daltonico, foco, focoSoVitorias, municipios.dados, ano, coresEscolhidas, porEstado, soVencedor, nac]);
 
   // ---- nomes
   // nomes das zonas e distritos da época (eleição municipal antiga, ADR 0099)
@@ -678,7 +706,7 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
   }, [wiki, visao, legendaOutro, abr, turno, ano, cargoSlug, cargo]);
   const [slide, setSlide] = useState<{ dados: DadosSlide; mapa: { svg: string; w: number; h: number } | null } | null>(null);
   const dadosSlide = (): DadosSlide => {
-    const a = resultado.dados as ArquivoResultado;
+    const a = arquivoPainel as ArquivoResultado;
     const tirado = (chave: string) => { const c = a.cands[Number(chave.slice(2))]; return !c || fora.has(c.id) || !!c.anulado; };
     const ls = visao!.candidatos.filter((l) => !tirado(l.chave) && l.votos > 0);
     return {
@@ -700,7 +728,7 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
   };
   const vitorias = useMemo(() => {
     const venc = visao?.vencedores;
-    if (!venc || !malha.dados || (mun && !multi) || abr === 'exterior' || resultado.dados?.resumo) return null;
+    if (!venc || !malha.dados || (mun && !multi) || abr === 'exterior' || (resultado.dados?.resumo && !nac)) return null;
     const ids = new Set<string>();
     for (const f of malha.dados.municipios.features) {
       if (f.geometry?.type !== 'Polygon' && f.geometry?.type !== 'MultiPolygon') continue;
@@ -732,7 +760,7 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
     const unidade = porEstado ? ['estado', 'estados'] : nivel === 'zonas' ? ['zona', 'zonas'] : nivel === 'bairros' ? (malha.dados.municipios.features.some((f) => (f.properties as { t?: string } | null)?.t) ? ['distrito', 'distritos'] : ['bairro', 'bairros'])
       : nivel === 'locais' ? ['local de votação', 'locais de votação'] : ['município', 'municípios'];
     return { porLinha, unidade: unidade as [string, string], capital: capital?.nome ?? null, semDado, total };
-  }, [visao?.vencedores, malha.dados, mun, multi, abr, resultado.dados, nivel, cid, porEstado, ano, recorteMunicipios, coresMapa, juntoDe]);
+  }, [visao?.vencedores, malha.dados, mun, multi, abr, resultado.dados, nivel, cid, porEstado, ano, recorteMunicipios, coresMapa, juntoDe, nac]);
   // ---- exportar os resultados da tela numa planilha (CSV, ADR 0026): as unidades do recorte (cidade aberta, região,
   // seleção somada) ou todas as do arquivo; uma linha por unidade e concorrente
   const exportar = useCallback(() => {
@@ -1099,7 +1127,7 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
             descrever={descreverFeicao}
             aoExportar={resultado.dados && !resultado.dados.resumo ? exportar : undefined}
             aoWiki={abr.length === 2 && abr !== 'br' && !cid && nivel === 'municipios' && !porEstado && !mapaEleitores && resultado.dados && !resultado.dados.resumo && resultado.dados.tipo === 'maj' ? setWiki : undefined}
-            aoSlide={visao && resultado.dados && !resultado.dados.resumo && resultado.dados.tipo === 'maj' && visao.candidatos.length ? (m) => setSlide({ mapa: m, dados: dadosSlide() }) : undefined}
+            aoSlide={visao && arquivoPainel && !arquivoPainel.resumo && arquivoPainel.tipo === 'maj' && visao.candidatos.length ? (m) => setSlide({ mapa: m, dados: dadosSlide() }) : undefined}
             tracoArea={regiaoLocais || regiaoBairros ? TRACO_FINO : undefined}
           />
         ) : null}
@@ -1135,7 +1163,8 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
       {wiki && cidadesWiki.length ? (
         <MapaWiki ano={ano} cargo={cargoSlug} turno={turno} uf={abr} daltonico={daltonico} estado={wiki} cidades={cidadesWiki}
           totalCores={resultadoEstado.dados && !resultadoEstado.dados.resumo ? { c: resultadoEstado.dados.total.c, p: resultadoEstado.dados.total.p, pintam: resultadoEstado.dados.pintam } : undefined}
-          nomeArquivo={`sigoli-${ano}-${cargoSlug}${turno === 2 ? '-2turno' : ''}-${abr}`} legenda={textoLegendaWiki} aoFechar={() => setWiki(null)} />
+          nomeArquivo={`sigoli-${ano}-${cargoSlug}${turno === 2 ? '-2turno' : ''}-${abr}`} legenda={textoLegendaWiki} aoFechar={() => setWiki(null)}
+          aoSlide={visao && arquivoPainel && !arquivoPainel.resumo && arquivoPainel.tipo === 'maj' && visao.candidatos.length ? (m) => { setWiki(null); setSlide({ mapa: m, dados: dadosSlide() }); } : undefined} />
       ) : null}
       {slide ? <GeradorSlide dados={slide.dados} mapa={slide.mapa} aoFechar={() => setSlide(null)} /> : null}
       <Painel
@@ -1155,7 +1184,7 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
         trilha={trilha}
         visao={visao}
         vitorias={vitorias}
-        arquivo={resultado.dados}
+        arquivo={arquivoPainel}
         foco={foco}
         ausente={ausente}
         erro={resultado.erro && !ausente ? resultado.erro.message : null}
