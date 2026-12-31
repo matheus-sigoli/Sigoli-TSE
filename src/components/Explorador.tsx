@@ -36,8 +36,8 @@ import { Alcas, useLarguras } from './Colunas';
 import Painel, { malhaRV, textoVitorias } from './Painel';
 import GeradorSlide, { normalizarChave, pastaLogo, type DadosSlide } from './GeradorSlide';
 import Carregando from './Carregando';
-import MapaWiki, { type CandidataWiki } from './MapaWiki';
-import { legendaWiki, type LegendaTurno } from '@/lib/legendaWiki';
+import MapaWiki, { type CandidataWiki, type DadosInfobox } from './MapaWiki';
+import { blocosDaLegenda, legendaWiki, rotuloFaixa, type LegendaTurno } from '@/lib/legendaWiki';
 
 // O mapa (SVG, ADR 0010) só entra no navegador: depende do tamanho da janela.
 const Mapa = dynamic(() => import('./Mapa'), { ssr: false, loading: () => <div className="mapa-canvas" /> });
@@ -675,16 +675,18 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
   // resultado deixa o mapa parcial: o painel avisa que a contagem pode mudar.
   // slide 1920 × 1080 (ADR 0067): o resultado do recorte, os dois primeiros em destaque
   const [wiki, setWiki] = useState<{ svg: string; w: number; h: number } | null>(null);
+  const unidadeWiki = regiaoLocais ? 'local de votação' : 'município';
   // cidades para o mapa da Wikipédia: as do estado, da maior para a menor (eleitorado; sem ele, comparecimento; nos
   // mapas antigos, que só têm os votos válidos, os válidos ou a soma dos votos)
   const cidadesWiki = useMemo((): CandidataWiki[] => {
-    const a = resultado.dados;
+    // no mapa por local de votação (ADR 0141), as cidades vêm do arquivo por município do estado
+    const a = regiaoLocais ? resultadoEstado.dados : resultado.dados;
     if (!wiki || !a || a.resumo) return [];
-    const feats = new Map((malha.dados?.municipios.features ?? []).map((f) => [String(f.id), f]));
+    const feats = new Map(((regiaoLocais ? malhaUf.dados : malha.dados)?.municipios.features ?? []).map((f) => [String(f.id), f]));
     return Object.entries(a.mun).filter(([id]) => /^\d{7}$/.test(id))
       .map(([id, r]) => ({ ibge: id, nome: titulo(indiceMunicipios.porIbge.get(id)?.nome ?? id), eleitorado: r.t[0] || r.t[1] || r.t[3] || (Array.isArray(r.c) ? r.c.reduce((x: number, v: number, i: number) => x + (a.municipal && r.c.length !== a.cands.length ? (i % 2 ? v : 0) : v), 0) : 0), cor: coresMapa?.get(id) ?? '#BDBDBD', contorno: feats.get(id) }))
       .sort((x, y) => y.eleitorado - x.eleitorado);
-  }, [wiki, resultado.dados, malha.dados, indiceMunicipios, coresMapa]);
+  }, [wiki, resultado.dados, resultadoEstado.dados, regiaoLocais, malhaUf.dados, malha.dados, indiceMunicipios, coresMapa]);
   // legenda do mapa da Wikipédia (ADR 0117): este turno pela visão da tela; o outro turno (se houver no estado), do arquivo
   const [legendaOutro, setLegendaOutro] = useState<LegendaTurno | null>(null);
   const doisTurnosWiki = !!wiki && cargo.turnos.includes(2) && turnoDisponivel(cargo, abr, 2, ano);
@@ -693,11 +695,11 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
     if (!wiki || !doisTurnosWiki) return;
     const outro: Turno = turno === 2 ? 1 : 2;
     let vivo = true;
-    buscar<ArquivoResultado>(urlResultadoNivel(ano, cargoSlug, outro, abr, 'municipios')).then((arq) => {
+    buscar<ArquivoResultado>(urlResultadoNivel(ano, cargoSlug, outro, abr, regiaoLocais ? 'locais' : 'municipios')).then((arq) => {
       if (!vivo || !arq || arq.resumo || !Object.keys(arq.mun).length) return;
       definirAnoCores(ano);
       const v = calcularVisao(arq, { abr, municipios: null, ano }, { daltonico, foco: null, focoSoVitorias: false, municipios: municipios.dados ?? undefined, totalCores: { c: arq.total.c, p: arq.total.p, pintam: arq.pintam } });
-      setLegendaOutro({ turno: outro, visao: v, arquivo: `sigoli-${ano}-${cargoSlug}${outro === 2 ? '-2turno' : ''}-${abr}-wikipedia.svg` });
+      setLegendaOutro({ turno: outro, visao: v, arquivo: `sigoli-${ano}-${cargoSlug}${outro === 2 ? '-2turno' : ''}-${abr}${regiaoLocais ? '-locais' : ''}-wikipedia.svg` });
     }).catch(() => {});
     return () => { vivo = false; };
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -706,9 +708,35 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
     if (!wiki || !visao || !visao.vencedores) return '';
     const PREP: Record<string, string> = { ba: 'na', pb: 'na', al: 'em', go: 'em', mg: 'em', pe: 'em', ro: 'em', rr: 'em', sc: 'em', sp: 'em', se: 'em' };
     const local = `${PREP[abr] ?? 'no'} ${nomeAbrangencia(abr)}`;
-    const atual: LegendaTurno = { turno, visao, arquivo: `sigoli-${ano}-${cargoSlug}${turno === 2 ? '-2turno' : ''}-${abr}-wikipedia.svg` };
-    return legendaWiki(legendaOutro ? [atual, legendaOutro] : [atual], { cargo: cargo.nome, local, ano, doisTurnos: cargo.turnos.includes(2) });
-  }, [wiki, visao, legendaOutro, abr, turno, ano, cargoSlug, cargo]);
+    const atual: LegendaTurno = { turno, visao, arquivo: `sigoli-${ano}-${cargoSlug}${turno === 2 ? '-2turno' : ''}-${abr}${regiaoLocais ? '-locais' : ''}-wikipedia.svg` };
+    return legendaWiki(legendaOutro ? [atual, legendaOutro] : [atual], { cargo: cargo.nome, local, ano, doisTurnos: cargo.turnos.includes(2), unidade: unidadeWiki });
+  }, [wiki, visao, legendaOutro, abr, turno, ano, cargoSlug, cargo]); // eslint-disable-line react-hooks/exhaustive-deps
+  // infobox (ADR 0141): o quadro na imagem e o código {{Info/Eleição…}}
+  const infoboxWiki = useMemo(() => {
+    if (!wiki || !visao || !visao.vencedores) return null;
+    const { blocos, total } = blocosDaLegenda(visao);
+    return { titulo: `Candidato mais votado por ${unidadeWiki} (${votos(total)}):`, blocos: blocos.map((b) => ({ ...b, faixas: b.faixas.map((f) => ({ cor: f.cor, n: f.n, rotulo: rotuloFaixa(f.k) })) })) };
+  }, [wiki, visao]); // eslint-disable-line react-hooks/exhaustive-deps
+  const dadosInfobox = useMemo((): DadosInfobox | null => {
+    if (!wiki || !visao) return null;
+    const PREP: Record<string, string> = { ba: 'na', pb: 'na', al: 'em', go: 'em', mg: 'em', pe: 'em', ro: 'em', rr: 'em', sc: 'em', sp: 'em', se: 'em' };
+    const local = nomeAbrangencia(abr), prep = PREP[abr] ?? 'no';
+    const tipoArt = cargo.slug === 'presidente' ? 'presidencial' : cargo.municipal ? 'municipais' : 'estaduais';
+    const titulo1 = (y: number) => cargo.slug === 'presidente' ? `Eleição presidencial no Brasil em ${y}` : `Eleições ${tipoArt} ${prep} ${local} em ${y}`;
+    const anos = ELEICOES.filter((e) => e.disponivel && e.ano !== ano && temCargo(e.ano, cargoSlug) && temPaginaUf(e.ano, cargoSlug, abr)).map((e) => e.ano);
+    const ant = Math.max(...anos.filter((y) => y < ano)), prox = Math.min(...anos.filter((y) => y > ano));
+    const DATAS: Record<number, string> = { 1945: '2 de dezembro de 1945', 1947: '19 de janeiro de 1947', 1950: '3 de outubro de 1950', 1954: '3 de outubro de 1954', 1955: '3 de outubro de 1955', 1958: '3 de outubro de 1958', 1960: '3 de outubro de 1960', 1962: '7 de outubro de 1962', 1965: '3 de outubro de 1965', 1966: '15 de novembro de 1966', 1970: '15 de novembro de 1970', 1974: '15 de novembro de 1974', 1978: '15 de novembro de 1978', 1982: '15 de novembro de 1982', 1986: '15 de novembro de 1986', 1989: '15 de novembro de 1989', 1990: '3 de outubro de 1990', 1994: '3 de outubro de 1994', 1998: '4 de outubro de 1998', 2002: '6 de outubro de 2002', 2006: '1 de outubro de 2006', 2010: '3 de outubro de 2010', 2014: '5 de outubro de 2014', 2018: '7 de outubro de 2018', 2022: '2 de outubro de 2022', 2026: '4 de outubro de 2026' };
+    const ls = visao.candidatos.filter((l) => l.chave.startsWith('c') && l.votos > 0);
+    const el = ls.find((l) => l.eleito);
+    return {
+      modelo: cargo.slug === 'presidente' ? 'Info/Eleição presidencial brasileira' : cargo.municipal ? 'Info/Eleição municipal brasileira' : 'Info/Eleição estadual brasileira',
+      nome: titulo1(ano), local, preposicao: prep, cargo: cargo.nome, data: cargo.municipal ? '' : DATAS[ano] ? `${DATAS[ano]}${cargo.turnos.includes(2) && ano >= 1989 ? ` (${turno}.º turno)` : ''}` : '',
+      anterior: Number.isFinite(ant) ? { nome: titulo1(ant), ano: ant } : undefined, proxima: Number.isFinite(prox) ? { nome: titulo1(prox), ano: prox } : undefined,
+      cands: ls.slice(0, 8).map((l) => { const v = l.vices?.find((x) => x.tipo === 'v'); return { nome: titulo(l.nome), partido: l.partido, cor: l.faixas['50'], vice: v ? titulo(v.nome) : undefined, votos: l.votos, pct: l.pct }; }),
+      titular: titulares?.length === 1 ? { nome: titulo(titulares[0].nome), partido: titulares[0].partido } : undefined,
+      eleito: el ? { nome: titulo(el.nome), partido: el.partido } : undefined,
+    };
+  }, [wiki, visao, abr, ano, cargo, cargoSlug, turno, titulares]);
   const [slide, setSlide] = useState<{ dados: DadosSlide; mapa: { svg: string; w: number; h: number } | null } | null>(null);
   const dadosSlide = (): DadosSlide => {
     const a = arquivoPainel as ArquivoResultado;
@@ -725,7 +753,7 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
       cands: ls.map((l) => {
         const v = l.vices?.find((x) => x.tipo === 'v');
         return {
-          nome: titulo(l.nome), partido: l.partido, logo: pastaLogo(l.partido), logoCol: cargo.slug === 'presidente' && l.coligacao ? normalizarChave(l.coligacao) : undefined, pct: l.pct, votos: l.votos, cor: l.faixas['50'],
+          nome: titulo(l.nome), nomeCompleto: (() => { const nc = (a.cands[Number(l.chave.slice(2))] as { nc?: string } | undefined)?.nc; return nc ? titulo(nc) : undefined; })(), partido: l.partido, logo: pastaLogo(l.partido), logoCol: cargo.slug === 'presidente' && l.coligacao ? normalizarChave(l.coligacao) : undefined, pct: l.pct, votos: l.votos, cor: l.faixas['50'],
           vice: v ? `Vice: ${titulo(v.nome)}${v.partido ? ` (${v.partido})` : ''}` : undefined,
           vitorias: vitorias ? textoVitorias(vitorias, l.chave)?.replace(/^./, (x) => x.toUpperCase()) ?? undefined : undefined,
           coligacao: l.coligacao ? titulo(l.coligacao) : undefined, composicao: l.composicao ? formatarComposicao(l.composicao, l.partido, v?.partido) : undefined,
@@ -1111,6 +1139,12 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
         aoAlternarDaltonico={alternarDaltonico}
       />
       <main className="mapa" aria-label={`Mapa de ${cargo.nome} — ${cid ? nomeCidade(cid) : nomeAbrangencia(abr)}`}>
+        {/* o mapa em texto, para leitores de tela (ADR 0141): quem venceu onde */}
+        {vitorias && visao ? (
+          <p className="sr-only" aria-live="polite">
+            {visao.candidatos.map((l) => { const t = textoVitorias(vitorias, l.chave); return t ? `${titulo(l.nome)}: ${t.replace(/^Vencedor/, 'vencedor')}.` : null; }).filter(Boolean).join(' ')}
+          </p>
+        ) : null}
         {malha.dados ? (
           <Mapa
             chave={chaveMapa}
@@ -1134,7 +1168,7 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
             nomeArquivo={`sigoli-${ano}-${cargoSlug}${turno === 2 ? '-2turno' : ''}-${cid ?? abr}${porEstado ? '-estados' : ''}${nivel !== 'municipios' ? `-${nivel}` : ''}${reg ? `-${reg.replace(/,/g, '-')}` : ''}`}
             descrever={descreverFeicao}
             aoExportar={resultado.dados && !resultado.dados.resumo ? exportar : undefined}
-            aoWiki={abr.length === 2 && abr !== 'br' && !cid && nivel === 'municipios' && !porEstado && !mapaEleitores && resultado.dados && !resultado.dados.resumo && resultado.dados.tipo === 'maj' ? setWiki : undefined}
+            aoWiki={abr.length === 2 && abr !== 'br' && !cid && (nivel === 'municipios' || regiaoLocais) && !porEstado && !mapaEleitores && resultado.dados && !resultado.dados.resumo && resultado.dados.tipo === 'maj' ? setWiki : undefined}
             aoSlide={visao && arquivoPainel && !arquivoPainel.resumo && arquivoPainel.tipo === 'maj' && visao.candidatos.length ? (m) => setSlide({ mapa: m, dados: dadosSlide() }) : undefined}
             tracoArea={regiaoLocais || regiaoBairros ? TRACO_FINO : undefined}
           />
@@ -1171,7 +1205,8 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
       {wiki && cidadesWiki.length ? (
         <MapaWiki ano={ano} cargo={cargoSlug} turno={turno} uf={abr} daltonico={daltonico} estado={wiki} cidades={cidadesWiki}
           totalCores={resultadoEstado.dados && !resultadoEstado.dados.resumo ? { c: resultadoEstado.dados.total.c, p: resultadoEstado.dados.total.p, pintam: resultadoEstado.dados.pintam } : undefined}
-          nomeArquivo={`sigoli-${ano}-${cargoSlug}${turno === 2 ? '-2turno' : ''}-${abr}`} legenda={textoLegendaWiki} aoFechar={() => setWiki(null)}
+          nomeArquivo={`sigoli-${ano}-${cargoSlug}${turno === 2 ? '-2turno' : ''}-${abr}${regiaoLocais ? '-locais' : ''}`} legenda={textoLegendaWiki} aoFechar={() => setWiki(null)}
+          infobox={infoboxWiki} dadosInfobox={dadosInfobox} unidade={unidadeWiki}
           aoSlide={visao && arquivoPainel && !arquivoPainel.resumo && arquivoPainel.tipo === 'maj' && visao.candidatos.length ? (m) => { setWiki(null); setSlide({ mapa: m, dados: dadosSlide() }); } : undefined} />
       ) : null}
       {slide ? <GeradorSlide dados={slide.dados} mapa={slide.mapa} aoFechar={() => setSlide(null)} /> : null}

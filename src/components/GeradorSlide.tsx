@@ -11,6 +11,8 @@ const montserrat = Montserrat({ subsets: ['latin'], weight: ['400', '700', '800'
 const dmSans = DM_Sans({ subsets: ['latin'], weight: ['300', '400', '700'], style: ['normal', 'italic'], display: 'swap' });
 
 export interface CandidatoSlide {
+  /** nome completo do cadastro do TSE (ADR 0141): o modelo «destaque» separa o nome mais conhecido */
+  nomeCompleto?: string;
   nome: string;
   partido: string;
   /** 0–1 */
@@ -100,8 +102,8 @@ const FOTO = { w: 470, h: 556, y: 188, r: 30 };
 const COL = [73 + FOTO.w / 2, W - 73 - FOTO.w / 2];
 const PEQ = { cy: 912, d: 136, anel: 7, gap: 256 };
 
-/** modelos do majoritário (ADR 0140): «presidencial» (o original), «faixa», «retrato» e «cartaz» */
-type Modo = 'presidencial' | 'faixa' | 'retrato' | 'cartaz' | 'legislativo';
+/** modelos do majoritário (ADR 0140, 0141): «presidencial» (o original), «faixa» e «cartaz» (o modelo «destaque») */
+type Modo = 'presidencial' | 'faixa' | 'cartaz' | 'legislativo';
 type Ret = { x: number; y: number; w: number; h: number };
 interface Lay { fotos: Ret[]; peq: { cx: number; cy: number; d: number }[]; tit: { x: number; y: number; d: number }; mapa: Ret }
 /** onde ficam as fotos, os pequenos, o titular e o mapa em cada modelo novo */
@@ -112,19 +114,28 @@ function layout(modo: Modo, nPeq: number): Lay | null {
     peq: Array.from({ length: nPeq }, (_, i) => ({ cx: 76 + i * 412, cy: 995, d: 140 })),
     tit: { x: 16, y: 20, d: 92 }, mapa: { x: 480, y: 150, w: 960, h: 740 },
   };
-  if (modo === 'retrato') return {
-    fotos: [{ x: 0, y: 112, w: 580, h: 968 }, { x: W - 580, y: 112, w: 580, h: 968 }],
-    peq: meio(nPeq, 170, 944, 100),
-    tit: { x: 16, y: 12, d: 90 }, mapa: { x: 600, y: 130, w: 720, h: nPeq ? 740 : 930 },
-  };
   if (modo === 'cartaz') return {
-    fotos: [{ x: 200, y: 270, w: 400, h: 450 }, { x: W - 600, y: 270, w: 400, h: 450 }],
-    peq: meio(nPeq, 272, 962, 96).map((q) => ({ ...q, cx: q.cx - 66 })),
-    tit: { x: W - 30 - 64, y: 24, d: 0 }, mapa: { x: 640, y: 215, w: 640, h: nPeq ? 640 : 830 },
+    fotos: [{ x: 80, y: 170, w: 474, h: 558 }, { x: W - 554, y: 170, w: 474, h: 558 }],
+    peq: Array.from({ length: nPeq }, (_, i) => ({ cx: W / 2 + (i - (nPeq - 1) / 2) * 376 - 112, cy: 970, d: 132 })),
+    tit: { x: 16, y: 22, d: 92 }, mapa: { x: 600, y: 215, w: 720, h: nPeq ? 660 : 840 },
   };
   return null;
 }
-const MAX_PEQ: Record<Modo, number> = { presidencial: 3, faixa: 4, retrato: 4, cartaz: 3, legislativo: 0 };
+const MAX_PEQ: Record<Modo, number> = { presidencial: 3, faixa: 4, cartaz: 2, legislativo: 0 };
+
+/** nome em duas linhas (ADR 0141): o mais conhecido (o nome de urna) fica maior. Se o nome de urna é o começo do nome
+ * completo («Fernando Henrique» Cardoso), ele vai em cima, grande, e o resto embaixo, menor; se é um sobrenome
+ * («Jair Messias» Bolsonaro, «Luiz Inácio» Lula), o que vem antes fica em cima, menor, e ele embaixo, grande. */
+export function dividirNome(urna: string, completo?: string): { menor: string; maior: string; maiorEmCima: boolean } {
+  const n = (x: string) => x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toUpperCase().replace(/[^A-Z ]/g, ' ').split(/\s+/).filter(Boolean);
+  const u = urna.trim().split(/\s+/), un = n(urna);
+  const c = (completo ?? '').trim().split(/\s+/).filter(Boolean), cn = n(completo ?? '');
+  if (c.length > un.length && un.length && un.every((t, i) => cn[i] === t)) return { maior: urna.trim(), menor: c.slice(un.length).join(' '), maiorEmCima: true };
+  const fam = un[un.length - 1], pos = fam ? cn.indexOf(fam) : -1;
+  if (pos > 0) return { menor: c.slice(0, pos).filter((w) => !/^(d[aeo]s?|e)$/i.test(w) || c.indexOf(w) < pos - 1).join(' '), maior: u[u.length - 1], maiorEmCima: false };
+  if (u.length > 1) return { menor: u.slice(0, -1).join(' '), maior: u[u.length - 1], maiorEmCima: false };
+  return { menor: '', maior: urna.trim(), maiorEmCima: true };
+}
 
 const COR_ELEITO = '#1f9d55', COR_2T = '#1b4fa3', COR_FORA = '#c62828';
 const fmtPct = (x: number) => `${(x * 100).toFixed(2).replace('.', ',')}%`;
@@ -249,9 +260,10 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
   }, [aoFechar]);
 
   // nome e linha de baixo (vice, partido) editáveis por candidato
-  const [edit, setEdit] = useState<Record<number, { nome?: string; vice?: string; partidos?: string; cadeiras?: number }>>({});
+  const [edit, setEdit] = useState<Record<number, { nome?: string; vice?: string; partidos?: string; cadeiras?: number; menor?: string; maior?: string; emCima?: boolean }>>({});
   const cands = useMemo(() => dados.cands.map((c, i) => ({ ...c, nome: edit[i]?.nome ?? c.nome, vice: edit[i]?.vice ?? c.vice,
-    composicao: edit[i]?.partidos ?? c.composicao, cadeiras: edit[i]?.cadeiras ?? c.cadeiras })), [dados.cands, edit]);
+    composicao: edit[i]?.partidos ?? c.composicao, cadeiras: edit[i]?.cadeiras ?? c.cadeiras,
+    partes: (() => { const d = dividirNome(edit[i]?.nome ?? c.nome, c.nomeCompleto); return { menor: edit[i]?.menor ?? d.menor, maior: edit[i]?.maior ?? d.maior, emCima: edit[i]?.emCima ?? d.maiorEmCima }; })() })), [dados.cands, edit]);
   // legislativo: os partidos pela ordem das cadeiras (depois, dos votos); os índices são os de `cands` (fotos e campos)
   const ordemLeg = useMemo(() => cands.map((_, i) => i).sort((a, b) => (cands[b].cadeiras ?? 0) - (cands[a].cadeiras ?? 0) || cands[b].votos - cands[a].votos), [cands]);
   const totalCad = cands.reduce((t, c) => t + (c.cadeiras ?? 0), 0);
@@ -404,7 +416,7 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
     }
     g.restore();
 
-    // ---- modelos novos do majoritário (ADR 0140): «faixa», «retrato» e «cartaz»
+    // ---- modelos novos do majoritário (ADR 0140, 0141): «faixa» e «destaque» (cartaz)
     if (lay) {
       const L = lay;
       const marca = () => { g.save(); g.filter = 'blur(7px)'; g.globalAlpha = 0.09; g.fillStyle = '#ffffff'; g.textAlign = 'center'; g.font = fonte(900, 250, fM); g.letterSpacing = '24px'; g.fillText('SIGOLI', W / 2 + 12, 470); g.restore(); g.letterSpacing = '0px'; };
@@ -530,114 +542,66 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
             texto(a, W - 26 - wb, y, { peso: 400, px: 12, fam: fD, al: 'right', cor: '#e6e6e6' });
           });
         }
-      } else if (modo === 'retrato') {
-        // colunas dos lados na cor de cada um (clara em cima, escura embaixo); o meio escuro
-        const col = (x: number, cor: string) => { const v = g.createLinearGradient(0, 112, 0, H); v.addColorStop(0, escurecer(cor, 0.25)); v.addColorStop(0.55, escurecer(cor, 0.45)); v.addColorStop(1, escurecer(cor, 0.85)); g.fillStyle = v; g.fillRect(x, 0, 580, H); };
-        const mid = g.createLinearGradient(580, 0, W - 580, 0);
-        mid.addColorStop(0, escurecer(c1, 0.7)); mid.addColorStop(0.5, '#232327'); mid.addColorStop(1, escurecer(c2, 0.7));
-        g.fillStyle = mid; g.fillRect(0, 0, W, H);
-        if (fundoImg) { g.save(); g.globalAlpha = 0.3; const iw = fundoImg.naturalWidth, ih = fundoImg.naturalHeight, sc = Math.max(W / iw, H / ih); g.filter = `blur(${(desfoque / 100) * 40}px)`; g.drawImage(fundoImg, (W - iw * sc) / 2, (H - ih * sc) / 2, iw * sc, ih * sc); g.restore(); }
-        const rad = g.createRadialGradient(W / 2, H * 0.5, 40, W / 2, H * 0.5, 420); rad.addColorStop(0, 'rgba(20,20,60,0.35)'); rad.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = rad; g.fillRect(580, 0, W - 1160, H);
-        marca();
-        col(0, c1); col(W - 580, c2);
-        grandes.forEach((cand, i) => {
-          const r = L.fotos[i], cx = r.x + r.w / 2;
-          // a foto ocupa a coluna inteira e some no escuro embaixo
-          g.save(); g.beginPath(); g.rect(r.x, r.y, r.w, r.h); g.clip();
-          const ft = fotos[`c${i}`];
-          if (ft) fotoNoQuadro(g, ft, r.x, r.y, r.w, r.h); else silhueta(g, cx, r.y + 700, 520);
-          const sombra = g.createLinearGradient(0, 560, 0, H); sombra.addColorStop(0, 'rgba(0,0,0,0)'); sombra.addColorStop(0.45, 'rgba(0,0,0,0.55)'); sombra.addColorStop(1, 'rgba(0,0,0,0.92)');
-          g.fillStyle = sombra; g.fillRect(r.x, 560, r.w, H - 560);
-          g.restore();
-          pintarSelo(cand, i === 0 ? r.x + r.w - 40 : r.x + 40, 152);
-          circuloPartido(g, cx, 752, 84, cand.cor, siglaDe(cand), fM, logoDe(cand));
-          texto(cand.nome.toUpperCase(), cx, 840, { peso: 900, px: 50, fam: fM, al: 'center', max: 560, sombra: true });
-          texto(cand.vice ?? '', cx, 872, { peso: 300, px: 23, fam: fD, al: 'center', cor: '#d6d6d6', max: 540 });
-          texto(pctTxt(cand), cx, 958, { peso: 900, px: 92, fam: fM, al: 'center', max: 540, sombra: true });
-          texto(`${fmtVotos(cand.votos)} votos`, cx, 994, { peso: 400, px: 20, fam: fD, al: 'center', max: 540 });
-          let y = 1014;
-          if (cand.vitorias) { texto(vit(cand), cx, y, { peso: 300, px: 14, fam: fD, al: 'center', cor: '#cfcfcf', max: 540 }); y += 18; }
-          if (cand.coligacao) { pedacos([{ s: 'COLIGAÇÃO: ', peso: 700 }, { s: semPalavra(cand.coligacao), peso: 400, it: true }], cx, y + 6, 19, fD, 540); y += 24; }
-          if (cand.composicao) texto(cand.composicao, cx, y + 6, { peso: 800, px: 18, fam: fD, al: 'center', max: 540 });
-        });
-        g.fillStyle = 'rgba(0,0,0,0.42)'; g.fillRect(0, 0, W, 112);
-        texto(ano, W / 2, 76, { peso: 900, px: 92, fam: fM, al: 'center', max: 560, sombra: true });
-        texto(turno, W / 2, 104, { peso: 300, px: 28, fam: fD, al: 'center', cor: '#e4e4e4', max: 560 });
-        localDireita(64, 92, 14);
-        titularRedondo(L.tit.x, L.tit.y, L.tit.d);
-        mapaEm(L.mapa);
-        if (pequenos.length) {
-          const pw = Math.max(400, pequenos.length * 170 + 60);
-          g.fillStyle = 'rgba(0,0,0,0.42)'; g.beginPath(); g.roundRect(W / 2 - pw / 2, 882, pw, 178, 40); g.fill();
-          pequenos.forEach((cand, i) => {
-            const q = L.peq[i], k = i + 2;
-            fotoRedonda(`c${k}`, q, cand.cor, 4);
-            circuloPartido(g, q.cx, q.cy + q.d / 2 - 4, 24, cand.cor, siglaDe(cand), fM, logoDe(cand));
-            texto(cand.nome.toUpperCase(), q.cx, 1012, { peso: 800, px: 14, fam: fM, al: 'center', max: 160 });
-            texto(pctTxt(cand), q.cx, 1036, { peso: 900, px: 22, fam: fM, al: 'center', max: 160 });
-            texto(`${fmtVotos(cand.votos)} votos`, q.cx, 1050, { peso: 400, px: 10, fam: fD, al: 'center', cor: '#e0e0e0', max: 160 });
-          });
-        }
       } else {
-        // cartaz: fundo em diagonal com as duas cores, o brasão no meio do título
-        g.fillStyle = '#17182a'; g.fillRect(0, 0, W, H);
-        const d = g.createLinearGradient(0, 0, W, H);
-        d.addColorStop(0, escurecer(c1, 0.6)); d.addColorStop(0.5, escurecer(c1, 0.75, 0.9)); d.addColorStop(1, escurecer(c2, 0.35));
-        g.fillStyle = d; g.fillRect(0, 0, W, H);
-        if (fundoImg) { g.save(); g.globalAlpha = 0.22; const iw = fundoImg.naturalWidth, ih = fundoImg.naturalHeight, sc = Math.max(W / iw, H / ih); g.filter = `blur(${(desfoque / 100) * 20}px)`; g.drawImage(fundoImg, (W - iw * sc) / 2, (H - ih * sc) / 2, iw * sc, ih * sc); g.restore(); }
-        const topo = g.createLinearGradient(0, 0, 0, 260); topo.addColorStop(0, 'rgba(0,0,0,0.45)'); topo.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = topo; g.fillRect(0, 0, W, 260);
+        // «destaque» (modelo 9, ADR 0141): fundo nas cores dos dois, fotos de cantos redondos, nome em duas linhas com o
+        // mais conhecido maior, % numa pílula na cor do partido; brancos/nulos sob o ano
+        const h0 = g.createLinearGradient(0, 0, W, 0);
+        h0.addColorStop(0, escurecer(c1, 0.55)); h0.addColorStop(0.5, '#2c2c2f'); h0.addColorStop(1, escurecer(c2, 0.55));
+        g.fillStyle = h0; g.fillRect(0, 0, W, H);
+        if (fundoImg) { g.save(); g.globalAlpha = 0.25; const iw = fundoImg.naturalWidth, ih = fundoImg.naturalHeight, sc = Math.max(W / iw, H / ih); g.filter = `blur(${(desfoque / 100) * 40}px)`; g.drawImage(fundoImg, (W - iw * sc) / 2, (H - ih * sc) / 2, iw * sc, ih * sc); g.restore(); }
+        const v0 = g.createLinearGradient(0, 0, 0, H); v0.addColorStop(0, 'rgba(0,0,0,0.45)'); v0.addColorStop(0.3, 'rgba(0,0,0,0.05)'); v0.addColorStop(1, 'rgba(0,0,0,0.25)');
+        g.fillStyle = v0; g.fillRect(0, 0, W, H);
         marca();
-        const meio = W / 2, bw = bandeira ? 170 : 0;
-        if (bandeira) {
-          const sc = Math.min(bw / bandeira.naturalWidth, 190 / bandeira.naturalHeight), dw = bandeira.naturalWidth * sc, dh = bandeira.naturalHeight * sc;
-          g.save(); g.shadowColor = 'rgba(0,0,0,.4)'; g.shadowBlur = 18; g.drawImage(bandeira, meio - dw / 2, 105 - dh / 2, dw, dh); g.restore();
-        }
-        const gap = bandeira ? bw / 2 + 22 : 24;
-        texto(turno ? `${turno}:` : 'Eleição de:', meio - gap, 88, { peso: 400, px: 28, fam: fD, al: 'right', it: true, cor: '#eaeaea', max: 380 });
-        texto(ano, meio - gap, 158, { peso: 900, px: 104, fam: fM, al: 'right', max: 420, sombra: true });
-        texto(tipo, meio + gap, 108, { peso: 300, px: 26, fam: fD, al: 'left', it: true, cor: 'rgba(255,255,255,0.75)', max: 520 });
-        texto(local, meio + gap, 152, { peso: 700, px: 52, fam: fD, al: 'left', max: 560, sombra: true });
-        if (titular.trim()) {
-          texto('Titular:', W - 30, 44, { peso: 400, px: 18, fam: fD, al: 'right', it: true, cor: '#e6e6e6' });
-          texto(titular, W - 30, 70, { peso: 800, px: 25, fam: fD, al: 'right', it: true, max: 520 });
+        texto(ano, W / 2, 80, { peso: 900, px: 92, fam: fM, al: 'center', max: 560, sombra: true });
+        texto(turno, W / 2, 110, { peso: 300, px: 28, fam: fD, al: 'center', cor: '#e4e4e4', max: 560 });
+        localDireita(76, 104, 26);
+        titularRedondo(L.tit.x, L.tit.y, L.tit.d);
+        // brancos, nulos, abstenção e comparecimento, alinhados pelos dois-pontos sob o ano
+        const t = dados.totais, vpe = dados.votosPorEleitor || 1;
+        if (t && (t[0] || t[4] || t[5])) {
+          const base = (t[1] || 1) * vpe, lt: [string, string][] = [];
+          if (t[4] || t[5]) { lt.push(['BRANCOS:', `${fmtVotos(t[4])} (${fmtPct(t[4] / base)})`]); lt.push(['NULOS:', `${fmtVotos(t[5])} (${fmtPct(t[5] / base)})`]); }
+          if (t[0]) { lt.push(['ABSTENÇÃO:', `${fmtVotos(t[2])} (${fmtPct(t[2] / t[0])})`]); lt.push(['COMPARECIMENTO:', `${fmtVotos(t[1])} (${fmtPct(t[1] / t[0])})`]); }
+          lt.forEach(([a, b], k) => { const y = 144 + k * 19; texto(a, W / 2 - 4, y, { peso: 400, px: 12, fam: fD, al: 'right', cor: '#e6e6e6' }); texto(b, W / 2 + 4, y, { peso: 800, px: 16, fam: fM, al: 'left', max: 260 }); });
         }
         mapaEm(L.mapa);
-        const duasLinhas = (nome: string): [string, string] => { const p = nome.trim().split(/\s+/); return p.length > 1 ? [p.slice(0, -1).join(' '), p[p.length - 1]] : ['', nome]; };
-        const pill = (cx: number, y: number, w: number, h: number, cor: string, s: string, px: number) => {
-          g.save(); g.fillStyle = cor; g.shadowColor = 'rgba(0,0,0,.3)'; g.shadowBlur = 10; g.beginPath(); g.roundRect(cx - w / 2, y, w, h, h * 0.22); g.fill(); g.restore();
-          texto(s, cx, y + h * 0.82, { peso: 900, px, fam: fM, al: 'center', max: w - 16, cor: luz(cor) > 0.72 ? '#111' : '#fff' });
+        const pill = (cx: number, y: number, w: number, h: number, cor: string, s: string, px: number, al: CanvasTextAlign = 'center') => {
+          const x0 = al === 'center' ? cx - w / 2 : cx;
+          g.save(); g.fillStyle = cor; g.shadowColor = 'rgba(0,0,0,.3)'; g.shadowBlur = 10; g.beginPath(); g.roundRect(x0, y, w, h, h * 0.18); g.fill(); g.restore();
+          texto(s, x0 + w / 2, y + h * 0.84, { peso: 900, px, fam: fM, al: 'center', max: w - 14, cor: luz(cor) > 0.72 ? '#111' : '#fff' });
+        };
+        // nome em duas linhas: o maior em cima ou embaixo
+        const nome2 = (pt: { menor: string; maior: string; emCima: boolean }, x: number, yTopo: number, pxMenor: number, pxMaior: number, max: number, al: CanvasTextAlign) => {
+          const l1 = pt.emCima ? pt.maior : pt.menor, l2 = pt.emCima ? pt.menor : pt.maior;
+          const p1 = pt.emCima ? pxMaior : pxMenor, p2 = pt.emCima ? pxMenor : pxMaior;
+          if (l1) texto(l1.toUpperCase(), x, yTopo + p1 * 0.8, { peso: 900, px: p1, fam: fM, al, max, sombra: true });
+          texto(l2.toUpperCase(), x, yTopo + (l1 ? p1 * 0.95 : 0) + p2 * 0.8, { peso: 900, px: p2, fam: fM, al, max, sombra: true });
+          return yTopo + (l1 ? p1 * 0.95 : 0) + p2 * 0.95;
         };
         grandes.forEach((cand, i) => {
           const r = L.fotos[i], cx = r.x + r.w / 2;
-          // cartão na cor do partido, um pouco deslocado atrás da foto
-          g.save(); g.fillStyle = cand.cor; g.globalAlpha = 0.9; g.beginPath(); g.roundRect(r.x + (i === 0 ? -14 : 14), r.y + 40, r.w, r.h - 40, 36); g.fill(); g.restore();
-          foto(`c${i}`, { ...r }, escurecer(cand.cor, 0.1), 36);
-          pintarSelo(cand, i === 0 ? r.x + r.w - 6 : r.x + 6, r.y + 18);
-          circuloPartido(g, cx, r.y + r.h - 18, 76, cand.cor, siglaDe(cand), fM, logoDe(cand));
-          const [a, b] = duasLinhas(cand.nome.toUpperCase());
-          texto(a, cx, 790, { peso: 900, px: 44, fam: fM, al: 'center', max: 520, sombra: true });
-          texto(b, cx, 852, { peso: 900, px: 72, fam: fM, al: 'center', max: 560, sombra: true });
-          texto(cand.coligacao ? semPalavra(cand.coligacao) : cand.vice || cand.partido, cx, 882, { peso: 400, px: 21, fam: fD, al: 'center', it: true, cor: '#e6e6e6', max: 520 });
-          pill(cx, 896, 330, 70, cand.cor, pctTxt(cand), 62);
-          texto(`${fmtVotos(cand.votos)} votos`, cx, 994, { peso: 400, px: 20, fam: fD, al: 'center', max: 520 });
-          texto(vit(cand), cx, 1016, { peso: 300, px: 14, fam: fD, al: 'center', cor: '#d8d8d8', max: 520 });
+          foto(`c${i}`, r, escurecer(cand.cor, 0.05), 40);
+          pintarSelo(cand, i === 0 ? r.x + r.w : r.x, r.y + 22);
+          circuloPartido(g, cx, r.y + r.h - 34, 68, cand.cor, siglaDe(cand), fM, logoDe(cand));
+          let y = nome2(cand.partes, cx, 742, 36, 58, 560, 'center');
+          texto(cand.vice ?? '', cx, y + 22, { peso: 300, px: 23, fam: fD, al: 'center', cor: '#d6d6d6', max: 540 });
+          pill(cx, y + 34, 376, 106, cand.cor, pctTxt(cand), 92);
+          y += 34 + 106;
+          texto(`${fmtVotos(cand.votos)} votos`, cx, y + 26, { peso: 400, px: 23, fam: fD, al: 'center', max: 540 });
+          y += 26;
+          if (cand.vitorias) { texto(vit(cand), cx, y + 19, { peso: 300, px: 15, fam: fD, al: 'center', cor: '#cfcfcf', max: 540 }); y += 19; }
+          if (cand.coligacao) { pedacos([{ s: 'COLIGAÇÃO: ', peso: 700 }, { s: semPalavra(cand.coligacao), peso: 400, it: true }], cx, y + 21, 18, fD, 540); y += 21; }
+          if (cand.composicao) texto(cand.composicao, cx, y + 21, { peso: 800, px: 17, fam: fD, al: 'center', max: 540 });
         });
         pequenos.forEach((cand, i) => {
-          const q = L.peq[i], k = i + 2, tx = q.cx + q.d / 2 + 74;
+          const q = L.peq[i], k = i + 2, x = q.cx + q.d / 2 + 8;
           fotoRedonda(`c${k}`, q, cand.cor, 0);
-          circuloPartido(g, q.cx, q.cy + q.d / 2 - 6, 30, cand.cor, siglaDe(cand), fM, logoDe(cand));
-          const [a, b] = duasLinhas(cand.nome.toUpperCase());
-          texto(a, tx, 938, { peso: 900, px: 17, fam: fM, al: 'center', max: 140 });
-          texto(b, tx, 966, { peso: 900, px: 28, fam: fM, al: 'center', max: 140 });
-          pill(tx, 974, 138, 34, cand.cor, pctTxt(cand), 26);
-          texto(`${fmtVotos(cand.votos)} votos`, tx, 1024, { peso: 400, px: 11, fam: fD, al: 'center', max: 140 });
+          circuloPartido(g, q.cx, q.cy + q.d / 2 - 12, 28, cand.cor, siglaDe(cand), fM, logoDe(cand));
+          const y = nome2(cand.partes, x, 914, 18, 28, 210, 'left');
+          pill(x, y + 2, 164, 46, cand.cor, pctTxt(cand), 38, 'left');
+          texto(`${fmtVotos(cand.votos)} votos`, x + 82, y + 62, { peso: 400, px: 11, fam: fD, al: 'center', max: 200 });
+          texto(vit(cand), x + 82, y + 74, { peso: 300, px: 9, fam: fD, al: 'center', cor: '#cfcfcf', max: 200 });
         });
-        // coligação de quem venceu (ou do 1º), no canto de baixo
-        const v = grandes.find((c) => c.eleito) ?? grandes[0];
-        if (v && (v.coligacao || v.composicao) && !dados.suposicao) {
-          texto(v.coligacao ? `Coligação ${v.eleito ? 'vencedora' : 'mais votada'}: ${semPalavra(v.coligacao)}` : '', 14, 1040, { peso: 400, px: 20, fam: fD, it: true, cor: 'rgba(255,255,255,0.8)', max: 560 });
-          texto(v.composicao ?? '', 14, 1066, { peso: 800, px: 20, fam: fD, max: 560 });
-        }
       }
       // suposição por cima de tudo (ADR 0085)
       if (dados.suposicao) {
@@ -830,9 +794,8 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
       return p.y >= 980 ? 'governo' : 'geral';
     }
     if (lay) {
-      if (titular.trim() && modo === 'cartaz' && p.x >= W - 560 && p.y <= 90) return 'titular';
       for (let i = 0; i < grandes.length; i++) { const f = lay.fotos[i], esq = i === 0; if ((esq ? p.x <= f.x + f.w + 120 : p.x >= f.x - 120) && p.y >= f.y - 20 && p.y < (modo === 'faixa' ? 906 : H)) return `c${i}`; }
-      for (let i = 0; i < pequenos.length; i++) { const q = lay.peq[i]; if (Math.abs(p.x - q.cx - (modo === 'retrato' ? 0 : 120)) <= 200 && Math.abs(p.y - q.cy) <= 90) return `c${i + 2}`; }
+      for (let i = 0; i < pequenos.length; i++) { const q = lay.peq[i]; if (Math.abs(p.x - q.cx - 120) <= 200 && Math.abs(p.y - q.cy) <= 90) return `c${i + 2}`; }
       return 'geral';
     }
     for (let i = 0; i < grandes.length; i++) if (Math.abs(p.x - COL[i]) <= 300 && p.y >= FOTO.y - 20) return `c${i}`;
@@ -985,8 +948,7 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
               <select value={modo} onChange={(e) => setModo(e.target.value as Modo)}>
                 <option value="presidencial">Majoritário: dois em destaque</option>
                 <option value="faixa">Majoritário: faixa (concorrentes e brancos/nulos embaixo)</option>
-                <option value="retrato">Majoritário: retratos grandes nas laterais</option>
-                <option value="cartaz">Majoritário: cartaz (brasão no título)</option>
+                <option value="cartaz">Majoritário: destaque (nome mais conhecido maior)</option>
                 <option value="legislativo">Legislativo: cadeiras por partido</option>
               </select>
             </label>
@@ -1026,7 +988,7 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
             )}
             {leg || lay ? (
               <>
-                <label className="slide-foto">{modo === 'cartaz' ? 'Brasão ou bandeira (no meio do título)' : 'Bandeira ou brasão (canto direito)'}<input type="file" accept="image/*" onChange={escolherImagem(setBandeira)} /></label>
+                <label className="slide-foto">Bandeira ou brasão (canto direito)<input type="file" accept="image/*" onChange={escolherImagem(setBandeira)} /></label>
                 {bandeira ? <button type="button" className="slide-esquecer" onClick={() => setBandeira(null)}>Tirar a bandeira</button> : null}
               </>
             ) : null}
@@ -1082,6 +1044,13 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
                 <div key={i} className={`slide-cand${realce === `c${i}` ? ' realce' : ''}`} ref={(el) => { campos.current[`c${i}`] = el; }}>
                   <label className="slide-foto"><span><i style={{ background: c.cor }} />{dados.cands[i].nome}</span>
                     <input type="text" aria-label={leg ? 'Líder no slide' : 'Nome no slide'} value={c.nome} onChange={(e) => setEdit((x) => ({ ...x, [i]: { ...x[i], nome: e.target.value } }))} /></label>
+                  {modo === 'cartaz' ? (
+                    <div className="slide-nome2">
+                      <input type="text" aria-label="Nome menor" placeholder="Parte menor do nome" value={c.partes.menor} onChange={(e) => setEdit((x) => ({ ...x, [i]: { ...x[i], menor: e.target.value } }))} />
+                      <input type="text" aria-label="Nome maior (o mais conhecido)" placeholder="Nome mais conhecido (maior)" value={c.partes.maior} onChange={(e) => setEdit((x) => ({ ...x, [i]: { ...x[i], maior: e.target.value } }))} />
+                      <label className="slide-check"><input type="checkbox" checked={c.partes.emCima} onChange={(e) => setEdit((x) => ({ ...x, [i]: { ...x[i], emCima: e.target.checked } }))} /> Nome maior em cima</label>
+                    </div>
+                  ) : null}
                   {i < 2 || leg ? <input type="text" aria-label="Linha abaixo do nome" placeholder={leg ? 'Partido ou coligação' : 'Linha abaixo do nome (vice, partido)'} value={c.vice ?? ''} onChange={(e) => setEdit((x) => ({ ...x, [i]: { ...x[i], vice: e.target.value } }))} /> : null}
                   {leg ? <input type="text" aria-label="Partidos da coligação" placeholder="Partidos da coligação (opcional)" value={c.composicao ?? ''} onChange={(e) => setEdit((x) => ({ ...x, [i]: { ...x[i], partidos: e.target.value } }))} /> : null}
                   {leg ? <label>Cadeiras<input type="number" min={0} value={c.cadeiras ?? 0} onChange={(e) => setEdit((x) => ({ ...x, [i]: { ...x[i], cadeiras: Math.max(0, Number(e.target.value) || 0) } }))} /></label> : null}

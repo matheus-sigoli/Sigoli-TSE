@@ -1,24 +1,33 @@
-ano,cargo,onde,nome,partido,nota
-1955,presidente,br,Café Filho,PSP,assumiu em 1954 com a morte de Getúlio Vargas
-1989,presidente,br,José Sarney,PMDB,assumiu em 1985 com a morte de Tancredo Neves (eleito pelo Colégio Eleitoral)
-1994,presidente,br,Itamar Franco,,assumiu em 1992 com o impeachment de Fernando Collor
-2018,presidente,br,Michel Temer,MDB,assumiu em 2016 com o impeachment de Dilma Rousseff
-1894,presidente,br,Floriano Peixoto,,"vice-presidente, assumiu em novembro de 1891 com a renúncia de Deodoro da Fonseca"
-1945,presidente,br,José Linhares,,"presidente do STF, assumiu em outubro de 1945 com a deposição de Getúlio Vargas"
-1960,presidente,br,Juscelino Kubitschek,PSD,eleito em 1955
-1910,presidente,br,Nilo Peçanha,PR-RJ,"vice-presidente, assumiu em 1909 com a morte de Afonso Pena"
-1919,presidente,br,Delfim Moreira,PRM,"vice-presidente, assumiu em novembro de 1918 porque Rodrigues Alves, eleito em 1918, estava doente; Rodrigues Alves morreu em janeiro de 1919"
-1922,presidente,br,Epitácio Pessoa,PRM,"eleito na eleição suplementar de 1919, depois da morte de Rodrigues Alves"
-1986,governador,ac,Iolanda Fleming,PMDB,assumiu quando Nabor Júnior renunciou para concorrer ao Senado
-1990,governador,ac,Edson Cadaxo,PMDB,assumiu quando Flaviano Melo renunciou para concorrer ao Senado
-1994,governador,ac,Romildo Magalhães,PPR,assumiu após o assassinato de Edmundo Pinto
-1998,governador,ac,Orleir Cameli,PFL,eleito em 1994 (pelo PPR)
-2026,governador,ac,Mailza Assis,PP,assumiu quando Gladson Cameli renunciou para concorrer ao Senado
-1986,governador,al,José Tavares,PFL,assumiu quando Divaldo Suruagy renunciou para concorrer ao Senado
-1990,governador,al,Moacir Andrade,PRN,assumiu quando Fernando Collor renunciou para concorrer à Presidência
-1998,governador,al,Manuel Gomes,PTB,assumiu com o impeachment de Divaldo Suruagy
-2006,governador,al,Luís Abílio,PDT,assumiu quando Ronaldo Lessa renunciou para concorrer ao Senado
-2022,governador,al,Paulo Dantas,MDB,"eleito indiretamente pela Assembleia Legislativa: o vice Luciano Barbosa renunciou em 2020 para concorrer à prefeitura, e Renan Filho em 2022 para concorrer ao Senado"
-2002,governador,ap,Dalva Figueiredo,PT,assumiu quando Capiberibe renunciou para disputar o Senado
-2010,governador,ap,Pedro Paulo,PP,assumiu quando Waldez renunciou para disputar o Senado
-1986,governador,pe,Gustavo Krause,PFL,assumiu em maio de 1986 quando Roberto Magalhães deixou o cargo para disputar o Senado
+ano,cargo,onde,nome,partido,nota,substitui
+1955,presidente,br,Café Filho,PSP,assumiu em 1954 com a morte de Getúlio Vargas,
+1989,presidente,br,José Sarney,PMDB,assumiu em 1985 com a morte de Tancredo Neves (eleito pelo Colégio Eleitoral),
+1994,presidente,br,Itamar Franco,,assumiu em 1992 com o impeachment de Fernando Collor,
+2018,presidente,br,Michel Temer,MDB,assumiu em 2016 com o impeachment de Dilma Rousseff,
+1894,presidente,br,Floriano Peixoto,,"vice-presidente, assumiu em novembro de 1891 com a renúncia de Deodoro da Fonseca",
+1945,presidente,br,José Linhares,,"presidente do STF, assumiu em outubro de 1945 com a deposição de Getúlio Vargas",
+1960,presidente,br,Juscelino Kubitschek,PSD,eleito em 1955,
+1910,presidente,br,Nilo Peçanha,PR-RJ,"vice-presidente, assumiu em 1909 com a morte de Afonso Pena",
+1919,presidente,br,Delfim Moreira,PRM,"vice-presidente, assumiu em novembro de 1918 porque Rodrigues Alves, eleito em 1918, estava doente; Rodrigues Alves morreu em janeiro de 1919",
+1922,presidente,br,Epitácio Pessoa,PRM,"eleito na eleição suplementar de 1919, depois da morte de Rodrigues Alves",
+1986,governador,ac,Iolanda Fleming,PMDB,assumiu quando Nabor Júnior renunciou para concorrer ao Senado,
+1990,governador,ac,Edson Cadaxo,PMDB,assumiu quando Flaviano Melo renunciou para concorrer ao Senado,
+1994,governador,ac,Romildo Magalhães,PPR,assumiu após o assassinato de Edmundo Pinto,
+1998,governador,ac,Orleir Cameli,PFL,eleito em 1994 (pelo PPR),
+2026,governador,ac,Mailza Assis,PP,assumiu quando Gladson Cameli renunciou para concorrer ao Senado,
+1986,governador,al,José Tavares,PFL,assumiu quando Divaldo Suruagy renunciou para concorrer ao Senado,
+1990,governador,al,Moacir Andrade,PRN,assumiu quando Fernando Collor renunciou para concorrer à Presidência,
+1998,governador,al,Manuel Gomes,PTB,assumiu com o impeachment de Divaldo Suruagy,
+2006,governador,al,Luís Abílio,PDT,assumiu quando Ronaldo Lessa renunciou para concorrer ao Senado,
+2022,governador,al,Paulo Dantas,MDB,"eleito indiretamente pela Assembleia Legislativa: o vice Luciano Barbosa renunciou em 2020 para concorrer à prefeitura, e Renan Filho em 2022 para concorrer ao Senado",
+2002,governador,ap,Dalva Figueiredo,PT,assumiu quando Capiberibe renunciou para disputar o Senado,
+2010,governador,ap,Pedro Paulo,PP,assumiu quando Waldez renunciou para disputar o Senado,
+1986,governador,pe,Gustavo Krause,PFL,assumiu em maio de 1986 quando Roberto Magalhães deixou o cargo para disputar o Senado,
+1960,governador,sc,Heriberto Hülse,UDN,"vice-governador, assumiu em junho de 1958 com a morte de Jorge Lacerda",
+1994,governador,ce,Francisco Adalberto de Oliveira Barros Leal,,"presidente do Tribunal de Justiça; assumiu em setembro de 1994, quando Ciro Gomes deixou o governo para ser ministro da Fazenda",
+2002,senador,rj,Geraldo Cândido,PT,"1º suplente; assumiu em 1999, quando Benedita da Silva tomou posse como vice-governadora do Rio de Janeiro",BENEDITA SOUZA DA SILVA
+2006,senador,es,João Batista Motta,PSDB,"1º suplente; assumiu em janeiro de 2003, quando Paulo Hartung tomou posse como governador do Espírito Santo",PAULO HARTUNG
+2006,senador,ba,Rodolpho Tourinho,PFL,"1º suplente; assumiu em janeiro de 2003, quando Paulo Souto tomou posse como governador da Bahia",PAULO SOUTO
+2006,senador,mg,Aelton Freitas,PL,"1º suplente; assumiu em janeiro de 2003, quando José Alencar tomou posse como vice-presidente",JOSÉ ALENCAR
+2010,governador,pb,José Maranhão,PMDB,"assumiu em fevereiro de 2009, quando o TSE cassou o mandato de Cássio Cunha Lima",
+1986,governador,mg,Hélio Garcia,PMDB,"vice-governador; assumiu em agosto de 1984, quando Tancredo Neves deixou o governo para disputar a Presidência no Colégio Eleitoral",
+2014,governador,pe,João Lyra Neto,PDT,"vice-governador; assumiu em abril de 2014, quando Eduardo Campos deixou o governo para disputar a Presidência",

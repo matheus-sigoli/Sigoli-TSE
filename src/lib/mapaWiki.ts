@@ -74,7 +74,32 @@ export async function montarCidade(o: {
 }
 
 /** junta o estado e os quadros das cidades: faixa embaixo (estado largo) ou à direita (estado alto) */
-export function montarMapaWiki(estado: { svg: string; w: number; h: number }, cidades: CidadeWiki[], fonte = 'Montserrat, Arial, sans-serif') {
+/** o quadro «infobox» (ADR 0141): quem venceu onde, com as cores de cada faixa e quantos lugares em cada uma */
+export interface InfoboxImagem { titulo: string; blocos: { nome: string; partido: string; total: number; faixas: { cor: string; rotulo: string; n: number }[] }[] }
+function quadroInfobox(ib: InfoboxImagem, W: number, y0: number, fonte: string) {
+  const col = Math.min(4, Math.max(1, ib.blocos.length)), cw = W / col, linha = 30;
+  const altBloco = (b: InfoboxImagem['blocos'][number]) => 40 + b.faixas.length * linha;
+  const linhas: InfoboxImagem['blocos'][] = [];
+  for (let i = 0; i < ib.blocos.length; i += col) linhas.push(ib.blocos.slice(i, i + col));
+  const partes = [`<text x="${W / 2}" y="${y0 + 34}" text-anchor="middle" font-family="${fonte}" font-size="26" font-weight="700" fill="#5F6670">${esc(ib.titulo)}</text>`];
+  let y = y0 + 60;
+  for (const lb of linhas) {
+    const h = Math.max(...lb.map(altBloco));
+    lb.forEach((b, i) => {
+      const x = i * cw + 24;
+      partes.push(`<text x="${x}" y="${y + 24}" font-family="${fonte}" font-size="22" font-weight="700" fill="#5F6670">${esc(`${b.nome} (${b.partido}) — ${b.total}`)}</text>`);
+      b.faixas.forEach((f, k) => {
+        const yy = y + 40 + k * linha;
+        partes.push(`<rect x="${x}" y="${yy}" width="34" height="22" rx="3" fill="${f.cor}" stroke="#8A9099" stroke-width="1"/>`);
+        partes.push(`<text x="${x + 44}" y="${yy + 17}" font-family="${fonte}" font-size="19" fill="#5F6670">${esc(`${f.rotulo} (${f.n})`)}</text>`);
+      });
+    });
+    y += h + 12;
+  }
+  return { svg: partes.join(''), h: y - y0 + 8 };
+}
+
+export function montarMapaWiki(estado: { svg: string; w: number; h: number }, cidades: CidadeWiki[], fonte = 'Montserrat, Arial, sans-serif', infobox?: InfoboxImagem | null) {
   const W = 1920;
   const n = cidades.length;
   const largo = estado.w >= estado.h;
@@ -108,6 +133,11 @@ export function montarMapaWiki(estado: { svg: string; w: number; h: number }, ci
     partes.push(aninhar(estado.svg, 0, (H - mh) / 2, mw, mh));
     cidades.forEach((c, i) => partes.push(quadro(c, mw + gap + (i % cols) * (bw + gap), Math.floor(i / cols) * (bh + gap), bw, bh)));
     total = { w: Math.round(mw + cols * (bw + gap)), h: H };
+  }
+  if (infobox?.blocos.length) {
+    const q = quadroInfobox(infobox, total.w, total.h + 8, fonte);
+    partes.push(q.svg);
+    total = { w: total.w, h: Math.round(total.h + 8 + q.h) };
   }
   return { svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${total.w} ${total.h}" width="${total.w}" height="${total.h}">${partes.join('')}</svg>`, ...total };
 }

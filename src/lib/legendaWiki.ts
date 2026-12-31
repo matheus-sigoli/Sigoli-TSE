@@ -7,7 +7,7 @@ import type { Visao } from './resultados';
 export interface LegendaTurno { turno: number; visao: Visao; arquivo: string }
 
 const titulo = (s: string) => s.toLowerCase().replace(/(^|[\s(/-])(\p{L})/gu, (_, a, b) => a + b.toUpperCase()).replace(/\b(De|Da|Do|Das|Dos|E)\b/g, (m) => m.toLowerCase());
-const rotuloFaixa = (k: number) => (k < 0 ? 'Vencedor, sem a porcentagem' : k >= 100 ? '100%' : k <= 10 ? 'Menos de 20%' : `${k}% - ${k + 9}%`);
+export const rotuloFaixa = (k: number) => (k < 0 ? 'Vencedor, sem a porcentagem' : k >= 100 ? '100%' : k <= 10 ? 'Menos de 20%' : `${k}% - ${k + 9}%`);
 
 interface Bloco { nome: string; partido: string; total: number; faixas: { cor: string; k: number; n: number }[] }
 
@@ -54,17 +54,18 @@ function colunas(v: Visao, comContagem: boolean) {
 const ordinal = (t: number) => `${t}º turno`;
 
 /** o texto da legenda: um turno → modelo 1; dois → {{Switcher}} (abre no 2º turno) */
-export function legendaWiki(turnos: LegendaTurno[], o: { cargo: string; local: string; ano: number; doisTurnos: boolean }): string {
+export function legendaWiki(turnos: LegendaTurno[], o: { cargo: string; local: string; ano: number; doisTurnos: boolean; unidade?: string }): string {
+  const un = o.unidade ?? 'município';
   if (turnos.length < 2) {
     const t = turnos[0];
     if (!t) return '';
     const quando = o.doisTurnos ? ` no ${ordinal(t.turno)}` : '';
-    return `'''Candidato mais votado por município${quando}:'''\n${colunas(t.visao, false)}`;
+    return `'''Candidato mais votado por ${un}${quando}:'''\n${colunas(t.visao, false)}`;
   }
   const partes = ['{{Switcher'];
   for (const t of [...turnos].sort((a, b) => a.turno - b.turno)) {
     const { total } = blocosDaLegenda(t.visao);
-    partes.push(`| [[File:${t.arquivo}|300px]]<br>'''Candidato mais votado por município no ${ordinal(t.turno)} (${total}):'''`);
+    partes.push(`| [[File:${t.arquivo}|300px]]<br>'''Candidato mais votado por ${un} no ${ordinal(t.turno)} (${total}):'''`);
     partes.push(colunas(t.visao, true));
     partes.push(`| Mapa do ${t.turno}.º turno da eleição para ${o.cargo.toLowerCase()} ${o.local} em ${o.ano}`);
   }

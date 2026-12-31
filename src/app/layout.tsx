@@ -3,6 +3,7 @@ import { Archivo } from 'next/font/google';
 import './globals.css';
 import Doacao from '@/components/Doacao';
 import Tradutor from '@/components/Tradutor';
+import { SITE_URL } from '@/lib/paginas';
 
 const archivo = Archivo({
   subsets: ['latin'],
@@ -12,11 +13,12 @@ const archivo = Archivo({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://sigoli-tse.vercel.app'),
+  metadataBase: new URL(SITE_URL),
   title: { default: 'Sigoli.TSE — Eleições 2026 por município', template: '%s · Sigoli.TSE' },
   description:
     'Resultados das Eleições 2026 para Presidente, Governador, Senador e Deputados, município por município, com dados oficiais do TSE.',
-  openGraph: { type: 'website', locale: 'pt_BR', siteName: 'Sigoli.TSE' },
+  openGraph: { type: 'website', locale: 'pt_BR', siteName: 'Sigoli.TSE', images: [{ url: '/og.jpg', width: 1200, height: 630, alt: 'Sigoli.TSE — mapas eleitorais do Brasil' }] },
+  twitter: { card: 'summary_large_image', images: ['/og.jpg'] },
   icons: { icon: '/icon.svg' },
 };
 

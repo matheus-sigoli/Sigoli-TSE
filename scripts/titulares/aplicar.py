@@ -19,7 +19,7 @@ def dia(ano): return DATAS.get(ano, f'{ano}-03-01' if ano < 1930 else f'{ano}-10
 PARADA = {'DA', 'DE', 'DO', 'DAS', 'DOS', 'E', 'JR', 'JUNIOR', 'FILHO', 'NETO', 'SOBRINHO'}
 def toks(n): return [t for t in re.sub(r'[^A-Z ]', ' ', unicodedata.normalize('NFD', n or '').encode('ascii', 'ignore').decode().upper()).split() if t not in PARADA and len(t) > 1]
 from difflib import SequenceMatcher
-def igual(t, u): return t == u or (len(t) > 3 and len(u) > 3 and SequenceMatcher(None, t, u).ratio() >= 0.85)
+def igual(t, u, lim=0.85): return t == u or (len(t) > 3 and len(u) > 3 and SequenceMatcher(None, t, u).ratio() >= lim)
 def mesma(a, b, frouxo=False):
     """mesma pessoa: as palavras do nome mais curto (2 ou mais; 1 basta no modo frouxo, para «LULA») estão no outro"""
     x, y = toks(a), toks(b)
@@ -31,6 +31,7 @@ def quando(d): y, m, _ = d.split('-'); return f'{MES[int(m) - 1]} de {y}'
 # nossos candidatos: nome → [(ano, cargo, uf, partido, vices)]
 CANDS = {}
 ELEITOS = {}
+POSSES = {}
 for f in glob.glob('public/data/[0-9]*/*/[12]/*.json'):
     p = f.split('/'); ano, cargo, uf = int(p[2]), p[3], p[5][:-5]
     if cargo not in ('presidente', 'vice-presidente', 'governador', 'vice-governador', 'senador') or len(uf) != 2: continue
@@ -38,10 +39,32 @@ for f in glob.glob('public/data/[0-9]*/*/[12]/*.json'):
     except Exception: continue
     for c in a.get('cands', []) if isinstance(a, dict) else []:
         CANDS.setdefault(ano, []).append((c.get('nome', ''), cargo, uf, c.get('partido', ''), c.get('vices', [])))
-        if c.get('eleito'): ELEITOS.setdefault((cargo, uf), []).append((ano, c.get('nome', ''), c.get('partido', '')))
-def candidato(nome, ano):
+        if c.get('eleito'):
+            ELEITOS.setdefault((cargo, uf), []).append((ano, c.get('nome', ''), c.get('partido', '')))
+            POSSES.setdefault(ano, []).append((c.get('nome', ''), cargo, uf))
+            for v in c.get('vices') or []:
+                if v.get('tipo') == 'v' and v.get('nome'): POSSES[ano].append((v['nome'], f'vice-{cargo}', uf))
+def candidato(nome, ano, onde=None):
+    # primeiro o nome inteiro; depois o nome de urna («GAROTINHO», «TASSO») no mesmo estado ou nacional
     for n, cargo, uf, p, _ in CANDS.get(ano, []):
         if mesma(n, nome): return cargo, uf
+    for n, cargo, uf, p, _ in CANDS.get(ano, []):
+        if (onde is None or uf in (onde, 'br')) and mesma(n, nome, True): return cargo, uf
+    # «ZÉ MARANHÃO», «VILMA»: uma palavra do nome de urna igual ao primeiro ou ao último nome (no mesmo estado)
+    tn = toks(nome)
+    if onde and len(tn) >= 2:
+        for n, cargo, uf, p, _ in CANDS.get(ano, []):
+            if uf == onde and any(len(t) >= 4 and (igual(t, tn[0], 0.8) or igual(t, tn[-1], 0.8)) for t in toks(n)): return cargo, uf
+    return None
+NOME_UF = {'ac': 'do Acre', 'al': 'de Alagoas', 'am': 'do Amazonas', 'ap': 'do Amapá', 'ba': 'da Bahia', 'ce': 'do Ceará', 'df': 'do Distrito Federal', 'es': 'do Espírito Santo', 'go': 'de Goiás', 'ma': 'do Maranhão', 'mg': 'de Minas Gerais', 'ms': 'de Mato Grosso do Sul', 'mt': 'de Mato Grosso', 'pa': 'do Pará', 'pb': 'da Paraíba', 'pe': 'de Pernambuco', 'pi': 'do Piauí', 'pr': 'do Paraná', 'rj': 'do Rio de Janeiro', 'rn': 'do Rio Grande do Norte', 'ro': 'de Rondônia', 'rr': 'de Roraima', 'rs': 'do Rio Grande do Sul', 'sc': 'de Santa Catarina', 'se': 'de Sergipe', 'sp': 'de São Paulo', 'to': 'do Tocantins', 'gb': 'da Guanabara'}
+def posse(nome, de, ate, onde=None):
+    """o ano da eleição em que a pessoa foi eleita para outro cargo (governador, vice, presidente) entre de e ate"""
+    for y in sorted(POSSES):
+        if de <= y <= ate:
+            for n, cargo, uf in POSSES[y]:
+                if (onde is None or uf in (onde, 'br')) and mesma(n, nome, True) and cargo != 'senador':
+                    rot = {'governador': f'governador {NOME_UF.get(uf, "")}'.strip(), 'vice-governador': f'vice-governador {NOME_UF.get(uf, "")}'.strip(), 'presidente': 'presidente', 'vice-presidente': 'vice-presidente'}.get(cargo)
+                    if rot: return y, rot
     return None
 def partido(nome, ano, onde=None):
     """o partido da pessoa nos nossos dados (como candidata ou vice), na eleição mais próxima até o ano"""
@@ -54,6 +77,7 @@ def partido(nome, ano, onde=None):
     return ''
 SIGLA = re.compile(r'^[A-Z][A-Za-z]{1,9}$')
 CARGO = {'senador': 'o Senado', 'presidente': 'a Presidência', 'governador': 'o governo', 'vice-presidente': 'a Vice-Presidência', 'vice-governador': 'a vice-governadoria'}
+ONDE = [None]
 def motivo(eleito, mand, ano, qid_morte=None):
     """por que o eleito saiu, só com o que as fontes mostram"""
     fim = mand.get('fim') if mand else None
@@ -71,7 +95,7 @@ def motivo(eleito, mand, ano, qid_morte=None):
     # deixou o cargo no 1º semestre de um ano de eleição em que foi candidato (desincompatibilização)
     y = int(fim[:4])
     if fim[5:7] <= '07':
-        c = candidato(eleito, y)
+        c = candidato(eleito, y, ONDE[0])
         if c: return f"quando {eleito} deixou o cargo para disputar {CARGO.get(c[0], c[0])}{f' em {y}' if y != ano else ''}"
 
     return f'no lugar de {eleito}'
@@ -98,9 +122,10 @@ for ano in ANOS:
     T = json.load(open(f)) if os.path.exists(f) else {}; d = dia(ano)
     for cargo, L in (('presidente', {'br': M['presidente']}), ('governador', M['governador'])):
         for onde, mand in L.items():
+            ONDE[0] = None if onde == 'br' else onde
             if not os.path.exists(f'public/data/{ano}/{cargo}/1/{onde}.json'): continue
             h = no_cargo(mand, d)
-            if not h or h.get('junta') or not h.get('nome') or partidario(h['nome']) or h['nome'].isupper(): continue
+            if not h or h.get('junta') or not h.get('nome') or partidario(h['nome']) or h['nome'].isupper() or len(h['nome'].split()) > 7: continue
             calc = (T.get(cargo, {}).get(onde) or [None])[0]
             if calc and mesma(calc['nome'], h['nome'], True): continue
             # nome diferente, mas assumiu na posse do mandato do eleito («Comandante Moisés» = Carlos Moisés da Silva)
@@ -124,7 +149,8 @@ for ano in ANOS:
                             if v.get('tipo') == 'v' and mesma(v.get('nome', ''), h['nome']): par = v.get('partido', '')
             if par: h = dict(h, interino=False)  # o vice da chapa assume de vez
             # o partido da lista (o da época do mandato), senão o da chapa, senão o dos nossos dados
-            par = (h.get('partido') if SIGLA.match(h.get('partido', '')) and h.get('fonte', '').startswith('Wikipédia') else '') or par or partido(h['nome'], ano, onde)
+            # o partido da chapa, senão o dos nossos dados (o nome da época: PMDB, não MDB), senão o da lista
+            par = par or partido(h['nome'], ano, onde) or (h.get('partido') if SIGLA.match(h.get('partido', '')) and h.get('fonte', '').startswith('Wikipédia') else '')
             if calc:
                 me = mandato_de(mand, calc['nome'], calc.get('eleito_em', ano) + 1)
                 # o antecessor na própria lista (quem saiu quando ele entrou): nome completo em vez do da urna («Serra»)
@@ -156,7 +182,13 @@ for ano in ANOS:
                         novo = next((v['nome'] for v in vs if v.get('tipo') == 's1'), None)
             if not novo: continue
             eleito = nome_bonito(s['nome'])
-            linhas.append([ano, 'senador', onde, nome_bonito(novo), partido(novo, ano, onde), f"assumiu em {quando(me['fim'])} {motivo(eleito, me, ano, morte(s['nome']))}".replace(f"assumiu em {quando(me['fim'])} no lugar", f"assumiu em {quando(me['fim'])} a vaga"), 'Wikidata', s['nome']])
+            ONDE[0] = onde
+            ps = posse(s['nome'], s['eleito_em'] + 1, ano - 1, onde)
+            if ps and not me.get('causa'):  # saiu para assumir outro cargo: a data é a da posse
+                nota = f"assumiu em {ps[0] + 1}, quando {eleito} tomou posse como {ps[1]}"
+            else:
+                nota = f"assumiu em {quando(me['fim'])} {motivo(eleito, me, ano, morte(s['nome']))}".replace(f"assumiu em {quando(me['fim'])} no lugar", f"assumiu em {quando(me['fim'])} a vaga")
+            linhas.append([ano, 'senador', onde, nome_bonito(novo), partido(novo, ano, onde), nota, 'Wikidata', s['nome']])
 os.makedirs('data', exist_ok=True)
 with open('data/titulares-automaticos.csv', 'w', newline='') as fo:
     w = csv.writer(fo); w.writerow(['ano', 'cargo', 'onde', 'nome', 'partido', 'nota', 'fonte', 'substitui'])

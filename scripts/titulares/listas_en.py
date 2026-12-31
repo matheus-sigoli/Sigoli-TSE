@@ -54,6 +54,10 @@ def ler(html):
             nome = re.sub(r'\[\s*\w{2}\s*\]', '', nome)
             nome = re.sub(r'\([^)]*\)?', '', nome)
             nome = re.sub(r'\s+', ' ', nome).strip(' ,;()')
+            # «Carlos José Oliveira Santos Carlos Santos»: o apelido repetido no fim sai
+            ws = nome.split()
+            for k in range(len(ws) // 2, 1, -1):
+                if all(w in ws[:-k] for w in ws[-k:]): nome = ' '.join(ws[:-k]); break
             j = com[1][0] + 1 if len(com) > 1 else i0 + 1
             resto = [x for x in txt[j:] if x and not re.search(r'\d+\s+(days?|years?|months?)|incumbent|present', x, re.I)]
             antes = [x for x in txt[:i0] if x and partidario(x) and len(x) <= 40]

@@ -42,7 +42,7 @@ arq = os.path.join(RAIZ, 'data/titulares-automaticos.csv')
 for r in csv.DictReader(open(arq, encoding='utf8')) if os.path.exists(arq) and not os.environ.get('SEM_AUTO') else []:
     auto.setdefault((int(r['ano']), r['cargo'], r['onde']), []).append({'nome': r['nome'], 'partido': r['partido'], 'nota': r['nota'], 'fonte': r['fonte'], 'substitui': r.get('substitui') or ''})
 for r in csv.DictReader(open(os.path.join(RAIZ, 'data/titulares-substituicoes.csv'), encoding='utf8')):
-    subs.setdefault((int(r['ano']), r['cargo'], r['onde']), []).append({'nome': r['nome'], 'partido': r['partido'], 'nota': r['nota']})
+    subs.setdefault((int(r['ano']), r['cargo'], r['onde']), []).append({'nome': r['nome'], 'partido': r['partido'], 'nota': r['nota'], 'substitui': r.get('substitui') or ''})
 for velho in glob.glob(os.path.join(D, '*', 'titulares.json')): os.remove(velho)  # recria todos
 por_ano = {}
 for cargo, (mn, mx) in MANDATO.items():
@@ -60,11 +60,21 @@ for cargo, (mn, mx) in MANDATO.items():
             for x in v:
                 novo = {k: x[k] for k in ('nome', 'partido', 'nota', 'fonte') if x.get(k)}
                 if x['substitui']:  # senado: troca só aquela vaga
+                    novo['_substitui'] = x['substitui']
                     tit[onde] = [novo if y['nome'] == x['substitui'] else y for y in tit.get(onde, [])]
                 else: tit[onde] = [novo]
         for (sa, sc, onde), v in subs.items():
-            if sa == ano and sc == cargo: tit[onde] = v
+            if sa != ano or sc != cargo: continue
+            for x in v:
+                novo = {k: x[k] for k in ('nome', 'partido', 'nota') if x.get(k)}
+                if x['substitui']:  # senado: troca só aquela vaga (a do eleito ou a que o automático já trocou)
+                    alvo = x['substitui'].upper()
+                    tit[onde] = [novo if y['nome'].upper() == alvo or y.get('_substitui', '').upper() == alvo else y for y in tit.get(onde, [])]
+                else: tit[onde] = [novo] if len(v) == 1 else [{k: y[k] for k in ('nome', 'partido', 'nota') if y.get(k)} for y in v]
         if tit: por_ano.setdefault(ano, {})[cargo] = tit
 for ano, v in por_ano.items():
+    for c in v.values():
+        for L in c.values():
+            for y in L: y.pop('_substitui', None)
     json.dump(v, open(os.path.join(D, str(ano), 'titulares.json'), 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
     print(ano, {c: len(x) for c, x in v.items()})

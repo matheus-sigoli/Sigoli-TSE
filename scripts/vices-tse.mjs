@@ -17,6 +17,8 @@ import { normalizar } from './lib/texto.mjs';
 
 const argv = process.argv.slice(2);
 const ANOS = argv[argv.indexOf('--anos') + 1].split(',').map(Number);
+// --suplementar: só as eleições suplementares do ano (CD_TIPO_ELEICAO 1), em data/vices/{ANO}-suplementar.json (ADR 0141)
+const SUPLEMENTAR = argv.includes('--suplementar');
 const CACHE = '.cache/dadosabertos';
 // cargo do vice → [cargo do titular, tipo]
 const TITULAR = { 2: [1, 'v'], 4: [3, 'v'], 9: [5, 's1'], 10: [5, 's2'], 12: [11, 'v'] };
@@ -38,8 +40,12 @@ for (const ANO of ANOS) {
   await lerCsvDoZip(zip, (n) => /\.csv$/i.test(n) && !/_BRASIL\.csv$/i.test(n), (f, c) => {
     linhas++;
     // só a eleição ordinária do ano (as suplementares têm outra data)
-    if (c.DT_ELEICAO !== undefined && !String(f[c.DT_ELEICAO]).trim().endsWith(String(ANO))) return;
-    if (c.CD_TIPO_ELEICAO !== undefined && num(f[c.CD_TIPO_ELEICAO]) !== 2 && num(f[c.CD_TIPO_ELEICAO]) !== 0) return;
+    const tipoEl = c.CD_TIPO_ELEICAO !== undefined ? num(f[c.CD_TIPO_ELEICAO]) : 2;
+    if (SUPLEMENTAR) { if (tipoEl === 2 || tipoEl === 0) return; }
+    else {
+      if (c.DT_ELEICAO !== undefined && !String(f[c.DT_ELEICAO]).trim().endsWith(String(ANO))) return;
+      if (tipoEl !== 2 && tipoEl !== 0) return;
+    }
     const cargo = num(f[c.CD_CARGO]);
     cargosVistos.set(cargo, (cargosVistos.get(cargo) ?? 0) + 1);
     const chave = `${texto(f[c.SG_UE])}|${TITULAR[cargo]?.[0] ?? cargo}|${num(f[c.NR_CANDIDATO])}`;
@@ -77,7 +83,9 @@ for (const ANO of ANOS) {
     if (!vices.has(k)) vices.set(k, []);
     if (!vices.get(k).some((x) => x.sq === reg.sq)) { vices.get(k).push(reg); pelaColig++; }
   }
-  const saida = { ue: {}, sq: {} };
+  // nomes completos dos titulares (o modelo «destaque» do slide separa o nome mais conhecido, ADR 0141)
+  const saida = { ue: {}, sq: {}, nomes: {} };
+  for (const [chave, tits] of titulares) { const c = tits.map((x) => x.completo).find(Boolean); if (c) saida.nomes[chave] = c; }
   let comVice = 0, tirados = 0;
   for (const [chave, tits] of titulares) {
     const nomesTit = new Set(tits.flatMap((x) => [normalizar(x.nome), normalizar(x.completo)]));
@@ -97,7 +105,7 @@ for (const ANO of ANOS) {
     saida.ue[chave] = lista;
     for (const t of tits) saida.sq[t.sq] = lista;
   }
-  writeFileSync(`data/vices/${ANO}.json`, JSON.stringify(saida));
+  writeFileSync(`data/vices/${ANO}${SUPLEMENTAR ? '-suplementar' : ''}.json`, JSON.stringify(saida));
   console.log(`  cargos no cadastro: ${[...cargosVistos].map(([k, v]) => `${k}:${v}`).join(' ')}`);
   console.log(`  ${pelaColig} vices/suplentes ligados ao titular pela coligação`);
   console.log(`${ANO}: ${linhas} linhas, ${titulares.size} chapas, ${comVice} com vice/suplente, ${tirados} «vices» com o nome do titular tirados`);
