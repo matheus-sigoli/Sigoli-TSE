@@ -14,3 +14,8 @@ que a separação fosse por estado, e que só a pasta do Drive do projeto seja a
 continua no índice só como preferência (ADR 0138); a mesma «Nome Ano» em duas pastas de cargo do mesmo estado vira uma
 foto só, sem cargo, valendo para os dois. A raiz continua sendo a pasta em `data/fotos-drive.json`; as fotos que saem
 do Drive saem do site.
+
+## Ajuste
+
+Foto de mais de 30 anos antes ou depois da eleição não vale mais, em nenhum cargo: era outra pessoa com o mesmo nome
+(«Gabriel» de 2026 e Gabriel Passos de 1950; Israel Pinheiro de 1998 e o de 1965; «Altino» de 2022 e Altino Arantes).
