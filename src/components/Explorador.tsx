@@ -525,7 +525,18 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
   const nacResumo = abr === 'br' && !porEstado && !cid && (cargoSlug === 'presidente' || cargoSlug === 'vice-presidente') && !!resultado.dados?.resumo;
   const estadosNac = useArquivo<ArquivoResultado | ArquivoResumo>(nacResumo ? () => buscar<ArquivoResultado | ArquivoResumo>(urlResultadoNivel(ano, cargoSlug, turno, 'br', 'estados')) : null, `nac:${ano}:${cargoSlug}:${turno}:${nacResumo}`);
   const nac = nacResumo && estadosNac.dados && !estadosNac.dados.resumo ? estadosNac.dados : null;
-  const arquivoPainel = nac ?? resultado.dados;
+  // estado sem arquivo próprio (o mapa vem do br.json, muitas vezes só com o vencedor por município, ADR 0143): os
+  // candidatos e os votos do painel e do slide vêm do resultado do estado em estados.json (Wikipédia/acervo/TSE)
+  const ufParcial = abr.length === 2 && abr !== 'br' && !cid && !porEstado && (cargoSlug === 'presidente' || cargoSlug === 'vice-presidente') && !!resultado.dados && (resultado.dados.resumo || resultado.dados.abr === 'br');
+  const estadosUf = useArquivo<ArquivoResultado | ArquivoResumo>(ufParcial ? () => buscar<ArquivoResultado | ArquivoResumo>(urlResultadoNivel(ano, cargoSlug, turno, 'br', 'estados')) : null, `ufp:${ano}:${cargoSlug}:${turno}:${ufParcial}`);
+  const nacUf = useMemo(() => {
+    const e = ufParcial ? estadosUf.dados : null;
+    if (!e || e.resumo) return null;
+    const t = e.mun[abr] as { t: number[]; c: number[] } | undefined;
+    if (!t || !t.c.some((x) => x > 0)) return null;
+    return { ...e, abr, total: { ...e.total, t: t.t, c: t.c, p: [] }, mun: { [abr]: t } } as unknown as ArquivoResultado;
+  }, [ufParcial, estadosUf.dados, abr]);
+  const arquivoPainel = nac ?? nacUf ?? resultado.dados;
   // titular do cargo na eleição (ADR 0138): public/data/{ano}/titulares.json
   const titularesAno = useArquivo<Record<string, Record<string, Titular[]>>>(() => buscar<Record<string, Record<string, Titular[]>>>(`/data/${ano}/titulares.json`).catch(() => ({})), `titulares:${ano}`);
   const ondeTitular = cargoSlug === 'presidente' ? 'br' : cargoSlug === 'prefeito' ? (cid ?? (mun && !multi ? mun : null)) : abr.length === 2 && abr !== 'br' ? abr : null;
@@ -533,14 +544,16 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
 
   const visao = useMemo(() => {
     if (!resultado.dados) return null;
-    if (nac && resultado.dados.resumo) {
+    // resumo (1950–1960): o nacional pelo estados.json; no estado sem arquivo próprio, o total dele (ADR 0143)
+    const nacR = nac ?? (resultado.dados.resumo ? nacUf : null);
+    if (nacR && resultado.dados.resumo) {
       definirAnoCores(ano);
       definirCoresEscolhidas(coresEscolhidas);
       const r = resultado.dados;
-      const focoNac = foco && foco.tipo === 'c' && foco.idx < nac.cands.length ? foco : null;
-      const vNac = calcularVisao(nac, { abr: 'br', municipios: null, ano }, { daltonico, foco: null, municipios: municipios.dados ?? undefined });
+      const focoNac = foco && foco.tipo === 'c' && foco.idx < nacR.cands.length ? foco : null;
+      const vNac = calcularVisao(nacR, { abr: 'br', municipios: null, ano }, { daltonico, foco: null, municipios: municipios.dados ?? undefined });
       const v = calcularVisao(r, { abr, municipios: recorteMunicipios, ano }, { daltonico, foco: null, soVencedor, municipios: municipios.dados ?? undefined });
-      const idxDo = (partido: string) => nac.cands.findIndex((c: { partido: string }) => c.partido === partido);
+      const idxDo = (partido: string) => nacR.cands.findIndex((c: { partido: string }) => c.partido === partido);
       const vencedores = new Map<string, string>();
       for (const [k, x] of Object.entries(r.mun)) {
         const i = idxDo(r.partidos[(x as unknown as number[])[0]]);
@@ -554,6 +567,18 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
       }
       return { ...vNac, cores, legenda: v.legenda, parciais: v.parciais, corEstado: v.corEstado, vencedores, eleitosPorUf: v.eleitosPorUf };
     }
+    if (nacUf && !resultado.dados.resumo) {
+      // o mapa (parcial) pelo br.json no recorte do estado; os candidatos pelo total do estado
+      definirAnoCores(ano);
+      definirCoresEscolhidas(coresEscolhidas);
+      const r = resultado.dados;
+      const vUf = calcularVisao(nacUf, { abr: 'br', municipios: null, ano }, { daltonico, foco: null, municipios: municipios.dados ?? undefined });
+      const v = calcularVisao(r, { abr, municipios: recorteMunicipios, ano }, { daltonico, foco: null, soVencedor, municipios: municipios.dados ?? undefined });
+      // as chaves «c:i» do br.json viram as do estados.json (mesmo id do candidato)
+      const idx = new Map(r.cands.map((c, i) => [`c:${i}`, `c:${nacUf.cands.findIndex((x) => x.id === c.id || (x.nome === c.nome && x.partido === c.partido))}`]));
+      const vencedores = v.vencedores ? new Map([...v.vencedores].map(([k, ch]) => [k, idx.get(ch) ?? ch])) : undefined;
+      return { ...vUf, cores: v.cores, legenda: v.legenda, parciais: v.parciais, corEstado: v.corEstado, vencedores };
+    }
     // o foco aponta para índices do arquivo atual; ignora se não couber
     const arq = !resultado.dados.resumo && gruposAreas.size ? agruparLocais(resultado.dados, gruposAreas) : resultado.dados;
     const focoValido = foco && !arq.resumo && (foco.tipo === 'c' ? foco.idx < arq.cands.length : foco.idx < arq.partidos.length) ? foco : null;
@@ -565,7 +590,7 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
     // por estado, com grandes regiões escolhidas: a lista de eleitos só das UFs delas
     if (porEstado && v.eleitosPorUf && recorteMunicipios) v.eleitosPorUf = Object.fromEntries(Object.entries(v.eleitosPorUf).filter(([uf]) => recorteMunicipios.has(uf)));
     return v;
-  }, [resultado.dados, resultadoEstado.dados, gruposAreas, abr, recorteMunicipios, daltonico, foco, focoSoVitorias, municipios.dados, ano, coresEscolhidas, porEstado, soVencedor, nac]);
+  }, [resultado.dados, resultadoEstado.dados, gruposAreas, abr, recorteMunicipios, daltonico, foco, focoSoVitorias, municipios.dados, ano, coresEscolhidas, porEstado, soVencedor, nac, nacUf]);
 
   // ---- nomes
   // nomes das zonas e distritos da época (eleição municipal antiga, ADR 0099)
