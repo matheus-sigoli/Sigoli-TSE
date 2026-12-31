@@ -17,9 +17,10 @@ jobs:
         with:
           node-version: 22
       - run: node scripts/titulares/wikidata.mjs
+      - run: node scripts/titulares/wikipedia-en.mjs
       - name: Gravar no ramo titulares-fontes
         run: |
-          mkdir /tmp/t && cp data/titulares-wikidata/*.json /tmp/t/ && cd /tmp/t
+          mkdir /tmp/t && cp data/titulares-wikidata/* /tmp/t/ && cd /tmp/t
           git init -q && git checkout -q -b titulares-fontes && git add .
           git -c user.name="Matheus Sigoli" -c user.email="224589668+matheus-sigoli@users.noreply.github.com" commit -qm "Titulares do Wikidata [skip ci]"
           git push -q --force "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" titulares-fontes

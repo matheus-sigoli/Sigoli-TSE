@@ -1,0 +1,32 @@
+// Listas de governadores da Wikipédia em inglês (ADR 0139), pela API oficial com identificação do projeto.
+// Grava o HTML de cada lista em data/titulares-wikidata/en-{uf}.html e as datas de morte (Wikidata) das pessoas.
+import fs from 'node:fs';
+const UA = 'Sigoli.TSE (github.com/matheus-sigoli/Sigoli-TSE)';
+const SAIDA = 'data/titulares-wikidata';
+const UFS = { ac: 'Acre', al: 'Alagoas', ap: 'Amapá', am: 'Amazonas', ba: 'Bahia', ce: 'Ceará', df: 'the Federal District (Brazil)', es: 'Espírito Santo', go: 'Goiás', gb: 'Guanabara', ma: 'Maranhão', mt: 'Mato Grosso', ms: 'Mato Grosso do Sul', mg: 'Minas Gerais', pa: 'Pará', pb: 'Paraíba', pr: 'Paraná', pe: 'Pernambuco', pi: 'Piauí', rj: 'Rio de Janeiro (state)', rn: 'Rio Grande do Norte', rs: 'Rio Grande do Sul', ro: 'Rondônia', rr: 'Roraima', sc: 'Santa Catarina', sp: 'São Paulo (state)', se: 'Sergipe', to: 'Tocantins' };
+const api = async (params) => {
+  const r = await fetch(`https://en.wikipedia.org/w/api.php?${new URLSearchParams({ format: 'json', formatversion: '2', ...params })}`, { headers: { 'User-Agent': UA } });
+  return r.ok ? r.json() : null;
+};
+for (const [uf, nome] of Object.entries(UFS)) {
+  let titulo = null;
+  for (const t of [`List of governors of ${nome}`, `List of governors of ${nome.replace(/ \(.*\)$/, '')}`, `Governor of ${nome.replace(/ \(.*\)$/, '')}`]) {
+    const j = await api({ action: 'parse', page: t, prop: 'text', redirects: '1' });
+    if (j?.parse?.text && /<table/.test(j.parse.text)) { titulo = j.parse.title; fs.writeFileSync(`${SAIDA}/en-${uf}.html`, j.parse.text); break; }
+    await new Promise((s) => setTimeout(s, 500));
+  }
+  console.log(uf, titulo ?? 'sem lista');
+}
+// datas de morte e nascimento das pessoas dos mandatos (para «morreu no cargo»)
+const ids = new Set();
+for (const f of ['presidente', 'governador', 'governador-p6', 'senador']) {
+  try { for (const r of JSON.parse(fs.readFileSync(`${SAIDA}/${f}.json`, 'utf8'))) if (r.pessoa) ids.add(r.pessoa.split('/').pop()); } catch {}
+}
+const lista = [...ids], mortes = [];
+for (let i = 0; i < lista.length; i += 300) {
+  const sparql = `SELECT ?p ?morte WHERE { VALUES ?p { ${lista.slice(i, i + 300).map((x) => `wd:${x}`).join(' ')} } ?p wdt:P570 ?morte }`;
+  const r = await fetch('https://query.wikidata.org/sparql', { method: 'POST', headers: { 'User-Agent': UA, Accept: 'application/sparql-results+json', 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams({ query: sparql }) });
+  if (r.ok) for (const b of (await r.json()).results.bindings) mortes.push({ pessoa: b.p.value.split('/').pop(), morte: b.morte.value });
+}
+fs.writeFileSync(`${SAIDA}/mortes.json`, JSON.stringify(mortes));
+console.log('mortes', mortes.length, 'de', lista.length);
