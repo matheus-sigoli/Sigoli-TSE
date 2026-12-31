@@ -11,13 +11,16 @@ import argparse, glob, json, os
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 a = argparse.ArgumentParser(); a.add_argument('pasta'); a.add_argument('--ano', type=int, action='append')
 args = a.parse_args()
-anos = args.ano or sorted(int(os.path.basename(f)[:-5]) for f in glob.glob(os.path.join(args.pasta, '*.json')))
-for ano in anos:
-    fv = os.path.join(args.pasta, f'{ano}.json')
-    if not os.path.exists(fv): print(f'{ano}: sem arquivo de vices'); continue
+# {ano}.json (eleição ordinária) e {ano}-suplementar.json (ADR 0141: só os arquivos *-suplementar do site)
+anos = args.ano or sorted({os.path.basename(f)[:-5] for f in glob.glob(os.path.join(args.pasta, '*.json'))}, key=lambda x: (x[:4], x))
+for chave in anos:
+    chave = str(chave); ano = chave[:4]; sup = chave.endswith('-suplementar')
+    fv = os.path.join(args.pasta, f'{chave}.json')
+    if not os.path.exists(fv): print(f'{chave}: sem arquivo de vices'); continue
     V = json.load(open(fv, encoding='utf8'))
-    UE, SQ = V.get('ue', {}), V.get('sq', {})
+    UE, SQ, NOMES = V.get('ue', {}), V.get('sq', {}), V.get('nomes', {})
     CARGO = {'presidente': 1, 'governador': 3, 'senador': 5, 'prefeito': 11}
+    if sup: CARGO = {f'{k}-suplementar': v for k, v in CARGO.items()}
     arqs = mud = cands = 0
     for f in glob.glob(os.path.join(RAIZ, f'public/data/{ano}/**/*.json'), recursive=True):
         try: d = json.load(open(f, encoding='utf8'))
@@ -35,6 +38,9 @@ for ano in anos:
             if novo is None and cg == 11 and '-' in str(c.get('id') or '') and str(c.get('n') or '').isdigit():
                 novo = UE.get(f"{str(c['id']).split('-')[0]}|11|{int(c['n'])}")  # 2004 e 2008: id = «UE-SQ»
             if novo is None and cg == 11 and len(str(c.get('id') or '')) >= 9: novo = SQ.get(str(c['id']))
+            # nome completo do cadastro (nc), quando é diferente do nome de urna (ADR 0141)
+            nc = NOMES.get(f"{ue}|{cg}|{int(c['n'])}") if cg != 11 and str(c.get('n') or '').isdigit() and len(ue) == 2 else None
+            if nc and nc.strip().upper() != (c.get('nome') or '').strip().upper() and c.get('nc') != nc: c['nc'] = nc; alterou = True
             if novo is None: novo = antes
             novo = [v for v in novo if (v.get('nome') or '').strip().upper() != (c.get('nome') or '').strip().upper()]
             if novo != antes:
@@ -44,4 +50,4 @@ for ano in anos:
         if alterou:
             json.dump(d, open(f, 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':')); mud += 1
         arqs += 1
-    print(f'{ano}: {cands} candidatos com vices/suplentes acertados em {mud} de {arqs} arquivos')
+    print(f'{chave}: {cands} candidatos com vices/suplentes acertados em {mud} de {arqs} arquivos')

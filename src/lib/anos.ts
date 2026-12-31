@@ -80,7 +80,7 @@ const FONTE_RJ = 'Planilha "Rio de Janeiro - Municipal + Guanabara - Governo" do
 export const ELEICOES: Eleicao[] = [
   {
     ano: 2026, titulo: 'Eleições Gerais 2026', datas: '4 e 25 de outubro',
-    cargos: 'Presidente, Governador, Senador, Deputados', disponivel: true, rota: '/2026/br/presidente?t=2',
+    cargos: 'Presidente, Governador, Senador, Deputados; Governador de Roraima (eleição suplementar de 21 de junho)', disponivel: true, rota: '/2026/br/presidente?t=2',
   },
   {
     ano: 2024, titulo: 'Eleições Municipais 2024', datas: '6 e 27 de outubro',
@@ -92,11 +92,11 @@ export const ELEICOES: Eleicao[] = [
   },
   {
     ano: 2020, titulo: 'Eleições Municipais 2020', datas: '15 e 29 de novembro',
-    cargos: 'Prefeito e Vereador', disponivel: true, rota: '/2020/sp/prefeito', soCargos: ['prefeito', 'vereador'],
+    cargos: 'Prefeito e Vereador; Senador de Mato Grosso (eleição suplementar de 15 de novembro)', disponivel: true, rota: '/2020/sp/prefeito', soCargos: ['prefeito', 'vereador'],
   },
   {
     ano: 2018, titulo: 'Eleições Gerais 2018', datas: '7 e 28 de outubro',
-    cargos: 'Presidente, Governador, Senador, Deputados', disponivel: true, rota: '/2018/br/presidente?t=2',
+    cargos: 'Presidente, Governador, Senador, Deputados; Governador do Tocantins (eleição suplementar de 3 e 24 de junho)', disponivel: true, rota: '/2018/br/presidente?t=2',
   },
   {
     // eleição suplementar (ADR 0123): o Governador do Amazonas, depois da cassação da chapa eleita em 2014
