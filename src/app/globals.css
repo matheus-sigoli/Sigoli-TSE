@@ -841,3 +841,11 @@ html.arrastando-coluna, html.arrastando-coluna * { cursor: col-resize !important
 .wiki-previa p { color: #555; }
 .wiki-quantas { display: flex; align-items: center; gap: 10px; }
 .wiki-botoes { display: flex; gap: 10px; justify-content: flex-end; flex-wrap: wrap; }
+
+/* titular do cargo na eleição (ADR 0138) */
+.titulares { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin: 4px 0 8px; font-size: var(--fs-2); color: var(--muted); }
+.titulares-rotulo { font-weight: 600; width: 100%; }
+.titular strong { color: var(--text); font-weight: 600; }
+.titular { display: inline-flex; align-items: center; gap: 6px; }
+.titular-foto { width: 26px; height: 26px; border-radius: 50%; object-fit: cover; background: #fff; }
+.titular small { font-size: inherit; }

@@ -22,6 +22,9 @@ const UFS = { ac: 'Acre', al: 'Alagoas', ap: 'Amapá', am: 'Amazonas', ba: 'Bahi
   sc: 'Santa Catarina', sp: 'São Paulo', se: 'Sergipe', to: 'Tocantins', gb: 'Guanabara' };
 const POR_NOME = Object.entries(UFS).map(([k, v]) => [slug(v), k]).sort((a, b) => b[0].length - a[0].length);
 const ufDaPasta = (nome) => { const s = slug(nome); return POR_NOME.find(([n]) => s === n || s.endsWith(`-${n}`))?.[1]; };
+const CARGOS = new Set(['presidente', 'vice-presidente', 'governador', 'vice-governador', 'senador', 'prefeito', 'vice-prefeito', 'deputado-federal', 'deputado-estadual']);
+// «Governador - São Paulo» também é de cargo: o começo do nome
+const cargoDaPasta = (nome) => { const s = slug(nome); return CARGOS.has(s) ? s : [...CARGOS].sort((a, b) => b.length - a.length).find((c) => s.startsWith(`${c}-`)); };
 const decodificar = (s) => s.replace(/&amp;/g, '&').replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n));
 
 async function pegar(url, tentativas = 4) {
@@ -51,7 +54,8 @@ async function listarTudo(raiz) {
   async function andar(id, caminho, fundo) {
     for (const e of await listar(id)) {
       if (e.pasta) { if (fundo < 3) await andar(e.id, [...caminho, e.nome], fundo + 1); }
-      else if (EXT.test(e.nome)) arquivos.push({ id: e.id, arquivo: e.nome, pasta: caminho[0] ?? '', uf: caminho.slice(1).map(ufDaPasta).find(Boolean) });
+      // pasta de estado («São Paulo», «Governador - São Paulo») e/ou de cargo («Senador») em qualquer nível (ADR 0138)
+      else if (EXT.test(e.nome)) arquivos.push({ id: e.id, arquivo: e.nome, caminho, pasta: caminho.map(slug).filter(Boolean).join('/'), cargo: caminho.map(cargoDaPasta).find(Boolean), uf: caminho.map(ufDaPasta).find(Boolean) });
     }
   }
   await andar(raiz, [], 0);
@@ -71,8 +75,10 @@ if (fora.length) console.log(`sem ano no nome, ignorados: ${fora.join(', ')}`);
 const indice = [], feitos = new Set();
 for (const f of comAno) {
   const base = f.arquivo.replace(EXT, '').trim();
-  const pasta = slug(f.pasta || 'outros') || 'outros';
-  const rel = f.uf ? `${pasta}/${f.uf}/${slug(base)}.webp` : `${pasta}/${slug(base)}.webp`;
+  // lista guardada antiga: «pasta» era só o 1º nível (o cargo)
+  const cargo = f.cargo ?? (f.caminho ? undefined : cargoDaPasta(f.pasta || ''));
+  const pasta = f.caminho ? (f.pasta || 'outros') : `${slug(f.pasta || 'outros') || 'outros'}${f.uf ? `/${f.uf}` : ''}`;
+  const rel = `${pasta}/${slug(base)}.webp`;
   if (feitos.has(rel)) { console.log(`repetido, fica o primeiro: ${f.arquivo}`); continue; }
   try {
     const buf = Buffer.from(await (await pegar(`https://drive.google.com/uc?export=download&id=${f.id}`)).arrayBuffer());
@@ -83,7 +89,7 @@ for (const f of comAno) {
     fs.mkdirSync(path.dirname(destino), { recursive: true });
     if (!fs.existsSync(destino) || !fs.readFileSync(destino).equals(webp)) fs.writeFileSync(destino, webp);
     feitos.add(rel);
-    indice.push({ arquivo: base, cargo: pasta, ...(f.uf ? { uf: f.uf } : {}), src: `/fotos/${rel}` });
+    indice.push({ arquivo: base, ...(cargo ? { cargo } : {}), ...(f.uf ? { uf: f.uf } : {}), src: `/fotos/${rel}` });
   } catch (e) { console.log(`erro em ${f.arquivo}: ${e.message}`); }
 }
 if (!indice.length) { console.error('nenhuma foto baixada; nada muda'); process.exit(1); }
@@ -97,6 +103,6 @@ function limpar(rel) {
   }
 }
 for (const dir of fs.existsSync(SAIDA) ? fs.readdirSync(SAIDA, { withFileTypes: true }) : []) if (dir.isDirectory()) limpar(dir.name);
-indice.sort((a, b) => a.cargo.localeCompare(b.cargo) || a.arquivo.localeCompare(b.arquivo, 'pt'));
+indice.sort((a, b) => (a.cargo ?? '').localeCompare(b.cargo ?? '') || (a.uf ?? '').localeCompare(b.uf ?? '') || a.arquivo.localeCompare(b.arquivo, 'pt'));
 fs.writeFileSync(path.join(SAIDA, 'fotos.json'), JSON.stringify({ v: 1, fotos: indice }));
 console.log(`${indice.length} fotos em ${SAIDA}`);
