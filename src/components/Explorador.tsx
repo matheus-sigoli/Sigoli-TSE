@@ -720,6 +720,7 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
       pais: 'br', cargo: cargoSlug, uf: abr.length === 2 && abr !== 'br' ? abr : undefined, local: nomeRecorte, tipo: cargo.slug === 'presidente' ? 'Eleições presidenciais' : `Eleições para ${cargo.nome.toLowerCase()}`,
       arquivo: `sigoli-${ano}-${cargoSlug}${turno === 2 ? '-2turno' : ''}-${cid ?? abr}`,
       // titular (ADR 0138): no Senado, só quando há uma vaga só
+      totais: visao!.totais ? [...visao!.totais] : undefined, votosPorEleitor: (a as { votosPorEleitor?: number }).votosPorEleitor,
       titular: titulares?.length === 1 ? { nome: titulares[0].nome, partido: titulares[0].partido } : undefined,
       cands: ls.map((l) => {
         const v = l.vices?.find((x) => x.tipo === 'v');

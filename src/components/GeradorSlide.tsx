@@ -53,6 +53,9 @@ export interface DadosSlide {
   data?: string;
   /** slide da suposição: alerta de que não é resultado real, com o link do site (ADR 0085) */
   suposicao?: boolean;
+  /** totais do recorte [aptos, comparecimento, abstenção, válidos, brancos, nulos] (modelo «faixa», ADR 0140) */
+  totais?: number[];
+  votosPorEleitor?: number;
   /** quem ocupava o cargo (ADR 0138): o slide já abre com ele no canto, com a foto do acervo */
   titular?: { nome: string; partido?: string };
 }
@@ -97,6 +100,32 @@ const FOTO = { w: 470, h: 556, y: 188, r: 30 };
 const COL = [73 + FOTO.w / 2, W - 73 - FOTO.w / 2];
 const PEQ = { cy: 912, d: 136, anel: 7, gap: 256 };
 
+/** modelos do majoritário (ADR 0140): «presidencial» (o original), «faixa», «retrato» e «cartaz» */
+type Modo = 'presidencial' | 'faixa' | 'retrato' | 'cartaz' | 'legislativo';
+type Ret = { x: number; y: number; w: number; h: number };
+interface Lay { fotos: Ret[]; peq: { cx: number; cy: number; d: number }[]; tit: { x: number; y: number; d: number }; mapa: Ret }
+/** onde ficam as fotos, os pequenos, o titular e o mapa em cada modelo novo */
+function layout(modo: Modo, nPeq: number): Lay | null {
+  const meio = (n: number, gap: number, cy: number, d: number) => Array.from({ length: n }, (_, i) => ({ cx: W / 2 + (i - (n - 1) / 2) * gap, cy, d }));
+  if (modo === 'faixa') return {
+    fotos: [{ x: 30, y: 140, w: 420, h: 536 }, { x: W - 450, y: 140, w: 420, h: 536 }],
+    peq: Array.from({ length: nPeq }, (_, i) => ({ cx: 76 + i * 412, cy: 995, d: 140 })),
+    tit: { x: 16, y: 20, d: 92 }, mapa: { x: 480, y: 150, w: 960, h: 740 },
+  };
+  if (modo === 'retrato') return {
+    fotos: [{ x: 0, y: 112, w: 580, h: 968 }, { x: W - 580, y: 112, w: 580, h: 968 }],
+    peq: meio(nPeq, 170, 944, 100),
+    tit: { x: 16, y: 12, d: 90 }, mapa: { x: 600, y: 130, w: 720, h: nPeq ? 740 : 930 },
+  };
+  if (modo === 'cartaz') return {
+    fotos: [{ x: 200, y: 270, w: 400, h: 450 }, { x: W - 600, y: 270, w: 400, h: 450 }],
+    peq: meio(nPeq, 272, 962, 96).map((q) => ({ ...q, cx: q.cx - 66 })),
+    tit: { x: W - 30 - 64, y: 24, d: 0 }, mapa: { x: 640, y: 215, w: 640, h: nPeq ? 640 : 830 },
+  };
+  return null;
+}
+const MAX_PEQ: Record<Modo, number> = { presidencial: 3, faixa: 4, retrato: 4, cartaz: 3, legislativo: 0 };
+
 const COR_ELEITO = '#1f9d55', COR_2T = '#1b4fa3', COR_FORA = '#c62828';
 const fmtPct = (x: number) => `${(x * 100).toFixed(2).replace('.', ',')}%`;
 const fmtVotos = (n: number) => Math.round(n).toLocaleString('pt-BR');
@@ -126,7 +155,7 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
   const cv = useRef<HTMLCanvasElement>(null);
   const [ano, setAno] = useState(dados.ano);
   // modelo do slide (ADR 0082): presidencial (dois em destaque) ou legislativo (cadeiras por partido)
-  const [modo, setModo] = useState<'presidencial' | 'legislativo'>(dados.legislativo || dados.cands.some((c) => (c.cadeiras ?? 0) > 0) ? 'legislativo' : 'presidencial');
+  const [modo, setModo] = useState<Modo>(dados.legislativo || dados.cands.some((c) => (c.cadeiras ?? 0) > 0) ? 'legislativo' : 'presidencial');
   const leg = modo === 'legislativo';
   const [turno, setTurno] = useState(dados.turno || (leg && dados.data ? dados.data : ''));
   // imagem de fundo, desfocada (padrão 30%), atrás da marca d'água; e a bandeira/brasão do canto (legislativo)
@@ -235,7 +264,8 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
     return r;
   }, [ordemLeg, nLeg]);
   const grandes = cands.slice(0, 2);
-  const pequenos = cands.slice(2, 2 + nPeq);
+  const pequenos = cands.slice(2, 2 + Math.min(nPeq, MAX_PEQ[modo]));
+  const lay = useMemo(() => layout(modo, pequenos.length), [modo, pequenos.length]);
   const definitivo = cands.some((c) => c.eleito || c.segundoTurno);
 
   const desenhar = useCallback(() => {
@@ -374,6 +404,250 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
     }
     g.restore();
 
+    // ---- modelos novos do majoritário (ADR 0140): «faixa», «retrato» e «cartaz»
+    if (lay) {
+      const L = lay;
+      const marca = () => { g.save(); g.filter = 'blur(7px)'; g.globalAlpha = 0.09; g.fillStyle = '#ffffff'; g.textAlign = 'center'; g.font = fonte(900, 250, fM); g.letterSpacing = '24px'; g.fillText('SIGOLI', W / 2 + 12, 470); g.restore(); g.letterSpacing = '0px'; };
+      const corSelo = (cand: typeof cands[number]) => cand.eleito ? COR_ELEITO : cand.segundoTurno ? COR_2T : definitivo ? COR_FORA : null;
+      const pintarSelo = (cand: typeof cands[number], x: number, y: number) => {
+        if (cand.eleito) selo(g, x, y, COR_ELEITO, '✓', fM); else if (cand.segundoTurno) selo(g, x, y, COR_2T, '2T', fM); else if (definitivo) selo(g, x, y, COR_FORA, '✕', fM);
+      };
+      const logoDe = (cand: typeof cands[number]) => (chaveLogo(cand) ? logos[chaveLogo(cand)!] : undefined);
+      const siglaDe = (cand: typeof cands[number]) => (chaveLogo(cand) && siglasFil[chaveLogo(cand)!]) || cand.partido;
+      const foto = (k: string, r: Ret, cor: string, raio = 0) => {
+        g.save(); g.beginPath(); if (raio) g.roundRect(r.x, r.y, r.w, r.h, raio); else g.rect(r.x, r.y, r.w, r.h); g.clip();
+        g.fillStyle = cor; g.fillRect(r.x, r.y, r.w, r.h);
+        const ft = fotos[k];
+        if (ft) fotoNoQuadro(g, ft, r.x, r.y, r.w, r.h); else silhueta(g, r.x + r.w / 2, r.y + r.h, Math.min(r.w, r.h) * 0.78);
+        g.restore();
+      };
+      const fotoRedonda = (k: string, q: { cx: number; cy: number; d: number }, cor: string, anel = 6) => {
+        const r = q.d / 2;
+        g.save(); g.beginPath(); g.arc(q.cx, q.cy, r, 0, Math.PI * 2); g.fillStyle = cor; g.fill(); g.clip();
+        const ft = fotos[k];
+        if (ft) fotoNoQuadro(g, ft, q.cx - r, q.cy - r, q.d, q.d); else silhueta(g, q.cx, q.cy + r, q.d * 0.8);
+        g.restore();
+        if (anel) { g.beginPath(); g.arc(q.cx, q.cy, r - anel / 2, 0, Math.PI * 2); g.strokeStyle = cor; g.lineWidth = anel; g.stroke(); }
+      };
+      const mapaEm = (a: Ret) => {
+        rectMapa.current = null;
+        if (!comMapa || !imgMapa) return;
+        const pq = comMenor && imgMenor ? tamMenor / 100 : 0;
+        const dir = canto.startsWith('dir'), cima = canto.endsWith('cima');
+        const grande = pq ? { x: dir ? a.x : a.x + a.w * pq * 0.55, y: a.y, w: a.w * (1 - pq * 0.55), h: a.h } : a;
+        const sc = Math.min(grande.w / imgMapa.width, grande.h / imgMapa.height) * posMapa.z;
+        const dw = imgMapa.width * sc, dh = imgMapa.height * sc;
+        const mx = grande.x + (grande.w - dw) / 2 + posMapa.dx, my = grande.y + (grande.h - dh) / 2 + posMapa.dy;
+        rectMapa.current = { x: mx, y: my, w: dw, h: dh };
+        g.save(); g.shadowColor = 'rgba(0,0,0,.35)'; g.shadowBlur = 24; g.drawImage(imgMapa, mx, my, dw, dh); g.restore();
+        if (pq && imgMenor) {
+          const mw = a.w * pq, mh = a.h * pq * 1.1;
+          const s2 = Math.min(mw / imgMenor.width, mh / imgMenor.height), w2 = imgMenor.width * s2, h2 = imgMenor.height * s2;
+          g.save(); g.shadowColor = 'rgba(0,0,0,.4)'; g.shadowBlur = 16;
+          g.drawImage(imgMenor, dir ? a.x + a.w - w2 : a.x, cima ? a.y : a.y + a.h - h2, w2, h2); g.restore();
+        }
+      };
+      const titularRedondo = (x: number, y: number, d: number) => {
+        if (!titular.trim()) return;
+        g.save(); g.beginPath(); g.arc(x + d / 2, y + d / 2, d / 2, 0, Math.PI * 2); g.clip();
+        g.fillStyle = '#d9d9d9'; g.fillRect(x, y, d, d);
+        if (fotos.titular) fotoNoQuadro(g, fotos.titular, x, y, d, d, true);
+        g.restore();
+        texto('Titular', x + d + 12, y + d / 2 - 6, { peso: 400, px: 21, fam: fD, cor: '#eaeaea' });
+        texto(titular.toUpperCase(), x + d + 12, y + d / 2 + 26, { peso: 800, px: 27, fam: fM, max: 420 });
+      };
+      // local com a bandeira/brasão ao lado (direita)
+      const localDireita = (yTit: number, yTipo: number, topo: number) => {
+        let xl = W - 24;
+        if (bandeira) {
+          const bw = 122, bh = 84, bx = W - 24 - bw;
+          g.save(); g.beginPath(); g.roundRect(bx, topo, bw, bh, 12); g.clip();
+          const sc = Math.max(bw / bandeira.naturalWidth, bh / bandeira.naturalHeight), dw = bandeira.naturalWidth * sc, dh = bandeira.naturalHeight * sc;
+          g.drawImage(bandeira, bx + (bw - dw) / 2, topo + (bh - dh) / 2, dw, dh); g.restore();
+          xl = bx - 16;
+        }
+        texto(local.toUpperCase(), xl, yTit, { peso: 900, px: 48, fam: fM, al: 'right', max: 600, sombra: true });
+        texto(tipo, xl, yTipo, { peso: 400, px: 24, fam: fD, al: 'right', cor: '#eaeaea', max: 600 });
+      };
+      const semPalavra = (c?: string) => (c ?? '').replace(/^coliga[çc][ãa]o\s+/i, '').trim();
+      const vit = (cand: typeof cands[number]) => cand.vitorias ? `(${cand.vitorias})` : '';
+      const pctTxt = (cand: typeof cands[number]) => fmtPct(cand.pct);
+
+      if (modo === 'faixa') {
+        // faixa do meio: cor do 1º à esquerda, cinza no centro, cor do 2º à direita
+        g.fillStyle = '#26272a'; g.fillRect(0, 0, W, H);
+        const f = g.createLinearGradient(0, 0, W, 0);
+        f.addColorStop(0, escurecer(c1, 0.35)); f.addColorStop(0.42, 'rgba(85,85,88,1)'); f.addColorStop(0.58, 'rgba(85,85,88,1)'); f.addColorStop(1, escurecer(c2, 0.35));
+        g.fillStyle = f; g.fillRect(0, 136, W, 772);
+        if (fundoImg) { g.save(); g.globalAlpha = 0.25; const iw = fundoImg.naturalWidth, ih = fundoImg.naturalHeight, sc = Math.max(W / iw, 772 / ih); g.filter = `blur(${(desfoque / 100) * 40}px)`; g.drawImage(fundoImg, (W - iw * sc) / 2, 136 + (772 - ih * sc) / 2, iw * sc, ih * sc); g.restore(); }
+        g.fillStyle = '#232427'; g.fillRect(0, 0, W, 134);
+        g.fillStyle = 'rgba(255,255,255,0.85)'; g.fillRect(0, 134, W, 3); g.fillRect(0, 906, W, 3);
+        g.fillStyle = '#3a3b3e'; g.fillRect(0, 909, W, H - 909);
+        marca();
+        texto(ano, W / 2, 92, { peso: 900, px: 92, fam: fM, al: 'center', max: 560, sombra: true });
+        texto(turno, W / 2, 124, { peso: 300, px: 28, fam: fD, al: 'center', cor: '#e4e4e4', max: 560 });
+        localDireita(76, 104, 24);
+        titularRedondo(L.tit.x, L.tit.y, L.tit.d);
+        mapaEm(L.mapa);
+        grandes.forEach((cand, i) => {
+          const r = L.fotos[i], esq = i === 0, x = esq ? 30 : W - 30, al: CanvasTextAlign = esq ? 'left' : 'right';
+          foto(`c${i}`, r, cand.cor);
+          pintarSelo(cand, esq ? r.x + r.w : r.x, r.y + 26);
+          circuloPartido(g, esq ? r.x + r.w - 34 : r.x + 34, r.y + r.h - 30, 68, cand.cor, siglaDe(cand), fM, logoDe(cand));
+          texto(cand.nome.toUpperCase(), x, 720, { peso: 900, px: 40, fam: fM, al, max: 640, sombra: true });
+          texto(cand.vice ?? '', x, 746, { peso: 300, px: 18, fam: fD, al, cor: '#d6d6d6', max: 600 });
+          texto(pctTxt(cand), x, 822, { peso: 900, px: 84, fam: fM, al, max: 600, sombra: true });
+          texto(`${fmtVotos(cand.votos)} votos`, x, 856, { peso: 400, px: 22, fam: fD, al, max: 600 });
+          texto(vit(cand), x, 872, { peso: 300, px: 13, fam: fD, al, cor: '#cfcfcf', max: 600 });
+          if (cand.coligacao || cand.composicao) {
+            const ps = [{ s: cand.coligacao ? `Coligação (${semPalavra(cand.coligacao)}): ` : '', peso: 400, it: true }, { s: cand.composicao ?? '', peso: 800 }].filter((p) => p.s);
+            let k = 17; const larg = () => ps.reduce((t, p) => { g.font = fonte(p.peso, k, fD, p.it); return t + g.measureText(p.s).width; }, 0);
+            while (larg() > 620 && k > 9) k -= 1;
+            let xx = esq ? x : x - larg(); g.textAlign = 'left'; g.fillStyle = '#fff';
+            for (const p of ps) { g.font = fonte(p.peso, k, fD, p.it); g.fillText(p.s, xx, 892); xx += g.measureText(p.s).width; }
+          }
+        });
+        pequenos.forEach((cand, i) => {
+          const q = L.peq[i], k = i + 2, x = q.cx + q.d / 2 + 12;
+          fotoRedonda(`c${k}`, q, cand.cor, 0);
+          circuloPartido(g, q.cx + q.d * 0.36, q.cy + q.d * 0.36, 36, cand.cor, siglaDe(cand), fM, logoDe(cand));
+          texto(cand.nome.toUpperCase(), x, 966, { peso: 800, px: 19, fam: fM, max: 250 });
+          texto(cand.vice ?? '', x, 981, { peso: 300, px: 10, fam: fD, cor: '#d6d6d6', max: 250 });
+          texto(pctTxt(cand), x, 1022, { peso: 900, px: 44, fam: fM, max: 250 });
+          texto(`${fmtVotos(cand.votos)} votos`, x, 1040, { peso: 400, px: 13, fam: fD, max: 250 });
+          texto(vit(cand), x, 1053, { peso: 300, px: 10, fam: fD, cor: '#cfcfcf', max: 250 });
+        });
+        // brancos, nulos, abstenção e comparecimento (quando o arquivo tem)
+        const t = dados.totais, vpe = dados.votosPorEleitor || 1;
+        if (t && (t[0] || t[4] || t[5])) {
+          const base = (t[1] || 1) * vpe, linhasT: [string, string][] = [];
+          if (t[4] || t[5]) { linhasT.push(['BRANCOS:', `${fmtVotos(t[4])} (${fmtPct(t[4] / base)})`]); linhasT.push(['NULOS:', `${fmtVotos(t[5])} (${fmtPct(t[5] / base)})`]); }
+          if (t[0]) { linhasT.push(['ABSTENÇÃO:', `${fmtVotos(t[2])} (${fmtPct(t[2] / t[0])})`]); linhasT.push(['COMPARECIMENTO:', `${fmtVotos(t[1])} (${fmtPct(t[1] / t[0])})`]); }
+          linhasT.forEach(([a, b], k) => {
+            const y = 975 + k * 20;
+            texto(b, W - 20, y, { peso: 800, px: 16, fam: fM, al: 'right', max: 200 });
+            g.font = fonte(800, 16, fM); const wb = Math.min(200, g.measureText(b).width);
+            texto(a, W - 26 - wb, y, { peso: 400, px: 12, fam: fD, al: 'right', cor: '#e6e6e6' });
+          });
+        }
+      } else if (modo === 'retrato') {
+        // colunas dos lados na cor de cada um (clara em cima, escura embaixo); o meio escuro
+        const col = (x: number, cor: string) => { const v = g.createLinearGradient(0, 112, 0, H); v.addColorStop(0, escurecer(cor, 0.25)); v.addColorStop(0.55, escurecer(cor, 0.45)); v.addColorStop(1, escurecer(cor, 0.85)); g.fillStyle = v; g.fillRect(x, 0, 580, H); };
+        const mid = g.createLinearGradient(580, 0, W - 580, 0);
+        mid.addColorStop(0, escurecer(c1, 0.7)); mid.addColorStop(0.5, '#232327'); mid.addColorStop(1, escurecer(c2, 0.7));
+        g.fillStyle = mid; g.fillRect(0, 0, W, H);
+        if (fundoImg) { g.save(); g.globalAlpha = 0.3; const iw = fundoImg.naturalWidth, ih = fundoImg.naturalHeight, sc = Math.max(W / iw, H / ih); g.filter = `blur(${(desfoque / 100) * 40}px)`; g.drawImage(fundoImg, (W - iw * sc) / 2, (H - ih * sc) / 2, iw * sc, ih * sc); g.restore(); }
+        const rad = g.createRadialGradient(W / 2, H * 0.5, 40, W / 2, H * 0.5, 420); rad.addColorStop(0, 'rgba(20,20,60,0.35)'); rad.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = rad; g.fillRect(580, 0, W - 1160, H);
+        marca();
+        col(0, c1); col(W - 580, c2);
+        grandes.forEach((cand, i) => {
+          const r = L.fotos[i], cx = r.x + r.w / 2;
+          // a foto ocupa a coluna inteira e some no escuro embaixo
+          g.save(); g.beginPath(); g.rect(r.x, r.y, r.w, r.h); g.clip();
+          const ft = fotos[`c${i}`];
+          if (ft) fotoNoQuadro(g, ft, r.x, r.y, r.w, r.h); else silhueta(g, cx, r.y + 700, 520);
+          const sombra = g.createLinearGradient(0, 560, 0, H); sombra.addColorStop(0, 'rgba(0,0,0,0)'); sombra.addColorStop(0.45, 'rgba(0,0,0,0.55)'); sombra.addColorStop(1, 'rgba(0,0,0,0.92)');
+          g.fillStyle = sombra; g.fillRect(r.x, 560, r.w, H - 560);
+          g.restore();
+          pintarSelo(cand, i === 0 ? r.x + r.w - 40 : r.x + 40, 152);
+          circuloPartido(g, cx, 752, 84, cand.cor, siglaDe(cand), fM, logoDe(cand));
+          texto(cand.nome.toUpperCase(), cx, 840, { peso: 900, px: 50, fam: fM, al: 'center', max: 560, sombra: true });
+          texto(cand.vice ?? '', cx, 872, { peso: 300, px: 23, fam: fD, al: 'center', cor: '#d6d6d6', max: 540 });
+          texto(pctTxt(cand), cx, 958, { peso: 900, px: 92, fam: fM, al: 'center', max: 540, sombra: true });
+          texto(`${fmtVotos(cand.votos)} votos`, cx, 994, { peso: 400, px: 20, fam: fD, al: 'center', max: 540 });
+          let y = 1014;
+          if (cand.vitorias) { texto(vit(cand), cx, y, { peso: 300, px: 14, fam: fD, al: 'center', cor: '#cfcfcf', max: 540 }); y += 18; }
+          if (cand.coligacao) { pedacos([{ s: 'COLIGAÇÃO: ', peso: 700 }, { s: semPalavra(cand.coligacao), peso: 400, it: true }], cx, y + 6, 19, fD, 540); y += 24; }
+          if (cand.composicao) texto(cand.composicao, cx, y + 6, { peso: 800, px: 18, fam: fD, al: 'center', max: 540 });
+        });
+        g.fillStyle = 'rgba(0,0,0,0.42)'; g.fillRect(0, 0, W, 112);
+        texto(ano, W / 2, 76, { peso: 900, px: 92, fam: fM, al: 'center', max: 560, sombra: true });
+        texto(turno, W / 2, 104, { peso: 300, px: 28, fam: fD, al: 'center', cor: '#e4e4e4', max: 560 });
+        localDireita(64, 92, 14);
+        titularRedondo(L.tit.x, L.tit.y, L.tit.d);
+        mapaEm(L.mapa);
+        if (pequenos.length) {
+          const pw = Math.max(400, pequenos.length * 170 + 60);
+          g.fillStyle = 'rgba(0,0,0,0.42)'; g.beginPath(); g.roundRect(W / 2 - pw / 2, 882, pw, 178, 40); g.fill();
+          pequenos.forEach((cand, i) => {
+            const q = L.peq[i], k = i + 2;
+            fotoRedonda(`c${k}`, q, cand.cor, 4);
+            circuloPartido(g, q.cx, q.cy + q.d / 2 - 4, 24, cand.cor, siglaDe(cand), fM, logoDe(cand));
+            texto(cand.nome.toUpperCase(), q.cx, 1012, { peso: 800, px: 14, fam: fM, al: 'center', max: 160 });
+            texto(pctTxt(cand), q.cx, 1036, { peso: 900, px: 22, fam: fM, al: 'center', max: 160 });
+            texto(`${fmtVotos(cand.votos)} votos`, q.cx, 1050, { peso: 400, px: 10, fam: fD, al: 'center', cor: '#e0e0e0', max: 160 });
+          });
+        }
+      } else {
+        // cartaz: fundo em diagonal com as duas cores, o brasão no meio do título
+        g.fillStyle = '#17182a'; g.fillRect(0, 0, W, H);
+        const d = g.createLinearGradient(0, 0, W, H);
+        d.addColorStop(0, escurecer(c1, 0.6)); d.addColorStop(0.5, escurecer(c1, 0.75, 0.9)); d.addColorStop(1, escurecer(c2, 0.35));
+        g.fillStyle = d; g.fillRect(0, 0, W, H);
+        if (fundoImg) { g.save(); g.globalAlpha = 0.22; const iw = fundoImg.naturalWidth, ih = fundoImg.naturalHeight, sc = Math.max(W / iw, H / ih); g.filter = `blur(${(desfoque / 100) * 20}px)`; g.drawImage(fundoImg, (W - iw * sc) / 2, (H - ih * sc) / 2, iw * sc, ih * sc); g.restore(); }
+        const topo = g.createLinearGradient(0, 0, 0, 260); topo.addColorStop(0, 'rgba(0,0,0,0.45)'); topo.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = topo; g.fillRect(0, 0, W, 260);
+        marca();
+        const meio = W / 2, bw = bandeira ? 170 : 0;
+        if (bandeira) {
+          const sc = Math.min(bw / bandeira.naturalWidth, 190 / bandeira.naturalHeight), dw = bandeira.naturalWidth * sc, dh = bandeira.naturalHeight * sc;
+          g.save(); g.shadowColor = 'rgba(0,0,0,.4)'; g.shadowBlur = 18; g.drawImage(bandeira, meio - dw / 2, 105 - dh / 2, dw, dh); g.restore();
+        }
+        const gap = bandeira ? bw / 2 + 22 : 24;
+        texto(turno ? `${turno}:` : 'Eleição de:', meio - gap, 88, { peso: 400, px: 28, fam: fD, al: 'right', it: true, cor: '#eaeaea', max: 380 });
+        texto(ano, meio - gap, 158, { peso: 900, px: 104, fam: fM, al: 'right', max: 420, sombra: true });
+        texto(tipo, meio + gap, 108, { peso: 300, px: 26, fam: fD, al: 'left', it: true, cor: 'rgba(255,255,255,0.75)', max: 520 });
+        texto(local, meio + gap, 152, { peso: 700, px: 52, fam: fD, al: 'left', max: 560, sombra: true });
+        if (titular.trim()) {
+          texto('Titular:', W - 30, 44, { peso: 400, px: 18, fam: fD, al: 'right', it: true, cor: '#e6e6e6' });
+          texto(titular, W - 30, 70, { peso: 800, px: 25, fam: fD, al: 'right', it: true, max: 520 });
+        }
+        mapaEm(L.mapa);
+        const duasLinhas = (nome: string): [string, string] => { const p = nome.trim().split(/\s+/); return p.length > 1 ? [p.slice(0, -1).join(' '), p[p.length - 1]] : ['', nome]; };
+        const pill = (cx: number, y: number, w: number, h: number, cor: string, s: string, px: number) => {
+          g.save(); g.fillStyle = cor; g.shadowColor = 'rgba(0,0,0,.3)'; g.shadowBlur = 10; g.beginPath(); g.roundRect(cx - w / 2, y, w, h, h * 0.22); g.fill(); g.restore();
+          texto(s, cx, y + h * 0.82, { peso: 900, px, fam: fM, al: 'center', max: w - 16, cor: luz(cor) > 0.72 ? '#111' : '#fff' });
+        };
+        grandes.forEach((cand, i) => {
+          const r = L.fotos[i], cx = r.x + r.w / 2;
+          // cartão na cor do partido, um pouco deslocado atrás da foto
+          g.save(); g.fillStyle = cand.cor; g.globalAlpha = 0.9; g.beginPath(); g.roundRect(r.x + (i === 0 ? -14 : 14), r.y + 40, r.w, r.h - 40, 36); g.fill(); g.restore();
+          foto(`c${i}`, { ...r }, escurecer(cand.cor, 0.1), 36);
+          pintarSelo(cand, i === 0 ? r.x + r.w - 6 : r.x + 6, r.y + 18);
+          circuloPartido(g, cx, r.y + r.h - 18, 76, cand.cor, siglaDe(cand), fM, logoDe(cand));
+          const [a, b] = duasLinhas(cand.nome.toUpperCase());
+          texto(a, cx, 790, { peso: 900, px: 44, fam: fM, al: 'center', max: 520, sombra: true });
+          texto(b, cx, 852, { peso: 900, px: 72, fam: fM, al: 'center', max: 560, sombra: true });
+          texto(cand.coligacao ? semPalavra(cand.coligacao) : cand.vice || cand.partido, cx, 882, { peso: 400, px: 21, fam: fD, al: 'center', it: true, cor: '#e6e6e6', max: 520 });
+          pill(cx, 896, 330, 70, cand.cor, pctTxt(cand), 62);
+          texto(`${fmtVotos(cand.votos)} votos`, cx, 994, { peso: 400, px: 20, fam: fD, al: 'center', max: 520 });
+          texto(vit(cand), cx, 1016, { peso: 300, px: 14, fam: fD, al: 'center', cor: '#d8d8d8', max: 520 });
+        });
+        pequenos.forEach((cand, i) => {
+          const q = L.peq[i], k = i + 2, tx = q.cx + q.d / 2 + 74;
+          fotoRedonda(`c${k}`, q, cand.cor, 0);
+          circuloPartido(g, q.cx, q.cy + q.d / 2 - 6, 30, cand.cor, siglaDe(cand), fM, logoDe(cand));
+          const [a, b] = duasLinhas(cand.nome.toUpperCase());
+          texto(a, tx, 938, { peso: 900, px: 17, fam: fM, al: 'center', max: 140 });
+          texto(b, tx, 966, { peso: 900, px: 28, fam: fM, al: 'center', max: 140 });
+          pill(tx, 974, 138, 34, cand.cor, pctTxt(cand), 26);
+          texto(`${fmtVotos(cand.votos)} votos`, tx, 1024, { peso: 400, px: 11, fam: fD, al: 'center', max: 140 });
+        });
+        // coligação de quem venceu (ou do 1º), no canto de baixo
+        const v = grandes.find((c) => c.eleito) ?? grandes[0];
+        if (v && (v.coligacao || v.composicao) && !dados.suposicao) {
+          texto(v.coligacao ? `Coligação ${v.eleito ? 'vencedora' : 'mais votada'}: ${semPalavra(v.coligacao)}` : '', 14, 1040, { peso: 400, px: 20, fam: fD, it: true, cor: 'rgba(255,255,255,0.8)', max: 560 });
+          texto(v.composicao ?? '', 14, 1066, { peso: 800, px: 20, fam: fD, max: 560 });
+        }
+      }
+      // suposição por cima de tudo (ADR 0085)
+      if (dados.suposicao) {
+        const site = SITE.replace('https://', '').toUpperCase();
+        g.save(); g.fillStyle = 'rgba(0,0,0,0.6)'; g.fillRect(0, H - 30, W, 30); g.restore();
+        texto(`SUPOSIÇÃO FEITA COM INTELIGÊNCIA ARTIFICIAL, NÃO É RESULTADO REAL · RESULTADOS REAIS EM ${site}`, W / 2, H - 9, { peso: 700, px: 17, fam: fD, al: 'center', cor: '#ffd54f', max: W - 40 });
+      }
+      return;
+    }
+
     // ---- marca d'água: «SIGOLI» desfocado, no fundo, logo abaixo do ano
     g.save(); g.filter = 'blur(7px)'; g.globalAlpha = 0.09; g.fillStyle = '#ffffff'; g.textAlign = 'center';
     g.font = fonte(900, 250, fM); g.letterSpacing = '24px';
@@ -495,7 +769,7 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
       texto(`${fmtVotos(cand.votos)} votos`, cx, 1066, { peso: 400, px: 13, fam: fD, al: 'center', cor: '#e0e0e0', max: PEQ.gap - 16 });
     });
   }, [ano, turno, local, tipo, titular, comMapa, imgMapa, posMapa, comMenor, imgMenor, canto, tamMenor, grandes, pequenos, fotos, logos, siglasFil, definitivo, fM, fD,
-    leg, fundoImg, desfoque, bandeira, linhasLeg, cands, ordemLeg, governo, totalCad, maioria, nomeCad, dados.suposicao]);
+    leg, fundoImg, desfoque, bandeira, linhasLeg, cands, ordemLeg, governo, totalCad, maioria, nomeCad, dados.suposicao, lay, modo, dados.totais, dados.votosPorEleitor]);
 
   useEffect(() => { if (fontes) desenhar(); }, [fontes, desenhar]);
 
@@ -525,10 +799,17 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
     const r: { k: string; x: number; y: number; w: number; h: number }[] = [];
     if (titular.trim()) r.push({ k: 'titular', x: 20, y: 20, w: 92, h: 92 });
     if (leg) { for (const L of linhasLeg) r.push({ k: `c${L.i}`, x: L.x, y: L.y, w: L.h, h: L.h }); return r; }
+    if (lay) {
+      grandes.forEach((_, i) => r.push({ k: `c${i}`, ...lay.fotos[i] }));
+      pequenos.forEach((_, i) => { const q = lay.peq[i]; r.push({ k: `c${i + 2}`, x: q.cx - q.d / 2, y: q.cy - q.d / 2, w: q.d, h: q.d }); });
+      if (r[0]?.k === 'titular' && !lay.tit.d) r.shift();
+      else if (r[0]?.k === 'titular') r[0] = { k: 'titular', x: lay.tit.x, y: lay.tit.y, w: lay.tit.d, h: lay.tit.d };
+      return r;
+    }
     grandes.forEach((_, i) => r.push({ k: `c${i}`, x: COL[i] - FOTO.w / 2, y: FOTO.y, w: FOTO.w, h: FOTO.h }));
     pequenos.forEach((_, i) => { const cx = W / 2 + (i - (pequenos.length - 1) / 2) * PEQ.gap; r.push({ k: `c${i + 2}`, x: cx - PEQ.d / 2, y: PEQ.cy - PEQ.d / 2, w: PEQ.d, h: PEQ.d }); });
     return r;
-  }, [titular, grandes, pequenos, leg, linhasLeg]);
+  }, [titular, grandes, pequenos, leg, linhasLeg, lay]);
   const ponto = (e: { clientX: number; clientY: number }) => {
     const b = cv.current!.getBoundingClientRect();
     return { x: ((e.clientX - b.left) * W) / b.width, y: ((e.clientY - b.top) * H) / b.height };
@@ -547,6 +828,12 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
     if (leg) {
       for (const L of linhasLeg) if (p.x <= 880 && p.y >= L.y && p.y <= L.y + L.h) return `c${L.i}`;
       return p.y >= 980 ? 'governo' : 'geral';
+    }
+    if (lay) {
+      if (titular.trim() && modo === 'cartaz' && p.x >= W - 560 && p.y <= 90) return 'titular';
+      for (let i = 0; i < grandes.length; i++) { const f = lay.fotos[i], esq = i === 0; if ((esq ? p.x <= f.x + f.w + 120 : p.x >= f.x - 120) && p.y >= f.y - 20 && p.y < (modo === 'faixa' ? 906 : H)) return `c${i}`; }
+      for (let i = 0; i < pequenos.length; i++) { const q = lay.peq[i]; if (Math.abs(p.x - q.cx - (modo === 'retrato' ? 0 : 120)) <= 200 && Math.abs(p.y - q.cy) <= 90) return `c${i + 2}`; }
+      return 'geral';
     }
     for (let i = 0; i < grandes.length; i++) if (Math.abs(p.x - COL[i]) <= 300 && p.y >= FOTO.y - 20) return `c${i}`;
     for (let i = 0; i < pequenos.length; i++) {
@@ -695,8 +982,11 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
             <fieldset className={`slide-geral${realce === 'geral' ? ' realce' : ''}`} ref={(el) => { campos.current.geral = el; }}>
             <legend>Slide</legend>
             <label>Modelo
-              <select value={modo} onChange={(e) => setModo(e.target.value as 'presidencial' | 'legislativo')}>
+              <select value={modo} onChange={(e) => setModo(e.target.value as Modo)}>
                 <option value="presidencial">Majoritário: dois em destaque</option>
+                <option value="faixa">Majoritário: faixa (concorrentes e brancos/nulos embaixo)</option>
+                <option value="retrato">Majoritário: retratos grandes nas laterais</option>
+                <option value="cartaz">Majoritário: cartaz (brasão no título)</option>
                 <option value="legislativo">Legislativo: cadeiras por partido</option>
               </select>
             </label>
@@ -726,16 +1016,20 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
                 </label>
                 <label>Nome das cadeiras<input value={nomeCad} onChange={(e) => setNomeCad(e.target.value)} placeholder="ASSENTOS, ESCAÑOS, CADEIRAS…" /></label>
                 <label>Maioria ({totalCad} no total)<input type="number" min={1} value={maioriaEd || (totalCad ? String(maioria) : '')} onChange={(e) => setMaioriaEd(e.target.value)} /></label>
-                <label className="slide-foto">Bandeira ou brasão (canto direito)<input type="file" accept="image/*" onChange={escolherImagem(setBandeira)} /></label>
-                {bandeira ? <button type="button" className="slide-esquecer" onClick={() => setBandeira(null)}>Tirar a bandeira</button> : null}
               </>
             ) : (
               <label>Concorrentes embaixo
                 <select value={nPeq} onChange={(e) => setNPeq(Number(e.target.value))}>
-                  {[0, 1, 2, 3].filter((n) => n <= Math.max(0, cands.length - 2)).map((n) => <option key={n} value={n}>{n}</option>)}
+                  {[0, 1, 2, 3, 4].filter((n) => n <= MAX_PEQ[modo] && n <= Math.max(0, cands.length - 2)).map((n) => <option key={n} value={n}>{n}</option>)}
                 </select>
               </label>
             )}
+            {leg || lay ? (
+              <>
+                <label className="slide-foto">{modo === 'cartaz' ? 'Brasão ou bandeira (no meio do título)' : 'Bandeira ou brasão (canto direito)'}<input type="file" accept="image/*" onChange={escolherImagem(setBandeira)} /></label>
+                {bandeira ? <button type="button" className="slide-esquecer" onClick={() => setBandeira(null)}>Tirar a bandeira</button> : null}
+              </>
+            ) : null}
             <label className="slide-foto">Imagem de fundo (opcional)<input type="file" accept="image/*" onChange={escolherImagem(setFundoImg)} /></label>
             {fundoImg ? (
               <div className="slide-mapa-pos">
