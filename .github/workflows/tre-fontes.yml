@@ -1,0 +1,29 @@
+# Arquivos de resultados dos TREs (República Populista) listados em scripts/tre-fontes/lista.txt (nome url) → ramo
+# tre-fontes. O container do Claude não alcança os sites dos TREs; o runner sim.
+name: TRE fontes
+on:
+  push:
+    branches: [tre-baixar]
+    paths: [.github/workflows/tre-fontes.yml, scripts/tre-fontes/lista.txt]
+permissions:
+  contents: write
+jobs:
+  baixar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p tre
+          while read -r nome url; do
+            [ -z "$nome" ] && continue
+            curl -4 -sS -f -L --max-time 900 -A 'Sigoli.TSE (github.com/matheus-sigoli/Sigoli-TSE)' -o "tre/$nome" "$url" && echo "ok $(stat -c%s tre/$nome) $nome" || echo "FALHOU $nome"
+            sleep 2
+          done < scripts/tre-fontes/lista.txt
+          du -sh tre
+          # arquivos > 95 MB não cabem no git: partir em pedaços
+          for f in tre/*; do s=$(stat -c%s "$f"); if [ "$s" -gt 95000000 ]; then split -b 90m -d "$f" "$f.parte"; rm "$f"; echo "partido $f"; fi; done
+      - run: |
+          cd tre && git init -q && git config user.name "github-actions[bot]" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -q -b tre-fontes && git add . && git commit -qm "TRE fontes [skip ci]"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" tre-fontes
