@@ -28,3 +28,13 @@ Fernando Henrique, candidato à reeleição).
 
 Mais candidatos ganham foto sem cópia no Drive. Substituições de governadores e prefeitos (renúncias, cassações) ainda
 não estão no CSV: o painel mostra o eleito; podem ser acrescentadas no CSV quando pesquisadas.
+
+## Ajustes (mesmo dia)
+
+- A foto do cargo certo (ou sem cargo) sempre ganha da de outro cargo; a de outro cargo exige, além do nome inteiro,
+  o mesmo primeiro nome, a mesma ordem, os sufixos iguais (Filho, Neto, Júnior) e até 30 anos de distância. Isso evita
+  «Artur Bernardes» para Artur Bernardes Filho, «Rodrigues Alves» para Virgílio Rodrigues Alves e homônimos de outra
+  época.
+- O slide abre com o titular preenchido (no Senado, só quando é uma vaga) e com a foto dele do acervo.
+- Pernambuco 1986: Gustavo Krause (PFL), vice que assumiu o governo, entra no CSV de substituições. Os outros casos
+  vêm da aba «Titulares» da planilha de pesquisa, preenchida pelo usuário.

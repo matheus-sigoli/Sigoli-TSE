@@ -51,6 +51,9 @@ export async function daPasta(p: Pasta, fundo = 0, cargo?: string, uf?: string):
  * Separação por estado, não por cargo (ADR 0138): a foto de uma subpasta de estado só vale nesse estado; a foto de outro
  * cargo (Milton Campos de Vice-Presidente no Governo de Minas; o governador que depois foi senador) também vale, mas só
  * com o nome do arquivo (nome e sobrenome) inteiro no do candidato, e perde para a da subpasta do cargo certo. */
+/** «Artur Bernardes Filho» não é «Artur Bernardes» */
+const SUFIXOS = new Set(['FILHO', 'NETO', 'JUNIOR', 'JR', 'SOBRINHO', 'SEGUNDO']);
+const naOrdem = (a: string[], b: string[]) => { let i = 0; for (const x of b) if (x === a[i]) i++; return i === a.length; };
 export function acharFoto(lista: ArquivoFoto[], nomes: string[], ano: number, cargo?: string, uf?: string): ArquivoFoto | null {
   const cands = nomes.map((n) => normalizar(n).split(' ').filter(Boolean)).filter((t) => t.length);
   let melhor: { f: ArquivoFoto; p: number } | null = null;
@@ -62,12 +65,16 @@ export function acharFoto(lista: ArquivoFoto[], nomes: string[], ano: number, ca
     for (const t of cands) {
       const dentro = f.tokens.every((x) => t.includes(x)), contem = t.every((x) => f.tokens.includes(x));
       if (dentro && contem) casa = Math.max(casa, 3); else if (dentro || contem) casa = Math.max(casa, 2);
-      // «Milton Campos» em «MILTON SOARES CAMPOS»: nome e sobrenome do arquivo inteiros no nome do candidato
-      if (dentro && f.tokens.length >= 2) inteiro = true;
+      // «Milton Campos» em «MILTON SOARES CAMPOS»: nome e sobrenome do arquivo inteiros e na ordem no nome do candidato
+      // e começando igual («José Bonifácio» não vale para «Bonifácio José Tamm de Andrada», «Rodrigues Alves» para
+      // «Virgílio Rodrigues Alves»)
+      if (dentro && f.tokens.length >= 2 && f.tokens[0] === t[0] && naOrdem(f.tokens, t) && !t.some((x) => SUFIXOS.has(x) && !f.tokens.includes(x))) inteiro = true;
     }
-    if (!casa || (outroCargo && !inteiro)) continue;
+    // foto de outro cargo: só com o nome inteiro e de até 30 anos de distância (homônimos de outra época)
+    if (!casa || (outroCargo && (!inteiro || (f.ano !== null && Math.abs(f.ano - ano) > 30)))) continue;
     const dist = f.ano === null ? 500 : f.ano === ano ? 0 : f.ano < ano ? ano - f.ano : 1000 + f.ano - ano;
-    const p = casa * 10000 - dist + (cargo && f.cargo === cargo ? 5000 : 0) + (uf && f.uf === uf ? 2000 : 0);
+    // a do cargo certo (ou sem cargo) sempre ganha da de outro cargo
+    const p = (outroCargo ? 0 : 100000) + casa * 10000 - dist + (uf && f.uf === uf ? 2000 : 0);
     if (!melhor || p > melhor.p) melhor = { f, p };
   }
   return melhor?.f ?? null;

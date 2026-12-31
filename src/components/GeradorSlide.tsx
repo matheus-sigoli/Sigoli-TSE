@@ -53,8 +53,12 @@ export interface DadosSlide {
   data?: string;
   /** slide da suposição: alerta de que não é resultado real, com o link do site (ADR 0085) */
   suposicao?: boolean;
+  /** quem ocupava o cargo (ADR 0138): o slide já abre com ele no canto, com a foto do acervo */
+  titular?: { nome: string; partido?: string };
 }
 /** endereço do site, no alerta dos slides da suposição */
+/** «FERNANDO HENRIQUE CARDOSO» → «Fernando Henrique Cardoso» */
+const nomeProprio = (n: string) => n === n.toUpperCase() ? n.toLowerCase().replace(/(^|[\s-])(\p{L})/gu, (_, a, b) => a + b.toUpperCase()).replace(/ (Da|De|Do|Das|Dos|E) /g, (m) => m.toLowerCase()) : n;
 export const SITE = 'https://sigoli-tse.dev-matheussigoli.workers.dev';
 type MapaSvg = { svg: string; w: number; h: number } | null;
 /** public/logos/filiacao.json: {país: {ano: {NOME DO CANDIDATO: {k: chave da logo no manifesto, s: sigla}}}} */
@@ -135,7 +139,8 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
   const [nomeCad, setNomeCad] = useState(dados.pais === 'es' ? 'ESCAÑOS' : 'ASSENTOS');
   const [local, setLocal] = useState(dados.local);
   const [tipo, setTipo] = useState(dados.tipo);
-  const [titular, setTitular] = useState('');
+  // titular (ADR 0138): «Fernando Henrique Cardoso (PSDB)», editável
+  const [titular, setTitular] = useState(() => dados.titular ? `${nomeProprio(dados.titular.nome)}${dados.titular.partido ? ` (${dados.titular.partido})` : ''}` : '');
   const [comMapa, setComMapa] = useState(!!mapa);
   // posição do mapa grande: arrastar na prévia (dx, dy em px do slide) e roda do mouse para o tamanho
   const [posMapa, setPosMapa] = useState({ dx: 0, dy: 0, z: 1 });
@@ -643,6 +648,20 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
     }
     return () => { vivo = false; };
   }, [listaFotos, chaveFotos, ano]);
+  // foto do titular: a do acervo pelo nome (sem o partido entre parênteses), se não foi escolhida à mão
+  const nomeTitular = titular.replace(/\s*\([^)]*\)\s*$/, '').trim();
+  useEffect(() => {
+    if (!listaFotos.length || !nomeTitular) return;
+    const atual = fotosRef.current.titular;
+    if (atual && !atual.auto) return;
+    const f = acharFoto(listaFotos, [nomeTitular, dados.titular?.nome ?? ''], Number(ano) || Number(dados.ano) || 0, dados.cargo, dados.uf);
+    if (!f || atual?.auto === f.arquivo) return;
+    let vivo = true;
+    f.abrir().then((arq) => carregarImagem(URL.createObjectURL(arq))).then((im) => {
+      if (vivo && im) setFotos((x) => (x.titular && !x.titular.auto ? x : { ...x, titular: { orig: im, semFundo: null, usarSemFundo: false, z: 1, dx: 0, dy: 0, auto: f.arquivo } }));
+    });
+    return () => { vivo = false; };
+  }, [listaFotos, nomeTitular, ano]);
   const escolherPasta = async () => {
     if (temSeletorDePasta()) {
       const p = await abrirSeletor();
