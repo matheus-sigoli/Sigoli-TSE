@@ -96,8 +96,15 @@ await lerCsvDoZip(zip('cons'), porUf, (f, c) => {
   vistos.add(f[c.SQ_CANDIDATO]);
   const k = `${pad5(f[c.SG_UE])}|${num(f[c.NR_CANDIDATO])}`;
   if (!vices.has(k)) vices.set(k, []);
-  vices.get(k).push({ tipo: 'v', nome: texto(f[c.NM_URNA_CANDIDATO]) || texto(f[c.NM_CANDIDATO]), partido: texto(f[c.SG_PARTIDO]) });
+  const sit = `${texto(f[c.DS_SITUACAO_CANDIDATURA])} ${c.DS_DETALHE_SITUACAO_CAND !== undefined ? texto(f[c.DS_DETALHE_SITUACAO_CAND]) : ''}`;
+  vices.get(k).push({ tipo: 'v', nome: texto(f[c.NM_URNA_CANDIDATO]) || texto(f[c.NM_CANDIDATO]), partido: texto(f[c.SG_PARTIDO]),
+    ok: !/REN[ÚU]NCIA|SUBSTITU|CANCELAD|FALEC|CASSAD|INDEFERID|N[ÃA]O CONHECID|INAPTO|IMPUGNAD|INELEG/i.test(sit), sq: String(f[c.SQ_CANDIDATO]) });
 });
+// um vice por chapa: o de candidatura válida; empate, o registro mais recente; nunca o próprio prefeito (ADR 0136)
+for (const [k, l] of vices) {
+  const b = l.reduce((m, x) => (!m || (x.ok && !m.ok) || (x.ok === m.ok && BigInt(x.sq) > BigInt(m.sq)) ? x : m), null);
+  vices.set(k, b ? [{ tipo: 'v', nome: b.nome, partido: b.partido }] : []);
+}
 console.log(`vice-prefeitos: ${vistos.size}`);
 
 // 2) votos dos candidatos

@@ -1,0 +1,28 @@
+# Vices e suplentes escolhidos direito no cadastro de candidatos do TSE (ADR 0136): scripts/vices-tse.mjs grava
+# data/vices/{ano}.json e o resultado vai para o ramo vices-fontes (aplicado depois com scripts/vices-aplicar.py).
+# O container do Claude não alcança o TSE; o runner sim. Roda no push do ramo vices-baixar.
+name: Vices do TSE
+on:
+  push:
+    branches: [vices-baixar]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  vices:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-audit --no-fund
+      - name: Vices
+        run: node --max-old-space-size=8000 scripts/vices-tse.mjs --anos 1994,1996,1998,2000,2002,2004,2006,2008,2010,2012,2014,2016,2018,2020,2022,2024
+      - name: Gravar no ramo vices-fontes
+        run: |
+          mkdir /tmp/v && cp data/vices/*.json /tmp/v/ && cd /tmp/v
+          git init -q && git checkout -q -b vices-fontes && git add . 
+          git -c user.name="Matheus Sigoli" -c user.email="224589668+matheus-sigoli@users.noreply.github.com" commit -qm "Vices do TSE [skip ci]"
+          git push -q --force "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" vices-fontes

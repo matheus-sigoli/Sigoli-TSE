@@ -9,9 +9,8 @@ Verificações (sem fotos de candidatos, que o Matheus faz à mão):
   3. mapa parcial (municípios só com o vencedor ou só com a porcentagem);
   4. soma dos municípios diferente do total do arquivo (mais de 0,5%, sem mapa parcial nem total oficial);
   5. candidato sem partido (S/P, N/I, vazio) e candidato repetido no mesmo arquivo;
-  6. Presidente/Governador sem vice;
+  6. Presidente (1989+) e Governador (1982+) sem vice; vice igual ao titular ou dois vices do mesmo tipo;
   7. cidades do exterior sem país (fora do municipios.json do ano: o mapa do exterior fica cinza);
-  8. município do mapa do estado sem resultado (só arquivos sem mapa parcial e com ≥ 90% dos municípios).
 
 Uso: python3 scripts/analista/auditoria.py [--ano 1998] [--cargo presidente] [--saida relatorio.md] [--json saida.json]
 """
@@ -93,9 +92,15 @@ for ano in anos:
             sp = [c.get('nome') for c in d['cands'] if (c.get('partido') or '').strip().upper() in SEM and c.get('nome') not in ('Brancos', 'Nulos')]
             if sp: ach('Candidato sem partido', 35, f'{rot} {uf.upper()}: {", ".join(map(str, sp[:5]))}{"…" if len(sp) > 5 else ""}')
             # 6. vice
-            if cargo in COM_VICE and ano >= 1945 and turno == '1':
+            # de 1945 a 1962 o vice era eleito à parte (outro cargo no site): só a partir das chapas (1982 governador, 1989 presidente)
+            if cargo in COM_VICE and ano >= (1989 if cargo == 'presidente' else 1982) and turno == '1':
                 sv = [c.get('nome') for c in d['cands'][:3] if not c.get('vices')]
                 if sv: ach('Sem vice', 15, f'{rot} {uf.upper()}: {", ".join(map(str, sv))}')
+            # vice errado: o próprio titular, ou dois do mesmo tipo (substituído que ficou)
+            ruins = [c.get('nome') for c in d['cands'] if c.get('vices') and (
+                any((v.get('nome') or '').upper() == (c.get('nome') or '').upper() for v in c['vices'])
+                or len({v.get('tipo') for v in c['vices']}) < len(c['vices']))]
+            if ruins: ach('Vice ou suplente repetido', 58, f'{rot} {uf.upper()}: {len(ruins)} candidatos (ex.: {", ".join(map(str, ruins[:4]))})')
 
 # relatório
 ORDEM = sorted(achados, key=lambda t: -max(p for p, _ in achados[t]))

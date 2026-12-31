@@ -135,9 +135,21 @@ await lerCsvDoZip(zip('cons'), porUf, (f, c) => {
   vistosVice.add(f[c.SQ_CANDIDATO]);
   const k = `${f[c.SG_UE]}|${t[0]}|${num(f[c.NR_CANDIDATO])}`;
   if (!vices.has(k)) vices.set(k, []);
-  vices.get(k).push({ tipo: t[1], nome: texto(f[c.NM_URNA_CANDIDATO]) || texto(f[c.NM_CANDIDATO]), partido: texto(f[c.SG_PARTIDO]) });
+  const sit = `${texto(f[c.DS_SITUACAO_CANDIDATURA])} ${c.DS_DETALHE_SITUACAO_CAND !== undefined ? texto(f[c.DS_DETALHE_SITUACAO_CAND]) : ''}`;
+  vices.get(k).push({ tipo: t[1], nome: texto(f[c.NM_URNA_CANDIDATO]) || texto(f[c.NM_CANDIDATO]), partido: texto(f[c.SG_PARTIDO]),
+    ok: !/REN[ÚU]NCIA|SUBSTITU|CANCELAD|FALEC|CASSAD|INDEFERID|N[ÃA]O CONHECID|INAPTO|IMPUGNAD|INELEG/i.test(sit), sq: String(f[c.SQ_CANDIDATO]) });
 });
-for (const l of vices.values()) l.sort((a, b) => a.tipo.localeCompare(b.tipo));
+// um vice (ou suplente) por tipo: o de candidatura válida; empate, o registro mais recente (ADR 0136)
+for (const [k, l] of vices) {
+  const melhor = new Map();
+  for (const x of l) {
+    const m = melhor.get(x.tipo);
+    if (!m || (x.ok && !m.ok) || (x.ok === m.ok && BigInt(x.sq) > BigInt(m.sq))) melhor.set(x.tipo, x);
+  }
+  vices.set(k, [...melhor.values()].map(({ tipo, nome, partido }) => ({ tipo, nome, partido })).sort((a, b) => a.tipo.localeCompare(b.tipo)));
+}
+// quem foi registrado como vice e virou titular (Haddad 2018, Marina 2014) não é vice de si mesmo
+const vicesDe = (chave, nome) => (vices.get(chave) ?? []).filter((v) => v.nome !== nome);
 console.log(`vices e suplentes: ${vistosVice.size}`);
 
 // 2) votos dos candidatos
@@ -164,7 +176,7 @@ await lerCsv(zip('cand'), porUf, (f, c) => {
       partido: texto(f[c.SG_PARTIDO]),
       situacao: situacao(f[c.DS_SIT_TOT_TURNO]),
       ...(destino && !votoValido(destino) ? { anulado: destino } : {}),
-      vices: vices.get(`${f[c.SG_UE]}|${cd === 8 ? 8 : cd}|${nr}`) ?? [],
+      vices: vicesDe(`${f[c.SG_UE]}|${cd === 8 ? 8 : cd}|${nr}`, texto(f[c.NM_URNA_CANDIDATO]) || texto(f[c.NM_CANDIDATO])),
       col: coligacao ? texto(f[c.NM_COLIGACAO]) : '',
       comp: coligacao ? texto(f[c.DS_COMPOSICAO_COLIGACAO]) : '',
       votos: 0,
@@ -193,6 +205,20 @@ for (const g of grupos.values()) {
       for (const m of g.mun.values()) m.c.delete(k.id);
       console.log(`  substituído, votos do substituto: ${g.slug}/${g.turno}/${g.uf} ${k.n} ${k.nome}`);
     }
+  }
+}
+// o mesmo candidato com dois códigos de candidatura (1998: Senado e Deputados): os votos vêm repetidos nos dois.
+// Fica um só (ADR 0136).
+for (const g of grupos.values()) {
+  const vistos = new Map();
+  for (const k of [...g.cands.values()]) {
+    const ch = `${k.n}|${k.nome}`;
+    const o = vistos.get(ch);
+    if (!o) { vistos.set(ch, k); continue; }
+    if (o.votos !== k.votos || [...g.mun.values()].some((m) => (m.c.get(o.id) ?? 0) !== (m.c.get(k.id) ?? 0))) continue;
+    g.cands.delete(k.id);
+    for (const m of g.mun.values()) m.c.delete(k.id);
+    console.log(`  repetido (dois códigos de candidatura): ${g.slug}/${g.turno}/${g.uf} ${k.n} ${k.nome}`);
   }
 }
 for (const g of grupos.values()) for (const k of g.cands.values()) {
@@ -236,7 +262,7 @@ if (!SUPL) {
         const coligacao = /colig/i.test(fc[cc.TP_AGREMIACAO]);
         k = {
           id, n: String(nr), nome: texto(fc[cc.NM_URNA_CANDIDATO]) || texto(fc[cc.NM_CANDIDATO]), partido: texto(fc[cc.SG_PARTIDO]),
-          situacao: situacao(fc[cc.DS_SIT_TOT_TURNO]), vices: vices.get(`${fc[cc.SG_UE]}|${cd}|${nr}`) ?? [],
+          situacao: situacao(fc[cc.DS_SIT_TOT_TURNO]), vices: vicesDe(`${fc[cc.SG_UE]}|${cd}|${nr}`, texto(fc[cc.NM_URNA_CANDIDATO]) || texto(fc[cc.NM_CANDIDATO])),
           col: coligacao ? texto(fc[cc.NM_COLIGACAO]) : '', comp: coligacao ? texto(fc[cc.DS_COMPOSICAO_COLIGACAO]) : '', votos: 0,
         };
         k.eleito = ehEleito(k.situacao);
@@ -287,7 +313,7 @@ console.log(`candidatos lidos: ${grupos.size} cargos/turnos/UFs`);
     const k = {
       id: fc[cc.SQ_CANDIDATO], n: nr, nome: texto(fc[cc.NM_URNA_CANDIDATO]) || texto(fc[cc.NM_CANDIDATO]), partido: texto(fc[cc.SG_PARTIDO]),
       situacao: 'Fora da totalização final', anulado: 'Anulado (fora da totalização final do TSE: candidatura indeferida ou renúncia)',
-      vices: vices.get(`${fc[cc.SG_UE]}|${cd}|${nr}`) ?? [], col: coligacao ? texto(fc[cc.NM_COLIGACAO]) : '',
+      vices: vicesDe(`${fc[cc.SG_UE]}|${cd}|${nr}`, texto(fc[cc.NM_URNA_CANDIDATO]) || texto(fc[cc.NM_CANDIDATO])), col: coligacao ? texto(fc[cc.NM_COLIGACAO]) : '',
       comp: coligacao ? texto(fc[cc.DS_COMPOSICAO_COLIGACAO]) : '', votos: 0, eleito: false,
     };
     g.cands.set(k.id, k);
