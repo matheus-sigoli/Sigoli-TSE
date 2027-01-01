@@ -71,7 +71,7 @@ type MapaSvg = { svg: string; w: number; h: number } | null;
 /** public/logos/filiacao.json: {país: {ano: {NOME DO CANDIDATO: {k: chave da logo no manifesto, s: sigla}}}} */
 /** foto escolhida no computador: arrastar (dx, dy em fração do quadro), zoom e fundo tirado (ADR 0073) */
 type Imagem = HTMLImageElement | HTMLCanvasElement;
-interface Foto { /** foto do TSE (ADR 0145): o slide leva o crédito */ credito?: string; orig: HTMLImageElement; semFundo: HTMLCanvasElement | null; usarSemFundo: boolean; z: number; dx: number; dy: number; tirando?: boolean; erro?: boolean; /** veio da pasta de fotos (ADR 0092): o arquivo */ auto?: string }
+interface Foto { orig: HTMLImageElement; semFundo: HTMLCanvasElement | null; usarSemFundo: boolean; z: number; dx: number; dy: number; tirando?: boolean; erro?: boolean; /** veio da pasta de fotos (ADR 0092): o arquivo */ auto?: string }
 const imagemDa = (f: Foto): Imagem => (f.usarSemFundo && f.semFundo ? f.semFundo : f.orig);
 const larg = (im: Imagem) => (im instanceof HTMLImageElement ? im.naturalWidth : im.width);
 const alt = (im: Imagem) => (im instanceof HTMLImageElement ? im.naturalHeight : im.height);
@@ -109,17 +109,18 @@ type Modo = 'presidencial' | 'faixa' | 'cartaz' | 'legislativo';
 type Ret = { x: number; y: number; w: number; h: number };
 interface Lay { fotos: Ret[]; peq: { cx: number; cy: number; d: number }[]; tit: { x: number; y: number; d: number }; mapa: Ret }
 /** onde ficam as fotos, os pequenos, o titular e o mapa em cada modelo novo */
-function layout(modo: Modo, nPeq: number): Lay | null {
+/** 2º turno (ADR 0149, modelos 2T do diretor): sem a fileira dos menores, fotos maiores e brancos/nulos embaixo, no meio */
+function layout(modo: Modo, nPeq: number, dois = false): Lay | null {
   const meio = (n: number, gap: number, cy: number, d: number) => Array.from({ length: n }, (_, i) => ({ cx: W / 2 + (i - (n - 1) / 2) * gap, cy, d }));
   if (modo === 'faixa') return {
-    fotos: [{ x: 30, y: 140, w: 420, h: 536 }, { x: W - 450, y: 140, w: 420, h: 536 }],
+    fotos: [{ x: 30, y: 140, w: 420, h: dois ? 594 : 536 }, { x: W - 450, y: 140, w: 420, h: dois ? 594 : 536 }],
     peq: Array.from({ length: nPeq }, (_, i) => ({ cx: 76 + i * 412, cy: 995, d: 140 })),
-    tit: { x: 16, y: 20, d: 92 }, mapa: { x: 480, y: 150, w: 960, h: 740 },
+    tit: { x: 16, y: 20, d: 92 }, mapa: { x: 480, y: 150, w: 960, h: dois ? 806 : 740 },
   };
   if (modo === 'cartaz') return {
-    fotos: [{ x: 80, y: 170, w: 474, h: 528 }, { x: W - 554, y: 170, w: 474, h: 528 }],
+    fotos: dois ? [{ x: 80, y: 146, w: 490, h: 552 }, { x: W - 570, y: 146, w: 490, h: 552 }] : [{ x: 80, y: 170, w: 474, h: 528 }, { x: W - 554, y: 170, w: 474, h: 528 }],
     peq: Array.from({ length: nPeq }, (_, i) => ({ cx: W / 2 + (i - (nPeq - 1) / 2) * 376 - 112, cy: 970, d: 132 })),
-    tit: { x: 16, y: 22, d: 92 }, mapa: { x: 600, y: 215, w: 720, h: nPeq ? 660 : 840 },
+    tit: { x: 16, y: 22, d: 92 }, mapa: dois ? { x: 600, y: 140, w: 720, h: 820 } : { x: 600, y: 215, w: 720, h: nPeq ? 660 : 840 },
   };
   return null;
 }
@@ -282,7 +283,9 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
   const so1 = soPrimeiro && modo !== 'legislativo';
   const grandes = cands.slice(0, so1 ? 1 : 2);
   const pequenos = so1 ? [] : cands.slice(2, 2 + Math.min(nPeq, MAX_PEQ[modo]));
-  const lay = useMemo(() => layout(modo, pequenos.length), [modo, pequenos.length]);
+  // 2º turno: o título diz «segundo», ou só há dois concorrentes sem menores embaixo
+  const dois = /segundo|2º/i.test(turno) || (grandes.length === 2 && !pequenos.length);
+  const lay = useMemo(() => layout(modo, pequenos.length, dois), [modo, pequenos.length, dois]);
   const definitivo = cands.some((c) => c.eleito || c.segundoTurno);
 
   const desenhar = useCallback(() => {
@@ -424,7 +427,6 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
     // ---- modelos novos do majoritário (ADR 0140, 0141): «faixa» e «destaque» (cartaz)
     if (lay) {
       const L = lay;
-      const creditoFoto = () => { if (!Object.values(fotos).some((f) => f?.credito)) return; g.save(); g.font = `400 13px ${fD}, Arial, sans-serif`; g.fillStyle = 'rgba(255,255,255,.7)'; g.textAlign = 'right'; g.fillText('Fotos dos candidatos menores: TSE (CC-BY)', W - 12, H - 8); g.restore(); };
       const marca = () => { g.save(); g.filter = 'blur(7px)'; g.globalAlpha = 0.09; g.fillStyle = '#ffffff'; g.textAlign = 'center'; g.font = fonte(900, 250, fM); g.letterSpacing = '24px'; g.fillText('SIGOLI', W / 2 + 12, 470); g.restore(); g.letterSpacing = '0px'; };
       const corSelo = (cand: typeof cands[number]) => cand.eleito ? COR_ELEITO : cand.segundoTurno ? COR_2T : definitivo ? COR_FORA : null;
       const pintarSelo = (cand: typeof cands[number], x: number, y: number) => {
@@ -498,11 +500,12 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
         g.fillStyle = '#26272a'; g.fillRect(0, 0, W, H);
         const f = g.createLinearGradient(0, 0, W, 0);
         f.addColorStop(0, escurecer(c1, 0.35)); f.addColorStop(0.42, 'rgba(85,85,88,1)'); f.addColorStop(0.58, 'rgba(85,85,88,1)'); f.addColorStop(1, escurecer(c2, 0.35));
-        g.fillStyle = f; g.fillRect(0, 136, W, 772);
-        if (fundoImg) { g.save(); g.globalAlpha = 0.25; const iw = fundoImg.naturalWidth, ih = fundoImg.naturalHeight, sc = Math.max(W / iw, 772 / ih); g.filter = `blur(${(desfoque / 100) * 40}px)`; g.drawImage(fundoImg, (W - iw * sc) / 2, 136 + (772 - ih * sc) / 2, iw * sc, ih * sc); g.restore(); }
+        const yB = dois ? 972 : 906, dy = dois ? 58 : 0; // 2º turno: a faixa do meio desce até 972 e tudo desce 58
+        g.fillStyle = f; g.fillRect(0, 136, W, yB - 134);
+        if (fundoImg) { g.save(); g.globalAlpha = 0.25; const iw = fundoImg.naturalWidth, ih = fundoImg.naturalHeight, sc = Math.max(W / iw, 772 / ih); g.filter = `blur(${(desfoque / 100) * 40}px)`; g.drawImage(fundoImg, (W - iw * sc) / 2, 136 + (yB - 134 - ih * sc) / 2, iw * sc, ih * sc); g.restore(); }
         g.fillStyle = '#232427'; g.fillRect(0, 0, W, 134);
-        g.fillStyle = 'rgba(255,255,255,0.85)'; g.fillRect(0, 134, W, 3); g.fillRect(0, 906, W, 3);
-        g.fillStyle = '#3a3b3e'; g.fillRect(0, 909, W, H - 909);
+        g.fillStyle = 'rgba(255,255,255,0.85)'; g.fillRect(0, 134, W, 3); g.fillRect(0, yB, W, 3);
+        g.fillStyle = '#3a3b3e'; g.fillRect(0, yB + 3, W, H - yB - 3);
         marca();
         texto(ano, W / 2, 92, { peso: 900, px: 92, fam: fM, al: 'center', max: 560, sombra: true });
         texto(turno, W / 2, 124, { peso: 300, px: 28, fam: fD, al: 'center', cor: '#e4e4e4', max: 560 });
@@ -514,17 +517,17 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
           foto(`c${i}`, r, cand.cor);
           pintarSelo(cand, esq ? r.x + r.w : r.x, r.y + 26);
           circuloPartido(g, esq ? r.x + 72 : r.x + r.w - 72, r.y + r.h - 38, 60, cand.cor, siglaDe(cand), fM, logoDe(cand));
-          texto(cand.nome.toUpperCase(), x, 720, { peso: 900, px: 40, fam: fM, al, max: 520, sombra: true });
-          texto(cand.vice ?? '', x, 746, { peso: 300, px: 18, fam: fD, al, cor: '#d6d6d6', max: 520 });
-          texto(pctTxt(cand), x, 822, { peso: 900, px: 84, fam: fM, al, max: 520, sombra: true });
-          texto(`${fmtVotos(cand.votos)} votos`, x, 856, { peso: 400, px: 22, fam: fD, al, max: 520 });
-          texto(vit(cand), x, 872, { peso: 300, px: 13, fam: fD, al, cor: '#cfcfcf', max: 520 });
+          texto(cand.nome.toUpperCase(), x, 720 + dy, { peso: 900, px: 40, fam: fM, al, max: 520, sombra: true });
+          texto(cand.vice ?? '', x, 746 + dy, { peso: 300, px: 18, fam: fD, al, cor: '#d6d6d6', max: 520 });
+          texto(pctTxt(cand), x, 822 + dy, { peso: 900, px: 84, fam: fM, al, max: 520, sombra: true });
+          texto(`${fmtVotos(cand.votos)} votos`, x, 856 + dy, { peso: 400, px: 22, fam: fD, al, max: 520 });
+          texto(vit(cand), x, 872 + dy, { peso: 300, px: 13, fam: fD, al, cor: '#cfcfcf', max: 520 });
           if (cand.coligacao || cand.composicao) {
             const ps = [{ s: cand.coligacao ? `Coligação (${semPalavra(cand.coligacao)}): ` : '', peso: 400, it: true }, { s: cand.composicao ?? '', peso: 800 }].filter((p) => p.s);
             let k = 17; const larg = () => ps.reduce((t, p) => { g.font = fonte(p.peso, k, fD, p.it); return t + g.measureText(p.s).width; }, 0);
             while (larg() > 620 && k > 9) k -= 1;
             let xx = esq ? x : x - larg(); g.textAlign = 'left'; g.fillStyle = '#fff';
-            for (const p of ps) { g.font = fonte(p.peso, k, fD, p.it); g.fillText(p.s, xx, 892); xx += g.measureText(p.s).width; }
+            for (const p of ps) { g.font = fonte(p.peso, k, fD, p.it); g.fillText(p.s, xx, 892 + dy); xx += g.measureText(p.s).width; }
           }
         });
         pequenos.forEach((cand, i) => {
@@ -544,6 +547,8 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
           if (t[4] || t[5]) { linhasT.push(['BRANCOS:', `${fmtVotos(t[4])} (${fmtPct(t[4] / base)})`]); linhasT.push(['NULOS:', `${fmtVotos(t[5])} (${fmtPct(t[5] / base)})`]); }
           if (t[0]) { linhasT.push(['ABSTENÇÃO:', `${fmtVotos(t[2])} (${fmtPct(t[2] / t[0])})`]); linhasT.push(['COMPARECIMENTO:', `${fmtVotos(t[1])} (${fmtPct(t[1] / t[0])})`]); }
           linhasT.forEach(([a, b], k) => {
+            // 2º turno: no meio da faixa de baixo, alinhados pelos dois-pontos; 1º turno: à direita dos menores
+            if (dois) { const y = 1004 + k * 19; texto(a, W / 2 - 4, y, { peso: 400, px: 12, fam: fD, al: 'right', cor: '#e6e6e6' }); texto(b, W / 2 + 4, y, { peso: 800, px: 16, fam: fM, al: 'left', max: 260 }); return; }
             const y = 975 + k * 20;
             texto(b, W - 20, y, { peso: 800, px: 16, fam: fM, al: 'right', max: 200 });
             g.font = fonte(800, 16, fM); const wb = Math.min(200, g.measureText(b).width);
@@ -570,7 +575,7 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
           const base = (t[1] || 1) * vpe, lt: [string, string][] = [];
           if (t[4] || t[5]) { lt.push(['BRANCOS:', `${fmtVotos(t[4])} (${fmtPct(t[4] / base)})`]); lt.push(['NULOS:', `${fmtVotos(t[5])} (${fmtPct(t[5] / base)})`]); }
           if (t[0]) { lt.push(['ABSTENÇÃO:', `${fmtVotos(t[2])} (${fmtPct(t[2] / t[0])})`]); lt.push(['COMPARECIMENTO:', `${fmtVotos(t[1])} (${fmtPct(t[1] / t[0])})`]); }
-          lt.forEach(([a, b], k) => { const y = 144 + k * 19; texto(a, W / 2 - 4, y, { peso: 400, px: 12, fam: fD, al: 'right', cor: '#e6e6e6' }); texto(b, W / 2 + 4, y, { peso: 800, px: 16, fam: fM, al: 'left', max: 260 }); });
+          lt.forEach(([a, b], k) => { const y = (dois ? 1000 : 144) + k * 19; texto(a, W / 2 - 4, y, { peso: 400, px: 12, fam: fD, al: 'right', cor: '#e6e6e6' }); texto(b, W / 2 + 4, y, { peso: 800, px: 16, fam: fM, al: 'left', max: 260 }); });
         }
         mapaEm(L.mapa);
         const pill = (cx: number, y: number, w: number, h: number, cor: string, s: string, px: number, al: CanvasTextAlign = 'center') => {
@@ -616,7 +621,7 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
         const site = SITE.replace('https://', '').toUpperCase();
         g.save(); g.fillStyle = 'rgba(0,0,0,0.6)'; g.fillRect(0, H - 30, W, 30); g.restore();
         texto(`SUPOSIÇÃO FEITA COM INTELIGÊNCIA ARTIFICIAL, NÃO É RESULTADO REAL · RESULTADOS REAIS EM ${site}`, W / 2, H - 9, { peso: 700, px: 17, fam: fD, al: 'center', cor: '#ffd54f', max: W - 40 });
-      } else creditoFoto();
+      }
       return;
     }
 
@@ -741,9 +746,8 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
       texto(fmtPct(cand.pct), cx, 1046, { peso: 900, px: 36, fam: fM, al: 'center', max: PEQ.gap - 16 });
       texto(`${fmtVotos(cand.votos)} votos`, cx, 1066, { peso: 400, px: 13, fam: fD, al: 'center', cor: '#e0e0e0', max: PEQ.gap - 16 });
     });
-    if (!dados.suposicao && Object.values(fotos).some((f) => f?.credito)) { g.save(); g.font = `400 13px ${fD}, Arial, sans-serif`; g.fillStyle = 'rgba(255,255,255,.7)'; g.textAlign = 'right'; g.fillText('Fotos dos candidatos menores: TSE (CC-BY)', W - 12, H - 8); g.restore(); }
   }, [ano, turno, local, tipo, titular, comMapa, imgMapa, posMapa, comMenor, imgMenor, canto, tamMenor, grandes, pequenos, fotos, logos, siglasFil, definitivo, fM, fD,
-    leg, fundoImg, desfoque, bandeira, linhasLeg, cands, ordemLeg, governo, totalCad, maioria, nomeCad, dados.suposicao, lay, modo, dados.totais, dados.votosPorEleitor, so1, dados.titular?.rotulo]);
+    leg, fundoImg, desfoque, bandeira, linhasLeg, cands, ordemLeg, governo, totalCad, maioria, nomeCad, dados.suposicao, lay, modo, dados.totais, dados.votosPorEleitor, so1, dados.titular?.rotulo, dois]);
 
   useEffect(() => { if (fontes) desenhar(); }, [fontes, desenhar]);
 
@@ -903,7 +907,7 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
       const f = acharFoto(listaFotos, [cands[i]?.nome ?? '', dados.cands[i]?.nome ?? ''], Number(ano) || Number(dados.ano) || 0, dados.cargo, dados.uf);
       if (!f || atual?.auto === f.arquivo) continue;
       f.abrir().then((arq) => carregarImagem(URL.createObjectURL(arq))).then((im) => {
-        if (vivo && im) setFotos((x) => (x[k] && !x[k].auto ? x : { ...x, [k]: { orig: im, semFundo: null, usarSemFundo: false, z: 1, dx: 0, dy: 0, auto: f.arquivo, credito: f.credito } }));
+        if (vivo && im) setFotos((x) => (x[k] && !x[k].auto ? x : { ...x, [k]: { orig: im, semFundo: null, usarSemFundo: false, z: 1, dx: 0, dy: 0, auto: f.arquivo } }));
       });
     }
     return () => { vivo = false; };
@@ -918,7 +922,7 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
     if (!f || atual?.auto === f.arquivo) return;
     let vivo = true;
     f.abrir().then((arq) => carregarImagem(URL.createObjectURL(arq))).then((im) => {
-      if (vivo && im) setFotos((x) => (x.titular && !x.titular.auto ? x : { ...x, titular: { orig: im, semFundo: null, usarSemFundo: false, z: 1, dx: 0, dy: 0, auto: f.arquivo, credito: f.credito } }));
+      if (vivo && im) setFotos((x) => (x.titular && !x.titular.auto ? x : { ...x, titular: { orig: im, semFundo: null, usarSemFundo: false, z: 1, dx: 0, dy: 0, auto: f.arquivo } }));
     });
     return () => { vivo = false; };
   }, [listaFotos, nomeTitular, ano]);
@@ -956,10 +960,10 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
             <legend>Slide</legend>
             <label>Modelo
               <select value={modo} onChange={(e) => setModo(e.target.value as Modo)}>
-                <option value="presidencial">Majoritário: dois em destaque</option>
-                <option value="faixa">Majoritário: faixa (concorrentes e brancos/nulos embaixo)</option>
-                <option value="cartaz">Majoritário: destaque (nome mais conhecido maior)</option>
-                <option value="legislativo">Legislativo: cadeiras por partido</option>
+                <option value="presidencial">Modelo 1 (Sigoli)</option>
+                <option value="faixa">Modelo 2 (Brasil Eleitorado)</option>
+                <option value="cartaz">Modelo 3 (Acervo Electoral)</option>
+                <option value="legislativo">Modelo 1 (Sigoli): legislativo</option>
               </select>
             </label>
             <label>Ano<input value={ano} onChange={(e) => setAno(e.target.value)} /></label>
