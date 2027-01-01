@@ -59,7 +59,9 @@ export interface DadosSlide {
   totais?: number[];
   votosPorEleitor?: number;
   /** quem ocupava o cargo (ADR 0138): o slide já abre com ele no canto, com a foto do acervo */
-  titular?: { nome: string; partido?: string };
+  titular?: { nome: string; partido?: string; /** «Governador eleito» no Senado (ADR 0145); sem ele, «Titular» */ rotulo?: string; /** cargo da foto dele */ cargo?: string };
+  /** vagas em disputa (Senado): com 2, o gerador oferece o slide só do 1º colocado */
+  vagas?: number;
 }
 /** endereço do site, no alerta dos slides da suposição */
 /** «FERNANDO HENRIQUE CARDOSO» → «Fernando Henrique Cardoso» */
@@ -69,7 +71,7 @@ type MapaSvg = { svg: string; w: number; h: number } | null;
 /** public/logos/filiacao.json: {país: {ano: {NOME DO CANDIDATO: {k: chave da logo no manifesto, s: sigla}}}} */
 /** foto escolhida no computador: arrastar (dx, dy em fração do quadro), zoom e fundo tirado (ADR 0073) */
 type Imagem = HTMLImageElement | HTMLCanvasElement;
-interface Foto { orig: HTMLImageElement; semFundo: HTMLCanvasElement | null; usarSemFundo: boolean; z: number; dx: number; dy: number; tirando?: boolean; erro?: boolean; /** veio da pasta de fotos (ADR 0092): o arquivo */ auto?: string }
+interface Foto { /** foto do TSE (ADR 0145): o slide leva o crédito */ credito?: string; orig: HTMLImageElement; semFundo: HTMLCanvasElement | null; usarSemFundo: boolean; z: number; dx: number; dy: number; tirando?: boolean; erro?: boolean; /** veio da pasta de fotos (ADR 0092): o arquivo */ auto?: string }
 const imagemDa = (f: Foto): Imagem => (f.usarSemFundo && f.semFundo ? f.semFundo : f.orig);
 const larg = (im: Imagem) => (im instanceof HTMLImageElement ? im.naturalWidth : im.width);
 const alt = (im: Imagem) => (im instanceof HTMLImageElement ? im.naturalHeight : im.height);
@@ -275,8 +277,11 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
     ordemLeg.slice(0, nLeg).forEach((i, k) => { const grande = k < 2, h = grande ? 166 : 130; r.push({ i, x: 43, y, h, grande }); y += h + 18; });
     return r;
   }, [ordemLeg, nLeg]);
-  const grandes = cands.slice(0, 2);
-  const pequenos = cands.slice(2, 2 + Math.min(nPeq, MAX_PEQ[modo]));
+  // eleição de duas vagas no Senado (ADR 0145): 1º slide só com o mais votado do recorte e o mapa; o 2º é o completo
+  const [soPrimeiro, setSoPrimeiro] = useState(false);
+  const so1 = soPrimeiro && modo !== 'legislativo';
+  const grandes = cands.slice(0, so1 ? 1 : 2);
+  const pequenos = so1 ? [] : cands.slice(2, 2 + Math.min(nPeq, MAX_PEQ[modo]));
   const lay = useMemo(() => layout(modo, pequenos.length), [modo, pequenos.length]);
   const definitivo = cands.some((c) => c.eleito || c.segundoTurno);
 
@@ -419,6 +424,7 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
     // ---- modelos novos do majoritário (ADR 0140, 0141): «faixa» e «destaque» (cartaz)
     if (lay) {
       const L = lay;
+      const creditoFoto = () => { if (!Object.values(fotos).some((f) => f?.credito)) return; g.save(); g.font = `400 13px ${fD}, Arial, sans-serif`; g.fillStyle = 'rgba(255,255,255,.7)'; g.textAlign = 'right'; g.fillText('Fotos dos candidatos menores: TSE (CC-BY)', W - 12, H - 8); g.restore(); };
       const marca = () => { g.save(); g.filter = 'blur(7px)'; g.globalAlpha = 0.09; g.fillStyle = '#ffffff'; g.textAlign = 'center'; g.font = fonte(900, 250, fM); g.letterSpacing = '24px'; g.fillText('SIGOLI', W / 2 + 12, 470); g.restore(); g.letterSpacing = '0px'; };
       const corSelo = (cand: typeof cands[number]) => cand.eleito ? COR_ELEITO : cand.segundoTurno ? COR_2T : definitivo ? COR_FORA : null;
       const pintarSelo = (cand: typeof cands[number], x: number, y: number) => {
@@ -441,8 +447,10 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
         g.restore();
         if (anel) { g.beginPath(); g.arc(q.cx, q.cy, r - anel / 2, 0, Math.PI * 2); g.strokeStyle = cor; g.lineWidth = anel; g.stroke(); }
       };
-      const mapaEm = (a: Ret) => {
+      const mapaEm = (a0: Ret) => {
         rectMapa.current = null;
+        // só o mais votado (ADR 0145): o mapa vai do fim da foto até a margem direita
+        const a = so1 ? { x: a0.x, y: a0.y, w: W - 40 - a0.x, h: a0.h } : a0;
         if (!comMapa || !imgMapa) return;
         const pq = comMenor && imgMenor ? tamMenor / 100 : 0;
         const dir = canto.startsWith('dir'), cima = canto.endsWith('cima');
@@ -465,7 +473,7 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
         g.fillStyle = '#d9d9d9'; g.fillRect(x, y, d, d);
         if (fotos.titular) fotoNoQuadro(g, fotos.titular, x, y, d, d, true); else silhueta(g, x + d / 2, y + d, d * 0.8);
         g.restore();
-        texto('Titular', x + d + 12, y + d / 2 - 6, { peso: 400, px: 21, fam: fD, cor: '#eaeaea' });
+        texto(dados.titular?.rotulo ?? 'Titular', x + d + 12, y + d / 2 - 6, { peso: 400, px: 21, fam: fD, cor: '#eaeaea' });
         texto(titular.toUpperCase(), x + d + 12, y + d / 2 + 26, { peso: 800, px: 27, fam: fM, max: 420 });
       };
       // local com a bandeira/brasão ao lado (direita)
@@ -608,7 +616,7 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
         const site = SITE.replace('https://', '').toUpperCase();
         g.save(); g.fillStyle = 'rgba(0,0,0,0.6)'; g.fillRect(0, H - 30, W, 30); g.restore();
         texto(`SUPOSIÇÃO FEITA COM INTELIGÊNCIA ARTIFICIAL, NÃO É RESULTADO REAL · RESULTADOS REAIS EM ${site}`, W / 2, H - 9, { peso: 700, px: 17, fam: fD, al: 'center', cor: '#ffd54f', max: W - 40 });
-      }
+      } else creditoFoto();
       return;
     }
 
@@ -651,14 +659,15 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
       g.fillStyle = '#d9d9d9'; g.fillRect(x, y, d, d);
       if (ft) fotoNoQuadro(g, ft, x, y, d, d, true); else silhueta(g, x + d / 2, y + d, d * 0.8);
       g.restore();
-      texto('Titular', x + d + 14, 58, { peso: 400, px: 21, fam: fD, cor: '#eaeaea' });
+      texto(dados.titular?.rotulo ?? 'Titular', x + d + 14, 58, { peso: 400, px: 21, fam: fD, cor: '#eaeaea' });
       texto(titular.toUpperCase(), x + d + 14, 90, { peso: 800, px: 27, fam: fM, max: 420 });
     }
 
     // ---- mapa no meio
     rectMapa.current = null;
     if (comMapa && imgMapa) {
-      const area = leg ? { x: 880, y: 140, w: 1010, h: 830 } : { x: 590, y: 140, w: W - 1180, h: (pequenos.length ? 690 : 900) };
+      // só o mais votado (ADR 0145): o mapa ocupa o lado direito inteiro
+      const area = leg ? { x: 880, y: 140, w: 1010, h: 830 } : so1 ? { x: 660, y: 130, w: W - 720, h: 900 } : { x: 590, y: 140, w: W - 1180, h: (pequenos.length ? 690 : 900) };
       const pq = comMenor && imgMenor ? tamMenor / 100 : 0;
       // com o mapa menor, o grande fica com o resto da largura, do lado oposto ao canto escolhido
       const dir = canto.startsWith('dir'), cima = canto.endsWith('cima');
@@ -732,8 +741,9 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
       texto(fmtPct(cand.pct), cx, 1046, { peso: 900, px: 36, fam: fM, al: 'center', max: PEQ.gap - 16 });
       texto(`${fmtVotos(cand.votos)} votos`, cx, 1066, { peso: 400, px: 13, fam: fD, al: 'center', cor: '#e0e0e0', max: PEQ.gap - 16 });
     });
+    if (!dados.suposicao && Object.values(fotos).some((f) => f?.credito)) { g.save(); g.font = `400 13px ${fD}, Arial, sans-serif`; g.fillStyle = 'rgba(255,255,255,.7)'; g.textAlign = 'right'; g.fillText('Fotos dos candidatos menores: TSE (CC-BY)', W - 12, H - 8); g.restore(); }
   }, [ano, turno, local, tipo, titular, comMapa, imgMapa, posMapa, comMenor, imgMenor, canto, tamMenor, grandes, pequenos, fotos, logos, siglasFil, definitivo, fM, fD,
-    leg, fundoImg, desfoque, bandeira, linhasLeg, cands, ordemLeg, governo, totalCad, maioria, nomeCad, dados.suposicao, lay, modo, dados.totais, dados.votosPorEleitor]);
+    leg, fundoImg, desfoque, bandeira, linhasLeg, cands, ordemLeg, governo, totalCad, maioria, nomeCad, dados.suposicao, lay, modo, dados.totais, dados.votosPorEleitor, so1, dados.titular?.rotulo]);
 
   useEffect(() => { if (fontes) desenhar(); }, [fontes, desenhar]);
 
@@ -875,7 +885,7 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
     if (!b) return;
     const url = URL.createObjectURL(b);
     const a = document.createElement('a');
-    a.href = url; a.download = `${dados.arquivo}-slide.png`;
+    a.href = url; a.download = `${dados.arquivo}${so1 ? "-mais-votado" : ""}-slide.png`;
     document.body.appendChild(a); a.click(); a.remove();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
   }, 'image/png');
@@ -893,7 +903,7 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
       const f = acharFoto(listaFotos, [cands[i]?.nome ?? '', dados.cands[i]?.nome ?? ''], Number(ano) || Number(dados.ano) || 0, dados.cargo, dados.uf);
       if (!f || atual?.auto === f.arquivo) continue;
       f.abrir().then((arq) => carregarImagem(URL.createObjectURL(arq))).then((im) => {
-        if (vivo && im) setFotos((x) => (x[k] && !x[k].auto ? x : { ...x, [k]: { orig: im, semFundo: null, usarSemFundo: false, z: 1, dx: 0, dy: 0, auto: f.arquivo } }));
+        if (vivo && im) setFotos((x) => (x[k] && !x[k].auto ? x : { ...x, [k]: { orig: im, semFundo: null, usarSemFundo: false, z: 1, dx: 0, dy: 0, auto: f.arquivo, credito: f.credito } }));
       });
     }
     return () => { vivo = false; };
@@ -904,11 +914,11 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
     if (!listaFotos.length || !nomeTitular) return;
     const atual = fotosRef.current.titular;
     if (atual && !atual.auto) return;
-    const f = acharFoto(listaFotos, [nomeTitular, dados.titular?.nome ?? ''], Number(ano) || Number(dados.ano) || 0, dados.cargo, dados.uf);
+    const f = acharFoto(listaFotos, [nomeTitular, dados.titular?.nome ?? ''], Number(ano) || Number(dados.ano) || 0, dados.titular?.cargo ?? dados.cargo, dados.uf);
     if (!f || atual?.auto === f.arquivo) return;
     let vivo = true;
     f.abrir().then((arq) => carregarImagem(URL.createObjectURL(arq))).then((im) => {
-      if (vivo && im) setFotos((x) => (x.titular && !x.titular.auto ? x : { ...x, titular: { orig: im, semFundo: null, usarSemFundo: false, z: 1, dx: 0, dy: 0, auto: f.arquivo } }));
+      if (vivo && im) setFotos((x) => (x.titular && !x.titular.auto ? x : { ...x, titular: { orig: im, semFundo: null, usarSemFundo: false, z: 1, dx: 0, dy: 0, auto: f.arquivo, credito: f.credito } }));
     });
     return () => { vivo = false; };
   }, [listaFotos, nomeTitular, ano]);
@@ -956,7 +966,7 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
             <label>{leg ? 'Data ou subtítulo' : 'Turno'}<input value={turno} onChange={(e) => setTurno(e.target.value)} /></label>
             <label>Local<input value={local} onChange={(e) => setLocal(e.target.value)} /></label>
             <label>Eleição<input value={tipo} onChange={(e) => setTipo(e.target.value)} /></label>
-            <label>Titular (opcional)<input value={titular} onChange={(e) => setTitular(e.target.value)} placeholder="Ex.: Fulano (PX)" /></label>
+            <label>{dados.titular?.rotulo ?? 'Titular'} (opcional)<input value={titular} onChange={(e) => setTitular(e.target.value)} placeholder="Ex.: Fulano (PX)" /></label>
             <div ref={(el) => { campos.current.titular = el; }} className={realce === 'titular' ? 'realce' : undefined}>
             {titular.trim() ? <label className="slide-foto">Foto do titular<input type="file" accept="image/*" onChange={escolherFoto('titular')} /></label> : null}
             {titular.trim() && fotos.titular ? <AjusteFoto f={fotos.titular} mudar={(m) => mudarFoto('titular', m)} fundo={() => alternarFundo('titular')} /> : null}
@@ -979,13 +989,14 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
                 <label>Nome das cadeiras<input value={nomeCad} onChange={(e) => setNomeCad(e.target.value)} placeholder="ASSENTOS, ESCAÑOS, CADEIRAS…" /></label>
                 <label>Maioria ({totalCad} no total)<input type="number" min={1} value={maioriaEd || (totalCad ? String(maioria) : '')} onChange={(e) => setMaioriaEd(e.target.value)} /></label>
               </>
-            ) : (
-              <label>Concorrentes embaixo
+            ) : (<>
+              {(dados.vagas ?? 1) > 1 ? <label className="slide-check"><input type="checkbox" checked={soPrimeiro} onChange={(e) => setSoPrimeiro(e.target.checked)} /> Só o mais votado (1º slide das duas vagas)</label> : null}
+              {!soPrimeiro ? <label>Concorrentes embaixo
                 <select value={nPeq} onChange={(e) => setNPeq(Number(e.target.value))}>
                   {[0, 1, 2, 3, 4].filter((n) => n <= MAX_PEQ[modo] && n <= Math.max(0, cands.length - 2)).map((n) => <option key={n} value={n}>{n}</option>)}
                 </select>
-              </label>
-            )}
+              </label> : null}
+            </>)}
             {leg || lay ? (
               <>
                 <label className="slide-foto">Bandeira ou brasão (canto direito)<input type="file" accept="image/*" onChange={escolherImagem(setBandeira)} /></label>

@@ -5,7 +5,7 @@
  * navegador pede licença de novo a cada visita); nos outros, escolhe-se a pasta a cada vez. */
 
 /** cargo: a subpasta da foto («Presidente», «Governador», «Vice-Presidente»…), em slug; sem subpasta, vale para todos */
-export interface ArquivoFoto { arquivo: string; tokens: string[]; ano: number | null; cargo?: string; uf?: string; /** foto nacional do acervo (Presidente/Vice): estado de origem da pessoa, se só concorreu em um (ADR 0144) */ casa?: string | null; abrir: () => Promise<File>; /** endereço da foto no site (acervo) */ src?: string }
+export interface ArquivoFoto { arquivo: string; tokens: string[]; ano: number | null; cargo?: string; uf?: string; /** foto nacional do acervo (Presidente/Vice): estado de origem da pessoa, se só concorreu em um (ADR 0144) */ casa?: string | null; abrir: () => Promise<File>; /** endereço da foto no site (acervo) */ src?: string; /** foto do TSE (CC-BY): só vale sem foto do Drive e pede o crédito (ADR 0145) */ credito?: string }
 /** subpasta de estado («Governador - São Paulo», «São Paulo»): a sigla da UF */
 const UF_NOME: Record<string, string> = Object.fromEntries(Object.entries({
   ac: 'Acre', al: 'Alagoas', ap: 'Amapá', am: 'Amazonas', ba: 'Bahia', ce: 'Ceará', df: 'Distrito Federal', es: 'Espírito Santo',
@@ -79,7 +79,8 @@ export function acharFoto(lista: ArquivoFoto[], nomes: string[], ano: number, ca
     if (!casa || (f.ano !== null && Math.abs(f.ano - ano) > 30) || (outroCargo && !inteiro)) continue;
     const dist = f.ano === null ? 500 : f.ano === ano ? 0 : f.ano < ano ? ano - f.ano : 1000 + f.ano - ano;
     // a do cargo certo (ou sem cargo) sempre ganha da de outro cargo
-    const p = (outroCargo ? 0 : 100000) + casa * 10000 - dist + (uf && f.uf === uf ? 2000 : 0);
+    // a do TSE (candidatos menores, ADR 0145) só quando não há nenhuma do Drive
+    const p = (outroCargo ? 0 : 100000) + casa * 10000 - dist + (uf && f.uf === uf ? 2000 : 0) - (f.credito ? 1000000 : 0);
     if (!melhor || p > melhor.p) melhor = { f, p };
   }
   return melhor?.f ?? null;
@@ -87,13 +88,16 @@ export function acharFoto(lista: ArquivoFoto[], nomes: string[], ano: number, ca
 
 /** acervo do site (ADR 0093): as fotos da pasta do Google Drive do projeto, copiadas para /fotos pelo GitHub Actions */
 let acervo: Promise<ArquivoFoto[]> | null = null;
+type Indice = { credito?: string; fotos: { arquivo: string; src: string; cargo?: string; uf?: string; casa?: string }[] };
+const lerIndice = (url: string) => fetch(url)
+  .then((r) => (r.ok ? r.json() : { fotos: [] }))
+  .then((j: Indice) => j.fotos
+    .map((f) => { const x = ler(`${f.arquivo}.webp`, async () => new File([await (await fetch(f.src)).blob()], `${f.arquivo}.webp`, { type: 'image/webp' }), f.cargo, f.uf); return x ? { ...x, src: f.src, ...(f.uf ? {} : { casa: f.casa ?? null }), ...(j.credito ? { credito: j.credito } : {}) } as ArquivoFoto : null; })
+    .filter((x): x is ArquivoFoto => !!x))
+  .catch(() => [] as ArquivoFoto[]);
+/** o acervo do Drive e as fotos dos candidatos menores do TSE (ADR 0145) */
 export function daAcervo(): Promise<ArquivoFoto[]> {
-  acervo ??= fetch('/fotos/fotos.json')
-    .then((r) => (r.ok ? r.json() : { fotos: [] }))
-    .then((j: { fotos: { arquivo: string; src: string; cargo?: string; uf?: string; casa?: string }[] }) => j.fotos
-      .map((f) => { const x = ler(`${f.arquivo}.webp`, async () => new File([await (await fetch(f.src)).blob()], `${f.arquivo}.webp`, { type: 'image/webp' }), f.cargo, f.uf); return x ? { ...x, src: f.src, ...(f.uf ? {} : { casa: f.casa ?? null }) } as ArquivoFoto : null; })
-      .filter((x): x is ArquivoFoto => !!x))
-    .catch(() => []);
+  acervo ??= Promise.all([lerIndice('/fotos/fotos.json'), lerIndice('/fotos-tse/fotos.json')]).then(([a, b]) => [...a, ...b]);
   return acervo;
 }
 
