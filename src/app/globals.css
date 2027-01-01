@@ -868,3 +868,7 @@ html.arrastando-coluna, html.arrastando-coluna * { cursor: col-resize !important
 .mapa-tabela table { display: block; max-height: 50vh; overflow: auto; border-collapse: collapse; }
 .mapa-tabela th, .mapa-tabela td { text-align: left; padding: 4px 10px; border-top: 1px solid var(--line); vertical-align: top; }
 .mapa-tabela th button { all: unset; cursor: pointer; font-weight: 700; }
+.diagrama-cor { display: flex; gap: 4px; align-items: center; }
+.diagrama-cor input:not([type=color]) { width: 86px !important; font-family: var(--mono, monospace); }
+.diagrama-blocos { border: 1px solid var(--line); border-radius: var(--r-1); padding: 8px 12px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; font-size: var(--fs-2); color: var(--muted); }
+.diagrama-blocos input:not([type=checkbox]) { width: auto !important; }

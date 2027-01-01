@@ -58,6 +58,8 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
   const amba = !circPais && (nivel === 'circuitos' || nivel === 'radios');
   const sub = amba || circPais;
   const selecao = useMemo(() => (params.get('dep') ?? '').split(',').filter(Boolean), [params]);
+  // ?dc=departamentos: só os circuitos deles, como os locais de votação de uma cidade no Brasil (ADR 0148)
+  const dc = useMemo(() => (circPais && params.get('dc') ? new Set(params.get('dc')!.split(',')) : null), [circPais, params]);
   const focoParam = params.get('foco');
   const focoSoVitorias = params.get('fv') === '1';
   const agrupar = el.tipo === 'paso' && params.get('ag') === '1';
@@ -124,7 +126,8 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
     if (circPais) {
       const c = circMalha.dados;
       if (!c) return null;
-      return { municipios: c.circuitos, linhas: { type: 'FeatureCollection' as const, features: m.departamentos.features.filter((f) => provsCirc.includes(String(f.properties?.p))) }, bbox: caixaGeo(c.circuitos) };
+      const fc = dc ? { type: 'FeatureCollection' as const, features: c.circuitos.features.filter((f) => dc.has(String(f.properties?.d))) } : c.circuitos;
+      return { municipios: fc, linhas: { type: 'FeatureCollection' as const, features: m.departamentos.features.filter((f) => (dc ? dc.has(String(f.id)) : provsCirc.includes(String(f.properties?.p)))) }, bbox: caixaGeo(fc) };
     }
     const naProv = (p: unknown) => onde.tipo === 'ar' || p === onde.cod;
     if (nivel === 'provincias') {
@@ -137,7 +140,7 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
       linhas: { type: 'FeatureCollection' as const, features: m.provincias.features.filter((f) => naProv(String(f.id))) },
       bbox: onde.tipo === 'ar' ? m.bbox : caixaGeo(fc),
     };
-  }, [malhaAR.dados, ambaMalha.dados, circMalha.dados, amba, circPais, codCirc, arq, nivel, onde]);
+  }, [malhaAR.dados, ambaMalha.dados, circMalha.dados, amba, circPais, codCirc, arq, nivel, onde, dc]);
   const malha = useMemo(() => (so ? filtrarMalha(malhaBase, so, (f) => so.has(String(f.id).slice(0, 2)), (f) => so.has(String(f.id))) : malhaBase), [malhaBase, so]);
 
   const totalDe = useCallback((id: string): TotalAR | null => {
@@ -173,11 +176,12 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
   const total = useMemo<TotalAR | null>(() => {
     if (!arq) return null;
     if (selecao.length) return somarAR(selecao.map(totalDe).filter((t): t is TotalAR => !!t), n);
+    if (dc) return somarAR([...dc].map((d) => (arq.uni[d] ? totalUni(arq.uni[d], n) : null)).filter((t): t is TotalAR => !!t), n);
     if (circPais && onde.tipo === 'ar') return somarAR(provsCirc.map((p) => arq.prov[p]).filter((t): t is TotalAR => !!t), n);
     if ((so || amba) && malha) return somarAR(malha.municipios.features.map((f) => totalDe(String(f.id))).filter((t): t is TotalAR => !!t), n);
     if (onde.tipo === 'ar') return arq.nac;
     return arq.prov[onde.cod] ?? null;
-  }, [arq, selecao, totalDe, onde, n, so, malha]);
+  }, [arq, selecao, totalDe, onde, n, so, malha, dc]);
   const linhas = useMemo(() => (arq && total ? linhasAR(arq, cores, total) : []), [arq, cores, total]);
 
   const nomeArea = useCallback((id: string) => (nivel === 'provincias' ? nomeProvinciaAR(id) : sub ? ambaArq.dados?.nomes[id] ?? id : arq?.nomes[id] ?? id), [nivel, arq, sub, ambaArq.dados]);
@@ -207,9 +211,12 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
   const aoAbrir = useCallback((id: string) => {
     if (sub || soProv) return;
     const prov = provDe(id);
-    if (onde.tipo === 'prov' && onde.cod === prov) return;
+    if (onde.tipo === 'prov' && onde.cod === prov) {
+      if (nivel === 'departamentos' && el.circ && temCirc(prov)) atualizar({ nivel: 'circuitos', dc: id, dep: null });
+      return;
+    }
     router.push(`/argentina/${eleicao}?prov=${PROVINCIAS_AR[prov][1]}${nivel === 'departamentos' ? `&dep=${id}` : ''}${extraQ}`, { scroll: false });
-  }, [provDe, onde, router, eleicao, nivel, extraQ, sub, soProv]);
+  }, [provDe, onde, router, eleicao, nivel, extraQ, sub, soProv, el.circ, temCirc, atualizar]);
   const descrever = useCallback((id: string) => {
     const t = totalDe(id);
     const nome = nomeArea(id);
@@ -230,7 +237,7 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
   const irmas = irmasAR(eleicao);
 
   // consulta (como no Brasil): soma, províncias escolhidas vistas por departamentos, busca
-  const titulo = !selecao.length && so ? (so.size === 1 ? nomeProvinciaAR([...so][0]) : `${so.size} províncias escolhidas`) : titulo0;
+  const titulo = !selecao.length && dc ? [...dc].map((d) => arq?.nomes[d] ?? d).join(' + ') : !selecao.length && so ? (so.size === 1 ? nomeProvinciaAR([...so][0]) : `${so.size} províncias escolhidas`) : titulo0;
   const resumo = selecao.length > 1 ? resumoSoma(selecao.map(nomeArea), modoSoma) : !selecao.length && so && so.size > 1 ? [...so].map(nomeProvinciaAR).join(' + ') : null;
   const acoes: AcaoSelecao[] = [];
   if (selecao.length && nivel === 'provincias') acoes.push({
@@ -238,6 +245,14 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
     detalhe: 'só os de dentro no mapa, somados no painel',
     acao: () => atualizar({ so: selecao.join(','), dep: null, nivel: null }),
   });
+  // departamentos marcados → os circuitos deles (ADR 0148)
+  const provsSel = [...new Set(selecao.map((d) => d.slice(0, 2)))];
+  if (selecao.length && nivel === 'departamentos' && el.circ && provsSel.every(temCirc)) acoes.push({
+    rotulo: selecao.length === 1 ? 'Ver este departamento por circuitos' : `Ver estes ${selecao.length} departamentos por circuitos`,
+    detalhe: 'como os locais de votação de uma cidade',
+    acao: () => atualizar(provsSel.length === 1 ? { prov: PROVINCIAS_AR[provsSel[0]][1], so: null, nivel: 'circuitos', dc: selecao.join(','), dep: null } : { prov: null, so: provsSel.join(','), nivel: 'circuitos', dc: selecao.join(','), dep: null }),
+  });
+  if (dc) acoes.push({ rotulo: 'Mostrar todos os circuitos', detalhe: 'da província inteira', acao: () => atualizar({ dc: null, dep: null }) });
   if (so) acoes.push({ rotulo: 'Mostrar todos os departamentos', detalhe: `agora: só dentro de ${so.size === 1 ? nomeProvinciaAR([...so][0]) : `${so.size} províncias`}`, acao: () => atualizar({ so: null, dep: null }) });
   // consulta em todo o país: as áreas do mapa e qualquer província ou departamento (abre a província com ele marcado)
   const naTela = useMemo(() => new Set(malha?.municipios.features.map((f) => String(f.id)) ?? []), [malha]);
@@ -302,13 +317,13 @@ export default function ExploradorArgentina({ eleicao }: { eleicao: string }) {
         <div className="campo campo-nivel">
           <span className="campo-rotulo">Ver por</span>
           <div className="segmentado nivel" role="group" aria-label="Ver por">
-            <button aria-pressed={nivel === 'departamentos'} disabled={soProv} title={soProv ? 'Nesta eleição só há o resultado por província' : undefined} onClick={() => atualizar({ nivel: null, dep: null })}>Departamentos</button>
-            <button aria-pressed={nivel === 'provincias'} disabled={onde.tipo === 'prov'} onClick={() => atualizar({ nivel: 'provincias', dep: null })}>Províncias</button>
+            <button aria-pressed={nivel === 'departamentos'} disabled={soProv} title={soProv ? 'Nesta eleição só há o resultado por província' : undefined} onClick={() => atualizar({ nivel: null, dep: null, dc: null })}>Departamentos</button>
+            <button aria-pressed={nivel === 'provincias'} disabled={onde.tipo === 'prov'} onClick={() => atualizar({ nivel: 'provincias', dep: null, dc: null })}>Províncias</button>
             {el.circ ? (
               <button
                 aria-pressed={circPais} disabled={(onde.tipo !== 'prov' && !circPais) || (onde.tipo === 'prov' && !temCirc(onde.cod))}
                 title={onde.tipo === 'prov' && !temCirc(onde.cod) ? 'Nesta eleição não há os circuitos desta província' : onde.tipo !== 'prov' && !circPais ? 'Escolha uma província em "Onde" (ou várias em "Várias províncias juntas") para ver os circuitos' : undefined}
-                onClick={() => atualizar({ nivel: 'circuitos', dep: null, so: null })}
+                onClick={() => atualizar({ nivel: 'circuitos', dep: null, so: null, dc: null })}
               >Circuitos</button>
             ) : null}
           </div>
