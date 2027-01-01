@@ -3,6 +3,12 @@
  "credito": "TSE (CC-BY)",
  "fotos": [
   {
+   "arquivo": "Antonio Rocha 2014",
+   "cargo": "governador",
+   "uf": "ac",
+   "src": "/fotos-tse/ac/antonio-rocha-2014.webp"
+  },
+  {
    "arquivo": "David Hall 2018",
    "cargo": "governador",
    "uf": "ac",
@@ -21,16 +27,52 @@
    "src": "/fotos-tse/ac/dimas-sandas-2022.webp"
   },
   {
+   "arquivo": "Dr. Junior Feitosa 2026",
+   "cargo": "senador",
+   "uf": "ac",
+   "src": "/fotos-tse/ac/dr-junior-feitosa-2026.webp"
+  },
+  {
+   "arquivo": "Dr.luisinho 2026",
+   "cargo": "governador",
+   "uf": "ac",
+   "src": "/fotos-tse/ac/dr-luisinho-2026.webp"
+  },
+  {
    "arquivo": "Dra. Vanda Milani 2022",
    "cargo": "senador",
    "uf": "ac",
    "src": "/fotos-tse/ac/dra-vanda-milani-2022.webp"
   },
   {
+   "arquivo": "Eduardo Velloso 2026",
+   "cargo": "senador",
+   "uf": "ac",
+   "src": "/fotos-tse/ac/eduardo-velloso-2026.webp"
+  },
+  {
+   "arquivo": "Eudo Raffael 2026",
+   "cargo": "governador",
+   "uf": "ac",
+   "src": "/fotos-tse/ac/eudo-raffael-2026.webp"
+  },
+  {
    "arquivo": "Janaina Furtado 2018",
    "cargo": "governador",
    "uf": "ac",
    "src": "/fotos-tse/ac/janaina-furtado-2018.webp"
+  },
+  {
+   "arquivo": "Joao Correia 2010",
+   "cargo": "senador",
+   "uf": "ac",
+   "src": "/fotos-tse/ac/joao-correia-2010.webp"
+  },
+  {
+   "arquivo": "Jorge Viana 2026",
+   "cargo": "senador",
+   "uf": "ac",
+   "src": "/fotos-tse/ac/jorge-viana-2026.webp"
   },
   {
    "arquivo": "Marcia Bittar 2022",
@@ -75,6 +117,24 @@
    "src": "/fotos-tse/ac/petecao-2022.webp"
   },
   {
+   "arquivo": "Petecão 2026",
+   "cargo": "senador",
+   "uf": "ac",
+   "src": "/fotos-tse/ac/petecao-2026.webp"
+  },
+  {
+   "arquivo": "Professor Fortunato 2014",
+   "cargo": "senador",
+   "uf": "ac",
+   "src": "/fotos-tse/ac/professor-fortunato-2014.webp"
+  },
+  {
+   "arquivo": "Professor Inacio Moreira 2026",
+   "cargo": "senador",
+   "uf": "ac",
+   "src": "/fotos-tse/ac/professor-inacio-moreira-2026.webp"
+  },
+  {
    "arquivo": "Professor Nilson 2022",
    "cargo": "governador",
    "uf": "ac",
@@ -85,6 +145,30 @@
    "cargo": "senador",
    "uf": "ac",
    "src": "/fotos-tse/ac/sanderson-moura-2022.webp"
+  },
+  {
+   "arquivo": "Thor Dantas 2026",
+   "cargo": "governador",
+   "uf": "ac",
+   "src": "/fotos-tse/ac/thor-dantas-2026.webp"
+  },
+  {
+   "arquivo": "Afonso Lacerda 2010",
+   "cargo": "senador",
+   "uf": "al",
+   "src": "/fotos-tse/al/afonso-lacerda-2010.webp"
+  },
+  {
+   "arquivo": "Alexandre Fleming 2026",
+   "cargo": "senador",
+   "uf": "al",
+   "src": "/fotos-tse/al/alexandre-fleming-2026.webp"
+  },
+  {
+   "arquivo": "Alvaro Vasconcelos 2010",
+   "cargo": "senador",
+   "uf": "al",
+   "src": "/fotos-tse/al/alvaro-vasconcelos-2010.webp"
   },
   {
    "arquivo": "Basile 2018",
@@ -111,10 +195,70 @@
    "src": "/fotos-tse/al/bombeiro-suzana-souza-2022.webp"
   },
   {
+   "arquivo": "Coronel  Brito 2014",
+   "cargo": "senador",
+   "uf": "al",
+   "src": "/fotos-tse/al/coronel-brito-2014.webp"
+  },
+  {
+   "arquivo": "Coronel Goulart 2014",
+   "cargo": "governador",
+   "uf": "al",
+   "src": "/fotos-tse/al/coronel-goulart-2014.webp"
+  },
+  {
+   "arquivo": "Davi Davino Filho 2026",
+   "cargo": "senador",
+   "uf": "al",
+   "src": "/fotos-tse/al/davi-davino-filho-2026.webp"
+  },
+  {
+   "arquivo": "Dr. Wanderley 2026",
+   "cargo": "senador",
+   "uf": "al",
+   "src": "/fotos-tse/al/dr-wanderley-2026.webp"
+  },
+  {
+   "arquivo": "Eduardo Bomfim 2010",
+   "cargo": "senador",
+   "uf": "al",
+   "src": "/fotos-tse/al/eduardo-bomfim-2010.webp"
+  },
+  {
+   "arquivo": "Elias Barros 2014",
+   "cargo": "senador",
+   "uf": "al",
+   "src": "/fotos-tse/al/elias-barros-2014.webp"
+  },
+  {
+   "arquivo": "Flavio Emilio 2010",
+   "cargo": "senador",
+   "uf": "al",
+   "src": "/fotos-tse/al/flavio-emilio-2010.webp"
+  },
+  {
    "arquivo": "Flavio Moreno 2018",
    "cargo": "senador",
    "uf": "al",
    "src": "/fotos-tse/al/flavio-moreno-2018.webp"
+  },
+  {
+   "arquivo": "Golbery Lessa 2014",
+   "cargo": "governador",
+   "uf": "al",
+   "src": "/fotos-tse/al/golbery-lessa-2014.webp"
+  },
+  {
+   "arquivo": "Jeferson Piones 2010",
+   "cargo": "governador",
+   "uf": "al",
+   "src": "/fotos-tse/al/jeferson-piones-2010.webp"
+  },
+  {
+   "arquivo": "Joathas Albuquerque 2014",
+   "cargo": "governador",
+   "uf": "al",
+   "src": "/fotos-tse/al/joathas-albuquerque-2014.webp"
   },
   {
    "arquivo": "Luciano Almeida 2022",
@@ -123,16 +267,64 @@
    "src": "/fotos-tse/al/luciano-almeida-2022.webp"
   },
   {
+   "arquivo": "Luciano Balbino 2014",
+   "cargo": "governador",
+   "uf": "al",
+   "src": "/fotos-tse/al/luciano-balbino-2014.webp"
+  },
+  {
+   "arquivo": "Márcio Jambo 2026",
+   "cargo": "governador",
+   "uf": "al",
+   "src": "/fotos-tse/al/marcio-jambo-2026.webp"
+  },
+  {
+   "arquivo": "Marcos Aguiar 2014",
+   "cargo": "senador",
+   "uf": "al",
+   "src": "/fotos-tse/al/marcos-aguiar-2014.webp"
+  },
+  {
+   "arquivo": "Mariedson 2026",
+   "cargo": "senador",
+   "uf": "al",
+   "src": "/fotos-tse/al/mariedson-2026.webp"
+  },
+  {
+   "arquivo": "Mario Agra 2010",
+   "cargo": "governador",
+   "uf": "al",
+   "src": "/fotos-tse/al/mario-agra-2010.webp"
+  },
+  {
+   "arquivo": "Mário Agra 2014",
+   "cargo": "governador",
+   "uf": "al",
+   "src": "/fotos-tse/al/mario-agra-2014.webp"
+  },
+  {
    "arquivo": "Mario Agra 2022",
    "cargo": "senador",
    "uf": "al",
    "src": "/fotos-tse/al/mario-agra-2022.webp"
   },
   {
+   "arquivo": "Oldemberg Paranhos 2014",
+   "cargo": "senador",
+   "uf": "al",
+   "src": "/fotos-tse/al/oldemberg-paranhos-2014.webp"
+  },
+  {
    "arquivo": "Osvaldo Maciel 2018",
    "cargo": "senador",
    "uf": "al",
    "src": "/fotos-tse/al/osvaldo-maciel-2018.webp"
+  },
+  {
+   "arquivo": "Paulo Nunes 2010",
+   "cargo": "senador",
+   "uf": "al",
+   "src": "/fotos-tse/al/paulo-nunes-2010.webp"
   },
   {
    "arquivo": "Prof. Cicero Albuquerque 2018",
@@ -159,6 +351,24 @@
    "src": "/fotos-tse/al/sergio-cabral-2018.webp"
   },
   {
+   "arquivo": "Tony Cloves 2010",
+   "cargo": "governador",
+   "uf": "al",
+   "src": "/fotos-tse/al/tony-cloves-2010.webp"
+  },
+  {
+   "arquivo": "Zé Costa 2010",
+   "cargo": "senador",
+   "uf": "al",
+   "src": "/fotos-tse/al/ze-costa-2010.webp"
+  },
+  {
+   "arquivo": "Abel Alves 2014",
+   "cargo": "governador",
+   "uf": "am",
+   "src": "/fotos-tse/am/abel-alves-2014.webp"
+  },
+  {
    "arquivo": "Alfredo Nascimento 2018",
    "cargo": "senador",
    "uf": "am",
@@ -177,10 +387,34 @@
    "src": "/fotos-tse/am/bessa-2022.webp"
   },
   {
+   "arquivo": "Cabo Daciolo 2026",
+   "cargo": "governador",
+   "uf": "am",
+   "src": "/fotos-tse/am/cabo-daciolo-2026.webp"
+  },
+  {
    "arquivo": "Carol Braz 2022",
    "cargo": "governador",
    "uf": "am",
    "src": "/fotos-tse/am/carol-braz-2022.webp"
+  },
+  {
+   "arquivo": "Chico Preto 2014",
+   "cargo": "governador",
+   "uf": "am",
+   "src": "/fotos-tse/am/chico-preto-2014.webp"
+  },
+  {
+   "arquivo": "Dailson Corrêa 2026",
+   "cargo": "senador",
+   "uf": "am",
+   "src": "/fotos-tse/am/dailson-correa-2026.webp"
+  },
+  {
+   "arquivo": "David Almeida 2026",
+   "cargo": "governador",
+   "uf": "am",
+   "src": "/fotos-tse/am/david-almeida-2026.webp"
   },
   {
    "arquivo": "Dr Israel Tuyuka 2022",
@@ -189,10 +423,34 @@
    "src": "/fotos-tse/am/dr-israel-tuyuka-2022.webp"
   },
   {
+   "arquivo": "Evandro de Oliveira 2026",
+   "cargo": "senador",
+   "uf": "am",
+   "src": "/fotos-tse/am/evandro-de-oliveira-2026.webp"
+  },
+  {
+   "arquivo": "Gilberto Vasconcelos 2026",
+   "cargo": "governador",
+   "uf": "am",
+   "src": "/fotos-tse/am/gilberto-vasconcelos-2026.webp"
+  },
+  {
    "arquivo": "Henrique Oliveira 2022",
    "cargo": "governador",
    "uf": "am",
    "src": "/fotos-tse/am/henrique-oliveira-2022.webp"
+  },
+  {
+   "arquivo": "Herbert Amazonas 2010",
+   "cargo": "governador",
+   "uf": "am",
+   "src": "/fotos-tse/am/herbert-amazonas-2010.webp"
+  },
+  {
+   "arquivo": "Herbert Amazonas 2014",
+   "cargo": "governador",
+   "uf": "am",
+   "src": "/fotos-tse/am/herbert-amazonas-2014.webp"
   },
   {
    "arquivo": "Hissa Abrahão 2018",
@@ -201,10 +459,46 @@
    "src": "/fotos-tse/am/hissa-abrahao-2018.webp"
   },
   {
+   "arquivo": "Isael Munduruku 2026",
+   "cargo": "governador",
+   "uf": "am",
+   "src": "/fotos-tse/am/isael-munduruku-2026.webp"
+  },
+  {
+   "arquivo": "Ismael Munduruku 2026",
+   "cargo": "senador",
+   "uf": "am",
+   "src": "/fotos-tse/am/ismael-munduruku-2026.webp"
+  },
+  {
+   "arquivo": "Jefferson Praia 2010",
+   "cargo": "senador",
+   "uf": "am",
+   "src": "/fotos-tse/am/jefferson-praia-2010.webp"
+  },
+  {
+   "arquivo": "Jonatas Almeida 2014",
+   "cargo": "senador",
+   "uf": "am",
+   "src": "/fotos-tse/am/jonatas-almeida-2014.webp"
+  },
+  {
+   "arquivo": "Júlio Ferraz 2014",
+   "cargo": "senador",
+   "uf": "am",
+   "src": "/fotos-tse/am/julio-ferraz-2014.webp"
+  },
+  {
    "arquivo": "Lucia Antony 2018",
    "cargo": "governador",
    "uf": "am",
    "src": "/fotos-tse/am/lucia-antony-2018.webp"
+  },
+  {
+   "arquivo": "Luiz Carlos Sena 2010",
+   "cargo": "governador",
+   "uf": "am",
+   "src": "/fotos-tse/am/luiz-carlos-sena-2010.webp"
   },
   {
    "arquivo": "Luiz Castro 2022",
@@ -217,6 +511,24 @@
    "cargo": "senador",
    "uf": "am",
    "src": "/fotos-tse/am/luiz-fernando-santos-2018.webp"
+  },
+  {
+   "arquivo": "Luiz Navarro 2010",
+   "cargo": "governador",
+   "uf": "am",
+   "src": "/fotos-tse/am/luiz-navarro-2010.webp"
+  },
+  {
+   "arquivo": "Luiz Navarro 2014",
+   "cargo": "governador",
+   "uf": "am",
+   "src": "/fotos-tse/am/luiz-navarro-2014.webp"
+  },
+  {
+   "arquivo": "Marilene Correa 2010",
+   "cargo": "senador",
+   "uf": "am",
+   "src": "/fotos-tse/am/marilene-correa-2010.webp"
   },
   {
    "arquivo": "Marília Freire 2022",
@@ -243,6 +555,24 @@
    "src": "/fotos-tse/am/pastor-peter-miranda-2022.webp"
   },
   {
+   "arquivo": "Professor Queiroz 2010",
+   "cargo": "senador",
+   "uf": "am",
+   "src": "/fotos-tse/am/professor-queiroz-2010.webp"
+  },
+  {
+   "arquivo": "Professor Queiroz 2014",
+   "cargo": "senador",
+   "uf": "am",
+   "src": "/fotos-tse/am/professor-queiroz-2014.webp"
+  },
+  {
+   "arquivo": "Professora Evany 2026",
+   "cargo": "senador",
+   "uf": "am",
+   "src": "/fotos-tse/am/professora-evany-2026.webp"
+  },
+  {
    "arquivo": "Ricardo Nicolau 2022",
    "cargo": "governador",
    "uf": "am",
@@ -261,16 +591,82 @@
    "src": "/fotos-tse/am/sidney-cabral-2018.webp"
   },
   {
+   "arquivo": "Tarcísio Leão 2010",
+   "cargo": "senador",
+   "uf": "am",
+   "src": "/fotos-tse/am/tarcisio-leao-2010.webp"
+  },
+  {
    "arquivo": "Vanessa 2018",
    "cargo": "senador",
    "uf": "am",
    "src": "/fotos-tse/am/vanessa-2018.webp"
   },
   {
+   "arquivo": "Wilson Lima 2026",
+   "cargo": "senador",
+   "uf": "am",
+   "src": "/fotos-tse/am/wilson-lima-2026.webp"
+  },
+  {
+   "arquivo": "Xuxa do Amazonas 2026",
+   "cargo": "senador",
+   "uf": "am",
+   "src": "/fotos-tse/am/xuxa-do-amazonas-2026.webp"
+  },
+  {
+   "arquivo": "Acácio Favacho 2026",
+   "cargo": "senador",
+   "uf": "ap",
+   "src": "/fotos-tse/ap/acacio-favacho-2026.webp"
+  },
+  {
+   "arquivo": "Alliny Serrão 2026",
+   "cargo": "senador",
+   "uf": "ap",
+   "src": "/fotos-tse/ap/alliny-serrao-2026.webp"
+  },
+  {
+   "arquivo": "Bruno Mineiro 2014",
+   "cargo": "governador",
+   "uf": "ap",
+   "src": "/fotos-tse/ap/bruno-mineiro-2014.webp"
+  },
+  {
+   "arquivo": "Capi 2026",
+   "cargo": "senador",
+   "uf": "ap",
+   "src": "/fotos-tse/ap/capi-2026.webp"
+  },
+  {
    "arquivo": "Cirilo Fernandes 2018",
    "cargo": "governador",
    "uf": "ap",
    "src": "/fotos-tse/ap/cirilo-fernandes-2018.webp"
+  },
+  {
+   "arquivo": "Coronel Palmira 2014",
+   "cargo": "senador",
+   "uf": "ap",
+   "src": "/fotos-tse/ap/coronel-palmira-2014.webp"
+  },
+  {
+   "arquivo": "Décio Gomes 2014",
+   "cargo": "governador",
+   "uf": "ap",
+   "src": "/fotos-tse/ap/decio-gomes-2014.webp"
+  },
+  {
+   "arquivo": "Delegado Marcos 2026",
+   "cargo": "governador",
+   "uf": "ap",
+   "src": "/fotos-tse/ap/delegado-marcos-2026.webp"
+  },
+  {
+   "arquivo": "Dora Nascimento 2014",
+   "cargo": "senador",
+   "uf": "ap",
+   "src": "/fotos-tse/ap/dora-nascimento-2014.webp"
   },
   {
    "arquivo": "Dr. Davi 2018",
@@ -289,6 +685,18 @@
    "cargo": "senador",
    "uf": "ap",
    "src": "/fotos-tse/ap/fatima-pelaes-2018.webp"
+  },
+  {
+   "arquivo": "Genival Cruz 2010",
+   "cargo": "governador",
+   "uf": "ap",
+   "src": "/fotos-tse/ap/genival-cruz-2010.webp"
+  },
+  {
+   "arquivo": "Genival Cruz 2014",
+   "cargo": "governador",
+   "uf": "ap",
+   "src": "/fotos-tse/ap/genival-cruz-2014.webp"
   },
   {
    "arquivo": "Gianfranco 2018",
@@ -333,16 +741,88 @@
    "src": "/fotos-tse/ap/guaracy-2022.webp"
   },
   {
+   "arquivo": "Helio Silva 2026",
+   "cargo": "senador",
+   "uf": "ap",
+   "src": "/fotos-tse/ap/helio-silva-2026.webp"
+  },
+  {
    "arquivo": "Jairo Palheta 2022",
    "cargo": "governador",
    "uf": "ap",
    "src": "/fotos-tse/ap/jairo-palheta-2022.webp"
   },
   {
+   "arquivo": "Jairo Palheta 2026",
+   "cargo": "governador",
+   "uf": "ap",
+   "src": "/fotos-tse/ap/jairo-palheta-2026.webp"
+  },
+  {
+   "arquivo": "Jorge Amanajas 2014",
+   "cargo": "governador",
+   "uf": "ap",
+   "src": "/fotos-tse/ap/jorge-amanajas-2014.webp"
+  },
+  {
+   "arquivo": "Juíza Jô 2026",
+   "cargo": "senador",
+   "uf": "ap",
+   "src": "/fotos-tse/ap/juiza-jo-2026.webp"
+  },
+  {
    "arquivo": "Marinaldo de Sousa Silva 2022",
    "cargo": "senador",
    "uf": "ap",
    "src": "/fotos-tse/ap/marinaldo-de-sousa-silva-2022.webp"
+  },
+  {
+   "arquivo": "Marquinho Abreu 2014",
+   "cargo": "senador",
+   "uf": "ap",
+   "src": "/fotos-tse/ap/marquinho-abreu-2014.webp"
+  },
+  {
+   "arquivo": "Papaleo 2010",
+   "cargo": "senador",
+   "uf": "ap",
+   "src": "/fotos-tse/ap/papaleo-2010.webp"
+  },
+  {
+   "arquivo": "Pastor Jorvan 2014",
+   "cargo": "senador",
+   "uf": "ap",
+   "src": "/fotos-tse/ap/pastor-jorvan-2014.webp"
+  },
+  {
+   "arquivo": "Pedro Paulo 2010",
+   "cargo": "governador",
+   "uf": "ap",
+   "src": "/fotos-tse/ap/pedro-paulo-2010.webp"
+  },
+  {
+   "arquivo": "Professor Marcos 2010",
+   "cargo": "senador",
+   "uf": "ap",
+   "src": "/fotos-tse/ap/professor-marcos-2010.webp"
+  },
+  {
+   "arquivo": "Professor Paulo Ricardo 2014",
+   "cargo": "senador",
+   "uf": "ap",
+   "src": "/fotos-tse/ap/professor-paulo-ricardo-2014.webp"
+  },
+  {
+   "arquivo": "Professor Uzian Pinto 2026",
+   "cargo": "senador",
+   "uf": "ap",
+   "src": "/fotos-tse/ap/professor-uzian-pinto-2026.webp"
+  },
+  {
+   "arquivo": "Raquel Capibribe 2014",
+   "cargo": "senador",
+   "uf": "ap",
+   "src": "/fotos-tse/ap/raquel-capibribe-2014.webp"
   },
   {
    "arquivo": "Sueli Pini 2022",
@@ -363,10 +843,52 @@
    "src": "/fotos-tse/ap/wagner-gomes-2018.webp"
   },
   {
+   "arquivo": "Waldez 2010",
+   "cargo": "senador",
+   "uf": "ap",
+   "src": "/fotos-tse/ap/waldez-2010.webp"
+  },
+  {
    "arquivo": "Adroaldo dos Santos 2018",
    "cargo": "senador",
    "uf": "ba",
    "src": "/fotos-tse/ba/adroaldo-dos-santos-2018.webp"
+  },
+  {
+   "arquivo": "Albione 2010",
+   "cargo": "senador",
+   "uf": "ba",
+   "src": "/fotos-tse/ba/albione-2010.webp"
+  },
+  {
+   "arquivo": "Aleluia 2010",
+   "cargo": "senador",
+   "uf": "ba",
+   "src": "/fotos-tse/ba/aleluia-2010.webp"
+  },
+  {
+   "arquivo": "Ariel Capistrano 2026",
+   "cargo": "governador",
+   "uf": "ba",
+   "src": "/fotos-tse/ba/ariel-capistrano-2026.webp"
+  },
+  {
+   "arquivo": "Aroldo Felix 2026",
+   "cargo": "governador",
+   "uf": "ba",
+   "src": "/fotos-tse/ba/aroldo-felix-2026.webp"
+  },
+  {
+   "arquivo": "Bassuma 2010",
+   "cargo": "governador",
+   "uf": "ba",
+   "src": "/fotos-tse/ba/bassuma-2010.webp"
+  },
+  {
+   "arquivo": "Carlos Sodré 2026",
+   "cargo": "senador",
+   "uf": "ba",
+   "src": "/fotos-tse/ba/carlos-sodre-2026.webp"
   },
   {
    "arquivo": "Célia Sacramento 2018",
@@ -393,10 +915,34 @@
    "src": "/fotos-tse/ba/comandante-rangel-2018.webp"
   },
   {
+   "arquivo": "Da Luz 2014",
+   "cargo": "governador",
+   "uf": "ba",
+   "src": "/fotos-tse/ba/da-luz-2014.webp"
+  },
+  {
+   "arquivo": "Edson Duarte 2010",
+   "cargo": "senador",
+   "uf": "ba",
+   "src": "/fotos-tse/ba/edson-duarte-2010.webp"
+  },
+  {
+   "arquivo": "Edvaldo Brito 2010",
+   "cargo": "senador",
+   "uf": "ba",
+   "src": "/fotos-tse/ba/edvaldo-brito-2010.webp"
+  },
+  {
    "arquivo": "Fabio Nogueira 2018",
    "cargo": "senador",
    "uf": "ba",
    "src": "/fotos-tse/ba/fabio-nogueira-2018.webp"
+  },
+  {
+   "arquivo": "França 2010",
+   "cargo": "senador",
+   "uf": "ba",
+   "src": "/fotos-tse/ba/franca-2010.webp"
   },
   {
    "arquivo": "Francisco José 2018",
@@ -411,10 +957,28 @@
    "src": "/fotos-tse/ba/giovani-damico-2022.webp"
   },
   {
+   "arquivo": "Gregorio Gould 2026",
+   "cargo": "senador",
+   "uf": "ba",
+   "src": "/fotos-tse/ba/gregorio-gould-2026.webp"
+  },
+  {
+   "arquivo": "Hamilton Assis 2014",
+   "cargo": "senador",
+   "uf": "ba",
+   "src": "/fotos-tse/ba/hamilton-assis-2014.webp"
+  },
+  {
    "arquivo": "João Henrique Durval Carneiro 2018",
    "cargo": "governador",
    "uf": "ba",
    "src": "/fotos-tse/ba/joao-henrique-durval-carneiro-2018.webp"
+  },
+  {
+   "arquivo": "João Roma 2026",
+   "cargo": "senador",
+   "uf": "ba",
+   "src": "/fotos-tse/ba/joao-roma-2026.webp"
   },
   {
    "arquivo": "João Santana 2018",
@@ -427,6 +991,12 @@
    "cargo": "senador",
    "uf": "ba",
    "src": "/fotos-tse/ba/jorge-vianna-2018.webp"
+  },
+  {
+   "arquivo": "José Ronaldo 2010",
+   "cargo": "senador",
+   "uf": "ba",
+   "src": "/fotos-tse/ba/jose-ronaldo-2010.webp"
   },
   {
    "arquivo": "Jutahy Magalhaes Junior 2018",
@@ -447,10 +1017,34 @@
    "src": "/fotos-tse/ba/marcelo-barreto-2022.webp"
   },
   {
+   "arquivo": "Marcelo Carvalho 2026",
+   "cargo": "senador",
+   "uf": "ba",
+   "src": "/fotos-tse/ba/marcelo-carvalho-2026.webp"
+  },
+  {
+   "arquivo": "Marcelo Evangelista 2014",
+   "cargo": "senador",
+   "uf": "ba",
+   "src": "/fotos-tse/ba/marcelo-evangelista-2014.webp"
+  },
+  {
    "arquivo": "Marcelo Millet 2022",
    "cargo": "governador",
    "uf": "ba",
    "src": "/fotos-tse/ba/marcelo-millet-2022.webp"
+  },
+  {
+   "arquivo": "Marcelo Millet 2026",
+   "cargo": "senador",
+   "uf": "ba",
+   "src": "/fotos-tse/ba/marcelo-millet-2026.webp"
+  },
+  {
+   "arquivo": "Marcelo Santtana 2026",
+   "cargo": "senador",
+   "uf": "ba",
+   "src": "/fotos-tse/ba/marcelo-santtana-2026.webp"
   },
   {
    "arquivo": "Marcos Mauricio 2018",
@@ -459,16 +1053,58 @@
    "src": "/fotos-tse/ba/marcos-mauricio-2018.webp"
   },
   {
+   "arquivo": "Marcos Mendes 2010",
+   "cargo": "governador",
+   "uf": "ba",
+   "src": "/fotos-tse/ba/marcos-mendes-2010.webp"
+  },
+  {
+   "arquivo": "Marcos Mendes 2014",
+   "cargo": "governador",
+   "uf": "ba",
+   "src": "/fotos-tse/ba/marcos-mendes-2014.webp"
+  },
+  {
+   "arquivo": "Maria Bona 2026",
+   "cargo": "governador",
+   "uf": "ba",
+   "src": "/fotos-tse/ba/maria-bona-2026.webp"
+  },
+  {
    "arquivo": "Orlando Andrade 2018",
    "cargo": "governador",
    "uf": "ba",
    "src": "/fotos-tse/ba/orlando-andrade-2018.webp"
   },
   {
+   "arquivo": "Professora Delliana 2026",
+   "cargo": "senador",
+   "uf": "ba",
+   "src": "/fotos-tse/ba/professora-delliana-2026.webp"
+  },
+  {
+   "arquivo": "Renata Mallet 2014",
+   "cargo": "governador",
+   "uf": "ba",
+   "src": "/fotos-tse/ba/renata-mallet-2014.webp"
+  },
+  {
+   "arquivo": "Sandro Santa Bárbara 2010",
+   "cargo": "governador",
+   "uf": "ba",
+   "src": "/fotos-tse/ba/sandro-santa-barbara-2010.webp"
+  },
+  {
    "arquivo": "Tâmara Azevedo 2022",
    "cargo": "senador",
    "uf": "ba",
    "src": "/fotos-tse/ba/tamara-azevedo-2022.webp"
+  },
+  {
+   "arquivo": "Zilmar 2010",
+   "cargo": "senador",
+   "uf": "ba",
+   "src": "/fotos-tse/ba/zilmar-2010.webp"
   },
   {
    "arquivo": "Alvaro Dias 2018",
@@ -486,9 +1122,34 @@
    "src": "/fotos-tse/brasil/ciro-gomes-2022.webp"
   },
   {
+   "arquivo": "Clariana Barao 2026",
+   "cargo": "presidente",
+   "src": "/fotos-tse/brasil/clariana-barao-2026.webp"
+  },
+  {
    "arquivo": "Constituinte Eymael 2022",
    "cargo": "presidente",
    "src": "/fotos-tse/brasil/constituinte-eymael-2022.webp"
+  },
+  {
+   "arquivo": "Edmilson Costa 2026",
+   "cargo": "presidente",
+   "src": "/fotos-tse/brasil/edmilson-costa-2026.webp"
+  },
+  {
+   "arquivo": "Eduardo Jorge 2014",
+   "cargo": "presidente",
+   "src": "/fotos-tse/brasil/eduardo-jorge-2014.webp"
+  },
+  {
+   "arquivo": "Eymael 2010",
+   "cargo": "presidente",
+   "src": "/fotos-tse/brasil/eymael-2010.webp"
+  },
+  {
+   "arquivo": "Eymael 2014",
+   "cargo": "presidente",
+   "src": "/fotos-tse/brasil/eymael-2014.webp"
   },
   {
    "arquivo": "Eymael 2018",
@@ -516,6 +1177,16 @@
    "src": "/fotos-tse/brasil/henrique-meirelles-2018.webp"
   },
   {
+   "arquivo": "Hertz Dias 2026",
+   "cargo": "presidente",
+   "src": "/fotos-tse/brasil/hertz-dias-2026.webp"
+  },
+  {
+   "arquivo": "Ivan Pinheiro 2010",
+   "cargo": "presidente",
+   "src": "/fotos-tse/brasil/ivan-pinheiro-2010.webp"
+  },
+  {
    "arquivo": "João Amoêdo 2018",
    "cargo": "presidente",
    "src": "/fotos-tse/brasil/joao-amoedo-2018.webp"
@@ -531,14 +1202,74 @@
    "src": "/fotos-tse/brasil/leo-pericles-2022.webp"
   },
   {
+   "arquivo": "Levy Fidelix 2010",
+   "cargo": "presidente",
+   "src": "/fotos-tse/brasil/levy-fidelix-2010.webp"
+  },
+  {
+   "arquivo": "Levy Fidelix 2014",
+   "cargo": "presidente",
+   "src": "/fotos-tse/brasil/levy-fidelix-2014.webp"
+  },
+  {
+   "arquivo": "Luciana Genro 2014",
+   "cargo": "presidente",
+   "src": "/fotos-tse/brasil/luciana-genro-2014.webp"
+  },
+  {
    "arquivo": "Marina Silva 2018",
    "cargo": "presidente",
    "src": "/fotos-tse/brasil/marina-silva-2018.webp"
   },
   {
+   "arquivo": "Mauro Iasi 2014",
+   "cargo": "presidente",
+   "src": "/fotos-tse/brasil/mauro-iasi-2014.webp"
+  },
+  {
    "arquivo": "Padre Kelmon 2022",
    "cargo": "presidente",
    "src": "/fotos-tse/brasil/padre-kelmon-2022.webp"
+  },
+  {
+   "arquivo": "Pastor Everaldo 2014",
+   "cargo": "presidente",
+   "src": "/fotos-tse/brasil/pastor-everaldo-2014.webp"
+  },
+  {
+   "arquivo": "Plínio 2010",
+   "cargo": "presidente",
+   "src": "/fotos-tse/brasil/plinio-2010.webp"
+  },
+  {
+   "arquivo": "Renan Santos 2026",
+   "cargo": "presidente",
+   "src": "/fotos-tse/brasil/renan-santos-2026.webp"
+  },
+  {
+   "arquivo": "Ronaldo Caiado 2026",
+   "cargo": "presidente",
+   "src": "/fotos-tse/brasil/ronaldo-caiado-2026.webp"
+  },
+  {
+   "arquivo": "Rui Costa Pimenta 2010",
+   "cargo": "presidente",
+   "src": "/fotos-tse/brasil/rui-costa-pimenta-2010.webp"
+  },
+  {
+   "arquivo": "Rui Costa Pimenta 2014",
+   "cargo": "presidente",
+   "src": "/fotos-tse/brasil/rui-costa-pimenta-2014.webp"
+  },
+  {
+   "arquivo": "Rui Costa Pimenta 2026",
+   "cargo": "presidente",
+   "src": "/fotos-tse/brasil/rui-costa-pimenta-2026.webp"
+  },
+  {
+   "arquivo": "Samara 2026",
+   "cargo": "presidente",
+   "src": "/fotos-tse/brasil/samara-2026.webp"
   },
   {
    "arquivo": "Sofia Manzano 2022",
@@ -561,10 +1292,48 @@
    "src": "/fotos-tse/brasil/vera-2022.webp"
   },
   {
+   "arquivo": "Veterinário Wilson Grassi 2026",
+   "cargo": "presidente",
+   "src": "/fotos-tse/brasil/veterinario-wilson-grassi-2026.webp"
+  },
+  {
+   "arquivo": "Zé Maria 2010",
+   "cargo": "presidente",
+   "src": "/fotos-tse/brasil/ze-maria-2010.webp"
+  },
+  {
+   "arquivo": "Zé Maria 2014",
+   "cargo": "presidente",
+   "src": "/fotos-tse/brasil/ze-maria-2014.webp"
+  },
+  {
+   "arquivo": "Zema 2026",
+   "cargo": "presidente",
+   "src": "/fotos-tse/brasil/zema-2026.webp"
+  },
+  {
+   "arquivo": "Ailton Lopes 2014",
+   "cargo": "governador",
+   "uf": "ce",
+   "src": "/fotos-tse/ce/ailton-lopes-2014.webp"
+  },
+  {
    "arquivo": "Ailton Lopes 2018",
    "cargo": "governador",
    "uf": "ce",
    "src": "/fotos-tse/ce/ailton-lopes-2018.webp"
+  },
+  {
+   "arquivo": "Alcides Fernandes 2026",
+   "cargo": "senador",
+   "uf": "ce",
+   "src": "/fotos-tse/ce/alcides-fernandes-2026.webp"
+  },
+  {
+   "arquivo": "Alexandre Pereira 2010",
+   "cargo": "senador",
+   "uf": "ce",
+   "src": "/fotos-tse/ce/alexandre-pereira-2010.webp"
   },
   {
    "arquivo": "Anna Karina 2018",
@@ -573,16 +1342,34 @@
    "src": "/fotos-tse/ce/anna-karina-2018.webp"
   },
   {
+   "arquivo": "Benedito Oliveira 2010",
+   "cargo": "senador",
+   "uf": "ce",
+   "src": "/fotos-tse/ce/benedito-oliveira-2010.webp"
+  },
+  {
    "arquivo": "Carlos Silva 2022",
    "cargo": "senador",
    "uf": "ce",
    "src": "/fotos-tse/ce/carlos-silva-2022.webp"
   },
   {
+   "arquivo": "Catarina Matos 2026",
+   "cargo": "senador",
+   "uf": "ce",
+   "src": "/fotos-tse/ce/catarina-matos-2026.webp"
+  },
+  {
    "arquivo": "Chico Malta 2022",
    "cargo": "governador",
    "uf": "ce",
    "src": "/fotos-tse/ce/chico-malta-2022.webp"
+  },
+  {
+   "arquivo": "Danilo Soares 2026",
+   "cargo": "governador",
+   "uf": "ce",
+   "src": "/fotos-tse/ce/danilo-soares-2026.webp"
   },
   {
    "arquivo": "Dr Márcio Pinheiro 2018",
@@ -597,16 +1384,52 @@
    "src": "/fotos-tse/ce/dra-mayra-2018.webp"
   },
   {
+   "arquivo": "Gonzaga 2010",
+   "cargo": "governador",
+   "uf": "ce",
+   "src": "/fotos-tse/ce/gonzaga-2010.webp"
+  },
+  {
    "arquivo": "Gonzaga 2018",
    "cargo": "governador",
    "uf": "ce",
    "src": "/fotos-tse/ce/gonzaga-2018.webp"
   },
   {
+   "arquivo": "Guilherme Theophilo 2026",
+   "cargo": "senador",
+   "uf": "ce",
+   "src": "/fotos-tse/ce/guilherme-theophilo-2026.webp"
+  },
+  {
+   "arquivo": "Ieri Braga 2026",
+   "cargo": "governador",
+   "uf": "ce",
+   "src": "/fotos-tse/ce/ieri-braga-2026.webp"
+  },
+  {
    "arquivo": "João Saraiva 2018",
    "cargo": "senador",
    "uf": "ce",
    "src": "/fotos-tse/ce/joao-saraiva-2018.webp"
+  },
+  {
+   "arquivo": "Lino Alves 2026",
+   "cargo": "senador",
+   "uf": "ce",
+   "src": "/fotos-tse/ce/lino-alves-2026.webp"
+  },
+  {
+   "arquivo": "Marcelo Silva 2010",
+   "cargo": "governador",
+   "uf": "ce",
+   "src": "/fotos-tse/ce/marcelo-silva-2010.webp"
+  },
+  {
+   "arquivo": "Marilene Torres 2010",
+   "cargo": "senador",
+   "uf": "ce",
+   "src": "/fotos-tse/ce/marilene-torres-2010.webp"
   },
   {
    "arquivo": "Pastor Pedro Ribeiro 2018",
@@ -621,10 +1444,52 @@
    "src": "/fotos-tse/ce/pastor-simoes-2018.webp"
   },
   {
+   "arquivo": "Raquel Dias 2010",
+   "cargo": "senador",
+   "uf": "ce",
+   "src": "/fotos-tse/ce/raquel-dias-2010.webp"
+  },
+  {
+   "arquivo": "Raquel Dias 2014",
+   "cargo": "senador",
+   "uf": "ce",
+   "src": "/fotos-tse/ce/raquel-dias-2014.webp"
+  },
+  {
+   "arquivo": "Reginaldo 2010",
+   "cargo": "senador",
+   "uf": "ce",
+   "src": "/fotos-tse/ce/reginaldo-2010.webp"
+  },
+  {
+   "arquivo": "Reginaldo 2026",
+   "cargo": "senador",
+   "uf": "ce",
+   "src": "/fotos-tse/ce/reginaldo-2026.webp"
+  },
+  {
    "arquivo": "Serley Leal 2022",
    "cargo": "governador",
    "uf": "ce",
    "src": "/fotos-tse/ce/serley-leal-2022.webp"
+  },
+  {
+   "arquivo": "Serley Leal 2026",
+   "cargo": "governador",
+   "uf": "ce",
+   "src": "/fotos-tse/ce/serley-leal-2026.webp"
+  },
+  {
+   "arquivo": "Soraya Tupinambá 2010",
+   "cargo": "governador",
+   "uf": "ce",
+   "src": "/fotos-tse/ce/soraya-tupinamba-2010.webp"
+  },
+  {
+   "arquivo": "Vera Lúcia 2026",
+   "cargo": "governador",
+   "uf": "ce",
+   "src": "/fotos-tse/ce/vera-lucia-2026.webp"
   },
   {
    "arquivo": "Zé Batista 2022",
@@ -633,10 +1498,22 @@
    "src": "/fotos-tse/ce/ze-batista-2022.webp"
   },
   {
+   "arquivo": "Zé Batista 2026",
+   "cargo": "governador",
+   "uf": "ce",
+   "src": "/fotos-tse/ce/ze-batista-2026.webp"
+  },
+  {
    "arquivo": "Alberto Fraga 2018",
    "cargo": "governador",
    "uf": "df",
    "src": "/fotos-tse/df/alberto-fraga-2018.webp"
+  },
+  {
+   "arquivo": "Aldemario 2014",
+   "cargo": "senador",
+   "uf": "df",
+   "src": "/fotos-tse/df/aldemario-2014.webp"
   },
   {
    "arquivo": "Alexandre Guerra 2018",
@@ -645,10 +1522,28 @@
    "src": "/fotos-tse/df/alexandre-guerra-2018.webp"
   },
   {
+   "arquivo": "Arruda 2026",
+   "cargo": "governador",
+   "uf": "df",
+   "src": "/fotos-tse/df/arruda-2026.webp"
+  },
+  {
    "arquivo": "Brigadeiro Atila Maia 2018",
    "cargo": "senador",
    "uf": "df",
    "src": "/fotos-tse/df/brigadeiro-atila-maia-2018.webp"
+  },
+  {
+   "arquivo": "Cadu Valadares 2010",
+   "cargo": "senador",
+   "uf": "df",
+   "src": "/fotos-tse/df/cadu-valadares-2010.webp"
+  },
+  {
+   "arquivo": "Cappelli 2026",
+   "cargo": "governador",
+   "uf": "df",
+   "src": "/fotos-tse/df/cappelli-2026.webp"
   },
   {
    "arquivo": "Carlos Rodrigues 2022",
@@ -663,6 +1558,12 @@
    "src": "/fotos-tse/df/chico-leite-2018.webp"
   },
   {
+   "arquivo": "Chico Sant Anna 2010",
+   "cargo": "senador",
+   "uf": "df",
+   "src": "/fotos-tse/df/chico-sant-anna-2010.webp"
+  },
+  {
    "arquivo": "Chico Sant Anna 2018",
    "cargo": "senador",
    "uf": "df",
@@ -673,6 +1574,18 @@
    "cargo": "governador",
    "uf": "df",
    "src": "/fotos-tse/df/coronel-moreno-2022.webp"
+  },
+  {
+   "arquivo": "David Horn 2026",
+   "cargo": "senador",
+   "uf": "df",
+   "src": "/fotos-tse/df/david-horn-2026.webp"
+  },
+  {
+   "arquivo": "Eduardo Brandão 2010",
+   "cargo": "governador",
+   "uf": "df",
+   "src": "/fotos-tse/df/eduardo-brandao-2010.webp"
   },
   {
    "arquivo": "Elcimara 2022",
@@ -687,10 +1600,34 @@
    "src": "/fotos-tse/df/eliana-pedrosa-2018.webp"
   },
   {
+   "arquivo": "Elisson 2026",
+   "cargo": "governador",
+   "uf": "df",
+   "src": "/fotos-tse/df/elisson-2026.webp"
+  },
+  {
+   "arquivo": "Erika Kokay 2026",
+   "cargo": "senador",
+   "uf": "df",
+   "src": "/fotos-tse/df/erika-kokay-2026.webp"
+  },
+  {
+   "arquivo": "Expedito Mendonça 2014",
+   "cargo": "senador",
+   "uf": "df",
+   "src": "/fotos-tse/df/expedito-mendonca-2014.webp"
+  },
+  {
    "arquivo": "Expedito  Mendonça 2022",
    "cargo": "senador",
    "uf": "df",
    "src": "/fotos-tse/df/expedito-mendonca-2022.webp"
+  },
+  {
+   "arquivo": "Expedito Mendonça 2026",
+   "cargo": "governador",
+   "uf": "df",
+   "src": "/fotos-tse/df/expedito-mendonca-2026.webp"
   },
   {
    "arquivo": "Fadi Faraj 2018",
@@ -717,10 +1654,22 @@
    "src": "/fotos-tse/df/general-paulo-chagas-2018.webp"
   },
   {
+   "arquivo": "Geronimo 2010",
+   "cargo": "senador",
+   "uf": "df",
+   "src": "/fotos-tse/df/geronimo-2010.webp"
+  },
+  {
    "arquivo": "Guillen 2018",
    "cargo": "governador",
    "uf": "df",
    "src": "/fotos-tse/df/guillen-2018.webp"
+  },
+  {
+   "arquivo": "Guto Felício dos Santos 2026",
+   "cargo": "senador",
+   "uf": "df",
+   "src": "/fotos-tse/df/guto-felicio-dos-santos-2026.webp"
   },
   {
    "arquivo": "Hélio José 2022",
@@ -735,10 +1684,22 @@
    "src": "/fotos-tse/df/izalci-2022.webp"
   },
   {
+   "arquivo": "Jamil Magari 2014",
+   "cargo": "senador",
+   "uf": "df",
+   "src": "/fotos-tse/df/jamil-magari-2014.webp"
+  },
+  {
    "arquivo": "Joe Valle 2022",
    "cargo": "senador",
    "uf": "df",
    "src": "/fotos-tse/df/joe-valle-2022.webp"
+  },
+  {
+   "arquivo": "Jorge Antunes 2010",
+   "cargo": "senador",
+   "uf": "df",
+   "src": "/fotos-tse/df/jorge-antunes-2010.webp"
   },
   {
    "arquivo": "Juiz Everardo Ribeiro 2018",
@@ -759,6 +1720,12 @@
    "src": "/fotos-tse/df/keka-bagno-2022.webp"
   },
   {
+   "arquivo": "Kiko Caputo 2026",
+   "cargo": "governador",
+   "uf": "df",
+   "src": "/fotos-tse/df/kiko-caputo-2026.webp"
+  },
+  {
    "arquivo": "Leila do Vôlei 2022",
    "cargo": "governador",
    "uf": "df",
@@ -769,6 +1736,12 @@
    "cargo": "governador",
    "uf": "df",
    "src": "/fotos-tse/df/lucas-salles-2022.webp"
+  },
+  {
+   "arquivo": "Luiz Pitiman 2014",
+   "cargo": "governador",
+   "uf": "df",
+   "src": "/fotos-tse/df/luiz-pitiman-2014.webp"
   },
   {
    "arquivo": "Marcelo Hipólito 2022",
@@ -789,10 +1762,46 @@
    "src": "/fotos-tse/df/marivaldo-pereira-2018.webp"
   },
   {
+   "arquivo": "Marley 2026",
+   "cargo": "senador",
+   "uf": "df",
+   "src": "/fotos-tse/df/marley-2026.webp"
+  },
+  {
+   "arquivo": "Moacir Bueno 2010",
+   "cargo": "senador",
+   "uf": "df",
+   "src": "/fotos-tse/df/moacir-bueno-2010.webp"
+  },
+  {
    "arquivo": "Pedro Ivo Mandato Coletivo 2022",
    "cargo": "senador",
    "uf": "df",
    "src": "/fotos-tse/df/pedro-ivo-mandato-coletivo-2022.webp"
+  },
+  {
+   "arquivo": "Perci Marrara 2014",
+   "cargo": "governador",
+   "uf": "df",
+   "src": "/fotos-tse/df/perci-marrara-2014.webp"
+  },
+  {
+   "arquivo": "Pr Milton Tadashi 2010",
+   "cargo": "senador",
+   "uf": "df",
+   "src": "/fotos-tse/df/pr-milton-tadashi-2010.webp"
+  },
+  {
+   "arquivo": "Professor Guilherme Amorim 2026",
+   "cargo": "senador",
+   "uf": "df",
+   "src": "/fotos-tse/df/professor-guilherme-amorim-2026.webp"
+  },
+  {
+   "arquivo": "Professor Robson 2026",
+   "cargo": "governador",
+   "uf": "df",
+   "src": "/fotos-tse/df/professor-robson-2026.webp"
   },
   {
    "arquivo": "Professora Amábile 2018",
@@ -801,10 +1810,34 @@
    "src": "/fotos-tse/df/professora-amabile-2018.webp"
   },
   {
+   "arquivo": "Professora Samara Mineiro 2026",
+   "cargo": "governador",
+   "uf": "df",
+   "src": "/fotos-tse/df/professora-samara-mineiro-2026.webp"
+  },
+  {
    "arquivo": "Renan Arruda 2022",
    "cargo": "governador",
    "uf": "df",
    "src": "/fotos-tse/df/renan-arruda-2022.webp"
+  },
+  {
+   "arquivo": "Rico Pinheiro 2026",
+   "cargo": "governador",
+   "uf": "df",
+   "src": "/fotos-tse/df/rico-pinheiro-2026.webp"
+  },
+  {
+   "arquivo": "Robson 2010",
+   "cargo": "senador",
+   "uf": "df",
+   "src": "/fotos-tse/df/robson-2010.webp"
+  },
+  {
+   "arquivo": "Robson 2014",
+   "cargo": "senador",
+   "uf": "df",
+   "src": "/fotos-tse/df/robson-2014.webp"
   },
   {
    "arquivo": "Robson 2018",
@@ -819,6 +1852,30 @@
    "src": "/fotos-tse/df/robson-2022.webp"
   },
   {
+   "arquivo": "Rodrigo Dantas 2010",
+   "cargo": "governador",
+   "uf": "df",
+   "src": "/fotos-tse/df/rodrigo-dantas-2010.webp"
+  },
+  {
+   "arquivo": "Ronaldo Fonseca 2026",
+   "cargo": "senador",
+   "uf": "df",
+   "src": "/fotos-tse/df/ronaldo-fonseca-2026.webp"
+  },
+  {
+   "arquivo": "Sandra Quezado 2014",
+   "cargo": "senador",
+   "uf": "df",
+   "src": "/fotos-tse/df/sandra-quezado-2014.webp"
+  },
+  {
+   "arquivo": "Sebastião Coelho 2026",
+   "cargo": "senador",
+   "uf": "df",
+   "src": "/fotos-tse/df/sebastiao-coelho-2026.webp"
+  },
+  {
    "arquivo": "Tenente Coronel Souza Júnior 2022",
    "cargo": "senador",
    "uf": "df",
@@ -831,6 +1888,18 @@
    "src": "/fotos-tse/df/teodoro-da-cruz-teo-2022.webp"
   },
   {
+   "arquivo": "Tiago 2026",
+   "cargo": "senador",
+   "uf": "df",
+   "src": "/fotos-tse/df/tiago-2026.webp"
+  },
+  {
+   "arquivo": "Toninho do Psol 2014",
+   "cargo": "governador",
+   "uf": "df",
+   "src": "/fotos-tse/df/toninho-do-psol-2014.webp"
+  },
+  {
    "arquivo": "Wasny 2018",
    "cargo": "senador",
    "uf": "df",
@@ -841,6 +1910,24 @@
    "cargo": "senador",
    "uf": "df",
    "src": "/fotos-tse/df/yara-prado-2022.webp"
+  },
+  {
+   "arquivo": "Zanata 2026",
+   "cargo": "senador",
+   "uf": "df",
+   "src": "/fotos-tse/df/zanata-2026.webp"
+  },
+  {
+   "arquivo": "Advogado Dr. Gilberto 2010",
+   "cargo": "governador",
+   "uf": "es",
+   "src": "/fotos-tse/es/advogado-dr-gilberto-2010.webp"
+  },
+  {
+   "arquivo": "Andre Moreira 2014",
+   "cargo": "senador",
+   "uf": "es",
+   "src": "/fotos-tse/es/andre-moreira-2014.webp"
   },
   {
    "arquivo": "Andre Moreira 2018",
@@ -865,6 +1952,24 @@
    "cargo": "governador",
    "uf": "es",
    "src": "/fotos-tse/es/audifax-2022.webp"
+  },
+  {
+   "arquivo": "Breno Barcelos 2026",
+   "cargo": "governador",
+   "uf": "es",
+   "src": "/fotos-tse/es/breno-barcelos-2026.webp"
+  },
+  {
+   "arquivo": "Callegari 2026",
+   "cargo": "senador",
+   "uf": "es",
+   "src": "/fotos-tse/es/callegari-2026.webp"
+  },
+  {
+   "arquivo": "Camila Valadão 2014",
+   "cargo": "governador",
+   "uf": "es",
+   "src": "/fotos-tse/es/camila-valadao-2014.webp"
   },
   {
    "arquivo": "Capitão Vinicius Sousa 2022",
@@ -897,6 +2002,12 @@
    "src": "/fotos-tse/es/coronel-lugato-2022.webp"
   },
   {
+   "arquivo": "Fabiano Contarato 2026",
+   "cargo": "senador",
+   "uf": "es",
+   "src": "/fotos-tse/es/fabiano-contarato-2026.webp"
+  },
+  {
    "arquivo": "Filipe Skiter 2022",
    "cargo": "senador",
    "uf": "es",
@@ -915,10 +2026,28 @@
    "src": "/fotos-tse/es/helder-carnielli-2018.webp"
   },
   {
+   "arquivo": "Leonardo Monjardim 2026",
+   "cargo": "senador",
+   "uf": "es",
+   "src": "/fotos-tse/es/leonardo-monjardim-2026.webp"
+  },
+  {
    "arquivo": "Liu Katrine 2018",
    "cargo": "senador",
    "uf": "es",
    "src": "/fotos-tse/es/liu-katrine-2018.webp"
+  },
+  {
+   "arquivo": "Marcos do Val 2026",
+   "cargo": "senador",
+   "uf": "es",
+   "src": "/fotos-tse/es/marcos-do-val-2026.webp"
+  },
+  {
+   "arquivo": "Mauro Ribeiro 2014",
+   "cargo": "governador",
+   "uf": "es",
+   "src": "/fotos-tse/es/mauro-ribeiro-2014.webp"
   },
   {
    "arquivo": "Mauro Ribeiro 2018",
@@ -939,10 +2068,40 @@
    "src": "/fotos-tse/es/professor-aridelmo-teixeira-2018.webp"
   },
   {
+   "arquivo": "Professor Fabian 2026",
+   "cargo": "senador",
+   "uf": "es",
+   "src": "/fotos-tse/es/professor-fabian-2026.webp"
+  },
+  {
+   "arquivo": "Professor Renato 2010",
+   "cargo": "senador",
+   "uf": "es",
+   "src": "/fotos-tse/es/professor-renato-2010.webp"
+  },
+  {
+   "arquivo": "Rafael Demuner 2026",
+   "cargo": "governador",
+   "uf": "es",
+   "src": "/fotos-tse/es/rafael-demuner-2026.webp"
+  },
+  {
+   "arquivo": "Raphael Furtado 2014",
+   "cargo": "senador",
+   "uf": "es",
+   "src": "/fotos-tse/es/raphael-furtado-2014.webp"
+  },
+  {
    "arquivo": "Ricardo Ferraço 2018",
    "cargo": "senador",
    "uf": "es",
    "src": "/fotos-tse/es/ricardo-ferraco-2018.webp"
+  },
+  {
+   "arquivo": "Rodney Miranda 2026",
+   "cargo": "senador",
+   "uf": "es",
+   "src": "/fotos-tse/es/rodney-miranda-2026.webp"
   },
   {
    "arquivo": "Rogerio Bernardo 2018",
@@ -955,6 +2114,18 @@
    "cargo": "governador",
    "uf": "es",
    "src": "/fotos-tse/es/rose-de-freitas-2018.webp"
+  },
+  {
+   "arquivo": "Rose de Freitas 2026",
+   "cargo": "senador",
+   "uf": "es",
+   "src": "/fotos-tse/es/rose-de-freitas-2026.webp"
+  },
+  {
+   "arquivo": "Sergio Meneguelli 2026",
+   "cargo": "senador",
+   "uf": "es",
+   "src": "/fotos-tse/es/sergio-meneguelli-2026.webp"
   },
   {
    "arquivo": "Subtenente Assis 2018",
@@ -975,10 +2146,22 @@
    "src": "/fotos-tse/go/agenor-2018.webp"
   },
   {
+   "arquivo": "Aguimar Jesuíno 2014",
+   "cargo": "senador",
+   "uf": "go",
+   "src": "/fotos-tse/go/aguimar-jesuino-2014.webp"
+  },
+  {
    "arquivo": "Alda Lucia 2018",
    "cargo": "governador",
    "uf": "go",
    "src": "/fotos-tse/go/alda-lucia-2018.webp"
+  },
+  {
+   "arquivo": "Aldo Muro 2014",
+   "cargo": "senador",
+   "uf": "go",
+   "src": "/fotos-tse/go/aldo-muro-2014.webp"
   },
   {
    "arquivo": "Alexandre Baldy 2022",
@@ -987,10 +2170,46 @@
    "src": "/fotos-tse/go/alexandre-baldy-2022.webp"
   },
   {
+   "arquivo": "Alexandre Magalhães 2014",
+   "cargo": "governador",
+   "uf": "go",
+   "src": "/fotos-tse/go/alexandre-magalhaes-2014.webp"
+  },
+  {
+   "arquivo": "Antônio Gomide 2014",
+   "cargo": "governador",
+   "uf": "go",
+   "src": "/fotos-tse/go/antonio-gomide-2014.webp"
+  },
+  {
+   "arquivo": "Antônio Neto 2014",
+   "cargo": "senador",
+   "uf": "go",
+   "src": "/fotos-tse/go/antonio-neto-2014.webp"
+  },
+  {
+   "arquivo": "Bernardo Bispo 2010",
+   "cargo": "senador",
+   "uf": "go",
+   "src": "/fotos-tse/go/bernardo-bispo-2010.webp"
+  },
+  {
    "arquivo": "Cintia Dias 2022",
    "cargo": "governador",
    "uf": "go",
    "src": "/fotos-tse/go/cintia-dias-2022.webp"
+  },
+  {
+   "arquivo": "Cintia Dias 2026",
+   "cargo": "senador",
+   "uf": "go",
+   "src": "/fotos-tse/go/cintia-dias-2026.webp"
+  },
+  {
+   "arquivo": "Danilo da Silva 2026",
+   "cargo": "governador",
+   "uf": "go",
+   "src": "/fotos-tse/go/danilo-da-silva-2026.webp"
   },
   {
    "arquivo": "Denise Carvalho 2022",
@@ -1005,10 +2224,52 @@
    "src": "/fotos-tse/go/edigar-diniz-2022.webp"
   },
   {
+   "arquivo": "Elber Sampaio 2014",
+   "cargo": "senador",
+   "uf": "go",
+   "src": "/fotos-tse/go/elber-sampaio-2014.webp"
+  },
+  {
+   "arquivo": "Elias Vaz 2010",
+   "cargo": "senador",
+   "uf": "go",
+   "src": "/fotos-tse/go/elias-vaz-2010.webp"
+  },
+  {
+   "arquivo": "Ernesto Roller 2026",
+   "cargo": "senador",
+   "uf": "go",
+   "src": "/fotos-tse/go/ernesto-roller-2026.webp"
+  },
+  {
    "arquivo": "Fabrício Rosa 2018",
    "cargo": "senador",
    "uf": "go",
    "src": "/fotos-tse/go/fabricio-rosa-2018.webp"
+  },
+  {
+   "arquivo": "Guilherme Darques 2026",
+   "cargo": "senador",
+   "uf": "go",
+   "src": "/fotos-tse/go/guilherme-darques-2026.webp"
+  },
+  {
+   "arquivo": "Gustavo Mendanha 2026",
+   "cargo": "senador",
+   "uf": "go",
+   "src": "/fotos-tse/go/gustavo-mendanha-2026.webp"
+  },
+  {
+   "arquivo": "Isaura Lemos 2026",
+   "cargo": "senador",
+   "uf": "go",
+   "src": "/fotos-tse/go/isaura-lemos-2026.webp"
+  },
+  {
+   "arquivo": "Iure Castro 2026",
+   "cargo": "senador",
+   "uf": "go",
+   "src": "/fotos-tse/go/iure-castro-2026.webp"
   },
   {
    "arquivo": "João Campos 2022",
@@ -1035,6 +2296,12 @@
    "src": "/fotos-tse/go/lucia-vania-2018.webp"
   },
   {
+   "arquivo": "Luciana Amorim 2026",
+   "cargo": "governador",
+   "uf": "go",
+   "src": "/fotos-tse/go/luciana-amorim-2026.webp"
+  },
+  {
    "arquivo": "Luis César Bueno 2018",
    "cargo": "senador",
    "uf": "go",
@@ -1059,10 +2326,46 @@
    "src": "/fotos-tse/go/marconi-perillo-2018.webp"
   },
   {
+   "arquivo": "Marconi Perillo 2026",
+   "cargo": "governador",
+   "uf": "go",
+   "src": "/fotos-tse/go/marconi-perillo-2026.webp"
+  },
+  {
+   "arquivo": "Marta Jane 2010",
+   "cargo": "governador",
+   "uf": "go",
+   "src": "/fotos-tse/go/marta-jane-2010.webp"
+  },
+  {
+   "arquivo": "Marta Jane 2014",
+   "cargo": "governador",
+   "uf": "go",
+   "src": "/fotos-tse/go/marta-jane-2014.webp"
+  },
+  {
+   "arquivo": "Oséias Varão 2026",
+   "cargo": "senador",
+   "uf": "go",
+   "src": "/fotos-tse/go/oseias-varao-2026.webp"
+  },
+  {
+   "arquivo": "Paulo Roberto Cunha 2010",
+   "cargo": "senador",
+   "uf": "go",
+   "src": "/fotos-tse/go/paulo-roberto-cunha-2010.webp"
+  },
+  {
    "arquivo": "Professor Pantaleão 2022",
    "cargo": "governador",
    "uf": "go",
    "src": "/fotos-tse/go/professor-pantaleao-2022.webp"
+  },
+  {
+   "arquivo": "Professor Weslei 2014",
+   "cargo": "governador",
+   "uf": "go",
+   "src": "/fotos-tse/go/professor-weslei-2014.webp"
   },
   {
    "arquivo": "Professora Geli 2018",
@@ -1083,6 +2386,24 @@
    "src": "/fotos-tse/go/professora-magda-borges-2018.webp"
   },
   {
+   "arquivo": "Renner 2010",
+   "cargo": "senador",
+   "uf": "go",
+   "src": "/fotos-tse/go/renner-2010.webp"
+  },
+  {
+   "arquivo": "Rubens Donizzeti 2010",
+   "cargo": "senador",
+   "uf": "go",
+   "src": "/fotos-tse/go/rubens-donizzeti-2010.webp"
+  },
+  {
+   "arquivo": "Vanderlan Cardoso 2026",
+   "cargo": "senador",
+   "uf": "go",
+   "src": "/fotos-tse/go/vanderlan-cardoso-2026.webp"
+  },
+  {
    "arquivo": "Vilmar Rocha 2022",
    "cargo": "senador",
    "uf": "go",
@@ -1093,6 +2414,12 @@
    "cargo": "governador",
    "uf": "go",
    "src": "/fotos-tse/go/vinicius-paixao-2022.webp"
+  },
+  {
+   "arquivo": "Washington Fraga 2010",
+   "cargo": "governador",
+   "uf": "go",
+   "src": "/fotos-tse/go/washington-fraga-2010.webp"
   },
   {
    "arquivo": "Weslei Garcia 2018",
@@ -1113,6 +2440,42 @@
    "src": "/fotos-tse/ma/alexandre-almeida-2018.webp"
   },
   {
+   "arquivo": "André Luis 2026",
+   "cargo": "governador",
+   "uf": "ma",
+   "src": "/fotos-tse/ma/andre-luis-2026.webp"
+  },
+  {
+   "arquivo": "Charles Vieira 2010",
+   "cargo": "senador",
+   "uf": "ma",
+   "src": "/fotos-tse/ma/charles-vieira-2010.webp"
+  },
+  {
+   "arquivo": "Cidônio Gonçalves 2026",
+   "cargo": "senador",
+   "uf": "ma",
+   "src": "/fotos-tse/ma/cidonio-goncalves-2026.webp"
+  },
+  {
+   "arquivo": "Claudicea Durans 2010",
+   "cargo": "senador",
+   "uf": "ma",
+   "src": "/fotos-tse/ma/claudicea-durans-2010.webp"
+  },
+  {
+   "arquivo": "Dimas Cassimiro 2026",
+   "cargo": "governador",
+   "uf": "ma",
+   "src": "/fotos-tse/ma/dimas-cassimiro-2026.webp"
+  },
+  {
+   "arquivo": "Dr.hilton Gonçalo 2026",
+   "cargo": "senador",
+   "uf": "ma",
+   "src": "/fotos-tse/ma/dr-hilton-goncalo-2026.webp"
+  },
+  {
    "arquivo": "Edison Lobão 2018",
    "cargo": "senador",
    "uf": "ma",
@@ -1125,16 +2488,40 @@
    "src": "/fotos-tse/ma/edivaldo-2022.webp"
   },
   {
+   "arquivo": "Eliziane Gama 2026",
+   "cargo": "senador",
+   "uf": "ma",
+   "src": "/fotos-tse/ma/eliziane-gama-2026.webp"
+  },
+  {
    "arquivo": "Enilton Rodrigues 2022",
    "cargo": "governador",
    "uf": "ma",
    "src": "/fotos-tse/ma/enilton-rodrigues-2022.webp"
   },
   {
+   "arquivo": "Enilton Rodrigues 2026",
+   "cargo": "senador",
+   "uf": "ma",
+   "src": "/fotos-tse/ma/enilton-rodrigues-2026.webp"
+  },
+  {
+   "arquivo": "Evan de Andrade 2014",
+   "cargo": "senador",
+   "uf": "ma",
+   "src": "/fotos-tse/ma/evan-de-andrade-2014.webp"
+  },
+  {
    "arquivo": "Frankle Costa 2022",
    "cargo": "governador",
    "uf": "ma",
    "src": "/fotos-tse/ma/frankle-costa-2022.webp"
+  },
+  {
+   "arquivo": "Gersão 2014",
+   "cargo": "senador",
+   "uf": "ma",
+   "src": "/fotos-tse/ma/gersao-2014.webp"
   },
   {
    "arquivo": "Hertz Dias 2022",
@@ -1149,6 +2536,30 @@
    "src": "/fotos-tse/ma/iego-brunno-2018.webp"
   },
   {
+   "arquivo": "Josivaldo Corrêa 2010",
+   "cargo": "governador",
+   "uf": "ma",
+   "src": "/fotos-tse/ma/josivaldo-correa-2010.webp"
+  },
+  {
+   "arquivo": "Marcos Silva 2010",
+   "cargo": "governador",
+   "uf": "ma",
+   "src": "/fotos-tse/ma/marcos-silva-2010.webp"
+  },
+  {
+   "arquivo": "Marcos Silva 2014",
+   "cargo": "senador",
+   "uf": "ma",
+   "src": "/fotos-tse/ma/marcos-silva-2014.webp"
+  },
+  {
+   "arquivo": "Noleto 2010",
+   "cargo": "senador",
+   "uf": "ma",
+   "src": "/fotos-tse/ma/noleto-2010.webp"
+  },
+  {
    "arquivo": "Odivio Neto 2018",
    "cargo": "governador",
    "uf": "ma",
@@ -1161,10 +2572,28 @@
    "src": "/fotos-tse/ma/pastor-ivo-nogueira-2022.webp"
   },
   {
+   "arquivo": "Paulo Rios 2010",
+   "cargo": "senador",
+   "uf": "ma",
+   "src": "/fotos-tse/ma/paulo-rios-2010.webp"
+  },
+  {
    "arquivo": "Preta Lu 2018",
    "cargo": "senador",
    "uf": "ma",
    "src": "/fotos-tse/ma/preta-lu-2018.webp"
+  },
+  {
+   "arquivo": "Prof Adonilson 2010",
+   "cargo": "senador",
+   "uf": "ma",
+   "src": "/fotos-tse/ma/prof-adonilson-2010.webp"
+  },
+  {
+   "arquivo": "Prof.josivaldo 2014",
+   "cargo": "governador",
+   "uf": "ma",
+   "src": "/fotos-tse/ma/prof-josivaldo-2014.webp"
   },
   {
    "arquivo": "Professor Joas Moraes 2022",
@@ -1173,10 +2602,28 @@
    "src": "/fotos-tse/ma/professor-joas-moraes-2022.webp"
   },
   {
+   "arquivo": "Raimundo Moreira 2026",
+   "cargo": "senador",
+   "uf": "ma",
+   "src": "/fotos-tse/ma/raimundo-moreira-2026.webp"
+  },
+  {
    "arquivo": "Ramon Zapata 2018",
    "cargo": "governador",
    "uf": "ma",
    "src": "/fotos-tse/ma/ramon-zapata-2018.webp"
+  },
+  {
+   "arquivo": "Reginaldo Lima 2026",
+   "cargo": "governador",
+   "uf": "ma",
+   "src": "/fotos-tse/ma/reginaldo-lima-2026.webp"
+  },
+  {
+   "arquivo": "Roberto Rocha 2010",
+   "cargo": "senador",
+   "uf": "ma",
+   "src": "/fotos-tse/ma/roberto-rocha-2010.webp"
   },
   {
    "arquivo": "Roberto Rocha 2018",
@@ -1185,10 +2632,28 @@
    "src": "/fotos-tse/ma/roberto-rocha-2018.webp"
   },
   {
+   "arquivo": "Roberto Rocha 2026",
+   "cargo": "governador",
+   "uf": "ma",
+   "src": "/fotos-tse/ma/roberto-rocha-2026.webp"
+  },
+  {
    "arquivo": "Samoel de Itapecuru 2018",
    "cargo": "senador",
    "uf": "ma",
    "src": "/fotos-tse/ma/samoel-de-itapecuru-2018.webp"
+  },
+  {
+   "arquivo": "Saulo 2010",
+   "cargo": "governador",
+   "uf": "ma",
+   "src": "/fotos-tse/ma/saulo-2010.webp"
+  },
+  {
+   "arquivo": "Saulo Arcangeli 2014",
+   "cargo": "governador",
+   "uf": "ma",
+   "src": "/fotos-tse/ma/saulo-arcangeli-2014.webp"
   },
   {
    "arquivo": "Saulo Arcangeli 2018",
@@ -1203,6 +2668,12 @@
    "src": "/fotos-tse/ma/saulo-arcangeli-2022.webp"
   },
   {
+   "arquivo": "Saulo Arcangeli 2026",
+   "cargo": "governador",
+   "uf": "ma",
+   "src": "/fotos-tse/ma/saulo-arcangeli-2026.webp"
+  },
+  {
    "arquivo": "Saulo Pinto 2018",
    "cargo": "senador",
    "uf": "ma",
@@ -1215,16 +2686,88 @@
    "src": "/fotos-tse/ma/simplicio-2022.webp"
   },
   {
+   "arquivo": "Simplício Araújo 2026",
+   "cargo": "senador",
+   "uf": "ma",
+   "src": "/fotos-tse/ma/simplicio-araujo-2026.webp"
+  },
+  {
+   "arquivo": "Vidigal 2010",
+   "cargo": "senador",
+   "uf": "ma",
+   "src": "/fotos-tse/ma/vidigal-2010.webp"
+  },
+  {
+   "arquivo": "Weverton Rocha 2026",
+   "cargo": "senador",
+   "uf": "ma",
+   "src": "/fotos-tse/ma/weverton-rocha-2026.webp"
+  },
+  {
+   "arquivo": "Wilson Leite 2026",
+   "cargo": "senador",
+   "uf": "ma",
+   "src": "/fotos-tse/ma/wilson-leite-2026.webp"
+  },
+  {
    "arquivo": "Zé Reinaldo 2018",
    "cargo": "senador",
    "uf": "ma",
    "src": "/fotos-tse/ma/ze-reinaldo-2018.webp"
   },
   {
+   "arquivo": "Zeluis Lago 2014",
+   "cargo": "governador",
+   "uf": "ma",
+   "src": "/fotos-tse/ma/zeluis-lago-2014.webp"
+  },
+  {
    "arquivo": "Adalclever Lopes 2018",
    "cargo": "governador",
    "uf": "mg",
    "src": "/fotos-tse/mg/adalclever-lopes-2018.webp"
+  },
+  {
+   "arquivo": "Adilson Rosa 2010",
+   "cargo": "governador",
+   "uf": "mg",
+   "src": "/fotos-tse/mg/adilson-rosa-2010.webp"
+  },
+  {
+   "arquivo": "Aécio Neves 2026",
+   "cargo": "senador",
+   "uf": "mg",
+   "src": "/fotos-tse/mg/aecio-neves-2026.webp"
+  },
+  {
+   "arquivo": "Alexandre Kalil 2026",
+   "cargo": "governador",
+   "uf": "mg",
+   "src": "/fotos-tse/mg/alexandre-kalil-2026.webp"
+  },
+  {
+   "arquivo": "Ana Luiza do Mlb 2026",
+   "cargo": "senador",
+   "uf": "mg",
+   "src": "/fotos-tse/mg/ana-luiza-do-mlb-2026.webp"
+  },
+  {
+   "arquivo": "Arcanjo Pimenta 2026",
+   "cargo": "senador",
+   "uf": "mg",
+   "src": "/fotos-tse/mg/arcanjo-pimenta-2026.webp"
+  },
+  {
+   "arquivo": "Áurea Carolina 2026",
+   "cargo": "senador",
+   "uf": "mg",
+   "src": "/fotos-tse/mg/aurea-carolina-2026.webp"
+  },
+  {
+   "arquivo": "Ben Mendes 2026",
+   "cargo": "governador",
+   "uf": "mg",
+   "src": "/fotos-tse/mg/ben-mendes-2026.webp"
   },
   {
    "arquivo": "Bispo Damasceno 2018",
@@ -1245,10 +2788,22 @@
    "src": "/fotos-tse/mg/cabo-tristao-2022.webp"
   },
   {
+   "arquivo": "Carlin Moura 2026",
+   "cargo": "senador",
+   "uf": "mg",
+   "src": "/fotos-tse/mg/carlin-moura-2026.webp"
+  },
+  {
    "arquivo": "Claudiney Dulim 2018",
    "cargo": "governador",
    "uf": "mg",
    "src": "/fotos-tse/mg/claudiney-dulim-2018.webp"
+  },
+  {
+   "arquivo": "Cleide Donária 2014",
+   "cargo": "governador",
+   "uf": "mg",
+   "src": "/fotos-tse/mg/cleide-donaria-2014.webp"
   },
   {
    "arquivo": "Coronel Lacerda 2018",
@@ -1275,10 +2830,40 @@
    "src": "/fotos-tse/mg/dirlene-marques-2022.webp"
   },
   {
+   "arquivo": "Edilson Nascimento 2010",
+   "cargo": "governador",
+   "uf": "mg",
+   "src": "/fotos-tse/mg/edilson-nascimento-2010.webp"
+  },
+  {
+   "arquivo": "Edilson Nascimento 2014",
+   "cargo": "senador",
+   "uf": "mg",
+   "src": "/fotos-tse/mg/edilson-nascimento-2014.webp"
+  },
+  {
    "arquivo": "Edson Andre P 2018",
    "cargo": "senador",
    "uf": "mg",
    "src": "/fotos-tse/mg/edson-andre-p-2018.webp"
+  },
+  {
+   "arquivo": "Eduardo Ferreira 2014",
+   "cargo": "governador",
+   "uf": "mg",
+   "src": "/fotos-tse/mg/eduardo-ferreira-2014.webp"
+  },
+  {
+   "arquivo": "Efraim Moura 2010",
+   "cargo": "senador",
+   "uf": "mg",
+   "src": "/fotos-tse/mg/efraim-moura-2010.webp"
+  },
+  {
+   "arquivo": "Fabinho 2010",
+   "cargo": "governador",
+   "uf": "mg",
+   "src": "/fotos-tse/mg/fabinho-2010.webp"
   },
   {
    "arquivo": "Fábio Cherem 2018",
@@ -1287,10 +2872,52 @@
    "src": "/fotos-tse/mg/fabio-cherem-2018.webp"
   },
   {
+   "arquivo": "Fidélis 2014",
+   "cargo": "governador",
+   "uf": "mg",
+   "src": "/fotos-tse/mg/fidelis-2014.webp"
+  },
+  {
+   "arquivo": "Fidélis Alcântara 2026",
+   "cargo": "senador",
+   "uf": "mg",
+   "src": "/fotos-tse/mg/fidelis-alcantara-2026.webp"
+  },
+  {
+   "arquivo": "Gabriel 2026",
+   "cargo": "governador",
+   "uf": "mg",
+   "src": "/fotos-tse/mg/gabriel-2026.webp"
+  },
+  {
+   "arquivo": "Geraldo Batata 2014",
+   "cargo": "senador",
+   "uf": "mg",
+   "src": "/fotos-tse/mg/geraldo-batata-2014.webp"
+  },
+  {
+   "arquivo": "Graça 2014",
+   "cargo": "senador",
+   "uf": "mg",
+   "src": "/fotos-tse/mg/graca-2014.webp"
+  },
+  {
+   "arquivo": "Henrique Áreas 2026",
+   "cargo": "governador",
+   "uf": "mg",
+   "src": "/fotos-tse/mg/henrique-areas-2026.webp"
+  },
+  {
    "arquivo": "Indira Xavier 2022",
    "cargo": "governador",
    "uf": "mg",
    "src": "/fotos-tse/mg/indira-xavier-2022.webp"
+  },
+  {
+   "arquivo": "Indira Xavier 2026",
+   "cargo": "governador",
+   "uf": "mg",
+   "src": "/fotos-tse/mg/indira-xavier-2026.webp"
   },
   {
    "arquivo": "Irani Gomes 2022",
@@ -1311,6 +2938,24 @@
    "src": "/fotos-tse/mg/jordano-metalurgico-2018.webp"
   },
   {
+   "arquivo": "Jordano Metalúrgico 2026",
+   "cargo": "senador",
+   "uf": "mg",
+   "src": "/fotos-tse/mg/jordano-metalurgico-2026.webp"
+  },
+  {
+   "arquivo": "José João da Silva 2010",
+   "cargo": "senador",
+   "uf": "mg",
+   "src": "/fotos-tse/mg/jose-joao-da-silva-2010.webp"
+  },
+  {
+   "arquivo": "Juíz Ramon Moreira 2026",
+   "cargo": "senador",
+   "uf": "mg",
+   "src": "/fotos-tse/mg/juiz-ramon-moreira-2026.webp"
+  },
+  {
    "arquivo": "Kaka Menezes 2018",
    "cargo": "senador",
    "uf": "mg",
@@ -1329,10 +2974,40 @@
    "src": "/fotos-tse/mg/lourdes-francisco-2022.webp"
   },
   {
+   "arquivo": "Manoel Carvalho 2026",
+   "cargo": "senador",
+   "uf": "mg",
+   "src": "/fotos-tse/mg/manoel-carvalho-2026.webp"
+  },
+  {
+   "arquivo": "Marcelo Aro 2026",
+   "cargo": "senador",
+   "uf": "mg",
+   "src": "/fotos-tse/mg/marcelo-aro-2026.webp"
+  },
+  {
+   "arquivo": "Marco Antônio Superman 2026",
+   "cargo": "senador",
+   "uf": "mg",
+   "src": "/fotos-tse/mg/marco-antonio-superman-2026.webp"
+  },
+  {
    "arquivo": "Marcus Pestana 2022",
    "cargo": "governador",
    "uf": "mg",
    "src": "/fotos-tse/mg/marcus-pestana-2022.webp"
+  },
+  {
+   "arquivo": "Marilda Ribeiro 2010",
+   "cargo": "senador",
+   "uf": "mg",
+   "src": "/fotos-tse/mg/marilda-ribeiro-2010.webp"
+  },
+  {
+   "arquivo": "Mateus Simões 2026",
+   "cargo": "governador",
+   "uf": "mg",
+   "src": "/fotos-tse/mg/mateus-simoes-2026.webp"
   },
   {
    "arquivo": "Miguel Correa 2018",
@@ -1341,10 +3016,28 @@
    "src": "/fotos-tse/mg/miguel-correa-2018.webp"
   },
   {
+   "arquivo": "Miguel Martini 2010",
+   "cargo": "senador",
+   "uf": "mg",
+   "src": "/fotos-tse/mg/miguel-martini-2010.webp"
+  },
+  {
+   "arquivo": "Mineirinho 2010",
+   "cargo": "senador",
+   "uf": "mg",
+   "src": "/fotos-tse/mg/mineirinho-2010.webp"
+  },
+  {
    "arquivo": "Naomi de Almeida 2022",
    "cargo": "senador",
    "uf": "mg",
    "src": "/fotos-tse/mg/naomi-de-almeida-2022.webp"
+  },
+  {
+   "arquivo": "Pablo Lima 2014",
+   "cargo": "senador",
+   "uf": "mg",
+   "src": "/fotos-tse/mg/pablo-lima-2014.webp"
   },
   {
    "arquivo": "Pastor Altamiro Alves 2022",
@@ -1353,16 +3046,46 @@
    "src": "/fotos-tse/mg/pastor-altamiro-alves-2022.webp"
   },
   {
+   "arquivo": "Prof Luiz Carlos 2010",
+   "cargo": "governador",
+   "uf": "mg",
+   "src": "/fotos-tse/mg/prof-luiz-carlos-2010.webp"
+  },
+  {
+   "arquivo": "Professor Tulio Lopes 2014",
+   "cargo": "governador",
+   "uf": "mg",
+   "src": "/fotos-tse/mg/professor-tulio-lopes-2014.webp"
+  },
+  {
    "arquivo": "Professor Tulio Lopes 2018",
    "cargo": "senador",
    "uf": "mg",
    "src": "/fotos-tse/mg/professor-tulio-lopes-2018.webp"
   },
   {
+   "arquivo": "Professor Túlio Lopes 2026",
+   "cargo": "governador",
+   "uf": "mg",
+   "src": "/fotos-tse/mg/professor-tulio-lopes-2026.webp"
+  },
+  {
    "arquivo": "Professora Duda Salabert 2018",
    "cargo": "senador",
    "uf": "mg",
    "src": "/fotos-tse/mg/professora-duda-salabert-2018.webp"
+  },
+  {
+   "arquivo": "Rafael Duda 2026",
+   "cargo": "governador",
+   "uf": "mg",
+   "src": "/fotos-tse/mg/rafael-duda-2026.webp"
+  },
+  {
+   "arquivo": "Rafael Pimenta 2010",
+   "cargo": "senador",
+   "uf": "mg",
+   "src": "/fotos-tse/mg/rafael-pimenta-2010.webp"
   },
   {
    "arquivo": "Renata Regina 2022",
@@ -1383,6 +3106,24 @@
    "src": "/fotos-tse/mg/sara-azevedo-2022.webp"
   },
   {
+   "arquivo": "Tarcisio 2014",
+   "cargo": "senador",
+   "uf": "mg",
+   "src": "/fotos-tse/mg/tarcisio-2014.webp"
+  },
+  {
+   "arquivo": "Tião Pessoa 2026",
+   "cargo": "senador",
+   "uf": "mg",
+   "src": "/fotos-tse/mg/tiao-pessoa-2026.webp"
+  },
+  {
+   "arquivo": "Vanessa Portugal 2010",
+   "cargo": "governador",
+   "uf": "mg",
+   "src": "/fotos-tse/mg/vanessa-portugal-2010.webp"
+  },
+  {
    "arquivo": "Vanessa Portugal 2022",
    "cargo": "governador",
    "uf": "mg",
@@ -1393,6 +3134,18 @@
    "cargo": "senador",
    "uf": "mg",
    "src": "/fotos-tse/mg/vanessa-portugal-barbosa-2018.webp"
+  },
+  {
+   "arquivo": "Victória Mello Vic 2026",
+   "cargo": "senador",
+   "uf": "mg",
+   "src": "/fotos-tse/mg/victoria-mello-vic-2026.webp"
+  },
+  {
+   "arquivo": "Zito Vieira 2010",
+   "cargo": "senador",
+   "uf": "mg",
+   "src": "/fotos-tse/mg/zito-vieira-2010.webp"
   },
   {
    "arquivo": "Adonis Marcos 2022",
@@ -1413,10 +3166,58 @@
    "src": "/fotos-tse/ms/anizio-tocchio-2022.webp"
   },
   {
+   "arquivo": "Antonio João 2014",
+   "cargo": "senador",
+   "uf": "ms",
+   "src": "/fotos-tse/ms/antonio-joao-2014.webp"
+  },
+  {
    "arquivo": "Betini 2018",
    "cargo": "senador",
    "uf": "ms",
    "src": "/fotos-tse/ms/betini-2018.webp"
+  },
+  {
+   "arquivo": "Beto do Movimento 2026",
+   "cargo": "senador",
+   "uf": "ms",
+   "src": "/fotos-tse/ms/beto-do-movimento-2026.webp"
+  },
+  {
+   "arquivo": "Dagoberto Nogueira 2010",
+   "cargo": "senador",
+   "uf": "ms",
+   "src": "/fotos-tse/ms/dagoberto-nogueira-2010.webp"
+  },
+  {
+   "arquivo": "Daniel Junior 2026",
+   "cargo": "senador",
+   "uf": "ms",
+   "src": "/fotos-tse/ms/daniel-junior-2026.webp"
+  },
+  {
+   "arquivo": "Daniel Lemes 2026",
+   "cargo": "governador",
+   "uf": "ms",
+   "src": "/fotos-tse/ms/daniel-lemes-2026.webp"
+  },
+  {
+   "arquivo": "Delcidio Amaral 2026",
+   "cargo": "governador",
+   "uf": "ms",
+   "src": "/fotos-tse/ms/delcidio-amaral-2026.webp"
+  },
+  {
+   "arquivo": "Economista Renato Gomes 2026",
+   "cargo": "governador",
+   "uf": "ms",
+   "src": "/fotos-tse/ms/economista-renato-gomes-2026.webp"
+  },
+  {
+   "arquivo": "Evander Vendramini 2014",
+   "cargo": "governador",
+   "uf": "ms",
+   "src": "/fotos-tse/ms/evander-vendramini-2014.webp"
   },
   {
    "arquivo": "Gilmar da Cruz 2018",
@@ -1443,6 +3244,12 @@
    "src": "/fotos-tse/ms/jeferson-bezerra-2022.webp"
   },
   {
+   "arquivo": "Jeferson Bezerra 2026",
+   "cargo": "governador",
+   "uf": "ms",
+   "src": "/fotos-tse/ms/jeferson-bezerra-2026.webp"
+  },
+  {
    "arquivo": "Joao Alfredo 2018",
    "cargo": "governador",
    "uf": "ms",
@@ -1453,6 +3260,24 @@
    "cargo": "senador",
    "uf": "ms",
    "src": "/fotos-tse/ms/juiz-odilon-2022.webp"
+  },
+  {
+   "arquivo": "Lucien Rezende 2014",
+   "cargo": "senador",
+   "uf": "ms",
+   "src": "/fotos-tse/ms/lucien-rezende-2014.webp"
+  },
+  {
+   "arquivo": "Lucien Rezende 2026",
+   "cargo": "governador",
+   "uf": "ms",
+   "src": "/fotos-tse/ms/lucien-rezende-2026.webp"
+  },
+  {
+   "arquivo": "Luiz Lemes 2026",
+   "cargo": "senador",
+   "uf": "ms",
+   "src": "/fotos-tse/ms/luiz-lemes-2026.webp"
   },
   {
    "arquivo": "Magno de Souza 2022",
@@ -1485,16 +3310,58 @@
    "src": "/fotos-tse/ms/marquinhos-trad-2022.webp"
   },
   {
+   "arquivo": "Prof. Monje 2014",
+   "cargo": "governador",
+   "uf": "ms",
+   "src": "/fotos-tse/ms/prof-monje-2014.webp"
+  },
+  {
+   "arquivo": "Professor Sidney Melo 2014",
+   "cargo": "governador",
+   "uf": "ms",
+   "src": "/fotos-tse/ms/professor-sidney-melo-2014.webp"
+  },
+  {
    "arquivo": "Promotor Sergio Harfouche 2018",
    "cargo": "senador",
    "uf": "ms",
    "src": "/fotos-tse/ms/promotor-sergio-harfouche-2018.webp"
   },
   {
+   "arquivo": "Roberto Oshiro 2026",
+   "cargo": "senador",
+   "uf": "ms",
+   "src": "/fotos-tse/ms/roberto-oshiro-2026.webp"
+  },
+  {
    "arquivo": "Rose Modesto 2022",
    "cargo": "governador",
    "uf": "ms",
    "src": "/fotos-tse/ms/rose-modesto-2022.webp"
+  },
+  {
+   "arquivo": "Soraya 2026",
+   "cargo": "senador",
+   "uf": "ms",
+   "src": "/fotos-tse/ms/soraya-2026.webp"
+  },
+  {
+   "arquivo": "Valdemir do Pstu 2014",
+   "cargo": "senador",
+   "uf": "ms",
+   "src": "/fotos-tse/ms/valdemir-do-pstu-2014.webp"
+  },
+  {
+   "arquivo": "Valderi Garcia 2026",
+   "cargo": "senador",
+   "uf": "ms",
+   "src": "/fotos-tse/ms/valderi-garcia-2026.webp"
+  },
+  {
+   "arquivo": "Valter da Comagran 2026",
+   "cargo": "senador",
+   "uf": "ms",
+   "src": "/fotos-tse/ms/valter-da-comagran-2026.webp"
   },
   {
    "arquivo": "Zeca do Pt 2018",
@@ -1509,10 +3376,28 @@
    "src": "/fotos-tse/mt/aladir-2018.webp"
   },
   {
+   "arquivo": "Antero 2010",
+   "cargo": "senador",
+   "uf": "mt",
+   "src": "/fotos-tse/mt/antero-2010.webp"
+  },
+  {
    "arquivo": "Arthur Nogueira 2018",
    "cargo": "governador",
    "uf": "mt",
    "src": "/fotos-tse/mt/arthur-nogueira-2018.webp"
+  },
+  {
+   "arquivo": "Beny Godoy 2026",
+   "cargo": "senador",
+   "uf": "mt",
+   "src": "/fotos-tse/mt/beny-godoy-2026.webp"
+  },
+  {
+   "arquivo": "Coronel Darwin 2026",
+   "cargo": "senador",
+   "uf": "mt",
+   "src": "/fotos-tse/mt/coronel-darwin-2026.webp"
   },
   {
    "arquivo": "Dr. Jorge Yanai 2022",
@@ -1521,10 +3406,22 @@
    "src": "/fotos-tse/mt/dr-jorge-yanai-2022.webp"
   },
   {
+   "arquivo": "Dr. José Roberto 2014",
+   "cargo": "governador",
+   "uf": "mt",
+   "src": "/fotos-tse/mt/dr-jose-roberto-2014.webp"
+  },
+  {
    "arquivo": "Dr Waldir Caldas 2018",
    "cargo": "senador",
    "uf": "mt",
    "src": "/fotos-tse/mt/dr-waldir-caldas-2018.webp"
+  },
+  {
+   "arquivo": "Fávaro 2026",
+   "cargo": "senador",
+   "uf": "mt",
+   "src": "/fotos-tse/mt/favaro-2026.webp"
   },
   {
    "arquivo": "Feliciano Azuaga 2022",
@@ -1533,10 +3430,28 @@
    "src": "/fotos-tse/mt/feliciano-azuaga-2022.webp"
   },
   {
+   "arquivo": "Galvan 2026",
+   "cargo": "senador",
+   "uf": "mt",
+   "src": "/fotos-tse/mt/galvan-2026.webp"
+  },
+  {
+   "arquivo": "Gilberto Lopes Filho 2014",
+   "cargo": "senador",
+   "uf": "mt",
+   "src": "/fotos-tse/mt/gilberto-lopes-filho-2014.webp"
+  },
+  {
    "arquivo": "Gilberto Lopes Filho 2018",
    "cargo": "senador",
    "uf": "mt",
    "src": "/fotos-tse/mt/gilberto-lopes-filho-2018.webp"
+  },
+  {
+   "arquivo": "Jorge Yanai 2010",
+   "cargo": "senador",
+   "uf": "mt",
+   "src": "/fotos-tse/mt/jorge-yanai-2010.webp"
   },
   {
    "arquivo": "José Roberto 2022",
@@ -1551,6 +3466,24 @@
    "src": "/fotos-tse/mt/kassio-coelho-2022.webp"
   },
   {
+   "arquivo": "Marcos Magno 2010",
+   "cargo": "governador",
+   "uf": "mt",
+   "src": "/fotos-tse/mt/marcos-magno-2010.webp"
+  },
+  {
+   "arquivo": "Margareth Buzetti 2026",
+   "cargo": "senador",
+   "uf": "mt",
+   "src": "/fotos-tse/mt/margareth-buzetti-2026.webp"
+  },
+  {
+   "arquivo": "Mauricio Coelho 2026",
+   "cargo": "governador",
+   "uf": "mt",
+   "src": "/fotos-tse/mt/mauricio-coelho-2026.webp"
+  },
+  {
    "arquivo": "Moisés Franz 2018",
    "cargo": "governador",
    "uf": "mt",
@@ -1563,10 +3496,34 @@
    "src": "/fotos-tse/mt/moises-franz-2022.webp"
   },
   {
+   "arquivo": "Muvuca 2014",
+   "cargo": "governador",
+   "uf": "mt",
+   "src": "/fotos-tse/mt/muvuca-2014.webp"
+  },
+  {
+   "arquivo": "Naildo 2010",
+   "cargo": "senador",
+   "uf": "mt",
+   "src": "/fotos-tse/mt/naildo-2010.webp"
+  },
+  {
    "arquivo": "Nilson Leitão 2018",
    "cargo": "senador",
    "uf": "mt",
    "src": "/fotos-tse/mt/nilson-leitao-2018.webp"
+  },
+  {
+   "arquivo": "Pedro Taques 2026",
+   "cargo": "senador",
+   "uf": "mt",
+   "src": "/fotos-tse/mt/pedro-taques-2026.webp"
+  },
+  {
+   "arquivo": "Procurador Mauro 2010",
+   "cargo": "senador",
+   "uf": "mt",
+   "src": "/fotos-tse/mt/procurador-mauro-2010.webp"
   },
   {
    "arquivo": "Procurador Mauro 2018",
@@ -1575,16 +3532,46 @@
    "src": "/fotos-tse/mt/procurador-mauro-2018.webp"
   },
   {
+   "arquivo": "Professor Nelson Ferreira 2026",
+   "cargo": "senador",
+   "uf": "mt",
+   "src": "/fotos-tse/mt/professor-nelson-ferreira-2026.webp"
+  },
+  {
    "arquivo": "Professora Maria Lucia 2018",
    "cargo": "senador",
    "uf": "mt",
    "src": "/fotos-tse/mt/professora-maria-lucia-2018.webp"
   },
   {
+   "arquivo": "Rafaell Milas 2026",
+   "cargo": "governador",
+   "uf": "mt",
+   "src": "/fotos-tse/mt/rafaell-milas-2026.webp"
+  },
+  {
+   "arquivo": "Sargento Laudicério 2026",
+   "cargo": "governador",
+   "uf": "mt",
+   "src": "/fotos-tse/mt/sargento-laudicerio-2026.webp"
+  },
+  {
    "arquivo": "Sebastião Carlos 2018",
    "cargo": "senador",
    "uf": "mt",
    "src": "/fotos-tse/mt/sebastiao-carlos-2018.webp"
+  },
+  {
+   "arquivo": "Abel Ribeiro 2010",
+   "cargo": "senador",
+   "uf": "pa",
+   "src": "/fotos-tse/pa/abel-ribeiro-2010.webp"
+  },
+  {
+   "arquivo": "Angela Azevedo 2014",
+   "cargo": "senador",
+   "uf": "pa",
+   "src": "/fotos-tse/pa/angela-azevedo-2014.webp"
   },
   {
    "arquivo": "Benedita do Amaral 2018",
@@ -1599,6 +3586,24 @@
    "src": "/fotos-tse/pa/bogo-2018.webp"
   },
   {
+   "arquivo": "Breno Guimarães 2026",
+   "cargo": "senador",
+   "uf": "pa",
+   "src": "/fotos-tse/pa/breno-guimaraes-2026.webp"
+  },
+  {
+   "arquivo": "Celso Sabino 2026",
+   "cargo": "senador",
+   "uf": "pa",
+   "src": "/fotos-tse/pa/celso-sabino-2026.webp"
+  },
+  {
+   "arquivo": "Cleber Rabelo 2010",
+   "cargo": "governador",
+   "uf": "pa",
+   "src": "/fotos-tse/pa/cleber-rabelo-2010.webp"
+  },
+  {
    "arquivo": "Cleber Rabelo 2018",
    "cargo": "governador",
    "uf": "pa",
@@ -1609,6 +3614,18 @@
    "cargo": "governador",
    "uf": "pa",
    "src": "/fotos-tse/pa/cleber-rabelo-2022.webp"
+  },
+  {
+   "arquivo": "Conti 2026",
+   "cargo": "senador",
+   "uf": "pa",
+   "src": "/fotos-tse/pa/conti-2026.webp"
+  },
+  {
+   "arquivo": "Coronel Jonildo 2026",
+   "cargo": "senador",
+   "uf": "pa",
+   "src": "/fotos-tse/pa/coronel-jonildo-2026.webp"
   },
   {
    "arquivo": "Coronel Osmar Nascimento 2018",
@@ -1629,10 +3646,40 @@
    "src": "/fotos-tse/pa/dr-felipe-2022.webp"
   },
   {
+   "arquivo": "Edlaine Rodrigues 2026",
+   "cargo": "senador",
+   "uf": "pa",
+   "src": "/fotos-tse/pa/edlaine-rodrigues-2026.webp"
+  },
+  {
    "arquivo": "Elielton Lira 2022",
    "cargo": "senador",
    "uf": "pa",
    "src": "/fotos-tse/pa/elielton-lira-2022.webp"
+  },
+  {
+   "arquivo": "Elton Braga 2014",
+   "cargo": "governador",
+   "uf": "pa",
+   "src": "/fotos-tse/pa/elton-braga-2014.webp"
+  },
+  {
+   "arquivo": "Enfermeira Marcela Tolentino 2014",
+   "cargo": "senador",
+   "uf": "pa",
+   "src": "/fotos-tse/pa/enfermeira-marcela-tolentino-2014.webp"
+  },
+  {
+   "arquivo": "Fernanda Lopes 2026",
+   "cargo": "senador",
+   "uf": "pa",
+   "src": "/fotos-tse/pa/fernanda-lopes-2026.webp"
+  },
+  {
+   "arquivo": "Fernando Carneiro 2010",
+   "cargo": "governador",
+   "uf": "pa",
+   "src": "/fotos-tse/pa/fernando-carneiro-2010.webp"
   },
   {
    "arquivo": "Fernando Carneiro 2018",
@@ -1647,10 +3694,28 @@
    "src": "/fotos-tse/pa/flexa-ribeiro-2022.webp"
   },
   {
+   "arquivo": "Gal Leite 2026",
+   "cargo": "governador",
+   "uf": "pa",
+   "src": "/fotos-tse/pa/gal-leite-2026.webp"
+  },
+  {
    "arquivo": "Gideon 2022",
    "cargo": "senador",
    "uf": "pa",
    "src": "/fotos-tse/pa/gideon-2022.webp"
+  },
+  {
+   "arquivo": "Gizelle Freitas 2026",
+   "cargo": "senador",
+   "uf": "pa",
+   "src": "/fotos-tse/pa/gizelle-freitas-2026.webp"
+  },
+  {
+   "arquivo": "Helenilson Pontes 2014",
+   "cargo": "senador",
+   "uf": "pa",
+   "src": "/fotos-tse/pa/helenilson-pontes-2014.webp"
   },
   {
    "arquivo": "Jarbas Vasconcelos 2018",
@@ -1659,10 +3724,28 @@
    "src": "/fotos-tse/pa/jarbas-vasconcelos-2018.webp"
   },
   {
+   "arquivo": "João Augusto 2010",
+   "cargo": "senador",
+   "uf": "pa",
+   "src": "/fotos-tse/pa/joao-augusto-2010.webp"
+  },
+  {
+   "arquivo": "Livia Noronha 2026",
+   "cargo": "senador",
+   "uf": "pa",
+   "src": "/fotos-tse/pa/livia-noronha-2026.webp"
+  },
+  {
    "arquivo": "Major Marcony 2022",
    "cargo": "governador",
    "uf": "pa",
    "src": "/fotos-tse/pa/major-marcony-2022.webp"
+  },
+  {
+   "arquivo": "Paulo Braga 2010",
+   "cargo": "senador",
+   "uf": "pa",
+   "src": "/fotos-tse/pa/paulo-braga-2010.webp"
   },
   {
    "arquivo": "Paulo Castelo Branco 2022",
@@ -1677,6 +3760,12 @@
    "src": "/fotos-tse/pa/paulo-roseira-2022.webp"
   },
   {
+   "arquivo": "Pedrinho Maia 2014",
+   "cargo": "senador",
+   "uf": "pa",
+   "src": "/fotos-tse/pa/pedrinho-maia-2014.webp"
+  },
+  {
    "arquivo": "Professor Gerson Dourao 2018",
    "cargo": "senador",
    "uf": "pa",
@@ -1689,10 +3778,22 @@
    "src": "/fotos-tse/pa/professor-joao-santiago-2022.webp"
   },
   {
+   "arquivo": "Professor Simão 2014",
+   "cargo": "senador",
+   "uf": "pa",
+   "src": "/fotos-tse/pa/professor-simao-2014.webp"
+  },
+  {
    "arquivo": "Renata Fonseca 2022",
    "cargo": "senador",
    "uf": "pa",
    "src": "/fotos-tse/pa/renata-fonseca-2022.webp"
+  },
+  {
+   "arquivo": "Ruth Reis 2026",
+   "cargo": "governador",
+   "uf": "pa",
+   "src": "/fotos-tse/pa/ruth-reis-2026.webp"
   },
   {
    "arquivo": "Sabbá 2022",
@@ -1719,16 +3820,34 @@
    "src": "/fotos-tse/pa/ursula-vidal-2018.webp"
   },
   {
+   "arquivo": "Well Macedo 2026",
+   "cargo": "governador",
+   "uf": "pa",
+   "src": "/fotos-tse/pa/well-macedo-2026.webp"
+  },
+  {
    "arquivo": "Xaropinho do Povo 2018",
    "cargo": "senador",
    "uf": "pa",
    "src": "/fotos-tse/pa/xaropinho-do-povo-2018.webp"
   },
   {
+   "arquivo": "Ze Carlos do Pv 2014",
+   "cargo": "governador",
+   "uf": "pa",
+   "src": "/fotos-tse/pa/ze-carlos-do-pv-2014.webp"
+  },
+  {
    "arquivo": "Zé Geraldo 2018",
    "cargo": "senador",
    "uf": "pa",
    "src": "/fotos-tse/pa/ze-geraldo-2018.webp"
+  },
+  {
+   "arquivo": "Zequinha Marinho 2026",
+   "cargo": "senador",
+   "uf": "pa",
+   "src": "/fotos-tse/pa/zequinha-marinho-2026.webp"
   },
   {
    "arquivo": "Adjany Simplicio 2022",
@@ -1743,10 +3862,22 @@
    "src": "/fotos-tse/pb/adriano-trajano-2022.webp"
   },
   {
+   "arquivo": "Adriano Trajano 2026",
+   "cargo": "senador",
+   "uf": "pb",
+   "src": "/fotos-tse/pb/adriano-trajano-2026.webp"
+  },
+  {
    "arquivo": "Alexandre Soares 2022",
    "cargo": "senador",
    "uf": "pb",
    "src": "/fotos-tse/pb/alexandre-soares-2022.webp"
+  },
+  {
+   "arquivo": "André Gadelha 2026",
+   "cargo": "senador",
+   "uf": "pb",
+   "src": "/fotos-tse/pb/andre-gadelha-2026.webp"
   },
   {
    "arquivo": "Andre Ribeiro 2022",
@@ -1755,10 +3886,22 @@
    "src": "/fotos-tse/pb/andre-ribeiro-2022.webp"
   },
   {
+   "arquivo": "Antonio Radical 2014",
+   "cargo": "governador",
+   "uf": "pb",
+   "src": "/fotos-tse/pb/antonio-radical-2014.webp"
+  },
+  {
    "arquivo": "Bruno Roberto 2022",
    "cargo": "senador",
    "uf": "pb",
    "src": "/fotos-tse/pb/bruno-roberto-2022.webp"
+  },
+  {
+   "arquivo": "Camilo Duarte 2026",
+   "cargo": "governador",
+   "uf": "pb",
+   "src": "/fotos-tse/pb/camilo-duarte-2026.webp"
   },
   {
    "arquivo": "Cássio Cunha Lima 2018",
@@ -1767,10 +3910,52 @@
    "src": "/fotos-tse/pb/cassio-cunha-lima-2018.webp"
   },
   {
+   "arquivo": "Dr. Marcelo Queiroga 2026",
+   "cargo": "senador",
+   "uf": "pb",
+   "src": "/fotos-tse/pb/dr-marcelo-queiroga-2026.webp"
+  },
+  {
+   "arquivo": "Efraim Morais 2010",
+   "cargo": "senador",
+   "uf": "pb",
+   "src": "/fotos-tse/pb/efraim-morais-2010.webp"
+  },
+  {
+   "arquivo": "Francisco Oliveira 2010",
+   "cargo": "governador",
+   "uf": "pb",
+   "src": "/fotos-tse/pb/francisco-oliveira-2010.webp"
+  },
+  {
+   "arquivo": "João Batista 2026",
+   "cargo": "senador",
+   "uf": "pb",
+   "src": "/fotos-tse/pb/joao-batista-2026.webp"
+  },
+  {
+   "arquivo": "Lourdes Sarmento 2010",
+   "cargo": "governador",
+   "uf": "pb",
+   "src": "/fotos-tse/pb/lourdes-sarmento-2010.webp"
+  },
+  {
+   "arquivo": "Major Fábio 2014",
+   "cargo": "governador",
+   "uf": "pb",
+   "src": "/fotos-tse/pb/major-fabio-2014.webp"
+  },
+  {
    "arquivo": "Major Fábio 2022",
    "cargo": "governador",
    "uf": "pb",
    "src": "/fotos-tse/pb/major-fabio-2022.webp"
+  },
+  {
+   "arquivo": "Major Fábio 2026",
+   "cargo": "senador",
+   "uf": "pb",
+   "src": "/fotos-tse/pb/major-fabio-2026.webp"
   },
   {
    "arquivo": "Manoel Messias 2022",
@@ -1779,10 +3964,28 @@
    "src": "/fotos-tse/pb/manoel-messias-2022.webp"
   },
   {
+   "arquivo": "Marcelino 2010",
+   "cargo": "governador",
+   "uf": "pb",
+   "src": "/fotos-tse/pb/marcelino-2010.webp"
+  },
+  {
+   "arquivo": "Marcos Dias 2010",
+   "cargo": "senador",
+   "uf": "pb",
+   "src": "/fotos-tse/pb/marcos-dias-2010.webp"
+  },
+  {
    "arquivo": "Nascimento 2022",
    "cargo": "governador",
    "uf": "pb",
    "src": "/fotos-tse/pb/nascimento-2022.webp"
+  },
+  {
+   "arquivo": "Nelson Júnior 2014",
+   "cargo": "senador",
+   "uf": "pb",
+   "src": "/fotos-tse/pb/nelson-junior-2014.webp"
   },
   {
    "arquivo": "Nivaldo Mangueira 2018",
@@ -1791,10 +3994,28 @@
    "src": "/fotos-tse/pb/nivaldo-mangueira-2018.webp"
   },
   {
+   "arquivo": "Pedro Coutinho 2026",
+   "cargo": "governador",
+   "uf": "pb",
+   "src": "/fotos-tse/pb/pedro-coutinho-2026.webp"
+  },
+  {
    "arquivo": "Professor Nelson Júnior 2018",
    "cargo": "senador",
    "uf": "pb",
    "src": "/fotos-tse/pb/professor-nelson-junior-2018.webp"
+  },
+  {
+   "arquivo": "Professora Leila 2014",
+   "cargo": "senador",
+   "uf": "pb",
+   "src": "/fotos-tse/pb/professora-leila-2014.webp"
+  },
+  {
+   "arquivo": "Rama Dantas 2014",
+   "cargo": "senador",
+   "uf": "pb",
+   "src": "/fotos-tse/pb/rama-dantas-2014.webp"
   },
   {
    "arquivo": "Rama Dantas 2018",
@@ -1803,16 +4024,34 @@
    "src": "/fotos-tse/pb/rama-dantas-2018.webp"
   },
   {
+   "arquivo": "Rinaldo Júnior 2026",
+   "cargo": "senador",
+   "uf": "pb",
+   "src": "/fotos-tse/pb/rinaldo-junior-2026.webp"
+  },
+  {
    "arquivo": "Roberto Paulino 2018",
    "cargo": "senador",
    "uf": "pb",
    "src": "/fotos-tse/pb/roberto-paulino-2018.webp"
   },
   {
+   "arquivo": "Rosilene Santana 2026",
+   "cargo": "senador",
+   "uf": "pb",
+   "src": "/fotos-tse/pb/rosilene-santana-2026.webp"
+  },
+  {
    "arquivo": "Sergio Queiroz 2022",
    "cargo": "senador",
    "uf": "pb",
    "src": "/fotos-tse/pb/sergio-queiroz-2022.webp"
+  },
+  {
+   "arquivo": "Tárcio 2014",
+   "cargo": "governador",
+   "uf": "pb",
+   "src": "/fotos-tse/pb/tarcio-2014.webp"
   },
   {
    "arquivo": "Tárcio Teixeira 2018",
@@ -1825,6 +4064,24 @@
    "cargo": "governador",
    "uf": "pb",
    "src": "/fotos-tse/pb/veneziano-2022.webp"
+  },
+  {
+   "arquivo": "Vital Farias 2010",
+   "cargo": "senador",
+   "uf": "pb",
+   "src": "/fotos-tse/pb/vital-farias-2010.webp"
+  },
+  {
+   "arquivo": "Walter Brito 2014",
+   "cargo": "senador",
+   "uf": "pb",
+   "src": "/fotos-tse/pb/walter-brito-2014.webp"
+  },
+  {
+   "arquivo": "Yuri Ezequiel 2026",
+   "cargo": "governador",
+   "uf": "pb",
+   "src": "/fotos-tse/pb/yuri-ezequiel-2026.webp"
   },
   {
    "arquivo": "Adriana Rocha 2018",
@@ -1857,6 +4114,12 @@
    "src": "/fotos-tse/pe/carlos-andrade-lima-2022.webp"
   },
   {
+   "arquivo": "Carlos Sant'anna 2026",
+   "cargo": "senador",
+   "uf": "pe",
+   "src": "/fotos-tse/pe/carlos-sant-anna-2026.webp"
+  },
+  {
    "arquivo": "Claudia Ribeiro 2022",
    "cargo": "governador",
    "uf": "pe",
@@ -1869,10 +4132,28 @@
    "src": "/fotos-tse/pe/danilo-cabral-2022.webp"
   },
   {
+   "arquivo": "Danúbio Aguiar 2010",
+   "cargo": "senador",
+   "uf": "pe",
+   "src": "/fotos-tse/pe/danubio-aguiar-2010.webp"
+  },
+  {
    "arquivo": "Dayse Medeiros 2022",
    "cargo": "senador",
    "uf": "pe",
    "src": "/fotos-tse/pe/dayse-medeiros-2022.webp"
+  },
+  {
+   "arquivo": "Edilson Silva 2010",
+   "cargo": "governador",
+   "uf": "pe",
+   "src": "/fotos-tse/pe/edilson-silva-2010.webp"
+  },
+  {
+   "arquivo": "Eduardo da Fonte 2026",
+   "cargo": "senador",
+   "uf": "pe",
+   "src": "/fotos-tse/pe/eduardo-da-fonte-2026.webp"
   },
   {
    "arquivo": "Eugênia 2018",
@@ -1887,10 +4168,34 @@
    "src": "/fotos-tse/pe/eugenia-lima-2022.webp"
   },
   {
+   "arquivo": "Fernando Rodovalho 2010",
+   "cargo": "governador",
+   "uf": "pe",
+   "src": "/fotos-tse/pe/fernando-rodovalho-2010.webp"
+  },
+  {
+   "arquivo": "Gorett Bitu 2026",
+   "cargo": "senador",
+   "uf": "pe",
+   "src": "/fotos-tse/pe/gorett-bitu-2026.webp"
+  },
+  {
    "arquivo": "Guilherme Coelho 2022",
    "cargo": "senador",
    "uf": "pe",
    "src": "/fotos-tse/pe/guilherme-coelho-2022.webp"
+  },
+  {
+   "arquivo": "Guilherme Fonseca 2026",
+   "cargo": "governador",
+   "uf": "pe",
+   "src": "/fotos-tse/pe/guilherme-fonseca-2026.webp"
+  },
+  {
+   "arquivo": "Helio Cabral 2010",
+   "cargo": "senador",
+   "uf": "pe",
+   "src": "/fotos-tse/pe/helio-cabral-2010.webp"
   },
   {
    "arquivo": "Helio Cabral 2018",
@@ -1903,6 +4208,18 @@
    "cargo": "governador",
    "uf": "pe",
    "src": "/fotos-tse/pe/jadilson-bombeiro-2022.webp"
+  },
+  {
+   "arquivo": "Jair Pedro 2010",
+   "cargo": "governador",
+   "uf": "pe",
+   "src": "/fotos-tse/pe/jair-pedro-2010.webp"
+  },
+  {
+   "arquivo": "Jair Pedro 2014",
+   "cargo": "governador",
+   "uf": "pe",
+   "src": "/fotos-tse/pe/jair-pedro-2014.webp"
   },
   {
    "arquivo": "João Arnaldo 2022",
@@ -1923,10 +4240,28 @@
    "src": "/fotos-tse/pe/julio-lossio-2018.webp"
   },
   {
+   "arquivo": "Lairson Lucena 2010",
+   "cargo": "senador",
+   "uf": "pe",
+   "src": "/fotos-tse/pe/lairson-lucena-2010.webp"
+  },
+  {
    "arquivo": "Lidia Brunes 2018",
    "cargo": "senador",
    "uf": "pe",
    "src": "/fotos-tse/pe/lidia-brunes-2018.webp"
+  },
+  {
+   "arquivo": "Mailson da Silva Neto 2026",
+   "cargo": "senador",
+   "uf": "pe",
+   "src": "/fotos-tse/pe/mailson-da-silva-neto-2026.webp"
+  },
+  {
+   "arquivo": "Mariano Macedo 2026",
+   "cargo": "senador",
+   "uf": "pe",
+   "src": "/fotos-tse/pe/mariano-macedo-2026.webp"
   },
   {
    "arquivo": "Maurício Rands 2018",
@@ -1935,10 +4270,34 @@
    "src": "/fotos-tse/pe/mauricio-rands-2018.webp"
   },
   {
+   "arquivo": "Miguel Anacleto 2014",
+   "cargo": "governador",
+   "uf": "pe",
+   "src": "/fotos-tse/pe/miguel-anacleto-2014.webp"
+  },
+  {
    "arquivo": "Miguel Coelho 2022",
    "cargo": "governador",
    "uf": "pe",
    "src": "/fotos-tse/pe/miguel-coelho-2022.webp"
+  },
+  {
+   "arquivo": "Oxis 2014",
+   "cargo": "senador",
+   "uf": "pe",
+   "src": "/fotos-tse/pe/oxis-2014.webp"
+  },
+  {
+   "arquivo": "Pantaleão 2014",
+   "cargo": "governador",
+   "uf": "pe",
+   "src": "/fotos-tse/pe/pantaleao-2014.webp"
+  },
+  {
+   "arquivo": "Pastor Gilvan Costa 2026",
+   "cargo": "senador",
+   "uf": "pe",
+   "src": "/fotos-tse/pe/pastor-gilvan-costa-2026.webp"
   },
   {
    "arquivo": "Pastor Jairinho 2018",
@@ -1953,10 +4312,46 @@
    "src": "/fotos-tse/pe/pastor-wellington-2022.webp"
   },
   {
+   "arquivo": "Paulo Rubem Santiago 2026",
+   "cargo": "senador",
+   "uf": "pe",
+   "src": "/fotos-tse/pe/paulo-rubem-santiago-2026.webp"
+  },
+  {
+   "arquivo": "Professora Camila 2026",
+   "cargo": "governador",
+   "uf": "pe",
+   "src": "/fotos-tse/pe/professora-camila-2026.webp"
+  },
+  {
+   "arquivo": "Raul Jungmann 2010",
+   "cargo": "senador",
+   "uf": "pe",
+   "src": "/fotos-tse/pe/raul-jungmann-2010.webp"
+  },
+  {
+   "arquivo": "Renan 2026",
+   "cargo": "governador",
+   "uf": "pe",
+   "src": "/fotos-tse/pe/renan-2026.webp"
+  },
+  {
+   "arquivo": "Renê Patriota 2010",
+   "cargo": "senador",
+   "uf": "pe",
+   "src": "/fotos-tse/pe/rene-patriota-2010.webp"
+  },
+  {
    "arquivo": "Roberta Rita 2022",
    "cargo": "senador",
    "uf": "pe",
    "src": "/fotos-tse/pe/roberta-rita-2022.webp"
+  },
+  {
+   "arquivo": "Samuel Timoteo 2026",
+   "cargo": "senador",
+   "uf": "pe",
+   "src": "/fotos-tse/pe/samuel-timoteo-2026.webp"
   },
   {
    "arquivo": "Silvio Costa 2018",
@@ -1965,16 +4360,40 @@
    "src": "/fotos-tse/pe/silvio-costa-2018.webp"
   },
   {
+   "arquivo": "Simone Fontana 2010",
+   "cargo": "senador",
+   "uf": "pe",
+   "src": "/fotos-tse/pe/simone-fontana-2010.webp"
+  },
+  {
+   "arquivo": "Simone Fontana 2014",
+   "cargo": "senador",
+   "uf": "pe",
+   "src": "/fotos-tse/pe/simone-fontana-2014.webp"
+  },
+  {
    "arquivo": "Simone Fontana 2018",
    "cargo": "governador",
    "uf": "pe",
    "src": "/fotos-tse/pe/simone-fontana-2018.webp"
   },
   {
+   "arquivo": "Túlio Gadêlha 2026",
+   "cargo": "senador",
+   "uf": "pe",
+   "src": "/fotos-tse/pe/tulio-gadelha-2026.webp"
+  },
+  {
    "arquivo": "Ubiracy Olímpio 2022",
    "cargo": "governador",
    "uf": "pe",
    "src": "/fotos-tse/pe/ubiracy-olimpio-2022.webp"
+  },
+  {
+   "arquivo": "Victor Assis 2026",
+   "cargo": "governador",
+   "uf": "pe",
+   "src": "/fotos-tse/pe/victor-assis-2026.webp"
   },
   {
    "arquivo": "Albetiza 2018",
@@ -1989,16 +4408,82 @@
    "src": "/fotos-tse/pi/albetiza-moreira-2022.webp"
   },
   {
+   "arquivo": "Antônio Barros 2026",
+   "cargo": "senador",
+   "uf": "pi",
+   "src": "/fotos-tse/pi/antonio-barros-2026.webp"
+  },
+  {
+   "arquivo": "Antonio Florentino 2010",
+   "cargo": "senador",
+   "uf": "pi",
+   "src": "/fotos-tse/pi/antonio-florentino-2010.webp"
+  },
+  {
    "arquivo": "Antônio José Lira 2018",
    "cargo": "senador",
    "uf": "pi",
    "src": "/fotos-tse/pi/antonio-jose-lira-2018.webp"
   },
   {
+   "arquivo": "Antônio José Lira 2026",
+   "cargo": "senador",
+   "uf": "pi",
+   "src": "/fotos-tse/pi/antonio-jose-lira-2026.webp"
+  },
+  {
+   "arquivo": "Antonio Jose Medeiros 2010",
+   "cargo": "senador",
+   "uf": "pi",
+   "src": "/fotos-tse/pi/antonio-jose-medeiros-2010.webp"
+  },
+  {
+   "arquivo": "Avelar 2010",
+   "cargo": "governador",
+   "uf": "pi",
+   "src": "/fotos-tse/pi/avelar-2010.webp"
+  },
+  {
+   "arquivo": "Cloves José 2026",
+   "cargo": "senador",
+   "uf": "pi",
+   "src": "/fotos-tse/pi/cloves-jose-2026.webp"
+  },
+  {
+   "arquivo": "Daniel Solon 2014",
+   "cargo": "governador",
+   "uf": "pi",
+   "src": "/fotos-tse/pi/daniel-solon-2014.webp"
+  },
+  {
+   "arquivo": "Danniel Rocha 2026",
+   "cargo": "senador",
+   "uf": "pi",
+   "src": "/fotos-tse/pi/danniel-rocha-2026.webp"
+  },
+  {
+   "arquivo": "Dionisio Carvalho 2026",
+   "cargo": "senador",
+   "uf": "pi",
+   "src": "/fotos-tse/pi/dionisio-carvalho-2026.webp"
+  },
+  {
    "arquivo": "Dr. Marcos 2018",
    "cargo": "senador",
    "uf": "pi",
    "src": "/fotos-tse/pi/dr-marcos-2018.webp"
+  },
+  {
+   "arquivo": "Dra. Lúcia Santos 2026",
+   "cargo": "governador",
+   "uf": "pi",
+   "src": "/fotos-tse/pi/dra-lucia-santos-2026.webp"
+  },
+  {
+   "arquivo": "Elizeu Aguiar 2026",
+   "cargo": "governador",
+   "uf": "pi",
+   "src": "/fotos-tse/pi/elizeu-aguiar-2026.webp"
   },
   {
    "arquivo": "Elmano O Vein Trabalhador 2018",
@@ -2019,6 +4504,12 @@
    "src": "/fotos-tse/pi/flavia-barbosa-2018.webp"
   },
   {
+   "arquivo": "Francinaldo Leão 2026",
+   "cargo": "senador",
+   "uf": "pi",
+   "src": "/fotos-tse/pi/francinaldo-leao-2026.webp"
+  },
+  {
    "arquivo": "Frank Aguiar 2018",
    "cargo": "senador",
    "uf": "pi",
@@ -2037,10 +4528,28 @@
    "src": "/fotos-tse/pi/george-magno-2022.webp"
   },
   {
+   "arquivo": "Geraldo Carvalho 2010",
+   "cargo": "governador",
+   "uf": "pi",
+   "src": "/fotos-tse/pi/geraldo-carvalho-2010.webp"
+  },
+  {
+   "arquivo": "Geraldo Carvalho 2014",
+   "cargo": "senador",
+   "uf": "pi",
+   "src": "/fotos-tse/pi/geraldo-carvalho-2014.webp"
+  },
+  {
    "arquivo": "Geraldo Carvalho 2022",
    "cargo": "governador",
    "uf": "pi",
    "src": "/fotos-tse/pi/geraldo-carvalho-2022.webp"
+  },
+  {
+   "arquivo": "Geraldo Carvalho 2026",
+   "cargo": "governador",
+   "uf": "pi",
+   "src": "/fotos-tse/pi/geraldo-carvalho-2026.webp"
   },
   {
    "arquivo": "Gervasio Santos 2018",
@@ -2067,6 +4576,24 @@
    "src": "/fotos-tse/pi/gustavo-henrique-2022.webp"
   },
   {
+   "arquivo": "Heraclito Fortes 2010",
+   "cargo": "senador",
+   "uf": "pi",
+   "src": "/fotos-tse/pi/heraclito-fortes-2010.webp"
+  },
+  {
+   "arquivo": "Irmão Evandro Marques 2026",
+   "cargo": "senador",
+   "uf": "pi",
+   "src": "/fotos-tse/pi/irmao-evandro-marques-2026.webp"
+  },
+  {
+   "arquivo": "Jardenya Bezerra 2026",
+   "cargo": "senador",
+   "uf": "pi",
+   "src": "/fotos-tse/pi/jardenya-bezerra-2026.webp"
+  },
+  {
    "arquivo": "Jesus Rodrigues 2018",
    "cargo": "senador",
    "uf": "pi",
@@ -2079,10 +4606,22 @@
    "src": "/fotos-tse/pi/joaquim-saraiva-2018.webp"
   },
   {
+   "arquivo": "Jorge Lopes 2026",
+   "cargo": "senador",
+   "uf": "pi",
+   "src": "/fotos-tse/pi/jorge-lopes-2026.webp"
+  },
+  {
    "arquivo": "Lafayette Andrade 2018",
    "cargo": "senador",
    "uf": "pi",
    "src": "/fotos-tse/pi/lafayette-andrade-2018.webp"
+  },
+  {
+   "arquivo": "Lourdes Melo 2014",
+   "cargo": "governador",
+   "uf": "pi",
+   "src": "/fotos-tse/pi/lourdes-melo-2014.webp"
   },
   {
    "arquivo": "Lourdes Melo 2018",
@@ -2097,6 +4636,12 @@
    "src": "/fotos-tse/pi/lourdes-melo-2022.webp"
   },
   {
+   "arquivo": "Lourdes Melo 2026",
+   "cargo": "governador",
+   "uf": "pi",
+   "src": "/fotos-tse/pi/lourdes-melo-2026.webp"
+  },
+  {
    "arquivo": "Luciane Santos 2018",
    "cargo": "governador",
    "uf": "pi",
@@ -2109,16 +4654,70 @@
    "src": "/fotos-tse/pi/madalena-nunes-2022.webp"
   },
   {
+   "arquivo": "Major Paulo Roberto 2026",
+   "cargo": "senador",
+   "uf": "pi",
+   "src": "/fotos-tse/pi/major-paulo-roberto-2026.webp"
+  },
+  {
+   "arquivo": "Maklandel 2014",
+   "cargo": "governador",
+   "uf": "pi",
+   "src": "/fotos-tse/pi/maklandel-2014.webp"
+  },
+  {
+   "arquivo": "Maria Madalena Nunes 2026",
+   "cargo": "senador",
+   "uf": "pi",
+   "src": "/fotos-tse/pi/maria-madalena-nunes-2026.webp"
+  },
+  {
+   "arquivo": "Missionário Evandro Craveiro 2026",
+   "cargo": "senador",
+   "uf": "pi",
+   "src": "/fotos-tse/pi/missionario-evandro-craveiro-2026.webp"
+  },
+  {
+   "arquivo": "Neto Sambaiba 2014",
+   "cargo": "governador",
+   "uf": "pi",
+   "src": "/fotos-tse/pi/neto-sambaiba-2014.webp"
+  },
+  {
+   "arquivo": "Pastor Moises 2010",
+   "cargo": "senador",
+   "uf": "pi",
+   "src": "/fotos-tse/pi/pastor-moises-2010.webp"
+  },
+  {
    "arquivo": "Paulo Henrique 2018",
    "cargo": "senador",
    "uf": "pi",
    "src": "/fotos-tse/pi/paulo-henrique-2018.webp"
   },
   {
+   "arquivo": "Pedro Laurentino 2026",
+   "cargo": "senador",
+   "uf": "pi",
+   "src": "/fotos-tse/pi/pedro-laurentino-2026.webp"
+  },
+  {
+   "arquivo": "Professor Claudionor 2014",
+   "cargo": "senador",
+   "uf": "pi",
+   "src": "/fotos-tse/pi/professor-claudionor-2014.webp"
+  },
+  {
    "arquivo": "Professor Fausto Ripardo 2018",
    "cargo": "senador",
    "uf": "pi",
    "src": "/fotos-tse/pi/professor-fausto-ripardo-2018.webp"
+  },
+  {
+   "arquivo": "Professor Jurity 2026",
+   "cargo": "governador",
+   "uf": "pi",
+   "src": "/fotos-tse/pi/professor-jurity-2026.webp"
   },
   {
    "arquivo": "Professora Sueli 2018",
@@ -2139,10 +4738,22 @@
    "src": "/fotos-tse/pi/ravenna-castro-2022.webp"
   },
   {
+   "arquivo": "Ravenna da Inclusão 2026",
+   "cargo": "governador",
+   "uf": "pi",
+   "src": "/fotos-tse/pi/ravenna-da-inclusao-2026.webp"
+  },
+  {
    "arquivo": "Robert Rios 2018",
    "cargo": "senador",
    "uf": "pi",
    "src": "/fotos-tse/pi/robert-rios-2018.webp"
+  },
+  {
+   "arquivo": "Romualdo Brazil 2010",
+   "cargo": "governador",
+   "uf": "pi",
+   "src": "/fotos-tse/pi/romualdo-brazil-2010.webp"
   },
   {
    "arquivo": "Romualdo Seno 2018",
@@ -2151,10 +4762,58 @@
    "src": "/fotos-tse/pi/romualdo-seno-2018.webp"
   },
   {
+   "arquivo": "Santiago Belizário 2026",
+   "cargo": "governador",
+   "uf": "pi",
+   "src": "/fotos-tse/pi/santiago-belizario-2026.webp"
+  },
+  {
+   "arquivo": "Sgt. R. Silva 2010",
+   "cargo": "senador",
+   "uf": "pi",
+   "src": "/fotos-tse/pi/sgt-r-silva-2010.webp"
+  },
+  {
+   "arquivo": "Teresa Britto 2010",
+   "cargo": "governador",
+   "uf": "pi",
+   "src": "/fotos-tse/pi/teresa-britto-2010.webp"
+  },
+  {
+   "arquivo": "Tiago Junqueira 2026",
+   "cargo": "senador",
+   "uf": "pi",
+   "src": "/fotos-tse/pi/tiago-junqueira-2026.webp"
+  },
+  {
+   "arquivo": "Toim Dufrango 2010",
+   "cargo": "senador",
+   "uf": "pi",
+   "src": "/fotos-tse/pi/toim-dufrango-2010.webp"
+  },
+  {
+   "arquivo": "Toinho Dufrango 2026",
+   "cargo": "senador",
+   "uf": "pi",
+   "src": "/fotos-tse/pi/toinho-dufrango-2026.webp"
+  },
+  {
    "arquivo": "Valter Alencar 2018",
    "cargo": "governador",
    "uf": "pi",
    "src": "/fotos-tse/pi/valter-alencar-2018.webp"
+  },
+  {
+   "arquivo": "Adilson Senador da Familia 2014",
+   "cargo": "senador",
+   "uf": "pr",
+   "src": "/fotos-tse/pr/adilson-senador-da-familia-2014.webp"
+  },
+  {
+   "arquivo": "Adriano Funileiro 2026",
+   "cargo": "governador",
+   "uf": "pr",
+   "src": "/fotos-tse/pr/adriano-funileiro-2026.webp"
   },
   {
    "arquivo": "Adriano Teixeira 2022",
@@ -2175,10 +4834,40 @@
    "src": "/fotos-tse/pr/aline-sleutjes-2022.webp"
   },
   {
+   "arquivo": "Amadeu Felipe 2010",
+   "cargo": "governador",
+   "uf": "pr",
+   "src": "/fotos-tse/pr/amadeu-felipe-2010.webp"
+  },
+  {
+   "arquivo": "Avanilson 2010",
+   "cargo": "governador",
+   "uf": "pr",
+   "src": "/fotos-tse/pr/avanilson-2010.webp"
+  },
+  {
+   "arquivo": "Bernardo Pilotto 2014",
+   "cargo": "governador",
+   "uf": "pr",
+   "src": "/fotos-tse/pr/bernardo-pilotto-2014.webp"
+  },
+  {
+   "arquivo": "Castagna 2014",
+   "cargo": "senador",
+   "uf": "pr",
+   "src": "/fotos-tse/pr/castagna-2014.webp"
+  },
+  {
    "arquivo": "Compadre Luiz Adão 2018",
    "cargo": "senador",
    "uf": "pr",
    "src": "/fotos-tse/pr/compadre-luiz-adao-2018.webp"
+  },
+  {
+   "arquivo": "Cristina Graeml 2026",
+   "cargo": "senador",
+   "uf": "pr",
+   "src": "/fotos-tse/pr/cristina-graeml-2026.webp"
   },
   {
    "arquivo": "Desiree 2022",
@@ -2187,10 +4876,22 @@
    "src": "/fotos-tse/pr/desiree-2022.webp"
   },
   {
+   "arquivo": "Doutor Alexandre Salomão 2026",
+   "cargo": "governador",
+   "uf": "pr",
+   "src": "/fotos-tse/pr/doutor-alexandre-salomao-2026.webp"
+  },
+  {
    "arquivo": "Dr. Rosinha 2018",
    "cargo": "governador",
    "uf": "pr",
    "src": "/fotos-tse/pr/dr-rosinha-2018.webp"
+  },
+  {
+   "arquivo": "Dr Rosinha 2026",
+   "cargo": "senador",
+   "uf": "pr",
+   "src": "/fotos-tse/pr/dr-rosinha-2026.webp"
   },
   {
    "arquivo": "Dr Saboia 2022",
@@ -2199,10 +4900,22 @@
    "src": "/fotos-tse/pr/dr-saboia-2022.webp"
   },
   {
+   "arquivo": "Geonisio Marinho 2014",
+   "cargo": "governador",
+   "uf": "pr",
+   "src": "/fotos-tse/pr/geonisio-marinho-2014.webp"
+  },
+  {
    "arquivo": "Geonisio Marinho 2018",
    "cargo": "governador",
    "uf": "pr",
    "src": "/fotos-tse/pr/geonisio-marinho-2018.webp"
+  },
+  {
+   "arquivo": "Gilberto 2010",
+   "cargo": "senador",
+   "uf": "pr",
+   "src": "/fotos-tse/pr/gilberto-2010.webp"
   },
   {
    "arquivo": "Gilson Mezarobba 2018",
@@ -2211,10 +4924,28 @@
    "src": "/fotos-tse/pr/gilson-mezarobba-2018.webp"
   },
   {
+   "arquivo": "Gleisi 2026",
+   "cargo": "senador",
+   "uf": "pr",
+   "src": "/fotos-tse/pr/gleisi-2026.webp"
+  },
+  {
+   "arquivo": "Irineu Fritz 2010",
+   "cargo": "senador",
+   "uf": "pr",
+   "src": "/fotos-tse/pr/irineu-fritz-2010.webp"
+  },
+  {
    "arquivo": "Jacque Parmigiani 2018",
    "cargo": "senador",
    "uf": "pr",
    "src": "/fotos-tse/pr/jacque-parmigiani-2018.webp"
+  },
+  {
+   "arquivo": "Joaquim do Mlb 2026",
+   "cargo": "senador",
+   "uf": "pr",
+   "src": "/fotos-tse/pr/joaquim-do-mlb-2026.webp"
   },
   {
    "arquivo": "Joni Correia 2022",
@@ -2223,10 +4954,46 @@
    "src": "/fotos-tse/pr/joni-correia-2022.webp"
   },
   {
+   "arquivo": "Karen Guerreiro 2026",
+   "cargo": "senador",
+   "uf": "pr",
+   "src": "/fotos-tse/pr/karen-guerreiro-2026.webp"
+  },
+  {
    "arquivo": "Laerson Matias 2022",
    "cargo": "senador",
    "uf": "pr",
    "src": "/fotos-tse/pr/laerson-matias-2022.webp"
+  },
+  {
+   "arquivo": "Luiz Barbara 2014",
+   "cargo": "senador",
+   "uf": "pr",
+   "src": "/fotos-tse/pr/luiz-barbara-2014.webp"
+  },
+  {
+   "arquivo": "Luiz Felipe Bergmann 2010",
+   "cargo": "governador",
+   "uf": "pr",
+   "src": "/fotos-tse/pr/luiz-felipe-bergmann-2010.webp"
+  },
+  {
+   "arquivo": "Luiz França 2026",
+   "cargo": "governador",
+   "uf": "pr",
+   "src": "/fotos-tse/pr/luiz-franca-2026.webp"
+  },
+  {
+   "arquivo": "Marcelo Marcelino 2026",
+   "cargo": "senador",
+   "uf": "pr",
+   "src": "/fotos-tse/pr/marcelo-marcelino-2026.webp"
+  },
+  {
+   "arquivo": "Mauri Viana 2014",
+   "cargo": "senador",
+   "uf": "pr",
+   "src": "/fotos-tse/pr/mauri-viana-2014.webp"
   },
   {
    "arquivo": "Mirian Gonçalves 2018",
@@ -2239,6 +5006,12 @@
    "cargo": "senador",
    "uf": "pr",
    "src": "/fotos-tse/pr/nelton-2018.webp"
+  },
+  {
+   "arquivo": "Ogier Buchi 2014",
+   "cargo": "governador",
+   "uf": "pr",
+   "src": "/fotos-tse/pr/ogier-buchi-2014.webp"
   },
   {
    "arquivo": "Orlando Pessuti 2022",
@@ -2271,6 +5044,18 @@
    "src": "/fotos-tse/pr/professor-jorge-bernardi-2018.webp"
   },
   {
+   "arquivo": "Professor Piva 2010",
+   "cargo": "senador",
+   "uf": "pr",
+   "src": "/fotos-tse/pr/professor-piva-2010.webp"
+  },
+  {
+   "arquivo": "Professor Piva 2014",
+   "cargo": "senador",
+   "uf": "pr",
+   "src": "/fotos-tse/pr/professor-piva-2014.webp"
+  },
+  {
    "arquivo": "Professor Piva 2018",
    "cargo": "governador",
    "uf": "pr",
@@ -2283,16 +5068,34 @@
    "src": "/fotos-tse/pr/professora-angela-2022.webp"
   },
   {
+   "arquivo": "Ricardo Barros 2010",
+   "cargo": "senador",
+   "uf": "pr",
+   "src": "/fotos-tse/pr/ricardo-barros-2010.webp"
+  },
+  {
    "arquivo": "Roberto França da Silva Junior 2022",
    "cargo": "senador",
    "uf": "pr",
    "src": "/fotos-tse/pr/roberto-franca-da-silva-junior-2022.webp"
   },
   {
+   "arquivo": "Robinson de Paula 2010",
+   "cargo": "governador",
+   "uf": "pr",
+   "src": "/fotos-tse/pr/robinson-de-paula-2010.webp"
+  },
+  {
    "arquivo": "Rodrigo Reis 2018",
    "cargo": "senador",
    "uf": "pr",
    "src": "/fotos-tse/pr/rodrigo-reis-2018.webp"
+  },
+  {
+   "arquivo": "Rodrigo Tomazini 2014",
+   "cargo": "governador",
+   "uf": "pr",
+   "src": "/fotos-tse/pr/rodrigo-tomazini-2014.webp"
   },
   {
    "arquivo": "Rodrigo Tomazini 2018",
@@ -2313,10 +5116,52 @@
    "src": "/fotos-tse/pr/roselaine-barroso-ferreira-2018.webp"
   },
   {
+   "arquivo": "Rubens Hering 2010",
+   "cargo": "senador",
+   "uf": "pr",
+   "src": "/fotos-tse/pr/rubens-hering-2010.webp"
+  },
+  {
+   "arquivo": "Samuel de Mattos 2026",
+   "cargo": "governador",
+   "uf": "pr",
+   "src": "/fotos-tse/pr/samuel-de-mattos-2026.webp"
+  },
+  {
+   "arquivo": "Sgt Jensen 2010",
+   "cargo": "senador",
+   "uf": "pr",
+   "src": "/fotos-tse/pr/sgt-jensen-2010.webp"
+  },
+  {
    "arquivo": "Solange Ferreira Bueno 2022",
    "cargo": "governador",
    "uf": "pr",
    "src": "/fotos-tse/pr/solange-ferreira-bueno-2022.webp"
+  },
+  {
+   "arquivo": "Tayná Miessa 2026",
+   "cargo": "governador",
+   "uf": "pr",
+   "src": "/fotos-tse/pr/tayna-miessa-2026.webp"
+  },
+  {
+   "arquivo": "Timossi 2010",
+   "cargo": "senador",
+   "uf": "pr",
+   "src": "/fotos-tse/pr/timossi-2010.webp"
+  },
+  {
+   "arquivo": "Tulio Bandeira 2014",
+   "cargo": "governador",
+   "uf": "pr",
+   "src": "/fotos-tse/pr/tulio-bandeira-2014.webp"
+  },
+  {
+   "arquivo": "Valmor 2010",
+   "cargo": "senador",
+   "uf": "pr",
+   "src": "/fotos-tse/pr/valmor-2010.webp"
   },
   {
    "arquivo": "Vivi Motta 2022",
@@ -2335,6 +5180,12 @@
    "cargo": "senador",
    "uf": "rj",
    "src": "/fotos-tse/rj/andre-ceciliano-2022.webp"
+  },
+  {
+   "arquivo": "André Marinho 2026",
+   "cargo": "governador",
+   "uf": "rj",
+   "src": "/fotos-tse/rj/andre-marinho-2026.webp"
   },
   {
    "arquivo": "André Monteiro 2018",
@@ -2367,10 +5218,34 @@
    "src": "/fotos-tse/rj/cabo-daciolo-2022.webp"
   },
   {
+   "arquivo": "Carlos Dias 2010",
+   "cargo": "senador",
+   "uf": "rj",
+   "src": "/fotos-tse/rj/carlos-dias-2010.webp"
+  },
+  {
+   "arquivo": "Carlos Lupi 2014",
+   "cargo": "senador",
+   "uf": "rj",
+   "src": "/fotos-tse/rj/carlos-lupi-2014.webp"
+  },
+  {
+   "arquivo": "Cesar Maia 2010",
+   "cargo": "senador",
+   "uf": "rj",
+   "src": "/fotos-tse/rj/cesar-maia-2010.webp"
+  },
+  {
    "arquivo": "Chico Alencar 2018",
    "cargo": "senador",
    "uf": "rj",
    "src": "/fotos-tse/rj/chico-alencar-2018.webp"
+  },
+  {
+   "arquivo": "Claiton 2010",
+   "cargo": "senador",
+   "uf": "rj",
+   "src": "/fotos-tse/rj/claiton-2010.webp"
   },
   {
    "arquivo": "Clarissa 2022",
@@ -2379,10 +5254,22 @@
    "src": "/fotos-tse/rj/clarissa-2022.webp"
   },
   {
+   "arquivo": "Coronel Busnello 2026",
+   "cargo": "governador",
+   "uf": "rj",
+   "src": "/fotos-tse/rj/coronel-busnello-2026.webp"
+  },
+  {
    "arquivo": "Cyro Cargia 2018",
    "cargo": "senador",
    "uf": "rj",
    "src": "/fotos-tse/rj/cyro-cargia-2018.webp"
+  },
+  {
+   "arquivo": "Cyro Garcia 2010",
+   "cargo": "governador",
+   "uf": "rj",
+   "src": "/fotos-tse/rj/cyro-garcia-2010.webp"
   },
   {
    "arquivo": "Cyro Garcia 2022",
@@ -2391,10 +5278,40 @@
    "src": "/fotos-tse/rj/cyro-garcia-2022.webp"
   },
   {
+   "arquivo": "Cyro Garcia 2026",
+   "cargo": "governador",
+   "uf": "rj",
+   "src": "/fotos-tse/rj/cyro-garcia-2026.webp"
+  },
+  {
+   "arquivo": "Dayse Oliveira 2014",
+   "cargo": "governador",
+   "uf": "rj",
+   "src": "/fotos-tse/rj/dayse-oliveira-2014.webp"
+  },
+  {
    "arquivo": "Dayse Oliveira 2018",
    "cargo": "governador",
    "uf": "rj",
    "src": "/fotos-tse/rj/dayse-oliveira-2018.webp"
+  },
+  {
+   "arquivo": "Diplomata Sebastião Neves 2014",
+   "cargo": "senador",
+   "uf": "rj",
+   "src": "/fotos-tse/rj/diplomata-sebastiao-neves-2014.webp"
+  },
+  {
+   "arquivo": "Eduardo Serra 2010",
+   "cargo": "governador",
+   "uf": "rj",
+   "src": "/fotos-tse/rj/eduardo-serra-2010.webp"
+  },
+  {
+   "arquivo": "Eduardo Serra 2014",
+   "cargo": "senador",
+   "uf": "rj",
+   "src": "/fotos-tse/rj/eduardo-serra-2014.webp"
   },
   {
    "arquivo": "Eduardo Serra 2022",
@@ -2407,6 +5324,24 @@
    "cargo": "senador",
    "uf": "rj",
    "src": "/fotos-tse/rj/gabrielle-burcci-2018.webp"
+  },
+  {
+   "arquivo": "Heitor 2010",
+   "cargo": "senador",
+   "uf": "rj",
+   "src": "/fotos-tse/rj/heitor-2010.webp"
+  },
+  {
+   "arquivo": "Heitor Fernandes 2014",
+   "cargo": "senador",
+   "uf": "rj",
+   "src": "/fotos-tse/rj/heitor-fernandes-2014.webp"
+  },
+  {
+   "arquivo": "Helio Secco 2026",
+   "cargo": "senador",
+   "uf": "rj",
+   "src": "/fotos-tse/rj/helio-secco-2026.webp"
   },
   {
    "arquivo": "Hiran Roedel 2022",
@@ -2427,6 +5362,12 @@
    "src": "/fotos-tse/rj/itagiba-2022.webp"
   },
   {
+   "arquivo": "Jefferson Moura 2010",
+   "cargo": "governador",
+   "uf": "rj",
+   "src": "/fotos-tse/rj/jefferson-moura-2010.webp"
+  },
+  {
    "arquivo": "Jose Bonifacio 2018",
    "cargo": "senador",
    "uf": "rj",
@@ -2439,16 +5380,58 @@
    "src": "/fotos-tse/rj/juliete-2022.webp"
   },
   {
+   "arquivo": "Juliete 2026",
+   "cargo": "governador",
+   "uf": "rj",
+   "src": "/fotos-tse/rj/juliete-2026.webp"
+  },
+  {
+   "arquivo": "Lindberg Farias 2014",
+   "cargo": "governador",
+   "uf": "rj",
+   "src": "/fotos-tse/rj/lindberg-farias-2014.webp"
+  },
+  {
    "arquivo": "Lindbergh 2018",
    "cargo": "senador",
    "uf": "rj",
    "src": "/fotos-tse/rj/lindbergh-2018.webp"
   },
   {
+   "arquivo": "Luan Monteiro 2026",
+   "cargo": "governador",
+   "uf": "rj",
+   "src": "/fotos-tse/rj/luan-monteiro-2026.webp"
+  },
+  {
+   "arquivo": "Luciano Mattos 2026",
+   "cargo": "senador",
+   "uf": "rj",
+   "src": "/fotos-tse/rj/luciano-mattos-2026.webp"
+  },
+  {
    "arquivo": "Luiz Eugênio 2022",
    "cargo": "governador",
    "uf": "rj",
    "src": "/fotos-tse/rj/luiz-eugenio-2022.webp"
+  },
+  {
+   "arquivo": "Luiz Eugenio 2026",
+   "cargo": "senador",
+   "uf": "rj",
+   "src": "/fotos-tse/rj/luiz-eugenio-2026.webp"
+  },
+  {
+   "arquivo": "Marcelo Cerqueira 2010",
+   "cargo": "senador",
+   "uf": "rj",
+   "src": "/fotos-tse/rj/marcelo-cerqueira-2010.webp"
+  },
+  {
+   "arquivo": "Marcelo Crivella 2026",
+   "cargo": "senador",
+   "uf": "rj",
+   "src": "/fotos-tse/rj/marcelo-crivella-2026.webp"
   },
   {
    "arquivo": "Marcelo Trindade 2018",
@@ -2463,6 +5446,12 @@
    "src": "/fotos-tse/rj/marcia-tiburi-2018.webp"
   },
   {
+   "arquivo": "Marcos Dias 2026",
+   "cargo": "senador",
+   "uf": "rj",
+   "src": "/fotos-tse/rj/marcos-dias-2026.webp"
+  },
+  {
    "arquivo": "Marta Barçante 2018",
    "cargo": "senador",
    "uf": "rj",
@@ -2475,16 +5464,52 @@
    "src": "/fotos-tse/rj/mattos-nascimento-2018.webp"
   },
   {
+   "arquivo": "Michelly Xavier 2026",
+   "cargo": "senador",
+   "uf": "rj",
+   "src": "/fotos-tse/rj/michelly-xavier-2026.webp"
+  },
+  {
+   "arquivo": "Milton Temer 2010",
+   "cargo": "senador",
+   "uf": "rj",
+   "src": "/fotos-tse/rj/milton-temer-2010.webp"
+  },
+  {
    "arquivo": "Miro Teixeira 2018",
    "cargo": "senador",
    "uf": "rj",
    "src": "/fotos-tse/rj/miro-teixeira-2018.webp"
   },
   {
+   "arquivo": "Monica Benicio 2026",
+   "cargo": "senador",
+   "uf": "rj",
+   "src": "/fotos-tse/rj/monica-benicio-2026.webp"
+  },
+  {
+   "arquivo": "Ney Nunes 2014",
+   "cargo": "governador",
+   "uf": "rj",
+   "src": "/fotos-tse/rj/ney-nunes-2014.webp"
+  },
+  {
+   "arquivo": "Ó Clemente 2026",
+   "cargo": "senador",
+   "uf": "rj",
+   "src": "/fotos-tse/rj/o-clemente-2026.webp"
+  },
+  {
    "arquivo": "Pastor Everaldo 2018",
    "cargo": "senador",
    "uf": "rj",
    "src": "/fotos-tse/rj/pastor-everaldo-2018.webp"
+  },
+  {
+   "arquivo": "Paula Falcão 2026",
+   "cargo": "senador",
+   "uf": "rj",
+   "src": "/fotos-tse/rj/paula-falcao-2026.webp"
   },
   {
    "arquivo": "Paulo Ganime 2022",
@@ -2497,6 +5522,18 @@
    "cargo": "governador",
    "uf": "rj",
    "src": "/fotos-tse/rj/pedro-fernandes-2018.webp"
+  },
+  {
+   "arquivo": "Pedro Paulo 2026",
+   "cargo": "senador",
+   "uf": "rj",
+   "src": "/fotos-tse/rj/pedro-paulo-2026.webp"
+  },
+  {
+   "arquivo": "Pedro Rosa 2014",
+   "cargo": "senador",
+   "uf": "rj",
+   "src": "/fotos-tse/rj/pedro-rosa-2014.webp"
   },
   {
    "arquivo": "Prof. Helvio Costa 2022",
@@ -2535,10 +5572,46 @@
    "src": "/fotos-tse/rj/sued-haidar-2022.webp"
   },
   {
+   "arquivo": "Tarcisio Motta 2014",
+   "cargo": "governador",
+   "uf": "rj",
+   "src": "/fotos-tse/rj/tarcisio-motta-2014.webp"
+  },
+  {
+   "arquivo": "Vinicius Benevides 2026",
+   "cargo": "senador",
+   "uf": "rj",
+   "src": "/fotos-tse/rj/vinicius-benevides-2026.webp"
+  },
+  {
+   "arquivo": "Waguinho 2026",
+   "cargo": "senador",
+   "uf": "rj",
+   "src": "/fotos-tse/rj/waguinho-2026.webp"
+  },
+  {
+   "arquivo": "Waguinho Senador - 707 2010",
+   "cargo": "senador",
+   "uf": "rj",
+   "src": "/fotos-tse/rj/waguinho-senador-707-2010.webp"
+  },
+  {
+   "arquivo": "William Siri 2026",
+   "cargo": "governador",
+   "uf": "rj",
+   "src": "/fotos-tse/rj/william-siri-2026.webp"
+  },
+  {
    "arquivo": "Wilson Witzel 2022",
    "cargo": "governador",
    "uf": "rj",
    "src": "/fotos-tse/rj/wilson-witzel-2022.webp"
+  },
+  {
+   "arquivo": "Wladimir Mutt 2010",
+   "cargo": "senador",
+   "uf": "rj",
+   "src": "/fotos-tse/rj/wladimir-mutt-2010.webp"
   },
   {
    "arquivo": "Alexandre Motta 2018",
@@ -2547,10 +5620,28 @@
    "src": "/fotos-tse/rn/alexandre-motta-2018.webp"
   },
   {
+   "arquivo": "Ana Celia 2014",
+   "cargo": "senador",
+   "uf": "rn",
+   "src": "/fotos-tse/rn/ana-celia-2014.webp"
+  },
+  {
    "arquivo": "Ana Celia 2018",
    "cargo": "senador",
    "uf": "rn",
    "src": "/fotos-tse/rn/ana-celia-2018.webp"
+  },
+  {
+   "arquivo": "Araken 2014",
+   "cargo": "governador",
+   "uf": "rn",
+   "src": "/fotos-tse/rn/araken-2014.webp"
+  },
+  {
+   "arquivo": "Arinalda do Mlb 2026",
+   "cargo": "governador",
+   "uf": "rn",
+   "src": "/fotos-tse/rn/arinalda-do-mlb-2026.webp"
   },
   {
    "arquivo": "Bento 2022",
@@ -2565,10 +5656,28 @@
    "src": "/fotos-tse/rn/brenno-queiroga-2018.webp"
   },
   {
+   "arquivo": "Camarada Leto 2010",
+   "cargo": "governador",
+   "uf": "rn",
+   "src": "/fotos-tse/rn/camarada-leto-2010.webp"
+  },
+  {
    "arquivo": "Clorisa Linhares 2022",
    "cargo": "governador",
    "uf": "rn",
    "src": "/fotos-tse/rn/clorisa-linhares-2022.webp"
+  },
+  {
+   "arquivo": "Clóvis Costa do Coletivo Nós 2026",
+   "cargo": "senador",
+   "uf": "rn",
+   "src": "/fotos-tse/rn/clovis-costa-do-coletivo-nos-2026.webp"
+  },
+  {
+   "arquivo": "Coronel Hélio 2026",
+   "cargo": "senador",
+   "uf": "rn",
+   "src": "/fotos-tse/rn/coronel-helio-2026.webp"
   },
   {
    "arquivo": "Danniel Morais 2022",
@@ -2589,6 +5698,18 @@
    "src": "/fotos-tse/rn/dario-barbosa-2022.webp"
   },
   {
+   "arquivo": "Dário Barbosa 2026",
+   "cargo": "governador",
+   "uf": "rn",
+   "src": "/fotos-tse/rn/dario-barbosa-2026.webp"
+  },
+  {
+   "arquivo": "Dr. Joanilson 2010",
+   "cargo": "senador",
+   "uf": "rn",
+   "src": "/fotos-tse/rn/dr-joanilson-2010.webp"
+  },
+  {
    "arquivo": "Dr Joanilson 2018",
    "cargo": "senador",
    "uf": "rn",
@@ -2607,6 +5728,12 @@
    "src": "/fotos-tse/rn/freitas-jr-2022.webp"
   },
   {
+   "arquivo": "Gari Wendell Batista 2026",
+   "cargo": "senador",
+   "uf": "rn",
+   "src": "/fotos-tse/rn/gari-wendell-batista-2026.webp"
+  },
+  {
    "arquivo": "Garibaldi Filho 2018",
    "cargo": "senador",
    "uf": "rn",
@@ -2619,10 +5746,28 @@
    "src": "/fotos-tse/rn/geraldo-pinho-2022.webp"
   },
   {
+   "arquivo": "Godeiro Linharess 2026",
+   "cargo": "governador",
+   "uf": "rn",
+   "src": "/fotos-tse/rn/godeiro-linharess-2026.webp"
+  },
+  {
+   "arquivo": "Henrique Lyra 2026",
+   "cargo": "governador",
+   "uf": "rn",
+   "src": "/fotos-tse/rn/henrique-lyra-2026.webp"
+  },
+  {
    "arquivo": "Heró Bezerra 2018",
    "cargo": "governador",
    "uf": "rn",
    "src": "/fotos-tse/rn/hero-bezerra-2018.webp"
+  },
+  {
+   "arquivo": "Hugo Manso 2010",
+   "cargo": "senador",
+   "uf": "rn",
+   "src": "/fotos-tse/rn/hugo-manso-2010.webp"
   },
   {
    "arquivo": "Jácome 2018",
@@ -2641,6 +5786,12 @@
    "cargo": "senador",
    "uf": "rn",
    "src": "/fotos-tse/rn/levi-costa-2018.webp"
+  },
+  {
+   "arquivo": "Luciana Mandu 2026",
+   "cargo": "senador",
+   "uf": "rn",
+   "src": "/fotos-tse/rn/luciana-mandu-2026.webp"
   },
   {
    "arquivo": "Magnólia 2018",
@@ -2685,10 +5836,40 @@
    "src": "/fotos-tse/rn/professor-carlos-alberto-2018.webp"
   },
   {
+   "arquivo": "Professor Guilherme 2026",
+   "cargo": "senador",
+   "uf": "rn",
+   "src": "/fotos-tse/rn/professor-guilherme-2026.webp"
+  },
+  {
    "arquivo": "Professor Lailson 2018",
    "cargo": "senador",
    "uf": "rn",
    "src": "/fotos-tse/rn/professor-lailson-2018.webp"
+  },
+  {
+   "arquivo": "Professor Roberio Paulino 2026",
+   "cargo": "governador",
+   "uf": "rn",
+   "src": "/fotos-tse/rn/professor-roberio-paulino-2026.webp"
+  },
+  {
+   "arquivo": "Rafael Motta 2026",
+   "cargo": "senador",
+   "uf": "rn",
+   "src": "/fotos-tse/rn/rafael-motta-2026.webp"
+  },
+  {
+   "arquivo": "Roberto Ronconi 2014",
+   "cargo": "senador",
+   "uf": "rn",
+   "src": "/fotos-tse/rn/roberto-ronconi-2014.webp"
+  },
+  {
+   "arquivo": "Rodrigo de Bolsonaro 2026",
+   "cargo": "governador",
+   "uf": "rn",
+   "src": "/fotos-tse/rn/rodrigo-de-bolsonaro-2026.webp"
   },
   {
    "arquivo": "Rodrigo Vieira 2022",
@@ -2697,16 +5878,64 @@
    "src": "/fotos-tse/rn/rodrigo-vieira-2022.webp"
   },
   {
+   "arquivo": "Ronaldo Garcia 2010",
+   "cargo": "senador",
+   "uf": "rn",
+   "src": "/fotos-tse/rn/ronaldo-garcia-2010.webp"
+  },
+  {
    "arquivo": "Rosália Fernandes 2022",
    "cargo": "governador",
    "uf": "rn",
    "src": "/fotos-tse/rn/rosalia-fernandes-2022.webp"
   },
   {
+   "arquivo": "Rosália Fernandes 2026",
+   "cargo": "senador",
+   "uf": "rn",
+   "src": "/fotos-tse/rn/rosalia-fernandes-2026.webp"
+  },
+  {
+   "arquivo": "Sandro Pimentel 2010",
+   "cargo": "governador",
+   "uf": "rn",
+   "src": "/fotos-tse/rn/sandro-pimentel-2010.webp"
+  },
+  {
+   "arquivo": "Sandro Pimentel 2026",
+   "cargo": "senador",
+   "uf": "rn",
+   "src": "/fotos-tse/rn/sandro-pimentel-2026.webp"
+  },
+  {
+   "arquivo": "Sávio 2010",
+   "cargo": "senador",
+   "uf": "rn",
+   "src": "/fotos-tse/rn/savio-2010.webp"
+  },
+  {
+   "arquivo": "Simone Dutra 2014",
+   "cargo": "governador",
+   "uf": "rn",
+   "src": "/fotos-tse/rn/simone-dutra-2014.webp"
+  },
+  {
+   "arquivo": "Sonia Godeiro 2026",
+   "cargo": "senador",
+   "uf": "rn",
+   "src": "/fotos-tse/rn/sonia-godeiro-2026.webp"
+  },
+  {
    "arquivo": "Telma Gurgel 2018",
    "cargo": "senador",
    "uf": "rn",
    "src": "/fotos-tse/rn/telma-gurgel-2018.webp"
+  },
+  {
+   "arquivo": "Tércio Tinôco 2026",
+   "cargo": "senador",
+   "uf": "rn",
+   "src": "/fotos-tse/rn/tercio-tinoco-2026.webp"
   },
   {
    "arquivo": "Veterinaria Shirlei Medeiros 2022",
@@ -2719,6 +5948,30 @@
    "cargo": "senador",
    "uf": "ro",
    "src": "/fotos-tse/ro/acir-gurgacz-2022.webp"
+  },
+  {
+   "arquivo": "Acir Gurgacz 2026",
+   "cargo": "senador",
+   "uf": "ro",
+   "src": "/fotos-tse/ro/acir-gurgacz-2026.webp"
+  },
+  {
+   "arquivo": "Agnaldo Muniz 2010",
+   "cargo": "senador",
+   "uf": "ro",
+   "src": "/fotos-tse/ro/agnaldo-muniz-2010.webp"
+  },
+  {
+   "arquivo": "Aires Mota 2026",
+   "cargo": "senador",
+   "uf": "ro",
+   "src": "/fotos-tse/ro/aires-mota-2026.webp"
+  },
+  {
+   "arquivo": "Aluizio Vidal 2014",
+   "cargo": "senador",
+   "uf": "ro",
+   "src": "/fotos-tse/ro/aluizio-vidal-2014.webp"
   },
   {
    "arquivo": "Aluízio Vidal 2018",
@@ -2751,10 +6004,22 @@
    "src": "/fotos-tse/ro/dra-rosangela-lazaro-2022.webp"
   },
   {
+   "arquivo": "Engenheiro Thulio 2026",
+   "cargo": "senador",
+   "uf": "ro",
+   "src": "/fotos-tse/ro/engenheiro-thulio-2026.webp"
+  },
+  {
    "arquivo": "Expedito Junior 2022",
    "cargo": "senador",
    "uf": "ro",
    "src": "/fotos-tse/ro/expedito-junior-2022.webp"
+  },
+  {
+   "arquivo": "Expedito Netto 2026",
+   "cargo": "governador",
+   "uf": "ro",
+   "src": "/fotos-tse/ro/expedito-netto-2026.webp"
   },
   {
    "arquivo": "Fabricio Jurado 2018",
@@ -2769,6 +6034,42 @@
    "src": "/fotos-tse/ro/jesualdo-pires-2018.webp"
   },
   {
+   "arquivo": "Luciana Oliveira 2026",
+   "cargo": "senador",
+   "uf": "ro",
+   "src": "/fotos-tse/ro/luciana-oliveira-2026.webp"
+  },
+  {
+   "arquivo": "Luis Fernando 2026",
+   "cargo": "senador",
+   "uf": "ro",
+   "src": "/fotos-tse/ro/luis-fernando-2026.webp"
+  },
+  {
+   "arquivo": "Mariana Carvalho 2026",
+   "cargo": "senador",
+   "uf": "ro",
+   "src": "/fotos-tse/ro/mariana-carvalho-2026.webp"
+  },
+  {
+   "arquivo": "Neidinha 2026",
+   "cargo": "senador",
+   "uf": "ro",
+   "src": "/fotos-tse/ro/neidinha-2026.webp"
+  },
+  {
+   "arquivo": "Padre Ton 2014",
+   "cargo": "governador",
+   "uf": "ro",
+   "src": "/fotos-tse/ro/padre-ton-2014.webp"
+  },
+  {
+   "arquivo": "Pastor Aluizio Vidal 2010",
+   "cargo": "senador",
+   "uf": "ro",
+   "src": "/fotos-tse/ro/pastor-aluizio-vidal-2010.webp"
+  },
+  {
    "arquivo": "Pastor Edésio Fernandes 2018",
    "cargo": "senador",
    "uf": "ro",
@@ -2781,6 +6082,24 @@
    "src": "/fotos-tse/ro/pastor-josinelio-2022.webp"
   },
   {
+   "arquivo": "Pedro Abib 2026",
+   "cargo": "governador",
+   "uf": "ro",
+   "src": "/fotos-tse/ro/pedro-abib-2026.webp"
+  },
+  {
+   "arquivo": "Pimenta de Rondônia 2010",
+   "cargo": "senador",
+   "uf": "ro",
+   "src": "/fotos-tse/ro/pimenta-de-rondonia-2010.webp"
+  },
+  {
+   "arquivo": "Pimenta de Rondonia 2014",
+   "cargo": "governador",
+   "uf": "ro",
+   "src": "/fotos-tse/ro/pimenta-de-rondonia-2014.webp"
+  },
+  {
    "arquivo": "Pimenta de Rondonia 2018",
    "cargo": "governador",
    "uf": "ro",
@@ -2791,6 +6110,18 @@
    "cargo": "governador",
    "uf": "ro",
    "src": "/fotos-tse/ro/pimenta-de-rondonia-2022.webp"
+  },
+  {
+   "arquivo": "Prof Marcos Sussuarana 2010",
+   "cargo": "governador",
+   "uf": "ro",
+   "src": "/fotos-tse/ro/prof-marcos-sussuarana-2010.webp"
+  },
+  {
+   "arquivo": "Samuel Costa 2026",
+   "cargo": "governador",
+   "uf": "ro",
+   "src": "/fotos-tse/ro/samuel-costa-2026.webp"
   },
   {
    "arquivo": "Ted Wilson 2018",
@@ -2811,6 +6142,12 @@
    "src": "/fotos-tse/ro/vinicius-miguel-2018.webp"
   },
   {
+   "arquivo": "Aimberê Freitas 2010",
+   "cargo": "senador",
+   "uf": "rr",
+   "src": "/fotos-tse/rr/aimbere-freitas-2010.webp"
+  },
+  {
    "arquivo": "Angela Portela 2018",
    "cargo": "senador",
    "uf": "rr",
@@ -2823,16 +6160,82 @@
    "src": "/fotos-tse/rr/barto-macuxi-2022.webp"
   },
   {
+   "arquivo": "Bartô Macuxi 2026",
+   "cargo": "senador",
+   "uf": "rr",
+   "src": "/fotos-tse/rr/barto-macuxi-2026.webp"
+  },
+  {
+   "arquivo": "Chico Rodrigues 2026",
+   "cargo": "senador",
+   "uf": "rr",
+   "src": "/fotos-tse/rr/chico-rodrigues-2026.webp"
+  },
+  {
+   "arquivo": "Clébio Genuíno 2026",
+   "cargo": "governador",
+   "uf": "rr",
+   "src": "/fotos-tse/rr/clebio-genuino-2026.webp"
+  },
+  {
+   "arquivo": "Dionisio Alves 2014",
+   "cargo": "senador",
+   "uf": "rr",
+   "src": "/fotos-tse/rr/dionisio-alves-2014.webp"
+  },
+  {
    "arquivo": "Dr Ilderson 2022",
    "cargo": "senador",
    "uf": "rr",
    "src": "/fotos-tse/rr/dr-ilderson-2022.webp"
   },
   {
+   "arquivo": "Dr. Josy Carvalho 2014",
+   "cargo": "senador",
+   "uf": "rr",
+   "src": "/fotos-tse/rr/dr-josy-carvalho-2014.webp"
+  },
+  {
    "arquivo": "Fábio 2018",
    "cargo": "governador",
    "uf": "rr",
    "src": "/fotos-tse/rr/fabio-2018.webp"
+  },
+  {
+   "arquivo": "Farah Mesquita 2026",
+   "cargo": "governador",
+   "uf": "rr",
+   "src": "/fotos-tse/rr/farah-mesquita-2026.webp"
+  },
+  {
+   "arquivo": "Hamilton 2014",
+   "cargo": "governador",
+   "uf": "rr",
+   "src": "/fotos-tse/rr/hamilton-2014.webp"
+  },
+  {
+   "arquivo": "Helio Fernando Barbosa Lopes 2026",
+   "cargo": "senador",
+   "uf": "rr",
+   "src": "/fotos-tse/rr/helio-fernando-barbosa-lopes-2026.webp"
+  },
+  {
+   "arquivo": "Hilton Xavier 2026",
+   "cargo": "senador",
+   "uf": "rr",
+   "src": "/fotos-tse/rr/hilton-xavier-2026.webp"
+  },
+  {
+   "arquivo": "Hiperion de Oliveira 2026",
+   "cargo": "senador",
+   "uf": "rr",
+   "src": "/fotos-tse/rr/hiperion-de-oliveira-2026.webp"
+  },
+  {
+   "arquivo": "Hiran Gonçalves 2010",
+   "cargo": "senador",
+   "uf": "rr",
+   "src": "/fotos-tse/rr/hiran-goncalves-2010.webp"
   },
   {
    "arquivo": "Júlio Martins 2018",
@@ -2865,10 +6268,28 @@
    "src": "/fotos-tse/rr/maranhao-do-povao-2022.webp"
   },
   {
+   "arquivo": "Márcio Junqueira 2026",
+   "cargo": "senador",
+   "uf": "rr",
+   "src": "/fotos-tse/rr/marcio-junqueira-2026.webp"
+  },
+  {
+   "arquivo": "Mario Rocha 2026",
+   "cargo": "senador",
+   "uf": "rr",
+   "src": "/fotos-tse/rr/mario-rocha-2026.webp"
+  },
+  {
    "arquivo": "Mauricio Costa 2022",
    "cargo": "senador",
    "uf": "rr",
    "src": "/fotos-tse/rr/mauricio-costa-2022.webp"
+  },
+  {
+   "arquivo": "Mozarildo 2014",
+   "cargo": "senador",
+   "uf": "rr",
+   "src": "/fotos-tse/rr/mozarildo-2014.webp"
   },
   {
    "arquivo": "Ozeas Colares 2022",
@@ -2877,10 +6298,34 @@
    "src": "/fotos-tse/rr/ozeas-colares-2022.webp"
   },
   {
+   "arquivo": "Pastor Isamar 2026",
+   "cargo": "senador",
+   "uf": "rr",
+   "src": "/fotos-tse/rr/pastor-isamar-2026.webp"
+  },
+  {
    "arquivo": "Pr.isamar Ramalho 2018",
    "cargo": "senador",
    "uf": "rr",
    "src": "/fotos-tse/rr/pr-isamar-ramalho-2018.webp"
+  },
+  {
+   "arquivo": "Regina Tio Ivo 2026",
+   "cargo": "senador",
+   "uf": "rr",
+   "src": "/fotos-tse/rr/regina-tio-ivo-2026.webp"
+  },
+  {
+   "arquivo": "Robert Dagon 2010",
+   "cargo": "governador",
+   "uf": "rr",
+   "src": "/fotos-tse/rr/robert-dagon-2010.webp"
+  },
+  {
+   "arquivo": "Rogério Miranda 2026",
+   "cargo": "senador",
+   "uf": "rr",
+   "src": "/fotos-tse/rr/rogerio-miranda-2026.webp"
   },
   {
    "arquivo": "Rudson Leite 2018",
@@ -2901,6 +6346,12 @@
    "src": "/fotos-tse/rr/telma-taurepang-2018.webp"
   },
   {
+   "arquivo": "Telmário Mota 2010",
+   "cargo": "senador",
+   "uf": "rr",
+   "src": "/fotos-tse/rr/telmario-mota-2010.webp"
+  },
+  {
    "arquivo": "Telmário Mota 2018",
    "cargo": "governador",
    "uf": "rr",
@@ -2911,6 +6362,12 @@
    "cargo": "senador",
    "uf": "rr",
    "src": "/fotos-tse/rr/telmario-mota-2022.webp"
+  },
+  {
+   "arquivo": "Abgail Pereira 2010",
+   "cargo": "senador",
+   "uf": "rs",
+   "src": "/fotos-tse/rs/abgail-pereira-2010.webp"
   },
   {
    "arquivo": "Abigail Pereira 2018",
@@ -2931,6 +6388,18 @@
    "src": "/fotos-tse/rs/argenta-2022.webp"
   },
   {
+   "arquivo": "Aroldo Medina 2010",
+   "cargo": "governador",
+   "uf": "rs",
+   "src": "/fotos-tse/rs/aroldo-medina-2010.webp"
+  },
+  {
+   "arquivo": "Berna Menezes 2010",
+   "cargo": "senador",
+   "uf": "rs",
+   "src": "/fotos-tse/rs/berna-menezes-2010.webp"
+  },
+  {
    "arquivo": "Carlos Messalla 2022",
    "cargo": "governador",
    "uf": "rs",
@@ -2941,6 +6410,18 @@
    "cargo": "senador",
    "uf": "rs",
    "src": "/fotos-tse/rs/carmen-flores-2018.webp"
+  },
+  {
+   "arquivo": "Cesar Pontes 2026",
+   "cargo": "governador",
+   "uf": "rs",
+   "src": "/fotos-tse/rs/cesar-pontes-2026.webp"
+  },
+  {
+   "arquivo": "Ciro Machado 2014",
+   "cargo": "senador",
+   "uf": "rs",
+   "src": "/fotos-tse/rs/ciro-machado-2014.webp"
   },
   {
    "arquivo": "Cleber Soares 2018",
@@ -2955,10 +6436,22 @@
    "src": "/fotos-tse/rs/comandante-nadia-2022.webp"
   },
   {
+   "arquivo": "Daniela Mulheres Socialistas 2026",
+   "cargo": "senador",
+   "uf": "rs",
+   "src": "/fotos-tse/rs/daniela-mulheres-socialistas-2026.webp"
+  },
+  {
    "arquivo": "Dra. Sandra Weber 2018",
    "cargo": "senador",
    "uf": "rs",
    "src": "/fotos-tse/rs/dra-sandra-weber-2018.webp"
+  },
+  {
+   "arquivo": "Estivalete 2014",
+   "cargo": "governador",
+   "uf": "rs",
+   "src": "/fotos-tse/rs/estivalete-2014.webp"
   },
   {
    "arquivo": "Fabiana Sanguiné 2022",
@@ -2971,6 +6464,30 @@
    "cargo": "senador",
    "uf": "rs",
    "src": "/fotos-tse/rs/francisco-settineri-2022.webp"
+  },
+  {
+   "arquivo": "Frederico Antunes 2026",
+   "cargo": "senador",
+   "uf": "rs",
+   "src": "/fotos-tse/rs/frederico-antunes-2026.webp"
+  },
+  {
+   "arquivo": "Gold 2014",
+   "cargo": "senador",
+   "uf": "rs",
+   "src": "/fotos-tse/rs/gold-2014.webp"
+  },
+  {
+   "arquivo": "Humberto Carvalho 2010",
+   "cargo": "governador",
+   "uf": "rs",
+   "src": "/fotos-tse/rs/humberto-carvalho-2010.webp"
+  },
+  {
+   "arquivo": "Humberto Carvalho 2014",
+   "cargo": "governador",
+   "uf": "rs",
+   "src": "/fotos-tse/rs/humberto-carvalho-2014.webp"
   },
   {
    "arquivo": "Jairo Jorge 2018",
@@ -2991,16 +6508,46 @@
    "src": "/fotos-tse/rs/jose-fogaca-2018.webp"
   },
   {
+   "arquivo": "Jose Schinaider 2010",
+   "cargo": "senador",
+   "uf": "rs",
+   "src": "/fotos-tse/rs/jose-schinaider-2010.webp"
+  },
+  {
+   "arquivo": "Julio Flores 2010",
+   "cargo": "governador",
+   "uf": "rs",
+   "src": "/fotos-tse/rs/julio-flores-2010.webp"
+  },
+  {
+   "arquivo": "Julio Flores 2014",
+   "cargo": "senador",
+   "uf": "rs",
+   "src": "/fotos-tse/rs/julio-flores-2014.webp"
+  },
+  {
    "arquivo": "Julio Flores 2018",
    "cargo": "governador",
    "uf": "rs",
    "src": "/fotos-tse/rs/julio-flores-2018.webp"
   },
   {
+   "arquivo": "Luciano do Mlb 2026",
+   "cargo": "senador",
+   "uf": "rs",
+   "src": "/fotos-tse/rs/luciano-do-mlb-2026.webp"
+  },
+  {
    "arquivo": "Luis Carlos Heinze 2022",
    "cargo": "governador",
    "uf": "rs",
    "src": "/fotos-tse/rs/luis-carlos-heinze-2022.webp"
+  },
+  {
+   "arquivo": "Marcelo Maranata 2026",
+   "cargo": "governador",
+   "uf": "rs",
+   "src": "/fotos-tse/rs/marcelo-maranata-2026.webp"
   },
   {
    "arquivo": "Mario Bernd 2018",
@@ -3027,10 +6574,46 @@
    "src": "/fotos-tse/rs/mateus-bandeira-2018.webp"
   },
   {
+   "arquivo": "Milton Cardoso 2026",
+   "cargo": "senador",
+   "uf": "rs",
+   "src": "/fotos-tse/rs/milton-cardoso-2026.webp"
+  },
+  {
+   "arquivo": "Montserrat Martins 2010",
+   "cargo": "governador",
+   "uf": "rs",
+   "src": "/fotos-tse/rs/montserrat-martins-2010.webp"
+  },
+  {
    "arquivo": "Paulo Rosa 2022",
    "cargo": "senador",
    "uf": "rs",
    "src": "/fotos-tse/rs/paulo-rosa-2022.webp"
+  },
+  {
+   "arquivo": "Pedro Ruas 2010",
+   "cargo": "governador",
+   "uf": "rs",
+   "src": "/fotos-tse/rs/pedro-ruas-2010.webp"
+  },
+  {
+   "arquivo": "Pimenta 2026",
+   "cargo": "senador",
+   "uf": "rs",
+   "src": "/fotos-tse/rs/pimenta-2026.webp"
+  },
+  {
+   "arquivo": "Priscila Voigt 2026",
+   "cargo": "governador",
+   "uf": "rs",
+   "src": "/fotos-tse/rs/priscila-voigt-2026.webp"
+  },
+  {
+   "arquivo": "Prof Marcos Monteiro 2010",
+   "cargo": "senador",
+   "uf": "rs",
+   "src": "/fotos-tse/rs/prof-marcos-monteiro-2010.webp"
   },
   {
    "arquivo": "Professor Nado 2022",
@@ -3039,16 +6622,58 @@
    "src": "/fotos-tse/rs/professor-nado-2022.webp"
   },
   {
+   "arquivo": "Regis Ethur 2026",
+   "cargo": "senador",
+   "uf": "rs",
+   "src": "/fotos-tse/rs/regis-ethur-2026.webp"
+  },
+  {
    "arquivo": "Rejane de Oliveira 2022",
    "cargo": "governador",
    "uf": "rs",
    "src": "/fotos-tse/rs/rejane-de-oliveira-2022.webp"
   },
   {
+   "arquivo": "Rejane de Oliveira 2026",
+   "cargo": "governador",
+   "uf": "rs",
+   "src": "/fotos-tse/rs/rejane-de-oliveira-2026.webp"
+  },
+  {
+   "arquivo": "Renato Jaguarão 2026",
+   "cargo": "senador",
+   "uf": "rs",
+   "src": "/fotos-tse/rs/renato-jaguarao-2026.webp"
+  },
+  {
+   "arquivo": "Ric Jones 2026",
+   "cargo": "senador",
+   "uf": "rs",
+   "src": "/fotos-tse/rs/ric-jones-2026.webp"
+  },
+  {
    "arquivo": "Ricardo Jobim 2022",
    "cargo": "governador",
    "uf": "rs",
    "src": "/fotos-tse/rs/ricardo-jobim-2022.webp"
+  },
+  {
+   "arquivo": "Rigotto 2026",
+   "cargo": "senador",
+   "uf": "rs",
+   "src": "/fotos-tse/rs/rigotto-2026.webp"
+  },
+  {
+   "arquivo": "Roberto Gross 2010",
+   "cargo": "senador",
+   "uf": "rs",
+   "src": "/fotos-tse/rs/roberto-gross-2010.webp"
+  },
+  {
+   "arquivo": "Roberto Robaina 2014",
+   "cargo": "governador",
+   "uf": "rs",
+   "src": "/fotos-tse/rs/roberto-robaina-2014.webp"
   },
   {
    "arquivo": "Roberto Robaina 2018",
@@ -3069,10 +6694,40 @@
    "src": "/fotos-tse/rs/sanny-figueiredo-2022.webp"
   },
   {
+   "arquivo": "Schneider 2010",
+   "cargo": "governador",
+   "uf": "rs",
+   "src": "/fotos-tse/rs/schneider-2010.webp"
+  },
+  {
+   "arquivo": "Simone Leite 2014",
+   "cargo": "senador",
+   "uf": "rs",
+   "src": "/fotos-tse/rs/simone-leite-2014.webp"
+  },
+  {
+   "arquivo": "Tania Peres 2026",
+   "cargo": "senador",
+   "uf": "rs",
+   "src": "/fotos-tse/rs/tania-peres-2026.webp"
+  },
+  {
+   "arquivo": "Vera Guasso 2010",
+   "cargo": "senador",
+   "uf": "rs",
+   "src": "/fotos-tse/rs/vera-guasso-2010.webp"
+  },
+  {
    "arquivo": "Vicente Bogo 2022",
    "cargo": "governador",
    "uf": "rs",
    "src": "/fotos-tse/rs/vicente-bogo-2022.webp"
+  },
+  {
+   "arquivo": "Vieira da Cunha 2014",
+   "cargo": "governador",
+   "uf": "rs",
+   "src": "/fotos-tse/rs/vieira-da-cunha-2014.webp"
   },
   {
    "arquivo": "Vieira da Cunha 2022",
@@ -3081,16 +6736,76 @@
    "src": "/fotos-tse/rs/vieira-da-cunha-2022.webp"
   },
   {
+   "arquivo": "Afrânio Boppré 2014",
+   "cargo": "governador",
+   "uf": "sc",
+   "src": "/fotos-tse/sc/afranio-boppre-2014.webp"
+  },
+  {
    "arquivo": "Afrânio Boppré 2022",
    "cargo": "senador",
    "uf": "sc",
    "src": "/fotos-tse/sc/afranio-boppre-2022.webp"
   },
   {
+   "arquivo": "Afrânio Boppré 2026",
+   "cargo": "senador",
+   "uf": "sc",
+   "src": "/fotos-tse/sc/afranio-boppre-2026.webp"
+  },
+  {
+   "arquivo": "Alan Alves Moreira 2014",
+   "cargo": "senador",
+   "uf": "sc",
+   "src": "/fotos-tse/sc/alan-alves-moreira-2014.webp"
+  },
+  {
+   "arquivo": "Alex 2010",
+   "cargo": "senador",
+   "uf": "sc",
+   "src": "/fotos-tse/sc/alex-2010.webp"
+  },
+  {
+   "arquivo": "Amadeu 2010",
+   "cargo": "governador",
+   "uf": "sc",
+   "src": "/fotos-tse/sc/amadeu-2010.webp"
+  },
+  {
+   "arquivo": "Ana Lucia da Silveira Machado 2026",
+   "cargo": "senador",
+   "uf": "sc",
+   "src": "/fotos-tse/sc/ana-lucia-da-silveira-machado-2026.webp"
+  },
+  {
+   "arquivo": "Beth Tiscoski 2010",
+   "cargo": "senador",
+   "uf": "sc",
+   "src": "/fotos-tse/sc/beth-tiscoski-2010.webp"
+  },
+  {
+   "arquivo": "Bruno Pedreiro do Pco 2026",
+   "cargo": "governador",
+   "uf": "sc",
+   "src": "/fotos-tse/sc/bruno-pedreiro-do-pco-2026.webp"
+  },
+  {
    "arquivo": "Camasão 2018",
    "cargo": "governador",
    "uf": "sc",
    "src": "/fotos-tse/sc/camasao-2018.webp"
+  },
+  {
+   "arquivo": "Carmelito 2010",
+   "cargo": "governador",
+   "uf": "sc",
+   "src": "/fotos-tse/sc/carmelito-2010.webp"
+  },
+  {
+   "arquivo": "Carol 2026",
+   "cargo": "senador",
+   "uf": "sc",
+   "src": "/fotos-tse/sc/carol-2026.webp"
   },
   {
    "arquivo": "Caroline Sant Anna 2022",
@@ -3111,10 +6826,22 @@
    "src": "/fotos-tse/sc/decio-lima-2018.webp"
   },
   {
+   "arquivo": "Décio Lima 2026",
+   "cargo": "senador",
+   "uf": "sc",
+   "src": "/fotos-tse/sc/decio-lima-2026.webp"
+  },
+  {
    "arquivo": "Diego Mezzogiorno 2018",
    "cargo": "senador",
    "uf": "sc",
    "src": "/fotos-tse/sc/diego-mezzogiorno-2018.webp"
+  },
+  {
+   "arquivo": "Elpídio Neves 2014",
+   "cargo": "governador",
+   "uf": "sc",
+   "src": "/fotos-tse/sc/elpidio-neves-2014.webp"
   },
   {
    "arquivo": "Esperidião Amin 2022",
@@ -3123,10 +6850,34 @@
    "src": "/fotos-tse/sc/esperidiao-amin-2022.webp"
   },
   {
+   "arquivo": "Fabiano Piovezan 2010",
+   "cargo": "senador",
+   "uf": "sc",
+   "src": "/fotos-tse/sc/fabiano-piovezan-2010.webp"
+  },
+  {
    "arquivo": "Gean Loureiro 2022",
    "cargo": "governador",
    "uf": "sc",
    "src": "/fotos-tse/sc/gean-loureiro-2022.webp"
+  },
+  {
+   "arquivo": "Ghizoni 2010",
+   "cargo": "senador",
+   "uf": "sc",
+   "src": "/fotos-tse/sc/ghizoni-2010.webp"
+  },
+  {
+   "arquivo": "Gilmar Salgado 2010",
+   "cargo": "governador",
+   "uf": "sc",
+   "src": "/fotos-tse/sc/gilmar-salgado-2010.webp"
+  },
+  {
+   "arquivo": "Gilmar Salgado 2014",
+   "cargo": "governador",
+   "uf": "sc",
+   "src": "/fotos-tse/sc/gilmar-salgado-2014.webp"
   },
   {
    "arquivo": "Gilmar Salgado 2022",
@@ -3141,6 +6892,12 @@
    "src": "/fotos-tse/sc/hilda-deola-2022.webp"
   },
   {
+   "arquivo": "Hugo Biehl 2010",
+   "cargo": "senador",
+   "uf": "sc",
+   "src": "/fotos-tse/sc/hugo-biehl-2010.webp"
+  },
+  {
    "arquivo": "Ideli Salvatti 2018",
    "cargo": "senador",
    "uf": "sc",
@@ -3153,10 +6910,28 @@
    "src": "/fotos-tse/sc/ingrid-assis-2018.webp"
   },
   {
+   "arquivo": "Janaina Deitos 2014",
+   "cargo": "governador",
+   "uf": "sc",
+   "src": "/fotos-tse/sc/janaina-deitos-2014.webp"
+  },
+  {
+   "arquivo": "Jeferson Rocha 2026",
+   "cargo": "senador",
+   "uf": "sc",
+   "src": "/fotos-tse/sc/jeferson-rocha-2026.webp"
+  },
+  {
    "arquivo": "Jesse Pereira 2018",
    "cargo": "governador",
    "uf": "sc",
    "src": "/fotos-tse/sc/jesse-pereira-2018.webp"
+  },
+  {
+   "arquivo": "Joaninha de Oliveira 2026",
+   "cargo": "senador",
+   "uf": "sc",
+   "src": "/fotos-tse/sc/joaninha-de-oliveira-2026.webp"
   },
   {
    "arquivo": "Jorge Boeira 2022",
@@ -3169,6 +6944,12 @@
    "cargo": "senador",
    "uf": "sc",
    "src": "/fotos-tse/sc/kennedy-nunes-2022.webp"
+  },
+  {
+   "arquivo": "Laís Chaud 2026",
+   "cargo": "governador",
+   "uf": "sc",
+   "src": "/fotos-tse/sc/lais-chaud-2026.webp"
   },
   {
    "arquivo": "Leandro Borges 2022",
@@ -3189,6 +6970,36 @@
    "src": "/fotos-tse/sc/luiz-barboza-2022.webp"
   },
   {
+   "arquivo": "Lunelli 2026",
+   "cargo": "senador",
+   "uf": "sc",
+   "src": "/fotos-tse/sc/lunelli-2026.webp"
+  },
+  {
+   "arquivo": "Marcelo Brigadeiro 2026",
+   "cargo": "governador",
+   "uf": "sc",
+   "src": "/fotos-tse/sc/marcelo-brigadeiro-2026.webp"
+  },
+  {
+   "arquivo": "Marcos Dorval 2026",
+   "cargo": "senador",
+   "uf": "sc",
+   "src": "/fotos-tse/sc/marcos-dorval-2026.webp"
+  },
+  {
+   "arquivo": "Marlene Soccas 2014",
+   "cargo": "governador",
+   "uf": "sc",
+   "src": "/fotos-tse/sc/marlene-soccas-2014.webp"
+  },
+  {
+   "arquivo": "Marlene Soccas 2026",
+   "cargo": "senador",
+   "uf": "sc",
+   "src": "/fotos-tse/sc/marlene-soccas-2026.webp"
+  },
+  {
    "arquivo": "Miriam Prochnow 2018",
    "cargo": "senador",
    "uf": "sc",
@@ -3199,6 +7010,12 @@
    "cargo": "governador",
    "uf": "sc",
    "src": "/fotos-tse/sc/odair-tramontin-2022.webp"
+  },
+  {
+   "arquivo": "Paulo Afonso 2010",
+   "cargo": "senador",
+   "uf": "sc",
+   "src": "/fotos-tse/sc/paulo-afonso-2010.webp"
   },
   {
    "arquivo": "Paulo Bauer 2018",
@@ -3225,10 +7042,28 @@
    "src": "/fotos-tse/sc/professor-antonio-2018.webp"
   },
   {
+   "arquivo": "Professor Marcus Sodré 2026",
+   "cargo": "governador",
+   "uf": "sc",
+   "src": "/fotos-tse/sc/professor-marcus-sodre-2026.webp"
+  },
+  {
    "arquivo": "Professor Pedro Cabral 2018",
    "cargo": "senador",
    "uf": "sc",
    "src": "/fotos-tse/sc/professor-pedro-cabral-2018.webp"
+  },
+  {
+   "arquivo": "Professor Valmir 2010",
+   "cargo": "governador",
+   "uf": "sc",
+   "src": "/fotos-tse/sc/professor-valmir-2010.webp"
+  },
+  {
+   "arquivo": "Professora Junara Ferraz 2014",
+   "cargo": "senador",
+   "uf": "sc",
+   "src": "/fotos-tse/sc/professora-junara-ferraz-2014.webp"
   },
   {
    "arquivo": "Raimundo Colombo 2018",
@@ -3243,6 +7078,12 @@
    "src": "/fotos-tse/sc/ralf-zimmer-2022.webp"
   },
   {
+   "arquivo": "Ralf Zimmer 2026",
+   "cargo": "governador",
+   "uf": "sc",
+   "src": "/fotos-tse/sc/ralf-zimmer-2026.webp"
+  },
+  {
    "arquivo": "Ricardo Lautert 2018",
    "cargo": "senador",
    "uf": "sc",
@@ -3255,10 +7096,64 @@
    "src": "/fotos-tse/sc/roberto-salum-2018.webp"
   },
   {
+   "arquivo": "Rosane de Souza 2014",
+   "cargo": "senador",
+   "uf": "sc",
+   "src": "/fotos-tse/sc/rosane-de-souza-2014.webp"
+  },
+  {
+   "arquivo": "Sargento Soares 2014",
+   "cargo": "senador",
+   "uf": "sc",
+   "src": "/fotos-tse/sc/sargento-soares-2014.webp"
+  },
+  {
+   "arquivo": "Túlio de Amorim Pfuetzenreiter 2026",
+   "cargo": "senador",
+   "uf": "sc",
+   "src": "/fotos-tse/sc/tulio-de-amorim-pfuetzenreiter-2026.webp"
+  },
+  {
    "arquivo": "Airton Costa 2022",
    "cargo": "senador",
    "uf": "se",
    "src": "/fotos-tse/se/airton-costa-2022.webp"
+  },
+  {
+   "arquivo": "Airton da Cgtb 2014",
+   "cargo": "governador",
+   "uf": "se",
+   "src": "/fotos-tse/se/airton-da-cgtb-2014.webp"
+  },
+  {
+   "arquivo": "André Moura 2026",
+   "cargo": "senador",
+   "uf": "se",
+   "src": "/fotos-tse/se/andre-moura-2026.webp"
+  },
+  {
+   "arquivo": "Antonio Leite 2010",
+   "cargo": "senador",
+   "uf": "se",
+   "src": "/fotos-tse/se/antonio-leite-2010.webp"
+  },
+  {
+   "arquivo": "Atamario Cordeiro 2010",
+   "cargo": "senador",
+   "uf": "se",
+   "src": "/fotos-tse/se/atamario-cordeiro-2010.webp"
+  },
+  {
+   "arquivo": "Betinho 2014",
+   "cargo": "governador",
+   "uf": "se",
+   "src": "/fotos-tse/se/betinho-2014.webp"
+  },
+  {
+   "arquivo": "Bila 2014",
+   "cargo": "senador",
+   "uf": "se",
+   "src": "/fotos-tse/se/bila-2014.webp"
   },
   {
    "arquivo": "Cadu Silva 2018",
@@ -3271,6 +7166,12 @@
    "cargo": "senador",
    "uf": "se",
    "src": "/fotos-tse/se/clarckson-messias-2018.webp"
+  },
+  {
+   "arquivo": "Coronel Rocha 2026",
+   "cargo": "senador",
+   "uf": "se",
+   "src": "/fotos-tse/se/coronel-rocha-2026.webp"
   },
   {
    "arquivo": "Delegada Danielle Garcia 2022",
@@ -3297,10 +7198,22 @@
    "src": "/fotos-tse/se/dr-emerson-2018.webp"
   },
   {
+   "arquivo": "Eduardo Amorim 2026",
+   "cargo": "senador",
+   "uf": "se",
+   "src": "/fotos-tse/se/eduardo-amorim-2026.webp"
+  },
+  {
    "arquivo": "Eduardo Cassini 2018",
    "cargo": "governador",
    "uf": "se",
    "src": "/fotos-tse/se/eduardo-cassini-2018.webp"
+  },
+  {
+   "arquivo": "Edvaldo 2026",
+   "cargo": "senador",
+   "uf": "se",
+   "src": "/fotos-tse/se/edvaldo-2026.webp"
   },
   {
    "arquivo": "Elinos Sabino 2022",
@@ -3309,10 +7222,28 @@
    "src": "/fotos-tse/se/elinos-sabino-2022.webp"
   },
   {
+   "arquivo": "Emanuel Cacho 2010",
+   "cargo": "senador",
+   "uf": "se",
+   "src": "/fotos-tse/se/emanuel-cacho-2010.webp"
+  },
+  {
+   "arquivo": "Emanuel Cacho 2026",
+   "cargo": "governador",
+   "uf": "se",
+   "src": "/fotos-tse/se/emanuel-cacho-2026.webp"
+  },
+  {
    "arquivo": "Gilvani Santos 2018",
    "cargo": "governador",
    "uf": "se",
    "src": "/fotos-tse/se/gilvani-santos-2018.webp"
+  },
+  {
+   "arquivo": "Gugu Liberato 2010",
+   "cargo": "senador",
+   "uf": "se",
+   "src": "/fotos-tse/se/gugu-liberato-2010.webp"
   },
   {
    "arquivo": "Henri Clay 2018",
@@ -3327,16 +7258,52 @@
    "src": "/fotos-tse/se/henri-clay-2022.webp"
   },
   {
+   "arquivo": "Henrique do Grupo Mexa-Se 2010",
+   "cargo": "governador",
+   "uf": "se",
+   "src": "/fotos-tse/se/henrique-do-grupo-mexa-se-2010.webp"
+  },
+  {
    "arquivo": "Heraldo Goes 2022",
    "cargo": "senador",
    "uf": "se",
    "src": "/fotos-tse/se/heraldo-goes-2022.webp"
   },
   {
+   "arquivo": "Iran Barbosa 2026",
+   "cargo": "senador",
+   "uf": "se",
+   "src": "/fotos-tse/se/iran-barbosa-2026.webp"
+  },
+  {
    "arquivo": "Jackson Barreto 2018",
    "cargo": "senador",
    "uf": "se",
    "src": "/fotos-tse/se/jackson-barreto-2018.webp"
+  },
+  {
+   "arquivo": "João Augusto Nascimento 2010",
+   "cargo": "senador",
+   "uf": "se",
+   "src": "/fotos-tse/se/joao-augusto-nascimento-2010.webp"
+  },
+  {
+   "arquivo": "Leonardo Dias 2010",
+   "cargo": "governador",
+   "uf": "se",
+   "src": "/fotos-tse/se/leonardo-dias-2010.webp"
+  },
+  {
+   "arquivo": "Lourdinha 2010",
+   "cargo": "senador",
+   "uf": "se",
+   "src": "/fotos-tse/se/lourdinha-2010.webp"
+  },
+  {
+   "arquivo": "Machado 2010",
+   "cargo": "senador",
+   "uf": "se",
+   "src": "/fotos-tse/se/machado-2010.webp"
   },
   {
    "arquivo": "Márcio Souza 2018",
@@ -3369,10 +7336,22 @@
    "src": "/fotos-tse/se/pastor-heleno-2018.webp"
   },
   {
+   "arquivo": "Paulinho da União Tur 2010",
+   "cargo": "senador",
+   "uf": "se",
+   "src": "/fotos-tse/se/paulinho-da-uniao-tur-2010.webp"
+  },
+  {
    "arquivo": "Prof Aroldo Felix 2022",
    "cargo": "governador",
    "uf": "se",
    "src": "/fotos-tse/se/prof-aroldo-felix-2022.webp"
+  },
+  {
+   "arquivo": "Prof. Lula 2010",
+   "cargo": "senador",
+   "uf": "se",
+   "src": "/fotos-tse/se/prof-lula-2010.webp"
   },
   {
    "arquivo": "Professor Jossimário Mick 2018",
@@ -3381,10 +7360,28 @@
    "src": "/fotos-tse/se/professor-jossimario-mick-2018.webp"
   },
   {
+   "arquivo": "Professor Marques 2014",
+   "cargo": "senador",
+   "uf": "se",
+   "src": "/fotos-tse/se/professor-marques-2014.webp"
+  },
+  {
+   "arquivo": "Professora Avilete 2010",
+   "cargo": "governador",
+   "uf": "se",
+   "src": "/fotos-tse/se/professora-avilete-2010.webp"
+  },
+  {
    "arquivo": "Professora Sonia Meire 2018",
    "cargo": "senador",
    "uf": "se",
    "src": "/fotos-tse/se/professora-sonia-meire-2018.webp"
+  },
+  {
+   "arquivo": "Renatinha 2026",
+   "cargo": "senador",
+   "uf": "se",
+   "src": "/fotos-tse/se/renatinha-2026.webp"
   },
   {
    "arquivo": "Reynaldo Nunes 2018",
@@ -3393,10 +7390,40 @@
    "src": "/fotos-tse/se/reynaldo-nunes-2018.webp"
   },
   {
+   "arquivo": "Ricardo Marques 2026",
+   "cargo": "governador",
+   "uf": "se",
+   "src": "/fotos-tse/se/ricardo-marques-2026.webp"
+  },
+  {
+   "arquivo": "Rodrigo Valadares 2026",
+   "cargo": "senador",
+   "uf": "se",
+   "src": "/fotos-tse/se/rodrigo-valadares-2026.webp"
+  },
+  {
+   "arquivo": "Taty  Cristina de Jesus 2026",
+   "cargo": "governador",
+   "uf": "se",
+   "src": "/fotos-tse/se/taty-cristina-de-jesus-2026.webp"
+  },
+  {
    "arquivo": "Valadares 2018",
    "cargo": "senador",
    "uf": "se",
    "src": "/fotos-tse/se/valadares-2018.webp"
+  },
+  {
+   "arquivo": "Vera Lucia 2010",
+   "cargo": "governador",
+   "uf": "se",
+   "src": "/fotos-tse/se/vera-lucia-2010.webp"
+  },
+  {
+   "arquivo": "Afonso Teixeira 2010",
+   "cargo": "senador",
+   "uf": "sp",
+   "src": "/fotos-tse/sp/afonso-teixeira-2010.webp"
   },
   {
    "arquivo": "Aldo Rebelo 2022",
@@ -3409,6 +7436,24 @@
    "cargo": "governador",
    "uf": "sp",
    "src": "/fotos-tse/sp/altino-2022.webp"
+  },
+  {
+   "arquivo": "Ana Luiza 2010",
+   "cargo": "senador",
+   "uf": "sp",
+   "src": "/fotos-tse/sp/ana-luiza-2010.webp"
+  },
+  {
+   "arquivo": "Ana Luiza 2014",
+   "cargo": "senador",
+   "uf": "sp",
+   "src": "/fotos-tse/sp/ana-luiza-2014.webp"
+  },
+  {
+   "arquivo": "Anai Caproni 2010",
+   "cargo": "governador",
+   "uf": "sp",
+   "src": "/fotos-tse/sp/anai-caproni-2010.webp"
   },
   {
    "arquivo": "Antônio Carlos 2022",
@@ -3429,6 +7474,12 @@
    "src": "/fotos-tse/sp/antonio-neto-2018.webp"
   },
   {
+   "arquivo": "Carlos Machado 2026",
+   "cargo": "governador",
+   "uf": "sp",
+   "src": "/fotos-tse/sp/carlos-machado-2026.webp"
+  },
+  {
    "arquivo": "Carol Vigliar 2022",
    "cargo": "governador",
    "uf": "sp",
@@ -3439,6 +7490,12 @@
    "cargo": "senador",
    "uf": "sp",
    "src": "/fotos-tse/sp/cidinha-2018.webp"
+  },
+  {
+   "arquivo": "Ciro 2010",
+   "cargo": "senador",
+   "uf": "sp",
+   "src": "/fotos-tse/sp/ciro-2010.webp"
   },
   {
    "arquivo": "Diogo da Luz 2018",
@@ -3453,10 +7510,34 @@
    "src": "/fotos-tse/sp/dr-azkoul-2022.webp"
   },
   {
+   "arquivo": "Dr. Redó 2010",
+   "cargo": "senador",
+   "uf": "sp",
+   "src": "/fotos-tse/sp/dr-redo-2010.webp"
+  },
+  {
    "arquivo": "Dra. Eliana Ferreira 2018",
    "cargo": "senador",
    "uf": "sp",
    "src": "/fotos-tse/sp/dra-eliana-ferreira-2018.webp"
+  },
+  {
+   "arquivo": "Dra Eliana Ferreira 2026",
+   "cargo": "senador",
+   "uf": "sp",
+   "src": "/fotos-tse/sp/dra-eliana-ferreira-2026.webp"
+  },
+  {
+   "arquivo": "Edmilson Costa 2014",
+   "cargo": "senador",
+   "uf": "sp",
+   "src": "/fotos-tse/sp/edmilson-costa-2014.webp"
+  },
+  {
+   "arquivo": "Ednelson Cesaretti 2026",
+   "cargo": "senador",
+   "uf": "sp",
+   "src": "/fotos-tse/sp/ednelson-cesaretti-2026.webp"
   },
   {
    "arquivo": "Edson Dorta 2022",
@@ -3477,10 +7558,46 @@
    "src": "/fotos-tse/sp/elvis-cezar-2022.webp"
   },
   {
+   "arquivo": "Fabio Feldmann 2010",
+   "cargo": "governador",
+   "uf": "sp",
+   "src": "/fotos-tse/sp/fabio-feldmann-2010.webp"
+  },
+  {
+   "arquivo": "Fernando Lucas 2014",
+   "cargo": "senador",
+   "uf": "sp",
+   "src": "/fotos-tse/sp/fernando-lucas-2014.webp"
+  },
+  {
    "arquivo": "Gabriel Colombo 2022",
    "cargo": "governador",
    "uf": "sp",
    "src": "/fotos-tse/sp/gabriel-colombo-2022.webp"
+  },
+  {
+   "arquivo": "Geraldo Rufino 2026",
+   "cargo": "senador",
+   "uf": "sp",
+   "src": "/fotos-tse/sp/geraldo-rufino-2026.webp"
+  },
+  {
+   "arquivo": "Gilberto Natalini 2014",
+   "cargo": "governador",
+   "uf": "sp",
+   "src": "/fotos-tse/sp/gilberto-natalini-2014.webp"
+  },
+  {
+   "arquivo": "Guto Schiavetto 2026",
+   "cargo": "senador",
+   "uf": "sp",
+   "src": "/fotos-tse/sp/guto-schiavetto-2026.webp"
+  },
+  {
+   "arquivo": "Izadora Dias 2026",
+   "cargo": "governador",
+   "uf": "sp",
+   "src": "/fotos-tse/sp/izadora-dias-2026.webp"
   },
   {
    "arquivo": "Janaina Paschoal 2022",
@@ -3495,16 +7612,46 @@
    "src": "/fotos-tse/sp/jilmar-tatto-2018.webp"
   },
   {
+   "arquivo": "Juraci Garcia 2014",
+   "cargo": "senador",
+   "uf": "sp",
+   "src": "/fotos-tse/sp/juraci-garcia-2014.webp"
+  },
+  {
+   "arquivo": "Kaka Wera 2014",
+   "cargo": "senador",
+   "uf": "sp",
+   "src": "/fotos-tse/sp/kaka-wera-2014.webp"
+  },
+  {
+   "arquivo": "Laércio Benko 2014",
+   "cargo": "governador",
+   "uf": "sp",
+   "src": "/fotos-tse/sp/laercio-benko-2014.webp"
+  },
+  {
    "arquivo": "Luiz Marinho 2018",
    "cargo": "governador",
    "uf": "sp",
    "src": "/fotos-tse/sp/luiz-marinho-2018.webp"
   },
   {
+   "arquivo": "Maíra de Souza 2026",
+   "cargo": "senador",
+   "uf": "sp",
+   "src": "/fotos-tse/sp/maira-de-souza-2026.webp"
+  },
+  {
    "arquivo": "Major Costa e Silva 2018",
    "cargo": "governador",
    "uf": "sp",
    "src": "/fotos-tse/sp/major-costa-e-silva-2018.webp"
+  },
+  {
+   "arquivo": "Mancha 2010",
+   "cargo": "governador",
+   "uf": "sp",
+   "src": "/fotos-tse/sp/mancha-2010.webp"
   },
   {
    "arquivo": "Mancha 2018",
@@ -3525,16 +7672,52 @@
    "src": "/fotos-tse/sp/marcelo-barbieri-2018.webp"
   },
   {
+   "arquivo": "Marcelo Henrique 2010",
+   "cargo": "senador",
+   "uf": "sp",
+   "src": "/fotos-tse/sp/marcelo-henrique-2010.webp"
+  },
+  {
+   "arquivo": "Marcio Alves 2026",
+   "cargo": "senador",
+   "uf": "sp",
+   "src": "/fotos-tse/sp/marcio-alves-2026.webp"
+  },
+  {
+   "arquivo": "Marina Silva 2026",
+   "cargo": "senador",
+   "uf": "sp",
+   "src": "/fotos-tse/sp/marina-silva-2026.webp"
+  },
+  {
+   "arquivo": "Maringoni 2014",
+   "cargo": "governador",
+   "uf": "sp",
+   "src": "/fotos-tse/sp/maringoni-2014.webp"
+  },
+  {
    "arquivo": "Mario Covas Neto 2018",
    "cargo": "senador",
    "uf": "sp",
    "src": "/fotos-tse/sp/mario-covas-neto-2018.webp"
   },
   {
+   "arquivo": "Marlene Campos Machado 2014",
+   "cargo": "senador",
+   "uf": "sp",
+   "src": "/fotos-tse/sp/marlene-campos-machado-2014.webp"
+  },
+  {
    "arquivo": "Maurren Maggi 2018",
    "cargo": "senador",
    "uf": "sp",
    "src": "/fotos-tse/sp/maurren-maggi-2018.webp"
+  },
+  {
+   "arquivo": "Moacyr Franco 2010",
+   "cargo": "senador",
+   "uf": "sp",
+   "src": "/fotos-tse/sp/moacyr-franco-2010.webp"
   },
   {
    "arquivo": "Moira Lázaro Mandato Coletivo 2018",
@@ -3547,6 +7730,12 @@
    "cargo": "senador",
    "uf": "sp",
    "src": "/fotos-tse/sp/pedro-henrique-de-cristo-2018.webp"
+  },
+  {
+   "arquivo": "Petter Maahs 2026",
+   "cargo": "senador",
+   "uf": "sp",
+   "src": "/fotos-tse/sp/petter-maahs-2026.webp"
   },
   {
    "arquivo": "Prof. Claudio Fernando 2018",
@@ -3573,10 +7762,22 @@
    "src": "/fotos-tse/sp/professora-silvia-ferraro-2018.webp"
   },
   {
+   "arquivo": "Raimundo Sena 2014",
+   "cargo": "governador",
+   "uf": "sp",
+   "src": "/fotos-tse/sp/raimundo-sena-2014.webp"
+  },
+  {
    "arquivo": "Ricardo Mellão 2022",
    "cargo": "senador",
    "uf": "sp",
    "src": "/fotos-tse/sp/ricardo-mellao-2022.webp"
+  },
+  {
+   "arquivo": "Ricardo Young 2010",
+   "cargo": "senador",
+   "uf": "sp",
+   "src": "/fotos-tse/sp/ricardo-young-2010.webp"
   },
   {
    "arquivo": "Rodrigo Tavares 2018",
@@ -3591,6 +7792,42 @@
    "src": "/fotos-tse/sp/rogerio-chequer-2018.webp"
   },
   {
+   "arquivo": "Romeu Tuma 2010",
+   "cargo": "senador",
+   "uf": "sp",
+   "src": "/fotos-tse/sp/romeu-tuma-2010.webp"
+  },
+  {
+   "arquivo": "Salles 2026",
+   "cargo": "senador",
+   "uf": "sp",
+   "src": "/fotos-tse/sp/salles-2026.webp"
+  },
+  {
+   "arquivo": "Senador Fláquer 2014",
+   "cargo": "senador",
+   "uf": "sp",
+   "src": "/fotos-tse/sp/senador-flaquer-2014.webp"
+  },
+  {
+   "arquivo": "Serpa 2010",
+   "cargo": "senador",
+   "uf": "sp",
+   "src": "/fotos-tse/sp/serpa-2010.webp"
+  },
+  {
+   "arquivo": "Skaf 2010",
+   "cargo": "governador",
+   "uf": "sp",
+   "src": "/fotos-tse/sp/skaf-2010.webp"
+  },
+  {
+   "arquivo": "Soninha Francine 2026",
+   "cargo": "senador",
+   "uf": "sp",
+   "src": "/fotos-tse/sp/soninha-francine-2026.webp"
+  },
+  {
    "arquivo": "Toninho Ferreira 2018",
    "cargo": "governador",
    "uf": "sp",
@@ -3601,6 +7838,12 @@
    "cargo": "senador",
    "uf": "sp",
    "src": "/fotos-tse/sp/tripoli-2018.webp"
+  },
+  {
+   "arquivo": "Vera Lúcia 2026",
+   "cargo": "governador",
+   "uf": "sp",
+   "src": "/fotos-tse/sp/vera-lucia-2026.webp"
   },
   {
    "arquivo": "Vinicius Poit 2022",
@@ -3615,6 +7858,30 @@
    "src": "/fotos-tse/sp/vivian-mendes-2022.webp"
   },
   {
+   "arquivo": "Wagner Farias 2014",
+   "cargo": "governador",
+   "uf": "sp",
+   "src": "/fotos-tse/sp/wagner-farias-2014.webp"
+  },
+  {
+   "arquivo": "Walter Ciglioni 2014",
+   "cargo": "governador",
+   "uf": "sp",
+   "src": "/fotos-tse/sp/walter-ciglioni-2014.webp"
+  },
+  {
+   "arquivo": "Weller Gonçalves 2026",
+   "cargo": "senador",
+   "uf": "sp",
+   "src": "/fotos-tse/sp/weller-goncalves-2026.webp"
+  },
+  {
+   "arquivo": "William Teixeira 2026",
+   "cargo": "senador",
+   "uf": "sp",
+   "src": "/fotos-tse/sp/william-teixeira-2026.webp"
+  },
+  {
    "arquivo": "Andrea Schmidt 2022",
    "cargo": "senador",
    "uf": "to",
@@ -3627,10 +7894,22 @@
    "src": "/fotos-tse/to/antonio-jorge-2018.webp"
   },
   {
+   "arquivo": "Apóstolo Flavio Braga 2026",
+   "cargo": "senador",
+   "uf": "to",
+   "src": "/fotos-tse/to/apostolo-flavio-braga-2026.webp"
+  },
+  {
    "arquivo": "Ataídes de Oliveira 2022",
    "cargo": "senador",
    "uf": "to",
    "src": "/fotos-tse/to/ataides-de-oliveira-2022.webp"
+  },
+  {
+   "arquivo": "Ataides de Oliveira 2026",
+   "cargo": "governador",
+   "uf": "to",
+   "src": "/fotos-tse/to/ataides-de-oliveira-2026.webp"
   },
   {
    "arquivo": "Ataídes Oliveira 2018",
@@ -3651,10 +7930,22 @@
    "src": "/fotos-tse/to/carmen-hannud-2022.webp"
   },
   {
+   "arquivo": "Ceiça 2014",
+   "cargo": "senador",
+   "uf": "to",
+   "src": "/fotos-tse/to/ceica-2014.webp"
+  },
+  {
    "arquivo": "Cesar Simoni 2018",
    "cargo": "governador",
    "uf": "to",
    "src": "/fotos-tse/to/cesar-simoni-2018.webp"
+  },
+  {
+   "arquivo": "Coronel Nilton Santos 2026",
+   "cargo": "senador",
+   "uf": "to",
+   "src": "/fotos-tse/to/coronel-nilton-santos-2026.webp"
   },
   {
    "arquivo": "Coronel Ricardo Macedo 2022",
@@ -3669,10 +7960,46 @@
    "src": "/fotos-tse/to/dr-luciano-do-oswaldo-cruz-2022.webp"
   },
   {
+   "arquivo": "Du Pereira 2026",
+   "cargo": "governador",
+   "uf": "to",
+   "src": "/fotos-tse/to/du-pereira-2026.webp"
+  },
+  {
+   "arquivo": "Elvio Quirino 2014",
+   "cargo": "senador",
+   "uf": "to",
+   "src": "/fotos-tse/to/elvio-quirino-2014.webp"
+  },
+  {
+   "arquivo": "Eula Angelim 2014",
+   "cargo": "governador",
+   "uf": "to",
+   "src": "/fotos-tse/to/eula-angelim-2014.webp"
+  },
+  {
+   "arquivo": "Fábio Ribeiro 2026",
+   "cargo": "senador",
+   "uf": "to",
+   "src": "/fotos-tse/to/fabio-ribeiro-2026.webp"
+  },
+  {
    "arquivo": "Farlei O Federal 2018",
    "cargo": "senador",
    "uf": "to",
    "src": "/fotos-tse/to/farlei-o-federal-2018.webp"
+  },
+  {
+   "arquivo": "Gaguim 2026",
+   "cargo": "senador",
+   "uf": "to",
+   "src": "/fotos-tse/to/gaguim-2026.webp"
+  },
+  {
+   "arquivo": "Helio Rodrigues Bolsonaro 2026",
+   "cargo": "senador",
+   "uf": "to",
+   "src": "/fotos-tse/to/helio-rodrigues-bolsonaro-2026.webp"
   },
   {
    "arquivo": "Irajá 2022",
@@ -3711,6 +8038,12 @@
    "src": "/fotos-tse/to/melk-aires-2018.webp"
   },
   {
+   "arquivo": "Osvany Luz 2026",
+   "cargo": "senador",
+   "uf": "to",
+   "src": "/fotos-tse/to/osvany-luz-2026.webp"
+  },
+  {
    "arquivo": "Pastor Claudemir Lopes 2022",
    "cargo": "senador",
    "uf": "to",
@@ -3721,6 +8054,48 @@
    "cargo": "senador",
    "uf": "to",
    "src": "/fotos-tse/to/paulo-mourao-2018.webp"
+  },
+  {
+   "arquivo": "Paulo Mourão 2026",
+   "cargo": "senador",
+   "uf": "to",
+   "src": "/fotos-tse/to/paulo-mourao-2026.webp"
+  },
+  {
+   "arquivo": "Potengy 2014",
+   "cargo": "governador",
+   "uf": "to",
+   "src": "/fotos-tse/to/potengy-2014.webp"
+  },
+  {
+   "arquivo": "Prof Witer Naves 2026",
+   "cargo": "governador",
+   "uf": "to",
+   "src": "/fotos-tse/to/prof-witer-naves-2026.webp"
+  },
+  {
+   "arquivo": "Professor Osvaldo 2026",
+   "cargo": "senador",
+   "uf": "to",
+   "src": "/fotos-tse/to/professor-osvaldo-2026.webp"
+  },
+  {
+   "arquivo": "Ronaldo Dimas 2026",
+   "cargo": "senador",
+   "uf": "to",
+   "src": "/fotos-tse/to/ronaldo-dimas-2026.webp"
+  },
+  {
+   "arquivo": "Siqueira Campos Jr 2026",
+   "cargo": "governador",
+   "uf": "to",
+   "src": "/fotos-tse/to/siqueira-campos-jr-2026.webp"
+  },
+  {
+   "arquivo": "Vanderlei Luxemburgo 2026",
+   "cargo": "senador",
+   "uf": "to",
+   "src": "/fotos-tse/to/vanderlei-luxemburgo-2026.webp"
   },
   {
    "arquivo": "Vicentinho 2018",
