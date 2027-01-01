@@ -1,0 +1,43 @@
+# Fotos dos candidatos menores do TSE (CC-BY), de 2006 em diante (ADR 0145): scripts/fotos-tse.mjs grava
+# public/fotos-tse/ e o índice fotos.json. O container do Claude não alcança o TSE; o runner sim.
+name: Fotos do TSE
+on:
+  workflow_dispatch:
+    inputs:
+      anos:
+        description: 'Anos (separados por vírgula)'
+        default: '2006,2010,2014,2018,2022,2026'
+permissions:
+  contents: write
+concurrency:
+  group: fotos-tse
+  cancel-in-progress: false
+jobs:
+  fotos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-audit --no-fund && npm install --no-audit --no-fund --no-save sharp
+      - name: Fotos
+        run: |
+          for a in $(echo "${{ github.event.inputs.anos || '2006,2010,2014,2018,2022,2026' }}" | tr ',' ' '); do
+            node --max-old-space-size=8000 scripts/fotos-tse.mjs --anos $a || echo "falhou $a"
+          done
+      - name: Gravar as fotos
+        run: |
+          git config user.name "Matheus Sigoli"
+          git config user.email "224589668+matheus-sigoli@users.noreply.github.com"
+          git add public/fotos-tse
+          if git diff --cached --quiet; then echo "nenhuma foto nova"; exit 0; fi
+          git commit -qm "Fotos dos candidatos menores (TSE, CC-BY)"
+          for i in 1 2 3 4 5; do
+            git push -q origin HEAD:main && exit 0
+            sleep $((i * 10)); git pull -q --rebase origin main
+          done
+          exit 1

@@ -541,6 +541,18 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
   const titularesAno = useArquivo<Record<string, Record<string, Titular[]>>>(() => buscar<Record<string, Record<string, Titular[]>>>(`/data/${ano}/titulares.json`).catch(() => ({})), `titulares:${ano}`);
   const ondeTitular = cargoSlug === 'presidente' ? 'br' : cargoSlug === 'prefeito' ? (cid ?? (mun && !multi ? mun : null)) : abr.length === 2 && abr !== 'br' ? abr : null;
   const titulares = ondeTitular ? titularesAno.dados?.[cargoSlug]?.[ondeTitular] ?? null : null;
+  // Senado (ADR 0145): o slide mostra o governador eleito na mesma eleição no lugar do titular (2º turno, se houve);
+  // sem governador eleito nos dados (eleição indireta, outro ano), não mostra ninguém
+  const ufGov = cargoSlug === 'senador' && abr.length === 2 && abr !== 'br' ? abr : null;
+  const govEleito = useArquivo<{ nome: string; partido?: string } | null>(ufGov ? async () => {
+    for (const t of [2, 1]) {
+      let d: ArquivoResultado;
+      try { d = await buscar<ArquivoResultado>(`/data/${ano}/governador/${t}/${ufGov}.json`); } catch { continue; }
+      const c = (d.cands ?? []).find((x) => (x as { eleito?: boolean }).eleito);
+      return c ? { nome: c.nome, partido: c.partido } : null;
+    }
+    return null;
+  } : null, `goveleito:${ano}:${ufGov ?? '-'}`);
 
   const visao = useMemo(() => {
     if (!resultado.dados) return null;
@@ -740,7 +752,16 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
   const infoboxWiki = useMemo(() => {
     if (!wiki || !visao || !visao.vencedores) return null;
     const { blocos, total } = blocosDaLegenda(visao);
-    return { titulo: `Candidato mais votado por ${unidadeWiki} (${votos(total)}):`, blocos: blocos.map((b) => ({ ...b, faixas: b.faixas.map((f) => ({ cor: f.cor, n: f.n, rotulo: rotuloFaixa(f.k) })) })) };
+    const locais = unidadeWiki !== 'município';
+    const bs = [...blocos].sort((a, b) => b.pct - a.pct);
+    return {
+      titulo: `Candidato mais votado por ${unidadeWiki} (${votos(total)}):`,
+      blocos: bs.map((b) => ({ ...b, faixas: b.faixas.map((f) => ({ cor: f.cor, k: f.k, n: f.n, rotulo: rotuloFaixa(f.k) })) })),
+      unidades: locais ? 'Locais' : 'Municípios',
+      rotuloVotos: abr === 'br' ? 'Votos no país' : cid ? 'Votos na cidade' : 'Votos no estado',
+      outros: Math.max(0, 1 - bs.reduce((t, b) => t + b.pct, 0)),
+      rodape: [`Principal: resultado ${locais ? `dos ${votos(total)} locais de votação` : `dos ${votos(total)} municípios`}`],
+    };
   }, [wiki, visao]); // eslint-disable-line react-hooks/exhaustive-deps
   const dadosInfobox = useMemo((): DadosInfobox | null => {
     if (!wiki || !visao) return null;
@@ -761,7 +782,7 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
       titular: titulares?.length === 1 ? { nome: titulo(titulares[0].nome), partido: titulares[0].partido } : undefined,
       eleito: el ? { nome: titulo(el.nome), partido: el.partido } : undefined,
     };
-  }, [wiki, visao, abr, ano, cargo, cargoSlug, turno, titulares]);
+  }, [wiki, visao, abr, ano, cargo, cargoSlug, turno, titulares, govEleito.dados]);
   const [slide, setSlide] = useState<{ dados: DadosSlide; mapa: { svg: string; w: number; h: number } | null } | null>(null);
   const dadosSlide = (): DadosSlide => {
     const a = arquivoPainel as ArquivoResultado;
@@ -774,12 +795,17 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
       arquivo: `sigoli-${ano}-${cargoSlug}${turno === 2 ? '-2turno' : ''}-${cid ?? abr}`,
       // titular (ADR 0138): no Senado, só quando há uma vaga só
       totais: visao!.totais ? [...visao!.totais] : undefined, votosPorEleitor: (a as { votosPorEleitor?: number }).votosPorEleitor,
-      titular: titulares?.length === 1 ? { nome: titulares[0].nome, partido: titulares[0].partido } : undefined,
+      titular: cargoSlug === 'senador'
+        ? (govEleito.dados ? { nome: titulo(govEleito.dados.nome), partido: govEleito.dados.partido, rotulo: 'Governador eleito', cargo: 'governador' } : undefined)
+        : titulares?.length === 1 ? { nome: titulares[0].nome, partido: titulares[0].partido } : undefined,
+      // duas vagas no Senado: o gerador oferece o slide só do 1º colocado (ADR 0145)
+      vagas: cargoSlug === 'senador' ? Math.max(1, ls.filter((l) => l.eleito).length) : undefined,
       cands: ls.map((l) => {
         const v = l.vices?.find((x) => x.tipo === 'v');
+        const sup = (l.vices ?? []).filter((x) => x.tipo === 's1' || x.tipo === 's2').sort((x, y) => x.tipo.localeCompare(y.tipo));
         return {
           nome: titulo(l.nome), nomeCompleto: (() => { const nc = (a.cands[Number(l.chave.slice(2))] as { nc?: string } | undefined)?.nc; return nc ? titulo(nc) : undefined; })(), partido: l.partido, logo: pastaLogo(l.partido), logoCol: cargo.slug === 'presidente' && l.coligacao ? normalizarChave(l.coligacao) : undefined, pct: l.pct, votos: l.votos, cor: l.faixas['50'],
-          vice: v ? `Vice: ${titulo(v.nome)}${v.partido ? ` (${v.partido})` : ''}` : undefined,
+          vice: v ? `Vice: ${titulo(v.nome)}${v.partido ? ` (${v.partido})` : ''}` : sup.length ? textoSuplentes(sup) : undefined,
           vitorias: vitorias ? textoVitorias(vitorias, l.chave)?.replace(/^./, (x) => x.toUpperCase()) ?? undefined : undefined,
           coligacao: l.coligacao ? titulo(l.coligacao) : undefined, composicao: l.composicao ? formatarComposicao(l.composicao, l.partido, v?.partido) : undefined,
           eleito: !mun && l.eleito, segundoTurno: !mun && l.segundoTurno,
@@ -1306,3 +1332,10 @@ function linhaVencedor(arq: ArquivoResultado, regs: ArquivoResultado['mun'][stri
   return `${quem} · ${pct(soma[idx] / validos)}`;
 }
 
+
+/** «Suplentes: Carlos Ramiro e Ari Fernandes (PT)»; partidos diferentes: «Zulaiê Cobra (PSDB) e Natanael Miranda (PFL)» (ADR 0145) */
+function textoSuplentes(sup: { nome: string; partido?: string }[]) {
+  const ps = [...new Set(sup.map((x) => x.partido ?? ''))];
+  const nomes = ps.length === 1 ? `${sup.map((x) => titulo(x.nome)).join(' e ')}${ps[0] ? ` (${ps[0]})` : ''}` : sup.map((x) => `${titulo(x.nome)}${x.partido ? ` (${x.partido})` : ''}`).join(' e ');
+  return `${sup.length > 1 ? 'Suplentes' : 'Suplente'}: ${nomes}`;
+}
