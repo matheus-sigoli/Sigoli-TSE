@@ -11,6 +11,7 @@ on:
     paths:
       - .github/workflows/fotos-drive.yml
       - scripts/fotos-drive.mjs
+      - scripts/fotos-casa.py
       - data/fotos-drive.json
 
 concurrency:
@@ -30,6 +31,8 @@ jobs:
           node-version: 22
       - run: npm install --no-audit --no-fund --no-save sharp
       - run: node scripts/fotos-drive.mjs
+      # estado de origem das fotos nacionais (ADR 0144)
+      - run: python3 scripts/fotos-casa.py
       - name: Gravar as fotos
         run: |
           git config user.name "Matheus Sigoli"
