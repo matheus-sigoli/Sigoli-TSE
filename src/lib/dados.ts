@@ -45,13 +45,15 @@ const BAIRROS_IBGE = /^\/geo\/bairros\//;
 const OUTROS_PAISES = /^\/(data|geo)\/(es|ar|us|co|cl|pe|mx|pt|jp|bo|de|uy|uk|cr|py)\//;
 const urlDe = (url: string) => (FRANCA.test(url) || LOCAIS_AREAS.test(url) ? baseMunicipal('/data/2000/') + url : RUSSIA.test(url) || BAIRROS_IBGE.test(url) ? baseMunicipal('/data/2004/') + url : ANO1998.test(url) || OUTROS_PAISES.test(url) ? baseMunicipal('/data/2008/') + url : REPUBLICA_VELHA.test(url) ? baseMunicipal('/data/2012/') + url : MUNICIPAL.test(url) ? baseMunicipal(url) + url : url.startsWith('/data/') || url.startsWith('/geo/') ? BASE_DADOS + url : url);
 
+import { padronizarSiglas } from './siglas';
 export function buscar<T>(url: string): Promise<T> {
   let p = cache.get(url) as Promise<T> | undefined;
   if (!p) {
     p = fetch(urlDe(url)).then(async (r) => {
       if (r.status === 404) throw new ArquivoAusente(url);
       if (!r.ok) throw new Error(`Falha ao carregar ${url} (HTTP ${r.status})`);
-      return r.json() as Promise<T>;
+      const j = await r.json();
+      return (url.startsWith('/data/') ? padronizarSiglas(j) : j) as T;
     });
     p.catch(() => cache.delete(url)); // permite tentar de novo
     cache.set(url, p);
@@ -563,7 +565,8 @@ async function buscarMalhaRegiao(ano: number, uf: string, ibges: string[], nivel
   const juntar = (fcs: GeoJSON.FeatureCollection[]): GeoJSON.FeatureCollection => ({ type: 'FeatureCollection', features: fcs.flatMap((f) => f.features) });
   const municipios = juntar(cidades.map((c) => c.malha.municipios));
   const pontos = juntar(cidades.map((c) => c.pontos));
-  const fundo = juntar(cidades.filter((c) => c.pontos.features.length).map((c) => c.fundo));
+  // todas as cidades: a que não tem local no ano (criada depois) fica no fundo, em cinza com fundoCinza (ADR 0146)
+  const fundo = juntar(cidades.map((c) => c.fundo));
   const linhas = juntar([...cidades.map((c) => c.malha.linhas), ...cidades.map((c) => c.fundo)]);
   const bbox = caixaGeo(juntar([...cidades.map((c) => c.fundo), municipios, pontos]));
   return { malha: { municipios, linhas, bbox }, fundo, pontos };

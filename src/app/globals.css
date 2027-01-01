@@ -849,3 +849,12 @@ html.arrastando-coluna, html.arrastando-coluna * { cursor: col-resize !important
 .titular { display: inline-flex; align-items: center; gap: 6px; }
 .titular-foto { width: 26px; height: 26px; border-radius: 50%; object-fit: cover; background: #fff; }
 .titular small { font-size: inherit; }
+/* criador de diagrama de parlamento (ADR 0146) */
+.diagrama-campos { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.diagrama-campos label { display: flex; flex-direction: column; gap: 4px; font-size: var(--fs-2); color: var(--muted); }
+.colegio input:not([type=checkbox]):not([type=color]) { background: var(--surface); color: var(--text); border: 1px solid var(--line); border-radius: var(--r-1); padding: 6px 8px; font: inherit; width: 100%; }
+.diagrama-grupos input[type=number] { max-width: 110px; }
+.diagrama-acoes { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 12px 0; }
+.diagrama-acoes button, .diagrama-grupos button { border: 1px solid var(--line); background: var(--surface); color: var(--text); padding: 6px 12px; border-radius: var(--r-1); cursor: pointer; }
+.diagrama-previa svg { width: 100%; height: auto; display: block; border: 1px solid var(--line); border-radius: var(--r-1); }
+@media (max-width: 640px) { .diagrama-campos { grid-template-columns: 1fr; } }

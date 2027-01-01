@@ -91,8 +91,6 @@ export function lerOndeES(slug: string | null): OndeES {
   return p ? { tipo: 'prov', cod: p } : { tipo: 'es' };
 }
 export const slugOndeES = (o: OndeES) => (o.tipo === 'prov' ? PROVINCIAS[o.cod][1] : o.tipo === 'cc' ? slugComunidade(o.cod) : null);
-export const provinciaPorSlug = (slug: string) => Object.entries(PROVINCIAS).find(([, p]) => p[1] === slug)?.[0] ?? null;
-
 /** Cor-base de cada família de partido (as faixas de 10% a 100% saem dela, como no Brasil). */
 /** Cor de cada família de partido: [principal, extra, ...reservas]; as faixas de 10% a 100% saem dela, como no Brasil.
  * A extra só entra quando dois que pintam o mesmo mapa ficam parecidos (ADR 0014). */
