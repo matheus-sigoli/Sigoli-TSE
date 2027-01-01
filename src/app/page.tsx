@@ -226,6 +226,7 @@ export default function Inicio() {
           <a href="#outros-anos">Outros anos</a>
           {FORMULARIO_MELHORIAS ? <a href="#melhorias">Melhorias</a> : null}
           <Link href="/simulador">Suposição</Link>
+          <Link href="/diagrama">Diagrama</Link>
           <Link href="/2026/br/presidente?t=2" className="botao">Abrir o mapa</Link>
           <Idioma classe="no-topo" />
         </nav>

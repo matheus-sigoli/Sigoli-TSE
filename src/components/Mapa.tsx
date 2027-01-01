@@ -34,6 +34,9 @@ interface Props {
   malha: Malha;
   /** geometria de apoio pintada em cinza por baixo (ex.: a cidade, no nível bairros) */
   fundo?: GeoJSON.FeatureCollection | null;
+  /** fundo pintado de cinza por baixo das áreas: nos locais de votação antigos, o pedaço de município que as áreas do
+   * Atlas (de hoje) não cobrem fica cinza em vez de buraco (ADR 0146) */
+  fundoCinza?: boolean;
   /** fundo sem a linha externa (bairros: o contorno da cidade não aparece) */
   semContornoFundo?: boolean;
   /** unidades sem área (bairros do cadastro do TSE): círculos com área ∝ properties.eleitorado */
@@ -85,7 +88,7 @@ const margens = () =>
 const reduzirMovimento = () =>
   typeof window !== 'undefined' && window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
 
-function Mapa({ chave, malha: malhaOrig, fundo: fundoOrig = null, pontos: pontosOrig = null, cores, selecionado, selecionados, destaque, recorte = null, soRegiaoInicial = false, mundo, semContornoFundo = false, aoSelecionar, aoAbrir, descrever, nomeArquivo = 'sigoli-mapa', aoExportar, aoSlide, aoWiki, pedidoSlide = 0, ilhas = { padrao: 'real', escopo: 'outros' }, tracoArea: tracoAreaPx = TRACO_MUNICIPIO }: Props) {
+function Mapa({ chave, malha: malhaOrig, fundo: fundoOrig = null, pontos: pontosOrig = null, cores, selecionado, selecionados, destaque, recorte = null, soRegiaoInicial = false, mundo, semContornoFundo = false, fundoCinza = false, aoSelecionar, aoAbrir, descrever, nomeArquivo = 'sigoli-mapa', aoExportar, aoSlide, aoWiki, pedidoSlide = 0, ilhas = { padrao: 'real', escopo: 'outros' }, tracoArea: tracoAreaPx = TRACO_MUNICIPIO }: Props) {
   const raiz = useRef<HTMLDivElement>(null);
   const svg = useRef<SVGSVGElement>(null);
   const [tam, setTam] = useState({ w: 0, h: 0 });
@@ -427,7 +430,7 @@ function Mapa({ chave, malha: malhaOrig, fundo: fundoOrig = null, pontos: pontos
     if (corte) partes.push(`<defs><clipPath id="regiao"><path d="${dCorte}"/></clipPath></defs>`);
     const urb = !corte && dRecorte;
     if (urb) partes.push(`<defs><clipPath id="urbano"><path d="${dRecorte}"/></clipPath></defs>`, `<path d="${dRecorte}" fill="none" stroke="${BORDA_MUNICIPIO}" stroke-width="${tracoArea}"/>`);
-    if (fundoD && !corte && !urb) partes.push(`<path d="${fundoD}" fill="${!areas.length && circulos.length ? SEM_DADOS : 'none'}" stroke="${semContornoFundo ? 'none' : BORDA_MUNICIPIO}" stroke-width="${tracoArea}"/>`);
+    if (fundoD && !corte && !urb) partes.push(`<path d="${fundoD}" fill="${fundoCinza || (!areas.length && circulos.length) ? SEM_DADOS : 'none'}" stroke="${semContornoFundo ? 'none' : BORDA_MUNICIPIO}" stroke-width="${tracoArea}"/>`);
     partes.push(`<g fill-rule="evenodd" stroke="${BORDA_MUNICIPIO}" stroke-width="${tracoArea.toFixed(4)}" stroke-linejoin="round"${urb ? ' clip-path="url(#urbano)"' : ''}>`);
     for (const a of visiveis) {
       const op = !so?.size && destaque && !destaque.has(a.id) ? ' fill-opacity="0.28"' : '';
@@ -446,7 +449,7 @@ function Mapa({ chave, malha: malhaOrig, fundo: fundoOrig = null, pontos: pontos
     }
     partes.push('</svg>');
     return { svg: partes.join('\n'), w: Math.round(LARGURA_ARQUIVO * (w + 2 * folga) / larg), h: Math.round(LARGURA_ARQUIVO * (h + 2 * folga) / larg) };
-  }, [areas, linhas, circulos, cores, destaque, recortar, dRegiao, dRecorte, caixaRecorte, caixaDe, fundoD, semContornoFundo, nomeArquivo, tracoAreaPx, tracoUsuario, semDivisas]);
+  }, [areas, linhas, circulos, cores, destaque, recortar, dRegiao, dRecorte, caixaRecorte, caixaDe, fundoD, semContornoFundo, fundoCinza, nomeArquivo, tracoAreaPx, tracoUsuario, semDivisas]);
   useEffect(() => {
     if (pedidoSlide > 0 && aoSlide) aoSlide(montarSvg());
     // só quando chega um pedido novo
@@ -520,7 +523,7 @@ function Mapa({ chave, malha: malhaOrig, fundo: fundoOrig = null, pontos: pontos
           {recortar ? <defs><clipPath id="mapa-regiao"><path d={dRegiao} /></clipPath></defs> : null}
           {dRecorte ? <defs><clipPath id="mapa-recorte"><path d={dRecorte} /></clipPath></defs> : null}
           {dRecorte ? <path className="mapa-fundo" d={dRecorte} /> : null}
-          {fundoD && !recortar && !dRecorte ? <path className={`mapa-fundo${semContornoFundo ? ' sem-contorno' : ''}${!areas.length && circulos.length ? ' sob-pontos' : ''}`} d={fundoD} /> : null}
+          {fundoD && !recortar && !dRecorte ? <path className={`mapa-fundo${semContornoFundo ? ' sem-contorno' : ''}${fundoCinza || (!areas.length && circulos.length) ? ' sob-pontos' : ''}`} d={fundoD} /> : null}
           <g className="mapa-areas" clipPath={dRecorte ? 'url(#mapa-recorte)' : undefined} fillRule="evenodd" stroke={BORDA_MUNICIPIO} strokeWidth={traco} strokeOpacity={areas.length > 2000 ? 0.75 : 0.95}>
             {camadaAreas}
           </g>

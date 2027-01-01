@@ -10,7 +10,6 @@ import paleta from '@config/paleta-partidos.json';
 export type Faixas = Record<string, string>; // "10".."100" → hex
 const CHAVES = ['10', '20', '30', '40', '50', '60', '70', '80', '90', '100'] as const;
 
-export const FUNDO_MAPA = paleta.mapa.fundo; // #666666
 export const BORDA_MUNICIPIO = paleta.mapa.borda_municipio; // #FFFFFF
 /** contorno das divisões menores (locais, seções, distritos, freguesias, radios), em px na tela (regra do Matheus) */
 export const TRACO_FINO = 0.05;
@@ -236,11 +235,6 @@ function toLab(hex: string) {
   const f = (t: number) => (t > 0.008856 ? Math.cbrt(t) : 7.787 * t + 16 / 116);
   return [116 * f(y) - 16, 500 * (f(x) - f(y)), 200 * (f(y) - f(z))];
 }
-/** Distância de cor CIE76 (Lab). */
-export const deltaE = (a: string, b: string) => {
-  const [l1, a1, b1] = toLab(a), [l2, a2, b2] = toLab(b);
-  return Math.hypot(l1 - l2, a1 - a2, b1 - b2);
-};
 
 /** Distância de cor CIEDE2000 — a que mais se aproxima do olho; é a usada nas regras de conflito (ADR 0014). */
 export function deltaE2000(h1: string, h2: string) {

@@ -51,7 +51,6 @@ export const CIRCULOS_PT: Record<string, string> = {
   '09': 'Guarda', 10: 'Leiria', 11: 'Lisboa', 12: 'Portalegre', 13: 'Porto', 14: 'Santarém', 15: 'Setúbal', 16: 'Viana do Castelo',
   17: 'Vila Real', 18: 'Viseu', 30: 'Madeira', 40: 'Açores',
 };
-export const NOME_EMIGRACAO = 'Emigração (Europa e Fora da Europa)';
 export const circuloDe = (id: string) => {
   const d = Number(id.slice(0, 2));
   return d >= 41 && d <= 49 ? '40' : d >= 31 && d <= 39 ? '30' : id.slice(0, 2);

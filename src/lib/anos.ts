@@ -656,8 +656,6 @@ const temZonasEstado = (e: Eleicao | undefined, ano: number, cargo?: string, abr
 };
 
 /** o ano tem o Presidente por município */
-export const temPresidente = (ano: number) => !ELEICOES.find((e) => e.ano === ano)?.semPresidente;
-
 /** o ano tem o cargo (1998 sem Presidente; 1989 só Presidente) */
 export const temCargo = (ano: number, cargo: string) => {
   // eleição suplementar (ADR 0123): só nos anos que têm uma (e só na UF dela, temPaginaUf)

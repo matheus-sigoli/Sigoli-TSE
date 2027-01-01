@@ -8,6 +8,7 @@ import { buscar, buscarMalhaCidade, urlResultadoNivel, type MalhaCidade, type Ni
 import { agruparLocais, calcularVisao } from './resultados';
 import { caixa, caminho, criarProjecao, type Caixa } from './projecao';
 import { BORDA_MUNICIPIO, SEM_DADOS } from './cores';
+import { pct } from './formato';
 import { temLocais, temZonas } from './anos';
 import type { Arquivo, ArquivoResultado, CargoSlug, Turno } from './dominio';
 
@@ -94,7 +95,7 @@ const clarear = (hex: string, t: number) => {
   const n = parseInt(m[1], 16), c = [n >> 16, (n >> 8) & 255, n & 255].map((x) => Math.round(x + (255 - x) * t));
   return `#${c.map((x) => x.toString(16).padStart(2, '0')).join('')}`;
 };
-const pctBr = (x: number) => `${(x * 100).toFixed(2).replace('.', ',')}%`;
+const pctBr = (x: number) => pct(x, 2);
 function quadroInfobox(ib: InfoboxImagem, W: number, fonte: string) {
   const k = W / 1920 * 1.05; // escala do modelo (desenhado num mapa de 6767 px) para a largura da imagem
   const X = 30 * k, larg = 520 * k, barra = 360 * k, col = 49 * k, pilH = 50 * k;

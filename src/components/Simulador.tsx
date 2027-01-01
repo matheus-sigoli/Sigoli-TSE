@@ -5,6 +5,7 @@
  * coligações), o mapa no meio pintando as áreas conforme a apuração avança, e o placar à direita.
  * Motor em lib/simulador.ts; a base de cada país (áreas, eleitorado, inclinação e eleições) em /data/suposicao/.
  */
+import { pastaLogo } from '@/lib/logos';
 import Link from 'next/link';
 import dynamic from 'next/dynamic';
 import { useCallback, useEffect, useId, useMemo, useRef, useState } from 'react';
@@ -35,8 +36,6 @@ const LOGOS_PAIS: Record<string, string> = {
   brasil: 'br', espanha: 'es', argentina: 'ar', eua: 'us', portugal: 'pt', mexico: 'mx', chile: 'cl', peru: 'pe', uruguai: 'uy', franca: 'fr',
   colombia: 'co', bolivia: 'bo', paraguai: 'py', costarica: 'cr', alemanha: 'de', japao: 'jp', reinounido: 'uk',
 };
-/** pasta da logo (a mesma regra do GeradorSlide) */
-const pastaLogo = (s: string) => s.replace(/[<>:"/\\|?*]/g, '-').trim().replace(/\.+$/, '');
 /** quem vence: turno único (ou já no 2º turno) leva o mais votado; senão, as regras do país para evitar o 2º turno */
 function decidir(regra: string, segundoTurno: boolean, p1: number, p2: number, n: number) {
   return segundoTurno || regra === 'unico' || regra === 'lista' || n < 2

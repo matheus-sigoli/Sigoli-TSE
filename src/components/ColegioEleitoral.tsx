@@ -15,7 +15,7 @@ const CINZA = { abstencoes: '#9e9e9e', ausencias: '#cfcfcf', brancos: '#e8e8e8',
 const ROTULO = { abstencoes: 'Abstenções', ausencias: 'Ausências', brancos: 'Em branco', abstencoesAusencias: 'Abstenções e ausências' };
 const SEM_PARTIDO = ['#2e7d32', '#6d4c41'];
 
-function cor(partido: string, ano: number, ordem: number) {
+export function cor(partido: string, ano: number, ordem = 0) {
   if (!partido) return SEM_PARTIDO[ordem % 2];
   definirAnoCores(ano);
   const p = paletaDoPartido(partido);
@@ -60,6 +60,7 @@ export default function ColegioEleitoral({ anoInicial }: { anoInicial?: number }
         <h2>Presidente, {e.data}</h2>
         <p className="colegio-sub">{e.orgao}: {total} membros; {votantes} votos em candidatos.</p>
         <DiagramaArco grupos={grupos} titulo={`Presidente ${ano}`} />
+        <p className="colegio-nota"><Link href={`/diagrama?ano=${ano}`}>Editar e baixar este diagrama (SVG/PNG)</Link></p>
         <table className="colegio-tabela">
           <thead><tr><th>Candidato</th><th>Vice</th><th>Partido</th><th>Votos</th><th>%</th></tr></thead>
           <tbody>
