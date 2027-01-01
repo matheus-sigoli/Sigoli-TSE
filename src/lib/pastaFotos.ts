@@ -5,7 +5,7 @@
  * navegador pede licença de novo a cada visita); nos outros, escolhe-se a pasta a cada vez. */
 
 /** cargo: a subpasta da foto («Presidente», «Governador», «Vice-Presidente»…), em slug; sem subpasta, vale para todos */
-export interface ArquivoFoto { arquivo: string; tokens: string[]; ano: number | null; cargo?: string; uf?: string; abrir: () => Promise<File>; /** endereço da foto no site (acervo) */ src?: string }
+export interface ArquivoFoto { arquivo: string; tokens: string[]; ano: number | null; cargo?: string; uf?: string; /** foto nacional do acervo (Presidente/Vice): estado de origem da pessoa, se só concorreu em um (ADR 0144) */ casa?: string | null; abrir: () => Promise<File>; /** endereço da foto no site (acervo) */ src?: string }
 /** subpasta de estado («Governador - São Paulo», «São Paulo»): a sigla da UF */
 const UF_NOME: Record<string, string> = Object.fromEntries(Object.entries({
   ac: 'Acre', al: 'Alagoas', ap: 'Amapá', am: 'Amazonas', ba: 'Bahia', ce: 'Ceará', df: 'Distrito Federal', es: 'Espírito Santo',
@@ -60,6 +60,9 @@ export function acharFoto(lista: ArquivoFoto[], nomes: string[], ano: number, ca
   for (const f of lista) {
     // foto de subpasta de estado: só no estado dela
     if (uf && f.uf && f.uf !== uf) continue;
+    // foto nacional do acervo numa eleição estadual: só a de quem é do estado (Milton Campos em MG; o Alvaro Dias do PR
+    // não vale no RN, onde há outro Álvaro Dias) — ADR 0144
+    if (uf && uf !== 'br' && f.casa !== undefined && !f.uf && cargo !== 'presidente' && cargo !== 'vice-presidente' && f.casa !== uf) continue;
     const outroCargo = !!(cargo && f.cargo && f.cargo !== cargo);
     let casa = 0, inteiro = false;
     for (const t of cands) {
@@ -87,8 +90,8 @@ let acervo: Promise<ArquivoFoto[]> | null = null;
 export function daAcervo(): Promise<ArquivoFoto[]> {
   acervo ??= fetch('/fotos/fotos.json')
     .then((r) => (r.ok ? r.json() : { fotos: [] }))
-    .then((j: { fotos: { arquivo: string; src: string; cargo?: string; uf?: string }[] }) => j.fotos
-      .map((f) => { const x = ler(`${f.arquivo}.webp`, async () => new File([await (await fetch(f.src)).blob()], `${f.arquivo}.webp`, { type: 'image/webp' }), f.cargo, f.uf); return x ? { ...x, src: f.src } as ArquivoFoto : null; })
+    .then((j: { fotos: { arquivo: string; src: string; cargo?: string; uf?: string; casa?: string }[] }) => j.fotos
+      .map((f) => { const x = ler(`${f.arquivo}.webp`, async () => new File([await (await fetch(f.src)).blob()], `${f.arquivo}.webp`, { type: 'image/webp' }), f.cargo, f.uf); return x ? { ...x, src: f.src, ...(f.uf ? {} : { casa: f.casa ?? null }) } as ArquivoFoto : null; })
       .filter((x): x is ArquivoFoto => !!x))
     .catch(() => []);
   return acervo;
