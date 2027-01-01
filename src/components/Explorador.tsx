@@ -1225,6 +1225,7 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
             tracoArea={regiaoLocais || regiaoBairros ? TRACO_FINO : undefined}
           />
         ) : null}
+        {coresMapa?.size ? <TabelaMapa ids={[...coresMapa.keys()]} descrever={descreverFeicao} /> : null}
         {eleitoresMapa ? (
           <div className="legenda-eleitores" aria-label="Legenda: quantidade de eleitores">
             <span>Eleitores</span>
@@ -1339,4 +1340,28 @@ function textoSuplentes(sup: { nome: string; partido?: string }[]) {
   const ps = [...new Set(sup.map((x) => x.partido ?? ''))];
   const nomes = ps.length === 1 ? `${sup.map((x) => titulo(x.nome)).join(' e ')}${ps[0] ? ` (${ps[0]})` : ''}` : sup.map((x) => `${titulo(x.nome)}${x.partido ? ` (${x.partido})` : ''}`).join(' e ');
   return `${sup.length > 1 ? 'Suplentes' : 'Suplente'}: ${nomes}`;
+}
+
+/** o mapa como tabela (ADR 0147): alternativa acessível, com o nome e o vencedor de cada lugar, em ordem alfabética ou
+ * pelo vencedor; só monta as linhas quando aberta */
+function TabelaMapa({ ids, descrever }: { ids: string[]; descrever: (id: string) => { titulo: string; linha: string } | null }) {
+  const [aberta, setAberta] = useState(false);
+  const [porVencedor, setPorVencedor] = useState(false);
+  const linhas = useMemo(() => (aberta ? ids.map(descrever).filter((x): x is { titulo: string; linha: string } => !!x)
+    .sort((a, b) => (porVencedor ? a.linha.localeCompare(b.linha, 'pt-BR') : 0) || a.titulo.localeCompare(b.titulo, 'pt-BR')) : []), [aberta, ids, descrever, porVencedor]);
+  return (
+    <details className="mapa-tabela" onToggle={(e) => setAberta((e.target as HTMLDetailsElement).open)}>
+      <summary>Ver como tabela ({ids.length.toLocaleString('pt-BR')})</summary>
+      {aberta ? (
+        <table>
+          <caption className="sr-only">Vencedor em cada lugar do mapa</caption>
+          <thead><tr>
+            <th aria-sort={porVencedor ? 'none' : 'ascending'}><button type="button" onClick={() => setPorVencedor(false)}>Lugar</button></th>
+            <th aria-sort={porVencedor ? 'ascending' : 'none'}><button type="button" onClick={() => setPorVencedor(true)}>Vencedor</button></th>
+          </tr></thead>
+          <tbody>{linhas.map((l, i) => <tr key={i}><td>{l.titulo}</td><td>{l.linha.replace(/ · (dois cliques|clique)[^·]*$/, '')}</td></tr>)}</tbody>
+        </table>
+      ) : null}
+    </details>
+  );
 }

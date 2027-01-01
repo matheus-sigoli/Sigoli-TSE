@@ -5,7 +5,7 @@ import { useState } from 'react';
 import Link from 'next/link';
 import DiagramaArco, { type GrupoArco } from './DiagramaArco';
 import COLEGIO from '@/lib/colegio.json';
-import { definirAnoCores, paletaDoPartido } from '@/lib/cores';
+import { DITADURA, definirAnoCores, paletaDoPartido } from '@/lib/cores';
 
 interface Cand { nome: string; partido: string; votos: number; vice?: string }
 interface Pres { ano: number; data: string; orgao: string; cands: Cand[]; abstencoes?: number; ausencias?: number; brancos?: number; abstencoesAusencias?: number; notaVice?: string; fonte: string }
@@ -15,8 +15,12 @@ const CINZA = { abstencoes: '#9e9e9e', ausencias: '#cfcfcf', brancos: '#e8e8e8',
 const ROTULO = { abstencoes: 'Abstenções', ausencias: 'Ausências', brancos: 'Em branco', abstencoesAusencias: 'Abstenções e ausências' };
 const SEM_PARTIDO = ['#2e7d32', '#6d4c41'];
 
+// ditadura (ADR 0147): as cores da ARENA (azul) e do MDB (vinho) do mapa; PDS e PMDB de 1985 são os herdeiros deles
+const BIPARTIDARIO: Record<string, string> = { ARENA: 'ARENA', PDS: 'ARENA', MDB: 'MDB66', PMDB: 'MDB66' };
 export function cor(partido: string, ano: number, ordem = 0) {
   if (!partido) return SEM_PARTIDO[ordem % 2];
+  const b = BIPARTIDARIO[partido];
+  if (b && ano <= 1985) return DITADURA[b][Math.min(ordem, 2)]['50'];
   definirAnoCores(ano);
   const p = paletaDoPartido(partido);
   return (ordem && p.reservas[ordem - 1] ? p.reservas[ordem - 1] : p.principal)['60'] ?? '#888';
