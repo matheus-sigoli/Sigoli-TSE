@@ -36,7 +36,7 @@ export const ELEICOES_AR: EleicaoAR[] = [
   { slug: '2019', ano: 2019, tipo: 'presidente', data: '27/10/2019', aba: '1º turno', periodo: 'Desde 2003', amba: true, circ: true },
   { slug: '2019-paso', ano: 2019, tipo: 'paso', data: '11/08/2019', aba: 'PASO', periodo: 'Desde 2003', circ: true },
   { slug: '2015', ano: 2015, tipo: 'presidente', data: '25/10/2015', aba: '1º turno', periodo: 'Desde 2003', amba: true, circ: true, circProvs: ['02', '06', '10', '18', '22', '26', '30', '38', '42', '50', '66', '70', '78', '82', '86', '90'] },
-  { slug: '2015-2t', ano: 2015, tipo: 'segundo', data: '22/11/2015', aba: '2º turno', periodo: 'Desde 2003', amba: true, circ: true, circProvs: ['02', '06', '10', '18', '22', '26', '30', '38', '42', '50', '66', '70', '78', '82', '86', '90'] },
+  { slug: '2015-2t', ano: 2015, tipo: 'segundo', data: '22/11/2015', aba: '2º turno', periodo: 'Desde 2003', amba: true, circ: true, circProvs: ['02', '06', '10', '14', '18', '22', '26', '30', '34', '38', '42', '46', '50', '54', '58', '62', '66', '70', '74', '78', '82', '86', '90', '94'] }, // + 8 províncias da planilha por radio (ADR 0149)
   { slug: '2015-paso', ano: 2015, tipo: 'paso', data: '09/08/2015', aba: 'PASO', periodo: 'Desde 2003' },
   { slug: '2011', ano: 2011, tipo: 'presidente', data: '23/10/2011', aba: '1º turno', periodo: 'Desde 2003', amba: true, circ: true, circProvs: ['02', '06', '10', '18', '22', '26', '30', '38', '42', '50', '66', '70', '78', '82', '86', '90'] },
   { slug: '2011-paso', ano: 2011, tipo: 'paso', data: '14/08/2011', aba: 'PASO', periodo: 'Desde 2003' },
@@ -135,7 +135,8 @@ const malhasCirc = new Map<string, Promise<{ circuitos: GeoJSON.FeatureCollectio
 export function buscarMalhaCirc(prov: string) {
   let p = malhasCirc.get(prov);
   if (!p) {
-    p = buscar<Topology>(`/geo/ar/circ/${prov}.json`).then((t) => ({ circuitos: toGeoJSON(t, 'circuitos'), bbox: t.bbox }));
+    // ?d: o desenho ganhou o departamento de cada circuito (ADR 0148); sem isso o navegador usava a cópia antiga
+    p = buscar<Topology>(`/geo/ar/circ/${prov}.json?d`).then((t) => ({ circuitos: toGeoJSON(t, 'circuitos'), bbox: t.bbox }));
     p.catch(() => malhasCirc.delete(prov));
     malhasCirc.set(prov, p);
   }
