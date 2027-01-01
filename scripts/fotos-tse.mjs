@@ -92,7 +92,8 @@ for (const ANO of ANOS) {
     await lerZip(zip, (n) => /\.(jpe?g|png|bmp|gif)$/i.test(n), async (n, buf) => {
       if (primeira) { console.log(`  exemplo de arquivo em ${uf}: ${n}`); primeira = false; }
       vistas++;
-      const sq = (path.basename(n).match(/\d{6,}/) ?? [])[0];
+      // «F{UF}{SQ}_div.jpg»: o SQ tem 5 dígitos em 2006 e 11 ou mais depois
+      const sq = (path.basename(n).match(/^F[A-Z]{2}(\d+)/i) ?? path.basename(n).match(/(\d{5,})/) ?? [])[1];
       const a = sq && porSq.get(sq);
       if (!a || a.feita) return;
       const base = `${titulo(a.nome)} ${ANO}`;
