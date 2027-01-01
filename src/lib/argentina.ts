@@ -224,13 +224,19 @@ export function corFrenteAR(eleicao: string, texto: string): string | null {
 }
 
 /** cores do atlas (as das frentes); listas da mesma frente na PASO: a 1ª com a cor da frente, as outras mais escuras/claras */
+// peronismo (ADR 0148): a chapa do PJ (ou apoiada por ele) de cada eleição com a cor do Scioli em 2015; 2003 fica como
+// está (Menem e Kirchner disputaram o peronismo entre si)
+const COR_PJ = '#50ade6';
+const PJ: Record<string, string> = { 1946: 'PER', 1951: 'PP', '1973-03': 'FJL', '1973-09': 'FJL', 1983: 'PJ', 1989: 'MEN', 1995: 'MEN', 1999: 'DUH', 2007: 'FPV', 2011: 'FPV', 2015: 'FPV', '2015-2t': 'FPV', 2019: 'FDT', 2023: 'UP', '2023-2t': 'UP' };
+const PJ_PASO = /^(Frente para la Victoria|Frente de Todos|Unión por la Patria)$/;
 export function coresAR(a: ArquivoAR, daltonico: boolean): Faixas[] {
   const vistos = new Map<string, number>();
   const bases: Record<string, string | string[]> = {};
   const chaves = a.cands.map((c) => {
     const k = `AR${a.eleicao}-${c.k}`;
     const g = a.agrup?.find((x) => x.k === c.ag);
-    const cor = corAnotada('Argentina', c.ag ? g?.n : c.s, a.eleicao) ?? corFrenteAR(a.eleicao, `${c.s} | ${g?.n ?? ''} | ${c.ag ? '' : c.n}`) ?? c.cor ?? g?.cor;
+    const pj = PJ[a.eleicao] === c.k || (!!c.ag && PJ_PASO.test(g?.n ?? ''));
+    const cor = (pj ? COR_PJ : null) ?? corAnotada('Argentina', c.ag ? g?.n : c.s, a.eleicao) ?? corFrenteAR(a.eleicao, `${c.s} | ${g?.n ?? ''} | ${c.ag ? '' : c.n}`) ?? c.cor ?? g?.cor;
     if (cor && cor.toLowerCase() !== CINZA_ATLAS) {
       const grupo = c.ag ?? c.k;
       const j = vistos.get(grupo) ?? 0;

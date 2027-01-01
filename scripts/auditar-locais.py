@@ -58,7 +58,8 @@ for ano in ANOS:
             for i in locs: tse_ibge.setdefault(i.split('-')[0], ib)
         for tse, res in por.items():
             ib = tse_ibge.get(tse)
-            if ib: linhas.append((ano, cargo, turno, uf, ib, g.get(ib, {}), res))
+            # só os locais do cadastro com o mesmo código TSE: uma cidade IBGE pode ter dois (distrito emancipado depois)
+            if ib: linhas.append((ano, cargo, turno, uf, ib, {i: e for i, e in g.get(ib, {}).items() if i.split('-')[0] == tse}, res))
 
 out = []
 porAno = defaultdict(lambda: defaultdict(int))

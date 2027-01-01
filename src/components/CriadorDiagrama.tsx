@@ -14,7 +14,23 @@ const TONS = ['10', '20', '30', '40', '50', '60', '70', '80', '90', '100'] as co
 const PARTIDOS = ['ARENA', 'MDB', ...(paleta.partidos as { sigla: string }[]).map((p) => p.sigla)];
 const faixasDe = (partido: string) => (partido === 'ARENA' ? DITADURA.ARENA[0] : partido === 'MDB' ? DITADURA.MDB66[0] : paletaDoPartido(partido).principal) as Record<string, string>;
 
-interface Grupo { nome: string; detalhe: string; n: number; cor: string; /** partido da paleta e o tom (10–100), como no seletor de cor dos mapas */ partido?: string; tom?: string }
+interface Grupo { nome: string; detalhe: string; n: number; cor: string; /** partido da paleta e o tom (10–100), como no seletor de cor dos mapas */ partido?: string; tom?: string; /** bloco de governo, oposição ou independente (ADR 0148) */ bloco?: Bloco }
+type Bloco = 'governo' | 'independente' | 'oposicao';
+const BLOCOS: [Bloco, string][] = [['governo', 'Governo'], ['independente', 'Independentes'], ['oposicao', 'Oposição']];
+const HEX = /^#[0-9a-f]{6}$/i;
+/** com os blocos ligados: um grupo por bloco (governo à esquerda, independentes no meio, oposição à direita), com a cor
+ * escolhida ou a do partido mais votado do bloco (independentes: cinza); quem está fora de bloco segue sozinho, no fim */
+function juntarBlocos(gs: Grupo[], cores: Record<Bloco, string>): Grupo[] {
+  const fora = gs.filter((g) => !g.bloco);
+  const blocos = BLOCOS.flatMap(([b, nome]) => {
+    const ms = gs.filter((g) => g.bloco === b);
+    if (!ms.length) return [];
+    const maior = ms.reduce((a, x) => (x.n > a.n ? x : a));
+    const cor = HEX.test(cores[b]) ? cores[b] : b === 'independente' ? '#9e9e9e' : maior.cor;
+    return [{ nome, detalhe: ms.map((m) => m.partido || m.nome).join(', '), n: ms.reduce((t, m) => t + m.n, 0), cor }];
+  });
+  return [...blocos, ...fora];
+}
 interface Estilo { legenda: boolean; transparente: boolean; texto: '#000000' | '#ffffff'; pct: boolean }
 type Pres = { ano: number; data: string; orgao: string; cands: { nome: string; partido: string; votos: number; vice?: string }[]; abstencoes?: number; ausencias?: number; brancos?: number; abstencoesAusencias?: number };
 const C = COLEGIO as { presidente: Pres[]; senadores1978: { partido: string }[] };
@@ -74,12 +90,14 @@ export default function CriadorDiagrama() {
   const [titulo, setTitulo] = useState('Eleição presidencial indireta de 1985');
   const [subtitulo, setSubtitulo] = useState('');
   const [grupos, setGrupos] = useState<Grupo[]>([]);
+  const [porBloco, setPorBloco] = useState(false);
+  const [coresBloco, setCoresBloco] = useState<Record<Bloco, string>>({ governo: '', independente: '', oposicao: '' });
   const [estilo, setEstilo] = useState<Estilo>({ legenda: true, transparente: true, texto: '#000000', pct: true });
   const mudarEstilo = (m: Partial<Estilo>) => setEstilo((x) => ({ ...x, ...m }));
   const carregar = (ano: number) => { const d = doColegio(ano); setTitulo(d.titulo); setSubtitulo(d.subtitulo); setGrupos(d.grupos); };
   // as cores dependem das escolhas do usuário guardadas no navegador: carrega depois de montar
   useEffect(() => { const a = Number(new URLSearchParams(location.search).get('ano')); carregar(C.presidente.some((p) => p.ano === a) ? a : 1985); }, []);
-  const svg = useMemo(() => montarSvg(titulo, subtitulo, grupos, estilo), [titulo, subtitulo, grupos, estilo]);
+  const svg = useMemo(() => montarSvg(titulo, subtitulo, porBloco ? juntarBlocos(grupos, coresBloco) : grupos, estilo), [titulo, subtitulo, grupos, estilo, porBloco, coresBloco]);
   const mudar = (i: number, m: Partial<Grupo>) => setGrupos((gs) => gs.map((g, k) => (k === i ? { ...g, ...m } : g)));
   const nomeArq = titulo.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'diagrama';
   const png = () => {
@@ -107,11 +125,14 @@ export default function CriadorDiagrama() {
         <label>Subtítulo<input value={subtitulo} onChange={(e) => setSubtitulo(e.target.value)} /></label>
       </div>
       <table className="colegio-tabela diagrama-grupos">
-        <thead><tr><th>Cor</th><th>Partido e tom</th><th>Nome na legenda</th><th>Detalhe (vice, coligação…)</th><th>Cadeiras / votos</th><th /></tr></thead>
+        <thead><tr><th>Cor</th><th>Partido e tom</th><th>Nome na legenda</th><th>Detalhe (vice, coligação…)</th><th>Cadeiras / votos</th><th>Bloco</th><th /></tr></thead>
         <tbody>
           {grupos.map((g, i) => (
             <tr key={i}>
-              <td><input type="color" aria-label={`Cor de ${g.nome}`} value={g.cor} onChange={(e) => mudar(i, { cor: e.target.value })} /></td>
+              <td className="diagrama-cor">
+                <input type="color" aria-label={`Cor de ${g.nome}`} value={g.cor} onChange={(e) => mudar(i, { cor: e.target.value })} />
+                <input aria-label={`Código da cor de ${g.nome}`} defaultValue={g.cor} key={g.cor} size={8} onBlur={(e) => { const v = e.target.value.trim(); if (HEX.test(v)) mudar(i, { cor: v.toLowerCase() }); }} />
+              </td>
               <td className="diagrama-partido">
                 <input list="diagrama-partidos" aria-label="Partido" placeholder="partido" value={g.partido ?? ''} onChange={(e) => { const sg = e.target.value; mudar(i, PARTIDOS.includes(sg) ? { partido: sg, cor: faixasDe(sg)[g.tom ?? '50'] } : { partido: sg }); }} />
                 {g.partido && PARTIDOS.includes(g.partido) ? (
@@ -123,6 +144,7 @@ export default function CriadorDiagrama() {
               <td><input aria-label="Nome" value={g.nome} onChange={(e) => mudar(i, { nome: e.target.value })} /></td>
               <td><input aria-label="Detalhe" value={g.detalhe} onChange={(e) => mudar(i, { detalhe: e.target.value })} /></td>
               <td><input type="number" min={0} aria-label="Cadeiras ou votos" value={g.n} onChange={(e) => mudar(i, { n: Number(e.target.value) || 0 })} /></td>
+              <td><select aria-label="Bloco" value={g.bloco ?? ''} onChange={(e) => mudar(i, { bloco: (e.target.value || undefined) as Bloco | undefined })}><option value="">—</option>{BLOCOS.map(([b, n]) => <option key={b} value={b}>{n}</option>)}</select></td>
               <td><button type="button" aria-label={`Tirar ${g.nome}`} onClick={() => setGrupos((gs) => gs.filter((_, k) => k !== i))}>×</button></td>
             </tr>
           ))}
@@ -136,6 +158,12 @@ export default function CriadorDiagrama() {
         <label><input type="checkbox" checked={estilo.transparente} onChange={(e) => mudarEstilo({ transparente: e.target.checked })} /> Sem fundo</label>
         <label>Texto <select value={estilo.texto} onChange={(e) => mudarEstilo({ texto: e.target.value as Estilo['texto'] })}><option value="#000000">preto</option><option value="#ffffff">branco</option></select></label>
       </p>
+      <fieldset className="diagrama-blocos">
+        <legend><label><input type="checkbox" checked={porBloco} onChange={(e) => setPorBloco(e.target.checked)} /> Juntar em blocos de governo, independentes e oposição</label></legend>
+        {porBloco ? BLOCOS.map(([b, nome]) => (
+          <label key={b}>{nome}: cor <input placeholder={b === 'independente' ? '#9e9e9e' : 'do partido mais votado'} value={coresBloco[b]} size={18} onChange={(e) => setCoresBloco((c) => ({ ...c, [b]: e.target.value.trim() }))} /></label>
+        )) : <span>Marque o bloco de cada partido na tabela; a cor do bloco é a do partido mais votado dele, ou o código que você puser.</span>}
+      </fieldset>
       <datalist id="diagrama-partidos">{PARTIDOS.map((p) => <option key={p} value={p} />)}</datalist>
       {/* eslint-disable-next-line react/no-danger -- SVG montado aqui mesmo, com os textos escapados */}
       <div className={`diagrama-previa${estilo.texto === '#ffffff' ? ' escuro' : ''}`} dangerouslySetInnerHTML={{ __html: svg }} />
