@@ -47,7 +47,7 @@ type CargoSim = 'presidente' | 'governador' | 'senador';
 const CARGOS_SIM: [CargoSim, string][] = [['presidente', 'Presidente'], ['governador', 'Governador'], ['senador', 'Senador']];
 const nomeCargo = (c: CargoSim) => CARGOS_SIM.find((x) => x[0] === c)?.[1] ?? c;
 /** eleições reais por cargo (as com resultado por município no site) */
-const anosDo = (cargo: CargoSim) => ELEICOES.filter((e) => e.disponivel && temCargo(e.ano, cargo) && !soEstados(e.ano) && e.ano >= (cargo === 'presidente' ? 1989 : 1982)).map((e) => e.ano).sort((a, b) => b - a);
+const anosDo = (cargo: CargoSim) => ELEICOES.filter((e) => e.disponivel && temCargo(e.ano, cargo) && !soEstados(e.ano, cargo) && e.ano >= (cargo === 'presidente' ? 1989 : 1982)).map((e) => e.ano).sort((a, b) => b - a);
 const ANOS_CARGO: Record<CargoSim, number[]> = { presidente: anosDo('presidente'), governador: anosDo('governador'), senador: anosDo('senador') };
 const ANOS_REAIS = ANOS_CARGO.presidente;
 const VELOCIDADES: [number, string][] = [[20, '20 segundos'], [60, '1 minuto'], [180, '3 minutos'], [600, '10 minutos']];

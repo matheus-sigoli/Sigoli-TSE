@@ -135,7 +135,7 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
   const regiaoNivel = regiaoLocais || regiaoBairros;
   // Brasil por estado (?det=uf): uma área por UF, com o resultado do estado inteiro (anos antigos, sem todos os
   // municípios; ou anos só com o resultado por estado, `soEstados`)
-  const soUf = soEstados(ano);
+  const soUf = soEstados(ano, cargoSlug);
   const porEstado = abr === 'br' && !cargo.municipal && (soUf || params.get('det') === 'uf');
 
   // preferências (o script do <head> já aplicou no <html>)
@@ -214,12 +214,12 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
       const destino = cargoPorSlug(c)!;
       const hDestino = destino.municipal ? (cidadeHistorica(ano, c, abr) ?? cidadeHistorica(ano, c)) : null;
       // UF extinta (Guanabara): só o cargo da cidade dela; os outros vão para o Brasil
-      const a = ehSuplementar(c) ? abrDaPagina(ano, c, abr) : hDestino ? hDestino.uf : (abr === 'exterior' && c !== 'presidente') || composta || (abr in UFS_EXTINTAS && !cidadeHistorica(ano, c, abr)) ? 'br' : abr;
+      const a = ehSuplementar(c) ? abrDaPagina(ano, c, abr) : hDestino ? hDestino.uf : (abr === 'exterior' && c !== 'presidente') || composta || (abr in UFS_EXTINTAS && !cidadeHistorica(ano, c, abr)) || soEstados(ano, c) ? 'br' : abr;
       const p = new URLSearchParams();
       if (composta) p.set('ufs', ufsJuntos.join(','));
       if (turno === 2 && turnoDisponivel(destino, a, 2, ano)) p.set('t', '2');
       if (cid && a === abr) p.set('cid', cid);
-      if (porEstado && a === 'br' && !soUf) p.set('det', 'uf');
+      if (porEstado && a === 'br' && !soUf && !soEstados(ano, c)) p.set('det', 'uf');
       if (nivel !== 'municipios' && a === abr) p.set('nivel', nivel);
       const q = p.toString();
       return `${rotaDe(a, c, ano)}${q ? `?${q}` : ''}`;
@@ -244,11 +244,11 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
         // vários estados juntos: o mesmo recorte no outro ano (se o ano tiver o cargo)
         p.set('ufs', ufsJuntos.join(','));
         const q0 = p.toString();
-        return temCargo(outro, cargoSlug) && !soEstados(outro) ? `${rotaDe('br', cargoSlug, outro)}?${q0}` : rotaDe('br', 'presidente', outro);
+        return temCargo(outro, cargoSlug) && !soEstados(outro, cargoSlug) ? `${rotaDe('br', cargoSlug, outro)}?${q0}` : rotaDe('br', 'presidente', outro);
       }
       const q = p.toString();
       // ano só por estado: sempre o Brasil, no mesmo cargo se o ano tiver, senão no primeiro cargo dele
-      if (soEstados(outro)) {
+      if (soEstados(outro, cargoSlug)) {
         const so = temCargo(outro, cargoSlug) ? cargoSlug : (ELEICOES.find((e) => e.ano === outro)?.soCargos?.[0] ?? 'presidente');
         return rotaDe('br', so as CargoSlug, outro);
       }
@@ -256,7 +256,8 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
       // República Velha (ADR 0098): o estado sem eleição do cargo naquele ano não tem página: o Brasil
       if (temCargo(outro, cargoSlug) && abr !== 'br' && !temPaginaUf(outro, cargoSlug, abr)) return ehSuplementar(cargoSlug) ? rotaDe(abrDaPagina(outro, cargoSlug, abr), cargoSlug, outro) : rotaDe('br', cargoSlug, outro);
       if (!temCargo(outro, cargoSlug)) {
-        if (temCargo(outro, 'presidente')) return `${rotaDe(abr, 'presidente', outro)}${q ? `?${q}` : ''}`;
+        // Presidente indireto da ditadura (ADR 0150): só o Brasil por estado
+        if (temCargo(outro, 'presidente')) return soEstados(outro, 'presidente') ? rotaDe('br', 'presidente', outro) : `${rotaDe(abr, 'presidente', outro)}${q ? `?${q}` : ''}`;
         // anos só com outro cargo (1978: Senador; 1982: Governador): o primeiro cargo do ano, na mesma abrangência
         const so = ELEICOES.find((e) => e.ano === outro)?.soCargos?.[0];
         if (so) {

@@ -28,7 +28,7 @@ export interface Cargo {
 export const CARGOS: Cargo[] = [
   { slug: 'presidente', nome: 'Presidente', curto: 'Presidente', tipo: 'maj', turnos: [1, 2], federal: true },
   // República de 1946: o Vice-Presidente tinha eleição própria (1945–1960)
-  { slug: 'vice-presidente', nome: 'Vice-Presidente', curto: 'Vice-Presidente', tipo: 'maj', turnos: [1], federal: true },
+  { slug: 'vice-presidente', nome: 'Vice-Presidente', curto: 'Vice-Presidente', tipo: 'maj', turnos: [1, 2], federal: true },
   { slug: 'governador', nome: 'Governador', curto: 'Governador', tipo: 'maj', turnos: [1, 2], federal: false },
   // República Velha e de 1946: o vice-governador era eleito à parte (em chapa própria) em vários estados
   { slug: 'vice-governador', nome: 'Vice-Governador', curto: 'Vice-Governador', tipo: 'maj', turnos: [1], federal: false },
@@ -123,6 +123,8 @@ export const turnoDisponivel = (cargo: Cargo, abr: string, turno: Turno, ano = 2
     return cid ? (porUf[abr] ?? []).includes(cid) : (porUf[abr] ?? []).length > 0;
   }
   // 2º turno só existe desde a Constituição de 1988 (República de 1946 e ditadura: turno único)
+  // exceção: o Vice de 1964, eleito pelo Congresso no 2º escrutínio (ADR 0150), só no Brasil por estado
+  if (turno === 2 && ano === 1964 && cargo.slug === 'vice-presidente') return abr === 'br';
   if (turno === 2 && ano < 1989) return false;
   if (turno === 2 && cargo.slug === 'governador' && abr !== 'br') return (UFS_2T_GOVERNADOR[ano] ?? []).includes(abr);
   // 1994 e 1998: Fernando Henrique eleito no 1º turno, sem 2º turno de Presidente
