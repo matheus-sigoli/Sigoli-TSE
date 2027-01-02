@@ -9,7 +9,7 @@ Uso: python3 scripts/vices-aplicar.py PASTA_DOS_JSON [--ano 2018 …]
 """
 import argparse, glob, json, os
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-a = argparse.ArgumentParser(); a.add_argument('pasta'); a.add_argument('--ano', type=int, action='append')
+a = argparse.ArgumentParser(); a.add_argument('pasta'); a.add_argument('--ano', action='append')  # 2018 ou 2018-suplementar
 args = a.parse_args()
 # {ano}.json (eleição ordinária) e {ano}-suplementar.json (ADR 0141: só os arquivos *-suplementar do site)
 anos = args.ano or sorted({os.path.basename(f)[:-5] for f in glob.glob(os.path.join(args.pasta, '*.json'))}, key=lambda x: (x[:4], x))

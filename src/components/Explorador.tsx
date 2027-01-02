@@ -537,7 +537,16 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
     if (!t || !t.c.some((x) => x > 0)) return null;
     return { ...e, abr, total: { ...e.total, t: t.t, c: t.c, p: [] }, mun: { [abr]: t } } as unknown as ArquivoResultado;
   }, [ufParcial, estadosUf.dados, abr]);
-  const arquivoPainel = nac ?? nacUf ?? resultado.dados;
+  // região, município ou seleção escolhidos dentro do estado (ADR 0154): o painel soma o recorte no próprio arquivo, se
+  // ele tiver votos ali; o total do estado (estados.json) só vale para o estado inteiro ou recorte sem votos (parcial)
+  const recorteComVotos = useMemo(() => {
+    const r = resultado.dados;
+    if (!recorteMunicipios || !r || r.resumo) return false;
+    for (const k of recorteMunicipios) { const x = r.mun[k]; if (x && !x.q) return true; }
+    return false;
+  }, [recorteMunicipios, resultado.dados]);
+  const nacUfPainel = recorteComVotos ? null : nacUf;
+  const arquivoPainel = nac ?? nacUfPainel ?? resultado.dados;
   // titular do cargo na eleição (ADR 0138): public/data/{ano}/titulares.json
   const titularesAno = useArquivo<Record<string, Record<string, Titular[]>>>(() => buscar<Record<string, Record<string, Titular[]>>>(`/data/${ano}/titulares.json`).catch(() => ({})), `titulares:${ano}`);
   const ondeTitular = cargoSlug === 'presidente' ? 'br' : cargoSlug === 'prefeito' ? (cid ?? (mun && !multi ? mun : null)) : abr.length === 2 && abr !== 'br' ? abr : null;
@@ -580,7 +589,7 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
       }
       return { ...vNac, cores, legenda: v.legenda, parciais: v.parciais, corEstado: v.corEstado, vencedores, eleitosPorUf: v.eleitosPorUf };
     }
-    if (nacUf && !resultado.dados.resumo) {
+    if (nacUf && !resultado.dados.resumo && !recorteComVotos) {
       // o mapa (parcial) pelo br.json no recorte do estado; os candidatos pelo total do estado
       definirAnoCores(ano);
       definirCoresEscolhidas(coresEscolhidas);
@@ -603,7 +612,7 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
     // por estado, com grandes regiões escolhidas: a lista de eleitos só das UFs delas
     if (porEstado && v.eleitosPorUf && recorteMunicipios) v.eleitosPorUf = Object.fromEntries(Object.entries(v.eleitosPorUf).filter(([uf]) => recorteMunicipios.has(uf)));
     return v;
-  }, [resultado.dados, resultadoEstado.dados, gruposAreas, abr, recorteMunicipios, daltonico, foco, focoSoVitorias, municipios.dados, ano, coresEscolhidas, porEstado, soVencedor, nac, nacUf]);
+  }, [resultado.dados, resultadoEstado.dados, gruposAreas, abr, recorteMunicipios, daltonico, foco, focoSoVitorias, municipios.dados, ano, coresEscolhidas, porEstado, soVencedor, nac, nacUf, recorteComVotos]);
 
   // ---- nomes
   // nomes das zonas e distritos da época (eleição municipal antiga, ADR 0099)

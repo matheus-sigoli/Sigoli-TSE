@@ -58,12 +58,15 @@ export function acharFoto(lista: ArquivoFoto[], nomes: string[], ano: number, ca
   const cands = nomes.map((n) => normalizar(n).split(' ').filter(Boolean)).filter((t) => t.length);
   let melhor: { f: ArquivoFoto; p: number } | null = null;
   for (const f of lista) {
-    // foto de subpasta de estado: só no estado dela
-    if (uf && f.uf && f.uf !== uf) continue;
+    // foto de subpasta de estado: só no estado dela; em Presidente e Vice (ADR 0154) vale a de um estado com o nome
+    // inteiro (Tancredo Neves 1985 com a foto de governador de MG em 1982), abaixo da foto do próprio cargo
+    const nacional = cargo === 'presidente' || cargo === 'vice-presidente';
+    const deEstado = !!(uf && f.uf && f.uf !== uf);
+    if (deEstado && !nacional) continue;
     // foto nacional do acervo numa eleição estadual: só a de quem é do estado (Milton Campos em MG; o Alvaro Dias do PR
     // não vale no RN, onde há outro Álvaro Dias) — ADR 0144
     if (uf && uf !== 'br' && f.casa !== undefined && !f.uf && cargo !== 'presidente' && cargo !== 'vice-presidente' && f.casa !== uf) continue;
-    const outroCargo = !!(cargo && f.cargo && f.cargo !== cargo);
+    const outroCargo = !!(cargo && f.cargo && f.cargo !== cargo) || deEstado;
     let casa = 0, inteiro = false;
     for (const t of cands) {
       const dentro = f.tokens.every((x) => t.includes(x)), contem = t.every((x) => f.tokens.includes(x));
