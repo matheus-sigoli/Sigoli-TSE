@@ -299,7 +299,7 @@ function Painel(p: Props) {
               ainda sem resultado. A contagem de vitórias pode mudar com mais informações.
             </p>
           ) : null}
-          {visao.parciais ? (
+          {visao.parciais && !visao.parciais.comDegrade ? (
             <p className="aviso-parcial" role="note">
               <strong>Mapa parcial:</strong>{' '}
               {[visao.parciais.v ? `em ${votos(visao.parciais.v)} municípios a fonte só traz o vencedor${visao.parciais.soVencedor.size < visao.parciais.v ? ' (em parte deles, com a faixa da porcentagem)' : ' (pintados na cor-base dele)'}` : '',

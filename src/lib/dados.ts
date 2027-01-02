@@ -498,11 +498,13 @@ export function buscarMalhaCidade(ano: number, ufPedida: string, ibge: string, n
         areas = { type: 'FeatureCollection', features: todas.features.filter((f) => String(f.properties?.ibge) === ibge) };
       } else if (nivel === 'bairros') {
         areas = await bairrosIbge();
+        // bairros completos (ADR 0153): bairro do TSE que ganhou área na malha deixa de ser círculo
+        const comArea = new Set(areas.features.map((f) => String(f.id)));
         const bairros = await buscarBairros(ano, uf).catch((): Bairros => ({ lista: [], porId: new Map(), porCidade: new Map() }));
         pontos = {
           type: 'FeatureCollection',
           features: (bairros.porCidade.get(ibge) ?? [])
-            .filter((x) => x.origem === 't' && x.lon !== null && x.lat !== null)
+            .filter((x) => x.origem === 't' && x.lon !== null && x.lat !== null && !comArea.has(x.id))
             .sort((a, b) => b.eleitorado - a.eleitorado) // maiores embaixo
             .map((x) => ponto(x.id, x.lon!, x.lat!, x.eleitorado)),
         };

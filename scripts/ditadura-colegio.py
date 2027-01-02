@@ -29,9 +29,9 @@ AVULSOS = {'Juarez Távora': 'PDC', 'Eurico Dutra': 'PSD', 'Milton Campos': 'UDN
            'Auro Moura de Andrade': 'PSD', 'Antônio Sanchez Galdeano': ''}
 NOMES = {'Auro Moura de Andrade': 'Auro de Moura Andrade'}
 CORES = {'Castelo Branco': 'ARENA'}
-# candidato único: as abstenções entram como «candidato» para a % não ficar em 100% (o total de 1966 é o do Congresso,
+# candidato único (só 1966; 1969 quando entrar): as abstenções entram como «candidato» para a % não ficar em 100% (o total de 1966 é o do Congresso,
 # 471 membros, da Wikipedia / Folha de S.Paulo de 4/10/1966; o vídeo não dá as abstenções de 1966 por estado)
-UNICO = {('1964', 'presidente', 1): None, ('1964', 'vice-presidente', 2): None, ('1966', 'presidente', 1): 471 - 294}
+UNICO = {('1966', 'presidente', 1): 471 - 294}
 NOTA_UNICO = 'Candidato único: as abstenções aparecem como «Abstenções» para a porcentagem descontar quem não votou.'
 NOTAS = {
     ('1964', 'vice-presidente', 1): 'Nenhum candidato teve maioria absoluta: houve 2º escrutínio.',

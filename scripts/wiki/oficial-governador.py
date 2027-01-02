@@ -3,8 +3,11 @@
    scripts/oficial.py transforma no arquivo da UF só com o total (o mapa «por estado» pinta a UF inteira);
 2. depois do oficial.py (rodar este de novo com --completar): candidato do site sem vice ou sem coligação ganha os da
    Wikipedia (nome parecido ou mesmo partido).
+3. (--totais, ADR 0153) mapa parcial cujo total é só a soma dos municípios e diverge da Wikipedia (ex.: Alagoas 1960):
+   o total do estado passa a ser o da Wikipedia; o mapa por município fica como está.
 Uso: python3 scripts/wiki/oficial-governador.py            (passo 1)
-     python3 scripts/wiki/oficial-governador.py --completar (passo 2)"""
+     python3 scripts/wiki/oficial-governador.py --completar (passo 2)
+     python3 scripts/wiki/oficial-governador.py --totais    (passo 3; depois resumo-br.mjs e estados.py do ano)"""
 import csv, difflib, json, os, re, sys, unicodedata
 
 W = json.load(open('data/wiki/governador.json', encoding='utf8'))
@@ -75,4 +78,38 @@ def passo2():
     print(n, 'arquivos com vice ou coligação da Wikipedia')
 
 
-passo2() if '--completar' in sys.argv else passo1()
+def passo3():
+    for ano, ufs in sorted(W.items()):
+        for uf, cargos in ufs.items():
+            for cargo, turnos in cargos.items():
+                for turno, r in turnos.items():
+                    p = f'public/data/{ano}/{cargo}/{turno}/{uf}.json'
+                    if not os.path.exists(p): continue
+                    d = json.load(open(p, encoding='utf8'))
+                    tot = d.get('total') or {}
+                    fs = sum(tot.get('c', []))
+                    ms = [0] * len(d['cands'])
+                    for v in d['mun'].values():
+                        if not v.get('q'):
+                            for i, x in enumerate(v['c']): ms[i] += x
+                    ws = sum(c['votos'] or 0 for c in r['cands'])
+                    # só quando o total do arquivo é a soma do mapa (sem total oficial) e a Wikipedia diverge
+                    if not ws or ms != tot.get('c') or abs(ws - fs) / ws <= 0.005: continue
+                    novo, casados = list(tot['c']), 0
+                    for c in r['cands']:
+                        i = achar(d['cands'], c)
+                        if i is not None and c['votos']: novo[i] = c['votos']; casados += 1
+                    # um dígito trocado (a maioria dos candidatos igual): não dá para saber qual fonte errou
+                    if casados < len(r['cands']) or sum(a == b for a, b in zip(novo, tot['c'])) * 2 >= len(novo): continue
+                    tot['c'] = novo
+                    t = tot.setdefault('t', [0] * 6)
+                    t[3] = sum(novo)
+                    if r.get('brancos'): t[4] = r['brancos']
+                    if r.get('nulos'): t[5] = r['nulos']
+                    nota = f"Total do estado: Wikipedia em português, «{r['pagina']}» (o mapa por município é parcial e soma diferente)"
+                    d['fonte'] = ' · '.join(x for x in [d.get('fonte', '').rstrip('. '), nota] if x)
+                    json.dump(d, open(p, 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
+                    print(ano, uf, cargo, turno, fs, '->', sum(novo))
+
+
+passo3() if '--totais' in sys.argv else passo2() if '--completar' in sys.argv else passo1()

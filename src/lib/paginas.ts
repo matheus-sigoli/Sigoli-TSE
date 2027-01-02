@@ -39,7 +39,7 @@ export function resumoDaPagina(ano: string, cargo: string, abr: string): { detal
     if (d.resumo) return { detalhe: abr === 'br' ? 'por estado e município' : 'com o vencedor por município', fonte };
     const mun = Object.values(d.mun ?? {});
     if (!mun.length) return { detalhe: 'com o total do estado', fonte };
-    if (mun.some((m) => m && m.q)) return { detalhe: 'com mapa parcial por município', fonte };
+    if (mun.some((m) => m && m.q) && !mun.some((m) => m && !m.q)) return { detalhe: 'com mapa parcial por município', fonte };
     if (/zona eleitoral/.test(d.fonte ?? '')) return { detalhe: 'por zona eleitoral', fonte };
     return { detalhe: 'município por município', fonte };
   } catch { return { detalhe: 'município por município', fonte: fonteP }; }

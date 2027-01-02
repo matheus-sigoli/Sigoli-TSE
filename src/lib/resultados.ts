@@ -74,7 +74,8 @@ export interface Visao {
   /** quem venceu cada unidade da tela com voto (chave da linha: c:i ou p:i; 'empate'), para o contador de vitórias (ADR 0024) */
   vencedores?: Map<string, string>;
   /** mapa parcial (ADR 0121): unidades em que a fonte só traz as porcentagens ou só o vencedor */
-  parciais?: { pct: number; v: number; soVencedor: Set<string> };
+  /** comDegrade: há também municípios com votos (degradê); aí o aviso é só o da votação localizada parcial (ADR 0153) */
+  parciais?: { pct: number; v: number; soVencedor: Set<string>; comDegrade?: boolean };
 }
 
 const zero = (): Totais => [0, 0, 0, 0, 0, 0];
@@ -280,6 +281,7 @@ function visaoCompleta(
     parciais ??= { pct: 0, v: 0, soVencedor: new Set() };
     if (q === 'pct') parciais.pct++; else { parciais.v++; if (!arq.mun[k].f) parciais.soVencedor.add(k); }
   }
+  if (parciais) parciais.comDegrade = chavesTela.some((k) => arq.mun[k] && !arq.mun[k].q && arq.mun[k].t[3] > 0);
   return {
     parciais,
     tipo: arq.tipo,

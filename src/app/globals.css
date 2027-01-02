@@ -765,6 +765,9 @@ html.arrastando-coluna, html.arrastando-coluna * { cursor: col-resize !important
 .slide-previa canvas.arrastavel { cursor: grab; touch-action: none; }
 .slide-previa canvas.arrastando { cursor: grabbing; touch-action: none; }
 .slide-ajuste-foto { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; font-size: 12px; color: var(--muted); }
+.slide-busca-foto { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; font-size: 12px; margin-top: 4px; }
+.slide-busca-foto button { font-size: 12px; padding: 3px 8px; }
+.slide-busca-foto small { color: var(--muted); flex-basis: 100%; }
 .slide-ajuste-foto input[type='range'] { flex: 1 1 90px; min-width: 70px; }
 .slide-ajuste-foto button { padding: 4px 8px; border: 1px solid var(--line); border-radius: var(--r-1); background: var(--surface-2); color: var(--text); font: inherit; cursor: pointer; }
 .slide-ajuste-foto button:disabled { opacity: .6; cursor: progress; }

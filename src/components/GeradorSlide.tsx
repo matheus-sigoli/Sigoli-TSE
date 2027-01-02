@@ -166,6 +166,7 @@ import { acharLogos, normalizarChave, pastaLogo } from '@/lib/logos';
 export { normalizarChave, pastaLogo };
 const chaveLogo = (c: { logo?: string; logoCol?: string }) => (c.logo || c.logoCol ? `${c.logo ?? ''}|${c.logoCol ?? ''}` : undefined);
 
+import { baixarFoto, buscaGoogle, buscarFotos, type FotoAchada } from '@/lib/buscarFoto';
 import { type ArquivoFoto, type Pasta, abrirSeletor, acharFoto, daAcervo, daLista, daPasta, guardarPasta, licenca, pastaGuardada, temSeletorDePasta } from '@/lib/pastaFotos';
 
 export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSlide; mapa: MapaSvg; aoFechar: () => void }) {
@@ -781,6 +782,12 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
     if (!f) return;
     carregarImagem(URL.createObjectURL(f)).then(definir);
   };
+  const fotoDaWeb = (k: string) => async (url: string) => {
+    const b = await baixarFoto(url);
+    const im = b ? await carregarImagem(b) : null;
+    if (im) setFotos((x) => ({ ...x, [k]: { orig: im, semFundo: null, usarSemFundo: false, z: 1, dx: 0, dy: 0 } }));
+    return !!im;
+  };
   const mudarFoto = (k: string, m: Partial<Foto>) => setFotos((x) => (x[k] ? { ...x, [k]: { ...x[k], ...m } } : x));
   const alternarFundo = async (k: string) => {
     const f = fotos[k];
@@ -1006,6 +1013,7 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
             <label>{dados.titular?.rotulo ?? 'Titular'} (opcional)<input value={titular} onChange={(e) => setTitular(e.target.value)} placeholder="Ex.: Fulano (PX)" /></label>
             <div ref={(el) => { campos.current.titular = el; }} className={realce === 'titular' ? 'realce' : undefined}>
             {titular.trim() ? <label className="slide-foto">Foto do titular<input type="file" accept="image/*" onChange={escolherFoto('titular')} /></label> : null}
+            {titular.trim() ? <BuscaFoto nome={titular.replace(/\s*\(.*$/, '')} usar={fotoDaWeb('titular')} /> : null}
             {titular.trim() && fotos.titular ? <AjusteFoto f={fotos.titular} mudar={(m) => mudarFoto('titular', m)} fundo={() => alternarFundo('titular')} /> : null}
             </div>
             <label className="slide-check"><input type="checkbox" checked={comMapa} disabled={!mapa} onChange={(e) => setComMapa(e.target.checked)} /> Mapa no meio</label>
@@ -1109,6 +1117,7 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
                   {leg ? <input type="text" aria-label="Partidos da coligação" placeholder="Partidos da coligação (opcional)" value={c.composicao ?? ''} onChange={(e) => setEdit((x) => ({ ...x, [i]: { ...x[i], partidos: e.target.value } }))} /> : null}
                   {leg ? <label>Cadeiras<input type="number" min={0} value={c.cadeiras ?? 0} onChange={(e) => setEdit((x) => ({ ...x, [i]: { ...x[i], cadeiras: Math.max(0, Number(e.target.value) || 0) } }))} /></label> : null}
                   <input type="file" accept="image/*" aria-label="Foto" onChange={escolherFoto(`c${i}`)} />
+                  <BuscaFoto nome={dados.cands[i].nome} usar={fotoDaWeb(`c${i}`)} />
                   {fotos[`c${i}`] ? <AjusteFoto f={fotos[`c${i}`]} mudar={(m) => mudarFoto(`c${i}`, m)} fundo={() => alternarFundo(`c${i}`)} /> : null}
                 </div>
               ); })}
@@ -1118,6 +1127,33 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
           </div>
         </div>
       </div>
+    </div>
+  );
+}
+
+/** «Buscar foto» (ADR 0153): Wikipédia e Câmara dos Deputados, só ao clicar; Google Imagens abre em outra aba */
+function BuscaFoto({ nome, usar }: { nome: string; usar: (url: string) => Promise<boolean> }) {
+  const [estado, setEstado] = useState<{ carregando?: boolean; achadas?: FotoAchada[]; erro?: string }>({});
+  const buscar = async () => {
+    setEstado({ carregando: true });
+    const achadas = await buscarFotos(nome);
+    setEstado(achadas.length ? { achadas } : { erro: 'Nada encontrado na Wikipédia nem na Câmara.' });
+  };
+  const escolher = async (a: FotoAchada) => {
+    setEstado((x) => ({ ...x, erro: undefined }));
+    if (!(await usar(a.url))) setEstado((x) => ({ ...x, erro: `Não deu para usar essa foto aqui: abra a página (${a.fonte}), salve a imagem e escolha o arquivo.` }));
+  };
+  return (
+    <div className="slide-busca-foto">
+      <button type="button" onClick={buscar} disabled={!nome.trim() || estado.carregando}>{estado.carregando ? 'Buscando…' : 'Buscar foto'}</button>
+      <a href={buscaGoogle(nome)} target="_blank" rel="noopener noreferrer">Google Imagens ↗</a>
+      {estado.achadas?.map((a) => (
+        <span key={a.url}>
+          <button type="button" onClick={() => escolher(a)}>{a.fonte}: {a.titulo}</button>{' '}
+          <a href={a.pagina} target="_blank" rel="noopener noreferrer" aria-label={`Abrir a página (${a.fonte})`}>↗</a>
+        </span>
+      ))}
+      {estado.erro ? <small>{estado.erro}</small> : null}
     </div>
   );
 }
