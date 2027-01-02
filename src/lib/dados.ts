@@ -300,7 +300,7 @@ export function buscarMalhaZonas(ano: number, uf: string): Promise<Malha> {
  * Malha dos estados do ano (Brasil "por estado"): o contorno de cada UF tirado da malha municipal do ano
  * (scripts/estados-malha.py), na mesma pasta do br.json que o ano usa.
  */
-function buscarMalhaEstados(ano: number): Promise<Malha> {
+export function buscarMalhaEstados(ano: number): Promise<Malha> {
   const k = `estados:${ano}`;
   let p = malhas.get(k);
   if (!p) {
@@ -581,7 +581,7 @@ export interface Local {
 }
 export interface Locais { lista: Local[]; porId: Map<string, Local>; porCidade: Map<string, Local[]> }
 const locaisCache = new Map<string, Promise<Locais>>();
-function buscarLocais(ano: number, uf: string): Promise<Locais> {
+export function buscarLocais(ano: number, uf: string): Promise<Locais> {
   const k = `${ano}:${uf}`;
   let p = locaisCache.get(k);
   if (!p && ehComposta(uf)) {

@@ -11,6 +11,7 @@
  * Tudo é calculado no navegador; o cenário cabe na URL (#c=...) para ser compartilhado.
  */
 import { CODIGO_UF } from './resultados';
+import { capitalDoEstado } from './capitais';
 
 /** lado do candidato: −1 esquerda, −0,5 centro-esquerda, 0 centro, 0,5 centro-direita, 1 direita */
 export const LADOS: [number, string][] = [[-1, 'Esquerda'], [-0.5, 'Centro-esquerda'], [0, 'Centro'], [0.5, 'Centro-direita'], [1, 'Direita']];
@@ -43,8 +44,11 @@ export interface Cenario {
    *  Governador (links antigos) */
   ambito?: string;
   /** Brasil: o cargo (sem = Presidente, ou Governador no modo do zero com um estado) e o detalhe do mapa (ADR 0074) */
-  cargo?: 'presidente' | 'governador' | 'senador';
-  nivel?: 'municipios' | 'zonas';
+  cargo?: 'presidente' | 'governador' | 'senador' | 'prefeito';
+  /** estados (o Brasil inteiro), municípios, zonas ou locais de votação de uma cidade (ADR 0152) */
+  nivel?: 'municipios' | 'zonas' | 'estados' | 'locais';
+  /** Prefeito e locais de votação: a cidade (IBGE); sem, a capital do estado */
+  cidade?: string;
   /** país (id do site; sem = Brasil) e, fora do Brasil, a eleição real de partida (slug da base do país) */
   pais?: string; eleicao?: string;
   /** força da geografia eleitoral (0 a 1); sem = 0,5 */
@@ -238,8 +242,13 @@ export const UFS_SIGLA = Object.values(CODIGO_UF).sort();
 export function escopoBR(c: Cenario) {
   const cargo = c.cargo ?? (c.modo === 'zero' && c.ambito && c.ambito !== 'br' ? 'governador' : 'presidente');
   const ambito = cargo === 'presidente' ? (c.ambito && c.ambito !== 'br' ? c.ambito : 'br') : c.ambito && c.ambito !== 'br' ? c.ambito : 'sp';
-  const nivel: 'municipios' | 'zonas' = ambito !== 'br' && c.nivel === 'zonas' ? 'zonas' : 'municipios';
-  return { cargo, ambito, nivel };
+  // Brasil inteiro: por município ou por estado; Prefeito: zonas ou locais da cidade; os demais: municípios, zonas ou locais
+  const nivel: 'municipios' | 'zonas' | 'estados' | 'locais' = ambito === 'br' ? (c.nivel === 'estados' ? 'estados' : 'municipios')
+    : cargo === 'prefeito' ? (c.nivel === 'locais' ? 'locais' : 'zonas')
+    : c.nivel === 'zonas' || c.nivel === 'locais' ? c.nivel : 'municipios';
+  const cod = Object.entries(CODIGO_UF).find(([, u]) => u === ambito)?.[0];
+  const cidade = cargo === 'prefeito' || nivel === 'locais' ? (c.cidade && cod && c.cidade.startsWith(cod) ? c.cidade : capitalDoEstado(ambito, c.ano) ?? (ambito === 'df' ? '5300108' : '')) : '';
+  return { cargo, ambito, nivel, cidade };
 }
 
 /**
@@ -247,6 +256,22 @@ export function escopoBR(c: Cenario) {
  * no 2º turno de Presidente de 2022. A fatia do país sai dos próprios municípios do estado (fatia do município − inclinação
  * dele), para a zona e o município falarem a mesma língua.
  */
+/** Inclinação de cada local de votação (ADR 0152): a mesma regra das zonas, com o 2º turno de Presidente de 2026 por local;
+ *  `cidadeDe`: o município de cada local */
+export function inclinacaoLocais(l2t: { cands: { partido: string }[]; mun: Record<string, { t: number[]; c: number[] }> }, cidadeDe: (id: string) => string | undefined, inclMun: Record<string, number>) {
+  const d = l2t.cands.findIndex((c) => c.partido === 'PL');
+  const r: Record<string, number> = {};
+  if (d < 0) return r;
+  let num = 0, den = 0;
+  for (const [k, v] of Object.entries(l2t.mun)) {
+    const ib = cidadeDe(k);
+    if (ib && v.t[3] && inclMun[ib] !== undefined) { num += ((v.c[d] ?? 0) / v.t[3] - inclMun[ib]) * v.t[3]; den += v.t[3]; }
+  }
+  const pais = den ? num / den : 0.5;
+  for (const [k, v] of Object.entries(l2t.mun)) if (v.t[3]) r[k] = Math.max(-0.5, Math.min(0.5, (v.c[d] ?? 0) / v.t[3] - pais));
+  return r;
+}
+
 export function inclinacaoZonas(z2t: { cands: { partido: string }[]; mun: Record<string, { t: number[]; c: number[] }> }, inclMun: Record<string, number>) {
   const d = z2t.cands.findIndex((c) => c.partido === 'PL');
   const r: Record<string, number> = {};

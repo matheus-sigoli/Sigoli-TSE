@@ -357,6 +357,7 @@ button, a, select, input { touch-action: manipulation; -webkit-tap-highlight-col
 
 /* filtros estreitos: os botões de nível cabem */
 .filtros .segmentado.nivel button { padding-inline: 4px; }
+.filtros .segmentado.cargos-sim { display: grid; grid-auto-flow: row; grid-template-columns: repeat(2, 1fr); }
 
 /* alças para arrastar a largura das barras laterais (só no computador, Colunas.tsx) */
 .alca-coluna {

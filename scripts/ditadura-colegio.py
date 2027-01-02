@@ -5,7 +5,10 @@ presidente na Ditadura Militar», partes 1 e 2), em data/ditadura-colegio.csv. G
 (/data/{ano}/{cargo}/{turno}/br.json e estados.json, como a República Velha). 1969 (Médici) não está nos vídeos.
 Uso: python3 scripts/ditadura-colegio.py
 """
-import csv, json, os
+import csv, json, os, sys
+sys.path.insert(0, os.path.dirname(__file__))
+from importlib import import_module
+vices = import_module('vices-chapas')
 from collections import defaultdict
 
 FONTE = ('Vídeos «Como os estados votaram para presidente na Ditadura Militar», partes 1 e 2, de Nathan Fabrício '
@@ -76,6 +79,7 @@ for chave, cands in ELEICOES.items():
            'total': {'t': t, 'c': soma, 'p': []}, 'mun': mun,
            'fonte': ' '.join(x for x in [FONTE + '.', NOTA_UNICO if unico else '', nota] if x).rstrip('.'), 'soEstados': True,
            'pintam': {'c': sorted({max(range(len(m['c'])), key=lambda i: m['c'][i]) for m in mun.values() if sum(m['c'])}), 'p': []}}
+    if cargo == 'presidente': vices.aplicar(int(ano), arq)  # vice da chapa (ADR 0152)
     pasta = f'public/data/{ano}/{cargo}/{turno}'
     os.makedirs(pasta, exist_ok=True)
     for nome in ('br.json', 'estados.json'):

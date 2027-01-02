@@ -191,6 +191,9 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
   // posição do mapa grande: arrastar na prévia (dx, dy em px do slide) e roda do mouse para o tamanho
   const [posMapa, setPosMapa] = useState({ dx: 0, dy: 0, z: 1 });
   const rectMapa = useRef<{ x: number; y: number; w: number; h: number } | null>(null);
+  // hemiciclo da eleição indireta (ADR 0151): arrastar e roda do mouse, como o mapa
+  const [posDiag, setPosDiag] = useState({ dx: 0, dy: 0, z: 1 });
+  const rectDiag = useRef<{ x: number; y: number; w: number; h: number } | null>(null);
   const [nPeq, setNPeq] = useState(Math.min(3, Math.max(0, dados.cands.length - 2)));
   const [fotos, setFotos] = useState<Record<string, Foto>>({});
   // pasta de fotos (ADR 0092): «Nome Ano.png» de uma pasta do computador (ex.: a do Google Drive sincronizada)
@@ -321,12 +324,14 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
 
     /** hemiciclo da eleição indireta (ADR 0151): a área do mapa perde a parte de baixo para o diagrama e o total */
     const diag = dados.diagrama?.filter((d) => d.n > 0) ?? [];
+    rectDiag.current = null;
     const comDiagrama = (a: Ret): Ret => {
       if (!diag.length) return a;
       const hm = a.h * 0.64, hd = a.h - hm - 8, tot = diag.reduce((t, d) => t + d.n, 0);
-      const w = Math.min(a.w * 0.86, (hd - 46) * 2), h = w / 2, x0 = a.x + (a.w - w) / 2, y0 = a.y + hm + 8;
+      const w = Math.min(a.w * 0.86, (hd - 46) * 2) * posDiag.z, h = w / 2, x0 = a.x + (a.w - w) / 2 + posDiag.dx, y0 = a.y + hm + 8 + posDiag.dy;
+      rectDiag.current = { x: x0, y: y0, w, h: h + 48 };
       for (const c of arco(diag.map((d) => d.n))) { g.beginPath(); g.arc(x0 + (c.x / 2) * w, y0 + c.y * h, c.r * h, 0, Math.PI * 2); g.fillStyle = diag[c.grupo].cor; g.fill(); }
-      texto(tot.toLocaleString('pt-BR'), a.x + a.w / 2, y0 + h + 40, { peso: 900, px: 40, fam: fM, al: 'center', sombra: true });
+      texto(tot.toLocaleString('pt-BR'), x0 + w / 2, y0 + h + 40, { peso: 900, px: 40, fam: fM, al: 'center', sombra: true });
       return { x: a.x, y: a.y, w: a.w, h: hm };
     };
     /** texto quebrado em até `n` linhas (o resto com reticências) */
@@ -761,7 +766,7 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
       texto(`${fmtVotos(cand.votos)} votos`, cx, 1066, { peso: 400, px: 13, fam: fD, al: 'center', cor: '#e0e0e0', max: PEQ.gap - 16 });
     });
   }, [ano, turno, local, tipo, titular, comMapa, imgMapa, posMapa, comMenor, imgMenor, canto, tamMenor, grandes, pequenos, fotos, logos, siglasFil, definitivo, fM, fD,
-    leg, fundoImg, desfoque, bandeira, linhasLeg, cands, ordemLeg, governo, totalCad, maioria, nomeCad, dados.suposicao, lay, modo, dados.totais, dados.votosPorEleitor, so1, dados.titular?.rotulo, dois, dados.diagrama]);
+    leg, fundoImg, desfoque, bandeira, linhasLeg, cands, ordemLeg, governo, totalCad, maioria, nomeCad, dados.suposicao, lay, modo, dados.totais, dados.votosPorEleitor, so1, dados.titular?.rotulo, dois, dados.diagrama, posDiag]);
 
   useEffect(() => { if (fontes) desenhar(); }, [fontes, desenhar]);
 
@@ -808,6 +813,7 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
   };
   const achar = (p: { x: number; y: number }) => regioes().find((q) => fotos[q.k] && p.x >= q.x && p.x <= q.x + q.w && p.y >= q.y && p.y <= q.y + q.h);
   const arrasto = useRef<{ k: string; x: number; y: number; w: number; h: number; dx: number; dy: number; id: number; centro: boolean } | null>(null);
+  const dentroDoDiag = (p: { x: number; y: number }) => { const r = rectDiag.current; return !!r && p.x >= r.x && p.x <= r.x + r.w && p.y >= r.y && p.y <= r.y + r.h; };
   const dentroDoMapa = (p: { x: number; y: number }) => { const r = rectMapa.current; return !!r && p.x >= r.x && p.x <= r.x + r.w && p.y >= r.y && p.y <= r.y + r.h; };
   // limite do arrasto do mapa: ele pode subir ou descer até metade da altura e ir um pouco para os lados
   const prenderMapa = (m: { dx: number; dy: number; z: number }) => ({ z: m.z, dx: Math.max(-260, Math.min(260, m.dx)), dy: Math.max(-H / 2, Math.min(H / 2, m.dy)) });
@@ -846,6 +852,12 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
   const aoApertar = (e: React.PointerEvent<HTMLCanvasElement>) => {
     const p = ponto(e), q = achar(p);
     toque.current = { x: e.clientX, y: e.clientY };
+    if (!q && dentroDoDiag(p)) {
+      arrasto.current = { k: 'diag', x: p.x, y: p.y, w: 1, h: 1, dx: posDiag.dx, dy: posDiag.dy, id: e.pointerId, centro: false };
+      e.currentTarget.setPointerCapture(e.pointerId);
+      setArrastando(true);
+      return;
+    }
     if (!q && dentroDoMapa(p)) {
       arrasto.current = { k: 'mapa', x: p.x, y: p.y, w: 1, h: 1, dx: posMapa.dx, dy: posMapa.dy, id: e.pointerId, centro: false };
       e.currentTarget.setPointerCapture(e.pointerId);
@@ -861,7 +873,8 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
   };
   const aoMover = (e: React.PointerEvent<HTMLCanvasElement>) => {
     const p = ponto(e), a = arrasto.current;
-    if (!a) { setSobre(!!achar(p) || dentroDoMapa(p)); return; }
+    if (!a) { setSobre(!!achar(p) || dentroDoMapa(p) || dentroDoDiag(p)); return; }
+    if (a.k === 'diag') { setPosDiag((m) => ({ ...m, dx: Math.max(-W / 2, Math.min(W / 2, a.dx + (p.x - a.x))), dy: Math.max(-H, Math.min(H / 2, a.dy + (p.y - a.y))) })); return; }
     if (a.k === 'mapa') { setPosMapa((m) => prenderMapa({ ...m, dx: a.dx + (p.x - a.x), dy: a.dy + (p.y - a.y) })); return; }
     const f = fotos[a.k];
     if (!f) return;
@@ -872,18 +885,24 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
   const aoSoltar = (e?: React.PointerEvent<HTMLCanvasElement>) => {
     const t = toque.current;
     toque.current = null;
-    const eraMapa = arrasto.current?.k === 'mapa';
+    const eraMapa = arrasto.current?.k === 'mapa' || arrasto.current?.k === 'diag';
     arrasto.current = null; setArrastando(false);
     if (e && e.type === 'pointerup' && t && Math.hypot(e.clientX - t.x, e.clientY - t.y) < 6 && !eraMapa) irPara(alvoDoClique(ponto(e)));
   };
   const fotosRef = useRef(fotos); fotosRef.current = fotos;
   const acharRef = useRef(achar); acharRef.current = achar;
   const dentroRef = useRef(dentroDoMapa); dentroRef.current = dentroDoMapa;
+  const diagRef = useRef(dentroDoDiag); diagRef.current = dentroDoDiag;
   useEffect(() => {
     const c = cv.current;
     if (!c) return;
     const roda = (e: WheelEvent) => {
       const p = ponto(e), q = acharRef.current(p);
+      if (!q && diagRef.current(p)) {
+        e.preventDefault();
+        setPosDiag((m) => ({ ...m, z: Math.min(2.2, Math.max(0.3, m.z * Math.exp(-e.deltaY * 0.0012))) }));
+        return;
+      }
       if (!q && dentroRef.current(p)) {
         e.preventDefault();
         setPosMapa((m) => ({ ...m, z: Math.min(1.8, Math.max(0.4, m.z * Math.exp(-e.deltaY * 0.0012))) }));
@@ -995,6 +1014,12 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
                 <label>Mapa para cima ou para baixo<input type="range" min={-H / 2} max={H / 2} step={2} value={-posMapa.dy} onChange={(e) => setPosMapa((m) => prenderMapa({ ...m, dy: -Number(e.target.value) }))} /></label>
                 <label>Tamanho do mapa ({Math.round(posMapa.z * 100)}%)<input type="range" min={40} max={180} value={Math.round(posMapa.z * 100)} onChange={(e) => setPosMapa((m) => ({ ...m, z: Number(e.target.value) / 100 }))} /></label>
                 <button type="button" className="slide-esquecer" onClick={() => setPosMapa({ dx: 0, dy: 0, z: 1 })}>Mapa no lugar de antes</button>
+              </div>
+            ) : null}
+            {dados.diagrama?.length ? (
+              <div className="slide-mapa-pos">
+                <label>Tamanho do diagrama ({Math.round(posDiag.z * 100)}%)<input type="range" min={30} max={220} value={Math.round(posDiag.z * 100)} onChange={(e) => setPosDiag((m) => ({ ...m, z: Number(e.target.value) / 100 }))} /></label>
+                <button type="button" className="slide-esquecer" onClick={() => setPosDiag({ dx: 0, dy: 0, z: 1 })}>Diagrama no lugar de antes</button>
               </div>
             ) : null}
             {leg ? (
