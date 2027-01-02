@@ -21,7 +21,7 @@ export function paginasEleicoes(): Params[] {
     // Prefeitos antigos do DataCross (ADR 0112): também os estados e o Brasil que têm o arquivo do ano
     return !c.municipal || !hs.length || hs.some((h) => h.uf === a) || (c.slug === 'prefeito' && prefeitosDataCross(Number(ano), a));
   };
-  return ANOS.flatMap((ano) => CARGOS.filter((c) => temCargo(Number(ano), c.slug)).flatMap((c) => abrs.filter((a) => abrangenciaValida(a, c) && (a === 'br' ? !ehSuplementar(c.slug) : !soEstados(Number(ano)) && temPaginaUf(Number(ano), c.slug, a)) && daCidade(ano, c, a)).map((abr) => ({ ano, abr, cargo: c.slug }))));
+  return ANOS.flatMap((ano) => CARGOS.filter((c) => temCargo(Number(ano), c.slug)).flatMap((c) => abrs.filter((a) => abrangenciaValida(a, c) && (a === 'br' ? !ehSuplementar(c.slug) : !soEstados(Number(ano), c.slug) && temPaginaUf(Number(ano), c.slug, a)) && daCidade(ano, c, a)).map((abr) => ({ ano, abr, cargo: c.slug }))));
 }
 
 

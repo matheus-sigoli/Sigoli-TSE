@@ -218,7 +218,8 @@ function Painel(p: Props) {
             <p className="subtitulo">{p.cenario.nota}</p>
           </>
         ) : null}
-        {cargo.turnos.length > 1 && p.ano >= 1989 ? (
+        {/* o Vice de 1964 (ADR 0150): dois escrutínios no Congresso */}
+        {cargo.turnos.length > 1 && (p.ano >= 1989 || p.turnoPossivel(2)) ? (
           <div className="segmentado" role="group" aria-label="Turno">
             {([1, 2] as Turno[]).map((n) => (
               <button
@@ -228,7 +229,7 @@ function Painel(p: Props) {
                 title={!p.turnoPossivel(n) ? (cargo.municipal ? 'Não houve 2º turno nesta cidade' : 'Não houve 2º turno neste estado') : undefined}
                 onClick={() => p.aoMudarTurno(n)}
               >
-                {n}º turno
+                {n}º {p.ano < 1989 ? 'escrutínio' : 'turno'}
               </button>
             ))}
           </div>

@@ -60,6 +60,9 @@ export interface Eleicao {
   /** só resultado por estado (planilha, sem nada por município): o Brasil abre direto no mapa por estado e não há
    *  página por estado */
   soEstados?: boolean;
+  /** cargos só com o resultado por estado num ano que tem outros cargos por município (ADR 0150: Presidente e Vice
+   *  indiretos da ditadura, votos de cada bancada no Congresso ou no Colégio Eleitoral) */
+  soEstadosCargos?: string[];
   /** eleição antiga de uma cidade só (ADR 0099: Prefeito e Vice-Prefeito de São Paulo, 1953–1992; ADR 0100: Prefeito do
    *  Rio de Janeiro, 1985–1996, e Governador/Vice da Guanabara, 1962 e 1965): os cargos (municipais, salvo `cargos`) do
    *  ano só existem nestas cidades, que abrem direto na visão da cidade com os níveis que a fonte traz (zonas eleitorais
@@ -201,9 +204,9 @@ export const ELEICOES: Eleicao[] = [
     fonte: 'Acervo Sigoli.TSE e TREs (por município)',
   },
   {
-    ano: 1985, titulo: 'Eleição Municipal de 1985 em São Paulo e no Rio de Janeiro', datas: '15 de novembro',
-    cargos: 'Prefeito de São Paulo, por zona eleitoral (zonas da época) e por distrito/subdistrito de 1985 (casados com os distritos atuais do IBGE); Prefeito do Rio de Janeiro, por zona eleitoral (zonas da época); DataCross: Prefeito por município (SC (os municípios novos))', disponivel: true,
-    rota: '/1985/sp/prefeito', soCargos: ['prefeito'], semLocais: true, cidadeMunicipal: [{ ...SAO_PAULO, niveis: ['zonas', 'bairros'] }, { ...RIO, niveis: ['zonas'] }],
+    ano: 1985, titulo: 'Eleições de 1985: Colégio Eleitoral e Prefeitos de São Paulo e do Rio de Janeiro', datas: '15 de novembro',
+    cargos: 'Presidente (Colégio Eleitoral, 15 de janeiro: Tancredo Neves × Paulo Maluf, por estado); Prefeito de São Paulo, por zona eleitoral (zonas da época) e por distrito/subdistrito de 1985 (casados com os distritos atuais do IBGE); Prefeito do Rio de Janeiro, por zona eleitoral (zonas da época); DataCross: Prefeito por município (SC (os municípios novos))', disponivel: true,
+    rota: '/1985/sp/prefeito', soCargos: ['presidente', 'prefeito'], soEstadosCargos: ['presidente'], semLocais: true, cidadeMunicipal: [{ ...SAO_PAULO, niveis: ['zonas', 'bairros'] }, { ...RIO, niveis: ['zonas'] }],
     fonte: `${FONTE_SP}; dados por zona e distrito: Informações Eleitorais, SEADE/SP; Rio de Janeiro: ${FONTE_RJ}`,
   },
   {
@@ -215,8 +218,8 @@ export const ELEICOES: Eleicao[] = [
   },
   {
     ano: 1978, titulo: 'Eleições 1978', datas: '15 de novembro',
-    cargos: 'Senador (CE, MT, PB, PE, RS e SP; PE por partido) e Deputados (CE e RS); DataCross: Senador (ES, MA, PR) por município; DataCross: Deputado Federal (ES, MA, PB, PR) e Deputado Estadual (ES, MA, PB, PR) por município, votos por partido; cidade de São Paulo: Senador por zona e distrito (Fundação Seade)', disponivel: true, rota: '/1978/sp/senador', semLocais: true, semZonas: true,
-    soCargos: ['senador', 'deputado-federal', 'deputado-estadual'],
+    cargos: 'Presidente (Colégio Eleitoral, 15 de outubro: João Figueiredo × Euler Bentes Monteiro, por estado); Senador (CE, MT, PB, PE, RS e SP; PE por partido) e Deputados (CE e RS); DataCross: Senador (ES, MA, PR) por município; DataCross: Deputado Federal (ES, MA, PB, PR) e Deputado Estadual (ES, MA, PB, PR) por município, votos por partido; cidade de São Paulo: Senador por zona e distrito (Fundação Seade)', disponivel: true, rota: '/1978/sp/senador', semLocais: true, semZonas: true,
+    soCargos: ['presidente', 'senador', 'deputado-federal', 'deputado-estadual'], soEstadosCargos: ['presidente'],
     // cidade de São Paulo por zona e distrito, Fundação Seade (ADR 0115): abre ao clicar na capital
     cidadeMunicipal: [{ ...SAO_PAULO, niveis: ['zonas', 'bairros'], cargos: ['senador'] }],
     fonte: 'Acervo Sigoli.TSE, TRE-CE, TRE-PB, TRE-PE e TRE-RS (por município)',
@@ -230,8 +233,8 @@ export const ELEICOES: Eleicao[] = [
   },
   {
     ano: 1974, titulo: 'Eleições 1974', datas: '15 de novembro',
-    cargos: 'Senador (CE, MT, RS e SP; MT por partido) e Deputados (RS); Paraíba: Senador (TRE-PB, por município); DataCross: Senador (ES, MA, PE, SC) por município; DataCross: Deputado Federal (CE, ES, MA, PB, PE, PR, SC) e Deputado Estadual (CE, ES, MA, PB, PE, PR) por município, votos por partido; cidade de São Paulo: Senador por zona e distrito (Fundação Seade)', disponivel: true, rota: '/1974/sp/senador', semLocais: true, semZonas: true,
-    soCargos: ['senador', 'deputado-federal', 'deputado-estadual'],
+    cargos: 'Presidente (Colégio Eleitoral, 15 de janeiro: Ernesto Geisel × Ulysses Guimarães, por estado); Senador (CE, MT, RS e SP; MT por partido) e Deputados (RS); Paraíba: Senador (TRE-PB, por município); DataCross: Senador (ES, MA, PE, SC) por município; DataCross: Deputado Federal (CE, ES, MA, PB, PE, PR, SC) e Deputado Estadual (CE, ES, MA, PB, PE, PR) por município, votos por partido; cidade de São Paulo: Senador por zona e distrito (Fundação Seade)', disponivel: true, rota: '/1974/sp/senador', semLocais: true, semZonas: true,
+    soCargos: ['presidente', 'senador', 'deputado-federal', 'deputado-estadual'], soEstadosCargos: ['presidente'],
     // cidade de São Paulo por zona e distrito, Fundação Seade (ADR 0115): abre ao clicar na capital
     cidadeMunicipal: [{ ...SAO_PAULO, niveis: ['zonas', 'bairros'], cargos: ['senador'] }],
     fonte: 'TRE-RS, TRE-CE, TRE-MT e acervo Sigoli.TSE (por município)',
@@ -258,8 +261,8 @@ export const ELEICOES: Eleicao[] = [
   },
   {
     ano: 1966, titulo: 'Eleições 1966', datas: '15 de novembro',
-    cargos: 'Senador (CE, PR e RS), Deputado Federal (CE e RS) e Deputado Estadual (CE); Paraíba: Senador (TRE-PB, por município); DataCross: Senador (ES, PE) por município; DataCross: Deputado Federal (ES, PB, PE, PR) e Deputado Estadual (ES, PB, PE, PR) por município, votos por partido; DataCross: Prefeito por município (CE)', disponivel: true, rota: '/1966/ce/senador', semLocais: true, semZonas: true,
-    soCargos: ['senador', 'deputado-federal', 'deputado-estadual', 'prefeito'],
+    cargos: 'Presidente (Congresso, 3 de outubro: Costa e Silva, sem oposição, por estado); Senador (CE, PR e RS), Deputado Federal (CE e RS) e Deputado Estadual (CE); Paraíba: Senador (TRE-PB, por município); DataCross: Senador (ES, PE) por município; DataCross: Deputado Federal (ES, PB, PE, PR) e Deputado Estadual (ES, PB, PE, PR) por município, votos por partido; DataCross: Prefeito por município (CE)', disponivel: true, rota: '/1966/ce/senador', semLocais: true, semZonas: true,
+    soCargos: ['presidente', 'senador', 'deputado-federal', 'deputado-estadual', 'prefeito'], soEstadosCargos: ['presidente'],
     fonte: 'TRE-RS, TRE-CE e TRE-PR (por município)',
   },
   {
@@ -269,10 +272,10 @@ export const ELEICOES: Eleicao[] = [
     fonte: `TRE-MG, TRE-SC e planilhas do acervo (por município); Guanabara: ${FONTE_RJ}`,
   },
   {
-    ano: 1964, titulo: 'Eleições Municipais de 1964 na Paraíba', datas: '',
-    cargos: 'Prefeito por município, só na Paraíba (TRE-PB, do DataCross)',
-    disponivel: true, rota: '/1964/pb/prefeito', semLocais: true, semZonas: true,
-    soCargos: ['prefeito'],
+    ano: 1964, titulo: 'Eleições de 1964: Congresso (Presidente e Vice) e Prefeitos na Paraíba', datas: '11 de abril',
+    cargos: 'Presidente (Castelo Branco) e Vice-Presidente (José Maria Alkmin, no 2º escrutínio) eleitos pelo Congresso, por estado; Prefeito por município, só na Paraíba (TRE-PB, do DataCross)',
+    disponivel: true, rota: '/1964/br/presidente', semLocais: true, semZonas: true,
+    soCargos: ['presidente', 'vice-presidente', 'prefeito'], soEstadosCargos: ['presidente', 'vice-presidente'],
     fonte: 'DataCross (datacross-br.pages.dev, de @datacross_br e @mroctoz): TRE-PB',
   },
   {
@@ -661,7 +664,7 @@ export const temCargo = (ano: number, cargo: string) => {
   // eleição suplementar (ADR 0123): só nos anos que têm uma (e só na UF dela, temPaginaUf)
   if (ehSuplementar(cargo)) return !!suplementar(ano, cargo);
   // o vice-presidente só tinha eleição própria até 1960; depois é eleito com o presidente
-  if (cargo === 'vice-presidente' && ano > 1960) return false;
+  if (cargo === 'vice-presidente' && ano > 1960 && !ELEICOES.find((x) => x.ano === ano)?.soCargos?.includes('vice-presidente')) return false;
   const e = ELEICOES.find((x) => x.ano === ano);
   if (e?.soCargos) return e.soCargos.includes(cargo);
   if (MUNICIPAIS.includes(cargo)) return false; // só nos anos de eleição municipal (soCargos)
@@ -680,7 +683,7 @@ export const temPaginaUf = (ano: number, cargo: string, abr: string) =>
 export const abrDaPagina = (ano: number, cargo: string, abr: string) => (ehSuplementar(cargo) ? suplementar(ano, cargo)?.uf ?? abr : abr);
 
 /** o ano só tem resultado por estado */
-export const soEstados = (ano: number) => !!ELEICOES.find((e) => e.ano === ano)?.soEstados;
+export const soEstados = (ano: number, cargo?: string) => { const e = ELEICOES.find((x) => x.ano === ano); return !!e?.soEstados || (!!cargo && !!e?.soEstadosCargos?.includes(cargo)); };
 
 /** fonte dos resultados do ano, quando não é o TSE por município */
 /** de que ano são os limites das zonas, quando não são do próprio ano (1994: de 1998) */
