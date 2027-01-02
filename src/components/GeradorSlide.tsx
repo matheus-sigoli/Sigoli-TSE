@@ -6,6 +6,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Montserrat, DM_Sans } from 'next/font/google';
 import { mapaMenor, ouvirMapaMenor, guardarMapaMenor } from '@/lib/mapaMenor';
 import { tirarFundo } from '@/lib/tirarFundo';
+import { arco } from '@/lib/arco';
 
 const montserrat = Montserrat({ subsets: ['latin'], weight: ['400', '700', '800', '900'], display: 'swap' });
 const dmSans = DM_Sans({ subsets: ['latin'], weight: ['300', '400', '700'], style: ['normal', 'italic'], display: 'swap' });
@@ -62,6 +63,8 @@ export interface DadosSlide {
   titular?: { nome: string; partido?: string; /** «Governador eleito» no Senado (ADR 0145); sem ele, «Titular» */ rotulo?: string; /** cargo da foto dele */ cargo?: string };
   /** vagas em disputa (Senado): com 2, o gerador oferece o slide só do 1º colocado */
   vagas?: number;
+  /** eleição indireta da ditadura (ADR 0151): o hemiciclo dos votos embaixo do mapa, sem legenda, com o total embaixo */
+  diagrama?: { n: number; cor: string }[];
 }
 /** endereço do site, no alerta dos slides da suposição */
 /** «FERNANDO HENRIQUE CARDOSO» → «Fernando Henrique Cardoso» */
@@ -316,6 +319,16 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
       for (const p of ps) { g.font = fonte(p.peso, k, fam, p.it); g.fillText(p.s, x, y); x += g.measureText(p.s).width; }
     };
 
+    /** hemiciclo da eleição indireta (ADR 0151): a área do mapa perde a parte de baixo para o diagrama e o total */
+    const diag = dados.diagrama?.filter((d) => d.n > 0) ?? [];
+    const comDiagrama = (a: Ret): Ret => {
+      if (!diag.length) return a;
+      const hm = a.h * 0.64, hd = a.h - hm - 8, tot = diag.reduce((t, d) => t + d.n, 0);
+      const w = Math.min(a.w * 0.86, (hd - 46) * 2), h = w / 2, x0 = a.x + (a.w - w) / 2, y0 = a.y + hm + 8;
+      for (const c of arco(diag.map((d) => d.n))) { g.beginPath(); g.arc(x0 + (c.x / 2) * w, y0 + c.y * h, c.r * h, 0, Math.PI * 2); g.fillStyle = diag[c.grupo].cor; g.fill(); }
+      texto(tot.toLocaleString('pt-BR'), a.x + a.w / 2, y0 + h + 40, { peso: 900, px: 40, fam: fM, al: 'center', sombra: true });
+      return { x: a.x, y: a.y, w: a.w, h: hm };
+    };
     /** texto quebrado em até `n` linhas (o resto com reticências) */
     const linhas = (s: string, cx: number, y: number, n: number, max: number, font: string, passo: number) => {
       g.font = font; g.fillStyle = '#fff'; g.textAlign = 'center';
@@ -452,7 +465,7 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
       const mapaEm = (a0: Ret) => {
         rectMapa.current = null;
         // só o mais votado (ADR 0145): o mapa vai do fim da foto até a margem direita
-        const a = so1 ? { x: a0.x, y: a0.y, w: W - 40 - a0.x, h: a0.h } : a0;
+        const a = comDiagrama(so1 ? { x: a0.x, y: a0.y, w: W - 40 - a0.x, h: a0.h } : a0);
         if (!comMapa || !imgMapa) return;
         const pq = comMenor && imgMenor ? tamMenor / 100 : 0;
         const dir = canto.startsWith('dir'), cima = canto.endsWith('cima');
@@ -672,7 +685,8 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
     rectMapa.current = null;
     if (comMapa && imgMapa) {
       // só o mais votado (ADR 0145): o mapa ocupa o lado direito inteiro
-      const area = leg ? { x: 880, y: 140, w: 1010, h: 830 } : so1 ? { x: 660, y: 130, w: W - 720, h: 900 } : { x: 590, y: 140, w: W - 1180, h: (pequenos.length ? 690 : 900) };
+      const area0 = leg ? { x: 880, y: 140, w: 1010, h: 830 } : so1 ? { x: 660, y: 130, w: W - 720, h: 900 } : { x: 590, y: 140, w: W - 1180, h: (pequenos.length ? 690 : 900) };
+      const area = leg ? area0 : comDiagrama(area0);
       const pq = comMenor && imgMenor ? tamMenor / 100 : 0;
       // com o mapa menor, o grande fica com o resto da largura, do lado oposto ao canto escolhido
       const dir = canto.startsWith('dir'), cima = canto.endsWith('cima');
@@ -747,7 +761,7 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
       texto(`${fmtVotos(cand.votos)} votos`, cx, 1066, { peso: 400, px: 13, fam: fD, al: 'center', cor: '#e0e0e0', max: PEQ.gap - 16 });
     });
   }, [ano, turno, local, tipo, titular, comMapa, imgMapa, posMapa, comMenor, imgMenor, canto, tamMenor, grandes, pequenos, fotos, logos, siglasFil, definitivo, fM, fD,
-    leg, fundoImg, desfoque, bandeira, linhasLeg, cands, ordemLeg, governo, totalCad, maioria, nomeCad, dados.suposicao, lay, modo, dados.totais, dados.votosPorEleitor, so1, dados.titular?.rotulo, dois]);
+    leg, fundoImg, desfoque, bandeira, linhasLeg, cands, ordemLeg, governo, totalCad, maioria, nomeCad, dados.suposicao, lay, modo, dados.totais, dados.votosPorEleitor, so1, dados.titular?.rotulo, dois, dados.diagrama]);
 
   useEffect(() => { if (fontes) desenhar(); }, [fontes, desenhar]);
 
