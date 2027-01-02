@@ -127,6 +127,8 @@ function layout(modo: Modo, nPeq: number, dois = false): Lay | null {
   };
   return null;
 }
+/** cor do quadro «Outros candidatos» (ADR 0154) */
+const COR_OUTROS = '#8C8C8C';
 const MAX_PEQ: Record<Modo, number> = { presidencial: 3, faixa: 4, cartaz: 2, legislativo: 0 };
 
 /** nome em duas linhas (ADR 0141): o mais conhecido (o nome de urna) fica maior. Se o nome de urna é o começo do nome
@@ -289,7 +291,20 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
   const [soPrimeiro, setSoPrimeiro] = useState(false);
   const so1 = soPrimeiro && modo !== 'legislativo';
   const grandes = cands.slice(0, so1 ? 1 : 2);
-  const pequenos = so1 ? [] : cands.slice(2, 2 + Math.min(nPeq, MAX_PEQ[modo]));
+  // «Outros candidatos» (ADR 0154): os que sobram somados num quadro sem foto, em cinza, no último lugar de baixo
+  const [comOutros, setComOutros] = useState(false);
+  const pequenos = useMemo(() => {
+    if (so1) return [];
+    const max = MAX_PEQ[modo], n = Math.min(nPeq, max);
+    if (!comOutros || modo === 'legislativo' || cands.length <= 2 + n && n < max) return cands.slice(2, 2 + n).map((c) => ({ ...c, outros: false }));
+    const vis = cands.slice(2, 2 + Math.min(n, max - 1)), resto = cands.slice(2 + vis.length);
+    if (!resto.length) return vis.map((c) => ({ ...c, outros: false }));
+    const o = { ...resto[0], nome: 'Outros candidatos', nomeCompleto: undefined, partido: '', vice: `${resto.length} candidato${resto.length > 1 ? 's' : ''}`,
+      cor: COR_OUTROS, votos: resto.reduce((t, c) => t + c.votos, 0), pct: resto.reduce((t, c) => t + c.pct, 0), vitorias: undefined,
+      eleito: false, segundoTurno: false, logo: undefined, logoCol: undefined, coligacao: undefined, composicao: undefined,
+      partes: { menor: '', maior: 'Outros candidatos', emCima: false }, outros: true };
+    return [...vis.map((c) => ({ ...c, outros: false })), o];
+  }, [so1, modo, nPeq, comOutros, cands]);
   // 2º turno: o título diz «segundo», ou só há dois concorrentes sem menores embaixo
   const dois = /segundo|2º/i.test(turno) || (grandes.length === 2 && !pequenos.length);
   const lay = useMemo(() => layout(modo, pequenos.length, dois), [modo, pequenos.length, dois]);
@@ -358,18 +373,21 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
       for (const L of linhasLeg) {
         const cand = cands[L.i], s = L.grande ? 1 : 0.8, pw = L.h, bw = L.grande ? 520 : 410, bx = L.x + pw;
         // foto (ou silhueta) num quadro na cor do partido
-        g.save(); g.beginPath(); g.rect(L.x, L.y, pw, L.h); g.clip();
-        g.fillStyle = cand.cor; g.fillRect(L.x, L.y, pw, L.h);
-        const ft = fotos[`c${L.i}`];
-        if (ft) fotoNoQuadro(g, ft, L.x, L.y, pw, L.h); else silhueta(g, L.x + pw / 2, L.y + L.h, pw * 0.8);
-        g.restore();
+        const ft = fotos[`c${L.i}`], logoL = chaveLogo(cand) ? logos[chaveLogo(cand)!] : undefined;
+        if (!ft && logoL) logoNoQuadro(g, logoL, L.x, L.y, pw, L.h, 0);
+        else {
+          g.save(); g.beginPath(); g.rect(L.x, L.y, pw, L.h); g.clip();
+          g.fillStyle = cand.cor; g.fillRect(L.x, L.y, pw, L.h);
+          if (ft) fotoNoQuadro(g, ft, L.x, L.y, pw, L.h); else silhueta(g, L.x + pw / 2, L.y + L.h, pw * 0.8);
+          g.restore();
+        }
         // faixa na cor do partido
         const fg = g.createLinearGradient(bx, 0, bx + bw, 0);
         fg.addColorStop(0, cand.cor); fg.addColorStop(1, escurecer(cand.cor, 0.22));
         g.fillStyle = fg; g.fillRect(bx, L.y, bw, L.h);
         const tc = luz(cand.cor) > 0.72 ? '#111' : '#fff', tc2 = luz(cand.cor) > 0.72 ? '#222' : '#f1f1f1';
         const logo = chaveLogo(cand) ? logos[chaveLogo(cand)!] : undefined, sigla = (chaveLogo(cand) && siglasFil[chaveLogo(cand)!]) || cand.partido;
-        circuloPartido(g, bx + bw - 40 * s, L.y + L.h - 38 * s, 58 * s, cand.cor, sigla, fM, logo);
+        if (ft || !logo) circuloPartido(g, bx + bw - 40 * s, L.y + L.h - 38 * s, 58 * s, cand.cor, sigla, fM, logo);
         tx(cand.nome.toUpperCase(), bx + 10, L.y + 42 * s, { peso: 900, px: 40 * s, fam: fM, cor: tc, max: bw - 20 });
         tx(cand.vice ?? '', bx + 10, L.y + 66 * s, { peso: 300, px: 21 * s, fam: fD, cor: tc2, max: bw - 20 });
         tx(cand.composicao || (cand.vice ? cand.partido : ''), bx + 10, L.y + 86 * s, { peso: 300, px: 15 * s, fam: fD, cor: tc2, max: bw - 90 * s });
@@ -453,13 +471,15 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
       };
       const logoDe = (cand: typeof cands[number]) => (chaveLogo(cand) ? logos[chaveLogo(cand)!] : undefined);
       const siglaDe = (cand: typeof cands[number]) => (chaveLogo(cand) && siglasFil[chaveLogo(cand)!]) || cand.partido;
-      const foto = (k: string, r: Ret, cor: string, raio = 0) => {
+      const foto = (k: string, r: Ret, cor: string, raio = 0, logo?: HTMLImageElement) => {
+        if (!fotos[k] && logo) { logoNoQuadro(g, logo, r.x, r.y, r.w, r.h, raio); return; }
         g.save(); g.beginPath(); if (raio) g.roundRect(r.x, r.y, r.w, r.h, raio); else g.rect(r.x, r.y, r.w, r.h); g.clip();
         g.fillStyle = cor; g.fillRect(r.x, r.y, r.w, r.h);
         const ft = fotos[k];
         if (ft) fotoNoQuadro(g, ft, r.x, r.y, r.w, r.h); else silhueta(g, r.x + r.w / 2, r.y + r.h, Math.min(r.w, r.h) * 0.78);
         g.restore();
       };
+      const semFotoComLogo = (k: string, cand: typeof cands[number]) => !fotos[k] && !!logoDe(cand);
       const fotoRedonda = (k: string, q: { cx: number; cy: number; d: number }, cor: string, anel = 6) => {
         const r = q.d / 2;
         g.save(); g.beginPath(); g.arc(q.cx, q.cy, r, 0, Math.PI * 2); g.fillStyle = cor; g.fill(); g.clip();
@@ -468,6 +488,8 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
         g.restore();
         if (anel) { g.beginPath(); g.arc(q.cx, q.cy, r - anel / 2, 0, Math.PI * 2); g.strokeStyle = cor; g.lineWidth = anel; g.stroke(); }
       };
+      /** sem foto (ADR 0154): a logo do partido no lugar da foto, num quadro claro */
+      const quadroLogo = (x: number, y: number, w: number, h: number, logo: HTMLImageElement, raio: number) => logoNoQuadro(g, logo, x, y, w, h, raio);
       const mapaEm = (a0: Ret) => {
         rectMapa.current = null;
         // só o mais votado (ADR 0145): o mapa vai do fim da foto até a margem direita
@@ -533,9 +555,9 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
         mapaEm(L.mapa);
         grandes.forEach((cand, i) => {
           const r = L.fotos[i], esq = i === 0, x = esq ? 30 : W - 30, al: CanvasTextAlign = esq ? 'left' : 'right';
-          foto(`c${i}`, r, cand.cor);
+          foto(`c${i}`, r, cand.cor, 0, logoDe(cand));
           pintarSelo(cand, esq ? r.x + r.w : r.x, r.y + 26);
-          circuloPartido(g, esq ? r.x + 72 : r.x + r.w - 72, r.y + r.h - 38, 60, cand.cor, siglaDe(cand), fM, logoDe(cand));
+          if (!semFotoComLogo(`c${i}`, cand)) circuloPartido(g, esq ? r.x + 72 : r.x + r.w - 72, r.y + r.h - 38, 60, cand.cor, siglaDe(cand), fM, logoDe(cand));
           texto(cand.nome.toUpperCase(), x, 720 + dy, { peso: 900, px: 40, fam: fM, al, max: 520, sombra: true });
           texto(cand.vice ?? '', x, 746 + dy, { peso: 300, px: 18, fam: fD, al, cor: '#d6d6d6', max: 520 });
           texto(pctTxt(cand), x, 822 + dy, { peso: 900, px: 84, fam: fM, al, max: 520, sombra: true });
@@ -551,8 +573,16 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
         });
         pequenos.forEach((cand, i) => {
           const q = L.peq[i], k = i + 2, x = q.cx + q.d / 2 + 12;
-          fotoRedonda(`c${k}`, q, cand.cor, 0);
-          circuloPartido(g, q.cx + q.d * 0.34, q.cy + q.d * 0.34, 46, cand.cor, siglaDe(cand), fM, logoDe(cand));
+          if (cand.outros) {
+            const cx = pequenos.length === 1 ? W / 2 : q.cx - q.d / 2 + (q.d + 262) / 2;
+            texto('OUTROS CANDIDATOS', cx, 1000, { peso: 800, px: 19, fam: fM, al: 'center', max: 380 });
+            texto(pctTxt(cand), cx, 1046, { peso: 900, px: 44, fam: fM, al: 'center', max: 380 });
+            texto(`${fmtVotos(cand.votos)} votos`, cx, 1064, { peso: 400, px: 13, fam: fD, al: 'center', max: 380 });
+            texto(cand.vice ?? '', cx, 1076, { peso: 300, px: 10, fam: fD, al: 'center', cor: '#cfcfcf', max: 380 });
+            return;
+          }
+          if (!fotos[`c${k}`] && logoDe(cand)) quadroLogo(q.cx - q.d / 2, q.cy - q.d / 2, q.d, q.d, logoDe(cand)!, 0);
+          else { fotoRedonda(`c${k}`, q, cand.cor, 0); circuloPartido(g, q.cx + q.d * 0.34, q.cy + q.d * 0.34, 46, cand.cor, siglaDe(cand), fM, logoDe(cand)); }
           texto(cand.nome.toUpperCase(), x, 966, { peso: 800, px: 19, fam: fM, max: 250 });
           texto(cand.vice ?? '', x, 981, { peso: 300, px: 10, fam: fD, cor: '#d6d6d6', max: 250 });
           texto(pctTxt(cand), x, 1022, { peso: 900, px: 44, fam: fM, max: 250 });
@@ -612,9 +642,9 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
         };
         grandes.forEach((cand, i) => {
           const r = L.fotos[i], cx = r.x + r.w / 2;
-          foto(`c${i}`, r, escurecer(cand.cor, 0.05), 40);
+          foto(`c${i}`, r, escurecer(cand.cor, 0.05), 40, logoDe(cand));
           pintarSelo(cand, i === 0 ? r.x + r.w : r.x, r.y + 22);
-          circuloPartido(g, cx, r.y + r.h, 64, cand.cor, siglaDe(cand), fM, logoDe(cand));
+          if (!semFotoComLogo(`c${i}`, cand)) circuloPartido(g, cx, r.y + r.h, 64, cand.cor, siglaDe(cand), fM, logoDe(cand));
           let y = nome2(cand.partes, cx, 742, 36, 58, 560, 'center');
           texto(cand.vice ?? '', cx, y + 22, { peso: 300, px: 23, fam: fD, al: 'center', cor: '#d6d6d6', max: 540 });
           pill(cx, y + 34, 376, 106, cand.cor, pctTxt(cand), 92);
@@ -627,8 +657,16 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
         });
         pequenos.forEach((cand, i) => {
           const q = L.peq[i], k = i + 2, x = q.cx + q.d / 2 + 8;
-          fotoRedonda(`c${k}`, q, cand.cor, 0);
-          circuloPartido(g, q.cx + q.d * 0.34, q.cy + q.d * 0.34, 46, cand.cor, siglaDe(cand), fM, logoDe(cand));
+          if (cand.outros) {
+            const cx = pequenos.length === 1 ? W / 2 : q.cx - q.d / 2 + (q.d + 218) / 2;
+            texto('OUTROS CANDIDATOS', cx, 978, { peso: 900, px: 19, fam: fM, al: 'center', max: 340, sombra: true });
+            pill(cx, 986, 164, 46, cand.cor, pctTxt(cand), 38);
+            texto(`${fmtVotos(cand.votos)} votos`, cx, 1046, { peso: 400, px: 11, fam: fD, al: 'center', max: 300 });
+            texto(cand.vice ?? '', cx, 1058, { peso: 300, px: 9, fam: fD, al: 'center', cor: '#cfcfcf', max: 300 });
+            return;
+          }
+          if (!fotos[`c${k}`] && logoDe(cand)) quadroLogo(q.cx - q.d / 2, q.cy - q.d / 2, q.d, q.d, logoDe(cand)!, 0);
+          else { fotoRedonda(`c${k}`, q, cand.cor, 0); circuloPartido(g, q.cx + q.d * 0.34, q.cy + q.d * 0.34, 46, cand.cor, siglaDe(cand), fM, logoDe(cand)); }
           const y = nome2(cand.partes, x, 914, 18, 28, 210, 'left');
           pill(x, y + 2, 164, 46, cand.cor, pctTxt(cand), 38, 'left');
           texto(`${fmtVotos(cand.votos)} votos`, x + 82, y + 62, { peso: 400, px: 11, fam: fD, al: 'center', max: 200 });
@@ -723,9 +761,11 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
       // cor lisa: a sombra fica por conta da própria foto
       g.save(); g.beginPath(); g.roundRect(x, FOTO.y, FOTO.w, FOTO.h, FOTO.r); g.fillStyle = cand.cor; g.shadowColor = 'rgba(0,0,0,.35)'; g.shadowBlur = 30; g.fill(); g.restore();
       g.save(); g.beginPath(); g.roundRect(x, FOTO.y, FOTO.w, FOTO.h, FOTO.r); g.clip();
+      const logoG = chaveLogo(cand) ? logos[chaveLogo(cand)!] : undefined;
       if (ft) fotoNoQuadro(g, ft, x, FOTO.y, FOTO.w, FOTO.h);
-      else silhueta(g, cx, FOTO.y + FOTO.h, FOTO.w * 0.78);
+      else if (!logoG) silhueta(g, cx, FOTO.y + FOTO.h, FOTO.w * 0.78);
       g.restore();
+      if (!ft && logoG) logoNoQuadro(g, logoG, x, FOTO.y, FOTO.w, FOTO.h, FOTO.r);
       // selo: eleito, 2º turno ou fora
       const sx = i === 0 ? x + FOTO.w : x, sy = FOTO.y + 12;
       const corSelo = cand.eleito ? COR_ELEITO : cand.segundoTurno ? COR_2T : definitivo ? COR_FORA : null;
@@ -733,7 +773,7 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
       else if (cand.segundoTurno) selo(g, sx, sy, COR_2T, '2T', fM);
       else if (definitivo) selo(g, sx, sy, COR_FORA, '✕', fM);
       // partido: círculo com a sigla, embaixo da foto
-      circuloPartido(g, cx, FOTO.y + FOTO.h - 8, 68, cand.cor, (chaveLogo(cand) && siglasFil[chaveLogo(cand)!]) || cand.partido, fM, chaveLogo(cand) ? logos[chaveLogo(cand)!] : undefined);
+      if (ft || !logoG) circuloPartido(g, cx, FOTO.y + FOTO.h - 8, 68, cand.cor, (chaveLogo(cand) && siglasFil[chaveLogo(cand)!]) || cand.partido, fM, chaveLogo(cand) ? logos[chaveLogo(cand)!] : undefined);
       // textos
       texto(cand.nome.toUpperCase(), cx, 818, { peso: 900, px: 58, fam: fM, al: 'center', max: 600, sombra: true });
       texto(cand.vice ?? '', cx, 852, { peso: 300, px: 25, fam: fD, al: 'center', cor: '#d6d6d6', max: 580 });
@@ -756,12 +796,23 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
     pequenos.forEach((cand, i) => {
       const k = i + 2, cx = W / 2 + (i - (pequenos.length - 1) / 2) * PEQ.gap, ft = fotos[`c${k}`];
       const r = PEQ.d / 2;
+      if (cand.outros) {
+        texto('OUTROS CANDIDATOS', cx, 1010, { peso: 800, px: 20, fam: fM, al: 'center', max: PEQ.gap - 16 });
+        texto(fmtPct(cand.pct), cx, 1046, { peso: 900, px: 36, fam: fM, al: 'center', max: PEQ.gap - 16 });
+        texto(`${fmtVotos(cand.votos)} votos · ${cand.vice}`, cx, 1066, { peso: 400, px: 13, fam: fD, al: 'center', cor: '#e0e0e0', max: PEQ.gap - 16 });
+        return;
+      }
+      const logoP = chaveLogo(cand) ? logos[chaveLogo(cand)!] : undefined;
+      if (!ft && logoP) {
+        logoNoQuadro(g, logoP, cx - r, PEQ.cy - r, PEQ.d, PEQ.d, 0);
+      } else {
       g.save(); g.beginPath(); g.arc(cx, PEQ.cy, r, 0, Math.PI * 2); g.fillStyle = cand.cor; g.fill(); g.clip();
       if (ft) fotoNoQuadro(g, ft, cx - r, PEQ.cy - r, PEQ.d, PEQ.d);
       else silhueta(g, cx, PEQ.cy + r, PEQ.d * 0.8);
       g.restore();
       g.beginPath(); g.arc(cx, PEQ.cy, r - PEQ.anel / 2, 0, Math.PI * 2); g.strokeStyle = cand.cor; g.lineWidth = PEQ.anel; g.stroke();
-      circuloPartido(g, cx + r * 0.72, PEQ.cy + r * 0.72, 40, cand.cor, (chaveLogo(cand) && siglasFil[chaveLogo(cand)!]) || cand.partido, fM, chaveLogo(cand) ? logos[chaveLogo(cand)!] : undefined);
+      circuloPartido(g, cx + r * 0.72, PEQ.cy + r * 0.72, 40, cand.cor, (chaveLogo(cand) && siglasFil[chaveLogo(cand)!]) || cand.partido, fM, logoP);
+      }
       texto(cand.nome.toUpperCase(), cx, 1010, { peso: 800, px: 20, fam: fM, al: 'center', max: PEQ.gap - 16 });
       texto(fmtPct(cand.pct), cx, 1046, { peso: 900, px: 36, fam: fM, al: 'center', max: PEQ.gap - 16 });
       texto(`${fmtVotos(cand.votos)} votos`, cx, 1066, { peso: 400, px: 13, fam: fD, al: 'center', cor: '#e0e0e0', max: PEQ.gap - 16 });
@@ -805,13 +856,13 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
     if (leg) { for (const L of linhasLeg) r.push({ k: `c${L.i}`, x: L.x, y: L.y, w: L.h, h: L.h }); return r; }
     if (lay) {
       grandes.forEach((_, i) => r.push({ k: `c${i}`, ...lay.fotos[i] }));
-      pequenos.forEach((_, i) => { const q = lay.peq[i]; r.push({ k: `c${i + 2}`, x: q.cx - q.d / 2, y: q.cy - q.d / 2, w: q.d, h: q.d }); });
+      pequenos.forEach((p, i) => { if (p.outros) return; const q = lay.peq[i]; r.push({ k: `c${i + 2}`, x: q.cx - q.d / 2, y: q.cy - q.d / 2, w: q.d, h: q.d }); });
       if (r[0]?.k === 'titular' && !lay.tit.d) r.shift();
       else if (r[0]?.k === 'titular') r[0] = { k: 'titular', x: lay.tit.x, y: lay.tit.y, w: lay.tit.d, h: lay.tit.d };
       return r;
     }
     grandes.forEach((_, i) => r.push({ k: `c${i}`, x: COL[i] - FOTO.w / 2, y: FOTO.y, w: FOTO.w, h: FOTO.h }));
-    pequenos.forEach((_, i) => { const cx = W / 2 + (i - (pequenos.length - 1) / 2) * PEQ.gap; r.push({ k: `c${i + 2}`, x: cx - PEQ.d / 2, y: PEQ.cy - PEQ.d / 2, w: PEQ.d, h: PEQ.d }); });
+    pequenos.forEach((p, i) => { if (p.outros) return; const cx = W / 2 + (i - (pequenos.length - 1) / 2) * PEQ.gap; r.push({ k: `c${i + 2}`, x: cx - PEQ.d / 2, y: PEQ.cy - PEQ.d / 2, w: PEQ.d, h: PEQ.d }); });
     return r;
   }, [titular, grandes, pequenos, leg, linhasLeg, lay]);
   const ponto = (e: { clientX: number; clientY: number }) => {
@@ -836,11 +887,12 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
     }
     if (lay) {
       for (let i = 0; i < grandes.length; i++) { const f = lay.fotos[i], esq = i === 0; if ((esq ? p.x <= f.x + f.w + 120 : p.x >= f.x - 120) && p.y >= f.y - 20 && p.y < (modo === 'faixa' ? 906 : H)) return `c${i}`; }
-      for (let i = 0; i < pequenos.length; i++) { const q = lay.peq[i]; if (Math.abs(p.x - q.cx - 120) <= 200 && Math.abs(p.y - q.cy) <= 90) return `c${i + 2}`; }
+      for (let i = 0; i < pequenos.length; i++) { const q = lay.peq[i]; if (!pequenos[i].outros && Math.abs(p.x - q.cx - 120) <= 200 && Math.abs(p.y - q.cy) <= 90) return `c${i + 2}`; }
       return 'geral';
     }
     for (let i = 0; i < grandes.length; i++) if (Math.abs(p.x - COL[i]) <= 300 && p.y >= FOTO.y - 20) return `c${i}`;
     for (let i = 0; i < pequenos.length; i++) {
+      if (pequenos[i].outros) continue;
       const cx = W / 2 + (i - (pequenos.length - 1) / 2) * PEQ.gap;
       if (Math.abs(p.x - cx) <= PEQ.gap / 2 && p.y >= PEQ.cy - PEQ.d / 2 - 10) return `c${i + 2}`;
     }
@@ -1047,6 +1099,7 @@ export default function GeradorSlide({ dados, mapa, aoFechar }: { dados: DadosSl
                   {[0, 1, 2, 3, 4].filter((n) => n <= MAX_PEQ[modo] && n <= Math.max(0, cands.length - 2)).map((n) => <option key={n} value={n}>{n}</option>)}
                 </select>
               </label> : null}
+              {!soPrimeiro && cands.length > 3 ? <label className="slide-check" title="Soma num quadro cinza, sem foto, os candidatos que não aparecem"><input type="checkbox" checked={comOutros} onChange={(e) => setComOutros(e.target.checked)} /> Outros candidatos (somar o resto)</label> : null}
             </>)}
             {leg || lay ? (
               <>
@@ -1182,6 +1235,16 @@ function selo(g: CanvasRenderingContext2D, cx: number, cy: number, cor: string, 
   g.fillStyle = '#fff'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.font = `900 ${s.length > 1 ? 24 : 30}px ${fam}, Arial, sans-serif`;
   g.fillText(s, cx, cy + 1); g.textBaseline = 'alphabetic';
 }
+/** a logo do partido no lugar da foto (ADR 0154): quadro claro com a logo inteira, centrada */
+function logoNoQuadro(g: CanvasRenderingContext2D, logo: HTMLImageElement, x: number, y: number, w: number, h: number, raio: number) {
+  g.save(); g.beginPath(); if (raio) g.roundRect(x, y, w, h, raio); else g.rect(x, y, w, h);
+  g.fillStyle = '#f4f4f4'; g.shadowColor = 'rgba(0,0,0,.3)'; g.shadowBlur = 12; g.fill(); g.restore();
+  const lw0 = logo.naturalWidth || logo.width, lh0 = logo.naturalHeight || logo.height;
+  if (!lw0 || !lh0) return;
+  const s = Math.min((w * 0.8) / lw0, (h * 0.8) / lh0), lw = lw0 * s, lh = lh0 * s;
+  g.drawImage(logo, x + (w - lw) / 2, y + (h - lh) / 2, lw, lh);
+}
+
 function circuloPartido(g: CanvasRenderingContext2D, cx: number, cy: number, d: number, cor: string, sigla: string, fam: string, logo?: HTMLImageElement) {
   if (logo) {
     // logo com contorno branco que segue o formato dela (ADR 0073): redonda só se a logo for redonda
