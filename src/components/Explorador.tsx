@@ -788,10 +788,13 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
   const dadosSlide = (): DadosSlide => {
     const a = arquivoPainel as ArquivoResultado;
     const tirado = (chave: string) => { const c = a.cands[Number(chave.slice(2))]; return !c || fora.has(c.id) || !!c.anulado; };
-    const ls = visao!.candidatos.filter((l) => !tirado(l.chave) && l.votos > 0);
+    const todos = visao!.candidatos.filter((l) => !tirado(l.chave) && l.votos > 0);
+    // as abstenções da eleição indireta de candidato único (ADR 0151) só entram no hemiciclo, em cinza e no fim
+    const ehAbst = (l: { chave: string }) => a.cands[Number(l.chave.slice(2))]?.id === '_ABSTENCOES';
+    const ls = todos.filter((l) => !ehAbst(l));
     return {
       ano: String(ano),
-      turno: cargo.turnos.includes(2) && ano >= 1989 ? (turno === 2 ? 'Segundo turno' : 'Primeiro turno') : '',
+      turno: cargo.turnos.includes(2) && ano >= 1989 ? (turno === 2 ? 'Segundo turno' : 'Primeiro turno') : cargo.turnos.includes(2) && turnoDisponivel(cargo, 'br', 2, ano) ? (turno === 2 ? 'Segundo escrutínio' : 'Primeiro escrutínio') : '',
       pais: 'br', cargo: cargoSlug, uf: abr.length === 2 && abr !== 'br' ? abr : undefined, local: nomeRecorte, tipo: cargo.slug === 'presidente' ? 'Eleições presidenciais' : `Eleições para ${cargo.nome.toLowerCase()}`,
       arquivo: `sigoli-${ano}-${cargoSlug}${turno === 2 ? '-2turno' : ''}-${cid ?? abr}`,
       // titular (ADR 0138): no Senado, só quando há uma vaga só
@@ -801,6 +804,8 @@ export default function Explorador({ ano, abr: abrRota, cargo: cargoSlug }: { an
         : titulares?.length === 1 ? { nome: titulares[0].nome, partido: titulares[0].partido } : undefined,
       // duas vagas no Senado: o gerador oferece o slide só do 1º colocado (ADR 0145)
       vagas: cargoSlug === 'senador' ? Math.max(1, ls.filter((l) => l.eleito).length) : undefined,
+      // eleição indireta da ditadura (ADR 0151): o hemiciclo dos votos (abstenções inclusive) embaixo do mapa
+      diagrama: soUf && ano >= 1964 && ano <= 1985 && (cargoSlug === 'presidente' || cargoSlug === 'vice-presidente') ? [...ls, ...todos.filter(ehAbst)].map((l) => ({ n: l.votos, cor: l.faixas['50'] })) : undefined,
       cands: ls.map((l) => {
         const v = l.vices?.find((x) => x.tipo === 'v');
         const sup = (l.vices ?? []).filter((x) => x.tipo === 's1' || x.tipo === 's2').sort((x, y) => x.tipo.localeCompare(y.tipo));

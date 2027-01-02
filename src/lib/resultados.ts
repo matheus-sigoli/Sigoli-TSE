@@ -164,7 +164,7 @@ function visaoCompleta(
     const porSigla = new Map(arq.partidos.map((p, i) => [p.sg, coresP[i]]));
     arq.cands.forEach((c, i) => (coresC[i] = porSigla.get(c.partido) ?? NEUTRO));
   } else {
-    atribuirCores(corOrdemC.map((i) => arq.cands[i].partido), daltonico, pintaC ? corOrdemC.map((i) => pintaC.has(i)) : undefined).forEach((f, k) => (coresC[corOrdemC[k]] = f));
+    atribuirCores(corOrdemC.map((i) => arq.cands[i].cor ?? arq.cands[i].partido), daltonico, pintaC ? corOrdemC.map((i) => pintaC.has(i)) : undefined).forEach((f, k) => (coresC[corOrdemC[k]] = f));
   }
   // posição de cada candidato dentro do partido, na mesma ordem usada pelas cores
   const ordemNoPartido = new Array<number>(arq.cands.length);

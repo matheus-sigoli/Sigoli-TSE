@@ -145,6 +145,8 @@ export interface Candidato {
   partido: string;
   eleito: boolean;
   situacao: string;
+  /** partido só para a cor, quando o candidato não tem filiação (ADR 0151: Castelo Branco, sem partido, na cor da ARENA) */
+  cor?: string;
   /** vice (tipo 'v') ou suplentes de senador ('s1', 's2') */
   vices?: { tipo: string; nome: string; partido: string }[];
   /** destinação do voto quando NÃO é válido (ex.: "Anulado sub judice"): votos não contam */

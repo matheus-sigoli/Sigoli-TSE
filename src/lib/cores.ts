@@ -191,6 +191,8 @@ export const chavePartido = (sigla: string) => {
 /** cor-base por família: uma cor, ou [principal, extra, ...reservas] (a extra e as reservas só entram no conflito) */
 const OUTROS_PAISES_BASE: Record<string, string[]> = {};
 const OUTROS_CACHE = new Map<string, EntradaPaleta>();
+// abstenções como «candidato» nas eleições indiretas de candidato único (ADR 0151): cinza
+OUTROS_PAISES_BASE.ABSTENCAO = ['#8C8C8C'];
 export const registrarCoresPais = (prefixo: string, bases: Record<string, string | string[]>) => {
   for (const [k, v] of Object.entries(bases)) {
     const ch = prefixo + normaliza(k), nova = Array.isArray(v) ? v : [v];
